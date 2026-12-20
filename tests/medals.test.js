@@ -93,7 +93,13 @@ function makeDb(state) {
     };
     return api;
   }
-  return { from: builder, _medals: medalKeys };
+  const user = { id: 'u1', user_metadata: state.meta || (state.meta = {}) };
+  const auth = {
+    getSession: () => Promise.resolve({ data: { session: { user } } }),
+    getUser:    () => Promise.resolve({ data: { user } }),
+    updateUser: ({ data }) => { Object.assign(state.meta, data); return Promise.resolve({ data: { user }, error: null }); },
+  };
+  return { from: builder, auth, _medals: medalKeys };
 }
 
 /* ── load the engine into a sandbox ────────────────────────────────── */
@@ -272,6 +278,41 @@ test('Bug 2 · perfect_score → perfect_3 → perfect_10 via the new counter', 
   check('run 10 → perfect_10 awarded',  state.writes.includes('perfect_10'));
   check('repeat perfect runs never rejected by the constraint',
         state.rejectedBatches.length === 0);
+});
+
+test('Colour-change medals need a real red/amber → green move', async () => {
+  const run = [{ tier: 'green', pts: 1 }, { tier: 'amber', pts: 0 }];
+  const t = (topic, rag) => ({ subject: 'Physics', exam_board: 'AQA', topic, rag_status: rag });
+
+  // First-ever result is green: no "Full Turnaround".
+  let state = { topicRows: [], subjects: [], attempts: [], medals: [], profile: baseProfile() };
+  let ctx = loadEngine(state);
+  ctx.peek('_snapshotRagBefore()');
+  state.topicRows.push(t('4.1', 'green'));
+  await ctx.awardDiagnosticMedals(USER, run, 'green');
+  check('untested → green is not red_to_green', !state.writes.includes('red_to_green'));
+
+  // Red before, green now: awarded.
+  state = { topicRows: [t('4.1', 'red')], subjects: [], attempts: [], medals: [], profile: baseProfile() };
+  ctx = loadEngine(state);
+  ctx.peek('_snapshotRagBefore()');
+  await new Promise(r => setTimeout(r, 0));
+  state.topicRows[0] = t('4.1', 'green');
+  await ctx.awardDiagnosticMedals(USER, run, 'green');
+  check('red → green awards red_to_green', state.writes.includes('red_to_green'));
+  check('move counted', state.meta.medal_counts && state.meta.medal_counts.red_to_green === 1);
+});
+
+test('No More Reds / No More Ambers are not free on day one', async () => {
+  const state = {
+    topicRows: [{ subject: 'Physics', exam_board: 'AQA', topic: '4.1', rag_status: 'green' }],
+    subjects: [{ subject: 'Physics', exam_board: 'AQA' }], attempts: [], medals: [], profile: baseProfile(),
+  };
+  const ctx = loadEngine(state);
+  await ctx.checkAndAwardMedals(USER, state.topicRows, state.subjects, []);
+  check('one green topic does not earn no_reds',     !state.writes.includes('no_reds'));
+  check('one green topic does not earn amber_clear', !state.writes.includes('amber_clear'));
+  check('one green topic does not earn red_to_green', !state.writes.includes('red_to_green'));
 });
 
 test('Bug 2 · all_tiers_green needs marks in ALL THREE tiers', async () => {

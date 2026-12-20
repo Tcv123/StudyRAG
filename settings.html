@@ -1082,11 +1082,36 @@ async function saveProfile() {
   const lastName  = document.getElementById('lastName').value.trim();
   const accountType = document.getElementById('accountType').value;
   const typeChanged = accountType !== loadedAccountType;
+  const update = { first_name: firstName, last_name: lastName, account_type: accountType };
+
+  /* Teacher mode rewrites profiles.level to match the teacher's classes
+     (teacher-subjects-sync.js), and adds each class subject to user_subjects.
+     Both belong to the teacher role. Remember the student's level when they
+     switch to teacher, and put it (and their subject list) back when they
+     switch back, so an A-Level student isn't left as GCSE. */
+  if (typeChanged) {
+    try {
+      const { data: cur } = await supabaseClient.from('profiles')
+        .select('level').eq('id', currentUser.id).maybeSingle();
+      const meta = currentUser.user_metadata || {};
+      if (accountType === 'teacher' && cur?.level) {
+        await supabaseClient.auth.updateUser({ data: { student_level: cur.level } });
+      } else if (accountType === 'student') {
+        if (meta.student_level && meta.student_level !== cur?.level) {
+          update.level = meta.student_level;
+        }
+        await removeTeacherClassSubjects();
+      }
+    } catch (e) { console.warn('level restore failed', e); }
+  }
 
   const { error, data, count } = await supabaseClient.from('profiles')
-    .update({ first_name: firstName, last_name: lastName, account_type: accountType })
+    .update(update)
     .eq('id', currentUser.id)
     .select();
+  if (!error && update.level) {
+    try { localStorage.setItem('cached_level', update.level); } catch (e) {}
+  }
 
 
   btn.disabled = false; btn.textContent = 'Save changes';
@@ -1111,6 +1136,25 @@ async function saveProfile() {
       }, 1200);
     }
   }
+}
+
+// Subjects that teacher-subjects-sync.js added for this account's classes.
+// Same rule it uses to delete its own rows: the subject+board matches a class
+// this account has taught, and no grades were ever set (a student's own
+// subjects always carry grades from setup).
+async function removeTeacherClassSubjects() {
+  const { data: classes } = await supabaseClient.from('classes')
+    .select('subject, exam_board').eq('teacher_id', currentUser.id);
+  if (!classes || !classes.length) return;
+  const taught = new Set(classes.map(c => `${c.subject}|${c.exam_board}`));
+  const { data: rows } = await supabaseClient.from('user_subjects')
+    .select('id, subject, exam_board, current_grade, target_grade')
+    .eq('user_id', currentUser.id);
+  const ids = (rows || [])
+    .filter(r => taught.has(`${r.subject}|${r.exam_board}`) &&
+                 r.current_grade == null && r.target_grade == null)
+    .map(r => r.id);
+  if (ids.length) await supabaseClient.from('user_subjects').delete().in('id', ids);
 }
 
 // ── Password reset ──

@@ -156,9 +156,60 @@ async function saveMedals(userId, medalIds) {
    Called from the diagnostic pages, which are the only place that can see
    an individual run's per-question results.
 ═══════════════════════════════════════ */
+/* "Move a topic from red to green" needs the topic's colour BEFORE this run,
+   and the 58 diagnostic pages overwrite topic_progress before they call us.
+   So snapshot the student's topic colours when the page loads (a diagnostic
+   takes minutes, so this lands long before the save), then compare against
+   the row the run just wrote. */
+let _ragBefore = null;
+function _snapshotRagBefore() {
+  if (_ragBefore || typeof supabaseClient === 'undefined') return _ragBefore;
+  _ragBefore = Promise.resolve(supabaseClient.auth.getSession()).then(res => {
+    const u = res && res.data && res.data.session && res.data.session.user;
+    if (!u) return new Map();
+    return Promise.resolve(supabaseClient.from('topic_progress')
+      .select('subject, exam_board, topic, rag_status').eq('user_id', u.id))
+      .then(({ data }) => new Map((data || []).map(r =>
+        [`${r.subject}|${r.exam_board}|${r.topic}`, r.rag_status])));
+  }).catch(() => new Map());
+  return _ragBefore;
+}
+if (typeof location !== 'undefined' && /\/diagnostics\//.test(location.pathname)) {
+  _snapshotRagBefore();
+}
+
+// Running counts for the "move N topics" medals. user_medals can only hold one
+// row per medal, so the count lives in the account's auth metadata.
+async function _bumpMoveCount(user, key) {
+  const { data } = await supabaseClient.auth.getUser();
+  const meta = (data && data.user && data.user.user_metadata) || {};
+  const counts = Object.assign({}, meta.medal_counts || {});
+  counts[key] = (counts[key] || 0) + 1;
+  await supabaseClient.auth.updateUser({ data: { medal_counts: counts } });
+  return counts[key];
+}
+
 async function awardDiagnosticMedals(user, results, rag) {
   if (!user || !Array.isArray(results) || !results.length) return;
   const toAward = [];
+
+  // Colour change on the topic this run just saved.
+  try {
+    const before = await (_snapshotRagBefore() || Promise.resolve(new Map()));
+    const { data: latest } = await supabaseClient.from('topic_progress')
+      .select('subject, exam_board, topic, rag_status')
+      .eq('user_id', user.id).order('updated_at', { ascending: false }).limit(1);
+    const row = latest && latest[0];
+    const prev = row ? before.get(`${row.subject}|${row.exam_board}|${row.topic}`) : null;
+    if (row && rag === 'green' && prev === 'red') {
+      toAward.push('red_to_green');
+      if (await _bumpMoveCount(user, 'red_to_green') >= 5) toAward.push('red_to_green_5');
+    }
+    if (row && rag === 'green' && prev === 'amber') {
+      if (await _bumpMoveCount(user, 'amber_to_green') >= 3) toAward.push('amber_to_green_3');
+    }
+    if (row) before.set(`${row.subject}|${row.exam_board}|${row.topic}`, rag);
+  } catch (e) { console.warn('medals: colour-change check failed', e); }
 
   const perfect = rag === 'green' && results.every(r => r.pts > 0);
   if (perfect) toAward.push('perfect_score');
@@ -281,10 +332,12 @@ async function checkAndAwardMedals(user, topicRows, subjects, existingMedalIds) 
   // ── Improvement ──
   if (nonRed >= 5)  award('moving_up');
   if (nonRed >= 10) award('moving_up_10');
-  // red_to_green and red_to_green_5 need history — approximate by green count
-  if (greenTopics >= 1) award('red_to_green');
-  if (greenTopics >= 5) award('red_to_green_5');
-  if (redTopics === 0 && totalTested > 0) award('no_reds');
+  // red_to_green / red_to_green_5 are awarded by awardDiagnosticMedals(),
+  // which sees the topic's colour before and after a run. They used to be
+  // guessed from the green count, so a first-time green earned "Full
+  // Turnaround" without ever having been red.
+  // "No More Reds" means clearing reds, not never having had one.
+  if (redTopics === 0 && totalTested > 0 && earned.has('red_to_green')) award('no_reds');
 
   // ── Streaks ──
   const streak = prof?.streak_count || 0;
@@ -325,9 +378,10 @@ async function checkAndAwardMedals(user, topicRows, subjects, existingMedalIds) 
   // ── Amber Milestones ──
   if (amberTopics >= 5)  award('amber_5');
   if (amberTopics >= 10) award('amber_10');
-  if (amberTopics === 0 && greenTopics > 0 && totalTested > 0) award('amber_clear');
-  // amber_to_green_3 — approximate: if green >= 3 they likely upgraded some
-  if (greenTopics >= 3) award('amber_to_green_3');
+  // "No More Ambers — all green!": everything tested is green, across enough
+  // topics to mean something (one green topic used to earn it).
+  if (amberTopics === 0 && redTopics === 0 && totalTested >= Math.min(5, scale(5))) award('amber_clear');
+  // amber_to_green_3 is awarded by awardDiagnosticMedals() from real colour changes.
 
   // ── Diagnostic Depth ──
   // These used to demand 150/200 distinct topics tested, impossible for most

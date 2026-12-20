@@ -2183,6 +2183,57 @@ async function lookupClass() {
   document.getElementById('joinedTeacherName').textContent = teacher;
   document.getElementById('joinStepCode').style.display = 'none';
   document.getElementById('joinStepDone').style.display = 'block';
+  checkJoinedSubject(joined.subject, joined.exam_board);
+}
+
+/* join_class() already refuses a class at a different level. It does not
+   check the subject: a student can join a Physics class without Physics in
+   their subjects, and then has nothing to revise for it and their teacher
+   sees no colours. Say so, and offer to add it. */
+let joinedSubject = null;
+async function checkJoinedSubject(subject, board) {
+  const note = document.getElementById('joinSubjectNote');
+  note.style.display = 'none';
+  joinedSubject = null;
+  if (!subject || !board) return;
+  const { data: { user } } = await supabaseClient.auth.getUser();
+  if (!user) return;
+  const { data: rows } = await supabaseClient.from('user_subjects')
+    .select('subject, exam_board').eq('user_id', user.id);
+  const mine = rows || [];
+  if (mine.some(r => r.subject === subject && r.exam_board === board)) return;
+  const other = mine.find(r => r.subject === subject);
+  joinedSubject = { subject, board, userId: user.id };
+  document.getElementById('joinSubjectText').textContent = other
+    ? `This class is ${subject} (${board}), but your ${subject} is set to ${other.exam_board}. Your teacher only sees ${board} results.`
+    : `${subject} (${board}) isn't one of your subjects yet, so there's nothing for your teacher to see.`;
+  const btn = document.getElementById('joinAddSubjectBtn');
+  btn.disabled = false;
+  btn.style.display = '';
+  btn.textContent = other ? `Switch my ${subject} to ${board}` : `Add ${subject} to my subjects`;
+  note.style.display = 'block';
+}
+
+async function addJoinedSubject() {
+  if (!joinedSubject) return;
+  const { subject, board, userId } = joinedSubject;
+  const btn = document.getElementById('joinAddSubjectBtn');
+  btn.disabled = true;
+  const existing = await supabaseClient.from('user_subjects')
+    .select('id').eq('user_id', userId).eq('subject', subject).maybeSingle();
+  const res = existing.data
+    ? await supabaseClient.from('user_subjects').update({ exam_board: board, rag_status: 'pending' }).eq('id', existing.data.id)
+    : await supabaseClient.from('user_subjects').insert({
+        user_id: userId, subject, exam_board: board, rag_status: 'pending',
+        emoji: (window.SUBJECTS_CONFIG && window.SUBJECTS_CONFIG.emojiFor(subject)) || '📚'
+      });
+  if (res.error) {
+    btn.disabled = false;
+    document.getElementById('joinSubjectText').textContent = 'Could not update your subjects. Try Edit subjects instead.';
+    return;
+  }
+  document.getElementById('joinSubjectText').textContent = `Done — ${subject} (${board}) is now in your subjects.`;
+  btn.style.display = 'none';
 }
 
 function confirmSignOut() {
@@ -2368,6 +2419,12 @@ load().then(() => {
         </ul>
         They can't see your written answers or AI feedback. You can leave the
         class any time from the class page.
+      </div>
+      <div class="join-disclosure" id="joinSubjectNote" style="display:none;margin-top:12px;">
+        <span id="joinSubjectText"></span>
+        <div style="margin-top:10px;">
+          <button class="signout-btn cancel" id="joinAddSubjectBtn" type="button" onclick="addJoinedSubject()">Add it to my subjects</button>
+        </div>
       </div>
       <div class="signout-actions" style="margin-top:20px;">
         <button class="signout-btn confirm" style="background:var(--accent-solid, var(--accent));" onclick="closeJoinClass(); location.reload();">Done</button>
