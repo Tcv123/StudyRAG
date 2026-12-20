@@ -1361,7 +1361,7 @@ function renderSubjectsProgress(subjects, topicRows, practiceAttempts, level) {
     // Subjects flagged "coming soon" at this level render as a locked card.
     if (window.SUBJECTS_CONFIG?.isComingSoonAlevel?.(s.subject, _level)) {
       return `
-      <div class="subj-card" style="opacity:0.6;cursor:not-allowed;" title="A-Level ${escapeHtml(s.subject)} is coming soon">
+      <div class="subj-card" style="opacity:0.6;cursor:not-allowed;" title="${window.levelSuffix?.(_level) === 'gcse' ? 'GCSE' : 'A-Level'} ${escapeHtml(s.subject)} is coming soon">
         <div class="subj-card-top">
           <div class="subj-emoji">${escapeHtml(s.emoji || '📚')}</div>
           <div class="subj-info">

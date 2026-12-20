@@ -79,9 +79,22 @@
     'Sociology',
   ];
 
+  // GCSE subjects that are listed but have no notes or diagnostics yet.
+  // Live at GCSE: Maths, Physics, Biology, Chemistry, Geography, Computer Science.
+  const comingSoonGcse = [
+    'English Literature',
+    'English Language',
+    'History',
+    'French',
+    'German',
+    'Spanish',
+  ];
+
+  // Despite the name (kept for existing callers), this checks the list for
+  // whichever level is passed: A-Level/AS or GCSE.
   function isComingSoonAlevel(subjectName, level) {
-    if (window.levelSuffix(level || '') !== 'alevel') return false;
-    return comingSoonAlevel.includes(subjectName);
+    if (window.levelSuffix(level || '') === 'alevel') return comingSoonAlevel.includes(subjectName);
+    return comingSoonGcse.includes(subjectName);
   }
 
   // Subject set restricted to GCSE. Further Maths and Economics are not
@@ -170,6 +183,7 @@
     gcseSubjectNames,
     gcseOnlySubjectNames,
     comingSoonAlevel,
+    comingSoonGcse,
     isComingSoonAlevel,
     getSubjectsFor,
     getBoardsFor,

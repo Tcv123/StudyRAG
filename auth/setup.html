@@ -550,13 +550,12 @@
       <p class="step-sub">Choose your current study level. This helps us load the right topics and exam content for you.</p>
 
       <div class="level-grid">
-        <div class="level-card disabled" aria-disabled="true" title="GCSE content is coming soon">
+        <button type="button" class="level-card" data-level="gcse" aria-pressed="false" onclick="selectLevel('gcse', this)">
           <div class="level-icon">📘</div>
           <div class="level-name">GCSE</div>
           <div class="level-desc">Years 10 & 11</div>
           <div class="level-tag">Secondary school</div>
-          <div class="coming-soon">Coming soon</div>
-        </div>
+        </button>
         <button type="button" class="level-card" data-level="a-level" aria-pressed="false" onclick="selectLevel('a-level', this)">
           <div class="level-icon">📙</div>
           <div class="level-name">A Level</div>
@@ -779,7 +778,7 @@ function renderGrid() {
     const comingSoon = window.SUBJECTS_CONFIG.isComingSoonAlevel(s.name, selectedLevel);
     if (comingSoon) {
       return `
-        <div class="subj-card coming-soon" title="A-Level ${s.name} notes are coming soon">
+        <div class="subj-card coming-soon" title="${selectedLevel === 'gcse' ? 'GCSE' : 'A-Level'} ${s.name} notes are coming soon">
           <div class="subj-card-emoji">${window.SUBJECTS_CONFIG.iconHtml(s.name)}</div>
           <div class="subj-card-name">${s.name}</div>
           <span class="subj-coming-badge">🔒 Coming soon</span>
