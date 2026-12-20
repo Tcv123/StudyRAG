@@ -206,6 +206,19 @@
     }
     @media (max-width: 760px) { .pricing-grid { grid-template-columns: 1fr; } .medals-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 520px) { .main { padding: 20px 16px; } .medals-grid { grid-template-columns: 1fr; } }
+  
+    .plan-plus { font-weight: 600; padding-left: 0 !important; list-style: none; }
+    .pro-sample { max-width: 760px; margin: 40px auto 0; background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 16px; padding: 24px 26px; text-align: left; font-size: 14px; line-height: 1.55; }
+    .pro-sample-tag { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent, #2563eb); margin-bottom: 10px; }
+    .pro-sample-q { margin-bottom: 10px; }
+    .pro-sample-a { font-style: italic; color: #555; border-left: 3px solid rgba(0,0,0,0.12); padding-left: 12px; margin-bottom: 14px; }
+    .pro-sample-score { font-weight: 500; margin-bottom: 8px; }
+    .pro-sample-fb ul { list-style: none; padding: 0; margin: 0; }
+    .pro-sample-fb li { padding: 8px 12px; margin-bottom: 6px; border-radius: 8px; }
+    .pro-sample-fb li.good { background: rgba(22,163,74,0.08); }
+    .pro-sample-fb li.bad { background: rgba(220,38,38,0.08); }
+    .pro-sample-fb li.up { background: rgba(37,99,235,0.08); }
+    .pro-sample-note { font-size: 12px; color: #777; margin-top: 10px; }
   </style>
 </head>
 <body>
@@ -291,7 +304,7 @@
           <li><span class="plan-check">✓</span> Spec-matched notes for every supported subject</li>
           <li><span class="plan-check">✓</span> 5-question diagnostic per topic</li>
           <li><span class="plan-check">✓</span> Full RAG tracking &amp; progress dashboard</li>
-          <li><span class="plan-check">✓</span> Core practice-question bank</li>
+          <li><span class="plan-check">✓</span> Practice questions for every topic</li>
           <li><span class="plan-check">✓</span> Streaks, medals &amp; study tracker</li>
           <li><span class="plan-check">✓</span> Works on desktop, tablet &amp; mobile</li>
         </ul>
@@ -309,18 +322,18 @@
         </div>
         <div class="plan-sub" id="proPriceSub">Cancel any time · renews automatically</div>
         <ul class="plan-features">
-          <li><span class="plan-check">✓</span> Unlimited practice questions across every topic</li>
-          <li><span class="plan-check">✓</span> AI tutor — instant explanations on any question</li>
-          <li><span class="plan-check">✓</span> Full past-paper archive with examiner-style marking</li>
-          <li><span class="plan-check">✓</span> Predicted grade tracker &amp; weekly progress insights</li>
-          <li><span class="plan-check">✓</span> Custom study plans around your exam timetable</li>
-          <li><span class="plan-check">✓</span> Downloadable PDF notes for offline revision</li>
-          <li><span class="plan-check">✓</span> Priority support &amp; ad-free experience</li>
+          <li class="plan-plus">Everything in Free, plus:</li>
+          <li><span class="plan-check">✓</span> AI feedback on your written answers — an estimated mark, what scored, and how to reach the top band</li>
+          <li><span class="plan-check">✓</span> Past papers with official mark schemes and model answers</li>
+          <li><span class="plan-check">✓</span> Flashcards for every topic</li>
+          <li><span class="plan-check">✓</span> Revision timetable built around your exam dates</li>
+          <li><span class="plan-check">✓</span> Test history and a topic-by-topic breakdown of your scores</li>
         </ul>
         <button type="button" class="btn btn-blue plan-btn" id="proCtaBtn" data-plan="monthly">
           Get RAG Pro
         </button>
         <div class="plan-foot" id="proFoot">Cancel any time · renews until you cancel</div>
+        <div class="plan-foot" style="margin-top:6px;"><strong>Full refund if you change your mind within 14 days</strong> of your first payment. <a href="terms.html#refunds" style="color:inherit;text-decoration:underline;">Refund terms</a></div>
         <div class="plan-foot" style="margin-top:6px;display:flex;align-items:center;justify-content:center;gap:5px;"><span aria-hidden="true">🔒</span>Payments are handled securely by Stripe — we never see or store your card details</div>
       </div>
     </div>
