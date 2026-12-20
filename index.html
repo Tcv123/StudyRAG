@@ -23,17 +23,22 @@
   </script>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>RAG Learning — Revise Smarter</title>
-  <meta name="description" content="Know exactly what to study next. RAG Learning rates every A Level topic red, amber or green from short diagnostics, with spec-matched notes, flashcards and practice for UK exam boards.">
+  <meta name="description" content="Know exactly what to study next. RAG Learning rates every GCSE and A Level topic red, amber or green from short diagnostics, with spec-matched notes, flashcards and practice for UK exam boards.">
   <link rel="canonical" href="https://www.raglearning.uk/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RAG Learning">
   <meta property="og:title" content="RAG Learning — Revise Smarter">
-  <meta property="og:description" content="Know exactly what to study next. RAG Learning rates every A Level topic red, amber or green from short diagnostics, with spec-matched notes, flashcards and practice for UK exam boards.">
+  <meta property="og:description" content="Know exactly what to study next. RAG Learning rates every GCSE and A Level topic red, amber or green from short diagnostics, with spec-matched notes, flashcards and practice for UK exam boards.">
   <meta property="og:url" content="https://www.raglearning.uk/">
   <meta property="og:locale" content="en_GB">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://www.raglearning.uk/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RAG Learning: know exactly what to study next">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.raglearning.uk/og-image.png">
   <meta name="twitter:title" content="RAG Learning — Revise Smarter">
-  <meta name="twitter:description" content="Know exactly what to study next. RAG Learning rates every A Level topic red, amber or green from short diagnostics, with spec-matched notes, flashcards and practice for UK exam boards.">
+  <meta name="twitter:description" content="Know exactly what to study next. RAG Learning rates every GCSE and A Level topic red, amber or green from short diagnostics, with spec-matched notes, flashcards and practice for UK exam boards.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="shared.css">
@@ -175,7 +180,7 @@
       .hero-sub { font-size: 14px; margin-bottom: 20px; line-height: 1.6; }
       .pill { margin-bottom: 14px; }
     }
-    .hero-left { animation: fadeUp 0.6s ease both; }
+    .hero-left { animation: riseIn 0.5s ease both; }
 
     .pill {
       display: inline-flex; align-items: center; gap: 7px;
@@ -644,6 +649,10 @@
     .cta-btns { display: flex; justify-content: center; gap: 10px; position: relative; }
 
     /* Animations */
+    @keyframes riseIn {
+      from { transform: translateY(10px); }
+      to   { transform: none; }
+    }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(18px); }
       to   { opacity: 1; transform: translateY(0); }
@@ -839,7 +848,7 @@
           <div class="step-n">2</div>
           <div class="step-body">
             <h4>Pick subjects &amp; exam board</h4>
-            <p>Select your subjects and your UK board — AQA, OCR, Edexcel, WJEC and more.</p>
+            <p>Select your subjects and your exam board — AQA, Edexcel, OCR or Eduqas.</p>
           </div>
         </div>
         <div class="step">
@@ -881,8 +890,8 @@
 <section id="subjects" class="section section-white">
   <div class="wrap">
     <div class="section-tag">Subjects &amp; boards</div>
-    <div class="section-h">Every major UK subject, every major board</div>
-    <p class="section-p">Content is built board-by-board so specifications, terminology and past-paper style match exactly what you'll sit in the exam hall. Subjects marked <em>Soon</em> are next in the build queue.</p>
+    <div class="section-h">A Level subjects and boards</div>
+    <p class="section-p">Content is built board-by-board so specifications, terminology and past-paper style match exactly what you'll sit in the exam hall. Subjects marked <em>Soon</em> are next in the build queue. GCSE is live for six subjects — <a href="subjects.html" style="color:var(--accent);">see every GCSE and A Level subject</a>.</p>
     <div class="grid-4" data-subject-grid="alevel">
       <div class="subject-tile">
         <div class="subject-icon" aria-hidden="true">🧬</div>
@@ -1019,7 +1028,7 @@
       <div class="roadmap-card">
         <div class="roadmap-icon" aria-hidden="true">📸</div>
         <h3>Photo marking</h3>
-        <p>Snap a photo of a handwritten answer and get it marked against the real mark scheme — mark by mark, with what you missed and how to pick it up next time.</p>
+        <p>Snap a photo of a handwritten answer and get AI feedback against the official mark scheme — point by point, with what you missed and how to pick it up next time.</p>
       </div>
       <div class="roadmap-card">
         <div class="roadmap-icon" aria-hidden="true">⏱️</div>
@@ -1114,19 +1123,19 @@
   <div class="wrap">
     <div class="section-tag">Frequently asked</div>
     <div class="section-h">Questions, answered</div>
-    <p class="section-p">If something isn't covered here, create a free account — most things make more sense once you've seen the dashboard.</p>
+    <p class="section-p">If something isn't covered here, <a href="contact.html" style="color:var(--accent);">ask us</a> and you'll get a reply from a person.</p>
     <div class="faq-list">
       <details class="faq-item" open>
         <summary>Is RAG Learning really free?<div class="faq-icon">+</div></summary>
-        <div class="faq-body">Yes. The full set of notes, diagnostics, practice questions and progress tracking is free for UK students. No trial, no credit card, no paywall gating the core content. RAG Pro adds AI feedback on written answers, past papers with mark schemes, flashcards and a revision timetable.</div>
+        <div class="faq-body">Yes. Notes, diagnostics, practice questions and progress tracking are free, with no trial and no card needed. RAG Pro (from £9.99 a month) adds AI feedback on written answers, past papers with mark schemes, flashcards and a revision timetable.</div>
       </details>
       <details class="faq-item">
         <summary>Which exam boards do you support?<div class="faq-icon">+</div></summary>
-        <div class="faq-body">AQA, Edexcel (A and B where applicable), OCR (A and B where applicable) and Eduqas. Content is written separately per board — the notes for AQA Physics aren't the same file as OCR Physics, because the specifications aren't the same.</div>
+        <div class="faq-body">AQA, Edexcel (A and B where applicable), OCR (A and B where applicable) and Eduqas. Content is written separately per board — the notes for AQA Physics aren't the same file as OCR Physics, because the specifications aren't the same. We don't cover WJEC, CCEA or Scottish Highers yet.</div>
       </details>
       <details class="faq-item">
         <summary>Does it cover GCSE, AS and A Level?<div class="faq-icon">+</div></summary>
-        <div class="faq-body">Yes. You choose your level when you sign up, and the topic list, diagnostics and question pool adjust accordingly. You can switch level later from your settings without losing progress on shared topics.</div>
+        <div class="faq-body">Yes. GCSE is live for Maths, Biology, Chemistry, Physics, Geography and Computer Science, with more subjects on the way. A Level covers ten subjects, and AS topics are included in the A Level content. You choose your level when you sign up, and the topic list, diagnostics and question pool adjust accordingly. You can switch level later from your settings without losing progress on shared topics.</div>
       </details>
       <details class="faq-item">
         <summary>How is my RAG rating calculated?<div class="faq-icon">+</div></summary>
@@ -1147,6 +1156,18 @@
       <details class="faq-item">
         <summary>Do I need an account?<div class="faq-icon">+</div></summary>
         <div class="faq-body">Yes — an account is the only way to track your RAG ratings, streaks, medals and progress over time. Sign-up takes about 20 seconds.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How accurate is the AI marking?<div class="faq-icon">+</div></summary>
+        <div class="faq-body">AI feedback (part of RAG Pro) reads your written answer against the exam board's mark scheme and tells you what scored and what was missing. It is an estimate to guide your revision, not an examiner's mark, and it can be wrong, so treat it as a second opinion rather than a final grade.</div>
+      </details>
+      <details class="faq-item">
+        <summary>I'm a teacher. Is there anything for me?<div class="faq-icon">+</div></summary>
+        <div class="faq-body">Yes. Teacher and classroom mode is free: students join your class with a code and you see a live RAG heatmap of the group. For a whole department or school, <a href="contact.html" style="color:var(--accent);">get in touch</a>.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Who is behind RAG Learning?<div class="faq-icon">+</div></summary>
+        <div class="faq-body">RAG Learning is made by RAG Learning Ltd, a UK company registered in England and Wales (company number 17472101). We don't use ads, analytics or tracking cookies. You can read exactly what we store in our <a href="privacy.html" style="color:var(--accent);">privacy policy</a>.</div>
       </details>
     </div>
   </div>
