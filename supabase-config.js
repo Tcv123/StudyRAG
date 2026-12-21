@@ -193,7 +193,9 @@
  */
 
 const SUPABASE_URL     = "https://tfpnagnjnzmlgbnqeiwr.supabase.co";
-const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRmcG5hZ25qbnptbGdibnFlaXdyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQyNjc0OTMsImV4cCI6MjA4OTg0MzQ5M30.OFGP03V0r68LMFb2N3oZTSohp3ARK78b2_1PunRLV8k";
+// Publishable key (new-style, safe in the browser with RLS). Replaced the legacy
+// anon JWT on 2026-12-21 so the legacy JWT keys can be turned off.
+const SUPABASE_ANON_KEY = "sb_publishable_Z0pxY8usnB0fvaTj_yLI6Q_3QMb-6gr";
 
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
