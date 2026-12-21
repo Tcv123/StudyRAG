@@ -610,7 +610,7 @@ async function saveResult(rag, results) {
 }
 
 function showError(msg) {
-  wrapper.innerHTML = `<div class="screen-center"><div class="screen-icon">⚠️</div><div class="screen-title">Something went wrong</div><p class="screen-sub" style="margin:8px 0 24px">${msg}</p><a class="btn-primary" href="../Dashboard.html">← Back to Dashboard</a></div>`;
+  wrapper.innerHTML = `<div class="screen-center"><div class="screen-icon">⚠️</div><div class="screen-title">Something went wrong</div><p class="screen-sub" style="margin:8px 0 24px">${String(msg).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}</p><a class="btn-primary" href="../Dashboard.html">← Back to Dashboard</a></div>`;
 }
 
 init();

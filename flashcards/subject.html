@@ -299,7 +299,7 @@ async function load() {
       <div class="lock-overlay">
         <div class="lock-icon">🔒</div>
         <div class="lock-title">Pro feature</div>
-        <div class="lock-msg">Upgrade to unlock spaced-repetition flashcards for ${SUBJECT} ${BOARD}.</div>
+        <div class="lock-msg">Upgrade to unlock spaced-repetition flashcards for ${escapeHtml(SUBJECT)} ${escapeHtml(BOARD)}.</div>
         <a class="lock-btn" href="../pricing-app.html">✦ Upgrade to Pro</a>
       </div>`;
     return;
@@ -311,7 +311,7 @@ async function load() {
       <div class="empty-state">
         <div class="em">🚧</div>
         <div style="font-family:var(--font-display);font-size:18px;margin-bottom:6px;color:var(--text);">Coming soon</div>
-        <div>Flashcards for ${SUBJECT} ${BOARD} aren't ready yet.</div>
+        <div>Flashcards for ${escapeHtml(SUBJECT)} ${escapeHtml(BOARD)} aren't ready yet.</div>
       </div>`;
     return;
   }
@@ -395,7 +395,7 @@ async function load() {
             <span class="deck-color-swatch" style="background:${d.card_color || '#FFFFFF'}"></span>
             <span class="deck-name">${escapeHtml(d.name)}</span>
           </div>
-          <div class="deck-desc">${escapeHtml(d.description || '')}${tName ? ` <span style="color:var(--accent-dark);">· ${tName}</span>` : ''}</div>
+          <div class="deck-desc">${escapeHtml(d.description || '')}${tName ? ` <span style="color:var(--accent-dark);">· ${escapeHtml(tName)}</span>` : ''}</div>
           <div class="deck-foot">
             <span class="deck-meta">${cnt} card${cnt !== 1 ? 's' : ''}</span>
             <div class="deck-actions">
@@ -410,7 +410,7 @@ async function load() {
     : `<div class="empty-state">
         <div class="em">🃏</div>
         <div style="font-family:var(--font-display);font-size:17px;margin-bottom:6px;color:var(--text);">No decks yet</div>
-        <div>Create your first deck for ${SUBJECT} ${BOARD}.</div>
+        <div>Create your first deck for ${escapeHtml(SUBJECT)} ${escapeHtml(BOARD)}.</div>
       </div>`;
 
   document.getElementById('pageBody').innerHTML = `
@@ -420,7 +420,7 @@ async function load() {
     <div class="topics-grid">${topicsHTML}</div>
 
     <div class="section-head">
-      <div class="section-title">My decks for ${SUBJECT} ${BOARD}</div>
+      <div class="section-title">My decks for ${escapeHtml(SUBJECT)} ${escapeHtml(BOARD)}</div>
       <button class="btn btn-primary" onclick="openNewDeck()">+ New deck</button>
     </div>
     <div class="decks-grid">${decksHTML}</div>
