@@ -256,6 +256,11 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Global Systems & Global Governance', date: '2026-05-27', time: 'PM', duration: '2h' },
     { paper: 'Component 3 — Contemporary Themes', date: '2026-06-04', time: 'AM', duration: '2h 15m' },
   ],
+  // AQA 8700, from AQA's key-dates page for the May/June 2027 series.
+  'English Language_AQA|gcse': [
+    { paper: 'Paper 1 — Explorations in Creative Reading and Writing', date: '2027-05-24', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Writers\' Viewpoints and Perspectives', date: '2027-06-08', time: 'AM', duration: '1h 45m' },
+  ],
   'English Language_AQA': [
     { paper: 'Paper 1 — Language, the Individual and Society', date: '2026-06-02', time: 'AM', duration: '2h 30m' },
     { paper: 'Paper 2 — Language Diversity and Change', date: '2026-06-11', time: 'AM', duration: '2h 30m' },

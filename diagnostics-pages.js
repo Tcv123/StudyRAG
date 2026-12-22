@@ -46,6 +46,7 @@
     'Economics_Edexcel A':           'diagnostics/economics-edexcel-a-diagnostic.html',
     'Economics_Edexcel B':           'diagnostics/economics-edexcel-b-diagnostic.html',
     'Economics_OCR':                 'diagnostics/economics-ocr-diagnostic.html',
+    'English Language_AQA|gcse':     'diagnostics/english-language-aqa-gcse-diagnostic.html',
     'English Language_AQA':          'diagnostics/english-aqa-diagnostic.html',
     'English Language_Edexcel':      'diagnostics/english-edexcel-diagnostic.html',
     'Further Mathematics_AQA':       'diagnostics/further-maths-aqa-diagnostic.html',

@@ -874,6 +874,18 @@
     ],
 
     // ── English Language ────────────────────────────────────────────
+    'English Language|AQA|gcse': [
+      { num: '1.1', name: 'Finding Information in Fiction' },
+      { num: '1.2', name: 'Language Analysis' },
+      { num: '1.3', name: 'Structure Analysis' },
+      { num: '1.4', name: 'Evaluating a Statement' },
+      { num: '1.5', name: 'Descriptive and Narrative Writing' },
+      { num: '2.1', name: 'True Statements' },
+      { num: '2.2', name: 'Summary of Two Texts' },
+      { num: '2.3', name: 'Language Analysis in Non-fiction' },
+      { num: '2.4', name: 'Comparing Viewpoints' },
+      { num: '2.5', name: 'Writing to Present a Viewpoint' },
+    ],
     'English Language|AQA': [
       { num: '1.1', name: 'Methods of Language Analysis' },
       { num: '1.2', name: 'Textual Variations and Representations' },

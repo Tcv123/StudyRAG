@@ -500,6 +500,23 @@
         { id: '2.4', name: 'International Economics & Development', sub: 'Trade, exchange rates, globalisation, development, inequality' },
       ],
     },
+    'English Language_AQA|gcse': {
+      label: 'English Language — AQA (GCSE)',
+      emoji: '📝',
+      page: 'diagnostics/english-language-aqa-gcse-diagnostic.html',
+      topics: [
+        { id: '1.1', name: 'Finding Information in Fiction', sub: 'Question 1: careful reading, explicit and implicit information' },
+        { id: '1.2', name: 'Language Analysis', sub: 'Question 2: words, techniques, sentence forms and their effects' },
+        { id: '1.3', name: 'Structure Analysis', sub: 'Question 3: openings, shifts in focus, endings and the named effect' },
+        { id: '1.4', name: 'Evaluating a Statement', sub: 'Question 4: how far you agree, evidence and methods' },
+        { id: '1.5', name: 'Descriptive and Narrative Writing', sub: 'Question 5: planning, showing, sentences and accuracy' },
+        { id: '2.1', name: 'True Statements', sub: 'Question 1: checking statements, 19th-century texts' },
+        { id: '2.2', name: 'Summary of Two Texts', sub: 'Question 2: inferring differences and similarities from both texts' },
+        { id: '2.3', name: 'Language Analysis in Non-fiction', sub: 'Question 3: persuasive language, tone and purpose' },
+        { id: '2.4', name: 'Comparing Viewpoints', sub: 'Question 4: comparing ideas, perspectives and methods' },
+        { id: '2.5', name: 'Writing to Present a Viewpoint', sub: 'Question 5: articles, letters, speeches, leaflets and essays' },
+      ],
+    },
     'English Language_AQA': {
       label: 'English Language — AQA',
       emoji: '📝',
