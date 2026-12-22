@@ -120,6 +120,7 @@ const SPECS = [
   ocr('Chemistry',           'OCR B', 'gcse', [['Paper 1 — Breadth in Chemistry', 'J258/01', 'J258/03'], ['Paper 2 — Depth in Chemistry', 'J258/02', 'J258/04']]),
   ocr('Physics',             'OCR A', 'gcse', [['Paper 1', 'J249/01', 'J249/03'], ['Paper 2', 'J249/02', 'J249/04']]),
   ocr('Physics',             'OCR B', 'gcse', [['Paper 1 — Breadth in Physics', 'J259/01', 'J259/03'], ['Paper 2 — Depth in Physics', 'J259/02', 'J259/04']]),
+  ocr('Combined Science',    'OCR A', 'gcse', [['Paper 1 (7 Higher) — Biology B1–B3', 'J250/01', 'J250/07'], ['Paper 2 (8 Higher) — Biology B4–B6', 'J250/02', 'J250/08'], ['Paper 3 (9 Higher) — Chemistry C1–C3', 'J250/03', 'J250/09'], ['Paper 4 (10 Higher) — Chemistry C4–C6', 'J250/04', 'J250/10'], ['Paper 5 (11 Higher) — Physics P1–P3', 'J250/05', 'J250/11'], ['Paper 6 (12 Higher) — Physics P4–P6', 'J250/06', 'J250/12']]),
   ocr('Mathematics',         'OCR', 'gcse', [['Paper 1 — Calculator', 'J560/01', 'J560/04'], ['Paper 2 — Non-calculator', 'J560/02', 'J560/05'], ['Paper 3 — Calculator', 'J560/03', 'J560/06']]),
   ocr('Computer Science',    'OCR', 'gcse', [['Paper 1 — Computer Systems', 'J277/01'], ['Paper 2 — Computational Thinking, Algorithms & Programming', 'J277/02']]),
   ocr('Economics',           'OCR', 'gcse', [['Paper 1 — Introduction to Economics', 'J205/01'], ['Paper 2 — National & International Economics', 'J205/02']]),

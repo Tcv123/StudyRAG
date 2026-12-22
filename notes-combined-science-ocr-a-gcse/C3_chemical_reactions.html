@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR A GCSE Combined Science — C3 Chemical Reactions</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>C3 Chemical Reactions</h1>
+<p class="spec-ref">OCR GCSE (9-1) Gateway Combined Science A (J250) &mdash; Papers 3 (Foundation) and 9 (Higher)</p>
+
+<h2>C3.1 Formulae, Equations and Hazards</h2>
+<h3>Formulae you must recall</h3>
+<p>You are expected to know the formulae of common elements, simple compounds and ions without being given them. Many non-metal elements exist as <strong>diatomic molecules</strong> (two atoms bonded together).</p>
+<table>
+  <thead><tr><th>Type</th><th>Examples you must know</th></tr></thead>
+  <tbody>
+    <tr><td>Diatomic elements</td><td>H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂</td></tr>
+    <tr><td>Monatomic elements</td><td>Metals (Na, Mg, Fe, Cu…), carbon (C), the noble gases (He, Ne, Ar)</td></tr>
+    <tr><td>Simple compounds</td><td>H₂O, CO₂, CO, NH₃, CH₄, HCl, H₂SO₄, HNO₃, NaCl, NaOH, CaCO₃</td></tr>
+    <tr><td>Positive ions</td><td>H⁺, Na⁺, K⁺, Li⁺, Ag⁺, NH₄⁺ (ammonium), Mg²⁺, Ca²⁺, Cu²⁺, Zn²⁺, Fe²⁺, Fe³⁺, Al³⁺</td></tr>
+    <tr><td>Negative ions</td><td>Cl⁻, Br⁻, I⁻, OH⁻ (hydroxide), NO₃⁻ (nitrate), O²⁻, S²⁻, SO₄²⁻ (sulfate), CO₃²⁻ (carbonate)</td></tr>
+  </tbody>
+</table>
+
+<div class="definition">
+  <strong>Naming ionic compounds:</strong> the metal (or ammonium) is named first. A name ending in <strong>-ide</strong> means the compound contains just the two elements named (sodium chlor<strong>ide</strong> = Na and Cl only; the exception is hydroxide, OH⁻). A name ending in <strong>-ate</strong> means the negative ion also contains <strong>oxygen</strong> (copper sulf<strong>ate</strong> contains SO₄²⁻; potassium nitr<strong>ate</strong> contains NO₃⁻).
+</div>
+
+<h3>Word and symbol equations</h3>
+<p>A <strong>word equation</strong> names the reactants and products. A <strong>balanced symbol equation</strong> uses formulae and has the same number of atoms of each element on both sides, because atoms are not created or destroyed in a chemical reaction. You balance an equation by changing the <em>large numbers in front</em> of formulae, never the subscripts inside them.</p>
+
+<span class="eq">magnesium + hydrochloric acid → magnesium chloride + hydrogen</span>
+<span class="eq">Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)</span>
+
+<h3>State symbols</h3>
+<table>
+  <thead><tr><th>Symbol</th><th>Meaning</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>(s)</td><td>solid</td><td>CaCO₃(s), Mg(s)</td></tr>
+    <tr><td>(l)</td><td>liquid (pure liquid, not a solution)</td><td>H₂O(l), Br₂(l)</td></tr>
+    <tr><td>(g)</td><td>gas</td><td>CO₂(g), O₂(g)</td></tr>
+    <tr><td>(aq)</td><td>aqueous — dissolved in water</td><td>NaCl(aq), HCl(aq)</td></tr>
+  </tbody>
+</table>
+
+<div class="worked">
+Balance: aluminium + oxygen → aluminium oxide.<br>
+Unbalanced: Al + O₂ → Al₂O₃<br>
+Oxygen: 2 on the left, 3 on the right. The lowest common multiple is 6, so use 3O₂ and 2Al₂O₃.<br>
+Now 4 Al atoms are on the right, so use 4Al.<br>
+<strong>4Al(s) + 3O₂(g) → 2Al₂O₃(s)</strong> &nbsp; Check: Al 4 = 4; O 6 = 6. ✓
+</div>
+
+<h3>Ionic equations (HT)</h3>
+<p>An <strong>ionic equation</strong> shows only the particles that actually change in a reaction. Ions that are present but do not take part are called <strong>spectator ions</strong> and are left out.</p>
+<ol>
+  <li>Write the balanced symbol equation with state symbols.</li>
+  <li>Split every <strong>aqueous</strong> ionic substance into its ions (solids, liquids, gases and covalent molecules stay as they are).</li>
+  <li>Cross out ions that appear unchanged on both sides.</li>
+  <li>Check the atoms <em>and</em> the total charge balance.</li>
+</ol>
+<div class="worked">
+Write the ionic equation for the precipitation of silver chloride:<br>
+AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)<br>
+Ag⁺(aq) + NO₃⁻(aq) + Na⁺(aq) + Cl⁻(aq) → AgCl(s) + Na⁺(aq) + NO₃⁻(aq)<br>
+Na⁺ and NO₃⁻ are spectator ions, so: <strong>Ag⁺(aq) + Cl⁻(aq) → AgCl(s)</strong>
+</div>
+<p>Other ionic equations you will meet: neutralisation, <strong>H⁺(aq) + OH⁻(aq) → H₂O(l)</strong>; and a displacement such as <strong>Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)</strong>.</p>
+
+<h3>Hazard symbols, risks and precautions</h3>
+<p>Hazard symbols warn about the dangers of chemicals. You should be able to describe what each means and suggest suitable precautions. A <strong>hazard</strong> is something that could cause harm; a <strong>risk</strong> is the chance of harm actually happening. Precautions reduce the risk.</p>
+
+<!-- Hazard symbols diagram -->
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">GHS hazard pictograms (red diamond, black symbol)</text>
+  <g transform="translate(60,40)">
+    <polygon points="50,0 100,50 50,100 0,50" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+    <path d="M50 22 C38 40 40 55 50 62 C60 55 62 40 50 22 Z M38 74 L62 74" fill="#111" stroke="#111" stroke-width="3"/>
+    <text x="50" y="125" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">Flammable</text>
+    <text x="50" y="142" text-anchor="middle" font-size="11" fill="#64748b">catches fire easily</text>
+  </g>
+  <g transform="translate(200,40)">
+    <polygon points="50,0 100,50 50,100 0,50" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+    <circle cx="50" cy="52" r="12" fill="none" stroke="#111" stroke-width="3"/>
+    <path d="M50 26 C44 34 44 40 50 40 C56 40 56 34 50 26 Z" fill="#111"/>
+    <line x1="34" y1="74" x2="66" y2="74" stroke="#111" stroke-width="3"/>
+    <text x="50" y="125" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">Oxidising</text>
+    <text x="50" y="142" text-anchor="middle" font-size="11" fill="#64748b">helps other things burn</text>
+  </g>
+  <g transform="translate(340,40)">
+    <polygon points="50,0 100,50 50,100 0,50" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+    <circle cx="50" cy="42" r="12" fill="#111"/>
+    <line x1="34" y1="58" x2="66" y2="74" stroke="#111" stroke-width="5"/>
+    <line x1="66" y1="58" x2="34" y2="74" stroke="#111" stroke-width="5"/>
+    <text x="50" y="125" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">Toxic</text>
+    <text x="50" y="142" text-anchor="middle" font-size="11" fill="#64748b">can cause death</text>
+  </g>
+  <g transform="translate(480,40)">
+    <polygon points="50,0 100,50 50,100 0,50" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+    <rect x="30" y="34" width="14" height="10" fill="#111"/>
+    <rect x="56" y="34" width="14" height="10" fill="#111"/>
+    <line x1="37" y1="48" x2="37" y2="60" stroke="#111" stroke-width="2" stroke-dasharray="2,2"/>
+    <line x1="63" y1="48" x2="63" y2="60" stroke="#111" stroke-width="2" stroke-dasharray="2,2"/>
+    <rect x="28" y="64" width="44" height="8" fill="#111"/>
+    <text x="50" y="125" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">Corrosive</text>
+    <text x="50" y="142" text-anchor="middle" font-size="11" fill="#64748b">destroys skin, eyes, metals</text>
+  </g>
+  <text x="350" y="215" text-anchor="middle" font-size="12" fill="#64748b">Also learn: harmful/irritant (exclamation mark), environmental hazard (dead tree and fish), health hazard, explosive.</text>
+</svg>
+
+<table>
+  <thead><tr><th>Hazard</th><th>Example</th><th>Typical precaution</th></tr></thead>
+  <tbody>
+    <tr><td>Flammable</td><td>Ethanol, hydrogen</td><td>Keep away from naked flames; use a water bath or electric heater instead of a Bunsen burner</td></tr>
+    <tr><td>Oxidising</td><td>Oxygen, potassium manganate(VII)</td><td>Keep away from flammable materials</td></tr>
+    <tr><td>Toxic</td><td>Chlorine, bromine</td><td>Use in a fume cupboard; wear gloves</td></tr>
+    <tr><td>Corrosive</td><td>Concentrated acids and alkalis</td><td>Wear eye protection and gloves; use the most dilute solution that works</td></tr>
+    <tr><td>Harmful / irritant</td><td>Dilute acids and alkalis, copper sulfate</td><td>Wear eye protection; avoid skin contact; wash hands</td></tr>
+  </tbody>
+</table>
+<div class="exam-tip">In a "risk assessment" question, always pair a specific <em>hazard</em> with a specific <em>precaution</em> &mdash; "wear goggles because the acid is corrosive and could damage the eyes" scores; "be careful" does not.</div>
+
+<h2>C3.2 Conservation of Mass and the Quantitative Interpretation of Chemical Equations</h2>
+<h3>Conservation of Mass and Balanced Chemical Equations</h3>
+<div class="definition">
+    The <strong>law of conservation of mass</strong> states that <strong>no atoms are lost or made during a chemical reaction</strong>, so the <strong>mass of the products equals the mass of the reactants</strong>.
+</div>
+
+<p>This means that chemical reactions can be represented by symbol equations which are <strong>balanced</strong> in terms of the numbers of atoms of each element involved on both sides of the equation. Atoms are only <strong>rearranged</strong> into new substances; the total number of each type of atom stays the same.</p>
+
+<pre>
+Example:   2Mg(s)  +  O₂(g)  →  2MgO(s)
+Atoms:     Mg: 2      O: 2      Mg: 2, O: 2   ✓ balanced
+
+Masses:    2 × 24  +  2 × 16  =  2 × (24 + 16)
+           48 g    +  32 g    =  80 g          ✓ mass conserved
+</pre>
+
+<h3>Relative Formula Mass</h3>
+<div class="definition">
+    The <strong>relative formula mass (M<sub>r</sub>)</strong> of a compound is the <strong>sum of the relative atomic masses</strong> of the atoms in the numbers shown in the formula. It has no units.<br><br>
+    In a balanced chemical equation, the <strong>sum of the relative formula masses of the reactants</strong> in the quantities shown <strong>equals</strong> the sum of the relative formula masses of the products in the quantities shown.
+</div>
+
+<p>Relative atomic masses (A<sub>r</sub>) are read from the periodic table. Values used in this topic:</p>
+
+<table>
+    <tr><th>Element</th><th>H</th><th>C</th><th>N</th><th>O</th><th>Na</th><th>Mg</th><th>Al</th><th>S</th><th>Cl</th><th>K</th><th>Ca</th><th>Fe</th><th>Cu</th></tr>
+    <tr><td><strong>A<sub>r</sub></strong></td><td>1</td><td>12</td><td>14</td><td>16</td><td>23</td><td>24</td><td>27</td><td>32</td><td>35.5</td><td>39</td><td>40</td><td>56</td><td>63.5</td></tr>
+</table>
+
+<h3>Worked Example 1 — Calculating Mr</h3>
+<pre>
+(a) Carbon dioxide, CO₂
+    Mr = 12 + (2 × 16) = 12 + 32 = 44
+
+(b) Calcium carbonate, CaCO₃
+    Mr = 40 + 12 + (3 × 16) = 40 + 12 + 48 = 100
+
+(c) Calcium hydroxide, Ca(OH)₂
+    The bracket multiplies everything inside by 2:
+    Mr = 40 + 2 × (16 + 1) = 40 + 34 = 74
+
+(d) Ammonium sulfate, (NH₄)₂SO₄
+    Mr = 2 × (14 + 4 × 1) + 32 + (4 × 16)
+       = 2 × 18 + 32 + 64
+       = 36 + 32 + 64 = 132
+
+(e) Hydrated copper sulfate, CuSO₄·5H₂O
+    Mr = 63.5 + 32 + 64 + 5 × 18 = 159.5 + 90 = 249.5
+</pre>
+
+<h3>Percentage by Mass of an Element in a Compound</h3>
+<div class="definition">
+    <code>% by mass of element = (A<sub>r</sub> &times; number of atoms of that element) &divide; M<sub>r</sub> of compound &times; 100</code>
+</div>
+
+<pre>
+Question: Calculate the percentage by mass of nitrogen in
+          ammonium nitrate, NH₄NO₃ (a fertiliser).
+
+Mr of NH₄NO₃ = 14 + 4 + 14 + 48 = 80
+Mass of N    = 2 × 14 = 28
+% N          = 28 ÷ 80 × 100 = 35%
+
+Answer:  35%
+</pre>
+
+<div class="exam-tip">The most common error with M<sub>r</sub> is mishandling brackets &mdash; in Ca(OH)₂, the 2 multiplies <strong>both</strong> O and H. Another is forgetting that the big number in front of a formula in an equation (e.g. <strong>2</strong>H₂O) is <em>not</em> part of the M<sub>r</sub>: M<sub>r</sub> of H₂O is always 18. Only multiply by the coefficient when you are checking that total masses balance.</div>
+
+<h3>Mass Changes when a Reactant or Product is a Gas</h3>
+<p>Some reactions <strong>appear</strong> to involve a change in mass, but this can usually be explained because a <strong>reactant or product is a gas</strong> and its mass has not been taken into account. If the reaction were carried out in a sealed (closed) container, the mass would not change.</p>
+
+<table>
+    <tr><th>Situation</th><th>Example</th><th>Observed mass change (open container)</th><th>Explanation</th></tr>
+    <tr><td><strong>A gas is a reactant</strong></td><td>Metal + oxygen &rarr; metal oxide<br>2Mg(s) + O₂(g) &rarr; 2MgO(s)</td><td><strong>Increases</strong></td><td>Oxygen atoms from the air combine with the metal; the mass of the oxygen is now included in the solid product.</td></tr>
+    <tr><td><strong>A gas is a product</strong></td><td>Thermal decomposition of a metal carbonate<br>CaCO₃(s) &rarr; CaO(s) + CO₂(g)</td><td><strong>Decreases</strong></td><td>Carbon dioxide escapes into the atmosphere, so its mass is no longer measured.</td></tr>
+    <tr><td>A gas is a product</td><td>Acid + carbonate<br>CaCO₃ + 2HCl &rarr; CaCl₂ + H₂O + CO₂</td><td><strong>Decreases</strong></td><td>CO₂ escapes from the open flask.</td></tr>
+    <tr><td>No gas involved</td><td>Precipitation<br>BaCl₂(aq) + Na₂SO₄(aq) &rarr; BaSO₄(s) + 2NaCl(aq)</td><td><strong>No change</strong></td><td>All products remain in the container.</td></tr>
+</table>
+
+<!-- Diagram 1: mass changes -->
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s2-arrQ1" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+    <marker id="s2-arrQ1b" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Apparent mass changes in open containers</text>
+
+  <!-- Panel 1: crucible Mg -->
+  <rect x="15" y="40" width="355" height="245" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="192" y="62" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Heating magnesium in a crucible</text>
+  <!-- crucible -->
+  <path d="M 140 120 L 245 120 L 230 180 L 155 180 Z" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+  <rect x="135" y="112" width="115" height="8" fill="#9ca3af" stroke="#374151" stroke-width="1"/>
+  <rect x="165" y="160" width="55" height="15" fill="#f3f4f6" stroke="#6b7280"/>
+  <text x="192" y="171" text-anchor="middle" font-size="8" fill="#374151">Mg ribbon</text>
+  <!-- O2 in -->
+  <line x1="80" y1="100" x2="132" y2="125" stroke="#2563eb" stroke-width="2" marker-end="url(#s2-arrQ1b)"/>
+  <text x="75" y="92" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">O₂ from air in</text>
+  <!-- flame -->
+  <path d="M 175 230 Q 182 200 192 190 Q 202 200 209 230 Z" fill="#60a5fa"/>
+  <text x="192" y="250" text-anchor="middle" font-size="10" fill="#1e40af">Bunsen flame</text>
+  <!-- balance -->
+  <rect x="270" y="150" width="85" height="45" rx="4" fill="#fff" stroke="#374151"/>
+  <text x="312" y="168" text-anchor="middle" font-size="10" fill="#374151">mass</text>
+  <text x="312" y="185" text-anchor="middle" font-size="14" font-weight="bold" fill="#16a34a">&#8593; increases</text>
+  <text x="192" y="275" text-anchor="middle" font-size="10" fill="#374151">2Mg(s) + O₂(g) → 2MgO(s)</text>
+
+  <!-- Panel 2: carbonate -->
+  <rect x="390" y="40" width="355" height="245" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="567" y="62" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b">Acid + marble chips on a balance</text>
+  <!-- flask -->
+  <path d="M 480 110 L 480 140 L 445 210 L 545 210 L 510 140 L 510 110 Z" fill="#fff" stroke="#374151" stroke-width="2"/>
+  <path d="M 457 185 L 533 185 L 545 210 L 445 210 Z" fill="#bfdbfe"/>
+  <circle cx="475" cy="200" r="5" fill="#d1d5db" stroke="#6b7280"/><circle cx="495" cy="203" r="5" fill="#d1d5db" stroke="#6b7280"/><circle cx="515" cy="199" r="5" fill="#d1d5db" stroke="#6b7280"/>
+  <!-- cotton wool -->
+  <ellipse cx="495" cy="108" rx="18" ry="7" fill="#fff" stroke="#9ca3af"/>
+  <text x="472" y="111" text-anchor="end" font-size="9" fill="#374151">cotton wool</text>
+  <!-- CO2 out -->
+  <line x1="495" y1="98" x2="495" y2="72" stroke="#dc2626" stroke-width="2" marker-end="url(#s2-arrQ1)"/>
+  <text x="530" y="82" font-size="10" fill="#dc2626" font-weight="bold">CO₂ escapes</text>
+  <!-- balance -->
+  <rect x="430" y="212" width="130" height="25" rx="3" fill="#374151"/>
+  <text x="495" y="229" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">mass &#8595; decreases</text>
+  <text x="567" y="268" text-anchor="middle" font-size="10" fill="#374151">CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂(g)</text>
+</svg>
+
+<h3>Worked Example 2 — Interpreting a Mass-Loss Graph</h3>
+<p>When marble chips (calcium carbonate) react with hydrochloric acid in an open flask on a balance, the mass falls as carbon dioxide escapes. The graph levels off when the reaction stops &mdash; when the <strong>limiting reactant</strong> has been used up. The total mass lost equals the mass of CO₂ produced.</p>
+
+<!-- Diagram: mass vs time -->
+<svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Mass of flask and contents against time</text>
+  <line x1="100" y1="50" x2="100" y2="260" stroke="#374151" stroke-width="1.5"/>
+  <line x1="100" y1="260" x2="640" y2="260" stroke="#374151" stroke-width="1.5"/>
+  <text x="370" y="300" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold">Time (s)</text>
+  <text x="35" y="155" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold" transform="rotate(-90 35 155)">Mass (g)</text>
+  <g font-size="10" fill="#374151" text-anchor="end">
+    <text x="95" y="63">150.00</text><text x="95" y="113">149.50</text><text x="95" y="163">149.00</text><text x="95" y="213">148.50</text><text x="95" y="263">148.00</text>
+  </g>
+  <g stroke="#e5e7eb" stroke-width="0.8">
+    <line x1="100" y1="60" x2="640" y2="60"/><line x1="100" y1="110" x2="640" y2="110"/><line x1="100" y1="160" x2="640" y2="160"/><line x1="100" y1="210" x2="640" y2="210"/>
+  </g>
+  <g font-size="10" fill="#374151" text-anchor="middle">
+    <text x="100" y="276">0</text><text x="208" y="276">60</text><text x="316" y="276">120</text><text x="424" y="276">180</text><text x="532" y="276">240</text><text x="640" y="276">300</text>
+  </g>
+  <path d="M 100 60 C 190 135 320 200 460 200 L 640 200" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <line x1="660" y1="60" x2="660" y2="200" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="652" y1="60" x2="668" y2="60" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="652" y1="200" x2="668" y2="200" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="520" y="110" font-size="10" fill="#1e40af" font-weight="bold">mass of CO₂ lost</text>
+  <text x="520" y="124" font-size="10" fill="#1e40af" font-weight="bold">= 150.00 &minus; 148.60 = 1.40 g</text>
+  <text x="250" y="95" font-size="10" fill="#991b1b">steep: fast reaction at start</text>
+  <text x="470" y="190" font-size="10" fill="#991b1b">flat: reaction finished</text>
+</svg>
+
+<p>In a <strong>sealed</strong> flask (e.g. with a balloon over the neck to trap the gas) the balance reading would stay constant throughout &mdash; the clearest demonstration that mass is conserved.</p>
+
+<div class="exam-tip">When explaining an apparent mass change, always <strong>name the gas</strong> and say whether it <strong>entered</strong> or <strong>left</strong> the open container. Then state that mass is still conserved: "the total mass of products equals the total mass of reactants, but the gas was not weighed". In 6-mark practical questions about the crucible experiment, mention lifting the lid occasionally to let oxygen in while preventing magnesium oxide smoke from escaping.</div>
+
+<h3>Chemical Measurements and Uncertainty</h3>
+<div class="definition">
+    Whenever a measurement is made there is always some <strong>uncertainty</strong> about the result obtained. The <strong>range</strong> of a set of repeat measurements about the <strong>mean</strong> can be used as a measure of uncertainty:<br><br>
+    <code>uncertainty = &plusmn; range &divide; 2</code> &nbsp;&nbsp; where &nbsp;&nbsp; <code>range = highest value &minus; lowest value</code>
+</div>
+
+<h3>Worked Example 3 — Mean and Uncertainty</h3>
+<pre>
+Question: A student measures the volume of gas produced in four
+          repeats: 42.0, 44.5, 43.0, 42.5 cm³. Calculate the mean
+          and the uncertainty.
+
+Mean        = (42.0 + 44.5 + 43.0 + 42.5) ÷ 4
+            = 172.0 ÷ 4 = 43.0 cm³
+Range       = 44.5 − 42.0 = 2.5 cm³
+Uncertainty = ± 2.5 ÷ 2 = ± 1.25 cm³ (≈ ± 1.3 cm³)
+
+Answer:  43.0 ± 1.3 cm³
+</pre>
+
+<p>Sources of uncertainty include the <strong>resolution</strong> of the measuring instrument (a balance reading to 0.01 g, a burette to 0.05 cm³), random errors in reading scales, and variations in conditions. Any obvious <strong>anomalous results</strong> should be identified and left out of the mean. You should also be able to represent the <strong>distribution of results</strong> and make estimations of uncertainty.</p>
+
+<h2>C3.3 The Mole (HT)</h2>
+<div class="definition">
+  One <strong>mole</strong> of a substance contains the same number of particles (atoms, molecules, ions or electrons) as there are atoms in 12 g of carbon-12. This number is the <strong>Avogadro constant</strong>: <strong>6.02 × 10²³ per mole</strong>.<br>
+  The mass of one mole of a substance in grams is numerically equal to its Aᵣ or Mᵣ (e.g. 1 mol of H₂O has a mass of 18 g).
+</div>
+<span class="eq">number of moles = mass (g) ÷ Mᵣ &nbsp; ↔ &nbsp; n = m ÷ Mᵣ</span>
+<span class="eq">number of particles = moles × 6.02 × 10²³</span>
+
+<div class="worked">
+How many molecules are in 8.8 g of carbon dioxide? (C = 12, O = 16)<br>
+Mᵣ(CO₂) = 44 → moles = 8.8 ÷ 44 = 0.20 mol.<br>
+Molecules = 0.20 × 6.02 × 10²³ = <strong>1.2 × 10²³</strong> (2 s.f.). Number of <em>atoms</em> = 3 × that = 3.6 × 10²³.
+</div>
+
+<h3>Reacting masses using moles</h3>
+<ol>
+  <li>Calculate the moles of the substance whose mass you know (n = m ÷ Mᵣ).</li>
+  <li>Use the <strong>mole ratio</strong> from the balanced equation to find moles of the substance you want.</li>
+  <li>Convert back to mass (m = n × Mᵣ).</li>
+</ol>
+<div class="worked">
+What mass of iron is produced from 32 g of iron(III) oxide? Fe₂O₃ + 3CO → 2Fe + 3CO₂ (Fe = 56, O = 16)<br>
+Mᵣ(Fe₂O₃) = 160 → moles = 32 ÷ 160 = 0.20 mol.<br>
+Ratio Fe₂O₃ : Fe = 1 : 2 → moles Fe = 0.40 mol.<br>
+Mass Fe = 0.40 × 56 = <strong>22.4 g</strong>.
+</div>
+
+<h3>Deducing an equation from reacting masses</h3>
+<p>If you know the masses of all reactants and products, convert each to moles and then find the simplest whole-number ratio. These numbers are the balancing numbers in the equation.</p>
+<div class="worked">
+4.8 g of magnesium reacts with 3.2 g of oxygen to form 8.0 g of magnesium oxide. Deduce the balanced equation. (Mg = 24, O = 16)<br>
+Mg: 4.8 ÷ 24 = 0.20 mol; O₂: 3.2 ÷ 32 = 0.10 mol; MgO: 8.0 ÷ 40 = 0.20 mol.<br>
+Ratio 0.20 : 0.10 : 0.20 = 2 : 1 : 2 → <strong>2Mg + O₂ → 2MgO</strong>.
+</div>
+
+<h3>Limiting reactants</h3>
+<div class="definition">
+  The <strong>limiting reactant</strong> is the reactant that is completely used up; it limits the amount of product that can form. The other reactant is <strong>in excess</strong> — some is left over at the end.
+</div>
+<p>The mass of product formed is <strong>directly proportional</strong> to the amount of the limiting reactant: double the limiting reactant and you double the product (as long as the other reactant stays in excess). Chemists often use an excess of one (cheaper) reactant to make sure all of a more expensive reactant reacts.</p>
+<div class="worked">
+6.0 g of magnesium is added to a solution containing 0.40 mol of HCl. Mg + 2HCl → MgCl₂ + H₂. Which reactant is limiting, and what mass of hydrogen forms? (Mg = 24, H = 1)<br>
+Moles Mg = 6.0 ÷ 24 = 0.25 mol. To react fully it would need 2 × 0.25 = 0.50 mol HCl, but only 0.40 mol is available → <strong>HCl is limiting</strong>, Mg is in excess.<br>
+Moles H₂ = 0.40 ÷ 2 = 0.20 mol → mass = 0.20 × 2 = <strong>0.40 g</strong>.
+</div>
+<div class="exam-tip">To find the limiting reactant, divide the moles of each reactant by its balancing number in the equation; the <em>smallest</em> result is the limiting reactant. Always base the product calculation on the limiting reactant.</div>
+
+<h2>C3.4 Use of Amount of Substance in Relation to Masses of Pure Substances</h2>
+<h3>Moles (Higher)</h3>
+<div class="definition">
+    Chemical amounts are measured in <strong>moles</strong>. The symbol for the unit mole is <strong>mol</strong>.<br><br>
+    The mass of one mole of a substance in grams is <strong>numerically equal to its relative formula mass</strong> (or relative atomic mass for an element).<br><br>
+    One mole of a substance contains the <strong>same number</strong> of the stated particles &mdash; atoms, molecules or ions &mdash; as one mole of any other substance. The number of atoms, molecules or ions in a mole of a given substance is the <strong>Avogadro constant</strong>, which has the value <strong>6.02 &times; 10²³ per mole</strong>.
+</div>
+
+<div class="definition">
+    <code>number of moles (mol) = mass (g) &divide; M<sub>r</sub></code><br><br>
+    <code>number of particles = number of moles &times; 6.02 &times; 10²³</code>
+</div>
+
+<!-- Diagram 2: mole triangle -->
+<svg viewBox="0 0 700 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s4-arrQ2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+    <marker id="s4-arrQ2r" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+  </defs>
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Converting between mass, moles and number of particles</text>
+  <!-- triangle -->
+  <polygon points="140,60 40,230 240,230" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <line x1="80" y1="160" x2="200" y2="160" stroke="#2563eb" stroke-width="2"/>
+  <line x1="140" y1="160" x2="140" y2="230" stroke="#2563eb" stroke-width="2"/>
+  <text x="140" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">mass</text>
+  <text x="100" y="205" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">mol</text>
+  <text x="180" y="205" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Mr</text>
+  <text x="140" y="255" text-anchor="middle" font-size="10" fill="#374151">cover the one you want</text>
+
+  <!-- flow -->
+  <rect x="300" y="110" width="110" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="355" y="140" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Mass (g)</text>
+  <rect x="470" y="110" width="90" height="50" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="515" y="140" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Moles</text>
+  <rect x="600" y="110" width="90" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="645" y="133" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">Number of</text>
+  <text x="645" y="148" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">particles</text>
+  <line x1="412" y1="125" x2="466" y2="125" stroke="#2563eb" stroke-width="2" marker-end="url(#s4-arrQ2)"/>
+  <text x="440" y="117" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">&#247; Mr</text>
+  <line x1="466" y1="148" x2="412" y2="148" stroke="#dc2626" stroke-width="2" marker-end="url(#s4-arrQ2r)"/>
+  <text x="440" y="166" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">&#215; Mr</text>
+  <line x1="562" y1="125" x2="596" y2="125" stroke="#2563eb" stroke-width="2" marker-end="url(#s4-arrQ2)"/>
+  <text x="580" y="100" text-anchor="middle" font-size="9" fill="#2563eb" font-weight="bold">&#215; 6.02×10²³</text>
+  <line x1="596" y1="148" x2="562" y2="148" stroke="#dc2626" stroke-width="2" marker-end="url(#s4-arrQ2r)"/>
+  <text x="580" y="180" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">&#247; 6.02×10²³</text>
+</svg>
+
+<h3>Worked Example 4 — Mass to Moles to Particles (Higher)</h3>
+<pre>
+Question: (a) How many moles are in 22 g of carbon dioxide?
+          (b) How many molecules is this?
+          (c) How many atoms in total?
+
+(a) Mr(CO₂) = 12 + 2 × 16 = 44
+    moles   = mass ÷ Mr = 22 ÷ 44 = 0.50 mol
+
+(b) molecules = 0.50 × 6.02 × 10²³ = 3.01 × 10²³ molecules
+
+(c) Each CO₂ molecule contains 3 atoms:
+    atoms = 3 × 3.01 × 10²³ = 9.03 × 10²³ atoms
+</pre>
+
+<h3>Worked Example 5 — Mass of a Single Atom (Higher)</h3>
+<pre>
+Question: Calculate the mass in grams of one atom of carbon-12.
+
+1 mol of carbon-12 has a mass of 12 g and contains 6.02 × 10²³ atoms.
+mass of one atom = 12 ÷ (6.02 × 10²³)
+                 = 1.99 × 10⁻²³ g
+
+Answer:  1.99 × 10⁻²³ g (to 3 s.f.)
+</pre>
+
+<div class="exam-tip">Read particle questions carefully: "molecules", "atoms" and "ions" give different answers. One mole of Cl₂ contains 6.02 &times; 10²³ <strong>molecules</strong> but 1.204 &times; 10²⁴ <strong>atoms</strong>. One mole of CaCl₂ contains 3 moles of <strong>ions</strong> (1 Ca²⁺ + 2 Cl⁻). Give answers in standard form to the requested significant figures.</div>
+
+<h3>Amounts of Substances in Equations (Higher)</h3>
+<p>The <strong>masses of reactants and products</strong> can be calculated from balanced symbol equations. Chemical equations can be interpreted in terms of <strong>moles</strong>: for example, Mg + 2HCl &rarr; MgCl₂ + H₂ shows that <strong>1 mol</strong> of magnesium reacts with <strong>2 mol</strong> of hydrochloric acid to produce 1 mol of magnesium chloride and 1 mol of hydrogen gas.</p>
+
+<div class="definition">
+    <strong>Reacting-mass method (three steps):</strong><br>
+    1. Convert the known mass into <strong>moles</strong> (moles = mass &divide; M<sub>r</sub>).<br>
+    2. Use the <strong>balanced equation ratio</strong> to find moles of the substance you want.<br>
+    3. Convert those moles back to <strong>mass</strong> (mass = moles &times; M<sub>r</sub>).
+</div>
+
+<h3>Worked Example 6 — Reacting Masses (Higher)</h3>
+<pre>
+Question: Calculate the mass of calcium oxide produced when 50 g of
+          calcium carbonate is completely decomposed by heating.
+          CaCO₃ → CaO + CO₂
+
+Step 1: Mr(CaCO₃) = 100        moles CaCO₃ = 50 ÷ 100 = 0.50 mol
+Step 2: Ratio CaCO₃ : CaO = 1 : 1        moles CaO = 0.50 mol
+Step 3: Mr(CaO) = 40 + 16 = 56  mass CaO = 0.50 × 56 = 28 g
+
+Answer:  28 g of calcium oxide
+</pre>
+
+<h3>Worked Example 7 — Reacting Masses with a 2 : 1 Ratio (Higher)</h3>
+<pre>
+Question: Iron(III) oxide is reduced by carbon monoxide in a blast
+          furnace:  Fe₂O₃ + 3CO → 2Fe + 3CO₂
+          What mass of iron can be made from 800 kg of Fe₂O₃?
+
+Step 1: Mr(Fe₂O₃) = 2 × 56 + 3 × 16 = 160
+        800 kg = 800 000 g
+        moles Fe₂O₃ = 800 000 ÷ 160 = 5000 mol
+Step 2: Ratio Fe₂O₃ : Fe = 1 : 2    moles Fe = 10 000 mol
+Step 3: mass Fe = 10 000 × 56 = 560 000 g = 560 kg
+
+Answer:  560 kg of iron
+
+Shortcut: masses can be kept in kg (or tonnes) throughout,
+because the units cancel — but be consistent.
+</pre>
+
+<h3>Using Moles to Balance Equations (Higher)</h3>
+<p>The balancing numbers in a symbol equation can be calculated from the <strong>masses of reactants and products</strong> by converting the masses in grams to amounts in moles and converting the numbers of moles to <strong>simple whole number ratios</strong>.</p>
+
+<h3>Worked Example 8 — Balancing from Masses (Higher)</h3>
+<pre>
+Question: 4.8 g of magnesium reacts with 3.2 g of oxygen (O₂) to
+          produce 8.0 g of magnesium oxide. Use these masses to
+          balance the equation  __Mg + __O₂ → __MgO
+
+                 Mg              O₂               MgO
+Mass (g)         4.8             3.2              8.0
+Mr               24              32               40
+Moles            4.8÷24 = 0.20   3.2÷32 = 0.10    8.0÷40 = 0.20
+÷ smallest       0.20÷0.10 = 2   0.10÷0.10 = 1    0.20÷0.10 = 2
+
+Answer:  2Mg + O₂ → 2MgO
+</pre>
+
+<h3>Limiting Reactants (Higher)</h3>
+<div class="definition">
+    In a chemical reaction involving two reactants, it is common to use an <strong>excess</strong> of one of the reactants to ensure that all of the other reactant is used. The reactant that is <strong>completely used up</strong> is called the <strong>limiting reactant</strong> because it <strong>limits the amount of products</strong>.
+</div>
+
+<p>You should be able to explain the effect of a limiting quantity of a reactant on the amount of products in terms of amounts in moles or masses in grams. If you <strong>double</strong> the amount of the limiting reactant (keeping the other in excess), you <strong>double</strong> the amount of product; adding more of the reactant already in excess makes no difference.</p>
+
+<h3>Worked Example 9 — Identifying the Limiting Reactant (Higher)</h3>
+<pre>
+Question: 2.4 g of magnesium is added to a solution containing
+          0.15 mol of hydrochloric acid.
+          Mg + 2HCl → MgCl₂ + H₂
+          (a) Which reactant is limiting?
+          (b) What mass of hydrogen is produced?
+
+(a) moles Mg = 2.4 ÷ 24 = 0.10 mol
+    From the equation, 0.10 mol Mg needs 2 × 0.10 = 0.20 mol HCl.
+    Only 0.15 mol HCl is available → HCl runs out first.
+    HCl is the LIMITING reactant; magnesium is in excess.
+
+(b) Ratio HCl : H₂ = 2 : 1
+    moles H₂ = 0.15 ÷ 2 = 0.075 mol
+    Mr(H₂) = 2       mass H₂ = 0.075 × 2 = 0.15 g
+
+Answer:  (a) hydrochloric acid   (b) 0.15 g of hydrogen
+</pre>
+
+<div class="exam-tip">To find the limiting reactant, do <strong>not</strong> just compare the numbers of moles of each reactant &mdash; you must take the <strong>ratio in the equation</strong> into account. In Example 8 there are more moles of HCl (0.15) than Mg (0.10), yet HCl is limiting because twice as much is needed. Always base the product calculation on the <strong>limiting</strong> reactant.</div>
+
+<h3>Concentration of Solutions</h3>
+<div class="definition">
+    Many chemical reactions take place in solutions. The <strong>concentration</strong> of a solution can be measured in <strong>mass per given volume</strong> of solution, e.g. grams per dm³ (g/dm³).<br><br>
+    <code>concentration (g/dm³) = mass of solute (g) &divide; volume of solution (dm³)</code>
+</div>
+
+<p>Volume conversions: <strong>1 dm³ = 1000 cm³</strong> (= 1 litre). To convert cm³ to dm³, <strong>divide by 1000</strong>. You should be able to explain how the mass of a solute and the volume of a solution are related to the concentration: a <strong>larger mass</strong> of solute in the same volume gives a <strong>higher</strong> concentration; the same mass in a <strong>larger volume</strong> gives a <strong>lower</strong> concentration.</p>
+
+<h3>Worked Example 10 — Concentration in g/dm³</h3>
+<pre>
+Question: 25 g of sodium chloride is dissolved in water to make
+          500 cm³ of solution. Calculate the concentration in g/dm³.
+
+Convert: 500 cm³ = 500 ÷ 1000 = 0.500 dm³
+Formula: concentration = mass ÷ volume
+Working: concentration = 25 ÷ 0.500 = 50 g/dm³
+
+Answer:  50 g/dm³
+</pre>
+
+<h3>Worked Example 11 — Mass of Solute from Concentration</h3>
+<pre>
+Question: What mass of copper sulfate is dissolved in 75 cm³ of a
+          solution of concentration 40 g/dm³?
+
+Convert:  75 cm³ = 0.075 dm³
+Rearrange: mass = concentration × volume
+Working:   mass = 40 × 0.075 = 3.0 g
+
+Answer:  3.0 g
+</pre>
+
+<div class="exam-tip">Nearly every concentration error comes from forgetting to convert cm³ to dm³. If your concentration seems 1000 times too small or too large, check this first. Show the conversion as a separate line &mdash; examiners award a method mark for it.</div>
+
+<h2>C3.5 Identification of Common Gases</h2>
+<p>You must know the tests for four common gases. Each test uses a simple piece of equipment and gives a clear, distinctive result.</p>
+
+<table>
+    <tr><th>Gas</th><th>Test</th><th>Positive result</th><th>Chemistry behind it</th></tr>
+    <tr><td><strong>Hydrogen</strong> (H<sub>2</sub>)</td><td>Hold a <strong>burning splint</strong> at the open end of a test tube of the gas.</td><td>Hydrogen burns rapidly with a <strong>squeaky pop</strong>.</td><td>2H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O (rapid combustion)</td></tr>
+    <tr><td><strong>Oxygen</strong> (O<sub>2</sub>)</td><td>Insert a <strong>glowing splint</strong> into a test tube of the gas.</td><td>The splint <strong>relights</strong>.</td><td>Oxygen supports combustion &mdash; the higher concentration restarts burning.</td></tr>
+    <tr><td><strong>Carbon dioxide</strong> (CO<sub>2</sub>)</td><td>Bubble the gas through (or shake it with) <strong>limewater</strong> (calcium hydroxide solution).</td><td>Limewater turns <strong>milky (cloudy)</strong>.</td><td>Ca(OH)<sub>2</sub> + CO<sub>2</sub> &rarr; CaCO<sub>3</sub> + H<sub>2</sub>O; insoluble calcium carbonate forms a white precipitate.</td></tr>
+    <tr><td><strong>Chlorine</strong> (Cl<sub>2</sub>)</td><td>Hold <strong>damp litmus paper</strong> in the gas.</td><td>Litmus paper is <strong>bleached and turns white</strong>. (Blue litmus may first turn red briefly.)</td><td>Chlorine dissolves in the water on the paper forming acidic, bleaching solutions.</td></tr>
+</table>
+
+<!-- Diagram 3: Gas tests -->
+<svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">The four gas tests</text>
+
+  <!-- Panel template -->
+  <g>
+    <rect x="15" y="40" width="175" height="195" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="102" y="60" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Hydrogen</text>
+    <rect x="80" y="110" width="30" height="95" rx="12" fill="#fff" stroke="#374151" stroke-width="2"/>
+    <line x1="140" y1="85" x2="100" y2="110" stroke="#92400e" stroke-width="4"/>
+    <path d="M 100 112 Q 92 100 100 90 Q 104 100 108 96 Q 110 106 100 112 Z" fill="#f97316"/>
+    <text x="102" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#991b1b">burning splint &rarr; POP</text>
+  </g>
+  <g>
+    <rect x="200" y="40" width="175" height="195" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="287" y="60" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Oxygen</text>
+    <rect x="272" y="100" width="30" height="105" rx="12" fill="#fff" stroke="#374151" stroke-width="2"/>
+    <line x1="287" y1="75" x2="287" y2="150" stroke="#92400e" stroke-width="4"/>
+    <circle cx="287" cy="152" r="5" fill="#f97316"/>
+    <text x="287" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#991b1b">glowing splint relights</text>
+  </g>
+  <g>
+    <rect x="385" y="40" width="175" height="195" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="472" y="60" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Carbon dioxide</text>
+    <rect x="455" y="100" width="34" height="105" rx="12" fill="#fff" stroke="#374151" stroke-width="2"/>
+    <rect x="457" y="140" width="30" height="62" fill="#e5e7eb"/>
+    <line x1="472" y1="75" x2="472" y2="190" stroke="#374151" stroke-width="2.5"/>
+    <circle cx="468" cy="180" r="3" fill="#fff" stroke="#6b7280"/><circle cx="476" cy="165" r="3" fill="#fff" stroke="#6b7280"/><circle cx="470" cy="152" r="3" fill="#fff" stroke="#6b7280"/>
+    <text x="472" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#991b1b">limewater &rarr; milky</text>
+  </g>
+  <g>
+    <rect x="570" y="40" width="175" height="195" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="657" y="60" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Chlorine</text>
+    <rect x="640" y="110" width="34" height="95" rx="12" fill="#ecfccb" stroke="#374151" stroke-width="2"/>
+    <rect x="650" y="75" width="14" height="60" fill="#fff" stroke="#6b7280" stroke-width="1"/>
+    <rect x="650" y="75" width="14" height="20" fill="#60a5fa"/>
+    <text x="657" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#991b1b">damp litmus bleached</text>
+    <text x="681" y="165" font-size="9" fill="#4d7c0f">pale green</text>
+    <text x="681" y="177" font-size="9" fill="#4d7c0f">gas</text>
+  </g>
+</svg>
+
+<div class="exam-tip">The splints are easy to mix up: <strong>burning</strong> splint for <strong>hydrogen</strong> (pop), <strong>glowing</strong> splint for <strong>oxygen</strong> (relights). The litmus for chlorine must be <strong>damp</strong> &mdash; dry litmus will not work because the chlorine has to dissolve. And for CO<sub>2</sub>, write "limewater turns <strong>milky</strong> / <strong>cloudy</strong>", never "limewater goes white".</div>
+
+<h2>C3.6 Heat Energy Changes in Reactions</h2>
+<p>Changes in heat energy accompany many processes. You need to recall that temperature changes happen when:</p>
+<ul>
+  <li><strong>salts dissolve in water</strong> (e.g. ammonium nitrate dissolving — temperature falls; anhydrous copper(II) sulfate or calcium chloride dissolving — temperature rises),</li>
+  <li><strong>neutralisation</strong> reactions take place (acid + alkali — temperature rises),</li>
+  <li><strong>displacement</strong> reactions take place (e.g. zinc + copper(II) sulfate solution — temperature rises),</li>
+  <li><strong>precipitation</strong> reactions take place (two solutions mixed to form an insoluble solid — small temperature change, usually a rise).</li>
+</ul>
+<p>These changes can be investigated by <strong>measuring temperature changes</strong> in an insulated <strong>polystyrene cup</strong>.</p>
+
+<!-- Diagram: polystyrene cup calorimeter -->
+<svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Measuring a temperature change with a polystyrene cup</text>
+  <path d="M 190 120 L 190 290 Q 190 300 200 300 L 380 300 Q 390 300 390 290 L 390 120" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+  <path d="M 215 110 L 235 285 L 345 285 L 365 110 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <path d="M 227 195 L 235 282 L 345 282 L 353 195 Z" fill="#bfdbfe"/>
+  <rect x="205" y="100" width="170" height="12" rx="3" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+  <rect x="284" y="40" width="12" height="225" rx="6" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+  <circle cx="290" cy="265" r="10" fill="#dc2626"/>
+  <rect x="287" y="150" width="6" height="113" fill="#dc2626"/>
+  <g font-size="11" fill="#111">
+    <line x1="296" y1="60" x2="430" y2="60" stroke="#9ca3af"/><text x="435" y="64">thermometer (read to 0.1 °C or 0.5 °C)</text>
+    <line x1="375" y1="106" x2="430" y2="100" stroke="#9ca3af"/><text x="435" y="104">lid — reduces heat loss</text>
+    <line x1="360" y1="150" x2="430" y2="145" stroke="#9ca3af"/><text x="435" y="149">polystyrene cup — good thermal insulator</text>
+    <line x1="330" y1="240" x2="430" y2="230" stroke="#9ca3af"/><text x="435" y="234">reacting mixture (e.g. HCl + NaOH)</text>
+    <line x1="390" y1="280" x2="430" y2="275" stroke="#9ca3af"/><text x="435" y="279">beaker — stops the cup tipping over</text>
+  </g>
+</svg>
+
+<h3>Method (e.g. neutralisation)</h3>
+<ol>
+  <li>Measure 25 cm³ of dilute hydrochloric acid into a polystyrene cup standing in a beaker.</li>
+  <li>Record the starting temperature of the acid.</li>
+  <li>Add 25 cm³ of sodium hydroxide solution (at the same starting temperature), put the lid on and stir.</li>
+  <li>Record the <strong>highest</strong> temperature reached (or lowest, for an endothermic change).</li>
+  <li>Temperature change = final temperature − initial temperature. Repeat and calculate a mean.</li>
+</ol>
+<p>To compare <strong>displacement</strong> reactions, add a fixed mass of metal powder to a fixed volume of copper(II) sulfate solution; to investigate <strong>dissolving</strong>, add a fixed mass of salt to a fixed volume of water.</p>
+
+<div class="exam-tip">Main source of error: heat is lost to (or gained from) the surroundings, so the measured temperature change is smaller than it should be. Improvements: use a lid, use a polystyrene (not glass) container, stir to mix evenly, read the highest temperature, or take readings over time and extrapolate the cooling curve back to the time of mixing.</div>
+
+<table>
+  <thead><tr><th>Process</th><th>Temperature / °C before</th><th>Temperature / °C after</th><th>Change / °C</th><th>Type</th></tr></thead>
+  <tbody>
+    <tr><td>HCl + NaOH</td><td>19.5</td><td>26.0</td><td>+6.5</td><td>exothermic</td></tr>
+    <tr><td>Zn + CuSO₄(aq)</td><td>20.0</td><td>31.5</td><td>+11.5</td><td>exothermic</td></tr>
+    <tr><td>NH₄NO₃ dissolving</td><td>20.0</td><td>13.5</td><td>−6.5</td><td>endothermic</td></tr>
+    <tr><td>Citric acid + NaHCO₃(aq)</td><td>20.5</td><td>16.0</td><td>−4.5</td><td>endothermic</td></tr>
+  </tbody>
+</table>
+<p><em>Illustrative data only.</em></p>
+
+<h2>C3.7 Exothermic and Endothermic Reactions</h2>
+<div class="definition">
+  An <strong>exothermic</strong> reaction is one in which <strong>heat energy is given out</strong> to the surroundings — the temperature of the surroundings <strong>increases</strong>.<br><br>
+  An <strong>endothermic</strong> reaction is one in which <strong>heat energy is taken in</strong> from the surroundings — the temperature of the surroundings <strong>decreases</strong>.
+</div>
+
+<p>The "surroundings" include the water the reaction is dissolved in, the container and the thermometer — so a thermometer dipped in an exothermic reaction mixture shows a rise in temperature.</p>
+
+<table>
+  <thead><tr><th></th><th>Exothermic</th><th>Endothermic</th></tr></thead>
+  <tbody>
+    <tr><td>Heat energy</td><td>given out to surroundings</td><td>taken in from surroundings</td></tr>
+    <tr><td>Temperature of surroundings</td><td>rises</td><td>falls</td></tr>
+    <tr><td>Energy of products vs reactants</td><td>products have <strong>less</strong> energy</td><td>products have <strong>more</strong> energy</td></tr>
+    <tr><td>Sign of overall energy change (ΔH)</td><td>negative (−)</td><td>positive (+)</td></tr>
+    <tr><td>Bond energies</td><td>energy released making bonds &gt; energy needed breaking bonds</td><td>energy needed breaking bonds &gt; energy released making bonds</td></tr>
+    <tr><td>Examples</td><td>combustion; respiration; neutralisation; most displacement reactions; most precipitation reactions; rusting</td><td>thermal decomposition (e.g. CaCO₃ → CaO + CO₂); photosynthesis; dissolving ammonium nitrate; citric acid + sodium hydrogencarbonate</td></tr>
+    <tr><td>Uses</td><td>self-heating cans, hand warmers</td><td>instant cold packs for sports injuries</td></tr>
+  </tbody>
+</table>
+
+<div class="exam-tip">In an exothermic reaction the <em>chemicals</em> lose energy and the <em>surroundings</em> gain it. Be careful with wording: "the reaction gets hot" is fine, but "the reaction takes in heat so it gets hot" is wrong.</div>
+
+<h2>C3.8 Reaction Profiles</h2>
+<p>A <strong>reaction profile</strong> (energy level diagram) shows the energy of the reactants and products and how energy changes as the reaction proceeds. You must be able to <strong>draw and label</strong> reaction profiles for exothermic and endothermic reactions, showing:</p>
+<ul>
+  <li>the <strong>reactants</strong> and <strong>products</strong> (as horizontal lines, labelled with names or formulae),</li>
+  <li>the <strong>activation energy</strong> — an arrow from the reactants up to the peak of the curve,</li>
+  <li>the <strong>overall energy change</strong> — an arrow from the reactants level to the products level.</li>
+</ul>
+
+<!-- Diagram: exothermic and endothermic profiles side-by-side -->
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s7-s8-t7ArrPx" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+    <marker id="s7-s8-t7ArrPr" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#dc2626"/></marker>
+    <marker id="s7-s8-t7ArrPb" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2563eb"/></marker>
+  </defs>
+  <!-- Exothermic panel -->
+  <text x="180" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#991b1b">Exothermic</text>
+  <line x1="40" y1="280" x2="40" y2="40" stroke="#334155" stroke-width="2" marker-end="url(#s7-s8-t7ArrPx)"/>
+  <line x1="40" y1="280" x2="330" y2="280" stroke="#334155" stroke-width="2" marker-end="url(#s7-s8-t7ArrPx)"/>
+  <text x="185" y="305" text-anchor="middle" font-size="11" fill="#334155">progress of reaction</text>
+  <text x="25" y="160" text-anchor="middle" font-size="11" fill="#334155" transform="rotate(-90 25 160)">energy</text>
+  <line x1="55" y1="160" x2="125" y2="160" stroke="#1a1a2e" stroke-width="3"/>
+  <line x1="235" y1="240" x2="315" y2="240" stroke="#1a1a2e" stroke-width="3"/>
+  <path d="M 125 160 C 155 160, 160 70, 180 70 C 200 70, 210 240, 235 240" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <line x1="110" y1="70" x2="180" y2="70" stroke="#9ca3af" stroke-dasharray="3,3"/>
+  <line x1="110" y1="158" x2="110" y2="74" stroke="#dc2626" stroke-width="2" marker-end="url(#s7-s8-t7ArrPr)"/>
+  <line x1="125" y1="240" x2="235" y2="240" stroke="#9ca3af" stroke-dasharray="3,3"/>
+  <line x1="300" y1="162" x2="300" y2="236" stroke="#dc2626" stroke-width="2" marker-end="url(#s7-s8-t7ArrPr)"/>
+  <line x1="290" y1="160" x2="315" y2="160" stroke="#9ca3af" stroke-dasharray="3,3"/>
+  <g font-size="11">
+    <text x="58" y="176" font-weight="bold">reactants</text>
+    <text x="240" y="258" font-weight="bold">products</text>
+    <text x="48" y="115" fill="#dc2626">Eₐ</text>
+    <text x="226" y="205" fill="#dc2626">energy</text>
+    <text x="226" y="218" fill="#dc2626">given out</text>
+    <text x="195" y="60" fill="#64748b">ΔH negative</text>
+  </g>
+  <!-- Endothermic panel -->
+  <text x="540" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Endothermic</text>
+  <line x1="400" y1="280" x2="400" y2="40" stroke="#334155" stroke-width="2" marker-end="url(#s7-s8-t7ArrPx)"/>
+  <line x1="400" y1="280" x2="690" y2="280" stroke="#334155" stroke-width="2" marker-end="url(#s7-s8-t7ArrPx)"/>
+  <text x="545" y="305" text-anchor="middle" font-size="11" fill="#334155">progress of reaction</text>
+  <text x="385" y="160" text-anchor="middle" font-size="11" fill="#334155" transform="rotate(-90 385 160)">energy</text>
+  <line x1="415" y1="240" x2="485" y2="240" stroke="#1a1a2e" stroke-width="3"/>
+  <line x1="595" y1="150" x2="675" y2="150" stroke="#1a1a2e" stroke-width="3"/>
+  <path d="M 485 240 C 515 240, 520 70, 545 70 C 565 70, 575 150, 595 150" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <line x1="470" y1="70" x2="545" y2="70" stroke="#9ca3af" stroke-dasharray="3,3"/>
+  <line x1="470" y1="238" x2="470" y2="74" stroke="#2563eb" stroke-width="2" marker-end="url(#s7-s8-t7ArrPb)"/>
+  <line x1="485" y1="240" x2="670" y2="240" stroke="#9ca3af" stroke-dasharray="3,3"/>
+  <line x1="660" y1="238" x2="660" y2="154" stroke="#2563eb" stroke-width="2" marker-end="url(#s7-s8-t7ArrPb)"/>
+  <g font-size="11">
+    <text x="418" y="258" font-weight="bold">reactants</text>
+    <text x="600" y="142" font-weight="bold">products</text>
+    <text x="448" y="160" fill="#2563eb">Eₐ</text>
+    <text x="590" y="195" fill="#2563eb">energy</text>
+    <text x="590" y="208" fill="#2563eb">taken in</text>
+    <text x="560" y="60" fill="#64748b">ΔH positive</text>
+  </g>
+</svg>
+
+<div class="exam-tip">The activation energy arrow always starts at the <strong>reactants</strong> line and ends at the <strong>top of the hump</strong> — not from the products, and not from the x-axis. The energy-change arrow points <strong>down</strong> for exothermic and <strong>up</strong> for endothermic. Label the axes "energy" and "progress of reaction".</div>
+
+<h3>Linking it all together</h3>
+<p>On the reaction profile, going up the hump represents the energy needed to <strong>break bonds</strong> in the reactants (endothermic); coming down the other side represents energy released as <strong>new bonds form</strong> (exothermic). The difference in height between reactants and products is the overall energy change you calculated from bond energies. A catalyst lowers the hump but does not move the reactant or product lines.</p>
+
+<div class="worked">
+The energy change for H₂ + Cl₂ → 2HCl is −185 kJ mol⁻¹ and the activation energy is (illustratively) +250 kJ mol⁻¹. Sketch the profile.<br>
+Draw reactants (H₂ + Cl₂) higher than products (2HCl) by 185 units; draw the hump 250 units above the reactants; label Eₐ (reactants → peak, upward arrow) and the energy change (reactants → products, downward arrow, −185 kJ mol⁻¹).
+</div>
+
+<h2>C3.9 Bond Breaking, Bond Making and Activation Energy</h2>
+<ul>
+  <li><strong>Breaking bonds is endothermic</strong> — energy must be supplied to pull atoms apart.</li>
+  <li><strong>Making bonds is exothermic</strong> — energy is released when new bonds form.</li>
+</ul>
+<p>In every reaction, bonds in the reactants are broken and new bonds in the products are made. Whether the overall reaction is exothermic or endothermic depends on which is bigger:</p>
+<ul>
+  <li>If <strong>more energy is released</strong> making new bonds than is taken in breaking old bonds, the reaction is <strong>exothermic</strong>.</li>
+  <li>If <strong>more energy is taken in</strong> breaking bonds than is released making bonds, the reaction is <strong>endothermic</strong>.</li>
+</ul>
+
+<div class="definition">
+  The <strong>activation energy (Eₐ)</strong> is the <strong>minimum amount of energy</strong> needed for a reaction to start — the energy colliding particles must have to break bonds and react.
+</div>
+<p>Even exothermic reactions need activation energy: a fuel does not burn until a spark or flame supplies it. Once started, the energy released keeps the reaction going.</p>
+
+<h2>C3.10 Calculating Energy Changes from Bond Energies (HT)</h2>
+<p>A <strong>bond energy</strong> is the energy needed to break one mole of a particular covalent bond, measured in <strong>kJ mol⁻¹</strong> (kJ/mol). The same amount of energy is released when one mole of that bond is formed.</p>
+
+<span class="eq">energy change = total energy needed to break bonds − total energy released making bonds</span>
+<span class="eq">ΔH = Σ(bonds broken) − Σ(bonds made)</span>
+
+<ul>
+  <li>A <strong>negative</strong> answer means the reaction is <strong>exothermic</strong>.</li>
+  <li>A <strong>positive</strong> answer means the reaction is <strong>endothermic</strong>.</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+  <li>Write the balanced equation and <strong>draw out the displayed formulae</strong> so you can see every bond.</li>
+  <li>Count each type of bond in the reactants (remember the coefficients) and add up the energy to break them.</li>
+  <li>Do the same for the products — the energy released.</li>
+  <li>Energy change = (bonds broken) − (bonds made). Include the sign and unit kJ mol⁻¹.</li>
+</ol>
+
+<table>
+  <thead><tr><th>Bond</th><th>Bond energy / kJ mol⁻¹</th><th>Bond</th><th>Bond energy / kJ mol⁻¹</th></tr></thead>
+  <tbody>
+    <tr><td>H–H</td><td>436</td><td>C–H</td><td>412</td></tr>
+    <tr><td>Cl–Cl</td><td>243</td><td>O=O</td><td>498</td></tr>
+    <tr><td>H–Cl</td><td>432</td><td>C=O</td><td>805</td></tr>
+    <tr><td>N≡N</td><td>945</td><td>O–H</td><td>464</td></tr>
+    <tr><td>N–H</td><td>391</td><td>C–C</td><td>348</td></tr>
+  </tbody>
+</table>
+<p><em>Typical data-book values; exam questions always give you the values to use.</em></p>
+
+<div class="worked">
+<strong>(HT)</strong> Calculate the energy change for: H₂ + Cl₂ → 2HCl<br>
+Bonds broken: 1 × H–H + 1 × Cl–Cl = 436 + 243 = <strong>679 kJ</strong><br>
+Bonds made: 2 × H–Cl = 2 × 432 = <strong>864 kJ</strong><br>
+Energy change = 679 − 864 = <strong>−185 kJ mol⁻¹</strong> → negative, so <strong>exothermic</strong>.
+</div>
+
+<div class="worked">
+<strong>(HT)</strong> Calculate the energy change for the complete combustion of methane: CH₄ + 2O₂ → CO₂ + 2H₂O<br>
+Displayed: H–C(–H)(–H)–H + 2 O=O → O=C=O + 2 H–O–H<br>
+Bonds broken: 4 × C–H = 4 × 412 = 1648; 2 × O=O = 2 × 498 = 996; total = <strong>2644 kJ</strong><br>
+Bonds made: 2 × C=O = 2 × 805 = 1610; 4 × O–H = 4 × 464 = 1856; total = <strong>3466 kJ</strong><br>
+Energy change = 2644 − 3466 = <strong>−822 kJ mol⁻¹</strong> (exothermic — methane is a good fuel).
+</div>
+
+<div class="worked">
+<strong>(HT)</strong> Calculate the energy change for the Haber process: N₂ + 3H₂ → 2NH₃<br>
+Bonds broken: 1 × N≡N + 3 × H–H = 945 + 3(436) = 945 + 1308 = <strong>2253 kJ</strong><br>
+Bonds made: 2 NH₃ contain 6 N–H bonds = 6 × 391 = <strong>2346 kJ</strong><br>
+Energy change = 2253 − 2346 = <strong>−93 kJ mol⁻¹</strong> (exothermic).
+</div>
+
+<div class="exam-tip">The most common errors are (1) forgetting to multiply by the coefficients in the equation, (2) miscounting bonds — e.g. CO₂ has <strong>two</strong> C=O bonds and each H₂O has <strong>two</strong> O–H bonds, and (3) doing "made − broken", which gives the wrong sign. Always write "broken − made".</div>
+
+<h2>C3.11 Oxidation and Reduction — the Oxygen Definition</h2>
+<div class="definition">
+  <strong>Oxidation</strong> is the <strong>gain of oxygen</strong> by a substance.<br>
+  <strong>Reduction</strong> is the <strong>loss of oxygen</strong> from a substance.<br>
+  A substance that removes oxygen from another is a <strong>reducing agent</strong> (e.g. carbon, carbon monoxide).
+</div>
+
+<span class="eq">2Mg(s) + O₂(g) → 2MgO(s) &nbsp;&nbsp; (magnesium is oxidised)</span>
+<span class="eq">2CuO(s) + C(s) → 2Cu(s) + CO₂(g) &nbsp;&nbsp; (copper oxide is reduced; carbon is oxidised)</span>
+
+<p>In the second reaction, copper(II) oxide loses oxygen (reduced) while carbon gains oxygen (oxidised). Oxidation and reduction always occur together.</p>
+
+<div class="exam-tip">At Foundation you only need the oxygen definition. At Higher you may be asked to use <em>either</em> definition &mdash; read the question carefully. For reactions involving ions (displacement in solution, electrolysis) the <strong>electron</strong> definition is the one that earns marks.</div>
+
+<h2>C3.12 Acids, Alkalis and the pH Scale</h2>
+<h3>Indicators</h3>
+<p>An <strong>indicator</strong> is a dye that changes colour depending on whether it is in an acidic or alkaline solution. You must recall the colours of three single indicators:</p>
+<table>
+  <thead><tr><th>Indicator</th><th>Colour in acid</th><th>Colour in alkali</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Litmus</strong></td><td>Red</td><td>Blue</td><td>Purple in neutral solution; used as paper or solution</td></tr>
+    <tr><td><strong>Methyl orange</strong></td><td>Red</td><td>Yellow</td><td>Orange at the end point; good for titrations</td></tr>
+    <tr><td><strong>Phenolphthalein</strong></td><td>Colourless</td><td>Pink</td><td>Sharp colour change; good for titrations</td></tr>
+  </tbody>
+</table>
+<p><strong>Universal indicator</strong> is a mixture of indicators that shows a range of colours, so it can estimate the <strong>pH</strong> of a solution, not just whether it is acidic or alkaline. A <strong>pH meter</strong> (or pH probe) gives a more accurate numerical reading.</p>
+
+<!-- pH scale -->
+<svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s8-s1-t3ArrPH" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+  </defs>
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">The pH scale and universal indicator colours</text>
+  <g font-size="13" font-weight="bold" text-anchor="middle" fill="#111">
+    <rect x="45" y="40" width="44" height="44" fill="#dc2626"/><text x="67" y="67" fill="#fff">0</text>
+    <rect x="89" y="40" width="44" height="44" fill="#ef4444"/><text x="111" y="67" fill="#fff">1</text>
+    <rect x="133" y="40" width="44" height="44" fill="#f97316"/><text x="155" y="67">2</text>
+    <rect x="177" y="40" width="44" height="44" fill="#fb923c"/><text x="199" y="67">3</text>
+    <rect x="221" y="40" width="44" height="44" fill="#fbbf24"/><text x="243" y="67">4</text>
+    <rect x="265" y="40" width="44" height="44" fill="#facc15"/><text x="287" y="67">5</text>
+    <rect x="309" y="40" width="44" height="44" fill="#a3e635"/><text x="331" y="67">6</text>
+    <rect x="353" y="40" width="44" height="44" fill="#22c55e"/><text x="375" y="67">7</text>
+    <rect x="397" y="40" width="44" height="44" fill="#14b8a6"/><text x="419" y="67">8</text>
+    <rect x="441" y="40" width="44" height="44" fill="#06b6d4"/><text x="463" y="67">9</text>
+    <rect x="485" y="40" width="44" height="44" fill="#3b82f6"/><text x="507" y="67" fill="#fff">10</text>
+    <rect x="529" y="40" width="44" height="44" fill="#2563eb"/><text x="551" y="67" fill="#fff">11</text>
+    <rect x="573" y="40" width="44" height="44" fill="#4f46e5"/><text x="595" y="67" fill="#fff">12</text>
+    <rect x="617" y="40" width="44" height="44" fill="#6d28d9"/><text x="639" y="67" fill="#fff">13</text>
+    <rect x="661" y="40" width="44" height="44" fill="#581c87"/><text x="683" y="67" fill="#fff">14</text>
+  </g>
+  <line x1="340" y1="105" x2="55" y2="105" stroke="#334155" stroke-width="2" marker-end="url(#s8-s1-t3ArrPH)"/>
+  <text x="200" y="125" text-anchor="middle" font-size="12" fill="#991b1b" font-weight="bold">increasingly acidic — more H⁺(aq)</text>
+  <line x1="410" y1="105" x2="700" y2="105" stroke="#334155" stroke-width="2" marker-end="url(#s8-s1-t3ArrPH)"/>
+  <text x="555" y="125" text-anchor="middle" font-size="12" fill="#3730a3" font-weight="bold">increasingly alkaline — more OH⁻(aq)</text>
+  <text x="375" y="125" text-anchor="middle" font-size="12" fill="#166534" font-weight="bold">neutral</text>
+  <g font-size="11" fill="#64748b" text-anchor="middle">
+    <text x="111" y="155">stomach acid</text><text x="111" y="170">HCl ≈ 1</text>
+    <text x="243" y="155">vinegar ≈ 3</text>
+    <text x="375" y="155">pure water</text><text x="375" y="170">= 7</text>
+    <text x="507" y="155">indigestion</text><text x="507" y="170">tablets ≈ 9–10</text>
+    <text x="639" y="155">oven cleaner</text><text x="639" y="170">NaOH ≈ 13–14</text>
+  </g>
+  <text x="360" y="200" text-anchor="middle" font-size="11" fill="#64748b">pH &lt; 7 acidic; pH = 7 neutral; pH &gt; 7 alkaline.</text>
+</svg>
+
+<h3>What makes a solution acidic or alkaline?</h3>
+<div class="definition">
+  <strong>Acids</strong> are substances that produce <strong>hydrogen ions, H⁺(aq)</strong>, when dissolved in water.<br>
+  <strong>Alkalis</strong> are substances that produce <strong>hydroxide ions, OH⁻(aq)</strong>, when dissolved in water.
+</div>
+<table>
+  <thead><tr><th>Acid</th><th>Formula</th><th>Ions in solution</th><th>Salts formed</th></tr></thead>
+  <tbody>
+    <tr><td>Hydrochloric acid</td><td>HCl</td><td>H⁺ + Cl⁻</td><td>Chlorides</td></tr>
+    <tr><td>Sulfuric acid</td><td>H₂SO₄</td><td>2H⁺ + SO₄²⁻</td><td>Sulfates</td></tr>
+    <tr><td>Nitric acid</td><td>HNO₃</td><td>H⁺ + NO₃⁻</td><td>Nitrates</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>The <strong>higher</strong> the concentration of H⁺ ions, the <strong>lower</strong> the pH.</li>
+  <li>The <strong>higher</strong> the concentration of OH⁻ ions, the <strong>higher</strong> the pH.</li>
+  <li><strong>(HT)</strong> pH is a logarithmic scale: each time the <strong>H⁺ concentration increases by a factor of 10, the pH decreases by 1</strong>. A solution of pH 2 has 10 times the H⁺ concentration of one at pH 3, and 100 times that of one at pH 4.</li>
+</ul>
+<div class="worked">
+<strong>(HT)</strong> Solution A has pH 1 and solution B has pH 4. How many times greater is the H⁺ ion concentration in A than in B?<br>
+Difference in pH = 4 − 1 = 3 → factor = 10³ = <strong>1000 times</strong> greater.
+</div>
+
+<h3>Concentrated and dilute (HT)</h3>
+<div class="definition">
+  <strong>Concentration</strong> describes the <strong>amount of a substance (solute) in a given volume of solution</strong>.<br>
+  A <strong>concentrated</strong> acid has a large amount of acid dissolved per unit volume; a <strong>dilute</strong> acid has a small amount of acid per unit volume.
+</div>
+
+<h3>Strong and weak acids (HT)</h3>
+<div class="definition">
+  A <strong>strong acid</strong> is <strong>completely dissociated</strong> (ionised) into ions in aqueous solution — e.g. hydrochloric, nitric and sulfuric acids: HCl(aq) → H⁺(aq) + Cl⁻(aq).<br>
+  A <strong>weak acid</strong> is only <strong>partially dissociated</strong> in aqueous solution — most of its molecules stay un-ionised — e.g. ethanoic, citric and carbonic acids: CH₃COOH(aq) ⇌ CH₃COO⁻(aq) + H⁺(aq).
+</div>
+
+<!-- Strong vs weak acid -->
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">(HT) Strong vs weak acid at the same concentration</text>
+  <!-- strong -->
+  <path d="M60 50 L60 210 Q60 220 70 220 L290 220 Q300 220 300 210 L300 50" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
+  <g font-size="12" font-weight="bold" text-anchor="middle">
+    <g fill="#dc2626"><text x="90" y="90">H⁺</text><text x="150" y="80">H⁺</text><text x="220" y="95">H⁺</text><text x="270" y="130">H⁺</text><text x="110" y="160">H⁺</text><text x="190" y="190">H⁺</text></g>
+    <g fill="#16a34a"><text x="120" y="115">Cl⁻</text><text x="190" y="130">Cl⁻</text><text x="250" y="175">Cl⁻</text><text x="80" y="200">Cl⁻</text><text x="160" y="150">Cl⁻</text><text x="240" y="70">Cl⁻</text></g>
+  </g>
+  <text x="180" y="245" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Strong (HCl): fully dissociated</text>
+  <!-- weak -->
+  <path d="M420 50 L420 210 Q420 220 430 220 L650 220 Q660 220 660 210 L660 50" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
+  <g font-size="11" font-weight="bold" text-anchor="middle" fill="#475569">
+    <text x="470" y="80">HA</text><text x="540" y="75">HA</text><text x="610" y="90">HA</text><text x="460" y="140">HA</text>
+    <text x="530" y="170">HA</text><text x="620" y="160">HA</text><text x="580" y="200">HA</text><text x="480" y="200">HA</text>
+  </g>
+  <g font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="560" y="125" fill="#dc2626">H⁺</text><text x="600" y="128" fill="#16a34a">A⁻</text>
+  </g>
+  <text x="540" y="245" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Weak (e.g. ethanoic): few molecules ionised</text>
+  <text x="360" y="130" text-anchor="middle" font-size="12" fill="#64748b">same</text>
+  <text x="360" y="146" text-anchor="middle" font-size="12" fill="#64748b">concentration</text>
+</svg>
+
+<p>At the <strong>same concentration</strong>, a strong acid has a <strong>higher H⁺ concentration</strong> and therefore a <strong>lower pH</strong> than a weak acid. It also reacts faster with metals and carbonates, because there are more H⁺ ions to collide with.</p>
+<table>
+  <thead><tr><th></th><th>Strong / weak</th><th>Concentrated / dilute</th></tr></thead>
+  <tbody>
+    <tr><td>Describes</td><td>The <strong>proportion</strong> of acid molecules that dissociate into ions</td><td>The <strong>amount</strong> of acid dissolved per unit volume</td></tr>
+    <tr><td>Can be changed by adding water?</td><td>No — it is a property of the acid</td><td>Yes — adding water dilutes it</td></tr>
+    <tr><td>Example</td><td>Hydrochloric acid is always strong</td><td>You can have dilute HCl or concentrated HCl</td></tr>
+  </tbody>
+</table>
+<div class="exam-tip">Never use "strong" to mean "concentrated". A <em>dilute</em> solution of a <em>strong</em> acid (e.g. 0.01 mol dm⁻³ HCl) and a <em>concentrated</em> solution of a <em>weak</em> acid are both possible. In a 4-6 mark answer, define both pairs of terms explicitly in terms of <em>dissociation</em> and <em>amount per volume</em>.</div>
+
+<h2>C3.13 Bases, Alkalis and Neutralisation</h2>
+<div class="definition">
+  A <strong>base</strong> is a substance that reacts with an acid to form a salt and water only — typically a <strong>metal oxide</strong> or <strong>metal hydroxide</strong>.<br>
+  An <strong>alkali</strong> is a base that is <strong>soluble in water</strong> (e.g. sodium hydroxide, potassium hydroxide, calcium hydroxide). All alkalis are bases, but not all bases are alkalis (copper(II) oxide is an insoluble base).
+</div>
+<p><strong>Neutralisation</strong> is the reaction between an acid and a base. In terms of ions, the hydrogen ions from the acid react with hydroxide ions from the alkali to make water:</p>
+<span class="eq">H⁺(aq) + OH⁻(aq) → H₂O(l)</span>
+<p>This ionic equation is the same for <em>every</em> acid–alkali neutralisation, whichever acid and alkali are used. The other ions (e.g. Na⁺ and Cl⁻) are spectator ions that make up the salt.</p>
+
+<h3>Reactions of acids — general equations</h3>
+<table>
+  <thead><tr><th>Reaction</th><th>General equation</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>Acid + metal</td><td>acid + metal → salt + hydrogen</td><td>Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)</td></tr>
+    <tr><td>Acid + metal oxide</td><td>acid + metal oxide → salt + water</td><td>CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l)</td></tr>
+    <tr><td>Acid + metal hydroxide</td><td>acid + metal hydroxide → salt + water</td><td>NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)</td></tr>
+    <tr><td>Acid + metal carbonate</td><td>acid + metal carbonate → salt + water + carbon dioxide</td><td>CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>Only metals <strong>more reactive than hydrogen</strong> react with dilute acids (e.g. Mg, Zn, Fe). Copper, silver and gold do not react. Very reactive metals (sodium, potassium) react dangerously and are never added to acids in school.</li>
+  <li>With metals and carbonates you see <strong>effervescence</strong> (fizzing) as a gas is produced, and the solid disappears.</li>
+  <li>Naming the salt: first part from the metal (or ammonium), second part from the acid — hydrochloric → <strong>chloride</strong>, sulfuric → <strong>sulfate</strong>, nitric → <strong>nitrate</strong>.</li>
+</ul>
+<div class="worked">
+Write a balanced equation for magnesium oxide reacting with nitric acid.<br>
+Salt: magnesium nitrate, Mg(NO₃)₂ (Mg²⁺ and two NO₃⁻).<br>
+<strong>MgO(s) + 2HNO₃(aq) → Mg(NO₃)₂(aq) + H₂O(l)</strong>
+</div>
+
+<h3>Tests for hydrogen and carbon dioxide</h3>
+<table>
+  <thead><tr><th>Gas</th><th>Test</th><th>Positive result</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Hydrogen, H₂</strong></td><td>Hold a <strong>lighted splint</strong> at the mouth of the test tube</td><td>Burns with a <strong>squeaky pop</strong> (hydrogen reacts with oxygen to make water)</td></tr>
+    <tr><td><strong>Carbon dioxide, CO₂</strong></td><td>Bubble the gas through <strong>limewater</strong> (calcium hydroxide solution)</td><td>Limewater turns <strong>milky / cloudy</strong> (a white precipitate of calcium carbonate forms)</td></tr>
+  </tbody>
+</table>
+<p>Limewater reaction: Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l). Other gas tests you will use alongside electrolysis: <strong>oxygen</strong> relights a <strong>glowing splint</strong>; <strong>chlorine</strong> turns damp blue litmus paper red and then <strong>bleaches</strong> it white.</p>
+<div class="exam-tip">Do not mix up the splints: <strong>lighted</strong> splint + squeaky pop = hydrogen; <strong>glowing</strong> splint that relights = oxygen. Carbon dioxide <em>puts out</em> a lighted splint, but so do other gases — the only accepted test for CO₂ is limewater.</div>
+
+<h2>C3.14 Making Salts</h2>
+<p>The method you use to make a salt depends on whether the salt is <strong>soluble</strong> and whether the base you start with is <strong>soluble</strong>.</p>
+
+<!-- Choosing method flowchart -->
+<svg viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s10-s4-t3ArrFl" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+  </defs>
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Choosing a method to make a salt</text>
+  <rect x="270" y="35" width="180" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="360" y="62" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Is the salt soluble?</text>
+  <line x1="300" y1="80" x2="180" y2="118" stroke="#334155" stroke-width="2" marker-end="url(#s10-s4-t3ArrFl)"/>
+  <text x="225" y="94" font-size="12" fill="#166534" font-weight="bold">yes</text>
+  <line x1="420" y1="80" x2="560" y2="118" stroke="#334155" stroke-width="2" marker-end="url(#s10-s4-t3ArrFl)"/>
+  <text x="500" y="94" font-size="12" fill="#991b1b" font-weight="bold">no</text>
+  <rect x="80" y="120" width="200" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="180" y="140" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">Is the other reactant</text>
+  <text x="180" y="156" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">soluble (an alkali)?</text>
+  <rect x="470" y="120" width="210" height="64" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="575" y="142" text-anchor="middle" font-size="13" font-weight="bold" fill="#991b1b">Precipitation</text>
+  <text x="575" y="160" text-anchor="middle" font-size="11" fill="#991b1b">mix two solutions, filter,</text>
+  <text x="575" y="175" text-anchor="middle" font-size="11" fill="#991b1b">wash, dry</text>
+  <line x1="130" y1="165" x2="90" y2="200" stroke="#334155" stroke-width="2" marker-end="url(#s10-s4-t3ArrFl)"/>
+  <text x="85" y="185" font-size="12" fill="#991b1b" font-weight="bold">no</text>
+  <line x1="230" y1="165" x2="290" y2="200" stroke="#334155" stroke-width="2" marker-end="url(#s10-s4-t3ArrFl)"/>
+  <text x="270" y="182" font-size="12" fill="#166534" font-weight="bold">yes</text>
+  <rect x="10" y="202" width="200" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="110" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">Excess insoluble base /</text>
+  <text x="110" y="238" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">metal / carbonate</text>
+  <text x="110" y="254" text-anchor="middle" font-size="11" fill="#166534">filter off excess, crystallise</text>
+  <rect x="230" y="202" width="200" height="60" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="330" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Titration</text>
+  <text x="330" y="238" text-anchor="middle" font-size="11" fill="#92400e">find exact volumes, repeat</text>
+  <text x="330" y="254" text-anchor="middle" font-size="11" fill="#92400e">without indicator, crystallise</text>
+</svg>
+
+<h3>Method 1: soluble salt from an insoluble reactant (excess solid)</h3>
+<p>When the base (or metal, or carbonate) is <strong>insoluble</strong>, add it <strong>in excess</strong> to the acid. Using excess makes sure <strong>all the acid reacts</strong>, so the final solution contains only salt and water. The unreacted solid is easy to remove by filtration because it is insoluble.</p>
+
+<h3>Practical: preparing pure, dry hydrated copper sulfate crystals from copper oxide</h3>
+<span class="eq">CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l)</span>
+<ol>
+  <li>Measure about 20 cm³ of dilute <strong>sulfuric acid</strong> into a beaker and <strong>warm it gently</strong> (e.g. over a water bath or low Bunsen flame) — warming speeds up the reaction. Do not boil.</li>
+  <li>Add <strong>copper(II) oxide</strong> powder, a spatula at a time, stirring with a glass rod. Continue until <strong>no more dissolves</strong> and a little black solid remains — this shows the copper oxide is <strong>in excess</strong> and all the acid has been used up.</li>
+  <li><strong>Filter</strong> the warm mixture to remove the excess copper oxide. The filtrate is blue copper sulfate solution.</li>
+  <li>Pour the filtrate into an evaporating basin and <strong>heat</strong> it (over a water bath) to evaporate some of the water, until crystals start to form on a cold glass rod dipped in it (point of crystallisation).</li>
+  <li>Leave the basin in a cool place for a day or so so that the solution <strong>crystallises slowly</strong>, forming blue crystals.</li>
+  <li><strong>Filter</strong> or decant off the remaining liquid, and <strong>dry the crystals</strong> by patting with filter paper (or in a warm oven, not too hot).</li>
+</ol>
+
+<!-- Copper sulfate preparation steps -->
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s11-s5-t3ArrCu" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+  </defs>
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Preparing copper sulfate crystals: the four stages</text>
+  <!-- step 1 beaker -->
+  <path d="M40 70 L40 150 Q40 160 50 160 L130 160 Q140 160 140 150 L140 70" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="42" y="105" width="96" height="53" fill="#93c5fd"/>
+  <g fill="#111"><circle cx="70" cy="150" r="3"/><circle cx="90" cy="153" r="3"/><circle cx="108" cy="150" r="3"/><circle cx="80" cy="146" r="3"/></g>
+  <text x="90" y="185" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">1. Warm acid +</text>
+  <text x="90" y="200" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">excess CuO</text>
+  <line x1="150" y1="115" x2="195" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#s11-s5-t3ArrCu)"/>
+  <!-- step 2 filter -->
+  <path d="M210 60 L290 60 L260 105 L260 125 L240 125 L240 105 Z" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+  <g fill="#111"><circle cx="245" cy="85" r="3"/><circle cx="255" cy="90" r="3"/><circle cx="250" cy="80" r="3"/></g>
+  <path d="M215 130 L215 160 Q215 168 223 168 L277 168 Q285 168 285 160 L285 130" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="217" y="145" width="66" height="21" fill="#60a5fa"/>
+  <text x="250" y="190" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">2. Filter off</text>
+  <text x="250" y="205" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">excess CuO</text>
+  <line x1="300" y1="115" x2="345" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#s11-s5-t3ArrCu)"/>
+  <!-- step 3 evaporate -->
+  <path d="M360 100 Q410 150 460 100" fill="#3b82f6" stroke="#334155" stroke-width="2"/>
+  <line x1="355" y1="100" x2="465" y2="100" stroke="#334155" stroke-width="2"/>
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none"><path d="M395 92 q4 -8 0 -16 q-4 -8 0 -16"/><path d="M425 92 q4 -8 0 -16 q-4 -8 0 -16"/></g>
+  <text x="410" y="170" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">3. Heat to point of</text>
+  <text x="410" y="185" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">crystallisation</text>
+  <line x1="475" y1="115" x2="520" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#s11-s5-t3ArrCu)"/>
+  <!-- step 4 crystals -->
+  <path d="M535 100 Q590 150 645 100" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <line x1="530" y1="100" x2="650" y2="100" stroke="#334155" stroke-width="2"/>
+  <g fill="#2563eb" stroke="#1e3a8a"><polygon points="570,112 580,108 584,118 574,122"/><polygon points="595,118 607,114 610,126 598,128"/><polygon points="615,108 625,105 628,114 618,117"/></g>
+  <text x="590" y="170" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">4. Cool slowly; filter</text>
+  <text x="590" y="185" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">and dry the crystals</text>
+</svg>
+
+<table>
+  <thead><tr><th>Step</th><th>Reason</th></tr></thead>
+  <tbody>
+    <tr><td>Warm the acid</td><td>Increases the rate of reaction</td></tr>
+    <tr><td>Add copper oxide in excess</td><td>Ensures all the acid reacts — no acid left in the product</td></tr>
+    <tr><td>Filter</td><td>Removes unreacted (insoluble) copper oxide</td></tr>
+    <tr><td>Heat only until crystallisation point; do not evaporate to dryness</td><td>Gives larger, purer crystals; keeps the water of crystallisation (CuSO₄·5H₂O is blue; overheating gives white anhydrous CuSO₄)</td></tr>
+    <tr><td>Dry with filter paper / low-temperature oven</td><td>Removes surface water without decomposing the hydrated crystals</td></tr>
+  </tbody>
+</table>
+<div class="exam-tip">Hazards: sulfuric acid is an irritant (corrosive if concentrated) and copper oxide and copper sulfate are harmful — wear eye protection, and avoid spitting by heating gently. If asked why the acid is warmed rather than boiled: boiling would cause the acid to spit and could make it more concentrated.</div>
+
+<h3>Method 2: soluble salt from an acid and an alkali — titration</h3>
+<p>When both reactants are <strong>soluble</strong>, you cannot add "excess" and filter it off, because the excess would stay dissolved and contaminate the salt. Instead you must add the <strong>exact</strong> volume of acid needed to neutralise the alkali, found by <strong>titration</strong>. This method is used to make sodium, potassium and ammonium salts.</p>
+
+<!-- Titration apparatus -->
+<svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Titration apparatus</text>
+  <!-- stand -->
+  <rect x="120" y="290" width="160" height="10" fill="#64748b"/>
+  <rect x="135" y="40" width="8" height="250" fill="#64748b"/>
+  <rect x="143" y="80" width="60" height="8" fill="#64748b"/>
+  <!-- burette -->
+  <rect x="200" y="40" width="20" height="170" fill="#fff" stroke="#334155" stroke-width="2"/>
+  <rect x="202" y="70" width="16" height="138" fill="#fecaca"/>
+  <g stroke="#334155" stroke-width="1">
+    <line x1="200" y1="80" x2="208" y2="80"/><line x1="200" y1="100" x2="208" y2="100"/><line x1="200" y1="120" x2="208" y2="120"/>
+    <line x1="200" y1="140" x2="208" y2="140"/><line x1="200" y1="160" x2="208" y2="160"/><line x1="200" y1="180" x2="208" y2="180"/>
+  </g>
+  <path d="M200 210 L220 210 L213 225 L207 225 Z" fill="#fff" stroke="#334155" stroke-width="2"/>
+  <rect x="196" y="214" width="28" height="6" fill="#334155"/>
+  <line x1="210" y1="225" x2="210" y2="240" stroke="#334155" stroke-width="2"/>
+  <!-- conical flask -->
+  <path d="M200 245 L220 245 L220 255 L250 285 L170 285 L200 255 Z" fill="#fff" stroke="#334155" stroke-width="2"/>
+  <path d="M188 270 L232 270 L250 285 L170 285 Z" fill="#fbcfe8"/>
+  <rect x="150" y="286" width="120" height="4" fill="#fff" stroke="#94a3b8"/>
+  <g font-size="12" fill="#334155">
+    <text x="240" y="60">burette (acid), read to 0.05 cm³</text>
+    <text x="240" y="219">tap — add dropwise near end point</text>
+    <text x="265" y="268">conical flask: 25.0 cm³ alkali (from a pipette)</text>
+    <text x="265" y="284">+ a few drops of indicator (e.g. phenolphthalein)</text>
+    <text x="292" y="303">white tile under flask: shows colour change clearly</text>
+  </g>
+  <rect x="470" y="80" width="200" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="570" y="102" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">End point</text>
+  <text x="570" y="122" text-anchor="middle" font-size="11" fill="#334155">phenolphthalein:</text>
+  <text x="570" y="137" text-anchor="middle" font-size="11" fill="#334155">pink → colourless</text>
+  <text x="570" y="157" text-anchor="middle" font-size="11" fill="#334155">methyl orange:</text>
+  <text x="570" y="172" text-anchor="middle" font-size="11" fill="#334155">yellow → orange (red if overshot)</text>
+</svg>
+
+<ol>
+  <li>Use a <strong>pipette</strong> (with pipette filler) to measure exactly 25.0 cm³ of alkali (e.g. sodium hydroxide) into a conical flask. Add a few drops of a suitable indicator (phenolphthalein or methyl orange — <em>not</em> universal indicator, whose gradual colour change gives no sharp end point).</li>
+  <li>Fill a <strong>burette</strong> with the acid and record the starting volume (read the bottom of the meniscus at eye level).</li>
+  <li>Add the acid to the alkali while <strong>swirling</strong> the flask, adding <strong>drop by drop</strong> near the end point, until the indicator just changes colour. Record the final burette reading; volume added = final − initial (the <strong>titre</strong>).</li>
+  <li>Repeat to get <strong>concordant</strong> results (titres within 0.10 cm³ of each other) and calculate the mean.</li>
+  <li>Now <strong>repeat the titration without the indicator</strong>, adding exactly the mean volume of acid to a fresh 25.0 cm³ of alkali. (Alternatively, remove the indicator by adding activated charcoal and filtering.)</li>
+  <li>Heat the resulting salt solution to the point of crystallisation, leave it to cool and crystallise, then filter and dry the crystals.</li>
+</ol>
+<div class="exam-tip">Why must the titration be repeated without indicator? The indicator is a dye that would otherwise <em>contaminate</em> the salt crystals. Why can't you add excess alkali and filter? Because the alkali is <em>soluble</em> and cannot be removed by filtering — the salt would be impure.</div>
+
+<h3>Method 3: insoluble salts — precipitation</h3>
+<p>An <strong>insoluble salt</strong> is made by mixing two solutions, one containing its positive ion and one containing its negative ion. For example, to make <strong>silver chloride</strong> (or lead iodide, barium sulfate, calcium carbonate):</p>
+<span class="eq">AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)</span>
+<ol>
+  <li>Dissolve each soluble reactant in <strong>distilled (deionised) water</strong> — tap water contains ions that could form other precipitates.</li>
+  <li><strong>Mix</strong> the two solutions in a beaker and stir. A precipitate forms immediately.</li>
+  <li><strong>Filter</strong> the mixture; the insoluble salt is the residue on the filter paper.</li>
+  <li><strong>Wash</strong> the residue on the filter paper with distilled water to remove the soluble impurities (the other salt, e.g. NaNO₃, and any excess reactant).</li>
+  <li><strong>Dry</strong> the solid in a warm oven or by leaving it on filter paper.</li>
+</ol>
+<div class="worked">
+Choose two solutions to make barium sulfate by precipitation.<br>
+Need a soluble barium compound and a soluble sulfate: e.g. <strong>barium chloride</strong> (or barium nitrate) and <strong>sodium sulfate</strong> (or dilute sulfuric acid).<br>
+BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq). Filter, wash with distilled water, dry.
+</div>
+
+<h2>C3.15 Electrolysis</h2>
+<div class="definition">
+  An <strong>electrolyte</strong> is an <strong>ionic compound</strong> that is <strong>molten</strong> or <strong>dissolved in water</strong>, so that its ions are free to move and it can conduct electricity.<br>
+  <strong>Electrolysis</strong> is the decomposition of an electrolyte using a direct current of electricity.
+</div>
+<ul>
+  <li>The negative electrode is the <strong>cathode</strong>; the positive electrode is the <strong>anode</strong>.</li>
+  <li>Positive ions (<strong>cations</strong>) are attracted to the cathode. Negative ions (<strong>anions</strong>) are attracted to the anode.</li>
+  <li>When ions reach the electrodes they are <strong>discharged</strong>: cations <strong>gain</strong> electrons at the cathode and anions <strong>lose</strong> electrons at the anode, forming elements.</li>
+  <li><strong>Inert electrodes</strong> (graphite or platinum) do not react; they just conduct electricity into and out of the electrolyte.</li>
+  <li>Solid ionic compounds cannot be electrolysed — the ions are fixed in the lattice and cannot move.</li>
+</ul>
+
+<!-- Electrolysis cell -->
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s13-s7-t3ArrIon" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+    <marker id="s13-s7-t3ArrEl" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Electrolysis of molten lead bromide (inert electrodes)</text>
+  <!-- power supply -->
+  <line x1="340" y1="50" x2="340" y2="70" stroke="#111" stroke-width="3"/>
+  <line x1="352" y1="55" x2="352" y2="65" stroke="#111" stroke-width="5"/>
+  <text x="330" y="45" text-anchor="end" font-size="12" fill="#111">+</text>
+  <text x="365" y="45" font-size="12" fill="#111">−</text>
+  <polyline points="340,60 230,60 230,120" fill="none" stroke="#111" stroke-width="2"/>
+  <polyline points="352,60 490,60 490,120" fill="none" stroke="#111" stroke-width="2"/>
+  <!-- electrons in wire -->
+  <line x1="250" y1="75" x2="300" y2="75" stroke="#2563eb" stroke-width="1.5" marker-end="url(#s13-s7-t3ArrEl)"/>
+  <text x="275" y="92" text-anchor="middle" font-size="10" fill="#2563eb">e⁻ leave anode</text>
+  <line x1="400" y1="75" x2="460" y2="75" stroke="#2563eb" stroke-width="1.5" marker-end="url(#s13-s7-t3ArrEl)"/>
+  <text x="430" y="92" text-anchor="middle" font-size="10" fill="#2563eb">e⁻ to cathode</text>
+  <!-- beaker -->
+  <path d="M170 110 L170 250 Q170 262 182 262 L538 262 Q550 262 550 250 L550 110" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="172" y="150" width="376" height="110" fill="#fde68a" opacity="0.7"/>
+  <!-- electrodes -->
+  <rect x="220" y="120" width="20" height="120" fill="#475569"/>
+  <rect x="480" y="120" width="20" height="120" fill="#475569"/>
+  <text x="237" y="113" font-size="12" font-weight="bold" fill="#991b1b">anode (+)</text>
+  <text x="483" y="113" text-anchor="end" font-size="12" font-weight="bold" fill="#1e3a8a">cathode (−)</text>
+  <!-- ions -->
+  <g font-size="13" font-weight="bold">
+    <text x="330" y="190" fill="#1e3a8a">Pb²⁺</text>
+    <text x="420" y="235" fill="#1e3a8a">Pb²⁺</text>
+    <text x="300" y="235" fill="#991b1b">Br⁻</text>
+    <text x="270" y="190" fill="#991b1b">Br⁻</text>
+  </g>
+  <line x1="365" y1="185" x2="465" y2="185" stroke="#334155" stroke-width="1.5" marker-end="url(#s13-s7-t3ArrIon)"/>
+  <line x1="295" y1="230" x2="250" y2="230" stroke="#334155" stroke-width="1.5" marker-end="url(#s13-s7-t3ArrIon)"/>
+  <!-- products -->
+  <g fill="#b45309" opacity="0.7"><circle cx="250" cy="150" r="6"/><circle cx="252" cy="135" r="5"/><circle cx="210" cy="160" r="5"/></g>
+  <rect x="470" y="240" width="40" height="8" fill="#6b7280"/>
+  <g font-size="12" fill="#334155">
+    <text x="40" y="150">brown bromine</text>
+    <text x="40" y="166">vapour at anode</text>
+    <text x="565" y="240">grey molten lead</text>
+    <text x="565" y="256">at cathode</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="1"><line x1="138" y1="156" x2="203" y2="160"/><line x1="561" y1="244" x2="513" y2="244"/></g>
+  <text x="360" y="290" text-anchor="middle" font-size="11" fill="#64748b">Heat is needed to melt the lead bromide so its ions can move. Done in a fume cupboard (bromine is toxic).</text>
+</svg>
+
+<h3>Electrolysis of molten compounds</h3>
+<p>A molten binary ionic compound contains only two kinds of ion, so the products are simple: the <strong>metal</strong> forms at the cathode and the <strong>non-metal</strong> forms at the anode.</p>
+<span class="eq">lead bromide → lead + bromine &nbsp; &nbsp; PbBr₂(l) → Pb(l) + Br₂(g)</span>
+
+<h3>Electrolysis of aqueous solutions</h3>
+<p>In an aqueous solution, water also provides ions: a very small proportion of water molecules ionise, H₂O ⇌ H⁺ + OH⁻. So there are <strong>two cations</strong> (the metal ion and H⁺) competing at the cathode and <strong>two anions</strong> (the non-metal ion and OH⁻) competing at the anode. Only one of each is discharged:</p>
+<table>
+  <thead><tr><th>Electrode</th><th>Rule</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Cathode (−)</strong></td><td><strong>Hydrogen</strong> is produced, <em>unless</em> the metal is <strong>less reactive than hydrogen</strong> (e.g. copper, silver), in which case the <strong>metal</strong> is deposited.</td></tr>
+    <tr><td><strong>Anode (+)</strong></td><td><strong>Oxygen</strong> is produced, <em>unless</em> the solution contains <strong>halide ions</strong> (Cl⁻, Br⁻, I⁻), in which case the <strong>halogen</strong> is produced. (Sulfate and nitrate ions are never discharged.)</td></tr>
+  </tbody>
+</table>
+
+<h3>Electrolytes you must know (inert electrodes)</h3>
+<table>
+  <thead><tr><th>Electrolyte</th><th>Ions present</th><th>Cathode product</th><th>Anode product</th><th>Left in solution / observations</th></tr></thead>
+  <tbody>
+    <tr><td>Molten lead bromide, PbBr₂(l)</td><td>Pb²⁺, Br⁻</td><td>Lead</td><td>Bromine</td><td>Grey liquid metal; brown vapour</td></tr>
+    <tr><td>Copper chloride solution, CuCl₂(aq)</td><td>Cu²⁺, H⁺, Cl⁻, OH⁻</td><td><strong>Copper</strong> (less reactive than H)</td><td><strong>Chlorine</strong> (halide present)</td><td>Pink-brown coating on cathode; bubbles that bleach damp litmus; blue colour fades</td></tr>
+    <tr><td>Sodium chloride solution, NaCl(aq)</td><td>Na⁺, H⁺, Cl⁻, OH⁻</td><td><strong>Hydrogen</strong> (Na more reactive than H)</td><td><strong>Chlorine</strong></td><td>Sodium hydroxide solution is left</td></tr>
+    <tr><td>Sodium sulfate solution, Na₂SO₄(aq)</td><td>Na⁺, H⁺, SO₄²⁻, OH⁻</td><td><strong>Hydrogen</strong></td><td><strong>Oxygen</strong></td><td>Only water is decomposed; sodium sulfate left unchanged</td></tr>
+    <tr><td>Water acidified with sulfuric acid</td><td>H⁺, SO₄²⁻, OH⁻</td><td><strong>Hydrogen</strong></td><td><strong>Oxygen</strong></td><td>Volume of H₂ is <strong>twice</strong> the volume of O₂ (2H₂O → 2H₂ + O₂)</td></tr>
+    <tr><td>Copper sulfate solution, CuSO₄(aq)</td><td>Cu²⁺, H⁺, SO₄²⁻, OH⁻</td><td><strong>Copper</strong></td><td><strong>Oxygen</strong></td><td>Blue colour fades as Cu²⁺ is removed; solution becomes acidic (H⁺ and SO₄²⁻ left = sulfuric acid)</td></tr>
+  </tbody>
+</table>
+<div class="exam-tip">Two quick checks: pure water conducts very poorly, so a little sulfuric acid (or sodium sulfate) is added to provide ions — the acid itself is not used up. And in NaCl(aq), sodium is <em>never</em> formed at the cathode in solution; hydrogen is, because sodium is more reactive than hydrogen.</div>
+
+<h3>Oxidation, reduction and half equations (HT)</h3>
+<div class="definition">
+  <strong>Oxidation is loss of electrons; reduction is gain of electrons</strong> (OIL RIG).<br>
+  In electrolysis, <strong>reduction</strong> always happens at the <strong>cathode</strong> (positive ions gain electrons) and <strong>oxidation</strong> always happens at the <strong>anode</strong> (negative ions lose electrons).
+</div>
+<p>A <strong>half equation</strong> shows what happens at one electrode, including electrons (e⁻). Both atoms and charges must balance.</p>
+<table>
+  <thead><tr><th>Electrode</th><th>Half equation</th><th>Process</th></tr></thead>
+  <tbody>
+    <tr><td>Cathode — lead</td><td>Pb²⁺ + 2e⁻ → Pb</td><td>Reduction</td></tr>
+    <tr><td>Cathode — copper</td><td>Cu²⁺ + 2e⁻ → Cu</td><td>Reduction</td></tr>
+    <tr><td>Cathode — hydrogen</td><td>2H⁺ + 2e⁻ → H₂</td><td>Reduction</td></tr>
+    <tr><td>Anode — bromine</td><td>2Br⁻ → Br₂ + 2e⁻</td><td>Oxidation</td></tr>
+    <tr><td>Anode — chlorine</td><td>2Cl⁻ → Cl₂ + 2e⁻</td><td>Oxidation</td></tr>
+    <tr><td>Anode — oxygen</td><td>4OH⁻ → O₂ + 2H₂O + 4e⁻</td><td>Oxidation</td></tr>
+    <tr><td>Anode — copper electrode dissolving</td><td>Cu → Cu²⁺ + 2e⁻</td><td>Oxidation</td></tr>
+  </tbody>
+</table>
+<div class="worked">
+<strong>(HT)</strong> Write the half equation for the formation of aluminium at the cathode during electrolysis of molten aluminium oxide.<br>
+Aluminium ions are Al³⁺, so each needs 3 electrons: <strong>Al³⁺ + 3e⁻ → Al</strong> (reduction — electrons gained).
+</div>
+<div class="exam-tip">Electrons appear on the <em>left</em> of a cathode half equation (gained) and on the <em>right</em> of an anode half equation (lost). Check charge: in 4OH⁻ → O₂ + 2H₂O + 4e⁻ the left is 4− and the right is 4− ✓.</div>
+
+<h3>Electrolysis with copper electrodes — purifying copper</h3>
+<p>If copper sulfate solution is electrolysed using <strong>copper electrodes</strong> (not inert ones), the anode itself takes part:</p>
+<ul>
+  <li>At the <strong>anode</strong>, copper atoms lose electrons and go into solution as Cu²⁺ ions (<strong>(HT)</strong> Cu → Cu²⁺ + 2e⁻). The anode gets <strong>lighter</strong>.</li>
+  <li>At the <strong>cathode</strong>, Cu²⁺ ions gain electrons and copper is deposited (<strong>(HT)</strong> Cu²⁺ + 2e⁻ → Cu). The cathode gets <strong>heavier</strong>.</li>
+  <li>Copper ions are added at the anode at the same rate they are removed at the cathode, so the <strong>concentration and blue colour of the solution stay the same</strong>.</li>
+  <li>Ideally, the <strong>mass lost by the anode equals the mass gained by the cathode</strong>.</li>
+</ul>
+<p>This is how copper is <strong>purified</strong> industrially: the anode is a block of <strong>impure copper</strong> and the cathode is a thin sheet of <strong>pure copper</strong>. Copper from the anode transfers to the cathode; impurities do not dissolve and fall to the bottom as <strong>anode sludge</strong> (which can contain valuable metals such as silver and gold). In this case the anode loses more mass than the cathode gains.</p>
+
+<!-- Copper purification -->
+<svg viewBox="0 0 720 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s14-s8-t3ArrCuI" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Purifying copper by electrolysis</text>
+  <line x1="340" y1="45" x2="340" y2="65" stroke="#111" stroke-width="3"/>
+  <line x1="352" y1="50" x2="352" y2="60" stroke="#111" stroke-width="5"/>
+  <text x="330" y="42" text-anchor="end" font-size="12">+</text><text x="362" y="42" font-size="12">−</text>
+  <polyline points="340,55 230,55 230,95" fill="none" stroke="#111" stroke-width="2"/>
+  <polyline points="352,55 490,55 490,95" fill="none" stroke="#111" stroke-width="2"/>
+  <path d="M160 85 L160 245 Q160 257 172 257 L548 257 Q560 257 560 245 L560 85" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="162" y="120" width="396" height="135" fill="#93c5fd" opacity="0.6"/>
+  <rect x="205" y="95" width="50" height="130" fill="#b45309"/>
+  <rect x="485" y="95" width="10" height="130" fill="#ea580c"/>
+  <g fill="#78716c"><circle cx="215" cy="248" r="4"/><circle cx="230" cy="250" r="3"/><circle cx="245" cy="247" r="4"/><circle cx="222" cy="244" r="3"/></g>
+  <g font-size="13" font-weight="bold" fill="#1e3a8a"><text x="330" y="178">Cu²⁺</text><text x="380" y="210">Cu²⁺</text></g>
+  <line x1="270" y1="150" x2="470" y2="150" stroke="#2563eb" stroke-width="2" marker-end="url(#s14-s8-t3ArrCuI)"/>
+  <g font-size="12" fill="#334155">
+    <text x="20" y="110">anode (+):</text>
+    <text x="20" y="126">impure copper</text>
+    <text x="20" y="142">Cu → Cu²⁺ + 2e⁻</text>
+    <text x="20" y="158">(gets thinner)</text>
+    <text x="20" y="250">anode sludge</text>
+    <line x1="98" y1="246" x2="208" y2="247" stroke="#94a3b8" stroke-width="1"/>
+    <text x="575" y="110">cathode (−):</text>
+    <text x="575" y="126">pure copper</text>
+    <text x="575" y="142">Cu²⁺ + 2e⁻ → Cu</text>
+    <text x="575" y="158">(gets thicker)</text>
+    <text x="405" y="244" text-anchor="middle">copper sulfate solution — colour stays the same</text>
+  </g>
+</svg>
+
+<h2>C3.16 Practical: Electrolysis of Copper Sulfate Solution</h2>
+<p><strong>Aim:</strong> to investigate the electrolysis of copper sulfate solution using (a) inert (graphite) electrodes and (b) copper electrodes, and how the mass of copper electrodes changes with current.</p>
+
+<h3>Part A — inert (graphite) electrodes</h3>
+<ol>
+  <li>Pour copper sulfate solution into a beaker. Place two graphite rods into it, not touching, held in a lid or electrode holder.</li>
+  <li>Connect to a low-voltage d.c. supply (e.g. 4 V) and switch on.</li>
+  <li>Observe: a <strong>pink-brown deposit of copper</strong> forms on the cathode; <strong>bubbles of oxygen</strong> form at the anode (test with a glowing splint, which relights).</li>
+</ol>
+
+<h3>Part B — copper electrodes</h3>
+<ol>
+  <li>Clean two copper strips with emery paper, wash with propanone (flammable — no flames) or water, dry, and <strong>weigh</strong> each one. Label anode and cathode.</li>
+  <li>Set up the circuit with an <strong>ammeter</strong> and a <strong>variable resistor</strong> in series with the cell. Adjust the resistor so the current is a set value (e.g. 0.2 A).</li>
+  <li>Electrolyse for a fixed time (e.g. 20 minutes), keeping the current constant.</li>
+  <li>Remove the electrodes, rinse <strong>gently</strong> with distilled water then propanone, allow to dry, and <strong>reweigh</strong>.</li>
+  <li>Repeat with fresh electrodes at different currents (e.g. 0.3, 0.4, 0.5 A).</li>
+  <li>Calculate the change in mass of each electrode; plot <strong>change in mass against current</strong>.</li>
+</ol>
+<table>
+  <thead><tr><th>Variable</th><th>In this practical</th></tr></thead>
+  <tbody>
+    <tr><td>Independent</td><td>Current (A)</td></tr>
+    <tr><td>Dependent</td><td>Change in mass of each electrode (g)</td></tr>
+    <tr><td>Control</td><td>Time, concentration and volume of solution, size of electrodes and distance between them, temperature</td></tr>
+  </tbody>
+</table>
+
+<h3>Expected results</h3>
+<ul>
+  <li>The <strong>cathode gains mass</strong> and the <strong>anode loses mass</strong>; the two changes are about equal.</li>
+  <li>The change in mass is <strong>directly proportional to the current</strong> (a straight line through the origin), because the amount of copper transferred is proportional to the charge passed (charge = current × time).</li>
+</ul>
+<div class="worked">
+In 20 minutes at 0.40 A, a copper cathode increases from 12.45 g to 12.61 g, and the anode decreases from 12.50 g to 12.33 g. Calculate the changes and comment.<br>
+Cathode: 12.61 − 12.45 = <strong>+0.16 g</strong>; anode: 12.33 − 12.50 = <strong>−0.17 g</strong>.<br>
+The anode loss is slightly larger than the cathode gain — some copper may have flaked off the anode or been lost from the cathode while rinsing/drying.
+</div>
+<div class="exam-tip">Common sources of error to evaluate: copper deposit flaking off the cathode when rinsing (rinse gently, don't wipe); electrodes not completely dry when reweighed (dry thoroughly — water adds mass); current drifting during the run (keep adjusting the variable resistor). Hazards: copper sulfate is harmful and an irritant; propanone is highly flammable.</div>
+
+</div>
+</body>
+</html>

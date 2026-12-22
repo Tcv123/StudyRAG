@@ -7,6 +7,7 @@
  *   { id, file, title, paper, base?, drop?, sections?, order?, swap?, points? }
  *   base      a source page to take whole, minus the h2/h3 headings in `drop`
  *   sections  [title, ...parts]: a part is HTML, or [source page, heading, opts]
+ *             [source page, heading, opts] alone is a section with its own title
  *   cutRows   first words of table rows to leave out
  *   points    key points for the end of the page (replaces the source's own)
  * A heading is matched on its start, without its section number. The script
@@ -76,7 +77,10 @@ function build(board, course, page) {
   if (page.base) without(blocks(page.base), page.drop, fail).forEach(add);
   if (page.points) out = out.filter(s => !/^(Key Points|Key Points Summary|End-of-topic summary|Summary Checklist)/.test(s.title));
 
-  for (const [title, ...parts] of page.sections || []) {
+  for (const entry of page.sections || []) {
+    // [source page, heading, opts] on its own is a section with the source's title.
+    const whole = typeof entry[0] === 'string' && entry[0].includes('-gcse/');
+    const [title, ...parts] = whole ? [(entry[2] || {}).title || take(entry[0], entry[1], fail)[0].short, entry] : entry;
     const section = { title, html: '' };
     for (const part of parts) {
       if (typeof part === 'string') { section.html += `\n${part.trim()}\n`; continue; }
@@ -146,7 +150,7 @@ function build(board, course, page) {
   });
 
   const text = html.replace(/<[^>]+>/g, ' ');
-  const label = text.match(BANNED);
+  const label = text.match(BANNED) || (board !== 'edexcel' && text.match(/\bEdexcel\b|\b1SC0\b|Core Practical|\bTopic \d/i));
   if (label) fail(`still mentions "${text.slice(Math.max(0, label.index - 70), label.index + 70).replace(/\s+/g, ' ')}"`);
 
   const katex = /\\\(|\\\[|class="katex/.test(html);

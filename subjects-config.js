@@ -35,8 +35,8 @@
     'Further Mathematics': ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Chemistry':           ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Biology':             ['AQA', 'Edexcel', 'Edexcel IGCSE', 'Edexcel A', 'Edexcel B', 'OCR A', 'OCR B'],
-    // GCSE only. AQA is Trilogy (8464), Edexcel is 1SC0.
-    'Combined Science':    ['AQA', 'Edexcel'],
+    // GCSE only. AQA is Trilogy (8464), Edexcel is 1SC0, OCR A is Gateway (J250).
+    'Combined Science':    ['AQA', 'Edexcel', 'OCR A'],
     'Computer Science':    ['AQA', 'OCR'],
     'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],

@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR A GCSE Combined Science — B2 Scaling Up</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>B2 Scaling Up</h1>
+<p class="spec-ref">OCR GCSE (9-1) Gateway Combined Science A (J250) &mdash; Papers 1 (Foundation) and 7 (Higher)</p>
+
+<h2>B2.1 Transport Across Cell Membranes</h2>
+<p>Cells must constantly exchange substances with their surroundings &mdash; taking in oxygen, glucose, water and ions, and getting rid of carbon dioxide and urea. There are three main transport processes:</p>
+
+<!-- Comparison SVG -->
+<svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Diffusion vs Osmosis vs Active Transport</text>
+  <!-- Diffusion -->
+  <rect x="20" y="50" width="200" height="290" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="120" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Diffusion</text>
+  <text x="120" y="92" text-anchor="middle" font-size="10" fill="#1f2937">(passive, any particle)</text>
+  <line x1="120" y1="105" x2="120" y2="320" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="70" y="115" text-anchor="middle" font-size="9" fill="#374151">high conc.</text>
+  <text x="175" y="115" text-anchor="middle" font-size="9" fill="#374151">low conc.</text>
+  <circle cx="60" cy="140" r="4" fill="#2563eb"/>
+  <circle cx="80" cy="170" r="4" fill="#2563eb"/>
+  <circle cx="55" cy="200" r="4" fill="#2563eb"/>
+  <circle cx="90" cy="220" r="4" fill="#2563eb"/>
+  <circle cx="70" cy="250" r="4" fill="#2563eb"/>
+  <circle cx="85" cy="280" r="4" fill="#2563eb"/>
+  <circle cx="55" cy="300" r="4" fill="#2563eb"/>
+  <circle cx="160" cy="175" r="4" fill="#2563eb"/>
+  <circle cx="180" cy="230" r="4" fill="#2563eb"/>
+  <path d="M 90 160 L 140 160" stroke="#1e40af" stroke-width="1.5" marker-end="url(#s1-s8-arrT)"/>
+  <defs>
+    <marker id="s1-s8-arrT" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1e40af"/></marker>
+  </defs>
+  <!-- Osmosis -->
+  <rect x="240" y="50" width="200" height="290" rx="10" fill="#ecfccb" stroke="#16a34a" stroke-width="2"/>
+  <text x="340" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">Osmosis</text>
+  <text x="340" y="92" text-anchor="middle" font-size="10" fill="#1f2937">(water only, passive)</text>
+  <line x1="340" y1="105" x2="340" y2="320" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="290" y="115" text-anchor="middle" font-size="9" fill="#374151">dilute (more water)</text>
+  <text x="395" y="115" text-anchor="middle" font-size="9" fill="#374151">concentrated</text>
+  <circle cx="270" cy="150" r="3" fill="#2563eb"/>
+  <circle cx="285" cy="180" r="3" fill="#2563eb"/>
+  <circle cx="300" cy="210" r="3" fill="#2563eb"/>
+  <circle cx="275" cy="240" r="3" fill="#2563eb"/>
+  <circle cx="295" cy="270" r="3" fill="#2563eb"/>
+  <circle cx="280" cy="300" r="3" fill="#2563eb"/>
+  <circle cx="370" cy="160" r="6" fill="#ca8a04"/>
+  <circle cx="400" cy="200" r="6" fill="#ca8a04"/>
+  <circle cx="380" cy="240" r="6" fill="#ca8a04"/>
+  <circle cx="410" cy="280" r="6" fill="#ca8a04"/>
+  <path d="M 310 180 L 360 180" stroke="#166534" stroke-width="1.5" marker-end="url(#s1-s8-arrT)"/>
+  <text x="335" y="172" text-anchor="middle" font-size="9" fill="#166534">water</text>
+  <!-- Active transport -->
+  <rect x="460" y="50" width="220" height="290" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="570" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Active Transport</text>
+  <text x="570" y="92" text-anchor="middle" font-size="10" fill="#1f2937">(against gradient, uses ATP)</text>
+  <line x1="570" y1="105" x2="570" y2="320" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="515" y="115" text-anchor="middle" font-size="9" fill="#374151">low conc.</text>
+  <text x="625" y="115" text-anchor="middle" font-size="9" fill="#374151">high conc.</text>
+  <circle cx="510" cy="170" r="4" fill="#dc2626"/>
+  <circle cx="620" cy="150" r="4" fill="#dc2626"/>
+  <circle cx="640" cy="180" r="4" fill="#dc2626"/>
+  <circle cx="630" cy="220" r="4" fill="#dc2626"/>
+  <circle cx="610" cy="260" r="4" fill="#dc2626"/>
+  <circle cx="640" cy="290" r="4" fill="#dc2626"/>
+  <path d="M 520 200 L 600 200" stroke="#b45309" stroke-width="2" marker-end="url(#s1-s8-arrT)"/>
+  <text x="560" y="230" text-anchor="middle" font-size="10" fill="#92400e" font-weight="bold">requires ATP</text>
+</svg>
+
+<h3>Diffusion</h3>
+<div class="definition">
+    <strong>Diffusion</strong> is the <strong>net movement</strong> of particles from a region of <strong>high concentration to low concentration</strong>, down the concentration gradient. It is a <strong>passive</strong> process &mdash; no energy from respiration is required.
+</div>
+
+<p>Examples in biology: oxygen diffusing from alveoli into blood; carbon dioxide diffusing from cells into blood; urea diffusing from cells into blood.</p>
+
+<h3>Factors Affecting Rate of Diffusion</h3>
+<div class="definition">
+    <strong>Rate of diffusion &prop; (surface area &times; concentration difference) &divide; distance</strong>
+</div>
+
+<ul>
+    <li><strong>Surface area</strong>: larger surface area = more particles can move across at once = faster rate (e.g. alveoli are folded into tiny sacs to increase SA).</li>
+    <li><strong>Concentration difference (gradient)</strong>: steeper gradient = greater net movement = faster rate.</li>
+    <li><strong>Distance (membrane thickness)</strong>: shorter distance = faster rate (e.g. alveolus walls are just one cell thick).</li>
+    <li><strong>Temperature</strong>: higher temperature = particles have more kinetic energy = faster rate.</li>
+</ul>
+
+<h3>Osmosis</h3>
+<div class="definition">
+    <strong>Osmosis</strong> is the movement of <strong>water molecules</strong> from a region of <strong>higher water concentration (dilute solution) to lower water concentration (concentrated solution)</strong>, across a <strong>partially permeable membrane</strong>. It is passive.
+</div>
+
+<table>
+    <tr><th>Solution</th><th>Meaning</th><th>Effect on animal cell</th><th>Effect on plant cell</th></tr>
+    <tr><td><strong>Hypotonic</strong></td><td>Less solute (more water) than the cell</td><td>Water enters; cell swells and may burst (<strong>lysis</strong>)</td><td>Water enters vacuole; cell becomes <strong>turgid</strong> (firm) &mdash; cell wall prevents bursting</td></tr>
+    <tr><td><strong>Isotonic</strong></td><td>Equal solute/water to the cell</td><td>No net movement; cell unchanged</td><td>No net movement; cell normal</td></tr>
+    <tr><td><strong>Hypertonic</strong></td><td>More solute (less water) than the cell</td><td>Water leaves; cell shrinks and shrivels (<strong>crenated</strong>)</td><td>Water leaves vacuole; cell becomes <strong>plasmolysed</strong> &mdash; membrane pulls away from cell wall</td></tr>
+</table>
+
+<h3>Active Transport</h3>
+<div class="definition">
+    <strong>Active transport</strong> is the movement of particles <strong>against a concentration gradient</strong> (from low to high concentration) across a membrane. It requires <strong>energy from respiration (ATP)</strong>.
+</div>
+
+<p>Examples:</p>
+<ul>
+    <li><strong>Root hair cells</strong> absorb mineral ions (e.g. nitrate, magnesium) from the soil even when the soil has a lower concentration than the cell.</li>
+    <li>Glucose is absorbed from the intestine into blood after the gradient has reversed (once blood glucose is higher than gut glucose).</li>
+    <li>Sodium-potassium pumps in nerve cells maintain ion gradients essential for electrical signals.</li>
+</ul>
+
+<div class="exam-tip">The three transport processes differ in three key ways: (1) <strong>What moves</strong> &mdash; any particle (diffusion), water only (osmosis), specific ions/molecules (active transport). (2) <strong>Direction</strong> &mdash; down the gradient (diffusion, osmosis) vs against it (active transport). (3) <strong>Energy</strong> &mdash; passive (diffusion, osmosis) vs requires ATP (active transport). Always state which process is which in exam answers.</div>
+
+<h2>B2.2 Practical: Osmosis in Potatoes</h2>
+<h3>Aim</h3>
+<p>To investigate how the mass of potato cylinders changes when they are placed in sucrose solutions of different concentrations, and to determine the concentration at which there is <strong>no mass change</strong> &mdash; which equals the concentration of the cell sap (isotonic point).</p>
+
+<h3>Equipment / apparatus</h3>
+<ul>
+    <li>Potato, cork borer, tile, scalpel, ruler</li>
+    <li>Distilled water and sucrose solutions: 0.0, 0.2, 0.4, 0.6, 0.8, 1.0 mol/dm&sup3;</li>
+    <li>Six boiling tubes in a rack, labels</li>
+    <li>Electronic balance (to 2 d.p.), paper towels</li>
+    <li>Stopwatch, measuring cylinder</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+    <li>Use a cork borer to cut several cylinders of potato, then trim them to the same length (e.g. 3 cm) with a scalpel.</li>
+    <li>Blot each cylinder gently with paper towel to remove surface water.</li>
+    <li>Record the <strong>initial mass</strong> of each cylinder on a balance.</li>
+    <li>Place one cylinder into each boiling tube containing 20 cm&sup3; of sucrose solution of a different concentration.</li>
+    <li>Leave for at least 30 minutes (ideally an hour) at room temperature.</li>
+    <li>Remove, blot, and record the <strong>final mass</strong>.</li>
+    <li>Calculate <strong>percentage change in mass</strong>: <code>((final &minus; initial) &divide; initial) &times; 100</code>.</li>
+    <li>Plot % change in mass (y-axis) against sucrose concentration (x-axis). Draw a smooth best-fit line; where it crosses the x-axis = isotonic concentration.</li>
+</ol>
+
+<h3>Variables</h3>
+<ul>
+    <li><strong>Independent variable:</strong> sucrose concentration (mol/dm&sup3;).</li>
+    <li><strong>Dependent variable:</strong> percentage change in mass of potato cylinder.</li>
+    <li><strong>Control variables:</strong> volume of solution, length / surface area of potato, time in solution, temperature, blotting procedure, same potato (same variety).</li>
+</ul>
+
+<h3>Results / expected observations</h3>
+<table>
+    <tr><th>Sucrose conc. (mol/dm&sup3;)</th><th>% change in mass</th><th>Interpretation</th></tr>
+    <tr><td>0.0 (water)</td><td>+15 to +20%</td><td>Water enters by osmosis; cells turgid</td></tr>
+    <tr><td>0.2</td><td>+5%</td><td>Still hypotonic to cell sap</td></tr>
+    <tr><td>0.3&ndash;0.4</td><td>~0%</td><td>Isotonic &mdash; equals cell sap concentration</td></tr>
+    <tr><td>0.6</td><td>&minus;8%</td><td>Water leaves cells; mass falls</td></tr>
+    <tr><td>1.0</td><td>&minus;20%</td><td>Plasmolysis &mdash; cells flaccid</td></tr>
+</table>
+
+<p>Expected graph shape: a straight line with negative gradient starting in the positive region, crossing the x-axis between 0.3 and 0.4 mol/dm&sup3;, continuing into the negative region.</p>
+
+<h3>Safety / risk assessment</h3>
+<ul>
+    <li>Scalpels and cork borers are sharp &mdash; always cut onto a tile, cutting away from fingers.</li>
+    <li>Sucrose is low hazard but may spill &mdash; wipe up and wash hands.</li>
+    <li>Wear safety goggles.</li>
+</ul>
+
+<h3>Improvements / sources of error</h3>
+<ul>
+    <li>Inconsistent blotting &rarr; standardise (same person, same number of dabs).</li>
+    <li>Potato cylinders of different sizes &rarr; cut all to the same length <em>and</em> use the same borer.</li>
+    <li>Evaporation of solution &rarr; cover tubes with parafilm.</li>
+    <li>Short time &rarr; equilibrium not reached; run for at least an hour.</li>
+    <li>Repeat and take a mean to spot anomalies.</li>
+</ul>
+
+<!-- ============================================================ -->
+
+<h2>B2.3 The Cell Cycle</h2>
+<div class="definition">
+    The <strong>cell cycle</strong> is the series of stages that a cell passes through each time it divides. It consists of a long growth stage called <strong>interphase</strong>, followed by a short division stage: <strong>mitosis</strong> (nuclear division) and <strong>cytokinesis</strong> (division of the cytoplasm).
+</div>
+
+<p>All body (somatic) cells of multicellular organisms divide by mitosis to produce two genetically identical daughter cells. Before a cell can divide, it must grow, copy all of its DNA, and duplicate its organelles. This preparation happens during interphase, which is much longer than the actual division stages &mdash; a typical human cell spends 90% or more of its life in interphase.</p>
+
+<h3>Stages of the Cell Cycle</h3>
+<table>
+    <tr><th>Stage</th><th>What happens</th></tr>
+    <tr><td><strong>G1</strong> (Gap 1)</td><td>The cell grows larger. Organelles such as mitochondria and ribosomes are produced in large numbers. Proteins required for DNA synthesis are made.</td></tr>
+    <tr><td><strong>S</strong> (Synthesis)</td><td>DNA is replicated: each chromosome is copied so that it now consists of two identical strands joined at the centromere (sister chromatids).</td></tr>
+    <tr><td><strong>G2</strong> (Gap 2)</td><td>The cell continues to grow. More organelles are made and proteins needed for cell division (e.g. spindle fibres) are synthesised. The cell checks the DNA for errors.</td></tr>
+    <tr><td><strong>Mitosis</strong></td><td>The nucleus divides. The duplicated chromosomes separate into two identical sets.</td></tr>
+    <tr><td><strong>Cytokinesis</strong></td><td>The cytoplasm splits, forming two new daughter cells, each with a full set of chromosomes and organelles.</td></tr>
+</table>
+
+<!-- Cell cycle diagram -->
+<svg viewBox="0 0 600 414" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">The Cell Cycle</text>
+  <!-- Outer circle -->
+  <circle cx="300" cy="210" r="150" fill="none" stroke="#374151" stroke-width="2"/>
+  <!-- Arcs for each stage -->
+  <!-- G1: top-right quarter (0 to 90 deg from top) — large -->
+  <path d="M 300 60 A 150 150 0 0 1 450 210" stroke="#60a5fa" stroke-width="28" fill="none"/>
+  <!-- S: right-bottom -->
+  <path d="M 450 210 A 150 150 0 0 1 355 348" stroke="#fbbf24" stroke-width="28" fill="none"/>
+  <!-- G2: bottom -->
+  <path d="M 355 348 A 150 150 0 0 1 245 348" stroke="#34d399" stroke-width="28" fill="none"/>
+  <!-- Mitosis + cytokinesis: left -->
+  <path d="M 245 348 A 150 150 0 0 1 300 60" stroke="#f87171" stroke-width="28" fill="none"/>
+  <!-- Labels -->
+  <text x="400" y="120" font-size="12" fill="#1e3a8a" font-weight="bold">G1 (growth)</text>
+  <text x="405" y="138" font-size="10" fill="#1f2937">cell grows, organelles made</text>
+  <text x="470" y="230" font-size="12" fill="#92400e" font-weight="bold">S phase</text>
+  <text x="470" y="246" font-size="10" fill="#1f2937">DNA replicated</text>
+  <text x="300" y="390" text-anchor="middle" font-size="12" fill="#065f46" font-weight="bold">G2 (growth)</text>
+  <text x="300" y="405" text-anchor="middle" font-size="10" fill="#1f2937">check DNA, more organelles</text>
+  <text x="100" y="230" font-size="12" fill="#991b1b" font-weight="bold">Mitosis + Cytokinesis</text>
+  <text x="100" y="246" font-size="10" fill="#1f2937">nucleus &amp; cell divide</text>
+  <!-- Central label -->
+  <text x="300" y="205" text-anchor="middle" font-size="12" fill="#374151" font-weight="bold">INTERPHASE</text>
+  <text x="300" y="222" text-anchor="middle" font-size="10" fill="#374151">(G1 + S + G2)</text>
+  <!-- Arrows -->
+  <polygon points="300,58 306,70 294,70" fill="#1e3a8a"/>
+</svg>
+
+<div class="exam-tip">Interphase is NOT "resting". It is the most active part of the cycle &mdash; the cell is growing, copying DNA and making organelles. Don't write that cells "rest" between divisions. Use the word <strong>interphase</strong>.</div>
+
+<h2>B2.4 Mitosis</h2>
+<div class="definition">
+    <strong>Mitosis</strong> is a type of cell division in which a parent cell divides to produce <strong>two genetically identical daughter cells</strong>, each with the same number of chromosomes as the parent (diploid in humans &mdash; 46 chromosomes).
+</div>
+
+<p>Mitosis itself has four stages, remembered by the mnemonic <strong>PMAT</strong>: <strong>P</strong>rophase, <strong>M</strong>etaphase, <strong>A</strong>naphase, <strong>T</strong>elophase. After telophase the cytoplasm divides (cytokinesis) to produce the two daughter cells.</p>
+
+<h3>Stages of Mitosis</h3>
+<table>
+    <tr><th>Stage</th><th>What happens</th></tr>
+    <tr><td><strong>Prophase</strong></td><td>Chromosomes (already replicated in S phase) condense and become visible as X-shaped structures, each made of two sister chromatids joined at the centromere. The nuclear membrane breaks down. Spindle fibres form from the centrioles at opposite poles of the cell.</td></tr>
+    <tr><td><strong>Metaphase</strong></td><td>Chromosomes line up single file across the centre (equator) of the cell. Spindle fibres attach to each centromere.</td></tr>
+    <tr><td><strong>Anaphase</strong></td><td>Spindle fibres contract, pulling sister chromatids apart. One chromatid from each pair is pulled to each pole of the cell.</td></tr>
+    <tr><td><strong>Telophase</strong></td><td>Chromatids reach the poles and uncoil back into chromatin. A new nuclear membrane forms around each set. The cell now has two identical nuclei.</td></tr>
+    <tr><td><strong>Cytokinesis</strong></td><td>The cytoplasm splits in two. In animal cells the membrane pinches inwards (cleavage furrow); in plant cells a new cell wall forms across the middle (cell plate).</td></tr>
+</table>
+
+<!-- Mitosis stages SVG -->
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Stages of Mitosis</text>
+  <!-- Prophase -->
+  <circle cx="80" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <path d="M 65 120 L 70 140 L 60 160 L 65 120 M 95 115 L 100 135 L 90 155 L 95 115 M 55 100 L 60 120 L 50 140 L 55 100" stroke="#7f1d1d" stroke-width="2" fill="#7f1d1d"/>
+  <text x="80" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Prophase</text>
+  <text x="80" y="232" text-anchor="middle" font-size="9" fill="#374151">chromosomes condense</text>
+  <!-- Metaphase -->
+  <circle cx="220" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <line x1="220" y1="90" x2="220" y2="190" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,3"/>
+  <rect x="212" y="115" width="16" height="6" fill="#7f1d1d"/>
+  <rect x="212" y="135" width="16" height="6" fill="#7f1d1d"/>
+  <rect x="212" y="155" width="16" height="6" fill="#7f1d1d"/>
+  <!-- spindle fibres -->
+  <line x1="170" y1="140" x2="212" y2="118" stroke="#065f46" stroke-width="1"/>
+  <line x1="170" y1="140" x2="212" y2="138" stroke="#065f46" stroke-width="1"/>
+  <line x1="170" y1="140" x2="212" y2="158" stroke="#065f46" stroke-width="1"/>
+  <line x1="270" y1="140" x2="228" y2="118" stroke="#065f46" stroke-width="1"/>
+  <line x1="270" y1="140" x2="228" y2="138" stroke="#065f46" stroke-width="1"/>
+  <line x1="270" y1="140" x2="228" y2="158" stroke="#065f46" stroke-width="1"/>
+  <text x="220" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Metaphase</text>
+  <text x="220" y="232" text-anchor="middle" font-size="9" fill="#374151">line up at equator</text>
+  <!-- Anaphase -->
+  <circle cx="360" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <rect x="318" y="118" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="390" y="118" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="318" y="138" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="390" y="138" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="318" y="158" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="390" y="158" width="12" height="6" fill="#7f1d1d"/>
+  <path d="M 340 120 L 325 120 M 380 120 L 395 120" stroke="#374151" stroke-width="1" marker-end="url(#s3-s2-arrA)"/>
+  <defs><marker id="s3-s2-arrA" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#374151"/></marker></defs>
+  <text x="360" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Anaphase</text>
+  <text x="360" y="232" text-anchor="middle" font-size="9" fill="#374151">chromatids pulled apart</text>
+  <!-- Telophase -->
+  <circle cx="500" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <circle cx="475" cy="140" r="18" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <circle cx="525" cy="140" r="18" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <circle cx="470" cy="140" r="3" fill="#7f1d1d"/>
+  <circle cx="480" cy="135" r="3" fill="#7f1d1d"/>
+  <circle cx="475" cy="145" r="3" fill="#7f1d1d"/>
+  <circle cx="520" cy="140" r="3" fill="#7f1d1d"/>
+  <circle cx="530" cy="135" r="3" fill="#7f1d1d"/>
+  <circle cx="525" cy="145" r="3" fill="#7f1d1d"/>
+  <text x="500" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Telophase</text>
+  <text x="500" y="232" text-anchor="middle" font-size="9" fill="#374151">new nuclei form</text>
+  <!-- Cytokinesis -->
+  <ellipse cx="640" cy="140" rx="35" ry="25" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="640" cy="140" rx="8" ry="25" fill="#fef3c7" stroke="#fef3c7" stroke-width="0"/>
+  <circle cx="618" cy="140" r="10" fill="none" stroke="#991b1b" stroke-width="1.5"/>
+  <circle cx="662" cy="140" r="10" fill="none" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="640" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Cytokinesis</text>
+  <text x="640" y="232" text-anchor="middle" font-size="9" fill="#374151">cytoplasm divides</text>
+</svg>
+
+<div class="exam-tip">A common exam question is to identify a mitosis stage from a diagram. Key clues: chromosomes lined up in the <strong>middle</strong> = metaphase. Chromatids being pulled to opposite <strong>poles</strong> = anaphase. Two nuclei forming = telophase. Learn these visual markers.</div>
+
+<h2>B2.5 Purposes of Mitosis</h2>
+<p>Mitosis produces genetically identical diploid cells. Multicellular organisms rely on mitosis for three main purposes:</p>
+
+<ul>
+    <li><strong>Growth</strong>: an organism grows by producing more cells. A baby is made up of far more cells than a fertilised egg.</li>
+    <li><strong>Repair</strong>: damaged tissues are replaced by new identical cells (e.g. skin cells dividing to close a wound).</li>
+    <li><strong>Asexual reproduction</strong>: some organisms (e.g. bacteria, strawberry runners, hydra) produce offspring from a single parent using mitosis. The offspring are clones &mdash; genetically identical to the parent.</li>
+</ul>
+
+<p>Because mitosis produces genetically identical cells, all the cells in your body (apart from gametes) have the same DNA as the fertilised egg you developed from. Differences between cell types come from which genes are switched on or off &mdash; not from the cells having different DNA.</p>
+
+<h2>B2.6 Specialised Cells</h2>
+<p>Multicellular organisms contain many types of cell. Each type is <strong>specialised</strong> &mdash; its structure is adapted to carry out a particular function efficiently. This is called the <strong>structure-function relationship</strong>.</p>
+
+<h3>Sperm Cell</h3>
+<ul>
+    <li><strong>Function:</strong> male gamete &mdash; carries genetic material to fertilise an egg.</li>
+    <li><strong>Long tail (flagellum):</strong> allows the sperm to swim towards the egg.</li>
+    <li><strong>Many mitochondria</strong> in the middle section: release energy from respiration for tail movement.</li>
+    <li><strong>Acrosome</strong> (at the head): contains digestive enzymes that break through the egg's outer membrane.</li>
+    <li><strong>Haploid nucleus</strong>: carries 23 chromosomes so that fertilisation restores the full 46.</li>
+    <li><strong>Streamlined head</strong>: reduces resistance while swimming.</li>
+</ul>
+
+<h3>Egg Cell (Ovum)</h3>
+<ul>
+    <li><strong>Function:</strong> female gamete &mdash; carries genetic material and provides nutrients for the early embryo.</li>
+    <li><strong>Large cytoplasm</strong> full of nutrients (yolk): supplies the embryo with energy before implantation.</li>
+    <li><strong>Jelly-like outer coat (zona pellucida)</strong>: changes chemically after fertilisation so that only one sperm can enter &mdash; prevents polyspermy.</li>
+    <li><strong>Haploid nucleus</strong>: contains 23 chromosomes.</li>
+</ul>
+
+<h3>Ciliated Epithelial Cell</h3>
+<ul>
+    <li><strong>Function:</strong> lines surfaces such as the trachea, bronchi, and fallopian tubes.</li>
+    <li><strong>Cilia</strong> on the surface: tiny hair-like projections that beat in a rhythmic wave to move mucus (with trapped dust/bacteria) out of the lungs, or an egg down the fallopian tube.</li>
+    <li><strong>Many mitochondria</strong>: provide energy for the continuous beating of the cilia.</li>
+</ul>
+
+<div class="exam-tip">For specialised cell questions, always link <strong>structure to function</strong>. Don't just say "sperm has a tail"; say "the tail allows the sperm to swim to the egg." Don't just list features &mdash; <strong>explain the adaptation</strong>.</div>
+
+<h2>B2.7 Stem Cells</h2>
+<div class="definition">
+    A <strong>stem cell</strong> is an undifferentiated cell that can divide repeatedly by mitosis to produce more stem cells, and can <strong>differentiate</strong> (become specialised) into various types of cell.
+</div>
+
+<h3>Types of Stem Cell</h3>
+<table>
+    <tr><th>Type</th><th>Source</th><th>Potential</th></tr>
+    <tr><td><strong>Embryonic stem cells</strong></td><td>Early human embryo (5&ndash;7 days old); obtained from spare embryos from IVF</td><td>Can differentiate into <strong>any</strong> type of cell in the body (pluripotent); very versatile</td></tr>
+    <tr><td><strong>Adult stem cells</strong></td><td>Adult tissues, especially <strong>bone marrow</strong></td><td>Can only become a limited number of cell types (e.g. blood cells)</td></tr>
+    <tr><td><strong>Plant meristem cells</strong></td><td>Meristems at tips of roots, shoots and in cambium</td><td>Can differentiate into any type of plant cell (xylem, phloem, root hair cells, etc.) throughout life</td></tr>
+</table>
+
+<p>Embryonic stem cells are described as <strong>pluripotent</strong> &mdash; they can become almost any body cell. Very early embryonic cells (first few divisions) are <strong>totipotent</strong> and can become any cell, including the placenta. Adult stem cells are <strong>multipotent</strong> &mdash; they can only form a few cell types, those related to the tissue they were taken from.</p>
+
+<h2>B2.8 Surface-Area-to-Volume Ratio (SA:V)</h2>
+<div class="definition">
+    The <strong>surface-area-to-volume ratio (SA:V)</strong> is the surface area of an object divided by its volume. As an object grows larger, its volume increases faster than its surface area, so SA:V <em>decreases</em>.
+</div>
+
+<p>For a single-celled organism like an amoeba, the cell is small enough that oxygen can diffuse in and CO&#8322; can diffuse out across the cell surface fast enough to meet its needs. But as organisms get bigger, there is simply not enough surface for diffusion to supply every cell. A large animal therefore needs specialised <strong>exchange surfaces</strong> (lungs, intestine) to take substances in, and a <strong>transport system</strong> (blood and heart) to carry them around.</p>
+
+<h3>Worked example: cube SA:V</h3>
+<p>For a cube of side length <em>L</em>: surface area = 6 &times; <em>L</em>&sup2;, volume = <em>L</em>&sup3;, so SA:V = 6/<em>L</em>.</p>
+
+<table>
+    <tr><th>Side (cm)</th><th>Surface area (cm&sup2;)</th><th>Volume (cm&sup3;)</th><th>SA:V</th></tr>
+    <tr><td>1</td><td>6</td><td>1</td><td>6 : 1</td></tr>
+    <tr><td>2</td><td>24</td><td>8</td><td>3 : 1</td></tr>
+    <tr><td>3</td><td>54</td><td>27</td><td>2 : 1</td></tr>
+    <tr><td>4</td><td>96</td><td>64</td><td>1.5 : 1</td></tr>
+    <tr><td>5</td><td>150</td><td>125</td><td>1.2 : 1</td></tr>
+</table>
+
+<p>Notice how doubling the side length (from 1 to 2) halves the SA:V. A small organism therefore has a much larger SA:V than a large organism of the same shape.</p>
+
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">SA:V decreases as objects get larger</text>
+  <!-- Small cube -->
+  <g>
+    <polygon points="80,180 160,180 200,150 120,150" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="80,180 160,180 160,240 80,240" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="160,180 200,150 200,210 160,240" fill="#4ade80" stroke="#166534" stroke-width="1.5"/>
+    <text x="140" y="270" text-anchor="middle" font-size="13" font-weight="bold">1×1×1 cube</text>
+    <text x="140" y="287" text-anchor="middle" font-size="12">SA:V = 6:1</text>
+  </g>
+  <!-- Medium cube -->
+  <g transform="translate(230,0)">
+    <polygon points="80,160 200,160 240,120 120,120" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="80,160 200,160 200,250 80,250" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="200,160 240,120 240,210 200,250" fill="#4ade80" stroke="#166534" stroke-width="1.5"/>
+    <text x="160" y="270" text-anchor="middle" font-size="13" font-weight="bold">2×2×2 cube</text>
+    <text x="160" y="287" text-anchor="middle" font-size="12">SA:V = 3:1</text>
+  </g>
+  <!-- Big cube -->
+  <g transform="translate(450,-10)">
+    <polygon points="60,180 210,180 250,140 100,140" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="60,180 210,180 210,290 60,290" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="210,180 250,140 250,250 210,290" fill="#4ade80" stroke="#166534" stroke-width="1.5"/>
+    <text x="150" y="280" text-anchor="middle" font-size="13" font-weight="bold">3×3×3 cube</text>
+    <text x="150" y="297" text-anchor="middle" font-size="12">SA:V = 2:1</text>
+  </g>
+</svg>
+
+<div class="exam-tip">Always write SA:V as a ratio (e.g. "6:1") or as a number with "per unit volume". If asked "compare", say both values and state <strong>which is bigger and by how much</strong>.</div>
+
+<h2>B2.9 Why Multicellular Organisms Need Transport Systems</h2>
+<p>In a small organism, every cell is close enough to the surface for simple diffusion to supply oxygen and remove waste. In a large animal two problems arise:</p>
+
+<ul>
+    <li><strong>Diffusion distances are too large</strong> — it would take far too long for oxygen to diffuse from the skin to a muscle cell deep inside the body.</li>
+    <li><strong>SA:V is too small</strong> — the outer surface is not large enough to supply the enormous number of inner cells.</li>
+    <li><strong>Energy demands are high</strong> — active tissues (muscle, brain) need a constant, rapid supply of oxygen and glucose, which diffusion alone cannot deliver.</li>
+</ul>
+
+<p>Multicellular animals solve these problems with two linked adaptations:</p>
+
+<ol>
+    <li>Dedicated <strong>exchange surfaces</strong> (e.g. lungs, small intestine) where substances move between the body and the environment.</li>
+    <li>A <strong>mass transport system</strong> (the circulatory system) that carries substances between exchange surfaces and every cell in the body.</li>
+</ol>
+
+<h2>B2.10 Adaptations of Exchange Surfaces</h2>
+<p>All efficient exchange surfaces share the same four features, because each of them increases the rate of diffusion.</p>
+
+<table>
+    <tr><th>Adaptation</th><th>Why it helps</th><th>Example in the body</th></tr>
+    <tr><td><strong>Large surface area</strong></td><td>More molecules can cross per second</td><td>Folded alveoli in lungs; villi and microvilli in small intestine</td></tr>
+    <tr><td><strong>Thin walls (short diffusion path)</strong></td><td>Particles have less distance to travel, so diffuse faster</td><td>Alveolus wall one cell thick; capillary wall one cell thick</td></tr>
+    <tr><td><strong>Good blood supply</strong></td><td>Carries substances away / brings them in, keeping a steep concentration gradient</td><td>Dense capillary network around alveoli and villi</td></tr>
+    <tr><td><strong>Ventilation or flow of medium</strong></td><td>Maintains a steep concentration gradient on the other side</td><td>Breathing refreshes air in the alveoli; water flowing over fish gills</td></tr>
+</table>
+
+<div class="exam-tip">When asked "explain how this is adapted for gas exchange", always link each feature to an <em>effect on diffusion rate</em>. Don't just list features — say <em>why</em> they matter.</div>
+
+<h2>B2.11 Adaptations of Alveoli for Gas Exchange</h2>
+<p>Each lung contains around 300 million alveoli, giving a combined surface area of about <strong>70&ndash;100 m&sup2;</strong> &mdash; roughly the size of a tennis court. Alveoli are <em>exceptionally</em> well-adapted exchange surfaces:</p>
+
+<table>
+    <tr><th>Adaptation</th><th>How it helps gas exchange</th></tr>
+    <tr><td>Huge total surface area (~70 m&sup2;)</td><td>More O&#8322; and CO&#8322; can diffuse per second</td></tr>
+    <tr><td>Walls are only one cell thick</td><td>Short diffusion distance between air and blood</td></tr>
+    <tr><td>Capillary walls are also one cell thick</td><td>Blood and air are separated by only two flat cells</td></tr>
+    <tr><td>Dense capillary network</td><td>Keeps concentration gradient steep (constant O&#8322; removal, CO&#8322; supply)</td></tr>
+    <tr><td>Moist inner lining</td><td>Oxygen dissolves so it can diffuse through the membrane</td></tr>
+    <tr><td>Ventilated by breathing</td><td>Fresh oxygen-rich air constantly replaces used air</td></tr>
+</table>
+
+<svg viewBox="0 0 700 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Gas Exchange at an Alveolus</text>
+  <!-- Alveolus (large circle) -->
+  <circle cx="230" cy="180" r="110" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+  <text x="230" y="110" text-anchor="middle" font-size="13" font-weight="bold" fill="#9f1239">ALVEOLUS</text>
+  <text x="230" y="128" text-anchor="middle" font-size="11" fill="#9f1239">(air-filled; moist lining)</text>
+  <!-- Alveolar wall label -->
+  <line x1="340" y1="170" x2="395" y2="170" stroke="#475569" stroke-width="1"/>
+  <text x="400" y="165" font-size="11" fill="#475569">alveolar wall</text>
+  <text x="400" y="178" font-size="10" fill="#475569">(1 cell thick)</text>
+  <!-- Capillary (curved around alveolus) -->
+  <path d="M 340 180 Q 460 130 620 180 Q 680 205 620 240 Q 460 280 340 200 Z" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="520" y="160" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">CAPILLARY</text>
+  <!-- Red blood cells (biconcave disc shapes as ellipses with dent) -->
+  <g>
+    <ellipse cx="400" cy="205" rx="14" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="1"/>
+    <ellipse cx="400" cy="205" rx="5" ry="3" fill="#991b1b"/>
+    <ellipse cx="450" cy="195" rx="14" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="1"/>
+    <ellipse cx="450" cy="195" rx="5" ry="3" fill="#991b1b"/>
+    <ellipse cx="510" cy="205" rx="14" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="1"/>
+    <ellipse cx="510" cy="205" rx="5" ry="3" fill="#991b1b"/>
+    <ellipse cx="570" cy="215" rx="14" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="1"/>
+    <ellipse cx="570" cy="215" rx="5" ry="3" fill="#991b1b"/>
+  </g>
+  <!-- O2 arrow: alveolus -> blood -->
+  <line x1="280" y1="155" x2="380" y2="180" stroke="#059669" stroke-width="2.5" marker-end="url(#s5-s4-arrO2)"/>
+  <text x="320" y="145" text-anchor="middle" font-size="13" font-weight="bold" fill="#059669">O&#8322; in</text>
+  <!-- CO2 arrow: blood -> alveolus -->
+  <line x1="380" y1="225" x2="280" y2="205" stroke="#2563eb" stroke-width="2.5" marker-end="url(#s5-s4-arrCO2)"/>
+  <text x="320" y="240" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">CO&#8322; out</text>
+  <defs>
+    <marker id="s5-s4-arrO2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#059669"/></marker>
+    <marker id="s5-s4-arrCO2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#2563eb"/></marker>
+  </defs>
+  <!-- Blood direction arrow -->
+  <line x1="600" y1="260" x2="380" y2="260" stroke="#7f1d1d" stroke-width="2" marker-end="url(#s5-s4-arrBlood)"/>
+  <defs><marker id="s5-s4-arrBlood" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#7f1d1d"/></marker></defs>
+  <text x="490" y="280" text-anchor="middle" font-size="10" fill="#7f1d1d">blood flow &larr; (deoxygenated in, oxygenated out)</text>
+  <!-- Concentration labels -->
+  <text x="180" y="180" font-size="11" fill="#166534">high O&#8322;</text>
+  <text x="180" y="195" font-size="11" fill="#1e3a8a">low CO&#8322;</text>
+  <text x="500" y="310" font-size="11" fill="#166534">becomes high O&#8322;</text>
+  <text x="500" y="322" font-size="11" fill="#1e3a8a">starts high CO&#8322;</text>
+</svg>
+
+<div class="exam-tip">"Why are alveoli moist?" Answer: so that oxygen can <strong>dissolve</strong> in the water lining before diffusing across the alveolar wall into the blood. Dry membranes cannot exchange gases efficiently.</div>
+
+<h2>B2.12 Double Circulation</h2>
+<p>Mammals have a <strong>double circulatory system</strong> &mdash; blood passes through the heart <strong>twice</strong> for each complete trip around the body. The heart contains two pumps side by side.</p>
+
+<ul>
+    <li><strong>Pulmonary circulation</strong> &mdash; carries deoxygenated blood from the <em>right</em> side of the heart to the lungs and returns oxygenated blood to the left side.</li>
+    <li><strong>Systemic circulation</strong> &mdash; carries oxygenated blood from the <em>left</em> side of the heart to the body and returns deoxygenated blood to the right side.</li>
+</ul>
+
+<p><strong>Advantage:</strong> after being oxygenated in the lungs the blood returns to the heart and is pumped again. This means the blood going to the body leaves the heart at <em>high pressure</em>, so it can flow quickly to every tissue. A single circulation (as in fish) cannot do this because blood loses pressure at the gills. Double circulation is essential for supporting the high metabolic rates of mammals and birds.</p>
+
+<svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Double Circulation</text>
+  <!-- LUNGS (top) -->
+  <g>
+    <ellipse cx="280" cy="80" rx="55" ry="35" fill="#fecdd3" stroke="#be123c" stroke-width="1.5"/>
+    <ellipse cx="420" cy="80" rx="55" ry="35" fill="#fecdd3" stroke="#be123c" stroke-width="1.5"/>
+    <text x="350" y="85" text-anchor="middle" font-size="14" font-weight="bold" fill="#9f1239">LUNGS</text>
+  </g>
+  <!-- HEART (middle) -->
+  <g>
+    <path d="M 290 190 Q 270 170 300 160 Q 350 150 350 190 Q 350 150 400 160 Q 430 170 410 190 Q 400 240 350 260 Q 300 240 290 190 Z" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+    <!-- Divider (septum) -->
+    <line x1="350" y1="160" x2="350" y2="255" stroke="#7f1d1d" stroke-width="2"/>
+    <text x="322" y="195" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">R</text>
+    <text x="378" y="195" text-anchor="middle" font-size="11" font-weight="bold" fill="#7f1d1d">L</text>
+    <text x="350" y="285" text-anchor="middle" font-size="13" font-weight="bold">HEART</text>
+  </g>
+  <!-- BODY (bottom) -->
+  <g>
+    <ellipse cx="350" cy="325" rx="120" ry="25" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="350" y="331" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">BODY TISSUES</text>
+  </g>
+  <!-- Pulmonary artery (deoxy -> lungs) -->
+  <line x1="320" y1="165" x2="295" y2="115" stroke="#2563eb" stroke-width="4" marker-end="url(#s6-s9-aR)"/>
+  <text x="230" y="140" font-size="10" fill="#2563eb">pulmonary artery</text>
+  <text x="230" y="153" font-size="10" fill="#2563eb">(deoxygenated)</text>
+  <!-- Pulmonary vein (oxy -> heart left) -->
+  <line x1="410" y1="115" x2="380" y2="165" stroke="#dc2626" stroke-width="4" marker-end="url(#s6-s9-aR)"/>
+  <text x="470" y="140" font-size="10" fill="#dc2626">pulmonary vein</text>
+  <text x="470" y="153" font-size="10" fill="#dc2626">(oxygenated)</text>
+  <!-- Aorta (oxy -> body) -->
+  <line x1="380" y1="255" x2="410" y2="305" stroke="#dc2626" stroke-width="4" marker-end="url(#s6-s9-aR)"/>
+  <text x="470" y="275" font-size="10" fill="#dc2626">aorta (oxygenated)</text>
+  <!-- Vena cava (deoxy -> heart right) -->
+  <line x1="290" y1="305" x2="320" y2="255" stroke="#2563eb" stroke-width="4" marker-end="url(#s6-s9-aR)"/>
+  <text x="130" y="275" font-size="10" fill="#2563eb">vena cava</text>
+  <text x="130" y="288" font-size="10" fill="#2563eb">(deoxygenated)</text>
+  <defs><marker id="s6-s9-aR" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#374151"/></marker></defs>
+</svg>
+
+<h2>B2.13 The Structure of the Heart</h2>
+<p>The heart is a muscular pump made of <strong>cardiac muscle</strong>. It has <strong>four chambers</strong>: two upper <strong>atria</strong> (thin-walled, receive blood) and two lower <strong>ventricles</strong> (thick-walled, pump blood out). A thick muscular wall called the <strong>septum</strong> separates the right and left sides, preventing oxygenated and deoxygenated blood from mixing.</p>
+
+<h3>Valves (one-way)</h3>
+<ul>
+    <li><strong>Tricuspid valve</strong> &mdash; between right atrium and right ventricle (3 flaps).</li>
+    <li><strong>Bicuspid (mitral) valve</strong> &mdash; between left atrium and left ventricle (2 flaps).</li>
+    <li><strong>Semilunar valves</strong> &mdash; one in the pulmonary artery and one in the aorta, preventing backflow of blood into the ventricles after contraction.</li>
+</ul>
+
+<h3>Blood flow through the heart</h3>
+<pre>body  &rarr;  vena cava  &rarr;  right atrium  &rarr;  tricuspid valve  &rarr;  right ventricle
+        &rarr;  (semilunar valve)  &rarr;  pulmonary artery  &rarr;  LUNGS
+LUNGS  &rarr;  pulmonary vein  &rarr;  left atrium  &rarr;  bicuspid valve  &rarr;  left ventricle
+        &rarr;  (semilunar valve)  &rarr;  aorta  &rarr;  BODY</pre>
+
+<svg viewBox="0 0 700 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Labelled Cross-section of the Human Heart</text>
+  <text x="350" y="40" text-anchor="middle" font-size="10" fill="#6b7280">(anatomical view &mdash; patient's right side on your left)</text>
+
+  <!-- Heart outline -->
+  <path d="M 160 150 L 160 420 Q 160 460 200 460 L 500 460 Q 540 460 540 420 L 540 150 Q 540 125 510 120 L 400 120 L 400 100 L 300 100 L 300 120 L 190 120 Q 160 125 160 150 Z" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+
+  <!-- Septum (dividing wall) -->
+  <line x1="350" y1="160" x2="350" y2="450" stroke="#7f1d1d" stroke-width="3"/>
+
+  <!-- Horizontal divider between atria and ventricles -->
+  <line x1="170" y1="230" x2="540" y2="230" stroke="#7f1d1d" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+  <!-- RIGHT ATRIUM (top left in diagram = patient's right) -->
+  <rect x="170" y="160" width="175" height="65" fill="#dbeafe" opacity="0.5"/>
+  <text x="257" y="195" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">Right atrium</text>
+  <!-- LEFT ATRIUM -->
+  <rect x="355" y="160" width="180" height="65" fill="#fecaca" opacity="0.5"/>
+  <text x="445" y="195" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">Left atrium</text>
+
+  <!-- RIGHT VENTRICLE -->
+  <rect x="170" y="235" width="175" height="220" fill="#dbeafe" opacity="0.4"/>
+  <text x="257" y="355" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">Right ventricle</text>
+  <text x="257" y="372" text-anchor="middle" font-size="9" fill="#1e3a8a">(thin wall)</text>
+  <!-- Right ventricle wall (thin) -->
+  <path d="M 170 235 L 170 460" stroke="#7f1d1d" stroke-width="4" fill="none"/>
+
+  <!-- LEFT VENTRICLE -->
+  <rect x="355" y="235" width="180" height="220" fill="#fecaca" opacity="0.5"/>
+  <text x="445" y="355" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">Left ventricle</text>
+  <text x="445" y="372" text-anchor="middle" font-size="9" fill="#7f1d1d">(THICK wall)</text>
+  <!-- Left ventricle wall (thick) -->
+  <path d="M 540 235 L 540 460" stroke="#7f1d1d" stroke-width="12" fill="none"/>
+
+  <!-- Vena cava (top left coming in) -->
+  <rect x="195" y="60" width="30" height="65" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="140" y="75" font-size="11" fill="#1e40af">vena</text>
+  <text x="140" y="88" font-size="11" fill="#1e40af">cava</text>
+  <line x1="170" y1="80" x2="195" y2="80" stroke="#1e40af" stroke-width="1"/>
+
+  <!-- Pulmonary artery (left of vena cava? - in anatomical view, goes up from right ventricle, curves over) -->
+  <rect x="250" y="40" width="28" height="85" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="230" y="55" text-anchor="end" font-size="11" fill="#1e40af">pulmonary</text>
+  <text x="230" y="68" text-anchor="end" font-size="11" fill="#1e40af">artery</text>
+  <text x="230" y="81" text-anchor="end" font-size="9" fill="#1e40af">(to lungs)</text>
+
+  <!-- Aorta -->
+  <path d="M 320 100 L 320 55 Q 320 40 340 40 L 400 40 Q 420 40 420 55 L 420 100" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+  <text x="370" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b" transform="translate(0 28)">AORTA</text>
+
+  <!-- Pulmonary vein (top right coming in) -->
+  <rect x="450" y="60" width="28" height="65" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="490" y="75" font-size="11" fill="#991b1b">pulmonary</text>
+  <text x="490" y="88" font-size="11" fill="#991b1b">vein</text>
+  <text x="490" y="101" font-size="9" fill="#991b1b">(from lungs)</text>
+  <line x1="485" y1="80" x2="478" y2="80" stroke="#991b1b" stroke-width="1"/>
+
+  <!-- Tricuspid valve (RA-RV): 3 flaps -->
+  <g fill="#fff" stroke="#7f1d1d" stroke-width="1.5">
+    <polygon points="195,228 215,248 235,228"/>
+    <polygon points="245,228 265,248 285,228"/>
+    <polygon points="295,228 315,248 335,228"/>
+  </g>
+  <text x="75" y="242" font-size="11" fill="#7f1d1d">tricuspid</text>
+  <text x="75" y="254" font-size="11" fill="#7f1d1d">valve</text>
+  <line x1="120" y1="245" x2="195" y2="245" stroke="#7f1d1d" stroke-width="0.8"/>
+
+  <!-- Bicuspid valve (LA-LV): 2 flaps -->
+  <g fill="#fff" stroke="#7f1d1d" stroke-width="1.5">
+    <polygon points="380,228 410,252 440,228"/>
+    <polygon points="450,228 480,252 510,228"/>
+  </g>
+  <text x="620" y="240" font-size="11" fill="#7f1d1d">bicuspid</text>
+  <text x="620" y="253" font-size="11" fill="#7f1d1d">(mitral) valve</text>
+  <line x1="615" y1="245" x2="515" y2="245" stroke="#7f1d1d" stroke-width="0.8"/>
+
+  <!-- Semilunar valve in pulmonary artery -->
+  <g fill="#fff" stroke="#7f1d1d" stroke-width="1.2">
+    <path d="M 250 135 Q 255 125 260 135"/>
+    <path d="M 262 135 Q 267 125 272 135"/>
+    <path d="M 274 135 Q 279 125 278 135"/>
+  </g>
+  <text x="80" y="135" font-size="10" fill="#7f1d1d">semilunar</text>
+  <text x="80" y="148" font-size="10" fill="#7f1d1d">valve</text>
+  <line x1="125" y1="140" x2="250" y2="140" stroke="#7f1d1d" stroke-width="0.5"/>
+
+  <!-- Semilunar valve in aorta -->
+  <g fill="#fff" stroke="#7f1d1d" stroke-width="1.2">
+    <path d="M 330 110 Q 335 100 340 110"/>
+    <path d="M 342 110 Q 347 100 352 110"/>
+    <path d="M 354 110 Q 359 100 365 110"/>
+  </g>
+
+  <!-- Septum label -->
+  <text x="350" y="430" text-anchor="middle" font-size="10" fill="#7f1d1d">septum</text>
+
+  <!-- Blood flow arrows -->
+  <line x1="210" y1="95" x2="215" y2="155" stroke="#2563eb" stroke-width="2" marker-end="url(#s7-s10-aH)"/>
+  <line x1="250" y1="400" x2="265" y2="130" stroke="#2563eb" stroke-width="2" marker-end="url(#s7-s10-aH)"/>
+  <line x1="465" y1="95" x2="460" y2="155" stroke="#dc2626" stroke-width="2" marker-end="url(#s7-s10-aH2)"/>
+  <line x1="445" y1="400" x2="380" y2="125" stroke="#dc2626" stroke-width="2" marker-end="url(#s7-s10-aH2)"/>
+  <defs>
+    <marker id="s7-s10-aH" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#2563eb"/></marker>
+    <marker id="s7-s10-aH2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#dc2626"/></marker>
+  </defs>
+</svg>
+
+<h2>B2.14 Why the Left Ventricle Wall Is Thicker</h2>
+<p>The right ventricle pumps blood only to the lungs &mdash; a short distance away. The left ventricle pumps blood <em>all the way around the body</em>, against more resistance, to reach every cell.</p>
+
+<p>The left ventricle therefore needs a <strong>much thicker, more muscular wall</strong> so that it can generate a <strong>higher pressure</strong> when it contracts. The right ventricle wall is thinner because a high pressure would damage the delicate capillaries in the lungs.</p>
+
+<div class="exam-tip">Common mark-scheme phrase: "The left ventricle has a thicker muscular wall so that it can contract with <em>more force</em>, generating a <em>higher pressure</em> to pump blood all around the body."</div>
+
+<h2>B2.15 Blood Vessels</h2>
+<p>Blood travels through three main types of vessel: <strong>arteries</strong> (carry blood <em>away from</em> the heart), <strong>veins</strong> (carry blood <em>to</em> the heart), and <strong>capillaries</strong> (thin exchange vessels that link the two). Each is adapted to its function.</p>
+
+<table>
+    <tr><th>Feature</th><th>Artery</th><th>Vein</th><th>Capillary</th></tr>
+    <tr><td>Direction of flow</td><td>Away from heart</td><td>Towards heart</td><td>Link arterioles to venules through tissues</td></tr>
+    <tr><td>Pressure inside</td><td>High, pulsing</td><td>Low, steady</td><td>Drops from high to low</td></tr>
+    <tr><td>Wall</td><td>Thick, muscular, elastic</td><td>Thin wall</td><td>One endothelial cell thick</td></tr>
+    <tr><td>Lumen</td><td>Narrow</td><td>Wide</td><td>Very small (RBCs pass single-file)</td></tr>
+    <tr><td>Valves?</td><td>No (except at heart)</td><td>Yes &mdash; prevent backflow</td><td>No</td></tr>
+    <tr><td>Oxygen content</td><td>Usually oxygenated (except pulmonary artery)</td><td>Usually deoxygenated (except pulmonary vein)</td><td>Changes along length (exchange happens here)</td></tr>
+    <tr><td>Function</td><td>Carry high-pressure blood to tissues</td><td>Return blood to heart</td><td>Exchange O&#8322;, CO&#8322;, nutrients, waste with cells</td></tr>
+</table>
+
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Cross-sections of Artery, Vein and Capillary</text>
+  <!-- ARTERY -->
+  <g transform="translate(120,160)">
+    <!-- thick outer wall -->
+    <circle r="75" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+    <!-- muscle layer -->
+    <circle r="55" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+    <!-- small lumen -->
+    <circle r="18" fill="#fff"/>
+    <text y="-90" text-anchor="middle" font-size="13" font-weight="bold">ARTERY</text>
+    <text y="110" text-anchor="middle" font-size="10">thick muscular wall,</text>
+    <text y="123" text-anchor="middle" font-size="10">narrow lumen,</text>
+    <text y="136" text-anchor="middle" font-size="10">HIGH pressure</text>
+  </g>
+  <!-- VEIN -->
+  <g transform="translate(350,160)">
+    <!-- thin wall -->
+    <circle r="75" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.5"/>
+    <circle r="65" fill="#dbeafe" stroke="#1e40af" stroke-width="0.8"/>
+    <!-- large lumen -->
+    <circle r="50" fill="#fff"/>
+    <!-- Valve (shown as two flaps) -->
+    <path d="M -48 -20 Q -10 15 0 0" fill="none" stroke="#1e40af" stroke-width="1.8"/>
+    <path d="M 48 -20 Q 10 15 0 0" fill="none" stroke="#1e40af" stroke-width="1.8"/>
+    <text y="-90" text-anchor="middle" font-size="13" font-weight="bold">VEIN</text>
+    <text y="110" text-anchor="middle" font-size="10">thin wall, WIDE lumen,</text>
+    <text y="123" text-anchor="middle" font-size="10">valves prevent backflow,</text>
+    <text y="136" text-anchor="middle" font-size="10">LOW pressure</text>
+  </g>
+  <!-- CAPILLARY -->
+  <g transform="translate(580,160)">
+    <!-- single-cell wall -->
+    <circle r="35" fill="#fee2e2" stroke="#7f1d1d" stroke-width="1.2"/>
+    <circle r="30" fill="#fff"/>
+    <!-- one RBC inside -->
+    <ellipse cx="0" cy="0" rx="14" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="0.8"/>
+    <ellipse cx="0" cy="0" rx="5" ry="3" fill="#991b1b"/>
+    <text y="-50" text-anchor="middle" font-size="13" font-weight="bold">CAPILLARY</text>
+    <text y="110" text-anchor="middle" font-size="10">wall ONE cell thick,</text>
+    <text y="123" text-anchor="middle" font-size="10">tiny lumen,</text>
+    <text y="136" text-anchor="middle" font-size="10">RBCs squeeze through</text>
+  </g>
+</svg>
+
+<div class="exam-tip">Remember: <strong>A</strong>rteries carry blood <strong>A</strong>way from the heart. Veins return to the heart (think "v" pointing back). The only <em>exceptions</em>: the <strong>pulmonary artery</strong> carries deoxygenated blood, and the <strong>pulmonary vein</strong> carries oxygenated blood.</div>
+
+<h2>B2.16 Red Blood Cells</h2>
+<p>Red blood cells (erythrocytes) are <strong>highly specialised</strong> for transporting oxygen. They are made in the bone marrow and live about 120 days.</p>
+
+<table>
+    <tr><th>Adaptation</th><th>Explanation</th></tr>
+    <tr><td><strong>Biconcave disc shape</strong></td><td>Large surface area to volume ratio for faster diffusion of oxygen; flexible enough to squeeze through narrow capillaries</td></tr>
+    <tr><td><strong>No nucleus</strong></td><td>More room to pack in haemoglobin; more oxygen carried per cell</td></tr>
+    <tr><td><strong>Contain haemoglobin</strong></td><td>Iron-containing protein that binds O&#8322; reversibly</td></tr>
+    <tr><td><strong>Small and flexible</strong></td><td>Can bend to pass single-file through capillaries, bringing O&#8322; close to every cell</td></tr>
+</table>
+
+<p>In the lungs (high O&#8322;): haemoglobin + O&#8322; &rarr; <strong>oxyhaemoglobin</strong>. In respiring tissues (low O&#8322;): oxyhaemoglobin &rarr; haemoglobin + O&#8322;. This reversible reaction allows red blood cells to pick up oxygen where it is plentiful and release it where it is needed.</p>
+
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Red Blood Cell &mdash; face and side view</text>
+  <!-- Face view (biconcave disc seen from above) -->
+  <g>
+    <ellipse cx="180" cy="120" rx="85" ry="55" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+    <ellipse cx="180" cy="120" rx="40" ry="22" fill="#991b1b"/>
+    <text x="180" y="205" text-anchor="middle" font-size="12" font-weight="bold">Face view</text>
+    <text x="180" y="220" text-anchor="middle" font-size="10" fill="#6b7280">(dimple in the middle)</text>
+  </g>
+  <!-- Side view (showing biconcave profile) -->
+  <g>
+    <path d="M 400 110 Q 440 95 490 95 Q 540 95 580 110 Q 560 135 550 130 Q 520 118 490 118 Q 460 118 430 130 Q 420 135 400 110 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+    <text x="490" y="205" text-anchor="middle" font-size="12" font-weight="bold">Side view</text>
+    <text x="490" y="220" text-anchor="middle" font-size="10" fill="#6b7280">(biconcave disc &mdash; thin in middle)</text>
+    <!-- Label for haemoglobin -->
+    <circle cx="490" cy="112" r="3" fill="#fbbf24"/><circle cx="510" cy="112" r="3" fill="#fbbf24"/><circle cx="470" cy="112" r="3" fill="#fbbf24"/>
+    <text x="620" y="90" font-size="10" fill="#6b7280">haemoglobin</text>
+    <line x1="615" y1="93" x2="515" y2="110" stroke="#6b7280" stroke-width="0.8"/>
+  </g>
+  <!-- Labels -->
+  <text x="100" y="65" font-size="10" fill="#6b7280">no nucleus &mdash;</text>
+  <text x="100" y="78" font-size="10" fill="#6b7280">more space for</text>
+  <text x="100" y="91" font-size="10" fill="#6b7280">haemoglobin</text>
+  <line x1="155" y1="82" x2="180" y2="118" stroke="#6b7280" stroke-width="0.8"/>
+</svg>
+
+<h2>B2.17 Plasma</h2>
+<p>Plasma is the straw-coloured liquid that makes up about 55% of blood. It is ~90% water with many substances dissolved in it. Plasma transports:</p>
+
+<ul>
+    <li>Blood cells (red, white, platelets) &mdash; held in suspension.</li>
+    <li>Dissolved <strong>nutrients</strong> &mdash; glucose, amino acids, fatty acids from the small intestine to the tissues.</li>
+    <li><strong>Carbon dioxide</strong> &mdash; from respiring tissues to the lungs (mostly as dissolved hydrogencarbonate ions).</li>
+    <li><strong>Hormones</strong> &mdash; chemical messengers from glands to target organs.</li>
+    <li><strong>Urea</strong> &mdash; from the liver to the kidneys for excretion.</li>
+    <li>Heat &mdash; moved from active organs (e.g. muscles, liver) to cooler parts of the body.</li>
+    <li>Antibodies and blood proteins.</li>
+</ul>
+
+<h2>B2.18 Root Hair Cells</h2>
+<p>Water and mineral ions enter a plant through specialised cells called <strong>root hair cells</strong>, found just behind the root tip.</p>
+
+<table>
+    <tr><th>Adaptation</th><th>Function</th></tr>
+    <tr><td>Long, thin extension (the "hair")</td><td>Huge increase in <strong>surface area</strong> for absorbing water and mineral ions</td></tr>
+    <tr><td>Thin cell wall and membrane</td><td>Short diffusion / osmosis pathway</td></tr>
+    <tr><td>No chloroplasts (underground &mdash; no light)</td><td>Space saved for absorption machinery</td></tr>
+    <tr><td>Large permanent vacuole with cell sap</td><td>Keeps cell contents more concentrated than soil water &mdash; water enters by osmosis</td></tr>
+    <tr><td>Many mitochondria</td><td>Release ATP for <strong>active transport</strong> of mineral ions (against the concentration gradient)</td></tr>
+</table>
+
+<p>Water enters by <strong>osmosis</strong> (soil water is more dilute than cell sap). Mineral ions (nitrate, phosphate, potassium, magnesium) enter by <strong>active transport</strong> because they are usually in lower concentration in the soil than inside the cell.</p>
+
+<!-- Root hair cell -->
+<svg viewBox="0 0 632 201" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Root hair cell</text>
+  <!-- cell body -->
+  <rect x="240" y="50" width="160" height="120" fill="#fef9c3" stroke="#166534" stroke-width="1.5"/>
+  <!-- vacuole -->
+  <ellipse cx="320" cy="110" rx="50" ry="35" fill="#dbeafe" stroke="#1e40af" stroke-width="1"/>
+  <text x="320" y="115" text-anchor="middle" font-size="10" fill="#1e40af">Vacuole</text>
+  <!-- nucleus -->
+  <circle cx="280" cy="75" r="10" fill="#a78bfa" stroke="#4c1d95" stroke-width="1"/>
+  <!-- mitochondria dots -->
+  <g fill="#dc2626">
+    <ellipse cx="370" cy="70" rx="4" ry="2"/>
+    <ellipse cx="375" cy="145" rx="4" ry="2"/>
+    <ellipse cx="260" cy="150" rx="4" ry="2"/>
+    <ellipse cx="260" cy="110" rx="4" ry="2"/>
+  </g>
+  <!-- root hair extending left -->
+  <path d="M 240 100 L 100 100 L 100 130 L 240 130 Z" fill="#fef9c3" stroke="#166534" stroke-width="1.5"/>
+  <!-- arrows showing water and ions -->
+  <path d="M 80 110 L 110 110" stroke="#2563eb" stroke-width="1.5" marker-end="url(#s10-s10-arr4)"/>
+  <text x="40" y="98" font-size="10" fill="#2563eb">H&#8322;O (osmosis)</text>
+  <path d="M 80 125 L 110 125" stroke="#dc2626" stroke-width="1.5" marker-end="url(#s10-s10-arr4)"/>
+  <text x="40" y="140" font-size="10" fill="#dc2626">Ions (active transport)</text>
+  <defs>
+    <marker id="s10-s10-arr4" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- labels -->
+  <line x1="170" y1="115" x2="170" y2="180" stroke="#374151" stroke-width="1"/>
+  <text x="170" y="192" text-anchor="middle" font-size="11" fill="#1f2937">Long extension = large surface area</text>
+  <line x1="290" y1="75" x2="430" y2="55" stroke="#374151" stroke-width="1"/>
+  <text x="435" y="58" font-size="10" fill="#1f2937">Nucleus</text>
+  <line x1="375" y1="70" x2="430" y2="75" stroke="#374151" stroke-width="1"/>
+  <text x="435" y="78" font-size="10" fill="#dc2626">Mitochondria &mdash; ATP for active transport</text>
+</svg>
+
+<h2>B2.19 Xylem and Phloem — Transport Tissues</h2>
+<p>Plants have two specialised vascular tissues that work together to move substances around the plant. Xylem carries <strong>water</strong> upwards only. Phloem carries <strong>dissolved food</strong> (sucrose and amino acids) in either direction.</p>
+
+<table>
+    <tr><th>Feature</th><th>Xylem</th><th>Phloem</th></tr>
+    <tr><td>What is transported</td><td>Water and dissolved mineral ions</td><td>Sucrose and amino acids (assimilates, made in photosynthesis)</td></tr>
+    <tr><td>Direction</td><td>One way: roots &rarr; leaves (upwards only)</td><td>Both ways: from leaves (source) to growing/storage tissues (sinks)</td></tr>
+    <tr><td>Process name</td><td>Transpiration stream</td><td>Translocation</td></tr>
+    <tr><td>Cell structure</td><td>Dead, hollow, no end walls &mdash; a continuous tube. Walls reinforced with <strong>lignin</strong> (often in spirals or rings) for support and waterproofing.</td><td>Living elongated cells joined end-to-end by <strong>sieve plates</strong> (perforated end walls). Each sieve tube cell has a <strong>companion cell</strong> attached, containing a nucleus and many mitochondria (provides ATP).</td></tr>
+    <tr><td>Requires energy?</td><td>No &mdash; water is pulled up by transpiration (evaporation from leaves)</td><td>Yes &mdash; active transport of sucrose into sieve tubes requires ATP</td></tr>
+</table>
+
+<!-- Xylem vs Phloem cross-sections -->
+<svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Xylem and phloem structure</text>
+
+  <!-- Xylem -->
+  <text x="175" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Xylem vessel</text>
+  <rect x="100" y="60" width="150" height="220" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+  <!-- lignin spirals -->
+  <path d="M 110 80 Q 175 90 240 80" stroke="#78350f" stroke-width="3" fill="none"/>
+  <path d="M 110 110 Q 175 120 240 110" stroke="#78350f" stroke-width="3" fill="none"/>
+  <path d="M 110 140 Q 175 150 240 140" stroke="#78350f" stroke-width="3" fill="none"/>
+  <path d="M 110 170 Q 175 180 240 170" stroke="#78350f" stroke-width="3" fill="none"/>
+  <path d="M 110 200 Q 175 210 240 200" stroke="#78350f" stroke-width="3" fill="none"/>
+  <path d="M 110 230 Q 175 240 240 230" stroke="#78350f" stroke-width="3" fill="none"/>
+  <path d="M 110 260 Q 175 270 240 260" stroke="#78350f" stroke-width="3" fill="none"/>
+  <!-- water arrow up -->
+  <path d="M 175 280 L 175 65" stroke="#2563eb" stroke-width="2" marker-end="url(#s11-s7-arr2)"/>
+  <text x="175" y="305" text-anchor="middle" font-size="11" fill="#2563eb">Water flow (upwards)</text>
+  <!-- labels -->
+  <text x="255" y="100" font-size="10" fill="#1f2937">&larr; Lignin rings</text>
+  <text x="255" y="170" font-size="10" fill="#1f2937">&larr; Dead, hollow</text>
+  <text x="255" y="200" font-size="10" fill="#1f2937">&nbsp;&nbsp; cells (no cytoplasm)</text>
+
+  <!-- Phloem -->
+  <text x="525" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Phloem sieve tube</text>
+  <rect x="450" y="60" width="150" height="220" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <!-- sieve plates (perforated) -->
+  <g stroke="#7f1d1d" stroke-width="1.5">
+    <line x1="452" y1="110" x2="598" y2="110"/>
+    <circle cx="470" cy="110" r="3" fill="#fff"/><circle cx="490" cy="110" r="3" fill="#fff"/><circle cx="510" cy="110" r="3" fill="#fff"/>
+    <circle cx="530" cy="110" r="3" fill="#fff"/><circle cx="550" cy="110" r="3" fill="#fff"/><circle cx="580" cy="110" r="3" fill="#fff"/>
+  </g>
+  <g stroke="#7f1d1d" stroke-width="1.5">
+    <line x1="452" y1="180" x2="598" y2="180"/>
+    <circle cx="470" cy="180" r="3" fill="#fff"/><circle cx="490" cy="180" r="3" fill="#fff"/><circle cx="510" cy="180" r="3" fill="#fff"/>
+    <circle cx="530" cy="180" r="3" fill="#fff"/><circle cx="550" cy="180" r="3" fill="#fff"/><circle cx="580" cy="180" r="3" fill="#fff"/>
+  </g>
+  <g stroke="#7f1d1d" stroke-width="1.5">
+    <line x1="452" y1="250" x2="598" y2="250"/>
+    <circle cx="470" cy="250" r="3" fill="#fff"/><circle cx="490" cy="250" r="3" fill="#fff"/><circle cx="510" cy="250" r="3" fill="#fff"/>
+    <circle cx="530" cy="250" r="3" fill="#fff"/><circle cx="550" cy="250" r="3" fill="#fff"/><circle cx="580" cy="250" r="3" fill="#fff"/>
+  </g>
+  <!-- companion cells -->
+  <rect x="405" y="65" width="40" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="1"/>
+  <circle cx="425" cy="85" r="6" fill="#7f1d1d"/>
+  <rect x="405" y="135" width="40" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="1"/>
+  <circle cx="425" cy="155" r="6" fill="#7f1d1d"/>
+  <rect x="405" y="205" width="40" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="1"/>
+  <circle cx="425" cy="225" r="6" fill="#7f1d1d"/>
+  <!-- direction arrows (both ways) -->
+  <path d="M 525 275 L 525 65" stroke="#b91c1c" stroke-width="2" marker-end="url(#s11-s7-arr2)"/>
+  <path d="M 560 65 L 560 275" stroke="#b91c1c" stroke-width="2" marker-end="url(#s11-s7-arr2)"/>
+  <text x="540" y="305" text-anchor="middle" font-size="11" fill="#b91c1c">Sucrose &amp; amino acids (both ways)</text>
+  <!-- labels -->
+  <text x="395" y="75" text-anchor="end" font-size="10" fill="#1f2937">Companion &rarr;</text>
+  <text x="395" y="88" text-anchor="end" font-size="10" fill="#1f2937">cell (with nucleus)</text>
+  <text x="605" y="115" font-size="10" fill="#1f2937">&larr; Sieve plate</text>
+
+  <defs>
+    <marker id="s11-s7-arr2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#1f2937"/>
+    </marker>
+  </defs>
+</svg>
+
+<h3>Position in the stem and leaf</h3>
+<p>In a young dicotyledonous stem, xylem and phloem are arranged in <strong>vascular bundles</strong> around the edge, with xylem on the inside and phloem on the outside. In a leaf vein, xylem is on the upper side and phloem on the lower side.</p>
+
+<!-- Stem cross-section -->
+<svg viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;margin:20px auto;display:block;">
+  <text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Stem cross-section &mdash; vascular bundles</text>
+  <!-- outer epidermis -->
+  <circle cx="260" cy="160" r="120" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <circle cx="260" cy="160" r="112" fill="#f0fdf4" stroke="#166534" stroke-width="0.5"/>
+  <!-- pith (centre) -->
+  <circle cx="260" cy="160" r="55" fill="#fef3c7" stroke="#a16207" stroke-width="0.8"/>
+  <text x="260" y="164" text-anchor="middle" font-size="11" fill="#92400e">Pith</text>
+  <!-- vascular bundles around the ring -->
+  <g>
+    <!-- helper drawBundle(cx, cy): phloem outer, xylem inner -->
+    <!-- bundle 1 top -->
+    <ellipse cx="260" cy="70" rx="18" ry="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="260" cy="82" rx="15" ry="10" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <!-- bundle 2 top-right -->
+    <ellipse cx="335" cy="90" rx="17" ry="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="328" cy="100" rx="14" ry="9" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <!-- bundle 3 right -->
+    <ellipse cx="365" cy="160" rx="18" ry="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="352" cy="160" rx="13" ry="10" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <!-- bundle 4 bottom-right -->
+    <ellipse cx="335" cy="230" rx="17" ry="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="328" cy="220" rx="14" ry="9" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <!-- bundle 5 bottom -->
+    <ellipse cx="260" cy="250" rx="18" ry="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="260" cy="240" rx="15" ry="10" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <!-- bundle 6 bottom-left -->
+    <ellipse cx="185" cy="230" rx="17" ry="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="192" cy="220" rx="14" ry="9" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <!-- bundle 7 left -->
+    <ellipse cx="155" cy="160" rx="18" ry="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="168" cy="160" rx="13" ry="10" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+    <!-- bundle 8 top-left -->
+    <ellipse cx="185" cy="90" rx="17" ry="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+    <ellipse cx="192" cy="100" rx="14" ry="9" fill="#fef9c3" stroke="#a16207" stroke-width="1"/>
+  </g>
+  <!-- labels -->
+  <line x1="260" y1="56" x2="260" y2="35" stroke="#374151" stroke-width="1"/>
+  <text x="260" y="32" text-anchor="middle" font-size="11" fill="#1f2937">Vascular bundle</text>
+  <line x1="255" y1="75" x2="130" y2="45" stroke="#b91c1c" stroke-width="1"/>
+  <text x="70" y="45" font-size="10" fill="#b91c1c">Phloem (outer)</text>
+  <line x1="255" y1="85" x2="130" y2="60" stroke="#a16207" stroke-width="1"/>
+  <text x="70" y="60" font-size="10" fill="#a16207">Xylem (inner)</text>
+  <line x1="378" y1="60" x2="465" y2="60" stroke="#374151" stroke-width="1"/>
+  <text x="470" y="64" font-size="10" fill="#1f2937">Epidermis</text>
+</svg>
+
+<h2>B2.20 Stomata and Guard Cells</h2>
+<p>Each stoma (plural: stomata) is a pore in the lower epidermis surrounded by two <strong>guard cells</strong>. Guard cells have <strong>unequally thickened walls</strong> &mdash; the inner wall facing the pore is thicker than the outer wall. When water enters by osmosis, they become turgid and curve outwards, pulling the pore <strong>open</strong>. When water leaves, they become flaccid and the pore <strong>closes</strong>.</p>
+
+<table>
+    <tr><th>Condition</th><th>Stomata</th><th>Why</th></tr>
+    <tr><td>Daytime, plant well-watered</td><td>Open</td><td>CO&#8322; needed for photosynthesis; O&#8322; released</td></tr>
+    <tr><td>Night-time</td><td>Closed</td><td>No photosynthesis &mdash; closing reduces water loss</td></tr>
+    <tr><td>Hot / dry / windy</td><td>Closed (wilt)</td><td>Reduces transpiration to prevent wilting</td></tr>
+</table>
+
+<!-- Stomata open vs closed -->
+<svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Stoma: open (day) vs closed (night / drought)</text>
+  <!-- OPEN -->
+  <text x="150" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Open (turgid)</text>
+  <ellipse cx="120" cy="130" rx="28" ry="55" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+  <ellipse cx="180" cy="130" rx="28" ry="55" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+  <!-- inner thickened walls -->
+  <path d="M 138 85 Q 150 130 138 175" stroke="#14532d" stroke-width="3" fill="none"/>
+  <path d="M 162 85 Q 150 130 162 175" stroke="#14532d" stroke-width="3" fill="none"/>
+  <!-- pore -->
+  <ellipse cx="150" cy="130" rx="10" ry="42" fill="#ffffff" stroke="#166534" stroke-width="0.5"/>
+  <text x="150" y="133" text-anchor="middle" font-size="9" fill="#4b5563">pore</text>
+  <!-- chloroplast dots -->
+  <circle cx="110" cy="110" r="3" fill="#14532d"/>
+  <circle cx="105" cy="140" r="3" fill="#14532d"/>
+  <circle cx="115" cy="160" r="3" fill="#14532d"/>
+  <circle cx="195" cy="110" r="3" fill="#14532d"/>
+  <circle cx="190" cy="140" r="3" fill="#14532d"/>
+  <circle cx="198" cy="160" r="3" fill="#14532d"/>
+  <text x="150" y="210" text-anchor="middle" font-size="11" fill="#1f2937">Guard cells swollen with water</text>
+  <text x="150" y="225" text-anchor="middle" font-size="11" fill="#1f2937">&mdash; curve outwards, pore opens</text>
+
+  <!-- CLOSED -->
+  <text x="450" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Closed (flaccid)</text>
+  <ellipse cx="430" cy="130" rx="18" ry="50" fill="#d1fae5" stroke="#166534" stroke-width="2"/>
+  <ellipse cx="470" cy="130" rx="18" ry="50" fill="#d1fae5" stroke="#166534" stroke-width="2"/>
+  <!-- inner walls touching -->
+  <path d="M 442 90 Q 450 130 442 170" stroke="#14532d" stroke-width="3" fill="none"/>
+  <path d="M 458 90 Q 450 130 458 170" stroke="#14532d" stroke-width="3" fill="none"/>
+  <!-- no pore (thin slit) -->
+  <line x1="450" y1="90" x2="450" y2="170" stroke="#166534" stroke-width="1"/>
+  <circle cx="422" cy="110" r="3" fill="#14532d"/>
+  <circle cx="418" cy="150" r="3" fill="#14532d"/>
+  <circle cx="478" cy="110" r="3" fill="#14532d"/>
+  <circle cx="482" cy="150" r="3" fill="#14532d"/>
+  <text x="450" y="210" text-anchor="middle" font-size="11" fill="#1f2937">Guard cells lose water</text>
+  <text x="450" y="225" text-anchor="middle" font-size="11" fill="#1f2937">&mdash; become flaccid, pore closes</text>
+</svg>
+
+<h2>B2.21 Transpiration</h2>
+<div class="definition">
+    <strong>Transpiration</strong> is the loss of water vapour from a plant's leaves by <strong>evaporation</strong> through the stomata.
+</div>
+
+<h3>How the transpiration stream works</h3>
+<ol>
+    <li>Water evaporates from the surfaces of the <strong>spongy mesophyll cells</strong> into the air spaces inside the leaf.</li>
+    <li>This water vapour diffuses out through the <strong>stomata</strong> into the surrounding air.</li>
+    <li>This pulls more water out of the xylem in the leaf vein (replacing the lost water).</li>
+    <li>A <strong>continuous column of water</strong> is pulled up the xylem from the roots &mdash; held together by hydrogen bonds between water molecules (cohesion) and sticking to the xylem walls (adhesion).</li>
+    <li>Water is absorbed from the soil by the <strong>root hair cells</strong> via osmosis to replace what was lost.</li>
+</ol>
+
+<p>Pathway: <strong>Soil &rarr; root hair cells &rarr; root cortex &rarr; xylem &rarr; stem &rarr; leaf &rarr; mesophyll &rarr; air spaces &rarr; stomata &rarr; air</strong>.</p>
+
+<h3>Why transpiration is useful to the plant</h3>
+<ul>
+    <li><strong>Transport of mineral ions</strong> from the roots to the leaves (ions dissolved in water move with the transpiration stream).</li>
+    <li><strong>Cooling</strong> &mdash; evaporation removes heat from leaves on hot days (like sweating).</li>
+    <li><strong>Turgor</strong> &mdash; water pressure inside plant cells keeps stems upright and leaves spread out; needed for growth by cell elongation.</li>
+    <li>Delivers water to leaves for photosynthesis.</li>
+</ul>
+
+<h2>B2.22 Factors Affecting Transpiration Rate — The Potometer</h2>
+<p>Transpiration rate depends on how fast water evaporates from the leaves. Four main factors affect it:</p>
+
+<table>
+    <tr><th>Factor</th><th>Effect on rate</th><th>Explanation</th></tr>
+    <tr><td>Light intensity</td><td>&uarr; light, &uarr; rate</td><td>More light &rarr; stomata open wider &rarr; more water escapes</td></tr>
+    <tr><td>Temperature</td><td>&uarr; temperature, &uarr; rate</td><td>Water molecules have more kinetic energy &rarr; faster evaporation and faster diffusion out</td></tr>
+    <tr><td>Air movement (wind)</td><td>&uarr; wind, &uarr; rate</td><td>Wind removes humid air next to the leaf, keeping the water-vapour concentration gradient steep</td></tr>
+    <tr><td>Humidity</td><td>&uarr; humidity, &darr; rate</td><td>Less-steep concentration gradient &mdash; less water vapour diffuses out</td></tr>
+</table>
+
+<h3>Measuring transpiration with a potometer</h3>
+<p>A <strong>potometer</strong> measures the uptake of water by a cut shoot (used as a proxy for transpiration rate &mdash; almost all water taken up is lost by transpiration). The rate is measured as the distance moved by an air bubble in a capillary tube per unit time.</p>
+
+<!-- Potometer SVG -->
+<svg viewBox="-67 0 767 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Potometer apparatus</text>
+  <!-- shoot -->
+  <path d="M 200 60 L 200 170" stroke="#166534" stroke-width="4"/>
+  <!-- leaves -->
+  <path d="M 200 70 Q 170 55 150 75 Q 175 95 200 85" stroke="#166534" stroke-width="1.5" fill="#bbf7d0"/>
+  <path d="M 200 80 Q 230 65 250 85 Q 225 105 200 95" stroke="#166534" stroke-width="1.5" fill="#bbf7d0"/>
+  <path d="M 200 100 Q 170 85 150 105 Q 175 125 200 115" stroke="#166534" stroke-width="1.5" fill="#bbf7d0"/>
+  <path d="M 200 110 Q 230 95 250 115 Q 225 135 200 125" stroke="#166534" stroke-width="1.5" fill="#bbf7d0"/>
+  <path d="M 200 140 Q 170 125 150 145 Q 175 165 200 155" stroke="#166534" stroke-width="1.5" fill="#bbf7d0"/>
+  <!-- rubber bung -->
+  <rect x="180" y="170" width="40" height="20" fill="#4b5563" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="235" y="184" font-size="10" fill="#1f2937">Rubber bung (airtight)</text>
+  <!-- glass tube going right -->
+  <rect x="175" y="190" width="50" height="60" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <path d="M 175 250 L 175 280 L 500 280 L 500 230" stroke="#1e40af" stroke-width="1.5" fill="none"/>
+  <rect x="480" y="230" width="40" height="40" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- capillary tube with scale -->
+  <rect x="240" y="270" width="230" height="12" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1"/>
+  <!-- scale markings -->
+  <g stroke="#0c4a6e" stroke-width="0.8" font-size="8" fill="#0c4a6e">
+    <line x1="250" y1="282" x2="250" y2="292"/><text x="248" y="302">0</text>
+    <line x1="290" y1="282" x2="290" y2="292"/><text x="286" y="302">10</text>
+    <line x1="330" y1="282" x2="330" y2="292"/><text x="326" y="302">20</text>
+    <line x1="370" y1="282" x2="370" y2="292"/><text x="366" y="302">30</text>
+    <line x1="410" y1="282" x2="410" y2="292"/><text x="406" y="302">40</text>
+    <line x1="450" y1="282" x2="450" y2="292"/><text x="446" y="302">50 mm</text>
+  </g>
+  <!-- air bubble -->
+  <rect x="320" y="272" width="16" height="8" fill="#ffffff" stroke="#1f2937" stroke-width="1"/>
+  <text x="328" y="265" text-anchor="middle" font-size="10" fill="#1f2937">Air bubble</text>
+  <!-- water reservoir -->
+  <rect x="540" y="200" width="80" height="100" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="540" y="240" width="80" height="60" fill="#bfdbfe" stroke="#1f2937" stroke-width="0.5"/>
+  <text x="580" y="320" text-anchor="middle" font-size="10" fill="#1f2937">Water reservoir</text>
+  <text x="580" y="335" text-anchor="middle" font-size="10" fill="#1f2937">(with tap, to reset bubble)</text>
+  <!-- arrow showing bubble direction -->
+  <path d="M 340 260 L 280 260" stroke="#dc2626" stroke-width="1.5" marker-end="url(#s14-s9-arr3)"/>
+  <text x="310" y="254" text-anchor="middle" font-size="10" fill="#dc2626">Bubble moves this way as water is taken up</text>
+  <defs>
+    <marker id="s14-s9-arr3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <!-- labels -->
+  <line x1="200" y1="80" x2="60" y2="60" stroke="#374151" stroke-width="1"/>
+  <text x="55" y="60" text-anchor="end" font-size="11" fill="#1f2937">Leafy shoot</text>
+  <line x1="175" y1="220" x2="60" y2="220" stroke="#374151" stroke-width="1"/>
+  <text x="55" y="224" text-anchor="end" font-size="11" fill="#1f2937">Water-filled apparatus</text>
+</svg>
+
+<h3>Method (outline)</h3>
+<ol>
+    <li>Cut a leafy shoot underwater (prevents air entering the xylem) and attach it to the potometer.</li>
+    <li>Ensure the apparatus is airtight and bubble-free except for one controlled air bubble in the capillary tube.</li>
+    <li>Record the starting position of the bubble.</li>
+    <li>Time how long the bubble takes to travel a known distance (e.g. 30 mm).</li>
+    <li>Change one variable (e.g. use a hairdryer/fan for wind; lamp for light; kettle for humidity). Keep all others constant.</li>
+    <li>Reset the bubble using the reservoir tap; repeat for each condition; calculate means.</li>
+</ol>
+
+<div class="exam-tip">A potometer measures <em>water uptake</em>, not transpiration directly. It assumes almost all water taken up is lost by transpiration &mdash; a small amount is used in photosynthesis and to maintain turgor, but this is negligible in short experiments.</div>
+
+</div>
+</body>
+</html>

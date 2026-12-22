@@ -983,6 +983,11 @@
      "aqa",
      "4.7",
      "Give an example of a recycling process in an ecosystem."
+    ],
+    [
+     "new",
+     "ecology",
+     "Which piece of equipment is used to sample plants in a field?"
     ]
    ],
    "amber": [
@@ -1015,6 +1020,11 @@
      "aqa",
      "4.7",
      "The numbers of lynx and hares rise and fall in cycles. What normally happens after the number of hares rises?"
+    ],
+    [
+     "new",
+     "ecology",
+     "Why are quadrats placed at random when estimating a population?"
     ]
    ],
    "red": [
@@ -1032,6 +1042,11 @@
      "aqa",
      "4.7",
      "All the bees are removed from a meadow. Which effect is most likely over the next few years?"
+    ],
+    [
+     "new",
+     "ecology",
+     "Ten quadrats of 0.5 m² contain 35 daisies in total. The field is 600 m². What is the best estimate of the number of daisies in the field?"
     ]
    ]
   },

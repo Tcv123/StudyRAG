@@ -276,4 +276,10 @@ module.exports = {
     [6, 'Straight water waves cross from deep to shallow water at an angle. Explain what happens to the speed, wavelength, frequency and direction of the waves.', '• The waves slow down in shallow water.\n• The frequency stays the same, because the same number of waves arrive each second.\n• v = f × λ, so the wavelength gets shorter.\n• The end of each wavefront that reaches the shallow water first slows first.\n• The rest of the wavefront keeps going faster, so the wave turns.\n• It bends towards the normal. This is refraction.'],
   ],
 },
+
+  ecology: {
+    mg: [['Which piece of equipment is used to sample plants in a field?', 'A quadrat', 'A potometer', 'A respirometer', 'A microscope', 'A quadrat is a square frame. You count the plants inside it.']],
+    ma: [['Why are quadrats placed at random when estimating a population?', 'To avoid bias, so the sample represents the whole area', 'To make the counting faster', 'So that every plant is counted', 'So that only the largest plants are counted', 'Choosing where to put quadrats could favour some places. Random coordinates avoid this.']],
+    mr: [['Ten quadrats of 0.5 m² contain 35 daisies in total. The field is 600 m². What is the best estimate of the number of daisies in the field?', '4200', '2100', '21 000', '1050', 'The mean is 35 ÷ 10 = 3.5 per quadrat, which is 7 per m². 7 × 600 = 4200.']],
+  },
 };

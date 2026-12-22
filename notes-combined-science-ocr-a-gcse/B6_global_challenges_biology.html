@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR A GCSE Combined Science — B6 Global Challenges (Biology)</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>B6 Global Challenges (Biology)</h1>
+<p class="spec-ref">OCR GCSE (9-1) Gateway Combined Science A (J250) &mdash; Papers 2 (Foundation) and 8 (Higher)</p>
+
+<h2>B6.1 Sampling Techniques</h2>
+<p>Biologists can't count every organism in a field. Instead, they sample a small representative area and scale up. The method depends on whether the organism moves.</p>
+
+<h3>Quadrats</h3>
+<p>A <strong>quadrat</strong> is a square frame (typically 0.5 m or 1 m on each side) placed on the ground. Inside it, count the number of individuals of a species (or estimate % cover for plants). Used for plants, slow-moving or sessile animals (e.g. barnacles, limpets).</p>
+
+<!-- Quadrat SVG -->
+<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">Quadrat sampling</text>
+  <!-- Ground -->
+  <rect x="30" y="40" width="540" height="160" fill="#f0fdf4" stroke="#166534"/>
+  <!-- Grass pattern -->
+  <g fill="#16a34a" opacity="0.6">
+    <circle cx="80" cy="80" r="5"/>
+    <circle cx="120" cy="120" r="5"/>
+    <circle cx="200" cy="100" r="5"/>
+    <circle cx="260" cy="160" r="5"/>
+    <circle cx="320" cy="70" r="5"/>
+    <circle cx="380" cy="130" r="5"/>
+    <circle cx="440" cy="90" r="5"/>
+    <circle cx="500" cy="170" r="5"/>
+    <circle cx="150" cy="180" r="5"/>
+    <circle cx="240" cy="60" r="5"/>
+  </g>
+  <!-- Quadrat frame -->
+  <rect x="180" y="70" width="160" height="100" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="180" y1="103" x2="340" y2="103" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="180" y1="136" x2="340" y2="136" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="233" y1="70" x2="233" y2="170" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="286" y1="70" x2="286" y2="170" stroke="#b91c1c" stroke-width="1"/>
+  <text x="260" y="200" text-anchor="middle" font-size="11" fill="#b91c1c">0.5 m &times; 0.5 m quadrat (area 0.25 m&#178;)</text>
+</svg>
+
+<h3>Random vs systematic sampling</h3>
+<ul>
+    <li><strong>Random sampling</strong> — used when a habitat is fairly uniform. Lay two tape measures at right angles to make a grid; use a random-number generator to pick coordinates; place a quadrat there.</li>
+    <li><strong>Systematic sampling</strong> (transect) — used when conditions change across the habitat. See section B9.6.</li>
+</ul>
+
+<h3>Techniques for mobile animals</h3>
+<table>
+    <tr><th>Technique</th><th>What it catches</th><th>How it works</th></tr>
+    <tr><td>Pooter</td><td>Small ground insects</td><td>Suck through a tube; a filter stops insects reaching your mouth</td></tr>
+    <tr><td>Sweep net</td><td>Flying insects and insects in long grass</td><td>Sweep through vegetation in a figure-of-8</td></tr>
+    <tr><td>Pitfall trap</td><td>Ground-dwelling beetles, spiders</td><td>Buried container with a cover to stop rain; animals fall in and cannot climb out</td></tr>
+    <tr><td>Tree beating</td><td>Insects in tree canopy</td><td>Hold a sheet beneath a branch, strike with a stick, collect what falls</td></tr>
+    <tr><td>Kick sampling</td><td>Freshwater invertebrates in rivers</td><td>Disturb the river bed with feet while holding a net downstream</td></tr>
+</table>
+
+<h3>Calculating population size</h3>
+<div class="definition">
+    Estimated population = mean number per m&#178; &times; total area of habitat
+</div>
+<p><strong>Worked example:</strong> A student places 10 quadrats of 0.25 m&#178; randomly in a field of 200 m&#178;. Daisy counts per quadrat: 4, 5, 3, 4, 6, 5, 5, 4, 7, 7. Estimate the total number of daisies.</p>
+<pre>Mean per quadrat = (4+5+3+4+6+5+5+4+7+7) &divide; 10 = 50 &divide; 10 = 5
+Mean per m&#178;     = 5 &divide; 0.25 = 20 daisies per m&#178;
+Total            = 20 &times; 200 = 4000 daisies</pre>
+
+<h2>B6.2 Distribution Along a Transect</h2>
+<p>When a habitat changes gradually &mdash; for example from under a tree canopy to open field &mdash; you need to see how distribution changes along the gradient. Lay a <strong>tape measure (transect)</strong> across the gradient and sample at regular intervals.</p>
+
+<ul>
+    <li><strong>Line transect</strong> &mdash; record every species that touches the line at each interval.</li>
+    <li><strong>Belt transect</strong> &mdash; place a quadrat at each interval and record % cover or counts.</li>
+</ul>
+
+<p>Example investigation: light intensity vs grass cover along a transect from under a tree out into open field. You would expect grass cover to rise as light intensity rises. Use a <strong>light meter</strong> at each point to measure light intensity (lux) and a quadrat to estimate % grass cover.</p>
+
+<!-- Transect SVG -->
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">Belt transect from tree canopy into open field</text>
+  <!-- Tree -->
+  <ellipse cx="100" cy="90" rx="60" ry="45" fill="#16a34a" opacity="0.7"/>
+  <rect x="90" y="120" width="20" height="40" fill="#78350f"/>
+  <!-- Ground -->
+  <rect x="0" y="160" width="700" height="60" fill="#f0fdf4"/>
+  <!-- Transect line -->
+  <line x1="100" y1="180" x2="660" y2="180" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 4"/>
+  <!-- Quadrats along transect -->
+  <rect x="95" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="195" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="295" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="395" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="495" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="595" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- Interval ticks -->
+  <text x="105" y="210" text-anchor="middle" font-size="10" fill="#374151">0 m</text>
+  <text x="205" y="210" text-anchor="middle" font-size="10" fill="#374151">1 m</text>
+  <text x="305" y="210" text-anchor="middle" font-size="10" fill="#374151">2 m</text>
+  <text x="405" y="210" text-anchor="middle" font-size="10" fill="#374151">3 m</text>
+  <text x="505" y="210" text-anchor="middle" font-size="10" fill="#374151">4 m</text>
+  <text x="605" y="210" text-anchor="middle" font-size="10" fill="#374151">5 m</text>
+  <text x="400" y="245" text-anchor="middle" font-size="11" fill="#374151">Quadrat placed every metre along the tape; % grass cover and light intensity recorded</text>
+</svg>
+
+<h2>B6.3 Practical: Quadrats and Belt Transects</h2>
+<h3>Aim</h3>
+<p>To estimate the population size of a plant species in a habitat using random quadrats, <strong>and</strong> to investigate how the distribution of organisms changes along an environmental gradient (e.g. light intensity under a tree) using a belt transect.</p>
+
+<h3>Equipment / apparatus</h3>
+<ul>
+    <li>0.5 m &times; 0.5 m (0.25 m&sup2;) wire quadrat frame, or 1 m &times; 1 m</li>
+    <li>Two 20 m measuring tapes (to set up grid coordinates)</li>
+    <li>Random number generator (calculator / phone)</li>
+    <li>Identification keys for plants</li>
+    <li>Light meter (lux), soil thermometer, moisture meter (for environmental factors)</li>
+</ul>
+
+<h3>Method (random sampling — estimating population)</h3>
+<ol>
+    <li>Lay two tapes at right angles to form x- and y-axes of a grid on the field (e.g. 20 m &times; 20 m).</li>
+    <li>Use random numbers to generate coordinate pairs (e.g. 7, 14).</li>
+    <li>Place a 0.25 m&sup2; quadrat at each coordinate.</li>
+    <li>Count the number of individuals of the target species (e.g. daisies) in each quadrat.</li>
+    <li>Repeat for at least 10 quadrats (more is better).</li>
+    <li>Calculate the mean number per quadrat.</li>
+    <li>Estimate the total population: <code>mean per quadrat &times; (total area &divide; quadrat area)</code>.<br>
+        e.g. mean = 5 daisies / 0.25 m&sup2;; field = 400 m&sup2;. Estimated total = 5 &times; (400 &divide; 0.25) = 8000 daisies.</li>
+</ol>
+
+<h3>Method (belt transect — distribution)</h3>
+<ol>
+    <li>Run a tape measure in a straight line along the environmental gradient (e.g. from under a tree into open grass).</li>
+    <li>Place a quadrat every 1 m (or at set intervals).</li>
+    <li>At each quadrat, estimate <strong>percentage cover</strong> of each species and measure light intensity (lux).</li>
+    <li>Plot percentage cover and light intensity against distance.</li>
+</ol>
+
+<h3>Variables</h3>
+<ul>
+    <li><strong>Random sampling IV:</strong> position of quadrat (random). <strong>DV:</strong> number of individuals.</li>
+    <li><strong>Transect IV:</strong> distance along gradient. <strong>DV:</strong> % cover or number of species.</li>
+    <li><strong>Control variables:</strong> same observer, same quadrat size, same time of day, same identification key.</li>
+</ul>
+
+<h3>Results / expected observations</h3>
+<ul>
+    <li>Under a tree: low light, fewer species, shade-tolerant species (moss, ivy) dominate.</li>
+    <li>In the open: higher light, more grass and daisies.</li>
+    <li>Graph of % cover vs distance shows species replacing each other along the gradient.</li>
+</ul>
+
+<h3>Safety / risk assessment</h3>
+<ul>
+    <li>Work in pairs, stay in sight of the teacher.</li>
+    <li>Check ground for glass, hazards, nettles.</li>
+    <li>Wash hands after contact with soil.</li>
+    <li>Sun safety: hats, sunscreen, water.</li>
+</ul>
+
+<h3>Improvements / sources of error</h3>
+<ul>
+    <li>Too few quadrats &rarr; larger sample gives a more reliable mean.</li>
+    <li>Identification errors &rarr; use a key, or photograph unknown species.</li>
+    <li>% cover estimates are subjective &rarr; have two observers and take the mean.</li>
+    <li>"Random" sampling not truly random &rarr; use a random-number generator, not guessing.</li>
+    </ul>
+
+<!-- ============================================================ -->
+
+<h2>B6.4 Capture-Recapture (Lincoln Index)</h2>
+<p>For mobile animals you cannot count directly, use the <strong>Lincoln index</strong>:</p>
+<div class="definition">
+    Estimated population size = (n&#8321; &times; n&#8322;) &divide; n&#8323;<br>
+    where n&#8321; = number caught and marked first time; n&#8322; = number caught second time; n&#8323; = number in the second catch that were already marked.
+</div>
+
+<p><strong>Worked example:</strong> A biologist catches 60 woodlice and marks them with a tiny dot of non-toxic paint, then releases them. A week later she catches 80 woodlice; 15 are marked.</p>
+<pre>N = (60 &times; 80) &divide; 15 = 4800 &divide; 15 = 320 woodlice</pre>
+
+<div class="exam-tip">Assumptions for the Lincoln index: (1) the mark does not harm the animal or make it easier to catch/see, (2) marked animals mix fully back into the population, (3) no births, deaths or migration between the two catches.</div>
+
+<h2>B6.5 Human Impacts on Biodiversity</h2>
+<p><strong>Biodiversity</strong> is the variety of different species in an ecosystem. High biodiversity makes ecosystems stable: if one species fails, others can fill its niche. Humans reduce biodiversity in many ways:</p>
+
+<table>
+    <tr><th>Human activity</th><th>Effect on biodiversity</th></tr>
+    <tr><td><strong>Habitat destruction</strong> &mdash; deforestation for farmland, palm oil, urbanisation</td><td>Loss of habitat &rarr; species with nowhere to live &rarr; local extinction</td></tr>
+    <tr><td><strong>Pollution</strong> &mdash; air (CO&#8322;, NO&#8339;, SO&#8322;), water (fertiliser, sewage, oil), land (pesticides, plastics)</td><td>Kills sensitive species; causes eutrophication; bioaccumulation of toxins up food chains</td></tr>
+    <tr><td><strong>Overfishing / over-hunting</strong></td><td>Stocks fall below replacement rate &rarr; commercial species collapse (e.g. Atlantic cod)</td></tr>
+    <tr><td><strong>Non-native species</strong> &mdash; introduced accidentally or deliberately</td><td>Out-compete natives (grey squirrel vs red squirrel); may carry new diseases</td></tr>
+    <tr><td><strong>Climate change</strong> &mdash; driven by greenhouse gas emissions</td><td>Species ranges shift; those unable to move or adapt die out (e.g. polar bears)</td></tr>
+</table>
+
+<h2>B6.6 Eutrophication</h2>
+<p>When fertilisers (nitrates, phosphates) wash off fields into rivers and lakes, a chain reaction damages the freshwater ecosystem.</p>
+
+<!-- Eutrophication flowchart SVG -->
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Eutrophication pathway</text>
+  <defs>
+    <marker id="s3-s8-arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a8a"/></marker>
+  </defs>
+  <!-- Boxes -->
+  <g font-size="12" fill="#1e3a8a">
+    <rect x="40" y="50" width="210" height="60" rx="6" fill="#dbeafe" stroke="#1e3a8a"/>
+    <text x="145" y="75" text-anchor="middle">Fertiliser applied to fields</text>
+    <text x="145" y="95" text-anchor="middle">(nitrate / phosphate)</text>
+    <rect x="40" y="170" width="210" height="60" rx="6" fill="#dbeafe" stroke="#1e3a8a"/>
+    <text x="145" y="195" text-anchor="middle">Rainwater washes fertiliser</text>
+    <text x="145" y="215" text-anchor="middle">into river / lake (runoff)</text>
+    <rect x="40" y="290" width="210" height="60" rx="6" fill="#d9f99d" stroke="#3f6212"/>
+    <text x="145" y="315" text-anchor="middle" fill="#365314">Algae grow rapidly</text>
+    <text x="145" y="335" text-anchor="middle" fill="#365314">(algal bloom)</text>
+
+    <rect x="470" y="50" width="210" height="60" rx="6" fill="#fef9c3" stroke="#a16207"/>
+    <text x="575" y="75" text-anchor="middle" fill="#713f12">Algae block sunlight</text>
+    <text x="575" y="95" text-anchor="middle" fill="#713f12">so aquatic plants die</text>
+    <rect x="470" y="170" width="210" height="60" rx="6" fill="#fee2e2" stroke="#991b1b"/>
+    <text x="575" y="195" text-anchor="middle" fill="#7f1d1d">Decomposers feed on dead plants,</text>
+    <text x="575" y="215" text-anchor="middle" fill="#7f1d1d">respire aerobically, use up O&#8322;</text>
+    <rect x="470" y="290" width="210" height="60" rx="6" fill="#111827" stroke="#000"/>
+    <text x="575" y="315" text-anchor="middle" fill="#fff">Fish and aerobic</text>
+    <text x="575" y="335" text-anchor="middle" fill="#fff">invertebrates die (suffocate)</text>
+  </g>
+  <!-- Arrows -->
+  <line x1="145" y1="110" x2="145" y2="170" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s3-s8-arrE)"/>
+  <line x1="145" y1="230" x2="145" y2="290" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s3-s8-arrE)"/>
+  <path d="M 250 320 Q 360 320 470 80" fill="none" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s3-s8-arrE)"/>
+  <line x1="575" y1="110" x2="575" y2="170" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s3-s8-arrE)"/>
+  <line x1="575" y1="230" x2="575" y2="290" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s3-s8-arrE)"/>
+</svg>
+
+<div class="exam-tip">Students often write "algae use up all the oxygen" &mdash; wrong. It is the <strong>decomposers (bacteria)</strong> breaking down the dead plant/algal material that use up the O&#8322; by aerobic respiration.</div>
+
+<h2>B6.7 Conservation</h2>
+<p>Conservation is the active protection and management of ecosystems and species. Methods include:</p>
+
+<ul>
+    <li><strong>Protected habitats</strong> &mdash; national parks, nature reserves, Sites of Special Scientific Interest (SSSIs) and marine protected areas where damaging activities are restricted.</li>
+    <li><strong>Captive breeding</strong> &mdash; zoos breed endangered species (e.g. Arabian oryx, Californian condor) for later reintroduction.</li>
+    <li><strong>Seed banks</strong> &mdash; cold-storing seeds from thousands of plant species (e.g. the Millennium Seed Bank at Kew) as insurance against extinction.</li>
+    <li><strong>Reintroduction programmes</strong> &mdash; releasing species back into areas where they were lost (e.g. red kites and beavers in the UK).</li>
+    <li><strong>Reforestation</strong> &mdash; planting native trees on cleared land, both to restore habitat and lock up CO&#8322;.</li>
+    <li><strong>Sustainable fishing quotas</strong> &mdash; limiting catch size, setting minimum mesh sizes so young fish can escape, closing nursery grounds.</li>
+    <li><strong>Legislation</strong> &mdash; international treaties like CITES banning trade in endangered species and their products.</li>
+</ul>
+
+<h3>Evaluating captive breeding</h3>
+<p><strong>Advantages:</strong> keeps genetic stock alive even if wild population collapses; can be reintroduced; raises public awareness.<br>
+<strong>Disadvantages:</strong> small gene pool leads to inbreeding; captive-born animals may lack wild survival skills; expensive; reintroduction success rate is variable.</p>
+
+<h2>B6.8 Why Biodiversity Matters</h2>
+<p>Maintaining biodiversity is not just an ethical preference &mdash; it keeps ecosystems (and humans) functioning.</p>
+
+<ul>
+    <li><strong>Ecosystem stability</strong> &mdash; diverse communities are more resilient to disease, pests, and climatic variation.</li>
+    <li><strong>Ecosystem services</strong> &mdash; pollination by insects, water purification by wetlands, flood defence by mangroves, nutrient recycling by decomposers.</li>
+    <li><strong>Medicinal discovery</strong> &mdash; many drugs come from plants or microbes (aspirin from willow bark, penicillin from <em>Penicillium</em>, quinine from cinchona tree). Losing species is losing potential medicines.</li>
+    <li><strong>Food security</strong> &mdash; wild relatives of crops carry genes (for disease resistance, drought tolerance) that future plant breeding depends on.</li>
+    <li><strong>Cultural and aesthetic value</strong> &mdash; wild places support tourism, recreation and wellbeing.</li>
+    <li><strong>Moral responsibility</strong> &mdash; many people believe we have a duty to other species.</li>
+</ul>
+
+<div class="exam-tip">For long-answer questions ("Explain why biodiversity should be maintained"), give <strong>at least three distinct reasons</strong> and support each with a concrete example &mdash; this is how top-band answers earn full marks.</div>
+
+<h2>B6.9 Selective Breeding (Artificial Selection)</h2>
+<div class="definition">
+    <strong>Selective breeding</strong> is the deliberate choice by humans of which organisms to breed together, so that offspring inherit desired characteristics. Over many generations, the population changes in a useful direction.
+</div>
+
+<p>Humans have been doing this for at least 10,000 years, since we domesticated wolves into dogs and selectively bred wild grasses into wheat, barley and maize. The principle is identical to natural selection &mdash; except the "selection pressure" is the human farmer, not the environment.</p>
+
+<h3>The Process</h3>
+<ol>
+    <li>Choose parents that best show the desired characteristic (e.g. highest milk yield, most disease-resistant crop).</li>
+    <li>Breed them together.</li>
+    <li>From their offspring, select those that most strongly show the desired trait.</li>
+    <li>Breed the selected offspring together.</li>
+    <li>Repeat over many generations &mdash; the trait becomes stronger and more uniform in the population.</li>
+</ol>
+
+<table>
+    <tr><th>Example</th><th>Desired trait selected for</th></tr>
+    <tr><td>Dairy cows (Holsteins)</td><td>High milk yield &mdash; modern dairy cows produce ~30 L milk per day, 10× more than 100 years ago</td></tr>
+    <tr><td>Wheat</td><td>Short stems (don't fall over), high yield, disease resistance (e.g. resistance to rust fungi)</td></tr>
+    <tr><td>Domestic dogs</td><td>Docile temperament, specific appearances, working abilities (herding, hunting, retrieving)</td></tr>
+    <tr><td>Racehorses</td><td>Speed, stamina, muscle development</td></tr>
+    <tr><td>Chickens</td><td>Fast growth (broilers), high egg laying (layers)</td></tr>
+    <tr><td>Tomatoes</td><td>Larger fruit, uniform ripening, longer shelf life</td></tr>
+</table>
+
+<h3>Problems with Selective Breeding</h3>
+<p>The advantage of selective breeding &mdash; concentrating useful alleles &mdash; is also its main problem: it <strong>reduces the gene pool</strong> (the range of alleles in the population).</p>
+
+<ul>
+    <li><strong>Reduced genetic variation</strong> makes the species vulnerable. If a new disease appears, there are few resistant individuals. An entire crop or herd can be wiped out.</li>
+    <li><strong>Inbreeding depression.</strong> Breeding close relatives together (common to keep a trait "pure") brings together harmful recessive alleles, leading to health problems.</li>
+    <li><strong>Pedigree dog health issues.</strong> Bulldogs bred for flat faces suffer breathing difficulties; German Shepherds bred for sloping backs develop hip dysplasia; Cavalier King Charles Spaniels have skulls too small for their brains (syringomyelia); Dalmatians commonly develop deafness and bladder stones.</li>
+    <li><strong>Animal welfare concerns</strong> &mdash; many "breed standards" prioritise appearance over the animal's quality of life.</li>
+    <li><strong>Loss of useful wild alleles</strong> that might help adapt to future environmental changes.</li>
+</ul>
+
+<h2>B6.10 Genetic Engineering</h2>
+<div class="definition">
+    <strong>Genetic engineering</strong> (also called genetic modification or GM) is the direct transfer of a specific gene from one organism into the DNA of another. The recipient organism &mdash; called <strong>transgenic</strong> &mdash; then expresses the new gene and produces the associated protein.
+</div>
+
+<h3>The Key Steps</h3>
+<ol>
+    <li><strong>Identify and isolate the gene</strong> of interest from the donor organism (e.g. the human gene coding for insulin).</li>
+    <li><strong>Cut out the gene</strong> using a <strong>restriction enzyme</strong>, which recognises a specific DNA base sequence and cuts at that point. It leaves "sticky ends" &mdash; short, unpaired DNA sequences that can bond to complementary sticky ends.</li>
+    <li><strong>Prepare a vector.</strong> A vector is a piece of DNA used to carry the new gene into the host cell. The most common vector is a <strong>plasmid</strong> &mdash; a small circular piece of bacterial DNA. The plasmid is cut open using the <em>same</em> restriction enzyme, so it has matching sticky ends.</li>
+    <li><strong>Insert the gene into the vector.</strong> The sticky ends of the gene and the plasmid pair up; an enzyme called <strong>DNA ligase</strong> joins the sugar-phosphate backbones, sealing the gene into the plasmid. This is now <strong>recombinant DNA</strong>.</li>
+    <li><strong>Insert the vector into the host</strong> (e.g. a bacterium). The bacterium takes up the plasmid through its cell wall.</li>
+    <li><strong>Select and grow</strong> the modified bacteria, which now produce the new protein (e.g. insulin).</li>
+</ol>
+
+<!-- Genetic engineering SVG -->
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Genetic Engineering: Inserting a Gene into a Plasmid</text>
+  <g font-size="11" fill="#1a1a2e">
+    <!-- Step 1 -->
+    <text x="100" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">1. Cut gene from donor DNA</text>
+    <line x1="30" y1="80" x2="170" y2="80" stroke="#2563eb" stroke-width="3"/>
+    <line x1="30" y1="95" x2="170" y2="95" stroke="#2563eb" stroke-width="3"/>
+    <rect x="75" y="72" width="50" height="30" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <text x="100" y="92" text-anchor="middle" font-size="10" font-weight="bold" fill="#92400e">GENE</text>
+    <text x="55" y="120" font-size="10" fill="#b91c1c">&#9986; restriction enzyme cuts here</text>
+    <!-- Step 2 -->
+    <text x="360" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">2. Cut open plasmid (vector)</text>
+    <circle cx="360" cy="100" r="40" fill="none" stroke="#7c3aed" stroke-width="3"/>
+    <path d="M 355 62 L 365 62 M 360 60 L 360 75" stroke="#b91c1c" stroke-width="2"/>
+    <text x="360" y="145" text-anchor="middle" font-size="10" fill="#7c3aed">Plasmid (circular DNA)</text>
+    <text x="360" y="158" text-anchor="middle" font-size="10" fill="#b91c1c">Cut with SAME enzyme &rarr; matching sticky ends</text>
+    <!-- Step 3 -->
+    <text x="610" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">3. Ligase joins gene into plasmid</text>
+    <circle cx="610" cy="110" r="45" fill="none" stroke="#7c3aed" stroke-width="3"/>
+    <rect x="585" y="67" width="50" height="14" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <text x="610" y="78" text-anchor="middle" font-size="9" font-weight="bold" fill="#92400e">GENE</text>
+    <text x="610" y="170" text-anchor="middle" font-size="10" fill="#166534">Recombinant plasmid</text>
+    <!-- Arrow -->
+    <path d="M 170 90 L 300 90" stroke="#374151" stroke-width="2" marker-end="url(#s4-s6-arr3)"/>
+    <path d="M 420 100 L 550 100" stroke="#374151" stroke-width="2" marker-end="url(#s4-s6-arr3)"/>
+    <!-- Step 4 -->
+    <text x="360" y="230" text-anchor="middle" font-weight="bold" fill="#14532d">4. Insert plasmid into bacterium</text>
+    <ellipse cx="260" cy="290" rx="50" ry="35" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="260" y="295" text-anchor="middle" font-size="11" fill="#14532d">Bacterium</text>
+    <circle cx="240" cy="300" r="8" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+    <!-- Step 5 -->
+    <text x="500" y="260" font-weight="bold" fill="#14532d">5. Bacteria reproduce rapidly</text>
+    <ellipse cx="490" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="540" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="590" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="640" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="565" y="335" text-anchor="middle" font-size="10" fill="#166534">Each produces the new protein</text>
+    <!-- Arrow -->
+    <path d="M 320 290 L 465 290" stroke="#374151" stroke-width="2" marker-end="url(#s4-s6-arr3)"/>
+  </g>
+  <defs>
+    <marker id="s4-s6-arr3" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151"/>
+    </marker>
+  </defs>
+</svg>
+
+<h3>Why Use the Same Restriction Enzyme?</h3>
+<p>Restriction enzymes cut DNA at <em>specific base sequences</em>. Each enzyme leaves a characteristic "sticky end" &mdash; a short single-stranded overhang of bases. For the gene to fit into the plasmid, the sticky ends must be complementary. Using the same enzyme on both ensures this. Ligase then forms the covalent bonds to seal the join permanently.</p>
+
+<h2>B6.11 Benefits and Concerns of Genetic Modification</h2>
+<h3>Benefits</h3>
+<ul>
+    <li><strong>Higher yields</strong> feed more people. GM crops can be pest- or drought-resistant.</li>
+    <li><strong>Improved nutrition.</strong> Golden rice supplies vitamin A, reducing childhood blindness.</li>
+    <li><strong>Reduced pesticide use.</strong> Bt crops produce their own insecticide &mdash; less spraying, lower cost, less chemical pollution.</li>
+    <li><strong>Medical benefits.</strong> Pure insulin, clotting factors, growth hormone and vaccines from GM bacteria.</li>
+    <li><strong>Longer shelf life</strong> &mdash; less food waste.</li>
+    <li><strong>Ability to grow in poor conditions</strong> &mdash; salt-tolerant, drought-tolerant varieties could farm previously unusable land.</li>
+</ul>
+
+<h3>Concerns</h3>
+<ul>
+    <li><strong>Gene transfer to wild species.</strong> Pollen from herbicide-resistant crops could cross-pollinate with wild relatives, producing "superweeds".</li>
+    <li><strong>Harm to non-target species.</strong> Bt toxin might affect beneficial insects (e.g. monarch butterflies feeding on milkweed near Bt maize fields).</li>
+    <li><strong>Reduced biodiversity.</strong> Farms growing one GM variety leave no room for wild plants or the insects that feed on them.</li>
+    <li><strong>Allergens.</strong> A gene transferred from a nut to another crop could carry the allergen into a food people thought was safe.</li>
+    <li><strong>Long-term human health effects</strong> are still debated; most evidence suggests approved GM foods are safe.</li>
+    <li><strong>Ethics.</strong> Concerns about "playing God", animal welfare (GM animals), and large corporations controlling the global seed supply.</li>
+    <li><strong>Farmer dependency.</strong> Seeds from GM crops are often patented; farmers must buy new seeds each year rather than saving their own.</li>
+</ul>
+
+<div class="exam-tip">Exam questions often ask you to "evaluate" GM. A top-mark answer must include specific benefits, specific concerns, and a reasoned conclusion &mdash; not just opinion. Example conclusion: "GM crops can significantly improve yield and nutrition, and their benefits outweigh the risks <em>provided</em> they are carefully tested and regulated."</div>
+
+<h2>B6.12 What is Health?</h2>
+<div class="definition">
+    The <strong>World Health Organisation (WHO)</strong> defines health as <em>"a state of complete physical, mental and social wellbeing and not merely the absence of disease or infirmity."</em>
+</div>
+
+<p>Health is more than simply being free of illness. It has three components, all of which must be reasonably good for a person to be truly healthy:</p>
+
+<ul>
+    <li><strong>Physical wellbeing</strong> &mdash; bodies functioning normally; absence of injury or disease.</li>
+    <li><strong>Mental wellbeing</strong> &mdash; ability to think clearly, cope with stress, handle emotions.</li>
+    <li><strong>Social wellbeing</strong> &mdash; positive relationships, sense of belonging, ability to interact with others.</li>
+</ul>
+
+<h3>Disease</h3>
+<div class="definition">
+    A <strong>disease</strong> is a condition that impairs the normal functioning of the body. Diseases are split into two broad categories:
+</div>
+
+<table>
+    <tr><th>Category</th><th>Cause</th><th>Spread?</th><th>Examples</th></tr>
+    <tr><td><strong>Communicable</strong> (infectious)</td><td>Caused by a <strong>pathogen</strong> &mdash; a microorganism that invades the body (bacteria, viruses, fungi, protists).</td><td>Yes &mdash; passes from one organism to another (direct contact, water, air, vectors, body fluids).</td><td>Cholera, TB, malaria, HIV, flu, measles, chalara ash dieback.</td></tr>
+    <tr><td><strong>Non-communicable</strong></td><td>Caused by genetics, lifestyle, age or environment; not caused by a pathogen.</td><td>No &mdash; cannot be passed between individuals.</td><td>Cardiovascular disease, most cancers, type 2 diabetes, asthma, obesity-related conditions.</td></tr>
+</table>
+
+<h3>One disease increasing the risk of another</h3>
+<p>Diseases do not occur in isolation. One illness can make a person more likely to suffer from another:</p>
+
+<ul>
+    <li>A <strong>compromised immune system</strong> (e.g. HIV infection, which destroys lymphocytes) leaves the body vulnerable to infections that a healthy immune system would clear easily &mdash; TB, pneumonia, certain cancers.</li>
+    <li>Some <strong>viruses trigger cancers</strong>: HPV (cervical cancer), hepatitis B/C (liver cancer), Epstein&ndash;Barr virus (certain lymphomas).</li>
+    <li>Long-term <strong>immune responses to pathogens</strong> can trigger allergies or autoimmune problems.</li>
+    <li>Severe physical illness affects <strong>mental health</strong> (depression/anxiety), which in turn can worsen recovery and impair immune function.</li>
+</ul>
+
+<div class="exam-tip">A common 2-mark question asks you to give the WHO definition of health and to give one example of how one disease can increase the risk of another. Use a named pathogen (e.g. <em>HIV weakens the immune system so a person is more likely to catch TB</em>).</div>
+
+<h2>B6.13 Pathogens</h2>
+<div class="definition">
+    A <strong>pathogen</strong> is a microorganism that causes a communicable disease. Pathogens fall into four groups: <strong>bacteria, viruses, fungi and protists</strong>.
+</div>
+
+<table>
+    <tr><th>Pathogen type</th><th>Cell?</th><th>Size</th><th>How it causes disease</th><th>Example disease</th></tr>
+    <tr><td><strong>Bacteria</strong></td><td>Prokaryotic cell</td><td>~1&ndash;5 µm</td><td>Reproduce rapidly in the body; many release <strong>toxins</strong> that damage cells and tissues.</td><td>Cholera, TB, stomach ulcers (<em>H. pylori</em>)</td></tr>
+    <tr><td><strong>Viruses</strong></td><td>Not a cell &mdash; just genetic material in a protein coat</td><td>~20&ndash;300 nm (tiny)</td><td>Invade host cells, hijack their machinery to make new viruses; host cell bursts and dies.</td><td>HIV, influenza, measles</td></tr>
+    <tr><td><strong>Fungi</strong></td><td>Eukaryotic (often multicellular hyphae)</td><td>A few µm to visible</td><td>Grow through tissue (hyphae), releasing <strong>spores</strong> that spread and extracellular enzymes that digest tissue.</td><td>Chalara ash dieback, athlete's foot</td></tr>
+    <tr><td><strong>Protists</strong></td><td>Eukaryotic single-celled</td><td>~10&ndash;100 µm</td><td>Live inside host cells or body fluids, often transferred by a <strong>vector</strong> (e.g. mosquito). Damage tissues directly.</td><td>Malaria (<em>Plasmodium</em>)</td></tr>
+</table>
+
+<h2>B6.14 Communicable (Infectious) Diseases</h2>
+<div class="definition">
+    A <strong>pathogen</strong> is a microorganism that causes infectious disease. Pathogens may infect <strong>plants or animals</strong>. The four types are <strong>viruses, bacteria, protists and fungi</strong>.
+</div>
+
+<div class="definition">
+    A <strong>communicable disease</strong> is a disease that can be <strong>passed from one organism to another</strong>. A non-communicable disease, such as coronary heart disease, cannot be passed on.
+</div>
+
+<h3>How Pathogens Make Us Ill</h3>
+<p>Once inside the body, bacteria and viruses can reproduce rapidly. They cause illness in different ways:</p>
+
+<table>
+    <tr><th>Feature</th><th>Bacteria</th><th>Viruses</th></tr>
+    <tr><td><strong>Size</strong></td><td>Small cells, about 1 &mu;m long (much smaller than animal cells)</td><td>Much smaller than bacteria. They are not cells</td></tr>
+    <tr><td><strong>Where they reproduce</strong></td><td>In the body, often outside our cells</td><td>Only <strong>inside living cells</strong></td></tr>
+    <tr><td><strong>How they cause illness</strong></td><td>They may produce <strong>poisons (toxins)</strong> that damage tissues and make us feel ill</td><td>They reproduce inside cells, which <strong>damages the cells</strong></td></tr>
+    <tr><td><strong>Killed by antibiotics?</strong></td><td>Yes, unless they are resistant</td><td>No</td></tr>
+</table>
+
+<!-- Diagram 1: bacteria v virus -->
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Bacteria release toxins that damage cells. Viruses reproduce inside cells and burst them.">
+  <rect x="5" y="5" width="345" height="220" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <rect x="370" y="5" width="345" height="220" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="177" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Bacteria: release toxins</text>
+  <text x="542" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">Viruses: reproduce inside cells</text>
+  <rect x="30" y="70" width="62" height="26" rx="13" fill="#86efac" stroke="#166534" stroke-width="2"/>
+  <rect x="45" y="125" width="62" height="26" rx="13" fill="#86efac" stroke="#166534" stroke-width="2"/>
+  <g fill="#dc2626"><circle cx="118" cy="82" r="4"/><circle cx="138" cy="92" r="4"/><circle cx="158" cy="84" r="4"/><circle cx="128" cy="136" r="4"/><circle cx="150" cy="128" r="4"/><circle cx="172" cy="116" r="4"/></g>
+  <text x="140" y="172" text-anchor="middle" font-size="12" fill="#b91c1c">toxins</text>
+  <circle cx="260" cy="108" r="52" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-dasharray="10 5"/>
+  <circle cx="260" cy="108" r="16" fill="#f59e0b"/>
+  <text x="260" y="182" text-anchor="middle" font-size="12" fill="#92400e">damaged body cell</text>
+  <text x="177" y="211" text-anchor="middle" font-size="12" fill="#111">Toxins damage tissues and make us feel ill</text>
+  <circle cx="445" cy="108" r="46" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <circle cx="445" cy="108" r="13" fill="#f59e0b"/>
+  <g fill="#7c3aed"><circle cx="420" cy="85" r="5"/><circle cx="470" cy="90" r="5"/><circle cx="423" cy="132" r="5"/><circle cx="468" cy="130" r="5"/><circle cx="445" cy="78" r="5"/></g>
+  <text x="445" y="182" text-anchor="middle" font-size="12" fill="#5b21b6">virus copies inside cell</text>
+  <line x1="500" y1="108" x2="548" y2="108" stroke="#111" stroke-width="2"/><path d="M548 102 L560 108 L548 114 Z" fill="#111"/>
+  <path d="M585 80 A46 46 0 0 1 660 85" fill="none" stroke="#b45309" stroke-width="2"/><path d="M590 142 A46 46 0 0 0 658 135" fill="none" stroke="#b45309" stroke-width="2"/>
+  <g fill="#7c3aed"><circle cx="575" cy="108" r="5"/><circle cx="600" cy="98" r="5"/><circle cx="625" cy="112" r="5"/><circle cx="650" cy="106" r="5"/><circle cx="680" cy="98" r="5"/><circle cx="676" cy="122" r="5"/><circle cx="610" cy="126" r="5"/></g>
+  <text x="625" y="182" text-anchor="middle" font-size="12" fill="#92400e">cell bursts</text>
+  <text x="542" y="211" text-anchor="middle" font-size="12" fill="#111">New viruses go on to infect other cells</text>
+</svg>
+
+<h3>How Pathogens Spread, and How to Stop Them</h3>
+<table>
+    <tr><th>Route</th><th>How it happens</th><th>Example</th><th>How spread can be reduced</th></tr>
+    <tr><td><strong>Air</strong></td><td>Droplets from coughs and sneezes are breathed in</td><td>Measles</td><td>Vaccination; covering coughs and sneezes; keeping infected people apart from others</td></tr>
+    <tr><td><strong>Water or food</strong></td><td>Eating or drinking something that contains the pathogen</td><td>Salmonella</td><td>Clean water; washing hands; cooking food fully; preparing food hygienically</td></tr>
+    <tr><td><strong>Direct contact</strong></td><td>Touching an infected organism or surface, or sexual contact</td><td>Gonorrhoea, HIV, tobacco mosaic virus</td><td>Condoms; not sharing needles; removing infected plants</td></tr>
+    <tr><td><strong>Vector</strong></td><td>Another organism carries the pathogen</td><td>Malaria (mosquito)</td><td>Mosquito nets; stopping mosquitoes from breeding</td></tr>
+</table>
+
+<div class="exam-tip">If you are asked how to <em>reduce the spread</em> of a disease, your answer must match <strong>how that disease spreads</strong>. "Wash your hands" is a good answer for Salmonella but earns nothing for malaria.</div>
+
+<h2>B6.15 Viral Diseases</h2>
+<p>You need to know three viral diseases: measles, HIV and tobacco mosaic virus (TMV).</p>
+
+<h3>Measles</h3>
+<ul>
+    <li><strong>Symptoms:</strong> fever and a red skin rash.</li>
+    <li><strong>Spread:</strong> breathing in droplets from an infected person's coughs and sneezes.</li>
+    <li><strong>Why it is serious:</strong> it can be fatal if there are complications.</li>
+    <li><strong>Control:</strong> most young children are vaccinated against measles.</li>
+</ul>
+
+<h3>HIV and AIDS</h3>
+<ul>
+    <li><strong>First symptoms:</strong> a flu-like illness.</li>
+    <li><strong>What it does:</strong> the virus attacks the body's <strong>immune cells</strong>, unless it is controlled with <strong>antiretroviral drugs</strong>.</li>
+    <li><strong>Late stage:</strong> late-stage HIV infection, or <strong>AIDS</strong>, is when the immune system is so badly damaged that it can no longer deal with other infections or cancers.</li>
+    <li><strong>Spread:</strong> sexual contact, or exchange of body fluids such as blood (for example, when drug users share needles).</li>
+    <li><strong>Control:</strong> condoms, not sharing needles, and antiretroviral drugs.</li>
+</ul>
+
+<div class="exam-tip">HIV is the <strong>virus</strong>. AIDS is the <strong>late stage of the infection</strong>. Antiretroviral drugs control HIV, but they are not a cure and they are <strong>not antibiotics</strong>.</div>
+
+<h3>Tobacco Mosaic Virus (TMV)</h3>
+<ul>
+    <li><strong>What it infects:</strong> many species of plant, including tomatoes.</li>
+    <li><strong>Symptoms:</strong> a "mosaic" pattern of discolouration on the leaves.</li>
+    <li><strong>Effect:</strong> the discoloured areas <strong>photosynthesise less</strong>, so the plant makes less glucose and <strong>grows less</strong>.</li>
+</ul>
+
+<h2>B6.16 Bacterial Diseases</h2>
+<h3>Salmonella Food Poisoning</h3>
+<ul>
+    <li><strong>Cause:</strong> bacteria eaten in food, or on food prepared in unhygienic conditions.</li>
+    <li><strong>Symptoms:</strong> fever, abdominal cramps, vomiting and diarrhoea. These are caused by the bacteria and the <strong>toxins</strong> they release.</li>
+    <li><strong>Control:</strong> in the UK, <strong>poultry are vaccinated</strong> against Salmonella to control its spread. Cooking food fully and keeping raw meat away from other food also help.</li>
+</ul>
+
+<h3>Gonorrhoea</h3>
+<ul>
+    <li><strong>Cause:</strong> a bacterium passed on by <strong>sexual contact</strong>. It is a sexually transmitted disease (STD).</li>
+    <li><strong>Symptoms:</strong> a thick yellow or green discharge from the vagina or penis, and pain when urinating.</li>
+    <li><strong>Treatment:</strong> it was easily treated with the antibiotic <strong>penicillin</strong> until many <strong>resistant strains</strong> appeared. Other antibiotics are now used.</li>
+    <li><strong>Control:</strong> treatment with antibiotics, or a barrier method of contraception such as a <strong>condom</strong>.</li>
+</ul>
+
+<h2>B6.17 Fungal Diseases</h2>
+<h3>Rose Black Spot</h3>
+<ul>
+    <li><strong>Symptoms:</strong> purple or black spots on the leaves. The leaves often turn <strong>yellow and drop early</strong>.</li>
+    <li><strong>Effect:</strong> with fewer healthy leaves, the plant <strong>photosynthesises less</strong>, so its growth is affected.</li>
+    <li><strong>Spread:</strong> in the environment by <strong>water or wind</strong>.</li>
+    <li><strong>Treatment:</strong> <strong>fungicides</strong>, and removing and destroying the affected leaves.</li>
+</ul>
+
+<h2>B6.18 Protist Diseases</h2>
+<h3>Malaria</h3>
+<div class="definition">
+    A <strong>vector</strong> is an organism that carries a pathogen from one host to another without the pathogen making it ill. The <strong>mosquito</strong> is the vector for malaria. The <strong>pathogen</strong> is a protist.
+</div>
+
+<!-- Diagram 2: malaria cycle -->
+<svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Malaria cycle: a mosquito bites an infected person, picks up the protist, then bites and infects a healthy person.">
+  <g font-size="12" text-anchor="middle">
+  <rect x="10" y="45" width="150" height="70" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="85" y="76" fill="#991b1b" font-weight="700">Infected person</text><text x="85" y="94" fill="#991b1b">protist in blood</text>
+  <rect x="285" y="45" width="150" height="70" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="360" y="76" fill="#92400e" font-weight="700">Mosquito (vector)</text><text x="360" y="94" fill="#92400e">carries the protist</text>
+  <rect x="560" y="45" width="150" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="635" y="76" fill="#166534" font-weight="700">Healthy person</text><text x="635" y="94" fill="#166534">becomes infected</text>
+  <line x1="162" y1="80" x2="270" y2="80" stroke="#111" stroke-width="2"/><path d="M270 74 L283 80 L270 86 Z" fill="#111"/><text x="222" y="70" fill="#111">feeds on blood</text>
+  <line x1="437" y1="80" x2="545" y2="80" stroke="#111" stroke-width="2"/><path d="M545 74 L558 80 L545 86 Z" fill="#111"/><text x="497" y="70" fill="#111">bites again</text>
+  <line x1="360" y1="117" x2="360" y2="142" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3"/><text x="360" y="160" fill="#1e40af">Control 1: stop mosquitoes breeding</text><text x="360" y="177" fill="#1e40af">(for example, drain still water)</text>
+  <line x1="600" y1="117" x2="600" y2="142" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3"/><text x="610" y="160" fill="#1e40af">Control 2: mosquito nets</text><text x="610" y="177" fill="#1e40af">stop people being bitten</text>
+  </g>
+</svg>
+
+<ul>
+    <li><strong>Symptoms:</strong> repeated (recurrent) episodes of <strong>fever</strong>. It can be fatal.</li>
+    <li><strong>Life cycle:</strong> the malaria protist has a life cycle that includes the mosquito.</li>
+    <li><strong>Control:</strong> prevent the mosquitoes from <strong>breeding</strong>, and use <strong>mosquito nets</strong> to avoid being bitten.</li>
+</ul>
+
+<div class="exam-tip">Never write that mosquitoes <em>cause</em> malaria. The <strong>protist</strong> causes it, and the mosquito <strong>carries</strong> it. Mixing these up is a common way to lose a mark.</div>
+
+<h3>All the Named Diseases in One Table</h3>
+<table>
+    <tr><th>Disease</th><th>Pathogen</th><th>Main symptoms</th><th>How it spreads</th><th>Control</th></tr>
+    <tr><td><strong>Measles</strong></td><td>Virus</td><td>Fever, red skin rash</td><td>Droplets in the air</td><td>Vaccination</td></tr>
+    <tr><td><strong>HIV</strong></td><td>Virus</td><td>Flu-like illness at first; AIDS in the late stage</td><td>Sexual contact, body fluids</td><td>Condoms, no shared needles, antiretroviral drugs</td></tr>
+    <tr><td><strong>TMV</strong></td><td>Virus</td><td>Mosaic pattern on leaves, less growth</td><td>Contact between plants</td><td>Remove infected plants, wash hands and tools</td></tr>
+    <tr><td><strong>Salmonella</strong></td><td>Bacterium</td><td>Fever, cramps, vomiting, diarrhoea</td><td>Contaminated food</td><td>Vaccinate poultry, cook and prepare food safely</td></tr>
+    <tr><td><strong>Gonorrhoea</strong></td><td>Bacterium</td><td>Yellow or green discharge, pain when urinating</td><td>Sexual contact</td><td>Antibiotics, condoms</td></tr>
+    <tr><td><strong>Rose black spot</strong></td><td>Fungus</td><td>Purple or black spots, yellow leaves that drop early</td><td>Water and wind</td><td>Fungicide, remove affected leaves</td></tr>
+    <tr><td><strong>Malaria</strong></td><td>Protist</td><td>Repeated fever</td><td>Mosquito (vector)</td><td>Nets, stop mosquitoes breeding</td></tr>
+</table>
+
+<h2>B6.19 Sexually Transmitted Infections (STIs)</h2>
+<div class="definition">
+    A <strong>sexually transmitted infection (STI)</strong> is a communicable disease passed mainly through sexual contact &mdash; the exchange of body fluids during intercourse.
+</div>
+
+<h3>HIV</h3>
+<p>The Human Immunodeficiency Virus was covered in 5.4. It infects and gradually destroys <strong>T-helper lymphocytes</strong>, which normally coordinate the immune response. As T-helper numbers fall, the immune system loses its ability to fight off other infections. The person develops <strong>AIDS</strong> (Acquired Immune Deficiency Syndrome) and is vulnerable to opportunistic infections and cancers.</p>
+
+<h3>Chlamydia</h3>
+<p><em>Chlamydia trachomatis</em> is actually a bacterium, but it behaves unusually &mdash; it can only reproduce inside host cells, like a virus.</p>
+
+<ul>
+    <li><strong>Transmission:</strong> unprotected vaginal, anal or oral sex with an infected partner; also from mother to baby during birth.</li>
+    <li><strong>Symptoms:</strong> often asymptomatic (especially in women) &mdash; which is why it spreads so widely. When symptoms appear they include pain on urinating, unusual discharge, pelvic pain.</li>
+    <li><strong>Consequences:</strong> if untreated can cause pelvic inflammatory disease and infertility.</li>
+    <li><strong>Treatment:</strong> antibiotics (it is a bacterium, so antibiotics work).</li>
+</ul>
+
+<h3>Preventing STIs</h3>
+<ul>
+    <li><strong>Condoms</strong> &mdash; a physical barrier that prevents exchange of body fluids; the single most effective method alongside abstinence.</li>
+    <li><strong>Screening and testing</strong> &mdash; routine tests allow early diagnosis and treatment before transmission to partners.</li>
+    <li><strong>Monogamy / reducing partner numbers</strong> &mdash; reduces exposure.</li>
+    <li><strong>Abstinence</strong> &mdash; the only 100% effective method.</li>
+    <li><strong>Contact tracing</strong> &mdash; when someone is diagnosed, past partners are informed so they can be tested.</li>
+    <li><strong>Education</strong> &mdash; especially of young people about risks and methods of prevention.</li>
+</ul>
+
+<h2>B6.20 The Human Body's Non-Specific Defences</h2>
+<p>Before a pathogen ever reaches the bloodstream, the body has a battery of physical and chemical barriers designed to stop it getting in. These are <strong>non-specific</strong> &mdash; they defend against any pathogen rather than a specific one.</p>
+
+<table>
+    <tr><th>Defence</th><th>Location</th><th>How it works</th></tr>
+    <tr><td><strong>Skin</strong></td><td>Outer surface of the body</td><td>Thick layer of dead, keratinised cells forms a physical barrier; secretes sebum (slightly acidic and contains antimicrobial chemicals); skin bacteria compete with pathogens.</td></tr>
+    <tr><td><strong>Mucus &amp; cilia</strong></td><td>Lining of airways (trachea, bronchi)</td><td>Sticky mucus <strong>traps</strong> pathogens and dust. Ciliated cells beat the mucus up the airways to the throat, where it is swallowed into stomach acid.</td></tr>
+    <tr><td><strong>Stomach acid (HCl)</strong></td><td>Stomach</td><td>Strongly acidic (pH ~2) &mdash; kills most bacteria and viruses swallowed in food, drink and mucus.</td></tr>
+    <tr><td><strong>Tears (lysozyme)</strong></td><td>Eye surface</td><td>Tears contain <strong>lysozyme</strong>, an enzyme that breaks down bacterial cell walls. Blinking washes pathogens away.</td></tr>
+    <tr><td><strong>Nasal hairs &amp; mucus</strong></td><td>Nose</td><td>Hairs filter out large particles; mucus traps pathogens and is expelled by sneezing or swallowed.</td></tr>
+    <tr><td><strong>Blood clotting</strong></td><td>Wounds</td><td>Platelets and clotting proteins form a scab, sealing breaks in the skin before pathogens can enter.</td></tr>
+</table>
+
+<div class="exam-tip">When describing defences, be sure to separate <strong>physical</strong> (skin, mucus, hairs, cilia, scab) from <strong>chemical</strong> (lysozyme in tears, stomach acid, sebum). Examiners like seeing both types listed.</div>
+
+<h2>B6.21 The Immune System</h2>
+<p>If pathogens get past the outer defences, the <strong>immune system</strong> &mdash; largely the <strong>white blood cells</strong> &mdash; takes over. There are two main types of white blood cell on the specification: phagocytes and lymphocytes.</p>
+
+<h3>Phagocytes — non-specific "eaters"</h3>
+<p><strong>Phagocytosis</strong> is the process by which a phagocyte engulfs and digests a pathogen.</p>
+
+<ol>
+    <li>The phagocyte recognises foreign chemicals on the pathogen's surface (non-specific).</li>
+    <li>It flows round the pathogen and engulfs it, taking it inside a vesicle called a <em>phagosome</em>.</li>
+    <li>Lysosomes inside the phagocyte fuse with the vesicle and release enzymes that digest the pathogen.</li>
+    <li>Harmless breakdown products are released or displayed on the surface.</li>
+</ol>
+
+<svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Phagocytosis &mdash; four stages</text>
+  <!-- stage 1 -->
+  <g transform="translate(30,40)">
+    <circle cx="70" cy="80" r="45" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="65" cy="75" r="8" fill="#7f1d1d"/>
+    <circle cx="130" cy="80" r="10" fill="#fde68a" stroke="#92400e"/>
+    <text x="90" y="160" text-anchor="middle" font-size="11" fill="#166534">1. Recognition</text>
+  </g>
+  <!-- stage 2 -->
+  <g transform="translate(200,40)">
+    <path d="M 25 80 Q 25 30 70 30 Q 115 30 135 60 Q 120 70 105 80 Q 120 90 135 100 Q 115 130 70 130 Q 25 130 25 80 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="65" cy="80" r="8" fill="#7f1d1d"/>
+    <circle cx="120" cy="80" r="10" fill="#fde68a" stroke="#92400e"/>
+    <text x="80" y="160" text-anchor="middle" font-size="11" fill="#166534">2. Engulfing</text>
+  </g>
+  <!-- stage 3 -->
+  <g transform="translate(380,40)">
+    <circle cx="70" cy="80" r="45" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="60" cy="70" r="8" fill="#7f1d1d"/>
+    <circle cx="90" cy="85" r="14" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+    <circle cx="90" cy="85" r="7" fill="#f59e0b"/>
+    <circle cx="40" cy="95" r="4" fill="#065f46"/>
+    <circle cx="55" cy="105" r="4" fill="#065f46"/>
+    <text x="70" y="160" text-anchor="middle" font-size="11" fill="#166534">3. Enzymes digest</text>
+  </g>
+  <!-- stage 4 -->
+  <g transform="translate(560,40)">
+    <circle cx="70" cy="80" r="45" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="55" cy="70" r="8" fill="#7f1d1d"/>
+    <g fill="#92400e">
+      <rect x="80" y="78" width="4" height="4"/>
+      <rect x="88" y="84" width="4" height="4"/>
+      <rect x="75" y="92" width="4" height="4"/>
+    </g>
+    <text x="70" y="160" text-anchor="middle" font-size="11" fill="#166534">4. Debris released</text>
+  </g>
+</svg>
+
+<h3>Lymphocytes — specific "targeters"</h3>
+<p>Lymphocytes are the <strong>specific</strong> part of the immune system. Every pathogen has unique chemical markers on its surface called <strong>antigens</strong>. Lymphocytes produce <strong>antibodies</strong> &mdash; Y-shaped proteins with binding sites that exactly fit the shape of one specific antigen, like a key in a lock.</p>
+
+<ol>
+    <li>A lymphocyte recognises an antigen on the pathogen.</li>
+    <li>It divides rapidly (<em>clonal expansion</em>) to make a clone of cells that all make the same antibody.</li>
+    <li>Antibodies bind to antigens, causing pathogens to clump together (<em>agglutination</em>), or marking them for phagocytes, or neutralising their toxins.</li>
+    <li>Some lymphocytes remain afterwards as <strong>memory cells</strong> (see B5.9).</li>
+</ol>
+
+<svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Antibody binds to a specific antigen</text>
+  <!-- pathogen -->
+  <circle cx="200" cy="110" r="55" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <g fill="#7f1d1d" stroke="#450a0a" stroke-width="1">
+    <polygon points="155,90 165,85 170,95"/>
+    <polygon points="150,125 160,130 165,120"/>
+    <polygon points="200,55 210,62 200,70"/>
+    <polygon points="245,110 250,105 245,95"/>
+    <polygon points="225,155 230,150 218,145"/>
+  </g>
+  <text x="200" y="180" text-anchor="middle" font-size="11" fill="#7f1d1d">pathogen with antigens</text>
+  <!-- antibody Y-shapes -->
+  <g stroke="#1d4ed8" stroke-width="3" fill="#dbeafe">
+    <path d="M 380 95 L 360 75 L 345 85 L 355 100 L 380 105 Z"/>
+    <path d="M 380 115 L 360 135 L 345 125 L 355 110 L 380 105 Z"/>
+    <line x1="380" y1="105" x2="430" y2="105"/>
+    <rect x="430" y="95" width="20" height="20" fill="#dbeafe"/>
+  </g>
+  <g stroke="#1d4ed8" stroke-width="3" fill="#dbeafe">
+    <path d="M 530 95 L 510 75 L 495 85 L 505 100 L 530 105 Z"/>
+    <path d="M 530 115 L 510 135 L 495 125 L 505 110 L 530 105 Z"/>
+    <line x1="530" y1="105" x2="580" y2="105"/>
+    <rect x="580" y="95" width="20" height="20" fill="#dbeafe"/>
+  </g>
+  <text x="490" y="180" text-anchor="middle" font-size="11" fill="#1d4ed8">antibodies (specific shape)</text>
+  <!-- zoom arrow -->
+  <path d="M 255 105 L 340 88" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#s8-s4-z1)"/>
+  <text x="300" y="80" font-size="10" fill="#374151">binding site</text>
+  <defs><marker id="s8-s4-z1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/></marker></defs>
+</svg>
+
+<div class="exam-tip">Antibodies are <strong>specific</strong> &mdash; each antibody only fits one antigen. This is why the immune system must produce a different antibody for every pathogen, and why vaccines are disease-specific.</div>
+
+<h2>B6.22 Platelets</h2>
+<p>Platelets are small fragments of cells (they have no nucleus). When a blood vessel is damaged, platelets stick to the wound and release chemicals that trigger a cascade of reactions producing the fibrous protein <strong>fibrin</strong>. Fibrin forms a mesh of threads that traps red blood cells to form a <strong>clot</strong>. The clot:</p>
+
+<ul>
+    <li>Prevents excessive <strong>blood loss</strong>.</li>
+    <li>Stops <strong>pathogens</strong> from entering the body.</li>
+    <li>Forms a scab under which the skin can heal.</li>
+</ul>
+
+<p>People who lack clotting factors (e.g. those with <strong>haemophilia</strong>) bleed for longer because clots do not form normally.</p>
+
+<h2>B6.23 The Immune Response — Primary vs Secondary</h2>
+<p>The body responds differently the first time it meets a pathogen (<strong>primary response</strong>) compared with later exposures (<strong>secondary response</strong>). The secondary response is the basis of long-term immunity and of how vaccines work.</p>
+
+<table>
+    <tr><th>Feature</th><th>Primary response (1st exposure)</th><th>Secondary response (subsequent)</th></tr>
+    <tr><td>Speed</td><td>Slow &mdash; takes days to start (lymphocytes must find the antigen, match and divide).</td><td>Fast &mdash; memory cells multiply immediately.</td></tr>
+    <tr><td>Size</td><td>Small &mdash; few matching lymphocytes at first.</td><td>Large &mdash; many more antibodies produced.</td></tr>
+    <tr><td>Duration of symptoms</td><td>Person feels unwell while response builds.</td><td>Pathogen destroyed before symptoms develop.</td></tr>
+    <tr><td>Memory cells?</td><td>Produced for the first time.</td><td>Already present &mdash; rapidly divide.</td></tr>
+</table>
+
+<svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Antibody concentration in primary and secondary responses</text>
+  <!-- axes -->
+  <line x1="70" y1="280" x2="670" y2="280" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="70" y1="280" x2="70" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="370" y="305" text-anchor="middle" font-size="12" fill="#1a1a2e">Time</text>
+  <text x="30" y="165" text-anchor="middle" font-size="12" transform="rotate(-90 30 165)" fill="#1a1a2e">Antibody concentration</text>
+  <!-- first exposure arrow -->
+  <line x1="150" y1="50" x2="150" y2="280" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="150" y="45" text-anchor="middle" font-size="11" fill="#dc2626">1st exposure</text>
+  <!-- second exposure arrow -->
+  <line x1="430" y1="50" x2="430" y2="280" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="430" y="45" text-anchor="middle" font-size="11" fill="#1d4ed8">2nd exposure</text>
+  <!-- primary curve (small bump) -->
+  <path d="M 150 280 Q 180 270 200 220 Q 220 180 260 190 Q 300 200 340 240 Q 380 270 420 270" stroke="#dc2626" stroke-width="3" fill="none"/>
+  <text x="270" y="170" font-size="11" fill="#dc2626">Primary: slow, small</text>
+  <!-- secondary curve (big fast bump) -->
+  <path d="M 430 270 Q 445 265 460 100 Q 475 60 500 60 Q 560 80 600 160 Q 640 230 665 270" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+  <text x="560" y="90" font-size="11" fill="#1d4ed8">Secondary: fast, large</text>
+  <!-- gridlines -->
+  <line x1="70" y1="100" x2="670" y2="100" stroke="#e5e7eb"/>
+  <line x1="70" y1="180" x2="670" y2="180" stroke="#e5e7eb"/>
+</svg>
+
+<div class="exam-tip">In an exam, label both axes (time, antibody concentration), mark the two exposure arrows, and show the secondary curve as <strong>higher</strong>, <strong>steeper</strong> and starting <strong>sooner</strong> than the primary. Forgetting any of these loses marks.</div>
+
+<h2>B6.24 Vaccines</h2>
+<div class="definition">
+    A <strong>vaccine</strong> contains dead or weakened (inactivated) forms of a pathogen, or its antigens alone, introduced to stimulate an immune response <em>without causing the disease</em>.
+</div>
+
+<h3>How a vaccine works</h3>
+<ol>
+    <li>Weakened/dead pathogen (or its antigens) is injected into the body.</li>
+    <li>The antigens trigger a <strong>primary immune response</strong>: lymphocytes produce antibodies and, crucially, <strong>memory cells</strong>.</li>
+    <li>If the live pathogen later enters the body, memory cells recognise the antigen immediately.</li>
+    <li>A fast, large <strong>secondary response</strong> destroys the pathogen before the person becomes ill. The person is <em>immune</em>.</li>
+</ol>
+
+<h2>B6.25 Antibiotics and Resistance</h2>
+<div class="definition">
+    <strong>Antibiotics</strong> are chemicals that kill bacteria or stop them reproducing, without harming human cells (e.g. penicillin, amoxicillin, tetracycline). They do <strong>not work against viruses</strong>.
+</div>
+
+<p>Antibiotics target features unique to bacteria &mdash; for example, penicillin blocks the building of bacterial cell walls, which human cells don't have. Viruses have no cell wall and reproduce inside our own cells, so antibiotics cannot reach them. <em>Colds, flu and COVID are viral &mdash; antibiotics do nothing.</em></p>
+
+<h3>Antibiotic resistance</h3>
+<p>Overuse and misuse of antibiotics has led to the evolution of <strong>antibiotic-resistant bacteria</strong> &mdash; a serious public health crisis.</p>
+
+<ol>
+    <li>A random <strong>mutation</strong> arises in a bacterial gene that happens to give some resistance to an antibiotic.</li>
+    <li>When the antibiotic is given, susceptible bacteria die but resistant ones survive &mdash; this is <strong>natural selection</strong>.</li>
+    <li>The resistant bacteria reproduce (every 20 minutes in some species) and pass the resistance gene to their descendants. They can also share it with other bacteria via plasmids.</li>
+    <li>Over time, an increasing proportion of the population is resistant; the antibiotic becomes useless.</li>
+</ol>
+
+<div class="case-study">
+    <strong>MRSA</strong> (methicillin-resistant <em>Staphylococcus aureus</em>) has evolved resistance to most common antibiotics and causes hard-to-treat infections in hospitals. New "last-resort" antibiotics such as vancomycin are being lost to resistance too.
+</div>
+
+<h3>Slowing the evolution of resistance</h3>
+<ul>
+    <li>Doctors should only prescribe antibiotics when needed (not for viral infections).</li>
+    <li>Patients must <strong>complete the full course</strong> &mdash; stopping early leaves the more resistant bacteria alive.</li>
+    <li>Rotate antibiotics; use narrow-spectrum where possible.</li>
+    <li>Control use of antibiotics in farming (where they are fed to livestock to promote growth).</li>
+    <li>Improve hygiene to reduce the number of infections in the first place.</li>
+    <li>Research new antibiotics.</li>
+</ul>
+
+<h2>B6.26 Developing New Drugs</h2>
+<p>A new medicine goes through a long, staged development process to make sure it works and is safe. This typically takes 10&ndash;15 years and costs hundreds of millions of pounds.</p>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th><th>Purpose</th></tr>
+    <tr><td>1. <strong>Preclinical &mdash; cells &amp; tissues</strong></td><td>Drug tested on cells and tissue cultures in the lab.</td><td>Does it have the intended effect? Is it cytotoxic?</td></tr>
+    <tr><td>2. <strong>Preclinical &mdash; animals</strong></td><td>Tested on live animals (e.g. rats).</td><td>Check for toxicity and see how it is processed in a whole body.</td></tr>
+    <tr><td>3. <strong>Clinical trial &mdash; healthy volunteers</strong></td><td>Low doses given to healthy humans, increased gradually.</td><td>Check for safety and side effects in humans; determine safe dose.</td></tr>
+    <tr><td>4. <strong>Clinical trial &mdash; patients</strong></td><td>Given to people with the disease; <strong>double-blind</strong>, <strong>placebo-controlled</strong>, random allocation.</td><td>Is the drug actually effective at treating the disease? What is the optimum dose?</td></tr>
+    <tr><td>5. <strong>Peer review &amp; publication</strong></td><td>Results examined by independent scientists before publication.</td><td>Checks methods, statistics and conclusions. Prevents flawed or false claims.</td></tr>
+    <tr><td>6. <strong>Regulatory approval</strong></td><td>e.g. MHRA (UK), FDA (USA) &mdash; agency licenses the drug.</td><td>Independent regulator decides if benefits outweigh risks.</td></tr>
+    <tr><td>7. <strong>Post-marketing surveillance</strong></td><td>Ongoing monitoring after release.</td><td>Catches rare side effects only visible in very large populations.</td></tr>
+</table>
+
+<h3>Placebos and double-blind trials</h3>
+<ul>
+    <li>A <strong>placebo</strong> is a dummy treatment (e.g. a sugar pill) that looks identical to the real drug but has no active ingredient. It controls for the <em>placebo effect</em> &mdash; people can feel better just because they believe they've been treated.</li>
+    <li>In a <strong>single-blind</strong> trial, patients don't know whether they got the drug or placebo.</li>
+    <li>In a <strong>double-blind</strong> trial, neither patients nor the doctors assessing them know, so expectations cannot bias the measurements. The trial code is only broken after the data is collected.</li>
+</ul>
+
+<div class="exam-tip">Spec favourite: "Why must new drugs be tested on healthy volunteers before patients?" &rarr; to check for <em>safety and side effects in humans</em> before testing <em>effectiveness</em> in people with the disease.</div>
+
+<h2>B6.27 Non-Communicable Diseases (NCDs)</h2>
+<p>NCDs are not caused by pathogens and cannot be spread from person to person. They tend to develop slowly and are strongly influenced by <strong>lifestyle and genetic</strong> risk factors.</p>
+
+<h3>Cardiovascular disease (CVD)</h3>
+<p><strong>Coronary heart disease (CHD)</strong> is the commonest form of CVD. The coronary arteries supply the heart muscle with oxygenated blood. Fatty deposits called <strong>atheromas (plaques)</strong> build up inside these arteries, narrowing them and reducing blood flow. If blood flow is blocked completely (e.g. by a clot forming on a plaque), part of the heart muscle dies &mdash; a <strong>heart attack</strong>.</p>
+
+<p><em>Risk factors</em>: smoking, high saturated-fat diet, high cholesterol, high blood pressure, obesity, lack of exercise, heavy alcohol use, stress, age, genetics, type 2 diabetes.</p>
+
+<h3>Cancer</h3>
+<div class="definition">
+    Cancer is a disease caused by uncontrolled <strong>cell division</strong>. Cells grow into a lump called a <strong>tumour</strong>.
+</div>
+
+<table>
+    <tr><th>Type of tumour</th><th>Behaviour</th></tr>
+    <tr><td><strong>Benign</strong></td><td>Cells stay in one place inside a capsule; do not invade other tissue; rarely life-threatening (though can press on organs).</td></tr>
+    <tr><td><strong>Malignant (cancerous)</strong></td><td>Cells invade surrounding tissue and can break off, enter the blood and form new (secondary) tumours elsewhere &mdash; <strong>metastasis</strong>.</td></tr>
+</table>
+
+<p><em>Risk factors</em>: smoking (lung, throat, bladder cancers), UV radiation (skin cancer), ionising radiation, asbestos and other carcinogens, certain viruses (HPV &rarr; cervical cancer; HBV &rarr; liver cancer), obesity, alcohol, and inherited mutations (e.g. BRCA1/2 increases breast cancer risk).</p>
+
+<h3>Obesity</h3>
+<p><strong>Obesity</strong> is excess body fat, measured by:</p>
+
+<div class="definition">
+    <strong>Body Mass Index (BMI) = mass (kg) &divide; height² (m²)</strong>
+</div>
+
+<table>
+    <tr><th>BMI (kg/m²)</th><th>Category</th></tr>
+    <tr><td>&lt; 18.5</td><td>Underweight</td></tr>
+    <tr><td>18.5&ndash;24.9</td><td>Healthy weight</td></tr>
+    <tr><td>25.0&ndash;29.9</td><td>Overweight</td></tr>
+    <tr><td>30.0&ndash;39.9</td><td>Obese</td></tr>
+    <tr><td>&ge; 40</td><td>Severely obese</td></tr>
+</table>
+
+<p>BMI is a useful screening tool but has limits: very muscular people can have high BMI without being fat. A better measure of <em>where</em> fat is stored is the <strong>waist-to-hip ratio</strong> (waist circumference &divide; hip circumference). "Apple-shaped" fat around the belly (high ratio) is more dangerous to the heart than "pear-shaped" fat on hips/thighs.</p>
+
+<h3>Effects of alcohol</h3>
+<ul>
+    <li><strong>Liver</strong>: long-term drinking causes fatty liver &rarr; alcoholic hepatitis (inflammation) &rarr; <strong>cirrhosis</strong> (scarring). A scarred liver cannot detoxify, make proteins or store glycogen; eventually fatal.</li>
+    <li><strong>Brain</strong>: impaired judgement and reaction times in the short term; long-term use damages brain cells, causing memory loss, mood problems and dementia-like conditions.</li>
+    <li>Drinking during pregnancy &rarr; fetal alcohol syndrome (developmental/facial abnormalities).</li>
+</ul>
+
+<h3>Effects of smoking</h3>
+<ul>
+    <li><strong>Lungs</strong>: tar damages cilia so mucus (and pathogens) build up &rarr; smoker's cough, bronchitis; tar contains carcinogens &rarr; <strong>lung cancer</strong>; breakdown of alveoli walls &rarr; <strong>emphysema</strong> (shortness of breath).</li>
+    <li><strong>Circulation</strong>: nicotine raises heart rate and blood pressure; carbon monoxide binds strongly to haemoglobin, reducing oxygen carriage; chemicals damage artery linings &rarr; faster build-up of atheromas &rarr; heart attack and stroke risk.</li>
+    <li>In pregnancy: low birth weight, increased miscarriage/stillbirth.</li>
+</ul>
+
+<h2>B6.28 Treating Cardiovascular Disease</h2>
+<table>
+    <tr><th>Treatment</th><th>How it works</th><th>Pros</th><th>Cons</th></tr>
+    <tr><td><strong>Lifestyle change</strong></td><td>Stop smoking, eat less saturated fat, exercise, lose weight, moderate alcohol.</td><td>Free; addresses the cause; benefits whole body.</td><td>Requires long-term motivation; slow to take effect.</td></tr>
+    <tr><td><strong>Statins</strong></td><td>Drugs that reduce cholesterol made by the liver &mdash; slowing atheroma build-up.</td><td>Proven to reduce heart attacks/strokes long term; taken as a daily pill.</td><td>Side effects in some people (muscle pain, liver issues); must be taken for life.</td></tr>
+    <tr><td><strong>Stents</strong></td><td>A wire mesh tube pushed into a narrowed artery to hold it open.</td><td>Quick surgical fix; immediate improvement in blood flow.</td><td>Risk of blood clots, infection; does not treat underlying cause, which can re-block.</td></tr>
+    <tr><td><strong>Coronary bypass</strong></td><td>A healthy vessel (often from the leg) is grafted in to bypass a blocked coronary artery.</td><td>Effective for severe multi-vessel disease.</td><td>Major surgery, long recovery, risks of anaesthetic/infection.</td></tr>
+    <tr><td><strong>Heart transplant</strong></td><td>Diseased heart replaced with a donor heart.</td><td>Last resort for end-stage heart failure.</td><td>Shortage of donors; lifelong immunosuppressant drugs; rejection risk.</td></tr>
+</table>
+
+<div class="exam-tip">Compare-and-contrast questions on heart treatments expect at least one biological benefit and one drawback per option. "Lifestyle is cheaper but harder to sustain; statins treat chemistry but have side effects; stents are fast but don't address cause" is a strong framing.</div>
+
+<h2>B6.29 Risk Factors, Correlation and Causation</h2>
+<div class="definition">
+    A <strong>risk factor</strong> is anything that increases the probability of developing a disease. Risk factors can be <strong>modifiable</strong> (diet, smoking, exercise) or <strong>non-modifiable</strong> (age, sex, genetics).
+</div>
+
+<h3>Reading data on risk</h3>
+<p>Epidemiologists study huge populations to pick out patterns. They express risk in several ways:</p>
+
+<ul>
+    <li><strong>Incidence</strong> &mdash; number of new cases in a year per 100 000 people.</li>
+    <li><strong>Prevalence</strong> &mdash; number of people currently with the disease.</li>
+    <li><strong>Relative risk</strong> &mdash; how much more likely you are to develop the disease if exposed (e.g. "smokers are 20&times; more likely to get lung cancer than non-smokers").</li>
+</ul>
+
+<h3>Correlation vs causation</h3>
+<p>A <strong>correlation</strong> is a statistical link between two variables. <strong>Causation</strong> is when one variable actually causes the other. <em>Correlation does not prove causation.</em></p>
+
+<ul>
+    <li>Ice-cream sales and drownings are correlated &mdash; but neither causes the other. The real cause is hot weather.</li>
+    <li>Smoking and lung cancer were correlated for decades before causation was finally proven by controlled biological studies showing tar causes DNA damage in airway cells.</li>
+</ul>
+
+<p>To go from correlation to causation, scientists look for:</p>
+<ol>
+    <li>A plausible biological mechanism (how could A cause B?).</li>
+    <li>A dose&ndash;response relationship (more A = more B).</li>
+    <li>Consistency across multiple large studies.</li>
+    <li>Experimental evidence &mdash; e.g. animal studies or natural experiments (e.g. smoking rates falling, lung cancer rates falling a decade later).</li>
+</ol>
+
+<div class="case-study">
+    Many NCDs are strongly linked to <em>preventable</em> lifestyle factors. This is why public-health campaigns target smoking, diet, alcohol and exercise &mdash; modest changes across a population can prevent huge numbers of heart attacks, strokes and cancers.
+</div>
+
+<h2>B6.30 Cancer — Uncontrolled Mitosis</h2>
+<div class="definition">
+    <strong>Cancer</strong> is a disease caused by <strong>uncontrolled mitosis</strong>. Changes (mutations) to genes that normally control the cell cycle cause cells to divide repeatedly, producing a mass of cells called a <strong>tumour</strong>.
+</div>
+
+<p>Under normal conditions, cells divide only when more cells are needed, and the cell cycle has many checkpoints that stop division if DNA is damaged. In cancer, these checks fail &mdash; cells divide when they shouldn't, and may ignore signals telling them to die. A tumour is the result.</p>
+
+<table>
+    <tr><th>Type of tumour</th><th>Features</th></tr>
+    <tr><td><strong>Benign</strong></td><td>Grows in one place; does not invade other tissues. Usually harmless unless it presses on an organ. Can often be removed by surgery.</td></tr>
+    <tr><td><strong>Malignant</strong></td><td>Invades surrounding tissue. Cells can break off, travel in the blood/lymph and start secondary tumours elsewhere &mdash; a process called <strong>metastasis</strong>. This is what we mean by cancer.</td></tr>
+</table>
+
+<p>Risk factors for cancer include: smoking (lung cancer), UV radiation (skin cancer), ionising radiation, viruses (e.g. HPV causes cervical cancer), diet, alcohol and inherited genetic factors. Treatments include surgery, chemotherapy and radiotherapy &mdash; all of which target rapidly dividing cells.</p>
+
+<h2>B6.31 Uses, Risks and Ethics of Stem Cells</h2>
+<h3>Medical Uses</h3>
+<ul>
+    <li><strong>Type 1 diabetes</strong>: stem cells could be used to grow new insulin-producing beta cells for the pancreas.</li>
+    <li><strong>Paralysis</strong> caused by spinal cord damage: stem cells may be used to grow new nerve cells to reconnect severed nerves.</li>
+    <li><strong>Leukaemia</strong> (blood cancer): bone marrow transplants replace the patient's faulty bone marrow stem cells with healthy donor stem cells that produce healthy blood cells.</li>
+    <li><strong>Burns</strong>: stem cells can grow new skin.</li>
+    <li><strong>Macular degeneration</strong>: new retinal cells could be grown to restore sight.</li>
+</ul>
+
+<h3>Risks</h3>
+<ul>
+    <li><strong>Rejection</strong>: if the stem cells come from another person, the patient's immune system may attack them. Patients often need immunosuppressant drugs.</li>
+    <li><strong>Tumour formation</strong>: if the stem cells continue to divide uncontrollably, they may form a tumour.</li>
+    <li><strong>Infection</strong>: during the procedure, viruses might be transferred with the stem cells.</li>
+</ul>
+
+<h3>Ethical Issues</h3>
+<p>Using embryonic stem cells is controversial because it involves destroying a human embryo. Many people believe an embryo has the same right to life as a person. Others argue that the embryos used are spare embryos from IVF that would otherwise be destroyed, and that saving lives justifies their use. Adult stem cells and stem cells from umbilical cord blood are less controversial because they do not involve destroying an embryo.</p>
+
+<div class="exam-tip">"Evaluate the use of stem cells" questions expect balanced answers: one or two benefits (e.g. could treat paralysis, could produce insulin for diabetics) plus one or two issues (rejection, tumour formation, ethics of embryo destruction) and a supported conclusion.</div>
+
+<h2>B6.32 Using the Human Genome</h2>
+<p>Scientists have worked out the whole human <strong>genome</strong>: all the DNA of a person.</p>
+<ul>
+  <li>Doctors can find alleles linked to a disease, so people at risk can be checked earlier or change their lifestyle.</li>
+  <li>Medicines can be chosen to suit a person's genes.</li>
+  <li>There are worries too. A result can cause stress, and employers or insurers might treat people unfairly.</li>
+</ul>
+
+</div>
+</body>
+</html>

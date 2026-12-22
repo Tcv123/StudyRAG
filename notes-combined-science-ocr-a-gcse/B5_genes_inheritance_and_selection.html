@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR A GCSE Combined Science — B5 Genes, Inheritance and Selection</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>B5 Genes, Inheritance and Selection</h1>
+<p class="spec-ref">OCR GCSE (9-1) Gateway Combined Science A (J250) &mdash; Papers 2 (Foundation) and 8 (Higher)</p>
+
+<h2>B5.1 The Genome</h2>
+<div class="definition">
+    The <strong>genome</strong> of an organism is the entire set of its genetic material &mdash; all of its DNA.<br>
+    A <strong>gene</strong> is a section of DNA that codes for a specific protein (or sequence of amino acids).
+</div>
+
+<p>The human genome is about <strong>3.2 billion base pairs</strong> long, organised onto 23 pairs of chromosomes, and contains roughly <strong>20,000 genes</strong>. Most of the DNA does not code for proteins &mdash; these non-coding regions regulate when genes are switched on or off.</p>
+
+<h3>The Human Genome Project</h3>
+<p>The Human Genome Project (1990&ndash;2003) was an international research project that sequenced all 3.2 billion base pairs of the human genome. It has had far-reaching consequences for medicine and biology.</p>
+
+<h3>Benefits of Understanding the Human Genome</h3>
+<table>
+    <tr><th>Benefit</th><th>Description</th></tr>
+    <tr><td>Searching for genes linked to disease</td><td>Scientists can identify genes that increase the risk of conditions like breast cancer (BRCA1/BRCA2), cystic fibrosis, sickle-cell anaemia.</td></tr>
+    <tr><td>Understanding inherited disorders</td><td>Knowing which mutations cause a disorder makes it easier to diagnose, predict and potentially treat it.</td></tr>
+    <tr><td>Tracing human migration patterns</td><td>Comparing genomes reveals how populations have moved and mixed across the world over thousands of years.</td></tr>
+    <tr><td>Personalised medicine</td><td>Drugs and doses can be tailored to a patient's genotype for better effectiveness and fewer side effects.</td></tr>
+    <tr><td>Developing new treatments</td><td>Targeted drugs (e.g. for specific cancers) and gene therapy are based on detailed knowledge of gene function.</td></tr>
+</table>
+
+<div class="exam-tip">Be able to state BOTH that the genome is the complete set of DNA AND that a gene is a section of DNA coding for a protein. Questions often mix the two definitions.</div>
+
+<h2>B5.2 Genotype and Phenotype</h2>
+<div class="definition">
+    <strong>Genotype</strong> = the combination of alleles an organism has for a gene (e.g. BB, Bb, bb).<br>
+    <strong>Phenotype</strong> = the observable physical characteristic produced by the genotype (e.g. brown eyes, blue eyes).
+</div>
+
+<h3>Key Vocabulary</h3>
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Allele</strong></td><td>A version of a gene. Humans have two alleles for each gene &mdash; one on each chromosome of a pair.</td></tr>
+    <tr><td><strong>Homozygous</strong></td><td>The two alleles are <em>the same</em>, e.g. BB or bb.</td></tr>
+    <tr><td><strong>Heterozygous</strong></td><td>The two alleles are <em>different</em>, e.g. Bb.</td></tr>
+    <tr><td><strong>Dominant</strong></td><td>An allele that is always expressed if present. Shown with a <strong>capital letter</strong> (B).</td></tr>
+    <tr><td><strong>Recessive</strong></td><td>An allele that is only expressed if the organism has two copies of it (homozygous). Shown with a <strong>lowercase letter</strong> (b).</td></tr>
+</table>
+
+<p>For a gene with a dominant allele B and a recessive allele b:</p>
+<ul>
+    <li><code>BB</code> &mdash; homozygous dominant &mdash; phenotype: dominant trait</li>
+    <li><code>Bb</code> &mdash; heterozygous &mdash; phenotype: dominant trait (the B masks the b)</li>
+    <li><code>bb</code> &mdash; homozygous recessive &mdash; phenotype: recessive trait</li>
+</ul>
+
+<div class="exam-tip">Always use the <em>same letter</em> for both alleles of a gene, with capital = dominant and lowercase = recessive. Using B and b (not B and n) makes it clear they are two alleles of the same gene.</div>
+
+<h2>B5.3 Variation</h2>
+<div class="definition">
+    <strong>Variation</strong> is the differences between individuals of the same species. It can be caused by genes, the environment, or a combination of both.
+</div>
+
+<h3>Genetic Variation</h3>
+<p>Inherited differences in DNA. Caused by:</p>
+<ul>
+    <li><strong>Mutations</strong> &mdash; random changes in DNA that introduce new alleles.</li>
+    <li><strong>Meiosis</strong> &mdash; independent assortment and crossing over.</li>
+    <li><strong>Sexual reproduction</strong> &mdash; random fertilisation combines alleles from two parents.</li>
+</ul>
+
+<p>Examples of purely genetic characteristics: ABO blood group, earlobe shape (attached or free), natural hair colour, sex.</p>
+
+<h3>Environmental Variation</h3>
+<p>Differences caused by the environment &mdash; <strong>not</strong> inherited (usually). Includes:</p>
+<ul>
+    <li>Diet and nutrition (affects growth, body mass)</li>
+    <li>Climate (skin darkens with sun exposure)</li>
+    <li>Lifestyle (exercise, smoking)</li>
+    <li>Disease or accident (scars, amputation)</li>
+    <li>Language spoken / culture / accent</li>
+</ul>
+
+<h3>Both Genetic and Environmental</h3>
+<p>Most human characteristics are controlled by a combination of genes AND environment. Examples:</p>
+<ul>
+    <li><strong>Height:</strong> determined by many genes, but also affected by childhood nutrition.</li>
+    <li><strong>Body mass:</strong> genes set a tendency; diet and exercise determine the actual weight.</li>
+    <li><strong>Skin colour:</strong> genes determine base tone; UV exposure affects darkness.</li>
+    <li><strong>Intelligence test scores:</strong> genes and upbringing/education both contribute.</li>
+</ul>
+
+<h3>Continuous vs Discontinuous Variation</h3>
+<table>
+    <tr><th>Feature</th><th>Continuous variation</th><th>Discontinuous variation</th></tr>
+    <tr><td>Definition</td><td>Values can take any value in a range</td><td>Values fall into distinct categories</td></tr>
+    <tr><td>Controlled by</td><td>Many genes (polygenic) + environment</td><td>Usually one gene (monogenic), little environmental effect</td></tr>
+    <tr><td>Graph</td><td>Normal distribution curve (bell-shaped)</td><td>Bar chart</td></tr>
+    <tr><td>Examples</td><td>Height, body mass, leaf length, hand span</td><td>Blood group (A, B, AB, O); gender; tongue rolling; earlobes</td></tr>
+</table>
+
+<!-- Normal distribution SVG -->
+<svg viewBox="0 0 665 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+  <text x="320" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Continuous Variation &mdash; Normal Distribution (Student Heights)</text>
+
+  <!-- Axes -->
+  <line x1="80" y1="280" x2="600" y2="280" stroke="#1f2937" stroke-width="2"/>
+  <line x1="80" y1="280" x2="80" y2="60" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Bars -->
+  <rect x="110" y="265" width="40" height="15" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="150" y="240" width="40" height="40" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="190" y="200" width="40" height="80" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="230" y="140" width="40" height="140" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="270" y="85" width="40" height="195" fill="#4ade80" stroke="#166534" stroke-width="1"/>
+  <rect x="310" y="85" width="40" height="195" fill="#4ade80" stroke="#166534" stroke-width="1"/>
+  <rect x="350" y="140" width="40" height="140" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="390" y="200" width="40" height="80" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="430" y="240" width="40" height="40" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="470" y="265" width="40" height="15" fill="#86efac" stroke="#166534" stroke-width="1"/>
+
+  <!-- Bell curve overlay -->
+  <path d="M 110 272 Q 140 265, 170 245 Q 200 215, 230 165 Q 260 100, 290 90 Q 320 88, 330 88 Q 360 95, 390 165 Q 420 215, 450 245 Q 480 265, 510 272"
+        fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4,2"/>
+
+  <!-- X-axis labels -->
+  <text x="130" y="300" text-anchor="middle" font-size="10" fill="#1f2937">140</text>
+  <text x="170" y="300" text-anchor="middle" font-size="10" fill="#1f2937">145</text>
+  <text x="210" y="300" text-anchor="middle" font-size="10" fill="#1f2937">150</text>
+  <text x="250" y="300" text-anchor="middle" font-size="10" fill="#1f2937">155</text>
+  <text x="290" y="300" text-anchor="middle" font-size="10" fill="#1f2937">160</text>
+  <text x="330" y="300" text-anchor="middle" font-size="10" fill="#1f2937">165</text>
+  <text x="370" y="300" text-anchor="middle" font-size="10" fill="#1f2937">170</text>
+  <text x="410" y="300" text-anchor="middle" font-size="10" fill="#1f2937">175</text>
+  <text x="450" y="300" text-anchor="middle" font-size="10" fill="#1f2937">180</text>
+  <text x="490" y="300" text-anchor="middle" font-size="10" fill="#1f2937">185</text>
+
+  <text x="340" y="324" text-anchor="middle" font-size="12" fill="#1f2937">Height (cm)</text>
+
+  <!-- Y-axis label -->
+  <text x="40" y="170" text-anchor="middle" font-size="12" fill="#1f2937" transform="rotate(-90, 40, 170)">Number of students</text>
+
+  <!-- Labels -->
+  <text x="310" y="75" text-anchor="middle" font-size="11" fill="#dc2626" font-weight="bold">Mean / mode</text>
+
+  <line x1="520" y1="155" x2="560" y2="130" stroke="#6b7280" stroke-width="1"/>
+  <text x="560" y="125" font-size="11" fill="#6b7280">Normal distribution</text>
+  <text x="560" y="139" font-size="11" fill="#6b7280">(bell curve)</text>
+</svg>
+
+<div class="exam-tip">If you see a <strong>bell-shaped graph</strong> or data that can take any value in a range, it's continuous variation &mdash; controlled by <em>many</em> genes and affected by environment. If it falls into clear <strong>categories</strong>, it's discontinuous &mdash; usually one gene.</div>
+
+<h2>B5.4 Mutations</h2>
+<div class="definition">
+    A <strong>mutation</strong> is a random change in the base sequence of DNA. Mutations occur continuously in every cell, and they are the ultimate source of all new genetic variation.
+</div>
+
+<h3>Effects of Mutations</h3>
+<p>Most mutations have no effect on the phenotype. Some are harmful; a few are beneficial.</p>
+
+<table>
+    <tr><th>Type of effect</th><th>Explanation</th><th>Example</th></tr>
+    <tr><td><strong>Neutral</strong> (most)</td><td>The change is in non-coding DNA or does not alter the protein (silent mutation); phenotype unchanged.</td><td>A base change that codes for the same amino acid (the genetic code is degenerate).</td></tr>
+    <tr><td><strong>Harmful</strong></td><td>The protein produced is faulty or missing; the organism's function is impaired.</td><td>CFTR mutation &rarr; cystic fibrosis; mutation in a proto-oncogene &rarr; cancer.</td></tr>
+    <tr><td><strong>Beneficial</strong> (rare)</td><td>The new protein has an improved function or gives some advantage.</td><td>Lactase persistence in adults; sickle-cell allele confers malaria resistance in heterozygotes.</td></tr>
+</table>
+
+<h3>How Mutations Cause Variation</h3>
+<p>A mutation in a gamete can be passed on to offspring, introducing a <strong>new allele</strong> into the population. Natural selection then acts on this new allele: if it improves survival or reproduction, it will become more common over generations. If it is harmful, it will usually be eliminated.</p>
+
+<h3>Causes of Mutations</h3>
+<ul>
+    <li>Errors during DNA replication (copying mistakes).</li>
+    <li><strong>Mutagens</strong> &mdash; agents that increase mutation rate, e.g. UV light, X-rays, tobacco smoke, some chemicals.</li>
+</ul>
+
+<h3>Effects on the Phenotype</h3>
+<p>A mutation in a gene may:</p>
+<ul>
+    <li>Change a single amino acid in the protein &mdash; may affect protein shape and function.</li>
+    <li>Introduce a stop signal early &mdash; the protein is truncated and non-functional.</li>
+    <li>Shift the reading frame (insertion or deletion) &mdash; most of the protein becomes nonsense.</li>
+    <li>Have no effect (silent mutation or in a non-coding region).</li>
+</ul>
+
+<div class="exam-tip">Key examination phrase: most mutations are <strong>neutral</strong>. A common mistake is to say most mutations are harmful. Only a small proportion have any phenotypic effect at all, and of those, most are harmful but a few are beneficial.</div>
+
+<h2>B5.5 Meiosis</h2>
+<div class="definition">
+    <strong>Meiosis</strong> is a type of cell division that produces <strong>four genetically different haploid gametes</strong> from one diploid parent cell. It involves <strong>two rounds of division</strong> following a single round of DNA replication.
+</div>
+
+<p>Meiosis only happens in the reproductive organs (testes, ovaries, anthers, ovaries of a plant). It is essential for sexual reproduction because it halves the chromosome number and shuffles the genetic material, so that fertilisation can restore the diploid number and produce a unique individual.</p>
+
+<h3>Overview of the Stages</h3>
+<p>Before meiosis begins, the DNA is replicated during interphase, so every chromosome is copied into two identical sister chromatids (as in mitosis). Then two divisions follow:</p>
+
+<ol>
+    <li><strong>Meiosis I</strong> &mdash; homologous chromosomes (one from mum, one from dad) pair up and then separate. This halves the chromosome number (diploid &rarr; haploid). Crossing over occurs between pairs, swapping sections of DNA.</li>
+    <li><strong>Meiosis II</strong> &mdash; the sister chromatids are separated (like mitosis). This produces four haploid daughter cells.</li>
+</ol>
+
+<h3>Why Meiosis Creates Genetic Variation</h3>
+<ul>
+    <li><strong>Independent assortment</strong> &mdash; homologous pairs line up randomly, so each gamete gets a random mixture of maternal and paternal chromosomes.</li>
+    <li><strong>Crossing over</strong> &mdash; at the start of meiosis I, chromatids of homologous pairs swap sections of DNA, creating new combinations of alleles.</li>
+    <li><strong>Random fertilisation</strong> &mdash; any sperm can fertilise any egg, adding a further layer of variation.</li>
+</ul>
+
+<!-- Mitosis vs Meiosis SVG -->
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#166534">Mitosis vs Meiosis</text>
+
+  <!-- Titles -->
+  <text x="180" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">MITOSIS</text>
+  <text x="540" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">MEIOSIS</text>
+
+  <!-- Parent cell (mitosis) -->
+  <circle cx="180" cy="100" r="32" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <line x1="170" y1="92" x2="170" y2="108" stroke="#dc2626" stroke-width="3"/>
+  <line x1="190" y1="92" x2="190" y2="108" stroke="#2563eb" stroke-width="3"/>
+  <text x="180" y="150" text-anchor="middle" font-size="11" fill="#1f2937">Diploid parent (2n)</text>
+
+  <!-- Arrow -->
+  <path d="M 180 160 L 180 195" stroke="#374151" stroke-width="1.5" marker-end="url(#s2-s1-arrow)"/>
+  <text x="195" y="180" font-size="10" fill="#6b7280">1 division</text>
+
+  <!-- Daughter cells (mitosis) -->
+  <circle cx="140" cy="230" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="134" y1="225" x2="134" y2="235" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="146" y1="225" x2="146" y2="235" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="220" cy="230" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="214" y1="225" x2="214" y2="235" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="226" y1="225" x2="226" y2="235" stroke="#2563eb" stroke-width="2.5"/>
+
+  <text x="180" y="275" text-anchor="middle" font-size="11" fill="#1f2937">2 identical diploid cells (2n)</text>
+  <text x="180" y="292" text-anchor="middle" font-size="10" fill="#6b7280">(growth / repair)</text>
+
+  <!-- Parent cell (meiosis) -->
+  <circle cx="540" cy="100" r="32" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <line x1="530" y1="92" x2="530" y2="108" stroke="#dc2626" stroke-width="3"/>
+  <line x1="550" y1="92" x2="550" y2="108" stroke="#2563eb" stroke-width="3"/>
+  <text x="540" y="150" text-anchor="middle" font-size="11" fill="#1f2937">Diploid parent (2n)</text>
+
+  <!-- Arrow to meiosis I -->
+  <path d="M 540 160 L 540 185" stroke="#374151" stroke-width="1.5" marker-end="url(#s2-s1-arrow)"/>
+  <text x="555" y="178" font-size="10" fill="#6b7280">Meiosis I</text>
+
+  <!-- After meiosis I -->
+  <circle cx="490" cy="215" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="485" y1="210" x2="485" y2="220" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="590" cy="215" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="587" y1="210" x2="587" y2="220" stroke="#2563eb" stroke-width="2.5"/>
+
+  <!-- Arrow to meiosis II -->
+  <path d="M 490 240 L 470 275" stroke="#374151" stroke-width="1.5" marker-end="url(#s2-s1-arrow)"/>
+  <path d="M 590 240 L 610 275" stroke="#374151" stroke-width="1.5" marker-end="url(#s2-s1-arrow)"/>
+  <text x="540" y="265" text-anchor="middle" font-size="10" fill="#6b7280">Meiosis II</text>
+
+  <!-- Four gametes -->
+  <circle cx="450" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="446" y1="297" x2="446" y2="304" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="500" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="496" y1="297" x2="496" y2="304" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="580" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="576" y1="297" x2="576" y2="304" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="630" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="626" y1="297" x2="626" y2="304" stroke="#2563eb" stroke-width="2"/>
+
+  <text x="540" y="345" text-anchor="middle" font-size="11" fill="#1f2937">4 haploid gametes (n)</text>
+  <text x="540" y="362" text-anchor="middle" font-size="10" fill="#6b7280">(all genetically different)</text>
+
+  <!-- Comparison table -->
+  <rect x="60" y="395" width="600" height="105" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="280" y1="395" x2="280" y2="500" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="470" y1="395" x2="470" y2="500" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="60" y1="420" x2="660" y2="420" stroke="#d1d5db" stroke-width="1"/>
+
+  <text x="170" y="413" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Feature</text>
+  <text x="375" y="413" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Mitosis</text>
+  <text x="565" y="413" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Meiosis</text>
+
+  <text x="70" y="440" font-size="11" fill="#1f2937">Divisions</text>
+  <text x="290" y="440" font-size="11" fill="#1f2937">1</text>
+  <text x="480" y="440" font-size="11" fill="#1f2937">2</text>
+  <text x="70" y="458" font-size="11" fill="#1f2937">Daughter cells</text>
+  <text x="290" y="458" font-size="11" fill="#1f2937">2 (diploid)</text>
+  <text x="480" y="458" font-size="11" fill="#1f2937">4 (haploid)</text>
+  <text x="70" y="476" font-size="11" fill="#1f2937">Genetic variation</text>
+  <text x="290" y="476" font-size="11" fill="#1f2937">None (identical)</text>
+  <text x="480" y="476" font-size="11" fill="#1f2937">Yes (all different)</text>
+  <text x="70" y="494" font-size="11" fill="#1f2937">Purpose</text>
+  <text x="290" y="494" font-size="11" fill="#1f2937">Growth, repair</text>
+  <text x="480" y="494" font-size="11" fill="#1f2937">Gamete formation</text>
+
+  <defs>
+    <marker id="s2-s1-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/>
+    </marker>
+  </defs>
+</svg>
+
+<div class="exam-tip">Remember: meiosis = <strong>m</strong>any cells, <strong>m</strong>ore different. Mitosis = two identical cells. You do NOT need to learn the detailed stages of meiosis (prophase I, metaphase I, etc.) at GCSE &mdash; just the outcome: one diploid cell &rarr; four haploid, genetically different gametes.</div>
+
+<h2>B5.6 Monohybrid Inheritance and Punnett Squares</h2>
+<div class="definition">
+    <strong>Monohybrid inheritance</strong> is the inheritance of a single characteristic controlled by one gene.<br>
+    A <strong>Punnett square</strong> is a diagram used to predict the possible offspring of a genetic cross.
+</div>
+
+<p>To build a Punnett square:</p>
+<ol>
+    <li>Write the possible gametes of one parent along the top.</li>
+    <li>Write the possible gametes of the other parent down the side.</li>
+    <li>Combine the row and column alleles in each box to give the possible offspring genotypes.</li>
+    <li>Work out the phenotype ratio from the offspring.</li>
+</ol>
+
+<h3>Example 1: BB &times; bb (Homozygous Dominant &times; Homozygous Recessive)</h3>
+<p>A homozygous brown-eyed parent (BB) crosses with a homozygous blue-eyed parent (bb). B = brown (dominant), b = blue (recessive).</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">B</th></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">Bb</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">Bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 100% Bb (heterozygous). All offspring have brown eyes but carry the blue allele. Phenotype ratio: <strong>all brown eyes (4:0)</strong>.</p>
+
+<h3>Example 2: Bb &times; Bb (Heterozygous &times; Heterozygous)</h3>
+<p>Two brown-eyed parents who both carry the blue allele.</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">b</th></tr>
+    <tr><th class="parent">B</th><td class="offspring">BB</td><td class="offspring">Bb</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 1 BB : 2 Bb : 1 bb. Phenotype ratio: <strong>3 brown : 1 blue</strong>. There is a 25% (1 in 4) chance of a blue-eyed child.</p>
+
+<h3>Example 3: Bb &times; bb (Heterozygous &times; Homozygous Recessive — "Test Cross")</h3>
+<p>A brown-eyed carrier parent crosses with a blue-eyed parent.</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">b</th></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">bb</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 2 Bb : 2 bb. Phenotype ratio: <strong>1 brown : 1 blue</strong>. There is a 50% chance of a blue-eyed child.</p>
+
+<h3>Example 4: BB &times; Bb</h3>
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">B</th></tr>
+    <tr><th class="parent">B</th><td class="offspring">BB</td><td class="offspring">BB</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">Bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 2 BB : 2 Bb. Phenotype ratio: <strong>all brown eyes</strong>. No blue-eyed offspring possible.</p>
+
+<div class="exam-tip">Always <strong>state the phenotype ratio</strong> after doing the Punnett square &mdash; a common mistake is just listing genotypes. If the question asks for probability, express it as a percentage or fraction (e.g. 25%, 1/4).</div>
+
+<h2>B5.7 Probability of Inheritance</h2>
+<p>Punnett squares give the <em>probability</em> of each genotype and phenotype occurring in the offspring. They do not guarantee exact numbers &mdash; these are predictions.</p>
+
+<h3>Common Ratios</h3>
+<table>
+    <tr><th>Cross</th><th>Genotype ratio</th><th>Phenotype ratio</th><th>Probability of recessive</th></tr>
+    <tr><td>BB &times; bb</td><td>All Bb</td><td>All dominant</td><td>0%</td></tr>
+    <tr><td>Bb &times; Bb</td><td>1 BB : 2 Bb : 1 bb</td><td>3 : 1 (dominant : recessive)</td><td>25% (1 in 4)</td></tr>
+    <tr><td>Bb &times; bb</td><td>1 Bb : 1 bb</td><td>1 : 1</td><td>50% (1 in 2)</td></tr>
+    <tr><td>BB &times; BB</td><td>All BB</td><td>All dominant</td><td>0%</td></tr>
+    <tr><td>bb &times; bb</td><td>All bb</td><td>All recessive</td><td>100%</td></tr>
+</table>
+
+<h3>Worked Example: Cystic Fibrosis</h3>
+<p>Cystic fibrosis is caused by a recessive allele (f). Both parents are heterozygous carriers (Ff). What is the probability that their child will have cystic fibrosis?</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">F</th><th class="parent">f</th></tr>
+    <tr><th class="parent">F</th><td class="offspring">FF</td><td class="offspring">Ff</td></tr>
+    <tr><th class="parent">f</th><td class="offspring">Ff</td><td class="offspring">ff</td></tr>
+</table>
+
+<p>Genotypes: 1 FF : 2 Ff : 1 ff. Only ff individuals have CF.</p>
+<ul>
+    <li>Probability of unaffected (FF or Ff): <strong>3/4 = 75%</strong></li>
+    <li>Probability of carrier (Ff): <strong>2/4 = 50%</strong></li>
+    <li>Probability of having CF (ff): <strong>1/4 = 25%</strong></li>
+</ul>
+
+<h3>Worked Example: Polydactyly</h3>
+<p>Polydactyly (extra fingers/toes) is caused by a dominant allele (P). If one parent is heterozygous (Pp) and the other is unaffected (pp), what is the probability their child has polydactyly?</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">P</th><th class="parent">p</th></tr>
+    <tr><th class="parent">p</th><td class="offspring">Pp</td><td class="offspring">pp</td></tr>
+    <tr><th class="parent">p</th><td class="offspring">Pp</td><td class="offspring">pp</td></tr>
+</table>
+
+<p>Phenotype ratio: 1 polydactyly : 1 unaffected &mdash; <strong>50%</strong> chance of polydactyly.</p>
+
+<div class="exam-tip">Probabilities do NOT guarantee numbers. "25% chance" means <em>each</em> child has a 1 in 4 chance; it does NOT mean exactly 1 in every 4 children will have the disorder. Small families may not match the predicted ratio at all.</div>
+
+<h2>B5.8 Sex Determination in Humans</h2>
+<div class="definition">
+    In humans, sex is determined by the 23rd pair of chromosomes, called the <strong>sex chromosomes</strong>.<br>
+    <strong>XX = female</strong><br>
+    <strong>XY = male</strong>
+</div>
+
+<p>The Y chromosome carries a gene (SRY) that triggers the development of male sex characteristics in the embryo. Without a Y, the default pathway is female. All the other 22 pairs are called <strong>autosomes</strong> and are the same in males and females.</p>
+
+<h3>Sex Inheritance Punnett Square</h3>
+<p>Females (XX) can only produce eggs containing X. Males (XY) produce sperm containing <em>either</em> X <em>or</em> Y in roughly equal numbers. The sex of the baby is therefore determined by the father's sperm.</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">X</th><th class="parent">Y</th></tr>
+    <tr><th class="parent">X</th><td class="offspring">XX (&female;)</td><td class="offspring">XY (&male;)</td></tr>
+    <tr><th class="parent">X</th><td class="offspring">XX (&female;)</td><td class="offspring">XY (&male;)</td></tr>
+</table>
+
+<p><strong>Results:</strong> 2 XX : 2 XY = <strong>1 female : 1 male</strong>. So there is a 50% chance of a boy and a 50% chance of a girl at each pregnancy.</p>
+
+<div class="exam-tip">The <strong>father determines the sex</strong> of the baby, not the mother &mdash; because he provides either X or Y, while the mother always provides X. Historically this was often misunderstood, sometimes with tragic consequences for women.</div>
+
+<h2>B5.9 Genetic Disorders</h2>
+<div class="definition">
+    A <strong>genetic disorder</strong> is a condition caused by a faulty allele inherited from one or both parents.
+</div>
+
+<h3>Cystic Fibrosis (Recessive)</h3>
+<ul>
+    <li>Caused by a <strong>recessive</strong> allele of the <strong>CFTR</strong> gene on chromosome 7.</li>
+    <li>The faulty CFTR protein normally moves chloride ions across cell membranes. When it fails, the mucus lining airways, the pancreas and the reproductive tract becomes thick and sticky.</li>
+    <li><strong>Symptoms:</strong> chest infections (mucus traps bacteria in lungs); breathing difficulty; poor digestion (mucus blocks pancreatic ducts so enzymes can't reach the gut); reduced fertility.</li>
+    <li><strong>Inheritance:</strong> must have two faulty copies (ff) to show the disorder. Carriers (Ff) are unaffected but can pass it on.</li>
+    <li>In the UK, about 1 in 25 people are carriers.</li>
+</ul>
+
+<h3>Polydactyly (Dominant)</h3>
+<ul>
+    <li>Caused by a <strong>dominant</strong> allele &mdash; only one copy needed to show the condition.</li>
+    <li>Causes extra fingers or toes (usually harmless, often removed in infancy if inconvenient).</li>
+    <li>An affected parent has a <strong>50% chance</strong> of passing it on to each child (if heterozygous).</li>
+    <li>Because it's dominant, the disorder does <em>not</em> skip generations in a family tree.</li>
+</ul>
+
+<h3>Summary Table</h3>
+<table>
+    <tr><th>Feature</th><th>Cystic fibrosis</th><th>Polydactyly</th></tr>
+    <tr><td>Type of allele</td><td>Recessive (f)</td><td>Dominant (P)</td></tr>
+    <tr><td>Number of faulty alleles needed</td><td>2 (ff)</td><td>1 (Pp or PP)</td></tr>
+    <tr><td>Can carriers exist?</td><td>Yes (Ff carriers are unaffected)</td><td>No &mdash; if you have the allele, you show it</td></tr>
+    <tr><td>Can it skip generations?</td><td>Yes</td><td>No</td></tr>
+    <tr><td>Gene affected</td><td>CFTR (chromosome 7)</td><td>Various, including GLI3</td></tr>
+    <tr><td>Severity</td><td>Serious; reduces life expectancy</td><td>Usually harmless</td></tr>
+</table>
+
+<h3>Embryo Screening (Pre-implantation Genetic Diagnosis)</h3>
+<p>During IVF, embryos can be tested for genetic disorders before being implanted. One cell is removed from a 2&ndash;3 day old embryo and its DNA is analysed. Only embryos free of the tested disorders are implanted.</p>
+
+<h3>Benefits of Embryo Screening</h3>
+<ul>
+    <li>Prevents the birth of children with serious, life-shortening disorders.</li>
+    <li>Reduces suffering of the child and stress on the family.</li>
+    <li>Saves the NHS money in the long term.</li>
+    <li>Laws stop it being abused (in the UK, screening is only allowed for specific serious conditions).</li>
+</ul>
+
+<h3>Ethical Objections</h3>
+<ul>
+    <li>Some view it as a step towards <strong>"designer babies"</strong> &mdash; choosing traits like eye colour, intelligence or gender.</li>
+    <li>It implies that people living with these conditions are less valued; they would never have been born under this system.</li>
+    <li>Embryos that are not selected are destroyed &mdash; some religious and ethical traditions view this as destroying a human life.</li>
+    <li>The procedure is expensive and not available to everyone equally.</li>
+    <li>Screening is never 100% accurate &mdash; errors could reject healthy embryos or allow disorders through.</li>
+</ul>
+
+<div class="exam-tip">In an <strong>evaluate</strong> question about embryo screening, always give BOTH benefits and ethical objections, and finish with a reasoned conclusion that states your view and why.</div>
+
+<h2>B5.10 Darwin's Theory of Evolution by Natural Selection</h2>
+<div class="definition">
+    <strong>Evolution</strong> is the gradual change in the inherited characteristics of a population over many generations, through the process of <strong>natural selection</strong>, which may result in the formation of new species.
+</div>
+
+<p>In 1859, Charles Darwin published <em>On the Origin of Species</em>, presenting the theory of evolution by natural selection. Darwin spent five years sailing on HMS <em>Beagle</em>, observing living things across the globe &mdash; most famously in the Galápagos Islands &mdash; and built up a huge body of evidence. His co-worker <strong>Alfred Russel Wallace</strong> independently reached the same conclusions at the same time; their ideas were first announced together in 1858.</p>
+
+<p>Darwin's theory explains how species change over time using four key observations:</p>
+
+<h3>The Four Steps of Natural Selection</h3>
+<ol>
+    <li><strong>Variation</strong> &mdash; individuals within a species show a range of inherited characteristics. This variation comes from random mutations in DNA, and is passed on through alleles.</li>
+    <li><strong>Competition (struggle for existence)</strong> &mdash; more offspring are produced than the environment can support. Individuals compete for limited resources: food, water, mates, space and light.</li>
+    <li><strong>Survival of the fittest</strong> &mdash; individuals whose characteristics are best suited to the environment are more likely to survive and reproduce.</li>
+    <li><strong>Inheritance</strong> &mdash; these successful individuals pass their advantageous alleles to their offspring. Over many generations, the frequency of advantageous alleles in the population increases, and the species changes.</li>
+</ol>
+
+<div class="exam-tip">Natural selection acts on <strong>phenotypes</strong> (what you see), but only <strong>inherited</strong> characteristics can be passed on. A scar from an accident is not inherited, so it cannot evolve. A mutation in a gamete &mdash; a change to DNA &mdash; <em>can</em> be passed on.</div>
+
+<!-- Natural selection flow SVG -->
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">The Four Steps of Natural Selection</text>
+  <g font-size="12" fill="#1a1a2e">
+    <rect x="20" y="60" width="150" height="120" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="95" y="85" text-anchor="middle" font-weight="bold">1. Variation</text>
+    <text x="95" y="110" text-anchor="middle">Individuals differ in</text>
+    <text x="95" y="128" text-anchor="middle">inherited traits</text>
+    <text x="95" y="150" text-anchor="middle">(caused by</text>
+    <text x="95" y="168" text-anchor="middle">mutations in DNA)</text>
+    <rect x="195" y="60" width="150" height="120" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+    <text x="270" y="85" text-anchor="middle" font-weight="bold">2. Competition</text>
+    <text x="270" y="110" text-anchor="middle">More offspring than</text>
+    <text x="270" y="128" text-anchor="middle">resources to support</text>
+    <text x="270" y="150" text-anchor="middle">them (food, mates,</text>
+    <text x="270" y="168" text-anchor="middle">space, light)</text>
+    <rect x="370" y="60" width="150" height="120" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+    <text x="445" y="85" text-anchor="middle" font-weight="bold">3. Survival</text>
+    <text x="445" y="110" text-anchor="middle">Best-adapted</text>
+    <text x="445" y="128" text-anchor="middle">individuals survive</text>
+    <text x="445" y="150" text-anchor="middle">and reproduce</text>
+    <text x="445" y="168" text-anchor="middle">("fittest")</text>
+    <rect x="545" y="60" width="150" height="120" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="620" y="85" text-anchor="middle" font-weight="bold">4. Inheritance</text>
+    <text x="620" y="110" text-anchor="middle">Advantageous</text>
+    <text x="620" y="128" text-anchor="middle">alleles passed on;</text>
+    <text x="620" y="150" text-anchor="middle">population changes</text>
+    <text x="620" y="168" text-anchor="middle">over generations</text>
+    <!-- Arrows -->
+    <path d="M 170 120 L 195 120" stroke="#374151" stroke-width="2" marker-end="url(#s3-s1-arr)"/>
+    <path d="M 345 120 L 370 120" stroke="#374151" stroke-width="2" marker-end="url(#s3-s1-arr)"/>
+    <path d="M 520 120 L 545 120" stroke="#374151" stroke-width="2" marker-end="url(#s3-s1-arr)"/>
+  </g>
+  <defs>
+    <marker id="s3-s1-arr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="360" y="220" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Repeat over many generations &rarr; species changes &rarr; new species may form</text>
+</svg>
+
+<div class="case-study">
+    <strong>Galápagos finches.</strong> Darwin observed 13 species of finch across the Galápagos Islands, all descended from a single ancestor that arrived from South America. On each island, the finches faced different food sources. Finches born with beak shapes best suited to the local food (e.g. large crushing beaks for hard seeds, long slim beaks for insects in bark, short sharp beaks for cactus flowers) were more likely to survive and reproduce. Over thousands of generations, beak variation became fixed in each population, producing distinct species. Modern work by Peter and Rosemary Grant has shown measurable beak-size changes in the medium ground finch during droughts &mdash; evolution happening within a human lifetime.
+</div>
+
+<h3>Speciation</h3>
+<p>If two populations of the same species become <strong>isolated</strong> (e.g. separated by a mountain, river, or ocean) and experience different selection pressures, they gradually accumulate different alleles. Eventually the two populations are so different that they can no longer interbreed to produce fertile offspring &mdash; they are now separate <strong>species</strong>.</p>
+
+<h2>B5.11 Evidence for Evolution</h2>
+<p>Darwin's theory was initially controversial because it conflicted with the religious view that species were created separately and fixed. It was only accepted after a large body of evidence had accumulated. Today, evidence for evolution comes from four main sources:</p>
+
+<table>
+    <tr><th>Source of evidence</th><th>What it shows</th></tr>
+    <tr><td><strong>Fossils</strong></td><td>A timeline of how organisms have changed over millions of years &mdash; extinct species, transitional forms, and the gradual appearance of modern groups.</td></tr>
+    <tr><td><strong>Antibiotic resistance in bacteria</strong></td><td>Natural selection happening in real time (within years) &mdash; directly observable.</td></tr>
+    <tr><td><strong>The peppered moth</strong></td><td>Observed shift in moth colour during and after the Industrial Revolution &mdash; evolution within a human lifespan.</td></tr>
+    <tr><td><strong>DNA / molecular evidence</strong></td><td>Closely related species share more DNA than distantly related ones &mdash; supports common descent.</td></tr>
+</table>
+
+<h3>Fossil Progression</h3>
+<p>The fossil record shows a clear order: simple organisms appear first in the oldest rocks, with more complex forms appearing in younger rocks. Whales, for example, evolved from four-legged land mammals &mdash; a series of transitional fossils (<em>Pakicetus</em>, <em>Ambulocetus</em>, <em>Basilosaurus</em>) show legs gradually shortening and nostrils moving backwards to form a blowhole. Human evolution is similarly supported by fossils of <em>Australopithecus</em>, <em>Homo habilis</em>, <em>Homo erectus</em> and <em>Homo sapiens</em>.</p>
+
+<!-- Fossil timeline SVG -->
+<svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Simplified Fossil Record Timeline</text>
+  <!-- Main axis -->
+  <line x1="40" y1="120" x2="680" y2="120" stroke="#374151" stroke-width="2"/>
+  <!-- Era markers -->
+  <g font-size="11" fill="#1a1a2e" text-anchor="middle">
+    <line x1="60" y1="110" x2="60" y2="130" stroke="#374151" stroke-width="2"/>
+    <text x="60" y="148">3500 Mya</text>
+    <text x="60" y="95" fill="#166534">Bacteria</text>
+    <line x1="180" y1="110" x2="180" y2="130" stroke="#374151" stroke-width="2"/>
+    <text x="180" y="148">540 Mya</text>
+    <text x="180" y="95" fill="#166534">First fish</text>
+    <line x1="300" y1="110" x2="300" y2="130" stroke="#374151" stroke-width="2"/>
+    <text x="300" y="148">360 Mya</text>
+    <text x="300" y="95" fill="#166534">Amphibians</text>
+    <line x1="420" y1="110" x2="420" y2="130" stroke="#374151" stroke-width="2"/>
+    <text x="420" y="148">300 Mya</text>
+    <text x="420" y="95" fill="#166534">Reptiles</text>
+    <line x1="540" y1="110" x2="540" y2="130" stroke="#374151" stroke-width="2"/>
+    <text x="540" y="148">200 Mya</text>
+    <text x="540" y="95" fill="#166534">Mammals / dinosaurs</text>
+    <line x1="660" y1="110" x2="660" y2="130" stroke="#374151" stroke-width="2"/>
+    <text x="660" y="148">0.3 Mya</text>
+    <text x="660" y="95" fill="#166534">Homo sapiens</text>
+  </g>
+  <text x="40" y="175" font-size="11" fill="#6b7280">Older (deeper rock)</text>
+  <text x="680" y="175" text-anchor="end" font-size="11" fill="#6b7280">Younger (surface)</text>
+  <text x="360" y="200" text-anchor="middle" font-size="11" font-style="italic" fill="#6b7280">Simple forms appear first; complex forms later &mdash; consistent with evolution over geological time</text>
+</svg>
+
+<div class="case-study">
+    <strong>The peppered moth (<em>Biston betularia</em>).</strong> Before the Industrial Revolution in Britain, almost all peppered moths were pale with small black speckles &mdash; camouflaged against light lichen-covered tree bark. A rare dark (melanic) form existed but was easily picked off by birds. During the 1800s, soot from factories killed lichen and blackened tree trunks. Now the pale form stood out and was eaten; the dark form was camouflaged. By 1895, 98% of peppered moths in Manchester were dark. Since the Clean Air Acts, trees have recovered and the pale form is once again common. The same species, the same gene &mdash; two rapid shifts in allele frequency driven by natural selection in response to environmental change.
+</div>
+
+<h2>B5.12 Fossils</h2>
+<div class="definition">
+    A <strong>fossil</strong> is the preserved remains, or evidence of, organisms from thousands or millions of years ago, usually found in sedimentary rock.
+</div>
+
+<h3>How Fossils Form</h3>
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Example</th></tr>
+    <tr><td><strong>Hard parts preserved</strong></td><td>Bones, teeth, shells do not decay easily. Buried in sediment, minerals gradually replace the original material, turning the hard parts to stone.</td><td>Dinosaur bones, ammonite shells</td></tr>
+    <tr><td><strong>Casts and impressions</strong></td><td>The organism rots away leaving a hollow (mould) in the rock. This may fill with minerals to make a cast. Footprints and burrows form impressions.</td><td>Trilobite moulds, dinosaur footprints</td></tr>
+    <tr><td><strong>No decay (preservation)</strong></td><td>Conditions are too cold, too dry, or lack oxygen, so decomposers cannot live. Whole bodies may be preserved.</td><td>Mammoths in permafrost; insects in amber; bog bodies in peat</td></tr>
+    <tr><td><strong>Traces of activity</strong></td><td>Footprints, burrows and droppings (coprolites) preserve evidence of behaviour even without the body.</td><td>Dinosaur trackways</td></tr>
+</table>
+
+<!-- Fossil in sedimentary rock SVG -->
+<svg viewBox="-2 0 617 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Fossils in Sedimentary Rock Layers</text>
+  <g>
+    <rect x="60" y="50" width="480" height="30" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+    <text x="560" y="68" font-size="11" fill="#92400e">Youngest</text>
+    <rect x="60" y="80" width="480" height="30" fill="#fcd34d" stroke="#92400e" stroke-width="1"/>
+    <rect x="60" y="110" width="480" height="30" fill="#f59e0b" stroke="#92400e" stroke-width="1"/>
+    <rect x="60" y="140" width="480" height="30" fill="#d97706" stroke="#92400e" stroke-width="1"/>
+    <rect x="60" y="170" width="480" height="30" fill="#b45309" stroke="#92400e" stroke-width="1"/>
+    <rect x="60" y="200" width="480" height="30" fill="#78350f" stroke="#92400e" stroke-width="1"/>
+    <text x="560" y="220" font-size="11" fill="#78350f">Oldest</text>
+    <!-- Fossils -->
+    <text x="150" y="72" font-size="18">&#128034;</text>
+    <text x="340" y="72" font-size="18">&#128031;</text>
+    <text x="200" y="132" font-size="18">&#129445;</text>
+    <text x="420" y="162" font-size="18">&#127820;</text>
+    <text x="130" y="192" font-size="18">&#128031;</text>
+    <text x="380" y="222" font-size="16">&bull;</text>
+    <text x="90" y="222" font-size="16">&bull;</text>
+    <text x="250" y="222" font-size="16">&bull;</text>
+    <!-- Arrow -->
+    <path d="M 30 60 L 30 220" stroke="#374151" stroke-width="2" marker-end="url(#s5-s3-arr2)"/>
+    <text x="15" y="140" font-size="11" transform="rotate(-90 15 140)" text-anchor="middle" fill="#374151">Time (older &rarr;)</text>
+  </g>
+  <defs>
+    <marker id="s5-s3-arr2" markerWidth="10" markerHeight="10" refX="5" refY="9" orient="auto">
+      <path d="M0,0 L5,9 L10,0 z" fill="#374151"/>
+    </marker>
+  </defs>
+</svg>
+
+<h3>Why the Fossil Record Is Incomplete</h3>
+<ul>
+    <li><strong>Soft-bodied organisms rarely fossilise.</strong> Jellyfish, worms and most early life forms decayed completely before being buried, so we have few fossils of them.</li>
+    <li><strong>Specific conditions are needed.</strong> Most organisms die in environments where decomposers and oxygen destroy them before sediment can cover them.</li>
+    <li><strong>Rocks are destroyed.</strong> Geological activity (heat, pressure, erosion, subduction) destroys fossil-bearing rocks over millions of years.</li>
+    <li><strong>Many fossils have not yet been found.</strong> Most rocks are deep underground or under the sea.</li>
+</ul>
+
+<div class="exam-tip">A common exam point: "Why might the first forms of life not appear in the fossil record?" Answer: they were <strong>soft-bodied</strong> (no hard parts to fossilise) and the rocks from that era have mostly been <strong>destroyed or deformed</strong> over billions of years.</div>
+
+<h2>B5.13 Antibiotic Resistance — Evolution in Action</h2>
+<div class="definition">
+    <strong>Antibiotic resistance</strong> is the ability of a bacterium to survive exposure to an antibiotic that would normally kill it. Resistance arises by <strong>mutation</strong> and spreads by <strong>natural selection</strong>.
+</div>
+
+<p>Antibiotics (such as penicillin, methicillin and streptomycin) kill bacteria or stop them reproducing, and have saved millions of lives since the 1940s. Resistance has evolved alarmingly quickly because bacteria reproduce very fast &mdash; a population can double every 20 minutes, so many generations pass in a single day.</p>
+
+<h3>How Resistance Evolves</h3>
+<ol>
+    <li>A large population of bacteria contains random <strong>mutations</strong>. By chance, one bacterium has a mutation that makes it resistant to an antibiotic (e.g. it produces an enzyme that breaks down the drug, or changes the shape of the protein the drug targets).</li>
+    <li>When the antibiotic is used, the non-resistant bacteria are killed but the resistant one <strong>survives</strong>.</li>
+    <li>With its competitors gone, the resistant bacterium <strong>reproduces rapidly</strong> by binary fission, passing on the resistance allele to all its offspring.</li>
+    <li>Within days, the whole infection may be resistant &mdash; the antibiotic no longer works.</li>
+</ol>
+
+<div class="case-study">
+    <strong>MRSA (methicillin-resistant <em>Staphylococcus aureus</em>).</strong> <em>S. aureus</em> is a common skin bacterium that can cause serious wound and blood infections. In hospitals, the heavy use of the antibiotic methicillin killed off non-resistant strains &mdash; but strains with a mutated <em>mecA</em> gene (which produces a penicillin-binding protein the antibiotic cannot bind to) survived and multiplied. MRSA now causes tens of thousands of hospital deaths worldwide each year and must be treated with rarer last-line antibiotics such as vancomycin. Some strains have now developed resistance to vancomycin too (VRSA).
+</div>
+
+<h3>Slowing the Spread of Resistance</h3>
+<ul>
+    <li>Doctors avoid prescribing antibiotics for viral infections (antibiotics don't work on viruses anyway).</li>
+    <li>Patients must complete the full course even if they feel better, so no partly-treated bacteria are left alive.</li>
+    <li>Antibiotic use in agriculture (healthy farm animals) is being restricted.</li>
+    <li>Pharmaceutical companies are investing in developing new antibiotics &mdash; but it takes 10+ years and is often not profitable.</li>
+    <li>Hospitals enforce strict hand-washing and isolation procedures.</li>
+</ul>
+
+<div class="exam-tip">Key language: antibiotics do <strong>not</strong> "cause" resistance. Mutations happen randomly, independently of the antibiotic. The antibiotic <strong>selects for</strong> already-resistant bacteria by killing the rest. Be careful never to write "the bacteria developed resistance because of the antibiotic" &mdash; this is the Lamarckian mistake.</div>
+
+<h2>B5.14 Classification — The Linnaean System</h2>
+<div class="definition">
+    <strong>Classification</strong> is the grouping of living organisms according to shared characteristics. The <strong>Linnaean system</strong>, devised by Carl Linnaeus in the 1700s, groups organisms into seven nested levels based on their physical features.
+</div>
+
+<h3>The Seven Levels</h3>
+<table>
+    <tr><th>Level</th><th>Meaning</th><th>Human example</th></tr>
+    <tr><td>Kingdom</td><td>Broadest group (e.g. animals, plants)</td><td>Animalia</td></tr>
+    <tr><td>Phylum</td><td>Major body plans (e.g. backbone present)</td><td>Chordata</td></tr>
+    <tr><td>Class</td><td>Major groupings within a phylum</td><td>Mammalia</td></tr>
+    <tr><td>Order</td><td>Related families</td><td>Primates</td></tr>
+    <tr><td>Family</td><td>Closely related genera</td><td>Hominidae</td></tr>
+    <tr><td>Genus</td><td>Very closely related species</td><td><em>Homo</em></td></tr>
+    <tr><td>Species</td><td>Individuals that can interbreed to produce fertile offspring</td><td><em>sapiens</em></td></tr>
+</table>
+
+<div class="exam-tip">Mnemonic: <strong>K</strong>ing <strong>P</strong>hilip <strong>C</strong>ame <strong>O</strong>ver <strong>F</strong>or <strong>G</strong>ood <strong>S</strong>oup &mdash; Kingdom, Phylum, Class, Order, Family, Genus, Species.</div>
+
+<h3>Binomial Naming</h3>
+<p>Linnaeus also introduced the <strong>binomial system</strong> of naming species: every organism has a two-part Latin name consisting of its <strong>Genus</strong> (capitalised) and <strong>species</strong> (lowercase), both in italics. For example:</p>
+
+<ul>
+    <li><em>Homo sapiens</em> &mdash; modern humans</li>
+    <li><em>Panthera leo</em> &mdash; lion</li>
+    <li><em>Panthera tigris</em> &mdash; tiger (same genus as lion, so closely related)</li>
+    <li><em>Canis lupus</em> &mdash; grey wolf</li>
+    <li><em>Canis lupus familiaris</em> &mdash; domestic dog (a subspecies of wolf)</li>
+</ul>
+
+<p>Binomial naming solves the problem of common names: an "elk" in Europe is a different species from an "elk" in North America. The Latin name is universal and unambiguous, allowing scientists worldwide to communicate precisely.</p>
+
+<!-- Classification tree SVG -->
+<svg viewBox="-9 0 729 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Classification of a Lion (<tspan font-style="italic">Panthera leo</tspan>)</text>
+  <g font-size="12" text-anchor="middle">
+    <!-- Kingdom -->
+    <rect x="260" y="40" width="200" height="30" rx="4" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="60" font-weight="bold" fill="#14532d">Kingdom: Animalia</text>
+    <line x1="360" y1="70" x2="360" y2="85" stroke="#374151" stroke-width="1.5"/>
+    <!-- Phylum -->
+    <rect x="260" y="85" width="200" height="30" rx="4" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="105" font-weight="bold" fill="#14532d">Phylum: Chordata</text>
+    <line x1="360" y1="115" x2="360" y2="130" stroke="#374151" stroke-width="1.5"/>
+    <!-- Class -->
+    <rect x="260" y="130" width="200" height="30" rx="4" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="150" font-weight="bold" fill="#14532d">Class: Mammalia</text>
+    <line x1="360" y1="160" x2="360" y2="175" stroke="#374151" stroke-width="1.5"/>
+    <!-- Order -->
+    <rect x="260" y="175" width="200" height="30" rx="4" fill="#4ade80" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="195" font-weight="bold" fill="#14532d">Order: Carnivora</text>
+    <line x1="360" y1="205" x2="360" y2="220" stroke="#374151" stroke-width="1.5"/>
+    <!-- Family -->
+    <rect x="260" y="220" width="200" height="30" rx="4" fill="#22c55e" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="240" font-weight="bold" fill="#fff">Family: Felidae</text>
+    <line x1="360" y1="250" x2="360" y2="265" stroke="#374151" stroke-width="1.5"/>
+    <!-- Genus -->
+    <rect x="260" y="265" width="200" height="30" rx="4" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+    <text x="360" y="285" font-weight="bold" fill="#fff">Genus: <tspan font-style="italic">Panthera</tspan></text>
+    <line x1="360" y1="295" x2="360" y2="310" stroke="#374151" stroke-width="1.5"/>
+    <!-- Species -->
+    <rect x="260" y="310" width="200" height="30" rx="4" fill="#14532d" stroke="#14532d" stroke-width="1.5"/>
+    <text x="360" y="330" font-weight="bold" fill="#fff">Species: <tspan font-style="italic">leo</tspan></text>
+    <!-- Side examples -->
+    <text x="90" y="60" font-style="italic" fill="#6b7280" font-size="11">All animals</text>
+    <text x="90" y="105" font-style="italic" fill="#6b7280" font-size="11">With backbones</text>
+    <text x="90" y="150" font-style="italic" fill="#6b7280" font-size="11">Warm-blooded, fur</text>
+    <text x="90" y="195" font-style="italic" fill="#6b7280" font-size="11">Meat eaters</text>
+    <text x="90" y="240" font-style="italic" fill="#6b7280" font-size="11">Cats</text>
+    <text x="90" y="285" font-style="italic" fill="#6b7280" font-size="11">Big cats (lion, tiger, leopard, jaguar)</text>
+    <text x="90" y="330" font-style="italic" fill="#6b7280" font-size="11">Lion only</text>
+  </g>
+</svg>
+
+<h2>B5.15 The Three-Domain System</h2>
+<p>Until the late 1970s, scientists used a system of five Kingdoms (proposed by Whittaker in 1969): Animalia, Plantae, Fungi, Protista and Prokaryota (bacteria). In 1977, American microbiologist <strong>Carl Woese</strong> used a new technique &mdash; comparing the sequence of <strong>ribosomal RNA (rRNA)</strong> between organisms &mdash; and made a startling discovery. The "bacteria" were actually <em>two completely different groups</em> whose rRNA sequences were as different from each other as either was from a human. He proposed that all life should be divided into three <strong>domains</strong>:</p>
+
+<table>
+    <tr><th>Domain</th><th>Examples</th><th>Key features</th></tr>
+    <tr><td><strong>Bacteria</strong></td><td><em>E. coli</em>, <em>Streptococcus</em>, cyanobacteria</td><td>True bacteria; prokaryotes; live everywhere &mdash; soil, water, body</td></tr>
+    <tr><td><strong>Archaea</strong></td><td>Methanogens, <em>Sulfolobus</em>, halobacteria</td><td>Look like bacteria but different biochemistry; often found in extreme environments (hot springs, salt lakes, deep-sea vents)</td></tr>
+    <tr><td><strong>Eukarya</strong></td><td>Animals, plants, fungi, protists</td><td>Cells have a true nucleus and membrane-bound organelles</td></tr>
+</table>
+
+<p>The three-domain system is now widely accepted because molecular evidence (DNA and rRNA) is much more powerful than physical appearance alone. It showed that some organisms we had grouped together were actually more distantly related than they appeared, while others were closer.</p>
+
+<!-- Three domain tree SVG -->
+<svg viewBox="0 0 620 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:620px;margin:20px auto;display:block;">
+  <text x="310" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Woese's Three-Domain Tree of Life</text>
+  <!-- Root -->
+  <circle cx="310" cy="230" r="6" fill="#1f2937"/>
+  <text x="310" y="258" text-anchor="middle" font-size="11" fill="#6b7280">Last universal common ancestor (LUCA)</text>
+  <!-- Branches -->
+  <line x1="310" y1="230" x2="120" y2="120" stroke="#b45309" stroke-width="3"/>
+  <line x1="310" y1="230" x2="310" y2="120" stroke="#7c3aed" stroke-width="3"/>
+  <line x1="310" y1="230" x2="500" y2="120" stroke="#1d4ed8" stroke-width="3"/>
+  <!-- Branch splits for Eukarya -->
+  <line x1="500" y1="120" x2="460" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="500" y1="120" x2="500" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="500" y1="120" x2="540" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="500" y1="120" x2="580" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Domain labels -->
+  <rect x="60" y="95" width="120" height="30" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="120" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Bacteria</text>
+  <rect x="250" y="95" width="120" height="30" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="310" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">Archaea</text>
+  <rect x="440" y="95" width="120" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="500" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Eukarya</text>
+  <!-- Eukarya sub-labels -->
+  <g font-size="10" fill="#1e3a8a" text-anchor="middle">
+    <text x="460" y="60">Protists</text>
+    <text x="500" y="60">Plants</text>
+    <text x="540" y="60">Fungi</text>
+    <text x="580" y="60">Animals</text>
+  </g>
+  <!-- Evidence label -->
+  <text x="310" y="180" text-anchor="middle" font-size="11" font-style="italic" fill="#6b7280">Based on rRNA/DNA sequence comparison</text>
+</svg>
+
+<div class="exam-tip">Remember the evidence for the three-domain system is <strong>molecular</strong> &mdash; differences in ribosomal RNA (rRNA) sequences. This was the first time classification was based on genetics, not just appearance.</div>
+
+</div>
+</body>
+</html>

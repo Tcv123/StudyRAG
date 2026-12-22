@@ -105,7 +105,7 @@ module.exports = {
         ['Efficiency and Reducing Wasted Energy', [`${A}6.1`, 'Conservation and Dissipation']],
         ['Energy Resources', [`${A}6.1`, 'National and Global Energy']],
       ],
-      swap: [['AQA uses the modern', 'We use the modern'], ['AQA gives you', 'you are given']],
+      swap: [['Key Equations in 6.1.1', 'Key Equations'], ['AQA uses the modern', 'We use the modern'], ['AQA gives you', 'you are given']],
       points: [
         'Energy cannot be created or destroyed, only transferred between stores.',
         'Kinetic energy = ½ × m × v². Change in gravitational potential energy = m × g × Δh.',

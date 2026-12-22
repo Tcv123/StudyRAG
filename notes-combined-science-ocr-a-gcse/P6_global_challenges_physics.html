@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR A GCSE Combined Science — P6 Global Challenges (Physics)</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>P6 Global Challenges (Physics)</h1>
+<p class="spec-ref">OCR GCSE (9-1) Gateway Combined Science A (J250) &mdash; Papers 6 (Foundation) and 12 (Higher)</p>
+
+<h2>P6.1 Everyday Motion</h2>
+<h3>Typical Speeds</h3>
+<table>
+    <tr>
+        <th>Motion</th>
+        <th>Speed (m/s)</th>
+        <th>Speed (km/h)</th>
+    </tr>
+    <tr>
+        <td>Walking (person)</td>
+        <td>~1.5</td>
+        <td>~5</td>
+    </tr>
+    <tr>
+        <td>Running (person)</td>
+        <td>~3</td>
+        <td>~11</td>
+    </tr>
+    <tr>
+        <td>Cycling</td>
+        <td>~6</td>
+        <td>~22</td>
+    </tr>
+    <tr>
+        <td>Car (typical driving)</td>
+        <td>~25</td>
+        <td>~90</td>
+    </tr>
+    <tr>
+        <td>Train</td>
+        <td>~55</td>
+        <td>~200</td>
+    </tr>
+    <tr>
+        <td>Commercial aircraft</td>
+        <td>~250</td>
+        <td>~900</td>
+    </tr>
+    <tr>
+        <td>Speed of sound (air, 20°C)</td>
+        <td>~340</td>
+        <td>~1224</td>
+    </tr>
+</table>
+
+<h2>P6.2 Stopping Distances</h2>
+<div class="definition">
+    <strong>Stopping distance</strong> is the total distance a vehicle travels from when a hazard is spotted until the vehicle comes to a complete stop. It has two parts:
+    <ul style="margin: 10px 0;">
+        <li><strong>Thinking distance:</strong> distance travelled during the driver's reaction time (before brakes are applied)</li>
+        <li><strong>Braking distance:</strong> distance travelled after the brakes are applied until the vehicle stops</li>
+    </ul>
+    <code>Stopping distance = Thinking distance + Braking distance</code>
+</div>
+
+<h3>Thinking Distance</h3>
+<p>Thinking distance depends on <strong>driver reaction time</strong>, which is typically 0.2–0.9 seconds. It is proportional to speed.</p>
+
+<p>Factors that increase thinking distance (slow reaction):</p>
+<ul>
+    <li>Tiredness / fatigue</li>
+    <li>Alcohol or drug use</li>
+    <li>Distractions (e.g., mobile phone, passenger)</li>
+    <li>Age (very young or very old drivers)</li>
+</ul>
+
+<h3>Measuring Reaction Time</h3>
+<ol>
+    <li>One person holds a ruler vertically, with the 0 cm mark level with the other person's open finger and thumb.</li>
+    <li>They drop it without warning, and the other person catches it as quickly as possible.</li>
+    <li>Read the distance it fell. A shorter distance means a faster reaction.</li>
+    <li>Repeat several times and calculate a mean.</li>
+    <li>Repeat with a distraction, such as talking or music, and compare.</li>
+</ol>
+
+<p>A computer test that times how quickly you press a key is more precise, because it does not depend on reading a ruler. Typical human reaction times are 0.2 s to 0.9 s.</p>
+
+<h3>Braking Distance</h3>
+<p>Braking distance is the distance needed to decelerate from speed to zero under maximum braking. It depends on:</p>
+
+<ul>
+    <li><strong>Speed (non-linear):</strong> The kinetic energy is ½mv². If speed doubles, KE quadruples, so braking distance roughly quadruples (roughly proportional to v²)</li>
+    <li><strong>Road conditions:</strong> Wet or icy roads reduce friction, increasing braking distance</li>
+    <li><strong>Tyre condition:</strong> Worn tyres with poor tread reduce grip and increase braking distance</li>
+    <li><strong>Brake condition:</strong> Worn or faulty brakes are less effective. Repeated heavy braking can overheat brakes (brake fade)</li>
+</ul>
+
+<p><strong>Energy approach:</strong> The kinetic energy of the vehicle is converted to heat (thermal energy) in the brakes via friction. Larger kinetic energy requires more work from friction, hence longer braking distance.</p>
+
+<svg viewBox="0 0 660 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Typical stopping distances" style="width:100%;max-width:660px;margin:20px auto;display:block;">
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Typical stopping distances</text>
+<text x="70" y="70" text-anchor="end" font-size="14" font-weight="bold" fill="#1f2937">30 mph</text><rect x="85" y="50" width="45" height="28" fill="#fcd34d"/><rect x="130" y="50" width="70" height="28" fill="#fca5a5"/><text x="107.5" y="69" text-anchor="middle" font-size="12" fill="#1f2937">9 m</text><text x="165" y="69" text-anchor="middle" font-size="12" fill="#1f2937">14 m</text><text x="208" y="69" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">23 m</text>
+<text x="70" y="118" text-anchor="end" font-size="14" font-weight="bold" fill="#1f2937">50 mph</text><rect x="85" y="98" width="75" height="28" fill="#fcd34d"/><rect x="160" y="98" width="190" height="28" fill="#fca5a5"/><text x="122.5" y="117" text-anchor="middle" font-size="12" fill="#1f2937">15 m</text><text x="255" y="117" text-anchor="middle" font-size="12" fill="#1f2937">38 m</text><text x="358" y="117" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">53 m</text>
+<text x="70" y="166" text-anchor="end" font-size="14" font-weight="bold" fill="#1f2937">70 mph</text><rect x="85" y="146" width="105" height="28" fill="#fcd34d"/><rect x="190" y="146" width="375" height="28" fill="#fca5a5"/><text x="137.5" y="165" text-anchor="middle" font-size="12" fill="#1f2937">21 m</text><text x="377.5" y="165" text-anchor="middle" font-size="12" fill="#1f2937">75 m</text><text x="573" y="165" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">96 m</text>
+<rect x="180" y="206" width="16" height="16" fill="#fcd34d"/><rect x="370" y="206" width="16" height="16" fill="#fca5a5"/>
+<text x="204" y="219" text-anchor="start" font-size="14" fill="#1f2937">thinking distance</text>
+<text x="394" y="219" text-anchor="start" font-size="14" fill="#1f2937">braking distance</text>
+</svg>
+
+<div class="exam-tip">Braking distance quadruples when speed doubles (because KE ∝ v²). A car at 60 mph stopping from rest travels much further than twice the distance of a 30 mph car. Wet roads, worn tyres, and poor brakes all increase stopping distance — they reduce the friction force available for deceleration.</div>
+
+<h3>Large Decelerations</h3>
+<p>The greater the braking force, the greater the deceleration and the shorter the braking distance. But very large decelerations are dangerous: the brakes can <strong>overheat</strong>, and the driver can <strong>lose control</strong>.</p>
+
+<p><strong>(Higher)</strong> You may be asked to <strong>estimate</strong> the force. Use sensible values: a car of about 1500 kg stopping from 20 m/s in 4 s has a deceleration of 5 m/s², so the braking force &asymp; 1500 &times; 5 = 7500 N.</p>
+
+<h2>P6.3 Energy Resources</h2>
+<p>Energy resources are used to generate electricity, for transport, and for heating. They fall into two broad categories:</p>
+
+<div class="definition">
+    <strong>Renewable resources</strong> are replenished at the same rate (or faster) than they are used. They will not run out on any human timescale.<br><br>
+    <strong>Non-renewable resources</strong> have finite supplies that will eventually be exhausted because they are used far faster than they form.
+</div>
+
+<h3>Non-Renewable Resources</h3>
+<table>
+    <tr><th>Resource</th><th>Main uses</th><th>How it works</th><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Coal</strong></td><td>Electricity, (historically) heating</td><td>Burned in a boiler to heat water into steam, which turns turbines coupled to generators.</td><td>High energy density; available in many countries; cheap; reliable &mdash; can be burned on demand.</td><td>Releases large quantities of CO<sub>2</sub> (greenhouse gas) and SO<sub>2</sub> (causes acid rain); mining damages landscape; finite resource.</td></tr>
+    <tr><td><strong>Oil</strong></td><td>Transport (petrol, diesel), heating, plastics</td><td>Refined into fuels burned in engines and boilers; also a feedstock for plastics and chemicals.</td><td>Extremely high energy density; easy to transport (liquid); the backbone of most modern transport.</td><td>Releases CO<sub>2</sub>; oil spills damage ecosystems; finite; geopolitical supply risks.</td></tr>
+    <tr><td><strong>Natural gas</strong></td><td>Electricity, domestic heating, cooking</td><td>Burned in a boiler (like coal) or in a combined-cycle gas turbine (CCGT), which is more efficient.</td><td>Cleaner than coal (~half the CO<sub>2</sub> per kWh); flexible &mdash; can ramp up and down quickly to match demand; widely available via pipelines.</td><td>Still releases CO<sub>2</sub>; methane leaks are a very potent greenhouse gas; finite.</td></tr>
+    <tr><td><strong>Nuclear</strong></td><td>Electricity</td><td>Fission of uranium-235 releases energy as thermal energy; the heat boils water and drives steam turbines.</td><td>No CO<sub>2</sub> during generation; very high energy density (1 kg of U-235 &asymp; 2.5 million kg of coal); reliable baseload.</td><td>Radioactive waste must be stored safely for thousands of years; high decommissioning costs; risk of accidents (Chernobyl, Fukushima); very high build cost.</td></tr>
+</table>
+
+<h3>Renewable Resources</h3>
+<table>
+    <tr><th>Resource</th><th>Main uses</th><th>How it works</th><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Wind</strong></td><td>Electricity</td><td>Wind turns the blades of a turbine, driving a generator.</td><td>No CO<sub>2</sub> during generation; low running costs; plentiful in UK.</td><td>Unreliable &mdash; no output when the wind is not blowing; visual/noise impact; hazard to birds; high capital cost.</td></tr>
+    <tr><td><strong>Solar</strong></td><td>Electricity (photovoltaic), hot water (solar thermal)</td><td>PV panels convert sunlight directly into electricity in solar cells.</td><td>No CO<sub>2</sub> in use; very low maintenance; ideal for remote locations; abundant.</td><td>No output at night or when heavily overcast; low power density (big area needed); manufacture requires rare materials.</td></tr>
+    <tr><td><strong>Hydroelectric</strong></td><td>Electricity</td><td>Water stored behind a dam falls through turbines (GPE &rarr; KE &rarr; electrical).</td><td>Reliable in rainy regions; can quickly respond to demand; pumped storage can store surplus energy.</td><td>Flooding valleys destroys habitats and displaces people; only viable in certain geography; dam failure risk.</td></tr>
+    <tr><td><strong>Tidal</strong></td><td>Electricity</td><td>Water is trapped behind a tidal barrage at high tide; released through turbines as the tide falls.</td><td>Tides are extremely predictable &mdash; perfectly reliable; no fuel cost; long-lived infrastructure.</td><td>Very limited number of suitable sites; disrupts estuarine ecosystems; high build cost; generates only at tide changes.</td></tr>
+    <tr><td><strong>Wave</strong></td><td>Electricity</td><td>The up-and-down motion of ocean waves drives mechanisms that turn generators.</td><td>No CO<sub>2</sub>; UK has extensive coastline; waves are a concentrated form of solar/wind energy.</td><td>Output depends on sea state; harsh marine environment erodes equipment; still an emerging technology; visual impact.</td></tr>
+    <tr><td><strong>Geothermal</strong></td><td>Electricity, domestic heating</td><td>Heat from radioactive decay deep within the Earth boils water into steam to drive turbines.</td><td>Very reliable &mdash; runs 24/7 regardless of weather; small land footprint; low CO<sub>2</sub>.</td><td>Only viable where hot rocks are close to the surface (Iceland, NZ, parts of US); can release small amounts of gas from deep rocks; drilling is expensive.</td></tr>
+    <tr><td><strong>Biofuel</strong></td><td>Transport, heating, electricity</td><td>Crops (e.g., sugar cane, corn, wood) are burned or fermented. CO<sub>2</sub> released was recently absorbed from the atmosphere.</td><td>"Carbon neutral" in principle; fuel can be stored and burned on demand; supports farming economies.</td><td>Competes with food crops for land; deforestation to grow biofuels; intensive farming requires fertiliser; still emits some CO<sub>2</sub> when burned.</td></tr>
+</table>
+
+<h3>Summary Comparison</h3>
+<table>
+    <tr><th>Resource</th><th>Type</th><th>Reliability</th><th>CO<sub>2</sub>?</th><th>Cost</th><th>Typical uses</th></tr>
+    <tr><td>Coal</td><td>Non-renewable</td><td>High</td><td>Very high</td><td>Low</td><td>Electricity</td></tr>
+    <tr><td>Oil</td><td>Non-renewable</td><td>High</td><td>High</td><td>Medium</td><td>Transport</td></tr>
+    <tr><td>Gas</td><td>Non-renewable</td><td>High</td><td>Medium</td><td>Medium</td><td>Electricity, heating</td></tr>
+    <tr><td>Nuclear</td><td>Non-renewable</td><td>Very high (baseload)</td><td>None in use</td><td>High build, low fuel</td><td>Electricity</td></tr>
+    <tr><td>Wind</td><td>Renewable</td><td>Low (intermittent)</td><td>None</td><td>Medium</td><td>Electricity</td></tr>
+    <tr><td>Solar</td><td>Renewable</td><td>Low (daytime only)</td><td>None</td><td>Medium/falling</td><td>Electricity, hot water</td></tr>
+    <tr><td>Hydro</td><td>Renewable</td><td>High</td><td>None</td><td>High build</td><td>Electricity</td></tr>
+    <tr><td>Tidal</td><td>Renewable</td><td>Very high (predictable)</td><td>None</td><td>Very high</td><td>Electricity</td></tr>
+    <tr><td>Wave</td><td>Renewable</td><td>Medium</td><td>None</td><td>High</td><td>Electricity</td></tr>
+    <tr><td>Geothermal</td><td>Renewable</td><td>Very high</td><td>Low</td><td>High</td><td>Electricity, heating</td></tr>
+    <tr><td>Biofuel</td><td>Renewable</td><td>High</td><td>"Neutral"</td><td>Medium</td><td>Transport, heating</td></tr>
+</table>
+
+<h3>UK Electricity Generation Mix — Changing Over Time</h3>
+<p>The UK's electricity mix has changed dramatically since 1990. Coal used to supply about 65% of the UK's electricity; today it has been phased out altogether. Gas and renewables (especially wind) have replaced it. The UK generated its last coal-fired electricity in September 2024 &mdash; the first G7 country to phase out coal entirely.</p>
+
+<!-- Diagram 4: UK electricity mix — simple bar chart -->
+<svg viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Approximate UK electricity generation mix (recent)</text>
+
+  <!-- Axes -->
+  <line x1="100" y1="60" x2="100" y2="340" stroke="#374151" stroke-width="1.5"/>
+  <line x1="100" y1="340" x2="660" y2="340" stroke="#374151" stroke-width="1.5"/>
+
+  <!-- Y-axis labels (percent) -->
+  <text x="95" y="343" text-anchor="end" font-size="10" fill="#374151">0</text>
+  <text x="95" y="287" text-anchor="end" font-size="10" fill="#374151">10</text>
+  <text x="95" y="231" text-anchor="end" font-size="10" fill="#374151">20</text>
+  <text x="95" y="175" text-anchor="end" font-size="10" fill="#374151">30</text>
+  <text x="95" y="119" text-anchor="end" font-size="10" fill="#374151">40</text>
+  <text x="95" y="63" text-anchor="end" font-size="10" fill="#374151">50</text>
+  <!-- gridlines -->
+  <line x1="100" y1="284" x2="660" y2="284" stroke="#e5e7eb" stroke-width="0.8"/>
+  <line x1="100" y1="228" x2="660" y2="228" stroke="#e5e7eb" stroke-width="0.8"/>
+  <line x1="100" y1="172" x2="660" y2="172" stroke="#e5e7eb" stroke-width="0.8"/>
+  <line x1="100" y1="116" x2="660" y2="116" stroke="#e5e7eb" stroke-width="0.8"/>
+  <line x1="100" y1="60" x2="660" y2="60" stroke="#e5e7eb" stroke-width="0.8"/>
+
+  <!-- Y-axis title -->
+  <text x="40" y="200" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold" transform="rotate(-90 40 200)">% of electricity generated</text>
+
+  <!-- Bars — heights: 10% = 56 px; 0% = y=340, 50% = y=60 -->
+  <!-- Gas 40% → y = 340 - 40*5.6 = 340-224 = 116 -->
+  <rect x="125" y="116" width="55" height="224" fill="#dc2626"/>
+  <text x="152" y="110" text-anchor="middle" font-size="10" font-weight="bold" fill="#991b1b">40%</text>
+  <text x="152" y="355" text-anchor="middle" font-size="10" fill="#374151">Gas</text>
+
+  <!-- Wind 28% → y = 340 - 28*5.6 = 340-156.8 = 183.2 -->
+  <rect x="195" y="183" width="55" height="157" fill="#16a34a"/>
+  <text x="222" y="177" text-anchor="middle" font-size="10" font-weight="bold" fill="#166534">28%</text>
+  <text x="222" y="355" text-anchor="middle" font-size="10" fill="#374151">Wind</text>
+
+  <!-- Nuclear 15% → y = 340 - 84 = 256 -->
+  <rect x="265" y="256" width="55" height="84" fill="#f59e0b"/>
+  <text x="292" y="250" text-anchor="middle" font-size="10" font-weight="bold" fill="#92400e">15%</text>
+  <text x="292" y="355" text-anchor="middle" font-size="10" fill="#374151">Nuclear</text>
+
+  <!-- Solar 5% → y = 340 - 28 = 312 -->
+  <rect x="335" y="312" width="55" height="28" fill="#fbbf24"/>
+  <text x="362" y="306" text-anchor="middle" font-size="10" font-weight="bold" fill="#92400e">5%</text>
+  <text x="362" y="355" text-anchor="middle" font-size="10" fill="#374151">Solar</text>
+
+  <!-- Biomass 5% → y = 312 -->
+  <rect x="405" y="312" width="55" height="28" fill="#84cc16"/>
+  <text x="432" y="306" text-anchor="middle" font-size="10" font-weight="bold" fill="#365314">5%</text>
+  <text x="432" y="355" text-anchor="middle" font-size="10" fill="#374151">Biomass</text>
+
+  <!-- Hydro 2% → y = 340 - 11.2 = 328.8 -->
+  <rect x="475" y="329" width="55" height="11" fill="#2563eb"/>
+  <text x="502" y="323" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e40af">2%</text>
+  <text x="502" y="355" text-anchor="middle" font-size="10" fill="#374151">Hydro</text>
+
+  <!-- Imports 5% → y = 312 -->
+  <rect x="545" y="312" width="55" height="28" fill="#6b7280"/>
+  <text x="572" y="306" text-anchor="middle" font-size="10" font-weight="bold" fill="#374151">5%</text>
+  <text x="572" y="355" text-anchor="middle" font-size="10" fill="#374151">Imports</text>
+
+  <!-- Renewable / non-renewable key -->
+  <rect x="500" y="60" width="150" height="70" rx="4" fill="#fff" stroke="#d1d5db" stroke-width="1"/>
+  <rect x="510" y="70" width="12" height="10" fill="#16a34a"/>
+  <text x="527" y="79" font-size="9" fill="#111">Renewable (&asymp; 40%)</text>
+  <rect x="510" y="85" width="12" height="10" fill="#dc2626"/>
+  <text x="527" y="94" font-size="9" fill="#111">Fossil fuel (&asymp; 40%)</text>
+  <rect x="510" y="100" width="12" height="10" fill="#f59e0b"/>
+  <text x="527" y="109" font-size="9" fill="#111">Nuclear (&asymp; 15%)</text>
+  <rect x="510" y="115" width="12" height="10" fill="#6b7280"/>
+  <text x="527" y="124" font-size="9" fill="#111">Imports (&asymp; 5%)</text>
+
+  <text x="350" y="386" text-anchor="middle" font-size="9" fill="#6b7280" font-style="italic">Figures are approximate &mdash; proportions change year to year. Coal has been phased out (2024).</text>
+</svg>
+
+<h3>Environmental Issues</h3>
+<p>Different energy sources cause different environmental problems:</p>
+
+<ul>
+    <li><strong>Burning fossil fuels (coal, oil, gas)</strong> releases <strong>carbon dioxide (CO<sub>2</sub>)</strong>, a greenhouse gas that traps thermal energy radiated from Earth's surface, causing <strong>global warming</strong> and <strong>climate change</strong>.</li>
+    <li><strong>Burning coal</strong> (and to a lesser extent oil) releases <strong>sulfur dioxide (SO<sub>2</sub>)</strong>, which dissolves in rain to form <strong>acid rain</strong>, damaging forests, lakes, and stonework.</li>
+    <li><strong>Oil spills</strong> from tankers or rigs devastate marine and coastal wildlife and take decades to clean up.</li>
+    <li><strong>Nuclear power</strong> produces <strong>radioactive waste</strong> that remains dangerous for thousands of years and must be stored safely. Accidents (Chernobyl 1986, Fukushima 2011) can contaminate large areas.</li>
+    <li><strong>Hydroelectric dams</strong> flood valleys, destroying habitats and displacing communities; they can also release methane from decaying vegetation.</li>
+    <li><strong>Wind farms</strong> have visual and noise impacts and can kill birds and bats, though the toll is small compared with cats or buildings.</li>
+    <li><strong>Biofuels</strong> compete with food crops and may drive deforestation if rainforests are cleared for plantations.</li>
+    <li><strong>Solar panel manufacture</strong> uses energy and rare materials; end-of-life recycling is still developing.</li>
+</ul>
+
+<h3>Reliability vs Environmental Impact — the Energy Trilemma</h3>
+<p>Policymakers must balance three competing demands, often called the <strong>energy trilemma</strong>:</p>
+
+<ol>
+    <li><strong>Security &amp; reliability</strong> &mdash; the lights must stay on even when there is no wind and no sun.</li>
+    <li><strong>Affordability</strong> &mdash; electricity must not be so expensive that consumers or industry suffer.</li>
+    <li><strong>Sustainability</strong> &mdash; reducing CO<sub>2</sub> emissions to meet climate targets.</li>
+</ol>
+
+<p>No single resource satisfies all three perfectly. A realistic low-carbon electricity system uses a <strong>mix</strong> of resources: renewables for most generation, nuclear for reliable low-carbon baseload, gas for flexible backup during calm/dark periods, and increasingly large-scale storage (batteries, pumped hydro) to shift energy from times of surplus to times of shortage.</p>
+
+<div class="exam-tip">Long-answer ("6-mark") questions about energy resources almost always reward a <strong>balanced</strong> answer &mdash; you must discuss both advantages and disadvantages, consider environmental <em>and</em> economic impact, and reach a justified conclusion. A one-sided answer ("renewables are better, end of story") will cap at a middling grade. Always write: "advantage&hellip; however, disadvantage&hellip; overall&hellip;" with specific physics reasoning.</div>
+
+<div class="exam-tip">Know the difference between <strong>energy resource</strong> (the raw source, e.g. coal, uranium, wind) and the <strong>generation method</strong> (how electricity is produced, e.g. boiler + steam turbine, PV panel). Also know that <em>all</em> generation methods except PV and fuel cells involve turning a turbine connected to a generator &mdash; the only real difference between a coal, nuclear, gas, wind, tidal, and geothermal power station is <em>what</em> turns the turbine.</div>
+
+<h2>P6.4 The National Grid</h2>
+<p>Electrical power generated at power stations must be distributed to millions of homes and businesses across the country. The National Grid is a network of power lines and transformers that makes this possible.</p>
+
+<h3>Why High Voltage Transmission?</h3>
+<p>Electricity is transmitted at very high voltages (hundreds of thousands of volts) because this reduces energy loss:</p>
+
+<p>Power loss in a cable is <code>P_loss = I² R</code>. If power is fixed at <code>P = V I</code>, then transmitting at <em>high</em> voltage means <em>low</em> current. Since power loss depends on I², a small reduction in current gives a large reduction in losses. For example, doubling the voltage halves the current and quarters the power loss.</p>
+
+<!-- SVG 9: National Grid schematic -->
+<svg viewBox="0 0 700 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The National Grid" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">The National Grid</text>
+<rect x="10" y="60" width="100" height="60" rx="4" fill="#fef3c7" stroke="#2563eb" stroke-width="2"/><text x="60" y="86" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Power</text><text x="60" y="104" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">station</text>
+<rect x="190" y="60" width="100" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="240" y="86" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Step-up</text><text x="240" y="104" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">transformer</text>
+<rect x="410" y="60" width="100" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="460" y="86" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Step-down</text><text x="460" y="104" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">transformer</text>
+<rect x="590" y="60" width="100" height="60" rx="4" fill="#fef3c7" stroke="#2563eb" stroke-width="2"/><text x="640" y="86" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Homes and</text><text x="640" y="104" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">businesses</text>
+<line x1="112" y1="90" x2="181" y2="90" stroke="#1e40af" stroke-width="2.5"/><polygon points="188,90 178,85.5 178,94.5" fill="#1e40af"/>
+<line x1="292" y1="90" x2="401" y2="90" stroke="#dc2626" stroke-width="2.5"/><polygon points="408,90 398,85.5 398,94.5" fill="#dc2626"/>
+<line x1="512" y1="90" x2="581" y2="90" stroke="#1e40af" stroke-width="2.5"/><polygon points="588,90 578,85.5 578,94.5" fill="#1e40af"/>
+<text x="150" y="78" text-anchor="middle" font-size="13" fill="#1f2937">25 kV</text>
+<text x="350" y="78" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">400 kV</text>
+<text x="550" y="78" text-anchor="middle" font-size="13" fill="#1f2937">230 V</text>
+<text x="350" y="150" text-anchor="middle" font-size="14" fill="#1f2937">High p.d. in the cables means a low current, so little energy is wasted heating them</text>
+</svg>
+
+<div class="definition">
+    A <strong>transformer</strong> uses a changing magnetic field to transfer energy between two coils. It can only work with a.c. (if the current is constant d.c., the magnetic field doesn't change and no energy is transferred to the secondary coil).
+</div>
+
+<div class="definition">
+    <strong>Step-up transformer:</strong> increases voltage and decreases current (same power, <code>V₁ I₁ = V₂ I₂</code>).<br>
+    <strong>Step-down transformer:</strong> decreases voltage and increases current.
+</div>
+
+<h2>P6.5 Mains Electricity</h2>
+<h3>UK Mains Supply</h3>
+<div class="definition">
+    The UK mains electricity supply is <strong>alternating current (a.c.)</strong> at <strong>230 volts</strong> and <strong>50 Hz</strong> (fifty complete cycles per second).
+</div>
+
+<p>Alternating current means the voltage and current reverse direction 100 times per second (50 Hz cycle = 2 reversals per cycle). This is different from direct current (d.c.) from a battery, which flows only one way. A.c. is used for the mains because it is efficient to transmit over long distances via transformers.</p>
+
+<h3>Three-Wire Plug and Cable</h3>
+<p>A mains cable has three separate conductors, each with a different purpose and colour (in the UK):</p>
+
+<table>
+    <tr><th>Wire</th><th>Colour</th><th>Voltage</th><th>Purpose</th></tr>
+    <tr><td><strong>Live</strong></td><td>Brown</td><td>Alternating p.d. of 230 V (at 50 Hz)</td><td>Carries the current to the device. Always dangerous if touched.</td></tr>
+    <tr><td><strong>Neutral</strong></td><td>Blue</td><td>Approximately 0 V (ground reference)</td><td>Completes the circuit, carrying current back. It is at or close to earth potential.</td></tr>
+    <tr><td><strong>Earth</strong></td><td>Green + Yellow (striped)</td><td>Approximately 0 V (ground reference)</td><td>Safety wire. Normally carries no current. If the live wire touches the metal casing, earth provides a low-resistance path to ground, triggering a fuse or circuit breaker.</td></tr>
+</table>
+
+<!-- SVG 8: 3-pin plug cutaway -->
+<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Inside a UK mains cable" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Inside a UK mains cable</text>
+<rect x="20" y="70" width="170" height="100" rx="10" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text x="105" y="125" text-anchor="middle" font-size="14" fill="#1f2937">outer plastic</text>
+<line x1="190" y1="90" x2="320" y2="90" stroke="#92400e" stroke-width="12"/><line x1="320" y1="90" x2="345" y2="90" stroke="#ca8a04" stroke-width="5"/><text x="358" y="91" text-anchor="start" font-size="14" font-weight="bold" fill="#92400e">Live: brown</text><text x="358" y="105" text-anchor="start" font-size="12" fill="#6b7280">about 230 V</text>
+<line x1="190" y1="120" x2="320" y2="120" stroke="#15803d" stroke-width="12"/><line x1="190" y1="120" x2="320" y2="120" stroke="#facc15" stroke-width="4" stroke-dasharray="14 10"/><line x1="320" y1="120" x2="345" y2="120" stroke="#ca8a04" stroke-width="5"/><text x="358" y="121" text-anchor="start" font-size="14" font-weight="bold" fill="#15803d">Earth: green and yellow</text><text x="358" y="135" text-anchor="start" font-size="12" fill="#6b7280">0 V, only carries current in a fault</text>
+<line x1="190" y1="150" x2="320" y2="150" stroke="#2563eb" stroke-width="12"/><line x1="320" y1="150" x2="345" y2="150" stroke="#ca8a04" stroke-width="5"/><text x="358" y="151" text-anchor="start" font-size="14" font-weight="bold" fill="#2563eb">Neutral: blue</text><text x="358" y="165" text-anchor="start" font-size="12" fill="#6b7280">close to 0 V</text>
+</svg>
+
+<h3>Why the Live Wire is Dangerous</h3>
+<p>Your body is at 0 V. If you touch the live wire there is a potential difference of about 230 V across you, so a current flows through your body to earth. This is an <strong>electric shock</strong>, and it can kill.</p>
+
+<p>The live wire can be dangerous <strong>even when the appliance's switch is off</strong>, because the part of the wire before the switch is still at 230 V. Any connection between the live wire and earth gives a low-resistance path, so a very large current can flow and start a fire.</p>
+
+<h3>Electrical Safety: Fuses and Circuit Breakers</h3>
+<div class="definition">
+    A <strong>fuse</strong> is a safety device containing a thin wire that melts if the current exceeds a safe value. Common ratings in the UK are 3 A (for low-power devices), 13 A (for household appliances), and 32 A (for cookers). When the wire melts, the circuit is broken and current stops.
+</div>
+
+<p>A fuse protects against two main dangers:</p>
+
+<ol>
+    <li><strong>Overload:</strong> If a device draws too much current (e.g., a short circuit), the fuse melts and disconnects the device before wires overheat and catch fire.</li>
+    <li><strong>Earth fault:</strong> If the live wire touches the metal casing (due to damaged insulation), current flows directly to earth via the earth wire and metal casing. The resistance is very low, so current is enormous, and the fuse melts almost instantly. This disconnects the device, leaving the casing at 0 V and safe to touch.</li>
+</ol>
+
+<div class="definition">
+    A <strong>circuit breaker</strong> is an automatic switch that turns the supply off very quickly if the current gets too large. Unlike a fuse it does not melt, so it can be reset instead of replaced.
+</div>
+
+<div class="definition">
+    <strong>Double insulation</strong> (shown by the symbol ⧠ on a device) means the casing is made of a non-conducting material (plastic, not metal). There is no risk of touching live metal, so an earth wire is not necessary. These devices typically have only two wires (live and neutral) in the plug.
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR A GCSE Combined Science — C5 Monitoring and Controlling Chemical Reactions</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>C5 Monitoring and Controlling Chemical Reactions</h1>
+<p class="spec-ref">OCR GCSE (9-1) Gateway Combined Science A (J250) &mdash; Papers 4 (Foundation) and 10 (Higher)</p>
+
+<h2>C5.1 What Is the Rate of a Reaction?</h2>
+<div class="definition">
+  The <strong>rate of a reaction</strong> is how quickly reactants are used up or products are formed. It is measured as the <strong>change in the amount (mass, volume or concentration) of a reactant or product per unit time</strong>.
+</div>
+
+<span class="eq">mean rate of reaction = amount of reactant used ÷ time taken</span>
+<span class="eq">mean rate of reaction = amount of product formed ÷ time taken</span>
+
+<table>
+  <thead><tr><th>Quantity measured</th><th>Unit of quantity</th><th>Unit of rate</th></tr></thead>
+  <tbody>
+    <tr><td>Volume of gas produced</td><td>cm³</td><td><strong>cm³/s</strong> (or cm³/min)</td></tr>
+    <tr><td>Mass lost (gas escapes) or mass of product</td><td>g</td><td><strong>g/s</strong> (or g/min)</td></tr>
+    <tr><td>Concentration of a reactant/product</td><td>mol/dm³</td><td><strong>mol/dm³/s</strong></td></tr>
+    <tr><td>Time for a fixed change to happen (e.g. cross disappears)</td><td>s</td><td>rate ∝ <strong>1/time</strong> (unit s⁻¹)</td></tr>
+  </tbody>
+</table>
+
+<div class="worked">
+<em>(Illustrative data.)</em> Magnesium ribbon reacts with dilute hydrochloric acid. 48 cm³ of hydrogen is collected in the first 30 s. Calculate the mean rate of reaction over this time.<br>
+mean rate = volume of product ÷ time = 48 ÷ 30 = <strong>1.6 cm³/s</strong>.
+</div>
+
+<div class="worked">
+<em>(Illustrative data.)</em> A conical flask containing marble chips and acid loses 0.66 g in 2 minutes. Mean rate = 0.66 ÷ 120 = <strong>0.0055 g/s</strong> (5.5 × 10⁻³ g/s). If asked for g/min: 0.66 ÷ 2 = 0.33 g/min.
+</div>
+
+<div class="exam-tip">Always check the time units in the question. If the data are in minutes but the answer is asked "in g/s", convert minutes to seconds first (× 60). Rates are almost always quoted to 2 or 3 significant figures.</div>
+
+<h2>Practical Methods for Following a Reaction</h2>
+<p>You need to be able to <strong>suggest a practical method</strong> to determine the rate of a given reaction. The choice depends on what changes as the reaction goes on:</p>
+
+<table>
+  <thead><tr><th>What changes?</th><th>Method</th><th>Example reaction</th></tr></thead>
+  <tbody>
+    <tr><td>A gas is given off</td><td>Collect the gas in a <strong>gas syringe</strong> (or an upturned measuring cylinder / burette over water) and record the volume at regular time intervals</td><td>CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂<br>Mg + 2HCl → MgCl₂ + H₂</td></tr>
+    <tr><td>A gas is given off and escapes</td><td>Stand the flask on a <strong>top-pan balance</strong>; record the loss in mass at regular intervals (cotton wool plug lets gas out but stops acid spray)</td><td>Marble chips + hydrochloric acid (CO₂ is heavy enough to give a measurable mass loss; H₂ is too light)</td></tr>
+    <tr><td>A precipitate forms, solution goes cloudy</td><td>Time how long it takes for a cross drawn under the flask to <strong>disappear</strong> from view (or use a light sensor / colorimeter)</td><td>Na₂S₂O₃ + 2HCl → 2NaCl + SO₂ + S + H₂O</td></tr>
+    <tr><td>A colour changes</td><td>Time how long a colour takes to appear/disappear; use a <strong>colorimeter</strong> for a quantitative measurement</td><td>Iodine clock-type reactions</td></tr>
+    <tr><td>pH changes</td><td>pH probe and data logger</td><td>Neutralisation reactions</td></tr>
+  </tbody>
+</table>
+
+<!-- Diagram: gas syringe and mass loss methods -->
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="180" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Method A: gas syringe</text>
+  <text x="540" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Method B: loss in mass</text>
+  <!-- Method A flask -->
+  <path d="M 70 260 L 110 160 L 110 120 L 140 120 L 140 160 L 180 260 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <path d="M 78 240 L 172 240 L 180 260 L 70 260 Z" fill="#bfdbfe"/>
+  <circle cx="105" cy="250" r="5" fill="#9ca3af"/><circle cx="125" cy="252" r="5" fill="#9ca3af"/><circle cx="145" cy="249" r="5" fill="#9ca3af"/>
+  <rect x="104" y="108" width="42" height="14" rx="2" fill="#6b7280"/>
+  <!-- delivery tube -->
+  <path d="M 125 108 L 125 80 L 200 80" fill="none" stroke="#374151" stroke-width="3"/>
+  <!-- syringe -->
+  <rect x="200" y="66" width="130" height="28" rx="3" fill="#fff" stroke="#374151" stroke-width="2"/>
+  <rect x="250" y="70" width="6" height="20" fill="#6b7280"/>
+  <line x1="256" y1="80" x2="345" y2="80" stroke="#6b7280" stroke-width="4"/>
+  <line x1="345" y1="68" x2="345" y2="92" stroke="#6b7280" stroke-width="4"/>
+  <g stroke="#9ca3af" stroke-width="1"><line x1="215" y1="66" x2="215" y2="74"/><line x1="230" y1="66" x2="230" y2="74"/><line x1="245" y1="66" x2="245" y2="74"/><line x1="260" y1="66" x2="260" y2="74"/><line x1="275" y1="66" x2="275" y2="74"/><line x1="290" y1="66" x2="290" y2="74"/><line x1="305" y1="66" x2="305" y2="74"/><line x1="320" y1="66" x2="320" y2="74"/></g>
+  <g font-size="11" fill="#111">
+    <text x="210" y="115">gas syringe — read volume (cm³)</text>
+    <text x="210" y="130">every 10 s or 30 s</text>
+    <text x="190" y="215">conical flask</text>
+    <text x="190" y="250">marble chips + dilute HCl</text>
+    <text x="60" y="285">start the stopwatch as the bung goes in</text>
+  </g>
+  <!-- Method B -->
+  <rect x="440" y="250" width="200" height="30" rx="4" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+  <rect x="490" y="257" width="100" height="16" rx="2" fill="#111827"/>
+  <text x="540" y="270" text-anchor="middle" font-size="12" fill="#22c55e" font-family="monospace">152.37 g</text>
+  <path d="M 485 250 L 525 150 L 525 110 L 555 110 L 555 150 L 595 250 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <path d="M 493 230 L 587 230 L 595 250 L 485 250 Z" fill="#bfdbfe"/>
+  <circle cx="520" cy="240" r="5" fill="#9ca3af"/><circle cx="540" cy="242" r="5" fill="#9ca3af"/><circle cx="560" cy="239" r="5" fill="#9ca3af"/>
+  <ellipse cx="540" cy="106" rx="18" ry="10" fill="#fff" stroke="#9ca3af" stroke-dasharray="3,2"/>
+  <g font-size="11" fill="#111">
+    <line x1="558" y1="104" x2="610" y2="80" stroke="#9ca3af"/><text x="612" y="78">cotton wool:</text>
+    <text x="612" y="92">lets CO₂ out,</text><text x="612" y="106">keeps acid in</text>
+    <text x="440" y="295">record mass every 30 s; mass falls as CO₂ escapes</text>
+  </g>
+</svg>
+
+<h2>C5.2 Practical — Investigating Rates of Reaction</h2>
+<p>The specification requires you to investigate the effects of changing the conditions of a reaction on the rate by <strong>(a) measuring the production of a gas</strong> (hydrochloric acid and marble chips) and <strong>(b) observing a colour change / cloudiness</strong> (sodium thiosulfate and hydrochloric acid).</p>
+
+<h3>Part (a): marble chips and hydrochloric acid — effect of surface area</h3>
+<span class="eq">CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)</span>
+<ol>
+  <li>Measure 50 cm³ of dilute hydrochloric acid (e.g. 1 mol/dm³) into a conical flask using a measuring cylinder.</li>
+  <li>Set up a gas syringe (or upturned measuring cylinder full of water in a trough) connected to a bung and delivery tube.</li>
+  <li>Weigh out a fixed mass of <strong>large</strong> marble chips (e.g. 5.0 g), add them to the flask, quickly insert the bung and start the stopwatch.</li>
+  <li>Record the volume of CO₂ every 30 s until the reaction stops (no more gas collected).</li>
+  <li>Repeat with the same mass of <strong>medium</strong> and then <strong>small</strong> chips (or powder), keeping everything else the same.</li>
+  <li>Plot volume of gas (y) against time (x) for each size; compare the initial gradients.</li>
+</ol>
+<p>Variables: <strong>independent</strong> — size of marble chips (surface area); <strong>dependent</strong> — volume of CO₂ (and hence rate); <strong>control</strong> — mass of chips, volume and concentration of acid, temperature, type of marble.</p>
+<p>To investigate <strong>concentration</strong> instead, use the same mass and size of chips with acid of different concentrations (e.g. 0.5, 1.0, 1.5, 2.0 mol/dm³).</p>
+
+<h3>Part (b): sodium thiosulfate and hydrochloric acid — effect of temperature (or concentration)</h3>
+<span class="eq">Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + SO₂(g) + S(s) + H₂O(l)</span>
+<p>The solid sulfur forms as a pale yellow precipitate, making the solution <strong>cloudy (opaque)</strong>.</p>
+<ol>
+  <li>Draw a black cross on a piece of paper and place a conical flask on top.</li>
+  <li>Add a fixed volume (e.g. 50 cm³) of sodium thiosulfate solution. Warm it in a water bath to the chosen temperature and record the temperature.</li>
+  <li>Add a fixed volume (e.g. 5 cm³) of dilute hydrochloric acid, swirl and start the stopwatch.</li>
+  <li>Look down through the solution from above; stop the clock when the cross can <strong>no longer be seen</strong>.</li>
+  <li>Repeat at different temperatures (e.g. 20, 30, 40, 50 °C). Calculate a relative rate = <strong>1/time</strong>.</li>
+</ol>
+
+<!-- Diagram: disappearing cross -->
+<svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">The "disappearing cross" method</text>
+  <!-- eye -->
+  <ellipse cx="160" cy="55" rx="22" ry="11" fill="#fff" stroke="#374151" stroke-width="2"/>
+  <circle cx="160" cy="55" r="6" fill="#1e3a5f"/>
+  <line x1="160" y1="70" x2="160" y2="200" stroke="#9ca3af" stroke-dasharray="4,3"/>
+  <!-- flask at start -->
+  <path d="M 110 210 L 145 130 L 145 95 L 175 95 L 175 130 L 210 210 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <path d="M 120 188 L 200 188 L 210 210 L 110 210 Z" fill="#e0f2fe" opacity="0.8"/>
+  <rect x="80" y="210" width="160" height="16" fill="#fff" stroke="#9ca3af"/>
+  <line x1="150" y1="212" x2="170" y2="224" stroke="#111" stroke-width="3"/><line x1="170" y1="212" x2="150" y2="224" stroke="#111" stroke-width="3"/>
+  <text x="160" y="245" text-anchor="middle" font-size="11" fill="#334155">t = 0: clear, cross visible</text>
+  <!-- arrow -->
+  <defs><marker id="s2-s2-t7ArrA" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker></defs>
+  <line x1="270" y1="160" x2="410" y2="160" stroke="#2563eb" stroke-width="3" marker-end="url(#s2-s2-t7ArrA)"/>
+  <text x="340" y="148" text-anchor="middle" font-size="11" fill="#1e40af">S precipitate forms</text>
+  <text x="340" y="182" text-anchor="middle" font-size="11" fill="#1e40af">stop clock when cross vanishes</text>
+  <!-- flask at end -->
+  <path d="M 470 210 L 505 130 L 505 95 L 535 95 L 535 130 L 570 210 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <path d="M 480 188 L 560 188 L 570 210 L 470 210 Z" fill="#fde68a"/>
+  <rect x="440" y="210" width="160" height="16" fill="#fff" stroke="#9ca3af"/>
+  <line x1="510" y1="212" x2="530" y2="224" stroke="#d1d5db" stroke-width="3"/><line x1="530" y1="212" x2="510" y2="224" stroke="#d1d5db" stroke-width="3"/>
+  <text x="520" y="245" text-anchor="middle" font-size="11" fill="#334155">time t: cloudy, cross hidden</text>
+</svg>
+
+<table>
+  <thead><tr><th>Temperature / °C</th><th>Time for cross to disappear / s</th><th>Relative rate = 1/t (s⁻¹)</th></tr></thead>
+  <tbody>
+    <tr><td>20</td><td>120</td><td>0.0083</td></tr>
+    <tr><td>30</td><td>62</td><td>0.016</td></tr>
+    <tr><td>40</td><td>33</td><td>0.030</td></tr>
+    <tr><td>50</td><td>17</td><td>0.059</td></tr>
+  </tbody>
+</table>
+<p><em>Illustrative data only.</em> The pattern to remember: a rise of about 10 °C roughly halves the time, so roughly doubles the rate.</p>
+
+<div class="exam-tip">Evaluation points for the practical: the end point of the cross method is <strong>subjective</strong> (different people judge "disappeared" differently) — the same person should judge every run, using the same cross; better still, use a light sensor. In the gas method, some gas escapes before the bung is inserted, and CO₂ is slightly soluble in water if collected over water. The SO₂ produced is toxic — do the thiosulfate experiment in a well-ventilated room and asthmatics should take care.</div>
+
+<h2>C5.3 Collision Theory</h2>
+<div class="definition">
+  For a reaction to happen, reactant particles must <strong>collide</strong> with each other, and the collision must have at least a minimum amount of energy — the <strong>activation energy</strong>. Collisions with enough energy to react are called <strong>successful</strong> (or effective) collisions.
+</div>
+<p>Most collisions are <em>not</em> successful: the particles just bounce off each other. The rate of a reaction therefore depends on:</p>
+<ul>
+  <li>the <strong>frequency of collisions</strong> (how many collisions there are per second), and</li>
+  <li>the <strong>energy of the collisions</strong> (what fraction of collisions have energy ≥ activation energy).</li>
+</ul>
+<p>Anything that increases the number of <strong>successful collisions per second</strong> increases the rate of reaction.</p>
+
+<div class="exam-tip">Always say "<strong>more frequent</strong> collisions" or "<strong>more collisions per second</strong>" — not just "more collisions". Over the whole reaction the total number of collisions might be the same; it is the <em>frequency</em> that matters for rate.</div>
+
+<h2>C5.4 Factors Affecting the Rate of Reaction</h2>
+<h3>Temperature</h3>
+<p>Increasing the temperature increases the rate for <strong>two</strong> reasons:</p>
+<ol>
+  <li>Particles move <strong>faster</strong>, so they collide <strong>more frequently</strong>.</li>
+  <li>Particles have <strong>more energy</strong>, so a <strong>greater proportion</strong> of collisions have energy equal to or greater than the activation energy — more collisions are successful.</li>
+</ol>
+<p>The second effect is the more important one, which is why a small temperature rise has such a big effect on rate.</p>
+
+<h3>Concentration of a solution</h3>
+<p>Increasing the concentration means there are <strong>more reactant particles in the same volume</strong>. Particles are closer together, so collisions are <strong>more frequent</strong>. The energy of each collision is not changed.</p>
+
+<h3>Pressure of a gas</h3>
+<p>Increasing the pressure of a gas (by squeezing the same number of molecules into a smaller volume, or adding more gas) has the same effect as increasing concentration: <strong>more particles per unit volume</strong>, so <strong>more frequent collisions</strong>.</p>
+
+<!-- Diagram: concentration and collisions -->
+<svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Increasing concentration (or gas pressure)</text>
+  <rect x="60" y="45" width="230" height="160" rx="6" fill="#f8fafc" stroke="#1e40af" stroke-width="2"/>
+  <rect x="410" y="45" width="230" height="160" rx="6" fill="#f8fafc" stroke="#1e40af" stroke-width="2"/>
+  <!-- low: 4 red 4 blue -->
+  <g fill="#dc2626"><circle cx="95" cy="80" r="9"/><circle cx="200" cy="100" r="9"/><circle cx="140" cy="170" r="9"/><circle cx="255" cy="175" r="9"/></g>
+  <g fill="#2563eb"><circle cx="150" cy="75" r="9"/><circle cx="250" cy="70" r="9"/><circle cx="90" cy="150" r="9"/><circle cx="200" cy="160" r="9"/></g>
+  <!-- high: 9 red 9 blue -->
+  <g fill="#dc2626"><circle cx="435" cy="70" r="9"/><circle cx="490" cy="95" r="9"/><circle cx="560" cy="70" r="9"/><circle cx="615" cy="105" r="9"/><circle cx="445" cy="140" r="9"/><circle cx="525" cy="150" r="9"/><circle cx="600" cy="160" r="9"/><circle cx="470" cy="185" r="9"/><circle cx="560" cy="188" r="9"/></g>
+  <g fill="#2563eb"><circle cx="465" cy="70" r="9"/><circle cx="525" cy="75" r="9"/><circle cx="590" cy="80" r="9"/><circle cx="460" cy="110" r="9"/><circle cx="555" cy="120" r="9"/><circle cx="485" cy="155" r="9"/><circle cx="625" cy="140" r="9"/><circle cx="510" cy="185" r="9"/><circle cx="600" cy="188" r="9"/></g>
+  <text x="175" y="228" text-anchor="middle" font-size="12" fill="#334155">low concentration: particles far apart</text>
+  <text x="525" y="228" text-anchor="middle" font-size="12" fill="#334155">high concentration: more particles per cm³</text>
+  <text x="350" y="245" text-anchor="middle" font-size="11" fill="#64748b">More particles in the same volume → collisions more frequent → faster rate</text>
+</svg>
+
+<h3>Surface area to volume ratio of a solid</h3>
+<p>Only particles on the <strong>surface</strong> of a solid can collide with particles in the solution or gas. Breaking a solid into smaller pieces (or a powder) <strong>increases the surface area to volume ratio</strong>, exposing more particles, so collisions are <strong>more frequent</strong>.</p>
+
+<!-- Diagram: surface area cubes -->
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Cutting a solid increases surface area : volume</text>
+  <!-- big cube 2x2x2 -->
+  <g transform="translate(110,60)">
+    <polygon points="0,40 80,40 80,120 0,120" fill="#93c5fd" stroke="#1e40af" stroke-width="2"/>
+    <polygon points="0,40 40,0 120,0 80,40" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
+    <polygon points="80,40 120,0 120,80 80,120" fill="#60a5fa" stroke="#1e40af" stroke-width="2"/>
+  </g>
+  <text x="170" y="205" text-anchor="middle" font-size="12" fill="#334155">2 cm cube: SA = 24 cm², V = 8 cm³</text>
+  <text x="170" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">SA : V = 3 : 1</text>
+  <!-- eight small cubes -->
+  <g transform="translate(430,55)">
+    <g><polygon points="0,20 40,20 40,60 0,60" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/><polygon points="0,20 20,0 60,0 40,20" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/><polygon points="40,20 60,0 60,40 40,60" fill="#60a5fa" stroke="#1e40af" stroke-width="1.5"/></g>
+    <g transform="translate(75,0)"><polygon points="0,20 40,20 40,60 0,60" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/><polygon points="0,20 20,0 60,0 40,20" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/><polygon points="40,20 60,0 60,40 40,60" fill="#60a5fa" stroke="#1e40af" stroke-width="1.5"/></g>
+    <g transform="translate(150,0)"><polygon points="0,20 40,20 40,60 0,60" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/><polygon points="0,20 20,0 60,0 40,20" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/><polygon points="40,20 60,0 60,40 40,60" fill="#60a5fa" stroke="#1e40af" stroke-width="1.5"/></g>
+    <g transform="translate(0,72)"><polygon points="0,20 40,20 40,60 0,60" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/><polygon points="0,20 20,0 60,0 40,20" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/><polygon points="40,20 60,0 60,40 40,60" fill="#60a5fa" stroke="#1e40af" stroke-width="1.5"/></g>
+    <g transform="translate(75,72)"><polygon points="0,20 40,20 40,60 0,60" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/><polygon points="0,20 20,0 60,0 40,20" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/><polygon points="40,20 60,0 60,40 40,60" fill="#60a5fa" stroke="#1e40af" stroke-width="1.5"/></g>
+    <g transform="translate(150,72)"><polygon points="0,20 40,20 40,60 0,60" fill="#93c5fd" stroke="#1e40af" stroke-width="1.5"/><polygon points="0,20 20,0 60,0 40,20" fill="#bfdbfe" stroke="#1e40af" stroke-width="1.5"/><polygon points="40,20 60,0 60,40 40,60" fill="#60a5fa" stroke="#1e40af" stroke-width="1.5"/></g>
+  </g>
+  <text x="530" y="205" text-anchor="middle" font-size="12" fill="#334155">eight 1 cm cubes (6 shown): SA = 48 cm², V = 8 cm³</text>
+  <text x="530" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">SA : V = 6 : 1 — twice as much surface exposed</text>
+</svg>
+
+<div class="worked">
+A cube of side 3 cm is cut into 1 cm cubes. Compare the surface area to volume ratios.<br>
+Large cube: SA = 6 × 3² = 54 cm²; V = 3³ = 27 cm³; SA : V = 54 : 27 = <strong>2 : 1</strong>.<br>
+27 small cubes: SA = 27 × 6 × 1² = 162 cm²; V = 27 cm³; SA : V = 162 : 27 = <strong>6 : 1</strong>.<br>
+The ratio has tripled, so many more particles are exposed to collisions and the reaction is faster.
+</div>
+
+<h3>Catalysts</h3>
+<p>A catalyst increases the rate by providing an <strong>alternative reaction pathway with a lower activation energy</strong> (see C7.6). It does not increase the frequency of collisions; instead, a greater proportion of collisions now have enough energy to react.</p>
+
+<h3>Summary of the factors</h3>
+<table>
+  <thead><tr><th>Change</th><th>Frequency of collisions</th><th>Proportion of collisions with E ≥ Eₐ</th><th>Effect on rate</th></tr></thead>
+  <tbody>
+    <tr><td>Increase temperature</td><td>increases</td><td><strong>increases</strong></td><td>increases (strongly)</td></tr>
+    <tr><td>Increase concentration</td><td>increases</td><td>no change</td><td>increases</td></tr>
+    <tr><td>Increase gas pressure</td><td>increases</td><td>no change</td><td>increases</td></tr>
+    <tr><td>Increase surface area : volume (smaller pieces)</td><td>increases</td><td>no change</td><td>increases</td></tr>
+    <tr><td>Add a catalyst</td><td>no change</td><td><strong>increases</strong> (lower Eₐ)</td><td>increases</td></tr>
+  </tbody>
+</table>
+
+<div class="exam-tip">A full-mark collision-theory answer usually has a <strong>chain of three steps</strong>: (1) what happens to the particles ("more particles in the same volume" / "particles have more energy"), (2) the effect on collisions ("more frequent collisions" / "more collisions have energy ≥ activation energy"), (3) "so more successful collisions per second, so the rate increases". Don't say particles "move faster" for a concentration change — they don't.</div>
+
+<h2>C5.5 Interpreting Rate Graphs</h2>
+<p>You must be able to <strong>interpret graphs of mass, volume or concentration of reactant or product against time</strong>.</p>
+
+<!-- Diagram: volume vs time curves with tangent -->
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s5-s5-t7ArrAx" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+  </defs>
+  <text x="360" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Volume of gas produced against time</text>
+  <line x1="80" y1="310" x2="80" y2="45" stroke="#334155" stroke-width="2" marker-end="url(#s5-s5-t7ArrAx)"/>
+  <line x1="80" y1="310" x2="640" y2="310" stroke="#334155" stroke-width="2" marker-end="url(#s5-s5-t7ArrAx)"/>
+  <text x="360" y="345" text-anchor="middle" font-size="12" fill="#334155">time / s</text>
+  <text x="30" y="180" text-anchor="middle" font-size="12" fill="#334155" transform="rotate(-90 30 180)">volume of gas / cm³</text>
+  <!-- curve B: faster, same final -->
+  <path d="M 80 310 C 120 160, 170 115, 260 112 L 620 112" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <!-- curve A: original -->
+  <path d="M 80 310 C 160 190, 260 125, 420 112 L 620 112" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <!-- curve C: half reactant -->
+  <path d="M 80 310 C 150 230, 240 214, 380 211 L 620 211" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="7,4"/>
+  <!-- tangent on A at t ~ 150 -->
+  <line x1="95" y1="280" x2="265" y2="120" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="180" cy="200" r="4" fill="#f59e0b"/>
+  <g font-size="11">
+    <text x="440" y="136" fill="#2563eb" font-weight="bold">A: original conditions</text>
+    <text x="175" y="88" fill="#dc2626" font-weight="bold">B: hotter / more concentrated / powder / catalyst</text>
+    <text x="430" y="203" fill="#16a34a" font-weight="bold">C: half the amount of limiting reactant</text>
+    <text x="280" y="186" fill="#b45309">tangent: gradient = rate at that instant (HT)</text>
+    <text x="90" y="62" fill="#64748b">steepest at the start</text>
+    <text x="520" y="102" fill="#64748b">flat: reaction finished</text>
+  </g>
+</svg>
+
+<ul>
+  <li>The <strong>gradient (steepness)</strong> of the curve shows the rate. The steeper the line, the faster the reaction.</li>
+  <li>The curve is <strong>steepest at the start</strong>, when the concentration of reactants is highest, so collisions are most frequent.</li>
+  <li>The gradient <strong>decreases</strong> as reactants are used up.</li>
+  <li>The line becomes <strong>horizontal</strong> when the reaction has stopped because one reactant (the <strong>limiting reactant</strong>) has been used up.</li>
+  <li>The <strong>final amount of product</strong> depends only on the amount of limiting reactant, not on the rate. Curve B reaches the same final volume as A, just sooner. Curve C has half the limiting reactant, so only half the final volume.</li>
+  <li>For a graph of <strong>mass of flask against time</strong> (mass-loss method) or <strong>concentration of reactant against time</strong>, the curve goes <em>down</em> and levels off — the same rules about steepness apply.</li>
+</ul>
+
+<h3>Calculating rates from graphs</h3>
+<p><strong>Mean rate</strong> over a period = change in quantity ÷ time taken (read two points off the curve).</p>
+<p><strong>(HT)</strong> The rate at a particular instant is found by drawing a <strong>tangent</strong> to the curve at that time and calculating its <strong>gradient</strong>:</p>
+<span class="eq">rate at time t = gradient of tangent = change in y ÷ change in x</span>
+
+<div class="worked">
+<strong>(HT)</strong> <em>(Illustrative data.)</em> A tangent drawn to a volume–time curve at t = 40 s passes through (10 s, 18 cm³) and (70 s, 60 cm³).<br>
+gradient = (60 − 18) ÷ (70 − 10) = 42 ÷ 60 = <strong>0.70 cm³/s</strong>. This is the rate at 40 s.
+</div>
+
+<div class="exam-tip"><strong>(HT)</strong> When drawing a tangent, use a ruler and make the line just touch the curve at the chosen point, with the curve bending away equally on both sides. Make the "triangle" as large as possible to reduce reading errors.</div>
+
+<div class="worked">
+<em>(Illustrative data.)</em> In a mass-loss experiment the mass of the flask falls from 152.40 g to 151.80 g in the first 60 s, and from 151.80 g to 151.62 g in the next 60 s.<br>
+Mean rate (0–60 s) = 0.60 ÷ 60 = 0.010 g/s. Mean rate (60–120 s) = 0.18 ÷ 60 = 0.0030 g/s.<br>
+The rate falls because the acid is being used up, so its concentration decreases and collisions become less frequent.
+</div>
+
+<h2>C5.6 Catalysts</h2>
+<p>A catalyst increases the rate by providing an <strong>alternative reaction pathway with a lower activation energy</strong> (see C7.6). It does not increase the frequency of collisions; instead, a greater proportion of collisions now have enough energy to react.</p>
+
+<h2>C5.7 Reversible Reactions</h2>
+<div class="definition">
+  A <strong>reversible reaction</strong> is one in which the products can react to re-form the original reactants. It is shown by the symbol <strong>⇌</strong>. The direction of some reversible reactions can be changed by altering the <strong>conditions</strong> (e.g. temperature).
+</div>
+
+<span class="eq">A + B ⇌ C + D</span>
+
+<h3>Examples</h3>
+<ul>
+  <li><strong>Ammonium chloride:</strong> heating the white solid decomposes it into ammonia and hydrogen chloride gases; at the cooler top of the tube these recombine to form white solid again.
+    <span class="eq">NH₄Cl(s) ⇌ NH₃(g) + HCl(g)</span></li>
+  <li><strong>Hydrated copper(II) sulfate:</strong> heating blue crystals drives off the water of crystallisation, leaving white anhydrous copper(II) sulfate; adding water turns it blue again (and releases heat). This is also used as a <strong>test for water</strong>.
+    <span class="eq">CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l)</span>
+    <span class="eq">blue &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; white</span></li>
+  <li><strong>The Haber process:</strong> N₂(g) + 3H₂(g) ⇌ 2NH₃(g)</li>
+</ul>
+
+<p>If a reversible reaction is <strong>exothermic</strong> in one direction, it is <strong>endothermic</strong> in the other, and the same amount of energy is transferred each way.</p>
+
+<h2>C5.8 Dynamic Equilibrium</h2>
+<div class="definition">
+  A reversible reaction in a <strong>closed system</strong> (nothing can get in or out) reaches <strong>dynamic equilibrium</strong> when the <strong>forward and backward reactions are happening at the same rate</strong>. The reactions have not stopped, but the <strong>concentrations of reactants and products remain constant</strong>.
+</div>
+
+<p>At the start only reactants are present, so the forward reaction is fast and the backward reaction is zero. As reactants are used up, the forward rate falls; as products build up, the backward rate rises. Eventually the two rates become equal.</p>
+
+<!-- Rate vs time graph for equilibrium -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s6-s7-t4arrAxisEq" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+  </defs>
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Reaching dynamic equilibrium</text>
+  <line x1="90" y1="250" x2="620" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#s6-s7-t4arrAxisEq)"/>
+  <line x1="90" y1="250" x2="90" y2="45" stroke="#334155" stroke-width="2" marker-end="url(#s6-s7-t4arrAxisEq)"/>
+  <text x="600" y="275" text-anchor="end" font-size="13" fill="#334155">time</text>
+  <text x="40" y="150" text-anchor="middle" font-size="13" fill="#334155" transform="rotate(-90 40 150)">rate of reaction</text>
+  <path d="M92 60 C180 130 260 155 360 158 L610 158" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <path d="M92 248 C180 190 260 162 360 158 L610 158" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <line x1="360" y1="60" x2="360" y2="250" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="185" y="98" font-size="13" fill="#dc2626">forward reaction</text>
+  <text x="185" y="230" font-size="13" fill="#2563eb">backward reaction</text>
+  <text x="370" y="80" font-size="12" fill="#334155">equilibrium reached:</text>
+  <text x="370" y="96" font-size="12" fill="#334155">rates equal, concentrations constant</text>
+  <text x="485" y="148" text-anchor="middle" font-size="12" fill="#16a34a" font-weight="bold">forward rate = backward rate</text>
+</svg>
+
+<div class="exam-tip">Two common errors: (1) saying "the reaction has stopped" at equilibrium &mdash; it hasn't, both reactions continue (that is what <em>dynamic</em> means); (2) saying "the concentrations of reactants and products are equal" &mdash; they are <strong>constant</strong>, not necessarily equal.</div>
+
+<h2>C5.9 Changing the Position of Equilibrium (HT)</h2>
+<p>When a system at equilibrium is changed, the <strong>position of equilibrium shifts</strong> to <strong>oppose the change</strong>. ("Position of equilibrium" just means the relative amounts of reactants and products.) This lets you <strong>predict</strong> the effect of changing temperature, pressure and concentration.</p>
+
+<table>
+  <thead><tr><th>Change made</th><th>The equilibrium shifts&hellip;</th><th>Effect on N₂ + 3H₂ ⇌ 2NH₃ (forward exothermic)</th></tr></thead>
+  <tbody>
+    <tr><td>Increase <strong>temperature</strong></td><td>in the <strong>endothermic</strong> direction (to absorb the extra heat)</td><td>Shifts <strong>left</strong> &mdash; less NH₃ (lower yield)</td></tr>
+    <tr><td>Decrease temperature</td><td>in the <strong>exothermic</strong> direction</td><td>Shifts <strong>right</strong> &mdash; more NH₃</td></tr>
+    <tr><td>Increase <strong>pressure</strong> (gases)</td><td>towards the side with <strong>fewer molecules of gas</strong></td><td>4 gas molecules on left, 2 on right &rarr; shifts <strong>right</strong> &mdash; more NH₃</td></tr>
+    <tr><td>Decrease pressure</td><td>towards the side with <strong>more</strong> gas molecules</td><td>Shifts <strong>left</strong></td></tr>
+    <tr><td>Increase <strong>concentration</strong> of a reactant</td><td>to use up the added substance (to the right)</td><td>Adding N₂ or H₂ &rarr; shifts <strong>right</strong> &mdash; more NH₃</td></tr>
+    <tr><td>Remove a product</td><td>to replace it (to the right)</td><td>Removing NH₃ &rarr; shifts <strong>right</strong></td></tr>
+    <tr><td>Add a <strong>catalyst</strong></td><td><strong>No shift</strong> &mdash; speeds up forward and backward reactions equally</td><td>Equilibrium reached sooner; same yield</td></tr>
+  </tbody>
+</table>
+
+<!-- Pressure / molecules diagram -->
+<svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s7-s9-t4arrPress" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/></marker>
+  </defs>
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Why higher pressure favours ammonia</text>
+  <rect x="40" y="45" width="230" height="130" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="155" y="195" text-anchor="middle" font-size="12" fill="#334155">N₂ + 3H₂: <tspan font-weight="bold">4 gas molecules</tspan></text>
+  <g>
+    <circle cx="80" cy="90" r="9" fill="#2563eb"/><circle cx="96" cy="90" r="9" fill="#2563eb"/>
+    <circle cx="160" cy="80" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="171" cy="80" r="6" fill="#e5e7eb" stroke="#334155"/>
+    <circle cx="210" cy="125" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="221" cy="125" r="6" fill="#e5e7eb" stroke="#334155"/>
+    <circle cx="110" cy="145" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="121" cy="145" r="6" fill="#e5e7eb" stroke="#334155"/>
+  </g>
+  <line x1="290" y1="110" x2="410" y2="110" stroke="#16a34a" stroke-width="3" marker-end="url(#s7-s9-t4arrPress)"/>
+  <text x="350" y="98" text-anchor="middle" font-size="12" fill="#16a34a" font-weight="bold">pressure ↑</text>
+  <text x="350" y="130" text-anchor="middle" font-size="11" fill="#334155">shifts to fewer molecules</text>
+  <rect x="430" y="45" width="230" height="130" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="545" y="195" text-anchor="middle" font-size="12" fill="#334155">2NH₃: <tspan font-weight="bold">2 gas molecules</tspan></text>
+  <g>
+    <circle cx="500" cy="100" r="10" fill="#2563eb"/><circle cx="488" cy="88" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="514" cy="88" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="500" cy="117" r="6" fill="#e5e7eb" stroke="#334155"/>
+    <circle cx="600" cy="130" r="10" fill="#2563eb"/><circle cx="588" cy="118" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="612" cy="118" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="600" cy="147" r="6" fill="#e5e7eb" stroke="#334155"/>
+  </g>
+</svg>
+
+<div class="worked">
+(HT) Hydrogen and iodine react in a sealed container: H₂(g) + I₂(g) ⇌ 2HI(g). The forward reaction is exothermic. Predict the effect on the amount of HI of (a) raising the temperature, (b) raising the pressure.<br><br>
+(a) Raising the temperature favours the <strong>endothermic</strong> direction, which is the <strong>backward</strong> reaction. The equilibrium shifts left, so the amount of <strong>HI decreases</strong>.<br>
+(b) There are 2 molecules of gas on the left (1 H₂ + 1 I₂) and 2 on the right. Because the number of gas molecules is the <strong>same on both sides</strong>, changing pressure has <strong>no effect</strong> on the position of equilibrium (although the rate increases).
+</div>
+
+<div class="worked">
+(HT) Nitrogen dioxide (brown) and dinitrogen tetroxide (colourless) are in equilibrium: 2NO₂(g) ⇌ N₂O₄(g). When a sealed syringe of the mixture is placed in ice, the colour becomes paler. Deduce whether the forward reaction is exothermic or endothermic.<br><br>
+Paler colour → less NO₂ → equilibrium has shifted <strong>right</strong> on cooling. Lowering the temperature favours the <strong>exothermic</strong> direction, so the <strong>forward reaction is exothermic</strong>.
+</div>
+
+<div class="exam-tip">Structure every equilibrium answer in three steps: <strong>(1)</strong> state the change; <strong>(2)</strong> state which direction is favoured and <em>why</em> (endothermic/exothermic, fewer/more gas molecules, use up added substance); <strong>(3)</strong> state the effect on the yield of the named product. Always count gas molecules using the <strong>balancing numbers</strong> and ignore solids and liquids.</div>
+
+</div>
+</body>
+</html>

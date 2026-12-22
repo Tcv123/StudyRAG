@@ -894,34 +894,34 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "A shoot tip is cut off a plant. Why does the shoot stop growing taller?",
     "options": [
-     "The cells that divide by mitosis were in the tip",
      "The tip was the only place making glucose",
      "The roots can no longer take in any water",
-     "The xylem has been completely removed"
+     "The xylem has been completely removed",
+     "The cells that divide by mitosis were in the tip"
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "Meristem tissue at the tip makes new cells by mitosis, which then elongate. Without it, the shoot cannot get longer."
    },
    {
     "q": "A percentile chart shows a baby moving from the 50th to the 9th percentile for mass. What should happen next?",
     "options": [
-     "Nothing, because every baby does this",
      "A doctor should check why growth has slowed",
+     "Nothing, because every baby does this",
      "The baby should be given antibiotics",
      "The chart should be started again from birth"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "A big drop across percentiles means the baby is growing more slowly than expected, so it should be investigated."
    },
    {
     "q": "Which change happens when a cell differentiates?",
     "options": [
      "It doubles its number of chromosomes",
-     "It loses all of its genes",
      "It gains the structures it needs for one job",
+     "It loses all of its genes",
      "It joins with a gamete"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Differentiation makes a cell specialised. It keeps its genes but develops particular structures."
    }
   ],
@@ -1001,32 +1001,32 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "options": [
      "8",
      "4",
-     "24",
-     "16"
+     "16",
+     "24"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "24 ÷ 6 = 4 divisions. 2⁴ = 16 cells."
    },
    {
     "q": "An impulse travels 0.90 m along a sensory neurone in 15 ms. What is its speed?",
     "options": [
-     "60 m/s",
      "13.5 m/s",
      "6.0 m/s",
-     "0.06 m/s"
+     "0.06 m/s",
+     "60 m/s"
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "15 ms = 0.015 s. Speed = 0.90 ÷ 0.015 = 60 m/s."
    },
    {
     "q": "A drug stops neurotransmitter being released. What happens in a reflex arc?",
     "options": [
-     "The impulse travels faster than before",
      "The impulse stops at the first synapse",
+     "The impulse travels faster than before",
      "The receptor can no longer detect the stimulus",
      "The effector responds twice"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "An impulse crosses a synapse only as neurotransmitter. The sensory neurone still carries the impulse, but the relay neurone is never triggered."
    }
   ]
@@ -1729,11 +1729,11 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "Fossils of which organism, about 4.4 million years old, are known as \"Ardi\"?",
     "options": [
      "A flying dinosaur",
-     "A woolly mammoth",
      "An early human-like ancestor",
+     "A woolly mammoth",
      "A modern chimpanzee"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Ardi (Ardipithecus ramidus) is one of the fossils used as evidence for human evolution."
    },
    {
@@ -1741,10 +1741,10 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "options": [
      "The colour of the stone",
      "The mass of the tool",
-     "The length of the tool",
-     "The age of the rock layer they were found in"
+     "The age of the rock layer they were found in",
+     "The length of the tool"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "Tools are usually dated from the layer of sediment around them, or by dating organic material found with them."
    }
   ],
@@ -1872,34 +1872,34 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "In which order did these human ancestors live, oldest first?",
     "options": [
-     "Ardi, Lucy, Turkana Boy",
      "Lucy, Turkana Boy, Ardi",
      "Turkana Boy, Lucy, Ardi",
-     "Ardi, Turkana Boy, Lucy"
+     "Ardi, Turkana Boy, Lucy",
+     "Ardi, Lucy, Turkana Boy"
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "Ardi lived about 4.4 million years ago, Lucy about 3.2 million and Turkana Boy about 1.6 million."
    },
    {
     "q": "How did stone tools change as humans evolved?",
     "options": [
-     "They became larger and simpler",
      "They became smaller, sharper and more varied",
+     "They became larger and simpler",
      "They were replaced by bone and then disappeared",
      "They stayed the same for two million years"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Later tools show finer work and more kinds of tool, which suggests larger brains and better planning."
    },
    {
     "q": "Which step of genetic engineering uses sticky ends?",
     "options": [
      "Growing the bacteria in a fermenter",
-     "Purifying the insulin at the end",
      "Joining the new gene to the cut plasmid",
+     "Purifying the insulin at the end",
      "Choosing which bacteria have resistance"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Sticky ends are short lengths of unpaired bases. Matching ones on the gene and the plasmid pair up and are joined by ligase."
    },
    {
@@ -2963,21 +2963,21 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "options": [
      "Photosynthesis",
      "Splitting of water by light",
-     "Absorbing light in chlorophyll",
-     "Respiration"
+     "Respiration",
+     "Absorbing light in chlorophyll"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "All living cells respire all the time. Photosynthesis needs light."
    },
    {
     "q": "Why is a potometer reading only an estimate of transpiration?",
     "options": [
-     "Some of the water taken up stays in the plant",
      "The plant takes up no water in still air",
      "Water vapour enters through the roots",
-     "The bubble moves only at night"
+     "The bubble moves only at night",
+     "Some of the water taken up stays in the plant"
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "A potometer measures water uptake. A little of that water is used in photosynthesis or keeps cells firm."
    }
   ],
@@ -3474,23 +3474,23 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "A man is 1.80 m tall and has a mass of 81 kg. What is his BMI?",
     "options": [
-     "45",
      "25",
+     "45",
      "32",
      "20"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "BMI = mass ÷ height² = 81 ÷ (1.80 × 1.80) = 25 kg/m²."
    },
    {
     "q": "Two people have waist:hip ratios of 0.8 and 1.1. What does the higher ratio suggest?",
     "options": [
      "A lower risk of Type 2 diabetes",
-     "The person is taller",
      "More fat around the waist and a higher risk of Type 2 diabetes",
+     "The person is taller",
      "The person has Type 1 diabetes"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "A high waist:hip ratio shows fat carried around the abdomen, which is linked to Type 2 diabetes."
    }
   ],
@@ -4223,16 +4223,6 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "answer": 0
    },
    {
-    "q": "What is the formula for the Lincoln index?",
-    "options": [
-     "(n₁ + n₂) ÷ n₃",
-     "(n₁ × n₂) ÷ n₃",
-     "(n₁ − n₂) × n₃",
-     "n₁ ÷ (n₂ × n₃)"
-    ],
-    "answer": 1
-   },
-   {
     "q": "Which process releases CO₂ from organisms?",
     "options": [
      "Condensation",
@@ -4312,6 +4302,17 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
      "Building houses"
     ],
     "answer": 2
+   },
+   {
+    "q": "Which piece of equipment is used to sample plants in a field?",
+    "options": [
+     "A potometer",
+     "A respirometer",
+     "A quadrat",
+     "A microscope"
+    ],
+    "answer": 2,
+    "explanation": "A quadrat is a square frame. You count the plants inside it."
    }
   ],
   "amber": [
@@ -4446,16 +4447,6 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "answer": 2
    },
    {
-    "q": "A key assumption of the Lincoln index is that:",
-    "options": [
-     "The animals die after marking",
-     "Only males are counted",
-     "All animals are the same size",
-     "Marking does not affect survival or behaviour and populations mix freely"
-    ],
-    "answer": 3
-   },
-   {
     "q": "Give two reasons why biodiversity is important to humans.",
     "options": [
      "Only for tourism and attractive scenery, since humans do not depend on any other species for food, medicines, clean water or pollination of crops",
@@ -4517,19 +4508,20 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     ],
     "answer": 2,
     "explanation": "More prey means more food, so more predators survive and breed after a delay."
+   },
+   {
+    "q": "Why are quadrats placed at random when estimating a population?",
+    "options": [
+     "To make the counting faster",
+     "So that every plant is counted",
+     "So that only the largest plants are counted",
+     "To avoid bias, so the sample represents the whole area"
+    ],
+    "answer": 3,
+    "explanation": "Choosing where to put quadrats could favour some places. Random coordinates avoid this."
    }
   ],
   "red": [
-   {
-    "q": "In a grassland, producers store 50 000 kJ m⁻² yr⁻¹; herbivores store 4000 kJ m⁻² yr⁻¹; carnivores store 360 kJ m⁻² yr⁻¹. Efficiency of producer → herbivore is:",
-    "options": [
-     "8%",
-     "9%",
-     "12%",
-     "4%"
-    ],
-    "answer": 0
-   },
    {
     "q": "If the nitrogen-fixing bacteria in a field were killed, the most immediate effect would be:",
     "options": [
@@ -4621,6 +4613,17 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     ],
     "answer": 3,
     "explanation": "This is interdependence: removing one species can affect the whole community."
+   },
+   {
+    "q": "Ten quadrats of 0.5 m² contain 35 daisies in total. The field is 600 m². What is the best estimate of the number of daisies in the field?",
+    "options": [
+     "4200",
+     "2100",
+     "21 000",
+     "1050"
+    ],
+    "answer": 0,
+    "explanation": "The mean is 35 ÷ 10 = 3.5 per quadrat, which is 7 per m². 7 × 600 = 4200."
    }
   ]
  },
@@ -8365,44 +8368,44 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "Which prefix means one thousand-millionth (10⁻⁹)?",
     "options": [
      "Micro",
+     "Nano",
      "Milli",
-     "Giga",
-     "Nano"
+     "Giga"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "nano = 10⁻⁹, micro = 10⁻⁶, milli = 10⁻³ and giga = 10⁹."
    },
    {
     "q": "What does the prefix \"giga\" mean?",
     "options": [
-     "10⁹",
      "10⁶",
      "10³",
+     "10⁹",
      "10¹²"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "giga (G) = 1 000 000 000 = 10⁹."
    },
    {
     "q": "What is the unit of frequency?",
     "options": [
      "Watt (W)",
-     "Hertz (Hz)",
      "Pascal (Pa)",
-     "Ohm (Ω)"
+     "Ohm (Ω)",
+     "Hertz (Hz)"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Frequency is measured in hertz. 1 Hz is one per second."
    },
    {
     "q": "What is the unit of electrical resistance?",
     "options": [
+     "Ohm (Ω)",
      "Volt (V)",
      "Coulomb (C)",
-     "Ohm (Ω)",
      "Ampere (A)"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Resistance is measured in ohms (Ω)."
    }
   ],
@@ -8571,44 +8574,44 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "Convert 45 μm into metres.",
     "options": [
      "4.5 × 10⁻⁶ m",
+     "4.5 × 10⁻⁵ m",
      "4.5 × 10⁻² m",
-     "4.5 × 10⁻⁸ m",
-     "4.5 × 10⁻⁵ m"
+     "4.5 × 10⁻⁸ m"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "45 μm = 45 × 10⁻⁶ m = 4.5 × 10⁻⁵ m."
    },
    {
     "q": "How many seconds are there in 1.5 hours?",
     "options": [
-     "5400 s",
      "90 s",
      "900 s",
+     "5400 s",
      "9000 s"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "1.5 × 60 × 60 = 5400 s."
    },
    {
     "q": "Convert 3.2 MW into watts.",
     "options": [
      "3.2 × 10³ W",
-     "3.2 × 10⁶ W",
      "3.2 × 10⁹ W",
-     "3.2 × 10⁻⁶ W"
+     "3.2 × 10⁻⁶ W",
+     "3.2 × 10⁶ W"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "mega (M) = 10⁶, so 3.2 MW = 3.2 × 10⁶ W."
    },
    {
     "q": "Write 0.004 56 to 2 significant figures.",
     "options": [
+     "0.0046",
      "0.00",
      "0.004",
-     "0.0046",
      "0.00456"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "The first significant figure is 4. The next is 5, which rounds up to 6 because the digit after it is 6."
    }
   ],
@@ -8705,22 +8708,22 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "A square metal plate has sides of 20 cm. What is its area in m²?",
     "options": [
      "400 m²",
+     "0.04 m²",
      "4 m²",
-     "0.4 m²",
-     "0.04 m²"
+     "0.4 m²"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "20 cm = 0.20 m. Area = 0.20 × 0.20 = 0.04 m²."
    },
    {
     "q": "Light travels at 3.0 × 10⁸ m/s. How far does it travel in 2.0 μs?",
     "options": [
-     "600 m",
      "6.0 × 10¹⁴ m",
      "6000 m",
+     "600 m",
      "1.5 × 10⁸ m"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "2.0 μs = 2.0 × 10⁻⁶ s. Distance = 3.0 × 10⁸ × 2.0 × 10⁻⁶ = 600 m."
    }
   ]
@@ -10482,22 +10485,22 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "Which electromagnetic wave is used in security pens to mark belongings?",
     "options": [
      "Radio",
-     "Ultraviolet",
      "Microwave",
-     "Infrared"
+     "Infrared",
+     "Ultraviolet"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Ultraviolet makes the ink fluoresce, so the mark can be seen under a UV lamp."
    },
    {
     "q": "Which electromagnetic wave is used in airport luggage scanners?",
     "options": [
+     "X-rays",
      "Radio waves",
      "Visible light",
-     "X-rays",
      "Infrared"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "X-rays pass through soft materials but are absorbed by dense ones such as metal."
    }
   ],
@@ -10678,33 +10681,33 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "Which harm can microwaves cause to the body?",
     "options": [
      "Sunburn",
+     "Internal heating of body cells",
      "Mutation of DNA in bone",
-     "Skin turning red only",
-     "Internal heating of body cells"
+     "Skin turning red only"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Microwaves are absorbed by water in tissue and heat it from the inside."
    },
    {
     "q": "Which harm can infrared radiation cause?",
     "options": [
-     "Skin burns",
      "Leukaemia",
      "Cataracts from ionised cells",
+     "Skin burns",
      "Radiation sickness"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Infrared transfers energy to the surface of the skin, which can burn it."
    },
    {
     "q": "How does the potential danger of an electromagnetic wave depend on its frequency?",
     "options": [
      "It decreases as frequency increases",
-     "It increases as frequency increases",
      "It is the same at every frequency",
-     "It depends only on the speed of the wave"
+     "It depends only on the speed of the wave",
+     "It increases as frequency increases"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Higher-frequency waves carry more energy, so they are more likely to damage cells."
    }
   ],
@@ -10796,23 +10799,23 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "Green light has a wavelength of 5.0 × 10⁻⁷ m. What is its frequency? (c = 3.0 × 10⁸ m/s)",
     "options": [
+     "6.0 × 10¹⁴ Hz",
      "1.5 × 10² Hz",
      "1.7 × 10⁻¹⁵ Hz",
-     "6.0 × 10¹⁴ Hz",
      "6.0 × 10¹ Hz"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "f = c ÷ λ = 3.0 × 10⁸ ÷ 5.0 × 10⁻⁷ = 6.0 × 10¹⁴ Hz."
    },
    {
     "q": "Light passes from air into glass along the normal. What happens?",
     "options": [
      "It speeds up and bends towards the normal",
+     "It slows down but does not change direction",
      "It slows down and bends away from the normal",
-     "It is not affected at all",
-     "It slows down but does not change direction"
+     "It is not affected at all"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "The speed always changes at the boundary, but light travelling along the normal does not bend."
    }
   ]
@@ -11523,23 +11526,23 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "Which of these is a transfer of energy by a force doing work?",
     "options": [
-     "Pushing a box across a floor",
      "Ice melting in a warm room",
      "A hot drink cooling down",
+     "Pushing a box across a floor",
      "Sunlight warming a wall"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Work is done when a force moves something. The other examples are transfers by heating or radiation."
    },
    {
     "q": "Two motors lift the same load through the same height. Motor A is faster. Which is true?",
     "options": [
      "Motor A does more work",
-     "Motor A has more power",
      "Motor B has more power",
-     "Motor B does more work"
+     "Motor B does more work",
+     "Motor A has more power"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "The work done is the same. Doing it in less time means more power."
    }
   ],
@@ -11997,78 +12000,78 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "Which of these is an example of objects interacting without touching?",
     "options": [
+     "The Moon being pulled by the Earth",
      "A foot kicking a ball",
      "A book resting on a shelf",
-     "The Moon being pulled by the Earth",
      "Tyres gripping a road"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Gravity acts at a distance. The others need contact."
    },
    {
     "q": "What is the force on an object from the surface it rests on called?",
     "options": [
      "Weight",
+     "Normal contact force",
      "Upthrust",
-     "Tension",
-     "Normal contact force"
+     "Tension"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "A surface pushes back at right angles to itself. This is the normal contact force."
    },
    {
     "q": "What is the name of the pulling force in a stretched rope?",
     "options": [
-     "Tension",
      "Friction",
      "Weight",
+     "Tension",
      "Drag"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "The force along a stretched rope or cable is called tension."
    },
    {
     "q": "What does the length of a force arrow show?",
     "options": [
      "The speed of the object",
-     "The size of the force",
      "How long the force acts for",
-     "The mass of the object"
+     "The mass of the object",
+     "The size of the force"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "A longer arrow means a bigger force. The arrow points in the direction of the force."
    },
    {
     "q": "Two electric charges are both positive. What force acts between them?",
     "options": [
+     "Repulsion, without contact",
      "Attraction, without contact",
      "Friction",
-     "Repulsion, without contact",
      "There is no force"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Like charges repel. The force acts through their electric fields, so they need not touch."
    },
    {
     "q": "Which force always acts to oppose motion between two surfaces?",
     "options": [
      "Gravity",
+     "Friction",
      "Magnetism",
-     "Tension",
-     "Friction"
+     "Tension"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Friction acts where surfaces touch and acts against the movement."
    },
    {
     "q": "What does a lubricant such as oil reduce?",
     "options": [
-     "Friction",
      "Weight",
      "Mass",
+     "Friction",
      "Gravitational field strength"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Oil keeps surfaces apart, so there is less friction and less energy is wasted by heating."
    }
   ],
@@ -12117,132 +12120,132 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "A box has a 50 N push to the right and 20 N of friction to the left. What is the resultant force?",
     "options": [
      "70 N to the right",
-     "30 N to the right",
      "30 N to the left",
-     "20 N to the left"
+     "20 N to the left",
+     "30 N to the right"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "The forces act in opposite directions, so subtract: 50 − 20 = 30 N in the direction of the bigger force."
    },
    {
     "q": "A car travels at a steady speed. The driving force is 900 N. What is the total resistive force?",
     "options": [
+     "900 N",
      "0 N",
      "450 N",
-     "900 N",
      "1800 N"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "At constant velocity the forces are balanced, so the resistive force is also 900 N."
    },
    {
     "q": "Which forces act on a ball falling through air?",
     "options": [
      "Weight only",
+     "Weight and air resistance",
      "Air resistance only",
-     "Weight and normal contact force",
-     "Weight and air resistance"
+     "Weight and normal contact force"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Gravity pulls the ball down and air resistance pushes up against its motion."
    },
    {
     "q": "The Earth pulls an apple down with 1 N. What is the matching force in the pair?",
     "options": [
-     "The apple pulls the Earth up with 1 N",
      "The branch pulls the apple up with 1 N",
      "Air pushes the apple up with 1 N",
+     "The apple pulls the Earth up with 1 N",
      "The apple pushes the branch down with 1 N"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "When two objects interact, they exert equal and opposite forces on each other, of the same type."
    },
    {
     "q": "A diagram shows only the forces acting on one object. What is it called?",
     "options": [
      "A circuit diagram",
-     "A free body force diagram",
      "A Sankey diagram",
-     "A ray diagram"
+     "A ray diagram",
+     "A free body force diagram"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "A free body force diagram shows one object and every force acting on it."
    },
    {
     "q": "Forces of 5 N up and 12 N to the right act on an object. What is the size of the resultant?",
     "options": [
+     "13 N",
      "17 N",
      "7 N",
-     "13 N",
      "60 N"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "The forces are at right angles: √(5² + 12²) = √169 = 13 N."
    },
    {
     "q": "A scale drawing uses 1 cm for 4 N. The resultant arrow is 6.5 cm long. What is the resultant?",
     "options": [
      "6.5 N",
+     "26 N",
      "10.5 N",
-     "1.6 N",
-     "26 N"
+     "1.6 N"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "6.5 × 4 = 26 N."
    },
    {
     "q": "A book rests on a table. Which statement is correct?",
     "options": [
-     "The resultant force on the book is zero",
      "No forces act on the book",
      "The weight is bigger than the contact force",
+     "The resultant force on the book is zero",
      "Only its weight acts on it"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "The weight and the normal contact force are equal and opposite, so they balance."
    },
    {
     "q": "Why does a machine waste energy when its moving parts rub together?",
     "options": [
      "Friction destroys some of the energy",
-     "Friction transfers energy to thermal stores",
      "Rubbing increases the mass of the parts",
-     "Rubbing turns weight into heat"
+     "Rubbing turns weight into heat",
+     "Friction transfers energy to thermal stores"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Energy is never destroyed. Friction spreads it out by heating the parts and the surroundings."
    },
    {
     "q": "A magnet attracts a steel nail. What force does the nail exert on the magnet?",
     "options": [
+     "An equal force towards the nail",
      "No force",
      "A smaller force away from the nail",
-     "An equal force towards the nail",
      "A bigger force away from the nail"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Forces come in equal and opposite pairs, so the nail attracts the magnet just as strongly."
    },
    {
     "q": "A boat has 400 N of thrust and 400 N of drag. What is it doing?",
     "options": [
      "Speeding up",
+     "Moving at constant velocity or not moving",
      "Slowing down",
-     "Turning round",
-     "Moving at constant velocity or not moving"
+     "Turning round"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "The forces balance, so the velocity does not change."
    },
    {
     "q": "What is meant by resolving a force?",
     "options": [
-     "Splitting it into two parts at right angles",
      "Making it as small as possible",
      "Changing its direction",
+     "Splitting it into two parts at right angles",
      "Measuring it with a newton meter"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "One force can be replaced by two components at right angles that have the same effect."
    },
    {
@@ -12291,110 +12294,110 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "Forces of 30 N north and 40 N east act on a boat. What is the size of the resultant?",
     "options": [
      "70 N",
-     "50 N",
      "10 N",
-     "35 N"
+     "35 N",
+     "50 N"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "√(30² + 40²) = √2500 = 50 N."
    },
    {
     "q": "A skydiver weighs 700 N and air resistance is 450 N. What is the resultant force?",
     "options": [
+     "250 N down",
      "250 N up",
      "1150 N down",
-     "250 N down",
      "450 N up"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "700 − 450 = 250 N in the direction of the weight, which is down."
    },
    {
     "q": "A 20 N force acts at 60° above the horizontal. A scale drawing uses 1 cm = 4 N. The horizontal part of the triangle is 2.5 cm. What is the horizontal component?",
     "options": [
      "2.5 N",
+     "10 N",
      "17 N",
-     "20 N",
-     "10 N"
+     "20 N"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "2.5 cm × 4 N per cm = 10 N."
    },
    {
     "q": "Three forces act on a ring and it stays still. Two add to give 8 N to the left. What is the third?",
     "options": [
-     "8 N to the right",
      "8 N to the left",
      "4 N to the right",
+     "8 N to the right",
      "0 N"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "For equilibrium the resultant is zero, so the third force must cancel 8 N to the left."
    },
    {
     "q": "A picture hangs from two strings. How do the vertical parts of the two tensions compare with the weight?",
     "options": [
      "Each one equals the weight",
-     "Together they equal the weight",
      "Together they are bigger than the weight",
-     "They are zero"
+     "They are zero",
+     "Together they equal the weight"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "The picture is in equilibrium, so the total upward force equals the weight."
    },
    {
     "q": "A 60 N force pulls a sledge at an angle above the ground. The vertical component is 30 N and the sledge weighs 200 N. What is the normal contact force?",
     "options": [
+     "170 N",
      "200 N",
      "230 N",
-     "170 N",
      "140 N"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Upward forces balance the weight: contact force + 30 = 200, so it is 170 N."
    },
    {
     "q": "A person stands on the floor. Which pair of forces is an interaction pair?",
     "options": [
      "Weight of person, floor pushes person up",
+     "Person pushes floor down, floor pushes person up",
      "Weight of person, weight of floor",
-     "Friction on person, weight of person",
-     "Person pushes floor down, floor pushes person up"
+     "Friction on person, weight of person"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "An interaction pair acts on two different objects and is the same type of force."
    },
    {
     "q": "Oiling a chain cuts the force needed to turn it from 25 N to 20 N. By what percentage does the force fall?",
     "options": [
-     "20%",
      "5%",
      "25%",
+     "20%",
      "80%"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "(25 − 20) ÷ 25 × 100 = 20%."
    },
    {
     "q": "On a scale drawing, two forces at right angles are drawn 6 cm and 8 cm long. The scale is 1 cm = 5 N. What is the resultant?",
     "options": [
      "70 N",
-     "50 N",
      "10 N",
-     "14 N"
+     "14 N",
+     "50 N"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "The resultant arrow is √(6² + 8²) = 10 cm, and 10 × 5 = 50 N."
    },
    {
     "q": "A lift is moving up at a steady speed. The lift weighs 5000 N. What is the tension in the cable? (ignore friction)",
     "options": [
+     "5000 N",
      "More than 5000 N",
      "Less than 5000 N",
-     "5000 N",
      "0 N"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "A steady speed in a straight line means the forces balance."
    }
   ]
@@ -13569,88 +13572,88 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "What does a step-up transformer increase?",
     "options": [
      "Power",
+     "Potential difference",
      "Energy",
-     "Frequency",
-     "Potential difference"
+     "Frequency"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "A step-up transformer raises the p.d. and lowers the current. It cannot increase the power."
    },
    {
     "q": "What is the National Grid?",
     "options": [
-     "The cables and transformers linking power stations to users",
      "A map of every power station",
      "The company that owns all power stations",
+     "The cables and transformers linking power stations to users",
      "A store of electrical energy"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "The grid carries electricity from power stations to homes and factories."
    },
    {
     "q": "Where are step-down transformers used in the National Grid?",
     "options": [
      "Inside the power station boiler",
-     "Near homes and factories",
      "At the start of the long cables",
-     "Inside every light switch"
+     "Inside every light switch",
+     "Near homes and factories"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "They lower the p.d. to a safer value, such as 230 V, before it reaches users."
    },
    {
     "q": "Which metal are transformer cores made from?",
     "options": [
+     "Iron",
      "Copper",
      "Aluminium",
-     "Iron",
      "Lead"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Iron is magnetic, so it carries the changing field from one coil to the other."
    },
    {
     "q": "What are the two coils of a transformer called?",
     "options": [
      "Positive and negative",
+     "Primary and secondary",
      "North and south",
-     "Live and neutral",
-     "Primary and secondary"
+     "Live and neutral"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "The input is connected to the primary coil. The output comes from the secondary coil."
    },
    {
     "q": "A magnet is held still inside a coil. What is the induced potential difference?",
     "options": [
-     "Zero",
      "Large and steady",
      "Small and steady",
+     "Zero",
      "Alternating"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "A p.d. is induced only while the magnetic field through the coil is changing."
    },
    {
     "q": "Which type of current is needed for a transformer to work?",
     "options": [
      "Direct current",
-     "Alternating current",
      "Static charge",
-     "Any steady current"
+     "Any steady current",
+     "Alternating current"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "The magnetic field must keep changing, so the current must keep changing."
    },
    {
     "q": "Which equation links power, potential difference and current?",
     "options": [
+     "P = V × I",
      "P = V ÷ I",
      "P = I ÷ V",
-     "P = V × I",
      "P = V + I"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Electrical power = potential difference × current."
    }
   ],
@@ -13760,99 +13763,99 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "A magnet pushed into a coil gives +2 V. How could you get −2 V?",
     "options": [
      "Push it in more slowly",
+     "Pull the magnet out at the same speed",
      "Leave it still in the coil",
-     "Use a coil with more turns",
-     "Pull the magnet out at the same speed"
+     "Use a coil with more turns"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Reversing the direction of movement reverses the direction of the induced p.d."
    },
    {
     "q": "Which change makes the induced potential difference in a coil bigger?",
     "options": [
-     "Moving the magnet faster",
      "Using a weaker magnet",
      "Using fewer turns",
+     "Moving the magnet faster",
      "Keeping the magnet still"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "A faster change of field, a stronger magnet or more turns all increase the induced p.d."
    },
    {
     "q": "How is energy transferred from the primary to the secondary coil?",
     "options": [
      "By current flowing through the core",
-     "By a changing magnetic field in the core",
      "By a wire joining the two coils",
-     "By heating of the core"
+     "By heating of the core",
+     "By a changing magnetic field in the core"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "The coils are not joined electrically. The alternating current makes a changing field, which induces a p.d. in the secondary."
    },
    {
     "q": "A transformer has an input of 230 V and 2.0 A. It is 100% efficient. What is the output power?",
     "options": [
+     "460 W",
      "115 W",
      "230 W",
-     "460 W",
      "232 W"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Input power = 230 × 2.0 = 460 W, and output power equals input power."
    },
    {
     "q": "An ideal transformer has 12 V and 10 A at the output. The input p.d. is 240 V. What is the input current?",
     "options": [
      "200 A",
+     "0.5 A",
      "20 A",
-     "2 A",
-     "0.5 A"
+     "2 A"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "12 × 10 = 120 W, so the input current = 120 ÷ 240 = 0.5 A."
    },
    {
     "q": "Why is electricity not sent to homes at 400 000 V?",
     "options": [
-     "It would be far too dangerous",
      "The current would be too large",
      "It would waste too much power",
+     "It would be far too dangerous",
      "The frequency would be wrong"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "A high p.d. is good for transmission but could easily give a fatal shock, so it is stepped down."
    },
    {
     "q": "Why do transmission cables get warm?",
     "options": [
      "The Sun is the only cause",
-     "The current heats the resistance of the cables",
      "The voltage burns the air",
-     "The transformers send out hot air"
+     "The transformers send out hot air",
+     "The current heats the resistance of the cables"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "A current in a resistance transfers energy by heating."
    },
    {
     "q": "The current in a cable is halved. What happens to the power wasted by heating?",
     "options": [
+     "It falls to a quarter",
      "It halves",
      "It doubles",
-     "It falls to a quarter",
      "It stays the same"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Power wasted = I²R. Halving I makes I² four times smaller."
    },
    {
     "q": "What does an induced current in a coil always do?",
     "options": [
      "Makes the magnet stronger",
+     "Makes a field that opposes the change",
      "Speeds the magnet up",
-     "Flows in the same direction every time",
-     "Makes a field that opposes the change"
+     "Flows in the same direction every time"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "The field from the induced current acts against the change that produced it."
    },
    {
@@ -14589,122 +14592,122 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
    {
     "q": "How many forces are needed to stretch a spring?",
     "options": [
-     "At least two",
      "Only one",
      "None",
+     "At least two",
      "Exactly three"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "With only one force the spring would just move. A second force must hold the other end."
    },
    {
     "q": "What is the extension of a spring?",
     "options": [
      "Its stretched length",
-     "Its stretched length minus its original length",
      "Its original length",
-     "Its length divided by the force"
+     "Its length divided by the force",
+     "Its stretched length minus its original length"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Extension is how much longer the spring has become."
    },
    {
     "q": "Which of these shows elastic distortion?",
     "options": [
+     "A rubber band springing back",
      "Clay squashed into a new shape",
      "A dented car door",
-     "A rubber band springing back",
      "A snapped ruler"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Elastic means it goes back to its original shape when the forces are removed."
    },
    {
     "q": "Which of these shows inelastic distortion?",
     "options": [
      "A trampoline after a jump",
+     "A paper clip bent out of shape",
      "A diving board after a dive",
-     "A tennis ball after a bounce",
-     "A paper clip bent out of shape"
+     "A tennis ball after a bounce"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "An inelastic change is permanent."
    },
    {
     "q": "In F = k × x, what does x stand for?",
     "options": [
-     "Extension",
      "Force",
      "Mass",
+     "Extension",
      "Time"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "F is the force, k is the spring constant and x is the extension."
    },
    {
     "q": "Which type of store holds energy in a stretched spring?",
     "options": [
      "Kinetic",
-     "Elastic potential",
      "Chemical",
-     "Nuclear"
+     "Nuclear",
+     "Elastic potential"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "The work done in stretching the spring is stored as elastic potential energy."
    },
    {
     "q": "Which spring is the stiffest?",
     "options": [
+     "One with k = 500 N/m",
      "One with k = 50 N/m",
      "One with k = 5 N/m",
-     "One with k = 500 N/m",
      "One with k = 0.5 N/m"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "A bigger spring constant means more force is needed for each metre of extension."
    },
    {
     "q": "Which piece of apparatus measures the extension of a spring?",
     "options": [
      "A thermometer",
+     "A metre rule",
      "An ammeter",
-     "A stopwatch",
-     "A metre rule"
+     "A stopwatch"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "A ruler beside the spring is used to read its length each time."
    },
    {
     "q": "What name is given to pushing the ends of a spring together?",
     "options": [
-     "Compressing",
      "Stretching",
      "Bending",
+     "Compressing",
      "Twisting"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Two forces pushing inwards compress the spring and make it shorter."
    },
    {
     "q": "What shape is the force–extension graph of a spring that obeys F = kx?",
     "options": [
      "A curve through the origin",
-     "A straight line through the origin",
      "A horizontal line",
-     "A vertical line"
+     "A vertical line",
+     "A straight line through the origin"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Force is directly proportional to extension."
    },
    {
     "q": "What is needed to bend a ruler?",
     "options": [
+     "More than one force",
      "One force only",
      "No force",
-     "More than one force",
      "A magnetic force only"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Bending, stretching and compressing all need more than one force."
    }
   ],
@@ -14794,132 +14797,132 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "A spring is 6.0 cm long. With a load it is 9.5 cm long. What is the extension?",
     "options": [
      "9.5 cm",
+     "3.5 cm",
      "15.5 cm",
-     "6.0 cm",
-     "3.5 cm"
+     "6.0 cm"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "9.5 − 6.0 = 3.5 cm."
    },
    {
     "q": "A spring has k = 30 N/m. What force gives an extension of 0.20 m?",
     "options": [
-     "6.0 N",
      "150 N",
      "30.2 N",
+     "6.0 N",
      "0.6 N"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "F = kx = 30 × 0.20 = 6.0 N."
    },
    {
     "q": "A force of 12 N stretches a spring by 0.30 m. What is the spring constant?",
     "options": [
      "3.6 N/m",
-     "40 N/m",
      "0.025 N/m",
-     "12.3 N/m"
+     "12.3 N/m",
+     "40 N/m"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "k = F ÷ x = 12 ÷ 0.30 = 40 N/m."
    },
    {
     "q": "A load of 4 N stretches a spring by 5 cm. How far does an 8 N load stretch it? (still a linear spring)",
     "options": [
+     "10 cm",
      "5 cm",
      "8 cm",
-     "10 cm",
      "2.5 cm"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Extension is proportional to force, so doubling the force doubles the extension."
    },
    {
     "q": "A spring extends by 40 mm with a load of 2.0 N. What is the spring constant in N/m?",
     "options": [
      "0.05 N/m",
+     "50 N/m",
      "80 N/m",
-     "20 N/m",
-     "50 N/m"
+     "20 N/m"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "40 mm = 0.040 m, so k = 2.0 ÷ 0.040 = 50 N/m."
    },
    {
     "q": "Which graph shows a non-linear relationship?",
     "options": [
-     "A curved force–extension line",
      "A straight force–extension line",
      "A straight line through zero",
+     "A curved force–extension line",
      "A line with a constant gradient"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "If the line curves, force is no longer proportional to extension. Rubber behaves like this."
    },
    {
     "q": "What does the gradient of a force (y) against extension (x) graph give?",
     "options": [
      "The energy stored",
-     "The spring constant",
      "The mass of the load",
-     "The length of the spring"
+     "The length of the spring",
+     "The spring constant"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Gradient = force ÷ extension = k."
    },
    {
     "q": "What does the area under a force–extension graph give?",
     "options": [
+     "The work done in stretching",
      "The spring constant",
      "The weight of the spring",
-     "The work done in stretching",
      "The original length"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Work done = average force × extension, which is the area under the line."
    },
    {
     "q": "Why should you wear eye protection when stretching a spring?",
     "options": [
      "It gives off fumes",
+     "It could snap or fly off",
      "It gets very hot",
-     "It gives out bright light",
-     "It could snap or fly off"
+     "It gives out bright light"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "A stretched spring stores energy, which is released suddenly if it breaks or slips."
    },
    {
     "q": "Why is the pointer on a spring level with the ruler when you take a reading?",
     "options": [
-     "To avoid a parallax error",
      "To make the spring stiffer",
      "To stop the spring moving",
+     "To avoid a parallax error",
      "To increase the extension"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Reading at eye level, with the pointer close to the scale, avoids parallax error."
    },
    {
     "q": "Two springs have the same load. Spring A extends 2 cm and spring B extends 6 cm. Which is true?",
     "options": [
      "B has the larger spring constant",
-     "A has the larger spring constant",
      "They have the same spring constant",
-     "B is not elastic"
+     "B is not elastic",
+     "A has the larger spring constant"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "A extends less for the same force, so it is stiffer."
    },
    {
     "q": "How much energy is stored in a spring with k = 80 N/m when it is stretched by 0.50 m?",
     "options": [
+     "10 J",
      "40 J",
      "20 J",
-     "10 J",
      "160 J"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "E = ½ × 80 × 0.50² = 10 J."
    }
   ],
@@ -14983,55 +14986,55 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "A spring stores 3.2 J when stretched by 0.40 m. What is its spring constant?",
     "options": [
      "16 N/m",
+     "40 N/m",
      "8 N/m",
-     "20 N/m",
-     "40 N/m"
+     "20 N/m"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "k = 2E ÷ x² = 6.4 ÷ 0.16 = 40 N/m."
    },
    {
     "q": "The extension of a linear spring is doubled. What happens to the energy stored?",
     "options": [
-     "It becomes four times bigger",
      "It doubles",
      "It halves",
+     "It becomes four times bigger",
      "It stays the same"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "E = ½kx², so doubling x multiplies the energy by 2² = 4."
    },
    {
     "q": "A spring is 12.0 cm long with a 2 N load and 15.0 cm long with a 5 N load. What is the spring constant?",
     "options": [
      "1 N/m",
-     "100 N/m",
      "33 N/m",
-     "17 N/m"
+     "17 N/m",
+     "100 N/m"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "An extra 3 N gives an extra 3.0 cm = 0.030 m. k = 3 ÷ 0.030 = 100 N/m."
    },
    {
     "q": "A mass of 0.50 kg hangs from a spring with k = 25 N/m. What is the extension? (g = 10 N/kg)",
     "options": [
+     "0.20 m",
      "0.02 m",
      "5.0 m",
-     "0.20 m",
      "0.05 m"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Weight = 0.50 × 10 = 5.0 N. x = 5.0 ÷ 25 = 0.20 m."
    },
    {
     "q": "A spring (k = 200 N/m) is squashed by 0.10 m, then fires a 0.020 kg ball. What is the greatest speed of the ball?",
     "options": [
      "100 m/s",
+     "10 m/s",
      "1.0 m/s",
-     "7.1 m/s",
-     "10 m/s"
+     "7.1 m/s"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "E = ½ × 200 × 0.10² = 1.0 J. 1.0 = ½ × 0.020 × v², so v² = 100 and v = 10 m/s."
    }
   ]

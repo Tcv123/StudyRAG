@@ -9,6 +9,13 @@
  *   <board>-fill.json        questions that bring each topic up to full size,
  *                            from another bank or from new-questions.js
  *
+ *
+ * OCR and Eduqas cut the same national content into different topics, so their
+ * <board>.js uses `pick` instead: each topic draws, in turn, on questions that
+ * are already in the AQA and Edexcel Combined Science banks (so nothing is
+ * separate-science only), kept or dropped by a pattern. `never` lists content
+ * the board does not have, and extra-questions.js holds what no bank covers.
+ *
  * Questions are matched on their exact text, so the script stops if one is
  * edited or removed in its source bank. Do not edit the generated files. Run:
  *   node scripts/build-combined-science-boards.js [board]
@@ -20,6 +27,7 @@ const vm = require('vm');
 const ROOT = path.join(__dirname, '..');
 const DIR = path.join(__dirname, 'combined-science-boards');
 const NEW = require('./combined-science-boards/new-questions.js');
+const EXTRA = {}; // extra-questions.js, turned into ordinary questions
 const TIERS = ['green', 'amber', 'red'];
 const SHORT = { green: 'g', amber: 'a', red: 'r' };
 // Every topic must match the site's standard size (same as CS OCR A-Level).
@@ -36,7 +44,7 @@ function load(rel, name) {
 const banks = {};
 function bank(id) {
   if (banks[id]) return banks[id];
-  const slug = id === 'aqa' ? 'combined-science-aqa-gcse' : `${id.replace('/', '-')}-gcse`;
+  const slug = id === 'aqa' ? 'combined-science-aqa-gcse' : id === 'edexcel' ? 'combined-science-edexcel-gcse' : `${id.replace('/', '-')}-gcse`;
   const dir = [`questions/${slug}`, `questions/${id.split('/')[0]}`].find(d => fs.existsSync(path.join(ROOT, d, `${slug}.js`)));
   const name = slug.toUpperCase().replace(/-/g, '_');
   const practice = load(`${dir}/${slug}-practice.js`, `${name}_PRACTICE`);
@@ -46,6 +54,35 @@ function bank(id) {
     practice: Object.fromEntries(Object.entries(practice).map(([t, v]) => [t, { all: v.questions || v }])),
   });
 }
+
+const words = q => [q.q, ...(q.options || []), q.explanation, q.modelAnswer, q.markScheme].filter(Boolean).join(' ');
+
+// Fills a topic from its `pick` list, one question from each source in turn.
+function pick(course, topic, kind, tier, used) {
+  const want = tier === 'all' ? SIZE.practice : SIZE[kind][tier];
+  const sources = topic.pick.map(([from, source, keep, drop]) => {
+    const rows = from === 'extra' ? EXTRA[source][kind][tier] || [] : bank(from)[kind][source][tier];
+    return spread(rows.filter(q => (!keep || keep.test(words(q))) && !(drop && drop.test(words(q))) && !course.never.test(words(q)) && !(topic.never && topic.never.test(words(q)))));
+  });
+  const out = [];
+  while (out.length < want && sources.some(s => s.length)) {
+    for (const s of sources) {
+      let q;
+      do q = s.shift(); while (q && used.has(key(q)));
+      if (!q || out.length >= want) continue;
+      used.add(key(q));
+      out.push(q);
+    }
+  }
+  return out.map(q => tidy(course, q));
+}
+// Banks run in teaching order. This order takes from the whole of a list, however
+// few are needed, so no part of a topic is missed.
+const spread = rows => rows.map((q, i) => [(i + 1) * 0.6180339887 % 1, q]).sort((a, b) => a[0] - b[0]).map(r => r[1]);
+// Two banks often ask the same thing in slightly different words.
+const key = q => q.q.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, q.modelAnswer ? 38 : 70);
+const tidy = (course, q) => JSON.parse(JSON.stringify(q), (k, v) => typeof v !== 'string' ? v
+  : course.swap.reduce((text, [from, to]) => text.replace(from, to), v));
 
 // New rows have the correct answer first; spread it across A to D.
 let placed = 0;
@@ -73,14 +110,24 @@ function find([from, topic, text], kind, tier) {
   return hit;
 }
 
+for (const [name, set] of Object.entries(require('./combined-science-boards/extra-questions.js'))) {
+  EXTRA[name] = { choice: {}, written: {}, practice: { all: (set.p || []).map(r => make.practice(r)) } };
+  for (const tier of TIERS) for (const kind of ['choice', 'written']) {
+    EXTRA[name][kind][tier] = (set[{ choice: 'm', written: 'w' }[kind] + SHORT[tier]] || []).map(r => make[kind](r, tier));
+  }
+}
+
 function build(board) {
   const course = require(`./combined-science-boards/${board}.js`);
-  const excluded = JSON.parse(fs.readFileSync(path.join(DIR, `${board}-exclusions.json`), 'utf8'));
-  const fill = JSON.parse(fs.readFileSync(path.join(DIR, `${board}-fill.json`), 'utf8'));
+  const read = file => fs.existsSync(path.join(DIR, file)) ? JSON.parse(fs.readFileSync(path.join(DIR, file), 'utf8')) : {};
+  const excluded = read(`${board}-exclusions.json`);
+  const fill = read(`${board}-fill.json`);
+  const used = new Set();
   const problems = [];
   const out = { choice: {}, written: {}, practice: {} };
 
-  for (const { id, name, from } of course.topics) {
+  for (const entry of course.topics) {
+    const { id, name, from } = entry;
     for (const kind of ['choice', 'written', 'practice']) {
       const topic = {};
       const tiers = kind === 'practice' ? ['all'] : TIERS;
@@ -88,7 +135,7 @@ function build(board) {
       for (const tier of tiers) {
         const own = from ? bank(`${from[0]}/${board}`)[kind][from[1]][tier].filter(q => !drop.delete(q.q)) : [];
         const extra = (((fill[id] || {})[kind] || {})[tier] || []).map(ref => find(ref, kind, tier));
-        const all = [...own, ...extra];
+        const all = entry.pick ? pick(course, entry, kind, tier, used) : [...own, ...extra];
         const seen = new Set();
         for (const q of all) {
           if (seen.has(q.q)) problems.push(`${id} ${kind}: same question twice: ${q.q.slice(0, 80)}`);
@@ -134,5 +181,5 @@ if (typeof module !== 'undefined' && module.exports) {
 }
 
 const only = process.argv[2];
-const boards = fs.readdirSync(DIR).filter(f => f.endsWith('-fill.json')).map(f => f.replace('-fill.json', ''));
+const boards = ['edexcel', 'ocr-a', 'ocr-b', 'eduqas'].filter(b => fs.existsSync(path.join(DIR, `${b}.js`)));
 for (const board of only ? [only] : boards) build(board);

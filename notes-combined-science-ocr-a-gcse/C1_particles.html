@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR A GCSE Combined Science — C1 Particles</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>C1 Particles</h1>
+<p class="spec-ref">OCR GCSE (9-1) Gateway Combined Science A (J250) &mdash; Papers 3 (Foundation) and 9 (Higher)</p>
+
+<h2>C1.1 The Three States of Matter</h2>
+<p>All matter is made of tiny particles (atoms, molecules or ions). The <strong>particle model</strong> represents each particle as a small solid sphere. The state of a substance depends on how the particles are arranged, how they move and how much energy they have &mdash; and that depends on the strength of the forces between them compared with the energy of the particles.</p>
+
+<!-- Particle arrangements -->
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Particle arrangement in solids, liquids and gases</text>
+  <!-- solid -->
+  <rect x="40" y="40" width="190" height="160" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <g fill="#3b82f6" stroke="#1e3a8a" stroke-width="1">
+    <circle cx="80" cy="120" r="13"/><circle cx="107" cy="120" r="13"/><circle cx="134" cy="120" r="13"/><circle cx="161" cy="120" r="13"/><circle cx="188" cy="120" r="13"/>
+    <circle cx="80" cy="147" r="13"/><circle cx="107" cy="147" r="13"/><circle cx="134" cy="147" r="13"/><circle cx="161" cy="147" r="13"/><circle cx="188" cy="147" r="13"/>
+    <circle cx="80" cy="174" r="13"/><circle cx="107" cy="174" r="13"/><circle cx="134" cy="174" r="13"/><circle cx="161" cy="174" r="13"/><circle cx="188" cy="174" r="13"/>
+    <circle cx="80" cy="93" r="13"/><circle cx="107" cy="93" r="13"/><circle cx="134" cy="93" r="13"/><circle cx="161" cy="93" r="13"/><circle cx="188" cy="93" r="13"/>
+  </g>
+  <text x="135" y="225" text-anchor="middle" font-size="14" font-weight="bold" fill="#334155">Solid</text>
+  <text x="135" y="245" text-anchor="middle" font-size="11" fill="#64748b">regular, touching, vibrate</text>
+  <!-- liquid -->
+  <rect x="265" y="40" width="190" height="160" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <g fill="#3b82f6" stroke="#1e3a8a" stroke-width="1">
+    <circle cx="290" cy="185" r="13"/><circle cx="317" cy="183" r="13"/><circle cx="345" cy="186" r="13"/><circle cx="372" cy="182" r="13"/><circle cx="400" cy="185" r="13"/><circle cx="428" cy="184" r="13"/>
+    <circle cx="300" cy="158" r="13"/><circle cx="330" cy="156" r="13"/><circle cx="360" cy="160" r="13"/><circle cx="388" cy="157" r="13"/><circle cx="418" cy="159" r="13"/>
+    <circle cx="292" cy="132" r="13"/><circle cx="345" cy="132" r="13"/><circle cx="403" cy="131" r="13"/><circle cx="432" cy="134" r="13"/>
+  </g>
+  <text x="360" y="225" text-anchor="middle" font-size="14" font-weight="bold" fill="#334155">Liquid</text>
+  <text x="360" y="245" text-anchor="middle" font-size="11" fill="#64748b">random, touching, move past each other</text>
+  <!-- gas -->
+  <rect x="490" y="40" width="190" height="160" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <g fill="#3b82f6" stroke="#1e3a8a" stroke-width="1">
+    <circle cx="520" cy="70" r="13"/><circle cx="610" cy="62" r="13"/><circle cx="655" cy="115" r="13"/>
+    <circle cx="560" cy="130" r="13"/><circle cx="515" cy="175" r="13"/><circle cx="635" cy="178" r="13"/>
+  </g>
+  <g stroke="#64748b" stroke-width="1.5" fill="none">
+    <line x1="533" y1="70" x2="555" y2="76"/><line x1="610" y1="75" x2="602" y2="95"/><line x1="642" y1="115" x2="622" y2="112"/>
+    <line x1="573" y1="130" x2="595" y2="138"/><line x1="528" y1="168" x2="545" y2="158"/><line x1="648" y1="170" x2="664" y2="160"/>
+  </g>
+  <text x="585" y="225" text-anchor="middle" font-size="14" font-weight="bold" fill="#334155">Gas</text>
+  <text x="585" y="245" text-anchor="middle" font-size="11" fill="#64748b">random, far apart, move fast</text>
+</svg>
+
+<table>
+  <thead><tr><th>Property</th><th>Solid</th><th>Liquid</th><th>Gas</th></tr></thead>
+  <tbody>
+    <tr><td>Arrangement</td><td>Regular pattern (lattice)</td><td>Random</td><td>Random</td></tr>
+    <tr><td>Spacing</td><td>Very close, touching</td><td>Close, mostly touching</td><td>Far apart (on average about 10 particle diameters at room conditions)</td></tr>
+    <tr><td>Movement</td><td>Vibrate about fixed positions</td><td>Move around and slide past each other</td><td>Move quickly and randomly in all directions</td></tr>
+    <tr><td>Forces between particles</td><td>Strong</td><td>Weaker than in the solid</td><td>Very weak (almost none)</td></tr>
+    <tr><td>Energy of particles</td><td>Lowest</td><td>Higher</td><td>Highest</td></tr>
+    <tr><td>Shape</td><td>Fixed</td><td>Takes the shape of the container</td><td>Fills the whole container</td></tr>
+    <tr><td>Volume</td><td>Fixed</td><td>Fixed</td><td>Not fixed — expands to fill the container</td></tr>
+    <tr><td>Compressible?</td><td>No</td><td>No (almost)</td><td>Yes — lots of space between particles</td></tr>
+    <tr><td>Flows?</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+  </tbody>
+</table>
+
+<div class="exam-tip">When describing a state, cover three things: <strong>arrangement</strong> (regular or random), <strong>closeness</strong> (touching or far apart) and <strong>movement</strong> (vibrate, slide, move quickly). A typical 3-mark question gives one mark for each.</div>
+
+<h3>Limitations of the simple particle model</h3>
+<ul>
+  <li>Particles are shown as solid, inelastic spheres, but real particles are atoms, molecules or ions with internal structure and are not hard balls.</li>
+  <li>The model does not show the <strong>forces</strong> between particles or how strong they are.</li>
+  <li>Diagrams are 2D and not to scale — the spaces between gas particles are much larger than can be drawn.</li>
+  <li>It does not show that particles in a liquid and gas move at a <strong>range of speeds</strong>.</li>
+</ul>
+
+<h2>C1.2 Changes of State</h2>
+<p>Changes of state are <strong>physical changes</strong>, not chemical changes: no new substances are formed and the change can be reversed. The particles themselves (and the mass) stay the same; only their arrangement, movement and energy change.</p>
+
+<!-- State change cycle -->
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s2-s2-t2ArrR" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+    <marker id="s2-s2-t2ArrB" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Interconversions between the three states</text>
+  <rect x="60" y="200" width="150" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="135" y="234" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">SOLID</text>
+  <rect x="510" y="200" width="150" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="585" y="234" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">LIQUID</text>
+  <rect x="285" y="45" width="150" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="360" y="79" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">GAS</text>
+  <!-- solid <-> liquid -->
+  <line x1="215" y1="215" x2="505" y2="215" stroke="#dc2626" stroke-width="2.5" marker-end="url(#s2-s2-t2ArrR)"/>
+  <text x="360" y="208" text-anchor="middle" font-size="13" fill="#dc2626" font-weight="bold">melting (energy in)</text>
+  <line x1="505" y1="243" x2="215" y2="243" stroke="#2563eb" stroke-width="2.5" marker-end="url(#s2-s2-t2ArrB)"/>
+  <text x="360" y="265" text-anchor="middle" font-size="13" fill="#2563eb" font-weight="bold">freezing (energy out)</text>
+  <!-- liquid <-> gas -->
+  <line x1="560" y1="195" x2="440" y2="92" stroke="#dc2626" stroke-width="2.5" marker-end="url(#s2-s2-t2ArrR)"/>
+  <text x="565" y="135" font-size="13" fill="#dc2626" font-weight="bold">boiling /</text>
+  <text x="565" y="151" font-size="13" fill="#dc2626" font-weight="bold">evaporating</text>
+  <line x1="420" y1="105" x2="535" y2="198" stroke="#2563eb" stroke-width="2.5" marker-end="url(#s2-s2-t2ArrB)"/>
+  <text x="492" y="190" text-anchor="end" font-size="13" fill="#2563eb" font-weight="bold">condensing</text>
+  <!-- solid <-> gas -->
+  <line x1="160" y1="195" x2="280" y2="92" stroke="#dc2626" stroke-width="2.5" marker-end="url(#s2-s2-t2ArrR)"/>
+  <text x="95" y="135" font-size="13" fill="#dc2626" font-weight="bold">sublimation</text>
+  <line x1="300" y1="105" x2="185" y2="198" stroke="#2563eb" stroke-width="2.5" marker-end="url(#s2-s2-t2ArrB)"/>
+  <text x="245" y="175" font-size="13" fill="#2563eb" font-weight="bold">deposition</text>
+  <text x="360" y="292" text-anchor="middle" font-size="11" fill="#64748b">Red arrows: particles gain energy, forces overcome. Blue arrows: particles lose energy, forces form.</text>
+</svg>
+
+<h3>Explaining changes of state</h3>
+<table>
+  <thead><tr><th>Change</th><th>What happens to the particles</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Melting</strong> (solid → liquid)</td><td>Heating gives the particles more kinetic energy; they vibrate more until they have enough energy to <strong>overcome some of the forces</strong> holding them in fixed positions. They can then move past each other.</td></tr>
+    <tr><td><strong>Boiling</strong> (liquid → gas)</td><td>Particles gain enough energy to <strong>overcome almost all the forces</strong> between them and escape, moving far apart. Boiling happens throughout the liquid at the boiling point.</td></tr>
+    <tr><td><strong>Evaporation</strong> (liquid → gas)</td><td>Happens only at the <strong>surface</strong> of a liquid and at temperatures below the boiling point: the most energetic surface particles escape.</td></tr>
+    <tr><td><strong>Condensing</strong> (gas → liquid)</td><td>Cooling reduces the energy of the particles; they slow down and attractive forces pull them close together.</td></tr>
+    <tr><td><strong>Freezing</strong> (liquid → solid)</td><td>Particles lose energy and the forces between them hold them in fixed positions in a regular arrangement.</td></tr>
+    <tr><td><strong>Sublimation</strong> (solid → gas)</td><td>Particles at the surface gain enough energy to escape straight into the gas state (e.g. solid carbon dioxide, "dry ice"; iodine on warming).</td></tr>
+  </tbody>
+</table>
+
+<div class="definition">
+  The <strong>melting point</strong> is the temperature at which a solid turns into a liquid (the same temperature as the freezing point for a pure substance).<br>
+  The <strong>boiling point</strong> is the temperature at which a liquid boils, turning into a gas throughout the liquid.<br>
+  The stronger the forces between particles, the more energy is needed to overcome them, and the <strong>higher</strong> the melting and boiling points.
+</div>
+
+<h3>Heating and cooling curves</h3>
+<p>When a pure solid is heated steadily, its temperature rises until it reaches the melting point. The temperature then <strong>stays constant</strong> while it melts, even though energy is still being supplied, because the energy is being used to <strong>overcome the forces between particles</strong> rather than increase their kinetic energy. The same happens at the boiling point.</p>
+
+<!-- Heating curve -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s3-s3-t2AxH" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+  </defs>
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Heating curve for a pure substance (e.g. water)</text>
+  <line x1="80" y1="260" x2="640" y2="260" stroke="#334155" stroke-width="2" marker-end="url(#s3-s3-t2AxH)"/>
+  <line x1="80" y1="260" x2="80" y2="40" stroke="#334155" stroke-width="2" marker-end="url(#s3-s3-t2AxH)"/>
+  <text x="360" y="290" text-anchor="middle" font-size="13" fill="#334155">Time (heating at a steady rate)</text>
+  <text x="30" y="150" text-anchor="middle" font-size="13" fill="#334155" transform="rotate(-90 30 150)">Temperature / °C</text>
+  <polyline points="90,240 160,190 280,190 360,105 540,105 620,55" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <line x1="80" y1="190" x2="160" y2="190" stroke="#94a3b8" stroke-dasharray="4,4"/>
+  <line x1="80" y1="105" x2="360" y2="105" stroke="#94a3b8" stroke-dasharray="4,4"/>
+  <text x="72" y="194" text-anchor="end" font-size="12" fill="#334155">0</text>
+  <text x="72" y="109" text-anchor="end" font-size="12" fill="#334155">100</text>
+  <g font-size="12" fill="#1e3a8a">
+    <text x="112" y="208" text-anchor="end">solid</text>
+    <text x="220" y="182" text-anchor="middle">melting (s + l)</text>
+    <text x="330" y="170">liquid</text>
+    <text x="450" y="97" text-anchor="middle">boiling (l + g)</text>
+    <text x="590" y="95">gas</text>
+  </g>
+  <text x="220" y="215" text-anchor="middle" font-size="11" fill="#b45309">flat: energy breaks forces</text>
+  <text x="450" y="130" text-anchor="middle" font-size="11" fill="#b45309">flat: energy overcomes forces</text>
+</svg>
+
+<p>A <strong>cooling curve</strong> is the reverse: the temperature stays constant at the boiling point while the gas condenses and at the melting point while the liquid freezes, because energy is <strong>released</strong> as forces form between particles.</p>
+
+<h3>Predicting the state of a substance</h3>
+<p>You can predict the physical state of a substance at a given temperature from its melting and boiling points:</p>
+<ul>
+  <li>Temperature <strong>below</strong> the melting point → <strong>solid</strong></li>
+  <li>Temperature <strong>between</strong> the melting and boiling points → <strong>liquid</strong></li>
+  <li>Temperature <strong>above</strong> the boiling point → <strong>gas</strong></li>
+</ul>
+<table>
+  <thead><tr><th>Substance</th><th>Melting point / °C</th><th>Boiling point / °C</th><th>State at 25 °C</th></tr></thead>
+  <tbody>
+    <tr><td>Oxygen</td><td>−218</td><td>−183</td><td>Gas</td></tr>
+    <tr><td>Bromine</td><td>−7</td><td>59</td><td>Liquid</td></tr>
+    <tr><td>Ethanol</td><td>−114</td><td>78</td><td>Liquid</td></tr>
+    <tr><td>Sodium chloride</td><td>801</td><td>1413</td><td>Solid</td></tr>
+    <tr><td>Iron</td><td>1538</td><td>2862</td><td>Solid</td></tr>
+  </tbody>
+</table>
+<div class="worked">
+Substance X melts at −39 °C and boils at 357 °C. What is its state at (a) −50 °C, (b) 20 °C, (c) 400 °C?<br>
+(a) −50 °C is below the melting point → <strong>solid</strong>.<br>
+(b) 20 °C is between −39 °C and 357 °C → <strong>liquid</strong>.<br>
+(c) 400 °C is above the boiling point → <strong>gas</strong>. (X is mercury.)
+</div>
+<div class="exam-tip">Negative numbers trip students up: −7 °C is <em>higher</em> than −20 °C. Sketch a quick number line with the melting and boiling points marked before deciding.</div>
+
+<h2>C1.3 The Development of the Model of the Atom</h2>
+<p>Ideas about atoms have changed many times as new experimental evidence was discovered. This is a classic example of how scientific models are tested and replaced. You need to know the sequence and what evidence caused each change.</p>
+
+<table>
+    <tr><th>Date</th><th>Scientist</th><th>Model / discovery</th><th>Evidence / reason</th></tr>
+    <tr><td>Early 1800s</td><td><strong>John Dalton</strong></td><td>Atoms are tiny <strong>solid spheres</strong> that cannot be divided. Each element has its own kind of atom.</td><td>Elements combine in fixed ratios by mass.</td></tr>
+    <tr><td>1897</td><td><strong>J.J. Thomson</strong></td><td>Discovered the <strong>electron</strong>. Proposed the <strong>plum pudding model</strong>: a ball of positive charge with negative electrons embedded in it.</td><td>Cathode-ray experiments showed atoms contain tiny negative particles, so atoms <em>can</em> be divided.</td></tr>
+    <tr><td>1909&ndash;1911</td><td><strong>Ernest Rutherford</strong> (with Geiger and Marsden)</td><td><strong>Nuclear model</strong>: mass concentrated in a tiny, positively charged <strong>nucleus</strong>, surrounded mostly by empty space containing electrons.</td><td>The <strong>alpha particle scattering experiment</strong>.</td></tr>
+    <tr><td>1913</td><td><strong>Niels Bohr</strong></td><td>Electrons orbit the nucleus at specific distances in <strong>shells</strong> (energy levels).</td><td>Theoretical calculations agreed with experimental observations (e.g. emission spectra).</td></tr>
+    <tr><td>c. 1920</td><td>Rutherford and others</td><td>The positive charge of the nucleus is divided into smaller particles, each with the same amount of positive charge: <strong>protons</strong>.</td><td>Later experiments.</td></tr>
+    <tr><td>1932</td><td><strong>James Chadwick</strong></td><td>Provided evidence for <strong>neutrons</strong> in the nucleus.</td><td>About 20 years after the nucleus became an accepted idea; explained why atomic masses were larger than proton counts alone.</td></tr>
+</table>
+
+<!-- Diagram 2: Timeline of atomic models -->
+<svg viewBox="0 0 780 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:780px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s4-arrC2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="390" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">How the model of the atom developed</text>
+
+  <!-- Dalton -->
+  <rect x="10" y="45" width="140" height="180" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="80" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Dalton (1803)</text>
+  <circle cx="80" cy="130" r="40" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+  <text x="80" y="195" text-anchor="middle" font-size="9" fill="#374151">Solid, indivisible</text>
+  <text x="80" y="208" text-anchor="middle" font-size="9" fill="#374151">sphere</text>
+
+  <line x1="152" y1="135" x2="166" y2="135" stroke="#2563eb" stroke-width="2" marker-end="url(#s4-arrC2)"/>
+
+  <!-- Thomson -->
+  <rect x="168" y="45" width="140" height="180" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="238" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Thomson (1897)</text>
+  <circle cx="238" cy="130" r="42" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="238" y="112" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold">−</text>
+  <text x="215" y="130" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold">−</text>
+  <text x="260" y="128" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold">−</text>
+  <text x="228" y="152" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold">−</text>
+  <text x="255" y="155" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold">−</text>
+  <text x="238" y="195" text-anchor="middle" font-size="9" fill="#374151">Plum pudding: + ball</text>
+  <text x="238" y="208" text-anchor="middle" font-size="9" fill="#374151">with electrons in it</text>
+
+  <line x1="310" y1="135" x2="324" y2="135" stroke="#2563eb" stroke-width="2" marker-end="url(#s4-arrC2)"/>
+
+  <!-- Rutherford -->
+  <rect x="326" y="45" width="140" height="180" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="396" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Rutherford (1911)</text>
+  <circle cx="396" cy="130" r="42" fill="none" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="396" cy="130" r="6" fill="#dc2626"/>
+  <circle cx="370" cy="105" r="3" fill="#2563eb"/>
+  <circle cx="425" cy="115" r="3" fill="#2563eb"/>
+  <circle cx="385" cy="160" r="3" fill="#2563eb"/>
+  <text x="396" y="195" text-anchor="middle" font-size="9" fill="#374151">Tiny + nucleus,</text>
+  <text x="396" y="208" text-anchor="middle" font-size="9" fill="#374151">mostly empty space</text>
+
+  <line x1="468" y1="135" x2="482" y2="135" stroke="#2563eb" stroke-width="2" marker-end="url(#s4-arrC2)"/>
+
+  <!-- Bohr -->
+  <rect x="484" y="45" width="140" height="180" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="554" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Bohr (1913)</text>
+  <circle cx="554" cy="130" r="22" fill="none" stroke="#2563eb" stroke-width="1"/>
+  <circle cx="554" cy="130" r="42" fill="none" stroke="#2563eb" stroke-width="1"/>
+  <circle cx="554" cy="130" r="6" fill="#dc2626"/>
+  <circle cx="554" cy="108" r="3" fill="#2563eb"/>
+  <circle cx="554" cy="152" r="3" fill="#2563eb"/>
+  <circle cx="512" cy="130" r="3" fill="#2563eb"/>
+  <circle cx="596" cy="130" r="3" fill="#2563eb"/>
+  <text x="554" y="195" text-anchor="middle" font-size="9" fill="#374151">Electrons in shells at</text>
+  <text x="554" y="208" text-anchor="middle" font-size="9" fill="#374151">fixed distances</text>
+
+  <line x1="626" y1="135" x2="640" y2="135" stroke="#2563eb" stroke-width="2" marker-end="url(#s4-arrC2)"/>
+
+  <!-- Chadwick -->
+  <rect x="642" y="45" width="130" height="180" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="707" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Chadwick (1932)</text>
+  <circle cx="700" cy="125" r="9" fill="#dc2626"/>
+  <circle cx="714" cy="125" r="9" fill="#9ca3af"/>
+  <circle cx="707" cy="138" r="9" fill="#9ca3af"/>
+  <circle cx="707" cy="113" r="9" fill="#dc2626"/>
+  <text x="707" y="195" text-anchor="middle" font-size="9" fill="#374151">Nucleus: protons</text>
+  <text x="707" y="208" text-anchor="middle" font-size="9" fill="#374151">+ neutrons</text>
+
+  <text x="390" y="250" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">Each model was replaced when new experimental evidence could not be explained by the old one.</text>
+</svg>
+
+<h3>The Alpha Particle Scattering Experiment</h3>
+<p>Rutherford's team fired positively charged <strong>alpha particles</strong> at a very thin sheet of gold foil and recorded where they went. If the plum pudding model were right, the positive charge would be spread thinly through the atom, and all the alpha particles should pass through with only tiny deflections.</p>
+
+<table>
+    <tr><th>Observation</th><th>Conclusion</th></tr>
+    <tr><td>Most alpha particles passed <strong>straight through</strong>.</td><td>Most of the atom is <strong>empty space</strong>.</td></tr>
+    <tr><td>Some were <strong>deflected</strong> through small angles.</td><td>The centre of the atom has a <strong>positive charge</strong> that repels the positive alpha particles.</td></tr>
+    <tr><td>A very few (about 1 in 8000) <strong>bounced back</strong>.</td><td>The positive charge and almost all the mass are concentrated in a very <strong>small nucleus</strong>.</td></tr>
+</table>
+
+<div class="exam-tip">A favourite question: "Compare the plum pudding model with the nuclear model." Give differences in pairs: in the plum pudding model, positive charge is <strong>spread throughout</strong> the atom, whereas in the nuclear model it is <strong>concentrated in the nucleus</strong>; the plum pudding model has <strong>no empty space</strong>, whereas the nuclear model is <strong>mostly empty space</strong>; the plum pudding model has electrons <strong>embedded in</strong> the positive charge, whereas the nuclear model has electrons <strong>orbiting</strong> the nucleus (in shells, after Bohr).</div>
+
+<h2>C1.4 Atomic Structure</h2>
+<h3>How the model of the atom developed</h3>
+<p>Our model of the atom has changed as new experimental evidence appeared. Each new model kept what still worked and changed what the evidence disproved.</p>
+<table>
+  <thead><tr><th>Scientist / date</th><th>Model</th><th>Key evidence or idea</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Dalton</strong> (early 1800s)</td><td>Atoms are tiny solid spheres that cannot be divided; atoms of one element are identical; different elements have different atoms</td><td>Explained fixed proportions in which elements combine</td></tr>
+    <tr><td><strong>Thomson</strong> (1897)</td><td>"Plum pudding": a ball of positive charge with negative electrons embedded in it</td><td>Discovery of the <strong>electron</strong> — atoms contain smaller particles, so they are divisible</td></tr>
+    <tr><td><strong>Rutherford</strong> (1909–11)</td><td>Nuclear model: tiny, dense, positive <strong>nucleus</strong> containing most of the mass, surrounded by mostly empty space where electrons are</td><td>Alpha-particle scattering (Geiger &amp; Marsden): most alpha particles passed straight through gold foil; a few were deflected; a very small number bounced back</td></tr>
+    <tr><td><strong>Bohr</strong> (1913)</td><td>Electrons orbit the nucleus in fixed <strong>energy levels</strong> (shells) at specific distances</td><td>Explained why atoms emit and absorb light only at certain energies; calculations agreed with observations</td></tr>
+    <tr><td>Later work (Chadwick, 1932)</td><td>Nucleus contains protons <em>and</em> neutrons</td><td>Discovery of the <strong>neutron</strong>, explaining why atomic masses were larger than the proton count suggested</td></tr>
+  </tbody>
+</table>
+
+<!-- Development of atomic model -->
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s5-s2-t1Arr" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/></marker>
+  </defs>
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Development of the atomic model</text>
+  <!-- Dalton -->
+  <circle cx="90" cy="105" r="45" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <text x="90" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Dalton</text>
+  <text x="90" y="196" text-anchor="middle" font-size="11" fill="#64748b">solid sphere</text>
+  <line x1="145" y1="105" x2="182" y2="105" stroke="#64748b" stroke-width="2" marker-end="url(#s5-s2-t1Arr)"/>
+  <!-- Thomson -->
+  <circle cx="240" cy="105" r="45" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="240" y="95" text-anchor="middle" font-size="12" fill="#991b1b">+ &#160; + &#160; +</text>
+  <text x="240" y="125" text-anchor="middle" font-size="12" fill="#991b1b">+ &#160; + &#160; +</text>
+  <circle cx="215" cy="80" r="6" fill="#2563eb"/><circle cx="262" cy="88" r="6" fill="#2563eb"/>
+  <circle cx="225" cy="110" r="6" fill="#2563eb"/><circle cx="258" cy="130" r="6" fill="#2563eb"/>
+  <circle cx="240" cy="140" r="6" fill="#2563eb"/>
+  <text x="240" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Thomson</text>
+  <text x="240" y="196" text-anchor="middle" font-size="11" fill="#64748b">plum pudding</text>
+  <line x1="295" y1="105" x2="332" y2="105" stroke="#64748b" stroke-width="2" marker-end="url(#s5-s2-t1Arr)"/>
+  <!-- Rutherford -->
+  <circle cx="390" cy="105" r="45" fill="#fff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="390" cy="105" r="6" fill="#dc2626"/>
+  <circle cx="360" cy="75" r="5" fill="#2563eb"/><circle cx="425" cy="90" r="5" fill="#2563eb"/>
+  <circle cx="375" cy="140" r="5" fill="#2563eb"/><circle cx="420" cy="132" r="5" fill="#2563eb"/>
+  <text x="390" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Rutherford</text>
+  <text x="390" y="196" text-anchor="middle" font-size="11" fill="#64748b">nucleus + empty space</text>
+  <line x1="445" y1="105" x2="482" y2="105" stroke="#64748b" stroke-width="2" marker-end="url(#s5-s2-t1Arr)"/>
+  <!-- Bohr -->
+  <circle cx="560" cy="105" r="20" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <circle cx="560" cy="105" r="40" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <circle cx="560" cy="105" r="8" fill="#dc2626"/>
+  <circle cx="540" cy="105" r="5" fill="#2563eb"/><circle cx="580" cy="105" r="5" fill="#2563eb"/>
+  <circle cx="560" cy="65" r="5" fill="#2563eb"/><circle cx="560" cy="145" r="5" fill="#2563eb"/>
+  <circle cx="600" cy="105" r="5" fill="#2563eb"/>
+  <text x="560" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Bohr</text>
+  <text x="560" y="196" text-anchor="middle" font-size="11" fill="#64748b">electrons in shells</text>
+  <text x="680" y="100" text-anchor="middle" font-size="11" fill="#64748b">+ neutrons</text>
+  <text x="680" y="116" text-anchor="middle" font-size="11" fill="#64748b">(Chadwick)</text>
+  <text x="360" y="222" text-anchor="middle" font-size="11" fill="#64748b">Red = positive charge / nucleus; blue = electrons.</text>
+</svg>
+
+<div class="exam-tip">For the alpha-scattering experiment, link each observation to a conclusion: <em>most passed straight through</em> → the atom is mostly empty space; <em>some were deflected</em> → the nucleus is positively charged; <em>very few bounced back</em> → the nucleus is very small and contains most of the mass.</div>
+
+<h3>Structure of the atom</h3>
+<p>An atom has a central <strong>nucleus</strong> containing <strong>protons</strong> and <strong>neutrons</strong>, surrounded by <strong>electrons</strong> arranged in shells (energy levels).</p>
+<table>
+  <thead><tr><th>Particle</th><th>Relative mass</th><th>Relative charge</th><th>Location</th></tr></thead>
+  <tbody>
+    <tr><td>Proton</td><td>1</td><td>+1</td><td>Nucleus</td></tr>
+    <tr><td>Neutron</td><td>1</td><td>0</td><td>Nucleus</td></tr>
+    <tr><td>Electron</td><td>1/1836 (negligible)</td><td>−1</td><td>Shells around the nucleus</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>An atom is <strong>neutral</strong> overall because it contains <strong>equal numbers of protons and electrons</strong>; their charges cancel.</li>
+  <li>The nucleus is tiny compared with the whole atom: its radius is about <strong>1/100 000</strong> of the atom's radius.</li>
+  <li>Almost all of the <strong>mass</strong> of an atom is in the nucleus, because protons and neutrons are far heavier than electrons.</li>
+  <li>Atoms are about <strong>10⁻¹⁰ m</strong> (0.1 nm) across, and simple molecules are of the same order of magnitude (about 10⁻¹⁰ to 10⁻⁹ m). The nucleus is about 10⁻¹⁴ m across.</li>
+</ul>
+
+<!-- Atom structure: sodium -->
+<svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">A sodium atom, ²³₁₁Na — electronic configuration 2.8.1</text>
+  <g transform="translate(220,150)">
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="75" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="110" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="0" y="-3" text-anchor="middle" font-size="10" font-weight="bold" fill="#991b1b">11 p</text>
+    <text x="0" y="10" text-anchor="middle" font-size="10" font-weight="bold" fill="#475569">12 n</text>
+    <!-- shell 1 -->
+    <circle cx="-40" cy="0" r="5" fill="#2563eb"/><circle cx="40" cy="0" r="5" fill="#2563eb"/>
+    <!-- shell 2 (8) -->
+    <circle cx="0" cy="-75" r="5" fill="#2563eb"/><circle cx="0" cy="75" r="5" fill="#2563eb"/>
+    <circle cx="-75" cy="0" r="5" fill="#2563eb"/><circle cx="75" cy="0" r="5" fill="#2563eb"/>
+    <circle cx="53" cy="-53" r="5" fill="#2563eb"/><circle cx="-53" cy="-53" r="5" fill="#2563eb"/>
+    <circle cx="53" cy="53" r="5" fill="#2563eb"/><circle cx="-53" cy="53" r="5" fill="#2563eb"/>
+    <!-- shell 3 -->
+    <circle cx="0" cy="-110" r="5" fill="#2563eb"/>
+  </g>
+  <g font-size="13" fill="#334155">
+    <text x="400" y="80">Mass number A = 23 (protons + neutrons)</text>
+    <text x="400" y="105">Atomic number Z = 11 (protons)</text>
+    <text x="400" y="130">Neutrons = 23 − 11 = 12</text>
+    <text x="400" y="155">Electrons = 11 (neutral atom)</text>
+    <text x="400" y="190" fill="#1e40af" font-weight="bold">3 shells → Period 3</text>
+    <text x="400" y="215" fill="#1e40af" font-weight="bold">1 outer electron → Group 1</text>
+  </g>
+</svg>
+
+<h3>Atomic number and mass number</h3>
+<div class="definition">
+  <strong>Atomic number (Z)</strong> = the number of <strong>protons</strong> in the nucleus. All atoms of the same element have the same number of protons, and this is what identifies the element.<br>
+  <strong>Mass number (A)</strong> = the total number of <strong>protons + neutrons</strong> in the nucleus.<br>
+  Number of neutrons = A − Z.
+</div>
+<p>Atoms are written in the notation <strong>ᴬ<sub>Z</sub>X</strong>, with the mass number on top and the atomic number below, e.g. ¹²₆C, ³⁵₁₇Cl, ⁵⁶₂₆Fe.</p>
+
+<div class="worked">
+How many protons, neutrons and electrons are in an atom of ³⁹₁₉K?<br>
+Protons = Z = 19; electrons = 19 (neutral atom); neutrons = 39 − 19 = <strong>20</strong>.
+</div>
+
+<h2>C1.5 The Size and Mass of Atoms</h2>
+<div class="definition">
+    Atoms contain three subatomic particles. The <strong>nucleus</strong> contains <strong>protons</strong> and <strong>neutrons</strong>; the <strong>electrons</strong> are arranged in shells (energy levels) around the nucleus.
+</div>
+
+<table>
+    <tr><th>Particle</th><th>Relative charge</th><th>Relative mass</th><th>Location</th></tr>
+    <tr><td><strong>Proton</strong></td><td>+1</td><td>1</td><td>Nucleus</td></tr>
+    <tr><td><strong>Neutron</strong></td><td>0</td><td>1</td><td>Nucleus</td></tr>
+    <tr><td><strong>Electron</strong></td><td>&minus;1</td><td>Very small (about 1/1840)</td><td>Shells around nucleus</td></tr>
+</table>
+
+<p>In an atom, the number of electrons is <strong>equal to</strong> the number of protons in the nucleus, so atoms have <strong>no overall electrical charge</strong>. The number of protons in an atom of an element is its <strong>atomic number</strong>; all atoms of a particular element have the same number of protons, and atoms of different elements have different numbers of protons.</p>
+
+<h3>Size of Atoms</h3>
+<ul>
+    <li>Atoms are very small, having a radius of about <strong>0.1 nm (1 &times; 10⁻¹⁰ m)</strong>.</li>
+    <li>The radius of a nucleus is less than <strong>1/10 000</strong> of that of the atom (about 1 &times; 10⁻¹⁴ m).</li>
+    <li>Almost all of the mass of an atom is in the nucleus.</li>
+</ul>
+
+<p>To picture this: if an atom were the size of a football stadium, the nucleus would be about the size of a pea on the centre spot. You should be able to relate size and scale of atoms to objects in the physical world, and use standard form and prefixes (1 nm = 1 &times; 10⁻⁹ m).</p>
+
+<!-- Diagram 3: Labelled atom -->
+<svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Nuclear model of a lithium-7 atom (not to scale)</text>
+  <circle cx="250" cy="190" r="140" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="250" cy="190" r="80" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- nucleus -->
+  <circle cx="250" cy="190" r="30" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="240" cy="178" r="9" fill="#dc2626"/><text x="240" y="182" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">+</text>
+  <circle cx="260" cy="180" r="9" fill="#9ca3af"/>
+  <circle cx="250" cy="196" r="9" fill="#dc2626"/><text x="250" y="200" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">+</text>
+  <circle cx="236" cy="200" r="9" fill="#9ca3af"/>
+  <circle cx="264" cy="200" r="9" fill="#9ca3af"/>
+  <circle cx="246" cy="212" r="9" fill="#dc2626"/><text x="246" y="216" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">+</text>
+  <circle cx="262" cy="214" r="9" fill="#9ca3af"/>
+  <!-- electrons -->
+  <circle cx="250" cy="110" r="7" fill="#2563eb"/><text x="250" y="114" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">−</text>
+  <circle cx="250" cy="270" r="7" fill="#2563eb"/><text x="250" y="274" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">−</text>
+  <circle cx="390" cy="190" r="7" fill="#2563eb"/><text x="390" y="194" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">−</text>
+  <!-- key -->
+  <rect x="440" y="70" width="240" height="150" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="560" y="90" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Key</text>
+  <circle cx="460" cy="110" r="8" fill="#dc2626"/><text x="476" y="114" font-size="11" fill="#111">proton (3) &mdash; charge +1</text>
+  <circle cx="460" cy="135" r="8" fill="#9ca3af"/><text x="476" y="139" font-size="11" fill="#111">neutron (4) &mdash; charge 0</text>
+  <circle cx="460" cy="160" r="7" fill="#2563eb"/><text x="476" y="164" font-size="11" fill="#111">electron (3) &mdash; charge −1</text>
+  <text x="456" y="192" font-size="11" fill="#111">Mass number = 3 + 4 = 7</text>
+  <text x="456" y="208" font-size="11" fill="#111">Electronic structure: 2,1</text>
+  <!-- annotations -->
+  <text x="560" y="260" text-anchor="middle" font-size="10" fill="#374151">Atomic radius ≈ 1 × 10⁻¹⁰ m (0.1 nm)</text>
+  <text x="560" y="278" text-anchor="middle" font-size="10" fill="#374151">Nuclear radius ≈ 1 × 10⁻¹⁴ m</text>
+  <text x="560" y="296" text-anchor="middle" font-size="10" fill="#374151">Nucleus holds almost all the mass</text>
+</svg>
+
+<h3>Mass Number, Atomic Number and Isotopes</h3>
+<div class="definition">
+    <strong>Atomic number</strong> = number of protons (also the number of electrons in a neutral atom).<br>
+    <strong>Mass number</strong> = total number of protons <strong>and</strong> neutrons in the nucleus.<br>
+    <strong>Number of neutrons</strong> = mass number &minus; atomic number.
+</div>
+
+<p>Atoms are often shown in nuclide notation, with the mass number written at the top left and the atomic number at the bottom left of the symbol: for sodium, <strong>²³₁₁Na</strong> has 11 protons, 11 electrons and 23 &minus; 11 = <strong>12 neutrons</strong>.</p>
+
+<div class="definition">
+    <strong>Isotopes</strong> are atoms of the same element with the <strong>same number of protons</strong> but a <strong>different number of neutrons</strong> (so different mass numbers). Isotopes of an element have the same chemical properties because they have the same electronic structure.
+</div>
+
+<table>
+    <tr><th>Isotope</th><th>Protons</th><th>Neutrons</th><th>Electrons</th><th>Notes</th></tr>
+    <tr><td>¹²₆C (carbon-12)</td><td>6</td><td>6</td><td>6</td><td>Most common carbon isotope (~99%).</td></tr>
+    <tr><td>¹⁴₆C (carbon-14)</td><td>6</td><td>8</td><td>6</td><td>Radioactive &mdash; used in carbon dating.</td></tr>
+    <tr><td>³⁵₁₇Cl (chlorine-35)</td><td>17</td><td>18</td><td>17</td><td>About 75% of natural chlorine.</td></tr>
+    <tr><td>³⁷₁₇Cl (chlorine-37)</td><td>17</td><td>20</td><td>17</td><td>About 25% of natural chlorine.</td></tr>
+    <tr><td>¹₁H (hydrogen)</td><td>1</td><td>0</td><td>1</td><td>The only atom with no neutrons.</td></tr>
+    <tr><td>²₁H (deuterium)</td><td>1</td><td>1</td><td>1</td><td>"Heavy hydrogen".</td></tr>
+</table>
+
+<h3>Ions</h3>
+<p>Atoms can gain or lose electrons to form charged particles called <strong>ions</strong>. The number of protons never changes. For example, ²⁷₁₃Al³⁺ has 13 protons, 14 neutrons and 13 &minus; 3 = <strong>10 electrons</strong>; ³²₁₆S²⁻ has 16 protons, 16 neutrons and 16 + 2 = <strong>18 electrons</strong>.</p>
+
+<div class="exam-tip">When calculating subatomic particles in an ion, work out protons first (= atomic number), then neutrons (mass number &minus; atomic number), then electrons last: <strong>subtract</strong> the charge for a positive ion, <strong>add</strong> it for a negative ion. A very common mistake is to change the number of protons when an ion forms &mdash; protons never change in a chemical reaction.</div>
+
+<h2>C1.6 Isotopes and Relative Atomic Mass</h2>
+<div class="definition">
+  <strong>Isotopes</strong> are atoms of the <strong>same element</strong> (same number of protons) with <strong>different numbers of neutrons</strong>, and therefore different mass numbers.
+</div>
+<p>Isotopes of an element have the same electronic configuration, so they have the <strong>same chemical properties</strong>. Their physical properties that depend on mass (such as density) differ slightly.</p>
+<table>
+  <thead><tr><th>Isotope</th><th>Protons</th><th>Neutrons</th><th>Electrons</th></tr></thead>
+  <tbody>
+    <tr><td>¹H (hydrogen-1)</td><td>1</td><td>0</td><td>1</td></tr>
+    <tr><td>²H (deuterium)</td><td>1</td><td>1</td><td>1</td></tr>
+    <tr><td>³⁵Cl</td><td>17</td><td>18</td><td>17</td></tr>
+    <tr><td>³⁷Cl</td><td>17</td><td>20</td><td>17</td></tr>
+  </tbody>
+</table>
+
+<h3>Why relative atomic masses are not whole numbers</h3>
+<p>Most elements exist naturally as a <strong>mixture of isotopes</strong>. The <strong>relative atomic mass (Aᵣ)</strong> is the <strong>weighted mean</strong> mass of the atoms of an element, taking into account the mass and the abundance of each isotope, compared with 1/12 of the mass of a carbon-12 atom. Because it is an average, it is often not a whole number (e.g. Cl = 35.5, Cu = 63.5).</p>
+
+<h3>Calculating relative atomic mass (HT)</h3>
+<span class="eq">Aᵣ = Σ(isotope mass × % abundance) ÷ 100</span>
+
+<div class="worked">
+<strong>(HT)</strong> Chlorine is 75% ³⁵Cl and 25% ³⁷Cl. Calculate the relative atomic mass of chlorine.<br>
+Aᵣ = (35 × 75 + 37 × 25) ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = <strong>35.5</strong>
+</div>
+<div class="worked">
+<strong>(HT)</strong> Copper consists of 69.2% ⁶³Cu and 30.8% ⁶⁵Cu. Calculate Aᵣ(Cu) to 1 decimal place.<br>
+Aᵣ = (63 × 69.2 + 65 × 30.8) ÷ 100 = (4359.6 + 2002.0) ÷ 100 = <strong>63.6</strong>
+</div>
+<div class="exam-tip">Sanity-check your answer: Aᵣ must lie <em>between</em> the lightest and heaviest isotope masses and be closer to the more abundant isotope. If abundances are given as ratios (e.g. 3 : 1), divide by the total of the ratio (4) instead of 100.</div>
+
+</div>
+</body>
+</html>
