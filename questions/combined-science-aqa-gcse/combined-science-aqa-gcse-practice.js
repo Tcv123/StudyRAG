@@ -1163,7 +1163,7 @@ const COMBINED_SCIENCE_AQA_GCSE_PRACTICE = {
     "markScheme": "sensory neurone (from the receptor to the spinal cord) (1)\nrelay neurone (in the spinal cord) (1)\nmotor neurone (from the spinal cord to the muscle) (1)\nmust be in the correct order for 3 marks"
    },
    {
-    "q": "Two people, X and Y, drank the same glucose drink. Their blood glucose was measured for two hours.\nPerson X: rose from 5 to 7 mmol/dm³, then returned to 5 mmol/dm³\nPerson Y: rose from 8 to 15 mmol/dm³, then fell slowly to 13 mmol/dm³\n(data written for this practice question)\n\nWhich person is likely to have diabetes?\nExplain your answer using the data.",
+    "q": "Two people, X and Y, drank the same glucose drink. Their blood glucose was measured for two hours.\nPerson X: rose from 5 to 7 mmol/dm³, then returned to 5 mmol/dm³\nPerson Y: rose from 8 to 15 mmol/dm³, then fell slowly to 13 mmol/dm³\n(data written for this practice question)\n\nWhich person is likely to have diabetes?\nExplain your answer.",
     "marks": 3,
     "command": "Explain",
     "markScheme": "person Y (1)\nblood glucose rises much higher (to 15 mmol/dm³) (1)\nand stays high, as it does not return to the starting level within two hours (1)\nallow starts higher than person X for one mark"

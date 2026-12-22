@@ -1,0 +1,771 @@
+deck: Combined Science|AQA|gcse
+# AQA GCSE Combined Science: Trilogy (8464). Topic ids are the Trilogy spec section numbers.
+# Only content in the Trilogy spec: no separate-science cards.
+
+## 4.1
+What is the difference between a eukaryotic cell and a prokaryotic cell? ~~ A eukaryotic cell has its DNA in a nucleus. A prokaryotic cell has no nucleus: its DNA is a single loop, and it may have plasmids.
+What do ribosomes do? ~~ They are where proteins are made (protein synthesis).
+What happens in mitochondria? ~~ Aerobic respiration, which transfers energy for the cell.
+Which three parts does a leaf cell have that an animal cell does not? ~~ A cellulose cell wall, chloroplasts and a permanent vacuole filled with cell sap.
+Give the equation for magnification. ~~ Magnification = size of image ÷ size of real object
+Why can an electron microscope show more detail than a light microscope? ~~ It has a higher magnification and a higher resolving power.
+How is a sperm cell adapted for its job? ~~ It has a tail to swim, many mitochondria to transfer energy, and enzymes in its head to get into the egg.
+What is cell differentiation? ~~ When a cell becomes specialised for its job by gaining different sub-cellular structures.
+How many chromosomes are in a human body cell? ~~ 46, in 23 pairs.
+What are the three stages of the cell cycle? ~~ 1. The cell grows, makes more sub-cellular structures and copies its DNA. 2. Mitosis: one set of chromosomes moves to each end and the nucleus divides. 3. The cytoplasm and cell membrane divide to make two identical cells.
+What is a stem cell? ~~ An undifferentiated cell that can make many more cells of the same type and can differentiate into other types.
+Where are stem cells found in plants? ~~ In meristem tissue, at the tips of roots and shoots.
+What is therapeutic cloning? ~~ Making an embryo with the same genes as the patient, so its stem cells are not rejected by the patient's body.
+What is diffusion? ~~ The spreading out of particles, giving a net movement from a higher concentration to a lower concentration.
+What is osmosis? ~~ The diffusion of water from a dilute solution to a concentrated solution through a partially permeable membrane.
+What is active transport? ~~ The movement of substances from a more dilute solution to a more concentrated solution (against the concentration gradient). It needs energy from respiration.
+What is the function of the nucleus? ~~ Contains genetic material (DNA in chromosomes) that controls the activities of the cell.
+What are plasmids? ~~ Small rings of DNA found in the cytoplasm of bacteria, often carrying genes such as antibiotic resistance.
+How is a root hair cell adapted to its function? ~~ Long projection gives a large surface area for absorbing water by osmosis and mineral ions by active transport; many mitochondria for active transport.
+What is resolution? ~~ The ability to distinguish between two points that are close together; higher resolution gives more detail.
+Calculate the magnification if image size is 12 mm and real size is 0.04 mm. ~~ Magnification = image ÷ real = 12 ÷ 0.04 = ×300.
+A cell is 50 µm long and its image is 25 mm long. What is the magnification? ~~ Convert to the same units: 25 mm = 25 000 µm. Magnification = 25 000 ÷ 50 = ×500.
+How many micrometres are in 1 mm, and nanometres in 1 µm? ~~ 1 mm = 1000 µm; 1 µm = 1000 nm.
+Required practical (microscopy): how do you prepare an onion cell slide? ~~ Peel a thin layer of epidermis, place on a slide in a drop of iodine stain, lower a cover slip at an angle to avoid air bubbles.
+Required practical (microscopy): how should you focus on a specimen? ~~ Start with the lowest-power objective and coarse focus, then switch to higher power and use only the fine focus.
+Why is mitosis important? ~~ It makes identical cells for growth, repair of damaged tissue and asexual reproduction.
+Give two concerns about using embryonic stem cells. ~~ Ethical or religious objections to destroying embryos; risk of transferring viral infection; risk of stem cells dividing uncontrollably (cancer).
+Give three factors that increase the rate of diffusion. ~~ A steeper concentration gradient, a higher temperature and a larger surface area of membrane.
+Calculate the surface area to volume ratio of a 2 cm cube. ~~ SA = 6 × 2 × 2 = 24 cm²; volume = 2³ = 8 cm³. Ratio = 24 : 8 = 3 : 1. Larger organisms have smaller ratios, so need exchange surfaces.
+Required practical (osmosis): a potato cylinder goes from 2.50 g to 2.20 g. What is the percentage change in mass? ~~ (2.20 − 2.50) ÷ 2.50 × 100 = −12%. Mass lost because water left by osmosis into a more concentrated solution.
+
+## 4.2
+Put these in order of size, smallest first: organ, tissue, organ system, cell. ~~ Cell, tissue, organ, organ system.
+What is a tissue? ~~ A group of cells with a similar structure and function.
+What does 'enzymes are specific' mean? ~~ Each enzyme works on only one substrate, because the substrate must fit the shape of the active site.
+What happens to an enzyme when it is denatured? ~~ Its active site changes shape, so the substrate no longer fits. High temperatures and extreme pH do this.
+What do carbohydrases, proteases and lipases make? ~~ Carbohydrases make simple sugars. Proteases make amino acids. Lipases make glycerol and fatty acids.
+What two jobs does bile do? ~~ It is alkaline, so it neutralises hydrochloric acid from the stomach. It emulsifies fat into small droplets with a larger surface area.
+Give the food tests for starch, sugars and protein. ~~ Starch: iodine turns blue-black. Sugars: heat with Benedict's, turns brick red. Protein: Biuret reagent turns purple.
+Name the four chambers of the heart. ~~ Right atrium, right ventricle, left atrium and left ventricle.
+Which blood vessels carry blood from the heart to the lungs and back? ~~ The pulmonary artery carries blood to the lungs. The pulmonary vein brings it back.
+How are arteries, veins and capillaries different? ~~ Arteries have thick, elastic walls. Veins have thinner walls and valves. Capillaries have walls one cell thick.
+How are red blood cells adapted to carry oxygen? ~~ They have a biconcave shape (large surface area), haemoglobin to bind oxygen, and no nucleus.
+What is coronary heart disease? ~~ Layers of fatty material build up in the coronary arteries and narrow them, so less oxygen reaches the heart muscle.
+How do stents and statins treat heart disease? ~~ Stents keep coronary arteries open. Statins reduce blood cholesterol, so fatty material builds up more slowly.
+What is the difference between benign and malignant tumours? ~~ Benign tumours stay in one place. Malignant tumours are cancers: they invade other tissues and spread in the blood to form secondary tumours.
+What is transpiration? ~~ The loss of water vapour from a plant, mainly by evaporation inside the leaves and diffusion out through the stomata.
+What do xylem and phloem carry? ~~ Xylem carries water and mineral ions up from the roots. Phloem carries dissolved sugars around the plant (translocation).
+Explain the lock and key model of enzyme action. ~~ The substrate fits into the enzyme's active site because their shapes are complementary, forming an enzyme–substrate complex; products are released.
+Which enzyme digests starch, and where is it produced? ~~ Amylase breaks starch into sugars; made in the salivary glands, pancreas and small intestine.
+Required practical (food tests): how do you test for protein and for lipids? ~~ Protein: Biuret reagent, blue turns purple. Lipids: ethanol then water gives a cloudy white emulsion (or Sudan III stains red).
+Required practical (enzymes): how do you measure the effect of pH on amylase? ~~ Mix starch, amylase and pH buffer at 37 °C; every 30 s put a drop into iodine on a spotting tile; record time until iodine stays orange. Rate = 1 ÷ time.
+Starch is fully digested in 50 s. What is the rate of reaction? ~~ Rate = 1 ÷ time = 1 ÷ 50 = 0.02 s⁻¹.
+Describe the pathway of blood through the heart. ~~ Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta → body.
+Why is it called a double circulatory system? ~~ Blood passes through the heart twice per circuit: one loop to the lungs, one to the rest of the body.
+Why is the left ventricle wall thicker than the right? ~~ It must pump blood at higher pressure all around the body; the right only pumps to the nearby lungs.
+How is the natural heart rate controlled? ~~ A group of cells in the right atrium acts as a pacemaker. An artificial pacemaker can correct irregular heart rhythms.
+Name the four components of blood and their functions. ~~ Plasma (transports substances), red blood cells (carry oxygen), white blood cells (fight infection), platelets (help clotting).
+How are the alveoli adapted for gas exchange? ~~ Huge surface area, thin walls (one cell thick), moist lining and a rich blood supply maintaining a steep concentration gradient.
+Give lifestyle risk factors for non-communicable diseases. ~~ Smoking (lung disease, cancers), obesity (type 2 diabetes), alcohol (liver disease, brain function), poor diet and low exercise (cardiovascular disease), carcinogens such as ionising radiation.
+Name four factors that increase transpiration rate. ~~ Higher temperature, higher light intensity, more air movement (wind) and lower humidity.
+How do guard cells control water loss? ~~ They open and close the stomata, controlling gas exchange and water loss; stomata usually close in the dark or when the plant is short of water.
+
+## 4.3
+What is a pathogen? ~~ A microorganism that causes infectious disease. It can be a virus, bacterium, protist or fungus.
+How do bacteria make us feel ill? ~~ They may produce toxins (poisons) that damage tissues.
+How do viruses cause damage? ~~ They live and reproduce inside cells, which damages the cells.
+How is measles spread and what are the signs? ~~ Breathing in droplets from sneezes and coughs. It causes a fever and a red skin rash.
+How is HIV spread and controlled? ~~ Spread by sexual contact or body fluids such as blood. Controlled with antiretroviral drugs.
+What does tobacco mosaic virus do to plants? ~~ It gives leaves a mosaic pattern of discolouration, so there is less photosynthesis and less growth.
+What are the symptoms of Salmonella food poisoning? ~~ Fever, abdominal cramps, vomiting and diarrhoea. They are caused by the bacteria and their toxins.
+How is gonorrhoea spread, and how can it be controlled? ~~ Spread by sexual contact. Controlled with antibiotics and by using a barrier method such as a condom.
+How is rose black spot treated? ~~ Use a fungicide, and remove and destroy the affected leaves.
+How can the spread of malaria be reduced? ~~ Stop the mosquito vectors from breeding, and use mosquito nets to avoid being bitten.
+Give four ways the body stops pathogens from entering. ~~ The skin is a barrier. The nose has hairs and mucus. The trachea and bronchi have mucus and cilia. The stomach has acid.
+What three things do white blood cells do? ~~ Phagocytosis (engulf pathogens), produce antibodies, and produce antitoxins.
+How does a vaccine work? ~~ It contains small amounts of dead or inactive pathogen. White blood cells make antibodies, and respond quickly if the same pathogen enters again.
+Why can't antibiotics cure a cold? ~~ A cold is caused by a virus. Antibiotics kill bacteria, not viruses.
+Where did digitalis, aspirin and penicillin come from? ~~ Digitalis: foxgloves. Aspirin: willow. Penicillin: Penicillium mould, discovered by Alexander Fleming.
+What are new drugs tested for? ~~ Toxicity (is it safe?), efficacy (does it work?) and dose (how much?).
+What are the four types of pathogen, with an example disease for each? ~~ Virus: measles. Bacterium: Salmonella food poisoning. Protist: malaria. Fungus: rose black spot.
+How is Salmonella food poisoning spread and prevented? ~~ Spread by eating food prepared in unhygienic conditions or not cooked enough. In the UK, poultry are vaccinated against it.
+What are the symptoms of gonorrhoea? ~~ A thick yellow or green discharge from the vagina or penis, and pain when urinating.
+What does rose black spot look like, and how does it spread? ~~ Purple or black spots on leaves, which often turn yellow and drop early. It spreads in water or wind.
+What is phagocytosis? ~~ When a white blood cell surrounds a pathogen, engulfs it and digests it.
+Why is it hard to make drugs that kill viruses? ~~ Viruses live inside body cells, so it is hard to kill them without damaging the body's tissues.
+Give three simple ways to stop disease spreading. ~~ Any three of: hygiene such as washing hands, isolating infected people, destroying vectors, vaccination.
+Give three ways pathogens can be spread. ~~ Directly by contact, by water, or through the air (droplets); also by vectors.
+How do antibodies work? ~~ They are specific proteins that bind to antigens on a particular pathogen, marking it for destruction or clumping pathogens together.
+What is herd immunity? ~~ If a large proportion of a population is vaccinated, the pathogen is less likely to spread, protecting unvaccinated people.
+Exam trap: do painkillers cure disease? ~~ No. Painkillers treat symptoms only; they do not kill pathogens.
+How does antibiotic resistance develop? ~~ Random mutation makes some bacteria resistant; these survive antibiotic treatment and reproduce, so the resistant strain spreads (natural selection).
+Describe the stages of developing a new drug. ~~ Preclinical testing on cells, tissues and live animals; then clinical trials on healthy volunteers (very low doses, safety), then patients to find the optimum dose.
+What is a double-blind trial and why is a placebo used? ~~ Neither patients nor doctors know who receives the drug or the placebo, removing bias. The placebo controls for psychological effects.
+
+## 4.4
+Give the word equation for photosynthesis. ~~ carbon dioxide + water → glucose + oxygen (using light)
+Is photosynthesis exothermic or endothermic? ~~ Endothermic. Energy is transferred from the environment to the chloroplasts by light.
+Give the symbols for the four substances in photosynthesis. ~~ Carbon dioxide CO₂, water H₂O, glucose C₆H₁₂O₆ and oxygen O₂.
+Name four factors that affect the rate of photosynthesis. ~~ Light intensity, carbon dioxide concentration, temperature and the amount of chlorophyll.
+What is a limiting factor? ~~ The factor that is in shortest supply and stops the rate from increasing.
+Why does the rate of photosynthesis fall at high temperatures? ~~ The enzymes are denatured.
+(Higher) What is the inverse square law for light? ~~ Light intensity is proportional to 1 ÷ distance². Double the distance gives a quarter of the light intensity.
+Give five uses of glucose in a plant. ~~ Respiration, stored as starch, fat or oil for storage, cellulose for cell walls, and amino acids to make proteins.
+What do plants need to make proteins, as well as glucose? ~~ Nitrate ions, absorbed from the soil.
+What is respiration? ~~ An exothermic reaction in living cells that transfers energy. It happens all the time.
+Give the word equation for aerobic respiration. ~~ glucose + oxygen → carbon dioxide + water
+Give the word equation for anaerobic respiration in muscles. ~~ glucose → lactic acid
+Give the word equation for anaerobic respiration in yeast. ~~ glucose → ethanol + carbon dioxide (this is called fermentation)
+How does the body respond to exercise? ~~ Heart rate, breathing rate and breath volume increase, to supply the muscles with more oxygenated blood.
+(Higher) What is oxygen debt? ~~ The amount of extra oxygen the body needs after exercise to react with the lactic acid and remove it from the cells.
+What is metabolism? ~~ The sum of all the reactions in a cell or in the body.
+What is the balanced symbol equation for photosynthesis? ~~ 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light energy absorbed by chlorophyll).
+(Higher) If a lamp is moved from 10 cm to 20 cm, by what factor does light intensity change? ~~ Intensity ∝ 1/d²: (10/20)² = 1/4, so it falls to a quarter.
+Required practical (photosynthesis): describe the method. ~~ Put pondweed in sodium hydrogencarbonate solution; place a lamp at set distances; count oxygen bubbles (or measure gas volume) per minute at each distance; repeat.
+Required practical (photosynthesis): state the variables. ~~ Independent: light intensity (distance of lamp). Dependent: bubbles or volume of O₂ per minute. Control: temperature, CO₂ concentration, same plant, time.
+How is temperature kept constant in the photosynthesis practical? ~~ Use a water bath or a glass tank of water as a heat screen between the lamp and the plant, or an LED lamp.
+(Higher) How do farmers use limiting factors in greenhouses? ~~ Add heating, artificial light and extra CO₂ (e.g. paraffin heaters) to increase yield, balancing extra costs against extra profit.
+Why is glucose stored as starch? ~~ Starch is insoluble, so it does not affect water movement by osmosis in cells.
+What is the balanced symbol equation for aerobic respiration? ~~ C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.
+Give two uses of fermentation. ~~ Making bread (CO₂ makes dough rise) and alcoholic drinks (ethanol).
+Compare aerobic and anaerobic respiration. ~~ Aerobic uses oxygen, releases much more energy, products CO₂ and water. Anaerobic needs no oxygen, releases much less energy due to incomplete oxidation of glucose.
+Exam trap: does respiration produce energy? ~~ No. Energy cannot be produced; say respiration releases or transfers energy from glucose.
+Why do muscles become fatigued during long exercise? ~~ Insufficient oxygen leads to anaerobic respiration; lactic acid builds up and muscles stop contracting efficiently.
+(Higher) What happens to lactic acid after exercise? ~~ Blood carries it to the liver, where it is converted back into glucose.
+Give four examples of metabolic reactions. ~~ Glucose to starch, glycogen and cellulose; glycerol and fatty acids forming lipids; glucose and nitrate forming amino acids then proteins; respiration; breakdown of excess proteins to urea.
+
+## 4.5
+What is homeostasis? ~~ Keeping the conditions inside a cell or organism at the best level, despite changes inside or outside.
+Name three conditions in the body that are controlled. ~~ Blood glucose concentration, body temperature and water levels.
+What three parts do all control systems have? ~~ Receptors (detect stimuli), coordination centres (process information) and effectors (bring about responses).
+What makes up the central nervous system? ~~ The brain and the spinal cord.
+Give the order of the parts in a reflex arc. ~~ Stimulus, receptor, sensory neurone, relay neurone, motor neurone, effector, response.
+How does a signal cross a synapse? ~~ A chemical is released, diffuses across the gap and starts an impulse in the next neurone.
+Why are reflex actions useful? ~~ They are automatic and rapid because they do not involve the conscious part of the brain. This helps to protect the body.
+How are hormones different from nerve impulses? ~~ Hormones are chemicals carried in the blood. They act more slowly but for longer.
+Why is the pituitary gland called the master gland? ~~ It releases several hormones that act on other glands, making them release hormones.
+What does insulin do? ~~ It makes glucose move from the blood into cells. In the liver and muscles, extra glucose is stored as glycogen.
+What is the difference between Type 1 and Type 2 diabetes? ~~ Type 1: the pancreas does not make enough insulin. Type 2: the body cells no longer respond to insulin.
+What do FSH and LH do? ~~ FSH makes an egg mature in the ovary. LH causes ovulation (the release of the egg).
+What do oestrogen and progesterone do to the uterus lining? ~~ Both are involved in maintaining the uterus lining.
+Give two hormonal and two non-hormonal methods of contraception. ~~ Hormonal: the pill, and an implant, injection or patch. Non-hormonal: condoms or diaphragms, and a copper intrauterine device.
+(Higher) What does glucagon do? ~~ When blood glucose is too low, it makes the liver change glycogen back into glucose, which goes into the blood.
+(Higher) What do adrenaline and thyroxine do? ~~ Adrenaline prepares the body for 'fight or flight' by increasing heart rate. Thyroxine controls the basal metabolic rate, and is important for growth.
+Give three examples of receptors or effectors. ~~ Receptors: cells in the skin, eyes or ears. Effectors: muscles, which contract, and glands, which release hormones.
+Name the glands that release insulin, thyroxine, adrenaline, oestrogen and testosterone. ~~ Insulin: pancreas. Thyroxine: thyroid. Adrenaline: adrenal glands. Oestrogen: ovaries. Testosterone: testes.
+How are Type 1 and Type 2 diabetes treated? ~~ Type 1: insulin injections. Type 2: a carbohydrate-controlled diet and exercise.
+What is a risk factor for Type 2 diabetes? ~~ Obesity.
+What does testosterone do? ~~ It is the main male reproductive hormone. It is made by the testes and stimulates sperm production.
+How does the contraceptive pill work? ~~ It contains hormones that stop FSH being released, so no eggs mature.
+How do condoms and diaphragms work? ~~ They are barriers that stop sperm reaching an egg.
+How does an intrauterine device work? ~~ It stops an embryo implanting in the uterus, or releases a hormone.
+(Higher) What are three disadvantages of IVF? ~~ It is emotionally and physically stressful, the success rate is not high, and it can lead to multiple births.
+(Higher) What is negative feedback? ~~ When a level moves away from normal, the body makes a change that brings it back to normal.
+Required practical (reaction time): describe the ruler drop test. ~~ Subject rests arm on table; a ruler is held with 0 cm at their thumb and finger and dropped without warning; record distance caught; repeat and calculate mean; vary one factor, e.g. caffeine.
+Required practical (reaction time): state control variables. ~~ Same person, same hand, same ruler and starting position, same time of day, no distractions (unless that is the independent variable).
+Exam trap: what is the difference between glucagon and glycogen? ~~ Glucagon is a hormone from the pancreas; glycogen is the storage carbohydrate in liver and muscles.
+(Higher) How is hormone treatment used in IVF? ~~ The woman is given FSH and LH to stimulate several eggs to mature; eggs are collected, fertilised in a lab, and the embryos inserted into the uterus.
+
+## 4.6
+How are sexual and asexual reproduction different? ~~ Sexual: two parents, gametes fuse, offspring vary. Asexual: one parent, mitosis only, offspring are clones.
+What happens in meiosis? ~~ The DNA is copied, then the cell divides twice to make four gametes. Each has a single set of chromosomes and is genetically different.
+What is DNA? ~~ A polymer made of two strands that form a double helix. It is found in chromosomes.
+What is a gene? ~~ A small section of DNA on a chromosome that codes for a sequence of amino acids, to make a specific protein.
+What is a genome? ~~ All of the genetic material of an organism.
+What do homozygous and heterozygous mean? ~~ Homozygous: two alleles the same, such as BB or bb. Heterozygous: two different alleles, Bb.
+What is the difference between genotype and phenotype? ~~ Genotype is the alleles an organism has. Phenotype is the characteristic you can see.
+What is a dominant allele? ~~ One that is always expressed, even if there is only one copy.
+How are polydactyly and cystic fibrosis inherited? ~~ Polydactyly is caused by a dominant allele. Cystic fibrosis is caused by a recessive allele, so you need two copies.
+Which sex chromosomes do females and males have? ~~ Females have XX. Males have XY.
+What are the steps of natural selection? ~~ There is variation. The best adapted survive and breed. They pass on the alleles for the useful characteristic. It becomes more common over many generations.
+What is selective breeding? ~~ Humans choose parents with a useful characteristic, breed them, and repeat over many generations.
+What is genetic engineering? ~~ Changing the genome of an organism by adding a gene from another organism, to give it a useful characteristic.
+Why is the fossil record incomplete? ~~ Early life was mostly soft-bodied and left few traces. Many fossils have been destroyed by geological activity.
+How can we slow down antibiotic resistance? ~~ Do not use antibiotics when they are not needed, always finish the course, and limit their use in farming.
+Give the order of the groups in the Linnaean system. ~~ Kingdom, phylum, class, order, family, genus, species.
+How do you work out the probability of a genetic cross? ~~ Draw a Punnett square with the alleles from each parent, then count how many of the four boxes have the genotype you want.
+Exam trap: how many chromosomes in a human gamete, and how many cells does meiosis make? ~~ 23 chromosomes (haploid). Meiosis makes four genetically different cells; mitosis makes two identical cells.
+Why is fertilisation important? ~~ Gametes join to restore the normal number of chromosomes; the new cell divides by mitosis to form an embryo.
+Two heterozygous pea plants (Tt × Tt) are crossed. What is the ratio of offspring phenotypes? ~~ TT, Tt, Tt, tt gives 3 tall : 1 short; probability of short = 25%.
+A heterozygous parent (Ff) and a homozygous recessive parent (ff) have a child. What is the probability it has the recessive phenotype? ~~ Offspring: Ff, Ff, ff, ff, so 50% (1 in 2).
+Give concerns about embryo screening. ~~ Expensive, may lead to designer babies, implies people with disorders are less valuable, and embryos are destroyed. Benefits: prevents suffering and lowers care costs.
+What causes variation? ~~ Genetic causes (genes inherited), environmental conditions, or a combination of both.
+What is a mutation? ~~ A change in DNA. Mutations occur continuously; most have no effect on phenotype, a few influence it, and very rarely a new phenotype gives a survival advantage.
+What is the evidence for evolution? ~~ Fossils, antibiotic resistance in bacteria, and the theory of natural selection being widely accepted alongside genetic evidence.
+How do fossils form? ~~ Parts of organisms not decaying (lack of oxygen, moisture or warmth), parts replaced by minerals as they decay, or traces like footprints preserved in rock layers.
+Name four factors that can cause extinction. ~~ New predators, new diseases, new, more successful competitors, and changes to the environment over geological time (or a catastrophic event).
+(Higher) Describe the main steps of genetic engineering. ~~ Enzymes cut out the required gene; it is inserted into a vector (bacterial plasmid or virus); the vector inserts the gene into the target cells, often at an early stage of development.
+Give examples and concerns of genetic engineering. ~~ Examples: GM crops resistant to pests or with bigger yields; bacteria making human insulin. Concerns: effects on wild flowers and insects, and long-term health effects.
+What is the three-domain system and who proposed it? ~~ Carl Woese, based on chemical analysis: Archaea (primitive bacteria), Bacteria (true bacteria) and Eukaryota (protists, fungi, plants, animals).
+
+## 4.7
+What is an ecosystem? ~~ The interaction of a community of living organisms with the non-living parts of their environment.
+What is the difference between a population and a community? ~~ A population is all the organisms of one species in a habitat. A community is all the populations living together.
+What do plants compete for? ~~ Light, space, water and mineral ions.
+What do animals compete for? ~~ Food, mates and territory.
+What does interdependence mean? ~~ Species depend on each other for things like food, shelter, pollination and seed dispersal. Removing one affects the others.
+Give four abiotic factors. ~~ Any four of: light intensity, temperature, moisture, soil pH and minerals, wind, carbon dioxide, oxygen in water.
+Give four biotic factors. ~~ Availability of food, new predators, new pathogens, and one species outcompeting another.
+What are the three types of adaptation? ~~ Structural, behavioural and functional.
+What is an extremophile? ~~ An organism that lives in an extreme environment, such as one with high temperature, pressure or salt concentration.
+What is a producer? ~~ An organism that makes glucose by photosynthesis, such as a green plant or alga. It is at the start of a food chain.
+What are quadrats and transects used for? ~~ Quadrats: to estimate how many organisms there are. Transects: to see how distribution changes along a line.
+How do you estimate population size with quadrats? ~~ Mean number in each quadrat × (total area ÷ area of one quadrat)
+How does carbon get into and out of the air? ~~ In: respiration, decay and burning. Out: photosynthesis.
+What is biodiversity? ~~ The variety of all the different species of organisms on Earth, or within an ecosystem.
+What are two effects of cutting down tropical forests? ~~ Biodiversity falls because habitats are lost. Carbon dioxide rises because trees are burned or decay and less photosynthesis happens.
+Give four ways to maintain biodiversity. ~~ Any four of: breeding programmes, protecting rare habitats, field margins and hedgerows, less deforestation, less carbon dioxide, recycling.
+What is the difference between primary, secondary and tertiary consumers? ~~ Primary consumers eat producers. Secondary consumers eat primary consumers. Tertiary consumers eat secondary consumers.
+What is a predator, and what is prey? ~~ A predator kills and eats other animals. Prey are the animals that are eaten.
+Give one structural, one behavioural and one functional adaptation. ~~ Structural: thick fur. Behavioural: birds flying south for winter. Functional: making concentrated urine to save water.
+How do humans pollute water, air and land? ~~ Water: sewage, fertilisers and toxic chemicals. Air: smoke and acidic gases. Land: landfill and toxic chemicals.
+How do humans use up land? ~~ Building, quarrying, farming and dumping waste.
+How do microorganisms return carbon to the air? ~~ They break down dead material and respire, which releases carbon dioxide.
+What is a stable community? ~~ One where all species and environmental factors are in balance so population sizes stay fairly constant.
+Why do populations of predators and prey rise and fall in cycles? ~~ More prey means more food so predators increase; predators eat more prey so prey falls; then predators starve and fall. Predator peaks lag behind prey.
+A mean of 4 daisies per 0.25 m² quadrat is found in a 200 m² field. Estimate the population. ~~ Per m² = 4 ÷ 0.25 = 16. Population = 16 × 200 = 3200 daisies.
+Why must quadrats be placed randomly? ~~ To avoid bias, so the sample is representative of the whole area.
+Describe the water cycle. ~~ Evaporation and transpiration form water vapour, which condenses and falls as precipitation, providing fresh water for plants and animals before draining to the sea.
+What is the role of decomposers? ~~ Bacteria and fungi break down dead matter, returning carbon to the atmosphere as CO₂ and mineral ions to the soil.
+Why is peat bog destruction harmful? ~~ Burning or decaying peat releases CO₂; destroying bogs reduces habitat and biodiversity.
+What are the biological consequences of global warming? ~~ Loss of habitat (rising sea levels), changes in species distribution, changes in migration patterns, reduced biodiversity.
+
+## 5.1
+What is an element? ~~ A substance made of only one type of atom.
+What is the difference between a compound and a mixture? ~~ In a compound, elements are chemically combined in fixed proportions. In a mixture, substances are together but not chemically combined.
+Give the relative charge and mass of a proton, neutron and electron. ~~ Proton: +1, 1. Neutron: 0, 1. Electron: −1, very small.
+What are the atomic number and the mass number? ~~ Atomic number: number of protons. Mass number: protons + neutrons.
+What are isotopes? ~~ Atoms of the same element with the same number of protons but different numbers of neutrons.
+What was the plum pudding model? ~~ A ball of positive charge with negative electrons embedded in it.
+What did the alpha scattering experiment show? ~~ The mass of an atom is concentrated at its centre (the nucleus), and the nucleus is charged.
+What did Bohr and Chadwick add to the model of the atom? ~~ Bohr: electrons orbit at specific distances. Chadwick: evidence for neutrons.
+How big are an atom and its nucleus? ~~ An atom has a radius of about 0.1 nm (1 × 10⁻¹⁰ m). The nucleus is less than 1/10 000 of this.
+Why do elements in the same group react in a similar way? ~~ They have the same number of electrons in their outer shell.
+Why did Mendeleev leave gaps in his periodic table? ~~ For elements that had not been discovered. Elements that fitted the gaps were found later.
+Why are Group 0 elements unreactive? ~~ They have a stable arrangement of electrons: a full outer shell.
+What happens to reactivity down Group 1, and why? ~~ It increases. The outer electron is further from the nucleus, so it is lost more easily.
+What happens to reactivity down Group 7, and why? ~~ It decreases. The outer shell is further from the nucleus, so it is harder to gain an electron.
+What is a displacement reaction of a halogen? ~~ A more reactive halogen displaces a less reactive one from a solution of its salt.
+Which method separates: (a) an insoluble solid from a liquid (b) liquids with different boiling points? ~~ (a) Filtration (b) Fractional distillation
+What did scientists think atoms were like before the electron was discovered? ~~ Tiny spheres that could not be divided.
+How did scientists arrange elements before protons were discovered? ~~ In order of their atomic weights.
+What does lithium, sodium or potassium do in water? ~~ It floats, moves around and fizzes, making hydrogen and an alkaline solution of a metal hydroxide.
+How are metals and non-metals different? ~~ Metals form positive ions and are to the left and bottom of the periodic table. Non-metals do not form positive ions and are to the right and top.
+How do boiling points change down Group 7 and Group 0? ~~ They increase as the relative atomic mass increases.
+What is an atom? ~~ The smallest part of an element that can exist.
+Name five methods of separating mixtures. ~~ Filtration, crystallisation, simple distillation, fractional distillation and paper chromatography.
+Why do atoms have no overall charge? ~~ They contain equal numbers of protons and electrons.
+How do you calculate relative atomic mass from isotope abundances? ~~ Sum of (isotope mass × % abundance) ÷ 100.
+Calculate the Aᵣ of chlorine: 75% ³⁵Cl and 25% ³⁷Cl. ~~ (35 × 75 + 37 × 25) ÷ 100 = 35.5.
+What is the electronic structure of sodium (Na, atomic number 11)? ~~ 2,8,1.
+How are elements arranged in the modern periodic table? ~~ In order of atomic (proton) number.
+Why was Mendeleev's order of some elements later justified? ~~ Isotopes were discovered, so atomic weight order is not always the same as atomic number order.
+Write the equation for sodium reacting with water. ~~ 2Na + 2H₂O → 2NaOH + H₂
+
+## 5.2
+What is ionic bonding? ~~ The strong electrostatic attraction between oppositely charged ions, formed when metal atoms transfer electrons to non-metal atoms.
+What is covalent bonding? ~~ Atoms sharing pairs of electrons. It happens between non-metals.
+What is metallic bonding? ~~ The attraction between positive metal ions and delocalised electrons in a giant structure.
+Why do ionic compounds have high melting points? ~~ A lot of energy is needed to break the many strong bonds in the giant lattice.
+When can ionic compounds conduct electricity? ~~ When they are melted or dissolved in water, because the ions are free to move.
+Why do small molecules have low boiling points? ~~ The forces between the molecules are weak, so little energy is needed to overcome them.
+What is a polymer? ~~ A very large molecule made of many small units joined by strong covalent bonds.
+Why is diamond so hard? ~~ Each carbon atom forms four strong covalent bonds in a giant structure.
+Why does graphite conduct electricity? ~~ Each carbon atom forms three bonds, so one electron from each atom is delocalised.
+Why is graphite soft and slippery? ~~ It has layers with no covalent bonds between them, so the layers slide over each other.
+What is graphene? ~~ A single layer of graphite, one atom thick. It is strong and conducts electricity.
+What are fullerenes? ~~ Molecules of carbon atoms with hollow shapes, such as C₆₀ and carbon nanotubes.
+Why are alloys harder than pure metals? ~~ Different sized atoms distort the layers, so they cannot slide over each other easily.
+Why are metals good conductors? ~~ They have delocalised electrons that carry charge and energy through the structure.
+What are the four state symbols? ~~ (s) solid, (l) liquid, (g) gas, (aq) aqueous (dissolved in water).
+(Higher) What are the limits of the simple particle model? ~~ It shows no forces, and the particles are drawn as solid, inelastic spheres.
+What charges do ions from Groups 1, 2, 6 and 7 have? ~~ Group 1: 1+. Group 2: 2+. Group 6: 2−. Group 7: 1−.
+How does the strength of forces between particles affect melting point? ~~ The stronger the forces, the more energy is needed to overcome them, so the higher the melting point.
+What is wrong with dot and cross diagrams? ~~ They do not show the 3D shape of a substance, and all electrons are really the same.
+What is the formula of the ionic compound formed between magnesium and chlorine? ~~ MgCl₂ (Mg²⁺ and two Cl⁻ ions).
+Describe the structure of an ionic compound. ~~ A giant ionic lattice with strong electrostatic forces acting in all directions between oppositely charged ions.
+How does the size of a molecule affect its boiling point? ~~ Larger molecules have stronger intermolecular forces, so higher boiling points.
+Why don't simple molecular substances conduct electricity? ~~ The molecules have no overall charge and there are no free electrons or ions.
+Why are polymers usually solid at room temperature? ~~ The intermolecular forces between the large molecules are relatively strong.
+Give three examples of giant covalent structures. ~~ Diamond, graphite and silicon dioxide (silica).
+Give two properties of graphene. ~~ Very strong and an excellent conductor of electricity (useful in electronics and composites).
+What was the first fullerene discovered? ~~ Buckminsterfullerene, C₆₀, which is spherical.
+What are carbon nanotubes and their uses? ~~ Cylindrical fullerenes with a very high length-to-diameter ratio; used in nanotechnology, electronics and to reinforce materials.
+Why are metals malleable? ~~ The layers of atoms can slide over each other.
+Name the three states of matter and the changes between them. ~~ Solid, liquid, gas; melting, freezing, boiling (evaporating) and condensing.
+
+## 5.3
+What is the law of conservation of mass? ~~ No atoms are lost or made in a reaction, so the mass of the products equals the mass of the reactants.
+How do you find relative formula mass (Mᵣ)? ~~ Add up the relative atomic masses of all the atoms in the formula.
+What is the Mᵣ of CO₂? (C = 12, O = 16) ~~ 12 + (2 × 16) = 44
+Why might the mass seem to go down in a reaction? ~~ A gas is made and escapes from the container.
+Why might the mass seem to go up when a metal is heated? ~~ The metal combines with oxygen from the air.
+How do you calculate the percentage by mass of an element? ~~ (Aᵣ × number of atoms of the element) ÷ Mᵣ of the compound × 100
+How do you estimate uncertainty from repeated results? ~~ Half of the range: (highest − lowest) ÷ 2
+Give the equation for concentration in g/dm³. ~~ Concentration = mass of solute (g) ÷ volume of solution (dm³)
+How do you change cm³ to dm³? ~~ Divide by 1000.
+How does the concentration change if you add more water? ~~ It decreases, because the same mass of solute is in a larger volume.
+(Higher) What is a mole? ~~ The amount of substance that contains 6.02 × 10²³ particles. Its mass in grams equals its Aᵣ or Mᵣ.
+(Higher) Give the equation that links moles, mass and Mᵣ. ~~ Moles = mass (g) ÷ Mᵣ
+(Higher) What is the Avogadro constant? ~~ 6.02 × 10²³ per mole
+(Higher) What is a limiting reactant? ~~ The reactant that is used up first. It limits the amount of product.
+(Higher) What are the steps to find the mass of a product? ~~ 1. Find the moles of the reactant. 2. Use the balanced equation to find the moles of product. 3. Multiply by the Mᵣ of the product.
+(Higher) How can you find a balancing number from masses? ~~ Change each mass to moles, then divide by the smallest number to get a whole-number ratio.
+How do you balance an equation? ~~ Change the big numbers in front of the formulae until there are the same number of atoms of each element on both sides. Never change the small numbers.
+What is the Mᵣ of Mg(OH)₂? (H = 1, O = 16, Mg = 24) ~~ 24 + 2 × (16 + 1) = 58
+What is the percentage by mass of oxygen in H₂O? (H = 1, O = 16) ~~ 16 ÷ 18 × 100 = 89%
+What mass of solute is in 500 cm³ of a 20 g/dm³ solution? ~~ 20 × 0.5 = 10 g
+What does 'thermal decomposition' of a metal carbonate make? ~~ A metal oxide and carbon dioxide. The mass of solid falls because the gas escapes.
+Results are 20.1, 20.3 and 20.5. What are the mean and uncertainty? ~~ Mean = 20.3. Uncertainty = (20.5 − 20.1) ÷ 2 = ± 0.2
+(Higher) How many atoms are in 2 moles of carbon? ~~ 2 × 6.02 × 10²³ = 1.204 × 10²⁴
+(Higher) What mass of MgO is made from 2.4 g of Mg? (2Mg + O₂ → 2MgO; Mg = 24, O = 16) ~~ 2.4 ÷ 24 = 0.10 mol Mg, so 0.10 mol MgO. 0.10 × 40 = 4.0 g
+(Higher) How does a limiting reactant affect the amount of product? ~~ The amount of product is directly proportional to the amount of the limiting reactant.
+How many moles are in 36 g of water (Mᵣ 18)? ~~ 36 ÷ 18 = 2 mol.
+What is the mass of 0.5 mol of NaOH (Mᵣ 40)? ~~ 0.5 × 40 = 20 g.
+What does 'in excess' mean? ~~ More than enough of a reactant is present, so some is left over at the end.
+Calculate the concentration of 10 g of salt in 250 cm³ of solution. ~~ 10 ÷ 0.25 = 40 g/dm³.
+Why are measurements in chemistry uncertain? ~~ Every measuring instrument has a resolution limit, and readings vary between repeats; the range of results gives an estimate of uncertainty.
+
+## 5.4
+What do oxidation and reduction mean in terms of oxygen? ~~ Oxidation is gaining oxygen. Reduction is losing oxygen.
+Give the reactivity series used by AQA, most reactive first. ~~ Potassium, sodium, lithium, calcium, magnesium, (carbon), zinc, iron, (hydrogen), copper.
+What is a displacement reaction of a metal? ~~ A more reactive metal takes the place of a less reactive metal in a compound.
+How are metals less reactive than carbon extracted? ~~ By reducing the metal oxide with carbon.
+What does an acid and a metal make? ~~ A salt and hydrogen.
+What does an acid and a carbonate make? ~~ A salt, water and carbon dioxide.
+Which salts do hydrochloric, nitric and sulfuric acids make? ~~ Chlorides, nitrates and sulfates.
+How do you make a pure, dry soluble salt? ~~ Add excess insoluble solid to warm acid, filter off the excess, then heat to evaporate some of the water, and leave to crystallise. Dry the crystals.
+What is the pH range of acids and alkalis? ~~ Acids: below 7. Neutral: 7. Alkalis: above 7.
+Give the ionic equation for neutralisation. ~~ H⁺(aq) + OH⁻(aq) → H₂O(l)
+What is electrolysis? ~~ Splitting up a melted or dissolved ionic compound using electricity.
+Which ions go to which electrode? ~~ Positive ions go to the negative electrode (cathode). Negative ions go to the positive electrode (anode).
+Why is cryolite used to extract aluminium? ~~ It lowers the melting point of the aluminium oxide mixture, so less energy is needed.
+What forms at the negative electrode in a solution? ~~ Hydrogen, if the metal is more reactive than hydrogen. If not, the metal.
+What forms at the positive electrode in a solution? ~~ Oxygen, unless the solution contains halide ions. Then the halogen forms.
+(Higher) What do OIL RIG, and strong and weak acids, mean? ~~ Oxidation Is Loss of electrons, Reduction Is Gain. Strong acids fully ionise in water; weak acids only partly ionise.
+What two things can react with an acid to make only a salt and water? ~~ A metal oxide or a metal hydroxide.
+What does universal indicator show for an acid, neutral and alkaline solution? ~~ Acid: red to yellow. Neutral: green. Alkaline: blue to purple.
+What is formed when a metal reacts with oxygen? ~~ A metal oxide; the metal is oxidised (it gains oxygen).
+What determines a metal's reactivity? ~~ Its tendency to lose electrons and form positive ions.
+Why is gold found as the native metal? ~~ It is very unreactive.
+Write the ionic equation for zinc displacing copper from copper sulfate. ~~ Zn + Cu²⁺ → Zn²⁺ + Cu
+What is a base? An alkali? ~~ A base neutralises an acid (e.g. metal oxides, hydroxides); an alkali is a soluble base that forms OH⁻ ions in water.
+What happens to the H⁺ concentration when pH decreases by 1? ~~ It increases by a factor of 10.
+What is the difference between a dilute and a weak acid? ~~ Dilute refers to concentration (amount of acid per volume); weak refers to the degree of ionisation.
+What is produced when molten lead bromide is electrolysed? ~~ Lead at the cathode and bromine at the anode.
+Why is aluminium extracted by electrolysis? ~~ It is more reactive than carbon, so it cannot be reduced by carbon.
+Why must the carbon anodes be replaced in aluminium extraction? ~~ Oxygen produced reacts with the carbon to form carbon dioxide, so the anodes burn away.
+What are the products of electrolysing sodium chloride solution (brine)? ~~ Hydrogen at the cathode, chlorine at the anode, and sodium hydroxide left in solution.
+Write the half equations at each electrode when water is involved. ~~ Cathode: 2H⁺ + 2e⁻ → H₂. Anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻.
+
+## 5.5
+What is an exothermic reaction? ~~ One that transfers energy to the surroundings, so the temperature of the surroundings increases.
+What is an endothermic reaction? ~~ One that takes in energy from the surroundings, so the temperature of the surroundings decreases.
+Give three examples of exothermic reactions. ~~ Combustion, neutralisation and many oxidation reactions.
+Give two examples of endothermic reactions. ~~ Thermal decomposition, and citric acid with sodium hydrogencarbonate.
+Name two everyday uses of exothermic reactions. ~~ Self-heating cans and hand warmers.
+Name an everyday use of an endothermic reaction. ~~ Some sports injury packs.
+What is activation energy? ~~ The minimum amount of energy that particles must have to react.
+What does a reaction profile show? ~~ The energy of the reactants and products, the activation energy and the overall energy change.
+In an exothermic profile, are the products higher or lower than the reactants? ~~ Lower. Energy has been transferred to the surroundings.
+In an endothermic profile, are the products higher or lower than the reactants? ~~ Higher. Energy has been taken in.
+Why is a polystyrene cup used to measure temperature changes? ~~ It is a good insulator, so less energy is transferred to the surroundings.
+What variables affect the temperature change in Required Practical 10? ~~ The type of metal, acid or alkali, the mass or volume, and the concentration of the solutions.
+(Higher) Is energy taken in or released when bonds break? ~~ Taken in. Breaking bonds is endothermic.
+(Higher) Is energy taken in or released when bonds form? ~~ Released. Making bonds is exothermic.
+(Higher) How do you calculate the overall energy change? ~~ Energy to break bonds in the reactants − energy released making bonds in the products
+(Higher) What does a negative overall energy change mean? ~~ The reaction is exothermic. More energy is released than is taken in.
+Does the total amount of energy change in a reaction? ~~ No. Energy is conserved. It moves between the chemicals and the surroundings.
+How can you tell if a reaction is exothermic or endothermic from a thermometer? ~~ The temperature goes up if it is exothermic and down if it is endothermic.
+What can make a sports injury pack cold? ~~ An endothermic reaction inside it takes in energy from the surroundings.
+Why do you stir the mixture when measuring a temperature change? ~~ So the reactants mix fully and the temperature is the same all the way through.
+How can energy loss be reduced in Required Practical 10? ~~ Use a polystyrene cup with a lid, and stand the cup in a beaker for insulation.
+Where is activation energy on a reaction profile? ~~ The height from the reactants up to the top of the curve.
+Starting temperature 21 °C, final temperature 15 °C. What type of reaction? ~~ Endothermic. The temperature fell by 6 °C.
+What do you plot to find the highest temperature in a neutralisation practical? ~~ Temperature against volume of alkali added. Draw two lines of best fit and find where they cross.
+(Higher) What is bond energy? ~~ The energy needed to break one mole of a particular bond, in kJ/mol.
+(Higher) Why is burning methane exothermic, in terms of bonds? ~~ More energy is released making bonds in carbon dioxide and water than is needed to break bonds in methane and oxygen.
+H–H = 436, Cl–Cl = 242, H–Cl = 431 kJ/mol. Find the energy change for H₂ + Cl₂ → 2HCl. ~~ (436 + 242) − (2 × 431) = 678 − 862 = −184 kJ/mol (exothermic).
+How do you measure the temperature change of a reaction in solution? ~~ Mix reactants in a polystyrene cup with a lid and record the starting and highest (or lowest) temperature with a thermometer.
+What is the energy change of a reaction where the temperature rises? ~~ Exothermic.
+Name the independent variable in the temperature change practical. ~~ The volume (amount) of one reactant added, e.g. sodium hydroxide added to acid.
+
+## 5.6
+Give two equations for mean rate of reaction. ~~ Quantity of reactant used ÷ time, or quantity of product formed ÷ time
+Give two units for rate of reaction. ~~ g/s and cm³/s. (Higher: mol/s)
+What does the steepness of a rate graph show? ~~ The rate of reaction. A steeper line is a faster reaction. A flat line means it has stopped.
+What does collision theory say? ~~ Particles only react when they collide with enough energy (the activation energy).
+Name five factors that affect the rate of reaction. ~~ Concentration, pressure of gases, surface area, temperature and catalysts.
+Why does higher concentration increase the rate? ~~ There are more particles in the same volume, so collisions are more frequent.
+Why does higher temperature increase the rate? ~~ Particles move faster, so they collide more often and with more energy.
+Why does a powder react faster than a lump? ~~ It has a larger surface area to volume ratio, so collisions are more frequent.
+What does a catalyst do? ~~ It speeds up a reaction without being used up. It provides a different pathway with a lower activation energy.
+How does the 'disappearing cross' practical work? ~~ Sodium thiosulfate and hydrochloric acid make a cloudy yellow solid. You time how long until the cross cannot be seen.
+What is a reversible reaction? ~~ One where the products can react to make the original reactants. It is shown with ⇌.
+If the forward reaction is exothermic, what is the reverse reaction? ~~ Endothermic. The same amount of energy is transferred each way.
+What is equilibrium? ~~ In a closed system, when the forward and reverse reactions happen at the same rate.
+(Higher) What is Le Chatelier's Principle? ~~ If a system at equilibrium is changed, the system responds to counteract the change.
+(Higher) What does higher temperature do to an equilibrium? ~~ It favours the endothermic reaction, so the yield from that reaction increases.
+(Higher) What does higher pressure do to an equilibrium of gases? ~~ It favours the side with fewer molecules.
+How do you find the rate at a specific time from a graph? ~~ Draw a tangent to the curve at that time and calculate its gradient.
+Is a catalyst used up in a reaction? ~~ No; it is not included in the equation and is unchanged at the end.
+What are enzymes? ~~ Biological catalysts.
+How does a catalyst appear on a reaction profile? ~~ A lower activation energy peak, but the same overall energy change.
+Give two ways to measure the rate of a reaction that produces a gas. ~~ Measure the volume of gas with a gas syringe or upturned measuring cylinder, or measure the loss in mass on a balance.
+Give an example of a reversible reaction with a colour change. ~~ Hydrated copper sulfate (blue) ⇌ anhydrous copper sulfate (white) + water.
+Why is a closed system needed for equilibrium? ~~ So no reactants or products can escape.
+What happens if you increase the concentration of a reactant at equilibrium? ~~ The position of equilibrium shifts right, making more products until equilibrium is reached again.
+What happens if you decrease temperature at equilibrium? ~~ The equilibrium shifts in the exothermic direction.
+For N₂ + 3H₂ ⇌ 2NH₃ (forward exothermic), what does increasing pressure do? ~~ Shifts equilibrium right (4 gas molecules → 2), increasing the yield of ammonia.
+For N₂ + 3H₂ ⇌ 2NH₃ (forward exothermic), what does increasing temperature do? ~~ Shifts equilibrium left, decreasing the yield of ammonia.
+Does a catalyst change the position of equilibrium? ~~ No; it speeds up forward and reverse reactions equally, so equilibrium is reached faster.
+Why does a reaction slow down over time? ~~ The reactants are used up, so their concentration falls and collisions become less frequent.
+In the rate practical, what is the dependent variable? ~~ Time taken (or volume of gas produced), which measures the rate.
+
+## 5.7
+What is crude oil? ~~ A finite resource found in rocks. It is a mixture made mostly of hydrocarbons, formed from ancient plankton buried in mud.
+What is a hydrocarbon? ~~ A molecule made of hydrogen and carbon atoms only.
+What is the general formula of the alkanes? ~~ CₙH₂ₙ₊₂
+Name the first four alkanes and give their formulae. ~~ Methane CH₄, ethane C₂H₆, propane C₃H₈, butane C₄H₁₀.
+How does fractional distillation separate crude oil? ~~ It is heated to evaporate. The vapour rises and cools up the column, and fractions condense at different heights because they have different boiling points.
+Where in the column do small molecules condense? ~~ Near the top, where it is cooler, because they have low boiling points.
+Name five fuels made from crude oil. ~~ Petrol, diesel oil, kerosene, heavy fuel oil and liquefied petroleum gases.
+Name four useful materials made from crude oil. ~~ Solvents, lubricants, polymers and detergents.
+How do boiling point, viscosity and flammability change with molecular size? ~~ As molecules get larger, boiling point and viscosity increase and flammability decreases.
+What are the products of complete combustion of a hydrocarbon? ~~ Carbon dioxide and water.
+What happens to the carbon and hydrogen in a fuel when it burns? ~~ They are oxidised.
+What is cracking? ~~ Breaking large hydrocarbons into smaller, more useful molecules.
+Give the conditions for catalytic cracking and steam cracking. ~~ Catalytic: high temperature and a catalyst. Steam: high temperature and steam.
+What two types of product does cracking make? ~~ Alkanes and alkenes.
+How do you test for an alkene? ~~ Add bromine water. It turns from orange to colourless.
+What are alkenes used for? ~~ To make polymers, and as starting materials for other chemicals.
+How long does crude oil take to form? ~~ Millions of years, from the remains of ancient plankton buried in mud.
+What do lines and letters show in a displayed formula? ~~ Letters are atoms. Each line is a single covalent bond.
+What is a homologous series? ~~ A family of compounds with the same general formula and similar chemical properties.
+What is a fraction? ~~ A mixture of hydrocarbons with a similar number of carbon atoms and similar boiling points.
+Why do large hydrocarbons have high boiling points? ~~ The forces between large molecules are stronger, so more energy is needed to separate them.
+What does 'viscosity' mean? ~~ How thick a liquid is and how slowly it flows. A viscous liquid flows slowly.
+What does 'flammable' mean? ~~ It catches fire easily. Small hydrocarbons are the most flammable, so they make good fuels.
+Why is the fractionating column hot at the bottom and cooler at the top? ~~ So that fractions with high boiling points condense low down, and those with low boiling points condense higher up.
+How are alkenes different from alkanes? ~~ Alkenes are more reactive, and they turn bromine water colourless.
+Decane C₁₀H₂₂ is cracked to make octane C₈H₁₈. What is the other product? ~~ Ethene, C₂H₄. The atoms on both sides must balance.
+What does the petrochemical industry make? ~~ Feedstock for useful materials such as solvents, lubricants, polymers and detergents.
+Why are alkanes described as saturated? ~~ They contain only single C–C bonds.
+Write the equation for the complete combustion of methane. ~~ CH₄ + 2O₂ → CO₂ + 2H₂O
+Why is cracking carried out? ~~ Short-chain fuels are in higher demand, and alkenes are needed to make polymers and other chemicals.
+
+## 5.8
+What does 'pure' mean in chemistry? ~~ A single element or compound, not mixed with any other substance.
+How can melting point show whether a substance is pure? ~~ A pure substance melts at one exact temperature. An impure one melts over a range.
+What is a formulation? ~~ A mixture designed as a useful product, with each part in a measured quantity.
+Give six examples of formulations. ~~ Fuels, cleaning agents, paints, medicines, alloys, fertilisers and foods (any six).
+What are the two phases in chromatography? ~~ The stationary phase (the paper) and the mobile phase (the solvent).
+Give the equation for Rf. ~~ Rf = distance moved by substance ÷ distance moved by solvent
+Why is the start line drawn in pencil? ~~ Pencil does not dissolve in the solvent. Ink would run.
+Why must the solvent be below the start line? ~~ So the samples do not dissolve into the solvent in the beaker.
+What does one spot on a chromatogram suggest? ~~ The substance may be pure. A mixture usually gives more than one spot.
+Why do substances move different distances up the paper? ~~ They have different attractions to the paper and the solvent. More soluble substances move further.
+Does the Rf value change with a different solvent? ~~ Yes. You must use the same solvent to compare values.
+What is the test for hydrogen? ~~ A burning splint gives a pop sound.
+What is the test for oxygen? ~~ A glowing splint relights.
+What is the test for carbon dioxide? ~~ Limewater turns milky (cloudy).
+What is the test for chlorine? ~~ Damp litmus paper is bleached and turns white.
+Could an Rf value be more than 1? ~~ No. A substance cannot move further than the solvent.
+What does 'pure' mean in everyday life? ~~ A substance with nothing added to it, in its natural state, such as pure milk.
+Why are the parts of a formulation measured carefully? ~~ So the product has the right properties each time.
+What does an impurity do to the melting point? ~~ It lowers it and makes the substance melt over a range of temperatures.
+Give the steps of a paper chromatography practical. ~~ Draw a pencil line, add small spots, stand the paper in solvent below the line, take it out before the solvent reaches the top, mark the solvent front, and dry it.
+A spot moves 4 cm and the solvent moves 10 cm. What is the Rf? ~~ 4 ÷ 10 = 0.4
+Rf is 0.6 and the solvent moves 9 cm. How far does the spot move? ~~ 0.6 × 9 = 5.4 cm
+How do you know two samples contain the same dye? ~~ They have a spot with the same Rf value in the same solvent.
+What does it mean if a spot does not move? ~~ The substance is not soluble in that solvent.
+Why should a chromatography spot be small? ~~ So that the spots do not spread into each other.
+Is it enough to test a substance in one solvent? ~~ No. Two substances may have the same Rf in one solvent, so test in more than one.
+What is limewater? ~~ A solution of calcium hydroxide in water.
+How do you tell the difference between a burning and a glowing splint test? ~~ A burning splint is on fire and tests for hydrogen. A glowing splint has just been blown out and tests for oxygen.
+Which gas tests must be done with care, and why? ~~ Hydrogen, because it is explosive with air. Chlorine, because it is toxic (use a fume cupboard).
+How can Rf values identify a substance? ~~ Compare them with Rf values of known substances in the same solvent; matching values suggest the same substance.
+
+## 5.9
+What is the air made of today? ~~ About 80% nitrogen, about 20% oxygen, and small amounts of other gases such as carbon dioxide, water vapour and noble gases.
+What was the early atmosphere probably like? ~~ Mostly carbon dioxide with little or no oxygen, like Mars and Venus today.
+Where did the early atmosphere and the oceans come from? ~~ Volcanoes released gases, including water vapour. The water vapour condensed to form the oceans.
+How did oxygen increase? ~~ Algae and then plants made oxygen by photosynthesis.
+How did carbon dioxide decrease? ~~ Photosynthesis, dissolving in the oceans, and forming sedimentary rocks and fossil fuels.
+Why are theories about the early atmosphere uncertain? ~~ Evidence is limited because it was so long ago, about 4.6 billion years.
+Name three greenhouse gases. ~~ Water vapour, carbon dioxide and methane.
+How does the greenhouse effect work? ~~ Short wavelength radiation from the Sun passes through the air and warms the Earth. The Earth gives out longer wavelength radiation, which greenhouse gases absorb.
+How do humans increase carbon dioxide? ~~ Burning fossil fuels and cutting down forests.
+How do humans increase methane? ~~ Farming cattle and rice, and waste decaying in landfill.
+Give four possible effects of climate change. ~~ Any four of: rising sea level, more extreme weather, changes in rainfall, less food in some areas, changes to where species live.
+What is a carbon footprint? ~~ The total amount of carbon dioxide and other greenhouse gases released over the full life cycle of a product, service or event.
+What does incomplete combustion produce? ~~ Carbon monoxide, and soot (carbon particles).
+Why is carbon monoxide dangerous? ~~ It is a toxic gas that stops blood carrying enough oxygen. It has no colour or smell, so it is hard to detect.
+What do sulfur dioxide and nitrogen oxides do? ~~ They cause breathing problems and acid rain.
+What do particulates do? ~~ They cause global dimming and health problems.
+Where did the nitrogen in the air come from? ~~ Volcanoes released it, and it slowly built up in the atmosphere.
+Write the word equation for photosynthesis. ~~ Carbon dioxide + water → glucose + oxygen (using light).
+What is the scientific consensus on climate change? ~~ Human activities are very likely to be causing increased average global temperatures.
+Why is climate change hard to model? ~~ The climate is very complex, so models involve simplifications and uncertainty.
+Give three ways to reduce a carbon footprint. ~~ Using renewable energy or nuclear power, energy conservation, carbon capture and storage, carbon taxes, and planting trees.
+Why may reducing carbon footprints be difficult? ~~ Cost, lack of public understanding, unwillingness to change lifestyle, and countries not wanting to harm their economy.
+How is sulfur dioxide formed when fuels burn? ~~ Sulfur impurities in the fuel react with oxygen.
+How are oxides of nitrogen formed? ~~ Nitrogen and oxygen from the air react at the high temperatures in engines.
+What is acid rain? ~~ Rain made acidic when sulfur dioxide or nitrogen oxides dissolve in water in the atmosphere.
+What does 'global warming' refer to? ~~ An increase in the Earth's average surface temperature.
+What is global dimming? ~~ A reduction in sunlight reaching the Earth's surface because of particulates in the atmosphere.
+How do plants affect atmospheric CO₂? ~~ They remove CO₂ by photosynthesis.
+How did limestone form? ~~ From the shells and skeletons of marine organisms, locking up carbon as calcium carbonate.
+For roughly how long has the atmosphere had similar proportions of gases to today? ~~ About the last 200 million years.
+
+## 5.10
+What is a finite resource? ~~ One that will run out because it is used faster than it forms, such as crude oil or metal ores.
+What is sustainable development? ~~ Meeting the needs of people today without stopping future generations meeting their needs.
+What is potable water? ~~ Water that is safe to drink. It is not always pure, because it can contain small amounts of dissolved substances.
+How is fresh water made potable in the UK? ~~ Choose a good source, pass it through filter beds, then sterilise it.
+What is used to sterilise water? ~~ Chlorine, ozone or ultraviolet light.
+How can salty water be desalinated? ~~ By distillation or reverse osmosis. Both need a lot of energy.
+How do you test if water is pure? ~~ It boils at exactly 100 °C, and no solid is left when it evaporates.
+What are the steps in treating sewage? ~~ Screening and grit removal, sedimentation, anaerobic digestion of the sludge, and aerobic treatment of the effluent.
+What is a life cycle assessment? ~~ A study of the effect of a product on the environment at every stage of its life.
+What are the four stages of a life cycle assessment? ~~ Extracting raw materials, making and packaging, use, and disposal. Transport is included at each stage.
+Why are life cycle assessments not completely objective? ~~ The effect of pollution is hard to measure, so people have to make value judgements.
+Why should we reduce, reuse and recycle? ~~ To use fewer limited resources, less energy, and make less waste and damage to the environment.
+How are metals recycled? ~~ They are melted and made into new products.
+How is glass recycled? ~~ Bottles can be reused, or crushed and melted to make different glass products.
+(Higher) What is phytomining? ~~ Plants absorb metal compounds from the soil. They are harvested and burned, and the ash contains the metal compounds.
+(Higher) What is bioleaching? ~~ Bacteria make a solution called a leachate that contains metal compounds. The metal is taken out by displacement with scrap iron or by electrolysis.
+What do humans use the Earth's resources for? ~~ Warmth, shelter, food and transport.
+What is the difference between potable water and pure water? ~~ Pure water contains only water molecules. Potable water may have small amounts of dissolved substances but is safe to drink.
+Why does the UK not need to desalinate much water? ~~ It has enough rain, which collects in rivers, lakes, reservoirs and in the ground.
+How does distillation purify sea water? ~~ The water is boiled, and the steam is cooled and condensed. The salt is left behind.
+How does reverse osmosis work? ~~ Water is pushed at high pressure through a membrane that lets water through but not the salts.
+How do you measure the mass of dissolved solids in water? ~~ Weigh an empty evaporating basin, evaporate a known volume of water in it, then weigh it again.
+What happens to sewage sludge? ~~ It is digested anaerobically, which makes biogas and material that can be used as fertiliser.
+Why does industrial waste water need extra treatment? ~~ It may contain harmful chemicals as well as organic matter.
+Which parts of a life cycle assessment are easy to measure? ~~ The use of water, resources and energy, and the production of some waste.
+How does recycling metal help the environment? ~~ Less ore is mined, less energy is used than extracting new metal, and there is less waste.
+How can scrap steel be reused in making iron? ~~ Adding some scrap steel to iron from a blast furnace means less iron ore is needed.
+(Higher) Why do we need new ways to extract copper? ~~ Copper ores are becoming scarce. New methods work on low-grade ores and avoid digging and moving large amounts of rock.
+Why is desalination not widely used? ~~ It needs large amounts of energy, making it expensive.
+How can copper be obtained from copper compounds in leachate? ~~ Displacement with scrap iron, or electrolysis.
+
+## 6.1
+Name eight energy stores. ~~ Kinetic, gravitational potential, elastic potential, thermal, chemical, magnetic, electrostatic and nuclear.
+Give the equation for kinetic energy. ~~ Eₖ = ½ × m × v²
+Give the equation for gravitational potential energy. ~~ Eₚ = m × g × h
+Give the equation for elastic potential energy. ~~ Eₑ = ½ × k × e²
+What is specific heat capacity? ~~ The energy needed to raise the temperature of 1 kg of a substance by 1 °C.
+Give the equation for a change in thermal energy. ~~ ΔE = m × c × Δθ
+What is power, and what is its unit? ~~ The rate at which energy is transferred, or work is done. It is measured in watts (1 W = 1 J/s).
+Give two equations for power. ~~ P = E ÷ t and P = W ÷ t
+What is the conservation of energy? ~~ Energy can be transferred, stored or dissipated, but it cannot be created or destroyed.
+What does 'dissipated' mean? ~~ Energy is spread out into less useful stores, often warming the surroundings.
+How can unwanted energy transfers be reduced? ~~ Use lubrication to reduce friction, and thermal insulation to reduce heat loss.
+What affects how quickly a building cools? ~~ The thickness and the thermal conductivity of its walls.
+Give the equation for efficiency. ~~ Efficiency = useful output energy transfer ÷ total input energy transfer
+Give a renewable and a non-renewable resource. ~~ Renewable: wind, solar, tides, waves, hydroelectric, geothermal, bio-fuel. Non-renewable: coal, oil, gas, nuclear fuel.
+What does 'renewable' mean? ~~ It is, or can be, replenished as it is used.
+Which renewable resources are not reliable? ~~ Wind and solar, because they depend on the weather and time of day.
+Name four ways energy can be transferred. ~~ Mechanically (by forces), electrically, by heating, and by radiation (light and sound).
+Calculate the KE of a 2 kg ball moving at 3 m/s. ~~ ½ × 2 × 3² = 9 J.
+Calculate the GPE gained by a 5 kg mass lifted 2 m (g = 10 N/kg). ~~ 5 × 10 × 2 = 100 J.
+A motor uses 200 J and transfers 150 J usefully. What is its efficiency? ~~ 150 ÷ 200 = 0.75, or 75%.
+What is thermal conductivity? ~~ How quickly a material transfers energy by heating through conduction.
+Give an advantage and disadvantage of fossil fuels. ~~ Advantage: reliable and can meet demand. Disadvantage: produce CO₂ and will run out.
+Give an advantage and disadvantage of wind power. ~~ Advantage: renewable, no CO₂ during operation. Disadvantage: unreliable and can be noisy or unsightly.
+Give an advantage and disadvantage of solar power. ~~ Advantage: renewable, no emissions. Disadvantage: no power at night and less in cloudy weather.
+Give an advantage and disadvantage of nuclear power. ~~ Advantage: no CO₂ and reliable. Disadvantage: radioactive waste and risk of accidents.
+What is work done? ~~ Energy transferred when a force moves an object: W = F × s.
+Calculate the work done when a 20 N force moves an object 5 m. ~~ 20 × 5 = 100 J.
+Calculate the power of a motor that transfers 600 J in 20 s. ~~ 600 ÷ 20 = 30 W.
+Why is work done against friction wasted? ~~ It transfers energy to thermal stores, heating the surroundings.
+What happens to energy when a car brakes? ~~ Kinetic energy is transferred to thermal energy in the brakes.
+
+## 6.2
+What is electric current? ~~ The rate of flow of electric charge.
+Give the equation for charge flow. ~~ Q = I × t
+Give the equation that links potential difference, current and resistance. ~~ V = I × R
+How do you connect an ammeter and a voltmeter? ~~ An ammeter in series. A voltmeter in parallel with the component.
+What is an ohmic conductor? ~~ One where current is directly proportional to potential difference at a constant temperature. Its resistance is constant.
+Why does the resistance of a filament lamp increase? ~~ Its temperature increases as the current increases.
+What does a diode do? ~~ It lets current flow in one direction only. It has a very high resistance in the other direction.
+What do thermistors and LDRs do? ~~ A thermistor's resistance falls as temperature rises. An LDR's resistance falls as light intensity rises.
+What are the rules for a series circuit? ~~ The current is the same everywhere, the supply potential difference is shared, and the resistances add up.
+What are the rules for a parallel circuit? ~~ The potential difference is the same across each branch, and the branch currents add up. The total resistance is less than the smallest resistor.
+What is the UK mains supply? ~~ An ac supply of about 230 V and 50 Hz.
+What colour are the live, neutral and earth wires? ~~ Live: brown. Neutral: blue. Earth: green and yellow stripes.
+What is the earth wire for? ~~ Safety. It stops the appliance becoming live, and only carries a current if there is a fault.
+Give two equations for electrical power. ~~ P = V × I and P = I² × R
+Give two equations for energy transferred by an appliance. ~~ E = P × t and E = Q × V
+Why does the National Grid use step-up transformers? ~~ A higher potential difference means a smaller current, so less energy is lost heating the cables.
+How do you investigate the effect of length on resistance? ~~ Measure the current and potential difference for different lengths of wire. Use R = V ÷ I and plot resistance against length. It is directly proportional.
+Why can a live wire be dangerous even when a switch is off? ~~ It is still at about 230 V. If you touch it, a current passes through your body to the earth.
+What does a step-down transformer do? ~~ It lowers the potential difference to a safer value for homes.
+What do the symbols for an LDR, thermistor and diode look like? ~~ LDR: resistor in a circle with two arrows pointing in. Thermistor: resistor with a bent line across it. Diode: triangle pointing to a bar.
+What is potential difference? ~~ The energy transferred per unit charge between two points: V = E/Q.
+What is resistance? ~~ How much a component opposes the flow of current: R = V/I.
+Calculate the current when 12 V is applied across a 4 Ω resistor. ~~ I = 12 ÷ 4 = 3 A.
+Calculate the charge that flows when 2 A flows for 30 s. ~~ Q = 2 × 30 = 60 C.
+What is the I–V graph for a fixed resistor? ~~ A straight line through the origin.
+What is the I–V graph for a filament lamp? ~~ A curve that gets less steep, because resistance increases as the filament heats up.
+What is the I–V graph for a diode? ~~ Current flows in one direction only, after a small threshold voltage.
+Calculate the power of a lamp with 230 V and 0.5 A. ~~ P = 230 × 0.5 = 115 W.
+What is the difference between AC and DC? ~~ AC changes direction regularly; DC flows in one direction only.
+Why does a current in a resistor cause heating? ~~ Electrons collide with ions in the lattice, transferring energy and making them vibrate more.
+
+## 6.3
+Give the equation for density. ~~ ρ = m ÷ V (density = mass ÷ volume), in kg/m³
+How do you find the density of an irregular object? ~~ Measure its mass on a balance. Find its volume from the water it displaces in a eureka can. Then divide.
+Why are gases less dense than solids? ~~ Their particles are much further apart, so there is less mass in the same volume.
+Why is a change of state a physical change? ~~ The substance gets its original properties back if the change is reversed. Mass is conserved.
+What is internal energy? ~~ The total kinetic energy and potential energy of all the particles in a system.
+What two things can heating do to a system? ~~ Raise its temperature or change its state.
+What is specific latent heat? ~~ The energy needed to change the state of 1 kg of a substance with no change in temperature.
+Give the equation for latent heat. ~~ E = m × L
+What is the difference between latent heat of fusion and of vaporisation? ~~ Fusion: solid to liquid. Vaporisation: liquid to vapour.
+Why is a heating graph flat during melting? ~~ The energy increases the potential energy of the particles, not their kinetic energy, so the temperature stays the same.
+What is sublimation? ~~ A solid changing directly to a gas.
+How do the particles in a gas move? ~~ In constant random motion, at a range of speeds.
+How is gas temperature linked to its particles? ~~ It is related to their average kinetic energy.
+How does a gas exert pressure? ~~ Its particles collide with the walls of the container.
+What happens to pressure when a gas is heated at constant volume? ~~ It increases. The particles move faster, so they hit the walls harder and more often.
+How do you change g/cm³ to kg/m³? ~~ Multiply by 1000.
+How do you find the density of a regular solid? ~~ Measure its length, width and height to calculate volume. Measure its mass. Divide mass by volume.
+Calculate the energy to melt 2 kg of ice. (L = 334 000 J/kg) ~~ E = m × L = 2 × 334 000 = 668 000 J
+Calculate the density of a 200 g block with volume 100 cm³. ~~ 200 ÷ 100 = 2 g/cm³.
+What is the particle arrangement in a solid? ~~ Particles are closely packed in a regular pattern, vibrating about fixed positions.
+What is the particle arrangement in a liquid? ~~ Particles are close together but randomly arranged and can move past each other.
+What is the particle arrangement in a gas? ~~ Particles are far apart, randomly arranged and move quickly in all directions.
+What happens to internal energy when a substance is heated? ~~ It increases, either raising the temperature or changing the state.
+What is specific heat capacity? ~~ The energy needed to raise the temperature of 1 kg of a substance by 1 °C.
+What is the equation for specific heat capacity? ~~ ΔE = m × c × Δθ
+Calculate the energy needed to heat 2 kg of water by 10 °C (c = 4200 J/kg°C). ~~ 2 × 4200 × 10 = 84,000 J.
+What is melting? ~~ Changing from solid to liquid.
+What is evaporation? ~~ Changing from liquid to gas at the surface of a liquid, below its boiling point.
+What is condensation? ~~ Changing from gas to liquid.
+Is mass conserved when a substance changes state? ~~ Yes.
+
+## 6.4
+What is in the nucleus of an atom? ~~ Protons and neutrons. It has most of the mass of the atom.
+What happens when an electron absorbs electromagnetic radiation? ~~ It moves to a higher energy level, further from the nucleus. It falls back when it emits radiation.
+How does an atom become a positive ion? ~~ It loses one or more outer electrons.
+What is activity? ~~ The rate at which a source of unstable nuclei decays, measured in becquerels (Bq).
+What is count rate? ~~ The number of decays recorded each second by a detector, such as a Geiger–Müller tube.
+What is alpha radiation? ~~ Two protons and two neutrons (a helium nucleus). It is stopped by paper.
+What is beta radiation? ~~ A high-speed electron from the nucleus, made when a neutron turns into a proton. It is stopped by a few millimetres of aluminium.
+What is gamma radiation? ~~ Electromagnetic radiation from the nucleus. It needs thick lead or concrete to absorb it.
+Put alpha, beta and gamma in order of ionising power. ~~ Alpha (most), beta, gamma (least).
+What happens to the nucleus in alpha decay? ~~ Mass number goes down by 4, atomic number goes down by 2.
+What happens to the nucleus in beta decay? ~~ Mass number stays the same, atomic number goes up by 1.
+What is half-life? ~~ The time for the number of nuclei in a sample to halve, or for the count rate or activity to halve.
+Why can't you predict when a nucleus will decay? ~~ Radioactive decay is random.
+What is contamination? ~~ Unwanted radioactive atoms on or inside an object.
+What is irradiation? ~~ Exposing an object to nuclear radiation. The object does not become radioactive.
+Why is peer review important for radiation studies? ~~ Other scientists check the findings, so mistakes about the effects on humans can be found.
+How big are an atom and its nucleus? ~~ An atom has a radius of about 1 × 10⁻¹⁰ m. The nucleus is less than 1/10 000 of that.
+What did Chadwick find? ~~ Evidence for the neutron, about 20 years after the nucleus was accepted.
+How far do alpha, beta and gamma travel in air? ~~ Alpha: a few centimetres. Beta: about a metre. Gamma: a very long way.
+What are the relative charges of protons, neutrons and electrons? ~~ Proton +1, neutron 0, electron −1.
+What is the atomic number? ~~ The number of protons in the nucleus.
+What is the mass number? ~~ The total number of protons and neutrons in the nucleus.
+What is an isotope? ~~ Atoms of the same element with the same number of protons but different numbers of neutrons.
+What is radioactive decay? ~~ The random process in which an unstable nucleus emits radiation to become more stable.
+What happens in gamma emission? ~~ No change to mass number or atomic number; the nucleus loses energy.
+A sample has activity 800 Bq and half-life 2 hours. What is the activity after 6 hours? ~~ Three half-lives: 800 → 400 → 200 → 100 Bq.
+How can workers be protected from radiation? ~~ Shielding, keeping distance, limiting exposure time, and monitoring doses.
+What did the plum pudding model suggest? ~~ The atom was a ball of positive charge with electrons embedded in it.
+What did the alpha scattering experiment show? ~~ Most of the atom is empty space and there is a small, dense, positive nucleus.
+How did Bohr improve the atomic model? ~~ He suggested electrons orbit the nucleus in fixed energy levels (shells).
+
+## 6.5
+What is the difference between a scalar and a vector? ~~ A scalar has size only. A vector has size and direction.
+Name three contact and three non-contact forces. ~~ Contact: friction, air resistance, tension. Non-contact: gravitational, electrostatic, magnetic.
+Give the equation for weight. ~~ W = m × g
+What is a resultant force? ~~ A single force that has the same effect as all the forces acting on an object.
+Give the equation for work done. ~~ W = F × s (1 joule = 1 newton-metre)
+Give the equation for a spring. ~~ F = k × e, up to the limit of proportionality
+What is the difference between elastic and inelastic deformation? ~~ Elastic: it returns to its original shape when the forces are removed. Inelastic: it does not.
+Give typical speeds for walking, running, cycling and sound in air. ~~ About 1.5 m/s, 3 m/s, 6 m/s and 330 m/s.
+What does the gradient show on a distance–time graph? ~~ Speed. A flat line means the object is not moving.
+What do the gradient and area show on a velocity–time graph? ~~ Gradient: acceleration. (Higher) Area: distance travelled.
+Give the equation for acceleration. ~~ a = Δv ÷ t
+What is Newton's First Law? ~~ If the resultant force is zero, a still object stays still and a moving object keeps the same velocity.
+Give Newton's Second Law as an equation. ~~ F = m × a
+What is Newton's Third Law? ~~ When two objects interact, the forces they exert on each other are equal and opposite.
+What makes up stopping distance? ~~ Thinking distance + braking distance. Reaction time affects thinking distance. Road, weather, brakes and tyres affect braking distance.
+(Higher) What is momentum, and when is it conserved? ~~ p = m × v, in kg m/s. In a closed system, the total before an event equals the total after.
+What is the difference between distance and displacement? ~~ Distance is how far an object moves. Displacement also has a direction, in a straight line from start to finish.
+What is terminal velocity? ~~ The constant speed of a falling object when air resistance (or drag) equals its weight.
+How do you calculate the resultant of two forces in the same direction? ~~ Add them.
+How do you calculate the resultant of two forces in opposite directions? ~~ Subtract the smaller from the larger; the resultant acts in the direction of the larger.
+What is a free-body force diagram? ~~ A diagram showing all the forces acting on a single object, with arrows showing size and direction.
+How can forces be resolved? ~~ By splitting a force into two perpendicular components, e.g. horizontal and vertical.
+What is speed? ~~ The distance travelled per unit time: speed = distance ÷ time.
+What is velocity? ~~ Speed in a given direction.
+What does a horizontal line on a velocity–time graph show? ~~ Constant velocity.
+What is the equation linking v, u, a and s? ~~ v² − u² = 2 × a × s
+A car accelerates from 10 m/s to 30 m/s in 5 s. What is its acceleration? ~~ (30 − 10) ÷ 5 = 4 m/s².
+What is the acceleration due to gravity near Earth's surface? ~~ About 9.8 m/s².
+What is the spring constant? ~~ The force needed to stretch a spring by 1 m, measured in N/m.
+Calculate the force needed to stretch a spring with k = 50 N/m by 0.2 m. ~~ 50 × 0.2 = 10 N.
+
+## 6.6
+How do transverse and longitudinal waves differ? ~~ Transverse: vibrations are at right angles to the direction of energy transfer. Longitudinal: they are parallel to it, with compressions and rarefactions.
+Give an example of each type of wave. ~~ Transverse: ripples on water, or light. Longitudinal: sound in air.
+What is amplitude? ~~ The maximum displacement of a point on a wave from its undisturbed position.
+What is wavelength? ~~ The distance from a point on one wave to the same point on the next wave.
+What is frequency? ~~ The number of waves passing a point each second, in hertz (Hz).
+Give the wave equation. ~~ v = f × λ
+Give the equation for period. ~~ T = 1 ÷ f
+List the electromagnetic spectrum from longest to shortest wavelength. ~~ Radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays.
+What do all electromagnetic waves have in common? ~~ They are transverse, transfer energy, and travel at the same speed in a vacuum.
+What is refraction? ~~ A change in direction when a wave crosses into a different material. (Higher) It happens because the speed changes.
+What are radio waves and microwaves used for? ~~ Radio waves: television and radio. Microwaves: satellite communications and cooking food.
+What are infrared and visible light used for? ~~ Infrared: heaters, cooking and infrared cameras. Visible light: fibre optic communications.
+What are ultraviolet, X-rays and gamma rays used for? ~~ Ultraviolet: energy efficient lamps, sun tanning. X-rays and gamma rays: medical imaging and treatments.
+What harm can ultraviolet, X-rays and gamma rays do? ~~ Ultraviolet: skin ages early and higher risk of skin cancer. X-rays and gamma rays: ionising, so they can mutate genes and cause cancer.
+Which surfaces emit and absorb infrared best? ~~ Matt black surfaces are the best. Shiny, light surfaces are the worst.
+(Higher) How are radio waves produced? ~~ By oscillations in electrical circuits. When absorbed, they can create an alternating current with the same frequency.
+What travels in a wave: the material or the energy? ~~ The energy. The water or air only vibrates and does not travel with the wave.
+How do you measure waves on a stretched string? ~~ Use a vibration generator. Adjust until the wave looks still, measure several half-wavelengths, then use v = f × λ.
+Which electromagnetic waves are ionising? ~~ X-rays and gamma rays (and high-energy ultraviolet).
+What is radiation dose measured in? ~~ Sieverts (Sv). 1000 millisieverts (mSv) = 1 Sv.
+How does a Leslie cube show which surface emits most infrared? ~~ Fill it with hot water and hold a detector the same distance from each face. The matt black face gives the highest reading.
+What is a wave? ~~ A disturbance that transfers energy from one place to another without transferring matter.
+A wave has frequency 50 Hz and wavelength 2 m. What is its speed? ~~ 50 × 2 = 100 m/s.
+What is the equation linking speed, distance and time for waves? ~~ v = s ÷ t (speed = distance ÷ time).
+What are compressions and rarefactions? ~~ Regions in a longitudinal wave where particles are close together (compressions) and spread apart (rarefactions).
+What happens to light entering glass from air? ~~ It slows down and bends towards the normal.
+What is the normal? ~~ An imaginary line at 90° to the surface where the wave hits.
+How can the speed of sound in air be measured? ~~ Measure the time for sound to travel a known distance, e.g. using an echo or two microphones, then use v = d/t.
+How can the speed of water waves be measured in a ripple tank? ~~ Measure across several waves with a ruler to find the wavelength. Count the waves passing a point each second to find the frequency. Then use v = f × λ.
+What is the speed of EM waves in a vacuum? ~~ 3 × 10⁸ m/s.
+
+## 6.7
+What happens when two magnetic poles are close together? ~~ Like poles repel. Unlike poles attract.
+What is a permanent magnet? ~~ One that produces its own magnetic field.
+What is an induced magnet? ~~ A material that becomes a magnet when it is in a magnetic field. It is always attracted, and loses its magnetism when moved away.
+Name four magnetic materials. ~~ Iron, steel, cobalt and nickel.
+What is a magnetic field? ~~ The region around a magnet where a force acts on another magnet or on a magnetic material.
+Where is the magnetic field strongest? ~~ At the poles, where the field lines are closest together.
+Which way do magnetic field lines point? ~~ From the north pole to the south pole.
+What does a compass tell us about the Earth? ~~ The Earth has a magnetic field. Its core must be magnetic.
+How do you plot a magnetic field? ~~ Put a compass near the magnet, mark where the needle points, move the compass to the mark and repeat. Join the dots.
+What is the field like around a straight wire? ~~ Circles around the wire. It is stronger closer to the wire and with a larger current.
+What is a solenoid? ~~ A long coil of wire. Its field is strong and uniform inside, and like a bar magnet outside.
+How can you make an electromagnet stronger? ~~ Increase the current, add more turns, or put an iron core inside.
+(Higher) What is the motor effect? ~~ A wire carrying a current in a magnetic field, and the magnet producing the field, exert a force on each other.
+(Higher) What does Fleming's left-hand rule show? ~~ Thumb: force. First finger: field. Second finger: current.
+(Higher) Give the equation for the force on a wire. ~~ F = B × I × l, where B is magnetic flux density in tesla. The wire must be at right angles to the field.
+(Higher) Why does a motor coil turn? ~~ The current is in opposite directions on the two sides, so the forces are in opposite directions.
+How can you test whether a bar is a permanent magnet? ~~ See if it repels a known magnet. Only two magnets can repel.
+What happens to an induced magnet when the magnet is moved away? ~~ It loses most or all of its magnetism quickly.
+How do you find where a magnetic field is strongest from a drawing? ~~ Look for where the lines are closest together.
+What happens to a solenoid's field when the current is switched off? ~~ It disappears.
+What happens to the field around a wire if the current is reversed? ~~ The direction of the field reverses.
+Why is iron used for the core of an electromagnet? ~~ It makes the magnetic field much stronger, and it loses its magnetism when the current is off.
+(Higher) How can the force on a wire be made bigger? ~~ Use a larger current, a stronger magnet, or a longer length of wire in the field.
+(Higher) How do you reverse the force on a wire? ~~ Reverse the current or reverse the magnetic field.
+(Higher) When is there no force on a wire in a magnetic field? ~~ When the wire is parallel to the field.
+How can you find the direction of the field around a wire? ~~ Using the right-hand grip rule: thumb points in the current direction and fingers curl in the field direction.
+What is an electromagnet? ~~ A solenoid with an iron core, which can be switched on and off.
+Give two uses of electromagnets. ~~ Scrap yard cranes, electric bells, relays and door locks.
+What is magnetic flux density? ~~ A measure of the strength of a magnetic field, measured in tesla (T).
+Calculate the force on a 0.5 m wire carrying 2 A in a 0.1 T field. ~~ F = 0.1 × 2 × 0.5 = 0.1 N.
