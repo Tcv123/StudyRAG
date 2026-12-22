@@ -11,6 +11,9 @@
  * Topic ids are the Trilogy spec section numbers: Biology 4.x, Chemistry 5.x,
  * Physics 6.x. Space physics (separate Physics 4.8) is not in Trilogy.
  *
+ * Questions written for Trilogy fill the gaps: combined-science-extra-choice.js
+ * (multiple choice) and combined-science-extra.js (written).
+ *
  * Do not edit the generated files. Edit the source banks, then run:
  *   node scripts/build-combined-science.js
  */
@@ -22,6 +25,7 @@ const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'questions/combined-science-aqa-gcse');
 const EXCLUDED = require('./combined-science-exclusions.json');
 const EXTRA = require('./combined-science-extra.js');
+const EXTRA_CHOICE = require('./combined-science-extra-choice.js');
 
 const SCIENCES = [
   { key: 'biology',   section: '4', topics: 7,  base: 'questions/biology/biology-aqa-gcse',               global: 'BIOLOGY_AQA_GCSE' },
@@ -29,7 +33,21 @@ const SCIENCES = [
   { key: 'physics',   section: '6', topics: 7,  base: 'questions/physics-aqa-gcse/physics-aqa-gcse',     global: 'PHYSICS_AQA_GCSE' },
 ];
 const TIERS = ['green', 'amber', 'red'];
-const NEEDED = { green: 2, amber: 2, red: 1 }; // one diagnostic's worth of MCQs
+// Every topic must match the site's standard size (same as CS OCR A-Level).
+const SIZE = {
+  diagnostic: { green: 20, amber: 20, red: 10 },
+  written: { green: 4, amber: 4, red: 2 },
+};
+
+// Rows are written with the correct answer first; spread it across A to D.
+let placed = 0;
+function fromRow([q, correct, ...rest]) {
+  const explanation = rest.pop();
+  const answer = placed++ % 4;
+  const options = rest.slice();
+  options.splice(answer, 0, correct);
+  return { q, options, answer, explanation };
+}
 
 function load(rel, name) {
   const sandbox = { window: {} };
@@ -37,6 +55,8 @@ function load(rel, name) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), sandbox, { filename: rel });
   return vm.runInContext(name, sandbox);
 }
+
+const problems = [];
 
 function build(kind, suffix, globalSuffix) {
   const out = {};
@@ -51,8 +71,9 @@ function build(kind, suffix, globalSuffix) {
       for (const tier of TIERS) {
         topic[tier] = bank[from][tier].filter(q => !drop.delete(q.q));
         if (kind === 'written') topic[tier].push(...(((EXTRA[to] || {})[tier]) || []));
-        const least = kind === 'written' ? 1 : NEEDED[tier];
-        if (topic[tier].length < least) throw new Error(`${to} ${kind} ${tier}: only ${topic[tier].length} left`);
+        else topic[tier].push(...(((EXTRA_CHOICE[to] || {})[tier]) || []).map(fromRow));
+        const want = SIZE[kind][tier];
+        if (topic[tier].length !== want) problems.push(`${to} ${kind} ${tier}: has ${topic[tier].length}, needs ${want}`);
       }
       if (drop.size) throw new Error(`${s.key} ${from} ${kind}: excluded question not found in the source bank:\n  ${[...drop].join('\n  ')}`);
       out[to] = topic;
@@ -79,6 +100,10 @@ if (typeof module !== 'undefined' && module.exports) {
 
 const mcq = build('diagnostic', '', '_QUESTIONS');
 const written = build('written', '-written', '_WRITTEN');
+if (problems.length) {
+  console.error(problems.join('\n'));
+  process.exit(1);
+}
 write('combined-science-aqa-gcse.js', 'COMBINED_SCIENCE_AQA_GCSE_QUESTIONS', 'diagnostic questions', mcq);
 write('combined-science-aqa-gcse-written.js', 'COMBINED_SCIENCE_AQA_GCSE_WRITTEN', 'written questions', written);
 

@@ -368,6 +368,50 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "So they can live longer and divide more times before they die off naturally"
     ],
     "answer": 1
+   },
+   {
+    "q": "A cell in an image is 40 mm wide. The magnification is ×800. What is the real width of the cell?",
+    "options": [
+     "0.05 mm",
+     "0.5 mm",
+     "20 mm",
+     "32 000 mm"
+    ],
+    "answer": 0,
+    "explanation": "Real size = image size ÷ magnification = 40 ÷ 800 = 0.05 mm (50 μm)."
+   },
+   {
+    "q": "A prokaryotic cell is 1 μm long and a eukaryotic cell is 100 μm long. How many orders of magnitude bigger is the eukaryotic cell?",
+    "options": [
+     "10",
+     "2",
+     "99",
+     "1"
+    ],
+    "answer": 1,
+    "explanation": "100 ÷ 1 = 100 = 10², which is 2 orders of magnitude."
+   },
+   {
+    "q": "How are xylem cells adapted to carry water?",
+    "options": [
+     "They have many mitochondria to pump the water",
+     "They have a tail so that they can move upwards",
+     "They are hollow tubes with no end walls between cells",
+     "They are packed with chloroplasts along their length"
+    ],
+    "answer": 2,
+    "explanation": "Xylem cells lose their end walls and contents, leaving a continuous tube strengthened by lignin."
+   },
+   {
+    "q": "Which change would make oxygen diffuse into a cell faster?",
+    "options": [
+     "A thicker cell membrane",
+     "A lower temperature",
+     "A smaller membrane surface area",
+     "A bigger difference in concentration"
+    ],
+    "answer": 3,
+    "explanation": "A steeper concentration gradient, higher temperature and larger surface area all speed up diffusion."
    }
   ],
   "red": [
@@ -450,6 +494,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Drugs are not needed at all"
     ],
     "answer": 1
+   },
+   {
+    "q": "Cube A has sides of 1 cm and cube B has sides of 3 cm. How do their surface area to volume ratios compare?",
+    "options": [
+     "A is 6 : 1 and B is 2 : 1, so A is three times larger",
+     "A is 6 : 1 and B is 18 : 1, so B is three times larger",
+     "Both are 6 : 1, because they are the same shape",
+     "A is 1 : 6 and B is 1 : 2, so B is three times larger"
+    ],
+    "answer": 0,
+    "explanation": "A: 6 ÷ 1 = 6. B: 54 ÷ 27 = 2. Larger organisms have smaller surface area to volume ratios."
+   },
+   {
+    "q": "Potato cylinders gain 4% in mass in 0.2 mol/dm³ sugar solution and lose 4% in 0.4 mol/dm³. What is the best estimate of the concentration inside the potato cells?",
+    "options": [
+     "0.2 mol/dm³",
+     "0.3 mol/dm³",
+     "0.4 mol/dm³",
+     "0.6 mol/dm³"
+    ],
+    "answer": 1,
+    "explanation": "There is no net movement of water where the change in mass is zero, which is halfway between the two results."
    }
   ]
  },
@@ -1256,6 +1322,127 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "To reduce development of antibiotic-resistant bacteria, which arise through natural selection of surviving strains"
     ],
     "answer": 3
+   },
+   {
+    "q": "How does tobacco mosaic virus reduce the growth of a plant?",
+    "options": [
+     "It blocks the xylem so no water rises",
+     "It eats the roots so minerals are lost",
+     "Discoloured leaves photosynthesise less",
+     "It makes the stomata stay open all day"
+    ],
+    "answer": 2,
+    "explanation": "The mosaic pattern of discolouration reduces photosynthesis, so less glucose is made for growth."
+   },
+   {
+    "q": "A gardener finds rose black spot on a plant. Which treatment is most suitable?",
+    "options": [
+     "Spray an antibiotic and add more fertiliser",
+     "Water the leaves daily and keep them damp",
+     "Vaccinate the plant and move it into shade",
+     "Spray a fungicide and remove affected leaves"
+    ],
+    "answer": 3,
+    "explanation": "Rose black spot is a fungal disease spread by water and wind."
+   },
+   {
+    "q": "Why does using mosquito nets reduce the spread of malaria?",
+    "options": [
+     "They stop mosquitoes biting people",
+     "They kill the protist in the blood",
+     "They stop people breathing in droplets",
+     "They remove the water mosquitoes breed in"
+    ],
+    "answer": 0,
+    "explanation": "The mosquito is the vector, so avoiding bites stops the protist being passed on."
+   },
+   {
+    "q": "Gonorrhoea used to be easily treated with penicillin. Why is this no longer true?",
+    "options": [
+     "It is now caused by a virus instead",
+     "Many resistant strains have appeared",
+     "Penicillin is no longer manufactured",
+     "People have become immune to penicillin"
+    ],
+    "answer": 1,
+    "explanation": "Resistant strains of the gonorrhoea bacterium survived treatment and spread."
+   },
+   {
+    "q": "How does the stomach help to defend the body against pathogens?",
+    "options": [
+     "It makes mucus that is swept up by cilia",
+     "It makes antibodies that enter the blood",
+     "It makes acid that kills pathogens in food",
+     "It makes a scab that seals the opening"
+    ],
+    "answer": 2,
+    "explanation": "Hydrochloric acid in the stomach kills many pathogens that are swallowed."
+   },
+   {
+    "q": "What do antitoxins do?",
+    "options": [
+     "Break down the cell walls of bacteria",
+     "Stop viruses from entering body cells",
+     "Make copies of white blood cells",
+     "Neutralise poisons released by bacteria"
+    ],
+    "answer": 3,
+    "explanation": "Antitoxins are made by white blood cells and counteract toxins."
+   },
+   {
+    "q": "A person with HIV takes antiretroviral drugs. What is the purpose of these drugs?",
+    "options": [
+     "To stop the virus damaging the immune system",
+     "To remove every copy of the virus in one dose",
+     "To treat only the early flu-like symptoms",
+     "To kill bacteria that carry the virus"
+    ],
+    "answer": 0,
+    "explanation": "Antiretroviral drugs control HIV. Without them the immune system can become too damaged to fight other infections."
+   },
+   {
+    "q": "Why are drugs tested on cells and tissues before they are tested on people?",
+    "options": [
+     "To find out what price to charge",
+     "To check whether the drug is toxic",
+     "To see if people prefer a placebo",
+     "To make patients immune to the drug"
+    ],
+    "answer": 1,
+    "explanation": "Preclinical testing looks at toxicity and efficacy before any person takes the drug."
+   },
+   {
+    "q": "What is the \"efficacy\" of a drug?",
+    "options": [
+     "How safe it is",
+     "How much it costs",
+     "How well it works",
+     "How long it lasts"
+    ],
+    "answer": 2,
+    "explanation": "Drugs are tested for toxicity (safety), efficacy (whether they work) and dose."
+   },
+   {
+    "q": "Why are the results of drug trials checked by peer review before they are published?",
+    "options": [
+     "To keep the results secret",
+     "To speed up the clinical trial",
+     "To choose who gets the placebo",
+     "To help prevent false claims"
+    ],
+    "answer": 3,
+    "explanation": "Other scientists check the method and conclusions."
+   },
+   {
+    "q": "A patient with a cold takes a painkiller. What effect does it have?",
+    "options": [
+     "It treats symptoms but does not kill the virus",
+     "It kills the virus but does not treat symptoms",
+     "It kills the virus and also treats symptoms",
+     "It gives immunity to that virus in the future"
+    ],
+    "answer": 0,
+    "explanation": "Painkillers and other medicines treat symptoms. They do not kill pathogens."
    }
   ],
   "red": [
@@ -1338,6 +1525,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Never"
     ],
     "answer": 1
+   },
+   {
+    "q": "A farmer vaccinates all of the chickens against Salmonella. Why does this lower the number of people who become ill?",
+    "options": [
+     "People who eat the chickens absorb the vaccine and become immune to Salmonella",
+     "Fewer chickens carry the bacteria, so less meat and fewer eggs are contaminated",
+     "The vaccine stays in the meat and kills any bacteria that land on it in the kitchen",
+     "Vaccinated chickens make antibiotics, which pass into their eggs and their meat"
+    ],
+    "answer": 1,
+    "explanation": "In the UK, poultry are vaccinated to control the spread of Salmonella to people through food."
+   },
+   {
+    "q": "In a trial, 200 people took a new drug and 150 improved. 200 took a placebo and 90 improved. What does this suggest?",
+    "options": [
+     "The drug has no effect, because some people improved when taking the placebo",
+     "The drug works for everyone, because more than half of its group improved",
+     "The drug has an effect, because 30 percentage points more people improved",
+     "The placebo contains the drug, because 45% of that group improved as well"
+    ],
+    "answer": 2,
+    "explanation": "Drug: 150 ÷ 200 = 75%. Placebo: 90 ÷ 200 = 45%. The difference is 30 percentage points."
    }
   ]
  },
@@ -2032,6 +2241,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Causes egg maturation in the ovary"
     ],
     "answer": 3
+   },
+   {
+    "q": "Which two parts make up the central nervous system (CNS)?",
+    "options": [
+     "Brain and sense organs",
+     "Spinal cord and muscles",
+     "Sensory and motor neurones",
+     "Brain and spinal cord"
+    ],
+    "answer": 3,
+    "explanation": "The CNS is the brain and spinal cord."
+   },
+   {
+    "q": "How do hormones travel around the body?",
+    "options": [
+     "In the blood",
+     "Along neurones",
+     "Through the air sacs",
+     "In digestive juices"
+    ],
+    "answer": 0,
+    "explanation": "Glands release hormones directly into the bloodstream."
    }
   ],
   "amber": [
@@ -2114,6 +2345,138 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Controls ovulation only, being released by the ovaries each month and regulated by positive feedback with FSH from the pituitary gland"
     ],
     "answer": 0
+   },
+   {
+    "q": "A person touches a hot pan and pulls their hand away. What is the effector in this response?",
+    "options": [
+     "The skin of the hand",
+     "A muscle in the arm",
+     "A neurone in the spine",
+     "The heat of the pan"
+    ],
+    "answer": 1,
+    "explanation": "The muscle contracts to produce the response, so it is the effector."
+   },
+   {
+    "q": "How does a nerve signal cross a synapse?",
+    "options": [
+     "The two neurones move until they touch",
+     "An electrical spark jumps over the gap",
+     "A chemical diffuses across the gap",
+     "Blood carries the impulse across the gap"
+    ],
+    "answer": 2,
+    "explanation": "A chemical is released from the first neurone and starts an impulse in the next one."
+   },
+   {
+    "q": "Why are reflex actions fast?",
+    "options": [
+     "They use hormones instead of electrical impulses",
+     "They do not need a stimulus or any receptors",
+     "They only involve one neurone and no synapses",
+     "They do not involve the conscious part of the brain"
+    ],
+    "answer": 3,
+    "explanation": "The impulse passes through a relay neurone without waiting for a conscious decision."
+   },
+   {
+    "q": "What happens to extra glucose in the blood after a meal?",
+    "options": [
+     "It is stored as glycogen in the liver and muscles",
+     "It is stored as protein in the pancreas and skin",
+     "It is turned into insulin in the liver and blood",
+     "It is turned into glucagon in the small intestine"
+    ],
+    "answer": 0,
+    "explanation": "Insulin causes glucose to move into cells, and liver and muscle cells store the excess as glycogen."
+   },
+   {
+    "q": "Which advice is usually given first to a person with Type 2 diabetes?",
+    "options": [
+     "Inject insulin before every meal from now on",
+     "Follow a carbohydrate-controlled diet and exercise",
+     "Take antibiotics until the symptoms have gone",
+     "Eat more sugary food to raise insulin levels"
+    ],
+    "answer": 1,
+    "explanation": "In Type 2 diabetes the body cells no longer respond to insulin. Diet and exercise are common treatments."
+   },
+   {
+    "q": "When blood glucose falls too low, what does glucagon cause?",
+    "options": [
+     "Glucose to be converted into glycogen",
+     "Glucose to move from blood into cells",
+     "Glycogen to be converted into glucose",
+     "Insulin to be released into the blood"
+    ],
+    "answer": 2,
+    "explanation": "Glucagon makes the liver break glycogen down into glucose, which is released into the blood."
+   },
+   {
+    "q": "What effect does adrenaline have on the body?",
+    "options": [
+     "It lowers heart rate, so the body saves energy",
+     "It raises glycogen stores, so less glucose is used",
+     "It lowers breathing rate, so less oxygen is used",
+     "It raises heart rate, so muscles get more oxygen"
+    ],
+    "answer": 3,
+    "explanation": "Adrenaline prepares the body for \"fight or flight\" by boosting delivery of oxygen and glucose to the brain and muscles."
+   },
+   {
+    "q": "Which method of contraception also lowers the risk of catching a sexually transmitted disease?",
+    "options": [
+     "Condom",
+     "Oral pill",
+     "Hormone implant",
+     "Intrauterine device"
+    ],
+    "answer": 0,
+    "explanation": "A condom is a barrier that prevents contact with body fluids."
+   },
+   {
+    "q": "How does a contraceptive implant work?",
+    "options": [
+     "It forms a barrier, which stops sperm from reaching the egg",
+     "It slowly releases progesterone, which stops eggs being released",
+     "It releases a chemical, which kills sperm as soon as they enter",
+     "It slowly releases FSH, which makes several eggs mature at once"
+    ],
+    "answer": 1,
+    "explanation": "Slow-release progesterone inhibits the maturation and release of eggs for months or years."
+   },
+   {
+    "q": "Why are FSH and LH given to a woman at the start of IVF treatment?",
+    "options": [
+     "To stop her eggs maturing",
+     "To help the embryo divide",
+     "To make several eggs mature",
+     "To thin the uterus lining"
+    ],
+    "answer": 2,
+    "explanation": "Several mature eggs can then be collected and fertilised in the laboratory."
+   },
+   {
+    "q": "Five reaction times are 0.24 s, 0.26 s, 0.25 s, 0.41 s and 0.25 s. What is the mean when the anomalous result is left out?",
+    "options": [
+     "0.28 s",
+     "0.26 s",
+     "0.41 s",
+     "0.25 s"
+    ],
+    "answer": 3,
+    "explanation": "0.41 s is anomalous. (0.24 + 0.26 + 0.25 + 0.25) ÷ 4 = 0.25 s."
+   },
+   {
+    "q": "In an experiment on caffeine and reaction time, which variable should be controlled?",
+    "options": [
+     "The hand used to catch the ruler",
+     "The amount of caffeine consumed",
+     "The reaction time of each person",
+     "The mean of the repeated results"
+    ],
+    "answer": 0,
+    "explanation": "Caffeine is the independent variable and reaction time is the dependent variable. Other factors must stay the same."
    }
   ],
   "red": [
@@ -2176,6 +2539,50 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Only hormones"
     ],
     "answer": 1
+   },
+   {
+    "q": "A low level of thyroxine in the blood causes the pituitary to release more TSH. TSH makes the thyroid release thyroxine. What happens next, and why?",
+    "options": [
+     "TSH keeps rising, because thyroxine stimulates its release",
+     "TSH falls again, because high thyroxine stops its release",
+     "Thyroxine falls to zero, because TSH destroys the thyroxine",
+     "Thyroxine keeps rising, because nothing can stop its release"
+    ],
+    "answer": 1,
+    "explanation": "This is negative feedback: a rise in thyroxine inhibits TSH, so the level returns to normal."
+   },
+   {
+    "q": "On a graph of the menstrual cycle, LH peaks sharply on day 13. What is most likely to happen on about day 14?",
+    "options": [
+     "The uterus lining breaks down",
+     "An egg begins to mature in the ovary",
+     "An egg is released from the ovary",
+     "Oestrogen production starts for the first time"
+    ],
+    "answer": 2,
+    "explanation": "LH stimulates the release of the egg (ovulation)."
+   },
+   {
+    "q": "A ruler falls 11 cm before it is caught. Reaction time = √(distance in cm ÷ 490). What is the reaction time?",
+    "options": [
+     "0.022 s",
+     "0.47 s",
+     "6.7 s",
+     "0.15 s"
+    ],
+    "answer": 3,
+    "explanation": "11 ÷ 490 = 0.0224, and √0.0224 = 0.15 s."
+   },
+   {
+    "q": "Two people drink the same glucose solution. After 2 hours, person A is back to a normal blood glucose level. Person B is still high, but B has a high level of insulin. What is the most likely explanation?",
+    "options": [
+     "B has Type 2 diabetes: the body cells do not respond to insulin",
+     "B has Type 1 diabetes: the pancreas does not make any insulin",
+     "B has no diabetes: the glucose has not yet reached the blood",
+     "B has too much glucagon: it converts the insulin into glucose"
+    ],
+    "answer": 0,
+    "explanation": "Insulin is present but not working, which points to Type 2 rather than Type 1."
    }
   ]
  },
@@ -2361,6 +2768,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "A decrease in DNA"
     ],
     "answer": 1
+   },
+   {
+    "q": "What does \"phenotype\" mean?",
+    "options": [
+     "The alleles an organism has inherited",
+     "The characteristics an organism shows",
+     "The number of chromosomes in a gamete",
+     "The full set of genes in one species"
+    ],
+    "answer": 1,
+    "explanation": "The genotype is the alleles present. The phenotype is how they are expressed."
+   },
+   {
+    "q": "In the binomial system, what are the two parts of an organism's name?",
+    "options": [
+     "Kingdom and species",
+     "Family and genus",
+     "Genus and species",
+     "Phylum and class"
+    ],
+    "answer": 2,
+    "explanation": "For example, in Homo sapiens, Homo is the genus and sapiens is the species."
    }
   ],
   "amber": [
@@ -2503,6 +2932,72 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Colour"
     ],
     "answer": 1
+   },
+   {
+    "q": "What is the correct order of Linnaeus' groups, from largest to smallest?",
+    "options": [
+     "Kingdom, class, phylum, family, order, genus, species",
+     "Species, genus, family, order, class, phylum, kingdom",
+     "Phylum, kingdom, order, class, family, species, genus",
+     "Kingdom, phylum, class, order, family, genus, species"
+    ],
+    "answer": 3,
+    "explanation": "Each group is divided into smaller groups down to species."
+   },
+   {
+    "q": "Why is the fossil record of the earliest life forms incomplete?",
+    "options": [
+     "Many had soft bodies, which left few traces",
+     "They all lived in places with no rock",
+     "They were too large to be buried in mud",
+     "Scientists have decided not to look for them"
+    ],
+    "answer": 0,
+    "explanation": "Any traces that were left have mostly been destroyed by geological activity."
+   },
+   {
+    "q": "What is the first step in genetically engineering a bacterium to make human insulin?",
+    "options": [
+     "Use enzymes to cut up the insulin protein",
+     "Use enzymes to cut out the human insulin gene",
+     "Cross a human cell with a bacterial cell",
+     "Select the bacteria that make the most insulin"
+    ],
+    "answer": 1,
+    "explanation": "The gene is cut out with enzymes, put into a vector such as a plasmid, then transferred to the bacterium."
+   },
+   {
+    "q": "During meiosis, one cell divides to form:",
+    "options": [
+     "Two genetically identical body cells",
+     "Four genetically identical gametes",
+     "Four genetically different gametes",
+     "Two genetically different body cells"
+    ],
+    "answer": 2,
+    "explanation": "The cell divides twice, giving four gametes with a single set of chromosomes each."
+   },
+   {
+    "q": "What is the probability that a couple's next baby will be a girl, if they already have three boys?",
+    "options": [
+     "25%",
+     "75%",
+     "100%",
+     "50%"
+    ],
+    "answer": 3,
+    "explanation": "Every sperm has an equal chance of carrying an X or a Y chromosome. Earlier births make no difference."
+   },
+   {
+    "q": "A species of frog dies out after a new predator arrives. Which other factor could also cause extinction?",
+    "options": [
+     "A new disease",
+     "More food being available",
+     "More variation in the species",
+     "A larger breeding population"
+    ],
+    "answer": 0,
+    "explanation": "New diseases, new predators, better competitors and changes to the environment can all cause extinction."
    }
   ],
   "red": [
@@ -2585,6 +3080,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Silver-leaved plants photosynthesise less, grow less well, and are out-competed — the mutation would decrease in frequency"
     ],
     "answer": 3
+   },
+   {
+    "q": "On an evolutionary tree, species P and Q share a common ancestor 5 million years ago. P and R share one 20 million years ago. What does this show?",
+    "options": [
+     "P is more closely related to R than to Q",
+     "P is more closely related to Q than to R",
+     "R evolved from P about 20 million years ago",
+     "Q and R are the same species as each other"
+    ],
+    "answer": 1,
+    "explanation": "The more recent the common ancestor, the closer the relationship."
+   },
+   {
+    "q": "Two black mice (black B is dominant, brown b is recessive) have 9 black babies and 3 brown babies. What are the genotypes of the parents?",
+    "options": [
+     "BB and Bb",
+     "BB and bb",
+     "Bb and Bb",
+     "Bb and bb"
+    ],
+    "answer": 2,
+    "explanation": "A 3 : 1 ratio, with brown babies from two black parents, means both parents carry b."
    }
   ]
  },
@@ -2770,6 +3287,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Building houses"
     ],
     "answer": 2
+   },
+   {
+    "q": "What is an extremophile?",
+    "options": [
+     "An organism that eats both plants and animals",
+     "An organism that has recently become extinct",
+     "An organism that causes disease in other species",
+     "An organism that lives in very harsh conditions"
+    ],
+    "answer": 3,
+    "explanation": "For example, bacteria living in deep-sea vents."
+   },
+   {
+    "q": "Which of these do plants compete for?",
+    "options": [
+     "Light",
+     "Mates",
+     "Territory",
+     "Prey"
+    ],
+    "answer": 0,
+    "explanation": "Plants compete for light, space, water and mineral ions."
    }
   ],
   "amber": [
@@ -2862,6 +3401,127 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Crops grow better without hedgerows, and biodiversity stays the same because wildlife simply moves into the fields instead of the hedges"
     ],
     "answer": 1
+   },
+   {
+    "q": "A camel stores fat in its hump and not all over its body. What type of adaptation is this?",
+    "options": [
+     "Behavioural",
+     "Structural",
+     "Functional",
+     "Social"
+    ],
+    "answer": 1,
+    "explanation": "It is a feature of the body's structure. It helps the camel lose heat."
+   },
+   {
+    "q": "Birds fly to a warmer country every winter. What type of adaptation is this?",
+    "options": [
+     "Structural",
+     "Functional",
+     "Behavioural",
+     "Genetic"
+    ],
+    "answer": 2,
+    "explanation": "Migration is something the animal does."
+   },
+   {
+    "q": "What is meant by a \"stable community\"?",
+    "options": [
+     "No organism in the community ever dies",
+     "Every species has the same population",
+     "The non-living conditions never change",
+     "Population sizes stay fairly constant"
+    ],
+    "answer": 3,
+    "explanation": "All the species and environmental factors are in balance."
+   },
+   {
+    "q": "How do microorganisms help to cycle materials in an ecosystem?",
+    "options": [
+     "They return carbon dioxide to the air and minerals to the soil",
+     "They return oxygen to the air and take minerals from the soil",
+     "They take carbon dioxide from the air to make their own sugar",
+     "They turn minerals in the soil into water for plants to take up"
+    ],
+    "answer": 0,
+    "explanation": "Decomposers respire, releasing carbon dioxide, and break down dead matter to release mineral ions."
+   },
+   {
+    "q": "In the water cycle, what happens during condensation?",
+    "options": [
+     "Liquid water warms and turns to vapour",
+     "Water vapour cools and forms clouds",
+     "Water drains through soil into rivers",
+     "Water falls to the ground as rain or snow"
+    ],
+    "answer": 1,
+    "explanation": "Evaporation makes water vapour. Condensation turns it back into liquid droplets."
+   },
+   {
+    "q": "The numbers of lynx and hares rise and fall in cycles. What normally happens after the number of hares rises?",
+    "options": [
+     "The number of lynx falls a short time later",
+     "The number of lynx rises at the same moment",
+     "The number of lynx rises a short time later",
+     "The number of lynx is not affected at all"
+    ],
+    "answer": 2,
+    "explanation": "More prey means more food, so more predators survive and breed after a delay."
+   },
+   {
+    "q": "Why is land in tropical areas often cleared of forest?",
+    "options": [
+     "To increase the biodiversity of the area",
+     "To reduce carbon dioxide in the atmosphere",
+     "To create new habitats for forest animals",
+     "To make space for cattle and rice fields"
+    ],
+    "answer": 3,
+    "explanation": "Large-scale deforestation provides land for cattle, rice fields and crops for biofuels."
+   },
+   {
+    "q": "Fertiliser washes from a field into a stream. What type of pollution is this?",
+    "options": [
+     "Water pollution",
+     "Air pollution",
+     "Noise pollution",
+     "Light pollution"
+    ],
+    "answer": 0,
+    "explanation": "Sewage, fertiliser and toxic chemicals can all pollute water."
+   },
+   {
+    "q": "How does recycling help to protect biodiversity?",
+    "options": [
+     "More rubbish is burned in the open, so the soil becomes richer",
+     "Less rubbish is dumped in landfill, so fewer habitats are lost",
+     "Less land is given to nature reserves, so more farms are built",
+     "More raw materials are quarried, so more new habitats are made"
+    ],
+    "answer": 1,
+    "explanation": "Recycling resources reduces the amount of land used for landfill."
+   },
+   {
+    "q": "Which factor is biotic?",
+    "options": [
+     "Soil pH",
+     "Wind direction",
+     "A new pathogen",
+     "Light intensity"
+    ],
+    "answer": 2,
+    "explanation": "Biotic factors are living. New pathogens, new predators and competition are biotic."
+   },
+   {
+    "q": "Six quadrats contain 2, 5, 3, 5, 7 and 8 dandelions. What is the median?",
+    "options": [
+     "3",
+     "6",
+     "8",
+     "5"
+    ],
+    "answer": 3,
+    "explanation": "In order: 2, 3, 5, 5, 7, 8. The two middle values are both 5."
    }
   ],
   "red": [
@@ -2914,6 +3574,61 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "No effect"
     ],
     "answer": 1
+   },
+   {
+    "q": "A field is 60 m by 50 m. Ten 1 m² quadrats contain a total of 35 clover plants. What is the best estimate of the clover population?",
+    "options": [
+     "10 500",
+     "1050",
+     "105 000",
+     "35 000"
+    ],
+    "answer": 0,
+    "explanation": "Mean = 3.5 per m². Area = 3000 m². 3.5 × 3000 = 10 500."
+   },
+   {
+    "q": "Moss grows more on the north side of a tree than on the south side. A student concludes that this is because of light. Why might this conclusion be unsafe?",
+    "options": [
+     "Moss is not a living thing, so it cannot respond to the light",
+     "Moisture and temperature may also differ between the two sides",
+     "Light intensity is a biotic factor, so it cannot be measured",
+     "Mosses are consumers, so they are not affected by light at all"
+    ],
+    "answer": 1,
+    "explanation": "Several abiotic factors change together, so light has not been shown to be the cause."
+   },
+   {
+    "q": "Peat-free compost costs more than peat compost. Which argument best supports using it anyway?",
+    "options": [
+     "Peat bogs release oxygen when they are dug up, so leaving them alone lowers oxygen in the atmosphere",
+     "Peat contains no nutrients, so any plants that are grown in peat compost will always die very quickly",
+     "Peat bogs are habitats and stores of carbon, so destroying them harms wildlife and adds carbon dioxide",
+     "Peat forms within a few weeks, so there will always be enough of it for every gardener to use"
+    ],
+    "answer": 2,
+    "explanation": "When peat decays or burns it releases carbon dioxide. Bogs also support many different species."
+   },
+   {
+    "q": "All the bees are removed from a meadow. Which effect is most likely over the next few years?",
+    "options": [
+     "More insect-pollinated plants, because the bees no longer eat their leaves",
+     "No change, because each species in a community lives independently",
+     "More of every animal species, because there is less competition for air",
+     "Fewer insect-pollinated plants, then fewer of the animals that eat them"
+    ],
+    "answer": 3,
+    "explanation": "This is interdependence: removing one species can affect the whole community."
+   },
+   {
+    "q": "A species of beetle has been seen further north in the UK each decade as temperatures have risen. What does this evidence show?",
+    "options": [
+     "A link between temperature and distribution, but not proof of the cause",
+     "Proof that temperature is the only factor which affects these beetles",
+     "Proof that the beetles are causing the rise in temperature in the north",
+     "No link, because the beetles were already living in the south of the UK"
+    ],
+    "answer": 0,
+    "explanation": "A correlation is not proof. Food, predators or land use could also have changed."
    }
   ]
  },
@@ -3109,6 +3824,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Two or more elements chemically combined in fixed proportions"
     ],
     "answer": 3
+   },
+   {
+    "q": "What is a mixture?",
+    "options": [
+     "Two or more elements chemically combined",
+     "Two or more substances not chemically combined",
+     "A substance made of only one type of atom",
+     "A substance that cannot be separated"
+    ],
+    "answer": 1,
+    "explanation": "Mixtures can be separated by physical processes such as filtration."
    }
   ],
   "amber": [
@@ -3301,6 +4027,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "They vary randomly"
     ],
     "answer": 2
+   },
+   {
+    "q": "Two dyes in an ink have different solubilities. Which method would separate them?",
+    "options": [
+     "Filtration",
+     "Crystallisation",
+     "Chromatography",
+     "Simple distillation"
+    ],
+    "answer": 2,
+    "explanation": "Chromatography separates dissolved substances that travel at different rates."
    }
   ],
   "red": [
@@ -3591,6 +4328,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Have no forces between them"
     ],
     "answer": 2
+   },
+   {
+    "q": "What is an alloy?",
+    "options": [
+     "A compound of a metal and a non-metal",
+     "A pure metal that has been heated",
+     "A mixture of two non-metal gases",
+     "A mixture of a metal with other elements"
+    ],
+    "answer": 3,
+    "explanation": "Most metals in everyday use are alloys."
+   },
+   {
+    "q": "Which state symbol is used for a gas?",
+    "options": [
+     "(g)",
+     "(s)",
+     "(l)",
+     "(aq)"
+    ],
+    "answer": 0,
+    "explanation": "(s) is solid, (l) is liquid and (aq) is dissolved in water."
    }
   ],
   "amber": [
@@ -3773,6 +4532,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Giant covalent"
     ],
     "answer": 3
+   },
+   {
+    "q": "What is the charge on the ion formed by an element in Group 6?",
+    "options": [
+     "6+",
+     "2−",
+     "6−",
+     "2+"
+    ],
+    "answer": 1,
+    "explanation": "Group 6 atoms gain two electrons to get a full outer shell."
+   },
+   {
+    "q": "Why do small molecules such as carbon dioxide not conduct electricity?",
+    "options": [
+     "The molecules are too far apart to touch",
+     "The covalent bonds are too weak",
+     "The molecules have no overall charge",
+     "The electrons are lost as it cools"
+    ],
+    "answer": 2,
+    "explanation": "There are no ions or delocalised electrons to carry charge."
    }
   ],
   "red": [
@@ -3866,6 +4647,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "It has delocalised electrons between its ions, which strengthen the lattice and raise the melting point"
     ],
     "answer": 1
+   },
+   {
+    "q": "Steel is much harder than pure iron. Which explanation is correct?",
+    "options": [
+     "Carbon atoms remove the free electrons, so the metal cannot conduct",
+     "The iron atoms form covalent bonds, so they become a giant molecule",
+     "Carbon atoms fill the layers, so the iron atoms get larger and heavier",
+     "Different-sized atoms distort the layers, so they cannot slide easily"
+    ],
+    "answer": 3,
+    "explanation": "In a pure metal the layers of same-sized atoms slide over each other easily."
    }
   ]
  },
@@ -4031,6 +4823,50 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "12 × 10²³"
     ],
     "answer": 2
+   },
+   {
+    "q": "What is the Mr of O₂? (O = 16)",
+    "options": [
+     "32",
+     "16",
+     "8",
+     "64"
+    ],
+    "answer": 0,
+    "explanation": "2 × 16 = 32."
+   },
+   {
+    "q": "What is the Mr of CH₄? (C = 12, H = 1)",
+    "options": [
+     "13",
+     "16",
+     "12",
+     "48"
+    ],
+    "answer": 1,
+    "explanation": "12 + (4 × 1) = 16."
+   },
+   {
+    "q": "In a chemical equation, what must be the same on both sides?",
+    "options": [
+     "The number of molecules of each kind",
+     "The volume of each of the substances",
+     "The number of atoms of each element",
+     "The state symbol of each substance"
+    ],
+    "answer": 2,
+    "explanation": "No atoms are lost or made during a chemical reaction."
+   },
+   {
+    "q": "20 g of salt is dissolved in 1 dm³ of water. What is the concentration of the solution?",
+    "options": [
+     "0.05 g/dm³",
+     "2 g/dm³",
+     "200 g/dm³",
+     "20 g/dm³"
+    ],
+    "answer": 3,
+    "explanation": "Concentration = mass ÷ volume = 20 ÷ 1."
    }
   ],
   "amber": [
@@ -4153,6 +4989,94 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "0.5"
     ],
     "answer": 3
+   },
+   {
+    "q": "What mass of salt is needed to make 0.5 dm³ of a 30 g/dm³ solution?",
+    "options": [
+     "15 g",
+     "60 g",
+     "30.5 g",
+     "0.017 g"
+    ],
+    "answer": 0,
+    "explanation": "Mass = concentration × volume = 30 × 0.5 = 15 g."
+   },
+   {
+    "q": "What is the Mr of Mg(OH)₂? (Mg = 24, O = 16, H = 1)",
+    "options": [
+     "41",
+     "58",
+     "42",
+     "57"
+    ],
+    "answer": 1,
+    "explanation": "24 + 2 × (16 + 1) = 58."
+   },
+   {
+    "q": "5 g of a solute is dissolved in 200 cm³ of water. What is the concentration in g/dm³?",
+    "options": [
+     "1 g/dm³",
+     "40 g/dm³",
+     "25 g/dm³",
+     "0.025 g/dm³"
+    ],
+    "answer": 2,
+    "explanation": "200 cm³ = 0.2 dm³. 5 ÷ 0.2 = 25 g/dm³."
+   },
+   {
+    "q": "12 g of magnesium burns completely to make 20 g of magnesium oxide. What mass of oxygen reacted?",
+    "options": [
+     "32 g",
+     "12 g",
+     "1.7 g",
+     "8 g"
+    ],
+    "answer": 3,
+    "explanation": "Mass is conserved: 20 − 12 = 8 g."
+   },
+   {
+    "q": "Which numbers balance this equation? _Al + _O₂ → _Al₂O₃",
+    "options": [
+     "4, 3, 2",
+     "2, 3, 1",
+     "2, 1, 2",
+     "4, 2, 3"
+    ],
+    "answer": 0,
+    "explanation": "4Al + 3O₂ → 2Al₂O₃ has 4 Al and 6 O on each side."
+   },
+   {
+    "q": "What is the percentage by mass of oxygen in water? (Mr = 18, O = 16)",
+    "options": [
+     "16%",
+     "89%",
+     "33%",
+     "11%"
+    ],
+    "answer": 1,
+    "explanation": "16 ÷ 18 × 100 = 89%."
+   },
+   {
+    "q": "How is the concentration changed if water is added to double the volume of a solution?",
+    "options": [
+     "It doubles",
+     "It stays the same",
+     "It halves",
+     "It falls to zero"
+    ],
+    "answer": 2,
+    "explanation": "The same mass of solute is spread through twice the volume."
+   },
+   {
+    "q": "Four measurements are 24.1, 24.3, 24.2 and 24.2 cm³. What is the mean with its uncertainty?",
+    "options": [
+     "24.2 ± 0.2 cm³",
+     "24.3 ± 0.1 cm³",
+     "24.2 ± 0.4 cm³",
+     "24.2 ± 0.1 cm³"
+    ],
+    "answer": 3,
+    "explanation": "Range = 0.2 cm³. Uncertainty is about half the range, so ± 0.1 cm³."
    }
   ],
   "red": [
@@ -4188,6 +5112,83 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 3,
     "explanation": "0.1 mol Mg would need 0.2 mol HCl, but only 0.1 mol is present, so HCl is limiting. 0.1 mol HCl → 0.05 mol H₂."
+   },
+   {
+    "q": "CaCO₃ → CaO + CO₂. What mass of carbon dioxide is made from 25 g of calcium carbonate? (Mr: CaCO₃ = 100, CO₂ = 44)",
+    "options": [
+     "11 g",
+     "14 g",
+     "44 g",
+     "25 g"
+    ],
+    "answer": 0,
+    "explanation": "25 ÷ 100 = 0.25 mol of CaCO₃ gives 0.25 mol of CO₂. 0.25 × 44 = 11 g."
+   },
+   {
+    "q": "How many atoms are there in total in 0.5 mol of CO₂? (Avogadro constant = 6.02 × 10²³)",
+    "options": [
+     "3.01 × 10²³",
+     "9.03 × 10²³",
+     "6.02 × 10²³",
+     "1.81 × 10²⁴"
+    ],
+    "answer": 1,
+    "explanation": "0.5 mol of molecules, each with 3 atoms, is 1.5 mol of atoms. 1.5 × 6.02 × 10²³ = 9.03 × 10²³."
+   },
+   {
+    "q": "5.6 g of iron reacts with 2.4 g of oxygen to make an oxide. What is the balanced equation? (Fe = 56, O = 16)",
+    "options": [
+     "2Fe + O₂ → 2FeO",
+     "3Fe + 2O₂ → Fe₃O₄",
+     "4Fe + 3O₂ → 2Fe₂O₃",
+     "Fe + O₂ → FeO₂"
+    ],
+    "answer": 2,
+    "explanation": "Fe: 5.6 ÷ 56 = 0.1 mol. O₂: 2.4 ÷ 32 = 0.075 mol. The ratio is 4 : 3."
+   },
+   {
+    "q": "N₂ + 3H₂ → 2NH₃. 28 g of nitrogen is mixed with 3 g of hydrogen. What is the maximum mass of ammonia? (N = 14, H = 1)",
+    "options": [
+     "34 g",
+     "31 g",
+     "8.5 g",
+     "17 g"
+    ],
+    "answer": 3,
+    "explanation": "N₂: 1 mol. H₂: 1.5 mol, but 3 mol is needed, so H₂ is limiting. It makes 1 mol of NH₃ = 17 g."
+   },
+   {
+    "q": "A student has 100 cm³ of a 40 g/dm³ solution and lets it evaporate until 80 cm³ is left. What is the new concentration?",
+    "options": [
+     "50 g/dm³",
+     "32 g/dm³",
+     "40 g/dm³",
+     "48 g/dm³"
+    ],
+    "answer": 0,
+    "explanation": "Mass of solute = 40 × 0.1 = 4 g. 4 ÷ 0.08 = 50 g/dm³."
+   },
+   {
+    "q": "A hydrated salt has a mass of 5.0 g. After heating it has a mass of 3.2 g. What mass of water was lost, and how many moles is this? (Mr of H₂O = 18)",
+    "options": [
+     "1.8 g, 10 mol",
+     "1.8 g, 0.10 mol",
+     "3.2 g, 0.18 mol",
+     "8.2 g, 0.46 mol"
+    ],
+    "answer": 1,
+    "explanation": "5.0 − 3.2 = 1.8 g. 1.8 ÷ 18 = 0.10 mol."
+   },
+   {
+    "q": "Zn + CuSO₄ → ZnSO₄ + Cu. 6.5 g of zinc is added to a solution with 0.05 mol of copper sulfate. What mass of copper forms? (Zn = 65, Cu = 63.5)",
+    "options": [
+     "6.4 g",
+     "12.7 g",
+     "3.2 g",
+     "6.5 g"
+    ],
+    "answer": 2,
+    "explanation": "Zn: 0.1 mol, so CuSO₄ (0.05 mol) is limiting. 0.05 × 63.5 = 3.2 g."
    }
   ]
  },
@@ -4585,6 +5586,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Copper sulfate and water"
     ],
     "answer": 3
+   },
+   {
+    "q": "Four metals react with acid. P fizzes quickly, Q fizzes slowly, R does not react and S explodes. What is the order of reactivity, most reactive first?",
+    "options": [
+     "R, Q, P, S",
+     "P, S, Q, R",
+     "S, Q, P, R",
+     "S, P, Q, R"
+    ],
+    "answer": 3,
+    "explanation": "The more vigorous the reaction with acid, the more reactive the metal."
    }
   ],
   "red": [
@@ -4678,6 +5690,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "To lower the pH"
     ],
     "answer": 1
+   },
+   {
+    "q": "Sodium sulfate solution is electrolysed with inert electrodes. What forms at each electrode?",
+    "options": [
+     "Hydrogen at the cathode and oxygen at the anode",
+     "Sodium at the cathode and oxygen at the anode",
+     "Hydrogen at the cathode and sulfur at the anode",
+     "Sodium at the cathode and sulfate at the anode"
+    ],
+    "answer": 0,
+    "explanation": "Sodium is more reactive than hydrogen, so hydrogen forms. With no halide ions present, oxygen forms at the anode."
    }
   ]
  },
@@ -4813,6 +5836,83 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Falls"
     ],
     "answer": 3
+   },
+   {
+    "q": "Which everyday product uses an endothermic reaction?",
+    "options": [
+     "A self-heating drinks can",
+     "A sports injury cold pack",
+     "A hand warmer",
+     "A gas camping stove"
+    ],
+    "answer": 1,
+    "explanation": "Some cold packs take in energy from the surroundings, so they feel cold."
+   },
+   {
+    "q": "On a reaction profile, what does the vertical axis show?",
+    "options": [
+     "Time",
+     "Temperature",
+     "Energy",
+     "Concentration"
+    ],
+    "answer": 2,
+    "explanation": "The horizontal axis shows the progress of the reaction."
+   },
+   {
+    "q": "Combustion reactions are:",
+    "options": [
+     "Endothermic",
+     "Reversible",
+     "Neutral",
+     "Exothermic"
+    ],
+    "answer": 3,
+    "explanation": "Burning transfers energy to the surroundings."
+   },
+   {
+    "q": "Thermal decomposition reactions are:",
+    "options": [
+     "Endothermic",
+     "Exothermic",
+     "Explosive",
+     "Neutral"
+    ],
+    "answer": 0,
+    "explanation": "Energy must be taken in to break the compound down."
+   },
+   {
+    "q": "For particles to react, they must:",
+    "options": [
+     "Be in the same state",
+     "Collide with enough energy",
+     "Be at a low temperature",
+     "Have opposite charges"
+    ],
+    "answer": 1,
+    "explanation": "The minimum energy they need is the activation energy."
+   },
+   {
+    "q": "In chemical reactions, the total amount of energy in the universe:",
+    "options": [
+     "Goes up slightly",
+     "Goes down slightly",
+     "Stays the same",
+     "Falls to zero"
+    ],
+    "answer": 2,
+    "explanation": "Energy is conserved. It is only transferred."
+   },
+   {
+    "q": "Which piece of apparatus measures the temperature change of a reaction?",
+    "options": [
+     "Balance",
+     "Gas syringe",
+     "Stopwatch",
+     "Thermometer"
+    ],
+    "answer": 3,
+    "explanation": "The temperature is measured before and after the reaction."
    }
   ],
   "amber": [
@@ -4955,6 +6055,72 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "More energy is released making new bonds than is needed to break bonds"
     ],
     "answer": 3
+   },
+   {
+    "q": "Zinc is added to copper sulfate solution. The temperature goes from 19 °C to 31 °C. What does this show?",
+    "options": [
+     "The reaction is exothermic, with a rise of 12 °C",
+     "The reaction is endothermic, with a rise of 12 °C",
+     "The reaction is exothermic, with a rise of 50 °C",
+     "The reaction is endothermic, with a fall of 12 °C"
+    ],
+    "answer": 0,
+    "explanation": "31 − 19 = 12 °C. The surroundings got hotter, so energy was released."
+   },
+   {
+    "q": "In an exothermic reaction, how does the energy of the products compare with that of the reactants?",
+    "options": [
+     "The products have more energy",
+     "The products have less energy",
+     "They have the same energy",
+     "The products have no energy"
+    ],
+    "answer": 1,
+    "explanation": "The difference is the energy transferred to the surroundings."
+   },
+   {
+    "q": "A student tests how the metal used affects the temperature rise in acid. What should be kept the same?",
+    "options": [
+     "The metal that is added to the acid",
+     "The final temperature of the mixture",
+     "The volume and concentration of acid",
+     "The size of the temperature change"
+    ],
+    "answer": 2,
+    "explanation": "Only the metal should change. The temperature rise is measured."
+   },
+   {
+    "q": "How is the overall energy change of a reaction calculated from bond energies?",
+    "options": [
+     "Energy to break bonds plus energy released making bonds",
+     "Energy of the products divided by energy of the reactants",
+     "Number of bonds broken minus number of bonds made",
+     "Energy to break bonds minus energy released making bonds"
+    ],
+    "answer": 3,
+    "explanation": "A negative answer means exothermic. A positive answer means endothermic."
+   },
+   {
+    "q": "What is the activation energy if the reactants are at 50 kJ/mol and the peak of the profile is at 130 kJ/mol?",
+    "options": [
+     "80 kJ/mol",
+     "180 kJ/mol",
+     "130 kJ/mol",
+     "50 kJ/mol"
+    ],
+    "answer": 0,
+    "explanation": "Activation energy is from the reactants up to the peak: 130 − 50 = 80."
+   },
+   {
+    "q": "Which of these is a disadvantage of a single-use self-heating can?",
+    "options": [
+     "It needs mains electricity to heat the drink",
+     "It can only be used once, so it creates waste",
+     "It takes in energy, so the drink gets colder",
+     "It must be kept in a freezer before it is used"
+    ],
+    "answer": 1,
+    "explanation": "You may be asked to evaluate uses of exothermic reactions from information you are given."
    }
   ],
   "red": [
@@ -5033,6 +6199,39 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 1,
     "explanation": "Twice as much energy is released, but it heats twice the mass of solution, so the temperature rise stays the same."
+   },
+   {
+    "q": "The reactants are at 80 kJ/mol, the products at 140 kJ/mol and the peak at 200 kJ/mol. Which row is correct?",
+    "options": [
+     "Activation energy 60, overall change +60, endothermic",
+     "Activation energy 120, overall change −60, exothermic",
+     "Activation energy 120, overall change +60, endothermic",
+     "Activation energy 200, overall change +140, endothermic"
+    ],
+    "answer": 2,
+    "explanation": "Activation energy = 200 − 80 = 120. Overall change = 140 − 80 = +60, so energy is taken in."
+   },
+   {
+    "q": "CH₄ + Cl₂ → CH₃Cl + HCl. Bond energies (kJ/mol): C–H 413, Cl–Cl 243, C–Cl 339, H–Cl 432. What is the overall energy change?",
+    "options": [
+     "+115 kJ/mol",
+     "−771 kJ/mol",
+     "+656 kJ/mol",
+     "−115 kJ/mol"
+    ],
+    "answer": 3,
+    "explanation": "Break one C–H and one Cl–Cl: 656. Make one C–Cl and one H–Cl: 771. 656 − 771 = −115."
+   },
+   {
+    "q": "Equal volumes of acid and alkali are mixed in a glass beaker, then the test is repeated in a lidded polystyrene cup. What would you expect?",
+    "options": [
+     "A bigger rise in the cup, because less energy is lost to the surroundings",
+     "A bigger rise in the beaker, because glass is a much better insulator",
+     "The same rise in both, because the container cannot affect the reading",
+     "A smaller rise in the cup, because polystyrene takes part in the reaction"
+    ],
+    "answer": 0,
+    "explanation": "Polystyrene is an insulator and the lid reduces heat loss, so the result is closer to the true value."
    }
   ]
  },
@@ -5667,6 +6866,105 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Blue to colourless"
     ],
     "answer": 2
+   },
+   {
+    "q": "Crude oil formed over millions of years from:",
+    "options": [
+     "The remains of trees buried in swamps",
+     "The remains of plankton buried in mud",
+     "Melted rock cooling below the ground",
+     "Sea water reacting with limestone"
+    ],
+    "answer": 1,
+    "explanation": "Crude oil is the remains of ancient biomass, mainly plankton."
+   },
+   {
+    "q": "What is the formula of methane?",
+    "options": [
+     "C₂H₆",
+     "CH₃",
+     "CH₄",
+     "C₄H₁₀"
+    ],
+    "answer": 2,
+    "explanation": "Methane is the smallest alkane, with one carbon atom."
+   },
+   {
+    "q": "What is the formula of butane?",
+    "options": [
+     "C₄H₈",
+     "C₃H₈",
+     "C₂H₆",
+     "C₄H₁₀"
+    ],
+    "answer": 3,
+    "explanation": "Using CₙH₂ₙ₊₂ with n = 4 gives C₄H₁₀."
+   },
+   {
+    "q": "Which of these fuels is made from crude oil?",
+    "options": [
+     "Diesel",
+     "Wood",
+     "Coal",
+     "Hydrogen"
+    ],
+    "answer": 0,
+    "explanation": "Petrol, diesel oil, kerosene, heavy fuel oil and liquefied petroleum gases all come from crude oil."
+   },
+   {
+    "q": "As the size of hydrocarbon molecules increases, their boiling point:",
+    "options": [
+     "Decreases",
+     "Increases",
+     "Stays the same",
+     "Falls to zero"
+    ],
+    "answer": 1,
+    "explanation": "Larger molecules have stronger forces between them."
+   },
+   {
+    "q": "As the size of hydrocarbon molecules increases, their flammability:",
+    "options": [
+     "Increases",
+     "Stays the same",
+     "Decreases",
+     "Doubles"
+    ],
+    "answer": 2,
+    "explanation": "Small molecules catch fire more easily, so they make better fuels."
+   },
+   {
+    "q": "A liquid with high viscosity is:",
+    "options": [
+     "Thin and quick to flow",
+     "Easy to set on fire",
+     "Quick to evaporate",
+     "Thick and slow to flow"
+    ],
+    "answer": 3,
+    "explanation": "Viscosity is a measure of how easily a liquid flows."
+   },
+   {
+    "q": "Which substance is used to test for alkenes?",
+    "options": [
+     "Bromine water",
+     "Limewater",
+     "Damp litmus paper",
+     "A glowing splint"
+    ],
+    "answer": 0,
+    "explanation": "Bromine water changes from orange to colourless."
+   },
+   {
+    "q": "When a hydrocarbon burns, the carbon and hydrogen atoms are:",
+    "options": [
+     "Reduced",
+     "Oxidised",
+     "Neutralised",
+     "Cracked"
+    ],
+    "answer": 1,
+    "explanation": "They combine with oxygen to make carbon dioxide and water."
    }
   ],
   "amber": [
@@ -5719,6 +7017,171 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Hydrocarbons are not flammable"
     ],
     "answer": 0
+   },
+   {
+    "q": "In a fractionating column, where is the temperature highest?",
+    "options": [
+     "At the top",
+     "In the middle",
+     "At the bottom",
+     "It is the same throughout"
+    ],
+    "answer": 2,
+    "explanation": "Crude oil vapour enters near the bottom, and the column gets cooler towards the top."
+   },
+   {
+    "q": "What happens to hydrocarbon vapour as it rises up a fractionating column?",
+    "options": [
+     "It heats up and splits into smaller molecules",
+     "It reacts with oxygen and forms new fuels",
+     "It joins together to form longer molecules",
+     "It cools and condenses at its boiling point"
+    ],
+    "answer": 3,
+    "explanation": "Different fractions condense at different heights because they have different boiling points."
+   },
+   {
+    "q": "All the molecules in one fraction of crude oil have a similar:",
+    "options": [
+     "Number of carbon atoms",
+     "Number of oxygen atoms",
+     "Colour and smell",
+     "Age"
+    ],
+    "answer": 0,
+    "explanation": "Similar-sized molecules have similar boiling points, so they condense together."
+   },
+   {
+    "q": "Which conditions are used for catalytic cracking?",
+    "options": [
+     "Low temperature and a high pressure of steam",
+     "High temperature and a hot catalyst",
+     "Room temperature and bright light",
+     "Low temperature and bromine water"
+    ],
+    "answer": 1,
+    "explanation": "The hydrocarbons are vaporised and passed over a hot catalyst."
+   },
+   {
+    "q": "Which conditions are used for steam cracking?",
+    "options": [
+     "Liquid mixed with cold water at a high pressure",
+     "Vapour passed over ice at a very low temperature",
+     "Vapour mixed with steam at a very high temperature",
+     "Liquid mixed with bromine at room temperature"
+    ],
+    "answer": 2,
+    "explanation": "The hydrocarbon vapour is mixed with steam and heated so that it breaks down."
+   },
+   {
+    "q": "Which of these is the formula of an alkane?",
+    "options": [
+     "C₇H₁₄",
+     "C₆H₁₂",
+     "C₃H₆",
+     "C₇H₁₆"
+    ],
+    "answer": 3,
+    "explanation": "CₙH₂ₙ₊₂ with n = 7 gives C₇H₁₆."
+   },
+   {
+    "q": "An alkane has 22 hydrogen atoms in each molecule. How many carbon atoms does it have?",
+    "options": [
+     "10",
+     "11",
+     "20",
+     "44"
+    ],
+    "answer": 0,
+    "explanation": "2n + 2 = 22, so n = 10."
+   },
+   {
+    "q": "Complete the cracking equation: C₈H₁₈ → C₆H₁₄ + ?",
+    "options": [
+     "C₂H₆",
+     "C₂H₄",
+     "C₃H₆",
+     "2CH₄"
+    ],
+    "answer": 1,
+    "explanation": "Carbon: 8 − 6 = 2. Hydrogen: 18 − 14 = 4."
+   },
+   {
+    "q": "Compared with alkanes, alkenes are:",
+    "options": [
+     "Less reactive",
+     "Equally reactive",
+     "More reactive",
+     "Completely unreactive"
+    ],
+    "answer": 2,
+    "explanation": "This is why alkenes react with bromine water and alkanes do not."
+   },
+   {
+    "q": "Why are alkenes useful to the chemical industry?",
+    "options": [
+     "They are used as a source of oxygen",
+     "They are used to purify drinking water",
+     "They are used to extract iron",
+     "They are used to make polymers"
+    ],
+    "answer": 3,
+    "explanation": "Alkenes are also starting materials for many other chemicals."
+   },
+   {
+    "q": "Why is crude oil described as a finite resource?",
+    "options": [
+     "It is used much faster than it forms",
+     "It can be made again within one year",
+     "It is found in only one country",
+     "It cannot be moved out of the ground"
+    ],
+    "answer": 0,
+    "explanation": "It took millions of years to form, so it will run out."
+   },
+   {
+    "q": "What is a \"feedstock\" for the petrochemical industry?",
+    "options": [
+     "A fuel used only for heating farm animals",
+     "A raw material used to make other chemicals",
+     "A waste product that is buried in the ground",
+     "A catalyst used to speed up every reaction"
+    ],
+    "answer": 1,
+    "explanation": "Fractions are used to make solvents, lubricants, polymers and detergents."
+   },
+   {
+    "q": "Which numbers balance the combustion of ethane? 2C₂H₆ + _O₂ → _CO₂ + _H₂O",
+    "options": [
+     "5, 4, 6",
+     "7, 2, 3",
+     "7, 4, 6",
+     "6, 4, 4"
+    ],
+    "answer": 2,
+    "explanation": "Carbon 4, hydrogen 12, so 4CO₂ + 6H₂O. Oxygen: 8 + 6 = 14 atoms = 7O₂."
+   },
+   {
+    "q": "Which hydrocarbon would flow most easily at room temperature?",
+    "options": [
+     "C₁₂H₂₆",
+     "C₁₆H₃₄",
+     "C₂₀H₄₂",
+     "C₈H₁₈"
+    ],
+    "answer": 3,
+    "explanation": "Viscosity increases with molecular size, so the smallest molecule here is the runniest."
+   },
+   {
+    "q": "Why does carbon form such a large number of natural and synthetic compounds?",
+    "options": [
+     "Its atoms can join to form families of similar compounds",
+     "Its atoms are the lightest of all of the elements",
+     "Its atoms form only ionic bonds with other elements",
+     "Its atoms never react with any other element"
+    ],
+    "answer": 0,
+    "explanation": "Families of similar compounds, such as the alkanes, exist because of the way carbon bonds."
    }
   ],
   "red": [
@@ -5776,6 +7239,61 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 0,
     "explanation": "Complete combustion releases CO₂ (contributes to climate change); limited oxygen gives toxic CO and carbon particulates."
+   },
+   {
+    "q": "C₁₅H₃₂ → C₉H₂₀ + C₂H₄ + 2X. What is X?",
+    "options": [
+     "C₄H₈",
+     "C₂H₄",
+     "C₃H₆",
+     "C₂H₆"
+    ],
+    "answer": 1,
+    "explanation": "Carbon left: 15 − 9 − 2 = 4. Hydrogen left: 32 − 20 − 4 = 8. Divide by 2: C₂H₄."
+   },
+   {
+    "q": "A refinery makes 20% petrol from its crude oil, but demand for petrol is 27%. It makes 45% heavy fuel oil, but demand is 38%. What should it do?",
+    "options": [
+     "Crack some of the petrol to make more heavy fuel oil",
+     "Burn the extra heavy fuel oil to make more crude oil",
+     "Crack some of the heavy fuel oil to make more petrol",
+     "Distil the petrol again to double the amount of petrol"
+    ],
+    "answer": 2,
+    "explanation": "Cracking turns large molecules that are in less demand into smaller ones that are in more demand."
+   },
+   {
+    "q": "A hydrocarbon burns completely to make 3 molecules of CO₂ and 3 molecules of H₂O for each of its molecules. What is its formula?",
+    "options": [
+     "C₃H₈",
+     "C₃H₃",
+     "C₆H₆",
+     "C₃H₆"
+    ],
+    "answer": 3,
+    "explanation": "3 CO₂ means 3 carbon atoms. 3 H₂O means 6 hydrogen atoms."
+   },
+   {
+    "q": "Hydrocarbon P boils at 36 °C and hydrocarbon Q boils at 174 °C. Which statement is most likely to be correct?",
+    "options": [
+     "P is more flammable and less viscous than Q",
+     "P is less flammable and more viscous than Q",
+     "P has larger molecules and is thicker than Q",
+     "P and Q have the same number of carbon atoms"
+    ],
+    "answer": 0,
+    "explanation": "P has the lower boiling point, so it has smaller molecules."
+   },
+   {
+    "q": "A gas made by cracking turns bromine water colourless. A second gas from the same reaction leaves it orange. What does this show?",
+    "options": [
+     "The first gas is an alkane and the second is an alkene",
+     "The first gas is an alkene and the second is an alkane",
+     "Both gases are alkenes, but the second is less pure",
+     "Both gases are alkanes, but the first has been burned"
+    ],
+    "answer": 1,
+    "explanation": "Cracking produces both alkanes and alkenes. Only alkenes react with bromine water."
    }
   ]
  },
@@ -5891,6 +7409,105 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "It gives a squeaky pop"
     ],
     "answer": 2
+   },
+   {
+    "q": "When hydrogen is tested with a burning splint, you hear:",
+    "options": [
+     "A long hiss",
+     "A loud crackle",
+     "A squeaky pop",
+     "No sound"
+    ],
+    "answer": 2,
+    "explanation": "Hydrogen burns rapidly with a popping sound."
+   },
+   {
+    "q": "Carbon dioxide turns limewater:",
+    "options": [
+     "Blue",
+     "Red",
+     "Orange",
+     "Milky"
+    ],
+    "answer": 3,
+    "explanation": "Carbon dioxide is bubbled through or shaken with the limewater."
+   },
+   {
+    "q": "Which gas relights a glowing splint?",
+    "options": [
+     "Oxygen",
+     "Hydrogen",
+     "Chlorine",
+     "Carbon dioxide"
+    ],
+    "answer": 0,
+    "explanation": "The splint must be glowing, not burning."
+   },
+   {
+    "q": "Which gas bleaches damp litmus paper white?",
+    "options": [
+     "Oxygen",
+     "Chlorine",
+     "Hydrogen",
+     "Carbon dioxide"
+    ],
+    "answer": 1,
+    "explanation": "The litmus paper must be damp."
+   },
+   {
+    "q": "Limewater is a solution of:",
+    "options": [
+     "Sodium chloride",
+     "Calcium carbonate",
+     "Calcium hydroxide",
+     "Sodium hydroxide"
+    ],
+    "answer": 2,
+    "explanation": "It is an aqueous solution of calcium hydroxide."
+   },
+   {
+    "q": "What is chromatography used for?",
+    "options": [
+     "Making new compounds",
+     "Measuring temperature",
+     "Neutralising acids",
+     "Separating mixtures"
+    ],
+    "answer": 3,
+    "explanation": "It can also give information to help identify substances."
+   },
+   {
+    "q": "An impure substance usually melts:",
+    "options": [
+     "Over a range of temperatures",
+     "At one exact temperature",
+     "Only when it is stirred",
+     "At exactly 100 °C"
+    ],
+    "answer": 0,
+    "explanation": "Pure substances melt at a specific temperature."
+   },
+   {
+    "q": "On a chromatogram, a pure compound produces:",
+    "options": [
+     "Two spots",
+     "One spot",
+     "Three spots",
+     "No spots"
+    ],
+    "answer": 1,
+    "explanation": "A pure compound gives a single spot in all solvents."
+   },
+   {
+    "q": "Rf values are used to:",
+    "options": [
+     "Measure the mass of a solid",
+     "Find the pH of a solution",
+     "Help identify substances",
+     "Calculate boiling points"
+    ],
+    "answer": 2,
+    "explanation": "Rf values can be compared with those of known substances in the same solvent."
    }
   ],
   "amber": [
@@ -5973,6 +7590,138 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "A substance cannot travel further than the solvent"
     ],
     "answer": 3
+   },
+   {
+    "q": "A spot moves 2.4 cm and the solvent moves 9.6 cm. What is the Rf value?",
+    "options": [
+     "4.0",
+     "0.40",
+     "7.2",
+     "0.25"
+    ],
+    "answer": 3,
+    "explanation": "Rf = 2.4 ÷ 9.6 = 0.25."
+   },
+   {
+    "q": "Where should the distance moved by a spot be measured to?",
+    "options": [
+     "The centre of the spot",
+     "The top edge of the spot",
+     "The bottom edge of the spot",
+     "The edge of the paper"
+    ],
+    "answer": 0,
+    "explanation": "Measure from the start line to the centre of the spot."
+   },
+   {
+    "q": "Paint is a formulation. Why is each ingredient added in a carefully measured amount?",
+    "options": [
+     "To make the paint a single pure compound",
+     "To give the paint the properties it needs",
+     "To make sure that the ingredients react",
+     "To stop the paint from being a mixture"
+    ],
+    "answer": 1,
+    "explanation": "Every chemical in a formulation has a particular purpose."
+   },
+   {
+    "q": "Which of these is NOT a formulation?",
+    "options": [
+     "Fertiliser",
+     "Medicine tablet",
+     "Distilled water",
+     "Cleaning liquid"
+    ],
+    "answer": 2,
+    "explanation": "Distilled water is a single compound. The others are mixtures made to be useful."
+   },
+   {
+    "q": "Why do different substances move different distances up chromatography paper?",
+    "options": [
+     "They are different colours, so light pushes them different amounts",
+     "They evaporate from the paper at exactly the same temperature",
+     "They react with the pencil line to form new compounds",
+     "They are attracted to the paper and solvent by different amounts"
+    ],
+    "answer": 3,
+    "explanation": "The distribution between the stationary and mobile phases depends on the substance."
+   },
+   {
+    "q": "A substance has an Rf of 0.60 in water and 0.35 in ethanol. Why are the values different?",
+    "options": [
+     "Rf depends on the solvent used",
+     "Rf depends on the size of the beaker",
+     "The substance must be a mixture",
+     "One value must be a mistake"
+    ],
+    "answer": 0,
+    "explanation": "Rf values can only be compared fairly when the same solvent is used."
+   },
+   {
+    "q": "A gas puts out a burning splint and turns limewater milky. What is the gas?",
+    "options": [
+     "Hydrogen",
+     "Carbon dioxide",
+     "Oxygen",
+     "Chlorine"
+    ],
+    "answer": 1,
+    "explanation": "The limewater test is the one that identifies carbon dioxide."
+   },
+   {
+    "q": "The solvent should be stopped before it reaches the top of the paper so that:",
+    "options": [
+     "The spots change into different colours",
+     "The stationary phase can start to move",
+     "The solvent front can be marked and measured",
+     "The pencil line can dissolve in the solvent"
+    ],
+    "answer": 2,
+    "explanation": "The distance moved by the solvent is needed to calculate Rf."
+   },
+   {
+    "q": "Why is a lid placed on the beaker during chromatography?",
+    "options": [
+     "To stop light reaching the spots",
+     "To keep oxygen inside the beaker",
+     "To raise the solvent level",
+     "To stop the solvent evaporating"
+    ],
+    "answer": 3,
+    "explanation": "If solvent evaporates from the paper, the results are less reliable."
+   },
+   {
+    "q": "Milk is sold as \"pure milk\". Why is it not pure in the chemical sense?",
+    "options": [
+     "It is a mixture of several substances",
+     "It has been kept in a refrigerator",
+     "It is a liquid at room temperature",
+     "It has been taken from an animal"
+    ],
+    "answer": 0,
+    "explanation": "A chemically pure substance is a single element or compound. Everyday \"pure\" means nothing has been added."
+   },
+   {
+    "q": "A food colouring makes spots with Rf 0.20 and 0.75. A banned dye has an Rf of 0.50 in the same solvent. What can be concluded?",
+    "options": [
+     "The banned dye makes up half of the colouring",
+     "The banned dye was not found in the colouring",
+     "The colouring is a pure compound",
+     "The colouring contains three dyes"
+    ],
+    "answer": 1,
+    "explanation": "No spot matches the banned dye. Two spots show at least two dyes."
+   },
+   {
+    "q": "A gas is thought to be a mixture of hydrogen and air. Which test result would show that hydrogen is present?",
+    "options": [
+     "Damp litmus paper is bleached white",
+     "A glowing splint goes out slowly",
+     "A burning splint gives a squeaky pop",
+     "Limewater stays clear and colourless"
+    ],
+    "answer": 2,
+    "explanation": "Only the burning splint test identifies hydrogen."
    }
   ],
   "red": [
@@ -6030,6 +7779,61 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 1,
     "explanation": "Pure water boils at exactly 100 °C; impurities change (usually raise) the boiling point."
+   },
+   {
+    "q": "A mixture gives two spots in water but three spots in ethanol. What is the best conclusion?",
+    "options": [
+     "It contains exactly two substances",
+     "It contains exactly five substances",
+     "It is pure when dissolved in water",
+     "It contains at least three substances"
+    ],
+    "answer": 3,
+    "explanation": "Two substances may travel together in one solvent, so the largest number of spots is the minimum number of substances."
+   },
+   {
+    "q": "A substance has an Rf of 0.40. It travels 3.4 cm. How far did the solvent front move?",
+    "options": [
+     "8.5 cm",
+     "1.4 cm",
+     "3.8 cm",
+     "13.6 cm"
+    ],
+    "answer": 0,
+    "explanation": "Solvent distance = 3.4 ÷ 0.40 = 8.5 cm."
+   },
+   {
+    "q": "A student wants to know whether a white solid is pure aspirin. Which evidence would be strongest?",
+    "options": [
+     "It is the same colour as a sample of pure aspirin",
+     "It melts sharply at the known melting point of aspirin",
+     "It dissolves in water at the same speed as aspirin",
+     "It has the same mass as one aspirin tablet"
+    ],
+    "answer": 1,
+    "explanation": "A sharp melting point that matches data shows both identity and purity."
+   },
+   {
+    "q": "A student marks the start line in ink and dips it below the solvent. Which problems will this cause?",
+    "options": [
+     "The ink stops the solvent, and the samples move too far up the paper",
+     "The ink bleaches the samples, and the paper turns into a mobile phase",
+     "The ink runs into the results, and the samples wash into the solvent",
+     "The ink reacts with the paper, and every Rf becomes greater than one"
+    ],
+    "answer": 2,
+    "explanation": "Use pencil, which does not dissolve, and keep the line above the solvent."
+   },
+   {
+    "q": "An electrolysis experiment gives gas X at one electrode and gas Y at the other. X pops with a burning splint and Y bleaches damp litmus. Which solution was used?",
+    "options": [
+     "Sodium sulfate",
+     "Copper sulfate",
+     "Copper chloride",
+     "Sodium chloride"
+    ],
+    "answer": 3,
+    "explanation": "X is hydrogen and Y is chlorine. Copper chloride would give copper metal, not hydrogen."
    }
   ]
  },
@@ -6664,6 +8468,105 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Lifetime chemical audit"
     ],
     "answer": 2
+   },
+   {
+    "q": "What does \"sustainable development\" mean?",
+    "options": [
+     "Meeting today's needs without harming future generations",
+     "Using up resources as quickly as we possibly can",
+     "Making new products at the very lowest price",
+     "Stopping all farming, building and industry"
+    ],
+    "answer": 0,
+    "explanation": "It balances the needs of people now with those of people in the future."
+   },
+   {
+    "q": "Which of these is a finite resource?",
+    "options": [
+     "Wood",
+     "Crude oil",
+     "Cotton",
+     "Wool"
+    ],
+    "answer": 1,
+    "explanation": "Finite resources are used faster than they can form."
+   },
+   {
+    "q": "Which of these is a renewable resource?",
+    "options": [
+     "Metal ore",
+     "Coal",
+     "Timber",
+     "Natural gas"
+    ],
+    "answer": 2,
+    "explanation": "Trees can be replanted and grow again."
+   },
+   {
+    "q": "Why is water passed through filter beds?",
+    "options": [
+     "To kill all the microbes",
+     "To add useful minerals",
+     "To remove dissolved salts",
+     "To remove solid particles"
+    ],
+    "answer": 3,
+    "explanation": "Sterilising is a separate step that kills microbes."
+   },
+   {
+    "q": "Why is drinking water sterilised?",
+    "options": [
+     "To kill harmful microbes",
+     "To remove sand and grit",
+     "To improve its colour",
+     "To lower its temperature"
+    ],
+    "answer": 0,
+    "explanation": "Chlorine, ozone or ultraviolet light can be used."
+   },
+   {
+    "q": "Removing salt from sea water is called:",
+    "options": [
+     "Sedimentation",
+     "Desalination",
+     "Sterilisation",
+     "Filtration"
+    ],
+    "answer": 1,
+    "explanation": "It can be done by distillation or reverse osmosis."
+   },
+   {
+    "q": "During sedimentation, sewage separates into sludge and:",
+    "options": [
+     "Ozone",
+     "Grit",
+     "Effluent",
+     "Methane"
+    ],
+    "answer": 2,
+    "explanation": "Sludge sinks to the bottom. The liquid on top is the effluent."
+   },
+   {
+    "q": "What is the first stage in the life cycle of a product?",
+    "options": [
+     "Manufacturing and packaging the product",
+     "Using the product during its lifetime",
+     "Throwing the product away at the end",
+     "Extracting and processing raw materials"
+    ],
+    "answer": 3,
+    "explanation": "The stages are raw materials, manufacture, use and disposal."
+   },
+   {
+    "q": "How can a metal be recycled?",
+    "options": [
+     "Melting it and casting it into new shapes",
+     "Dissolving it in drinking water",
+     "Burying it so that it turns into ore",
+     "Burning it to make a new type of fuel"
+    ],
+    "answer": 0,
+    "explanation": "Metals can be recycled by melting and recasting or reforming."
    }
   ],
   "amber": [
@@ -6716,6 +8619,171 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Improve the colour"
     ],
     "answer": 1
+   },
+   {
+    "q": "Sewage effluent is treated with aerobic bacteria. What does this do?",
+    "options": [
+     "Breaks down organic matter without oxygen",
+     "Breaks down organic matter using oxygen",
+     "Removes large solids such as plastic",
+     "Adds dissolved salts to the water"
+    ],
+    "answer": 1,
+    "explanation": "Sludge is digested anaerobically. Effluent is treated aerobically."
+   },
+   {
+    "q": "In reverse osmosis, salty water is made potable by:",
+    "options": [
+     "Boiling it and condensing the steam",
+     "Leaving it to settle in a tank",
+     "Forcing it through a membrane",
+     "Adding chlorine to the water"
+    ],
+    "answer": 2,
+    "explanation": "The membrane lets water molecules through but holds back the salts."
+   },
+   {
+    "q": "How could a student show that a water sample contains dissolved solids?",
+    "options": [
+     "Filter the water and look at the paper",
+     "Smell the water before and after cooling",
+     "Shine a light through the water sample",
+     "Evaporate the water and look for a residue"
+    ],
+    "answer": 3,
+    "explanation": "Dissolved solids pass through filter paper but are left behind when the water evaporates."
+   },
+   {
+    "q": "Which synthetic material has often replaced natural wool in clothing?",
+    "options": [
+     "Polyester",
+     "Cotton",
+     "Timber",
+     "Leather"
+    ],
+    "answer": 0,
+    "explanation": "Synthetic products can replace or add to natural ones."
+   },
+   {
+    "q": "Which stages are included in a life cycle assessment?",
+    "options": [
+     "Manufacture and use, but never disposal",
+     "Raw materials, manufacture, use and disposal",
+     "The price, the colour and the brand",
+     "Only the transport of the finished product"
+    ],
+    "answer": 1,
+    "explanation": "Transport and distribution are included at every stage."
+   },
+   {
+    "q": "Which part of a life cycle assessment is hardest to give an exact number to?",
+    "options": [
+     "The amount of water used",
+     "The amount of energy used",
+     "The effects of pollutants",
+     "The mass of waste produced"
+    ],
+    "answer": 2,
+    "explanation": "Pollution effects need value judgements, so an LCA is not completely objective."
+   },
+   {
+    "q": "Why is a glass bottle better reused than recycled?",
+    "options": [
+     "Washing it makes the glass much stronger",
+     "Melting it turns the glass into plastic",
+     "Melting it uses no energy from any fuel",
+     "Washing it uses less energy than melting it"
+    ],
+    "answer": 3,
+    "explanation": "Recycling glass means crushing and melting it, which needs a high temperature."
+   },
+   {
+    "q": "Scrap steel is added to iron from a blast furnace. What is the benefit?",
+    "options": [
+     "Less iron ore needs to be extracted",
+     "More iron ore needs to be extracted",
+     "The iron turns into a pure element",
+     "The furnace no longer needs any heat"
+    ],
+    "answer": 0,
+    "explanation": "Using scrap saves limited ore and reduces quarrying."
+   },
+   {
+    "q": "Which is an environmental impact of quarrying for metal ores?",
+    "options": [
+     "Biodiversity increases",
+     "Habitats are destroyed",
+     "Less dust enters the air",
+     "More land is left for wildlife"
+    ],
+    "answer": 1,
+    "explanation": "Quarrying and mining also cause noise, dust and traffic."
+   },
+   {
+    "q": "A student distils a sample of salty water. What is left in the flask at the end?",
+    "options": [
+     "Pure water",
+     "Chlorine gas",
+     "Solid salt",
+     "Sewage sludge"
+    ],
+    "answer": 2,
+    "explanation": "The water boils off and is condensed separately. The dissolved salt stays behind."
+   },
+   {
+    "q": "How could a student check that distilled water is pure?",
+    "options": [
+     "Check that it has no smell or colour",
+     "Check that it passes through filter paper",
+     "Check that it has a pH below 5",
+     "Check that it boils at exactly 100 °C"
+    ],
+    "answer": 3,
+    "explanation": "Pure water boils at 100 °C at normal pressure. Dissolved solids raise the boiling point."
+   },
+   {
+    "q": "What does anaerobic digestion of sewage sludge produce that can be used as a fuel?",
+    "options": [
+     "Methane",
+     "Oxygen",
+     "Chlorine",
+     "Ozone"
+    ],
+    "answer": 0,
+    "explanation": "The gas can be burned for energy. The solid left can be used as fertiliser."
+   },
+   {
+    "q": "Why may waste water from industry need extra treatment?",
+    "options": [
+     "It is always hotter than sewage",
+     "It may contain harmful chemicals",
+     "It never contains organic matter",
+     "It is already safe enough to drink"
+    ],
+    "answer": 1,
+    "explanation": "Organic matter and harmful chemicals may both need to be removed."
+   },
+   {
+    "q": "A 1 kg recycled aluminium sheet uses 10 MJ. The same sheet made from ore uses 200 MJ. What percentage of the energy is saved by recycling?",
+    "options": [
+     "5%",
+     "20%",
+     "95%",
+     "90%"
+    ],
+    "answer": 2,
+    "explanation": "(200 − 10) ÷ 200 × 100 = 95%."
+   },
+   {
+    "q": "During phytomining, what is done to the plants after they are harvested?",
+    "options": [
+     "They are eaten by animals that then store the metal",
+     "They are planted again in soil with no metal in it",
+     "They are filtered to give a solid piece of pure metal",
+     "They are burned to give ash containing metal compounds"
+    ],
+    "answer": 3,
+    "explanation": "The metal is then extracted from the compounds in the ash."
    }
   ],
   "red": [
@@ -6762,6 +8830,72 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 1,
     "explanation": "Distillation and reverse osmosis both need large energy inputs, so countries with enough fresh water use cheaper treatment."
+   },
+   {
+    "q": "A paper bag uses 1.7 MJ of energy to make and a plastic bag uses 0.6 MJ. The paper bag is used once and the plastic bag five times. What is the energy per use of each?",
+    "options": [
+     "Paper 1.7 MJ, plastic 0.12 MJ",
+     "Paper 0.34 MJ, plastic 0.6 MJ",
+     "Paper 1.7 MJ, plastic 3.0 MJ",
+     "Paper 8.5 MJ, plastic 0.12 MJ"
+    ],
+    "answer": 0,
+    "explanation": "Paper: 1.7 ÷ 1 = 1.7 MJ. Plastic: 0.6 ÷ 5 = 0.12 MJ."
+   },
+   {
+    "q": "A company's life cycle assessment of its plastic bottles leaves out disposal. Why is this a problem?",
+    "options": [
+     "It makes the bottle seem worse and could reduce the company's sales",
+     "It hides the effect of waste and could support a misleading advert",
+     "It is not a problem, because plastic bottles have no waste to dispose of",
+     "It is not a problem, because disposal is never part of an assessment"
+    ],
+    "answer": 1,
+    "explanation": "A shortened LCA can be misused to reach a conclusion the company already wanted."
+   },
+   {
+    "q": "A desert country by the sea has cheap solar energy but very few rivers. Which way of getting potable water is most suitable?",
+    "options": [
+     "Filter river water, using chlorine to remove the salt",
+     "Sterilise sea water, using ultraviolet to remove the salt",
+     "Desalinate sea water, using solar energy as the supply",
+     "Collect rain water, using reservoirs that fill each week"
+    ],
+    "answer": 2,
+    "explanation": "Desalination needs a lot of energy, but here energy is cheap and fresh water is scarce."
+   },
+   {
+    "q": "25 cm³ of river water is evaporated in a dish. The mass goes from 48.20 g (empty) to 48.23 g (with residue). What is the mass of dissolved solids in 1 dm³?",
+    "options": [
+     "0.03 g",
+     "0.75 g",
+     "12 g",
+     "1.2 g"
+    ],
+    "answer": 3,
+    "explanation": "0.03 g in 25 cm³. 1000 ÷ 25 = 40, and 0.03 × 40 = 1.2 g."
+   },
+   {
+    "q": "Why is it harder to get potable water from sewage than from ground water?",
+    "options": [
+     "Sewage has more organic matter and microbes, so it needs more stages",
+     "Sewage has less water in it, so there is almost nothing to collect",
+     "Ground water has more salt than the sea, so it needs no treatment",
+     "Ground water is already chemically pure, so it can be drunk directly"
+    ],
+    "answer": 0,
+    "explanation": "Ground water usually needs only filtering and sterilising."
+   },
+   {
+    "q": "One copper ore contains 0.4% copper by mass. What mass of ore is needed to get 1 kg of copper, if all of it is extracted?",
+    "options": [
+     "4 kg",
+     "250 kg",
+     "40 kg",
+     "2500 kg"
+    ],
+    "answer": 1,
+    "explanation": "1 ÷ 0.004 = 250 kg. This is why low-grade ores create so much waste rock."
    }
   ]
  },
@@ -7475,6 +9609,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "A chemical"
     ],
     "answer": 1
+   },
+   {
+    "q": "Charge is measured in:",
+    "options": [
+     "Amps",
+     "Volts",
+     "Coulombs",
+     "Watts"
+    ],
+    "answer": 2,
+    "explanation": "Charge (C) = current (A) × time (s)."
    }
   ],
   "amber": [
@@ -7667,6 +9812,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "1"
     ],
     "answer": 0
+   },
+   {
+    "q": "What happens to the resistance of an LDR when a room gets darker?",
+    "options": [
+     "It decreases",
+     "It stays the same",
+     "It falls to zero",
+     "It increases"
+    ],
+    "answer": 3,
+    "explanation": "The resistance of an LDR falls as light intensity rises."
    }
   ],
   "red": [
@@ -7766,6 +9922,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 3,
     "explanation": "P = E/t = 360 000/180 = 2000 W. I = P/V = 2000/230 ≈ 8.7 A."
+   },
+   {
+    "q": "A transformer is 100% efficient. The primary has 230 V and 0.50 A. The secondary has 11.5 V. What is the secondary current?",
+    "options": [
+     "10 A",
+     "0.025 A",
+     "20 A",
+     "115 A"
+    ],
+    "answer": 0,
+    "explanation": "Vp × Ip = Vs × Is, so Is = (230 × 0.50) ÷ 11.5 = 10 A."
    }
   ]
  },
@@ -8163,6 +10330,17 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Increases"
     ],
     "answer": 3
+   },
+   {
+    "q": "A stone is lowered into a full displacement can and 30 cm³ of water comes out. The stone has a mass of 75 g. What is its density?",
+    "options": [
+     "0.4 g/cm³",
+     "2.5 g/cm³",
+     "45 g/cm³",
+     "2250 g/cm³"
+    ],
+    "answer": 1,
+    "explanation": "Density = mass ÷ volume = 75 ÷ 30 = 2.5 g/cm³."
    }
   ],
   "red": [
@@ -8252,6 +10430,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 1,
     "explanation": "Lower specific heat capacity means less energy required per kg per °C — iron heats up faster."
+   },
+   {
+    "q": "A heating graph shows a substance staying at 60 °C for 300 s while a 50 W heater supplies energy. The sample has a mass of 0.10 kg. What is the specific latent heat?",
+    "options": [
+     "15 000 J/kg",
+     "1500 J/kg",
+     "150 000 J/kg",
+     "2500 J/kg"
+    ],
+    "answer": 2,
+    "explanation": "E = P × t = 50 × 300 = 15 000 J. L = E ÷ m = 15 000 ÷ 0.10 = 150 000 J/kg."
+   },
+   {
+    "q": "The gas in a sealed can is cooled. Its volume does not change. Why does the pressure fall?",
+    "options": [
+     "The particles get smaller, so there is more empty space between them in the can",
+     "The particles leave the can, so there are fewer of them left to hit the walls",
+     "The particles stop moving, so they settle in a layer at the bottom of the can",
+     "The particles move slower, so they hit the walls less often and with less force"
+    ],
+    "answer": 3,
+    "explanation": "Temperature is related to the average kinetic energy of the particles."
    }
   ]
  },
@@ -8437,6 +10637,28 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "A type of isotope"
     ],
     "answer": 1
+   },
+   {
+    "q": "The time it takes for the activity of a source to halve is called its:",
+    "options": [
+     "Half-life",
+     "Count-rate",
+     "Mass number",
+     "Range"
+    ],
+    "answer": 0,
+    "explanation": "It is also the time for the number of unstable nuclei to halve."
+   },
+   {
+    "q": "Which instrument can detect radiation from a source?",
+    "options": [
+     "Voltmeter",
+     "Geiger-Müller tube",
+     "Newtonmeter",
+     "Thermometer"
+    ],
+    "answer": 1,
+    "explanation": "It measures count-rate, the number of decays recorded each second."
    }
   ],
   "amber": [
@@ -8599,6 +10821,50 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "1000 times (10³)"
     ],
     "answer": 0
+   },
+   {
+    "q": "How far does alpha radiation travel in air?",
+    "options": [
+     "A few metres",
+     "Several kilometres",
+     "A few centimetres",
+     "It has no limit"
+    ],
+    "answer": 2,
+    "explanation": "Alpha is strongly ionising, so it loses its energy quickly."
+   },
+   {
+    "q": "What did James Chadwick provide evidence for?",
+    "options": [
+     "The electron",
+     "The nucleus",
+     "The proton",
+     "The neutron"
+    ],
+    "answer": 3,
+    "explanation": "This was about 20 years after the nucleus became an accepted idea."
+   },
+   {
+    "q": "When an atom loses an outer electron, it becomes:",
+    "options": [
+     "A positive ion",
+     "A negative ion",
+     "A different element",
+     "A new isotope"
+    ],
+    "answer": 0,
+    "explanation": "It then has more protons than electrons."
+   },
+   {
+    "q": "A count-rate falls from 640 to 160 counts per second in 12 minutes. What is the half-life?",
+    "options": [
+     "3 minutes",
+     "6 minutes",
+     "4 minutes",
+     "24 minutes"
+    ],
+    "answer": 1,
+    "explanation": "640 → 320 → 160 is two half-lives. 12 ÷ 2 = 6 minutes."
    }
   ],
   "red": [
@@ -8665,6 +10931,50 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 1,
     "explanation": "1/8 = (1/2)³, so 3 half-lives = 3 × 5730 = 17 190 years."
+   },
+   {
+    "q": "Radium-226 (atomic number 88) emits an alpha particle. What are the mass number and atomic number of the new nucleus?",
+    "options": [
+     "224 and 84",
+     "226 and 89",
+     "222 and 86",
+     "222 and 88"
+    ],
+    "answer": 2,
+    "explanation": "Alpha decay lowers the mass number by 4 and the atomic number by 2."
+   },
+   {
+    "q": "A smoke alarm uses a source that ionises air in a small gap. It must be safe in a home for years. Which source is best?",
+    "options": [
+     "A gamma emitter with a long half-life",
+     "An alpha emitter with a very short half-life",
+     "A gamma emitter with a very short half-life",
+     "An alpha emitter with a long half-life"
+    ],
+    "answer": 3,
+    "explanation": "Alpha is strongly ionising and is stopped by the case. A long half-life means it does not need replacing."
+   },
+   {
+    "q": "A source has a half-life of 8 days. What is the ratio of its final activity to its starting activity after 32 days?",
+    "options": [
+     "1 : 16",
+     "1 : 4",
+     "1 : 8",
+     "1 : 32"
+    ],
+    "answer": 0,
+    "explanation": "32 ÷ 8 = 4 half-lives. (½)⁴ = 1/16."
+   },
+   {
+    "q": "In the alpha scattering experiment, about 1 in 8000 particles bounced back. What does this suggest about the nucleus?",
+    "options": [
+     "It is very large, and fills most of the space inside the atom",
+     "It is very small, and has most of the mass and a positive charge",
+     "It is very small, and has a negative charge with almost no mass",
+     "It is spread out, and the electrons are stuck all the way through"
+    ],
+    "answer": 1,
+    "explanation": "Most particles passed through empty space. Only those close to the small, charged, massive nucleus were turned back."
    }
   ]
  },
@@ -8840,6 +11150,39 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Weight > air resistance"
     ],
     "answer": 2
+   },
+   {
+    "q": "Weight is measured using a:",
+    "options": [
+     "Voltmeter",
+     "Stopwatch",
+     "Newtonmeter",
+     "Thermometer"
+    ],
+    "answer": 2,
+    "explanation": "A newtonmeter is a calibrated spring balance."
+   },
+   {
+    "q": "The point where an object's weight seems to act is called its:",
+    "options": [
+     "Point of balance",
+     "Resultant force",
+     "Limit of proportionality",
+     "Centre of mass"
+    ],
+    "answer": 3,
+    "explanation": "Weight can be drawn as one arrow from the centre of mass."
+   },
+   {
+    "q": "A typical walking speed is about:",
+    "options": [
+     "1.5 m/s",
+     "6 m/s",
+     "15 m/s",
+     "0.1 m/s"
+    ],
+    "answer": 0,
+    "explanation": "Typical values are 1.5 m/s for walking, 3 m/s for running and 6 m/s for cycling."
    }
   ],
   "amber": [
@@ -8992,6 +11335,61 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "The amount of matter in it"
     ],
     "answer": 3
+   },
+   {
+    "q": "A person walks 30 m east and then 10 m west. What is their displacement?",
+    "options": [
+     "40 m east",
+     "20 m east",
+     "20 m west",
+     "40 m west"
+    ],
+    "answer": 1,
+    "explanation": "Displacement is the straight-line distance from start to finish, with a direction."
+   },
+   {
+    "q": "A runner covers 1500 m in 250 s. What is the average speed?",
+    "options": [
+     "0.17 m/s",
+     "12 m/s",
+     "6 m/s",
+     "1250 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Speed = distance ÷ time = 1500 ÷ 250 = 6 m/s."
+   },
+   {
+    "q": "A stretched spring goes back to its original length when the force is removed. This is:",
+    "options": [
+     "Inelastic deformation",
+     "Work done by friction",
+     "Terminal velocity",
+     "Elastic deformation"
+    ],
+    "answer": 3,
+    "explanation": "After inelastic deformation the object does not return to its original shape."
+   },
+   {
+    "q": "Which of these would increase the braking distance of a car?",
+    "options": [
+     "An icy road",
+     "A tired driver",
+     "New tyres",
+     "A lower speed"
+    ],
+    "answer": 0,
+    "explanation": "Tiredness increases the thinking distance. Ice reduces friction, so braking distance goes up."
+   },
+   {
+    "q": "A lorry moves at a steady speed in a straight line. What can be said about the forces on it?",
+    "options": [
+     "The driving force is more than the resistive forces",
+     "The driving force equals the resistive forces",
+     "There are no forces acting on the lorry at all",
+     "The resistive forces are more than the driving force"
+    ],
+    "answer": 1,
+    "explanation": "A constant velocity means the resultant force is zero (Newton's First Law)."
    }
   ],
   "red": [
@@ -9048,6 +11446,61 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 3,
     "explanation": "Net F = 2400 − 900 = 1500 N. a = F/m = 1500/1500 = 1.0 m/s²."
+   },
+   {
+    "q": "A 2 kg trolley moving at 3 m/s hits a stationary 1 kg trolley. They stick together. What is their speed afterwards?",
+    "options": [
+     "3 m/s",
+     "1 m/s",
+     "2 m/s",
+     "6 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Momentum before = 2 × 3 = 6 kg m/s. After: 6 ÷ (2 + 1) = 2 m/s."
+   },
+   {
+    "q": "A velocity–time graph rises from 0 to 12 m/s in 4 s, then stays flat for 6 s. What is the total distance travelled?",
+    "options": [
+     "120 m",
+     "72 m",
+     "48 m",
+     "96 m"
+    ],
+    "answer": 3,
+    "explanation": "Area = (½ × 4 × 12) + (6 × 12) = 24 + 72 = 96 m."
+   },
+   {
+    "q": "A driver has a reaction time of 0.6 s at 20 m/s. The braking distance is 40 m. What is the stopping distance?",
+    "options": [
+     "52 m",
+     "40 m",
+     "12 m",
+     "73 m"
+    ],
+    "answer": 0,
+    "explanation": "Thinking distance = 20 × 0.6 = 12 m. 12 + 40 = 52 m."
+   },
+   {
+    "q": "A spring has a spring constant of 200 N/m and is stretched by 0.10 m. How much elastic potential energy does it store?",
+    "options": [
+     "2.0 J",
+     "1.0 J",
+     "10 J",
+     "20 J"
+    ],
+    "answer": 1,
+    "explanation": "E = ½ke² = 0.5 × 200 × 0.10² = 1.0 J."
+   },
+   {
+    "q": "A car goes round a bend at a constant 15 m/s. Why is it accelerating?",
+    "options": [
+     "Its speed changes, so its velocity changes",
+     "Its mass changes, so its momentum changes",
+     "Its direction changes, so its velocity changes",
+     "Its weight changes, so its speed changes"
+    ],
+    "answer": 2,
+    "explanation": "Velocity is a vector, so changing direction changes velocity even at a steady speed."
    }
   ]
  },
@@ -9193,6 +11646,72 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Disappears"
     ],
     "answer": 1
+   },
+   {
+    "q": "The amplitude of a wave is:",
+    "options": [
+     "The distance from one crest to the next crest",
+     "The number of waves passing each second",
+     "The time taken for one complete wave",
+     "The maximum displacement from the rest position"
+    ],
+    "answer": 3,
+    "explanation": "It is measured from the middle of the wave, not from trough to crest."
+   },
+   {
+    "q": "The wavelength of a wave is:",
+    "options": [
+     "The distance from one crest to the next crest",
+     "The height of the wave from the rest position",
+     "The number of waves passing each second",
+     "The speed at which the wave moves along"
+    ],
+    "answer": 0,
+    "explanation": "It is the distance between the same point on neighbouring waves."
+   },
+   {
+    "q": "The frequency of a wave is:",
+    "options": [
+     "The distance between two neighbouring waves",
+     "The number of waves passing a point each second",
+     "The maximum height of the wave",
+     "The total energy carried by the wave"
+    ],
+    "answer": 1,
+    "explanation": "Frequency is measured in hertz (Hz)."
+   },
+   {
+    "q": "Which type of electromagnetic wave can our eyes detect?",
+    "options": [
+     "Infrared",
+     "Ultraviolet",
+     "Visible light",
+     "Microwaves"
+    ],
+    "answer": 2,
+    "explanation": "Our eyes only detect a small part of the spectrum."
+   },
+   {
+    "q": "Which type of electromagnetic wave is used for television and radio?",
+    "options": [
+     "X-rays",
+     "Gamma rays",
+     "Ultraviolet",
+     "Radio waves"
+    ],
+    "answer": 3,
+    "explanation": "Radio waves can travel long distances."
+   },
+   {
+    "q": "In a sound wave, areas where the particles are close together are called:",
+    "options": [
+     "Compressions",
+     "Rarefactions",
+     "Crests",
+     "Troughs"
+    ],
+    "answer": 0,
+    "explanation": "Areas where the particles are spread out are rarefactions."
    }
   ],
   "amber": [
@@ -9335,6 +11854,72 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Becomes zero"
     ],
     "answer": 1
+   },
+   {
+    "q": "A cork floats on a pond as ripples pass. It bobs up and down but does not move along. What does this show?",
+    "options": [
+     "The water travels, but the wave does not",
+     "The wave travels, but the water does not",
+     "The cork absorbs all of the wave's energy",
+     "The ripples are longitudinal waves"
+    ],
+    "answer": 1,
+    "explanation": "Waves transfer energy without moving the water along."
+   },
+   {
+    "q": "Which type of electromagnetic wave is used in optical fibres?",
+    "options": [
+     "Gamma rays",
+     "Radio waves",
+     "Visible light",
+     "X-rays"
+    ],
+    "answer": 2,
+    "explanation": "Visible light is used for fibre optic communications."
+   },
+   {
+    "q": "Which electromagnetic waves come from changes in the nucleus of an atom?",
+    "options": [
+     "Radio waves",
+     "Microwaves",
+     "Infrared",
+     "Gamma rays"
+    ],
+    "answer": 3,
+    "explanation": "Radio waves are produced by oscillations in electrical circuits."
+   },
+   {
+    "q": "Which surface is the best emitter of infrared radiation?",
+    "options": [
+     "Matt black",
+     "Shiny silver",
+     "Shiny white",
+     "Matt white"
+    ],
+    "answer": 0,
+    "explanation": "Matt black surfaces are also the best absorbers."
+   },
+   {
+    "q": "A person claps 85 m from a wall and hears the reflected sound 0.50 s later. What is the speed of sound?",
+    "options": [
+     "170 m/s",
+     "340 m/s",
+     "43 m/s",
+     "680 m/s"
+    ],
+    "answer": 1,
+    "explanation": "The sound travels 170 m there and back. 170 ÷ 0.50 = 340 m/s."
+   },
+   {
+    "q": "Why does the risk from X-rays depend on the dose?",
+    "options": [
+     "A bigger dose means the X-rays travel more slowly",
+     "A smaller dose means the X-rays turn into sound",
+     "A bigger dose means a greater risk of harm to tissue",
+     "A smaller dose means a greater risk of harm to tissue"
+    ],
+    "answer": 2,
+    "explanation": "Radiation dose is a measure of the risk of harm from exposure."
    }
   ],
   "red": [
@@ -9401,6 +11986,50 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 0,
     "explanation": "f = v/λ = 6/0.5 = 12 Hz. T = 1/f = 1/12 ≈ 0.083 s."
+   },
+   {
+    "q": "In a ripple tank, 10 waves pass a point in 5 s and the distance across 4 wavelengths is 12 cm. What is the wave speed?",
+    "options": [
+     "1.5 cm/s",
+     "24 cm/s",
+     "60 cm/s",
+     "6 cm/s"
+    ],
+    "answer": 3,
+    "explanation": "Frequency = 10 ÷ 5 = 2 Hz. Wavelength = 12 ÷ 4 = 3 cm. v = 2 × 3 = 6 cm/s."
+   },
+   {
+    "q": "Wavefronts cross into a material at an angle and become closer together. The frequency does not change. What has happened?",
+    "options": [
+     "The wave has slowed down and changed direction",
+     "The wave has sped up and changed direction",
+     "The wave has slowed down but kept its direction",
+     "The wave has sped up but kept its direction"
+    ],
+    "answer": 0,
+    "explanation": "A shorter wavelength at the same frequency means a lower speed. One side slows first, so the wave turns."
+   },
+   {
+    "q": "Radio waves reach an aerial that is connected to a circuit. What happens in the circuit?",
+    "options": [
+     "A direct current with a higher frequency is produced",
+     "An alternating current with the same frequency is induced",
+     "The circuit gives out gamma rays of the same frequency",
+     "Nothing happens, as radio waves do not carry energy"
+    ],
+    "answer": 1,
+    "explanation": "This is how a radio receiver picks up a signal."
+   },
+   {
+    "q": "A Leslie cube has four different sides and is filled with hot water. A detector is held 10 cm from each side in turn. Why must the distance stay the same?",
+    "options": [
+     "So that each side has a different water temperature",
+     "So that the detector is warmed by touching the side",
+     "So that only the type of surface affects the reading",
+     "So that every side gives exactly the same reading"
+    ],
+    "answer": 2,
+    "explanation": "Distance is a control variable. The reading would fall if the detector were further away."
    }
   ]
  },
@@ -9546,6 +12175,72 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Thermistor"
     ],
     "answer": 1
+   },
+   {
+    "q": "Which of these is a magnetic material?",
+    "options": [
+     "Copper",
+     "Aluminium",
+     "Plastic",
+     "Nickel"
+    ],
+    "answer": 3,
+    "explanation": "Iron, steel, cobalt and nickel are magnetic."
+   },
+   {
+    "q": "Where is the magnetic field of a bar magnet strongest?",
+    "options": [
+     "At the poles",
+     "In the middle",
+     "Far from the magnet",
+     "It is the same everywhere"
+    ],
+    "answer": 0,
+    "explanation": "The field lines are closest together at the poles."
+   },
+   {
+    "q": "The region around a magnet where a force acts on another magnet is its:",
+    "options": [
+     "Magnetic pole",
+     "Magnetic field",
+     "Iron core",
+     "Flux density"
+    ],
+    "answer": 1,
+    "explanation": "A force acts on another magnet or a magnetic material placed there."
+   },
+   {
+    "q": "The force between a magnet and an unmagnetised piece of iron is always:",
+    "options": [
+     "Repulsion",
+     "Zero",
+     "Attraction",
+     "A contact force"
+    ],
+    "answer": 2,
+    "explanation": "The iron becomes an induced magnet and is attracted."
+   },
+   {
+    "q": "An electromagnet is:",
+    "options": [
+     "A bar magnet with a plastic core",
+     "A compass with a steel needle",
+     "A battery with a copper case",
+     "A solenoid with an iron core"
+    ],
+    "answer": 3,
+    "explanation": "The iron core makes the magnetic field stronger."
+   },
+   {
+    "q": "Magnetic forces are an example of:",
+    "options": [
+     "Non-contact forces",
+     "Contact forces",
+     "Frictional forces",
+     "Tension forces"
+    ],
+    "answer": 0,
+    "explanation": "Magnets can attract or repel without touching."
    }
   ],
   "amber": [
@@ -9668,6 +12363,94 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
      "Iron"
     ],
     "answer": 3
+   },
+   {
+    "q": "How could a student plot the magnetic field around a bar magnet?",
+    "options": [
+     "Measure the mass of the magnet at each end",
+     "Mark the direction of a compass at many points",
+     "Heat the magnet and record its temperature",
+     "Hold a voltmeter close to each of its poles"
+    ],
+    "answer": 1,
+    "explanation": "Joining the marks gives the field lines."
+   },
+   {
+    "q": "What happens to the strength of the magnetic field around a wire as you move away from it?",
+    "options": [
+     "It gets stronger",
+     "It stays the same",
+     "It gets weaker",
+     "It changes direction"
+    ],
+    "answer": 2,
+    "explanation": "The strength depends on the current and the distance from the wire."
+   },
+   {
+    "q": "What is the magnetic field like inside a solenoid?",
+    "options": [
+     "Weak and uneven",
+     "Zero at every point",
+     "Circular around each end",
+     "Strong and uniform"
+    ],
+    "answer": 3,
+    "explanation": "Outside, the field has a similar shape to that of a bar magnet."
+   },
+   {
+    "q": "The current in a straight wire is reversed. What happens to the magnetic field around it?",
+    "options": [
+     "It reverses direction",
+     "It disappears",
+     "It doubles in strength",
+     "It becomes a straight line"
+    ],
+    "answer": 0,
+    "explanation": "The field direction depends on the direction of the current."
+   },
+   {
+    "q": "Why is an electromagnet useful in a scrapyard crane?",
+    "options": [
+     "It can lift copper, plastic and glass",
+     "It can be switched off to drop the metal",
+     "It keeps its magnetism for many years",
+     "It works without a supply of electricity"
+    ],
+    "answer": 1,
+    "explanation": "It is only magnetic while there is a current."
+   },
+   {
+    "q": "Why does a compass needle point north when it is not near a magnet?",
+    "options": [
+     "It is attracted to the cold air at the pole",
+     "It is pushed round by the spin of the Earth",
+     "It lines up with the Earth's magnetic field",
+     "It is made from a non-magnetic metal"
+    ],
+    "answer": 2,
+    "explanation": "The needle is a small bar magnet. This is evidence that the Earth's core is magnetic."
+   },
+   {
+    "q": "Two iron nails hang side by side from the north pole of a magnet. What happens to the lower ends of the nails?",
+    "options": [
+     "They attract each other",
+     "They lose all their charge",
+     "They do not affect each other",
+     "They repel each other"
+    ],
+    "answer": 3,
+    "explanation": "Both nails are induced magnets with the same pole at the bottom."
+   },
+   {
+    "q": "A wire carries 3.0 A at right angles to a 0.50 T field. 0.10 m of the wire is in the field. What is the force?",
+    "options": [
+     "0.15 N",
+     "1.5 N",
+     "0.60 N",
+     "15 N"
+    ],
+    "answer": 0,
+    "explanation": "F = BIl = 0.50 × 3.0 × 0.10 = 0.15 N."
    }
   ],
   "red": [
@@ -9703,6 +12486,83 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     ],
     "answer": 0,
     "explanation": "P_in = VI = 24 W. P_out = Fv = 9.8 × 1 = 9.8 W. Efficiency = 9.8/24 ≈ 0.408 = 40.8%."
+   },
+   {
+    "q": "A 0.25 m wire has a force of 0.60 N on it in a field of 0.40 T. The wire is at right angles to the field. What is the current?",
+    "options": [
+     "0.06 A",
+     "6.0 A",
+     "0.96 A",
+     "3.8 A"
+    ],
+    "answer": 1,
+    "explanation": "I = F ÷ (B × l) = 0.60 ÷ (0.40 × 0.25) = 6.0 A."
+   },
+   {
+    "q": "A wire carries 2.0 A at right angles to a magnetic field. A 0.050 m length has a force of 0.030 N on it. What is the magnetic flux density?",
+    "options": [
+     "3.0 T",
+     "0.0030 T",
+     "0.30 T",
+     "3.3 T"
+    ],
+    "answer": 2,
+    "explanation": "B = F ÷ (I × l) = 0.030 ÷ (2.0 × 0.050) = 0.30 T."
+   },
+   {
+    "q": "A wire is placed parallel to a magnetic field, and a current is switched on. What force acts on the wire?",
+    "options": [
+     "The largest possible force",
+     "A force along the wire",
+     "A force that keeps reversing",
+     "No force acts on it"
+    ],
+    "answer": 3,
+    "explanation": "F = BIl applies to a wire at right angles to the field. There is no force when the wire is parallel to it."
+   },
+   {
+    "q": "The current in a motor coil and the direction of the magnetic field are both reversed. What happens to the direction of rotation?",
+    "options": [
+     "It stays the same",
+     "It reverses",
+     "It stops",
+     "It reverses twice each turn"
+    ],
+    "answer": 0,
+    "explanation": "Reversing one of them reverses the force. Reversing both brings it back to the original direction."
+   },
+   {
+    "q": "An electromagnet with 50 turns picks up 6 paper clips. The current stays the same. Which result is most likely with 100 turns?",
+    "options": [
+     "About 6 paper clips",
+     "About 12 paper clips",
+     "About 3 paper clips",
+     "No paper clips"
+    ],
+    "answer": 1,
+    "explanation": "More turns give a stronger field, so more clips are picked up."
+   },
+   {
+    "q": "A metal bar attracts both ends of a compass needle. What does this show?",
+    "options": [
+     "The bar is a permanent magnet with two poles",
+     "The bar is made from copper or aluminium",
+     "The bar is magnetic material but not a magnet",
+     "The bar has a north pole at both of its ends"
+    ],
+    "answer": 2,
+    "explanation": "A permanent magnet would repel one end. Only repulsion proves that something is a magnet."
+   },
+   {
+    "q": "In a motor, why is one side of the coil pushed up while the other is pushed down?",
+    "options": [
+     "The magnetic field is only present on one side",
+     "The coil is heavier on one side than on the other",
+     "The magnetic field changes direction at the centre",
+     "The current flows in opposite directions on each side"
+    ],
+    "answer": 3,
+    "explanation": "The field direction is the same on both sides, so opposite currents give opposite forces."
    }
   ]
  }
