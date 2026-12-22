@@ -1,0 +1,103 @@
+#!/usr/bin/env node
+/**
+ * Builds the AQA A-level Psychology (7182) question banks.
+ *
+ *   node scripts/build-psychology.js
+ *
+ * Source: scripts/psychology/<topic>.txt
+ *   ## green / ## amber / ## red      question | correct | wrong | wrong | wrong
+ *   ## w-green / w-amber / w-red      marks | question | model; points | mark scheme or LEVEL key
+ *   ## practice                       marks | command | question | points; points[ @@ LEVEL key]
+ *   "\n" in a question starts a new line. The correct option is written first
+ *   here and moved when built.
+ */
+const fs = require('fs');
+const path = require('path');
+const SRC = path.join(__dirname, 'psychology');
+const OUT = path.join(__dirname, '..', 'questions', 'psychology-aqa-alevel');
+
+const TOPICS = {
+  1: 'Social Influence', 2: 'Memory', 3: 'Attachment', 4: 'Clinical Psychology and Mental Health',
+  5: 'Approaches in Psychology', 6: 'Biopsychology', 7: 'Research Methods', 8: 'Issues and Debates in Psychology',
+  9: 'Relationships', 10: 'Gender', 11: 'Cognition and Development',
+  12: 'Schizophrenia', 13: 'Eating Behaviour', 14: 'Stress',
+  15: 'Aggression', 16: 'Forensic Psychology', 17: 'Addiction',
+};
+
+/* Level descriptors in our own words, following AQA's four levels. */
+const levels = (bands, note) => [
+  `Level 4 (${bands[0]} marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.`,
+  `Level 3 (${bands[1]}): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.`,
+  `Level 2 (${bands[2]}): some knowledge, but mainly description, or discussion that is only partly effective.`,
+  `Level 1 (${bands[3]}): limited knowledge, with little or no useful discussion.`, note].join('\n');
+const LEVELS = {
+  E16: levels(['13 to 16', '9 to 12', '5 to 8', '1 to 4'], 'About 6 marks are for knowledge and 10 are for evaluation.'),
+  S16: levels(['13 to 16', '9 to 12', '5 to 8', '1 to 4'], 'About 6 marks are for knowledge, 4 for using the material in the question and 6 for evaluation.'),
+  E8: levels(['7 to 8', '5 to 6', '3 to 4', '1 to 2'], 'About 3 marks are for knowledge and 5 are for evaluation.'),
+  D8: levels(['7 to 8', '5 to 6', '3 to 4', '1 to 2'], 'Marks are for a workable design with each part of the question covered and justified.'),
+};
+
+function read(file) {
+  const out = {};
+  let section = '';
+  fs.readFileSync(file, 'utf8').split('\n').forEach((line, n) => {
+    if (!line.trim() || line.startsWith('# ')) return;
+    if (line.startsWith('## ')) { section = line.slice(3).trim(); out[section] = []; return; }
+    const cells = line.split(' | ').map(s => s.trim().replace(/\\n/g, '\n'));
+    cells.at = `${path.basename(file)}:${n + 1}`;
+    out[section].push(cells);
+  });
+  return out;
+}
+const need = (c, n) => { if (c.length !== n) throw new Error(`${c.at}: ${c.length} cells, expected ${n}`); };
+const split = s => s.split(/;\s+/).map(p => `${p[0].toUpperCase()}${p.slice(1)}`);
+const scheme = s => LEVELS[s] || s;
+
+const mcq = {}, written = {}, practice = {};
+for (const [id, name] of Object.entries(TOPICS)) {
+  const file = path.join(SRC, `${id}.txt`);
+  if (!fs.existsSync(file)) continue;
+  const src = read(file);
+  mcq[id] = { name };
+  written[id] = {};
+  for (const tier of ['green', 'amber', 'red']) {
+    let longest = 0;
+    mcq[id][tier] = src[tier].map((c, i) => {
+      need(c, 5);
+      const [q, right, ...wrong] = c;
+      if (new Set([right, ...wrong]).size !== 4) throw new Error(`${c.at}: repeated option`);
+      if (wrong.every(w => w.length < right.length)) longest++;
+      const answer = (i * 3 + Number(id)) % 4;
+      const options = wrong.slice();
+      options.splice(answer, 0, right);
+      return { q, options, answer };
+    });
+    if (longest / src[tier].length > 0.5) console.log(`  ${id} ${tier}: correct answer is longest in ${longest} of ${src[tier].length}`);
+    written[id][tier] = src[`w-${tier}`].map(c => {
+      need(c, 4);
+      const [marks, q, model, ms] = c;
+      return { q, marks: +marks, tier, modelAnswer: split(model).map(p => `• ${p}`).join('\n'), marks_scheme: scheme(ms) };
+    });
+  }
+  if (src.practice) {
+    practice[id] = { name, questions: src.practice.map(c => {
+      need(c, 4);
+      const [marks, command, q, ms] = c;
+      const [points, level] = ms.split(' @@ ');
+      if (level && !LEVELS[level]) throw new Error(`${c.at}: no level "${level}"`);
+      return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${LEVELS[level]}` : '') };
+    }) };
+  }
+  const n = (o, k = '') => ['green', 'amber', 'red'].map(t => o[t].length).join('/');
+  console.log(`${id} ${name}: ${n(mcq[id])} choice, ${n(written[id])} written, ${practice[id] ? practice[id].questions.length : 0} practice`);
+}
+
+function write(file, constant, title, data) {
+  fs.mkdirSync(OUT, { recursive: true });
+  fs.writeFileSync(path.join(OUT, file),
+    `/*\n * AQA A-level Psychology (7182) ${title}\n * GENERATED by scripts/build-psychology.js. Do not edit by hand.\n */\n\n` +
+    `const ${constant} = ${JSON.stringify(data, null, 1)};\n\nif (typeof module !== 'undefined') module.exports = ${constant};\n`);
+}
+write('psychology-aqa-alevel.js', 'PSYCHOLOGY_AQA_ALEVEL_QUESTIONS', 'diagnostic questions', mcq);
+write('psychology-aqa-alevel-written.js', 'PSYCHOLOGY_AQA_ALEVEL_WRITTEN', 'written diagnostic questions', written);
+write('psychology-aqa-alevel-practice.js', 'PSYCHOLOGY_AQA_ALEVEL_PRACTICE', 'exam practice questions', practice);
