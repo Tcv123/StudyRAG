@@ -57,11 +57,13 @@ const SPECS = [
   aqa('Geography',           'AQA', 'alevel', [['Paper 1 — Physical Geography', '7037/1'], ['Paper 2 — Human Geography', '7037/2']]),
   aqa('English Language',    'AQA', 'alevel', [['Paper 1 — Language, the Individual and Society', '7702/1'], ['Paper 2 — Language Diversity and Change', '7702/2']]),
   aqa('Politics',            'AQA', 'alevel', [['Paper 1 — Government and Politics of the UK', '7152/1'], ['Paper 2 — Government and Politics of the USA & Comparative', '7152/2'], ['Paper 3 — Political Ideas', '7152/3']]),
+  aqa('Psychology',          'AQA', 'alevel', [['Paper 1 — Introductory Topics in Psychology', '7182/1'], ['Paper 2 — Psychology in Context', '7182/2'], ['Paper 3 — Issues and Options in Psychology', '7182/3']]),
 
   /* ── AQA GCSE ── */
   aqa('Biology',             'AQA', 'gcse', [['Paper 1', '8461/1F', '8461/1H'], ['Paper 2', '8461/2F', '8461/2H']]),
   aqa('Chemistry',           'AQA', 'gcse', [['Paper 1', '8462/1F', '8462/1H'], ['Paper 2', '8462/2F', '8462/2H']]),
   aqa('Physics',             'AQA', 'gcse', [['Paper 1', '8463/1F', '8463/1H'], ['Paper 2', '8463/2F', '8463/2H']]),
+  aqa('Combined Science',    'AQA', 'gcse', [['Biology Paper 1', '8464/B/1F', '8464/B/1H'], ['Chemistry Paper 1', '8464/C/1F', '8464/C/1H'], ['Physics Paper 1', '8464/P/1F', '8464/P/1H'], ['Biology Paper 2', '8464/B/2F', '8464/B/2H'], ['Chemistry Paper 2', '8464/C/2F', '8464/C/2H'], ['Physics Paper 2', '8464/P/2F', '8464/P/2H']]),
   aqa('Mathematics',         'AQA', 'gcse', [['Paper 1 — Non-calculator', '8300/1F', '8300/1H'], ['Paper 2 — Calculator', '8300/2F', '8300/2H'], ['Paper 3 — Calculator', '8300/3F', '8300/3H']]),
   aqa('Computer Science',    'AQA', 'gcse', [['Paper 1 — Computational Thinking & Programming', '8525/1A', '8525/1B', '8525/1C'], ['Paper 2 — Computing Concepts', '8525/2']]),
   aqa('Economics',           'AQA', 'gcse', [['Paper 1 — How Markets Work', '8136/1'], ['Paper 2 — How the Economy Works', '8136/2']]),

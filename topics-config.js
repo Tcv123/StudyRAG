@@ -1217,6 +1217,66 @@
         { id: '3B.6', name: 'Comparative Theories', sub: 'Realism, liberalism, constructivism; UK/US comparison — route 3B' },
       ],
     },
+    'Psychology_AQA|alevel': {
+      label: 'Psychology — AQA (A-level)',
+      emoji: '🧠',
+      page: 'diagnostics/psychology-aqa-alevel-diagnostic.html',
+      examinedTotal: 11,
+      /* A student sits one topic from each of three option groups, so 11 of
+         these 17 can be examined. No id here starts with another option's id,
+         so each id works as its own prefix. */
+      optionGroups: [
+        {
+          key: 'o1',
+          label: 'Option 1',
+          prompt: 'Which Paper 3 topic are you studying from group 1?',
+          choices: [
+            { value: '9', label: 'Relationships', prefix: '9' },
+            { value: '10', label: 'Gender', prefix: '10' },
+            { value: '11', label: 'Cognition and Development', prefix: '11' },
+          ],
+        },
+        {
+          key: 'o2',
+          label: 'Option 2',
+          prompt: 'Which Paper 3 topic are you studying from group 2?',
+          choices: [
+            { value: '12', label: 'Schizophrenia', prefix: '12' },
+            { value: '13', label: 'Eating Behaviour', prefix: '13' },
+            { value: '14', label: 'Stress', prefix: '14' },
+          ],
+        },
+        {
+          key: 'o3',
+          label: 'Option 3',
+          prompt: 'Which Paper 3 topic are you studying from group 3?',
+          choices: [
+            { value: '15', label: 'Aggression', prefix: '15' },
+            { value: '16', label: 'Forensic Psychology', prefix: '16' },
+            { value: '17', label: 'Addiction', prefix: '17' },
+          ],
+        },
+      ],
+      topics: [
+        { id: '1', name: 'Social Influence', sub: 'Conformity, obedience, resistance, minority influence' },
+        { id: '2', name: 'Memory', sub: 'Models of memory, forgetting, eyewitness testimony' },
+        { id: '3', name: 'Attachment', sub: 'Animal studies, Bowlby, Strange Situation, deprivation' },
+        { id: '4', name: 'Clinical Psychology and Mental Health', sub: 'Definitions of abnormality, phobias, depression, OCD' },
+        { id: '5', name: 'Approaches in Psychology', sub: 'Behaviourist, social learning, cognitive, biological, psychodynamic, humanistic' },
+        { id: '6', name: 'Biopsychology', sub: 'Neurons, hormones, brain scanning, localisation, plasticity' },
+        { id: '7', name: 'Research Methods', sub: 'Experiments, sampling, ethics, data and statistical tests' },
+        { id: '8', name: 'Issues and Debates in Psychology', sub: 'Bias, free will, nature and nurture, holism, ethics' },
+        { id: '9', name: 'Relationships', sub: 'Attraction, theories, breakdown, online and parasocial — option 1, choose one' },
+        { id: '10', name: 'Gender', sub: 'Biology, identity, Kohlberg, schemas, social learning — option 1, choose one' },
+        { id: '11', name: 'Cognition and Development', sub: 'Piaget, Vygotsky, Baillargeon, theory of mind — option 1, choose one' },
+        { id: '12', name: 'Schizophrenia', sub: 'Diagnosis, explanations, drugs, CBT, family therapy — option 2, choose one' },
+        { id: '13', name: 'Eating Behaviour', sub: 'Food preferences, control of eating, anorexia, obesity — option 2, choose one' },
+        { id: '14', name: 'Stress', sub: 'Physiology, illness, sources, measuring, managing — option 2, choose one' },
+        { id: '15', name: 'Aggression', sub: 'Biology, ethology, social psychology, prisons, media — option 3, choose one' },
+        { id: '16', name: 'Forensic Psychology', sub: 'Profiling, explanations of offending, dealing with it — option 3, choose one' },
+        { id: '17', name: 'Addiction', sub: 'Risk factors, nicotine, gambling, reducing addiction — option 3, choose one' },
+      ],
+    },
     'Politics_AQA|alevel': {
       label: 'Politics — AQA',
       emoji: '🏛️',

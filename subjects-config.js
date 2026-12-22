@@ -45,7 +45,8 @@
     'English Language':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'English Literature':  ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'History':             ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
-    'Psychology':          ['AQA', 'Edexcel', 'OCR'],
+    // Add a board here only when its content is built.
+    'Psychology':          ['AQA'],
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
     // Only Edexcel (9BS0) is built. Add a board here when its content exists,
     // or students can pick a board whose diagnostics and notes are empty.
@@ -80,7 +81,6 @@
   // as locked "Coming soon" cards on the picker and on subject pages.
   const comingSoonAlevel = [
     'English Language',
-    'Psychology',
     'Sociology',
   ];
 

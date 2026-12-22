@@ -1,0 +1,547 @@
+deck: Psychology|AQA|alevel
+# AQA A-level Psychology (7182), specification first examined in summer 2027.
+# Topics 9 to 17 are options: one from each group of three.
+
+## 1
+What is conformity? ~~ A change in behaviour or beliefs because of real or imagined pressure from a group.
+What is compliance? ~~ Going along with a group in public but disagreeing in private. It stops when the group is not there.
+What is internalisation? ~~ Agreeing with a group in public and in private. The change lasts.
+What is normative social influence? ~~ Conforming to be liked or to avoid rejection. It usually leads to compliance.
+What is informational social influence? ~~ Conforming because we think that others know better. It usually leads to internalisation.
+Who developed the two-process explanation of conformity? ~~ Deutsch and Gerard (1955).
+On what share of critical trials did Asch's participants conform? ~~ About 37% (reported in some books as about one third).
+What share of Asch's participants never conformed? ~~ About 25%.
+How did group size affect conformity in Asch's study? ~~ It rose to about 32% with three confederates. Adding more made little difference.
+What happened when a confederate disagreed with the group in Asch's study? ~~ Conformity fell to less than a quarter of its original level.
+How did a harder task affect conformity? ~~ It rose, because the answer was less clear, so informational influence was greater.
+What is obedience? ~~ Following a direct order from someone who is seen as having authority.
+What share of participants went to 450 volts in Milgram's first study? ~~ 65%.
+What share of participants went to at least 300 volts in Milgram's study? ~~ 100%.
+How did obedience change when the teacher and learner were in the same room? ~~ It fell to 40%.
+How did obedience change when orders came by telephone? ~~ It fell to about 21%.
+How did obedience change in a run-down office block? ~~ It fell to about 48%.
+How did obedience change when an ordinary person gave the orders? ~~ It fell to 20%, which shows the power of a uniform.
+What is the agentic state? ~~ Feeling no responsibility because you are acting for an authority figure.
+What is the autonomous state? ~~ Acting on your own principles and feeling responsible.
+What is legitimacy of authority? ~~ We obey people whose power is agreed by society, such as police officers.
+What is the Authoritarian Personality? ~~ A type that respects authority, looks down on people of lower status and has rigid views.
+Which scale did Adorno use to measure the Authoritarian Personality? ~~ The F-scale (F stands for fascism).
+How does social support help people to resist? ~~ Seeing someone else refuse makes us feel free to follow our own conscience.
+What is an internal locus of control? ~~ Believing that you control what happens to you. It is linked with resisting pressure.
+What is an external locus of control? ~~ Believing that luck, fate or other people control what happens to you.
+What three behaviours help a minority to influence others? ~~ Consistency, commitment and flexibility.
+What is the augmentation principle? ~~ People take a minority more seriously if its members make sacrifices or take risks.
+What is the snowball effect? ~~ More and more people join a minority, faster and faster, until it is the majority.
+What did Moscovici find about consistency? ~~ A consistent minority got people to say that blue slides were green on 8.4% of trials, compared with 1.25% for an inconsistent one.
+
+## 2
+What is coding? ~~ The form in which information is stored in memory.
+What is capacity? ~~ How much information a memory store can hold.
+What is duration? ~~ How long information can be held in a store.
+How is STM mainly coded? ~~ Acoustically (by sound).
+How is LTM mainly coded? ~~ Semantically (by meaning).
+What is the capacity of STM according to Miller? ~~ 7 plus or minus 2 items.
+What is chunking? ~~ Grouping items together so that more can be held in STM.
+What did Peterson and Peterson find? ~~ Recall of consonants fell from about 80% after 3 seconds to about 3% after 18 seconds.
+What did Bahrick find? ~~ People recognised school friends in photos with about 90% accuracy after 15 years and about 70% after 48 years.
+Name the three stores in the multi-store model. ~~ Sensory register, short-term memory and long-term memory.
+What moves information from the sensory register to STM? ~~ Attention.
+What is maintenance rehearsal? ~~ Repeating material to keep it in STM.
+What is elaborative rehearsal? ~~ Linking new information to what you know. It helps to move it to LTM.
+What does the central executive do? ~~ It directs attention and shares out tasks. It has no storage.
+What are the two parts of the phonological loop? ~~ The phonological store and the articulatory process.
+What does the visuo-spatial sketchpad do? ~~ It holds what things look like and where they are.
+What does the episodic buffer do? ~~ It combines information from the other parts and links to LTM. It was added in 2000.
+Why does patient KF support the working memory model? ~~ His memory for sounds was poor but his memory for visual material was better, so there are separate stores.
+What is proactive interference? ~~ An old memory disrupts a new one.
+What is retroactive interference? ~~ A new memory disrupts an old one.
+When is interference worst? ~~ When the two memories are similar.
+What is the encoding specificity principle? ~~ A cue helps recall if it was present when we learned the material and when we recall it.
+What did Godden and Baddeley find? ~~ Divers recalled about 40% less when they learned and recalled words in different places.
+What is state-dependent forgetting? ~~ Forgetting because your internal state, such as mood, is different at recall.
+What is a leading question? ~~ A question that suggests a certain answer because of how it is worded.
+What did Loftus and Palmer find about "smashed" and "contacted"? ~~ Mean speeds of 40.8 mph and 31.8 mph.
+What is post-event discussion? ~~ Witnesses talk to each other, so their memories may become mixed.
+What did Johnson and Scott find? ~~ 49% identified the man with a pen, but only 33% identified the man with a bloody knife.
+What does the Yerkes-Dodson law say about anxiety and recall? ~~ Accuracy is best at a medium level of arousal.
+Name the four techniques of the cognitive interview. ~~ Report everything, reinstate the context, reverse the order and change perspective.
+
+## 3
+What is attachment? ~~ A close, two-way emotional bond in which each person looks to the other for security.
+What is imprinting? ~~ Some baby birds attach to and follow the first moving thing that they see.
+What did Lorenz do? ~~ He split goose eggs. Half hatched with the mother and half with him, and those followed him.
+What is a critical period? ~~ A limited time in which attachment must form, or it may never form.
+What did Harlow find with baby monkeys? ~~ They clung to a cloth mother and not a wire one, even when only the wire one gave milk.
+What does Harlow's research suggest? ~~ Contact comfort matters more than food for attachment.
+What happened to Harlow's monkeys as adults? ~~ They were aggressive, less sociable and poor at mating and caring for their young.
+What does learning theory say about attachment? ~~ Babies learn to love whoever feeds them. It is called "cupboard love".
+How does classical conditioning explain attachment? ~~ The caregiver is paired with food, so the caregiver alone comes to give pleasure.
+How does negative reinforcement explain a caregiver's behaviour? ~~ Comforting the baby stops the crying, so the caregiver does it again.
+What is monotropy? ~~ Bowlby's idea that one attachment is different from all others and more important.
+What are social releasers? ~~ Inborn "cute" behaviours, such as smiling, that make adults want to care for a baby.
+What is the internal working model? ~~ A mental picture of our first attachment, which is a guide for later relationships.
+What is the sensitive period in Bowlby's theory? ~~ Up to about two years. After this, attachment is much harder to form.
+What does the Strange Situation measure? ~~ The type and quality of a child's attachment.
+Name five behaviours recorded in the Strange Situation. ~~ Staying close, exploring, stranger anxiety, separation anxiety and response at reunion.
+How does a securely attached child behave at reunion? ~~ They seek comfort and are easily calmed.
+How does an insecure-avoidant child behave? ~~ They explore freely and show little reaction to separation or reunion.
+How does an insecure-resistant child behave? ~~ They stay close, are very distressed at separation, and seek but resist comfort at reunion.
+How many studies did van IJzendoorn and Kroonenberg analyse? ~~ 32 studies in 8 countries, with 1,990 children.
+Which attachment type was most common in all countries? ~~ Secure.
+Was there more variation within or between countries in attachment type? ~~ Within countries. It was about 150% greater than between them.
+What is an imposed etic? ~~ Using a test from one culture in another as if it means the same there.
+What is the difference between separation and deprivation? ~~ Separation is time apart. Deprivation is losing emotional care over a long time.
+What did Bowlby's study of 44 thieves find? ~~ 14 showed affectionless psychopathy, and 12 of these had had long separation early in life.
+What is affectionless psychopathy? ~~ Being unable to feel guilt or strong emotion towards others.
+What is the difference between deprivation and privation? ~~ In deprivation, an attachment is lost. In privation, it never formed.
+What did Rutter's Romanian study find about IQ? ~~ Mean IQ at 11 was 102 if adopted before 6 months, 86 at 6 months to 2 years and 77 after 2 years.
+What is disinhibited attachment? ~~ Being equally friendly to familiar people and strangers.
+What did Hazan and Shaver's "love quiz" find? ~~ Attachment type in childhood was linked with adult romantic relationships.
+
+## 4
+What is statistical infrequency? ~~ Defining behaviour as abnormal because it is rare.
+What is deviation from social norms? ~~ Defining behaviour as abnormal because it breaks a society's unwritten rules.
+What is failure to function adequately? ~~ A person can't cope with the demands of everyday life.
+What is deviation from ideal mental health? ~~ A person lacks features of good mental health, as listed by Jahoda.
+Give one weakness of statistical infrequency. ~~ Some rare characteristics, such as a high IQ, are good.
+Name three behavioural characteristics of phobias. ~~ Panic, avoidance and endurance.
+Name two cognitive characteristics of phobias. ~~ Selective attention to the feared thing and irrational beliefs.
+Name two emotional characteristics of depression. ~~ Low mood and anger (also low self-esteem).
+Name two cognitive characteristics of depression. ~~ Poor concentration and dwelling on the negative.
+What is an obsession? ~~ A repeated, unwanted thought.
+What is a compulsion? ~~ A repeated behaviour that is meant to reduce anxiety.
+What is the two-process model of phobias? ~~ Phobias are learned by classical conditioning and kept going by operant conditioning.
+Who proposed the two-process model? ~~ Mowrer.
+What happened to Little Albert? ~~ A white rat was paired with a loud noise, and he became afraid of the rat and similar things.
+Why does avoidance keep a phobia going? ~~ It reduces fear, which is negative reinforcement.
+What are the three parts of systematic desensitisation? ~~ Anxiety hierarchy, relaxation and exposure.
+What is reciprocal inhibition? ~~ We can't be afraid and relaxed at the same time.
+What is flooding? ~~ Immediate exposure to the thing that a person fears most, with no chance to avoid it.
+Why does flooding work? ~~ The person learns that the thing is harmless, and the fear dies out (extinction).
+What are the three parts of Beck's negative triad? ~~ Negative views of the self, the world and the future.
+What does ABC stand for in Ellis's model? ~~ Activating event, belief, consequence.
+In Ellis's model, what causes depression? ~~ Irrational beliefs about an event, not the event itself.
+What happens in Beck's CBT? ~~ The client finds negative thoughts and tests them against evidence, like a scientist.
+What do D and E stand for in Ellis's REBT? ~~ Dispute and effect.
+What is behavioural activation? ~~ Encouraging a depressed person to do more enjoyable things.
+What is a candidate gene? ~~ A gene that may be linked with a disorder.
+Name two genes that have been linked with OCD. ~~ SERT and COMT.
+What does it mean that OCD is polygenic? ~~ Many genes play a part, each with a small effect.
+What is the neural explanation of OCD? ~~ Low serotonin, and poor working of areas such as the frontal lobes that help decisions.
+How do SSRIs work? ~~ They stop serotonin from being reabsorbed, so more stays in the synapse.
+
+## 5
+Who is known as the father of psychology? ~~ Wundt. He opened the first psychology lab in Leipzig in 1879.
+What is introspection? ~~ Looking at and reporting your own thoughts, images and feelings.
+What does the behaviourist approach study? ~~ Behaviour that can be observed and measured.
+What is classical conditioning? ~~ Learning by association.
+In Pavlov's study, what was the conditioned stimulus? ~~ The bell, after it had been paired with food.
+What is operant conditioning? ~~ Learning by consequences.
+What is positive reinforcement? ~~ Receiving something pleasant, which makes a behaviour more likely.
+What is negative reinforcement? ~~ Avoiding something unpleasant, which makes a behaviour more likely.
+What is punishment? ~~ An unpleasant consequence, which makes a behaviour less likely.
+What is vicarious reinforcement? ~~ Seeing someone else rewarded makes us more likely to copy them.
+What is modelling? ~~ Copying a role model, or showing a behaviour that others copy.
+What is identification? ~~ Wanting to be like a role model.
+Name the four mediational processes. ~~ Attention, retention, motor reproduction and motivation.
+What did Bandura's Bobo doll study show? ~~ Children who watched an aggressive adult were more aggressive to the doll.
+What is a schema? ~~ A package of beliefs and expectations built up from experience.
+What does inference mean in cognitive psychology? ~~ Working out what goes on in the mind from behaviour.
+What is cognitive neuroscience? ~~ The study of how brain structures affect mental processes.
+What is the difference between genotype and phenotype? ~~ Genotype is a person's genes. Phenotype is how they are expressed with the environment.
+What is a concordance rate? ~~ How often both twins of a pair share a characteristic.
+What is natural selection? ~~ Characteristics that help survival and reproduction are passed on and become common.
+What are the Id, Ego and Superego based on? ~~ The pleasure principle, the reality principle and the morality principle.
+Name Freud's five psychosexual stages in order. ~~ Oral, anal, phallic, latency and genital.
+Name three defence mechanisms. ~~ Repression, denial and displacement.
+What is displacement? ~~ Moving a feeling from its real source to a safer target.
+What is self-actualisation? ~~ Reaching your full potential. It is at the top of Maslow's hierarchy.
+What is congruence? ~~ When the self and the ideal self are similar.
+What are conditions of worth? ~~ Limits that parents place on love, such as "I'll love you if you do well".
+What is unconditional positive regard? ~~ Love and acceptance with no conditions.
+Which approach believes in free will? ~~ The humanistic approach.
+Which approaches are most deterministic about the environment and biology? ~~ The behaviourist approach (environment) and the biological approach (genes and brain).
+
+## 6
+What are the two parts of the nervous system? ~~ The central nervous system and the peripheral nervous system.
+What does the central nervous system consist of? ~~ The brain and the spinal cord.
+What does the somatic nervous system do? ~~ It controls voluntary movement and takes in information from the senses.
+What does the autonomic nervous system do? ~~ It controls functions that we do not think about, such as heart rate.
+What do sensory neurons do? ~~ Carry signals from the senses to the CNS.
+What do relay neurons do? ~~ Connect sensory and motor neurons, or other relay neurons.
+What do motor neurons do? ~~ Carry signals from the CNS to muscles and glands.
+What does the myelin sheath do? ~~ Protects the axon and speeds up the signal.
+What are nodes of Ranvier? ~~ Gaps in the myelin sheath that make the signal jump and go faster.
+What is an action potential? ~~ A brief change to a positive charge that travels along the axon.
+How do signals cross a synapse? ~~ Vesicles release neurotransmitters, which fit into receptors on the next neuron.
+Why do signals cross a synapse in one direction only? ~~ Vesicles are on one side and receptors are on the other.
+What is excitation? ~~ Making the next neuron more likely to fire. Adrenaline does this.
+What is inhibition? ~~ Making the next neuron less likely to fire. Serotonin does this.
+What is a hormone? ~~ A chemical that a gland releases into the blood and that acts on cells with the right receptors.
+Which gland is called the "master gland"? ~~ The pituitary gland.
+What does the adrenal medulla release? ~~ Adrenaline and noradrenaline.
+Name three sympathetic effects of adrenaline. ~~ Faster heart rate, faster breathing and wider pupils.
+What does the parasympathetic branch do after a threat? ~~ It returns the body to rest.
+What does fMRI measure? ~~ Changes in blood oxygen and flow in active parts of the brain.
+What is the difference between spatial and temporal resolution? ~~ Spatial is how exactly we see where. Temporal is how exactly we see when.
+What does an EEG record? ~~ General electrical activity, with electrodes on the scalp.
+What is an ERP? ~~ The brain's response to one stimulus, found by averaging many EEG recordings.
+What does Broca's area do, and where is it? ~~ It produces speech. It is in the left frontal lobe.
+What does Wernicke's area do, and where is it? ~~ It understands language. It is in the left temporal lobe.
+Where is the motor area? ~~ At the back of the frontal lobe. It controls the opposite side of the body.
+What is lateralisation? ~~ The two halves of the brain differ in what they do. For example, language is mainly on the left.
+What happened when Sperry showed a picture to the left visual field of a split-brain patient? ~~ They could not say what it was, because it went to the right hemisphere.
+What is plasticity? ~~ The brain's ability to change because of learning or experience.
+What did Maguire find in London taxi drivers? ~~ More grey matter in the posterior hippocampus than in a control group.
+
+## 7
+What is an aim? ~~ A statement of what a study wants to find out.
+What is a directional hypothesis? ~~ One that says which way a difference or relationship will go.
+When should you use a non-directional hypothesis? ~~ When there is no past research, or its results are mixed.
+What are the independent and dependent variables? ~~ The IV is changed. The DV is measured.
+What does it mean to operationalise a variable? ~~ To say exactly how it will be changed or measured.
+What is a confounding variable? ~~ One that changes with the IV, so we can't tell which caused the result.
+What are demand characteristics? ~~ Clues that let participants guess the aim and change how they behave.
+What is a quasi-experiment? ~~ One in which the IV is a difference that exists already, such as age.
+What is a natural experiment? ~~ One in which the IV changes by itself, and not because of the researcher.
+What is a repeated measures design? ~~ The same people take part in every condition.
+What is counterbalancing? ~~ Half do A then B, and half do B then A. It deals with order effects.
+What does random allocation deal with? ~~ Participant variables in an independent groups design.
+What is a stratified sample? ~~ A sample in which subgroups are in the same proportions as in the population.
+What is an opportunity sample? ~~ Whoever is there and willing at the time.
+What is the difference between event sampling and time sampling? ~~ Event sampling counts every time that a behaviour happens. Time sampling records at set intervals.
+What does a correlation not show? ~~ Cause and effect.
+What does a correlation coefficient of −0.85 mean? ~~ A strong negative correlation: as one rises, the other falls.
+How is test-retest reliability checked? ~~ Give the same test to the same people twice and correlate the scores.
+What is face validity? ~~ Whether a test looks as if it measures what it should.
+What is a meta-analysis? ~~ Combining the results of many studies with the same aim.
+What is peer review? ~~ Experts check research before it is published.
+What is falsifiability? ~~ Popper's idea that a scientific theory must be able to be proved false.
+What is a paradigm shift? ~~ Kuhn's term for a big change in the main ideas of a science.
+What is the standard deviation? ~~ A measure of how spread out scores are around the mean.
+In a positive skew, which is higher: the mean or the median? ~~ The mean.
+Name the levels of measurement that you need. ~~ Nominal, ordinal and interval.
+Which test suits nominal data with independent groups? ~~ Chi-squared.
+Which test suits ordinal data with repeated measures? ~~ Wilcoxon.
+What is a Type I error? ~~ A false positive: saying that there is an effect when there is not.
+What does p ≤ 0.05 mean? ~~ There is a 5% or lower probability of getting the result if the null hypothesis is true.
+
+## 8
+What is gender bias? ~~ When research does not fairly represent one gender.
+What is androcentrism? ~~ Treating male behaviour as normal, so female behaviour may seem abnormal.
+What is alpha bias? ~~ Exaggerating the differences between men and women.
+What is beta bias? ~~ Ignoring or playing down the differences between men and women.
+Give an example of beta bias. ~~ Fight or flight research used mostly males, but females may "tend and befriend".
+What is universality? ~~ The idea that a finding applies to all people.
+What is ethnocentrism? ~~ Judging other cultures by the standards of your own.
+What is cultural relativism? ~~ Behaviour can be understood only in its own culture.
+What is the difference between an etic and an emic approach? ~~ Etic looks for universal laws from outside a culture. Emic studies a culture from the inside.
+What does WEIRD stand for? ~~ Westernised, educated, industrialised, rich and democratic.
+What is free will? ~~ The idea that we choose our own thoughts and actions.
+What is hard determinism? ~~ All behaviour has causes, and free will is an illusion.
+What is soft determinism? ~~ Behaviour has causes, but we still have some choice.
+What is biological determinism? ~~ Behaviour is caused by genes, hormones and the brain.
+What is environmental determinism? ~~ Behaviour is caused by conditioning. Skinner said that free will is an illusion.
+What is psychic determinism? ~~ Behaviour is caused by unconscious conflicts, according to Freud.
+What did Libet's research suggest? ~~ Brain activity begins before we are aware of a decision to move.
+What is heritability? ~~ The share of differences in a population that is due to genes.
+What is the interactionist approach to nature and nurture? ~~ Both work together, so it is wrong to ask which one matters.
+What is the diathesis-stress model? ~~ A vulnerability and a trigger are both needed for a disorder to develop.
+What is epigenetics? ~~ Changes in how genes work because of experience, without a change in the genes themselves.
+What is holism? ~~ The view that we should study the whole person and not parts.
+What is reductionism? ~~ Explaining behaviour by breaking it into simpler parts.
+What are levels of explanation? ~~ Different ways to explain a behaviour, from social and cultural to biological.
+What is environmental reductionism? ~~ Explaining behaviour as links between stimulus and response.
+What is the idiographic approach? ~~ Studying individuals in depth, for example with case studies.
+What is the nomothetic approach? ~~ Looking for general laws by studying many people.
+Which approach is most idiographic? ~~ The humanistic approach.
+What is socially sensitive research? ~~ Research that may have effects on the people studied or on the groups that they represent.
+Give one example of socially sensitive research. ~~ Burt's work on IQ, which was used to support the 11-plus exam.
+
+## 9
+What is self-disclosure? ~~ Revealing personal information about yourself.
+What are breadth and depth in social penetration theory? ~~ Breadth is the number of topics. Depth is how personal they are.
+Why does reciprocity matter in self-disclosure? ~~ Both partners need to share and respond for the relationship to grow.
+What is the halo effect? ~~ We think that attractive people have other good qualities.
+What is the matching hypothesis? ~~ We choose partners who are about as attractive as we are.
+What did Shackelford and Larsen find about faces? ~~ Symmetrical faces are seen as more attractive.
+Name the three filters in filter theory. ~~ Social demography, similarity in attitudes and complementarity.
+What is the field of availables? ~~ All the people with whom we could possibly have a relationship.
+When is similarity in attitudes most important? ~~ In the first 18 months of a relationship.
+What is complementarity? ~~ Each partner has traits that the other lacks.
+What is the minimax principle? ~~ People try to get the most rewards for the least cost.
+What is the comparison level (CL)? ~~ What you believe that you deserve from a relationship.
+What is the comparison level for alternatives (CLalt)? ~~ Whether you could get more from someone else or from being alone.
+How is equity different from equality? ~~ Equity means that ratios of rewards to costs are fair, not that both put in the same.
+How does an over-benefited partner feel? ~~ Guilty and ashamed.
+How does an under-benefited partner feel? ~~ Angry and resentful.
+What three factors affect commitment in Rusbult's model? ~~ Satisfaction, comparison with alternatives and investment size.
+What is an intrinsic investment? ~~ Something put directly into the relationship, such as time or money.
+What is an extrinsic investment? ~~ Something that comes from the relationship, such as shared friends or children.
+What did Le and Agnew's review find? ~~ All three of Rusbult's factors predicted commitment, across 52 studies in five countries.
+How does Rusbult's model explain staying in an abusive relationship? ~~ The person has invested a lot and has few alternatives.
+Name Duck's four phases in order. ~~ Intra-psychic, dyadic, social and grave dressing.
+What happens in the intra-psychic phase? ~~ One partner thinks privately about why they are unhappy.
+What happens in grave dressing? ~~ Each partner creates a favourable story about the end.
+What is reduced cues theory? ~~ Online talk lacks non-verbal cues, so people may be blunt and disclose less.
+What is the hyperpersonal model? ~~ Online relationships can become intimate quickly, because people control what they show.
+What is absence of gating? ~~ Barriers such as looks or shyness are hidden online.
+What is a parasocial relationship? ~~ A one-sided relationship, such as with a celebrity.
+Name the three levels of parasocial relationships. ~~ Entertainment-social, intense-personal and borderline pathological.
+Which attachment type is most linked with parasocial relationships? ~~ Insecure-resistant.
+
+## 10
+What is the difference between sex and gender? ~~ Sex is biological. Gender is a person's psychological and social sense of who they are.
+What does the SRY gene do? ~~ It makes the gonads of an embryo become testes.
+What does testosterone do in the womb? ~~ It leads to the development of male sex organs.
+What does oestrogen do? ~~ It controls female characteristics and the menstrual cycle.
+What does oxytocin do? ~~ It starts milk flow, lowers stress and helps bonding.
+What did Tricker find about testosterone? ~~ Ten weeks of testosterone or a placebo made no difference to aggression in 43 men.
+What is the chromosome pattern in Klinefelter's syndrome? ~~ XXY.
+Give one physical and one psychological characteristic of Klinefelter's syndrome. ~~ Little body hair; poor reading skills (or shyness).
+What is the chromosome pattern in Turner syndrome? ~~ One X chromosome (45,X).
+Give one physical and one psychological characteristic of Turner syndrome. ~~ A webbed neck; good reading but weaker spatial skills.
+What is androgen insensitivity syndrome? ~~ A person is XY, but their body can't respond to androgens such as testosterone.
+What does non-binary mean? ~~ Not identifying as only male or only female.
+What does gender fluid mean? ~~ A gender identity that changes over time.
+What is androgyny? ~~ A balance of masculine and feminine traits.
+How many items are in the BSRI? ~~ 60: 20 masculine, 20 feminine and 20 neutral.
+What does "undifferentiated" mean in the BSRI? ~~ Low scores for both masculinity and femininity.
+Give one weakness of the BSRI. ~~ Its traits come from 1970s America, so it is out of date and culture-bound.
+What happened to David Reimer? ~~ He was raised as a girl after an accident but never felt that he was a girl. He later lived as a man.
+Name Kohlberg's three stages of gender development. ~~ Gender identity, gender stability and gender constancy.
+At about what age is gender constancy reached? ~~ About six.
+What is gender stability? ~~ Knowing that gender stays the same over time, but being confused by changes in appearance.
+What is a gender schema? ~~ A mental structure that holds ideas about what is right for each gender.
+When do gender schemas begin, according to Martin and Halverson? ~~ At two or three, once a child knows their own gender.
+How do children treat information that does not fit their gender schema? ~~ They ignore it or remember it wrongly.
+What is differential reinforcement? ~~ Boys and girls are rewarded for different behaviour.
+What did Smith and Lloyd find? ~~ Mothers gave babies dressed as boys a hammer-shaped rattle and those dressed as girls a doll.
+What did Mead conclude from her work in Papua New Guinea? ~~ Culture shapes gender roles, because they differed between three groups.
+How may the media affect gender stereotypes? ~~ Children who watch more TV may have stronger stereotypes. Counter-stereotypes can weaken them.
+What is gender incongruence? ~~ When a person's gender identity does not match the sex recorded at birth.
+What did Zhou find about the BSTc? ~~ In transgender women, it was similar in size to that of typical females.
+
+## 11
+What is a schema, for Piaget? ~~ A mental structure that holds ideas about something.
+What is assimilation? ~~ Adding new information to a schema that already exists.
+What is accommodation? ~~ Changing a schema or making a new one.
+What is disequilibrium? ~~ An unpleasant feeling when something does not fit our schemas.
+What is equilibration? ~~ Getting back to a balance once we understand something new.
+Name Piaget's four stages with ages. ~~ Sensorimotor (0 to 2), pre-operational (2 to 7), concrete operational (7 to 11), formal operational (11+).
+What is object permanence? ~~ Knowing that an object still exists when it is out of sight.
+What is conservation? ~~ Knowing that an amount stays the same when its appearance changes.
+What is egocentrism? ~~ Seeing the world only from your own point of view.
+Which task did Piaget use to test egocentrism? ~~ The three mountains task.
+What is class inclusion? ~~ Understanding that a group can be part of a larger group, such as dogs and animals.
+What did McGarrigle and Donaldson find with "naughty teddy"? ~~ 62% of children aged 4 to 6 could conserve when the change seemed to be an accident.
+What did Hughes find with the policeman doll? ~~ Children of about four could take another view about 90% of the time.
+How does Vygotsky's view differ from Piaget's? ~~ Learning is social: we learn from people who know more, and culture gives us tools for thinking.
+What is the zone of proximal development? ~~ The gap between what a child can do alone and what they can do with help.
+What is scaffolding? ~~ Help that takes a child through the ZPD and is reduced as they improve.
+What did Roazzi and Bryant find? ~~ Children aged 4 to 5 made better estimates of sweets with help from an older child.
+What is violation of expectation? ~~ A method in which babies look longer at an impossible event.
+What did Baillargeon and Graber find? ~~ Babies looked longer when a tall rabbit did not appear in a window (33.07 seconds, compared with 25.11).
+What is the physical reasoning system? ~~ Baillargeon's idea that we are born with a basic understanding of the physical world.
+What is perspective-taking? ~~ Seeing a situation from someone else's point of view.
+What did Selman ask children about Holly? ~~ How she, her friend and her father would feel if she climbed a tree to save a kitten.
+What can a child do at Selman's mutual level (about 10 to 12)? ~~ Look at their own and another's view at the same time.
+What is theory of mind? ~~ Understanding that others have their own thoughts, beliefs and feelings.
+What is the correct answer in the Sally-Anne test? ~~ Sally will look in her basket, because she has a false belief.
+What did Baron-Cohen find in the Sally-Anne study? ~~ 20% of autistic children passed, compared with 85% of controls and 86% of children with Down's syndrome.
+What is the Eyes Task? ~~ Adults work out an emotion from a picture of the eyes.
+What are mirror neurons? ~~ Neurons that fire when we do something and when we see someone else do it.
+How were mirror neurons discovered? ~~ A monkey's motor neurons fired when it saw a researcher reach for food.
+What is the broken mirror theory? ~~ Problems in the mirror neuron system may explain social difficulties in autism.
+
+## 12
+What is a positive symptom? ~~ An extra experience, such as a hallucination or delusion.
+What is a negative symptom? ~~ The loss of a normal ability, such as speech or motivation.
+What is a hallucination? ~~ Sensing something that is not there, such as hearing voices.
+What is a delusion? ~~ A false belief, such as being controlled by someone.
+What is speech poverty? ~~ Less speech, of lower quality, with delays.
+What is avolition? ~~ A loss of motivation, seen in poor hygiene and low energy.
+What is co-morbidity? ~~ Two or more disorders occur together.
+What is symptom overlap? ~~ Different disorders share symptoms, such as delusions in schizophrenia and bipolar disorder.
+How might gender bias affect the diagnosis of schizophrenia? ~~ Women may seem to function better, so their symptoms are missed.
+How might culture bias affect the diagnosis of schizophrenia? ~~ Hearing voices is accepted in some cultures but may be seen as a symptom by a clinician from another.
+What did Gottesman find for identical twins and siblings? ~~ A risk of 48% for identical twins and 9% for siblings.
+What did Ripke find? ~~ 108 genetic variations linked with a slightly raised risk of schizophrenia.
+What did Tienari's adoption study find? ~~ Genetic risk mattered most when the adoptive family had high criticism and low empathy.
+What is a neural correlate? ~~ A pattern of brain structure or activity that occurs with an experience.
+What is hyperdopaminergia? ~~ High dopamine activity, for example in the subcortex.
+What is hypodopaminergia? ~~ Low dopamine activity, for example in the prefrontal cortex.
+What is a schizophrenogenic mother? ~~ A cold, controlling mother, in an old theory of the cause of schizophrenia.
+What is double-bind theory? ~~ A child gets mixed messages and is punished when they get it wrong, so the world seems dangerous.
+What are the three parts of expressed emotion? ~~ Criticism, hostility and emotional over-involvement.
+What does high expressed emotion mainly explain? ~~ Relapse.
+What is metarepresentation dysfunction? ~~ Failing to recognise your own thoughts as yours, which may explain hearing voices.
+What is central control dysfunction? ~~ Failing to stop automatic responses, which may explain disorganised speech.
+How do typical antipsychotics work? ~~ They block dopamine receptors. Chlorpromazine is an example.
+How does clozapine differ from chlorpromazine? ~~ It also acts on serotonin and glutamate, and it can improve mood.
+What is agranulocytosis? ~~ A dangerous loss of white blood cells that clozapine can cause.
+What is tardive dyskinesia? ~~ Uncontrolled movements of the face after long use of typical antipsychotics.
+How does CBT help people with schizophrenia? ~~ It helps them to see how their beliefs affect them and to test delusions, so that they are less distressed.
+How does family therapy help? ~~ It lowers expressed emotion, guilt and stress, so relapse is less likely.
+What is the diathesis-stress model of schizophrenia? ~~ A vulnerability, such as genes or trauma, plus a trigger, such as stress or cannabis.
+What is the treatment-causation fallacy? ~~ Thinking that because a treatment works, it shows what caused the disorder.
+
+## 13
+Why do we like sweet food, according to evolution? ~~ It was a sign of fast energy, as in ripe fruit.
+Why do we dislike bitter food, according to evolution? ~~ Many poisons are bitter.
+What is neophobia? ~~ A dislike or avoidance of new foods.
+What is taste aversion? ~~ A learned dislike of a food that made us ill.
+What is biological preparedness? ~~ We are born ready to learn some links easily, such as taste and sickness.
+What did Garcia and Koelling find? ~~ Rats easily linked a sweet taste with sickness, but not with an electric shock.
+What did Steiner find in babies? ~~ They made happy faces for sweet tastes and looked disgusted by bitter ones.
+What is flavour-flavour learning? ~~ Liking a new food because it is paired with a taste that we already like.
+What did Birch find about peers? ~~ Children began to choose a vegetable that they disliked after sitting with others who chose it.
+What does the lateral hypothalamus do? ~~ It starts eating. It is the "feeding centre".
+What does the ventromedial hypothalamus do? ~~ It stops eating. It is the "satiety centre".
+Where is ghrelin made, and what does it do? ~~ In the stomach. It makes us feel hungry.
+Where is leptin made, and what does it do? ~~ In fat cells. It lowers appetite.
+What is anorexia nervosa? ~~ A disorder with very low body weight, fear of weight gain and a distorted view of the body.
+What did Holland find in twins? ~~ Concordance for anorexia of 56% for identical and 5% for non-identical twins.
+Which two neurotransmitters have been linked with anorexia? ~~ Serotonin and dopamine.
+Why is cause and effect a problem for neural explanations of anorexia? ~~ Starvation itself changes the brain.
+What is enmeshment? ~~ Family members are too involved with each other, with few boundaries.
+What is autonomy? ~~ A sense of independence and control over your own life.
+How does family systems theory explain anorexia? ~~ Not eating gives a child control in a family that does not allow independence.
+How does social learning theory explain anorexia? ~~ People copy thin models and are rewarded with praise.
+What did Becker find in Fiji? ~~ After television arrived, teenage girls became more worried about their weight.
+What is a cognitive distortion in anorexia? ~~ A faulty view, such as believing that you are larger than you are.
+What is the FTO gene linked with? ~~ Obesity.
+What did Stunkard's adoption study find? ~~ Adults' weight was linked to that of their biological parents and not their adoptive parents.
+What did Wang find about dopamine and obesity? ~~ People with obesity had fewer D2 receptors.
+What is restraint theory? ~~ Strict dieting makes people think about food more and can lead to overeating.
+What is disinhibition in eating? ~~ Losing control of eating after a trigger, such as stress or breaking a diet.
+What is the boundary model? ~~ Eating lies between hunger and satiety, and dieters add their own cognitive boundary.
+What is the "what the hell" effect? ~~ After breaking a diet, a person keeps eating until they are full or beyond.
+
+## 14
+What is a stressor? ~~ Something that causes stress.
+Name the three stages of the general adaptation syndrome. ~~ Alarm reaction, resistance and exhaustion.
+Who proposed the general adaptation syndrome? ~~ Selye (1936).
+What does the SAM pathway respond to? ~~ Acute (short-term) stress.
+What does the HPA system respond to? ~~ Chronic (long-term) stress.
+Which hormones does the SAM pathway release? ~~ Adrenaline and noradrenaline, from the adrenal medulla.
+What is the order of hormones in the HPA system? ~~ CRF, then ACTH, then cortisol.
+What are two effects of cortisol? ~~ It releases energy, and it weakens the immune system over time.
+What is immunosuppression? ~~ The immune system works less well.
+What did Kiecolt-Glaser find in medical students? ~~ Natural killer cell activity was lower during exams.
+What did the INTERHEART study find? ~~ Stress was a strong predictor of a heart attack.
+How may stress damage the heart and blood vessels? ~~ High blood pressure damages vessel linings, and fats and glucose can narrow them.
+What are life changes? ~~ Big, rare events that need adjustment, such as marriage.
+What are daily hassles? ~~ Small, frequent irritations, such as traffic.
+What did Kanner find? ~~ Hassles predicted psychological symptoms better than life changes.
+What did Rahe find in US sailors? ~~ More life changes in six months were linked with more illness at sea.
+What did Bosma find in civil servants? ~~ Low job control was linked with heart disease. High workload was not.
+What is the job demands-control model? ~~ High demand is stressful, but control over work protects us.
+What did Johansson find in a sawmill? ~~ Finishers, with a repetitive job and a pace set by a machine, had more stress hormones and illness.
+What does SRRS stand for? ~~ Social Readjustment Ratings Scale. It has 43 life events.
+What does the Hassles and Uplifts Scale contain? ~~ 117 hassles and 135 uplifts.
+What does the skin conductance response measure? ~~ Sweat on the fingers, which rises when the sympathetic branch is active.
+What is Type A behaviour? ~~ Being competitive, short of time and hostile. It is linked with heart disease.
+What is Type C behaviour? ~~ Hiding feelings and avoiding conflict. It was linked with cancer, on weak evidence.
+What are the three Cs of hardiness? ~~ Commitment, challenge and control.
+How do benzodiazepines work? ~~ They increase the calming effect of GABA in the brain.
+How do beta blockers work? ~~ They reduce the activity of adrenaline on the heart.
+Name the three phases of stress inoculation therapy. ~~ Conceptualisation, skills acquisition and rehearsal, and application and follow-through.
+What is biofeedback? ~~ A machine shows signs such as heart rate, and the person learns to control them.
+Name three types of social support. ~~ Instrumental (practical), emotional and esteem.
+
+## 15
+What is the difference between proactive and reactive aggression? ~~ Proactive is planned. Reactive is angry and impulsive.
+What is the role of the amygdala in aggression? ~~ It responds quickly to threats. A more reactive amygdala is linked with more aggression.
+What did Gospic find? ~~ The amygdala responded fast when people rejected unfair offers, and a calming drug reduced this.
+How is serotonin linked with aggression? ~~ Low levels reduce self-control, so impulsive aggression is more likely.
+What did Virkkunen find? ~~ Violent impulsive offenders had lower levels of a serotonin breakdown product.
+How is testosterone linked with aggression? ~~ High levels are linked with more aggression, for example in the mating season.
+What is the dual-hormone hypothesis? ~~ High testosterone leads to aggression only when cortisol is low.
+What does the MAOA gene do? ~~ It makes an enzyme that breaks down neurotransmitters such as serotonin.
+What did Brunner find? ~~ 28 violent men in a Dutch family had very low levels of the MAOA enzyme.
+What did Frazzetto find about MAOA-L? ~~ It was linked with aggression only in men who had had trauma in childhood.
+What did Coccaro find in twins? ~~ Concordance for physical aggression of 50% for identical and 19% for non-identical twins.
+What is ethology? ~~ The study of animals in their natural setting.
+What is an innate releasing mechanism? ~~ A built-in brain network that recognises a sign stimulus and releases a fixed action pattern.
+What is a fixed action pattern? ~~ A set sequence of behaviour that runs to the end once it starts.
+What did Tinbergen find about sticklebacks? ~~ Males attacked any model with a red underside, whatever its shape.
+What is ritual aggression? ~~ Animals show threats, such as teeth, so few are seriously hurt.
+What did Goodall see that challenges Lorenz? ~~ Male chimpanzees killed the members of another group.
+What is cuckoldry? ~~ A man raises a child who is not his own.
+What is mate retention? ~~ Behaviour to stop a partner from leaving or being unfaithful, such as guarding or threats.
+What is the frustration-aggression hypothesis? ~~ Being stopped from reaching a goal leads to aggression, which releases the tension.
+What is catharsis? ~~ Releasing built-up tension through aggression. Bushman's work challenges it.
+What is the weapon effect? ~~ Seeing a weapon increases aggression in angry people, as Berkowitz and LePage found.
+What is de-individuation? ~~ Losing our sense of identity in a crowd, so that we feel less responsible.
+What are private and public self-awareness? ~~ Private is attention to our own thoughts. Public is caring what others think.
+What is the importation model? ~~ Prisoners bring aggression into prison with their traits and experiences. It is dispositional.
+What is the deprivation model? ~~ Harsh conditions in prison cause aggression. It is situational.
+What is desensitisation? ~~ Seeing violence again and again lowers our arousal and sympathy.
+What is disinhibition in media violence? ~~ Normal limits on aggression loosen when violence seems normal or justified.
+What is cognitive priming? ~~ Violent media give us a "script" that can be triggered later.
+What did Bartholow and Anderson find? ~~ Players of a violent game chose louder noise for an opponent than players of a golf game.
+
+## 16
+What is offender profiling? ~~ Using evidence to work out the likely characteristics of an unknown offender.
+What is the typology approach? ~~ Matching a crime to one of two ready-made types: organised or disorganised.
+Give two features of an organised offender. ~~ They plan the crime and leave little evidence.
+Give two features of a disorganised offender. ~~ They act on impulse and often live alone, close to the scene.
+What did Canter find about 100 murders? ~~ There was support for the organised type but not for a clear disorganised type.
+What is the data-driven approach? ~~ Building a profile from the evidence with statistics, with no fixed types.
+What is interpersonal coherence? ~~ How an offender treats a victim may reflect how they treat others in daily life.
+What is geographical profiling? ~~ Using the locations of linked crimes to work out where an offender may live.
+What is the difference between a marauder and a commuter? ~~ A marauder offends near home. A commuter travels to another area.
+What did Copson's survey of police find? ~~ 83% found profilers' advice useful, but only 3% said that it led to the right person.
+What did Christiansen find in male twins? ~~ Concordance for crime of 35% for identical and 13% for non-identical twins.
+Which two genes did Tiihonen link with violent crime? ~~ MAOA and CDH13.
+What did Raine find in people with antisocial personality disorder? ~~ 11% less grey matter in the prefrontal cortex.
+What did Keysers find about empathy? ~~ Offenders with antisocial personality disorder showed it only when asked to.
+What are Eysenck's three dimensions in the criminal personality? ~~ High extraversion, neuroticism and psychoticism.
+Why do people with a criminal personality offend, for Eysenck? ~~ They seek excitement, are unstable and cold, and are hard to condition.
+At which of Kohlberg's levels are offenders more likely to be? ~~ The pre-conventional level.
+What is hostile attribution bias? ~~ Seeing others as threatening when they are not.
+What is minimalisation? ~~ Playing down how serious a crime was.
+What is differential association theory? ~~ Offending is learned from people close to us: attitudes and techniques.
+Who proposed differential association theory? ~~ Sutherland (1939).
+Name the four aims of custodial sentencing. ~~ Deterrence, incapacitation, retribution and rehabilitation.
+What is recidivism? ~~ Reoffending.
+What is institutionalisation in prison? ~~ Getting so used to prison that you can't cope outside.
+How does a token economy work in prison? ~~ Good behaviour earns tokens, which are exchanged for rewards.
+Which approach is behaviour modification based on? ~~ The behaviourist approach (operant conditioning).
+Name the three stages of anger management. ~~ Cognitive preparation, skills acquisition and application practice.
+What is restorative justice? ~~ Bringing an offender and a victim together to repair the harm.
+What did Shapland find about restorative justice? ~~ 85% of victims were satisfied, and each £1 spent saved about £8.
+Give one weakness of restorative justice. ~~ Offenders may take part to avoid prison and not because they are sorry.
+
+## 17
+What is addiction? ~~ A disorder in which something that gives pleasure becomes compulsive and harmful.
+What is physical dependence? ~~ The body needs a substance to work normally. Withdrawal shows it.
+What is psychological dependence? ~~ A compulsion to keep using something for pleasure or relief.
+What is tolerance? ~~ Needing a larger dose to get the same effect.
+What is withdrawal syndrome? ~~ Symptoms when a person stops or cuts down.
+What did Kendler find about adopted people? ~~ Those with an addicted biological parent were more likely to have an addiction (8.6%, compared with 4.2%).
+How may D2 receptors be linked with addiction? ~~ Having fewer may mean less everyday pleasure, so people look for it elsewhere.
+What is CYP2A6? ~~ An enzyme that breaks down nicotine. People without a working version smoke less.
+Which personality trait is most linked with addiction? ~~ Impulsivity.
+How can families raise the risk of addiction? ~~ By relaxed attitudes and by not checking what teenagers do.
+How can peers raise the risk of addiction? ~~ By their attitudes, by giving chances to use, and by making use seem more common than it is.
+Which receptors does nicotine bind to? ~~ Nicotinic acetylcholine receptors.
+What does nicotine cause in the nucleus accumbens? ~~ A release of dopamine, which gives pleasure.
+Why is the first cigarette of the day the best? ~~ Receptors have become sensitive again overnight, and it ends withdrawal.
+How does negative reinforcement explain smoking? ~~ Smoking takes away withdrawal, so the person does it again.
+What is cue reactivity? ~~ Cravings triggered by things linked with the addiction, such as a lighter.
+What did Carter and Tiffany find? ~~ Dependent smokers reacted strongly to smoking cues, across 41 studies.
+What is partial reinforcement? ~~ Only some responses are rewarded. This makes behaviour hard to stop.
+What is variable reinforcement? ~~ The number of responses needed for a reward changes each time.
+What is a cognitive bias in gambling? ~~ Faulty thinking about chance, such as the illusion of control.
+What is the gambler's fallacy? ~~ Believing that a win must come soon after many losses.
+What did Griffiths find when gamblers thought aloud? ~~ Regular gamblers made more irrational statements (14%, compared with 2.5%).
+What is the difference between an agonist and an antagonist? ~~ An agonist activates receptors. An antagonist blocks them.
+How does nicotine replacement therapy work? ~~ It gives a clean, controlled dose, which is reduced over time.
+What is aversion therapy? ~~ Pairing the addiction with something unpleasant that is real.
+What is covert sensitisation? ~~ Pairing the addiction with something unpleasant that is imagined.
+What did McConaghy find after a year? ~~ 90% gambled less after covert sensitisation, compared with 30% after aversion therapy.
+What is functional analysis in CBT? ~~ Finding the situations and thoughts that come before, during and after the addictive behaviour.
+Name Prochaska's six stages in order. ~~ Precontemplation, contemplation, preparation, action, maintenance and termination.
+How long has someone in the maintenance stage kept up the change? ~~ More than six months.

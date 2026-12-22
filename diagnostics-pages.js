@@ -77,6 +77,7 @@
     'Physics_OCR A|gcse':            'diagnostics/physics-ocr-a-gcse-diagnostic.html',
     'Physics_OCR B':                 'diagnostics/physics-ocr-b-diagnostic.html',
     'Physics_OCR B|gcse':            'diagnostics/physics-ocr-b-gcse-diagnostic.html',
+    'Psychology_AQA|alevel': 'diagnostics/psychology-aqa-alevel-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

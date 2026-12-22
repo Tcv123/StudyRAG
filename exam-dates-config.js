@@ -15,6 +15,12 @@ const EXAM_DATES = {
   // Politics is A-Level only. These are the MAY/JUNE 2027 dates from AQA's own
   // key-dates page for 7152 — 2027 because the 2026 series has already been sat.
   // Every other entry in this file is still 2026 and therefore in the past.
+  // AQA 7182, from AQA's key-dates page for the May/June 2027 series.
+  'Psychology_AQA|alevel': [
+    { paper: 'Paper 1 — Introductory Topics in Psychology', date: '2027-05-18', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2 — Psychology in Context', date: '2027-05-25', time: 'AM', duration: '2h' },
+    { paper: 'Paper 3 — Issues and Options in Psychology', date: '2027-06-09', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
