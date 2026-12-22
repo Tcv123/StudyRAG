@@ -661,10 +661,48 @@
       label: 'Geography — AQA',
       emoji: '🌍',
       page: 'diagnostics/geography-aqa-diagnostic.html',
+      examinedTotal: 7,
+      /* Paper 1 Section B is ONE of 1.2 / 1.4 / 1.5 and Section C ONE of
+         1.3 / 1.6. Paper 2 Section C is ONE of 2.2 / 2.3 / 2.4. So 7 of these
+         12 topics can be examined. An unrecorded choice shows all. */
+      optionGroups: [
+        {
+          key: 'p1b',
+          label: 'Paper 1 landscape option',
+          prompt: 'Which landscape option are you studying?',
+          choices: [
+            { value: '1.2', label: 'Coastal systems and landscapes', prefix: '1.2' },
+            { value: '1.4', label: 'Hot desert systems and landscapes', prefix: '1.4' },
+            { value: '1.5', label: 'Glacial systems and landscapes', prefix: '1.5' },
+          ],
+        },
+        {
+          key: 'p1c',
+          label: 'Paper 1 Section C option',
+          prompt: 'Which Paper 1 Section C option are you studying?',
+          choices: [
+            { value: '1.3', label: 'Hazards', prefix: '1.3' },
+            { value: '1.6', label: 'Ecosystems under stress', prefix: '1.6' },
+          ],
+        },
+        {
+          key: 'p2c',
+          label: 'Paper 2 option',
+          prompt: 'Which Paper 2 Section C option are you studying?',
+          choices: [
+            { value: '2.2', label: 'Contemporary urban environments', prefix: '2.2' },
+            { value: '2.3', label: 'Population and the environment', prefix: '2.3' },
+            { value: '2.4', label: 'Resource security', prefix: '2.4' },
+          ],
+        },
+      ],
       topics: [
         { id: '1.1', name: 'Water & Carbon Cycles', sub: 'Global water cycle, carbon stores, drainage basins' },
         { id: '1.2', name: 'Coastal Systems & Landscapes', sub: 'Waves, erosion, transport, landforms, management' },
         { id: '1.3', name: 'Hazards', sub: 'Plate tectonics, volcanoes, earthquakes, tropical storms' },
+        { id: '1.4', name: 'Hot Desert Systems & Landscapes', sub: 'Aridity, wind and water landforms, desertification — optional' },
+        { id: '1.5', name: 'Glacial Systems & Landscapes', sub: 'Glacial budgets, erosion and deposition, periglacial areas — optional' },
+        { id: '1.6', name: 'Ecosystems Under Stress', sub: 'Biodiversity, biomes, succession, coral reefs, local ecosystems — optional' },
         { id: '2.1', name: 'Changing Places', sub: 'Place meaning, identity, representation' },
         { id: '2.2', name: 'Contemporary Urban Environments', sub: 'Urbanisation, urban forms, sustainability' },
         { id: '2.3', name: 'Population & the Environment', sub: 'DTM, migration, resource management' },

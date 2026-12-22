@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — 1.5 Glacial Systems &amp; Landscapes — AQA A-level Geography</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #ffffff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .definition strong { color: #1e3a5f; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip strong { color: #b45309; }
+  .case-study { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .case-study strong { color: #15803d; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-family: "Cambria Math", "Times New Roman", serif; font-size: 1.1rem; text-align: center; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 3px; font-size: 0.95em; }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .worked-example { background: #F0FDF4; border-left: 4px solid #22C55E; padding: 12px 16px; margin: 15px 0; border-radius: 0 8px 8px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+<h1>1.5 Glacial Systems &amp; Landscapes</h1>
+<p>Paper 1 Section B. You study one landscape: coasts, hot deserts or glaciers. Use this page if your school has chosen glacial systems.</p>
+
+<h2>1. Glaciers as natural systems</h2>
+<p>A glacier is an <strong>open system</strong>. Energy and material enter it, move through it and leave it.</p>
+<table>
+  <tr><th>Part of the system</th><th>Examples</th></tr>
+  <tr><td><strong>Inputs</strong></td><td>Snowfall, avalanches, rock debris from valley sides, solar energy, heat from the Earth</td></tr>
+  <tr><td><strong>Stores</strong></td><td>Snow, firn, ice, meltwater, moraine</td></tr>
+  <tr><td><strong>Transfers</strong></td><td>Ice movement, meltwater streams, movement of debris</td></tr>
+  <tr><td><strong>Outputs</strong></td><td>Meltwater, icebergs (calving), sublimation, evaporation, sediment left behind</td></tr>
+</table>
+<div class="definition"><strong>Dynamic equilibrium:</strong> a state in which inputs and outputs balance over time. The glacier then stays about the same size, although ice still moves through it.</div>
+<p><strong>Positive feedback:</strong> when snow and ice melt, darker rock is exposed. It has a lower <strong>albedo</strong> (it reflects less), so it absorbs more heat and more ice melts.</p>
+<p><strong>Negative feedback:</strong> when a glacier retreats up its valley, its snout reaches higher, colder ground, so melting slows down.</p>
+
+<h2>2. Cold environments</h2>
+<h3>Types and distribution</h3>
+<table>
+  <tr><th>Type</th><th>Where</th><th>Main features</th></tr>
+  <tr><td><strong>Polar</strong></td><td>Antarctica, Greenland, northern Canada and Russia</td><td>Very cold all year; ice sheets; very little snowfall</td></tr>
+  <tr><td><strong>Alpine</strong></td><td>High mountains at any latitude, such as the Alps, Andes and Himalayas</td><td>Cold because of height; large daily changes; more snow; valley glaciers</td></tr>
+  <tr><td><strong>Glacial</strong></td><td>Land covered by ice, about 10% of the world's land</td><td>Ice sheets, ice caps and glaciers</td></tr>
+  <tr><td><strong>Periglacial</strong></td><td>Tundra at the edge of ice, such as Alaska, Siberia and Svalbard</td><td>Permafrost; freezing and thawing; no permanent ice cover</td></tr>
+</table>
+<h3>Climate, soils and vegetation</h3>
+<ul>
+  <li><strong>Climate.</strong> Polar areas have mean temperatures well below 0 °C and often under 250 mm of precipitation a year. The Sun is low in the sky and snow reflects its light. Tundra summers are short, with a few months up to about 10 °C.</li>
+  <li><strong>Soils.</strong> Tundra soils (<strong>gelisols</strong>) are thin and acidic. Decay is slow, so dead plants build up as peat. Frozen ground below stops water draining, so the surface is waterlogged in summer.</li>
+  <li><strong>Vegetation.</strong> Plants are small and low, which protects them from wind. They have shallow roots because of the permafrost, and a short growing season of about 50 to 60 days. Examples are mosses, lichens, cotton grass and dwarf willow.</li>
+</ul>
+<p>They are linked: cold slows decay, so soils have few nutrients. Few nutrients mean slow plant growth. The plants keep the ground cool, which protects the permafrost.</p>
+<h3>The Pleistocene</h3>
+<p>The <strong>Pleistocene</strong> lasted from about 2.6 million to 11 700 years ago. Cold <strong>glacials</strong> alternated with warmer <strong>interglacials</strong>. At the most recent maximum, about 27 000 to 20 000 years ago, ice covered around <strong>30% of the land</strong>. It covered most of Canada, Scandinavia and the northern part of Britain, as far south as the Midlands and south Wales. Southern England was periglacial.</p>
+<p>During the <strong>Loch Lomond Stadial</strong> (about 12 900 to 11 700 years ago), small glaciers formed again in the British mountains. These made many of the freshest moraines in Snowdonia, the Lake District and Scotland.</p>
+
+<h2>3. The glacial budget</h2>
+<div class="definition"><strong>Accumulation:</strong> all the inputs of snow and ice to a glacier: snowfall, avalanches, and snow blown in by the wind.</div>
+<div class="definition"><strong>Ablation:</strong> all the losses from a glacier: melting, evaporation, sublimation and calving.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 250" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The glacial budget" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar5k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar5r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar5g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar5o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The glacial budget</text>
+<polyline points="30.0,235.0 30.0,75.0 80.0,60.0 150.0,95.0 250.0,125.0 370.0,160.0 470.0,195.0 560.0,215.0 610.0,220.0 610.0,235.0" fill="#d6d3d1" stroke="#57534e" stroke-width="1.5"/><polyline points="80.0,60.0 110.0,48.0 160.0,68.0 260.0,98.0 380.0,132.0 470.0,170.0 520.0,208.0 470.0,195.0 370.0,160.0 250.0,125.0 150.0,95.0" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.8"/><line x1="285.0" y1="65.0" x2="285.0" y2="165.0" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5,4"/><text x="285" y="58" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626">equilibrium line</text><line x1="150.0" y1="82.0" x2="235.0" y2="106.0" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ar5k)"/><line x1="340.0" y1="133.0" x2="430.0" y2="167.0" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ar5k)"/><text x="150" y="34" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="600">Accumulation zone: gains more than it loses</text><text x="455" y="90" text-anchor="middle" font-family="system-ui" font-size="11" fill="#c2410c" font-weight="600">Ablation zone: loses more than it gains</text><text x="540" y="200" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">snout</text><text x="200" y="150" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">ice moves down the valley</text><line x1="100.0" y1="38.0" x2="100.0" y2="48.0" stroke="#1a73e8" stroke-width="1.5"/>
+</svg></div>
+<p><strong>Net balance</strong> = accumulation − ablation.</p>
+<ul>
+  <li><strong>Positive:</strong> the glacier gets thicker and its snout advances.</li>
+  <li><strong>Negative:</strong> the glacier gets thinner and its snout retreats.</li>
+  <li><strong>Equal:</strong> the glacier is in equilibrium and the snout stays in the same place.</li>
+</ul>
+<p>In the northern hemisphere accumulation is greater in winter and ablation is greater in summer. The <strong>equilibrium line</strong> is the height at which the two are equal over a year. If it moves up the glacier over several years, the glacier is losing mass.</p>
+<div class="worked-example"><strong>Worked example:</strong> A glacier gains 4.2 m of water equivalent in a year and loses 5.6 m. Net balance = 4.2 − 5.6 = <strong>−1.4 m</strong>, so it is getting smaller.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Ice always moves forwards, even when the snout is retreating. "Retreat" means that ice melts at the front faster than it arrives.</div>
+<p><strong>How snow becomes ice.</strong> Fresh snow has a density of about 0.05 to 0.1 g cm<sup>−3</sup>. More snow presses down on it, and it partly melts and freezes again, to form <strong>firn</strong> (about 0.4 to 0.8). When the air passages are closed, it is <strong>glacier ice</strong> (about 0.83 to 0.91).</p>
+<p><strong>Changes over time.</strong> Most glaciers have shrunk since the end of the <strong>Little Ice Age</strong> in about 1850, and faster since the 1980s. A few have advanced for a time where snowfall increased.</p>
+
+<h2>4. Warm-based and cold-based glaciers</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 630 215" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Movement in warm-based and cold-based glaciers" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar6k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar6r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar6g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar6o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="315.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Movement in warm-based and cold-based glaciers</text>
+<rect x="20" y="60" width="270" height="95" rx="2" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><rect x="20" y="162" width="270" height="40" rx="2" fill="#d6d3d1" stroke="#57534e" stroke-width="1.5"/><text x="155" y="48" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">Warm-based</text><text x="245" y="80" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">surface</text><line x1="70.0" y1="75.0" x2="177.0" y2="75.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="70.0" y1="95.0" x2="173.0" y2="95.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="70.0" y1="115.0" x2="163.0" y2="115.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="70.0" y1="135.0" x2="145.0" y2="135.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="70.0" y1="150.0" x2="119.0" y2="150.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><polyline points="177.0,75.0 173.0,95.0 163.0,115.0 145.0,135.0 119.0,150.0" fill="none" stroke="#DC2626" stroke-width="1" stroke-dasharray="3,3"/><line x1="70.0" y1="68.0" x2="70.0" y2="155.0" stroke="#64748b" stroke-width="1"/><rect x="340" y="60" width="270" height="95" rx="2" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><rect x="340" y="155" width="270" height="40" rx="2" fill="#d6d3d1" stroke="#57534e" stroke-width="1.5"/><text x="475" y="48" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">Cold-based</text><text x="565" y="80" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">surface</text><line x1="390.0" y1="75.0" x2="452.0" y2="75.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="390.0" y1="95.0" x2="448.0" y2="95.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="390.0" y1="115.0" x2="438.0" y2="115.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="390.0" y1="135.0" x2="420.0" y2="135.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><line x1="390.0" y1="150.0" x2="394.0" y2="150.0" stroke="#DC2626" stroke-width="1.8" marker-end="url(#ar6r)"/><polyline points="452.0,75.0 448.0,95.0 438.0,115.0 420.0,135.0 394.0,150.0" fill="none" stroke="#DC2626" stroke-width="1" stroke-dasharray="3,3"/><line x1="390.0" y1="68.0" x2="390.0" y2="155.0" stroke="#64748b" stroke-width="1"/><rect x="20" y="155" width="270" height="7" rx="0" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><text x="155" y="190" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">meltwater layer: ice slides and deforms</text><text x="475" y="180" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">frozen to the rock: ice only deforms</text>
+</svg><p style="font-size:0.9rem;color:#475569;">The arrows show how far ice at each depth moves in the same time.</p></div>
+<table>
+  <tr><th>Warm-based (temperate)</th><th>Cold-based (polar)</th></tr>
+  <tr><td>Base is at the <strong>pressure melting point</strong>, so there is meltwater</td><td>Base is below the pressure melting point, so it is frozen to the rock</td></tr>
+  <tr><td>Found in the Alps, Norway and Iceland</td><td>Found in Antarctica and northern Greenland</td></tr>
+  <tr><td>Moves fast: about 20 to 200 m a year, sometimes more</td><td>Moves slowly: often only a few metres a year</td></tr>
+  <tr><td>Basal sliding and internal deformation</td><td>Internal deformation only</td></tr>
+  <tr><td>Strong erosion, transport and deposition</td><td>Little erosion</td></tr>
+</table>
+<div class="definition"><strong>Pressure melting point:</strong> the temperature at which ice under pressure begins to melt. It falls slightly as pressure rises, by about 0.7 °C under 1000 m of ice.</div>
+<p>Warm-based glaciers develop where snowfall is high, summers are warm and the slope is steep. Many large glaciers are warm-based in some parts and cold-based in others.</p>
+
+<h2>5. How ice moves</h2>
+<ul>
+  <li><strong>Internal deformation:</strong> ice crystals slip over each other and change shape under the weight above. It happens in all glaciers.</li>
+  <li><strong>Basal sliding:</strong> the glacier slides on a thin layer of meltwater. This happens only in warm-based glaciers. It includes <strong>regelation</strong>: ice melts on the upstream side of a bump, where pressure is high, and freezes again on the downstream side.</li>
+  <li><strong>Rotational flow:</strong> in a corrie, ice moves in a curve, pivoting about a point. This deepens the floor.</li>
+  <li><strong>Extensional flow:</strong> where the slope gets steeper, the ice speeds up, stretches and becomes thinner. Crevasses open.</li>
+  <li><strong>Compressional flow:</strong> where the slope gets gentler, the ice slows and becomes thicker. Erosion is stronger here.</li>
+</ul>
+<p>Ice moves fastest at the surface in the middle, where there is least friction with the rock.</p>
+
+<h2>6. Processes</h2>
+<h3>Weathering</h3>
+<ul>
+  <li><strong>Frost action (freeze–thaw):</strong> water in a crack freezes and expands by about 9%. After many cycles the rock breaks into sharp pieces.</li>
+  <li><strong>Nivation:</strong> a group of processes under and around a patch of snow. Freeze–thaw breaks the rock, and meltwater and solifluction carry the pieces away. The hollow gets larger. This can be the start of a corrie.</li>
+</ul>
+<h3>Erosion</h3>
+<ul>
+  <li><strong>Plucking (quarrying):</strong> meltwater freezes onto rock that is already cracked. As the glacier moves, it pulls pieces away.</li>
+  <li><strong>Abrasion:</strong> rock pieces frozen into the base scrape the bedrock like sandpaper. Large pieces leave scratches called <strong>striations</strong>. Fine pieces polish the rock and make <strong>rock flour</strong>.</li>
+</ul>
+<p><strong>What controls the rate of erosion?</strong> Basal temperature, speed, thickness of ice, amount and hardness of debris, and how jointed the bedrock is.</p>
+<h3>Transport and deposition</h3>
+<table>
+  <tr><th>Position</th><th>Debris</th></tr>
+  <tr><td><strong>Supraglacial</strong></td><td>On the surface</td></tr>
+  <tr><td><strong>Englacial</strong></td><td>Inside the ice</td></tr>
+  <tr><td><strong>Subglacial</strong></td><td>At the base</td></tr>
+</table>
+<p><strong>Till</strong> is material dropped directly by ice. It is <strong>unsorted</strong>, has no layers, and its pieces are mostly angular. <strong>Lodgement till</strong> is pressed into the ground beneath moving ice. <strong>Ablation till</strong> is dropped as ice melts.</p>
+<h3>Fluvioglacial processes</h3>
+<p>Meltwater flows on, in and under the ice. Under the ice it can be at high pressure and flow very fast, so it erodes strongly. Discharge changes a lot between day and night and between summer and winter. When it slows, it deposits <strong>sorted</strong> and <strong>layered</strong> material, and the pieces are <strong>rounded</strong>.</p>
+<h3>Periglacial processes</h3>
+<div class="definition"><strong>Permafrost:</strong> ground that stays at or below 0 °C for at least two years in a row.</div>
+<table>
+  <tr><th>Type</th><th>Where</th></tr>
+  <tr><td><strong>Continuous</strong></td><td>The coldest areas. It can be hundreds of metres thick</td></tr>
+  <tr><td><strong>Discontinuous</strong></td><td>Slightly warmer. There are gaps under lakes and rivers</td></tr>
+  <tr><td><strong>Sporadic</strong></td><td>Small, separate patches</td></tr>
+</table>
+<p>The <strong>active layer</strong> is the top layer that thaws in summer and freezes again in winter. It is from a few centimetres to about 3 m deep. In summer it is full of water, because the frozen ground below stops drainage. This leads to <strong>mass movement</strong>:</p>
+<ul>
+  <li><strong>Solifluction:</strong> the wet active layer flows slowly downhill, even on slopes of only a few degrees.</li>
+  <li><strong>Frost creep:</strong> freezing lifts particles at right angles to the slope, and thawing drops them straight down, so they move downhill a little each time.</li>
+  <li><strong>Frost heave:</strong> ice forms below stones and pushes them up to the surface.</li>
+</ul>
+
+<h2>7. Landforms of glacial erosion</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 660 250" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Landforms of glacial erosion" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar7k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar7r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar7g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar7o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="330.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Landforms of glacial erosion</text>
+<polyline points="20.0,215.0 35.0,90.0 60.0,60.0 75.0,120.0 100.0,165.0 140.0,185.0 175.0,178.0 190.0,165.0 205.0,172.0 260.0,200.0 290.0,215.0" fill="#d6d3d1" stroke="#57534e" stroke-width="1.8"/><path d="M100,165 Q140,190 176,177 L190,166 L104,166 Z" fill="#7dd3fc" stroke="#0284c7" stroke-width="1"/><text x="150" y="155" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">tarn</text><text x="206" y="152" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">rock lip</text><line x1="204.0" y1="156.0" x2="193.0" y2="164.0" stroke="#57534e" stroke-width="1"/><text x="92" y="100" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">steep back wall</text><text x="92" y="113" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">(plucking)</text><text x="150" y="206" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">deepened by abrasion</text><text x="155" y="236" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Corrie (cross-section)</text><polyline points="340.0,215.0 340.0,80.0 390.0,85.0 410.0,100.0 428.0,175.0 450.0,195.0 530.0,195.0 552.0,175.0 566.0,105.0 580.0,98.0 592.0,112.0 604.0,98.0 640.0,75.0 640.0,215.0" fill="#d6d3d1" stroke="#57534e" stroke-width="1.8"/><polyline points="340.0,80.0 400.0,78.0 470.0,140.0 490.0,150.0 510.0,140.0 580.0,72.0 640.0,75.0" fill="none" stroke="#DC2626" stroke-width="1.3" stroke-dasharray="5,4"/><text x="490" y="115" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">old river valley</text><line x1="592.0" y1="112.0" x2="562.0" y2="150.0" stroke="#0284c7" stroke-width="2.5" marker-end="url(#ar7b)"/><text x="598" y="62" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">hanging valley</text><line x1="594.0" y1="66.0" x2="592.0" y2="94.0" stroke="#1a1a2e" stroke-width="1" marker-end="url(#ar7k)"/><text x="490" y="185" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">flat floor</text><text x="490" y="236" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Glacial trough (cross-section)</text>
+</svg></div>
+<h3>Corries, arêtes and pyramidal peaks</h3>
+<ol>
+  <li>Snow collects in a sheltered hollow. In Britain this is usually on a <strong>north to east</strong> facing slope, which gets less sun and where the wind drops snow.</li>
+  <li>Nivation makes the hollow bigger, and the snow becomes ice.</li>
+  <li>Plucking makes the back wall steep, and freeze–thaw above supplies debris.</li>
+  <li><strong>Rotational flow</strong> and abrasion deepen the floor.</li>
+  <li>The ice is thinner and slower at the front, so erosion is weaker. This leaves a <strong>rock lip</strong>, often with moraine on top.</li>
+  <li>After the ice melts, a lake called a <strong>tarn</strong> may fill the hollow.</li>
+</ol>
+<p>An <strong>arête</strong> is a narrow, sharp ridge between two corries that have worn back towards each other. Where three or more corries meet, a <strong>pyramidal peak</strong> is left, such as the Matterhorn.</p>
+<h3>Troughs and the features in them</h3>
+<ul>
+  <li><strong>Glacial trough:</strong> a glacier fills a river valley and makes it deeper, wider and straighter. The result is a U-shaped valley with steep sides and a flat floor. Long, narrow <strong>ribbon lakes</strong> can form where the ice cut deeper.</li>
+  <li><strong>Truncated spur:</strong> the glacier cuts off the ends of the spurs that the river flowed around, and leaves cliffs.</li>
+  <li><strong>Hanging valley:</strong> a small tributary glacier cuts less deeply than the main glacier. Its valley is left high on the side, often with a waterfall.</li>
+  <li><strong>Roche moutonnée:</strong> a mound of resistant rock. The <strong>up-valley (stoss)</strong> side is smooth and gentle because of abrasion. The <strong>down-valley (lee)</strong> side is steep and jagged because of plucking.</li>
+</ul>
+
+<h2>8. Landforms of glacial deposition</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 258" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Landforms of glacial deposition" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar8k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar8b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar8r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar8g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar8o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Landforms of glacial deposition</text>
+<path d="M30,60 Q170,75 215,140 Q170,205 30,220 Z" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.8"/><path d="M30,56 Q180,68 222,138" fill="none" stroke="#78350f" stroke-width="6"/><path d="M30,224 Q180,212 222,142" fill="none" stroke="#78350f" stroke-width="6"/><line x1="30.0" y1="140.0" x2="195.0" y2="140.0" stroke="#78350f" stroke-width="4"/><path d="M285,85 Q325,140 285,195" fill="none" stroke="#78350f" stroke-width="7"/><path d="M252,110 Q272,140 252,170" fill="none" stroke="#78350f" stroke-width="4"/><text x="100" y="115" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">glacier</text><line x1="60.0" y1="165.0" x2="130.0" y2="158.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar8b)"/><text x="130" y="45" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">lateral moraine</text><text x="95" y="133" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">medial moraine</text><text x="305" y="75" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">terminal moraine</text><text x="255" y="190" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">recessional</text><text x="255" y="202" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">moraine</text><path d="M400,190 Q415,120 460,118 Q550,130 610,190 Z" fill="#fcd9a8" stroke="#92400e" stroke-width="1.5"/><text x="495" y="168" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">till</text><line x1="385.0" y1="95.0" x2="470.0" y2="95.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar8b)"/><text x="430" y="86" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8">ice movement</text><text x="404" y="208" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">steep end</text><text x="605" y="208" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">gentle end</text><text x="505" y="236" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Drumlin (side view)</text><text x="150" y="246" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Moraines (from above)</text>
+</svg></div>
+<ul>
+  <li><strong>Moraines</strong> are ridges or sheets of till:</li>
+</ul>
+<table>
+  <tr><th>Type</th><th>Where it is</th></tr>
+  <tr><td><strong>Lateral</strong></td><td>Along the side of a glacier</td></tr>
+  <tr><td><strong>Medial</strong></td><td>Along the middle, where two lateral moraines join</td></tr>
+  <tr><td><strong>Terminal</strong></td><td>A ridge across the valley that marks the furthest point the ice reached</td></tr>
+  <tr><td><strong>Recessional</strong></td><td>Ridges behind the terminal moraine, made when the retreat paused</td></tr>
+  <tr><td><strong>Ground</strong></td><td>A thin, uneven sheet over the valley floor</td></tr>
+</table>
+<ul>
+  <li><strong>Drumlin:</strong> a smooth, egg-shaped hill of till, up to about 50 m high and 1 km or more long. The steep, blunt end faces <strong>up-valley</strong>. They occur in groups called swarms, for example in the Ribble Valley. The exact way they form is still debated: ice may drop till around an obstacle, or may reshape till that was already there.</li>
+  <li><strong>Erratic:</strong> a rock carried by ice and left on rock of a different type. The Norber erratics in Yorkshire are dark blocks sitting on pale limestone. Erratics show the direction of ice movement.</li>
+  <li><strong>Till plain:</strong> a large, gently rolling area covered by a thick sheet of till, such as much of East Anglia.</li>
+</ul>
+<p><strong>Till fabric analysis.</strong> Stones in till tend to point in the direction in which the ice moved. Measuring the direction of 50 or more stones shows this on a rose diagram.</p>
+
+<h2>9. Fluvioglacial landforms</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 240" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Fluvioglacial landforms (from above)" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar9k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar9b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar9r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar9g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar9o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Fluvioglacial landforms (from above)</text>
+<path d="M20,60 L170,60 Q200,130 170,215 L20,215 Z" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.8"/><text x="80" y="95" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">ice</text><path d="M60,190 Q95,165 125,182 T200,168 T290,186" fill="none" stroke="#b45309" stroke-width="6"/><text x="255" y="208" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">esker</text><circle cx="215.0" cy="100.0" r="9" fill="#d97706" stroke="none" stroke-width="1.5"/><circle cx="235.0" cy="115.0" r="7" fill="#d97706" stroke="none" stroke-width="1.5"/><circle cx="208.0" cy="122.0" r="6" fill="#d97706" stroke="none" stroke-width="1.5"/><text x="232" y="88" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">kames</text><path d="M185,137 Q300,106 400,116 T600,98" fill="none" stroke="#38bdf8" stroke-width="2.2"/><path d="M185,140 Q300,140 400,138 T600,140" fill="none" stroke="#38bdf8" stroke-width="2.2"/><path d="M185,143 Q300,174 400,160 T600,182" fill="none" stroke="#38bdf8" stroke-width="2.2"/><circle cx="440.0" cy="95.0" r="10" fill="#0284c7" stroke="none" stroke-width="1.5"/><circle cx="500.0" cy="190.0" r="8" fill="#0284c7" stroke="none" stroke-width="1.5"/><text x="440" y="78" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">kettle lake</text><text x="410" y="226" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Outwash plain: braided streams on sand and gravel</text><line x1="330.0" y1="52.0" x2="585.0" y2="52.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar9k)"/><text x="330" y="45" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">coarse</text><text x="585" y="45" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">fine</text>
+</svg></div>
+<ul>
+  <li><strong>Meltwater channel:</strong> a deep, steep-sided valley, often now dry or with a stream far too small for it. Many formed under the ice or where water overflowed from a lake dammed by ice. Newtondale in the North York Moors is an example.</li>
+  <li><strong>Esker:</strong> a long, winding ridge of sand and gravel. It was dropped in a tunnel under or in the ice.</li>
+  <li><strong>Kame:</strong> a mound of sand and gravel dropped by meltwater, in a hollow on the ice or at its edge. A <strong>kame terrace</strong> forms along the side of a valley.</li>
+  <li><strong>Outwash plain (sandur):</strong> a wide, gently sloping plain of sand and gravel in front of the ice. Coarse material is dropped first and fine material further away. Meltwater flows over it in <strong>braided</strong> streams. <strong>Kettle holes</strong> form where buried blocks of ice melt.</li>
+</ul>
+<table>
+  <tr><th>Glacial deposits (till)</th><th>Fluvioglacial deposits</th></tr>
+  <tr><td>Not sorted</td><td>Sorted by size</td></tr>
+  <tr><td>No layers</td><td>In layers</td></tr>
+  <tr><td>Angular</td><td>Rounded</td></tr>
+</table>
+
+<h2>10. Periglacial landforms</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 700 230" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Periglacial landforms" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar10k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar10b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar10r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar10g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar10o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="350.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Periglacial landforms</text>
+<rect x="20" y="80" width="180" height="22" rx="0" fill="#d9f99d" stroke="#4d7c0f" stroke-width="1.5"/><rect x="20" y="102" width="180" height="90" rx="0" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/><polyline points="85.0,96.0 125.0,96.0 107.0,178.0 103.0,178.0" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.5"/><text x="30" y="95" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">active layer</text><text x="32" y="182" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">permafrost</text><line x1="150.0" y1="150.0" x2="113.0" y2="140.0" stroke="#1a1a2e" stroke-width="1" marker-end="url(#ar10k)"/><text x="153" y="154" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">ice</text><text x="110" y="215" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Ice wedge</text><path d="M230,150 L270,150 Q330,50 390,150 L430,150 L430,192 L230,192 Z" fill="#d9f99d" stroke="#4d7c0f" stroke-width="1.5"/><path d="M282,158 Q330,78 378,158 Q330,172 282,158 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/><text x="330" y="138" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">ice core</text><line x1="330.0" y1="192.0" x2="330.0" y2="168.0" stroke="#0284c7" stroke-width="2" marker-end="url(#ar10b)"/><text x="336" y="186" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">water</text><text x="330" y="215" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Pingo</text><polyline points="512.6,87.9 490.1,101.0 467.5,88.1 467.4,62.1 489.9,49.0 512.5,61.9 512.6,87.9" fill="#ecfccb" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><polyline points="564.6,87.9 542.1,101.0 519.5,88.1 519.4,62.1 541.9,49.0 564.5,61.9 564.6,87.9" fill="#ecfccb" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><polyline points="616.6,87.9 594.1,101.0 571.5,88.1 571.4,62.1 593.9,49.0 616.5,61.9 616.6,87.9" fill="#ecfccb" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><polyline points="538.6,132.9 516.1,146.0 493.5,133.1 493.4,107.1 515.9,94.0 538.5,106.9 538.6,132.9" fill="#ecfccb" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><polyline points="590.6,132.9 568.1,146.0 545.5,133.1 545.4,107.1 567.9,94.0 590.5,106.9 590.6,132.9" fill="#ecfccb" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="480.0" y1="150.0" x2="468.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="498.0" y1="150.0" x2="486.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="516.0" y1="150.0" x2="504.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="534.0" y1="150.0" x2="522.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="552.0" y1="150.0" x2="540.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="570.0" y1="150.0" x2="558.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="588.0" y1="150.0" x2="576.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><line x1="606.0" y1="150.0" x2="594.0" y2="195.0" stroke="#57534e" stroke-width="3.5" stroke-dasharray="2,3"/><text x="638" y="95" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">flat:</text><text x="638" y="108" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">polygons</text><text x="638" y="170" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">slope:</text><text x="638" y="183" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">stripes</text><text x="545" y="215" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Patterned ground</text>
+</svg></div>
+<ul>
+  <li><strong>Patterned ground:</strong> frost heave lifts stones to the surface and they roll outwards. On flat ground they make <strong>polygons</strong> or circles. On slopes of more than about 6° they are stretched into <strong>stripes</strong>.</li>
+  <li><strong>Ice wedge:</strong> in extreme cold, the ground shrinks and cracks. Meltwater enters in summer and freezes. Each year the crack opens again and the wedge gets larger, up to a few metres wide.</li>
+  <li><strong>Pingo:</strong> a round hill with a core of ice.</li>
+</ul>
+<table>
+  <tr><th>Open-system (hydraulic) pingo</th><th>Closed-system (hydrostatic) pingo</th></tr>
+  <tr><td>Discontinuous permafrost, often in valleys, such as in east Greenland</td><td>Continuous permafrost, such as the Mackenzie Delta in Canada</td></tr>
+  <tr><td>Groundwater flows in under pressure from higher ground, freezes and pushes up the surface</td><td>A lake fills with sediment, and permafrost grows into the wet ground below. Trapped water freezes and expands</td></tr>
+</table>
+<ul>
+  <li><strong>Blockfield (felsenmeer):</strong> a flat area covered with angular blocks broken from the rock below by freeze–thaw.</li>
+  <li><strong>Solifluction sheets and lobes:</strong> tongue-shaped features where the wet active layer has moved downhill.</li>
+  <li><strong>Terracettes:</strong> small steps across a slope, made by soil creep and frost creep, often made clearer by animals.</li>
+  <li><strong>Thermokarst:</strong> uneven ground with hollows and lakes. It forms where ground ice melts and the surface sinks.</li>
+</ul>
+<h3>Process, time, landforms and landscapes</h3>
+<p>British glacial landforms are <strong>relict</strong>. The ice has gone, and rivers and mass movement are now changing them. Scree covers trough sides, and lakes fill with sediment. Many landscapes were shaped by several glaciations, so a trough can be far older than the moraine in it. In Svalbard or Greenland the same processes can be seen working today.</p>
+
+<h2>11. People and cold environments</h2>
+<h3>Fragility</h3>
+<p>A <strong>fragile environment</strong> is easily damaged and slow to recover. Tundra is fragile because:</p>
+<ul>
+  <li>plants grow slowly, so tyre tracks can last for decades;</li>
+  <li>food webs have few species, so the loss of one affects many;</li>
+  <li>if plants are removed, the permafrost below thaws and the ground sinks.</li>
+</ul>
+<h3>Human impacts</h3>
+<table>
+  <tr><th>Time and scale</th><th>Impact</th></tr>
+  <tr><td>Past, local</td><td>Indigenous peoples, such as the Inuit and Sámi, hunted and herded with little lasting damage</td></tr>
+  <tr><td>17th to 20th century, regional</td><td>Whaling and seal hunting greatly reduced populations</td></tr>
+  <tr><td>20th century to now, regional</td><td>Oil, gas and mining. The Trans-Alaska Pipeline is 1300 km long, and about half is raised on supports so that warm oil does not thaw the permafrost</td></tr>
+  <tr><td>Now, local</td><td>Tourism: trampling, disturbance to wildlife, waste, emissions from ships</td></tr>
+  <tr><td>Now, global</td><td>Greenhouse gases and pollution from far away reach the Arctic</td></tr>
+</table>
+<h3>Climate change</h3>
+<p>The Arctic has warmed about <strong>three to four times faster</strong> than the world average since 1979.</p>
+<ul>
+  <li>Glaciers are shrinking, and this raises sea level.</li>
+  <li>Permafrost is thawing. It damages roads and buildings, and releases carbon dioxide and methane. This is <strong>positive feedback</strong>.</li>
+  <li>There is less sea ice, so new shipping routes and drilling are possible.</li>
+</ul>
+<h3>Managing cold environments</h3>
+<ul>
+  <li><strong>Global:</strong> the <strong>Antarctic Treaty</strong> (1959) keeps Antarctica for peace and science, and its <strong>Madrid Protocol</strong> (1991) bans mining. The Paris Agreement aims to limit warming.</li>
+  <li><strong>Regional:</strong> the Arctic Council brings together eight Arctic states and Indigenous groups.</li>
+  <li><strong>Local:</strong> protected areas, limits on tourists, buildings raised on piles, and pipes above the ground.</li>
+</ul>
+<p><strong>Alternative possible futures</strong> include full protection, "business as usual" with more drilling and shipping, or sustainable use with strict limits. Much depends on emissions far from the cold areas themselves.</p>
+
+<h2>12. Case study: Cwm Idwal and Nant Ffrancon, Eryri (Snowdonia)</h2>
+<p>This is a <strong>local-scale</strong> glaciated landscape in north Wales. Cwm Idwal became the first National Nature Reserve in Wales in 1954. Charles Darwin studied it, and in 1842 he described its evidence of ice.</p>
+<table>
+  <tr><th>Process</th><th>Outcome</th></tr>
+  <tr><td>Rotational flow, plucking and abrasion</td><td><strong>Cwm Idwal</strong>, a corrie facing north-east, with steep back walls and a lake, Llyn Idwal</td></tr>
+  <tr><td>Abrasion</td><td>Striations and smooth rock slabs, and ice-polished rock near Llyn Ogwen</td></tr>
+  <tr><td>Abrasion and plucking</td><td>Roches moutonnées near Ogwen, which show ice moving north down the valley</td></tr>
+  <tr><td>Deepening of the main valley</td><td><strong>Nant Ffrancon</strong>, a trough with steep sides, a flat floor, and hanging valleys above it</td></tr>
+  <tr><td>Deposition</td><td>Fresh moraine mounds beside Llyn Idwal, from the Loch Lomond Stadial</td></tr>
+  <tr><td>Periglacial processes</td><td>Blockfields and shattered rock on the summits of the Glyderau, and scree on the slopes</td></tr>
+</table>
+<p><strong>What it shows.</strong> Ice deepened the corrie and trough over several glaciations. The small moraines are much younger. Since the ice left, rockfall, streams and lake sediments have been changing the landscape.</p>
+<h3>Using field data</h3>
+<p>You could collect: the <strong>orientation and height of corries</strong> from maps; <strong>till fabric</strong>; the <strong>size and shape of stones</strong> in moraine and in river gravel, compared with a Mann–Whitney U test; or <strong>striation directions</strong>.</p>
+
+<h2>13. Case study: Svalbard, a contrasting landscape beyond the UK</h2>
+<p>Svalbard is a group of Norwegian islands at 74° to 81° N. Glaciers cover more than half of the land, and the rest is periglacial with continuous permafrost. About 2500 people live in the largest town, Longyearbyen. There is active ice here, unlike in Snowdonia.</p>
+<p><strong>Opportunities</strong></p>
+<ul>
+  <li><strong>Coal mining</strong> built Longyearbyen. The last Norwegian mine on the islands, Mine 7, closed in June 2025.</li>
+  <li><strong>Tourism</strong> has replaced it as a main employer. Visitors come for glaciers, wildlife and the northern lights.</li>
+  <li><strong>Research:</strong> a university centre, and research stations from many countries at Ny-Ålesund.</li>
+  <li><strong>The Global Seed Vault</strong> uses the cold ground to store seeds from all over the world.</li>
+</ul>
+<p><strong>Challenges</strong></p>
+<ul>
+  <li><strong>Warming:</strong> the average temperature rose by 3.6 °C between 1961–1990 and 1991–2020.</li>
+  <li><strong>Permafrost thaw:</strong> the active layer is deeper, so foundations move and slopes slide.</li>
+  <li><strong>Avalanches:</strong> in December 2015 an avalanche destroyed 11 houses in Longyearbyen and killed two people.</li>
+  <li><strong>Isolation:</strong> food and fuel come from the mainland, and it is dark for almost four months of the year.</li>
+</ul>
+<p><strong>Human responses</strong></p>
+<table>
+  <tr><th>Response</th><th>Examples</th></tr>
+  <tr><td><strong>Resilience</strong></td><td>Avalanche warnings and evacuation; no single industry, as in the coal years</td></tr>
+  <tr><td><strong>Mitigation</strong></td><td>Around two-thirds of the land is protected. Since January 2025, ships in protected areas may carry no more than 200 passengers, and people may land only at chosen sites</td></tr>
+  <tr><td><strong>Adaptation</strong></td><td>Buildings on piles; homes moved away from avalanche slopes; snow barriers; deeper steel foundations</td></tr>
+</table>
+<p><strong>Evaluation.</strong> Norway is rich and can pay for these measures, so the town copes better than poorer Arctic settlements could. Local rules can control tourists and building, but they cannot stop the warming.</p>
+
+<h2>Quick check</h2>
+<ol>
+  <li>What happens to the snout if ablation is greater than accumulation for several years?</li>
+  <li>Why do cold-based glaciers erode so little?</li>
+  <li>Which end of a roche moutonnée is steep, and why?</li>
+  <li>How can you tell till from outwash?</li>
+  <li>Why are buildings in Longyearbyen built on piles?</li>
+</ol>
+<div class="worked-example"><strong>Answers:</strong> (1) It retreats. (2) They are frozen to the bed, so there is no basal sliding and little plucking or abrasion. (3) The down-valley (lee) end, because of plucking. (4) Till is unsorted, unlayered and angular; outwash is sorted, layered and rounded. (5) Air can move below them, so their heat does not thaw the permafrost.</div>
+
+</div>
+</body>
+</html>

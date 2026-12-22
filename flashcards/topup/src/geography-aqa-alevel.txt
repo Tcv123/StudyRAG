@@ -107,3 +107,99 @@ What is a secondary data source? Give examples. ~~ Data collected by others: cen
 What is a choropleth map? ~~ A map where areas are shaded by the value of a variable, e.g. population density.
 What is an interquartile range? ~~ The difference between the upper and lower quartiles, showing the spread of the middle 50% of the data.
 What is the purpose of a conclusion in fieldwork? ~~ To answer the research question, link findings to the hypothesis and theory, and summarise key results.
+
+## 1.4
+What is the aridity index? ~~ Precipitation ÷ potential evapotranspiration. Below 0.05 is hyper-arid, 0.05–0.20 is arid and 0.20–0.50 is semi-arid.
+Where are most hot deserts found? ~~ Between about 15° and 35° north and south, often on the west side of continents.
+Name five causes of aridity. ~~ High pressure (sinking air), dry winds, continentality, relief (rain shadow) and cold ocean currents.
+Why does sinking air cause aridity? ~~ It warms as it sinks and becomes drier, so clouds cannot form.
+How does a cold ocean current cause aridity? ~~ It cools the air above it, which becomes stable. Fog forms, but there is little rain.
+What are the three sources of energy in a hot desert? ~~ Insolation, wind and runoff.
+What is exfoliation? ~~ The outer layer of rock expands and contracts more than the inside, so it peels off in curved sheets.
+What is granular disintegration? ~~ Minerals in rock expand by different amounts, so it breaks into grains.
+What is deflation? ~~ The removal of loose, dry, fine material by the wind.
+What is wind abrasion? ~~ Sand carried by the wind wears away rock, mostly within 1 to 2 m of the ground.
+Name three types of wind transport. ~~ Suspension (silt and clay), saltation (sand) and surface creep (coarse sand).
+What are exogenous, endoreic and ephemeral rivers? ~~ Exogenous: rises outside the desert. Endoreic: ends inside the desert. Ephemeral: flows only after rain.
+How do sheet floods and flash floods differ? ~~ A sheet flood is wide and shallow over a slope. A flash flood is a sudden, powerful flow in a channel.
+What is a deflation hollow? ~~ A basin made when the wind removes fine material, such as the Qattara Depression in Egypt.
+What is a ventifact? ~~ A stone with smooth, flat faces cut by blown sand.
+How does a yardang form? ~~ Vertical bands of soft rock, parallel to the wind, are worn away and hard bands are left as ridges.
+How does a zeugen form? ~~ A hard, horizontal cap protects soft rock below. Abrasion cuts in at the joints and base.
+Where do barchans form, and which way do their horns point? ~~ Where one wind direction dominates and there is little sand. The horns point downwind.
+Where do seif dunes form? ~~ Where two wind directions act. They are long ridges with wavy crests.
+What is a wadi? ~~ A steep-sided, usually dry channel cut by flash floods.
+What is a bahada? ~~ A gentle slope of sediment made when alluvial fans join together.
+What is a pediment? ~~ A gentle slope of eroded bare rock at the foot of a mountain.
+What is a playa? ~~ The flat, salty bed of a temporary lake in a closed basin.
+What is an inselberg? ~~ An isolated, steep-sided hill of resistant rock, such as Uluru.
+What is desertification? ~~ Land degradation in dry areas caused by climatic variations and human activities.
+Name four human causes of desertification. ~~ Overgrazing, overcultivation, deforestation and poor irrigation (salinisation).
+How has the Sahara changed in the last 10 000 years? ~~ It was much wetter in the early Holocene, with lakes and grassland. It had become a desert again by about 5000 years ago.
+What does Death Valley show about desert landscapes? ~~ Faulting made the basin, floods built fans and a bahada, a salt pan fills the centre, and wind built dunes.
+What caused desertification in Yatenga, Burkina Faso? ~~ Rainfall fell from about 720 mm to about 440 mm, population doubled (1930 to 1975), fallow stopped and livestock increased.
+How was land restored in Yatenga, and what were the results? ~~ Zaï pits, stone lines and protected trees. 200 000–300 000 ha restored on the Central Plateau, and wells rose by about 5 m on average.
+
+## 1.5
+What are the main inputs and outputs of a glacier? ~~ Inputs: snowfall, avalanches, debris and energy. Outputs: meltwater, sublimation, icebergs and sediment.
+What is the net balance of a glacier? ~~ Accumulation − ablation. Positive: it advances. Negative: it retreats.
+What is the equilibrium line? ~~ The height on a glacier where accumulation equals ablation over a year.
+Give an example of positive feedback in a glacial system. ~~ Melting ice exposes darker ground with a lower albedo, which absorbs more heat, so more ice melts.
+How does snow become glacier ice? ~~ It is pressed down and partly melts and refreezes to form firn, then dense glacier ice.
+How do warm-based and cold-based glaciers differ? ~~ Warm-based: base at the pressure melting point, slides fast, erodes strongly. Cold-based: frozen to the bed, slow, little erosion.
+What is internal deformation? ~~ Ice crystals change shape and slip past each other under the weight of the ice.
+What is basal sliding? ~~ Movement of a glacier over its bed on a thin layer of meltwater.
+What are extensional and compressional flow? ~~ Extensional: ice stretches and thins on steeper slopes. Compressional: ice slows and thickens on gentler slopes.
+What is nivation? ~~ Freeze–thaw, meltwater and solifluction around a patch of snow, which make a hollow larger.
+How do plucking and abrasion differ? ~~ Plucking pulls away blocks frozen to the ice. Abrasion scrapes the bed with rock held in the ice.
+How does a corrie get its rock lip? ~~ The ice is thinner and slower at the front, so it erodes less there.
+Why do many British corries face north to east? ~~ These slopes get less sun, and the wind drops snow there.
+What are the main features of a glacial trough? ~~ Steep sides, a flat floor, truncated spurs, hanging valleys and sometimes a ribbon lake.
+What is a roche moutonnée? ~~ A rock mound with a smooth up-valley side (abrasion) and a jagged down-valley side (plucking).
+Name five types of moraine. ~~ Lateral, medial, terminal, recessional and ground.
+Which end of a drumlin is steep? ~~ The up-valley end, which faced the oncoming ice.
+What is an erratic? ~~ A rock carried by ice and left on a different type of rock, such as the Norber erratics.
+How can you tell till from fluvioglacial deposits? ~~ Till is unsorted, unlayered and angular. Fluvioglacial deposits are sorted, layered and rounded.
+What is an esker? ~~ A long, winding ridge of sand and gravel dropped in a tunnel in or under ice.
+What is an outwash plain? ~~ A wide plain of sorted sand and gravel dropped by meltwater in front of the ice.
+What is permafrost? ~~ Ground that stays at or below 0 °C for at least two years. It can be continuous, discontinuous or sporadic.
+How does patterned ground form? ~~ Frost heave lifts stones and they roll outwards. Polygons form on flat ground and stripes on slopes.
+How do ice wedges form? ~~ The ground cracks in extreme cold, meltwater fills the crack and freezes, and this repeats each year.
+How do open- and closed-system pingos differ? ~~ Open: groundwater flows in under pressure. Closed: water trapped below an old lake freezes as permafrost grows in.
+What is thermokarst? ~~ Uneven ground with hollows and lakes, formed when ground ice melts.
+Why is tundra fragile? ~~ Slow plant growth, simple food webs, and permafrost that thaws if the plants are removed.
+What does Cwm Idwal show? ~~ A north-east facing corrie with a lake, striations, and moraines from the Loch Lomond Stadial, above the Nant Ffrancon trough.
+What challenges do people face in Svalbard? ~~ Rapid warming, thawing permafrost, avalanches (two people died in 2015), isolation and winter darkness.
+How have people responded in Svalbard? ~~ Buildings on piles, avalanche barriers and moved homes, about two-thirds of the land protected, and stricter ship rules from 2025.
+
+## 1.6
+What is an ecosystem? ~~ A community of living things together with their non-living surroundings, and the links between them.
+What is biodiversity? ~~ The variety of life in an area: species, genetic variety and habitats.
+What are the five main causes of declining biodiversity? ~~ Change in land use, overuse, climate change, pollution and invasive species.
+What are the four types of ecosystem service? ~~ Provisioning, regulating, cultural and supporting.
+How much energy passes to the next trophic level, and why? ~~ About 10%. The rest is lost in respiration, as heat and in waste or uneaten parts.
+What is net primary production (NPP)? ~~ The rate at which plants store new biomass: gross primary production − respiration.
+Name the three nutrient stores in a Gersmehl diagram. ~~ Biomass, litter and soil.
+Where are most nutrients stored in rainforest and in savanna? ~~ Rainforest: biomass. Savanna: soil.
+What is the difference between primary and secondary succession? ~~ Primary starts on bare ground with no soil. Secondary starts where soil already exists, for example after a fire.
+What is a climatic climax? ~~ The final plant community, in balance with the climate. In lowland Britain it is mostly deciduous woodland.
+What is the difference between a sub-climax and a plagioclimax? ~~ Sub-climax: held back by a natural factor, such as wet ground. Plagioclimax: held back by human activity.
+List the stages of a lithosere. ~~ Lichens and algae, mosses, grasses and ferns, shrubs, birch and rowan, then oak and ash woodland.
+List the stages of a hydrosere. ~~ Open water, rooted water plants, reeds, marsh or fen, alder and willow (carr), then oak woodland.
+Describe the climate of a tropical rainforest. ~~ 26 to 28 °C all year, over 2000 mm of rain, and no real dry season.
+Describe the climate of the savanna. ~~ 20 to 30 °C, with 500 to 1500 mm of rain in one wet season, and a long dry season.
+What is a latosol? ~~ The deep, red, leached soil of tropical rainforests, rich in iron and aluminium oxides and low in nutrients.
+Give three plant adaptations in tropical rainforest. ~~ Drip tips shed water, buttress roots support tall trees, and lianas climb to reach light.
+Give three plant adaptations in savanna. ~~ Grasses grow from the base, baobabs store water, and acacias have deep roots, small leaves and thorns.
+Why is savanna sometimes called a plagioclimax? ~~ Burning and grazing by people keep it as grassland where trees could otherwise grow.
+What is the difference between extensification and intensification of farming? ~~ Extensification uses more land. Intensification gets more from the same land, with more water, fertiliser or animals.
+How is heather moorland kept as a plagioclimax? ~~ Strips are burned about every 10 to 15 years, and sheep and deer eat tree seedlings.
+What conditions do coral reefs need? ~~ Water of about 23 to 29 °C, clear and shallow, salinity of 32 to 42 parts per thousand, clean moving water and a hard surface.
+What is coral bleaching? ~~ When water is too warm, corals push out their algae (zooxanthellae) and turn white. They may starve if it lasts.
+Give four natural factors that affect the Great Barrier Reef. ~~ Water temperature, acidity, salinity and algal blooms.
+Give four human factors that affect the Great Barrier Reef. ~~ Farming in drainage basins, building on the coast, tourism and fishing. Pollution is another.
+How is the Great Barrier Reef managed? ~~ The Marine Park is zoned, and about a third has been closed to fishing since 2004. Farming is being improved and starfish are removed.
+Why is lowland heath a plagioclimax? ~~ People cleared the woodland, then grazing and cutting stopped trees from returning.
+How is Studland Heath being managed? ~~ Cattle with GPS collars, clearing of scrub, removal of internal fences, paths, and rules on dogs and fires.
+What is the Serengeti–Mara squeeze? ~~ More people, livestock and fences at the edges leave wild animals with less space, so there is less grass, soil carbon and wildlife.
+How have Maasai communities responded to ecological change? ~~ They join plots into conservancies, limit grazing, earn rent from tourism, take other jobs and keep better breeds of cattle.

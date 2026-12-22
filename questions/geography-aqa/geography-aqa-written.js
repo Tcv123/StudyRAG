@@ -732,5 +732,61 @@ const GEOGRAPHY_AQA_WRITTEN = {
       },
     ],
   },
-
+  '1.4': {
+    name: "Hot Desert Systems & Landscapes",
+    green: [
+      { q: "State what is meant by the term 'aridity index' and give the value below which an area is hyper-arid.", marks: 2, tier: "green", modelAnswer: "• Precipitation divided by potential evapotranspiration (1)\n• Below 0.05 (1)" },
+      { q: "State three ways in which wind transports sediment.", marks: 3, tier: "green", modelAnswer: "• Suspension: fine material carried in the air (1)\n• Saltation: sand grains bouncing along (1)\n• Surface creep: larger grains rolled or pushed along (1)" },
+      { q: "Describe two ways in which desert plants are adapted to a lack of water.", marks: 2, tier: "green", modelAnswer: "• Succulents such as cacti store water in their stems (1)\n• Deep roots reach the water table, or wide shallow roots collect rain quickly (1)" },
+      { q: "State three human causes of desertification.", marks: 3, tier: "green", modelAnswer: "• Overgrazing (1)\n• Overcultivation / no fallow (1)\n• Deforestation, or poor irrigation that leads to salinisation (1)" },
+    ],
+    amber: [
+      { q: "Explain the formation of a barchan.", marks: 4, tier: "amber", modelAnswer: "• Wind from one main direction meets an obstacle or rough ground, slows and drops sand (1)\n• Sand moves up the gentle windward slope by saltation and surface creep (1)\n• It reaches the crest and slides down the steep slip face at about 34° (1)\n• The edges have less sand and move faster, so horns form that point downwind (1)" },
+      { q: "Explain two causes of aridity in low latitude deserts.", marks: 4, tier: "amber", modelAnswer: "• Air that rose at the Equator sinks at about 30° (1)\n• It warms and becomes drier, so clouds and rain do not form (1)\n• Cold ocean currents cool the air above them (1)\n• This makes the air stable, so there is fog but little rain on the coast (1)" },
+      { q: "Explain how flash floods form an alluvial fan and how a bahada develops from it.", marks: 4, tier: "amber", modelAnswer: "• An intense storm produces rapid runoff, and the flood carries a large load down a wadi (1)\n• Where the wadi leaves the mountains the water spreads out and slows (1)\n• It drops its load, with the largest material first, to build a cone (1)\n• Fans from neighbouring wadis grow and join to make a bahada (1)" },
+      { q: "Explain how zaï pits and stone lines have helped farmers in Yatenga, Burkina Faso.", marks: 4, tier: "amber", modelAnswer: "• Zaï pits collect water and hold manure close to the plant (1)\n• so crops can grow on crusted ground, with higher yields (1)\n• Stone lines slow runoff, so more water soaks in (1)\n• and sediment is trapped, which rebuilds the soil / raises the water table (1)" },
+    ],
+    red: [
+      { q: "Evaluate the relative importance of wind and water in forming hot desert landscapes.", marks: 6, tier: "red", modelAnswer: "• Wind forms dunes, such as barchans and seifs, and erodes yardangs and ventifacts (1)\n• It is most effective where there is loose sand and few plants (1)\n• Sand covers only about a fifth to a quarter of deserts, so wind landforms do not dominate most areas (1)\n• Flash floods cut wadis and build fans, bahadas and playas (1)\n• Single events, such as the 2023 flood in Death Valley, can move huge loads, though many water landforms are relict (1)\n• Conclusion: water is more important in mountain and basin deserts and wind in sand seas, and the two work together (1)" },
+      { q: "Assess how far human activity is responsible for desertification in a place you have studied.", marks: 6, tier: "red", modelAnswer: "• In Yatenga the population doubled between 1930 and 1975, and poor land was brought into use (1)\n• Fallow was given up on about 80% of farmland, and livestock numbers rose (1)\n• This left bare, crusted soil that could be eroded (1)\n• Rainfall also fell from about 720 mm to about 440 mm, with severe droughts (1)\n• Climate and human causes strengthened each other through positive feedback (1)\n• Conclusion: human activity was a major cause but became so damaging because of drought; people have also restored the land (1)" },
+    ],
+  },
+  '1.5': {
+    name: "Glacial Systems & Landscapes",
+    green: [
+      { q: "Define the terms 'accumulation' and 'ablation'.", marks: 2, tier: "green", modelAnswer: "• Accumulation: the gain of snow and ice by a glacier (1)\n• Ablation: the loss of ice by melting, evaporation, sublimation or calving (1)" },
+      { q: "State three differences between glacial till and fluvioglacial deposits.", marks: 3, tier: "green", modelAnswer: "• Till is unsorted; fluvioglacial deposits are sorted (1)\n• Till has no layers; fluvioglacial deposits are layered (1)\n• Till is angular; fluvioglacial deposits are rounded (1)" },
+      { q: "Describe the difference between plucking and abrasion.", marks: 2, tier: "green", modelAnswer: "• Plucking: ice freezes onto cracked rock and pulls pieces away (1)\n• Abrasion: rock held in the base of the ice scrapes and polishes the bed (1)" },
+      { q: "Name three periglacial landforms.", marks: 3, tier: "green", modelAnswer: "• Any three for one mark each: patterned ground, ice wedges, pingos (1)\n• blockfields, solifluction lobes (1)\n• terracettes, thermokarst (1)" },
+    ],
+    amber: [
+      { q: "Explain the formation of a corrie.", marks: 4, tier: "amber", modelAnswer: "• Snow collects in a sheltered, north- to east-facing hollow, and nivation makes it larger (1)\n• Snow turns to ice, and plucking steepens the back wall (1)\n• Rotational flow and abrasion deepen the floor (1)\n• Erosion is weaker at the front, where the ice is thinner, so a rock lip is left (1)" },
+      { q: "Explain why warm-based glaciers erode more than cold-based glaciers.", marks: 4, tier: "amber", modelAnswer: "• Their base is at the pressure melting point, so there is meltwater (1)\n• Meltwater allows basal sliding, so they move faster (1)\n• Sliding with debris in the base causes abrasion, and freezing of meltwater causes plucking (1)\n• Cold-based glaciers are frozen to the bed and move only by internal deformation (1)" },
+      { q: "Explain how a closed-system pingo forms.", marks: 4, tier: "amber", modelAnswer: "• A lake in an area of continuous permafrost fills with sediment or drains (1)\n• The ground below is no longer kept warm, so permafrost grows into it from the sides and above (1)\n• Water in the ground is trapped and put under pressure (1)\n• It freezes, expands and pushes the ground up into a hill with an ice core (1)" },
+      { q: "Explain two ways in which climate change affects people in cold environments.", marks: 4, tier: "amber", modelAnswer: "• Permafrost thaws (1)\n• so buildings, roads and pipelines sink or crack (1)\n• Slopes become less stable or snowfall changes (1)\n• so there are more landslides and avalanches, as in Longyearbyen in 2015 (1)" },
+    ],
+    red: [
+      { q: "Evaluate the relative importance of erosion and deposition in the development of a glaciated landscape you have studied.", marks: 6, tier: "red", modelAnswer: "• In Cwm Idwal, rotational flow and plucking made a deep corrie with steep walls (1)\n• The Nant Ffrancon trough and its hanging valleys were made by erosion (1)\n• These are the largest features and control the shape of the landscape (1)\n• Deposition left moraine mounds by Llyn Idwal, which are small but show the last stage of ice (1)\n• Periglacial and present processes have added scree and lake sediment (1)\n• Conclusion: erosion dominates in uplands, but in lowlands such as East Anglia till plains show that deposition can dominate (1)" },
+      { q: "Assess how successfully people have responded to the challenges of living in a cold environment.", marks: 6, tier: "red", modelAnswer: "• In Svalbard, buildings are on piles so their heat does not thaw the ground (1)\n• After the 2015 avalanche, homes were moved and barriers were built (1)\n• The economy has changed from coal to tourism and research (1)\n• Most of the land is protected, and ship and landing rules were made stricter in 2025 (1)\n• The measures are expensive and depend on Norway's wealth, and warming continues (1)\n• Conclusion: responses have reduced risk in the short term, but the long-term future depends on global emissions (1)" },
+    ],
+  },
+  '1.6': {
+    name: "Ecosystems Under Stress",
+    green: [
+      { q: "Define the terms 'biodiversity' and 'biome'.", marks: 2, tier: "green", modelAnswer: "• Biodiversity: the variety of life in an area, including species, genes and habitats (1)\n• Biome: a very large ecosystem that covers a region with a similar climate, vegetation and soil (1)" },
+      { q: "State the three main stores in the nutrient cycle of an ecosystem.", marks: 3, tier: "green", modelAnswer: "• Biomass (1)\n• Litter (1)\n• Soil (1)" },
+      { q: "Describe the difference between primary and secondary succession.", marks: 2, tier: "green", modelAnswer: "• Primary: starts on bare ground with no soil (1)\n• Secondary: starts where there is already soil, for example after a fire (1)" },
+      { q: "Give three conditions that coral reefs need.", marks: 3, tier: "green", modelAnswer: "• Any three for one mark each: warm water of about 23 to 29 °C, clear and shallow water (1)\n• salinity of about 32 to 42 parts per thousand, clean water with little sediment (1)\n• moving water, a hard surface to attach to (1)" },
+    ],
+    amber: [
+      { q: "Explain why the biomass store is large but the soil store is small in a tropical rainforest.", marks: 4, tier: "amber", modelAnswer: "• Warm, wet conditions all year let plants grow all the time, so biomass is large (1)\n• Litter decays quickly (1)\n• Roots take up the nutrients almost at once (1)\n• Heavy rain leaches any nutrients that are left in the soil (1)" },
+      { q: "Explain two ways in which plants are adapted to savanna conditions.", marks: 4, tier: "amber", modelAnswer: "• Baobabs store water in thick trunks (1)\n• so they survive the long dry season (1)\n• Grasses grow from the base (1)\n• so they can grow again after fire or grazing (1)" },
+      { q: "Explain how a hydrosere develops from open water to marsh.", marks: 4, tier: "amber", modelAnswer: "• Floating plants die and, with sediment, build up on the bed (1)\n• The water gets shallower, so rooted plants such as water lilies can grow (1)\n• Reeds trap more sediment (1)\n• The surface rises above the water, and sedges form a marsh or fen (1)" },
+      { q: "Explain how farming in a drainage basin can damage a coral reef.", marks: 4, tier: "amber", modelAnswer: "• Clearing land or overgrazing leads to soil erosion, and rivers carry sediment to the sea (1)\n• Sediment blocks light or covers the coral (1)\n• Fertiliser is washed into the sea and makes algae grow (1)\n• Algae take space and light, or feed young crown-of-thorns starfish, which eat coral (1)" },
+    ],
+    red: [
+      { q: "Assess how far human activity is the main threat to a named coral reef.", marks: 6, tier: "red", modelAnswer: "• On the Great Barrier Reef, heat has caused mass bleaching several times since 1998 (1)\n• This is partly natural, but warming caused by people makes it more common (1)\n• Farm runoff brings sediment and fertiliser to the reef (1)\n• Cyclones and crown-of-thorns starfish also kill coral, and these are partly natural (1)\n• Local threats such as fishing are limited by zoning, which covers about a third of the park (1)\n• Judgement: people are the main threat, mostly through climate change, which local management cannot stop (1)" },
+      { q: "Evaluate the success of management in a local ecosystem you have studied.", marks: 6, tier: "red", modelAnswer: "• At Studland Heath, cattle have been brought back to stop scrub from spreading (1)\n• Fences have been removed, so animals can graze about 1370 ha as one area (1)\n• This is a strength, because open heath had fallen to about 2% of the area (1)\n• Rare species such as the sand lizard need open ground, so they should benefit (1)\n• Problems remain: visitors, dogs, fires and cost (1)\n• Judgement: a good start, but heath is a plagioclimax, so management can never stop (1)" },
+    ],
+  },
 };
