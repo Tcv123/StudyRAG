@@ -1,0 +1,395 @@
+{
+  "biology": {
+    "diagnostic": {
+      "4.3": [
+        "Why are monoclonal antibodies produced from a single type of cell?",
+        "State one use of monoclonal antibodies.",
+        "How do monoclonal antibodies work in a pregnancy test?",
+        "Which plant defence is a physical barrier?",
+        "Which plant defence is a chemical response?",
+        "Name two mechanical plant defences.",
+        "What visible symptoms might show a plant is infected?",
+        "Why must a plant's mineral deficiency be identified correctly?",
+        "How can you test for infection by TMV?",
+        "What is an aseptic technique used in bacterial culturing?",
+        "A student cultures bacteria with a disc of antibiotic. What does the clear zone around the disc indicate?",
+        "Evaluate the advantages and disadvantages of monoclonal antibodies in cancer treatment.",
+        "In a disc-diffusion experiment, Antibiotic A produces a 20 mm zone and Antibiotic B a 10 mm zone. Calculate the area for A (π=3.14, radius = diameter/2)."
+      ],
+      "4.1": [
+        "How do you calculate the total time for a bacterium that divides every 30 minutes to reach 8 cells from 1?",
+        "Bacteria divide by binary fission. If division takes 20 minutes, how many bacteria from 1 cell after 2 hours?",
+        "What limits the size of a bacterial colony on an agar plate?",
+        "Why must aseptic technique be used when culturing microorganisms?",
+        "Explain why bacteria grow exponentially only for a limited time in a closed culture.",
+        "In a Petri dish investigation, the zone of inhibition around an antibiotic disc is 14 mm in diameter. What is the area of the zone of inhibition? (Use π = 3.14)"
+      ],
+      "4.5": [
+        "Which part of the brain coordinates balance and fine movement?",
+        "Which part of the brain controls heart and breathing rates?",
+        "Explain, using negative feedback, how body temperature is regulated when it rises.",
+        "What is vasodilation and why does it cool the body?",
+        "What is vasoconstriction and why does it warm the body?",
+        "Why is shivering useful in cold conditions?",
+        "What triggers ADH release and what does it do?",
+        "Explain the role of the kidneys in homeostasis.",
+        "What is the urea produced by and how is it excreted?",
+        "What happens in dialysis?",
+        "Give one advantage of a kidney transplant over dialysis.",
+        "How do plants respond to light (phototropism)?",
+        "How do plants respond to gravity (gravitropism)?",
+        "What commercial uses do plant hormones (auxins, gibberellins, ethene) have?",
+        "Athletes can experience hyperthermia during marathons. Explain why urgent cooling is important.",
+        "A plant shoot tip is removed. Explain what happens and why.",
+        "A patient with kidney failure has dialysis 3 times per week. Why must their diet be strict between sessions?",
+        "Evaluate why selective weedkillers using synthetic auxins are effective against broadleaf weeds but not narrow-leaved crops."
+      ],
+      "4.6": [
+        "What is the theory of evolution by natural selection associated with?",
+        "Who is credited as the father of genetics for work on pea plants?",
+        "Describe how the DNA structure codes for proteins.",
+        "State two examples of organisms that can reproduce both asexually and sexually.",
+        "Describe Darwin's theory of evolution by natural selection.",
+        "Explain Lamarck's theory and why it is now rejected.",
+        "What is speciation?",
+        "What did Darwin and Wallace both contribute?",
+        "Evaluate Lamarck's and Darwin's theories in light of modern genetics.",
+        "A bacterium doubles every 20 minutes. If just one becomes antibiotic-resistant by mutation, how many resistant bacteria exist after 1 hour?"
+      ],
+      "4.7": [
+        "What is an indicator species?",
+        "What is a trophic level?",
+        "Explain why only ~10% of biomass is transferred to each next trophic level.",
+        "What is a pyramid of biomass?",
+        "How can you calculate efficiency of biomass transfer between trophic levels?",
+        "What is eutrophication?",
+        "What is the nitrogen cycle in outline?",
+        "Give three factors affecting food security globally.",
+        "Why is meat production less efficient than plant-based food production?",
+        "Describe how biogas generators work.",
+        "Name two uses of fish farming.",
+        "Why must the nitrogen content in sewage water be reduced before release?",
+        "Define sustainability.",
+        "Evaluate the sustainability of intensive farming vs free-range/organic farming.",
+        "Explain how climate change caused by increased CO₂ may affect species distribution in the UK.",
+        "Evaluate biogas vs burning wood as a village fuel source.",
+        "The producer has 10 000 kJ, the 1° consumer 900 kJ, the 2° consumer 90 kJ. Calculate the % efficiency from 1° to 2° consumer.",
+        "Explain why vegetarian diets may be more food-secure than meat-heavy diets."
+      ]
+    },
+    "written": {
+      "4.3": [
+        "Describe how monoclonal antibodies are produced, mentioning the role of hybridoma cells.",
+        "Describe how plants defend themselves against pathogens and pests, giving physical, chemical and mechanical examples."
+      ],
+      "4.5": [
+        "State three roles of the kidneys in the body.",
+        "Explain, in terms of negative feedback, how the body cools itself when core temperature rises.",
+        "A person is dehydrated. Describe what happens to ADH levels and the volume and concentration of urine produced.",
+        "Describe how auxin produces phototropism (positive response to light) in plant shoots."
+      ],
+      "4.7": [
+        "Explain why biomass and energy decrease at each trophic level in a food chain, using percentages typical for AQA GCSE.",
+        "Describe how decomposers play a role in the carbon cycle and nitrogen cycle.",
+        "Using your knowledge of trophic levels, explain why a vegetarian diet can feed more people per hectare of land than a meat-based diet."
+      ]
+    }
+  },
+  "chemistry": {
+    "diagnostic": {
+      "4.1": [
+        "Compared with Group 1 metals, a typical property of transition metals is that they:",
+        "Compared with Group 1 metals, transition metals have:"
+      ],
+      "4.2": [
+        "Nanoparticles have a size of:",
+        "Fine particles (PM2.5) have diameters between:",
+        "If the side length of a cube decreases by a factor of 10, its surface area to volume ratio:",
+        "What is the surface area to volume ratio of a cube of side 2 cm?",
+        "Evaluate: \"Silver nanoparticles must be safe because bulk silver is safe.\""
+      ],
+      "4.3": [
+        "What volume does one mole of any gas occupy at room temperature and pressure?",
+        "Percentage yield is calculated using:",
+        "Atom economy is calculated using:",
+        "Which is a reason why the yield of a reaction is less than 100%?",
+        "0.5 mol of solute is dissolved to make 2 dm³ of solution. What is its concentration?",
+        "What volume does 0.5 mol of a gas occupy at RTP?",
+        "A reaction should produce 10 g of product but only 8 g is obtained. The percentage yield is:",
+        "What is the atom economy for making CaO by CaCO₃ → CaO + CO₂? (Mr: CaCO₃ = 100, CaO = 56)",
+        "Hydrochloric acid has a concentration of 0.1 mol/dm³. What is this in g/dm³? (Mr HCl = 36.5)",
+        "How many moles of solute are in 25 cm³ of a 0.2 mol/dm³ solution?",
+        "What volume of CO₂ is produced at RTP from 0.25 mol of CO₂?",
+        "Why is a high atom economy important for sustainable development?",
+        "25.0 cm³ of NaOH is neutralised by 20.0 cm³ of 0.10 mol/dm³ HCl. What is the concentration of the NaOH?",
+        "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. 20.0 cm³ of 0.050 mol/dm³ H₂SO₄ neutralises 25.0 cm³ of NaOH. What is the concentration of the NaOH?",
+        "CH₄ + H₂O → CO + 3H₂. What is the atom economy for producing hydrogen? (C = 12, H = 1, O = 16)",
+        "50 g of CaCO₃ is heated and 21 g of CaO is collected. What is the percentage yield? (CaCO₃ = 100, CaO = 56)",
+        "Mg + 2HCl → MgCl₂ + H₂. What volume of hydrogen at RTP forms from 4.8 g of Mg with excess acid? (Mg = 24)",
+        "Route A has 100% atom economy but a 60% yield; Route B has 45% atom economy and a 90% yield. Which evaluation is best?",
+        "4.0 g of NaOH is dissolved to make 500 cm³ of solution. What is its concentration in mol/dm³? (Mr = 40)"
+      ],
+      "4.4": [
+        "In a titration, which apparatus accurately measures 25.0 cm³ of alkali into a conical flask?",
+        "25.0 cm³ of KOH is neutralised by 12.5 cm³ of 0.20 mol/dm³ HNO₃. What is the concentration of the KOH?"
+      ],
+      "4.5": [
+        "A simple chemical cell can be made by:",
+        "Rechargeable cells can be recharged because:",
+        "What is the only waste product of a hydrogen fuel cell?",
+        "Non-rechargeable cells stop producing electricity because:",
+        "What is the overall reaction in a hydrogen fuel cell?",
+        "The voltage of a chemical cell depends on:",
+        "A fuel cell is supplied with:",
+        "Which is an advantage of hydrogen fuel cells over rechargeable batteries?",
+        "Which is a disadvantage of hydrogen fuel cells?",
+        "A cell uses zinc and copper electrodes. Copper is replaced by a less reactive metal, silver. The voltage:",
+        "A cell is made with two zinc electrodes in the same electrolyte. Its voltage is:",
+        "A battery consists of:",
+        "Alkaline batteries are non-rechargeable because:",
+        "Which half equation shows the reaction at the negative electrode of a hydrogen fuel cell?",
+        "Evaluate: \"Hydrogen-powered cars cause no pollution.\"",
+        "Which statement correctly compares rechargeable batteries and hydrogen fuel cells?"
+      ],
+      "4.7": [
+        "The functional group of the alkenes is:",
+        "The general formula of the alkenes is:",
+        "The functional group of the alcohols is:",
+        "The functional group of the carboxylic acids is:",
+        "The formula of ethanol is:",
+        "Ethanol can be produced by fermenting:",
+        "An ester is formed when a carboxylic acid reacts with:",
+        "Addition polymers are made from monomers that contain:",
+        "DNA is a polymer made from four different monomers called:",
+        "Ethene reacts with hydrogen in the presence of a nickel catalyst to form:",
+        "Ethene reacts with steam in the presence of a catalyst to form:",
+        "The product of ethene reacting with bromine is:",
+        "Ethanol can be oxidised to form:",
+        "When sodium is added to ethanol:",
+        "Ethanoic acid reacts with sodium carbonate to produce a salt, water and:",
+        "Ethanoic acid reacts with ethanol, using an acid catalyst, to form:",
+        "Carboxylic acids are weak acids because they:",
+        "The repeating unit of poly(ethene) is:",
+        "Condensation polymerisation involves:",
+        "Amino acids join by condensation polymerisation to form:",
+        "Starch and cellulose are natural polymers made from:",
+        "The formula of propanol is:",
+        "The formula of butanoic acid is:",
+        "The products of fermenting glucose with yeast are:",
+        "A polyester is made from a diol and a dicarboxylic acid. Which small molecule is lost each time a link forms?",
+        "Why is fermentation of sugar carried out with air excluded?",
+        "Methanol, ethanol and propanol all react with sodium in a similar way because they:",
+        "An alkene has a relative formula mass (Mr) of 56. Its molecular formula is (Ar: C = 12, H = 1):",
+        "Which shows the repeating unit of poly(propene), made from propene (CH₂=CHCH₃)?"
+      ],
+      "4.8": [
+        "Lithium ions give a flame test colour of:",
+        "Sodium ions give a flame test colour of:",
+        "Potassium ions give a flame test colour of:",
+        "Calcium ions give a flame test colour of:",
+        "Copper ions give a flame test colour of:",
+        "Adding sodium hydroxide solution to a solution of copper(II) ions forms a precipitate that is:",
+        "Adding sodium hydroxide solution to a solution of iron(III) ions forms a precipitate that is:",
+        "Chloride ions react with silver nitrate solution (acidified with dilute nitric acid) to form a:",
+        "The test for sulfate ions uses dilute hydrochloric acid and:",
+        "Bromide ions react with acidified silver nitrate solution to form a:",
+        "Iodide ions react with acidified silver nitrate solution to form a:",
+        "The test for carbonate ions is to add dilute acid and:",
+        "Adding sodium hydroxide solution to aluminium ions gives a white precipitate that:",
+        "Iron(II) ions with sodium hydroxide solution give a precipitate that is:",
+        "Why can flame tests be unreliable for a mixture of metal ions?",
+        "Flame emission spectroscopy can be used to:",
+        "Compared with flame tests, an advantage of instrumental methods is that they are:",
+        "Dilute nitric acid is added before silver nitrate in the halide test to:",
+        "A solid gives a green flame and a white precipitate with acidified silver nitrate. It is:",
+        "A solid gives a lilac flame and a yellow precipitate with acidified silver nitrate. It is:",
+        "A solution gives a brown precipitate with sodium hydroxide and a white precipitate with acidified barium chloride. It contains:",
+        "A solution gives no flame colour, a white precipitate with sodium hydroxide that dissolves in excess, and a white precipitate with acidified barium chloride. It is:",
+        "A student acidifies a solution with hydrochloric acid before adding silver nitrate to test for halides. Why is this a mistake?",
+        "A mixture of sodium and potassium salts is flame tested. Why might the potassium be missed?",
+        "How does flame emission spectroscopy allow the concentration of a metal ion to be found?",
+        "A solid gives a green precipitate with sodium hydroxide solution and a cream precipitate with acidified silver nitrate. It is:"
+      ],
+      "4.10": [
+        "Corrosion is:",
+        "Rusting of iron requires:",
+        "Bronze is an alloy of copper and:",
+        "Brass is an alloy of copper and:",
+        "Pure (100%) gold is described as:",
+        "Steels are alloys of iron that contain specific amounts of:",
+        "The Haber process is used to manufacture:",
+        "NPK fertilisers contain compounds of:",
+        "Soda-lime glass is made by heating:",
+        "The conditions used in the Haber process are approximately:",
+        "In the Haber process, unreacted nitrogen and hydrogen are:",
+        "The raw materials for the Haber process are nitrogen from the air and hydrogen from:",
+        "Borosilicate glass is made from sand and boron trioxide, and it:",
+        "Thermosetting polymers do not melt when heated because they:",
+        "Low density and high density poly(ethene) differ because they are:",
+        "A composite material is made of:",
+        "Sacrificial protection of iron works because a more reactive metal such as zinc:",
+        "Galvanising is the process of:",
+        "Aluminium does not corrode much in air because it:",
+        "Clay ceramics, such as pottery and bricks, are made by:",
+        "Ammonium nitrate fertiliser is made by reacting ammonia with:",
+        "Phosphate rock treated with sulfuric acid produces:",
+        "The percentage of gold in an 18 carat gold alloy is:",
+        "Why are alloys used more than pure metals for many purposes?",
+        "In the Haber process, N₂ + 3H₂ ⇌ 2NH₃ (forward reaction exothermic). Why is 450 °C used rather than a lower temperature?",
+        "Why is a pressure of about 200 atmospheres chosen for the Haber process, rather than a much higher pressure?",
+        "A 9 carat gold ring has a mass of 12 g. What mass of gold does it contain?",
+        "Calculate the percentage by mass of nitrogen in ammonium nitrate, NH₄NO₃ (Mr = 80; Ar N = 14).",
+        "An iron nail is placed in boiled water with a layer of oil on top. It does not rust because:",
+        "How does the production of ammonium sulfate in a school laboratory differ from industrial production?"
+      ]
+    },
+    "written": {
+      "4.1": [
+        "State two differences between the properties of transition metals and Group 1 metals."
+      ],
+      "4.2": [
+        "State the approximate size range of nanoparticles and give one use of nanoparticles.",
+        "Evaluate the use of nanoparticles in products such as sun creams. In your answer explain why nanoparticles have different properties from the same material in bulk."
+      ],
+      "4.3": [
+        "State the volume occupied by one mole of any gas at room temperature and pressure.",
+        "In a reaction, the theoretical yield of a product is 12.0 g but only 9.0 g is obtained. Calculate the percentage yield and give two reasons why the yield is less than 100%.",
+        "Calculate the concentration, in mol/dm³, of a solution made by dissolving 4.0 g of sodium hydroxide (NaOH) in water to make 250 cm³ of solution. (Aᵣ: Na = 23, O = 16, H = 1)",
+        "Iron is made from iron(III) oxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂. (Aᵣ: Fe = 56, O = 16, C = 12) (a) Calculate the maximum mass of iron that can be made from 320 kg of iron(III) oxide. (b) Calculate the atom economy for making iron by this reaction. (c) Explain why a high atom economy is important for sustainable development.",
+        "A student titrates 25.0 cm³ of sodium hydroxide solution with 0.100 mol/dm³ hydrochloric acid. The mean titre is 20.0 cm³. NaOH + HCl → NaCl + H₂O. (a) Describe how the student should carry out the titration to obtain accurate results. (b) Calculate the concentration of the sodium hydroxide solution in mol/dm³ and in g/dm³. (Mᵣ NaOH = 40)"
+      ],
+      "4.5": [
+        "Name the reactants and the only product of a hydrogen fuel cell.",
+        "Describe how a simple chemical cell produces a potential difference and state two factors that affect the voltage produced.",
+        "Evaluate the use of hydrogen fuel cells compared with rechargeable lithium-ion batteries for powering electric vehicles. Include the half equations for the reactions in a hydrogen fuel cell (Higher)."
+      ],
+      "4.6": [
+        "The Haber process is a reversible reaction: N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The forward reaction is exothermic. Use Le Chatelier's principle to explain the effect of temperature and pressure on the yield of ammonia, and explain why the conditions used in industry (450 °C, 200 atm, iron catalyst) are a compromise."
+      ],
+      "4.7": [
+        "State the functional group of the alcohols and of the carboxylic acids.",
+        "Describe the reaction between ethanoic acid and ethanol. Name the product and the type of compound formed, and state the conditions needed.",
+        "Compare addition polymerisation and condensation polymerisation.",
+        "Compare the production of ethanol by fermentation and by the hydration of ethene. Include equations and evaluate each method in terms of rate, purity, resources and sustainability."
+      ],
+      "4.8": [
+        "State the flame test colours for lithium, sodium, potassium, calcium and copper ions.",
+        "Describe how to use sodium hydroxide solution to identify Al³⁺, Ca²⁺, Mg²⁺, Cu²⁺, Fe²⁺ and Fe³⁺ ions in solution.",
+        "Describe the tests for carbonate, sulfate and halide ions in a solution.",
+        "Explain why a flame test may not be reliable for identifying metal ions in a mixture, and describe one advantage of instrumental methods such as flame emission spectroscopy.",
+        "A student is given an unknown white solid. Plan a series of chemical tests to show that it is calcium bromide, describing what the student would observe at each stage."
+      ],
+      "4.10": [
+        "State two conditions needed for iron to rust.",
+        "Name the elements supplied by NPK fertilisers.",
+        "Give the composition and one use of each of the alloys bronze and brass.",
+        "Explain how galvanising and sacrificial protection prevent iron from corroding.",
+        "Describe how ammonium sulfate fertiliser is produced in the laboratory and industrially, and compare the two methods. Explain why fertilisers are important to farmers."
+      ]
+    }
+  },
+  "physics": {
+    "diagnostic": {
+      "4.2": [
+        "Which is an example of static electricity?",
+        "When two charged objects have opposite charges, they will:",
+        "A transformer steps 230 V down to 11.5 V (ideal). If primary has 1000 turns, secondary turns:"
+      ],
+      "4.3": [
+        "A gas in a rigid container shows pressure proportional to:",
+        "A gas in a sealed rigid tank has its absolute temperature doubled. Its pressure:",
+        "A gas is compressed from 1.0 m³ to 0.5 m³ at constant temperature. Its pressure:"
+      ],
+      "4.4": [
+        "Nuclear fission involves:",
+        "Nuclear fusion involves:",
+        "Why are control rods used in a nuclear reactor?",
+        "Fusion occurs in:",
+        "In nuclear fission of U-235, the reaction is started by:",
+        "Which of these is most suitable as a medical tracer?",
+        "Which of these is a correct nuclear fission statement?",
+        "Why do we need extremely high temperature and pressure for fusion?",
+        "In a nuclear reactor, the role of the moderator (e.g. graphite/water) is to:",
+        "Compare fission and fusion reactions — which statement is correct?"
+      ],
+      "4.5": [
+        "The moment of a force is:",
+        "Pressure is calculated as:",
+        "Which quantity has the unit N·m?",
+        "Moment of a 20 N force at 0.3 m from pivot:",
+        "A block of area 0.5 m² feels a 100 N force. Pressure:",
+        "Crumple zones reduce injury by:",
+        "Pressure in a fluid at depth h is:",
+        "An object floats when:",
+        "A 0.5 kg ball moving at 10 m/s hits a wall and rebounds at 8 m/s. Change in momentum:",
+        "A 70 kg cyclist travels at 5 m/s and collides with a stationary 5 kg object, which moves off at 2 m/s. Cyclist's new velocity (conservation):",
+        "A 2.0 m uniform seesaw is balanced at its centre. A 30 kg child sits 0.8 m from the pivot. A 24 kg child must sit (g = 9.8):",
+        "A diver stands on 300 cm² (0.03 m²) and has mass 60 kg (g = 9.8). Pressure on the board:",
+        "Pressure at depth 10 m in water (ρ = 1000 kg/m³, g = 9.8):"
+      ],
+      "4.6": [
+        "Human hearing range is approximately:",
+        "Ultrasound has frequency:",
+        "A perfect black body:",
+        "Angle of incidence equals angle of:",
+        "Specular reflection occurs from:",
+        "Diffuse reflection occurs from:",
+        "Ultrasound travels 150 m in 0.1 s. Its speed:",
+        "Ultrasound at 2 × 10⁶ Hz in tissue (v = 1500 m/s) has wavelength:",
+        "If an object has reached stable temperature, rate of radiation absorbed equals:",
+        "A converging lens (Triple) forms a real image when the object is:",
+        "A diverging lens always produces:",
+        "Seismic waves: P-waves are:",
+        "Ultrasound pulses return in 0.0002 s through tissue (v = 1500 m/s). Depth of reflecting surface:",
+        "A red object is seen in white light. Which statement best explains why it looks red?",
+        "A black-body at equilibrium absorbs at rate 200 W. What rate is it emitting?",
+        "An ultrasound transducer (2 MHz, v = 1540 m/s in tissue). Wavelength is ≈:"
+      ],
+      "4.7": [
+        "An a.c. generator uses:",
+        "The primary coil of a transformer is connected to the:",
+        "Transformer turns ratio equation:",
+        "In an ideal (100% efficient) transformer:",
+        "A step-up transformer has:",
+        "A step-down transformer has:",
+        "A transformer with 100 primary turns and 500 secondary turns has primary voltage 40 V. Secondary voltage:",
+        "For an ideal transformer, if Vp = 230 V, Ip = 0.5 A, Vs = 23 V, then Is is:",
+        "A transformer only works with:",
+        "A loudspeaker works because:",
+        "The generator effect produces a p.d. when:",
+        "Changing the direction of motion in the generator effect:",
+        "To increase induced p.d. in a generator, you can:",
+        "In a UK mains plug, a transformer in a low-voltage charger typically:",
+        "A transformer has 200 primary turns, 1000 secondary turns, Vp = 50 V. Secondary voltage:",
+        "An ideal transformer steps 240 V to 12 V. Primary current is 0.25 A. Secondary current:",
+        "Compare d.c. motor and a.c. generator: which statement is true?",
+        "Evaluate: \"Transformers work equally well on AC and DC.\"",
+        "A transformer has Np = 500, Ns = 100, Vp = 230 V. Secondary voltage:",
+        "Why is a soft iron core used in transformers?",
+        "Evaluate: \"Step-up transformers increase power by increasing voltage.\""
+      ]
+    },
+    "written": {
+      "4.4": [
+        "Describe the process of nuclear fission in a uranium-235 reactor. Include how a chain reaction is sustained.",
+        "Compare nuclear fission and nuclear fusion as methods of generating energy. In your answer include the processes, the fuels used, the products, and the advantages and disadvantages of each for electricity generation.",
+        "A radioactive source is being chosen for use as a medical tracer inside a patient's body. Evaluate whether an alpha, beta or gamma emitter with a half-life of (a) 6 hours or (b) 6000 years would be most suitable."
+      ],
+      "4.5": [
+        "State the equation for the moment of a force and give the units.",
+        "A spanner of length 0.25 m is used to tighten a nut. The force applied at the end of the spanner is 80 N, at right angles to the spanner. Calculate the moment. Explain how using a longer spanner would affect the moment for the same applied force.",
+        "Evaluate how car safety features (seat belts, crumple zones and airbags) reduce injury in a collision. Refer to momentum and the equation F = Δp / Δt in your answer."
+      ],
+      "4.6": [
+        "Describe how a convex (converging) lens forms a real image of a distant object, and state two differences between a real and a virtual image.",
+        "Describe black-body radiation and explain how the Earth's temperature is determined by the balance between incoming radiation from the Sun and radiation emitted by the Earth. Discuss how changes to this balance can affect global temperature."
+      ],
+      "4.7": [
+        "State the transformer equation linking primary and secondary voltages and turns.",
+        "A transformer has 500 turns on the primary coil and 2500 turns on the secondary coil. The primary is connected to a 240 V a.c. supply and delivers 1.5 A. Assuming 100% efficiency, calculate (a) the secondary voltage and (b) the secondary current.",
+        "Describe how a transformer works and explain why a.c. must be used. Discuss the role of step-up and step-down transformers in the National Grid.",
+        "Compare how a d.c. motor and an a.c. generator (alternator) use the interaction between magnets and current-carrying coils. In your answer explain the key similarities and differences in construction and operation."
+      ]
+    }
+  }
+}
