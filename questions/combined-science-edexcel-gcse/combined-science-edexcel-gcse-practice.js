@@ -332,7 +332,7 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_PRACTICE = {
     "markScheme": "• cells become specialised / develop different structures (1)\n• so that they can carry out a particular function (efficiently) (1)\nAccept: cells form tissues / organs with different functions for MP2\nDo not accept: cells divide (unqualified)"
    },
    {
-    "q": "Doctors use percentile charts to monitor the growth of babies.\nThe table shows the mass at five percentiles for girls aged 6 months and 12 months (data written for this practice question).\n\nAge — 2nd — 25th — 50th — 75th — 98th\n6 months — 5.8 kg — 6.8 kg — 7.4 kg — 8.0 kg — 9.2 kg\n12 months — 7.0 kg — 8.2 kg — 8.9 kg — 9.7 kg — 11.0 kg\n\nA girl had a mass of 7.4 kg at 6 months and 7.6 kg at 12 months.\n\nUsing the table, explain the conclusion that a doctor could make about the growth of this girl.",
+    "q": "Doctors use percentile charts to monitor the growth of babies.\nThe table shows the mass at five percentiles for girls aged 6 months and 12 months (data written for this practice question).\n\nAge | 2nd | 25th | 50th | 75th | 98th\n6 months | 5.8 kg | 6.8 kg | 7.4 kg | 8.0 kg | 9.2 kg\n12 months | 7.0 kg | 8.2 kg | 8.9 kg | 9.7 kg | 11.0 kg\n\nA girl had a mass of 7.4 kg at 6 months and 7.6 kg at 12 months.\n\nUsing the table, explain the conclusion that a doctor could make about the growth of this girl.",
     "marks": 2,
     "command": "Explain",
     "markScheme": "• she has dropped from the 50th percentile to between the 2nd and 25th percentile (1)\n• so she is not gaining mass as expected / doctor may be concerned and investigate (her diet or health) (1)\nAccept: she is now lighter than (more than) 75% of girls her age\nDo not accept: she is underweight (without reference to percentiles)"

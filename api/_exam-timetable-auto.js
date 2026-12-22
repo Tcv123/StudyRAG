@@ -175,6 +175,7 @@ const SPECS = [
   edexcel('Biology',             'Edexcel',       'gcse', [['Paper 1', '1BI0/1F', '1BI0/1H'], ['Paper 2', '1BI0/2F', '1BI0/2H']]),
   edexcel('Chemistry',           'Edexcel',       'gcse', [['Paper 1', '1CH0/1F', '1CH0/1H'], ['Paper 2', '1CH0/2F', '1CH0/2H']]),
   edexcel('Physics',             'Edexcel',       'gcse', [['Paper 1', '1PH0/1F', '1PH0/1H'], ['Paper 2', '1PH0/2F', '1PH0/2H']]),
+  edexcel('Combined Science',    'Edexcel',       'gcse', [['Biology Paper 1', '1SC0/1BF', '1SC0/1BH'], ['Chemistry Paper 1', '1SC0/1CF', '1SC0/1CH'], ['Physics Paper 1', '1SC0/1PF', '1SC0/1PH'], ['Biology Paper 2', '1SC0/2BF', '1SC0/2BH'], ['Chemistry Paper 2', '1SC0/2CF', '1SC0/2CH'], ['Physics Paper 2', '1SC0/2PF', '1SC0/2PH']]),
   edexcel('Mathematics',         'Edexcel',       'gcse', [['Paper 1 — Non-calculator', '1MA1/1F', '1MA1/1H'], ['Paper 2 — Calculator', '1MA1/2F', '1MA1/2H'], ['Paper 3 — Calculator', '1MA1/3F', '1MA1/3H']]),
   edexcel('English Language',    'Edexcel',       'gcse', [['Paper 1 — Fiction and Imaginative Writing', '1EN0/01'], ['Paper 2 — Non-fiction and Transactional Writing', '1EN0/02']]),
   edexcel('English Literature',  'Edexcel',       'gcse', [['Paper 1 — Shakespeare and Post-1914 Literature', '1ET0/01'], ['Paper 2 — 19th-century Novel and Poetry since 1789', '1ET0/02']]),

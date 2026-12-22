@@ -21,6 +21,15 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Psychology in Context', date: '2027-05-25', time: 'AM', duration: '2h' },
     { paper: 'Paper 3 — Issues and Options in Psychology', date: '2027-06-09', time: 'AM', duration: '2h' },
   ],
+  // Edexcel 1SC0, from Pearson's FINAL GCSE Summer 2027 timetable.
+  'Combined Science_Edexcel|gcse': [
+    { paper: 'Biology Paper 1 — Topics B1–B5', date: '2027-05-11', time: 'AM', duration: '1h 10m' },
+    { paper: 'Chemistry Paper 1 — Topics C1–C4', date: '2027-05-17', time: 'AM', duration: '1h 10m' },
+    { paper: 'Physics Paper 1 — Topics P1–P6', date: '2027-05-25', time: 'AM', duration: '1h 10m' },
+    { paper: 'Biology Paper 2 — Topics B1 and B6–B9', date: '2027-06-10', time: 'AM', duration: '1h 10m' },
+    { paper: 'Chemistry Paper 2 — Topics C1 and C6–C8', date: '2027-06-15', time: 'AM', duration: '1h 10m' },
+    { paper: 'Physics Paper 2 — Topics P1, P8–P10 and P12–P15', date: '2027-06-18', time: 'AM', duration: '1h 10m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
