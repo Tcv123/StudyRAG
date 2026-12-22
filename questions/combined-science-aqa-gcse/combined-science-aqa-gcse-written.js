@@ -1515,10 +1515,10 @@ const COMBINED_SCIENCE_AQA_GCSE_WRITTEN = {
     "modelAnswer": "(a) Thinking distance:\nd = v × t_reaction = 15 × 0.7 = 10.5 m\n\n(b) Braking distance (using v² − u² = 2 a s):\n0 − 15² = 2 × (−5.0) × s\n−225 = −10 s\ns = 22.5 m\n\n(c) Overall stopping distance = 10.5 + 22.5 = 33 m\n\n(d) Braking force:\nF = m a = 1000 × 5.0 = 5000 N (opposing motion)\n\n(e) Factors increasing thinking distance (any two):\n• Tiredness / fatigue\n• Alcohol or drugs\n• Distractions (phone, passengers)\n• Higher speed (same reaction time × greater v = greater distance)\n\nFactors increasing braking distance (any two):\n• Wet or icy road (less friction)\n• Worn tyres or worn brakes\n• Greater mass (heavier vehicle — loaded car)\n• Higher initial speed (increases as v²)"
    },
    {
-    "q": "A 1200 kg car moving at 15 m/s hits a stationary 1800 kg van. They lock together. (a) Calculate their velocity just after the collision. (b) Calculate the change in kinetic energy. (c) Explain what happens to this energy. (Higher Tier)",
+    "q": "A 1200 kg car moving at 15 m/s hits a stationary 1800 kg van. They lock together and move off at 6.0 m/s. (a) Use p = mv to show that momentum is conserved. (b) Calculate the change in kinetic energy. (c) Explain what happens to this energy. (Higher Tier)",
     "marks": 6,
     "tier": "red",
-    "modelAnswer": "(a) Momentum before = 1200 × 15 = 18 000 kg m/s.\n• Momentum is conserved, so 18 000 = (1200 + 1800) × v.\n• v = 18 000 ÷ 3000 = 6.0 m/s in the direction the car was moving.\n(b) Kinetic energy before = ½ × 1200 × 15² = 135 000 J.\n• Kinetic energy after = ½ × 3000 × 6.0² = 54 000 J.\n• Change = 135 000 − 54 000 = 81 000 J less.\n(c) The energy is not destroyed. It is transferred to the thermal energy store of the vehicles and surroundings as the metal bends, and some is carried away by sound."
+    "modelAnswer": "(a) Momentum before = 1200 × 15 = 18 000 kg m/s.\n• Total mass after = 1200 + 1800 = 3000 kg.\n• Momentum after = 3000 × 6.0 = 18 000 kg m/s, the same as before.\n(b) Kinetic energy before = ½ × 1200 × 15² = 135 000 J.\n• Kinetic energy after = ½ × 3000 × 6.0² = 54 000 J.\n• Change = 135 000 − 54 000 = 81 000 J less.\n(c) The energy is not destroyed. It is transferred to the thermal energy store of the vehicles and surroundings as the metal bends, and some is carried away by sound."
    }
   ]
  },

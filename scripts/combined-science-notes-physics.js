@@ -344,6 +344,7 @@ ${tip('Read the question carefully. "What fraction <strong>remains</strong>?" is
     cut: [
       ['<h3>Force and Momentum</h3>', '<svg viewBox="0 0 800 400"'],
       ['<h3>Equations of Motion (SUVAT) — Higher</h3>', '<h3>Terminal Velocity</h3>'],
+      ['<p><strong>Worked example (explosion)', '<svg viewBox="0 0 800 400"'],
     ],
     replace: [
       ['svg', 'Vector triangle', dia.scale],
@@ -354,6 +355,7 @@ ${tip('Read the question carefully. "What fraction <strong>remains</strong>?" is
       ['svg', 'Terminal velocity: para', dia.terminal],
       ['svg', 'Stopping distance at diff', dia.stopping],
       ['svg', 'Collision: before', dia.collision],
+      ['div', 'In momentum problems, define', '<div class="exam-tip">To explain a collision, say that momentum is conserved in a closed system. Then use p = m v to compare the total momentum before with the total momentum after. A stationary object has a momentum of 0.</div>'],
       ['p', 'This is important when calculating moments', '<p>The weight of an object can be treated as acting downwards from its centre of mass. Weight is measured with a <strong>newtonmeter</strong> (a calibrated spring balance). Weight and mass are <strong>directly proportional</strong>: W &prop; m.</p>'],
       ['p', 'use the Pythagorean theorem', `<p>You find the resultant of two forces that are not in line by <strong>scale drawing</strong>:</p>
 
