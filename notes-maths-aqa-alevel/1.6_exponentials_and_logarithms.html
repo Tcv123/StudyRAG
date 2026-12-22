@@ -333,6 +333,15 @@
   <strong>Exam Tip:</strong> When a question gives you a straight-line graph of \(\log y\) against \(x\) (or \(\log y\) against \(\log x\)), read the gradient and intercept carefully to recover the original model parameters. Remember to use \(10^{\text{intercept}}\) to find the constant, not just the intercept itself.
 </div>
 
+<h2>Log-Linear Graphs</h2>
+<p>Taking logs turns two kinds of curve into straight lines, so constants can be read from the graph.</p>
+<table>
+  <tr><th>Model</th><th>Take logs</th><th>Plot</th><th>Gradient</th><th>Intercept</th></tr>
+  <tr><td>\(y = ax^n\)</td><td>\(\log y = \log a + n\log x\)</td><td>\(\log y\) against \(\log x\)</td><td>\(n\)</td><td>\(\log a\)</td></tr>
+  <tr><td>\(y = kb^x\)</td><td>\(\log y = \log k + x\log b\)</td><td>\(\log y\) against \(x\) (<strong>log-linear</strong>)</td><td>\(\log b\)</td><td>\(\log k\)</td></tr>
+</table>
+<div class="example"><strong>Worked Example:</strong> A graph of \(\log<sub>10</sub> y\) against \(x\) has gradient 0.3 and intercept 0.7. Then \(b = 10<sup>0.3</sup> \approx 2.00\) and \(k = 10<sup>0.7</sup> \approx 5.01\), so \(y \approx 5.0 \times 2.0^x\).</div>
+
 </div>
 <script>
   renderMathInElement(document.body, {

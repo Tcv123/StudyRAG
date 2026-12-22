@@ -58,7 +58,7 @@
   <text x="210" y="82" text-anchor="middle" font-size="12" fill="#16a34a">8 N right</text>
   <line x1="120" y1="90" x2="80"  y2="90" stroke="#dc2626" stroke-width="3" marker-end="url(#a)"/>
   <text x="80" y="82" text-anchor="middle" font-size="12" fill="#dc2626">3 N left</text>
-  <text x="180" y="140" text-anchor="middle" font-size="13" fill="#334155">Resultant = 8 − 3 = <strong>5 N right</strong></text>
+  <text x="180" y="140" text-anchor="middle" font-size="13" fill="#334155">Resultant = 8 − 3 = <tspan font-weight="bold">5 N right</tspan></text>
   <!-- perpendicular example -->
   <line x1="460" y1="130" x2="540" y2="130" stroke="#16a34a" stroke-width="3" marker-end="url(#a)"/>
   <text x="500" y="150" text-anchor="middle" font-size="12" fill="#16a34a">4 N</text>
@@ -75,19 +75,9 @@
 <span class="eq">Principle of moments: sum of clockwise = sum of anticlockwise (for equilibrium)</span>
 
 <!-- See-saw -->
-<svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
-  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">See-saw / Lever</text>
-  <polygon points="350,180 380,180 365,210" fill="#64748b"/>
-  <rect x="90" y="130" width="560" height="12" fill="#d1d5db" stroke="#334155"/>
-  <rect x="140" y="90" width="30" height="40" fill="#f97316" stroke="#7c2d12"/>
-  <text x="155" y="85" text-anchor="middle" font-size="11" font-weight="bold">300 N</text>
-  <line x1="155" y1="142" x2="365" y2="142" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="260" y="162" text-anchor="middle" font-size="11" fill="#2563eb">2.0 m</text>
-  <rect x="540" y="70" width="40" height="60" fill="#f97316" stroke="#7c2d12"/>
-  <text x="560" y="60" text-anchor="middle" font-size="11" font-weight="bold">500 N</text>
-  <line x1="365" y1="142" x2="560" y2="142" stroke="#16a34a" stroke-width="1.5"/>
-  <text x="462" y="162" text-anchor="middle" font-size="11" fill="#16a34a">1.2 m</text>
-  <text x="360" y="200" text-anchor="middle" font-size="12" fill="#334155">300 × 2.0 = 500 × 1.2 = 600 N·m  →  balanced</text>
+<svg viewBox="0 0 660 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Principle of moments" style="width:100%;max-width:660px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ph8b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ph8d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ph8r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ph8g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ph8o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ph8k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ph8s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Principle of moments</text>
+<rect x="90" y="130" width="480" height="12" fill="#d1d5db" stroke="#6b7280"/><polygon points="330,143 308,180 352,180" fill="#6b7280"/><text x="330" y="197" font-size="13" fill="#1a1a2e" text-anchor="middle">pivot</text><line x1="120" y1="62" x2="120" y2="128" stroke="#2563eb" stroke-width="3" marker-end="url(#ph8b)"/><text x="120" y="54" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">300 N</text><line x1="456" y1="62" x2="456" y2="128" stroke="#15803d" stroke-width="3" marker-end="url(#ph8g)"/><text x="456" y="54" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">500 N</text><line x1="120" y1="158" x2="306" y2="158" stroke="#2563eb" stroke-width="2" marker-end="url(#ph8b)" marker-start="url(#ph8b)"/><text x="213" y="175" font-size="13" fill="#2563eb" text-anchor="middle">2 m</text><line x1="354" y1="158" x2="456" y2="158" stroke="#15803d" stroke-width="2" marker-end="url(#ph8g)" marker-start="url(#ph8g)"/><text x="405" y="175" font-size="13" fill="#15803d" text-anchor="middle">1.2 m</text><text x="330" y="230" font-size="13" fill="#1a1a2e" text-anchor="middle">300 × 2 = 600 N m anticlockwise, 500 × 1.2 = 600 N m clockwise: balanced</text>
 </svg>
 
 <h3>Gears</h3>
@@ -104,7 +94,7 @@
 <p>Valid up to the <strong>limit of proportionality</strong>. Beyond the <strong>elastic limit</strong>, the spring is permanently deformed (inelastic deformation).</p>
 
 <!-- Force-extension graph -->
-<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<svg viewBox="0 0 731 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
   <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Force–Extension Graph</text>
   <line x1="80" y1="220" x2="660" y2="220" stroke="#1f2937" stroke-width="2"/>
   <line x1="80" y1="40"  x2="80"  y2="220" stroke="#1f2937" stroke-width="2"/>
@@ -119,6 +109,10 @@
 </svg>
 
 <span class="eq">Elastic PE = ½ × k × x²</span>
+
+<h2>9.5 Free-Body Diagrams (Higher)</h2>
+<p>A <strong>free-body</strong> diagram shows one object and all the forces acting on it, as arrows. The length of each arrow shows the size of the force. Forces the object exerts on other things are left out. A single force can be split into two components at right angles by scale drawing, and two forces can be combined by drawing them to scale nose to tail.</p>
+<div class="worked"><strong>Worked Example:</strong> A box is pulled with 40 N to the east and 30 N to the north. A scale drawing gives a resultant of <strong>50 N</strong> at about 37° north of east.</div>
 
 <h2>Key Points Summary</h2>
 <ul>

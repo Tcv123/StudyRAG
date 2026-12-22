@@ -96,12 +96,12 @@
   <text x="212" y="137" font-size="10" fill="#DC2626" font-weight="bold">OH</text>
   <line x1="175" y1="70" x2="195" y2="50" stroke="#DC2626" stroke-width="1.5"/>
   <text x="197" y="48" font-size="10" fill="#DC2626" font-weight="bold">OH</text>
-  <text x="197" y="57" font-size="9" fill="#DC2626">C1-OH below</text>
+  <text x="197" y="57" font-size="9" fill="#DC2626" transform="translate(0 2)">C1-OH below</text>
   <line x1="195" y1="100" x2="215" y2="115" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrowGluc)"/>
   <defs><marker id="arrowGluc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/></marker></defs>
   <text x="100" y="155" font-size="10" fill="#16A34A">CH&#8322;OH on C5</text>
   <line x1="85" y1="70" x2="70" y2="45" stroke="#16A34A" stroke-width="1.5"/>
-  <text x="50" y="42" font-size="10" fill="#16A34A" font-weight="bold">CH&#8322;OH</text>
+  <text x="50" y="42" font-size="10" fill="#16A34A" font-weight="bold" transform="translate(-4 0)">CH&#8322;OH</text>
   <!-- Beta glucose ring -->
   <text x="390" y="40" text-anchor="middle" font-weight="bold" font-size="12" fill="#DC2626">Beta (&#946;) Glucose</text>
   <polygon points="330,100 360,70 420,70 450,100 420,130 360,130" fill="#DC2626" opacity="0.06" stroke="#DC2626" stroke-width="1.8"/>
@@ -115,7 +115,7 @@
   <text x="472" y="137" font-size="10" fill="#DC2626" font-weight="bold">OH</text>
   <line x1="435" y1="70" x2="455" y2="50" stroke="#DC2626" stroke-width="1.5"/>
   <text x="457" y="48" font-size="10" fill="#DC2626" font-weight="bold">OH</text>
-  <text x="457" y="57" font-size="9" fill="#DC2626">C1-OH above</text>
+  <text x="457" y="57" font-size="9" fill="#DC2626" transform="translate(-8 2)">C1-OH above</text>
   <line x1="345" y1="70" x2="330" y2="45" stroke="#16A34A" stroke-width="1.5"/>
   <text x="310" y="42" font-size="10" fill="#16A34A" font-weight="bold">CH&#8322;OH</text>
   <rect x="170" y="170" width="180" height="40" rx="6" fill="#D97706" opacity="0.1" stroke="#D97706" stroke-width="1.5"/>
@@ -305,7 +305,7 @@ Amino Acid + Amino Acid &#8594; Dipeptide + H<sub>2</sub>O (condensation / pepti
 <p><strong>Induced Fit Model (Koshland, 1958 — more widely accepted):</strong> The active site is not a rigid, perfectly complementary shape. Instead, when the substrate approaches and begins to bind, the active site <strong>changes shape</strong> slightly, moulding itself more closely around the substrate. This conformational change places strain on bonds within the substrate (lowering activation energy), and also brings catalytic R groups into the optimal position. The induced fit model explains why some molecules that are similar in shape to the substrate can still be poor substrates — they do not induce the correct conformational change.</p>
 
 <div style="margin: 20px auto; text-align: center;">
-<svg viewBox="0 0 520 310" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 520 320" style="max-width: 600px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
   <style>text { font-family: system-ui; font-size: 11px; fill: #1a1a2e; }</style>
   <text x="260" y="20" text-anchor="middle" font-weight="bold" font-size="13" fill="#1a73e8">Lock and Key vs Induced Fit Model</text>
   <text x="140" y="45" text-anchor="middle" font-weight="bold" font-size="12" fill="#1a73e8">Lock and Key Model</text>
@@ -489,8 +489,8 @@ Amino Acid + Amino Acid &#8594; Dipeptide + H<sub>2</sub>O (condensation / pepti
   <text x="248" y="126" font-size="10">G = Guanine</text>
   <rect x="230" y="132" width="12" height="12" rx="2" fill="#1a73e8" opacity="0.3"/>
   <text x="248" y="142" font-size="10">C = Cytosine</text>
-  <text x="300" y="94" font-size="10" fill="#1a73e8">S = Sugar</text>
-  <text x="300" y="110" font-size="9" fill="#D97706">H = H-bonds</text>
+  <text x="300" y="94" font-size="10" fill="#1a73e8" transform="translate(12 0)">S = Sugar</text>
+  <text x="300" y="110" font-size="9" fill="#D97706" transform="translate(12 12)">H = H-bonds</text>
   <!-- Phosphate labels -->
   <text x="55" y="112" text-anchor="middle" font-size="8" fill="#1a73e8">P</text>
   <text x="55" y="172" text-anchor="middle" font-size="8" fill="#1a73e8">P</text>
@@ -577,5 +577,8 @@ ADP + P<sub>i</sub> + Energy &#8594; ATP — catalysed by ATP synthase (in mitoc
 <div class="exam-tip">
 <strong>Exam Tip:</strong> Questions on inorganic ions typically ask you to link a specific ion to a specific biological process. Make sure you can give a precise role for each ion — vague answers like "ions are important for health" will not gain marks. The most commonly tested are iron in haemoglobin and hydrogen ions in chemiosmosis.
 </div>
+
+<h2>1.8 ATP Hydrolase and ATP Synthase</h2>
+<p><strong>ATP hydrolase</strong> catalyses ATP + H₂O → ADP + Pᵢ. The reaction releases energy in small, usable amounts, and the phosphate released can be added to other compounds (phosphorylation), often making them more reactive. <strong>ATP synthase</strong> catalyses the condensation of ADP and Pᵢ during photosynthesis and respiration.</p>
 
 </div></body></html>

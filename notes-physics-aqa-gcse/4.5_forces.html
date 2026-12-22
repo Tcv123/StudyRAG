@@ -189,43 +189,19 @@
 
 <p><strong>Direction:</strong> tan(θ) = opposite / adjacent</p>
 
-<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
-    <text x="350" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Vector triangle: perpendicular forces and resultant</text>
-
-    <!-- Point of origin -->
-    <circle cx="250" cy="280" r="4" fill="#1e40af" stroke="none"/>
-
-    <!-- Horizontal force (3 N) -->
-    <line x1="250" y1="280" x2="370" y2="280" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
-    <text x="310" y="265" font-size="11" font-weight="bold" fill="#2563eb">F₁ = 3 N</text>
-
-    <!-- Vertical force (4 N) -->
-    <line x1="370" y1="280" x2="370" y2="160" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
-    <text x="385" y="220" font-size="11" font-weight="bold" fill="#16a34a">F₂ = 4 N</text>
-
-    <!-- Resultant (5 N) from origin to top-right -->
-    <line x1="250" y1="280" x2="370" y2="160" stroke="#dc2626" stroke-width="3" marker-end="url(#arrowRed)"/>
-    <text x="295" y="215" font-size="12" font-weight="bold" fill="#dc2626">R = 5 N</text>
-
-    <!-- Right angle indicator -->
-    <rect x="360" y="270" width="10" height="10" fill="none" stroke="#666" stroke-width="1"/>
-
-    <!-- Angle label -->
-    <path d="M 280 280 Q 300 265 310 245" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="2,2"/>
-    <text x="285" y="245" font-size="10" fill="#f59e0b" font-weight="bold">θ ≈ 53°</text>
-
-    <!-- Working shown -->
-    <rect x="30" y="320" width="340" height="80" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" rx="4"/>
-    <text x="40" y="340" font-size="10" font-weight="bold" fill="#1e40af">Calculation:</text>
-    <text x="40" y="358" font-size="10" fill="#1a1a2e">R² = 3² + 4² = 9 + 16 = 25</text>
-    <text x="40" y="375" font-size="10" fill="#1a1a2e">R = √25 = 5 N</text>
-    <text x="40" y="392" font-size="10" fill="#1a1a2e">tan(θ) = 4/3  →  θ = 53.1° from horizontal</text>
-
-    <defs>
-        <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
-        <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
-        <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#2563eb"/></marker>
-    </defs>
+<svg viewBox="0 0 560 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scale drawing: 3 N and 4 N at right angles" style="width:100%;max-width:560px;margin:20px auto;display:block;">
+<text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Scale drawing: 3 N and 4 N at right angles</text>
+<line x1="120" y1="280" x2="263" y2="280" stroke="#2563eb" stroke-width="3"/><polygon points="270,280 260,275.5 260,284.5" fill="#2563eb"/>
+<line x1="270" y1="280" x2="270" y2="87" stroke="#15803d" stroke-width="3"/><polygon points="270,80 265.5,90 274.5,90" fill="#15803d"/>
+<line x1="120" y1="280" x2="265.8" y2="85.6" stroke="#dc2626" stroke-width="3"/><polygon points="270,80 260.4,85.3 267.6,90.7" fill="#dc2626"/>
+<text x="195" y="305" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">3 N (3 cm)</text>
+<text x="282" y="185" text-anchor="start" font-size="14" font-weight="bold" fill="#15803d">4 N (4 cm)</text>
+<text x="180" y="165" text-anchor="end" font-size="14" font-weight="bold" fill="#dc2626">5 N (5 cm)</text>
+<path d="M 158 280 A 38 38 0 0 0 142.8 249.6" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<text x="170" y="262" text-anchor="start" font-size="14" fill="#1f2937">53°</text>
+<text x="390" y="100" text-anchor="start" font-size="13" fill="#1f2937">Scale: 1 cm = 1 N</text>
+<text x="390" y="122" text-anchor="start" font-size="13" fill="#1f2937">Resultant = 5 N</text>
+<text x="390" y="144" text-anchor="start" font-size="13" fill="#1f2937">53° from horizontal</text>
 </svg>
 
 <h3>Free-Body Diagrams</h3>
@@ -234,67 +210,12 @@
     A <strong>free-body diagram</strong> shows all the forces acting on a single object as arrows pointing away from a dot (representing the object). It helps identify the resultant force and predict motion.
 </div>
 
-<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
-    <text x="400" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Free-body diagrams: flat surface and inclined plane</text>
-
-    <!-- LEFT: Block on flat surface -->
-    <g>
-        <text x="150" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">On a flat surface</text>
-
-        <!-- Surface -->
-        <rect x="50" y="200" width="200" height="8" fill="#9ca3af" stroke="#4b5563" stroke-width="2"/>
-
-        <!-- Block -->
-        <rect x="100" y="140" width="100" height="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-
-        <!-- Free-body diagram (dot at top) -->
-        <circle cx="260" cy="120" r="6" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
-
-        <!-- Weight down -->
-        <line x1="260" y1="126" x2="260" y2="200" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowRed)"/>
-        <text x="275" y="160" font-size="10" fill="#dc2626" font-weight="bold">W = mg</text>
-
-        <!-- Normal up -->
-        <line x1="260" y1="114" x2="260" y2="40" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
-        <text x="275" y="75" font-size="10" fill="#16a34a" font-weight="bold">N</text>
-
-        <text x="150" y="300" text-anchor="middle" font-size="9" fill="#666">W = N (balanced)</text>
-    </g>
-
-    <!-- RIGHT: Block on inclined plane -->
-    <g>
-        <text x="600" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">On an inclined plane</text>
-
-        <!-- Inclined surface (30° angle) -->
-        <line x1="500" y1="250" x2="700" y2="250" stroke="#4b5563" stroke-width="2"/>
-        <polygon points="700,250 680,210 720,210" fill="#9ca3af" stroke="#4b5563" stroke-width="2"/>
-
-        <!-- Block on slope -->
-        <rect x="580" y="200" width="60" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4" transform="rotate(-30 610 225)"/>
-
-        <!-- Free-body diagram -->
-        <circle cx="710" cy="140" r="6" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
-
-        <!-- Weight straight down -->
-        <line x1="710" y1="146" x2="710" y2="220" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowRed)"/>
-        <text x="725" y="180" font-size="10" fill="#dc2626" font-weight="bold">W = mg</text>
-
-        <!-- Normal perpendicular to slope (up-left at 60°) -->
-        <line x1="710" y1="140" x2="650" y2="80" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
-        <text x="640" y="105" font-size="10" fill="#16a34a" font-weight="bold">N</text>
-
-        <!-- Friction along slope (up-left at 30°) -->
-        <line x1="710" y1="140" x2="670" y2="120" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
-        <text x="680" y="135" font-size="10" fill="#f59e0b" font-weight="bold">f</text>
-
-        <text x="600" y="300" text-anchor="middle" font-size="9" fill="#666">W is resolved; N ⊥ slope; f || slope</text>
-    </g>
-
-    <defs>
-        <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
-        <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
-        <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#f59e0b"/></marker>
-    </defs>
+<svg viewBox="0 0 660 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Free-body diagrams" style="width:100%;max-width:660px;margin:20px auto;display:block;">
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Free-body diagrams</text>
+<line x1="110" y1="145" x2="110" y2="77" stroke="#15803d" stroke-width="3"/><polygon points="110,70 105.5,80 114.5,80" fill="#15803d"/><text x="120" y="85" text-anchor="start" font-size="13" fill="#15803d">normal contact 5 N</text><line x1="110" y1="145" x2="110" y2="213" stroke="#dc2626" stroke-width="3"/><polygon points="110,220 114.5,210 105.5,210" fill="#dc2626"/><text x="120" y="205" text-anchor="start" font-size="13" fill="#dc2626">weight 5 N</text><circle cx="110" cy="145" r="6" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><text x="110" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">At rest: balanced</text>
+<line x1="330" y1="145" x2="330" y2="92" stroke="#15803d" stroke-width="3"/><polygon points="330,85 325.5,95 334.5,95" fill="#15803d"/><text x="340" y="97" text-anchor="start" font-size="13" fill="#15803d"></text><line x1="330" y1="145" x2="330" y2="198" stroke="#dc2626" stroke-width="3"/><polygon points="330,205 334.5,195 325.5,195" fill="#dc2626"/><text x="340" y="193" text-anchor="start" font-size="13" fill="#dc2626"></text><line x1="330" y1="145" x2="418" y2="145" stroke="#2563eb" stroke-width="3"/><polygon points="425,145 415,140.5 415,149.5" fill="#2563eb"/><text x="401.3" y="134" text-anchor="middle" font-size="13" fill="#2563eb">8 N</text><line x1="330" y1="145" x2="292" y2="145" stroke="#b45309" stroke-width="3"/><polygon points="285,145 295,149.5 295,140.5" fill="#b45309"/><text x="292.3" y="134" text-anchor="middle" font-size="13" fill="#b45309">3 N</text><circle cx="330" cy="145" r="6" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><text x="330" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Speeding up: resultant</text>
+<line x1="560" y1="145" x2="560" y2="112" stroke="#b45309" stroke-width="3"/><polygon points="560,105 555.5,115 564.5,115" fill="#b45309"/><text x="570" y="113" text-anchor="start" font-size="13" fill="#b45309">air resistance</text><line x1="560" y1="145" x2="560" y2="223" stroke="#dc2626" stroke-width="3"/><polygon points="560,230 564.5,220 555.5,220" fill="#dc2626"/><text x="570" y="213" text-anchor="start" font-size="13" fill="#dc2626">weight</text><circle cx="560" cy="145" r="6" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><text x="560" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Falling, speeding up</text>
+<text x="330" y="240" text-anchor="middle" font-size="12" fill="#6b7280">resultant 5 N to the right</text>
 </svg>
 
 <h2>4.5.4 Work Done and Energy Transfer</h2>
@@ -332,6 +253,8 @@
     <strong>Plastic (inelastic) deformation:</strong> the material does not return to its original shape after the force is removed (e.g., a bent paperclip, putty). Some permanent change occurs.
 </div>
 
+<p>To stretch, bend or compress an object that is <strong>not moving</strong>, more than one force is needed. With only one force the object would accelerate instead of changing shape. For example, a hanging spring is pulled down by the weight and up by the clamp.</p>
+
 <h3>Hooke's Law</h3>
 
 <div class="definition">
@@ -344,67 +267,16 @@
 
 <p>Beyond the limit of proportionality, the force-extension graph is no longer linear. The material enters the plastic region and may not return to its original length even if the force is removed. The spring constant becomes undefined.</p>
 
-<svg viewBox="0 0 700 450" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
-    <text x="350" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Force-extension graph: linear region and limit of proportionality</text>
-
-    <!-- Axes -->
-    <line x1="80" y1="380" x2="680" y2="380" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-    <line x1="80" y1="380" x2="80" y2="60" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-
-    <!-- Axis labels -->
-    <text x="680" y="400" font-size="11" font-weight="bold" fill="#1a1a2e">Extension e (m)</text>
-    <text x="20" y="220" font-size="11" font-weight="bold" fill="#1a1a2e" transform="rotate(-90 20 220)">Force F (N)</text>
-
-    <!-- Grid lines -->
-    <line x1="180" y1="380" x2="180" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="180" y="395" text-anchor="middle" font-size="9" fill="#666">0.05</text>
-
-    <line x1="280" y1="380" x2="280" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="280" y="395" text-anchor="middle" font-size="9" fill="#666">0.10</text>
-
-    <line x1="380" y1="380" x2="380" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="380" y="395" text-anchor="middle" font-size="9" fill="#666">0.15</text>
-
-    <line x1="480" y1="380" x2="480" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="480" y="395" text-anchor="middle" font-size="9" fill="#666">0.20</text>
-
-    <line x1="580" y1="380" x2="580" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="580" y="395" text-anchor="middle" font-size="9" fill="#666">0.25</text>
-
-    <!-- Y-axis grid -->
-    <line x1="80" y1="320" x2="85" y2="320" stroke="#999" stroke-width="1"/>
-    <text x="65" y="325" text-anchor="end" font-size="9" fill="#666">50</text>
-
-    <line x1="80" y1="260" x2="85" y2="260" stroke="#999" stroke-width="1"/>
-    <text x="65" y="265" text-anchor="end" font-size="9" fill="#666">100</text>
-
-    <line x1="80" y1="200" x2="85" y2="200" stroke="#999" stroke-width="1"/>
-    <text x="65" y="205" text-anchor="end" font-size="9" fill="#666">150</text>
-
-    <line x1="80" y1="140" x2="85" y2="140" stroke="#999" stroke-width="1"/>
-    <text x="65" y="145" text-anchor="end" font-size="9" fill="#666">200</text>
-
-    <!-- Straight line region (Hooke's law, up to limit) -->
-    <line x1="80" y1="380" x2="420" y2="80" stroke="#2563eb" stroke-width="3"/>
-
-    <!-- Curved region (plastic, non-linear) -->
-    <path d="M 420 80 Q 500 60 580 120 T 680 300" fill="none" stroke="#2563eb" stroke-width="3"/>
-
-    <!-- Limit of proportionality point -->
-    <circle cx="420" cy="80" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
-    <text x="440" y="70" font-size="10" font-weight="bold" fill="#f59e0b">Limit of</text>
-    <text x="440" y="85" font-size="10" font-weight="bold" fill="#f59e0b">proportionality</text>
-
-    <!-- Labels -->
-    <text x="250" y="250" font-size="10" font-weight="bold" fill="#2563eb">Linear region</text>
-    <text x="250" y="265" font-size="10" font-weight="bold" fill="#2563eb">(F = ke)</text>
-
-    <text x="520" y="160" font-size="10" font-weight="bold" fill="#2563eb">Plastic region</text>
-    <text x="520" y="175" font-size="10" font-weight="bold" fill="#2563eb">(non-linear)</text>
-
-    <defs>
-        <marker id="arrowBlack" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#333"/></marker>
-    </defs>
+<svg viewBox="0 0 600 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Force and extension of a spring" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Force and extension of a spring</text>
+<line x1="80" y1="290" x2="553" y2="290" stroke="#1f2937" stroke-width="2"/><polygon points="560,290 550,285.5 550,294.5" fill="#1f2937"/><line x1="80" y1="290" x2="80" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="80,50 75.5,60 84.5,60" fill="#1f2937"/><text x="320" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Extension (m)</text><text transform="translate(34,170) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Force (N)</text>
+<line x1="80" y1="290" x2="300" y2="120" stroke="#2563eb" stroke-width="3"/>
+<polyline points="300,120 303.3,117.8 306.7,115.7 310,113.7 313.3,111.7 316.7,109.9 320,108.1 323.3,106.4 326.7,104.8 330,103.2 333.3,101.7 336.7,100.3 340,98.9 343.3,97.6 346.7,96.3 350,95.1 353.3,94 356.7,92.9 360,91.8 363.3,90.8 366.7,89.9 370,88.9 373.3,88 376.7,87.2 380,86.4 383.3,85.6 386.7,84.9 390,84.1 393.3,83.5 396.7,82.8 400,82.2 403.3,81.6 406.7,81 410,80.4 413.3,79.9 416.7,79.4 420,78.9 423.3,78.5 426.7,78 430,77.6 433.3,77.2 436.7,76.8 440,76.4 443.3,76.1 446.7,75.7 450,75.4 453.3,75.1 456.7,74.8 460,74.5 463.3,74.2 466.7,74 470,73.7 473.3,73.5 476.7,73.2 480,73 483.3,72.8 486.7,72.6 490,72.4 493.3,72.2 496.7,72 500,71.9" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="300" cy="120" r="6" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="290" y="104" text-anchor="end" font-size="14" font-weight="bold" fill="#b45309">limit of proportionality</text>
+<text x="215" y="225" text-anchor="start" font-size="14" fill="#2563eb">straight line: F = k e</text>
+<text x="215" y="244" text-anchor="start" font-size="12" fill="#6b7280">gradient = spring constant</text>
+<text x="440" y="112" text-anchor="middle" font-size="14" fill="#2563eb">curve: not proportional</text>
 </svg>
 
 <h3>Elastic Potential Energy</h3>
@@ -454,104 +326,9 @@ d = 1.0 m
 
 The 600 N child must sit 1.0 m from the pivot.</pre>
 
-<svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
-    <text x="400" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Seesaw in equilibrium: clockwise and anticlockwise moments</text>
-
-    <!-- Seesaw plank -->
-    <rect x="200" y="180" width="400" height="20" fill="#a78bfa" stroke="#7c3aed" stroke-width="2" rx="4"/>
-
-    <!-- Pivot (fulcrum) -->
-    <polygon points="400,200 380,230 420,230" fill="#6b7280" stroke="#4b5563" stroke-width="2"/>
-    <text x="400" y="270" text-anchor="middle" font-size="9" fill="#666">Pivot</text>
-
-    <!-- Left child (400 N) -->
-    <circle cx="300" cy="150" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-    <text x="300" y="158" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e40af">400 N</text>
-
-    <!-- Weight arrow left child -->
-    <line x1="300" y1="170" x2="300" y2="200" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
-
-    <!-- Distance left from pivot -->
-    <line x1="300" y1="215" x2="400" y2="215" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowAmber)" marker-start="url(#arrowAmber)"/>
-    <text x="350" y="235" text-anchor="middle" font-size="10" font-weight="bold" fill="#f59e0b">d = 1.5 m</text>
-
-    <!-- Right child (600 N) -->
-    <circle cx="500" cy="150" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-    <text x="500" y="158" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e40af">600 N</text>
-
-    <!-- Weight arrow right child -->
-    <line x1="500" y1="170" x2="500" y2="200" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
-
-    <!-- Distance right from pivot -->
-    <line x1="400" y1="215" x2="500" y2="215" stroke="#16a34a" stroke-width="2" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
-    <text x="450" y="235" text-anchor="middle" font-size="10" font-weight="bold" fill="#16a34a">d = 1.0 m</text>
-
-    <!-- Moment labels -->
-    <text x="300" y="310" text-anchor="middle" font-size="11" font-weight="bold" fill="#f59e0b">M = 400 × 1.5 = 600 Nm (anticlockwise)</text>
-    <text x="500" y="310" text-anchor="middle" font-size="11" font-weight="bold" fill="#16a34a">M = 600 × 1.0 = 600 Nm (clockwise)</text>
-    <text x="400" y="330" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e40af">Moments are equal → In equilibrium</text>
-
-    <defs>
-        <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
-        <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#f59e0b"/></marker>
-        <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
-    </defs>
-</svg>
-
-<h3>Levers</h3>
-
-<div class="definition">
-    A <strong>lever</strong> is a simple machine that uses moments to magnify force. It consists of a rigid bar (the lever) rotating about a pivot (fulcrum). The <strong>load</strong> is the force resisting motion; the <strong>effort</strong> is the applied force.
-    <br><br>
-    <strong>Mechanical advantage</strong> = Load / Effort. A mechanical advantage greater than 1 means the lever multiplies force (force multiplier).
-</div>
-
-<p><strong>Class 1 lever:</strong> Pivot is between effort and load. Example: crowbar, seesaw, scissors. The effort arm and load arm can be different lengths, creating a force multiplier.</p>
-
-<svg viewBox="0 0 750 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:750px;margin:20px auto;display:block;">
-    <text x="375" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Class 1 lever: crowbar (effort multiplies force to lift load)</text>
-
-    <!-- Crowbar (lever) -->
-    <rect x="100" y="180" width="600" height="12" fill="#a78bfa" stroke="#7c3aed" stroke-width="2" rx="4"/>
-
-    <!-- Pivot (fulcrum) under crowbar -->
-    <polygon points="300,192 280,220 320,220" fill="#6b7280" stroke="#4b5563" stroke-width="2"/>
-    <text x="300" y="240" text-anchor="middle" font-size="9" fill="#666">Pivot</text>
-
-    <!-- Load (rock) on right end -->
-    <rect x="680" y="160" width="40" height="40" fill="#9ca3af" stroke="#4b5563" stroke-width="2" rx="4"/>
-    <text x="700" y="185" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">Load</text>
-
-    <!-- Load force (upward) -->
-    <line x1="700" y1="160" x2="700" y2="100" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
-    <text x="715" y="125" font-size="10" fill="#16a34a" font-weight="bold">Load L</text>
-
-    <!-- Effort (hand pushing down on left end) -->
-    <circle cx="120" cy="130" r="15" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-    <text x="120" y="138" text-anchor="middle" font-size="8" fill="#1e40af">Hand</text>
-
-    <!-- Effort force (downward) -->
-    <line x1="120" y1="145" x2="120" y2="195" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrowRed)"/>
-    <text x="105" y="170" font-size="10" fill="#dc2626" font-weight="bold">Effort E</text>
-
-    <!-- Distance labels -->
-    <line x1="120" y1="210" x2="300" y2="210" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrowRed2)" marker-start="url(#arrowRed2)"/>
-    <text x="210" y="225" text-anchor="middle" font-size="9" font-weight="bold" fill="#dc2626">Effort arm</text>
-    <text x="210" y="240" text-anchor="middle" font-size="8" fill="#666">(long)</text>
-
-    <line x1="300" y1="210" x2="700" y2="210" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrowGreen2)" marker-start="url(#arrowGreen2)"/>
-    <text x="500" y="225" text-anchor="middle" font-size="9" font-weight="bold" fill="#16a34a">Load arm (short)</text>
-
-    <!-- Info box -->
-    <rect x="50" y="260" width="700" height="35" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" rx="4"/>
-    <text x="60" y="280" font-size="10" fill="#1a1a2e">Long effort arm × small effort force can balance short load arm × large load. Crowbar multiplies force!</text>
-
-    <defs>
-        <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
-        <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
-        <marker id="arrowRed2" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
-        <marker id="arrowGreen2" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
-    </defs>
+<svg viewBox="0 0 640 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A lever: a small effort lifts a large load" style="width:100%;max-width:640px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ph2b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ph2d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ph2r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ph2g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ph2o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ph2k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ph2s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">A lever: a small effort lifts a large load</text>
+<polygon points="60,112 560,112 560,124 60,124" fill="#c4b5fd" stroke="#6d28d9"/><polygon points="460,125 440,165 480,165" fill="#6b7280"/><text x="460" y="183" font-size="13" fill="#1a1a2e" text-anchor="middle">pivot</text><line x1="80" y1="50" x2="80" y2="108" stroke="#dc2626" stroke-width="3" marker-end="url(#ph2r)"/><text x="80" y="42" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">effort 100 N (down)</text><rect x="525" y="76" width="50" height="36" fill="#e5e7eb" stroke="#6b7280"/><text x="550" y="99" font-size="13" fill="#1a1a2e" text-anchor="middle">load</text><text x="550" y="66" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">400 N</text><line x1="82" y1="205" x2="458" y2="205" stroke="#2563eb" stroke-width="2" marker-end="url(#ph2b)" marker-start="url(#ph2b)"/><text x="270" y="200" font-size="13" fill="#1e40af" text-anchor="middle" font-weight="bold">1.6 m</text><line x1="462" y1="205" x2="548" y2="205" stroke="#15803d" stroke-width="2" marker-end="url(#ph2g)" marker-start="url(#ph2g)"/><text x="505" y="200" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">0.4 m</text><text x="320" y="240" font-size="13" fill="#1a1a2e" text-anchor="middle">Moments balance: 100 × 1.6 = 160 N m and 400 × 0.4 = 160 N m</text>
 </svg>
 
 <h3>Gears</h3>
@@ -691,6 +468,14 @@ The 600 N child must sit 1.0 m from the pivot.</pre>
     where d (or s) is distance (or displacement) and t is time.
 </div>
 
+<h3>Velocity in a Circle (Higher)</h3>
+
+<p>An object moving in a circle at a <strong>constant speed</strong> has a <strong>changing velocity</strong>, because its direction is changing all the time.</p>
+
+<h3>Average Speed</h3>
+
+<p>Most real journeys are not at a steady speed. Use <strong>average speed = total distance &divide; total time</strong>. For example, a runner who covers 1500 m in 300 s has an average speed of 5 m/s, even if they sprinted at the end.</p>
+
 <h3>Typical Speeds</h3>
 
 <table>
@@ -740,61 +525,23 @@ The 600 N child must sit 1.0 m from the pivot.</pre>
 
 <p>A distance-time graph plots distance (y-axis) against time (x-axis). The gradient (slope) of the line gives the speed.</p>
 
-<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
-    <text x="400" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Distance-time graph: stationary, constant speed, accelerating</text>
-
-    <!-- Axes -->
-    <line x1="80" y1="360" x2="780" y2="360" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-    <line x1="80" y1="360" x2="80" y2="60" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-
-    <!-- Axis labels -->
-    <text x="780" y="380" font-size="11" font-weight="bold" fill="#1a1a2e">Time (s)</text>
-    <text x="20" y="210" font-size="11" font-weight="bold" fill="#1a1a2e" transform="rotate(-90 20 210)">Distance (m)</text>
-
-    <!-- Grid lines and labels -->
-    <line x1="150" y1="360" x2="150" y2="355" stroke="#999" stroke-width="1"/>
-    <text x="150" y="375" text-anchor="middle" font-size="9" fill="#666">10</text>
-    <line x1="220" y1="360" x2="220" y2="355" stroke="#999" stroke-width="1"/>
-    <text x="220" y="375" text-anchor="middle" font-size="9" fill="#666">20</text>
-    <line x1="290" y1="360" x2="290" y2="355" stroke="#999" stroke-width="1"/>
-    <text x="290" y="375" text-anchor="middle" font-size="9" fill="#666">30</text>
-    <line x1="360" y1="360" x2="360" y2="355" stroke="#999" stroke-width="1"/>
-    <text x="360" y="375" text-anchor="middle" font-size="9" fill="#666">40</text>
-    <line x1="430" y1="360" x2="430" y2="355" stroke="#999" stroke-width="1"/>
-    <text x="430" y="375" text-anchor="middle" font-size="9" fill="#666">50</text>
-
-    <line x1="80" y1="310" x2="85" y2="310" stroke="#999" stroke-width="1"/>
-    <text x="70" y="315" text-anchor="end" font-size="9" fill="#666">100</text>
-    <line x1="80" y1="260" x2="85" y2="260" stroke="#999" stroke-width="1"/>
-    <text x="70" y="265" text-anchor="end" font-size="9" fill="#666">200</text>
-    <line x1="80" y1="210" x2="85" y2="210" stroke="#999" stroke-width="1"/>
-    <text x="70" y="215" text-anchor="end" font-size="9" fill="#666">300</text>
-    <line x1="80" y1="160" x2="85" y2="160" stroke="#999" stroke-width="1"/>
-    <text x="70" y="165" text-anchor="end" font-size="9" fill="#666">400</text>
-
-    <!-- Section 1: Stationary (0–10 s) — horizontal line -->
-    <line x1="80" y1="310" x2="150" y2="310" stroke="#2563eb" stroke-width="3"/>
-    <text x="115" y="330" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">Stationary</text>
-
-    <!-- Section 2: Constant speed (10–30 s) — straight slope -->
-    <line x1="150" y1="310" x2="290" y2="160" stroke="#16a34a" stroke-width="3"/>
-    <text x="210" y="220" text-anchor="middle" font-size="9" font-weight="bold" fill="#16a34a">Constant speed</text>
-    <text x="210" y="233" text-anchor="middle" font-size="8" fill="#666">(gradient = speed)</text>
-
-    <!-- Section 3: Accelerating (30–50 s) — curved line -->
-    <path d="M 290 160 Q 370 110 430 70" fill="none" stroke="#f59e0b" stroke-width="3"/>
-    <text x="360" y="90" text-anchor="middle" font-size="9" font-weight="bold" fill="#f59e0b">Accelerating</text>
-    <text x="360" y="103" text-anchor="middle" font-size="8" fill="#666">(gradient increases)</text>
-
-    <!-- Add a break/stop at 50 s -->
-    <circle cx="430" cy="70" r="4" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
-
-    <defs>
-        <marker id="arrowBlack" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#333"/></marker>
-    </defs>
+<svg viewBox="0 0 600 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distance-time graph" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Distance-time graph</text>
+<line x1="80" y1="290" x2="553" y2="290" stroke="#1f2937" stroke-width="2"/><polygon points="560,290 550,285.5 550,294.5" fill="#1f2937"/><line x1="80" y1="290" x2="80" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="80,50 75.5,60 84.5,60" fill="#1f2937"/><text x="320" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Time (s)</text><text transform="translate(34,170) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Distance (m)</text>
+<line x1="80" y1="250" x2="180" y2="250" stroke="#15803d" stroke-width="3"/>
+<line x1="180" y1="250" x2="320" y2="180" stroke="#2563eb" stroke-width="3"/>
+<polyline points="320,180 322.8,178.6 325.7,177.1 328.5,175.6 331.3,174.1 334.2,172.6 337,171 339.8,169.4 342.7,167.8 345.5,166.1 348.3,164.4 351.2,162.7 354,161 356.8,159.2 359.7,157.4 362.5,155.6 365.3,153.8 368.2,151.9 371,150 373.8,148.1 376.7,146.1 379.5,144.1 382.3,142.1 385.2,140.1 388,138 390.8,135.9 393.7,133.8 396.5,131.6 399.3,129.4 402.2,127.2 405,125 407.8,122.7 410.7,120.4 413.5,118.1 416.3,115.8 419.2,113.4 422,111 424.8,108.6 427.7,106.1 430.5,103.6 433.3,101.1 436.2,98.6 439,96 441.8,93.4 444.7,90.8 447.5,88.1 450.3,85.4 453.2,82.7 456,80 458.8,77.2 461.7,74.4 464.5,71.6 467.3,68.8 470.2,65.9 473,63 475.8,60.1 478.7,57.1 481.5,54.1 484.3,51.1 487.2,48.1 490,45" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="130" y="240" text-anchor="middle" font-size="14" fill="#15803d">stationary</text>
+<text x="262" y="232" text-anchor="start" font-size="14" fill="#2563eb">steady speed</text>
+<text x="430" y="150" text-anchor="start" font-size="14" fill="#dc2626">getting faster</text>
+<text x="430" y="168" text-anchor="start" font-size="12" fill="#6b7280">(line gets steeper)</text>
 </svg>
 
 <div class="exam-tip">The gradient of a distance-time graph equals speed (distance / time). A horizontal line means stationary (speed = 0). A straight sloped line means constant speed. A curve means the speed is changing (acceleration).</div>
+
+<h3>Speed from a Curved Graph (Higher)</h3>
+
+<p>If an object is accelerating, its distance-time graph is a curve. To find the speed at one moment, draw a <strong>tangent</strong> to the curve at that time and work out the gradient of the tangent. Draw a long tangent, because a large triangle gives a more accurate gradient.</p>
 
 <h2>4.5.9 Acceleration</h2>
 
@@ -813,70 +560,21 @@ The 600 N child must sit 1.0 m from the pivot.</pre>
 
 <p>A velocity-time graph plots velocity (y-axis) against time (x-axis). The <strong>gradient</strong> gives acceleration, and the <strong>area under the curve</strong> gives the distance traveled.</p>
 
-<svg viewBox="0 0 850 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:850px;margin:20px auto;display:block;">
-    <text x="425" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Velocity-time graph: area under curve = distance travelled</text>
-
-    <!-- Axes -->
-    <line x1="100" y1="400" x2="800" y2="400" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-    <line x1="100" y1="400" x2="100" y2="60" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-
-    <!-- Axis labels -->
-    <text x="800" y="420" font-size="11" font-weight="bold" fill="#1a1a2e">Time (s)</text>
-    <text x="20" y="230" font-size="11" font-weight="bold" fill="#1a1a2e" transform="rotate(-90 20 230)">Velocity (m/s)</text>
-
-    <!-- Grid -->
-    <line x1="200" y1="400" x2="200" y2="395" stroke="#999" stroke-width="1"/>
-    <text x="200" y="415" text-anchor="middle" font-size="9" fill="#666">10</text>
-    <line x1="300" y1="400" x2="300" y2="395" stroke="#999" stroke-width="1"/>
-    <text x="300" y="415" text-anchor="middle" font-size="9" fill="#666">20</text>
-    <line x1="400" y1="400" x2="400" y2="395" stroke="#999" stroke-width="1"/>
-    <text x="400" y="415" text-anchor="middle" font-size="9" fill="#666">30</text>
-    <line x1="500" y1="400" x2="500" y2="395" stroke="#999" stroke-width="1"/>
-    <text x="500" y="415" text-anchor="middle" font-size="9" fill="#666">40</text>
-
-    <line x1="100" y1="350" x2="105" y2="350" stroke="#999" stroke-width="1"/>
-    <text x="85" y="355" text-anchor="end" font-size="9" fill="#666">10</text>
-    <line x1="100" y1="300" x2="105" y2="300" stroke="#999" stroke-width="1"/>
-    <text x="85" y="305" text-anchor="end" font-size="9" fill="#666">20</text>
-    <line x1="100" y1="250" x2="105" y2="250" stroke="#999" stroke-width="1"/>
-    <text x="85" y="255" text-anchor="end" font-size="9" fill="#666">30</text>
-    <line x1="100" y1="200" x2="105" y2="200" stroke="#999" stroke-width="1"/>
-    <text x="85" y="205" text-anchor="end" font-size="9" fill="#666">40</text>
-
-    <!-- Section 1: Constant velocity (0–10 s) — horizontal line at v = 20 m/s -->
-    <line x1="100" y1="300" x2="200" y2="300" stroke="#2563eb" stroke-width="3"/>
-    <rect x="100" y="300" width="100" height="100" fill="#dbeafe" opacity="0.5"/>
-    <text x="150" y="330" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">Area = 20×10 = 200 m</text>
-
-    <!-- Section 2: Accelerating (10–30 s) — straight slope from 20 to 40 m/s -->
-    <line x1="200" y1="300" x2="400" y2="200" stroke="#16a34a" stroke-width="3"/>
-    <!-- Trapezium area shading -->
-    <polygon points="200,300 400,200 400,400 200,400" fill="#c7f4c1" opacity="0.6"/>
-    <text x="300" y="240" text-anchor="middle" font-size="9" font-weight="bold" fill="#16a34a">Accelerating</text>
-    <text x="300" y="380" text-anchor="middle" font-size="8" fill="#666">Area = ½(20+40)×20 = 600 m</text>
-
-    <!-- Section 3: Decelerate (30–45 s) — slope from 40 to 10 m/s -->
-    <line x1="400" y1="200" x2="550" y2="350" stroke="#f59e0b" stroke-width="3"/>
-    <polygon points="400,200 550,350 550,400 400,400" fill="#fef3c7" opacity="0.6"/>
-    <text x="475" y="240" text-anchor="middle" font-size="9" font-weight="bold" fill="#f59e0b">Decelerating</text>
-    <text x="475" y="380" text-anchor="middle" font-size="8" fill="#666">Area = ½(40+10)×15 = 375 m</text>
-
-    <!-- Legend -->
-    <rect x="600" y="80" width="220" height="120" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" rx="4"/>
-    <text x="615" y="100" font-size="10" font-weight="bold" fill="#1e40af">Key:</text>
-    <text x="615" y="118" font-size="9" fill="#1a1a2e">• Gradient = acceleration</text>
-    <text x="615" y="136" font-size="9" fill="#1a1a2e">• Horizontal = constant v</text>
-    <text x="615" y="154" font-size="9" fill="#1a1a2e">• Area under = distance</text>
-    <text x="615" y="172" font-size="9" fill="#1a1a2e">• Steep slope = large a</text>
-
-    <!-- Total info -->
-    <rect x="600" y="210" width="220" height="80" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" rx="4"/>
-    <text x="615" y="230" font-size="9" font-weight="bold" fill="#1e40af">Total distance:</text>
-    <text x="615" y="248" font-size="9" fill="#1a1a2e">200 + 600 + 375 = 1175 m</text>
-
-    <defs>
-        <marker id="arrowBlack" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#333"/></marker>
-    </defs>
+<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Velocity-time graph" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Velocity-time graph</text>
+<polygon points="80,290 80,190 175,190 175,290" fill="#dbeafe"/><polygon points="175,290 175,190 365,90 365,290" fill="#dcfce7"/><polygon points="365,290 365,90 507.5,240 507.5,290" fill="#fef3c7"/><polyline points="80,190 175,190 365,90 507.5,240" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="80" y1="290" x2="553" y2="290" stroke="#1f2937" stroke-width="2"/><polygon points="560,290 550,285.5 550,294.5" fill="#1f2937"/><line x1="80" y1="290" x2="80" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="80,50 75.5,60 84.5,60" fill="#1f2937"/><text x="320" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Time (s)</text><text transform="translate(34,170) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Velocity (m/s)</text>
+<text x="175" y="308" text-anchor="middle" font-size="12" fill="#1f2937">10</text><text x="72" y="244" text-anchor="end" font-size="12" fill="#1f2937">10</text>
+<text x="270" y="308" text-anchor="middle" font-size="12" fill="#1f2937">20</text><text x="72" y="194" text-anchor="end" font-size="12" fill="#1f2937">20</text>
+<text x="365" y="308" text-anchor="middle" font-size="12" fill="#1f2937">30</text><text x="72" y="144" text-anchor="end" font-size="12" fill="#1f2937">30</text>
+<text x="460" y="308" text-anchor="middle" font-size="12" fill="#1f2937">40</text><text x="72" y="94" text-anchor="end" font-size="12" fill="#1f2937">40</text>
+<text x="127" y="245" text-anchor="middle" font-size="14" fill="#1f2937">200 m</text>
+<text x="268" y="235" text-anchor="middle" font-size="14" fill="#1f2937">600 m</text>
+<text x="430" y="255" text-anchor="middle" font-size="14" fill="#1f2937">375 m</text>
+<text x="127" y="180" text-anchor="middle" font-size="14" fill="#2563eb">steady</text>
+<text x="225" y="122" text-anchor="middle" font-size="14" fill="#2563eb">accelerating</text>
+<text x="475" y="140" text-anchor="middle" font-size="14" fill="#2563eb">decelerating</text>
+<text x="400" y="62" text-anchor="middle" font-size="13" fill="#1f2937">Total distance = shaded area = 200 + 600 + 375 = 1175 m</text>
 </svg>
 
 <h3>Equations of Motion (SUVAT) — Higher</h3>
@@ -897,6 +595,30 @@ v² − 25 = 80
 v² = 105
 v = √105 ≈ 10.2 m/s</pre>
 
+<h3>Using the Velocity-Time Graph (Higher)</h3>
+
+<p>Find the acceleration from the <strong>gradient</strong>, and the distance travelled from the <strong>area under the line</strong>. Split the area into rectangles and triangles. If the line is curved, count the squares and multiply by the distance that one square stands for.</p>
+
+<h3>Uniform Acceleration</h3>
+
+<div class="definition">
+    For an object with constant acceleration:<br>
+    <code>v² − u² = 2 a s</code><br>
+    where v = final velocity (m/s), u = initial velocity (m/s), a = acceleration (m/s²), s = distance (m).
+</div>
+
+<pre>
+Question: A cyclist moving at 5 m/s accelerates at 2 m/s² over
+          a distance of 20 m. Calculate the final velocity.
+
+v² − u² = 2 a s
+v² − 25 = 2 × 2 × 20 = 80
+v²      = 105
+v       = 10.2 m/s   (3 s.f.)
+</pre>
+
+<p>Near the Earth's surface, an object falling freely accelerates at about <strong>9.8 m/s²</strong>.</p>
+
 <h3>Terminal Velocity</h3>
 
 <div class="definition">
@@ -911,63 +633,16 @@ v = √105 ≈ 10.2 m/s</pre>
     <li>Terminal velocity depends on mass, shape, and air density</li>
 </ol>
 
-<svg viewBox="0 0 700 450" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
-    <text x="350" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Terminal velocity: parachutist falling then deploying chute</text>
-
-    <!-- Axes -->
-    <line x1="80" y1="380" x2="680" y2="380" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-    <line x1="80" y1="380" x2="80" y2="60" stroke="#333" stroke-width="2" marker-end="url(#arrowBlack)"/>
-
-    <!-- Axis labels -->
-    <text x="680" y="400" font-size="11" font-weight="bold" fill="#1a1a2e">Time (s)</text>
-    <text x="20" y="220" font-size="11" font-weight="bold" fill="#1a1a2e" transform="rotate(-90 20 220)">Velocity (m/s)</text>
-
-    <!-- Grid -->
-    <line x1="150" y1="380" x2="150" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="150" y="395" text-anchor="middle" font-size="9" fill="#666">10</text>
-    <line x1="220" y1="380" x2="220" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="220" y="395" text-anchor="middle" font-size="9" fill="#666">20</text>
-    <line x1="290" y1="380" x2="290" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="290" y="395" text-anchor="middle" font-size="9" fill="#666">30</text>
-    <line x1="360" y1="380" x2="360" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="360" y="395" text-anchor="middle" font-size="9" fill="#666">40</text>
-    <line x1="430" y1="380" x2="430" y2="375" stroke="#999" stroke-width="1"/>
-    <text x="430" y="395" text-anchor="middle" font-size="9" fill="#666">50</text>
-
-    <line x1="80" y1="320" x2="85" y2="320" stroke="#999" stroke-width="1"/>
-    <text x="70" y="325" text-anchor="end" font-size="9" fill="#666">20</text>
-    <line x1="80" y1="260" x2="85" y2="260" stroke="#999" stroke-width="1"/>
-    <text x="70" y="265" text-anchor="end" font-size="9" fill="#666">40</text>
-    <line x1="80" y1="200" x2="85" y2="200" stroke="#999" stroke-width="1"/>
-    <text x="70" y="205" text-anchor="end" font-size="9" fill="#666">60</text>
-    <line x1="80" y1="140" x2="85" y2="140" stroke="#999" stroke-width="1"/>
-    <text x="70" y="145" text-anchor="end" font-size="9" fill="#666">80</text>
-
-    <!-- Phase 1: Accelerating (free fall, 0–25 s) — steep curve -->
-    <path d="M 80 380 Q 150 300 220 200 T 290 140" fill="none" stroke="#dc2626" stroke-width="3"/>
-    <text x="180" y="250" font-size="10" font-weight="bold" fill="#dc2626">Free fall</text>
-    <text x="180" y="265" font-size="9" fill="#666">(accelerating)</text>
-
-    <!-- Horizontal dashed line at terminal velocity -->
-    <line x1="290" y1="140" x2="360" y2="140" stroke="#2563eb" stroke-width="3" stroke-dasharray="5,5"/>
-    <text x="325" y="125" text-anchor="middle" font-size="10" font-weight="bold" fill="#2563eb">Terminal velocity (v = constant)</text>
-
-    <!-- Phase 2: Chute deployed (t = 35 s) — sharp drop -->
-    <path d="M 360 140 Q 390 240 420 300 L 430 310" fill="none" stroke="#16a34a" stroke-width="3"/>
-    <text x="385" y="210" font-size="10" font-weight="bold" fill="#16a34a">Chute opens!</text>
-    <text x="385" y="225" font-size="9" fill="#666">(deceleration)</text>
-
-    <!-- New lower terminal velocity -->
-    <line x1="420" y1="310" x2="650" y2="310" stroke="#16a34a" stroke-width="3" stroke-dasharray="5,5"/>
-    <text x="535" y="295" text-anchor="middle" font-size="10" font-weight="bold" fill="#16a34a">New terminal velocity (slower)</text>
-
-    <!-- Annotations -->
-    <circle cx="360" cy="140" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
-    <text x="370" y="145" font-size="9" fill="#f59e0b" font-weight="bold">Chute deployed</text>
-
-    <defs>
-        <marker id="arrowBlack" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#333"/></marker>
-    </defs>
+<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Velocity of a parachutist" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Velocity of a parachutist</text>
+<line x1="80" y1="290" x2="593" y2="290" stroke="#1f2937" stroke-width="2"/><polygon points="600,290 590,285.5 590,294.5" fill="#1f2937"/><line x1="80" y1="290" x2="80" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="80,50 75.5,60 84.5,60" fill="#1f2937"/><text x="340" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Time</text><text transform="translate(34,170) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Velocity</text>
+<polyline points="80,290 84,275.5 88,262.1 92,249.7 96,238.2 100,227.5 104,217.5 108,208.3 112,199.8 116,191.8 120,184.5 124,177.6 128,171.3 132,165.4 136,160 140,154.9 144,150.2 148,145.9 152,141.8 156,138.1 160,134.6 164,131.4 168,128.4 172,125.6 176,123.1 180,120.7 184,118.5 188,116.4 192,114.5 196,112.7 200,111.1 204,109.6 208,108.1 212,106.8 216,105.6 220,104.5 224,103.4 228,102.5 232,101.6 236,100.7 240,100 244,99.2 248,98.6 252,98 256,97.4 260,96.8 264,96.3 268,95.9 272,95.5 276,95.1 280,94.7 284,94.4 288,94 292,93.8 296,93.5 300,93.2 304,93 308,92.8 312,92.6 316,92.4 320,92.2" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="320,92 323.8,124 327.7,149.4 331.5,169.5 335.3,185.4 339.2,198 343,208 346.8,215.9 350.7,222.2 354.5,227.1 358.3,231.1 362.2,234.2 366,236.6 369.8,238.6 373.7,240.1 377.5,241.3 381.3,242.3 385.2,243.1 389,243.7 392.8,244.2 396.7,244.6 400.5,244.9 404.3,245.1 408.2,245.3 412,245.4 415.8,245.5 419.7,245.6 423.5,245.7 427.3,245.8 431.2,245.8 435,245.9 438.8,245.9 442.7,245.9 446.5,245.9 450.3,245.9 454.2,246 458,246 461.8,246 465.7,246 469.5,246 473.3,246 477.2,246 481,246 484.8,246 488.7,246 492.5,246 496.3,246 500.2,246 504,246 507.8,246 511.7,246 515.5,246 519.3,246 523.2,246 527,246 530.8,246 534.7,246 538.5,246 542.3,246 546.2,246 550,246" fill="none" stroke="#15803d" stroke-width="3"/>
+<circle cx="320" cy="92" r="5" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="332" y="90" text-anchor="start" font-size="14" fill="#b45309">parachute opens</text>
+<text x="230" y="78" text-anchor="middle" font-size="14" fill="#2563eb">first terminal velocity</text>
+<text x="450" y="267" text-anchor="middle" font-size="14" fill="#15803d">second, lower terminal velocity</text>
+<text x="160" y="190" text-anchor="start" font-size="14" fill="#2563eb">accelerating</text>
 </svg>
 
 <div class="exam-tip">At terminal velocity, acceleration = 0 (forces balanced). The v-t graph becomes horizontal. When a parachute opens, upward air resistance suddenly increases, becoming larger than weight. This creates a net upward force, causing deceleration (negative acceleration) until a new, lower terminal velocity is reached.</div>
@@ -1076,6 +751,18 @@ a = 3000 / 1500 = 2 m/s²</pre>
     <li>Age (very young or very old drivers)</li>
 </ul>
 
+<h3>Measuring Reaction Time</h3>
+
+<ol>
+    <li>One person holds a ruler vertically, with the 0 cm mark level with the other person's open finger and thumb.</li>
+    <li>They drop it without warning, and the other person catches it as quickly as possible.</li>
+    <li>Read the distance it fell. A shorter distance means a faster reaction.</li>
+    <li>Repeat several times and calculate a mean.</li>
+    <li>Repeat with a distraction, such as talking or music, and compare.</li>
+</ol>
+
+<p>A computer test that times how quickly you press a key is more precise, because it does not depend on reading a ruler. Typical human reaction times are 0.2 s to 0.9 s.</p>
+
 <h3>Braking Distance</h3>
 
 <p>Braking distance is the distance needed to decelerate from speed to zero under maximum braking. It depends on:</p>
@@ -1089,53 +776,23 @@ a = 3000 / 1500 = 2 m/s²</pre>
 
 <p><strong>Energy approach:</strong> The kinetic energy of the vehicle is converted to heat (thermal energy) in the brakes via friction. Larger kinetic energy requires more work from friction, hence longer braking distance.</p>
 
-<svg viewBox="0 0 750 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:750px;margin:20px auto;display:block;">
-    <text x="375" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Stopping distance at different speeds (typical values)</text>
-
-    <!-- Bar chart -->
-    <!-- 30 mph -->
-    <g>
-        <text x="80" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">30 mph (13 m/s)</text>
-        <line x1="30" y1="70" x2="130" y2="70" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/>
-        <text x="140" y="75" font-size="10" fill="#f59e0b" font-weight="bold">23 m</text>
-        <line x1="130" y1="70" x2="180" y2="70" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
-        <text x="190" y="75" font-size="10" fill="#dc2626" font-weight="bold">14 m</text>
-        <text x="80" y="95" text-anchor="middle" font-size="9" fill="#666">Thinking (9m) + Braking (14m) = 23m total</text>
-    </g>
-
-    <!-- 50 mph -->
-    <g>
-        <text x="80" y="130" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">50 mph (22 m/s)</text>
-        <line x1="30" y1="150" x2="130" y2="150" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/>
-        <text x="140" y="155" font-size="10" fill="#f59e0b" font-weight="bold">18 m</text>
-        <line x1="130" y1="150" x2="250" y2="150" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
-        <text x="260" y="155" font-size="10" fill="#dc2626" font-weight="bold">40 m</text>
-        <text x="80" y="175" text-anchor="middle" font-size="9" fill="#666">Thinking (18m) + Braking (40m) = 58m total</text>
-    </g>
-
-    <!-- 70 mph -->
-    <g>
-        <text x="80" y="210" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">70 mph (31 m/s)</text>
-        <line x1="30" y1="230" x2="155" y2="230" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/>
-        <text x="170" y="235" font-size="10" fill="#f59e0b" font-weight="bold">25 m</text>
-        <line x1="155" y1="230" x2="335" y2="230" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
-        <text x="345" y="235" font-size="10" fill="#dc2626" font-weight="bold">75 m</text>
-        <text x="80" y="255" text-anchor="middle" font-size="9" fill="#666">Thinking (25m) + Braking (75m) = 100m total</text>
-    </g>
-
-    <!-- Legend -->
-    <rect x="420" y="70" width="300" height="120" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" rx="4"/>
-    <text x="435" y="90" font-size="11" font-weight="bold" fill="#1e40af">Stopping distance breakdown:</text>
-    <line x1="435" y1="100" x2="455" y2="100" stroke="#f59e0b" stroke-width="6"/>
-    <text x="465" y="105" font-size="10" fill="#1a1a2e">Thinking distance</text>
-    <line x1="435" y1="120" x2="455" y2="120" stroke="#dc2626" stroke-width="6"/>
-    <text x="465" y="125" font-size="10" fill="#1a1a2e">Braking distance</text>
-    <text x="435" y="155" font-size="9" fill="#666">Note: Braking distance ∝ v²</text>
-    <text x="435" y="170" font-size="9" fill="#666">Doubling speed quadruples</text>
-    <text x="435" y="185" font-size="9" fill="#666">braking distance!</text>
+<svg viewBox="0 0 660 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Typical stopping distances" style="width:100%;max-width:660px;margin:20px auto;display:block;">
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Typical stopping distances</text>
+<text x="70" y="70" text-anchor="end" font-size="14" font-weight="bold" fill="#1f2937">30 mph</text><rect x="85" y="50" width="45" height="28" fill="#fcd34d"/><rect x="130" y="50" width="70" height="28" fill="#fca5a5"/><text x="107.5" y="69" text-anchor="middle" font-size="12" fill="#1f2937">9 m</text><text x="165" y="69" text-anchor="middle" font-size="12" fill="#1f2937">14 m</text><text x="208" y="69" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">23 m</text>
+<text x="70" y="118" text-anchor="end" font-size="14" font-weight="bold" fill="#1f2937">50 mph</text><rect x="85" y="98" width="75" height="28" fill="#fcd34d"/><rect x="160" y="98" width="190" height="28" fill="#fca5a5"/><text x="122.5" y="117" text-anchor="middle" font-size="12" fill="#1f2937">15 m</text><text x="255" y="117" text-anchor="middle" font-size="12" fill="#1f2937">38 m</text><text x="358" y="117" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">53 m</text>
+<text x="70" y="166" text-anchor="end" font-size="14" font-weight="bold" fill="#1f2937">70 mph</text><rect x="85" y="146" width="105" height="28" fill="#fcd34d"/><rect x="190" y="146" width="375" height="28" fill="#fca5a5"/><text x="137.5" y="165" text-anchor="middle" font-size="12" fill="#1f2937">21 m</text><text x="377.5" y="165" text-anchor="middle" font-size="12" fill="#1f2937">75 m</text><text x="573" y="165" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">96 m</text>
+<rect x="180" y="206" width="16" height="16" fill="#fcd34d"/><rect x="370" y="206" width="16" height="16" fill="#fca5a5"/>
+<text x="204" y="219" text-anchor="start" font-size="14" fill="#1f2937">thinking distance</text>
+<text x="394" y="219" text-anchor="start" font-size="14" fill="#1f2937">braking distance</text>
 </svg>
 
 <div class="exam-tip">Braking distance quadruples when speed doubles (because KE ∝ v²). A car at 60 mph stopping from rest travels much further than twice the distance of a 30 mph car. Wet roads, worn tyres, and poor brakes all increase stopping distance — they reduce the friction force available for deceleration.</div>
+
+<h3>Large Decelerations</h3>
+
+<p>The greater the braking force, the greater the deceleration and the shorter the braking distance. But very large decelerations are dangerous: the brakes can <strong>overheat</strong>, and the driver can <strong>lose control</strong>.</p>
+
+<p><strong>(Higher)</strong> You may be asked to <strong>estimate</strong> the force. Use sensible values: a car of about 1500 kg stopping from 20 m/s in 4 s has a deceleration of 5 m/s², so the braking force &asymp; 1500 &times; 5 = 7500 N.</p>
 
 <h2>4.5.12 Momentum (Higher/Triple)</h2>
 
@@ -1186,72 +843,46 @@ The 3 kg piece moves left at 4 m/s (negative means opposite direction).</pre>
     <li><strong>Helmet padding:</strong> increases collision time, reducing peak force to the head</li>
 </ul>
 
-<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
-    <text x="400" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Collision: before and after (momentum conservation)</text>
-
-    <!-- BEFORE COLLISION -->
-    <g>
-        <text x="200" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Before collision</text>
-
-        <!-- Car 1 (moving) -->
-        <rect x="50" y="100" width="80" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-        <circle cx="70" cy="155" r="8" fill="#333" stroke="#000" stroke-width="1"/>
-        <circle cx="110" cy="155" r="8" fill="#333" stroke="#000" stroke-width="1"/>
-        <text x="90" y="130" text-anchor="middle" font-size="9" fill="#1e40af">m₁=2kg</text>
-        <text x="90" y="145" text-anchor="middle" font-size="9" fill="#1e40af">v₁=3 m/s</text>
-
-        <!-- Arrow -->
-        <line x1="130" y1="125" x2="180" y2="125" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
-
-        <!-- Car 2 (stationary) -->
-        <rect x="190" y="100" width="80" height="50" fill="#f3f4f6" stroke="#999" stroke-width="2" rx="4"/>
-        <circle cx="210" cy="155" r="8" fill="#333" stroke="#000" stroke-width="1"/>
-        <circle cx="250" cy="155" r="8" fill="#333" stroke="#000" stroke-width="1"/>
-        <text x="230" y="130" text-anchor="middle" font-size="9" fill="#666">m₂=1kg</text>
-        <text x="230" y="145" text-anchor="middle" font-size="9" fill="#666">v₂=0 m/s</text>
-
-        <!-- Momentum calculation -->
-        <rect x="50" y="180" width="220" height="60" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" rx="4"/>
-        <text x="65" y="200" font-size="10" font-weight="bold" fill="#1e40af">Total momentum before:</text>
-        <text x="65" y="218" font-size="9" fill="#1a1a2e">p = m₁v₁ + m₂v₂ = 2(3) + 1(0) = 6 kg m/s</text>
-    </g>
-
-    <!-- AFTER COLLISION -->
-    <g>
-        <text x="600" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">After collision (stuck together)</text>
-
-        <!-- Combined object (moving slower) -->
-        <rect x="480" y="100" width="160" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-        <circle cx="510" cy="155" r="8" fill="#333" stroke="#000" stroke-width="1"/>
-        <circle cx="620" cy="155" r="8" fill="#333" stroke="#000" stroke-width="1"/>
-        <text x="560" y="130" text-anchor="middle" font-size="9" fill="#1e40af">m=(2+1)=3kg</text>
-        <text x="560" y="145" text-anchor="middle" font-size="9" fill="#1e40af">v=2 m/s</text>
-
-        <!-- Arrow (slower) -->
-        <line x1="640" y1="125" x2="700" y2="125" stroke="#16a34a" stroke-width="2" marker-end="url(#arrowGreen)"/>
-
-        <!-- Momentum calculation -->
-        <rect x="480" y="180" width="220" height="60" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" rx="4"/>
-        <text x="495" y="200" font-size="10" font-weight="bold" fill="#1e40af">Total momentum after:</text>
-        <text x="495" y="218" font-size="9" fill="#1a1a2e">p = (m₁+m₂)v = 3(2) = 6 kg m/s ✓</text>
-    </g>
-
-    <!-- CRUMPLE ZONE BENEFIT -->
-    <g>
-        <rect x="50" y="300" width="700" height="80" fill="#eff6ff" stroke="#2563eb" stroke-width="1" rx="4"/>
-        <text x="70" y="320" font-size="10" font-weight="bold" fill="#1e40af">Crumple zone benefit:</text>
-        <text x="70" y="338" font-size="9" fill="#1a1a2e">Without crumple: collision time = 0.1 s  →  F = Δp/Δt = 6/0.1 = 60 N (injury)</text>
-        <text x="70" y="356" font-size="9" fill="#1a1a2e">With crumple: collision time = 0.5 s  →  F = Δp/Δt = 6/0.5 = 12 N (safer)</text>
-        <text x="70" y="374" font-size="9" fill="#666">Longer collision time → smaller force → less injury</text>
-    </g>
-
-    <defs>
-        <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#2563eb"/></marker>
-        <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
-    </defs>
+<svg viewBox="0 0 680 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Momentum before and after a collision" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+<text x="340" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Momentum before and after a collision</text>
+<text x="170" y="55" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Before</text>
+<text x="510" y="55" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">After</text>
+<line x1="20" y1="150" x2="660" y2="150" stroke="#6b7280" stroke-width="2"/>
+<line x1="340" y1="45" x2="340" y2="215" stroke="#d1d5db" stroke-width="1" stroke-dasharray="5 5"/>
+<rect x="30" y="90" width="90" height="45" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="46" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><circle cx="104" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><text x="75" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">2 kg</text>
+<line x1="125" y1="112" x2="178" y2="112" stroke="#2563eb" stroke-width="2.5"/><polygon points="185,112 175,107.5 175,116.5" fill="#2563eb"/>
+<text x="158" y="100" text-anchor="middle" font-size="14" fill="#1f2937">3 m/s</text>
+<rect x="225" y="90" width="80" height="45" rx="4" fill="#f3f4f6" stroke="#2563eb" stroke-width="2"/><circle cx="241" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><circle cx="289" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><text x="265" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">1 kg</text>
+<text x="265" y="80" text-anchor="middle" font-size="14" fill="#1f2937">0 m/s</text>
+<rect x="410" y="90" width="90" height="45" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><circle cx="426" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><circle cx="484" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><text x="455" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">2 kg</text>
+<rect x="502" y="90" width="80" height="45" rx="4" fill="#f3f4f6" stroke="#2563eb" stroke-width="2"/><circle cx="518" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><circle cx="566" cy="142" r="7" fill="#1f2937" stroke="#1f2937" stroke-width="2"/><text x="542" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">1 kg</text>
+<line x1="588" y1="112" x2="633" y2="112" stroke="#15803d" stroke-width="2.5"/><polygon points="640,112 630,107.5 630,116.5" fill="#15803d"/>
+<text x="614" y="100" text-anchor="middle" font-size="14" fill="#1f2937">2 m/s</text>
+<text x="170" y="185" text-anchor="middle" font-size="14" fill="#1f2937">(2 × 3) + (1 × 0) = 6 kg m/s</text>
+<text x="500" y="185" text-anchor="middle" font-size="14" fill="#1f2937">3 × 2 = 6 kg m/s</text>
 </svg>
 
 <div class="exam-tip">In momentum problems, define a positive direction (e.g., right is positive, left is negative). Use conservation of momentum: total p before = total p after. Don't forget to include all objects, even if they're stationary (their momentum is 0).</div>
+
+<h2>Summary Checklist for 4.5 Forces</h2>
+
+<ul>
+    <li>Tell apart scalars and vectors, and contact and non-contact forces, with examples of each.</li>
+    <li>Calculate weight with W = m g, and explain how weight and mass are different.</li>
+    <li>Find the resultant of two forces in a straight line; (Higher) use free-body diagrams and scale drawings, and resolve a force into components.</li>
+    <li>Calculate work done with W = F s, and describe the energy transfer.</li>
+    <li>Use F = k e and E<sub>e</sub> = &frac12; k e², tell apart elastic and inelastic deformation, and describe Required Practical 6.</li>
+    <li>Recall typical speeds: walking 1.5 m/s, running 3 m/s, cycling 6 m/s, sound in air about 330 m/s.</li>
+    <li>Draw and read distance-time and velocity-time graphs; (Higher) use tangents, gradients and areas.</li>
+    <li>Use a = &Delta;v &divide; t and v² &minus; u² = 2 a s.</li>
+    <li>State and use Newton's three laws; (Higher) explain inertia and inertial mass.</li>
+    <li>Describe Required Practical 7, including how the total mass is kept the same.</li>
+    <li>Explain what affects thinking distance and braking distance, and why large decelerations are dangerous.</li>
+    <li>(Higher) Calculate momentum with p = m v, and use conservation of momentum to explain collisions and explosions.</li>
+    <li>Calculate moments with M = F d, and use the principle of moments for levers and gears.</li>
+    <li>Calculate pressure with p = F &divide; A and, for a column of liquid, p = h &rho; g (Higher). Explain upthrust and atmospheric pressure.</li>
+    <li>Use F = m &Delta;v &divide; &Delta;t to explain safety features such as air bags and seat belts (Higher).</li>
+</ul>
 
 </div>
 </body>

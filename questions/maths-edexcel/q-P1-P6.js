@@ -14,7 +14,8 @@ const EDEXCEL_MCQ_P1_P6 = {
       { q: 'Evaluate \\(16^{3/4}\\).', options: ['64', '8', '4', '12'], answer: 1 },
       { q: 'Simplify \\(3\\sqrt{2} + 5\\sqrt{2}\\).', options: ['\\(15\\sqrt{2}\\)', '\\(\\sqrt{30}\\)', '\\(8\\sqrt{2}\\)', '\\(8\\sqrt{4}\\)'], answer: 2 },
       { q: 'Expand \\((2x+1)^2\\).', options: ['\\(4x^2 + 1\\)', '\\(2x^2 + 4x + 1\\)', '\\(4x^2 - 4x + 1\\)', '\\(4x^2 + 4x + 1\\)'], answer: 3 },
-    ],
+    { tier: 'red', q: '\\(A(1,1)\\), \\(B(5,3)\\) and \\(C(3,7)\\) form a triangle. Which calculation proves it is right-angled at \\(B\\)?', options: ['Gradient \\(AB\\) \\(\\times\\) gradient \\(BC=\\frac12\\times(-2)=-1\\)', 'Gradient \\(AB\\) \\(\\times\\) gradient \\(AC=\\frac12\\times3=\\frac32\\)', '\\(AB=BC=\\sqrt{20}\\)', 'Gradient \\(BC\\) \\(+\\) gradient \\(AC=-2+3=1\\)'], answer: 0, explanation: 'Two lines are perpendicular when the product of their gradients is \\(-1\\).' },
+  ],
     amber: [
       { q: 'Simplify \\(\\dfrac{6x^3 y^2}{2x y^5}\\).', options: ['\\(\\dfrac{3x^2}{y^3}\\)', '\\(3x^2 y^3\\)', '\\(\\dfrac{3x^4}{y^7}\\)', '\\(3x^3 y^{-3}\\)'], answer: 0 },
       { q: 'Rationalise \\(\\dfrac{3}{2+\\sqrt{5}}\\).', options: ['\\(3(2+\\sqrt{5})\\)', '\\(\\dfrac{3(2-\\sqrt{5})}{-1} = -6+3\\sqrt{5}\\)', '\\(\\dfrac{6+3\\sqrt{5}}{9}\\)', '\\(\\dfrac{3}{\\sqrt{5}-2}\\)'], answer: 1 },
@@ -195,7 +196,6 @@ const EDEXCEL_MCQ_P1_P6 = {
       { q: 'Find the equation of the circle passing through \\((0,0)\\), \\((4,0)\\) and \\((0,6)\\).', options: ['\\(x^2+y^2=52\\)','\\((x+2)^2+(y+3)^2=13\\)','\\((x-2)^2+(y-3)^2=13\\)','\\((x-2)^2+(y-3)^2=25\\)'], answer: 2 },
       { q: "Two tangents are drawn from the point \\(P(5,0)\\) to the circle \\(x^2+y^2=9\\). The angle between the tangents is:", options: ["\\(60°\\)","\\(2\\arccos\\dfrac{3}{5}\\)","\\(\\arctan\\dfrac{4}{3}\\)","\\(2\\arctan\\dfrac{3}{4}\\)"], answer: 3 },
       { q: 'The locus of points equidistant from \\(A(0,0)\\) and \\(B(4,6)\\) is the line:', options: ['\\(2x + 3y = 13\\)','\\(3x + 2y = 13\\)','\\(2x - 3y = 13\\)','\\(x + y = 5\\)'], answer: 0 },
-      { q: 'Prove that \\(A(1,1)\\), \\(B(5,3)\\) and \\(C(3,7)\\) form a right-angled triangle by checking dot products. The right angle is at:', options: ['C','B','A','Not right-angled'], answer: 1 },
       { q: "The radical axis of circles \\(x^2+y^2=16\\) and \\((x-5)^2+y^2=9\\) is the line on which tangents from external points are equal. Its equation is:", options: ["\\(10x = 16\\)","\\(x = 2\\)","\\(10x = 32\\), i.e., \\(x = 3.2\\)","\\(x = 5\\)"], answer: 2 },
     ]
   },

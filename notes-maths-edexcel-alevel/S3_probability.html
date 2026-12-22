@@ -186,22 +186,19 @@
 <p>A <strong>probability distribution</strong> lists each value of a discrete random variable \(X\) with its probability \(P(X = x)\). All probabilities must sum to 1:</p>
 <div class="equation">$$\sum_{\text{all } x} P(X = x) = 1$$</div>
 
-<h3>Expected Value (Mean)</h3>
-<div class="equation">$$E(X) = \sum x \cdot P(X = x)$$</div>
-
-<h3>Variance</h3>
-<div class="equation">$$\text{Var}(X) = E(X^2) - [E(X)]^2 = \sum x^2 P(X=x) - \left[\sum x P(X=x)\right]^2$$</div>
+<p>If every value is equally likely, \(X\) has a <strong>discrete uniform distribution</strong>. The score on a fair die is an example: \(P(X=x)=\frac{1}{6}\) for \(x=1,2,\dots,6\).</p>
 
 <div class="example">
-  <strong>Example:</strong>
+  <strong>Example:</strong> \(X\) has \(P(X=x)=kx\) for \(x=1,2,3,4\). Find \(k\) and \(P(X\geq3)\).<br><br>
   <table style="margin-top:8px;">
     <tr><th>\(x\)</th><td>1</td><td>2</td><td>3</td><td>4</td></tr>
-    <tr><th>\(P(X=x)\)</th><td>0.1</td><td>0.3</td><td>0.4</td><td>0.2</td></tr>
+    <tr><th>\(P(X=x)\)</th><td>\(k\)</td><td>\(2k\)</td><td>\(3k\)</td><td>\(4k\)</td></tr>
   </table>
-  \(E(X) = 1(0.1) + 2(0.3) + 3(0.4) + 4(0.2) = 0.1 + 0.6 + 1.2 + 0.8 = 2.7\)<br>
-  \(E(X^2) = 1(0.1) + 4(0.3) + 9(0.4) + 16(0.2) = 0.1 + 1.2 + 3.6 + 3.2 = 8.1\)<br>
-  \(\text{Var}(X) = 8.1 - 2.7^2 = 8.1 - 7.29 = 0.81\)
+  The probabilities add to 1: \(k+2k+3k+4k=10k=1\), so \(k=0.1\).<br>
+  \(P(X\geq3)=0.3+0.4=0.7\)
 </div>
+
+<div class="exam-tip"><strong>Exam tip:</strong> You need to build and use probability distributions, but finding the mean and variance of a discrete random variable is not in the A-level Mathematics specification. It belongs to Further Mathematics.</div>
 
 <h2>8. Key Formulae Summary</h2>
 
@@ -212,8 +209,6 @@
   <tr><td>\(P(A \cap B) = P(A) \times P(B)\)</td><td>Independence condition</td></tr>
   <tr><td>\(P(A|B) = \frac{P(A \cap B)}{P(B)}\)</td><td>Conditional probability</td></tr>
   <tr><td>\(\sum P(X = x) = 1\)</td><td>Probability distribution axiom</td></tr>
-  <tr><td>\(E(X) = \sum x P(X=x)\)</td><td>Expected value</td></tr>
-  <tr><td>\(\text{Var}(X) = E(X^2) - [E(X)]^2\)</td><td>Variance of distribution</td></tr>
 </table>
 
 </div>

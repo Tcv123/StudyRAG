@@ -342,7 +342,7 @@ Sum:     &minus;128 + 0 + 32 +16 + 0 + 4 + 0 + 1 = &minus;75
 <!-- SVG 1: Overflow detection -->
 <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
   <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Two's Complement Overflow Detection</text>
-  <text x="350" y="45" text-anchor="middle" font-size="11" fill="#374151">Carry <em>into</em> MSB &ne; carry <em>out of</em> MSB  &rArr;  Overflow</text>
+  <text x="350" y="45" text-anchor="middle" font-size="11" fill="#374151">Carry <tspan font-style="italic">into</tspan> MSB &ne; carry <tspan font-style="italic">out of</tspan> MSB  &rArr;  Overflow</text>
   <!-- Bit boxes -->
   <g font-family="Consolas, monospace" font-size="14">
     <text x="60" y="85" fill="#374151">A</text>
@@ -409,7 +409,7 @@ Sum:     &minus;128 + 0 + 32 +16 + 0 + 4 + 0 + 1 = &minus;75
     <text x="315" y="176" text-anchor="middle" font-family="Consolas" font-size="14">0</text>
   </g>
   <!-- carries above MSB -->
-  <text x="105" y="210" text-anchor="middle" font-family="Consolas" font-size="12" fill="#dc2626">C_out=0</text>
+  <text x="105" y="210" text-anchor="middle" font-family="Consolas" font-size="12" fill="#dc2626" transform="translate(-8 -2)">C_out=0</text>
   <text x="135" y="210" text-anchor="middle" font-family="Consolas" font-size="12" fill="#dc2626">C_in=1</text>
   <!-- labels -->
   <text x="105" y="60" text-anchor="middle" font-size="10" fill="#6b7280">sign bit</text>
@@ -509,14 +509,14 @@ Sum:     &minus;128 + 0 + 32 +16 + 0 + 4 + 0 + 1 = &minus;75
   <text x="107" y="134" text-anchor="middle" font-size="10" fill="#dc2626">binary point</text>
   <!-- labels -->
   <text x="82.5" y="60" text-anchor="middle" font-size="10" fill="#1e40af">sign</text>
-  <text x="82.5" y="135" text-anchor="middle" font-size="10" fill="#6b7280">(0 = +)</text>
+  <text x="82.5" y="135" text-anchor="middle" font-size="10" fill="#6b7280" transform="translate(0 -10)">(0 = +)</text>
   <text x="195" y="60" text-anchor="middle" font-size="11" fill="#1e40af" font-weight="bold">Mantissa (6 bits)</text>
   <text x="450" y="60" text-anchor="middle" font-size="11" fill="#92400e" font-weight="bold">Exponent (4 bits)</text>
   <text x="382.5" y="135" text-anchor="middle" font-size="10" fill="#6b7280">(2's comp)</text>
   <!-- value calculation -->
   <rect x="60" y="155" width="600" height="50" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <text x="360" y="175" text-anchor="middle" font-size="11" fill="#1e3a5f">Mantissa = 0.10110<sub>2</sub> = 0.6875 &nbsp;&nbsp; Exponent = 0011<sub>2</sub> = +3</text>
-  <text x="360" y="194" text-anchor="middle" font-size="12" fill="#1e40af" font-weight="bold">Value = 0.6875 &times; 2<sup>3</sup> = 5.5</text>
+  <text x="360" y="175" text-anchor="middle" font-size="11" fill="#1e3a5f">Mantissa = 0.10110₂ = 0.6875 &nbsp;&nbsp; Exponent = 0011₂ = +3</text>
+  <text x="360" y="194" text-anchor="middle" font-size="12" fill="#1e40af" font-weight="bold">Value = 0.6875 &times; 2³ = 5.5</text>
 </svg>
 
 <h3>Normalisation</h3>
@@ -975,7 +975,7 @@ rgb       &larr; (255, 87, 51)
   <line x1="485" y1="180" x2="475" y2="180" stroke="#dc2626" stroke-width="2"/>
   <text x="170" y="275" font-size="12" fill="#16a34a" font-weight="bold">REAR = 5</text>
   <line x1="205" y1="268" x2="215" y2="268" stroke="#16a34a" stroke-width="2"/>
-  <text x="350" y="325" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">rear &larr; (rear + 1) mod 8 &nbsp; &nbsp; front &larr; (front + 1) mod 8</text>
+  <text x="350" y="325" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic" transform="translate(0 6)">rear &larr; (rear + 1) mod 8 &nbsp; &nbsp; front &larr; (front + 1) mod 8</text>
 </svg>
 
 <h4>Priority Queue</h4>
@@ -1506,7 +1506,7 @@ Insert 10 &rarr; h=3. 3,4,5 full; try 6. Empty &rarr; place. [-,-,23,17,38,45,10
   <text x="75" y="365" font-size="11" fill="#1e3a5f">&bull; The small circle ("bubble") on NOT, NAND and NOR indicates negation of the output.</text>
   <text x="75" y="385" font-size="11" fill="#1e3a5f">&bull; AND is drawn with a flat back and rounded D-shape; OR has a curved back.</text>
   <text x="75" y="405" font-size="11" fill="#1e3a5f">&bull; XOR is OR with an extra curved input line.</text>
-  <text x="75" y="425" font-size="11" fill="#1e3a5f">&bull; NAND and NOR are each <em>functionally complete</em> &mdash; any Boolean expression can be built from just one of them.</text>
+  <text x="75" y="425" font-size="11" fill="#1e3a5f">&bull; NAND and NOR are each <tspan font-style="italic">functionally complete</tspan> &mdash; any Boolean expression can be built from just one of them.</text>
   <text x="75" y="445" font-size="11" fill="#1e3a5f">&bull; NAND is the gate of choice in CMOS because it uses the fewest transistors.</text>
 </svg>
 
@@ -1905,7 +1905,7 @@ A + A&middot;B
 </table>
 
 <!-- SVG 16: D-type flip-flop -->
-<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<svg viewBox="-10 0 730 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
   <text x="360" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">D-Type Flip-Flop (Edge-Triggered)</text>
   <!-- Symbol -->
   <rect x="80" y="70" width="170" height="130" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>

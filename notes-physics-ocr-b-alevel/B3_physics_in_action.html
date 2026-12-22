@@ -232,7 +232,7 @@
 
 <!-- SVG: Stress-Strain Curves for Different Materials -->
 <div style="margin:20px auto; text-align:center;">
-<svg viewBox="0 0 520 320" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 560 320" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
   <style>text { font-family: system-ui, sans-serif; fill: #1a1a2e; }</style>
   <text x="260" y="22" text-anchor="middle" font-size="14" font-weight="bold">Stress-Strain Curves</text>
   <!-- Axes -->
@@ -814,7 +814,7 @@
   <text x="270" y="108" text-anchor="middle" font-size="8" fill="#DC2626">N</text>
   <text x="405" y="108" text-anchor="middle" font-size="8" fill="#DC2626">N</text>
   <!-- Antinodes -->
-  <text x="200" y="28" text-anchor="middle" font-size="8" fill="#16A34A">A</text>
+  <text x="200" y="28" text-anchor="middle" font-size="8" fill="#16A34A" transform="translate(0 2)">A</text>
   <text x="340" y="130" text-anchor="middle" font-size="8" fill="#16A34A">A</text>
   <!-- Pulley -->
   <circle cx="420" cy="78" r="10" fill="none" stroke="#1a1a2e" stroke-width="1.5"/>
@@ -891,6 +891,26 @@ d = 1/500 mm = 1/(500 &times; 10&sup3;) m = 2.0 &times; 10<sup>&minus;6</sup> m<
 d sin &theta; = n&lambda;, so sin &theta; = n&lambda;/d = 2 &times; 550 &times; 10<sup>&minus;9</sup> / 2.0 &times; 10<sup>&minus;6</sup> = 0.55<br>
 &theta; = sin<sup>&minus;1</sup>(0.55) = <strong>33.4&deg;</strong>
 </div>
+
+<h2>3.7 Imaging, Polarisation, Conductance and Materials: Further Detail</h2>
+<h3>Digital images</h3>
+<p>An image is stored as an array of numbers, one for each <strong>pixel</strong>. With b bits per pixel there are 2ᵇ levels. Amount of information = number of pixels × bits per pixel. Resolution is the smallest distance that can be seen as separate: width of object ÷ number of pixels across it.</p>
+<div class="worked-example"><strong>Worked Example:</strong> An image of 1,024 × 1,024 pixels at 8 bits per pixel holds 1,024² × 8 = <strong>8.4 × 10⁶ bits</strong> (1.0 MB).</div>
+<p>Processing includes adding a constant to brighten an image, multiplying to raise contrast, replacing each pixel by the median of its neighbours to remove noise, and subtracting neighbours to find edges.</p>
+<h3>Polarisation</h3>
+<p>In a <strong>polarised</strong> transverse wave, all oscillations are in one plane that includes the direction of travel. A polarising filter lets through one plane, and a second filter at right angles blocks it. Longitudinal waves cannot be polarised, so <strong>polarisation</strong> is evidence that light is transverse. A microwave or radio aerial must be lined up with the plane of polarisation.</p>
+<h3>Conductance and conductivity</h3>
+<p><strong>Conductance</strong> G = I/V = 1/R, measured in siemens (S). For a uniform sample G = σA/L, where σ is the <strong>conductivity</strong> (S m<sup>−1</sup>), so σ = 1/ρ. Conductances in parallel add. Resistances in series add.</p>
+<h3>How materials behave</h3>
+<table>
+  <tr><th>Term</th><th>Meaning</th></tr>
+  <tr><td>Strong</td><td>Needs a large stress to break</td></tr>
+  <tr><td>Stiff</td><td>Large Young modulus</td></tr>
+  <tr><td><strong>Tough</strong></td><td>Needs a lot of energy to create new fracture surface; <strong>toughness</strong> is measured per unit area of crack</td></tr>
+  <tr><td>Brittle</td><td>Cracks spread with little plastic deformation</td></tr>
+  <tr><td>Hard</td><td>Resists scratching or denting</td></tr>
+</table>
+<p>In a metal, planes of atoms slip because of <strong>dislocations</strong> (faults in the crystal). A dislocation moves one row of bonds at a time, so slip needs far less stress than in a perfect crystal. This makes metals ductile, and it also blunts cracks, which makes them tough. Alloy atoms pin dislocations and make the metal harder. Ceramics have strong directional bonds and no slip, so they are stiff and brittle. Polymers stretch because their long chains uncoil by rotating about their bonds.</p>
 
 </div>
 </body>

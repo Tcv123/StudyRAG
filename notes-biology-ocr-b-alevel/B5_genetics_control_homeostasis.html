@@ -252,12 +252,12 @@
   <circle cx="350" cy="80" r="5" fill="#fef3c7" stroke="#D97706" stroke-width="1"/>
   <circle cx="340" cy="70" r="5" fill="#fef3c7" stroke="#D97706" stroke-width="1"/>
   <circle cx="350" cy="65" r="5" fill="#fef3c7" stroke="#D97706" stroke-width="1"/>
-  <text x="330" y="58" font-family="system-ui" font-size="8" fill="#D97706" font-weight="600">Polypeptide</text>
+  <text x="330" y="58" font-family="system-ui" font-size="8" fill="#D97706" font-weight="600" transform="translate(0 8)">Polypeptide</text>
 
   <!-- Peptide bond label -->
   <text x="420" y="82" font-family="system-ui" font-size="8" fill="#DC2626">Peptide bonds</text>
   <text x="420" y="72" font-family="system-ui" font-size="8" fill="#DC2626">form between</text>
-  <text x="420" y="62" font-family="system-ui" font-size="8" fill="#DC2626">amino acids</text>
+  <text x="420" y="62" font-family="system-ui" font-size="8" fill="#DC2626" transform="translate(0 -14)">amino acids</text>
 
   <!-- Summary -->
   <text x="430" y="225" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Ribosome reads mRNA codons</text>
@@ -471,7 +471,7 @@
   <text x="155" y="180" font-family="system-ui" font-size="7" fill="#DC2626">Na+ rushes in</text>
   <path d="M175,183 L180,190" stroke="#DC2626" stroke-width="1"/>
 
-  <text x="205" y="170" font-family="system-ui" font-size="8" fill="#1a73e8" font-weight="600">Repolarisation</text>
+  <text x="205" y="170" font-family="system-ui" font-size="8" fill="#1a73e8" font-weight="600" transform="translate(4 0)">Repolarisation</text>
   <text x="205" y="180" font-family="system-ui" font-size="7" fill="#1a73e8">K+ flows out</text>
 
   <text x="230" y="268" font-family="system-ui" font-size="8" fill="#D97706" font-weight="600">Hyperpolarisation</text>
@@ -481,7 +481,7 @@
 
   <!-- Threshold -->
   <line x1="140" y1="235" x2="200" y2="235" stroke="#DC2626" stroke-width="1" stroke-dasharray="2,2"/>
-  <text x="140" y="232" font-family="system-ui" font-size="7" fill="#DC2626">Threshold</text>
+  <text x="140" y="232" font-family="system-ui" font-size="7" fill="#DC2626" transform="translate(0 -2)">Threshold</text>
 
   <text x="400" y="238" font-family="system-ui" font-size="8" fill="#16A34A">Resting potential restored</text>
 </svg>
@@ -615,7 +615,7 @@
 <p>This is an example of negative feedback: a deviation from the set point triggers a response that returns the variable to normal.</p>
 
 <div style="margin: 20px auto; text-align: center;">
-<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" style="max-width: 600px; width: 100%; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+<svg viewBox="0 0 531 340" xmlns="http://www.w3.org/2000/svg" style="max-width: 600px; width: 100%; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
   <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="600">Negative Feedback: Blood Glucose Regulation</text>
   <defs>
     <marker id="arrowNF" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#1a1a2e"/></marker>
@@ -754,7 +754,7 @@
   <!-- Water arrows from descending limb -->
   <path d="M180,230 L165,230" stroke="#1a73e8" stroke-width="1" marker-end="url(#arrowNeph)"/>
   <path d="M180,260 L165,260" stroke="#1a73e8" stroke-width="1" marker-end="url(#arrowNeph)"/>
-  <text x="148" y="245" text-anchor="end" font-family="system-ui" font-size="7" fill="#1a73e8">H2O</text>
+  <text x="148" y="245" text-anchor="end" font-family="system-ui" font-size="7" fill="#1a73e8" transform="translate(0 -12)">H2O</text>
 
   <!-- Na+ arrows from ascending limb -->
   <path d="M240,240 L260,240" stroke="#DC2626" stroke-width="1"/>
@@ -794,6 +794,80 @@
 <div class="exam-tip">
   <strong>Exam Tip:</strong> ADH does not add water to the blood. It increases the permeability of the collecting duct to water, allowing more water to be reabsorbed by osmosis down the concentration gradient created by the loop of Henle. Always mention osmosis as the mechanism of water movement.
 </div>
+
+<h2>5.6 Population Genetics</h2>
+<p>The <strong>Hardy–Weinberg principle</strong> says allele frequencies stay constant in a large, randomly mating population with no mutation, migration or selection.</p>
+<p>p + q = 1 and p² + 2pq + q² = 1, where p is the frequency of the dominant allele and q of the recessive allele.</p>
+<div class="exam-tip"><strong>Worked Example:</strong> One baby in 2,500 has cystic fibrosis, a recessive condition. q² = 1 ÷ 2,500 = 0.0004, so q = 0.02 and p = 0.98. Carriers = 2pq = 2 × 0.98 × 0.02 = 0.0392, or about <strong>1 person in 25</strong>.</div>
+<p><strong>Genetic drift</strong> is change in allele frequency by chance and has most effect in small populations. In the <strong>founder effect</strong> a few people start a new population, so a rare allele can become common. In a <strong>genetic bottleneck</strong> a population falls sharply and loses alleles.</p>
+
+<h2>5.7 Genetic Conditions, Screening and Counselling</h2>
+<table>
+  <tr><th>Condition</th><th>Inheritance</th><th>Effect</th></tr>
+  <tr><td>Cystic fibrosis</td><td>Autosomal recessive (CFTR gene)</td><td>Faulty chloride channel; thick mucus in lungs and pancreas</td></tr>
+  <tr><td>Huntington disease</td><td>Autosomal dominant, a repeated CAG triplet</td><td>Loss of neurones, usually from middle age</td></tr>
+  <tr><td>Sickle cell disease</td><td>Autosomal, codominant alleles</td><td>Haemoglobin sticks together at low oxygen; carriers resist malaria</td></tr>
+  <tr><td>Haemophilia A</td><td>X-linked recessive</td><td>Clotting factor VIII missing</td></tr>
+</table>
+<p><strong>Genetic screening</strong> tests a group of people, such as newborn babies with the heel-prick test. <strong>Genetic testing</strong> checks one person with a family history. A genetic counsellor explains the risk and choices without telling people what to do. Issues include anxiety, insurance, privacy, and whether to tell relatives. Huntington disease raises these strongly, because a positive test cannot yet be followed by a cure.</p>
+<p><strong>Pharmacogenetics</strong> (or pharmacogenomics) uses a person's alleles to choose the best drug and dose. For example, variants of cytochrome P450 genes change how fast warfarin is broken down.</p>
+<p><strong>Gene therapy</strong> adds or edits an allele in body cells with a virus, a liposome or CRISPR. Somatic gene therapy is not inherited. Germ-line therapy would be, and is not allowed in the UK.</p>
+
+<h2>5.8 The Brain, Spinal Cord and Nervous System Damage</h2>
+<table>
+  <tr><th>Part of the brain</th><th>Function</th></tr>
+  <tr><td>Cerebrum</td><td>Conscious thought, memory, language, voluntary movement</td></tr>
+  <tr><td>Cerebellum</td><td>Balance and fine coordination</td></tr>
+  <tr><td>Medulla oblongata</td><td>Heart rate and breathing</td></tr>
+  <tr><td>Hypothalamus</td><td>Temperature, water balance and control of the pituitary</td></tr>
+</table>
+<p>The <strong>spinal cord</strong> has grey matter (cell bodies and relay neurones) in the centre and white matter (myelinated axons) outside. Sensory neurones enter by the dorsal root and motor neurones leave by the ventral root. Damage stops messages below the injury because neurones in the central nervous system do not regrow well.</p>
+<p>A <strong>stroke</strong> is caused by a clot (ischaemic) or a bleed (haemorrhagic) in the brain. Clot-dissolving drugs help only ischaemic strokes, so a <strong>CT scan</strong> is done first. <strong>MRI</strong> gives better detail of soft tissue without ionising radiation, and <strong>fMRI</strong> shows active areas by their blood flow.</p>
+<p><strong>Alzheimer's disease</strong> is the most common cause of <strong>dementia</strong>. Plaques of β-amyloid form between neurones, tangles of tau protein form inside them and the level of acetylcholine falls. Drugs that inhibit acetylcholinesterase ease symptoms but do not cure it. <strong>Parkinson's disease</strong> is loss of dopamine-producing neurones and is treated with L-dopa.</p>
+<p><strong>Reaction time</strong> can be measured with a dropped ruler (t = √(2d ÷ g)) or a computer test. It rises with age, tiredness and alcohol.</p>
+
+<h2>5.9 Receptors: Pacinian Corpuscles and the Eye</h2>
+<p>Receptors are <strong>transducers</strong>: they change one form of energy into a generator potential. In a <strong>Pacinian corpuscle</strong>, pressure deforms the layers of tissue and opens stretch-mediated sodium channels. Sodium ions enter and depolarise the membrane. If the generator potential passes the threshold, an action potential follows.</p>
+<p>In the <strong>retina</strong>, rod cells hold <strong>rhodopsin</strong>. Light changes retinal from its cis to its trans form, so rhodopsin splits (bleaching). This closes sodium channels in the outer segment, the rod becomes hyperpolarised and stops releasing glutamate, and the bipolar neurone depolarises.</p>
+<table>
+  <tr><th>Feature</th><th>Rods</th><th>Cones</th></tr>
+  <tr><td>Pigment</td><td>Rhodopsin</td><td>Three types of iodopsin</td></tr>
+  <tr><td>Sensitivity</td><td>High; several rods share one bipolar cell</td><td>Low; work in bright light</td></tr>
+  <tr><td>Acuity</td><td>Low</td><td>High; each foveal cone has its own bipolar cell</td></tr>
+  <tr><td>Colour</td><td>No</td><td>Yes</td></tr>
+  <tr><td>Eye condition</td><td>Cause</td><td>Treatment</td></tr>
+  <tr><td>Cataract</td><td>Proteins in the lens clump and it turns cloudy</td><td>Lens replaced with a plastic one</td></tr>
+  <tr><td>Macular degeneration</td><td>Cells of the macula break down, so central vision is lost</td><td>Injections slow the wet form</td></tr>
+  <tr><td>Glaucoma</td><td>Pressure of aqueous humour damages the optic nerve, often from the outside of the visual field inwards</td><td>Eye drops or surgery to improve drainage</td></tr>
+  <tr><td>Red-green colour blindness</td><td>X-linked recessive allele for a cone pigment</td><td>None; more common in males</td></tr>
+</table>
+
+<h2>5.10 Temperature Control and Illness</h2>
+<p>Thermoreceptors in the skin and hypothalamus detect temperature. If the body is too warm, arterioles near the skin dilate and sweating increases. If it is too cold, arterioles constrict, hairs rise, muscles shiver, and adrenaline and thyroxine raise the metabolic rate.</p>
+<p><strong>Hypothermia</strong> is a core temperature below 35 °C. Enzyme reactions slow, the heart may beat irregularly and the person becomes confused. Babies (large surface area to volume ratio) and older people are most at risk. Rewarming should be gradual. In <strong>hyperthermia</strong> and heat stroke, sweating fails and positive feedback can follow: a higher temperature speeds metabolism, which releases more heat.</p>
+<p>A <strong>fever</strong> is a raised set point. Pathogens and phagocytes release pyrogens that act on the hypothalamus. A mild fever slows pathogens and speeds immune reactions.</p>
+
+<h2>5.11 Diabetes</h2>
+<table>
+  <tr><th>Feature</th><th>Type 1</th><th>Type 2</th></tr>
+  <tr><td>Cause</td><td>Autoimmune loss of β cells</td><td>Receptors respond poorly to insulin, later less insulin is made</td></tr>
+  <tr><td>Usual onset</td><td>Often childhood</td><td>Usually adult; linked to obesity, inactivity, age and family history</td></tr>
+  <tr><td>Treatment</td><td>Insulin injections or pump, with counted carbohydrate</td><td>Diet, exercise and drugs such as metformin; insulin later</td></tr>
+</table>
+<p>In a <strong>glucose tolerance test</strong> a patient fasts, drinks 75 g of glucose and has blood taken for two hours. A two-hour level of 11.1 mmol dm<sup>−3</sup> or more shows diabetes. HbA1c shows the average blood glucose over about the last three months.</p>
+<p>A glucose <strong>biosensor</strong> strip holds glucose oxidase. The enzyme reacts with glucose in a drop of blood and produces a small current, which is proportional to the concentration. It is quicker and more accurate than a Benedict's test, and is specific to glucose.</p>
+<p>Long-term high blood glucose damages small blood vessels, leading to eye damage (retinopathy), kidney failure, nerve damage and heart disease.</p>
+
+<h2>5.12 Kidney Failure and its Treatment</h2>
+<p><strong>Glomerular filtration rate (GFR)</strong> is the volume of fluid filtered into the nephrons per minute. A normal value is about 90 to 120 cm³ min<sup>−1</sup>. It is estimated from the level of <strong>creatinine</strong> in the blood, along with age and sex. Creatinine is a waste product of muscle, and a rise in the blood means that less is being filtered. A GFR below 15 cm³ min<sup>−1</sup> is kidney failure.</p>
+<table>
+  <tr><th>Treatment</th><th>How it works</th><th>Advantages and drawbacks</th></tr>
+  <tr><td>Haemodialysis</td><td>Blood flows past dialysis fluid on the other side of a partially permeable membrane, in opposite directions</td><td>Efficient, but takes about four hours three times a week with a controlled diet</td></tr>
+  <tr><td>Peritoneal dialysis</td><td>Fluid is placed in the abdomen and the peritoneum acts as the membrane</td><td>Can be done at home; risk of infection</td></tr>
+  <tr><td>Transplant</td><td>A kidney from a living or dead donor is matched for tissue type</td><td>Best quality of life; needs immunosuppressants for life and there are too few donors</td></tr>
+</table>
+<p>Dialysis fluid has the same concentration of glucose and useful ions as healthy blood, so only urea and excess ions and water are lost.</p>
+<div class="exam-tip"><strong>Exam Tip:</strong> Exam questions on kidney treatment often ask you to evaluate. Compare quality of life, cost, risk and availability, and use any figures given.</div>
 
 </div>
 </body>

@@ -579,7 +579,7 @@ ENDFOR
   <!-- Footer note -->
   <rect x="40" y="250" width="560" height="75" rx="6" fill="#eff6ff" stroke="#2563eb"/>
   <text x="52" y="272" font-size="12" font-weight="bold" fill="#1e40af">Remember:</text>
-  <text x="52" y="290" font-size="11" fill="#374151">&bull; Row index comes <strong>first</strong>, column index <strong>second</strong>.</text>
+  <text x="52" y="290" font-size="11" fill="#374151">&bull; Row index comes <tspan font-weight="bold">first</tspan>, column index <tspan font-weight="bold">second</tspan>.</text>
   <text x="52" y="306" font-size="11" fill="#374151">&bull; Indexing starts at 0. A 3&times;4 array uses rows 0&ndash;2 and columns 0&ndash;3.</text>
   <text x="52" y="322" font-size="11" fill="#374151">&bull; An out-of-range index (e.g. scores[3][0]) is a run-time error.</text>
 </svg>
@@ -669,7 +669,7 @@ myFile.close()
     <tr><th>Operation</th><th>Pseudo-code</th><th>Example</th><th>Result</th></tr>
     <tr><td>Length (number of characters)</td><td><code>length(s)</code> or <code>len(s)</code></td><td><code>length("Hello")</code></td><td><code>5</code></td></tr>
     <tr><td>Indexing (single character by position)</td><td><code>s[i]</code></td><td><code>"Hello"[0]</code></td><td><code>"H"</code></td></tr>
-    <tr><td>Substring (slice)</td><td><code>subString(s, start, length)</code> or <code>s[a:b]</code></td><td><code>subString("Hello", 1, 3)</code></td><td><code>"ell"</code></td></tr>
+    <tr><td>Substring (slice)</td><td><code>SUBSTRING(start, end, s)</code> (the first character is index 0, and the character at <em>end</em> is included) or <code>s[a:b]</code></td><td><code>SUBSTRING(1, 3, "Hello")</code></td><td><code>"ell"</code></td></tr>
     <tr><td>Concatenation</td><td><code>s1 + s2</code></td><td><code>"Hello " + "world"</code></td><td><code>"Hello world"</code></td></tr>
     <tr><td>Upper case</td><td><code>toUpper(s)</code></td><td><code>toUpper("hi")</code></td><td><code>"HI"</code></td></tr>
     <tr><td>Lower case</td><td><code>toLower(s)</code></td><td><code>toLower("HI")</code></td><td><code>"hi"</code></td></tr>
@@ -685,7 +685,7 @@ OUTPUT name[0]                # "A"  (first character)
 OUTPUT name[5]                # "T"  (the 'T' of Turing)
 
 initial &larr; name[0]
-surname &larr; subString(name, 5, 6)     # "Turing"  (start index 5, length 6)
+surname &larr; SUBSTRING(5, 10, name)    # "Turing"  (start index 5, end index 10)
 OUTPUT initial + " " + surname        # "A Turing"
 
 # Iterating over every character
@@ -900,6 +900,15 @@ OUTPUT "Report written. Average = " + str(avg)
 <p>Notice how the main program is only four lines long and reads almost like English. All the detail is hidden inside small, single-purpose subroutines &mdash; exactly the pattern structured programming encourages.</p>
 
 <div class="exam-tip">When asked "state three advantages of structured programming", a strong answer pairs each advantage with a reason: "easier to debug because each subroutine can be tested on its own; easier to maintain because changes are localised to the relevant subroutine; supports teamwork because different people can work on different subroutines in parallel." Avoid vague answers like "it is better" with no reason.</div>
+
+<h2>3.2.12 Test Data and Types of Error</h2>
+<table>
+  <tr><th>Test data</th><th>Meaning</th><th>For a mark from 0 to 100</th></tr>
+  <tr><td>Normal (typical)</td><td>Sensible data that should be accepted</td><td>57</td></tr>
+  <tr><td><strong>Boundary</strong> (extreme)</td><td>At the edge of what is allowed, on either side</td><td>0 and 100 accepted; −1 and 101 rejected</td></tr>
+  <tr><td>Erroneous</td><td>Data that should be rejected</td><td>"ten"</td></tr>
+</table>
+<p>A <strong>syntax error</strong> breaks the rules of the language, so the program will not run or translate until it is fixed, such as a missing bracket. A <strong>logic error</strong> lets the program run but gives the wrong result, such as using &lt; in place of &lt;=.</p>
 
 </div>
 </body>

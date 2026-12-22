@@ -407,38 +407,61 @@
 <!-- SVG: Born-Haber Cycle for NaCl -->
 <div style="margin: 20px auto; text-align: center;">
 <svg viewBox="0 0 520 420" style="max-width: 600px; width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
-  <text x="260" y="24" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Born-Haber Cycle for NaCl</text>
-  <line x1="30" y1="380" x2="180" y2="380" stroke="#1a1a2e" stroke-width="2"/>
-  <text x="105" y="397" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na(s) + &#189;Cl&#8322;(g)</text>
-  <line x1="30" y1="310" x2="180" y2="310" stroke="#1a1a2e" stroke-width="2"/>
-  <text x="105" y="303" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na(g) + &#189;Cl&#8322;(g)</text>
-  <line x1="30" y1="250" x2="180" y2="250" stroke="#1a1a2e" stroke-width="2"/>
-  <text x="105" y="243" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na(g) + Cl(g)</text>
-  <line x1="180" y1="170" x2="370" y2="170" stroke="#1a1a2e" stroke-width="2"/>
-  <text x="275" y="163" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na&#8314;(g) + Cl(g) + e&#8315;</text>
-  <line x1="300" y1="250" x2="490" y2="250" stroke="#1a1a2e" stroke-width="2"/>
-  <text x="395" y="243" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na&#8314;(g) + Cl&#8315;(g)</text>
-  <line x1="300" y1="380" x2="490" y2="380" stroke="#1a1a2e" stroke-width="2"/>
-  <text x="395" y="397" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">NaCl(s)</text>
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="bold" fill="#1a1a2e">Born-Haber Cycle for NaCl</text>
+  <defs>
+    <marker id="aq2bh5ArrowB" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#1a73e8"/></marker>
+    <marker id="aq2bh5ArrowR" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#DC2626"/></marker>
+    <marker id="aq2bh5ArrowG" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#16A34A"/></marker>
+    <marker id="aq2bh5ArrowA" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#D97706"/></marker>
+    <marker id="aq2bh5ArrowK" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><polygon points="0,0 7,2.5 0,5" fill="#1a1a2e"/></marker>
+  </defs>
+  <!-- Energy levels -->
+  <!-- Level 1 (highest): Na+(g) + Cl(g) -->
+  <line x1="180" y1="50" x2="480" y2="50" stroke="#D97706" stroke-width="2"/>
+  <text x="330" y="44" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Na+(g) + Cl(g) + e-</text>
+  <!-- Level 2: Na+(g) + Cl-(g) -->
+  <line x1="280" y1="125" x2="480" y2="125" stroke="#16A34A" stroke-width="2"/>
+  <text x="380" y="119" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Na+(g) + Cl-(g)</text>
+  <!-- Level 3: Na(g) + Cl(g) -->
+  <line x1="30" y1="140" x2="200" y2="140" stroke="#1a73e8" stroke-width="2"/>
+  <text x="115" y="134" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Na(g) + Cl(g)</text>
+  <!-- Level 4: Na(g) + 1/2 Cl2(g) -->
+  <line x1="30" y1="210" x2="200" y2="210" stroke="#1a73e8" stroke-width="2"/>
+  <text x="115" y="204" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Na(g) + 1/2Cl2(g)</text>
+  <!-- Level 5: Na(s) + 1/2 Cl2(g) -->
+  <line x1="30" y1="290" x2="200" y2="290" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="115" y="284" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Na(s) + 1/2Cl2(g)</text>
+  <!-- Level 6: NaCl(s) -->
+  <line x1="320" y1="380" x2="490" y2="380" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="405" y="398" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a1a2e">NaCl(s)</text>
   <!-- Arrows -->
-  <line x1="60" y1="378" x2="60" y2="312" stroke="#1a73e8" stroke-width="1.5"/>
-  <polygon points="60,312 57,319 63,319" fill="#1a73e8"/>
-  <text x="15" y="348" font-family="system-ui" font-size="9" fill="#1a73e8" transform="rotate(-90,15,348)">&Delta;H&#8336;&#8348; Na (+107)</text>
-  <line x1="100" y1="308" x2="100" y2="252" stroke="#16A34A" stroke-width="1.5"/>
-  <polygon points="100,252 97,259 103,259" fill="#16A34A"/>
-  <text x="140" y="284" font-family="system-ui" font-size="9" fill="#16A34A">&Delta;H&#8336;&#8348; Cl (+122)</text>
-  <line x1="175" y1="248" x2="185" y2="172" stroke="#DC2626" stroke-width="1.5"/>
-  <polygon points="185,172 181,179 187,179" fill="#DC2626"/>
-  <text x="210" y="215" font-family="system-ui" font-size="9" fill="#DC2626">IE&#8321; Na (+496)</text>
-  <line x1="360" y1="172" x2="360" y2="248" stroke="#D97706" stroke-width="1.5"/>
-  <polygon points="360,248 357,241 363,241" fill="#D97706"/>
-  <text x="340" y="215" font-family="system-ui" font-size="9" fill="#D97706" text-anchor="end">EA Cl (-349)</text>
-  <line x1="440" y1="252" x2="440" y2="378" stroke="#1a73e8" stroke-width="1.5"/>
-  <polygon points="440,378 437,371 443,371" fill="#1a73e8"/>
-  <text x="475" y="320" font-family="system-ui" font-size="9" fill="#1a73e8">&Delta;H&#8343;&#8336;&#8348;&#8348; (-787)</text>
-  <line x1="180" y1="387" x2="300" y2="387" stroke="#1a1a2e" stroke-width="1.5" stroke-dasharray="5,3"/>
-  <polygon points="300,387 293,384 293,390" fill="#1a1a2e"/>
-  <text x="240" y="410" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">&Delta;H<tspan baseline-shift="sub" font-size="7">f</tspan> (-411)</text>
+  <!-- Atomisation Na -->
+  <line x1="70" y1="287" x2="70" y2="215" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aq2bh5ArrowB)"/>
+  <text x="25" y="255" font-family="system-ui" font-size="9" fill="#1a73e8">&Delta;atH(Na)</text>
+  <text x="25" y="267" font-family="system-ui" font-size="8" fill="#1a73e8">+108</text>
+  <!-- Atomisation Cl -->
+  <line x1="70" y1="207" x2="70" y2="145" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aq2bh5ArrowB)"/>
+  <text x="25" y="178" font-family="system-ui" font-size="9" fill="#1a73e8">&Delta;atH(Cl)</text>
+  <text x="25" y="190" font-family="system-ui" font-size="8" fill="#1a73e8">+121</text>
+  <!-- IE1 Na -->
+  <line x1="140" y1="137" x2="200" y2="55" stroke="#D97706" stroke-width="1.5" marker-end="url(#aq2bh5ArrowA)"/>
+  <text x="135" y="96" font-family="system-ui" font-size="9" fill="#D97706">IE1(Na)</text>
+  <text x="135" y="108" font-family="system-ui" font-size="8" fill="#D97706">+496</text>
+  <!-- EA1 Cl (down = exothermic) -->
+  <line x1="405" y1="55" x2="405" y2="120" stroke="#16A34A" stroke-width="1.5" marker-end="url(#aq2bh5ArrowG)"/>
+  <text x="448" y="82" font-family="system-ui" font-size="9" fill="#16A34A">EA1(Cl)</text>
+  <text x="448" y="94" font-family="system-ui" font-size="8" fill="#16A34A">-349</text>
+  <!-- Lattice enthalpy (large down) -->
+  <line x1="405" y1="130" x2="405" y2="375" stroke="#DC2626" stroke-width="2" marker-end="url(#aq2bh5ArrowR)"/>
+  <text x="470" y="250" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">Lattice</text>
+  <text x="470" y="262" font-family="system-ui" font-size="9" font-weight="bold" fill="#DC2626">enthalpy</text>
+  <text x="470" y="274" font-family="system-ui" font-size="8" fill="#DC2626">-787</text>
+  <!-- Formation enthalpy (diagonal dashed) -->
+  <path d="M190,293 Q260,340 325,380" fill="none" stroke="#1a1a2e" stroke-width="1.5" stroke-dasharray="6,3" marker-end="url(#aq2bh5ArrowK)"/>
+  <text x="225" y="350" font-family="system-ui" font-size="9" font-weight="bold" fill="#1a1a2e">&Delta;fH&deg;</text>
+  <text x="225" y="362" font-family="system-ui" font-size="8" fill="#1a1a2e">-411</text>
+  <!-- Note -->
+  <text x="260" y="414" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">All values in kJ mol<tspan font-size="7" dy="-3">-1</tspan><tspan dy="3"> | Endothermic steps go UP | Exothermic steps go DOWN</tspan></text>
 </svg>
 </div>
 
@@ -784,24 +807,24 @@
   <polygon points="230,55 224,52 224,58" fill="#D97706"/>
   <!-- Left beaker (anode) -->
   <rect x="55" y="140" width="130" height="140" rx="4" fill="#e0f2fe" stroke="#1a73e8" stroke-width="1.5"/>
-  <text x="120" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">Zn<sup>2+</sup>(aq)</text>
-  <text x="120" y="175" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">1.00 mol dm<sup>-3</sup></text>
+  <text x="120" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">Zn²⁺(aq)</text>
+  <text x="120" y="175" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">1.00 mol dm⁻³</text>
   <rect x="112" y="120" width="16" height="120" rx="2" fill="#94a3b8" stroke="#1a1a2e" stroke-width="1"/>
   <text x="120" y="305" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#1a73e8">Anode (-)</text>
   <text x="120" y="320" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">E&deg; = -0.76 V</text>
-  <text x="120" y="333" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Zn &#8594; Zn<sup>2+</sup> + 2e<sup>-</sup></text>
+  <text x="120" y="333" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Zn &#8594; Zn²⁺ + 2e⁻</text>
   <!-- Right beaker (cathode) -->
   <rect x="335" y="140" width="130" height="140" rx="4" fill="#fef2f2" stroke="#DC2626" stroke-width="1.5"/>
-  <text x="400" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">Cu<sup>2+</sup>(aq)</text>
-  <text x="400" y="175" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">1.00 mol dm<sup>-3</sup></text>
+  <text x="400" y="160" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">Cu²⁺(aq)</text>
+  <text x="400" y="175" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">1.00 mol dm⁻³</text>
   <rect x="392" y="120" width="16" height="120" rx="2" fill="#c2732e" stroke="#1a1a2e" stroke-width="1"/>
   <text x="400" y="305" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#DC2626">Cathode (+)</text>
   <text x="400" y="320" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">E&deg; = +0.34 V</text>
-  <text x="400" y="333" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Cu<sup>2+</sup> + 2e<sup>-</sup> &#8594; Cu</text>
+  <text x="400" y="333" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Cu²⁺ + 2e⁻ &#8594; Cu</text>
   <!-- Salt bridge -->
   <path d="M175,170 Q180,130 260,130 Q340,130 345,170" fill="none" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
   <text x="260" y="120" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#16A34A">Salt bridge</text>
-  <text x="260" y="108" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">(KNO<sub>3</sub> in agar)</text>
+  <text x="260" y="108" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">(KNO₃ in agar)</text>
 </svg>
 </div>
 
@@ -840,6 +863,16 @@
 <div class="exam-tip">
   <strong>Exam Tip:</strong> When predicting feasibility from E&deg; values, always state three things: (1) E<sub>cell</sub> is positive so the reaction is thermodynamically feasible; (2) note that this doesn't guarantee the reaction will occur (kinetic factors); (3) the prediction applies under standard conditions only. For fuel cell questions, compare the advantages and disadvantages systematically.
 </div>
+
+<h2>7. The Lithium Cell</h2>
+<p>A <strong>lithium cell</strong> is rechargeable and is used in phones and laptops. The positive electrode is lithium cobalt oxide, LiCoO₂, the negative electrode is graphite, and the electrolyte is a lithium salt in an organic solvent. Water cannot be used because it reacts with lithium.</p>
+<table>
+  <tr><th>Electrode</th><th>Reaction when the cell discharges</th></tr>
+  <tr><td>Positive</td><td>Li⁺ + CoO₂ + e⁻ → Li⁺[CoO₂]⁻</td></tr>
+  <tr><td>Negative</td><td>Li → Li⁺ + e⁻</td></tr>
+  <tr><td>Overall</td><td>Li + CoO₂ → Li⁺[CoO₂]⁻</td></tr>
+</table>
+<p>When the cell is recharged, an outside voltage reverses both reactions. Benefits are a high energy density and repeated use. Risks include fire if the cell is damaged, and the mining and disposal of the metals.</p>
 
 </div>
 </body>

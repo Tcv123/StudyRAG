@@ -472,6 +472,15 @@ $$y=3(At+B)e^{2t}-(A+2At+2B)e^{2t}=(At-A+B)e^{2t}$$
   \(y = \dfrac{1}{v} = \dfrac{1}{Ce^{-x}-1}\).
 </div>
 
+<h2>10. Numerical Methods: Euler's Step-by-Step Method and Simpson's Rule</h2>
+<p>For \(\frac{dy}{dx} = f(x, y)\) with step length \(h\):</p>
+<ul>
+  <li><strong>Euler's method</strong>: \(y<sub>r+1</sub> = y_r + h f(x_r, y_r)\), with \(x<sub>r+1</sub> = x_r + h\). Each <strong>Euler step</strong> follows the tangent, so smaller steps are more accurate.</li>
+  <li><strong>Improved Euler method</strong>: \(y<sub>r+1</sub> = y<sub>r-1</sub> + 2h f(x_r, y_r)\). Use one ordinary step to find \(y_1\) first.</li>
+</ul>
+<div class="example"><strong>Worked Example:</strong> \(\frac{dy}{dx} = x + y\), \(y(0) = 1\), \(h = 0.1\). \(y_1 = 1 + 0.1(0 + 1) = 1.1\). By the improved method \(y_2 = 1 + 0.2(0.1 + 1.1) = \mathbf{1.24}\).</div>
+<p><strong>Simpson's</strong> rule fits curves to pairs of strips, so the number of strips must be even: \(\int_a^b y\,dx \approx \frac{h}{3}\left[(y_0 + y_n) + 4(y_1 + y_3 + \dots) + 2(y_2 + y_4 + \dots)\right]\). The <strong>mid-ordinate rule</strong> is \(h(y<sub>\frac12</sub> + y<sub>1\frac12</sub> + \dots + y<sub>n-\frac12</sub>)\).</p>
+
 <h2>AQA Differential Equations — Exam Technique</h2>
 <div class="exam-tip">
   <ul>
@@ -594,8 +603,6 @@ $$y=3(At+B)e^{2t}-(A+2At+2B)e^{2t}=(At-A+B)e^{2t}$$
   PI\(_1\) for \(\sin x\): since \(m=\pm i\) are roots of AE, there is resonance. Try \(y_{p1}=x(A\cos x+B\sin x)\).<br>
   PI\(_2\) for \(e^x\): try \(y_{p2}=\lambda e^x\). \(\lambda e^x+\lambda e^x = e^x \Rightarrow \lambda=\tfrac{1}{2}\).<br>
   GS: \(y = A\cos x+B\sin x + y_{p1} + \tfrac{1}{2}e^x\).
-</div>
-
 </div>
 <script>
   document.addEventListener("DOMContentLoaded", function() {

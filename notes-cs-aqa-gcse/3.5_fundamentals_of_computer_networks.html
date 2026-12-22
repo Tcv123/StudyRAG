@@ -875,6 +875,16 @@ AA-BB-CC-11-22-33</pre>
 
 <div class="exam-tip">A good 3-mark answer to "Explain why encryption is used to protect data sent across a network": (1) data travels through equipment owned by many different parties; (2) anyone with access to that equipment or the cable could read it; (3) encryption scrambles the data with a key so only the intended recipient (who has the matching key) can read it.</div>
 
+<h2>3.5.11 The Four-Layer TCP/IP Model</h2>
+<table>
+  <tr><th>Layer</th><th>What it does</th><th>Protocols</th></tr>
+  <tr><td>Application</td><td>Where network applications such as browsers and email programs work</td><td>HTTP, HTTPS, SMTP, IMAP, FTP</td></tr>
+  <tr><td>Transport</td><td>Sets up communication between two hosts and splits data into packets</td><td>TCP, UDP</td></tr>
+  <tr><td>Internet</td><td>Adds source and destination IP addresses and routes packets</td><td>IP</td></tr>
+  <tr><td>Link</td><td>Handles the network hardware, such as the network card and its driver</td><td>Ethernet, Wi-Fi</td></tr>
+</table>
+<p>In the <strong>four-layer</strong> model each layer has one job and talks only to the layers next to it, so one layer can be changed without rewriting the others.</p>
+
 <h2>3.5 &mdash; Summary Big Picture</h2>
 
 <p>Networking is the glue that joins every computer you have ever used. The core ideas in 3.5 fit together like this:</p>

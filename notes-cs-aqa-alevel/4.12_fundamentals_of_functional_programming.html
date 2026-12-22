@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.12 &mdash; Fundamentals of Functional Programming</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .case-study { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .case-study::before { content: "Case Study: "; font-weight: 700; color: #5b21b6; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .case-study { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.12 Fundamentals of Functional Programming</h1>
+<p class="spec-ref">Computer Science &mdash; AQA A-Level (7517) &mdash; Paper 2: Written Theory</p>
+
+<p>In functional programming, a program is built from functions that are applied to values. There are no steps that change variables. AQA examines the ideas on Paper 2, usually with short pieces of code that you must evaluate or explain. The examples here are written in Haskell, which is one of the languages that AQA names.</p>
+
+<h2>4.12.1 The functional programming paradigm</h2>
+<h3>Function type</h3>
+<div class="definition"><strong>Function type</strong> &mdash; if a function f has type A &rarr; B, its argument type is A and its result type is B. A is called the <strong>domain</strong> and B is called the <strong>co-domain</strong>.</div>
+<p>The domain is the set that inputs are chosen from. The co-domain is the set that outputs are chosen from. Both are always subsets of objects in some data type. Not every member of the co-domain has to be an output. For example, the function <code>square x = x * x</code> can have type integer &rarr; integer. Its co-domain is all the integers, but it never gives &minus;5.</p>
+
+<h3>First-class objects</h3>
+<div class="definition"><strong>First-class object</strong> &mdash; an object that can appear in expressions, be assigned to a variable, be passed as an argument and be returned from a function call.</div>
+<p>Integers, characters and strings are first-class objects in most languages. In a functional language, <strong>functions are first-class objects too</strong>. This means that a function can be passed to another function, or can be the result of one.</p>
+
+<h3>Function application</h3>
+<p><strong>Function application</strong> means giving particular inputs to a function. <code>add 3 4</code> applies the function add to the arguments 3 and 4. In mathematical terms, add takes one argument, the pair (3, 4), and its type is integer &times; integer &rarr; integer.</p>
+
+<h3>Partial function application</h3>
+<div class="definition"><strong>Partial function application</strong> &mdash; giving a function fewer arguments than it could take. The result is a new function that takes the rest.</div>
+<pre>
+add :: Integer -&gt; Integer -&gt; Integer
+add x y = x + y
+
+add 4        -- a new function of type Integer -&gt; Integer that adds 4
+(add 4) 10   -- 14
+</pre>
+<p>The type can be written integer &rarr; (integer &rarr; integer). The brackets show that add takes one integer and returns a function. That function takes another integer and returns an integer. The brackets may be left out.</p>
+<pre>
+addVat = (*) 1.2      -- partial application of multiply
+addVat 50             -- 60.0
+</pre>
+
+<h3>Composition of functions</h3>
+<div class="definition"><strong>Functional composition</strong> &mdash; combining two functions to make a new one. If f: A &rarr; B and g: B &rarr; C, then g &#8728; f has type A &rarr; C. f is applied first, and g is applied to the result.</div>
+<p><strong>Worked example.</strong> f(x) = x + 2 and g(x) = x&sup3;.</p>
+<ul>
+<li>(g &#8728; f)(1) = g(f(1)) = g(3) = 27</li>
+<li>(f &#8728; g)(1) = f(g(1)) = f(1) = 3</li>
+</ul>
+<p>The order matters. The co-domain of the function that is applied first must match the domain of the second.</p>
+<div class="exam-tip">Read g &#8728; f from right to left: "g after f". Most lost marks in this topic come from applying the functions in the wrong order.</div>
+
+<h2>4.12.2 Writing functional programs</h2>
+<div class="definition"><strong>Higher-order function</strong> &mdash; a function that takes a function as an argument, or returns a function as a result, or does both.</div>
+<p>You need to know three higher-order functions.</p>
+<table>
+<tr><th>Function</th><th>What it does</th><th>Example</th><th>Result</th></tr>
+<tr><td><strong>map</strong></td><td>Applies a function to every item of a list and returns the list of results</td><td><code>map (*3) [2, 5, 1]</code></td><td><code>[6, 15, 3]</code></td></tr>
+<tr><td><strong>filter</strong></td><td>Returns a list of only those items that meet a condition</td><td><code>filter (&gt;4) [2, 5, 9, 1]</code></td><td><code>[5, 9]</code></td></tr>
+<tr><td><strong>reduce</strong> or <strong>fold</strong></td><td>Reduces a list to a single value by repeatedly applying a combining function</td><td><code>foldl (+) 0 [2, 5, 9]</code></td><td><code>16</code></td></tr>
+</table>
+<p>map always gives a list of the same length as the one it was given. filter gives a list that is the same length or shorter, and it never changes the items. fold gives a single value.</p>
+
+<h3>Folding from the left and from the right</h3>
+<p><code>foldl</code> starts at the left of the list and <code>foldr</code> starts at the right. With addition the answer is the same. With subtraction it is not:</p>
+<pre>
+foldl (-) 0 [8, 3, 2]  =  ((0 - 8) - 3) - 2   =  -13
+foldr (-) 0 [8, 3, 2]  =  8 - (3 - (2 - 0))   =  7
+</pre>
+
+<h3>Worked example: combining the functions</h3>
+<p>A shop has a list of prices in pounds. It wants the total cost of all items over &pound;10, after &pound;1 is taken off each of them.</p>
+<pre>
+prices = [12, 8, 25, 10, 15]
+
+over10 = filter (&gt;10) prices            -- [12, 25, 15]
+offer  = map (subtract 1) over10       -- [11, 24, 14]
+total  = foldl (+) 0 offer             -- 49
+</pre>
+<p>The same result can be written as one expression: <code>foldl (+) 0 (map (subtract 1) (filter (&gt;10) prices))</code>. Work it out from the innermost brackets outwards.</p>
+<div class="exam-tip">When you trace an expression, write the list after each function. You can gain marks for the steps even if the last answer is wrong.</div>
+
+<h2>4.12.3 Lists in functional programming</h2>
+<p>A list is either empty or made of a <strong>head</strong> and a <strong>tail</strong>. The head is the first item. The tail is a list of everything else. For the list [7, 2, 9], the head is 7 and the tail is [2, 9]. This can be written 7:[2, 9]. The empty list is written [].</p>
+<table>
+<tr><th>Operation</th><th>Haskell, where xs = [7, 2, 9]</th><th>Result</th></tr>
+<tr><td>Return the head of a list</td><td><code>head xs</code></td><td><code>7</code></td></tr>
+<tr><td>Return the tail of a list</td><td><code>tail xs</code></td><td><code>[2, 9]</code></td></tr>
+<tr><td>Test for an empty list</td><td><code>null xs</code></td><td><code>False</code></td></tr>
+<tr><td>Return the length of a list</td><td><code>length xs</code></td><td><code>3</code></td></tr>
+<tr><td>Construct an empty list</td><td><code>[]</code></td><td><code>[]</code></td></tr>
+<tr><td>Prepend an item (add it to the front)</td><td><code>5 : xs</code></td><td><code>[5, 7, 2, 9]</code></td></tr>
+<tr><td>Append an item (add it to the end)</td><td><code>xs ++ [5]</code></td><td><code>[7, 2, 9, 5]</code></td></tr>
+</table>
+<p>The head is a single item, but the tail is always a list. The tail of [4] is [], not 4 and not an error. Prepending and appending do not change xs; they make a new list, because data in a functional program is immutable.</p>
+
+<h3>Recursion on a list</h3>
+<p>Functional languages have no loops, so a function that works through a list calls itself on the tail. The empty list is the base case.</p>
+<pre>
+total :: [Integer] -&gt; Integer
+total []     = 0
+total (x:xs) = x + total xs
+
+total [4, 1, 6]
+  = 4 + total [1, 6]
+  = 4 + (1 + total [6])
+  = 4 + (1 + (6 + total []))
+  = 4 + (1 + (6 + 0))
+  = 11
+</pre>
+<p>Here <code>(x:xs)</code> matches a list that is not empty. x is its head and xs is its tail.</p>
+
+<h3>Worked example: writing map yourself</h3>
+<pre>
+myMap f []     = []
+myMap f (x:xs) = f x : myMap f xs
+
+myMap (+1) [3, 8]  =  4 : myMap (+1) [8]
+                   =  4 : 9 : myMap (+1) []
+                   =  [4, 9]
+</pre>
+
+<h2>Why functional programming is used</h2>
+<ul>
+<li><strong>Data is immutable</strong>, so a part of the program cannot change a value that another part is using.</li>
+<li><strong>Functions have no side effects.</strong> The same inputs always give the same result, so functions are easy to test and to reason about.</li>
+<li>These two features make it easier to share work between processors or servers. See <strong>4.11 Fundamentals of Big Data</strong>.</li>
+</ul>
+<table>
+<tr><th></th><th>Imperative programming</th><th>Functional programming</th></tr>
+<tr><td>A program is</td><td>a list of instructions carried out in order</td><td>a set of function definitions that are applied to values</td></tr>
+<tr><td>Data</td><td>variables change as the program runs</td><td>values do not change; new values are made</td></tr>
+<tr><td>Repetition</td><td>loops</td><td>recursion and higher-order functions</td></tr>
+</table>
+
+<h2>Quick check</h2>
+<ol>
+<li>What is the type of <code>isEven</code>, which takes an integer and says whether it is even?</li>
+<li>f(x) = 2x and g(x) = x &minus; 1. Find (g &#8728; f)(6).</li>
+<li>Evaluate <code>map (+2) (filter (&lt;5) [1, 7, 4])</code>.</li>
+<li>Evaluate <code>head (tail [9, 4, 6])</code>.</li>
+<li>Evaluate <code>foldl (*) 1 [2, 3, 4]</code>.</li>
+</ol>
+<p><strong>Answers.</strong> (1) integer &rarr; Boolean. (2) g(12) = 11. (3) filter gives [1, 4], then map gives [3, 6]. (4) The tail is [4, 6] and its head is 4. (5) 24.</p>
+
+</div>
+</body>
+</html>

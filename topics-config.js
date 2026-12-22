@@ -12,15 +12,16 @@
    actually ask about it — that is, the question bank the diagnostic page
    loads has an entry for that id. Anything else is a topic a student can
    click and get an empty test from, and it inflates every denominator on
-   the site. Two entries were dropped on that basis when this file was
+   the site. One entry was dropped on that basis when this file was
    built from the two old copies:
 
      Mathematics_AQA             2.3, 2.4, 2.5, 2.6, 2.7
-     Computer Science_AQA|alevel 4.11, 4.12
 
-   Neither has MCQ questions, written questions, or notes. Maths AQA is
+   It has no MCQ questions, written questions, or notes. Maths AQA is
    therefore 12 topics and not 17, which is what notes.html, practice.html
-   and flashcards-config.js have said all along.
+   and flashcards-config.js have said all along. (Computer Science AQA
+   4.11 and 4.12 were dropped too, and came back on 22 Dec 2026 when their
+   banks and notes were written.)
 
    TOPIC_TOTAL in medals-engine.js is now derived from this object rather
    than typed out again — see the note there.
@@ -381,6 +382,8 @@
         { id: '4.8', name: 'Consequences of Uses of Computing', sub: 'Ethics, legislation, environmental, AI, surveillance' },
         { id: '4.9', name: 'Communication & Networking', sub: 'TCP/IP, topologies, encryption, protocols, routing' },
         { id: '4.10', name: 'Fundamentals of Databases', sub: 'SQL, normalisation, ER modelling, ACID, transactions' },
+        { id: '4.11', name: 'Fundamentals of Big Data', sub: 'Volume, velocity, variety, fact-based model, graph schema' },
+        { id: '4.12', name: 'Fundamentals of Functional Programming', sub: 'Function types, composition, map, filter, fold, lists' },
       ],
     },
     'Computer Science_AQA|gcse': {
@@ -795,7 +798,7 @@
         { id: '1.7', name: 'Differentiation', sub: 'Chain/product/quotient, implicit, parametric' },
         { id: '1.8', name: 'Integration', sub: 'Substitution, by parts, areas, diff equations' },
         { id: '1.9', name: 'Numerical Methods', sub: 'Iteration, Newton-Raphson, trapezium rule' },
-        { id: '1.10', name: 'Vectors', sub: '2D/3D vectors, scalar product, geometric problems' },
+        { id: '1.10', name: 'Vectors', sub: '2D and 3D vectors, magnitude, position vectors, geometric problems' },
         { id: '2.1', name: 'Statistics', sub: 'Sampling, data presentation, probability, binomial & normal distributions, hypothesis tests' },
         { id: '2.2', name: 'Mechanics', sub: 'Kinematics, forces & Newton\'s laws, projectiles, friction, moments' },
       ],
@@ -825,10 +828,10 @@
         { id: 'P18', name: 'Differentiation (Year 2)',       sub: 'Chain/product/quotient, implicit, parametric, connected rates' },
         { id: 'P19', name: 'Numerical Methods',              sub: 'Newton-Raphson, fixed-point iteration, sign change' },
         { id: 'P20', name: 'Integration (Year 2)',           sub: 'By substitution, by parts, partial fractions, ODEs' },
-        { id: 'P21', name: 'Vectors (3D)',                   sub: 'Equation of line, dot product, angle between lines, skew' },
+        { id: 'P21', name: 'Vectors (3D)',                   sub: '3D coordinates, magnitude, position vectors, geometric problems' },
         { id: 'S1',  name: 'Statistical Sampling',           sub: 'Population, sample, sampling methods, bias' },
         { id: 'S2',  name: 'Data Presentation & Measures',   sub: 'Mean, SD, variance, coding, box plots, histograms' },
-        { id: 'S3',  name: 'Probability',                    sub: 'Venn diagrams, tree diagrams, independence, E(X), Var(X)' },
+        { id: 'S3',  name: 'Probability',                    sub: 'Venn diagrams, tree diagrams, independence, discrete distributions' },
         { id: 'S4',  name: 'Binomial Distribution',          sub: 'B(n,p), mean, variance, calculator use' },
         { id: 'S5',  name: 'Hypothesis Testing — Binomial',  sub: 'H₀, H₁, critical region, p-value, conclusion in context' },
         { id: 'S6',  name: 'Regression and Correlation',     sub: 'PMCC, regression line, hypothesis test for ρ' },
@@ -889,7 +892,7 @@
         { id: '1.7', name: 'Differentiation', sub: 'Chain/product/quotient, implicit, parametric' },
         { id: '1.8', name: 'Integration', sub: 'Substitution, by parts, areas, differential equations' },
         { id: '1.9', name: 'Numerical Methods', sub: 'Iteration, Newton-Raphson, trapezium rule' },
-        { id: '1.10', name: 'Vectors', sub: '2D/3D vectors, scalar product, geometric problems' },
+        { id: '1.10', name: 'Vectors', sub: '2D and 3D vectors, magnitude, position vectors, geometric problems' },
         { id: '2.1', name: 'Statistics', sub: 'Sampling, distributions, hypothesis testing' },
         { id: '2.2', name: 'Mechanics', sub: 'Kinematics, forces, moments, projectiles' },
       ],

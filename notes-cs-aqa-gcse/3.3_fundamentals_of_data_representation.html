@@ -937,6 +937,11 @@ M I S S I S S I P P I
 
 <p>Topic 3.3 is really about one big idea: <strong>every kind of information can be reduced to binary</strong>. Numbers use place values; text uses character codes; images are grids of pixel codes; sound is a sequence of sampled amplitudes; and files can be compressed by removing redundancy (lossless) or unnecessary detail (lossy). Being fluent in the conversions, the size formulae, and the trade-offs is the key to scoring well on Paper 2 data-representation questions.</p>
 
+<h2>3.3.10 Run Length Encoding: Quick Method</h2>
+<p><strong>Run length</strong> encoding (RLE) stores data as pairs of a frequency and a value. It is lossless.</p>
+<div class="exam-tip"><strong>Worked Example:</strong> The bit pattern 0000011100000011 becomes <strong>5 0 3 1 6 0 2 1</strong>: five 0s, three 1s, six 0s, two 1s.</div>
+<p>RLE works well when there are long runs of the same value, such as a simple image. It can make a file larger when values change often.</p>
+
 </div>
 </body>
 </html>

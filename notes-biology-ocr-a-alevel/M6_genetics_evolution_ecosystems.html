@@ -196,14 +196,14 @@
   <!-- tRNA 1 (carrying Met) -->
   <path d="M360,75 L370,60 L380,75" fill="none" stroke="#D97706" stroke-width="2"/>
   <circle cx="370" cy="55" r="10" fill="#D97706" opacity="0.15" stroke="#D97706" stroke-width="1"/>
-  <text x="370" y="58" text-anchor="middle" font-size="7" fill="#D97706" font-weight="600">Met</text>
+  <text x="370" y="58" text-anchor="middle" font-size="7" fill="#D97706" font-weight="600" transform="translate(0 8)">Met</text>
   <text x="370" y="88" text-anchor="middle" font-size="7" fill="#D97706">UAC</text>
   <text x="370" y="97" text-anchor="middle" font-size="6" fill="#6b7280">anticodon</text>
   <!-- tRNA 2 (carrying Pro) -->
   <path d="M415" y1="75" L425,60 L435,75" fill="none" stroke="#DC2626" stroke-width="2"/>
   <circle cx="425" cy="55" r="10" fill="#DC2626" opacity="0.15" stroke="#DC2626" stroke-width="1"/>
-  <text x="425" y="58" text-anchor="middle" font-size="7" fill="#DC2626" font-weight="600">Pro</text>
-  <text x="425" y="88" text-anchor="middle" font-size="7" fill="#DC2626">GGC</text>
+  <text x="425" y="58" text-anchor="middle" font-size="7" fill="#DC2626" font-weight="600" transform="translate(0 8)">Pro</text>
+  <text x="425" y="88" text-anchor="middle" font-size="7" fill="#DC2626" transform="translate(0 -10)">GGC</text>
   <text x="425" y="97" text-anchor="middle" font-size="6" fill="#6b7280">anticodon</text>
   <!-- Peptide bond forming -->
   <line x1="370" y1="50" x2="420" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
@@ -281,7 +281,7 @@
   <!-- Gap -->
   <!-- Fragment 3 -->
   <line x1="390" y1="282" x2="460" y2="297" stroke="#16A34A" stroke-width="3.5" opacity="0.7"/>
-  <text x="530" y="300" font-size="9" fill="#16A34A" font-weight="600">3'</text>
+  <text x="530" y="300" font-size="9" fill="#16A34A" font-weight="600" transform="translate(0 2)">3'</text>
   <!-- Okazaki fragment labels -->
   <text x="350" y="310" text-anchor="middle" font-size="10" fill="#16A34A" font-weight="700">LAGGING STRAND</text>
   <text x="350" y="325" text-anchor="middle" font-size="8" fill="#6b7280">Okazaki fragments synthesised 5'->3' away from fork</text>
@@ -772,6 +772,42 @@ If calculated chi-squared < critical value at p = 0.05:
 <p><strong>Sustainability</strong> means meeting current needs without compromising the ability of future generations to meet their own needs. In ecological terms, this means harvesting resources at a rate that allows populations to replenish themselves, maintaining ecosystem services, and minimising pollution and habitat destruction.</p>
 
 <div class="exam-tip">When discussing conservation, always link specific strategies to the threats they address and evaluate their effectiveness and limitations. For example, seed banks preserve genetic diversity but cannot conserve complex ecological relationships. Protected areas conserve habitats but may be too small to support viable populations of large predators without ecological corridors connecting them.</div>
+
+<h2>6.6 Gene Control, Biotechnology and Conservation: Further Detail</h2>
+<h3>The lac operon</h3>
+<p><em>E. coli</em> makes the enzymes for using lactose only when lactose is present.</p>
+<ul>
+  <li><strong>No lactose</strong>: the regulatory gene (lacI) makes a repressor protein that binds to the operator. RNA polymerase cannot transcribe the structural genes lacZ (β-galactosidase), lacY (lactose permease) and lacA.</li>
+  <li><strong>Lactose present</strong>: lactose binds to the repressor and changes its shape, so it leaves the operator. RNA polymerase transcribes the genes.</li>
+  <li>When glucose is low, cyclic AMP binds to CRP, which increases the rate of transcription.</li>
+</ul>
+<p>In eukaryotes, genes are controlled by transcription factors, by adding acetyl groups to histones (looser chromatin, more transcription) and by methylation of DNA (less transcription). After transcription, introns are spliced out of pre-mRNA. After translation, proteins can be activated by cyclic AMP.</p>
+<h3>Homeobox and Hox genes</h3>
+<p>A <strong>homeobox</strong> is a sequence of 180 base pairs that codes for a DNA-binding region of 60 amino acids in a transcription factor. <strong>Hox genes</strong> contain a homeobox and control the body plan along the head-to-tail axis of animals. They are very similar in plants, animals and fungi because a mutation in them would change many other genes and is usually harmful. Body form is also shaped by mitosis and apoptosis.</p>
+<h3>Hardy–Weinberg</h3>
+<p>p + q = 1 and p² + 2pq + q² = 1, for a large population with random mating and no mutation, migration or selection.</p>
+<div class="exam-tip"><strong>Worked Example:</strong> In a population 9% show a recessive phenotype. q² = 0.09, so q = 0.3 and p = 0.7. Heterozygotes = 2 × 0.7 × 0.3 = <strong>0.42 (42%)</strong>.</div>
+<h3>Sequencing and synthetic biology</h3>
+<p><strong>Pyrosequencing</strong> is a high-throughput method. DNA is cut into short single strands, and nucleotides are added one type at a time. When a nucleotide joins, pyrophosphate is released and is used to make ATP, which powers light from luciferase. The flashes show the sequence. <strong>Synthetic biology</strong> designs new biological parts, such as bacteria that make drugs, or a genome built from scratch.</p>
+<h3>Fermenters</h3>
+<table>
+  <tr><th>Culture</th><th>How it works</th><th>Used for</th></tr>
+  <tr><td>Batch</td><td>Fixed volume of nutrients, run to the end of the stationary phase, then emptied</td><td>Secondary metabolites such as penicillin</td></tr>
+  <tr><td><strong>Continuous culture</strong></td><td>Nutrients added and product removed at the same rate, keeping cells in the log phase</td><td>Primary metabolites such as insulin from modified bacteria</td></tr>
+</table>
+<p>Temperature, pH, oxygen and nutrients are controlled, and asepsis stops other microorganisms competing.</p>
+<p><strong>Immobilised enzymes</strong> are fixed by adsorption, covalent bonding, trapping in alginate beads or a membrane. They are easy to reuse and do not mix with the product, and are often more stable, but they cost more to set up and can be slower. Examples are glucose isomerase (fructose syrup), lactase (lactose-free milk), penicillin acylase (semi-synthetic penicillins) and glucoamylase (glucose from dextrins).</p>
+<h3>Conservation case studies</h3>
+<table>
+  <tr><th>Place</th><th>Conflict and management</th></tr>
+  <tr><td>Masai Mara, Kenya</td><td>Grazing, farming and tourism compete with wildlife; conservancies pay landowners and limit visitors and vehicles</td></tr>
+  <tr><td>Terai region, Nepal</td><td>Forest cleared for farming and fuel; community forestry groups manage and profit from the forest</td></tr>
+  <tr><td>Galapagos Islands</td><td>Introduced goats and rats and rising visitor numbers; culls, quarantine and limits on tours</td></tr>
+  <tr><td>Antarctica</td><td>Krill and whale catches and tourism; the Antarctic Treaty, fishing limits and whale sanctuaries</td></tr>
+  <tr><td>Snowdonia (Eryri) National Park</td><td>Walkers, farming and forestry; path repair and grazing agreements</td></tr>
+  <tr><td>Lake District</td><td>Farming, visitors and invasive plants; replanting native trees and managing footpaths</td></tr>
+  <tr><td>Peat bogs</td><td>Drained and cut for compost and fuel; ditches blocked to raise the water table and restore sphagnum moss</td></tr>
+</table>
 
 </div>
 </body>

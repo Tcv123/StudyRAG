@@ -773,24 +773,6 @@ const EDEXCEL_MCQ_P17_P21 = {
     },
     {
       tier: 'green',
-      q: 'The dot product \\(\\mathbf{a}\\cdot\\mathbf{b} = 0\\) implies:',
-      options: ['\\(|\\mathbf{a}| = |\\mathbf{b}|\\)', '\\(\\mathbf{a} = \\mathbf{b}\\)', '\\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are perpendicular', '\\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are parallel'],
-      answer: 2
-    },
-    {
-      tier: 'green',
-      q: 'The equation of a line through \\(\\mathbf{a}\\) with direction \\(\\mathbf{b}\\) is:',
-      options: ['\\(\\mathbf{r} = t\\mathbf{a} + \\mathbf{b}\\)', '\\(\\mathbf{r} = \\mathbf{a} \\cdot t\\mathbf{b}\\)', '\\(\\mathbf{r} = \\mathbf{a} - \\mathbf{b}\\)', '\\(\\mathbf{r} = \\mathbf{a} + t\\mathbf{b}\\)'],
-      answer: 3
-    },
-    {
-      tier: 'green',
-      q: 'The dot product \\(\\begin{pmatrix}2\\\\1\\\\-3\\end{pmatrix}\\cdot\\begin{pmatrix}1\\\\4\\\\2\\end{pmatrix}\\) equals:',
-      options: ['\\(0\\)', '\\(6\\)', '\\(-4\\)', '\\(2\\)'],
-      answer: 0
-    },
-    {
-      tier: 'green',
       q: 'Two lines are parallel when their direction vectors are:',
       options: ['Unit vectors', 'Scalar multiples of each other', 'Perpendicular', 'Equal in magnitude'],
       answer: 1
@@ -813,139 +795,37 @@ const EDEXCEL_MCQ_P17_P21 = {
       options: ['\\(\\overrightarrow{OP} = x\\mathbf{i}+y\\mathbf{j}+z\\mathbf{k}\\)', '\\(x+y+z\\)', '\\(\\begin{pmatrix}y\\\\x\\\\z\\end{pmatrix}\\)', '\\(|x|+|y|+|z|\\)'],
       answer: 0
     },
-    {
-      tier: 'green',
-      q: 'Skew lines are lines that are:',
-      options: ['Equal in direction', 'Not parallel and not intersecting', 'Parallel and non-intersecting', 'Intersecting but not perpendicular'],
-      answer: 1
-    },
-    {
-      tier: 'green',
-      q: 'The angle \\(\\theta\\) between vectors \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) satisfies:',
-      options: ['\\(\\sin\\theta = \\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|}\\)', '\\(\\cos\\theta = \\frac{|\\mathbf{a}|}{|\\mathbf{b}|}\\)', '\\(\\cos\\theta = \\frac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|}\\)', '\\(\\cos\\theta = \\mathbf{a}\\cdot\\mathbf{b}\\)'],
-      answer: 2
-    },
-    {
-      tier: 'green',
-      q: '\\(\\mathbf{i}\\cdot\\mathbf{j}\\) equals:',
-      options: ['\\(1\\)', '\\(\\mathbf{k}\\)', '\\(-1\\)', '\\(0\\)'],
-      answer: 3
-    },
-    {
-      tier: 'green',
-      q: 'The Cartesian form of the line \\(\\mathbf{r} = \\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+t\\begin{pmatrix}2\\\\-1\\\\4\\end{pmatrix}\\) is:',
-      options: ['\\(\\frac{x-1}{2}=\\frac{y-2}{-1}=\\frac{z-3}{4}\\)', '\\(\\frac{x+1}{2}=\\frac{y+2}{-1}=\\frac{z+3}{4}\\)', '\\(\\frac{x-2}{1}=\\frac{y+1}{2}=\\frac{z-4}{3}\\)', '\\(x-1=2(y-2)\\)'],
-      answer: 0
-    },
     // AMBER (12)
-    {
-      tier: 'amber',
-      q: 'Find the angle between \\(\\mathbf{a}=\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}\\) and \\(\\mathbf{b}=\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}\\).',
-      options: ['\\(30°\\)', '\\(60°\\)', '\\(45°\\)', '\\(90°\\)'],
-      answer: 1
-    },
-    {
-      tier: 'amber',
-      q: 'Find a vector perpendicular to both \\(\\mathbf{a}=\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}\\) and \\(\\mathbf{b}=\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}\\).',
-      options: ['\\(\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}\\)', '\\(\\begin{pmatrix}0\\\\0\\\\0\\end{pmatrix}\\)', '\\(\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}\\)', '\\(\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}\\)'],
-      answer: 2
-    },
-    {
-      tier: 'amber',
-      q: 'The line \\(\\ell_1: \\mathbf{r} = \\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}+s\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\\) and \\(\\ell_2: \\mathbf{r} = \\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+t\\begin{pmatrix}2\\\\2\\\\2\\end{pmatrix}\\) are:',
-      options: ['Skew', 'Perpendicular', 'Parallel (same direction)', 'Identical'],
-      answer: 3
-    },
-    {
-      tier: 'amber',
-      q: 'Find the equation of the line through \\(A(2,1,-1)\\) and \\(B(5,0,3)\\).',
-      options: ['\\(\\mathbf{r}=\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}+t\\begin{pmatrix}3\\\\-1\\\\4\\end{pmatrix}\\)', '\\(\\mathbf{r}=\\begin{pmatrix}3\\\\-1\\\\4\\end{pmatrix}+t\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}\\)', '\\(\\mathbf{r}=t\\begin{pmatrix}5\\\\0\\\\3\\end{pmatrix}\\)', '\\(\\mathbf{r}=\\begin{pmatrix}2\\\\0\\\\-1\\end{pmatrix}+t\\begin{pmatrix}1\\\\1\\\\-1\\end{pmatrix}\\)'],
-      answer: 0
-    },
-    {
-      tier: 'amber',
-      q: "Find \\(\\lambda\\) if \\(\\begin{pmatrix}\\lambda\\\\2\\\\1\\end{pmatrix}\\) is perpendicular to \\(\\begin{pmatrix}3\\\\-1\\\\1\\end{pmatrix}\\).",
-      options: ["\\(\\lambda = -1\\)","\\(\\lambda = \\frac{1}{3}\\)","\\(\\lambda = -\\frac{1}{3}\\)","\\(\\lambda = 1\\)"],
-      answer: 1
-    },
-    {
-      tier: 'amber',
-      q: 'The angle between lines with directions \\(\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}\\) and \\(\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}\\) is:',
-      options: ['\\(60°\\)', '\\(90°\\)', '\\(45°\\)', '\\(30°\\)'],
-      answer: 2
-    },
-    {
-      tier: 'amber',
-      q: "Lines \\(\\ell_1\\): passes through \\((1,0,0)\\) with direction \\(\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}\\) and \\(\\ell_2\\): passes through \\((0,1,1)\\) with direction \\(\\begin{pmatrix}1\\\\-1\\\\0\\end{pmatrix}\\). Do they intersect?",
-      options: ["Yes, at \\((0,0,0)\\)","No, they are parallel","Yes, at \\((1,1,0)\\)","No, they are skew"],
-      answer: 3
-    },
-    {
-      tier: 'amber',
-      q: 'Find the acute angle between lines \\(\\frac{x-1}{2}=\\frac{y}{-1}=\\frac{z+3}{2}\\) and \\(\\frac{x}{1}=\\frac{y-1}{2}=\\frac{z}{2}\\).',
-      options: ['\\(\\cos^{-1}\\left(\\frac{4}{9}\\right) \\approx 63.6°\\)', '\\(90°\\)', '\\(45°\\)', '\\(0°\\)'],
-      answer: 0
-    },
-    {
-      tier: 'amber',
-      q: 'The point \\((3, 5, t)\\) lies on the line \\(\\mathbf{r} = \\begin{pmatrix}1\\\\3\\\\2\\end{pmatrix}+s\\begin{pmatrix}2\\\\2\\\\-1\\end{pmatrix}\\). Find \\(t\\).',
-      options: ['\\(t = 0\\)', '\\(t = 1\\)', '\\(t = -1\\)', '\\(t = 2\\)'],
-      answer: 1
-    },
-    {
-      tier: 'amber',
-      q: 'Point \\(P\\) lies on \\(\\mathbf{r} = \\begin{pmatrix}0\\\\0\\\\0\\end{pmatrix}+t\\begin{pmatrix}1\\\\2\\\\2\\end{pmatrix}\\). If \\(|\\overrightarrow{OP}|=6\\), find \\(P\\).',
-      options: ['\\((1, 2, 2)\\)', '\\((6, 0, 0)\\)', '\\((2, 4, 4)\\)', '\\((3, 6, 6)\\)'],
-      answer: 2
-    },
-    {
-      tier: 'amber',
-      q: 'The line through \\((1,1,1)\\) with direction \\(\\begin{pmatrix}1\\\\-1\\\\2\\end{pmatrix}\\) intersects the plane \\(z=0\\). At what point?',
-      options: ['\\((0, 2, 0)\\)', '\\((2, 0, 0)\\)', '\\((1, 1, 0)\\)', '\\(\\left(\\frac{1}{2}, \\frac{3}{2}, 0\\right)\\)'],
-      answer: 3
-    },
-    {
-      tier: 'amber',
-      q: 'Which condition makes lines \\(\\ell_1\\) and \\(\\ell_2\\) skew rather than intersecting?',
-      options: ['Direction vectors are not parallel AND the system of equations for intersection has no solution', 'Direction vectors are parallel', 'Both lines lie in the same plane', 'The dot product of directions is zero'],
-      answer: 0
-    },
     // RED (6)
-    {
-      tier: 'red',
-      q: 'Find the shortest distance from the point \\(P(1,0,0)\\) to the line \\(\\mathbf{r} = t\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}\\).',
-      options: ['\\(\\frac{1}{2}\\)', '\\(\\frac{1}{\\sqrt{2}}\\)', '\\(1\\)', '\\(\\sqrt{2}\\)'],
-      answer: 1
-    },
-    {
-      tier: 'red',
-      q: 'Show that the lines \\(\\mathbf{r}_1 = \\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+s\\begin{pmatrix}1\\\\1\\\\-1\\end{pmatrix}\\) and \\(\\mathbf{r}_2=\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\1\\\\1\\end{pmatrix}\\) are skew. The inconsistent component when you try to solve is:',
-      options: ['The \\(y\\)-equation', 'All three are consistent', 'The \\(z\\)-equation is inconsistent', 'The \\(x\\)-equation'],
-      answer: 2
-    },
-    {
-      tier: 'red',
-      q: 'Find the position vector of the foot of the perpendicular from \\(B(3,4,5)\\) to the line \\(\\mathbf{r}=\\begin{pmatrix}0\\\\0\\\\0\\end{pmatrix}+t\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\\).',
-      options: ['\\(\\begin{pmatrix}3\\\\3\\\\3\\end{pmatrix}\\)', '\\(\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\\)', '\\(\\begin{pmatrix}5\\\\5\\\\5\\end{pmatrix}\\)', '\\(\\begin{pmatrix}4\\\\4\\\\4\\end{pmatrix}\\)'],
-      answer: 3
-    },
-    {
-      tier: 'red',
-      q: 'Two lines intersect at \\(P\\). Line \\(\\ell_1\\) has direction \\(\\mathbf{d}_1 = \\begin{pmatrix}1\\\\2\\\\0\\end{pmatrix}\\) and \\(\\ell_2\\) has direction \\(\\mathbf{d}_2=\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}\\). The cosine of the acute angle between them is:',
-      options: ['\\(\\frac{2}{\\sqrt{5}\\cdot\\sqrt{2}} = \\frac{2}{\\sqrt{10}}\\)', '\\(\\frac{1}{\\sqrt{10}}\\)', '\\(\\frac{3}{\\sqrt{10}}\\)', '\\(0\\)'],
-      answer: 0
-    },
     {
       tier: 'red',
       q: 'The midpoint \\(M\\) of \\(A(1,3,-1)\\) and \\(B(5,-1,3)\\) has position vector:',
       options: ['\\(\\begin{pmatrix}2\\\\4\\\\-1\\end{pmatrix}\\)', '\\(\\begin{pmatrix}3\\\\1\\\\1\\end{pmatrix}\\)', '\\(\\begin{pmatrix}4\\\\2\\\\2\\end{pmatrix}\\)', '\\(\\begin{pmatrix}6\\\\2\\\\2\\end{pmatrix}\\)'],
       answer: 1
     },
-    {
-      tier: 'red',
-      q: 'A line passes through \\(A(2,1,3)\\) with direction \\(\\begin{pmatrix}1\\\\2\\\\-1\\end{pmatrix}\\). Another passes through \\(B(3,0,4)\\) with direction \\(\\begin{pmatrix}2\\\\4\\\\-2\\end{pmatrix}\\). These lines are:',
-      options: ['Skew', 'Intersecting', 'Parallel but not the same line', 'The same line'],
-      answer: 2
-    },
+    { tier: 'green', q: 'If \\(\\mathbf{a}=2\\mathbf{i}-\\mathbf{j}+3\\mathbf{k}\\) and \\(\\mathbf{b}=\\mathbf{i}+4\\mathbf{j}-\\mathbf{k}\\), then \\(\\mathbf{a}+\\mathbf{b}\\) equals:', options: ['\\(3\\mathbf{i}+3\\mathbf{j}+2\\mathbf{k}\\)', '\\(3\\mathbf{i}+5\\mathbf{j}+4\\mathbf{k}\\)', '\\(\\mathbf{i}-5\\mathbf{j}+4\\mathbf{k}\\)', '\\(2\\mathbf{i}-4\\mathbf{j}-3\\mathbf{k}\\)'], answer: 0, explanation: 'Add matching components: \\(2+1,\\ -1+4,\\ 3-1\\).' },
+    { tier: 'green', q: 'The vector \\(\\overrightarrow{AB}\\), in terms of the position vectors \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\), is:', options: ['\\(\\mathbf{a}-\\mathbf{b}\\)', '\\(\\mathbf{a}+\\mathbf{b}\\)', '\\(\\frac{1}{2}(\\mathbf{a}+\\mathbf{b})\\)', '\\(\\mathbf{b}-\\mathbf{a}\\)'], answer: 3, explanation: 'Go from A to O, then O to B: \\(-\\mathbf{a}+\\mathbf{b}\\).' },
+    { tier: 'green', q: 'The magnitude of \\(6\\mathbf{i}-2\\mathbf{j}+3\\mathbf{k}\\) is:', options: ['\\(\\sqrt{11}\\)', '\\(\\sqrt{41}\\)', '\\(7\\)', '\\(11\\)'], answer: 2, explanation: '\\(\\sqrt{36+4+9}=\\sqrt{49}=7\\).' },
+    { tier: 'green', q: 'Which vector is parallel to \\(2\\mathbf{i}-\\mathbf{j}+3\\mathbf{k}\\)?', options: ['\\(4\\mathbf{i}+2\\mathbf{j}+6\\mathbf{k}\\)', '\\(-4\\mathbf{i}+2\\mathbf{j}-6\\mathbf{k}\\)', '\\(3\\mathbf{i}-\\mathbf{j}+2\\mathbf{k}\\)', '\\(2\\mathbf{i}+\\mathbf{j}-3\\mathbf{k}\\)'], answer: 1, explanation: 'It is \\(-2\\) times the original vector.' },
+    { tier: 'green', q: 'A unit vector is a vector that has:', options: ['All components equal to 1', 'Magnitude equal to 1', 'Direction along the \\(x\\)-axis', 'No direction, only a size'], answer: 1, explanation: 'Divide any non-zero vector by its magnitude to get a unit vector.' },
+    { tier: 'green', q: '\\(\\begin{pmatrix}5\\\\0\\\\-2\\end{pmatrix}-\\begin{pmatrix}1\\\\3\\\\-4\\end{pmatrix}\\) equals:', options: ['\\(\\begin{pmatrix}4\\\\-3\\\\2\\end{pmatrix}\\)', '\\(\\begin{pmatrix}4\\\\3\\\\-6\\end{pmatrix}\\)', '\\(\\begin{pmatrix}6\\\\3\\\\-6\\end{pmatrix}\\)', '\\(\\begin{pmatrix}4\\\\-3\\\\-6\\end{pmatrix}\\)'], answer: 0, explanation: '\\(-2-(-4)=2\\) for the last component.' },
+    { tier: 'green', q: 'The point \\(P\\) has coordinates \\((4,0,-3)\\). Its distance from the origin is:', options: ['\\(1\\)', '\\(7\\)', '\\(25\\)', '\\(5\\)'], answer: 3, explanation: '\\(\\sqrt{16+0+9}=5\\).' },
+    { tier: 'amber', q: '\\(A(1,2,-3)\\) and \\(B(3,-4,0)\\). Find \\(\\lvert\\overrightarrow{AB}\\rvert\\).', options: ['\\(\\sqrt{17}\\)', '\\(7\\)', '\\(49\\)', '\\(\\sqrt{29}\\)'], answer: 1, explanation: '\\(\\overrightarrow{AB}=(2,-6,3)\\), so the length is \\(\\sqrt{4+36+9}=7\\).' },
+    { tier: 'amber', q: 'A vector of magnitude 9 in the direction of \\(2\\mathbf{i}-\\mathbf{j}+2\\mathbf{k}\\) is:', options: ['\\(6\\mathbf{i}-3\\mathbf{j}+6\\mathbf{k}\\)', '\\(18\\mathbf{i}-9\\mathbf{j}+18\\mathbf{k}\\)', '\\(2\\mathbf{i}-\\mathbf{j}+2\\mathbf{k}\\)', '\\(6\\mathbf{i}+3\\mathbf{j}+6\\mathbf{k}\\)'], answer: 0, explanation: 'The given vector has magnitude 3, so multiply it by 3.' },
+    { tier: 'amber', q: 'The vectors \\(\\begin{pmatrix}2\\\\k\\\\-6\\end{pmatrix}\\) and \\(\\begin{pmatrix}-1\\\\4\\\\3\\end{pmatrix}\\) are parallel. Find \\(k\\).', options: ['\\(8\\)', '\\(-2\\)', '\\(2\\)', '\\(-8\\)'], answer: 3, explanation: 'The first is \\(-2\\) times the second, so \\(k=-2\\times4\\).' },
+    { tier: 'amber', q: 'Points \\(A(1,0,2)\\), \\(B(3,1,5)\\) and \\(C(7,3,11)\\). Which statement is true?', options: ['They are collinear, since \\(\\overrightarrow{BC}=\\overrightarrow{AB}\\)', 'They form a triangle with a right angle at \\(B\\)', 'They are collinear, since \\(\\overrightarrow{BC}=2\\overrightarrow{AB}\\)', 'They form an isosceles triangle with \\(AB=BC\\)'], answer: 2, explanation: '\\(\\overrightarrow{AB}=(2,1,3)\\) and \\(\\overrightarrow{BC}=(4,2,6)\\).' },
+    { tier: 'amber', q: '\\(P\\) divides \\(AB\\) so that \\(AP:PB=1:3\\), where \\(A(2,1,-4)\\) and \\(B(6,5,8)\\). Find \\(P\\).', options: ['\\((5,4,5)\\)', '\\((4,3,2)\\)', '\\((3,2,-1)\\)', '\\((1,1,3)\\)'], answer: 2, explanation: '\\(\\overrightarrow{OP}=\\mathbf{a}+\\frac{1}{4}(\\mathbf{b}-\\mathbf{a})=(2,1,-4)+(1,1,3)\\).' },
+    { tier: 'amber', q: '\\(\\lvert 3\\mathbf{i}+p\\,\\mathbf{j}-2\\mathbf{k}\\rvert=\\sqrt{38}\\) and \\(p>0\\). Find \\(p\\).', options: ['\\(25\\)', '\\(5\\)', '\\(\\sqrt{33}\\)', '\\(\\sqrt{43}\\)'], answer: 1, explanation: '\\(9+p^2+4=38\\), so \\(p^2=25\\).' },
+    { tier: 'amber', q: '\\(OABC\\) is a parallelogram with \\(\\overrightarrow{OA}=(3,1,2)\\) and \\(\\overrightarrow{OC}=(1,4,-1)\\). The position vector of \\(B\\) is:', options: ['\\((4,5,1)\\)', '\\((2,-3,3)\\)', '\\((-2,3,-3)\\)', '\\((2,2.5,0.5)\\)'], answer: 0, explanation: '\\(\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{OC}\\).' },
+    { tier: 'amber', q: 'Triangle \\(ABC\\) has \\(AB=5\\), \\(AC=6\\) and \\(BC=7\\). Which calculation gives angle \\(BAC\\)?', options: ['\\(\\cos A=\\frac{5^2+7^2-6^2}{2(5)(7)}\\)', '\\(\\cos A=\\frac{7^2-5^2-6^2}{2(5)(6)}\\)', '\\(\\cos A=\\frac{6^2+7^2-5^2}{2(6)(7)}\\)', '\\(\\cos A=\\frac{5^2+6^2-7^2}{2(5)(6)}\\)'], answer: 3, explanation: 'Angle \\(A\\) is opposite \\(BC\\), so \\(BC^2\\) is the one subtracted.' },
+    { tier: 'amber', q: '\\(A(1,1,1)\\), \\(B(3,2,3)\\) and \\(C(2,3,-1)\\). Triangle \\(ABC\\) is isosceles because:', options: ['\\(AB=BC=3\\)', '\\(AC=BC=\\sqrt{18}\\)', '\\(AB=AC=\\sqrt{5}\\)', '\\(AB=AC=3\\)'], answer: 3, explanation: '\\(\\overrightarrow{AB}=(2,1,2)\\) and \\(\\overrightarrow{AC}=(1,2,-2)\\) both have length 3.' },
+    { tier: 'amber', q: 'The angle that \\(2\\mathbf{i}+3\\mathbf{j}+6\\mathbf{k}\\) makes with the positive \\(z\\)-axis satisfies:', options: ['\\(\\cos\\theta=\\frac{2}{7}\\)', '\\(\\sin\\theta=\\frac{6}{7}\\)', '\\(\\cos\\theta=\\frac{6}{7}\\)', '\\(\\tan\\theta=\\frac{6}{7}\\)'], answer: 2, explanation: 'The magnitude is 7, and the component along the \\(z\\)-axis is 6.' },
+    { tier: 'amber', q: 'Two forces \\((3\\mathbf{i}-2\\mathbf{j}+\\mathbf{k})\\) N and \\((-\\mathbf{i}+5\\mathbf{j}+3\\mathbf{k})\\) N act on a particle. A third force keeps it in equilibrium. The third force is:', options: ['\\((2\\mathbf{i}+3\\mathbf{j}+4\\mathbf{k})\\) N', '\\((-2\\mathbf{i}-3\\mathbf{j}-4\\mathbf{k})\\) N', '\\((-4\\mathbf{i}+7\\mathbf{j}+2\\mathbf{k})\\) N', '\\((4\\mathbf{i}-7\\mathbf{j}-2\\mathbf{k})\\) N'], answer: 1, explanation: 'In equilibrium the three forces add to zero.' },
+    { tier: 'amber', q: 'Given \\(\\begin{pmatrix}a+1\\\\2b\\\\5\\end{pmatrix}=\\begin{pmatrix}4\\\\-6\\\\c-2\\end{pmatrix}\\), the values of \\(a\\), \\(b\\) and \\(c\\) are:', options: ['\\(a=3,\\ b=-3,\\ c=7\\)', '\\(a=5,\\ b=-3,\\ c=3\\)', '\\(a=3,\\ b=-12,\\ c=7\\)', '\\(a=3,\\ b=3,\\ c=3\\)'], answer: 0, explanation: 'Equal vectors have equal components.' },
+    { tier: 'red', q: '\\(A(1,0,1)\\), \\(B(3,2,2)\\) and \\(C(2,-2,3)\\). By finding the three side lengths, decide what type of triangle \\(ABC\\) is.', options: ['Right-angled at \\(B\\) and isosceles', 'Equilateral with side length 3', 'Right-angled at \\(A\\) and isosceles', 'Isosceles with no right angle'], answer: 2, explanation: '\\(AB=3,\\ AC=3,\\ BC=\\sqrt{1+16+1}=\\sqrt{18}\\), and \\(3^2+3^2=18\\).' },
+    { tier: 'red', q: 'The vector \\(\\mathbf{v}=(1-2t)\\mathbf{i}+(t+3)\\mathbf{j}+2\\mathbf{k}\\). The least possible value of \\(\\lvert\\mathbf{v}\\rvert\\) is:', options: ['\\(\\sqrt{14}\\)', '\\(\\sqrt{\\frac{69}{5}}\\)', '\\(2\\)', '\\(\\sqrt{\\frac{49}{5}}\\)'], answer: 1, explanation: '\\(\\lvert\\mathbf{v}\\rvert^2=5t^2+2t+14=5\\left(t+\\frac{1}{5}\\right)^2+\\frac{69}{5}\\).' },
+    { tier: 'red', q: '\\(ABCD\\) is a parallelogram with \\(A(1,2,0)\\), \\(B(4,1,3)\\) and \\(C(6,5,1)\\). The length of diagonal \\(BD\\) is:', options: ['\\(\\sqrt{51}\\)', '\\(\\sqrt{35}\\)', '\\(\\sqrt{19}\\)', '\\(\\sqrt{24}\\)'], answer: 0, explanation: '\\(D=A+C-B=(3,6,-2)\\), so \\(\\overrightarrow{BD}=(-1,5,-5)\\).' },
+    { tier: 'red', q: '\\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are not parallel, and \\((2s+1)\\mathbf{a}+(t-3)\\mathbf{b}=5\\mathbf{a}+s\\mathbf{b}\\). Find \\(t\\).', options: ['\\(2\\)', '\\(3\\)', '\\(-1\\)', '\\(5\\)'], answer: 3, explanation: 'Compare coefficients: \\(2s+1=5\\) gives \\(s=2\\), and \\(t-3=2\\).' },
+    { tier: 'red', q: '\\(OABC\\) is a parallelogram with \\(\\overrightarrow{OA}=\\mathbf{a}\\) and \\(\\overrightarrow{OC}=\\mathbf{c}\\). \\(M\\) is the midpoint of \\(AB\\). \\(OM\\) meets \\(AC\\) at \\(X\\). The ratio \\(AX:XC\\) is:', options: ['\\(1:1\\)', '\\(2:3\\)', '\\(1:2\\)', '\\(1:3\\)'], answer: 2, explanation: '\\(\\lambda(\\mathbf{a}+\\frac{1}{2}\\mathbf{c})=\\mathbf{a}+\\mu(\\mathbf{c}-\\mathbf{a})\\) gives \\(\\lambda=\\frac{2}{3}\\) and \\(\\mu=\\frac{1}{3}\\).' },
   ],
 };

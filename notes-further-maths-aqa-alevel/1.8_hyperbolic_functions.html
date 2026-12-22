@@ -65,7 +65,7 @@
 
 <h2>2. Graphs of Hyperbolic Functions</h2>
 
-<svg viewBox="0 0 540 200" width="540" height="200" style="display:block;margin:20px auto;max-width:100%;">
+<svg viewBox="0 0 553 201" width="540" height="200" style="display:block;margin:20px auto;max-width:100%;">
   <defs>
     <marker id="hx1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#555"/></marker>
     <marker id="hx2" markerWidth="8" markerHeight="8" refX="3" refY="6" orient="auto"><path d="M0,8 L6,8 L3,0 z" fill="#555"/></marker>
@@ -186,7 +186,7 @@
   <strong>Standard integrals (inverse hyperbolic):</strong>
   $$\int \frac{1}{\sqrt{x^2+a^2}}\,dx = \text{arcsinh}\!\left(\frac{x}{a}\right) + C = \ln\!\left(x+\sqrt{x^2+a^2}\right) + C$$
   $$\int \frac{1}{\sqrt{x^2-a^2}}\,dx = \text{arccosh}\!\left(\frac{x}{a}\right) + C = \ln\!\left(x+\sqrt{x^2-a^2}\right) + C, \quad x > a$$
-  $$\int \frac{1}{a^2-x^2}\,dx = \frac{1}{a}\text{arctanh}\!\left(\frac{x}{a}\right) + C = \frac{1}{2a}\ln\!\left(\frac{a+x}{a-x}\right)+C, \quad |x|<a$$
+  $$\int \frac{1}{a^2-x^2}\,dx = \frac{1}{a}\text{arctanh}\!\left(\frac{x}{a}\right) + C = \frac{1}{2a}\ln\!\left(\frac{a+x}{a-x}\right)+C, \quad |x|\lt a$$
 </div>
 
 <div class="example">
@@ -270,7 +270,7 @@
   <circle cx="15" cy="0" r="3" fill="#16a34a"/>
   <text x="17" y="12" font-size="10" fill="#16a34a">(1,0)</text>
   <text x="-148" y="-110" font-size="11" fill="#64748b">Inverse hyperbolic functions</text>
-  <text x="-10" y="-110" font-size="11" fill="#64748b">Im</text>
+  <text x="-10" y="-110" font-size="11" fill="#64748b" transform="translate(8 0)">Im</text>
   <text x="132" y="14" font-size="11" fill="#64748b">Re</text>
 </svg>
 
@@ -554,7 +554,7 @@ $$S = 2\pi\int_{-a}^a\cosh x\sqrt{1+\sinh^2 x}\,dx = 2\pi\int_{-a}^a\cosh^2 x\,d
 <div class="exam-tip">
   <ul>
     <li><strong>Equations:</strong> If given \(\cosh x = k\) with \(k>1\), write \(\pm\text{arccosh}\,k = \pm\ln(k+\sqrt{k^2-1})\). Both signs are valid unless domain restricted.</li>
-    <li><strong>Integration:</strong> Recognise \(\dfrac{1}{\sqrt{x^2\pm a^2}}\) and use arcsinh/arccosh. For \(\dfrac{1}{a^2-x^2}\), use arctanh (when \(|x|<a\)) or partial fractions.</li>
+    <li><strong>Integration:</strong> Recognise \(\dfrac{1}{\sqrt{x^2\pm a^2}}\) and use arcsinh/arccosh. For \(\dfrac{1}{a^2-x^2}\), use arctanh (when \(|x|\lt a\)) or partial fractions.</li>
     <li><strong>Completing the square:</strong> If the denominator is \(\sqrt{x^2+4x+8} = \sqrt{(x+2)^2+4}\), substitute \(u=x+2\) first.</li>
     <li><strong>Identity derivation:</strong> Always go back to definitions \(e^x\) if unsure — expand both sides from scratch.</li>
     <li><strong>Log form answers:</strong> AQA often accepts both arcsinh/arccosh notation and the logarithmic form. Show they are equivalent for full marks.</li>
@@ -594,8 +594,6 @@ $$S = 2\pi\int_{-a}^a\cosh x\sqrt{1+\sinh^2 x}\,dx = 2\pi\int_{-a}^a\cosh^2 x\,d
     <li>For AQA, you must know: all basic derivatives and integrals of \(\sinh\), \(\cosh\), \(\tanh\) and their inverses; how to prove identities from \(e^x\) definitions; and how to solve equations using the quadratic-in-\(e^x\) technique.</li>
     <li>The identity \(\cosh^2 x - \sinh^2 x = 1\) is the hyperbolic analogue of \(\cos^2\theta+\sin^2\theta=1\). Use it whenever you need to simplify \(\cosh^2\) or \(\sinh^2\) — analogous to how \(\sin^2+\cos^2=1\) is used in trigonometry.</li>
   </ul>
-</div>
-
 </div>
 <script>
   document.addEventListener("DOMContentLoaded", function() {

@@ -3,7 +3,9 @@
  * so `renumber` maps them to the Trilogy spec. Required practicals, Higher Tier
  * points and checklists that those pages lack are added here.
  */
-const PHYS = 'notes-physics-aqa-gcse/';
+// Kept copies of the separate-science pages as they were when this config was
+// written. The live pages now carry the same diagrams and extra sections.
+const PHYS = 'scripts/combined-science-physics-source/';
 const dia = require('./combined-science-diagrams.js');
 const list = items => `<ul>\n${items.map(i => `    <li>${i}</li>`).join('\n')}\n</ul>`;
 const steps = items => list(items).replace(/ul>/g, 'ol>');

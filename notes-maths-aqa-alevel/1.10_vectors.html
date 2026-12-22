@@ -148,39 +148,6 @@
   <div class="equation">$$|\vec{AB}| = \sqrt{(-2)^2 + (-2)^2 + 6^2} = \sqrt{4 + 4 + 36} = \sqrt{44} = 2\sqrt{11}$$</div>
 </div>
 
-<!-- ================= SCALAR (DOT) PRODUCT ================= -->
-<h2>Scalar Product (Dot Product)</h2>
-
-<div class="definition">
-  <strong>Scalar Product:</strong> For vectors \(\mathbf{a}\) and \(\mathbf{b}\):
-  $$\mathbf{a} \cdot \mathbf{b} = |\mathbf{a}||\mathbf{b}|\cos\theta$$
-  where \(\theta\) is the angle between them. In component form:
-  $$\mathbf{a} \cdot \mathbf{b} = a_1b_1 + a_2b_2 + a_3b_3$$
-</div>
-
-<p>Key properties:</p>
-<ul>
-  <li>\(\mathbf{a} \cdot \mathbf{b} = \mathbf{b} \cdot \mathbf{a}\) (commutative)</li>
-  <li>If \(\mathbf{a} \cdot \mathbf{b} = 0\), the vectors are <strong>perpendicular</strong></li>
-  <li>\(\mathbf{a} \cdot \mathbf{a} = |\mathbf{a}|^2\)</li>
-</ul>
-
-<h3>Angle Between Two Vectors</h3>
-<div class="equation">$$\cos\theta = \frac{\mathbf{a} \cdot \mathbf{b}}{|\mathbf{a}||\mathbf{b}|}$$</div>
-
-<div class="example">
-  <h3>Worked Example: Angle Between Vectors</h3>
-  <p>Find the angle between \(\mathbf{a} = \begin{pmatrix} 2 \\ 1 \\ -1 \end{pmatrix}\) and \(\mathbf{b} = \begin{pmatrix} 1 \\ -1 \\ 3 \end{pmatrix}\).</p>
-  <p><strong>Solution:</strong></p>
-  <div class="equation">$$\mathbf{a} \cdot \mathbf{b} = (2)(1) + (1)(-1) + (-1)(3) = 2 - 1 - 3 = -2$$</div>
-  <div class="equation">$$|\mathbf{a}| = \sqrt{4+1+1} = \sqrt{6}, \quad |\mathbf{b}| = \sqrt{1+1+9} = \sqrt{11}$$</div>
-  <div class="equation">$$\cos\theta = \frac{-2}{\sqrt{6}\sqrt{11}} = \frac{-2}{\sqrt{66}} \implies \theta = \cos^{-1}\!\left(\frac{-2}{\sqrt{66}}\right) = 104.3°$$</div>
-</div>
-
-<div class="exam-tip">
-  <strong>Exam Tip:</strong> If the dot product is negative, the angle is obtuse (greater than 90 degrees). Always give angles to 1 decimal place unless told otherwise. Remember that the angle between two vectors is always between 0 and 180 degrees.
-</div>
-
 <!-- ================= GEOMETRIC PROBLEMS ================= -->
 <h2>Geometric Problems with Vectors</h2>
 
@@ -191,62 +158,6 @@
 <h3>Dividing a Line Segment</h3>
 <p>The point dividing \(AB\) in the ratio \(m:n\) has position vector:</p>
 <div class="equation">$$\vec{OP} = \frac{n\mathbf{a} + m\mathbf{b}}{m + n}$$</div>
-
-<div class="example">
-  <h3>Worked Example: Proving Perpendicularity (with coordinates)</h3>
-  <p>Points \(A(1, 2, 3)\), \(B(3, 0, 1)\), and \(C(4, 2, 0)\). Show that angle \(ABC = 90°\).</p>
-  <p><strong>Solution:</strong> Find vectors from \(B\):</p>
-  <div class="equation">$$\vec{BA} = \begin{pmatrix} 1-3 \\ 2-0 \\ 3-1 \end{pmatrix} = \begin{pmatrix} -2 \\ 2 \\ 2 \end{pmatrix}, \quad \vec{BC} = \begin{pmatrix} 4-3 \\ 2-0 \\ 0-1 \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \\ -1 \end{pmatrix}$$</div>
-  <div class="equation">$$\vec{BA} \cdot \vec{BC} = (-2)(1) + (2)(2) + (2)(-1) = -2 + 4 - 2 = 0$$</div>
-  <p>Since \(\vec{BA} \cdot \vec{BC} = 0\), the vectors are perpendicular, so angle \(ABC = 90°\).</p>
-</div>
-
-<div class="example">
-  <h3>Worked Example: Proving Perpendicularity</h3>
-  <p>Show that \(\mathbf{p} = 3\mathbf{i} + \mathbf{j} - 2\mathbf{k}\) and \(\mathbf{q} = 2\mathbf{i} - 4\mathbf{j} + \mathbf{k}\) are perpendicular.</p>
-  <p><strong>Solution:</strong></p>
-  <div class="equation">$$\mathbf{p} \cdot \mathbf{q} = (3)(2) + (1)(-4) + (-2)(1) = 6 - 4 - 2 = 0$$</div>
-  <p>Since \(\mathbf{p} \cdot \mathbf{q} = 0\), the vectors are perpendicular.</p>
-</div>
-
-<div class="exam-tip">
-  <strong>Exam Tip:</strong> To prove vectors are parallel, show that one is a scalar multiple of the other. To prove perpendicularity, show the dot product is zero. These are the two most common vector proof questions at A-Level.
-</div>
-
-<!-- ================= VECTOR EQUATION OF A LINE ================= -->
-<h2>Vector Equation of a Line</h2>
-
-<div class="definition">
-  <strong>Vector Equation of a Line:</strong> A straight line through point \(A\) with position vector \(\mathbf{a}\), in direction \(\mathbf{d}\), has equation:
-  $$\mathbf{r} = \mathbf{a} + \lambda\mathbf{d}$$
-  where \(\lambda\) is a scalar parameter. Every point on the line corresponds to a unique value of \(\lambda\).
-</div>
-
-<p>To write the line through two points \(A\) and \(B\):</p>
-<ul>
-  <li>Direction vector: \(\mathbf{d} = \vec{AB} = \mathbf{b} - \mathbf{a}\)</li>
-  <li>Line equation: \(\mathbf{r} = \mathbf{a} + \lambda(\mathbf{b} - \mathbf{a})\)</li>
-</ul>
-
-<div class="example">
-  <h3>Worked Example: Equation of a Line</h3>
-  <p>Find the vector equation of the line through \(A(2, 1, -3)\) and \(B(4, 0, 1)\).</p>
-  <p><strong>Solution:</strong></p>
-  <div class="equation">$$\vec{AB} = \begin{pmatrix} 4-2 \\ 0-1 \\ 1-(-3) \end{pmatrix} = \begin{pmatrix} 2 \\ -1 \\ 4 \end{pmatrix}$$</div>
-  <div class="equation">$$\mathbf{r} = \begin{pmatrix} 2 \\ 1 \\ -3 \end{pmatrix} + \lambda\begin{pmatrix} 2 \\ -1 \\ 4 \end{pmatrix}$$</div>
-</div>
-
-<h3>Checking if a Point Lies on a Line</h3>
-<p>A point \(P\) lies on \(\mathbf{r} = \mathbf{a} + \lambda\mathbf{d}\) if there exists a consistent value of \(\lambda\) satisfying all three component equations simultaneously.</p>
-
-<div class="example">
-  <h3>Worked Example: Point on a Line</h3>
-  <p>Does \(C(8, -2, 13)\) lie on \(\mathbf{r} = \begin{pmatrix} 2 \\ 1 \\ -3 \end{pmatrix} + \lambda\begin{pmatrix} 2 \\ -1 \\ 4 \end{pmatrix}\)?</p>
-  <p><strong>Solution:</strong> From the \(x\)-component: \(2 + 2\lambda = 8 \implies \lambda = 3\).</p>
-  <p>Check \(y\): \(1 + (-1)(3) = -2\). ✓</p>
-  <p>Check \(z\): \(-3 + 4(3) = 9 \neq 13\). ✗</p>
-  <p>The \(\lambda\) values are inconsistent, so \(C\) does not lie on the line.</p>
-</div>
 
 <!-- ================= COLLINEARITY ================= -->
 <h2>Collinearity</h2>
@@ -261,36 +172,73 @@
   <p>Since \(\vec{AC} = 2\,\vec{AB}\), the vectors are parallel and share point \(A\), so \(A\), \(B\), \(C\) are collinear.</p>
 </div>
 
-<!-- ================= INTERSECTION AND SKEW ================= -->
-<h2>Intersection and Skew Lines</h2>
-
-<p>In 3D, two lines can either <strong>intersect</strong>, be <strong>parallel</strong>, or be <strong>skew</strong> (non-parallel and non-intersecting).</p>
-
-<p>To test two lines \(\mathbf{r} = \mathbf{a} + \lambda\mathbf{d}\) and \(\mathbf{r} = \mathbf{b} + \mu\mathbf{e}\):</p>
+<h2>Finding an Angle with the Cosine Rule</h2>
+<p>To find an angle in a triangle whose vertices are given as coordinates or position vectors, find the three side lengths and use the cosine rule. This works in two and three dimensions.</p>
 <ol>
-  <li>Set \(\mathbf{a} + \lambda\mathbf{d} = \mathbf{b} + \mu\mathbf{e}\) and write out three component equations</li>
-  <li>Solve two of the equations for \(\lambda\) and \(\mu\)</li>
-  <li>Substitute into the third equation — if satisfied, the lines intersect; otherwise they are skew</li>
+  <li>Find the vectors along the three sides.</li>
+  <li>Find the magnitude of each one.</li>
+  <li>Use \(\cos A = \dfrac{b^2+c^2-a^2}{2bc}\), where \(a\) is the side opposite the angle you want.</li>
 </ol>
-
-<div class="exam-tip">
-  <strong>Exam Tip:</strong> Always check whether direction vectors are scalar multiples of each other first — if they are, the lines are parallel (or the same line). Only if they are not parallel do you need to test for intersection vs. skew.
+<div class="example">
+<h3>Worked Example: Angle in a 3D triangle</h3>
+<p>\(A(2,-1,3)\), \(B(4,1,4)\) and \(C(3,1,1)\). Find angle \(BAC\).</p>
+<p>\(\overrightarrow{AB}=\begin{pmatrix}2\\2\\1\end{pmatrix}\), so \(AB=\sqrt{4+4+1}=3\).</p>
+<p>\(\overrightarrow{AC}=\begin{pmatrix}1\\2\\-2\end{pmatrix}\), so \(AC=\sqrt{1+4+4}=3\).</p>
+<p>\(\overrightarrow{BC}=\begin{pmatrix}-1\\0\\-3\end{pmatrix}\), so \(BC=\sqrt{1+0+9}=\sqrt{10}\).</p>
+<p>\(\cos BAC=\dfrac{9+9-10}{2\times3\times3}=\dfrac{4}{9}\), so angle \(BAC=63.6°\) (1 d.p.).</p>
 </div>
 
-<h3>Angle Between Two Lines</h3>
-<p>The acute angle \(\theta\) between lines with direction vectors \(\mathbf{d}_1\) and \(\mathbf{d}_2\):</p>
-<div class="equation">$$\cos\theta = \frac{|\mathbf{d}_1 \cdot \mathbf{d}_2|}{|\mathbf{d}_1||\mathbf{d}_2|}$$</div>
-<p>The modulus signs ensure the acute angle is always returned.</p>
+<div class="exam-tip"><strong>Exam tip:</strong> To show that an angle is a right angle, find the three side lengths and check Pythagoras: if \(AB^2+AC^2=BC^2\), the angle at \(A\) is \(90°\).</div>
+
+<h3>Angles with the axes</h3>
+<p>The vector \(x\mathbf{i}+y\mathbf{j}+z\mathbf{k}\) has component \(x\) along the \(x\)-axis. If \(\theta_x\) is the angle it makes with the positive \(x\)-axis, right-angled trigonometry gives</p>
+<div class="equation">$$\cos\theta_x=\frac{x}{|\mathbf{a}|},\qquad \cos\theta_y=\frac{y}{|\mathbf{a}|},\qquad \cos\theta_z=\frac{z}{|\mathbf{a}|}$$</div>
+<p>For example, \(2\mathbf{i}+3\mathbf{j}+6\mathbf{k}\) has magnitude 7, so it makes an angle of \(\cos^{-1}\frac{6}{7}=31.0°\) with the positive \(z\)-axis.</p>
+
+<h2>Geometric Problems</h2>
+<p>These are the facts that most questions are built from:</p>
+<ul>
+  <li><strong>Parallel:</strong> one vector is a multiple of the other, \(\mathbf{b}=k\mathbf{a}\).</li>
+  <li><strong>Collinear:</strong> \(\overrightarrow{AB}\) is a multiple of \(\overrightarrow{BC}\), and they share the point \(B\). You must say both.</li>
+  <li><strong>Parallelogram \(ABCD\):</strong> \(\overrightarrow{AB}=\overrightarrow{DC}\) and \(\overrightarrow{AD}=\overrightarrow{BC}\).</li>
+  <li><strong>Ratio:</strong> if \(P\) is on \(AB\) with \(AP:PB=m:n\), then \(\overrightarrow{OP}=\mathbf{a}+\dfrac{m}{m+n}(\mathbf{b}-\mathbf{a})\).</li>
+  <li><strong>Comparing coefficients:</strong> if \(\mathbf{a}\) and \(\mathbf{b}\) are not parallel and \(p\mathbf{a}+q\mathbf{b}=r\mathbf{a}+s\mathbf{b}\), then \(p=r\) and \(q=s\).</li>
+</ul>
+<div class="example">
+<h3>Worked Example: Fourth corner of a parallelogram</h3>
+<p>\(A(1,2,-1)\), \(B(4,3,1)\) and \(D(2,-1,3)\). \(ABCD\) is a parallelogram. Find \(C\).</p>
+<p>\(\overrightarrow{DC}=\overrightarrow{AB}=\begin{pmatrix}3\\1\\2\end{pmatrix}\), so \(\overrightarrow{OC}=\begin{pmatrix}2\\-1\\3\end{pmatrix}+\begin{pmatrix}3\\1\\2\end{pmatrix}=\begin{pmatrix}5\\0\\5\end{pmatrix}\). The corner is \(C(5,0,5)\).</p>
+</div>
 
 <div class="example">
-  <h3>Worked Example: Angle Between Lines</h3>
-  <p>Find the acute angle between lines with directions \(\mathbf{d}_1 = \begin{pmatrix} 1 \\ 2 \\ -1 \end{pmatrix}\) and \(\mathbf{d}_2 = \begin{pmatrix} 3 \\ -1 \\ 2 \end{pmatrix}\).</p>
-  <p><strong>Solution:</strong></p>
-  <div class="equation">$$\mathbf{d}_1 \cdot \mathbf{d}_2 = 3 - 2 - 2 = -1$$</div>
-  <div class="equation">$$|\mathbf{d}_1| = \sqrt{6}, \quad |\mathbf{d}_2| = \sqrt{14}$$</div>
-  <div class="equation">$$\cos\theta = \frac{|-1|}{\sqrt{6}\sqrt{14}} = \frac{1}{\sqrt{84}} \implies \theta = \cos^{-1}\!\left(\frac{1}{\sqrt{84}}\right) \approx 83.7°$$</div>
+<h3>Worked Example: Where two lines cross</h3>
+<p>\(OABC\) is a parallelogram with \(\overrightarrow{OA}=\mathbf{a}\) and \(\overrightarrow{OC}=\mathbf{c}\). \(M\) is the midpoint of \(AB\). \(OM\) meets \(AC\) at \(X\). Find \(OX:XM\).</p>
+<p>Write \(\overrightarrow{OX}\) in two ways. Along \(OM\): \(\overrightarrow{OX}=\lambda\left(\mathbf{a}+\frac12\mathbf{c}\right)\). Along \(AC\): \(\overrightarrow{OX}=\mathbf{a}+\mu(\mathbf{c}-\mathbf{a})\).</p>
+<p>Compare coefficients. \(\mathbf{a}\): \(\lambda=1-\mu\). \(\mathbf{c}\): \(\frac12\lambda=\mu\). So \(\lambda=\frac23\), and \(OX:XM=2:1\).</p>
 </div>
 
+<h2>Vectors in Context</h2>
+<p>Displacements, velocities, accelerations and forces are all vectors, so the same methods apply to them. A particle that starts at position \(\mathbf{r}_0\) and moves with constant velocity \(\mathbf{v}\) is at \(\mathbf{r}_0+t\mathbf{v}\) after time \(t\). Forces in equilibrium add to the zero vector.</p>
+<div class="example">
+<h3>Worked Example: Closest approach</h3>
+<p>A drone starts at \((2,-1,5)\) and flies with constant velocity \((-1,2,-2)\) metres per second. Find its smallest distance from the origin.</p>
+<p>Position at time \(t\): \((2-t,\,-1+2t,\,5-2t)\).</p>
+<p>\(d^2=(2-t)^2+(2t-1)^2+(5-2t)^2=9t^2-28t+30\).</p>
+<p>This is least when \(18t-28=0\), so \(t=\frac{14}{9}\) and \(d^2=30-\frac{196}{9}=\frac{74}{9}\). The smallest distance is \(\frac{\sqrt{74}}{3}\approx2.87\) metres.</p>
+</div>
+
+<div class="exam-tip"><strong>What is not needed:</strong> the scalar (dot) product, the vector product and the vector equation of a line are part of A-level Further Mathematics. They are not in the A-level Mathematics specification, so every vectors question can be done with the methods on this page.</div>
+
+<h2>Key Formulae</h2>
+<table>
+  <tr><th>Topic</th><th>Formula</th></tr>
+  <tr><td>Magnitude</td><td>\(|\mathbf{a}|=\sqrt{x^2+y^2+z^2}\)</td></tr>
+  <tr><td>Unit vector</td><td>\(\hat{\mathbf{a}}=\dfrac{\mathbf{a}}{|\mathbf{a}|}\)</td></tr>
+  <tr><td>Vector between two points</td><td>\(\overrightarrow{AB}=\mathbf{b}-\mathbf{a}\)</td></tr>
+  <tr><td>Midpoint of \(AB\)</td><td>\(\frac12(\mathbf{a}+\mathbf{b})\)</td></tr>
+  <tr><td>Distance between two points</td><td>\(\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}\)</td></tr>
+  <tr><td>Angle in a triangle</td><td>\(\cos A=\dfrac{b^2+c^2-a^2}{2bc}\)</td></tr>
+</table>
 </div>
 <script>
   renderMathInElement(document.body, {

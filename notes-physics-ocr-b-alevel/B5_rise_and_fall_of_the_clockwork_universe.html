@@ -257,7 +257,7 @@
 
 <!-- SVG: Circular Motion with Vectors -->
 <div style="margin:20px auto; text-align:center;">
-<svg viewBox="0 0 400 280" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 400 293" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
   <style>text { font-family: system-ui, sans-serif; fill: #1a1a2e; }</style>
   <text x="200" y="22" text-anchor="middle" font-size="14" font-weight="bold">Circular Motion — Force and Velocity Vectors</text>
   <!-- Circle -->
@@ -317,7 +317,7 @@
 
 <!-- SVG: SHM Graphs — displacement, velocity, acceleration -->
 <div style="margin:20px auto; text-align:center;">
-<svg viewBox="0 0 520 360" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 553 361" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
   <style>text { font-family: system-ui, sans-serif; fill: #1a1a2e; }</style>
   <text x="260" y="22" text-anchor="middle" font-size="14" font-weight="bold">SHM: Displacement, Velocity, and Acceleration vs Time</text>
 
@@ -408,7 +408,7 @@
 
   <!-- Natural frequency line -->
   <line x1="220" y1="240" x2="220" y2="45" stroke="#ccc" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="220" y="258" text-anchor="middle" font-size="9" fill="#555">f0</text>
+  <text x="220" y="258" text-anchor="middle" font-size="9" fill="#555" transform="translate(0 -4)">f0</text>
 
   <!-- Light damping (tall sharp peak) -->
   <path d="M 80,235 C 120,230 170,220 200,120 C 210,60 220,45 225,45 C 230,45 240,65 250,130 C 275,225 350,235 400,237" fill="none" stroke="#DC2626" stroke-width="2.5"/>
@@ -585,7 +585,7 @@
 <h2 style="color:#1a73e8; margin-top:0;">Practical Activity: Investigating SHM (Mass-Spring and Pendulum)</h2>
 
 <div style="margin:20px auto; text-align:center;">
-<svg viewBox="0 0 500 220" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 500 229" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
   <style>text { font-family: system-ui, sans-serif; fill: #1a1a2e; }</style>
   <text x="250" y="20" text-anchor="middle" font-size="13" font-weight="bold">SHM Investigation — Two Systems</text>
   <!-- LEFT: Mass-spring -->
@@ -932,6 +932,20 @@ t = &radic;(2 &times; 1.2 / 9.81) = <strong>0.495 s</strong><br><br>
 Horizontal: x = v<sub>x</sub>t = 5.0 &times; 0.495 = <strong>2.5 m</strong><br><br>
 The horizontal and vertical motions are independent. The ball takes the same time to fall whether or not it has horizontal velocity.
 </div>
+
+<h2>5.9 Rockets, Orbits, Cosmology and Random Motion: Further Detail</h2>
+<h3>Rockets</h3>
+<p>A <strong>rocket</strong> pushes gas backwards and gains equal forward momentum. Thrust = exhaust speed × mass of gas per second: F = v Δm/Δt.</p>
+<div class="worked-example"><strong>Worked Example:</strong> A rocket ejects 250 kg s<sup>−1</sup> at 3,000 m s<sup>−1</sup>. Thrust = <strong>7.5 × 10⁵ N</strong>. If its mass is 5.0 × 10⁴ kg, the resultant force at lift-off = 7.5 × 10⁵ − 4.9 × 10⁵ = 2.6 × 10⁵ N and a = 5.2 m s<sup>−2</sup>.</div>
+<h3>Geostationary orbits</h3>
+<p>A <strong>geostationary</strong> satellite has a period of 24 hours, travels above the equator and moves the same way as the Earth turns, so it stays above one point. From GMm/r² = mv²/r, T² = 4π²r³/(GM), which gives r = 4.2 × 10⁷ m.</p>
+<h3>Redshift and the Hubble law</h3>
+<p>Distances in the Solar System are found by radar: distance = ½ct. The recession of galaxies stretches light: <strong>redshift</strong> z = Δλ/λ ≈ v/c for v much less than c. <strong>Hubble's</strong> law, v = H₀d, shows that space is expanding: 1 + z = R<sub>now</sub>/R<sub>then</sub>. The age of the universe is about 1/H₀ ≈ 14 billion years. The cosmic microwave background, now at 2.7 K, is radiation from the hot early universe stretched to a longer wavelength.</p>
+<h3>Special relativity</h3>
+<p>The speed of light is the same for all observers. A moving clock runs slow: t = γτ, with γ = 1/√(1 − v²/c²). At v = 0.80c, γ = 1.67. Muons made high in the atmosphere reach the ground because of this effect.</p>
+<h3>Random walk</h3>
+<p>A molecule changes direction at each collision, so its path is a <strong>random walk</strong>. After N steps of length x the average (root mean square) distance from the start is x√N. This is why diffusion is slow although molecules are fast.</p>
+<div class="worked-example"><strong>Worked Example:</strong> A molecule makes 5 × 10⁹ collisions in 1 s with steps of 1 × 10<sup>−7</sup> m. Average distance = 1 × 10<sup>−7</sup> × √(5 × 10⁹) = <strong>7 mm</strong>.</div>
 
 </div>
 </body>

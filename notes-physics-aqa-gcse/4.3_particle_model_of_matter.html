@@ -225,9 +225,9 @@ Interpretation: This material is less dense than water (1000 kg/m³),
     <line x1="120" y1="110" x2="160" y2="110" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
     <line x1="160" y1="110" x2="200" y2="110" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
 
-    <text x="150" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Particles:</strong> vibrate in fixed positions</text>
-    <text x="150" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Forces:</strong> very strong</text>
-    <text x="150" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Spacing:</strong> close, regular lattice</text>
+    <text x="150" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Particles:</tspan> vibrate in fixed positions</text>
+    <text x="150" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Forces:</tspan> very strong</text>
+    <text x="150" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Spacing:</tspan> close, regular lattice</text>
 
     <!-- LIQUID -->
     <rect x="290" y="60" width="220" height="200" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
@@ -249,9 +249,9 @@ Interpretation: This material is less dense than water (1000 kg/m³),
     <path d="M 330 110 L 335 105 M 335 105 L 330 110" stroke="#16a34a" stroke-width="1.5" fill="none" marker-end="url(#arrowGreen)"/>
     <path d="M 400 115 L 405 120 M 405 120 L 400 115" stroke="#16a34a" stroke-width="1.5" fill="none"/>
 
-    <text x="400" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Particles:</strong> slide past each other</text>
-    <text x="400" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Forces:</strong> weaker than solids</text>
-    <text x="400" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Spacing:</strong> close, but random</text>
+    <text x="400" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Particles:</tspan> slide past each other</text>
+    <text x="400" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Forces:</tspan> weaker than solids</text>
+    <text x="400" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Spacing:</tspan> close, but random</text>
 
     <!-- GAS -->
     <rect x="540" y="60" width="220" height="200" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
@@ -272,9 +272,9 @@ Interpretation: This material is less dense than water (1000 kg/m³),
     <path d="M 680 120 L 700 135" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#arrowRed)"/>
     <path d="M 650 175 L 665 190" stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#arrowRed)"/>
 
-    <text x="650" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Particles:</strong> fly apart rapidly</text>
-    <text x="650" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Forces:</strong> almost none</text>
-    <text x="650" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><strong>Spacing:</strong> far apart, random</text>
+    <text x="650" y="220" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Particles:</tspan> fly apart rapidly</text>
+    <text x="650" y="235" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Forces:</tspan> almost none</text>
+    <text x="650" y="250" text-anchor="middle" font-size="10" fill="#1e3a5f"><tspan font-weight="bold">Spacing:</tspan> far apart, random</text>
 
     <defs>
         <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
@@ -289,52 +289,24 @@ Interpretation: This material is less dense than water (1000 kg/m³),
 </div>
 
 <!-- SVG 3: State change diagram -->
-<svg viewBox="0 0 800 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
-    <text x="400" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Changes of state (with energy transfer)</text>
-
-    <!-- Boxes for states -->
-    <rect x="50" y="80" width="120" height="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-    <text x="110" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">SOLID</text>
-
-    <rect x="340" y="80" width="120" height="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-    <text x="400" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">LIQUID</text>
-
-    <rect x="630" y="80" width="120" height="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-    <text x="690" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">GAS</text>
-
-    <!-- Arrows and labels -->
-    <!-- Solid to Liquid: Melting -->
-    <path d="M 170 110 L 340 110" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
-    <text x="255" y="95" text-anchor="middle" font-size="11" font-weight="bold" fill="#16a34a">MELTING</text>
-    <text x="255" y="145" text-anchor="middle" font-size="10" fill="#666">heat absorbed</text>
-
-    <!-- Liquid to Solid: Freezing -->
-    <path d="M 340 130 L 170 130" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
-    <text x="255" y="175" text-anchor="middle" font-size="11" font-weight="bold" fill="#dc2626">FREEZING</text>
-    <text x="255" y="205" text-anchor="middle" font-size="10" fill="#666">heat released</text>
-
-    <!-- Liquid to Gas: Boiling/Evaporation -->
-    <path d="M 460 110 L 630 110" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
-    <text x="545" y="95" text-anchor="middle" font-size="11" font-weight="bold" fill="#16a34a">BOILING</text>
-    <text x="545" y="145" text-anchor="middle" font-size="10" fill="#666">heat absorbed</text>
-
-    <!-- Gas to Liquid: Condensation -->
-    <path d="M 630 130 L 460 130" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
-    <text x="545" y="175" text-anchor="middle" font-size="11" font-weight="bold" fill="#dc2626">CONDENSATION</text>
-    <text x="545" y="205" text-anchor="middle" font-size="10" fill="#666">heat released</text>
-
-    <!-- Solid to Gas: Sublimation (curved arrow) -->
-    <path d="M 110 80 Q 110 20, 690 80" stroke="#f59e0b" stroke-width="2" fill="none" stroke-dasharray="5,5" marker-end="url(#arrowAmber)"/>
-    <text x="400" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#f59e0b">SUBLIMATION (rare)</text>
-
-    <!-- Gas to Solid: Deposition (curved arrow) -->
-    <path d="M 690 80 Q 690 240, 110 160" stroke="#f59e0b" stroke-width="2" fill="none" stroke-dasharray="5,5" marker-end="url(#arrowAmber)"/>
-    <text x="400" y="230" text-anchor="middle" font-size="11" font-weight="bold" fill="#f59e0b">DEPOSITION (rare)</text>
-
-    <defs>
-        <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#2563eb"/></marker>
-        <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#f59e0b"/></marker>
-    </defs>
+<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Changes of state" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Changes of state</text>
+<rect x="20" y="90" width="120" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="80" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">SOLID</text>
+<rect x="260" y="90" width="120" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="320" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">LIQUID</text>
+<rect x="500" y="90" width="120" height="60" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="560" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">GAS</text>
+<line x1="142" y1="105" x2="251" y2="105" stroke="#dc2626" stroke-width="2.5"/><polygon points="258,105 248,100.5 248,109.5" fill="#dc2626"/>
+<line x1="382" y1="105" x2="491" y2="105" stroke="#dc2626" stroke-width="2.5"/><polygon points="498,105 488,100.5 488,109.5" fill="#dc2626"/>
+<line x1="258" y1="135" x2="149" y2="135" stroke="#2563eb" stroke-width="2.5"/><polygon points="142,135 152,139.5 152,130.5" fill="#2563eb"/>
+<line x1="498" y1="135" x2="389" y2="135" stroke="#2563eb" stroke-width="2.5"/><polygon points="382,135 392,139.5 392,130.5" fill="#2563eb"/>
+<text x="200" y="95" text-anchor="middle" font-size="14" fill="#dc2626">melting</text>
+<text x="440" y="95" text-anchor="middle" font-size="14" fill="#dc2626">boiling</text>
+<text x="200" y="156" text-anchor="middle" font-size="14" fill="#2563eb">freezing</text>
+<text x="440" y="156" text-anchor="middle" font-size="14" fill="#2563eb">condensing</text>
+<path d="M 80 88 C 80 40, 560 40, 560 80" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<polygon points="560,88 564.5,78 555.5,78" fill="#b45309"/>
+<text x="320" y="45" text-anchor="middle" font-size="14" fill="#b45309">sublimating (straight from solid to gas)</text>
+<text x="320" y="195" text-anchor="middle" font-size="13" fill="#6b7280">Red and orange: energy is transferred to the substance</text>
+<text x="320" y="214" text-anchor="middle" font-size="13" fill="#6b7280">Blue: energy is transferred away from it</text>
 </svg>
 
 <p><strong>Melting:</strong> solid → liquid. Heat is absorbed; particles gain kinetic energy and break free from fixed positions. Temperature rises until melting point, then stays constant during melting.</p>
@@ -504,66 +476,21 @@ Interpretation: It takes 168 kilojoules of energy to heat half a litre
 <h3>The Heating Curve: Temperature vs Energy Input</h3>
 
 <!-- SVG 4: Heating curve with plateaus -->
-<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
-    <text x="400" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Heating curve: ice to steam (heating at constant rate)</text>
-
-    <!-- Axes -->
-    <line x1="60" y1="320" x2="750" y2="320" stroke="#1a1a2e" stroke-width="2"/>
-    <line x1="60" y1="40" x2="60" y2="320" stroke="#1a1a2e" stroke-width="2"/>
-
-    <!-- Axis labels -->
-    <text x="400" y="360" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a2e">Energy input (time or energy, arbitrary units)</text>
-    <text x="30" y="180" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a2e" transform="rotate(-90 30 180)">Temperature (°C)</text>
-
-    <!-- Axis ticks and labels -->
-    <text x="50" y="284" text-anchor="end" font-size="10" fill="#666">−20</text>
-    <text x="50" y="204" text-anchor="end" font-size="10" fill="#666">0</text>
-    <text x="50" y="84" text-anchor="end" font-size="10" fill="#666">100</text>
-
-    <!-- The heating curve itself -->
-    <!-- Phase 1: Solid ice warming (slope up) -->
-    <path d="M 80 280 L 160 200" stroke="#2563eb" stroke-width="3" fill="none"/>
-    <text x="120" y="260" font-size="10" fill="#1e40af" font-weight="bold">Ice warming</text>
-    <text x="120" y="275" font-size="9" fill="#666">(−20 to 0 °C)</text>
-
-    <!-- Phase 2: Melting (plateau) -->
-    <line x1="160" y1="200" x2="240" y2="200" stroke="#16a34a" stroke-width="3"/>
-    <text x="200" y="185" text-anchor="middle" font-size="10" fill="#16a34a" font-weight="bold">MELTING</text>
-    <text x="200" y="198" text-anchor="middle" font-size="9" fill="#666">T constant</text>
-
-    <!-- Phase 3: Liquid water warming (slope up) -->
-    <path d="M 240 200 L 400 80" stroke="#2563eb" stroke-width="3" fill="none"/>
-    <text x="320" y="120" font-size="10" fill="#1e40af" font-weight="bold">Water warming</text>
-    <text x="320" y="135" font-size="9" fill="#666">(0 to 100 °C)</text>
-
-    <!-- Phase 4: Boiling (plateau) -->
-    <line x1="400" y1="80" x2="550" y2="80" stroke="#dc2626" stroke-width="3"/>
-    <text x="475" y="65" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">BOILING</text>
-    <text x="475" y="78" text-anchor="middle" font-size="9" fill="#666">T constant</text>
-
-    <!-- Phase 5: Steam warming (slope up, shallow) -->
-    <path d="M 550 80 L 700 40" stroke="#2563eb" stroke-width="3" fill="none"/>
-    <text x="625" y="70" font-size="10" fill="#1e40af" font-weight="bold">Steam warming</text>
-    <text x="625" y="85" font-size="9" fill="#666">(100+ °C)</text>
-
-    <!-- Annotations with arrows -->
-    <path d="M 200 150 L 200 195" stroke="#16a34a" stroke-width="1.5" fill="none" marker-end="url(#arrowGreen)"/>
-    <text x="215" y="173" font-size="9" fill="#16a34a">Energy breaks</text>
-    <text x="215" y="183" font-size="9" fill="#16a34a">solid bonds</text>
-
-    <path d="M 475 50 L 475 75" stroke="#dc2626" stroke-width="1.5" fill="none" marker-end="url(#arrowRed)"/>
-    <text x="490" y="63" font-size="9" fill="#dc2626">Energy breaks</text>
-    <text x="490" y="73" font-size="9" fill="#dc2626">liquid bonds</text>
-
-    <!-- State labels on right -->
-    <text x="760" y="285" font-size="10" font-weight="bold" fill="#1e40af">SOLID</text>
-    <text x="760" y="200" font-size="10" font-weight="bold" fill="#1e40af">LIQUID</text>
-    <text x="760" y="85" font-size="10" font-weight="bold" fill="#1e40af">GAS</text>
-
-    <defs>
-        <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#16a34a"/></marker>
-        <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
-    </defs>
+<svg viewBox="0 0 660 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Heating curve for water" style="width:100%;max-width:660px;margin:20px auto;display:block;">
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Heating curve for water</text>
+<line x1="80" y1="310" x2="633" y2="310" stroke="#1f2937" stroke-width="2"/><polygon points="640,310 630,305.5 630,314.5" fill="#1f2937"/><line x1="80" y1="310" x2="80" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="80,50 75.5,60 84.5,60" fill="#1f2937"/><text x="360" y="352" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Energy supplied</text><text transform="translate(34,180) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Temperature (°C)</text>
+<polyline points="90,290 150,245 260,245 370,110 560,110 620,70" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="80" y1="245" x2="150" y2="245" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="80" y1="110" x2="370" y2="110" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="72" y="250" text-anchor="end" font-size="14" fill="#1f2937">0</text>
+<text x="72" y="115" text-anchor="end" font-size="14" fill="#1f2937">100</text>
+<text x="128" y="290" text-anchor="start" font-size="14" fill="#1f2937">ice</text>
+<text x="205" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">melting</text>
+<text x="330" y="190" text-anchor="start" font-size="14" fill="#1f2937">liquid water</text>
+<text x="465" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">boiling</text>
+<text x="612" y="104" text-anchor="start" font-size="14" fill="#1f2937">steam</text>
+<text x="205" y="264" text-anchor="middle" font-size="12" fill="#6b7280">temperature constant</text>
+<text x="465" y="129" text-anchor="middle" font-size="12" fill="#6b7280">temperature constant</text>
 </svg>
 
 <p><strong>Key observations from the heating curve:</strong></p>
@@ -848,8 +775,8 @@ Note:    Compare to the melting example: boiling half a kilogram of
 
     <!-- Why it heats up -->
     <rect x="250" y="240" width="300" height="80" fill="#fffbeb" stroke="#f59e0b" stroke-width="1" rx="4"/>
-    <text x="400" y="262" text-anchor="middle" font-size="11" font-weight="bold" fill="#b45309">Why does the piston get hot?</text>
-    <text x="400" y="280" text-anchor="middle" font-size="10" fill="#b45309">When you push the piston down, you do work on the gas.</text>
+    <text x="400" y="262" text-anchor="middle" font-size="11" font-weight="bold" fill="#b45309" transform="translate(0 -32)">Why does the piston get hot?</text>
+    <text x="400" y="280" text-anchor="middle" font-size="10" fill="#b45309" transform="translate(0 4)">When you push the piston down, you do work on the gas.</text>
     <text x="400" y="295" text-anchor="middle" font-size="10" fill="#b45309">This work is converted into internal energy, heating the gas.</text>
     <text x="400" y="310" text-anchor="middle" font-size="10" fill="#b45309">Example: a bicycle pump gets warm when you pump air in.</text>
 
@@ -931,6 +858,22 @@ Note:    Compare to the melting example: boiling half a kilogram of
 <p><strong>Reading the graph:</strong> The curve is hyperbolic (not straight). When volume is halved, pressure doubles. When volume is tripled, pressure becomes one-third. This inverse relationship—PV = constant—is Boyle's Law.</p>
 
 <div class="exam-tip">Boyle's Law graph is curved, not straight. The curve shows that as volume increases, pressure decreases, but the relationship is not linear. At very large volumes, pressure changes are smaller. This is an important distinction from the P-T graph (which is linear).</div>
+
+<h2>Summary Checklist for 4.3 Particle Model of Matter</h2>
+
+<ul>
+    <li>Calculate density with &rho; = m &divide; V and convert between g/cm³ and kg/m³.</li>
+    <li>Describe Required Practical 5 for a regular solid, an irregular solid and a liquid.</li>
+    <li>Draw and describe the arrangement of particles in a solid, a liquid and a gas, and use it to explain differences in density.</li>
+    <li>Name the changes of state, and explain why they are physical changes in which mass is conserved.</li>
+    <li>Define internal energy as the total kinetic and potential energy of the particles.</li>
+    <li>Use &Delta;E = m c &Delta;&theta; when temperature changes and E = m L when state changes.</li>
+    <li>Read heating and cooling graphs, and explain the flat sections.</li>
+    <li>Tell apart specific latent heat of fusion and of vaporisation, and explain why vaporisation needs more energy.</li>
+    <li>Explain gas pressure using particle collisions, and explain why heating a gas at constant volume increases its pressure.</li>
+    <li>Explain why compressing a gas at constant temperature raises its pressure, and use p V = constant.</li>
+    <li>Explain why doing work on a gas, for example with a bicycle pump, raises its temperature (Higher).</li>
+</ul>
 
 </div>
 </body>

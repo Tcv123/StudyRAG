@@ -489,7 +489,7 @@ function renderWritten(q) {
     <div id="modelAnswerWrap" style="display:none">
       <div class="model-answer-wrap">
         <div class="model-answer-label">📋 Model Answer</div>
-        <div class="model-answer-text">${q.modelAnswer}</div>
+        <div class="model-answer-text">${q.modelAnswer || q.marks_scheme}</div>
       </div>
       <div class="self-mark-row">
         <button class="self-mark-btn full"    onclick="selfMark('full')">✓ Full marks</button>

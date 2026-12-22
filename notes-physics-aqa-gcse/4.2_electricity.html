@@ -51,96 +51,22 @@
 <p>You must be able to recognise, draw, and understand all of these circuit symbols. The exam often includes circuits you have not seen before &mdash; reading them correctly depends on knowing your symbols.</p>
 
 <!-- SVG 1: Circuit symbols grid -->
-<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:20px auto;display:block;">
-  <text x="400" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Standard circuit symbols (12 symbols)</text>
-
-  <!-- Grid lines: 4 cols × 3 rows -->
-  <defs>
-    <marker id="arr" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#2563eb"/></marker>
-  </defs>
-
-  <!-- Row 1 -->
-  <!-- 1. Cell -->
-  <rect x="20" y="40" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <line x1="70" y1="70" x2="70" y2="110" stroke="#1e40af" stroke-width="3"/>
-  <line x1="80" y1="75" x2="80" y2="105" stroke="#1e40af" stroke-width="1.5"/>
-  <text x="100" y="135" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Cell</text>
-
-  <!-- 2. Battery -->
-  <rect x="210" y="40" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <line x1="260" y1="70" x2="260" y2="110" stroke="#1e40af" stroke-width="3"/>
-  <line x1="270" y1="75" x2="270" y2="105" stroke="#1e40af" stroke-width="1.5"/>
-  <line x1="280" y1="70" x2="280" y2="110" stroke="#1e40af" stroke-width="3"/>
-  <line x1="290" y1="75" x2="290" y2="105" stroke="#1e40af" stroke-width="1.5"/>
-  <text x="290" y="135" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Battery</text>
-
-  <!-- 3. Switch (open) -->
-  <rect x="400" y="40" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <line x1="460" y1="90" x2="515" y2="72" stroke="#1e40af" stroke-width="2"/>
-  <circle cx="520" cy="90" r="3" fill="#1e40af"/>
-  <text x="490" y="135" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Switch (open)</text>
-
-  <!-- 4. Switch (closed) -->
-  <rect x="590" y="40" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <line x1="650" y1="90" x2="720" y2="90" stroke="#1e40af" stroke-width="2"/>
-  <text x="680" y="135" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Switch (closed)</text>
-
-  <!-- Row 2 -->
-  <!-- 5. Filament lamp -->
-  <rect x="20" y="160" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <circle cx="100" cy="200" r="12" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <line x1="92" y1="192" x2="108" y2="208" stroke="#1e40af" stroke-width="2"/>
-  <line x1="108" y1="192" x2="92" y2="208" stroke="#1e40af" stroke-width="2"/>
-  <text x="100" y="235" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Filament lamp</text>
-
-  <!-- 6. LED -->
-  <rect x="210" y="160" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <line x1="262" y1="200" x2="318" y2="200" stroke="#1e40af" stroke-width="2"/>
-  <polygon points="280,190 300,200 280,210" fill="#1e40af"/>
-  <line x1="300" y1="190" x2="300" y2="210" stroke="#1e40af" stroke-width="2"/>
-  <line x1="286" y1="187" x2="298" y2="171" stroke="#1e40af" stroke-width="1" marker-end="url(#arr)"/>
-  <line x1="295" y1="190" x2="307" y2="174" stroke="#1e40af" stroke-width="1" marker-end="url(#arr)"/>
-  <text x="290" y="235" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">LED</text>
-
-  <!-- 7. Ammeter -->
-  <rect x="400" y="160" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <circle cx="480" cy="200" r="12" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="480" y="207" font-size="14" font-weight="bold" fill="#1e40af" text-anchor="middle">A</text>
-  <text x="480" y="235" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Ammeter</text>
-
-  <!-- 8. Voltmeter -->
-  <rect x="590" y="160" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <circle cx="670" cy="200" r="12" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="670" y="207" font-size="14" font-weight="bold" fill="#1e40af" text-anchor="middle">V</text>
-  <text x="670" y="235" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Voltmeter</text>
-
-  <!-- Row 3 -->
-  <!-- 9. Resistor (fixed) -->
-  <rect x="20" y="280" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <text x="100" y="355" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Resistor</text>
-
-  <!-- SVG issue fix: proper resistor symbol -->
-  <rect x="20" y="280" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <rect x="60" y="310" width="80" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="100" y="355" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Resistor</text>
-
-  <!-- 10. Variable resistor -->
-  <rect x="210" y="280" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <rect x="250" y="310" width="60" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <line x1="310" y1="315" x2="330" y2="305" stroke="#1e40af" stroke-width="2"/>
-  <text x="290" y="355" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Variable resistor</text>
-
-  <!-- 11. Thermistor -->
-  <rect x="400" y="280" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <rect x="440" y="310" width="70" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="475" y="303" font-size="11" font-weight="bold" fill="#1e40af" text-anchor="middle">t°</text>
-  <text x="480" y="355" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Thermistor</text>
-
-  <!-- 12. Diode -->
-  <rect x="590" y="280" width="180" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
-  <polygon points="660,310 680,320 660,330" fill="#1e40af"/>
-  <line x1="680" y1="310" x2="680" y2="330" stroke="#1e40af" stroke-width="2"/>
-  <text x="670" y="355" font-size="12" font-weight="bold" fill="#1e40af" text-anchor="middle">Diode</text>
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circuit symbols you need to know" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Circuit symbols you need to know</text>
+<line x1="50" y1="80" x2="79" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="111" y1="80" x2="140" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="79" y1="80" x2="108" y2="64" stroke="#1e40af" stroke-width="2"/><circle cx="79" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><circle cx="111" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="95" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Switch (open)</text>
+<line x1="220" y1="80" x2="310" y2="80" stroke="#1e40af" stroke-width="2"/><circle cx="249" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><circle cx="281" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="265" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Switch (closed)</text>
+<line x1="390" y1="80" x2="430" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="440" y1="80" x2="480" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="430" y1="65" x2="430" y2="95" stroke="#1e40af" stroke-width="2"/><line x1="440" y1="72" x2="440" y2="88" stroke="#1e40af" stroke-width="5"/><text x="435" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Cell</text>
+<line x1="560" y1="80" x2="582" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="628" y1="80" x2="650" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="594" y1="80" x2="616" y2="80" stroke="#1e40af" stroke-width="2" stroke-dasharray="4 4"/><line x1="582" y1="65" x2="582" y2="95" stroke="#1e40af" stroke-width="2"/><line x1="592" y1="72" x2="592" y2="88" stroke="#1e40af" stroke-width="5"/><line x1="618" y1="65" x2="618" y2="95" stroke="#1e40af" stroke-width="2"/><line x1="628" y1="72" x2="628" y2="88" stroke="#1e40af" stroke-width="5"/><text x="605" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Battery</text>
+<line x1="50" y1="175" x2="140" y2="175" stroke="#1e40af" stroke-width="2"/><rect x="67" y="164" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="95" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Resistor</text>
+<line x1="220" y1="175" x2="310" y2="175" stroke="#1e40af" stroke-width="2"/><rect x="237" y="164" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="241" y1="196" x2="285.7" y2="157.6" stroke="#1e40af" stroke-width="2"/><polygon points="291,153 280.5,156.1 286.3,162.9" fill="#1e40af"/><text x="265" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Variable resistor</text>
+<rect x="407" y="164" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="390" y1="175" x2="480" y2="175" stroke="#1e40af" stroke-width="2"/><text x="435" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Fuse</text>
+<line x1="560" y1="175" x2="650" y2="175" stroke="#1e40af" stroke-width="2"/><circle cx="605" cy="175" r="15" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="594.4" y1="164.4" x2="615.6" y2="185.6" stroke="#1e40af" stroke-width="2"/><line x1="594.4" y1="185.6" x2="615.6" y2="164.4" stroke="#1e40af" stroke-width="2"/><text x="605" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Lamp</text>
+<line x1="50" y1="270" x2="140" y2="270" stroke="#1e40af" stroke-width="2"/><circle cx="95" cy="270" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="95" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">A</text><text x="95" y="312" text-anchor="middle" font-size="14" fill="#1f2937">Ammeter</text>
+<line x1="220" y1="270" x2="310" y2="270" stroke="#1e40af" stroke-width="2"/><circle cx="265" cy="270" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="265" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">V</text><text x="265" y="312" text-anchor="middle" font-size="14" fill="#1f2937">Voltmeter</text>
+<line x1="390" y1="270" x2="480" y2="270" stroke="#1e40af" stroke-width="2"/><polygon points="425,259 425,281 444,270" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="444" y1="259" x2="444" y2="281" stroke="#1e40af" stroke-width="2"/><line x1="425" y1="270" x2="444" y2="270" stroke="#1e40af" stroke-width="2"/><text x="435" y="312" text-anchor="middle" font-size="14" fill="#1f2937">Diode</text>
+<line x1="560" y1="270" x2="650" y2="270" stroke="#1e40af" stroke-width="2"/><polygon points="595,259 595,281 614,270" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="614" y1="259" x2="614" y2="281" stroke="#1e40af" stroke-width="2"/><line x1="595" y1="270" x2="614" y2="270" stroke="#1e40af" stroke-width="2"/><line x1="607" y1="257" x2="614.4" y2="248.3" stroke="#1e40af" stroke-width="1.5"/><polygon points="619,243 609.1,247.7 615.9,253.5" fill="#1e40af"/><line x1="618" y1="259" x2="625.4" y2="250.3" stroke="#1e40af" stroke-width="1.5"/><polygon points="630,245 620.1,249.7 626.9,255.5" fill="#1e40af"/><text x="605" y="312" text-anchor="middle" font-size="14" fill="#1f2937">LED</text>
+<line x1="50" y1="365" x2="140" y2="365" stroke="#1e40af" stroke-width="2"/><rect x="67" y="354" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="59" y1="385" x2="73" y2="385" stroke="#1e40af" stroke-width="2"/><line x1="73" y1="385" x2="119" y2="345" stroke="#1e40af" stroke-width="2"/><text x="95" y="407" text-anchor="middle" font-size="14" fill="#1f2937">Thermistor</text>
+<line x1="220" y1="365" x2="310" y2="365" stroke="#1e40af" stroke-width="2"/><rect x="237" y="354" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="241" y1="332" x2="250.7" y2="344.5" stroke="#1e40af" stroke-width="1.5"/><polygon points="255,350 252.4,339.3 245.3,344.8" fill="#1e40af"/><line x1="257" y1="332" x2="266.7" y2="344.5" stroke="#1e40af" stroke-width="1.5"/><polygon points="271,350 268.4,339.3 261.3,344.8" fill="#1e40af"/><text x="265" y="407" text-anchor="middle" font-size="14" fill="#1f2937">LDR</text>
 </svg>
 
 <div class="definition">
@@ -206,62 +132,16 @@ Answer:  60 coulombs (C)
 <p>To measure the resistance of a component, we need to know both the voltage across it and the current through it. The standard circuit for this is:</p>
 
 <!-- SVG 2: Circuit to measure resistance -->
-<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
-  <text x="350" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Test circuit: finding resistance R = V / I</text>
-
-  <defs>
-    <marker id="arr2" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#2563eb"/></marker>
-  </defs>
-
-  <!-- Wire 1: top -->
-  <line x1="100" y1="60" x2="200" y2="60" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Battery (left) -->
-  <line x1="100" y1="55" x2="100" y2="95" stroke="#1e40af" stroke-width="3"/>
-  <line x1="110" y1="60" x2="110" y2="90" stroke="#1e40af" stroke-width="1.5"/>
-  <text x="75" y="85" font-size="10" fill="#1e40af" font-weight="bold">+12V</text>
-
-  <!-- Wire 2: to ammeter -->
-  <line x1="200" y1="60" x2="280" y2="60" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Ammeter (in series) -->
-  <circle cx="320" cy="60" r="18" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="320" y="66" font-size="11" font-weight="bold" fill="#1e40af" text-anchor="middle">A</text>
-
-  <!-- Wire 3 -->
-  <line x1="338" y1="60" x2="420" y2="60" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Test resistor (unknown) -->
-  <rect x="420" y="50" width="80" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="460" y="110" text-anchor="middle" font-size="10" fill="#1e40af" font-weight="bold">Unknown R</text>
-
-  <!-- Wire 4 -->
-  <line x1="500" y1="60" x2="580" y2="60" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Wire 5: down (right side) -->
-  <line x1="580" y1="60" x2="580" y2="180" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Ground (bottom) -->
-  <line x1="100" y1="180" x2="580" y2="180" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Wire 6: up (left side) -->
-  <line x1="100" y1="180" x2="100" y2="95" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Voltmeter (in parallel with R) -->
-  <circle cx="515" cy="115" r="16" fill="none" stroke="#16a34a" stroke-width="2"/>
-  <text x="515" y="121" font-size="11" font-weight="bold" fill="#16a34a" text-anchor="middle">V</text>
-  <line x1="435" y1="80" x2="435" y2="110" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
-  <line x1="435" y1="110" x2="499" y2="110" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
-  <line x1="530" y1="110" x2="565" y2="110" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
-  <line x1="565" y1="110" x2="565" y2="80" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
-
-  <!-- Labels -->
-  <text x="350" y="230" text-anchor="middle" font-size="11" fill="#1e40af">
-    <tspan x="350" dy="0">Procedure: 1. Ammeter in SERIES with the component</tspan>
-    <tspan x="350" dy="16">2. Voltmeter in PARALLEL across the component</tspan>
-    <tspan x="350" dy="16">3. Note the readings: I (amps) and V (volts)</tspan>
-    <tspan x="350" dy="16">4. Calculate: R = V / I (ohms)</tspan>
-  </text>
+<svg viewBox="0 0 560 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Finding resistance: ammeter in series, voltmeter in parallel" style="width:100%;max-width:560px;margin:20px auto;display:block;">
+<text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Finding resistance: ammeter in series, voltmeter in parallel</text>
+<line x1="255" y1="60" x2="100" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="60" x2="100" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="170" x2="460" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="170" x2="460" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="60" x2="265" y2="60" stroke="#1e40af" stroke-width="2"/>
+<rect x="256" y="55" width="8" height="10" fill="#fff"/>
+<line x1="255" y1="45" x2="255" y2="75" stroke="#1e40af" stroke-width="2"/><line x1="265" y1="52" x2="265" y2="68" stroke="#1e40af" stroke-width="5"/>
+<circle cx="180" cy="170" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="180" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">A</text>
+<line x1="260" y1="170" x2="260" y2="225" stroke="#1e40af" stroke-width="2"/><line x1="260" y1="225" x2="420" y2="225" stroke="#1e40af" stroke-width="2"/><line x1="420" y1="225" x2="420" y2="170" stroke="#1e40af" stroke-width="2"/>
+<rect x="312" y="159" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<circle cx="340" cy="225" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="340" y="230" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">V</text>
+<text x="340" y="150" text-anchor="middle" font-size="13" fill="#1f2937">component being tested</text>
 </svg>
 
 <h3>Worked Example 2 — Ohm's Law</h3>
@@ -283,99 +163,14 @@ Answer:  24 ohms
 <p>An I-V characteristic graph plots current (I) on the vertical axis and voltage (V) on the horizontal axis. The shape of the graph reveals how the resistance of a component changes with voltage.</p>
 
 <!-- SVG 3: I-V curves for three components -->
-<svg viewBox="0 0 900 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:900px;margin:20px auto;display:block;">
-  <text x="450" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">I-V characteristics: three components</text>
-
-  <!-- Graph 1: Fixed resistor -->
-  <g>
-    <!-- Axes -->
-    <line x1="80" y1="320" x2="80" y2="100" stroke="#374151" stroke-width="1.5"/>
-    <line x1="80" y1="320" x2="240" y2="320" stroke="#374151" stroke-width="1.5"/>
-
-    <!-- Labels -->
-    <text x="40" y="210" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-90 40 210)">Current (A)</text>
-    <text x="160" y="345" text-anchor="middle" font-size="10" fill="#374151">Voltage (V)</text>
-
-    <!-- Scale marks -->
-    <text x="77" y="330" text-anchor="end" font-size="9" fill="#374151">0</text>
-    <text x="77" y="275" text-anchor="end" font-size="9" fill="#374151">0.5</text>
-    <text x="77" y="220" text-anchor="end" font-size="9" fill="#374151">1.0</text>
-    <text x="85" y="330" text-anchor="start" font-size="9" fill="#374151">0</text>
-    <text x="160" y="330" text-anchor="middle" font-size="9" fill="#374151">10</text>
-
-    <!-- Grid -->
-    <line x1="80" y1="275" x2="240" y2="275" stroke="#e5e7eb" stroke-width="0.8"/>
-    <line x1="160" y1="100" x2="160" y2="320" stroke="#e5e7eb" stroke-width="0.8"/>
-
-    <!-- I-V curve: straight line through origin (ohmic) -->
-    <line x1="80" y1="320" x2="240" y2="100" stroke="#2563eb" stroke-width="2.5"/>
-
-    <!-- Title -->
-    <text x="160" y="380" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Fixed resistor (ohmic)</text>
-    <text x="160" y="395" text-anchor="middle" font-size="9" fill="#6b7280">R is constant; straight line</text>
-  </g>
-
-  <!-- Graph 2: Filament lamp -->
-  <g>
-    <!-- Axes -->
-    <line x1="330" y1="320" x2="330" y2="100" stroke="#374151" stroke-width="1.5"/>
-    <line x1="330" y1="320" x2="490" y2="320" stroke="#374151" stroke-width="1.5"/>
-
-    <!-- Labels -->
-    <text x="290" y="210" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-90 290 210)">Current (A)</text>
-    <text x="410" y="345" text-anchor="middle" font-size="10" fill="#374151">Voltage (V)</text>
-
-    <!-- Scale marks -->
-    <text x="327" y="330" text-anchor="end" font-size="9" fill="#374151">0</text>
-    <text x="327" y="275" text-anchor="end" font-size="9" fill="#374151">0.5</text>
-    <text x="327" y="220" text-anchor="end" font-size="9" fill="#374151">1.0</text>
-    <text x="335" y="330" text-anchor="start" font-size="9" fill="#374151">0</text>
-    <text x="410" y="330" text-anchor="middle" font-size="9" fill="#374151">10</text>
-
-    <!-- Grid -->
-    <line x1="330" y1="275" x2="490" y2="275" stroke="#e5e7eb" stroke-width="0.8"/>
-    <line x1="410" y1="100" x2="410" y2="320" stroke="#e5e7eb" stroke-width="0.8"/>
-
-    <!-- I-V curve: S-curve (resistance increases) -->
-    <path d="M 330 320 Q 360 180 490 140" stroke="#dc2626" stroke-width="2.5" fill="none"/>
-
-    <!-- Title -->
-    <text x="410" y="380" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Filament lamp (non-ohmic)</text>
-    <text x="410" y="395" text-anchor="middle" font-size="9" fill="#6b7280">Gradient falls; R increases with T</text>
-  </g>
-
-  <!-- Graph 3: Diode (with symmetry note) -->
-  <g>
-    <!-- Axes -->
-    <line x1="600" y1="210" x2="600" y2="100" stroke="#374151" stroke-width="1.5"/>
-    <line x1="600" y1="210" x2="760" y2="210" stroke="#374151" stroke-width="1.5"/>
-    <!-- Negative side -->
-    <line x1="440" y1="210" x2="600" y2="210" stroke="#374151" stroke-width="1.5"/>
-    <line x1="600" y1="210" x2="600" y2="320" stroke="#374151" stroke-width="1.5"/>
-
-    <!-- Labels -->
-    <text x="400" y="215" text-anchor="middle" font-size="10" fill="#374151">Current (A)</text>
-    <text x="600" y="345" text-anchor="middle" font-size="10" fill="#374151">Voltage (V)</text>
-
-    <!-- Scale marks -->
-    <text x="597" y="215" text-anchor="end" font-size="9" fill="#374151">0</text>
-    <text x="597" y="165" text-anchor="end" font-size="9" fill="#374151">+0.5</text>
-    <text x="440" y="215" text-anchor="middle" font-size="9" fill="#374151">−5</text>
-    <text x="680" y="215" text-anchor="middle" font-size="9" fill="#374151">+5</text>
-
-    <!-- Grid -->
-    <line x1="440" y1="210" x2="760" y2="210" stroke="#e5e7eb" stroke-width="0.8"/>
-
-    <!-- I-V curve: forward biased (steep at +) and reverse biased (flat at −) -->
-    <!-- Reverse (left): flat along x-axis -->
-    <line x1="440" y1="210" x2="585" y2="210" stroke="#16a34a" stroke-width="2.5"/>
-    <!-- Forward (right): curved up -->
-    <path d="M 600 210 Q 620 205 640 180 Q 660 150 680 100" stroke="#16a34a" stroke-width="2.5" fill="none"/>
-
-    <!-- Title -->
-    <text x="600" y="380" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Diode (one-way valve)</text>
-    <text x="600" y="395" text-anchor="middle" font-size="9" fill="#6b7280">Current flows one direction only</text>
-  </g>
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="I-V graphs" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">I-V graphs</text>
+<line x1="30" y1="140" x2="210" y2="140" stroke="#1f2937" stroke-width="1.5"/><line x1="120" y1="230" x2="120" y2="50" stroke="#1f2937" stroke-width="1.5"/><text x="204" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">V</text><text x="134" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">I</text><polyline points="45,215 47.5,212.5 50,210 52.5,207.5 55,205 57.5,202.5 60,200 62.5,197.5 65,195 67.5,192.5 70,190 72.5,187.5 75,185 77.5,182.5 80,180 82.5,177.5 85,175 87.5,172.5 90,170 92.5,167.5 95,165 97.5,162.5 100,160 102.5,157.5 105,155 107.5,152.5 110,150 112.5,147.5 115,145 117.5,142.5 120,140 122.5,137.5 125,135 127.5,132.5 130,130 132.5,127.5 135,125 137.5,122.5 140,120 142.5,117.5 145,115 147.5,112.5 150,110 152.5,107.5 155,105 157.5,102.5 160,100 162.5,97.5 165,95 167.5,92.5 170,90 172.5,87.5 175,85 177.5,82.5 180,80 182.5,77.5 185,75 187.5,72.5 190,70 192.5,67.5 195,65" fill="none" stroke="#2563eb" stroke-width="3"/><text x="120" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Resistor</text>
+<line x1="260" y1="140" x2="440" y2="140" stroke="#1f2937" stroke-width="1.5"/><line x1="350" y1="230" x2="350" y2="50" stroke="#1f2937" stroke-width="1.5"/><text x="434" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">V</text><text x="364" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">I</text><polyline points="270,217.9 272.7,217.2 275.3,216.4 278,215.5 280.7,214.6 283.3,213.6 286,212.6 288.7,211.4 291.3,210.2 294,208.9 296.7,207.4 299.3,205.9 302,204.2 304.7,202.4 307.3,200.5 310,198.5 312.7,196.2 315.3,193.9 318,191.3 320.7,188.5 323.3,185.5 326,182.3 328.7,178.9 331.3,175.2 334,171.2 336.7,166.9 339.3,162.3 342,157.3 344.7,152 347.3,146.2 350,140 352.7,133.8 355.3,128 358,122.7 360.7,117.7 363.3,113.1 366,108.8 368.7,104.8 371.3,101.1 374,97.7 376.7,94.5 379.3,91.5 382,88.7 384.7,86.1 387.3,83.8 390,81.5 392.7,79.5 395.3,77.6 398,75.8 400.7,74.1 403.3,72.6 406,71.1 408.7,69.8 411.3,68.6 414,67.4 416.7,66.4 419.3,65.4 422,64.5 424.7,63.6 427.3,62.8 430,62.1" fill="none" stroke="#2563eb" stroke-width="3"/><text x="350" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Filament lamp</text>
+<line x1="490" y1="140" x2="670" y2="140" stroke="#1f2937" stroke-width="1.5"/><line x1="580" y1="230" x2="580" y2="50" stroke="#1f2937" stroke-width="1.5"/><text x="664" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">V</text><text x="594" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">I</text><polyline points="500,140 502.3,140 504.7,140 507,140 509.3,140 511.7,140 514,140 516.3,140 518.7,140 521,140 523.3,140 525.7,140 528,140 530.3,140 532.7,140 535,140 537.3,140 539.7,140 542,140 544.3,140 546.7,140 549,140 551.3,140 553.7,140 556,140 558.3,140 560.7,140 563,140 565.3,140 567.7,140 570,140 572.3,140 574.7,140 577,140 579.3,140 581.7,140 584,140 586.3,140 588.7,140 591,140 593.3,140 595.7,140 598,140 600.3,140 602.7,140 605,140 607.3,140 609.7,140 612,140 614.3,140 616.7,139.7 619,137.1 621.3,132.6 623.7,126.8 626,119.8 628.3,111.7 630.7,102.7 633,92.8 635.3,82 637.7,70.4 640,58" fill="none" stroke="#2563eb" stroke-width="3"/><text x="580" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Diode</text>
+<text x="120" y="280" text-anchor="middle" font-size="12" fill="#6b7280">resistance stays the same</text>
+<text x="350" y="280" text-anchor="middle" font-size="12" fill="#6b7280">resistance rises as it heats up</text>
+<text x="580" y="280" text-anchor="middle" font-size="12" fill="#6b7280">current flows one way only</text>
 </svg>
 
 <h3>Key Points on I-V Characteristics</h3>
@@ -397,37 +192,12 @@ Answer:  24 ohms
 <p>An LDR (or photoresistor) changes resistance depending on the light falling on it. In darkness, its resistance is very high (mega-ohms); in bright light, it drops to a few hundred ohms. This is used in automatic lighting systems, security lights, and camera light meters.</p>
 
 <!-- SVG 4: LDR resistance vs. light intensity -->
-<svg viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;">
-  <text x="250" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">LDR: resistance decreases with light</text>
-
-  <!-- Axes -->
-  <line x1="80" y1="240" x2="80" y2="40" stroke="#374151" stroke-width="1.5"/>
-  <line x1="80" y1="240" x2="480" y2="240" stroke="#374151" stroke-width="1.5"/>
-
-  <!-- Labels -->
-  <text x="35" y="140" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-90 35 140)">Resistance (Ω)</text>
-  <text x="280" y="265" text-anchor="middle" font-size="10" fill="#374151">Light intensity</text>
-
-  <!-- Scale -->
-  <text x="75" y="245" text-anchor="end" font-size="9" fill="#374151">0</text>
-  <text x="75" y="190" text-anchor="end" font-size="9" fill="#374151">MΩ</text>
-  <text x="75" y="100" text-anchor="end" font-size="9" fill="#374151">kΩ</text>
-
-  <text x="80" y="255" text-anchor="start" font-size="9" fill="#374151">Dark</text>
-  <text x="450" y="255" text-anchor="end" font-size="9" fill="#374151">Bright</text>
-
-  <!-- Grid -->
-  <line x1="80" y1="140" x2="480" y2="140" stroke="#e5e7eb" stroke-width="0.8"/>
-
-  <!-- Curve: decreasing (inverse power law shape) -->
-  <path d="M 90 60 Q 150 70 250 120 Q 350 160 470 230" stroke="#2563eb" stroke-width="2.5" fill="none"/>
-
-  <!-- Annotation arrows -->
-  <line x1="100" y1="50" x2="100" y2="30" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr2)"/>
-  <text x="100" y="25" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">High R</text>
-
-  <line x1="460" y1="235" x2="460" y2="255" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arr2)"/>
-  <text x="460" y="260" text-anchor="middle" font-size="9" fill="#16a34a" font-weight="bold">Low R</text>
+<svg viewBox="0 0 520 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LDR: resistance falls as light gets brighter" style="width:100%;max-width:520px;margin:20px auto;display:block;">
+<text x="260" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">LDR: resistance falls as light gets brighter</text>
+<line x1="90" y1="260" x2="463" y2="260" stroke="#1f2937" stroke-width="2"/><polygon points="470,260 460,255.5 460,264.5" fill="#1f2937"/><line x1="90" y1="260" x2="90" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="90,50 85.5,60 94.5,60" fill="#1f2937"/><text x="280" y="302" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Light intensity</text><text transform="translate(44,155) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Resistance</text>
+<polyline points="100,65 105.8,76.9 111.7,88.1 117.5,98.5 123.3,108.3 129.2,117.4 135,126 140.8,134 146.7,141.5 152.5,148.5 158.3,155 164.2,161.1 170,166.9 175.8,172.2 181.7,177.3 187.5,181.9 193.3,186.3 199.2,190.4 205,194.3 210.8,197.9 216.7,201.2 222.5,204.4 228.3,207.3 234.2,210.1 240,212.6 245.8,215.1 251.7,217.3 257.5,219.4 263.3,221.4 269.2,223.2 275,225 280.8,226.6 286.7,228.1 292.5,229.5 298.3,230.8 304.2,232.1 310,233.2 315.8,234.3 321.7,235.3 327.5,236.3 333.3,237.1 339.2,238 345,238.8 350.8,239.5 356.7,240.2 362.5,240.8 368.3,241.4 374.2,241.9 380,242.5 385.8,242.9 391.7,243.4 397.5,243.8 403.3,244.2 409.2,244.6 415,244.9 420.8,245.3 426.7,245.6 432.5,245.9 438.3,246.1 444.2,246.4 450,246.6" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="105" y="278" text-anchor="start" font-size="13" fill="#6b7280">dark</text>
+<text x="445" y="278" text-anchor="end" font-size="13" fill="#6b7280">bright</text>
 </svg>
 
 <h3>Thermistor</h3>
@@ -461,6 +231,16 @@ Answer:  24 ohms
   <path d="M 90 50 Q 180 200 470 225" stroke="#2563eb" stroke-width="2.5" fill="none"/>
 </svg>
 
+<h3>Using LDRs and Thermistors</h3>
+
+<table>
+    <tr><th>Component</th><th>What changes</th><th>Where it is used</th></tr>
+    <tr><td><strong>Thermistor</strong></td><td>Resistance falls as the temperature rises</td><td>Thermostats: the change in resistance switches heating on or off</td></tr>
+    <tr><td><strong>LDR</strong></td><td>Resistance falls as the light gets brighter</td><td>Lights that switch on when it gets dark</td></tr>
+</table>
+
+<p>In a <strong>series sensing circuit</strong>, the potential difference is shared in proportion to resistance. If an LDR is in series with a fixed resistor and it gets dark, the LDR's resistance goes up, so it takes a <strong>bigger share</strong> of the potential difference. A lamp connected across the LDR would then come on.</p>
+
 <h2>4.2.5 Series and Parallel Circuits</h2>
 
 <h3>Series Circuits</h3>
@@ -476,43 +256,17 @@ Answer:  24 ohms
 </div>
 
 <!-- SVG 6: Series circuit -->
-<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
-  <text x="350" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Series circuit: two resistors</text>
-
-  <!-- Top wire -->
-  <line x1="80" y1="60" x2="150" y2="60" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Battery -->
-  <line x1="80" y1="55" x2="80" y2="100" stroke="#1e40af" stroke-width="3"/>
-  <line x1="90" y1="62" x2="90" y2="93" stroke="#1e40af" stroke-width="1.5"/>
-  <text x="50" y="85" font-size="10" fill="#1e40af" font-weight="bold">9V</text>
-
-  <!-- First resistor -->
-  <line x1="150" y1="60" x2="200" y2="60" stroke="#1e40af" stroke-width="2"/>
-  <rect x="200" y="50" width="80" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="240" y="45" font-size="10" fill="#1e40af" font-weight="bold">R₁=3Ω</text>
-
-  <!-- Second resistor -->
-  <line x1="280" y1="60" x2="330" y2="60" stroke="#1e40af" stroke-width="2"/>
-  <rect x="330" y="50" width="80" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="370" y="45" font-size="10" fill="#1e40af" font-weight="bold">R₂=6Ω</text>
-
-  <!-- Right side down -->
-  <line x1="410" y1="60" x2="450" y2="60" stroke="#1e40af" stroke-width="2"/>
-  <line x1="450" y1="60" x2="450" y2="150" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Bottom -->
-  <line x1="80" y1="150" x2="450" y2="150" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Left side down -->
-  <line x1="80" y1="100" x2="80" y2="150" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Annotations -->
-  <rect x="80" y="210" width="300" height="70" fill="#eff6ff" stroke="#2563eb" stroke-width="1" rx="4"/>
-  <text x="230" y="228" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Solution (series)</text>
-  <text x="90" y="245" font-size="10" fill="#1e40af"><tspan>R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub> = 3 + 6 = 9 Ω</tspan></text>
-  <text x="90" y="262" font-size="10" fill="#1e40af"><tspan>I = V / R<sub>total</sub> = 9 / 9 = 1 A (same through both)</tspan></text>
-  <text x="90" y="279" font-size="10" fill="#1e40af"><tspan>V<sub>1</sub> = I × R<sub>1</sub> = 1 × 3 = 3 V;   V<sub>2</sub> = 1 × 6 = 6 V</tspan></text>
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Series circuit" style="width:100%;max-width:560px;margin:20px auto;display:block;">
+<text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Series circuit</text>
+<line x1="255" y1="60" x2="100" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="60" x2="100" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="170" x2="460" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="170" x2="460" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="60" x2="265" y2="60" stroke="#1e40af" stroke-width="2"/>
+<line x1="255" y1="45" x2="255" y2="75" stroke="#1e40af" stroke-width="2"/><line x1="265" y1="52" x2="265" y2="68" stroke="#1e40af" stroke-width="5"/>
+<text x="260" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">9 V</text>
+<rect x="172" y="159" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<rect x="322" y="159" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<text x="200" y="150" text-anchor="middle" font-size="14" fill="#1f2937">3 Ω</text>
+<text x="350" y="150" text-anchor="middle" font-size="14" fill="#1f2937">6 Ω</text>
+<text x="280" y="205" text-anchor="middle" font-size="14" fill="#1f2937">Total resistance = 3 + 6 = 9 Ω, so current = 9 ÷ 9 = 1 A everywhere</text>
+<text x="280" y="228" text-anchor="middle" font-size="14" fill="#1f2937">P.d. across 3 Ω = 1 × 3 = 3 V. P.d. across 6 Ω = 1 × 6 = 6 V. Total 9 V.</text>
 </svg>
 
 <h3>Parallel Circuits</h3>
@@ -523,59 +277,29 @@ Answer:  24 ohms
     <ul style="margin-top:10px;">
         <li><strong>Voltage:</strong> The same voltage appears across each component. <code>V = V<sub>1</sub> = V<sub>2</sub> = V<sub>3</sub></code></li>
         <li><strong>Current:</strong> The total current is divided among the branches. <code>I<sub>total</sub> = I<sub>1</sub> + I<sub>2</sub> + I<sub>3</sub> + …</code></li>
-        <li><strong>Resistance:</strong> The reciprocal of total resistance is the sum of reciprocals: <code>1/R<sub>total</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub> + …</code>. This means <code>R<sub>total</sub></code> is <em>less than</em> the smallest branch resistor.</li>
+        <li><strong>Resistance:</strong> The total resistance is <em>less than</em> the smallest branch resistor, because each extra branch gives the current another path. You need to explain this, but not to calculate it.</li>
     </ul>
 </div>
 
 <!-- SVG 7: Parallel circuit -->
-<svg viewBox="0 0 700 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
-  <text x="350" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Parallel circuit: two resistors</text>
-
-  <!-- Left supply -->
-  <line x1="60" y1="80" x2="120" y2="80" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Battery -->
-  <line x1="60" y1="75" x2="60" y2="120" stroke="#1e40af" stroke-width="3"/>
-  <line x1="70" y1="82" x2="70" y2="113" stroke="#1e40af" stroke-width="1.5"/>
-  <text x="30" y="105" font-size="10" fill="#1e40af" font-weight="bold">12V</text>
-
-  <!-- Junction A (top) -->
-  <circle cx="120" cy="80" r="3" fill="#1e40af"/>
-
-  <!-- Branch 1 (top) -->
-  <line x1="120" y1="80" x2="180" y2="80" stroke="#1e40af" stroke-width="2"/>
-  <rect x="180" y="70" width="80" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="220" y="65" font-size="10" fill="#1e40af" font-weight="bold">R₁=4Ω</text>
-  <line x1="260" y1="80" x2="320" y2="80" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Branch 2 (bottom) -->
-  <line x1="120" y1="80" x2="180" y2="140" stroke="#1e40af" stroke-width="2"/>
-  <rect x="180" y="130" width="80" height="20" fill="none" stroke="#1e40af" stroke-width="2"/>
-  <text x="220" y="125" font-size="10" fill="#1e40af" font-weight="bold">R₂=12Ω</text>
-  <line x1="260" y1="140" x2="320" y2="140" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Junction B (right, reconnect) -->
-  <circle cx="320" cy="110" r="3" fill="#1e40af"/>
-  <line x1="320" y1="80" x2="320" y2="110" stroke="#1e40af" stroke-width="2"/>
-  <line x1="320" y1="110" x2="320" y2="140" stroke="#1e40af" stroke-width="2"/>
-  <line x1="320" y1="110" x2="380" y2="110" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Right side down -->
-  <line x1="380" y1="110" x2="380" y2="180" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Bottom -->
-  <line x1="60" y1="180" x2="380" y2="180" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Left side down -->
-  <line x1="60" y1="120" x2="60" y2="180" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Annotations -->
-  <rect x="60" y="240" width="580" height="90" fill="#eff6ff" stroke="#2563eb" stroke-width="1" rx="4"/>
-  <text x="350" y="258" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Solution (parallel)</text>
-  <text x="70" y="275" font-size="10" fill="#1e40af"><tspan>1/R<sub>total</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> = 1/4 + 1/12 = 3/12 + 1/12 = 4/12 = 1/3</tspan></text>
-  <text x="70" y="292" font-size="10" fill="#1e40af"><tspan>R<sub>total</sub> = 3 Ω   (less than the smallest branch!)</tspan></text>
-  <text x="70" y="309" font-size="10" fill="#1e40af"><tspan>I<sub>total</sub> = V / R<sub>total</sub> = 12 / 3 = 4 A</tspan></text>
-  <text x="70" y="326" font-size="10" fill="#1e40af"><tspan>I<sub>1</sub> = 12 / 4 = 3 A;   I<sub>2</sub> = 12 / 12 = 1 A;   Check: 3 + 1 = 4 ✓</tspan></text>
+<svg viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallel circuit" style="width:100%;max-width:560px;margin:20px auto;display:block;">
+<text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Parallel circuit</text>
+<line x1="255" y1="60" x2="100" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="60" x2="100" y2="150" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="150" x2="180" y2="150" stroke="#1e40af" stroke-width="2"/>
+<line x1="265" y1="60" x2="460" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="60" x2="460" y2="150" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="150" x2="380" y2="150" stroke="#1e40af" stroke-width="2"/>
+<line x1="255" y1="45" x2="255" y2="75" stroke="#1e40af" stroke-width="2"/><line x1="265" y1="52" x2="265" y2="68" stroke="#1e40af" stroke-width="5"/>
+<text x="260" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">12 V</text>
+<line x1="180" y1="120" x2="380" y2="120" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="190" x2="380" y2="190" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="120" x2="180" y2="190" stroke="#1e40af" stroke-width="2"/>
+<line x1="380" y1="120" x2="380" y2="190" stroke="#1e40af" stroke-width="2"/>
+<rect x="252" y="109" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<rect x="252" y="179" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<text x="350" y="112" text-anchor="middle" font-size="14" fill="#1f2937">4 Ω</text>
+<text x="350" y="182" text-anchor="middle" font-size="14" fill="#1f2937">12 Ω</text>
+<circle cx="180" cy="150" r="4" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
+<circle cx="380" cy="150" r="4" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
+<text x="280" y="245" text-anchor="middle" font-size="14" fill="#1f2937">Each branch has the full 12 V</text>
+<text x="280" y="268" text-anchor="middle" font-size="14" fill="#1f2937">Currents: 12 ÷ 4 = 3 A and 12 ÷ 12 = 1 A, so 4 A from the battery</text>
 </svg>
 
 <h3>Worked Example 3 — Series Resistance</h3>
@@ -600,27 +324,25 @@ Answer:  R_total = 30 Ω,   I = 2 A (through all three)
 
 <pre>
 Question: Two resistors, 4 Ω and 12 Ω, are connected in parallel
-          to a 12 V supply. Find the total resistance and the
-          current through each branch.
+          to a 12 V supply. Find the current in each branch and
+          the total current. What does this show about the total
+          resistance?
 
-Given:   R₁ = 4 Ω,   R₂ = 12 Ω,   V = 12 V
-Formula: 1/R_total = 1/R₁ + 1/R₂
-Working: 1/R_total = 1/4 + 1/12
-                   = 3/12 + 1/12
-                   = 4/12
-                   = 1/3
-         R_total = 3 Ω
+Given:    R₁ = 4 Ω,   R₂ = 12 Ω,   V = 12 V across each branch
+Formula:  V = I R, so I = V / R
+Working:  I₁ = 12 / 4  = 3 A
+          I₂ = 12 / 12 = 1 A
+          I_total = 3 + 1 = 4 A
 
-         I₁ = V / R₁ = 12 / 4 = 3 A
-         I₂ = V / R₂ = 12 / 12 = 1 A
-         I_total = I₁ + I₂ = 3 + 1 = 4 A
+          The supply gives more current (4 A) than it would to
+          either resistor alone, so the total resistance must be
+          less than 4 Ω, the smaller resistor.
+          (Check: 12 / 4 = 3 Ω.)
 
-         Check: I_total = V / R_total = 12 / 3 = 4 A ✓
-
-Answer:  R_total = 3 Ω,   I₁ = 3 A,   I₂ = 1 A
+Answer:   3 A and 1 A,   total 4 A
 </pre>
 
-<div class="exam-tip">Common error: students forget that adding resistors in <em>parallel</em> gives a resistance <em>less</em> than any single branch. Intuition fails here because you might think "more wires = more resistance"; in fact, "more paths = easier flow = less resistance". Always check: after calculating R_total in parallel, verify it is smaller than the smallest branch resistor. If it is not, you have made an error.</div>
+<div class="exam-tip">AQA does <strong>not</strong> ask you to calculate the total resistance of resistors in parallel. You do have to <strong>explain</strong> why it goes down when another resistor is added: there is another path for the current, so the total current from the supply goes up while the potential difference stays the same. The total resistance is always less than that of the smallest resistor.</div>
 
 <h2>4.2.6 Mains Electricity</h2>
 
@@ -644,39 +366,20 @@ Answer:  R_total = 3 Ω,   I₁ = 3 A,   I₂ = 1 A
 </table>
 
 <!-- SVG 8: 3-pin plug cutaway -->
-<svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;">
-  <text x="250" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">UK 3-pin mains plug (cutaway view)</text>
-
-  <!-- Plug body (rectangular, 3D effect) -->
-  <rect x="120" y="60" width="200" height="160" fill="#fef3c7" stroke="#92400e" stroke-width="2" rx="8"/>
-
-  <!-- Three pin holes -->
-  <!-- Left pin (earth - green/yellow) -->
-  <circle cx="155" cy="180" r="8" fill="#22c55e"/>
-  <rect x="150" y="190" width="10" height="40" fill="#22c55e"/>
-  <text x="140" y="245" text-anchor="end" font-size="10" fill="#16a34a" font-weight="bold">Earth</text>
-  <text x="140" y="260" text-anchor="end" font-size="9" fill="#16a34a">(green+yellow)</text>
-
-  <!-- Middle pin (neutral - blue) -->
-  <circle cx="250" cy="180" r="8" fill="#2563eb"/>
-  <rect x="245" y="190" width="10" height="40" fill="#2563eb"/>
-  <text x="250" y="245" text-anchor="middle" font-size="10" fill="#1e40af" font-weight="bold">Neutral</text>
-  <text x="250" y="260" text-anchor="middle" font-size="9" fill="#1e40af">(blue)</text>
-
-  <!-- Right pin (live - brown) -->
-  <circle cx="345" cy="180" r="8" fill="#92400e"/>
-  <rect x="340" y="190" width="10" height="40" fill="#92400e"/>
-  <text x="360" y="245" text-anchor="start" font-size="10" fill="#92400e" font-weight="bold">Live</text>
-  <text x="360" y="260" text-anchor="start" font-size="9" fill="#92400e">(brown)</text>
-
-  <!-- Safety shutter (optional, shown on some) -->
-  <rect x="180" y="140" width="25" height="8" fill="#999" opacity="0.5"/>
-  <text x="215" y="145" font-size="9" fill="#666">← safety shutter</text>
-
-  <!-- Key box -->
-  <rect x="80" y="280" width="300" height="30" fill="#fff9e6" stroke="#f59e0b" stroke-width="1" rx="3"/>
-  <text x="90" y="300" font-size="9" fill="#92400e"><tspan>The longest pin (earth) enters first, so it is connected to metal casing before live </tspan><tspan x="90" dy="12">wire is exposed. This ensures the casing is always at 0 V.</tspan></text>
+<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Inside a UK mains cable" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Inside a UK mains cable</text>
+<rect x="20" y="70" width="170" height="100" rx="10" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text x="105" y="125" text-anchor="middle" font-size="14" fill="#1f2937">outer plastic</text>
+<line x1="190" y1="90" x2="320" y2="90" stroke="#92400e" stroke-width="12"/><line x1="320" y1="90" x2="345" y2="90" stroke="#ca8a04" stroke-width="5"/><text x="358" y="91" text-anchor="start" font-size="14" font-weight="bold" fill="#92400e">Live: brown</text><text x="358" y="105" text-anchor="start" font-size="12" fill="#6b7280">about 230 V</text>
+<line x1="190" y1="120" x2="320" y2="120" stroke="#15803d" stroke-width="12"/><line x1="190" y1="120" x2="320" y2="120" stroke="#facc15" stroke-width="4" stroke-dasharray="14 10"/><line x1="320" y1="120" x2="345" y2="120" stroke="#ca8a04" stroke-width="5"/><text x="358" y="121" text-anchor="start" font-size="14" font-weight="bold" fill="#15803d">Earth: green and yellow</text><text x="358" y="135" text-anchor="start" font-size="12" fill="#6b7280">0 V, only carries current in a fault</text>
+<line x1="190" y1="150" x2="320" y2="150" stroke="#2563eb" stroke-width="12"/><line x1="320" y1="150" x2="345" y2="150" stroke="#ca8a04" stroke-width="5"/><text x="358" y="151" text-anchor="start" font-size="14" font-weight="bold" fill="#2563eb">Neutral: blue</text><text x="358" y="165" text-anchor="start" font-size="12" fill="#6b7280">close to 0 V</text>
 </svg>
+
+<h3>Why the Live Wire is Dangerous</h3>
+
+<p>Your body is at 0 V. If you touch the live wire there is a potential difference of about 230 V across you, so a current flows through your body to earth. This is an <strong>electric shock</strong>, and it can kill.</p>
+
+<p>The live wire can be dangerous <strong>even when the appliance's switch is off</strong>, because the part of the wire before the switch is still at 230 V. Any connection between the live wire and earth gives a low-resistance path, so a very large current can flow and start a fire.</p>
 
 <h3>Electrical Safety: Fuses and Circuit Breakers</h3>
 
@@ -776,166 +479,9 @@ Answer:  E = 3.6 MJ (or 3 600 000 J)
 <p>Power loss in a cable is <code>P_loss = I² R</code>. If power is fixed at <code>P = V I</code>, then transmitting at <em>high</em> voltage means <em>low</em> current. Since power loss depends on I², a small reduction in current gives a large reduction in losses. For example, doubling the voltage halves the current and quarters the power loss.</p>
 
 <!-- SVG 9: National Grid schematic -->
-<svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:900px;margin:20px auto;display:block;">
-  <text x="450" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">National Grid: power generation to home</text>
-
-  <!-- Power station -->
-  <rect x="40" y="100" width="80" height="80" fill="#fef3c7" stroke="#92400e" stroke-width="2" rx="4"/>
-  <text x="80" y="145" text-anchor="middle" font-size="11" font-weight="bold" fill="#92400e">Power</text>
-  <text x="80" y="160" text-anchor="middle" font-size="11" font-weight="bold" fill="#92400e">Station</text>
-  <text x="80" y="200" text-anchor="middle" font-size="9" fill="#666">~25 kV</text>
-
-  <!-- Step-up transformer -->
-  <rect x="150" y="115" width="60" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-  <text x="180" y="143" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e40af">Step-up</text>
-  <text x="180" y="157" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e40af">Trans.</text>
-  <text x="220" y="95" text-anchor="middle" font-size="9" fill="#2563eb" font-weight="bold">V ↑ 400 kV</text>
-  <text x="180" y="180" text-anchor="middle" font-size="9" fill="#666">I ↓ low</text>
-
-  <!-- High-voltage transmission lines -->
-  <line x1="210" y1="140" x2="340" y2="140" stroke="#dc2626" stroke-width="3" stroke-dasharray="5,5"/>
-  <text x="275" y="125" text-anchor="middle" font-size="9" fill="#dc2626" font-weight="bold">Very high voltage</text>
-  <text x="275" y="165" text-anchor="middle" font-size="9" fill="#dc2626">Long-distance transmission</text>
-
-  <!-- Substation transformer (step-down 1) -->
-  <rect x="360" y="115" width="60" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-  <text x="390" y="143" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e40af">Step-down</text>
-  <text x="390" y="157" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e40af">Trans.</text>
-  <text x="445" y="95" text-anchor="middle" font-size="9" fill="#2563eb" font-weight="bold">V ↓ 132 kV</text>
-  <text x="390" y="180" text-anchor="middle" font-size="9" fill="#666">I ↑ higher</text>
-
-  <!-- Distribution lines -->
-  <line x1="420" y1="140" x2="520" y2="140" stroke="#16a34a" stroke-width="2"/>
-  <text x="470" y="125" text-anchor="middle" font-size="9" fill="#16a34a" font-weight="bold">Regional distribution</text>
-
-  <!-- Local transformer (step-down 2) -->
-  <rect x="540" y="115" width="60" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-  <text x="570" y="143" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e40af">Step-down</text>
-  <text x="570" y="157" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e40af">Trans.</text>
-  <text x="625" y="95" text-anchor="middle" font-size="9" fill="#2563eb" font-weight="bold">V ↓ 400 V</text>
-  <text x="570" y="180" text-anchor="middle" font-size="9" fill="#666">for businesses</text>
-
-  <!-- Step-down to homes -->
-  <line x1="600" y1="140" x2="680" y2="140" stroke="#1e40af" stroke-width="2"/>
-
-  <!-- Final transformer (to home) -->
-  <rect x="700" y="115" width="60" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2" rx="4"/>
-  <text x="730" y="143" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e40af">Step-down</text>
-  <text x="730" y="157" text-anchor="middle" font-size="9" font-weight="bold" fill="#1e40af">Trans.</text>
-  <text x="795" y="95" text-anchor="middle" font-size="9" fill="#2563eb" font-weight="bold">V ↓ 230 V</text>
-  <text x="730" y="180" text-anchor="middle" font-size="9" fill="#666">for homes</text>
-
-  <!-- House -->
-  <line x1="760" y1="140" x2="820" y2="140" stroke="#1e40af" stroke-width="2"/>
-  <rect x="820" y="90" width="60" height="100" fill="#fef3c7" stroke="#92400e" stroke-width="2" rx="4"/>
-  <text x="850" y="145" text-anchor="middle" font-size="11" font-weight="bold" fill="#92400e">Home</text>
-
-  <!-- Key -->
-  <rect x="40" y="250" width="820" height="40" fill="#fffbeb" stroke="#f59e0b" stroke-width="1" rx="4"/>
-  <text x="50" y="268" font-size="10" fill="#92400e" font-weight="bold">Key insight:</text>
-  <text x="200" y="268" font-size="10" fill="#1a1a2e">Voltage is stepped UP for long-distance transmission (low I → low losses), then stepped DOWN in stages for safety and use.</text>
-  <text x="50" y="283" font-size="9" fill="#6b7280">Transformers require alternating current (changing magnetic flux). This is why the mains is a.c., not d.c.</text>
-</svg>
-
-<div class="definition">
-    A <strong>transformer</strong> uses a changing magnetic field to transfer energy between two coils. It can only work with a.c. (if the current is constant d.c., the magnetic field doesn't change and no energy is transferred to the secondary coil).
-</div>
-
-<div class="definition">
-    <strong>Step-up transformer:</strong> increases voltage and decreases current (same power, <code>V₁ I₁ = V₂ I₂</code>).<br>
-    <strong>Step-down transformer:</strong> decreases voltage and increases current.
-</div>
-
-<h2>4.2.9 Static Electricity (Triple Only)</h2>
-
-<p>This section is for Triple Science (separate physics) students only. Combined Science students are not examined on static electricity at GCSE.</p>
-
-<h3>How Charge is Generated by Friction</h3>
-
-<div class="definition">
-    <strong>Static electricity</strong> is the accumulation of electric charge that is at rest (not flowing). It is generated when two materials are rubbed together. Electrons transfer from one material to the other:
-    <ul style="margin-top: 10px;">
-        <li>The material that <strong>loses</strong> electrons becomes <strong>positively charged</strong>.</li>
-        <li>The material that <strong>gains</strong> electrons becomes <strong>negatively charged</strong>.</li>
-    </ul>
-</div>
-
-<p>Example: when you rub a balloon on your hair, electrons transfer from the hair to the balloon. The balloon becomes negatively charged and attracts the hair. Your hair becomes positively charged; unlike charges attract, so the hair is pulled towards the negatively charged balloon and sticks.</p>
-
-<h3>Electric Forces: Attraction and Repulsion</h3>
-
-<div class="definition">
-    <strong>Coulomb's Law (concept only):</strong> Like charges repel each other; unlike charges attract. The force is proportional to the magnitude of the charges and inversely proportional to the square of the distance between them.
-</div>
-
-<h3>Electric Field</h3>
-
-<div class="definition">
-    An <strong>electric field</strong> is a region of space where a charged object experiences a force. Electrical potential energy is stored in the field.
-</div>
-
-<p>Electric field patterns are shown using <strong>field lines</strong>:</p>
-
-<ul>
-    <li>Field lines point <strong>away from</strong> a positive charge.</li>
-    <li>Field lines point <strong>toward</strong> a negative charge.</li>
-    <li>The <em>closer together</em> the field lines, the <em>stronger</em> the field.</li>
-    <li>The direction of the force on a positive charge is <em>along</em> the field line (in the direction of the arrow).</li>
-    <li>The direction of the force on a negative charge is <em>opposite</em> to the field line.</li>
-</ul>
-
-<!-- SVG 10: Electric field around point charges and parallel plates -->
-<svg viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:900px;margin:20px auto;display:block;">
-  <text x="450" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Electric field patterns</text>
-
-  <!-- Left: Radial field around positive charge -->
-  <g>
-    <text x="180" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Radial field: positive point charge</text>
-
-    <!-- Field lines radiating outward -->
-    <line x1="180" y1="80" x2="180" y2="120" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr3)"/>
-    <line x1="210" y1="90" x2="240" y2="120" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr3)"/>
-    <line x1="210" y1="190" x2="240" y2="220" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr3)"/>
-    <line x1="180" y1="200" x2="180" y2="240" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr3)"/>
-    <line x1="150" y1="190" x2="120" y2="220" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr3)"/>
-    <line x1="150" y1="90" x2="120" y2="120" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr3)"/>
-
-    <!-- Central charge -->
-    <circle cx="180" cy="155" r="12" fill="#dc2626"/>
-    <text x="180" y="160" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">+</text>
-
-    <!-- Annotation -->
-    <text x="180" y="290" text-anchor="middle" font-size="10" fill="#1a1a2e">Field lines point AWAY from +</text>
-  </g>
-
-  <defs>
-    <marker id="arr3" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#dc2626"/></marker>
-    <marker id="arr4" markerWidth="8" markerHeight="8" refX="0" refY="4" orient="auto"><polygon points="8 0, 0 4, 8 8" fill="#16a34a"/></marker>
-  </defs>
-
-  <!-- Right: Uniform field between parallel plates -->
-  <g>
-    <text x="650" y="50" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Uniform field: parallel plates</text>
-
-    <!-- Positive plate (left) -->
-    <rect x="520" y="80" width="15" height="180" fill="#dc2626"/>
-    <text x="515" y="180" text-anchor="end" font-size="10" font-weight="bold" fill="#dc2626">+</text>
-
-    <!-- Negative plate (right) -->
-    <rect x="765" y="80" width="15" height="180" fill="#16a34a"/>
-    <text x="785" y="180" text-anchor="start" font-size="10" font-weight="bold" fill="#16a34a">−</text>
-
-    <!-- Uniform field lines (parallel, evenly spaced) -->
-    <line x1="540" y1="110" x2="760" y2="110" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr2)"/>
-    <line x1="540" y1="140" x2="760" y2="140" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr2)"/>
-    <line x1="540" y1="170" x2="760" y2="170" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr2)"/>
-    <line x1="540" y1="200" x2="760" y2="200" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr2)"/>
-    <line x1="540" y1="230" x2="760" y2="230" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr2)"/>
-
-    <!-- Annotation -->
-    <text x="650" y="290" text-anchor="middle" font-size="10" fill="#1a1a2e">Field lines are parallel and</text>
-    <text x="650" y="305" text-anchor="middle" font-size="10" fill="#1a1a2e">evenly spaced (uniform field)</text>
-  </g>
+<svg viewBox="0 0 660 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electric fields" style="width:100%;max-width:660px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ph1b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ph1d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ph1r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ph1g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ph1o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ph1k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ph1s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Electric fields</text>
+<line x1="172.0" y1="165.0" x2="238.0" y2="165.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><line x1="165.6" y1="180.6" x2="212.2" y2="227.2" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><line x1="150.0" y1="187.0" x2="150.0" y2="253.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><line x1="134.4" y1="180.6" x2="87.8" y2="227.2" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><line x1="128.0" y1="165.0" x2="62.0" y2="165.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><line x1="134.4" y1="149.4" x2="87.8" y2="102.8" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><line x1="150.0" y1="143.0" x2="150.0" y2="77.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><line x1="165.6" y1="149.4" x2="212.2" y2="102.8" stroke="#dc2626" stroke-width="2" marker-end="url(#ph1r)"/><circle cx="150" cy="165" r="18" fill="#dc2626"/><text x="150" y="171" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold">+</text><rect x="390" y="70" width="14" height="190" fill="#dc2626"/><rect x="560" y="70" width="14" height="190" fill="#2563eb"/><line x1="406" y1="90" x2="558" y2="90" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ph1k)"/><line x1="406" y1="120" x2="558" y2="120" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ph1k)"/><line x1="406" y1="150" x2="558" y2="150" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ph1k)"/><line x1="406" y1="180" x2="558" y2="180" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ph1k)"/><line x1="406" y1="210" x2="558" y2="210" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ph1k)"/><line x1="406" y1="240" x2="558" y2="240" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ph1k)"/><text x="376" y="170" font-size="20" fill="#1a1a2e" text-anchor="middle" font-weight="bold">+</text><text x="590" y="170" font-size="20" fill="#1a1a2e" text-anchor="middle" font-weight="bold">−</text><text x="150" y="285" font-size="13" fill="#1a1a2e" text-anchor="middle">Positive charge: field lines point outwards</text><text x="482" y="285" font-size="13" fill="#1a1a2e" text-anchor="middle">Parallel plates: evenly spaced lines, + to −</text>
 </svg>
 
 <h3>Sparks and Electrical Discharge</h3>
@@ -945,6 +491,24 @@ Answer:  E = 3.6 MJ (or 3 600 000 J)
 <p>A lightning strike is a giant spark: clouds become charged by friction with ice particles during storms, and when the potential difference exceeds millions of volts, a spark bridges the gap to the ground or another cloud.</p>
 
 <div class="exam-tip">For the final section on static electricity, expect questions on: (i) how friction transfers electrons and generates charge; (ii) forces between charges (like repel, unlike attract); (iii) field line diagrams (radial around point charges, uniform between plates); (iv) why sparks form (field strength ionises air). Know the direction of field lines (out of +, into −) and always draw them with arrows.</div>
+
+<h3>Worked Example 7 — Transformer Currents (Higher)</h3>
+
+<pre>
+Question: A step-down transformer changes 11 000 V to 230 V.
+          The current in the secondary coil is 100 A.
+          Calculate the current in the primary coil.
+          Assume the transformer is 100% efficient.
+
+V_p × I_p    = V_s × I_s
+11 000 × I_p = 230 × 100 = 23 000
+I_p          = 23 000 / 11 000
+             = 2.1 A   (2 s.f.)
+
+Answer: 2.1 A
+</pre>
+
+<p>The voltage goes down, so the current goes <strong>up</strong> by the same factor.</p>
 
 <h2>Summary Checklist for 4.2 Electricity</h2>
 
@@ -957,7 +521,7 @@ Answer:  E = 3.6 MJ (or 3 600 000 J)
     <li>Sketch and interpret I-V characteristics for fixed resistor (linear), filament lamp (curve, non-ohmic), and diode (one-way).</li>
     <li>Understand how LDR resistance decreases with light and thermistor (NTC) resistance decreases with temperature.</li>
     <li>Apply series circuit rules: same I, V shared, <code>R_total = R₁ + R₂ + …</code>.</li>
-    <li>Apply parallel circuit rules: same V, I shared, <code>1/R_total = 1/R₁ + 1/R₂ + …</code>.</li>
+    <li>Apply parallel circuit rules: same V, currents add up, and the total resistance is less than the smallest resistor (explain why, no calculation).</li>
     <li>State UK mains: 230 V, 50 Hz, a.c.</li>
     <li>Identify three wires in a plug: live (brown, dangerous), neutral (blue, safe), earth (green+yellow, safety).</li>
     <li>Explain how fuses protect against overload and earth faults.</li>

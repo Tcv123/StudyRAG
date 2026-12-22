@@ -233,7 +233,7 @@
   <text x="52" y="158" font-size="11" fill="#2563eb">Square</text>
   <!-- Arrow -->
   <text x="148" y="105" font-size="22" fill="#16a34a" font-weight="bold">→</text>
-  <text x="145" y="90" font-size="10" fill="#16a34a">Apply A</text>
+  <text x="145" y="90" font-size="10" fill="#16a34a" transform="translate(0 -6)">Apply A</text>
   <!-- Axes right diagram -->
   <line x1="180" y1="175" x2="320" y2="175" stroke="#555" stroke-width="1.5" marker-end="url(#ax1)"/>
   <line x1="190" y1="180" x2="190" y2="20" stroke="#555" stroke-width="1.5" marker-end="url(#ax2)"/>
@@ -600,6 +600,11 @@ Verify: \(\det(A)=12-2=10\), so \(A^{-1}=\frac{1}{10}\begin{pmatrix}4&-1\\-2&3\e
     <li>Adding a multiple of one row to another does not change the determinant.</li>
   </ul>
 </div>
+
+<h2>12. Invariant Points and Invariant Lines</h2>
+<p>An <strong>invariant</strong> point does not move under a transformation: \(M\mathbf{x} = \mathbf{x}\). A <strong>line of invariant points</strong> is made only of such points. An <strong>invariant line</strong> maps onto itself, although the points on it may move along it.</p>
+<p>To find invariant lines, let \((x, mx + c)\) map to \((X, mX + c)\) and compare coefficients of \(x\) and the constants.</p>
+<div class="example"><strong>Worked Example:</strong> \(M = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}\). \(X = 2x + mx + c\) and \(Y = 3mx + 3c\). For \(Y = mX + c\): \(3m = 2m + m^2\), so \(m = 0\) or \(m = 1\). Constants: \(3c = mc + c\). When \(m = 0\), \(c = 0\); when \(m = 1\), \(c = 0\). The invariant lines through the origin are \(y = 0\) and \(y = x\).</div>
 
 </div>
 <script>

@@ -425,11 +425,6 @@ const EDEXCEL_MCQ_M3_M7 = {
       answer: 2, tier: "amber"
     },
     {
-      q: "Using a = v dv/ds, if a = 2s and v = 3 when s = 0, find v when s = 4.",
-      options: ["√25 = 5 m/s", "√(9+16) = 5 m/s", "7 m/s", "√41 ≈ 6.40 m/s"],
-      answer: 3, tier: "amber"
-    },
-    {
       q: "A particle's velocity is v = sin(t). What is its acceleration at t = π/2?",
       options: ["0 m/s²", "1 m/s²", "−1 m/s²", "π/2 m/s²"],
       answer: 0, tier: "amber"
@@ -477,15 +472,12 @@ const EDEXCEL_MCQ_M3_M7 = {
       answer: 0, tier: "red"
     },
     {
-      q: "A particle moves with a = v dv/ds = ks where k = 2. Given v = 4 when s = 1, find v when s = 3.",
-      options: ["√24 ≈ 4.90 m/s", "√32 ≈ 5.66 m/s", "6 m/s", "√20 ≈ 4.47 m/s"],
-      answer: 1, tier: "red"
-    },
-    {
       q: "A particle's velocity (m/s) changes as v = 12t − 3t² for 0 ≤ t ≤ 4, then v = 0. What is the total distance from t = 0 to t = 5?",
       options: ["64 m", "48 m", "32 m", "80 m"],
       answer: 2, tier: "red"
-    }
+    },
+    { tier: 'amber', q: 'A particle has acceleration \\(a=6t-4\\) m s\\(^{-2}\\) and velocity 5 m s\\(^{-1}\\) when \\(t=0\\). Find its velocity when \\(t=3\\).', options: ['\\(15\\) m s\\(^{-1}\\)', '\\(20\\) m s\\(^{-1}\\)', '\\(14\\) m s\\(^{-1}\\)', '\\(19\\) m s\\(^{-1}\\)'], answer: 1, explanation: '\\(v=3t^2-4t+5\\), so \\(v=27-12+5=20\\).' },
+    { tier: 'red', q: 'A particle moves with velocity \\(v=3t^2-12t+9\\) m s\\(^{-1}\\). Find the total distance it travels from \\(t=0\\) to \\(t=3\\).', options: ['\\(8\\) m', '\\(0\\) m', '\\(4\\) m', '\\(12\\) m'], answer: 0, explanation: '\\(s=t^3-6t^2+9t\\). It moves from 0 to 4 at \\(t=1\\), then back to 0 at \\(t=3\\), so the distance is \\(4+4\\).' },
   ],
 
   // ─────────────────────────────────────────

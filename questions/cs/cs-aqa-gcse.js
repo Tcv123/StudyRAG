@@ -102,7 +102,7 @@ const CS_AQA_QUESTIONS = {
       { q: 'What is the OUTPUT of: total \u2190 0; FOR i \u2190 1 TO 3: total \u2190 total + i; ENDFOR; OUTPUT total', options: ['12','3','6','9'], answer: 2 },
       { q: 'What is the OUTPUT of: x \u2190 0; WHILE x &lt; 5: x \u2190 x + 2; ENDWHILE; OUTPUT x', options: ['10','4','5','6'], answer: 3 },
       { q: 'Given name \u2190 "Hello", what is name[1]?', options: ['"e"','"l"','"o"','"H"'], answer: 0 },
-      { q: 'Given word \u2190 "Computer", what is subString(word, 3, 4) (start 3, length 4)?', options: ['"mpute"','"pute"','"puter"','"ompu"'], answer: 1 },
+      { q: 'Given word \u2190 "Computer", what is SUBSTRING(3, 6, word)?', options: ['"mpute"','"pute"','"puter"','"ompu"'], answer: 1 },
       { q: 'Given scores \u2190 [10, 20, 30, 40, 50], what is scores[2]?', options: ['10','20','30','40'], answer: 2 },
       { q: 'Given grid \u2190 [[1,2,3],[4,5,6],[7,8,9]], what is grid[1][2]?', options: ['8','2','4','6'], answer: 3 },
       { q: 'What does "Hello " + "world" evaluate to?', options: ['"Hello world"','"Helloworld"','Error','"Hello+world"'], answer: 0 },

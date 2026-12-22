@@ -859,6 +859,8 @@ const SUBJECT_TOPICS = {
         { id: '4.8', name: 'Consequences of Uses of Computing', sub: 'Ethics, legislation, AI, environmental impact' },
         { id: '4.9', name: 'Communication & Networking', sub: 'TCP/IP, topologies, encryption, protocols' },
         { id: '4.10', name: 'Fundamentals of Databases', sub: 'SQL, normalisation, ER modelling, ACID' },
+        { id: '4.11', name: 'Fundamentals of Big Data', sub: 'Volume, velocity, variety, graph schema' },
+        { id: '4.12', name: 'Fundamentals of Functional Programming', sub: 'Composition, map, filter, fold, lists' },
       ]},
     ]
   },
@@ -1632,7 +1634,7 @@ const SUBJECT_TOPICS = {
         { id: '1.7', name: 'Differentiation', sub: 'Chain/product/quotient, implicit, parametric' },
         { id: '1.8', name: 'Integration', sub: 'Substitution, by parts, areas, diff equations' },
         { id: '1.9', name: 'Numerical Methods', sub: 'Iteration, Newton-Raphson, trapezium rule' },
-        { id: '1.10', name: 'Vectors', sub: '2D/3D vectors, scalar product, geometric problems' },
+        { id: '1.10', name: 'Vectors', sub: '2D and 3D vectors, magnitude, position vectors, geometric problems' },
       ]},
       { label: 'Statistics & Mechanics — Paper 3', topics: [
         { id: '2.1', name: 'Statistics', sub: 'Sampling, distributions (binomial, normal), hypothesis testing' },
@@ -1776,12 +1778,12 @@ const SUBJECT_TOPICS = {
         { id: 'P18', name: 'Differentiation (Year 2)',       sub: 'Chain/product/quotient, implicit, parametric, connected rates' },
         { id: 'P19', name: 'Numerical Methods',              sub: 'Newton-Raphson, fixed-point iteration, sign change' },
         { id: 'P20', name: 'Integration (Year 2)',           sub: 'By substitution, by parts, partial fractions, ODEs' },
-        { id: 'P21', name: 'Vectors (3D)',                   sub: 'Equation of line, dot product, angle between lines, skew' },
+        { id: 'P21', name: 'Vectors (3D)',                   sub: '3D coordinates, magnitude, position vectors, geometric problems' },
       ]},
       { label: 'Edexcel — Statistics (Paper 3A)', topics: [
         { id: 'S1', name: 'Statistical Sampling',            sub: 'Population, sample, sampling methods, bias' },
         { id: 'S2', name: 'Data Presentation & Measures',   sub: 'Mean, SD, variance, coding, box plots, histograms' },
-        { id: 'S3', name: 'Probability',                     sub: 'Venn diagrams, tree diagrams, independence, E(X), Var(X)' },
+        { id: 'S3', name: 'Probability',                     sub: 'Venn diagrams, tree diagrams, independence, discrete distributions' },
         { id: 'S4', name: 'Binomial Distribution',           sub: 'B(n,p), mean, variance, calculator use' },
         { id: 'S5', name: 'Hypothesis Testing — Binomial',  sub: 'H₀, H₁, critical region, p-value, conclusion in context' },
         { id: 'S6', name: 'Regression and Correlation',      sub: 'PMCC, regression line, hypothesis test for ρ' },
@@ -1925,7 +1927,7 @@ const SUBJECT_TOPICS = {
         { id: '1.7', name: 'Differentiation', sub: 'Chain/product/quotient, implicit, parametric' },
         { id: '1.8', name: 'Integration', sub: 'Substitution, by parts, areas, diff equations' },
         { id: '1.9', name: 'Numerical Methods', sub: 'Iteration, Newton-Raphson, trapezium rule' },
-        { id: '1.10', name: 'Vectors', sub: '2D/3D vectors, scalar product, geometric problems' },
+        { id: '1.10', name: 'Vectors', sub: '2D and 3D vectors, magnitude, position vectors, geometric problems' },
       ]},
       { label: 'AQA — Statistics & Mechanics (Paper 3)', topics: [
         { id: '2.1', name: 'Statistics', sub: 'Distributions, probability, hypothesis testing' },

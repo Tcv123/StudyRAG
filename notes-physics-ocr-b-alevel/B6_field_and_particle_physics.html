@@ -304,7 +304,7 @@
   <line x1="240" y1="50" x2="240" y2="30" stroke="#1a1a2e" stroke-width="1"/>
   <line x1="210" y1="30" x2="240" y2="30" stroke="#1a1a2e" stroke-width="1"/>
   <circle cx="225" cy="22" r="10" fill="none" stroke="#16A34A" stroke-width="1.5"/>
-  <text x="225" y="26" text-anchor="middle" font-size="8" fill="#16A34A" font-weight="bold">G</text>
+  <text x="225" y="26" text-anchor="middle" font-size="8" fill="#16A34A" font-weight="bold" transform="translate(0 4)">G</text>
   <!-- Field lines through coil -->
   <line x1="125" y1="80" x2="260" y2="80" stroke="#1a73e8" stroke-width="0.8" stroke-dasharray="3,2"/>
   <line x1="125" y1="100" x2="260" y2="100" stroke="#1a73e8" stroke-width="0.8" stroke-dasharray="3,2"/>
@@ -889,7 +889,7 @@
 <h2 style="color:#1a73e8; margin-top:0;">Practical Activity: Absorption of Radiation</h2>
 
 <div style="margin:20px auto; text-align:center;">
-<svg viewBox="0 0 480 200" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 489 200" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
   <style>text { font-family: system-ui, sans-serif; fill: #1a1a2e; }</style>
   <text x="240" y="20" text-anchor="middle" font-size="13" font-weight="bold">Absorption of Radiation</text>
   <!-- Source -->
@@ -990,6 +990,23 @@ t<sub>&frac12;</sub> = 3 hours / 3 = <strong>1.0 hour = 3600 s</strong><br><br>
 Check: &lambda; = ln2/t<sub>&frac12;</sub> = 0.693/3600 = 1.93 &times; 10<sup>&minus;4</sup> s<sup>&minus;1</sup><br>
 A = 6400 &times; e<sup>&minus;(1.93 &times; 10&minus;4)(10800)</sup> = 6400 &times; e<sup>&minus;2.079</sup> = 6400 &times; 0.125 = 800 Bq &check;
 </div>
+
+<h2>6.7 Motors, Accelerators, Absorbing Radiation and Dose: Further Detail</h2>
+<h3>Motors</h3>
+<p>In a simple <strong>motor</strong> a coil carries a current in a magnetic field. The force on each side is F = BIL, and the two forces turn the coil. A commutator swaps the current each half turn. In a motor with no brushes, the coils are switched so that the field rotates and drags a magnet or an induced current round with it. A spinning motor also generates an e.m.f. that opposes the supply, so the current falls as it speeds up.</p>
+<h3>Accelerators</h3>
+<p>A charge in a magnetic field moves in a circle of radius r = p/(qB). A <strong>cyclotron</strong> accelerates particles across a gap twice in each turn. At high speed relativity matters, with E = γmc² and rest energy mc², so a synchrotron raises its field as the particles gain energy.</p>
+<h3>Half-thickness</h3>
+<p>Gamma intensity falls exponentially in matter: I = I₀e<sup>−μx</sup>. The <strong>half-thickness</strong> is the thickness that halves the intensity: x<sub>½</sub> = ln 2 ÷ μ.</p>
+<div class="worked-example"><strong>Worked Example:</strong> μ for lead is 60 m<sup>−1</sup> for some gamma rays. x<sub>½</sub> = 0.693 ÷ 60 = 0.0116 m. Four half-thicknesses (4.6 cm) cut the intensity to 1/16.</div>
+<h3>Dose and risk</h3>
+<table>
+  <tr><th>Quantity</th><th>Meaning</th><th>Unit</th></tr>
+  <tr><td><strong>Absorbed dose</strong></td><td>Energy absorbed per kilogram</td><td>gray (Gy) = J kg<sup>−1</sup></td></tr>
+  <tr><td>Effective dose</td><td>Absorbed dose × quality factor</td><td><strong>sievert</strong> (Sv)</td></tr>
+</table>
+<p>The quality factor is 1 for beta, gamma and X-rays, and 20 for alpha. The average background dose in the UK is about 2.7 mSv a year. The risk of a fatal cancer is about 5% per sievert.</p>
+<div class="worked-example"><strong>Worked Example:</strong> 1,000,000 people each receive 1 mSv. Expected extra cancers = 1,000,000 × 0.001 × 0.05 = <strong>50</strong>.</div>
 
 </div>
 </body>

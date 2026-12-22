@@ -177,29 +177,27 @@
 <p>When a wave crosses a boundary between materials of different densities, its <strong>speed changes</strong>. If the wave hits the boundary at an angle, it also changes direction — this is refraction. Wavelength changes but <strong>frequency stays the same</strong>.</p>
 
 <!-- Refraction diagram -->
-<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;">
-  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Refraction Through a Glass Block</text>
-  <!-- Glass block -->
-  <rect x="180" y="80" width="340" height="100" fill="#93c5fd" opacity="0.4" stroke="#1e40af" stroke-width="1.5"/>
-  <text x="350" y="132" text-anchor="middle" font-size="11" fill="#1e3a5f" font-style="italic">Glass (denser)</text>
-  <text x="100" y="65" font-size="10" fill="#6b7280">Air</text>
-  <text x="600" y="65" font-size="10" fill="#6b7280">Air</text>
-  <!-- Incident ray + normal -->
-  <line x1="200" y1="80" x2="200" y2="40" stroke="#9ca3af" stroke-dasharray="4,3"/>
-  <line x1="80" y1="35" x2="200" y2="80" stroke="#dc2626" stroke-width="2" marker-end="url(#arf)"/>
-  <defs><marker id="arf" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#dc2626"/></marker></defs>
-  <text x="110" y="55" font-size="10" fill="#dc2626">Incident ray</text>
-  <!-- In glass - bends towards normal -->
-  <line x1="200" y1="80" x2="500" y2="180" stroke="#7c3aed" stroke-width="2" marker-end="url(#ar2f)"/>
-  <defs><marker id="ar2f" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#7c3aed"/></marker></defs>
-  <text x="310" y="130" font-size="10" fill="#7c3aed">Refracted (slower, bends toward normal)</text>
-  <!-- Normal at exit -->
-  <line x1="500" y1="180" x2="500" y2="220" stroke="#9ca3af" stroke-dasharray="4,3"/>
-  <!-- Emerging ray - bends back -->
-  <line x1="500" y1="180" x2="620" y2="225" stroke="#2563eb" stroke-width="2" marker-end="url(#ar3f)"/>
-  <defs><marker id="ar3f" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker></defs>
-  <text x="530" y="215" font-size="10" fill="#2563eb">Emerges parallel to incident</text>
-  <text x="350" y="250" text-anchor="middle" font-size="10" font-style="italic" fill="#6b7280">Entering denser medium → bends TOWARDS normal. Leaving → bends AWAY.</text>
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Refraction through a glass block" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Refraction through a glass block</text>
+<rect x="170" y="120" width="300" height="130" rx="0" fill="#e0f2fe" stroke="#2563eb" stroke-width="2"/>
+<line x1="270" y1="65" x2="270" y2="185" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="333" y1="190" x2="333" y2="310" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="200" y1="40" x2="232.4" y2="76.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="237,82 233.7,71.5 227,77.4" fill="#dc2626"/>
+<line x1="230" y1="74" x2="270" y2="120" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="270" y1="120" x2="333" y2="250" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="270" y1="120" x2="299.9" y2="181.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="303,188 302.7,177 294.6,180.9" fill="#dc2626"/>
+<line x1="333" y1="250" x2="398.4" y2="324.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="403,330 399.8,319.5 393,325.4" fill="#dc2626"/>
+<text x="190" y="62" text-anchor="end" font-size="14" fill="#1f2937">incident ray</text>
+<text x="310" y="175" text-anchor="start" font-size="12" fill="#1f2937">refracted ray</text>
+<text x="415" y="315" text-anchor="start" font-size="14" fill="#1f2937">emergent ray</text>
+<text x="278" y="78" text-anchor="start" font-size="12" fill="#6b7280">normal</text>
+<text x="325" y="305" text-anchor="end" font-size="12" fill="#6b7280">normal</text>
+<text x="185" y="235" text-anchor="start" font-size="14" fill="#1e40af">glass</text>
+<text x="185" y="108" text-anchor="start" font-size="14" fill="#1e40af">air</text>
+<text x="480" y="150" text-anchor="start" font-size="12" fill="#1f2937">Slows down going in:</text>
+<text x="480" y="166" text-anchor="start" font-size="12" fill="#1f2937">bends towards the normal</text>
+<text x="480" y="215" text-anchor="start" font-size="12" fill="#1f2937">Speeds up coming out:</text>
+<text x="480" y="231" text-anchor="start" font-size="12" fill="#1f2937">bends away from the normal</text>
 </svg>
 
 <div class="exam-tip">When learning refraction directions: <strong>SLOWER = TOWARDS normal</strong>. A light ray entering a denser medium slows down and bends towards the normal; leaving it speeds up and bends away.</div>
@@ -434,7 +432,7 @@
   <!-- Outer shell (1e-) -->
   <circle cx="350" cy="130" r="105" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,3"/>
   <circle cx="350" cy="25" r="6" fill="#2563eb"/>
-  <text x="350" y="29" text-anchor="middle" font-size="10" fill="#fff">e</text>
+  <text x="350" y="29" text-anchor="middle" font-size="10" fill="#fff" transform="translate(0 4)">e</text>
   <!-- Labels -->
   <text x="80" y="120" font-size="11" fill="#b91c1c" font-weight="bold">Nucleus</text>
   <text x="80" y="135" font-size="10" fill="#374151">3 protons (p⁺)</text>
@@ -658,6 +656,21 @@
     <tr><td>Current use</td><td>Nuclear power stations, nuclear weapons</td><td>In stars; experimental reactors (ITER, JET). Still research-stage on Earth.</td></tr>
     <tr><td>Waste</td><td>Long-lived radioactive fission products</td><td>Helium (stable, harmless)</td></tr>
 </table>
+
+<h2>Lenses, Total Internal Reflection, Seismic Waves and Radiation</h2>
+<h3>Total internal reflection</h3>
+<p>When light in glass or water meets air at an angle larger than the <strong>critical angle</strong>, all of it is reflected. This is <strong>total internal</strong> reflection. Optical fibres use it to carry signals and images.</p>
+<h3>Lenses (Separate Science)</h3>
+<table>
+  <tr><th><strong>Lens</strong></th><th>Effect on parallel rays</th><th>Image</th></tr>
+  <tr><td>Convex</td><td>Brings them together at the principal focus</td><td>Real and inverted for a distant object; virtual, upright and magnified for an object inside the focal length</td></tr>
+  <tr><td>Concave</td><td>Spreads them out, as if from the principal focus</td><td>Always virtual, upright and smaller</td></tr>
+</table>
+<p>Short sight is corrected with a concave lens and long sight with a convex lens.</p>
+<h3>Colour (Separate Science)</h3>
+<p>A red object reflects red light and absorbs the other colours. In green light it looks black. A red filter lets red light through and absorbs the rest.</p>
+<h3>Seismic waves (Separate Science, Higher)</h3>
+<p>P-waves are longitudinal and pass through solids and liquids. S-waves are transverse and pass through solids only. S-waves do not cross the outer core, which shows that it is liquid. <strong>Seismic</strong> waves change speed and direction with density.</p>
 
 <h2>Quick Summary — Key Equations for P4</h2>
 <table>
