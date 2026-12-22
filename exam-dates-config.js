@@ -46,6 +46,21 @@ const EXAM_DATES = {
     { paper: 'Paper 3 (7 Higher) — Physics, P1–P6', date: '2027-05-25', time: 'AM', duration: '1h 45m' },
     { paper: 'Paper 4 (8 Higher) — Combined Science, all topics', date: '2027-06-10', time: 'AM', duration: '1h 45m' },
   ],
+  // Edexcel 1EN0, from Pearson's June 2027 GCSE final timetable.
+  'English Language_Edexcel|gcse': [
+    { paper: 'Paper 1 — Fiction and Imaginative Writing', date: '2027-05-24', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Non-fiction and Transactional Writing', date: '2027-06-08', time: 'AM', duration: '2h 5m' },
+  ],
+  // OCR J351, from OCR's June 2027 final exam timetable.
+  'English Language_OCR|gcse': [
+    { paper: 'Paper 1 — Communicating Information and Ideas', date: '2027-05-24', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2 — Exploring Effects and Impact', date: '2027-06-08', time: 'AM', duration: '2h' },
+  ],
+  // Eduqas C700, from Eduqas's summer 2027 timetable.
+  'English Language_Eduqas|gcse': [
+    { paper: 'Component 1 — 20th Century Literature Reading and Creative Prose Writing', date: '2027-05-24', time: 'AM', duration: '1h 45m' },
+    { paper: 'Component 2 — 19th and 21st Century Non-Fiction Reading and Transactional Writing', date: '2027-06-08', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

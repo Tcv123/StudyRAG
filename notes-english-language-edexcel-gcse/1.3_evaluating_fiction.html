@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.3 — Evaluating Fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Evaluating Fiction</h1>
+<p class="spec-ref">Edexcel GCSE English Language (1EN0) &mdash; Paper 1, Question 4 (15 marks)</p>
+
+<p>This is the biggest reading question on Paper 1. The question tells you what the writer is trying to do, and you judge <strong>how well</strong> they do it.</p>
+
+<h2>What Question 4 asks</h2>
+
+<ul>
+    <li>It is worth <strong>15 marks</strong>. Spend about <strong>30 minutes</strong> on it.</li>
+    <li>It uses the <strong>whole extract</strong>.</li>
+    <li>The wording is close to: "In this extract, there is an attempt to create tension. Evaluate how successfully this is achieved."</li>
+    <li>It tests <strong>AO4</strong>: evaluating texts critically and supporting this with references to the text.</li>
+</ul>
+
+<div class="definition">
+    <strong>To evaluate</strong> means to make a judgement and give reasons for it. "Successfully" means that the writing has the effect that the writer wanted.
+</div>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Level</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>5</td><td>13 to 15</td><td>A sustained, perceptive judgement, with precise references</td></tr>
+    <tr><td>4</td><td>10 to 12</td><td>A well-informed judgement, with analysis and well-chosen references</td></tr>
+    <tr><td>3</td><td>7 to 9</td><td>A clear judgement that is explained, with suitable references</td></tr>
+    <tr><td>2</td><td>4 to 6</td><td>A straightforward opinion with limited support</td></tr>
+    <tr><td>1</td><td>1 to 3</td><td>Describes the text, with a simple opinion</td></tr>
+</table>
+
+<h2>What to evaluate</h2>
+
+<p>A useful way to plan this question is <strong>SITE</strong>. It gives you four places to look:</p>
+
+<table>
+    <tr><th></th><th>Ask yourself</th></tr>
+    <tr><td><strong>S</strong>etting</td><td>How does the place help to create the effect?</td></tr>
+    <tr><td><strong>I</strong>deas</td><td>What ideas or feelings are behind the scene?</td></tr>
+    <tr><td><strong>T</strong>hemes</td><td>Is there a bigger subject, such as fear, loss or power?</td></tr>
+    <tr><td><strong>E</strong>vents</td><td>What happens, and in what order?</td></tr>
+</table>
+
+<p>You do not need all four, and you do not need to name them. They are there to stop you running out of things to say.</p>
+
+<h2>The three things every paragraph needs</h2>
+
+<ol>
+    <li><strong>Judgement.</strong> How well does this part of the text do what the question says, and why?</li>
+    <li><strong>Evidence.</strong> A short quotation or a precise reference.</li>
+    <li><strong>Method.</strong> How the writer's choices lead you to that judgement. This can be about language, structure, dialogue, setting or character.</li>
+</ol>
+
+<p>Leave out the first and you have only analysed language. Leave out the third and you have written a book review.</p>
+
+<div class="exam-tip">After each paragraph, look back at the question. If your paragraph does not say how well the writer achieves that aim, change it.</div>
+
+<h2>Words that show a judgement</h2>
+
+<table>
+    <tr><th>Strength</th><th>Phrases</th></tr>
+    <tr><td>Very successful</td><td>highly effective; the most powerful moment is; this works because</td></tr>
+    <tr><td>Mostly successful</td><td>largely successful; convincing for most of the passage</td></tr>
+    <tr><td>Partly successful</td><td>effective at first, but; less convincing when</td></tr>
+    <tr><td>Not successful</td><td>this weakens the effect; the reader may not believe</td></tr>
+</table>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">From a story written in the style of 1861</div>
+    Old Mrs Pargeter had not left her house in Quay Street for nineteen years, and had been a good deal happier, she said, than those who had. She sat in the window with her telescope and knew everything. She knew which captains drank and which wives wept. When a ship was lost she drew her curtain for a day, and the town, looking up, understood before any letter came. On the morning of the third of March the curtain was drawn, though the sea was as flat as a plate and every boat was in the harbour. The whole street stood below in silence, counting its sons.
+</div>
+
+<p><strong>In this passage, there is an attempt to create suspense. Evaluate how successfully this is achieved.</strong></p>
+
+<div class="answer">
+    <p>The writer creates suspense very successfully, partly because the passage does not seem to be frightening at first. Mrs Pargeter is introduced with humour. She has been "a good deal happier" than people who leave their houses, and she knows "which captains drank and which wives wept". We relax and enjoy the gossip. This is clever, because we are not ready for the change when it comes.</p>
+    <p>The most effective part is the way that the writer teaches us a rule and then breaks it. We learn that when a ship is lost, the old lady "drew her curtain for a day", and that the town understood "before any letter came". So when the curtain is drawn on a calm morning with "every boat" in the harbour, we are as confused and worried as the crowd. We know what the sign means, but it cannot mean that. The simile "as flat as a plate" is successful here because the calm makes things worse and not better.</p>
+    <p>The ending is also powerful. The writer does not describe people crying or running. The street "stood below in silence, counting its sons". The word "counting" is quiet, but it shows that each family has the same terrible thought. By stopping there, the writer leaves the suspense in place.</p>
+    <p>If there is a weakness, it is that the gentle opening takes up more than half of the passage, and an impatient reader might wonder where it is going. Overall, though, I think that the slow start is the reason why the ending works so well.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> it keeps judging <strong>how well</strong> the writer succeeds, it explains why each choice works, and it weighs up a possible weakness without losing its argument.</p>
+
+<h2>Making a comment perceptive</h2>
+
+<p>A <strong>clear</strong> comment explains what most readers would notice. A <strong>perceptive</strong> comment notices something less obvious. Try these questions:</p>
+
+<ul>
+    <li>Is there a reason why the character does <strong>not</strong> say something?</li>
+    <li>Does a detail mean two things at once?</li>
+    <li>Does my view at the end differ from my view at the start?</li>
+    <li>Is the narrator being fair?</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Listing techniques as if this were Question 3.</li>
+    <li>Retelling the story.</li>
+    <li>Writing "this is successful" after every quotation without saying why.</li>
+    <li>Ignoring the thing that the question names. If it says "tension", every paragraph must be about tension.</li>
+    <li>Using only the first half of the extract.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>15 marks, about 30 minutes, the whole extract.</li>
+    <li>Say <strong>how well</strong> it works, prove it, and explain why.</li>
+    <li>Use evidence from the beginning, the middle and the end.</li>
+    <li>Finish with an overall judgement.</li>
+</ul>
+
+</div>
+</body>
+</html>

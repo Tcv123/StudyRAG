@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.3 — Tension, Drama and Structure</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Tension, Drama and Structure</h1>
+<p class="spec-ref">Eduqas GCSE English Language (C700) &mdash; Component 1, Section A, question A4 (10 marks)</p>
+
+<p>This question is about how a writer makes an important part of the story exciting, tense, frightening or moving. You write about <strong>what happens</strong>, <strong>how it is described</strong> and <strong>the effect on the reader</strong>.</p>
+
+<h2>What question A4 asks</h2>
+
+<ul>
+    <li>It is worth <strong>10 marks</strong>. Spend about <strong>12 minutes</strong> on it.</li>
+    <li>It names the <strong>lines</strong>.</li>
+    <li>The wording is often close to: "How does the writer make these lines tense and dramatic?"</li>
+    <li>You are told to write about what happens, the writer's use of language, and the effect on the reader.</li>
+    <li>It tests <strong>AO2</strong>: language <strong>and</strong> structure.</li>
+</ul>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>9 to 10</td><td>Accurate and perceptive points about a wide range of evidence, with a detailed grasp of methods</td></tr>
+    <tr><td>7 to 8</td><td>Accurate points about how a range of examples create effects</td></tr>
+    <tr><td>5 to 6</td><td>Explains how several examples create effects</td></tr>
+    <tr><td>3 to 4</td><td>Begins to comment on some examples</td></tr>
+    <tr><td>1 to 2</td><td>A little evidence and simple comments</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Tension</strong> is the feeling that something is going to happen. <strong>Drama</strong> is the moment when it does. Good answers show how the first leads to the second.
+</div>
+
+<div class="exam-tip">What happens counts. A point such as "it is dramatic because the line goes slack" is a good start. Then add how the writer tells us.</div>
+
+<h2>Structural features to look for</h2>
+
+<h3>Across the whole text</h3>
+
+<table>
+    <tr><th>Feature</th><th>What it means</th><th>What it can do</th></tr>
+    <tr><td>Opening</td><td>What the writer shows us first</td><td>Sets a mood or raises a question</td></tr>
+    <tr><td>Shift in focus</td><td>Attention moves to something new</td><td>Surprises us or widens the picture</td></tr>
+    <tr><td>Zooming in</td><td>From a wide view to a small detail</td><td>Makes one thing feel important</td></tr>
+    <tr><td>Zooming out</td><td>From a detail to a wide view</td><td>Makes a person look small or alone</td></tr>
+    <tr><td>Change of time</td><td>A flashback or a jump forward</td><td>Explains the present, or shows what is lost</td></tr>
+    <tr><td>Change of place</td><td>Movement from outside to inside, for example</td><td>Can feel like a trap, or like safety</td></tr>
+    <tr><td>Contrast</td><td>Two different things side by side</td><td>Makes both of them stronger</td></tr>
+    <tr><td>Repetition</td><td>A detail comes back</td><td>Shows that it matters, or that it has changed</td></tr>
+    <tr><td>Withheld information</td><td>The writer does not tell us something</td><td>Creates mystery and tension</td></tr>
+    <tr><td>Cyclical structure</td><td>The end returns to the beginning</td><td>Shows change, or shows that nothing can change</td></tr>
+    <tr><td>Cliffhanger</td><td>It stops at a tense moment</td><td>Leaves the reader in suspense</td></tr>
+</table>
+
+<h3>At a smaller scale</h3>
+
+<ul>
+    <li>A <strong>single-sentence paragraph</strong> makes one moment stand out.</li>
+    <li>A <strong>short sentence after long ones</strong> breaks the rhythm.</li>
+    <li>A move from <strong>description to speech</strong> speeds the scene up or brings it to life.</li>
+</ul>
+
+<p>You can write about sentences here, but only if you say why they come <strong>at that point</strong>.</p>
+
+<h2>A method</h2>
+
+<ol>
+    <li><strong>Mark the lines</strong> and find where the tension begins, rises and breaks.</li>
+    <li><strong>Work through in order</strong>, choosing five or six moments.</li>
+    <li><strong>For each one, write</strong>: what happens, the words or structure used, and what the reader feels.</li>
+    <li><strong>Look closely at the last line.</strong> Writers often save the strongest moment until the end.</li>
+</ol>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Practice passage (fiction)</div>
+    The wind had been playing with them all afternoon, nudging the little boat one way and then the other like a cat with a moth. Now it stopped playing. The sky in the west turned the yellow of an old bruise. "Get the sail down," said Uncle Joss, quite softly, and that was how Tam knew it was bad. Joss shouted about everything: burnt toast, lost keys, the price of diesel. He never spoke softly. Tam's fingers fumbled at the wet knots. The first wave slapped the side and climbed in with them. The second was taller. Far behind, the harbour wall was a pencil line, and then somebody rubbed it out.
+</div>
+
+<p><strong>How does the writer use language and structure to create a sense of danger?</strong></p>
+
+<div class="answer">
+    <p>At first the danger is hidden inside a game. The wind has been "playing with them" and "nudging" the boat, and these are gentle, friendly verbs. However, the simile "like a cat with a moth" changes how we read them, because the cat enjoys the game and the moth does not survive it. The writer has told us how the story could end before the storm has even started.</p>
+    <p>The next sentence is a turning point: "Now it stopped playing." It is short and plain after the long sentence before it, so the change of pace feels like the change in the weather. The writer then uses colour to build a threat. The sky is "the yellow of an old bruise", and "bruise" makes us think of violence that has already happened.</p>
+    <p>Then the writer does something surprising with the structure and slows down. We are given a list of what Joss usually shouts about: "burnt toast, lost keys, the price of diesel". It is almost funny, but it delays the storm and explains why his quiet voice is so alarming. By the time we return to the boat, we understand the danger through Tam's fear.</p>
+    <p>At the end the sentences get shorter as the waves get bigger. The wave "climbed in with them", as if it were an attacker coming over the side. "The second was taller" has only four words, and it leaves us to imagine the third. Finally the focus moves away from the boat to the harbour, which "somebody rubbed out". The image is quiet, but it takes away the last hope of safety.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> every paragraph deals with language <strong>and</strong> structure. The answer follows the text from beginning to end, and each point explains how the danger grows.</p>
+
+<h2>Turning retelling into analysis</h2>
+
+<ul>
+    <li><strong>Retelling:</strong> "First he sweeps the platform and then he hears a voice."</li>
+    <li><strong>Better:</strong> "The writer lists his jobs first, so that the voice breaks a routine."</li>
+    <li><strong>Best:</strong> "The writer lets the routine become almost boring, so that when the voice breaks it we feel the same shock as Mr Pell."</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Retelling the events with no comment on how they are told.</li>
+    <li>Writing "this creates tension" after every quotation. Say <strong>why</strong>.</li>
+    <li>Forgetting structure.</li>
+    <li>Missing the end of the lines.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>10 marks, about 12 minutes.</li>
+    <li>Events, language, structure and effect.</li>
+    <li>Follow the tension from beginning to end.</li>
+</ul>
+
+</div>
+</body>
+</html>

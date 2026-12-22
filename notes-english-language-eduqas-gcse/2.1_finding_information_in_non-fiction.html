@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.1 — Finding Information in Non-fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Finding Information in Non-fiction</h1>
+<p class="spec-ref">Eduqas GCSE English Language (C700) &mdash; Component 2, Section A, questions A1 and A3 (6 marks)</p>
+
+<p>The short questions on Component 2 check that you understand each text. A1 is about one text and A3 is about the other.</p>
+
+<h2>What Component 2 looks like</h2>
+
+<p>Component 2 is called <strong>19th and 21st Century Non-Fiction Reading and Transactional/Persuasive Writing</strong>. It lasts <strong>2 hours</strong>, is worth <strong>80 marks</strong> and counts for <strong>60%</strong> of the GCSE. You read <strong>two texts</strong> on a similar subject: one from the <strong>19th century</strong> and one from the <strong>21st century</strong>.</p>
+
+<table>
+    <tr><th>Question</th><th>Text</th><th>Marks</th><th>What you usually do</th><th>Suggested time</th></tr>
+    <tr><td>A1</td><td>One</td><td>3</td><td>Find facts</td><td>4 minutes</td></tr>
+    <tr><td>A2</td><td>The same one</td><td>10</td><td>Explain how the writer persuades or gets a message across</td><td>13 minutes</td></tr>
+    <tr><td>A3</td><td>The other</td><td>3</td><td>Find or explain details</td><td>4 minutes</td></tr>
+    <tr><td>A4</td><td>The other</td><td>10</td><td>Give your own response to the writer's views</td><td>12 minutes</td></tr>
+    <tr><td>A5</td><td>Both</td><td>4</td><td>Bring information together</td><td>5 minutes</td></tr>
+    <tr><td>A6</td><td>Both</td><td>10</td><td>Compare attitudes and how they are shown</td><td>12 minutes</td></tr>
+    <tr><td>B1</td><td></td><td>20</td><td>Transactional writing</td><td>30 minutes</td></tr>
+    <tr><td>B2</td><td></td><td>20</td><td>Transactional writing</td><td>30 minutes</td></tr>
+</table>
+
+<p>Eduqas suggests about 10 minutes for reading, 50 for answering Section A and 60 for Section B.</p>
+
+<h2>What A1 and A3 ask</h2>
+
+<ul>
+    <li>Each is worth <strong>3 marks</strong>, usually split into parts worth 1 or 2 marks.</li>
+    <li>Some parts ask for a fact, such as a number, a name or a reason.</li>
+    <li>Some parts ask what the writer <strong>means</strong> by a phrase. Use your own words.</li>
+    <li>They test <strong>AO1</strong>: finding and understanding information and ideas.</li>
+</ul>
+
+<h2>A method that works</h2>
+
+<ol>
+    <li><strong>Draw a box</strong> around the lines named in the question.</li>
+    <li><strong>Read all eight statements</strong> before you choose any.</li>
+    <li><strong>Take them one at a time.</strong> Find the words in the text that prove the statement true or false.</li>
+    <li><strong>Mark each one</strong> T, F or ? in pencil.</li>
+    <li><strong>Return to the ? statements</strong> and look again.</li>
+    <li><strong>Count.</strong> You should have four.</li>
+</ol>
+
+<h2>Details that are easy to get wrong</h2>
+
+<table>
+    <tr><th>Trick</th><th>The text says</th><th>The false statement</th></tr>
+    <tr><td>Swapped detail</td><td>"My hat was lost near Derby"</td><td>The writer's hat was lost near York.</td></tr>
+    <tr><td>Too strong</td><td>"Homework is still late"</td><td>Nobody at the school does any homework.</td></tr>
+    <tr><td>Mixed-up people</td><td>The gentleman prayed first and the writer joined in</td><td>The writer taught a gentleman to pray.</td></tr>
+    <tr><td>Turned around</td><td>"I would go again tomorrow"</td><td>The writer never wants to travel by train again.</td></tr>
+    <tr><td>Sensible, but not there</td><td>The passengers were wet</td><td>Several passengers became ill.</td></tr>
+</table>
+
+<p>Look out for words such as <strong>all</strong>, <strong>never</strong>, <strong>only</strong>, <strong>always</strong> and <strong>nobody</strong>. They make a statement much harder to prove.</p>
+
+<h2>Reading 19th-century writing</h2>
+
+<p>A text from the 19th century is about 150 years old. It is still English, but some of it will look strange.</p>
+
+<ul>
+    <li><strong>Long sentences.</strong> Find the main verb, and ask who is doing what. Then add the extra details.</li>
+    <li><strong>Old words.</strong> Use the words around them. "A groom" near "paid less than" is clearly a kind of worker.</li>
+    <li><strong>Politeness.</strong> Writers often hid strong feelings behind polite words. "I do not intend to repeat it" means "never again".</li>
+    <li><strong>Different attitudes.</strong> The writer may accept things that shock us now, such as children working at night.</li>
+</ul>
+
+<table>
+    <tr><th>You may see</th><th>It means</th></tr>
+    <tr><td>I shall</td><td>I will</td></tr>
+    <tr><td>upon</td><td>on</td></tr>
+    <tr><td>I confess</td><td>I admit</td></tr>
+    <tr><td>a guinea</td><td>an old amount of money, a little over £1</td></tr>
+    <tr><td>the master</td><td>the male teacher in charge</td></tr>
+    <tr><td>a servant</td><td>a person paid to work in somebody's home</td></tr>
+</table>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">From a cook's advice to young servants, written in the style of 1880</div>
+    Nothing leaves my kitchen but the smell of dinner. The bones make the soup, the fat makes the pastry, and what the family will not eat the hens will. A girl came to me last winter who threw a crust upon the fire before my eyes. I did not scold her. I sent her with a basket to Tanner's Row, where there are six children to a bed, and told her to look about her. She came home very quiet. She is now the most careful girl I have ever trained, and I have not once had to speak to her of it since.
+</div>
+
+<p><strong>(a) What do the hens eat? (1 mark)</strong></p>
+
+<div class="answer">
+    <p>Whatever the family will not eat.</p>
+</div>
+
+<p><strong>(b) What does the cook mean by "Nothing leaves my kitchen but the smell of dinner"? (1 mark)</strong></p>
+
+<div class="answer">
+    <p>She means that no food is ever thrown away.</p>
+</div>
+
+<p><strong>(c) Where does the cook send the girl? (1 mark)</strong></p>
+
+<div class="answer">
+    <p>To Tanner's Row.</p>
+</div>
+
+<p><strong>Why this gets full marks:</strong> each answer is short and exact. In (b) the student explains the meaning and does not repeat the words.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Writing a paragraph for 1 mark.</li>
+    <li>Repeating the writer's phrase when you are asked what it means.</li>
+    <li>Using the wrong text.</li>
+    <li>Leaving a gap. You do not lose marks for a wrong answer.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>3 marks for A1 and 3 for A3.</li>
+    <li>Short, exact answers.</li>
+    <li>Use your own words when you are asked what something means.</li>
+</ul>
+
+</div>
+</body>
+</html>

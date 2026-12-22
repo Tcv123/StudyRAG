@@ -1,0 +1,21 @@
+# Structure points for each non-fiction passage, added to language points where a board marks both.
+N1a | The passage follows the journey in order but skips the view, just as the passengers do; It ends with the castle, which the writer only learned about later, so the regret arrives too late
+N1b | The complaints come first and the pleasure comes after "And yet", so the change of mind feels earned; It ends by looking forward to "tomorrow", which overturns the first half
+N2a | It opens with a surprising statement, "on purpose", that makes us want an explanation; The turning point is "Then something marvellous happens", which moves from pain to calm
+N2b | It gives the verdict first, "I do not intend to repeat it", and then tells the story that explains it; It ends in bed with a chill, which answers the doctor's promise
+N3a | It sets up an expectation, "I expected a riot", and then reverses it; It admits what has not worked before the final image of the card game, so the ending is believed
+N3b | It moves from the room, to the children, to the master, to two sleeping boys, so the focus narrows to real people; The last sentence shows a small act of kindness after a list of facts
+N4a | It begins with one personal wish and ends with a demand about children, so the argument widens; Two short balanced sentences, about paint and a kerb, mark the turn from complaint to solution
+N4b | The first sentence says that no description is enough, and the list that follows tries anyway; It moves from the crowd outside to the writer's own loneliness in the last words
+N5a | It opens with the word "queue" and only then shows what kind of queue it is; The long wait is followed by "four minutes" at the top, so the order makes the reward seem tiny
+N5b | The slow climb is told in time order, which makes the summit feel earned; After the summit the sentences become short and quiet, to match the stillness
+N6a | It moves from what the scanner does to what the worker feels; "But I would like, just once" turns from acceptance to a wish, and that wish is saved for the end
+N6b | It moves from the writer's own routine to the worst event, Ann's injury; It ends with singing that nobody could hear, an image that stays with the reader
+N7a | It begins with a command and a question, so the reader takes part at once; It moves from the problem, to the comparison, to three simple actions
+N7b | It begins with a rule and then proves it with a story; The change in the girl is saved until the end as the proof that the lesson worked
+N8a | It begins with a child's innocent mistake and then shows us the truth; It admits the arguments for zoos before answering them with "But", which makes the attack stronger
+N8b | It begins with excitement and puts the doubt about the cage late, in one sentence; "But the children" turns away from that doubt, so the ending is cheerful
+N1c | It begins with a bold claim and then uses the journey to prove it; It ends with "nothing at all", which sums up what flying would have given the writer
+N2c | It begins by reversing what friends had promised; Short sentences pile up in the water and copy the writer's panic, and the ending lands on one short, comic fact
+N3c | It admits one point, that the canteen is louder, and answers it at once; It ends with three short sentences that sound like a final verdict
+N8c | It moves from what other people see to what the keeper sees, with one named animal as proof; It ends with a birth, which is the best argument that the writer has

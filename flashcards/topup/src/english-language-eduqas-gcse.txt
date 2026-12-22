@@ -1,0 +1,354 @@
+deck: English Language|Eduqas|gcse
+# Eduqas GCSE English Language (C700). Generated from scripts/english-language/boards and the shared AQA skill cards.
+
+## 1.1
+What sort of text is used in Section A of Component 1? ~~ One prose extract from the 20th century.
+How many marks is question A1 on Component 1 worth? ~~ 5 marks.
+How is question A1 on Component 1 marked? ~~ One mark for each correct point.
+How many points should you give when A1 asks for a list worth 5 marks? ~~ Five.
+How long is the Component 1 exam? ~~ 1 hour 45 minutes.
+How many marks is Component 1 worth, and how much of the GCSE is it? ~~ 80 marks, which is 40% of the GCSE.
+What is explicit information? ~~ Information that is stated directly in the text.
+What is implicit information? ~~ Information that is suggested and that you have to work out.
+What is an inference? ~~ Something you work out from clues in the text.
+What are the two parts of a good inference? ~~ The clue in the text, and what you work out from it.
+What should you do before answering a question about named lines? ~~ Draw a box around those lines, so that you do not use details from anywhere else.
+What does the "right word, wrong thing" trap look like? ~~ An option uses a word from the passage but attaches it to something else.
+Why is "several days" a wrong answer if the text says "two days"? ~~ It is close but not exact. Check numbers and names against the text.
+"He limped to the gate." What can you safely work out? ~~ He has trouble walking. The text does not say why.
+"Mina looked over her shoulder twice." Is it stated or suggested that she is nervous? ~~ Suggested. The text gives an action, and you infer the feeling.
+Can you give an answer that is true in real life but is not in the text? ~~ No. The answer must be supported by the text.
+What should you read before you start the passage? ~~ The short introduction, which tells you who, where or when.
+What does "narrator" mean? ~~ The person or voice telling the story.
+What is a third-person narrator? ~~ A narrator outside the story who uses "he", "she" or "they".
+What does skimming mean? ~~ Reading quickly to get the general idea.
+What does scanning mean? ~~ Looking quickly for one particular word or detail.
+When should you read slowly and not skim? ~~ When you are checking an answer against the exact words.
+"The corridor emptied as if someone had pulled out a plug." What fact does this give? ~~ The corridor became empty very quickly.
+What does "context" mean when you meet a word you do not know? ~~ The words around it, which help you to work out its meaning.
+What is a short, well-chosen quotation called when it sits inside your own sentence? ~~ An embedded quotation.
+What should you do if two of your points turn out to be the same? ~~ Join them into one, and find a new point from another part of the text.
+Why should you plan your time by the number of marks? ~~ So that the questions worth most get the most time.
+What should come straight after a quotation? ~~ Your comment on what it shows or how it affects the reader.
+What does "perceptive" mean when it describes an answer? ~~ It notices something that is not obvious and explains it clearly.
+Why is it useful to read the questions before the text? ~~ You know what to look for, so your first reading does more work.
+
+## 1.2
+Which skill do questions A2 and A3 on Component 1 test? ~~ Analysing how the writer creates effects.
+A question asks, "What impressions do you get of the street?" What should you write about? ~~ What the words make you think and feel about it.
+How many marks is question A3 on Component 1 worth? ~~ 10 marks.
+What must support each impression that you describe? ~~ A short quotation or detail from the text.
+What is an impression? ~~ The idea or feeling that you get about somebody or something from the way it is described.
+What does "range" mean in a 10-mark reading answer? ~~ Using several pieces of evidence from the beginning, the middle and the end of the lines.
+Why should you work through the lines in order? ~~ So that you cover all of them and notice how the impression changes.
+Which assessment objective covers language and structure? ~~ AO2: explaining and analysing how writers create effects.
+What is a simile? ~~ A comparison that uses "like" or "as".
+What is a metaphor? ~~ Saying that one thing is another thing.
+What is personification? ~~ Giving human qualities to something that is not human.
+What is onomatopoeia? ~~ A word that sounds like its meaning, such as "hiss" or "crackle".
+What is alliteration? ~~ Words close together that begin with the same sound.
+What is sibilance? ~~ Repeated "s" or "sh" sounds.
+What is hyperbole? ~~ Exaggeration for effect.
+What is a connotation? ~~ An idea or feeling that a word suggests.
+What is a semantic field? ~~ A group of words linked to one subject.
+What is imagery? ~~ Language that creates a picture or feeling in the reader's mind.
+What is a verb? ~~ A word for an action or a state, such as "fumbled" or "is".
+What is an adjective? ~~ A word that describes a noun.
+What is an adverb? ~~ A word that describes a verb, an adjective or another adverb.
+What is repetition used for? ~~ To emphasise an idea or to show a thought that will not go away.
+What can a list suggest? ~~ A large amount, chaos or routine, depending on the passage.
+What can a short sentence do? ~~ It can create shock, certainty or a sudden stop. Always say what it does in this passage.
+What does "zooming in" on a quotation mean? ~~ Choosing one word from it and explaining what that word suggests.
+How long should a quotation be? ~~ A few words, so that you can explain each part of it.
+What is wrong with "This makes the reader want to read on"? ~~ It could be said about any text. Say what the words make us feel or think.
+What is wrong with "The writer uses a simile" on its own? ~~ It names a technique but does not explain the effect.
+Which is better: six techniques named, or two explained in depth? ~~ Two explained in depth.
+What should you do if you do not know the name of a technique? ~~ Write "the word" or "the phrase" and explain its effect.
+
+## 1.3
+A question asks how the writer makes lines "tense and dramatic". What should you cover? ~~ What happens and how the writer tells it.
+How many marks is question A4 on Component 1 worth? ~~ 10 marks.
+What is the best order for a "tense and dramatic" answer? ~~ Work through the lines from beginning to end.
+What is the difference between tension and drama? ~~ Tension is the feeling that something is going to happen. Drama is the moment when it does.
+What three things should each point in a "tense and dramatic" answer cover? ~~ What happens, how the writer tells it, and the effect on the reader.
+What does structure mean? ~~ How a text is organised and the order in which things are revealed.
+What is a shift in focus? ~~ A moment when the writer turns our attention to something new.
+What is zooming in, as a structural feature? ~~ Moving from a wide view to a small detail.
+What is zooming out, as a structural feature? ~~ Moving from a small detail to a wide view.
+What is a flashback? ~~ A move back to an earlier time.
+What is foreshadowing? ~~ A hint about something that will happen later.
+What is a cyclical structure? ~~ The ending returns to something from the beginning.
+What is a cliffhanger? ~~ An ending that stops at a tense moment and leaves us in suspense.
+What does "withholding information" mean? ~~ The writer keeps something from the reader, to create mystery or tension.
+What is chronological order? ~~ Events are told in the order in which they happened.
+What is juxtaposition? ~~ Placing two different things side by side so that the contrast stands out.
+What is a climax? ~~ The most intense moment in a story.
+What is a resolution? ~~ The part of a story where problems are settled.
+What does "in medias res" mean? ~~ Starting in the middle of the action.
+What is exposition? ~~ Background information about characters, setting or events.
+What can a single-sentence paragraph do? ~~ Make one moment stand out.
+Which three places in the text are good to write about for structure? ~~ The start, a turning point and the ending.
+Which phrases keep an answer focused on structure? ~~ "At the start", "by this point", "the writer waits until", "in the final sentence".
+How can you test if a point is about structure? ~~ If the point depends on where something comes in the text, it is about structure.
+What effect can a change from description to dialogue have? ~~ It can speed the scene up or bring the characters to life.
+What effect can a change of setting have? ~~ It can feel like an escape, a trap or a new threat, depending on the text.
+What effect does a slow, detailed opening have before a shock? ~~ It makes us relax, so the shock is stronger.
+How can you improve "First this happens, then this happens"? ~~ Explain why the writer put the events in that order and what effect it has.
+Why might a writer repeat a detail at the end? ~~ To show what has changed or to make us see the detail differently.
+What should every paragraph of a structure answer link to? ~~ The effect that is named in the question.
+
+## 1.4
+What does question A5 on Component 1 give you to respond to? ~~ A statement about the text.
+How many marks is question A5 on Component 1 worth? ~~ 10 marks.
+Which skill does question A5 on Component 1 test? ~~ Evaluating the text.
+What is the best way to begin an A5 answer? ~~ Say how far you agree.
+Can you disagree with the statement in A5? ~~ Yes, if the text supports your view.
+What should each paragraph in an A5 answer link back to? ~~ The statement.
+What does "to what extent" mean? ~~ How much: fully, mostly, partly or hardly at all.
+What does evaluate mean? ~~ Make a judgement and give reasons for it.
+Do you have to disagree with part of the statement? ~~ No, but looking for an exception often gives you an interesting point.
+What should you do first with the statement? ~~ Split it into its two parts and underline the key word in each.
+Give a phrase that shows you mostly agree. ~~ "I agree to a large extent because..."
+Give a phrase that shows you partly agree. ~~ "To some extent this is true, but..."
+Give a phrase that shows you strongly disagree. ~~ "I find this hard to accept because..."
+What does "convincing" mean when you describe a character? ~~ Believable.
+What does "imply" mean? ~~ To suggest something without saying it directly.
+What does "ambiguous" mean? ~~ Having more than one possible meaning.
+What does "sympathy" mean? ~~ Feeling sorry for someone's trouble.
+What does "sinister" mean? ~~ Seeming evil or threatening.
+What does "vulnerable" mean? ~~ Easily hurt or in need of protection.
+What is an unreliable narrator? ~~ A narrator whose version of events we cannot fully trust.
+What is wrong with writing "I agree" only once, at the start? ~~ The judgement should run through every paragraph.
+Name four things you can quote or refer to as evidence. ~~ A word, a description, something a character says or does, and the way the text ends.
+What is a short, well-chosen quotation called when it sits inside your own sentence? ~~ An embedded quotation.
+What should you do if two of your points turn out to be the same? ~~ Join them into one, and find a new point from another part of the text.
+Why should you plan your time by the number of marks? ~~ So that the questions worth most get the most time.
+What should come straight after a quotation? ~~ Your comment on what it shows or how it affects the reader.
+What does "perceptive" mean when it describes an answer? ~~ It notices something that is not obvious and explains it clearly.
+Why is it useful to read the questions before the text? ~~ You know what to look for, so your first reading does more work.
+What is the danger of a very long quotation? ~~ It hides the words that matter and leaves less time for your own explanation.
+What should you do when a text seems difficult? ~~ Read to the end once, find what you do understand, and then go back to the hard sentences.
+
+## 1.5
+How many marks is the creative writing task worth? ~~ 40 marks.
+How many titles are you given to choose from in Component 1 Section B? ~~ Four.
+How many of the titles should you write about? ~~ One.
+What kind of writing should you produce in Component 1 Section B? ~~ A story or an account of events.
+How many of the 40 marks are for vocabulary, sentences, spelling and punctuation? ~~ 16.
+About how long should you spend on the creative writing task, with planning? ~~ 45 minutes.
+How long should the creative writing piece be on Component 1? ~~ About 450 to 600 words.
+Is a description with no events enough for Component 1 Section B? ~~ No. It has to be a story or an account, so something must happen.
+Which assessment objectives cover writing? ~~ AO5 for content and organisation, and AO6 for technical accuracy.
+What does "show, don't tell" mean? ~~ Give details that let the reader work out the feeling.
+Turn this into showing: "She was angry." ~~ For example: "She put the cup down very carefully."
+What is a cliché? ~~ A phrase that has been used so often that it has lost its power.
+What is a comma splice? ~~ Using only a comma to join two complete sentences.
+Give two ways to correct a comma splice. ~~ Use a full stop or semicolon, or add a joining word such as "and" or "because".
+What is a semicolon used for? ~~ To join two complete sentences that are closely linked.
+What is a colon used for? ~~ To introduce a list or an explanation.
+When do you start a new paragraph? ~~ When the time, place, topic or speaker changes.
+What is the difference between "its" and "it's"? ~~ "Its" means belonging to it. "It's" means it is or it has.
+What is the difference between "their", "there" and "they're"? ~~ "Their" means belonging to them, "there" is a place, and "they're" means they are.
+What is the difference between "your" and "you're"? ~~ "Your" means belonging to you. "You're" means you are.
+What do you do when a new person speaks? ~~ Start a new line.
+What is a subordinate clause? ~~ A part of a sentence that does not make sense on its own, such as "When the bell rang".
+How many characters suit a short exam story? ~~ One or two.
+How can you make a verb more precise? ~~ Replace it with one that shows how, such as "tiptoed" and not "walked quietly".
+What is the "hook" in a story? ~~ An opening that raises a question or grabs the reader's interest.
+How many senses should a description try to use? ~~ More than one. Smell and touch are often forgotten.
+Name three different ways to start a sentence. ~~ With an adverb, with a verb ending in -ing, or with a clause such as "When..."
+What does it mean to keep the tense consistent? ~~ If you begin in the past tense, stay in the past tense.
+Why is "it was all a dream" a weak ending? ~~ It is a cliché and makes the events seem not to matter.
+What should you check in the last five minutes? ~~ Full stops, tense, speech, spelling, and one word that could be better.
+
+## 2.1
+How many texts are there in Section A of Component 2? ~~ Two.
+When were the Component 2 reading texts written? ~~ One in the 19th century and one in the 21st.
+What are questions A1 and A3 on Component 2 mostly about? ~~ Finding and understanding details.
+How long is the Component 2 exam? ~~ 2 hours.
+A part of question A1 is worth 1 mark. How long should your answer be? ~~ A few words or one sentence.
+How many marks is Component 2 worth, and how much of the GCSE is it? ~~ 80 marks, which is 60% of the GCSE.
+A question asks what the writer means by a phrase. What should you avoid? ~~ Repeating the same words. Explain the meaning in your own words.
+Which words often make a statement false? ~~ All, never, only, always and nobody.
+How should you check each statement? ~~ Find the words in the text that prove it true or false.
+What is non-fiction? ~~ Writing about real people, places, events or ideas.
+Name five kinds of non-fiction text that could appear. ~~ Letters, diaries, articles, travel writing and speeches.
+What is an autobiography? ~~ The story of a person's life, written by that person.
+What is a biography? ~~ The story of a person's life, written by somebody else.
+What is a memoir? ~~ A writer's account of part of their own life.
+What does "I shall" mean in an older text? ~~ I will.
+What does "upon" mean? ~~ On.
+What did "I confess" often mean in polite 19th-century writing? ~~ I admit.
+How can you understand a long 19th-century sentence? ~~ Find the main verb, work out who is doing what, and then add the details.
+What should you do with a word that you do not know? ~~ Use the words around it to work out a likely meaning.
+"I do not intend to repeat it." What does this polite phrase mean? ~~ I will never do it again.
+What is a false statement that is "too strong"? ~~ One that goes further than the text, such as "nobody" when the text says "some".
+What is a "swapped detail"? ~~ A false statement that changes one fact, such as a name, place or number.
+What is a fact? ~~ Something that can be proved to be true.
+What is an opinion? ~~ What somebody thinks or believes.
+What is bias? ~~ Favouring one side, so that the account is not balanced.
+What is a short, well-chosen quotation called when it sits inside your own sentence? ~~ An embedded quotation.
+What should you do if two of your points turn out to be the same? ~~ Join them into one, and find a new point from another part of the text.
+Why should you plan your time by the number of marks? ~~ So that the questions worth most get the most time.
+What should come straight after a quotation? ~~ Your comment on what it shows or how it affects the reader.
+What does "perceptive" mean when it describes an answer? ~~ It notices something that is not obvious and explains it clearly.
+
+## 2.2
+What does question A2 on Component 2 usually ask about? ~~ How the writer persuades, argues or gets a message across.
+How many marks is question A2 on Component 2 worth? ~~ 10 marks.
+How many texts do you use for question A2 on Component 2? ~~ One.
+What is direct address? ~~ Speaking to the reader as "you".
+What is a rhetorical question? ~~ A question asked for effect and not for an answer.
+What is an imperative? ~~ A verb that gives a command, such as "Freeze the bread".
+What is a triplet, or rule of three? ~~ Three words or phrases used together for effect.
+What is an anecdote? ~~ A short personal story used to make a point.
+What is a statistic? ~~ A fact given as a number.
+What is irony? ~~ Saying the opposite of what you mean, or a result that is the opposite of what you expect.
+What is sarcasm? ~~ Mocking someone by saying the opposite of what you mean.
+What is emotive language? ~~ Words chosen to make the reader feel something.
+What is understatement? ~~ Making something sound smaller or less serious than it is.
+What is tone? ~~ The writer's attitude, as shown by the words.
+What is formal language? ~~ Language that follows standard rules and avoids slang.
+What is colloquial language? ~~ Informal, everyday language.
+What is a superlative? ~~ The form that means "the most", such as "finest" or "loveliest".
+What is the active voice? ~~ The subject does the action: "Mrs Gudge seized me."
+What is the passive voice, and what can it suggest? ~~ The action is done to the subject: "I was seized." It can suggest a lack of control.
+What does the purpose of a text mean? ~~ Why it was written, such as to persuade, inform or entertain.
+What does the audience of a text mean? ~~ The people it was written for.
+What is contrast? ~~ Putting two different things together to show the difference.
+What can the pronoun "we" do in an argument? ~~ Make the reader feel included or share the responsibility.
+What is wrong with "This persuades the reader"? ~~ It does not say what the reader is persuaded of, or how.
+Why is "the writer uses old-fashioned language" a weak comment? ~~ Everyone wrote like that at the time. Explain this writer's choices.
+What extra step helps when you analyse non-fiction? ~~ Link the effect to what the writer wants.
+What should you notice about tone as you read? ~~ Where it changes, and why.
+What is a short, well-chosen quotation called when it sits inside your own sentence? ~~ An embedded quotation.
+What should you do if two of your points turn out to be the same? ~~ Join them into one, and find a new point from another part of the text.
+Why should you plan your time by the number of marks? ~~ So that the questions worth most get the most time.
+
+## 2.3
+How many marks is question A4 on Component 2 worth? ~~ 10 marks.
+Question A4 asks, "What do you think and feel about the writer's views?" What must you include? ~~ Your own response, supported by the text.
+Which skill does question A4 on Component 2 test? ~~ Evaluating.
+What two things does every evaluation paragraph need? ~~ A judgement about how well the text works, and evidence from the text that supports it.
+What is the difference between evaluating a text and evaluating its subject? ~~ Evaluating the text means judging how well it is written and argued. Your opinion about the subject alone earns little.
+How can admitting a weakness make a writer more convincing? ~~ It makes the writer seem honest and fair, so readers trust the rest.
+How can a personal story make an argument stronger? ~~ It turns a general problem into something that happened to a real person, so readers care about it.
+How can humour help a serious text? ~~ It keeps readers on the writer's side, so that the serious point is easier to accept.
+Why can a statistic be less convincing on its own? ~~ Readers may not know where it comes from, and a number does not show them a person or a scene.
+What makes a comparison successful in non-fiction? ~~ It turns something hard to picture into something familiar.
+Why is the last line of a text worth evaluating? ~~ It is what the reader is left with, so it often sums up or changes the whole message.
+How can you show that a text is only partly successful? ~~ Say where it works, say where it is weaker, and explain both with evidence.
+Give three phrases that show strong approval of a writer's choice. ~~ Highly effective, very convincing, and the most powerful moment is.
+Give three phrases that show doubt about a writer's choice. ~~ Less convincing, this weakens the point, and the reader may not believe.
+What is wrong with writing "this is successful" after every quotation? ~~ It is a label and not a judgement. You need to say why it is successful.
+How should you use tone in an evaluation? ~~ Name it, and say if it helps the writer to reach the audience.
+What is an overall judgement? ~~ A final sentence or two that weighs up the strengths and weaknesses and answers the question directly.
+How can you evaluate a text from another time fairly? ~~ Say how it seems to you now, and then think about how it would have seemed to its first readers.
+What does it mean to "evaluate" a text? ~~ Judge how well it works and give reasons.
+What should support each judgement? ~~ A short quotation or a precise reference.
+What is a writer's "viewpoint"? ~~ What the writer thinks about the subject.
+What does "biased" mean? ~~ Showing only one side unfairly.
+What is "evidence" in your answer? ~~ A detail or quotation from the text.
+What should you write about as well as what the writer says? ~~ How the writer says it.
+What does "credible" mean? ~~ Believable.
+What is the difference between "analyse" and "evaluate"? ~~ Evaluating adds a judgement about how well it works.
+If you think a text is only partly successful, what should you do? ~~ Say so, and explain where and why.
+What is a short, well-chosen quotation called when it sits inside your own sentence? ~~ An embedded quotation.
+What should you do if two of your points turn out to be the same? ~~ Join them into one, and find a new point from another part of the text.
+Why should you plan your time by the number of marks? ~~ So that the questions worth most get the most time.
+
+## 2.4
+How many marks is question A5 on Component 2 worth? ~~ 4 marks.
+How many texts must you use in question A5 on Component 2? ~~ Both.
+What does question A5 on Component 2 ask you to do? ~~ Bring together information from both texts.
+Do you need to analyse language techniques in question A5 on Component 2? ~~ No.
+Why should an A5 answer on Component 2 be short? ~~ It is worth only 4 marks.
+What should support each point in question A5 on Component 2? ~~ A detail from each text.
+How many clear points do you need for full marks in question A5? ~~ Four, with evidence from both texts.
+How can you make it clear where each point comes from? ~~ Name the writer or the text each time.
+What does synthesise mean? ~~ Bring ideas from different places together.
+What does infer mean? ~~ Work something out from clues.
+Give three words or phrases that show a difference. ~~ Whereas, however, in contrast.
+Give three words or phrases that show a similarity. ~~ Similarly, likewise, both.
+What turns a fact into an inference? ~~ Saying what it suggests, for example "This suggests that they had no choice".
+"In A the train is fast. In B it is slow." What is missing? ~~ Quotations, and an inference about what this suggests.
+What does "conversely" mean? ~~ In the opposite way.
+What makes a pair of quotations useful for comparing? ~~ They are about the same subject, one from each text.
+What does "summary" mean? ~~ A short account of the main points.
+What is wrong with writing all about A and then all about B? ~~ The points are not joined, so it does not bring the evidence together.
+Give three sentence starters for inferences. ~~ "This suggests that...", "This implies that...", "We can infer that..."
+What makes an inference perceptive? ~~ It notices something less obvious about the people or their time.
+What should you look for if a question asks about similarities? ~~ Shared feelings, problems or needs.
+If the question is about the pupils, should you write about the teacher? ~~ Only if it shows us something about the pupils.
+What does "relevant" evidence mean? ~~ Evidence that is about the subject in the question.
+What does paraphrase mean? ~~ Put something into your own words.
+What is a short, well-chosen quotation called when it sits inside your own sentence? ~~ An embedded quotation.
+What should you do if two of your points turn out to be the same? ~~ Join them into one, and find a new point from another part of the text.
+Why should you plan your time by the number of marks? ~~ So that the questions worth most get the most time.
+What should come straight after a quotation? ~~ Your comment on what it shows or how it affects the reader.
+What does "perceptive" mean when it describes an answer? ~~ It notices something that is not obvious and explains it clearly.
+Why is it useful to read the questions before the text? ~~ You know what to look for, so your first reading does more work.
+
+## 2.5
+How many marks is question A6 on Component 2 worth? ~~ 10 marks.
+What does question A6 on Component 2 ask you to compare? ~~ What the writers think and how they get it across.
+What must you make clear in every point of an A6 answer? ~~ Which text you are writing about.
+How many texts must you use in question A6 on Component 2? ~~ Both.
+How is question A6 different from question A5? ~~ It is about attitudes and methods as well as facts.
+What is a perspective? ~~ The position someone sees a subject from, with what they think and feel about it.
+What does ambivalent mean? ~~ Having mixed feelings.
+What does resigned mean? ~~ Accepting something bad because you cannot change it.
+What does sceptical mean? ~~ Doubting that something is true.
+What does nostalgic mean? ~~ Looking back on the past with fondness.
+What does indignant mean? ~~ Angry about something unfair.
+What does critical mean when it describes a writer? ~~ Pointing out faults.
+What does contempt mean? ~~ A strong feeling that something deserves no respect.
+What does reverence mean? ~~ Deep respect.
+What does indifferent mean? ~~ Not interested or not caring.
+What does apprehensive mean? ~~ Worried about what might happen.
+What does "convey" mean? ~~ Communicate or show.
+What is wrong with "A uses a metaphor and B uses a simile"? ~~ It compares techniques and not what the writers think.
+Why use two words for a writer's attitude? ~~ It is more precise, for example "amused but uneasy".
+Give two sentence frames for a comparison. ~~ "Both writers..., but A... whereas B..." and "While A is..., B seems..."
+How can you use the date of a text in a comparison? ~~ Briefly, to explain a difference that you can see in the text.
+What should you never say about people in the past? ~~ That they all thought the same thing.
+What is a balanced comparison? ~~ One that gives similar attention to both texts.
+How can two writers agree and still have different perspectives? ~~ They may notice the same thing but feel differently about it, or for different reasons.
+What makes a comparison perceptive? ~~ It finds a less obvious link or difference, such as what each writer chooses to pass over.
+What is a short, well-chosen quotation called when it sits inside your own sentence? ~~ An embedded quotation.
+What should you do if two of your points turn out to be the same? ~~ Join them into one, and find a new point from another part of the text.
+Why should you plan your time by the number of marks? ~~ So that the questions worth most get the most time.
+What should come straight after a quotation? ~~ Your comment on what it shows or how it affects the reader.
+What does "perceptive" mean when it describes an answer? ~~ It notices something that is not obvious and explains it clearly.
+
+## 2.6
+How many writing tasks must you answer in Section B of Component 2? ~~ Two, and both must be done.
+How many marks is each writing task in Component 2 worth? ~~ 20 marks.
+How are the 20 marks for each Component 2 writing task divided? ~~ 12 for content and organisation, and 8 for accuracy.
+About how long should you spend on each writing task in Component 2? ~~ 30 minutes.
+What should a report have that a speech does not usually need? ~~ Headings for each section.
+How long should each piece of transactional writing be on Component 2? ~~ About 300 to 400 words.
+Which sections does a report need? ~~ A title, an introduction, headed sections with findings, recommendations, and a short conclusion.
+What three things should you find in the task before planning? ~~ The form, the audience and the purpose.
+Are you marked on whether the examiner agrees with you? ~~ No. You are marked on how well you write.
+How do you end a letter that begins "Dear Sir or Madam"? ~~ Yours faithfully.
+How do you end a letter that begins with a name? ~~ Yours sincerely.
+What does an article need? ~~ A headline, a lively opening and linked paragraphs. Subheadings can help.
+What does a speech need? ~~ A greeting, direct address, clear signposts and a strong last line.
+What does a leaflet need? ~~ A title, short sections with subheadings, and clear advice.
+What does an essay need? ~~ An introduction, linked paragraphs and a conclusion.
+What is a counter-argument? ~~ A point that the other side would make.
+Why should you include a counter-argument? ~~ It shows that you are fair, and answering it makes your own case stronger.
+How many main ideas should you develop? ~~ About three. Depth is better than a long list.
+What are the four steps for developing an idea? ~~ Claim, reason, example, and why it matters.
+How many rhetorical questions are enough? ~~ One or two. Too many lose their effect.
+Can you invent an example or a figure? ~~ Yes, if it is realistic. The task tests your writing and not your research.
+What is a discourse marker? ~~ A word or phrase that links ideas, such as "however" or "as a result".
+What is register? ~~ How formal or informal your language is.
+How can you make an opening stronger than "In this article I am going to..."? ~~ Start with a scene, a surprising fact or a sharp question.
+How can you link paragraphs without "firstly, secondly"? ~~ Refer back to the idea in the last paragraph.
+What tone suits a letter to a council? ~~ Polite, firm and formal, with no slang.
+What is the difference between "affect" and "effect"? ~~ "Affect" is usually a verb meaning to change. "Effect" is usually a noun meaning a result.
+What is the difference between "practice" and "practise" in British English? ~~ "Practice" is the noun and "practise" is the verb.
+What makes a strong ending? ~~ A planned last line, such as a clear request or a return to the opening image.
+How should you spend the last five minutes? ~~ Check full stops, apostrophes, spelling, and whether the form is clear.

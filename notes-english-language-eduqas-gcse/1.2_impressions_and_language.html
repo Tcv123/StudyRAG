@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — Impressions and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Impressions and Language</h1>
+<p class="spec-ref">Eduqas GCSE English Language (C700) &mdash; Component 1, Section A, questions A2 and A3 (15 marks)</p>
+
+<p>These questions ask how the writer makes you see a person or a place in a certain way. You find the details, and you say what they make you think and feel.</p>
+
+<h2>What the questions ask</h2>
+
+<table>
+    <tr><th></th><th>A2</th><th>A3</th></tr>
+    <tr><td>Marks</td><td>5</td><td>10</td></tr>
+    <tr><td>Points</td><td>Three or four, briefly</td><td>Five or six, developed</td></tr>
+    <tr><td>Typical wording</td><td>How does the writer show...?</td><td>What impressions do you get of...?</td></tr>
+</table>
+
+<ul>
+    <li>Each question names its <strong>lines</strong>.</li>
+    <li>They test <strong>AO2</strong>: explaining how writers use language to achieve effects.</li>
+    <li>The wording changes from year to year, so read it carefully.</li>
+</ul>
+
+<div class="definition">
+    An <strong>impression</strong> is the idea or feeling that you get about somebody or something from the way it is described. "He seems lonely" is an impression. "He is at a station" is a fact.
+</div>
+
+<h2>How the 10-mark questions are marked</h2>
+
+<table>
+    <tr><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>9 to 10</td><td>Accurate and perceptive points about a wide range of evidence, with a detailed grasp of methods</td></tr>
+    <tr><td>7 to 8</td><td>Accurate points about how a range of examples create effects</td></tr>
+    <tr><td>5 to 6</td><td>Explains how several examples create effects</td></tr>
+    <tr><td>3 to 4</td><td>Begins to comment on some examples</td></tr>
+    <tr><td>1 to 2</td><td>A little evidence and simple comments</td></tr>
+</table>
+
+<div class="exam-tip">Range matters on this paper. Follow the lines from the first to the last and pick up evidence as you go. Two very long points will not reach the top band.</div>
+
+<h2>A method</h2>
+
+<ol>
+    <li><strong>Mark the lines</strong> and underline the subject of the question.</li>
+    <li><strong>Work through in order.</strong> Each time you get an impression, note it with a few words of evidence.</li>
+    <li><strong>Write an impression, then the evidence, then the reason</strong>: "He seems... because... The word '...' suggests..."</li>
+    <li><strong>Notice changes.</strong> An impression at the end may be different from the first one.</li>
+</ol>
+
+<h2>Terms worth knowing</h2>
+
+<h3>Words</h3>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Noun</td><td>Names a thing, person, place or idea</td><td>"bruise"</td></tr>
+    <tr><td>Verb</td><td>An action or state</td><td>"fumbled"</td></tr>
+    <tr><td>Adjective</td><td>Describes a noun</td><td>"wet"</td></tr>
+    <tr><td>Adverb</td><td>Describes a verb</td><td>"softly"</td></tr>
+    <tr><td>Connotation</td><td>The ideas that a word suggests</td><td>"bone" suggests death</td></tr>
+    <tr><td>Semantic field</td><td>A group of words on one subject</td><td>"crown", "throne", "kingdom"</td></tr>
+</table>
+
+<h3>Imagery and sound</h3>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Simile</td><td>A comparison using "like" or "as"</td><td>"as cold as a fish"</td></tr>
+    <tr><td>Metaphor</td><td>Says that one thing is another</td><td>"the harbour wall was a pencil line"</td></tr>
+    <tr><td>Personification</td><td>Gives human qualities to a thing</td><td>"Ivy had put its fingers through the letterbox"</td></tr>
+    <tr><td>Onomatopoeia</td><td>A word that sounds like its meaning</td><td>"crackled"</td></tr>
+    <tr><td>Alliteration</td><td>Words close together that start with the same sound</td><td>"tobacco tins"</td></tr>
+    <tr><td>Sibilance</td><td>Repeated "s" sounds</td><td>"the soft, slow sea"</td></tr>
+</table>
+
+<h3>Sentence forms</h3>
+
+<table>
+    <tr><th>Form</th><th>Possible effect</th></tr>
+    <tr><td>Short sentence</td><td>Shock, certainty, or a sudden stop</td></tr>
+    <tr><td>Long sentence with many clauses</td><td>Building up, rushing, or feeling overwhelmed</td></tr>
+    <tr><td>List</td><td>Amount, chaos or routine</td></tr>
+    <tr><td>Question</td><td>Doubt or curiosity</td></tr>
+    <tr><td>Repetition</td><td>Emphasis, or a thought that a character cannot escape</td></tr>
+</table>
+
+<div class="exam-tip">These are possible effects, not fixed ones. A short sentence does not always create tension. Say what <strong>this</strong> short sentence does in <strong>this</strong> place.</div>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Practice passage (fiction)</div>
+    Grandad's workshop was a kingdom of small things. Screws slept in tobacco tins. Brass wheels hung in rows, winking whenever the door let in the sun. He could tell you where he had bought every one of them, and usually did. Now the bench had been cleared. Mum had stacked the tins in a cardboard box marked CHARITY, and the wheels had left pale circles on the wall like a row of surprised mouths. I opened the bottom drawer, expecting nothing. Inside was a clock no bigger than a walnut, half finished, with my name scratched on the back. The date beneath it was my next birthday. I put it to my ear. It was not ticking. Of course it was not ticking. But I listened for a long time.
+</div>
+
+<p><strong>What impressions do you get of Grandad in these lines? (10 marks)</strong></p>
+
+<div class="answer">
+    <p>Grandad seems orderly. His "screws slept in tobacco tins" and his wheels "hung in rows", so everything had its own place. The verb "slept" also makes the workshop seem peaceful, as if he looked after his tools gently.</p>
+    <p>He seems proud of what he owned, because the workshop is a "kingdom" and he is its king. He was a talker as well. He could say where each wheel came from "and usually did", which is an affectionate joke. It suggests that the family had heard the stories many times.</p>
+    <p>We get the impression that he was careful with money and wasted nothing, since he kept his screws in old tins.</p>
+    <p>Later, the pale circles "like a row of surprised mouths" suggest how much he is missed. Even the wall seems shocked that he has gone.</p>
+    <p>Finally, he seems patient and very loving. The clock is "no bigger than a walnut", so it must have taken great skill, and it has the narrator's name on it. The date is the narrator's "next birthday", which tells us that he was planning ahead for somebody he loved. This changes our impression of him: he was not only a collector of small things, but a maker of them.</p>
+</div>
+
+<p><strong>Why this reaches the top band:</strong> it uses evidence from the beginning, the middle and the end. Each impression is proved with a short quotation, and the last one shows how the picture of him grows.</p>
+
+<h2>Phrases that help and phrases that waste time</h2>
+
+<table>
+    <tr><th>Try</th><th>Avoid</th></tr>
+    <tr><td>This suggests that...</td><td>This makes the reader want to read on.</td></tr>
+    <tr><td>The verb "..." implies...</td><td>This creates a picture in your head.</td></tr>
+    <tr><td>It has connotations of...</td><td>This makes it more interesting.</td></tr>
+    <tr><td>It is as though...</td><td>This is effective.</td></tr>
+    <tr><td>At the same time, it hints that...</td><td>The writer uses lots of techniques.</td></tr>
+</table>
+
+<p>The phrases on the right could be written about any text ever printed. That is why they earn so little.</p>
+
+<h2>If you do not know the term</h2>
+
+<p>You can still do well. "The word 'clawed' makes the wind sound like an animal" is a better comment than "the writer uses an adverb" with no explanation. A wrong term does not cancel a good comment, but do not guess one just to fill a space. Writing "the word" or "the phrase" is fine.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Naming techniques without saying what impression they give.</li>
+    <li>Writing half a page about one word and missing the rest of the lines.</li>
+    <li>Repeating "this shows that he is nice".</li>
+    <li>Spending ten minutes on A2, which is worth only 5 marks.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>A2 is worth 5 marks and A3 is worth 10.</li>
+    <li>Impression, evidence, reason.</li>
+    <li>Work through the lines in order and cover all of them.</li>
+</ul>
+
+</div>
+</body>
+</html>

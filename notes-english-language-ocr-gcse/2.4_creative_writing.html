@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.4 — Creative Writing</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Creative Writing</h1>
+<p class="spec-ref">OCR GCSE English Language (J351) &mdash; Paper 2 (Exploring Effects and Impact), Section B (40 marks)</p>
+
+<p>Half of the marks on Paper 2 are for one piece of creative writing. You choose <strong>one</strong> of two tasks. You do not need a dramatic plot. You need control: a clear shape, careful words and accurate sentences.</p>
+
+<h2>What Section B asks</h2>
+
+<ul>
+    <li>It is worth <strong>40 marks</strong>. Spend up to <strong>an hour</strong> on it, with planning and checking.</li>
+    <li>You answer <strong>one</strong> task from a choice of two.</li>
+    <li>One task often gives you a <strong>title</strong> for a story. The other often asks you to write about a <strong>memory</strong> or an experience.</li>
+    <li><strong>Bullet points</strong> tell you what you <strong>should</strong> include, such as the setting, a character's feelings or how somebody feels now.</li>
+    <li>A memory does not have to be true. It has to be believable.</li>
+</ul>
+
+<table>
+    <tr><th>Marks</th><th>What for</th><th>Assessment objective</th></tr>
+    <tr><td>24</td><td>Tone, style, ideas, organisation and paragraphs</td><td>AO5</td></tr>
+    <tr><td>16</td><td>Vocabulary, sentences, spelling and punctuation</td><td>AO6</td></tr>
+</table>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Content and organisation</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>Level 6</td><td>21 to 24</td><td>Skilfully shaped for the reader</td></tr>
+    <tr><td>Level 5</td><td>17 to 20</td><td>Confident and well controlled</td></tr>
+    <tr><td>Level 4</td><td>13 to 16</td><td>Secure and engaging</td></tr>
+    <tr><td>Level 3</td><td>9 to 12</td><td>Clear</td></tr>
+    <tr><td>Level 2</td><td>5 to 8</td><td>Straightforward</td></tr>
+    <tr><td>Level 1</td><td>1 to 4</td><td>Simple</td></tr>
+</table>
+
+<p>Accuracy has four levels: 13 to 16, 9 to 12, 5 to 8, and 1 to 4.</p>
+
+<h2>Planning a story</h2>
+
+<ol>
+    <li><strong>One or two characters.</strong> More than that is hard to control.</li>
+    <li><strong>One place and a short time.</strong> Ten minutes is better than ten years.</li>
+    <li><strong>One problem.</strong> Something is wrong, missing or strange.</li>
+    <li><strong>A turning point.</strong> Something changes so that the character cannot go back.</li>
+    <li><strong>A place to stop.</strong> An opening can end on a question.</li>
+</ol>
+
+<table>
+    <tr><th>Weak opening</th><th>Stronger opening</th></tr>
+    <tr><td>It was a normal day and I woke up.</td><td>The letter was addressed to someone who had died.</td></tr>
+    <tr><td>I am going to tell you about a scary house.</td><td>Somebody had already laid a place for her.</td></tr>
+</table>
+
+<p>The stronger openings raise a question straight away. Neither of them uses a difficult word.</p>
+
+<p>A full piece also needs an ending. Decide on your last line before you start. The best endings return to something from the beginning that now means something different.</p>
+
+<h2>Writing about a memory</h2>
+
+<ol>
+    <li><strong>Choose one moment</strong>, not a whole holiday or a whole year.</li>
+    <li><strong>Start inside it.</strong> Begin with a sound, a line of speech or an action.</li>
+    <li><strong>Use two versions of yourself</strong>: the person who was there, and the person who is writing now.</li>
+    <li><strong>End with what has changed.</strong> What do you understand now that you did not understand then?</li>
+</ol>
+
+<h2>Planning a description</h2>
+
+<p>A description is not a list of everything in the picture. Give it movement by changing where the reader is looking.</p>
+
+<ol>
+    <li><strong>Wide view.</strong> The whole place, and one strong mood.</li>
+    <li><strong>Closer.</strong> One part of it, using senses other than sight.</li>
+    <li><strong>One small detail.</strong> Look at it for a whole paragraph.</li>
+    <li><strong>A change.</strong> The light goes, a door opens, or somebody arrives.</li>
+    <li><strong>Final image.</strong> Return to something from the start that is now different.</li>
+</ol>
+
+<h3>Example plan: a railway station at night</h3>
+
+<table>
+    <tr><th>Paragraph</th><th>Focus</th></tr>
+    <tr><td>1</td><td>The empty platform, with the lights buzzing</td></tr>
+    <tr><td>2</td><td>Sounds and smells: rain on the roof, old coffee, wet metal</td></tr>
+    <tr><td>3</td><td>A single red glove on a bench</td></tr>
+    <tr><td>4</td><td>A train goes through without stopping, and the glove lifts in the wind</td></tr>
+    <tr><td>5</td><td>The platform again, but now the bench is empty</td></tr>
+</table>
+
+<p>Nothing "happens", but the reader has been taken somewhere and brought back.</p>
+
+<h2>Showing, not telling</h2>
+
+<div class="definition">
+    <strong>Telling</strong> gives the reader a label: "Sam was nervous." <strong>Showing</strong> gives evidence and lets the reader work it out: "Sam picked at the skin around his thumb."
+</div>
+
+<table>
+    <tr><th>Telling</th><th>Showing</th></tr>
+    <tr><td>The old man was sad.</td><td>He turned the photograph to face the wall.</td></tr>
+    <tr><td>The kitchen was dirty.</td><td>Her sleeve stuck to the table.</td></tr>
+    <tr><td>She was angry.</td><td>She put the cup down very carefully.</td></tr>
+</table>
+
+<p>You do not have to show everything. Telling is useful when you want to move quickly.</p>
+
+<h2>Choosing words</h2>
+
+<ul>
+    <li><strong>Use precise verbs.</strong> "Tiptoed" is better than "walked very quietly".</li>
+    <li><strong>One good adjective beats three.</strong> "A towering cliff" is stronger than "a big, tall, huge cliff".</li>
+    <li><strong>Use more than one sense.</strong> Smell and touch are often forgotten.</li>
+    <li><strong>Avoid clichés</strong>, which are phrases that everybody has read before. Examples are "as white as snow" and "my heart was beating out of my chest".</li>
+    <li><strong>Keep comparisons in the world of the story.</strong> A sailor might compare something to rope. Edda in the lighthouse finds the wall "as cold as a fish".</li>
+</ul>
+
+<h2>Controlling sentences</h2>
+
+<table>
+    <tr><th>Kind of sentence</th><th>Example</th></tr>
+    <tr><td>Short and simple</td><td>The rain stopped.</td></tr>
+    <tr><td>Starts with an adverb</td><td>Slowly, the handle turned.</td></tr>
+    <tr><td>Starts with a clause</td><td>When the bell rang, nobody moved.</td></tr>
+    <tr><td>Starts with a verb ending in -ing</td><td>Holding her breath, she counted to ten.</td></tr>
+    <tr><td>A list</td><td>She packed a torch, a map and a rope.</td></tr>
+</table>
+
+<p>Vary your sentences <strong>for a reason</strong>. Long sentences can carry the reader along. A short one makes them stop.</p>
+
+<h2>Punctuation that earns marks</h2>
+
+<table>
+    <tr><th>Mark</th><th>Use</th><th>Example</th></tr>
+    <tr><td>Semicolon</td><td>Joins two complete sentences that are closely linked</td><td>The lights failed; nobody moved.</td></tr>
+    <tr><td>Colon</td><td>Introduces an explanation or a list</td><td>She had one rule: never look down.</td></tr>
+    <tr><td>Dash</td><td>Adds a sudden thought</td><td>He turned the key – too late.</td></tr>
+    <tr><td>Speech marks</td><td>Around the exact words, with the punctuation inside</td><td>"Go home," he said. "It's late."</td></tr>
+    <tr><td>Apostrophe</td><td>Shows that letters are missing or that something belongs to someone</td><td>It's late. The boy's coat was wet.</td></tr>
+</table>
+
+<p>The most common mistake is the <strong>comma splice</strong>, which is using a comma to join two complete sentences.</p>
+
+<ul>
+    <li>Wrong: The dog barked, the man ran.</li>
+    <li>Right: The dog barked and the man ran.</li>
+    <li>Right: The dog barked. The man ran.</li>
+</ul>
+
+<h3>Words that are often confused</h3>
+
+<ul>
+    <li><strong>their</strong> (belongs to them), <strong>there</strong> (a place), <strong>they're</strong> (they are)</li>
+    <li><strong>its</strong> (belongs to it), <strong>it's</strong> (it is or it has)</li>
+    <li><strong>your</strong> (belongs to you), <strong>you're</strong> (you are)</li>
+    <li><strong>where</strong> (a place), <strong>were</strong> (past of "are"), <strong>wear</strong> (clothes)</li>
+</ul>
+
+<h2>Paragraphs</h2>
+
+<p>Start a new paragraph when the <strong>time, place, topic or speaker</strong> changes. Use a very short paragraph once, for your most important moment. If you use it five times, it stops working.</p>
+
+<h2>Model opening</h2>
+
+<p><strong>Task: Describe a beach in winter.</strong></p>
+
+<div class="answer">
+    <p>The sea had taken the colour out of everything. Sand, sky, the shut café with its chairs stacked in the window: all of it was the same tired grey, as if somebody had washed the whole town too many times.</p>
+    <p>The wind came in flat and hard. It carried salt, and beneath the salt the faint sweetness of old chip fat, which was the last thing left of August. Somewhere behind the huts a loose rope tapped against a pole. It tapped, waited, and tapped again.</p>
+    <p>At the edge of the water stood a child's bucket.</p>
+    <p>It was yellow. It was the only yellow thing for a mile, and it was full to the top with rain. A small paper flag still leaned in the mud at the bottom, too soft now to say which country it was from. Each wave came a little closer to it, thought better of it, and slid away.</p>
+</div>
+
+<p><strong>Why this works:</strong> it moves from a wide view to one small object. It uses sound and smell. It has one simple comparison that suits the place. The short third paragraph makes us stop and look. The last sentence gives the sea a mind, and leaves a question open.</p>
+
+<h2>Checking your work</h2>
+
+<ol>
+    <li><strong>Full stops.</strong> Is every sentence complete, with no comma splices?</li>
+    <li><strong>Tense.</strong> Did you begin in the past and stay there?</li>
+    <li><strong>Speech.</strong> Is there a new line for each speaker?</li>
+    <li><strong>Spelling.</strong> Look at the words that you know you get wrong.</li>
+    <li><strong>One improvement.</strong> Find a dull verb and change it.</li>
+</ol>
+
+<p>Cross out mistakes with one neat line. Nobody loses marks for corrections.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Missing out one of the bullet points.</li>
+    <li>Planning a plot that would need a whole novel.</li>
+    <li>Learning a story by heart and forcing it to fit.</li>
+    <li>Ending with "it was all a dream".</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>40 marks, up to an hour, one task.</li>
+    <li>24 marks for content and organisation, 16 for accuracy.</li>
+    <li>A small number of events, told in detail.</li>
+    <li>Cover the bullet points, plan the ending and check your work.</li>
+</ul>
+
+</div>
+</body>
+</html>

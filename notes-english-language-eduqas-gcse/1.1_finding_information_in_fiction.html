@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1 — Finding Information in Fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Finding Information in Fiction</h1>
+<p class="spec-ref">Eduqas GCSE English Language (C700) &mdash; Component 1, Section A, question A1 (5 marks)</p>
+
+<p>Component 1 begins with a question that asks you to find facts in the opening lines of a story. Each correct point is worth a mark, so these are the most certain marks on the paper.</p>
+
+<h2>What Component 1 looks like</h2>
+
+<p>Component 1 is called <strong>20th Century Literature Reading and Creative Prose Writing</strong>. It lasts <strong>1 hour 45 minutes</strong>, is worth <strong>80 marks</strong> and counts for <strong>40%</strong> of the GCSE. You read <strong>one extract</strong> of 20th-century fiction that you have not seen before.</p>
+
+<table>
+    <tr><th>Question</th><th>Marks</th><th>What you usually do</th><th>Suggested time</th></tr>
+    <tr><td>A1</td><td>5</td><td>List facts</td><td>5 minutes</td></tr>
+    <tr><td>A2</td><td>5</td><td>Explain how the writer shows something</td><td>8 minutes</td></tr>
+    <tr><td>A3</td><td>10</td><td>Write about impressions, or how an effect is created</td><td>12 minutes</td></tr>
+    <tr><td>A4</td><td>10</td><td>Write about how the writer creates tension, drama or another effect</td><td>12 minutes</td></tr>
+    <tr><td>A5</td><td>10</td><td>Say how far you agree with a statement</td><td>13 minutes</td></tr>
+    <tr><td>B1</td><td>40</td><td>Write a story or an account</td><td>45 minutes</td></tr>
+</table>
+
+<p>Eduqas suggests about 10 minutes for reading, 50 for answering Section A and 45 for Section B. The questions work through the extract in order, and each one names its lines.</p>
+
+<h2>What question A1 asks</h2>
+
+<ul>
+    <li>It is worth <strong>5 marks</strong>. Give <strong>five</strong> separate points.</li>
+    <li>It names the <strong>lines</strong> to use, which are at the start of the extract.</li>
+    <li>The wording is close to: "List five things that you learn about..." or "List five reasons why..."</li>
+    <li>It tests <strong>AO1</strong>: finding information and ideas.</li>
+    <li>You can use your own words or short quotations. A numbered list is fine.</li>
+</ul>
+
+<div class="exam-tip">If you can find six points, write six. A wrong or repeated point does not lose a mark, and the extra one may save you.</div>
+
+<h2>A method that works</h2>
+
+<ol>
+    <li><strong>Mark the lines.</strong> Draw a box around the section that the question names. Nothing outside the box counts.</li>
+    <li><strong>Underline the subject of the question.</strong> If it asks about the sea, facts about the boat are no use.</li>
+    <li><strong>Read the section again slowly</strong>, even though you have just read the whole passage.</li>
+    <li><strong>Find the exact words</strong> that prove each answer and underline them.</li>
+    <li><strong>Check the details</strong>: who, what, where, when and how many.</li>
+    <li><strong>Answer everything.</strong> You do not lose marks for a wrong answer, so never leave a gap.</li>
+</ol>
+
+<div class="exam-tip">Always go back to the text. Wrong options are often built from words that really are in the passage but describe something else. Recognising a word is not the same as finding the answer.</div>
+
+<h2>The four traps</h2>
+
+<table>
+    <tr><th>Trap</th><th>What it looks like</th><th>How to avoid it</th></tr>
+    <tr><td>Right word, wrong thing</td><td>The passage mentions a radio, so an option says that Mina wants to buy one</td><td>Check what the word is attached to</td></tr>
+    <tr><td>Close, but not exact</td><td>"Two days" becomes "several days", or "eleven" becomes "twelve"</td><td>Point at the number or the name in the text</td></tr>
+    <tr><td>Sensible, but not stated</td><td>It is night, so an option says that the man is tired</td><td>Ask yourself where the text says it</td></tr>
+    <tr><td>Outside the lines</td><td>A true fact from later in the passage</td><td>Stay inside the box you drew</td></tr>
+</table>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Practice passage (fiction)</div>
+    The last train had left at 11.40, and Mr Pell was glad of it. He liked the station best when it belonged to him. He swept the platform from left to right, as he had swept it for thirty-one years, humming the same four bars of the same tune. He straightened the timetable. He told the pigeons, politely, to go to bed. At ten past twelve he switched off the waiting-room light and turned the key. That was when he heard the announcement. The speakers coughed, and a woman's voice, calm and rather tired, said that the 12.15 would shortly be arriving at platform three. Mr Pell stood quite still. The station had only ever had two.
+</div>
+
+<p><strong>List five things that Mr Pell does before he hears the announcement. (5 marks)</strong></p>
+
+<div class="answer">
+    <p>1. He sweeps the platform.</p>
+    <p>2. He hums a tune.</p>
+    <p>3. He straightens the timetable.</p>
+    <p>4. He tells the pigeons to go to bed.</p>
+    <p>5. He switches off the waiting-room light.</p>
+</div>
+
+<p>"He sweeps from left to right" would not be a new point after number 1. "He turns the key" would be a good spare.</p>
+
+<h2>Reading between the lines</h2>
+
+<p>The same passage can be used to practise <strong>inference</strong>, which you need for the longer questions.</p>
+
+<table>
+    <tr><th>What the text says</th><th>What it suggests</th></tr>
+    <tr><td>"He read the notice board carefully, as though he cared about netball"</td><td>He does not care about it. He is pretending to be busy so that he does not look lonely.</td></tr>
+    <tr><td>"They streamed past him in twos and threes"</td><td>The others already have friends. He is on his own.</td></tr>
+    <tr><td>"It was not a question"</td><td>The girl can see straight through his pretending.</td></tr>
+</table>
+
+<p>A good inference has two parts: the <strong>clue</strong> and what you <strong>work out</strong> from it. If you cannot point at a clue, you are guessing.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Giving four points for 5 marks.</li>
+    <li>Using details from outside the lines.</li>
+    <li>Writing the same point in two ways.</li>
+    <li>Explaining the effect of the words. That comes in the next questions.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>5 marks, about 5 minutes.</li>
+    <li>Five separate points, and a spare if you can find one.</li>
+    <li>Stay inside the lines.</li>
+</ul>
+
+</div>
+</body>
+</html>

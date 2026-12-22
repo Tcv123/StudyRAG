@@ -1,0 +1,42 @@
+# Extra reading passages for the Edexcel, OCR and Eduqas courses. All written for this site.
+# V = fiction in a 19th-century style (Edexcel Paper 1). N..c = a second modern text to pair with N..a.
+
+@V1
+From a story written in the style of 1850.
+The coach set Miss Harrow down at the gate and was gone before she could thank the driver, as though the horses knew the place and did not care to linger in it. She had one trunk, one letter and eleven shillings. Before her stood Thornley Hall, its forty windows staring out over the moor like the eyes of a congregation when a stranger enters late. Not one of them was lit. She told herself that she was not a child to be frightened by glass and stone. She told herself so twice. Then she lifted the great iron knocker, which was shaped like a hand, and found to her astonishment that it was warm.
+
+@V2
+From a story written in the style of 1868.
+The fog had swallowed the river by four o'clock, and by five it had begun upon the streets. Mr Tobias Finch, clerk, buttoned his collar and walked briskly, for he disliked fog as he disliked debt and draughts. Behind him came a second pair of footsteps. When he hurried, they hurried; when he paused beneath a lamp to consult his watch, they paused also. "Some honest fellow going my way," said Mr Finch aloud, in a voice much smaller than his own. He turned down Pepper Alley, which led nowhere, and knew his mistake at once. The footsteps turned after him. They were in no haste at all now.
+
+@V3
+From a story written in the style of 1845.
+Jem was seven, or possibly eight; nobody had troubled to write it down. He stood at the foot of the chimney with his brush in his hand and looked up into a darkness that had no top. "Up with you," said Mr Slate, not unkindly, for he had been up a hundred such chimneys himself and had forgotten what it was to be small. The soot came down like black snow. Jem thought of the bread that he had been promised, and of the last boy, about whom nobody would speak. He set his bare foot upon the first ledge. Below him, in the bright drawing room, a lady asked whether the child might be quick, as she was expecting company.
+
+@V4
+From a story written in the style of 1880.
+It was the custom of Doctor Vane to receive no visitors after nine, and it was a quarter to twelve when he opened the door to his laboratory and bade me enter. He had grown thin. His hands, once the steadiest in Europe, fluttered about the bottles like moths about a flame. "You will say that I am mad," he began, with great cheerfulness, "but you will say it more quietly when you have seen." Upon the table, beneath a cloth, something was breathing. I am a plain man, and I had come to talk about money. I looked at the cloth, which rose and fell, and rose, and I found that I had forgotten every figure.
+
+@V5
+From a story written in the style of 1861.
+Old Mrs Pargeter had not left her house in Quay Street for nineteen years, and had been a good deal happier, she said, than those who had. She sat in the window with her telescope and knew everything. She knew which captains drank and which wives wept. When a ship was lost she drew her curtain for a day, and the town, looking up, understood before any letter came. On the morning of the third of March the curtain was drawn, though the sea was as flat as a plate and every boat was in the harbour. The whole street stood below in silence, counting its sons.
+
+@V6
+From a story written in the style of 1892.
+My uncle had left me the house, the debts, and the cabinet. The first two I had expected. The cabinet was of black oak, taller than a man, and fastened by three locks, to which the lawyer, coughing, handed me two keys. "There is a third," said he, "but your uncle was most particular that you should not have it." I laughed. I was twenty-two, and laughed at most things. That night the wind got up and the old house creaked like a ship at sea, and I lay and listened to it with great contentment, until it came to me that the wind had dropped an hour ago, and that the creaking had not.
+
+@N1c
+From a magazine article, 2019.
+There is no better hotel in Europe than a slow train. I boarded the night service to Vienna with a novel I did not open and a cheese roll I shared with a retired dentist called Marta. By ten o'clock the whole carriage knew that her son was getting married and that she did not approve. By midnight we had formed a committee on the subject. I slept badly, on a bunk as narrow as a bookshelf, while Germany slid past the window in the dark. We were two hours late. I could have flown there before breakfast, and I would have remembered nothing at all.
+
+@N2c
+From a personal blog, 2024.
+My friends told me that open-water swimming would change my life. It very nearly ended it. I had bought the hat, the gloves and a robe the size of a tent. What I had not bought was any sense. The lake was the colour of old tea, and it closed around my chest like a fist. I forgot how to swim. I forgot my own address. A cheerful woman of seventy glided past and called out, "It's lovely once you're in!" I was in. It was not lovely. Two minutes later I was on the bank, blue and shaking, being fed fudge like a rescued pony. People keep asking when I am going back. The leisure centre has a pool. It is heated.
+
+@N3c
+From an opinion article by a pupil, 2024.
+They have taken our phones, and everybody over thirty is delighted. I would like to speak for the people who actually have to live with it. My phone is my bus ticket, my timetable and my dictionary. It is how I tell my mum that practice has finished early and I am standing in the dark. Yes, the canteen is louder now. So is a zoo. Nobody asked us before the lockers arrived. There was an assembly, a slideshow and a rule. If you want us to learn self-control, you cannot lock it in a box at nine o'clock and hand it back at three. That is not teaching. That is storage.
+
+@N8c
+From a zookeeper's memoir, 2018.
+I have been bitten, kicked, and once sat on by a tapir, and I would not swap a day of it. People see the fence. I see Nadia, who is the last but one of her kind in this country, and who will not eat unless I sing. When she arrived she was a bag of bones from a private collection, afraid of buckets. It took her eight months to trust me and one afternoon to steal my hat. I know what the letters in the newspaper say. I would like the people who write them to come at five in the morning, in the rain, when a calf is being born to a species that was nearly a photograph.

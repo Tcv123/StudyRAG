@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.5 — Writing to Inform, Argue and Persuade</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 Writing to Inform, Argue and Persuade</h1>
+<p class="spec-ref">OCR GCSE English Language (J351) &mdash; Paper 1 (Communicating Information and Ideas), Section B (40 marks)</p>
+
+<p>Half of the marks on Paper 1 are for one piece of non-fiction writing. You choose <strong>one</strong> of two tasks.</p>
+
+<h2>What Section B asks</h2>
+
+<ul>
+    <li>It is worth <strong>40 marks</strong>. Spend up to <strong>an hour</strong> on it, with planning and checking.</li>
+    <li>You answer <strong>one</strong> task from a choice of two.</li>
+    <li>Each task gives a <strong>form</strong>, an <strong>audience</strong> and a <strong>purpose</strong>. The form could be a letter, a speech, an article or a report.</li>
+    <li><strong>Bullet points</strong> tell you what you <strong>should</strong> include. Cover all of them.</li>
+</ul>
+
+<table>
+    <tr><th>Marks</th><th>What for</th><th>Assessment objective</th></tr>
+    <tr><td>24</td><td>Tone, style, ideas, organisation and paragraphs</td><td>AO5</td></tr>
+    <tr><td>16</td><td>Vocabulary, sentences, spelling and punctuation</td><td>AO6</td></tr>
+</table>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Content and organisation</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>Level 6</td><td>21 to 24</td><td>The form and tone are used skilfully for the reader</td></tr>
+    <tr><td>Level 5</td><td>17 to 20</td><td>Confident and well controlled</td></tr>
+    <tr><td>Level 4</td><td>13 to 16</td><td>Secure and engaging</td></tr>
+    <tr><td>Level 3</td><td>9 to 12</td><td>Clear</td></tr>
+    <tr><td>Level 2</td><td>5 to 8</td><td>Straightforward</td></tr>
+    <tr><td>Level 1</td><td>1 to 4</td><td>Simple</td></tr>
+</table>
+
+<p>Accuracy has four levels: 13 to 16, 9 to 12, 5 to 8, and 1 to 4.</p>
+
+<h2>The forms</h2>
+
+<table>
+    <tr><th>Form</th><th>What it needs</th></tr>
+    <tr><td>Letter</td><td>Addresses, date, "Dear...", paragraphs, and "Yours sincerely" (if you used a name) or "Yours faithfully" (if you wrote "Dear Sir or Madam")</td></tr>
+    <tr><td>Article</td><td>A headline, a strong opening, perhaps a subheading or two, and a closing line that readers will remember</td></tr>
+    <tr><td>Speech</td><td>A greeting, direct address, features that sound good aloud, and a clear ending</td></tr>
+    <tr><td>Report</td><td>A title, headed sections, a formal tone, findings, and recommendations</td></tr>
+    <tr><td>Review</td><td>What it is, what works, what does not, and a final judgement</td></tr>
+    <tr><td>Guide or leaflet</td><td>A title, clear sections with headings, direct address, and practical advice</td></tr>
+</table>
+
+<div class="exam-tip">You do not get marks for drawing columns, logos or pictures. You get marks for choosing words and an organisation that suit the form.</div>
+
+<h2>Start with form, audience and purpose</h2>
+
+<table>
+    <tr><th></th><th>Ask yourself</th><th>Example</th></tr>
+    <tr><td>Form</td><td>What kind of text is it?</td><td>A speech</td></tr>
+    <tr><td>Audience</td><td>Who will hear or read it?</td><td>Pupils at your school</td></tr>
+    <tr><td>Purpose</td><td>What do you want to happen?</td><td>They agree to put phones away at lunch</td></tr>
+</table>
+
+<p>These three decide how formal you should be. A letter to a head teacher and a speech to your year group could make the same points, but they should not sound the same.</p>
+
+<h3>What each form needs</h3>
+
+<table>
+    <tr><th>Form</th><th>Useful features</th></tr>
+    <tr><td>Letter</td><td>Dear..., a clear opening that says why you are writing, and a suitable ending</td></tr>
+    <tr><td>Article</td><td>A headline, a lively opening, and perhaps one or two subheadings</td></tr>
+    <tr><td>Speech</td><td>A greeting, direct address, signposts such as "Let me tell you why", and a strong last line</td></tr>
+    <tr><td>Leaflet</td><td>A title, short sections with subheadings, and clear advice</td></tr>
+    <tr><td>Essay</td><td>An introduction, balanced paragraphs and a conclusion</td></tr>
+</table>
+
+<p>End a letter with <strong>Yours sincerely</strong> if you began with a name, and <strong>Yours faithfully</strong> if you began with "Dear Sir or Madam". Do not waste time drawing columns, logos or pictures. They earn nothing.</p>
+
+<h2>Planning an argument</h2>
+
+<ol>
+    <li><strong>Decide your view</strong> in one sentence.</li>
+    <li><strong>List five or six ideas</strong> quickly.</li>
+    <li><strong>Keep the best three.</strong> Three ideas that are developed will beat six that are only mentioned.</li>
+    <li><strong>Choose one point from the other side</strong> that you can answer.</li>
+    <li><strong>Put them in order</strong>, with your strongest idea last or first.</li>
+</ol>
+
+<h3>Example plan</h3>
+
+<p><strong>Statement: "Homework should be banned." Form: an article for a newspaper.</strong></p>
+
+<table>
+    <tr><th>Paragraph</th><th>Content</th></tr>
+    <tr><td>1</td><td>A short scene: a kitchen table at ten at night</td></tr>
+    <tr><td>2</td><td>View: homework should be cut down, not banned</td></tr>
+    <tr><td>3</td><td>Idea 1: practice matters, just as it does in sport or music</td></tr>
+    <tr><td>4</td><td>Idea 2: it is not fair when some pupils have no quiet place to work</td></tr>
+    <tr><td>5</td><td>The other side: "They will only play games." Answer it.</td></tr>
+    <tr><td>6</td><td>Idea 3: what good homework would look like</td></tr>
+    <tr><td>7</td><td>Return to the kitchen table, now at seven o'clock</td></tr>
+</table>
+
+<p>Notice that the view is <strong>neither</strong> a simple yes nor a simple no. That often makes the argument more interesting, but it must still be clear.</p>
+
+<h2>Developing an idea</h2>
+
+<p>A developed idea has more than one sentence. Try this pattern:</p>
+
+<ol>
+    <li><strong>Claim.</strong> What you think.</li>
+    <li><strong>Reason.</strong> Why it is true.</li>
+    <li><strong>Example.</strong> A real situation, or a short story about one person.</li>
+    <li><strong>So what?</strong> What it means for the reader.</li>
+</ol>
+
+<div class="answer">
+    <p>Practice matters. Nobody expects a goalkeeper to improve by listening to a talk about goalkeeping, and nobody learns the piano in one lesson a week. Last year my cousin failed the same maths topic three times. What changed was not a new teacher. It was ten minutes a night, at a table with a wobbly leg, until the numbers stopped being frightening. If we ban homework, we are not giving children their evenings back. We are taking away their second chance.</p>
+</div>
+
+<h2>Techniques, and how to use them well</h2>
+
+<table>
+    <tr><th>Technique</th><th>Good use</th><th>Bad use</th></tr>
+    <tr><td>Rhetorical question</td><td>One, at a point where the reader would hesitate</td><td>Five in a row</td></tr>
+    <tr><td>Anecdote</td><td>Short, with one clear detail</td><td>A page about your holiday</td></tr>
+    <tr><td>Triplet</td><td>Three things that build up</td><td>Three words that mean the same</td></tr>
+    <tr><td>Direct address</td><td>"You have probably done this yourself"</td><td>"You" in every sentence</td></tr>
+    <tr><td>Statistics</td><td>One or two that sound possible</td><td>"99.9% of people agree"</td></tr>
+    <tr><td>Counter-argument</td><td>A fair point, and then your answer</td><td>"Some people disagree but they are wrong"</td></tr>
+    <tr><td>Humour</td><td>One dry comment</td><td>A joke that does not fit the subject</td></tr>
+</table>
+
+<p>You can invent a believable example or figure for the exam, because the task tests your writing and not your research. Keep it realistic, and do not rely on it.</p>
+
+<div class="definition">
+    A <strong>counter-argument</strong> is a point that somebody on the other side would make. Dealing with one fairly makes you sound reasonable, so readers trust the rest of what you say.
+</div>
+
+<h2>Openings</h2>
+
+<table>
+    <tr><th>Weak</th><th>Stronger</th></tr>
+    <tr><td>In this article I am going to talk about homework.</td><td>It is ten o'clock at night and my brother is crying over a worksheet.</td></tr>
+    <tr><td>Hello, my speech is about phones.</td><td>Look at the person next to you. When did you last speak to them without typing?</td></tr>
+    <tr><td>I agree with this statement because...</td><td>I can tell you the date of the Battle of Hastings. I cannot tell you how to pay a gas bill.</td></tr>
+</table>
+
+<p>The stronger openings show the problem before they explain it.</p>
+
+<h2>Linking your paragraphs</h2>
+
+<p>"Firstly, secondly, thirdly" is clear, but it is flat. Try linking to the <strong>idea</strong> in the last paragraph.</p>
+
+<ul>
+    <li>That is the cost to families. The cost to teachers is harder to see.</li>
+    <li>None of this means that rules are bad.</li>
+    <li>There is, however, one argument that I cannot ignore.</li>
+</ul>
+
+<h2>Tone</h2>
+
+<ul>
+    <li><strong>Match it to the audience.</strong> Avoid slang in a letter to a council. Avoid stiff language in a speech to your friends.</li>
+    <li><strong>Be firm, not rude.</strong> "This policy has failed" is stronger than "whoever thought of this is an idiot".</li>
+    <li><strong>Change it for effect.</strong> A calm sentence after an angry paragraph is powerful.</li>
+</ul>
+
+<h2>Model opening</h2>
+
+<p><strong>Task: "Cars should be banned from city centres." Write a speech for a meeting of your local council in which you argue your point of view.</strong></p>
+
+<div class="answer">
+    <p>Good evening. Thank you for giving me three minutes. I will try to use them better than the traffic on Mill Street uses its mornings.</p>
+    <p>I walk to school along that street. It takes eleven minutes. Last Tuesday I counted the cars that passed me, and then I counted the cars that I passed, and the second number was bigger. We have built a road where walking is faster than driving, and we have filled it with people who are paying for petrol to stand still.</p>
+    <p>I am not here to attack drivers. My mum is one. She drives because the bus comes once an hour, and because sometimes it does not come at all. So before you ban a single car, I would ask you to do something less exciting: fix the bus. Then close the street.</p>
+</div>
+
+<p><strong>Why this works:</strong> it sounds like a real person speaking to a real council. It has one precise detail that carries the argument. It is fair to the other side. The last two sentences are short and make the request clear.</p>
+
+<h2>Accuracy</h2>
+
+<p>The rules are the same as for your creative writing. These are the errors that cost the most marks:</p>
+
+<ul>
+    <li><strong>Comma splices:</strong> joining two complete sentences with only a comma.</li>
+    <li><strong>Missing apostrophes:</strong> "dont" and "its a problem".</li>
+    <li><strong>Changing from "you" to "they" to "we"</strong> within one paragraph.</li>
+    <li><strong>One long paragraph.</strong> Start a new one for each idea.</li>
+    <li><strong>Words such as</strong> definitely, separate, necessary, argument, government and believe. Learn the ones that you get wrong.</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Missing out one of the bullet points.</li>
+    <li>Forgetting the form halfway through.</li>
+    <li>Using so many techniques that there is no argument left.</li>
+    <li>Answering both tasks. Only one can count.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>40 marks, up to an hour, one task.</li>
+    <li>Form, audience and purpose first, then a plan that covers every bullet point.</li>
+    <li>16 of the marks are for accuracy, so check your work.</li>
+</ul>
+
+</div>
+</body>
+</html>

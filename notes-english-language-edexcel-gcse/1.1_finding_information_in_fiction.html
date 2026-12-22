@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.1 — Finding Information in Fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Finding Information in Fiction</h1>
+<p class="spec-ref">Edexcel GCSE English Language (1EN0) &mdash; Paper 1, Questions 1 and 2 (3 marks)</p>
+
+<p>Paper 1 begins with two short questions about a story from the 19th century. They are worth only 3 marks, but they are the most certain marks on the paper, and they make you read the opening carefully.</p>
+
+<h2>What Paper 1 looks like</h2>
+
+<p>Paper 1 is called <strong>Fiction and Imaginative Writing</strong>. It lasts <strong>1 hour 45 minutes</strong>, is worth <strong>64 marks</strong> and counts for <strong>40%</strong> of the GCSE. The extract is about 650 words long and you will not have seen it before.</p>
+
+<table>
+    <tr><th>Question</th><th>Marks</th><th>What you do</th><th>Suggested time</th></tr>
+    <tr><td>1</td><td>1</td><td>Find a word or phrase</td><td>2 minutes</td></tr>
+    <tr><td>2</td><td>2</td><td>Give two ways or two details</td><td>3 minutes</td></tr>
+    <tr><td>3</td><td>6</td><td>Explain how language and structure create effects</td><td>10 minutes</td></tr>
+    <tr><td>4</td><td>15</td><td>Evaluate how successfully the writer does something</td><td>30 minutes</td></tr>
+    <tr><td>5 or 6</td><td>40</td><td>Imaginative writing</td><td>45 minutes</td></tr>
+</table>
+
+<p>Leave about ten minutes at the start to read the extract. The times above are a guide.</p>
+
+<h2>What Questions 1 and 2 ask</h2>
+
+<ul>
+    <li><strong>Question 1</strong> names some lines and asks you to <strong>identify a phrase</strong> that shows something. Copy a short phrase and nothing else.</li>
+    <li><strong>Question 2</strong> names some lines and asks for <strong>two ways</strong> or <strong>two things</strong>. You can use your own words or short quotations.</li>
+    <li>Both test <strong>AO1</strong>: finding information and ideas, both stated and suggested.</li>
+</ul>
+
+<div class="exam-tip">If Question 1 asks for a phrase, do not copy out the whole sentence to be safe. The examiner needs to see that you know which words answer the question.</div>
+
+<h2>A method that works</h2>
+
+<ol>
+    <li><strong>Mark the lines.</strong> Draw a box around the section that the question names. Nothing outside the box counts.</li>
+    <li><strong>Underline the subject of the question.</strong> If it asks about the sea, facts about the boat are no use.</li>
+    <li><strong>Read the section again slowly</strong>, even though you have just read the whole passage.</li>
+    <li><strong>Find the exact words</strong> that prove each answer and underline them.</li>
+    <li><strong>Check the details</strong>: who, what, where, when and how many.</li>
+    <li><strong>Answer everything.</strong> You do not lose marks for a wrong answer, so never leave a gap.</li>
+</ol>
+
+<div class="exam-tip">Always go back to the text. Wrong options are often built from words that really are in the passage but describe something else. Recognising a word is not the same as finding the answer.</div>
+
+<h2>The four traps</h2>
+
+<table>
+    <tr><th>Trap</th><th>What it looks like</th><th>How to avoid it</th></tr>
+    <tr><td>Right word, wrong thing</td><td>The passage mentions a radio, so an option says that Mina wants to buy one</td><td>Check what the word is attached to</td></tr>
+    <tr><td>Close, but not exact</td><td>"Two days" becomes "several days", or "eleven" becomes "twelve"</td><td>Point at the number or the name in the text</td></tr>
+    <tr><td>Sensible, but not stated</td><td>It is night, so an option says that the man is tired</td><td>Ask yourself where the text says it</td></tr>
+    <tr><td>Outside the lines</td><td>A true fact from later in the passage</td><td>Stay inside the box you drew</td></tr>
+</table>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">From a story written in the style of 1845</div>
+    Jem was seven, or possibly eight; nobody had troubled to write it down. He stood at the foot of the chimney with his brush in his hand and looked up into a darkness that had no top. "Up with you," said Mr Slate, not unkindly, for he had been up a hundred such chimneys himself and had forgotten what it was to be small. The soot came down like black snow. Jem thought of the bread that he had been promised, and of the last boy, about whom nobody would speak. He set his bare foot upon the first ledge. Below him, in the bright drawing room, a lady asked whether the child might be quick, as she was expecting company.
+</div>
+
+<p><strong>1. From the passage, identify the phrase that describes how the chimney looks to Jem. (1 mark)</strong></p>
+
+<div class="answer">
+    <p>"a darkness that had no top"</p>
+</div>
+
+<p><strong>2. Give two ways in which the passage shows that nobody looks after Jem. (2 marks)</strong></p>
+
+<div class="answer">
+    <p>Nobody has written down how old he is.</p>
+    <p>He has to climb with bare feet.</p>
+</div>
+
+<p><strong>Why this gets full marks:</strong> the first answer is a short phrase from the text. The second gives two separate points. "His feet are bare" and "he has no shoes" would be the same point twice.</p>
+
+<h2>Reading 19th-century writing</h2>
+
+<p>A text from the 19th century is about 150 years old. It is still English, but some of it will look strange.</p>
+
+<ul>
+    <li><strong>Long sentences.</strong> Find the main verb, and ask who is doing what. Then add the extra details.</li>
+    <li><strong>Old words.</strong> Use the words around them. "A groom" near "paid less than" is clearly a kind of worker.</li>
+    <li><strong>Politeness.</strong> Writers often hid strong feelings behind polite words. "I do not intend to repeat it" means "never again".</li>
+    <li><strong>Different attitudes.</strong> The writer may accept things that shock us now, such as children working at night.</li>
+</ul>
+
+<table>
+    <tr><th>You may see</th><th>It means</th></tr>
+    <tr><td>I shall</td><td>I will</td></tr>
+    <tr><td>upon</td><td>on</td></tr>
+    <tr><td>I confess</td><td>I admit</td></tr>
+    <tr><td>a guinea</td><td>an old amount of money, a little over £1</td></tr>
+    <tr><td>the master</td><td>the male teacher in charge</td></tr>
+    <tr><td>a servant</td><td>a person paid to work in somebody's home</td></tr>
+</table>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Using details from outside the lines that are named.</li>
+    <li>Writing one point in two different ways for Question 2.</li>
+    <li>Explaining the effect of the words. That is Question 3.</li>
+    <li>Spending ten minutes on 3 marks.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>3 marks, about 5 minutes.</li>
+    <li>Question 1: one short phrase. Question 2: two separate points.</li>
+    <li>Stay inside the lines.</li>
+</ul>
+
+</div>
+</body>
+</html>

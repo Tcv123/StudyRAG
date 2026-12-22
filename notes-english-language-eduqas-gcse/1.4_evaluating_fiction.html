@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Evaluating Fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Evaluating Fiction</h1>
+<p class="spec-ref">Eduqas GCSE English Language (C700) &mdash; Component 1, Section A, question A5 (10 marks)</p>
+
+<p>The last reading question gives you a statement about the story. You say how far you agree and prove it from the text.</p>
+
+<h2>What question A5 asks</h2>
+
+<ul>
+    <li>It is worth <strong>10 marks</strong>. Spend about <strong>13 minutes</strong> on it.</li>
+    <li>It uses the <strong>last part</strong> of the extract, and sometimes the whole of it.</li>
+    <li>It gives a <strong>statement</strong> and asks: "To what extent do you agree with this view?"</li>
+    <li>You should write about your own <strong>thoughts and feelings</strong> and about <strong>how the writer has created them</strong>.</li>
+    <li>It tests <strong>AO4</strong>: evaluating texts critically and supporting this with references to the text.</li>
+</ul>
+
+<div class="definition">
+    <strong>To evaluate</strong> means to make a judgement and give reasons for it. "To what extent" means "how much": completely, mostly, partly or hardly at all.
+</div>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>9 to 10</td><td>A persuasive, well-considered judgement, with convincing evidence</td></tr>
+    <tr><td>7 to 8</td><td>A critical judgement, with well-chosen evidence</td></tr>
+    <tr><td>5 to 6</td><td>A clear judgement that is explained, with relevant evidence</td></tr>
+    <tr><td>3 to 4</td><td>A personal opinion with some evidence</td></tr>
+    <tr><td>1 to 2</td><td>A simple opinion with little evidence</td></tr>
+</table>
+
+<h2>The three things every paragraph needs</h2>
+
+<ol>
+    <li><strong>Judgement.</strong> Do you agree with this part of the statement, and how strongly?</li>
+    <li><strong>Evidence.</strong> A short quotation or a precise reference.</li>
+    <li><strong>Method.</strong> How the writer's choices lead you to that judgement. This can be about language, structure, dialogue, setting or character.</li>
+</ol>
+
+<p>Leave out the first and you have only analysed language. Leave out the third and you have written a book review.</p>
+
+<div class="exam-tip">After each paragraph, look back at the statement. If you cannot say which words in the statement your paragraph is about, change it.</div>
+
+<h2>A method</h2>
+
+<ol>
+    <li><strong>Mark the lines</strong> that the question names.</li>
+    <li><strong>Split the statement into its two parts.</strong> Underline the key word in each.</li>
+    <li><strong>Find two or three pieces of evidence for each part.</strong> Look for anything that does not fit, too.</li>
+    <li><strong>Decide your overall view</strong> before you start writing.</li>
+    <li><strong>Write three or four paragraphs</strong>, and end with a sentence that weighs it all up.</li>
+</ol>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Practice passage (fiction)</div>
+    Nobody had opened the house on Carver Street since the old lady died, and the house had enjoyed being left alone. Ivy had put its fingers through the letterbox. Dust lay along the banister, as thick and soft as felt. Rosa stepped over the post and breathed in soap, mice and cold tea. "We'll be done by lunchtime," said her brother, and he sneezed. They worked upwards, room by room: a hundred folded paper bags, eleven left-hand gloves, a drawer full of keys with no labels. In the last bedroom the bed was made. The pillow was dented. On the table beside it stood a cup of tea, and a thin white thread of steam was rising from it.
+</div>
+
+<p><strong>Statement: "The house is described as if it is alive, and this makes the ending frightening." To what extent do you agree?</strong></p>
+
+<h3>Splitting the statement</h3>
+
+<table>
+    <tr><th>Part</th><th>Evidence for</th><th>Evidence against</th></tr>
+    <tr><td>The house seems alive</td><td>"had enjoyed being left alone"; "Ivy had put its fingers through the letterbox"</td><td>Dust, paper bags and gloves are ordinary, lifeless things</td></tr>
+    <tr><td>This makes the ending frightening</td><td>A house with feelings could be hiding something</td><td>The tea suggests a person, not a living house</td></tr>
+</table>
+
+<div class="answer">
+    <p>I strongly agree that the house seems alive, especially at the start. The writer says that it "had enjoyed being left alone", and this personification gives it feelings before we have met Rosa. "Enjoyed" is a surprising verb, because we expect an empty house to be sad. It suggests that the house does not want visitors. The ivy, which has "put its fingers through the letterbox", adds to this. It sounds as though the house is reaching out, or as though something is feeling its way in.</p>
+    <p>However, this impression fades in the middle of the text. The brother sneezes and says that they will "be done by lunchtime", and the list of "eleven left-hand gloves" is more odd than threatening. I think that the writer does this on purpose. The humour relaxes us, and the house becomes just a place full of old things.</p>
+    <p>The ending is frightening, but I only partly agree that the living house is the reason. The bed is made, the pillow is "dented", and steam is rising from the tea. These are signs of a person, not of a house. The writer holds back the steam until the very last words, so we understand suddenly that somebody was in the room moments ago. That is frightening because it is so ordinary: a cup of tea cannot be explained away as imagination.</p>
+    <p>Overall, I agree with the first half of the statement more than the second. The living house makes us uneasy, but the human details in the last room are what turn unease into fear.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> it deals with both parts of the statement, it changes its view where the text changes, and it explains how the methods work without losing sight of the judgement.</p>
+
+<h2>Ways to show how far you agree</h2>
+
+<table>
+    <tr><th>Strength</th><th>Phrases</th></tr>
+    <tr><td>Fully</td><td>I strongly agree; this is clearly true; the writer leaves us in no doubt</td></tr>
+    <tr><td>Mostly</td><td>I agree to a large extent; for most of the passage this is true</td></tr>
+    <tr><td>Partly</td><td>To some extent; this is true at first, but; I agree with the first part, although</td></tr>
+    <tr><td>Hardly</td><td>I find this hard to accept; there is little evidence that; the opposite seems true</td></tr>
+</table>
+
+<h2>Should I disagree?</h2>
+
+<p>You do not have to. A one-sided answer can reach the top level if it is detailed. But most statements are written so that they are <strong>mostly</strong> true and leave some room for argument. Looking for the exception often gives you your most interesting paragraph.</p>
+
+<p>Do not disagree just for the sake of it. "On the other hand, some people may not think so" says nothing.</p>
+
+<h2>Making a comment perceptive</h2>
+
+<p>A <strong>clear</strong> comment explains what most readers would notice. A <strong>perceptive</strong> comment notices something less obvious. Try these questions:</p>
+
+<ul>
+    <li>Is there a reason why the character does <strong>not</strong> say something?</li>
+    <li>Does a detail mean two things at once?</li>
+    <li>Does my view at the end differ from my view at the start?</li>
+    <li>Is the narrator being fair?</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Dealing with only part of the statement.</li>
+    <li>Retelling the plot.</li>
+    <li>Listing techniques without a judgement.</li>
+    <li>Running out of time, because the earlier questions went on for too long.</li>
+    <li>Writing "I agree with this statement" once and never mentioning it again.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>10 marks, about 13 minutes.</li>
+    <li>Judgement, evidence and method in every paragraph.</li>
+    <li>Look back at the statement after each paragraph.</li>
+    <li>Finish with a sentence that weighs up how far you agree.</li>
+</ul>
+
+</div>
+</body>
+</html>

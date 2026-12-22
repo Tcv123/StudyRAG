@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.1 — Finding and Explaining Information</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Finding and Explaining Information</h1>
+<p class="spec-ref">OCR GCSE English Language (J351) &mdash; Paper 1 (Communicating Information and Ideas), Question 1 (4 marks)</p>
+
+<p>Paper 1 starts with a few short questions on one text. Some ask you to find words, and others ask you to explain something in your own words. Knowing which is which is most of the battle.</p>
+
+<h2>What Paper 1 looks like</h2>
+
+<p>Paper 1 lasts <strong>2 hours</strong>, is worth <strong>80 marks</strong> and counts for <strong>50%</strong> of the GCSE. There are two non-fiction texts. One is from the <strong>19th century</strong> and the other is from the <strong>20th or 21st century</strong>.</p>
+
+<table>
+    <tr><th>Question</th><th>Texts</th><th>Marks</th><th>What you do</th><th>Suggested time</th></tr>
+    <tr><td>1</td><td>One</td><td>4</td><td>Find and explain details</td><td>5 minutes</td></tr>
+    <tr><td>2</td><td>Both</td><td>6</td><td>Bring together similarities or differences</td><td>10 minutes</td></tr>
+    <tr><td>3</td><td>One</td><td>12</td><td>Analyse language and structure</td><td>15 minutes</td></tr>
+    <tr><td>4</td><td>Both</td><td>18</td><td>Evaluate a statement and compare</td><td>30 minutes</td></tr>
+    <tr><td>5 or 6</td><td></td><td>40</td><td>Non-fiction writing</td><td>60 minutes, with planning</td></tr>
+</table>
+
+<p>You also need time to read the texts, so treat these times as a guide. Since June 2026 the lines that you need for some questions are printed next to the question.</p>
+
+<h2>What Question 1 asks</h2>
+
+<ul>
+    <li>It is worth <strong>4 marks</strong>, split into two or three parts.</li>
+    <li>It names the text and the <strong>lines</strong>.</li>
+    <li>Some parts say "give one phrase" or "identify". <strong>Copy</strong> a short phrase.</li>
+    <li>Some parts say "explain" or "in your own words". <strong>Do not</strong> simply copy.</li>
+    <li>It tests <strong>AO1</strong>: finding and understanding information and ideas.</li>
+</ul>
+
+<div class="exam-tip">Look at the number of marks for each part. A part worth 2 marks needs two separate points.</div>
+
+<h2>A method that works</h2>
+
+<ol>
+    <li><strong>Draw a box</strong> around the lines named in the question.</li>
+    <li><strong>Read all eight statements</strong> before you choose any.</li>
+    <li><strong>Take them one at a time.</strong> Find the words in the text that prove the statement true or false.</li>
+    <li><strong>Mark each one</strong> T, F or ? in pencil.</li>
+    <li><strong>Return to the ? statements</strong> and look again.</li>
+    <li><strong>Count.</strong> You should have four.</li>
+</ol>
+
+<h2>Details that are easy to get wrong</h2>
+
+<table>
+    <tr><th>Trick</th><th>The text says</th><th>The false statement</th></tr>
+    <tr><td>Swapped detail</td><td>"My hat was lost near Derby"</td><td>The writer's hat was lost near York.</td></tr>
+    <tr><td>Too strong</td><td>"Homework is still late"</td><td>Nobody at the school does any homework.</td></tr>
+    <tr><td>Mixed-up people</td><td>The gentleman prayed first and the writer joined in</td><td>The writer taught a gentleman to pray.</td></tr>
+    <tr><td>Turned around</td><td>"I would go again tomorrow"</td><td>The writer never wants to travel by train again.</td></tr>
+    <tr><td>Sensible, but not there</td><td>The passengers were wet</td><td>Several passengers became ill.</td></tr>
+</table>
+
+<p>Look out for words such as <strong>all</strong>, <strong>never</strong>, <strong>only</strong>, <strong>always</strong> and <strong>nobody</strong>. They make a statement much harder to prove.</p>
+
+<h2>Reading 19th-century writing</h2>
+
+<p>A text from the 19th century is about 150 years old. It is still English, but some of it will look strange.</p>
+
+<ul>
+    <li><strong>Long sentences.</strong> Find the main verb, and ask who is doing what. Then add the extra details.</li>
+    <li><strong>Old words.</strong> Use the words around them. "A groom" near "paid less than" is clearly a kind of worker.</li>
+    <li><strong>Politeness.</strong> Writers often hid strong feelings behind polite words. "I do not intend to repeat it" means "never again".</li>
+    <li><strong>Different attitudes.</strong> The writer may accept things that shock us now, such as children working at night.</li>
+</ul>
+
+<table>
+    <tr><th>You may see</th><th>It means</th></tr>
+    <tr><td>I shall</td><td>I will</td></tr>
+    <tr><td>upon</td><td>on</td></tr>
+    <tr><td>I confess</td><td>I admit</td></tr>
+    <tr><td>a guinea</td><td>an old amount of money, a little over £1</td></tr>
+    <tr><td>the master</td><td>the male teacher in charge</td></tr>
+    <tr><td>a servant</td><td>a person paid to work in somebody's home</td></tr>
+</table>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">From a school inspector's report written in the style of 1865</div>
+    The school at Marden is held in a single room, in which I counted seventy-four children and one stove. The children sit upon benches without backs and are forbidden to speak. They recited the rivers of Europe for me without a single mistake. When I asked a boy of nine what a river was, he could not tell me, though one runs behind the school. The master is a sober and hard-working man who is paid less than a groom. I observed two boys asleep. I am told they had been in the fields since four that morning, and I did not have them woken.
+</div>
+
+<p><strong>(a) Give one phrase that shows how crowded the school is. (1 mark)</strong></p>
+
+<div class="answer">
+    <p>"seventy-four children and one stove"</p>
+</div>
+
+<p><strong>(b) Explain in your own words why the boy's answer about rivers worries the inspector. (1 mark)</strong></p>
+
+<div class="answer">
+    <p>He can list the names of rivers, but he does not know what a river is, so he has learned without understanding.</p>
+</div>
+
+<p><strong>(c) Give two reasons why the two boys might be asleep. (2 marks)</strong></p>
+
+<div class="answer">
+    <p>They had been working in the fields since four in the morning.</p>
+    <p>The lesson is only repeating facts, so there is nothing to keep them awake.</p>
+</div>
+
+<p><strong>Why this gets full marks:</strong> (a) quotes, (b) uses the student's own words, and (c) gives two different reasons, one stated and one worked out from the text.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Copying a line when the question asks for your own words.</li>
+    <li>Using details from outside the lines.</li>
+    <li>Writing one point twice.</li>
+    <li>Spending too long on 4 marks.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>4 marks, about 5 minutes, one text.</li>
+    <li>"Give" or "identify" means quote. "Explain" means use your own words.</li>
+    <li>One point for each mark.</li>
+</ul>
+
+</div>
+</body>
+</html>

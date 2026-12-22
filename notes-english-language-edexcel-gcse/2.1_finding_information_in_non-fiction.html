@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.1 — Finding Information in Non-fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Finding Information in Non-fiction</h1>
+<p class="spec-ref">Edexcel GCSE English Language (1EN0) &mdash; Paper 2, Questions 1, 2, 4 and 5 (6 marks)</p>
+
+<p>Four of the questions on Paper 2 are short. They check that you understand what each text says before you analyse it.</p>
+
+<h2>What Paper 2 looks like</h2>
+
+<p>Paper 2 is called <strong>Non-fiction and Transactional Writing</strong>. It lasts <strong>2 hours 5 minutes</strong>, is worth <strong>96 marks</strong> and counts for <strong>60%</strong> of the GCSE. There are two texts from the <strong>20th or 21st century</strong>, linked by a theme. At least one is <strong>literary non-fiction</strong>, such as a memoir or travel writing.</p>
+
+<table>
+    <tr><th>Question</th><th>Text</th><th>Marks</th><th>What you do</th></tr>
+    <tr><td>1</td><td>1</td><td>2</td><td>Give two details</td></tr>
+    <tr><td>2</td><td>1</td><td>2</td><td>Give two details or explain two things</td></tr>
+    <tr><td>3</td><td>1</td><td>15</td><td>Analyse language and structure</td></tr>
+    <tr><td>4</td><td>2</td><td>1</td><td>Find a word, phrase or detail</td></tr>
+    <tr><td>5</td><td>2</td><td>1</td><td>Find a word, phrase or detail</td></tr>
+    <tr><td>6</td><td>2</td><td>15</td><td>Evaluate how successful the text is</td></tr>
+    <tr><td>7(a)</td><td>1 and 2</td><td>6</td><td>Find similarities</td></tr>
+    <tr><td>7(b)</td><td>1 and 2</td><td>14</td><td>Compare ideas and perspectives</td></tr>
+    <tr><td>8 or 9</td><td></td><td>40</td><td>Transactional writing</td></tr>
+</table>
+
+<p>A sensible plan is about 1 hour 15 minutes for reading and 45 to 50 minutes for writing.</p>
+
+<h2>What the short questions ask</h2>
+
+<ul>
+    <li>Questions 1 and 2 are about <strong>Text 1</strong> and are worth <strong>2 marks</strong> each.</li>
+    <li>Questions 4 and 5 are about <strong>Text 2</strong> and are worth <strong>1 mark</strong> each.</li>
+    <li>They test <strong>AO1</strong>: finding information and ideas, both stated and suggested.</li>
+    <li>Each one names the lines to use.</li>
+</ul>
+
+<h2>A method that works</h2>
+
+<ol>
+    <li><strong>Draw a box</strong> around the lines named in the question.</li>
+    <li><strong>Read all eight statements</strong> before you choose any.</li>
+    <li><strong>Take them one at a time.</strong> Find the words in the text that prove the statement true or false.</li>
+    <li><strong>Mark each one</strong> T, F or ? in pencil.</li>
+    <li><strong>Return to the ? statements</strong> and look again.</li>
+    <li><strong>Count.</strong> You should have four.</li>
+</ol>
+
+<h2>Details that are easy to get wrong</h2>
+
+<table>
+    <tr><th>Trick</th><th>The text says</th><th>The false statement</th></tr>
+    <tr><td>Swapped detail</td><td>"My hat was lost near Derby"</td><td>The writer's hat was lost near York.</td></tr>
+    <tr><td>Too strong</td><td>"Homework is still late"</td><td>Nobody at the school does any homework.</td></tr>
+    <tr><td>Mixed-up people</td><td>The gentleman prayed first and the writer joined in</td><td>The writer taught a gentleman to pray.</td></tr>
+    <tr><td>Turned around</td><td>"I would go again tomorrow"</td><td>The writer never wants to travel by train again.</td></tr>
+    <tr><td>Sensible, but not there</td><td>The passengers were wet</td><td>Several passengers became ill.</td></tr>
+</table>
+
+<p>Look out for words such as <strong>all</strong>, <strong>never</strong>, <strong>only</strong>, <strong>always</strong> and <strong>nobody</strong>. They make a statement much harder to prove.</p>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">From an opinion article by a teacher, 2024</div>
+    Last September our school locked every phone away at nine o'clock and handed it back at three. I expected a riot. What I got was noise. For the first time in years the canteen was full of it: arguing, laughing, a truly terrible attempt at singing. Children who had spent every break staring at a screen were suddenly forced to stare at each other. It has not solved everything. Homework is still late and somebody still kicks the vending machine. But last week I watched forty teenagers playing cards, and I nearly cried.
+</div>
+
+<p><strong>Give two things that the pupils do in the canteen now that their phones are locked away. (2 marks)</strong></p>
+
+<div class="answer">
+    <p>They argue and laugh.</p>
+    <p>They play cards.</p>
+</div>
+
+<p>"There is more noise" would not be a second point next to "they argue and laugh", because the arguing is the noise. Choose details that are clearly different.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Mixing up the two texts.</li>
+    <li>Copying a long section and hoping that the answer is somewhere in it.</li>
+    <li>Writing a paragraph for 1 mark.</li>
+    <li>Leaving a gap. You do not lose marks for a wrong answer.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>6 marks in total, and about 8 minutes for all four.</li>
+    <li>Text 1 for Questions 1 and 2, and Text 2 for Questions 4 and 5.</li>
+    <li>Give as many separate points as there are marks.</li>
+</ul>
+
+</div>
+</body>
+</html>

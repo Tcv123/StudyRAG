@@ -74,8 +74,6 @@
   const alevelOnlyBoards = {
     'Biology':     ['Edexcel A', 'Edexcel B'],
     'Mathematics': ['OCR B'],
-    // At GCSE only AQA (8700) is built.
-    'English Language': ['Edexcel', 'OCR', 'Eduqas'],
   };
 
   // Subjects that are visible at A-Level / AS but not yet ready — render
@@ -87,7 +85,7 @@
 
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
-  // Computer Science, English Language (AQA only).
+  // Computer Science, English Language.
   const comingSoonGcse = [
     'English Literature',
     'History',

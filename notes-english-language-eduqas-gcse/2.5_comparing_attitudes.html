@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.5 — Comparing Attitudes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.5 Comparing Attitudes</h1>
+<p class="spec-ref">Eduqas GCSE English Language (C700) &mdash; Component 2, Section A, question A6 (10 marks)</p>
+
+<p>The last reading question asks you to compare what the two writers think and feel, and how they get their views across.</p>
+
+<h2>What question A6 asks</h2>
+
+<ul>
+    <li>It is worth <strong>10 marks</strong>. Spend about <strong>12 minutes</strong> on it.</li>
+    <li>It uses <strong>both texts</strong>, and you can use the whole of each.</li>
+    <li>It asks you to compare <strong>what</strong> the writers think and feel about a subject, and <strong>how</strong> they make their views clear.</li>
+    <li>You are told to make it clear <strong>which text</strong> you are writing about.</li>
+    <li>It tests <strong>AO3</strong>: comparing writers' ideas and perspectives, and how these are conveyed.</li>
+</ul>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>9 to 10</td><td>Detailed comparisons that are linked throughout, with perceptive comments on how the views are shown</td></tr>
+    <tr><td>7 to 8</td><td>Detailed comparisons, with valid comments on how the views are shown</td></tr>
+    <tr><td>5 to 6</td><td>Similarities and differences, with some comment on how they are shown</td></tr>
+    <tr><td>3 to 4</td><td>Some similarities and differences</td></tr>
+    <tr><td>1 to 2</td><td>A simple point about one or both texts</td></tr>
+</table>
+
+<h2>Naming the texts</h2>
+
+<p>Use the writers' surnames if you are given them, or say "the newspaper article" and "the letter". "He says" and "she says" quickly become confusing. In our practice questions the texts are called Text A and Text B.</p>
+
+<h2>A method</h2>
+
+<ol>
+    <li><strong>Find each writer's overall view.</strong> Sum it up in a few words, such as "ashamed and angry" or "thrilled, with a small doubt".</li>
+    <li><strong>Find where it is shown.</strong> Choose two or three quotations from each text.</li>
+    <li><strong>Pair them up.</strong> Find points where they agree or disagree about the same thing.</li>
+    <li><strong>Write three paragraphs</strong>, each comparing <strong>both</strong> writers.</li>
+    <li><strong>Include a method for each writer</strong>: a word, an image, a tone, a story, or what they choose to leave out.</li>
+</ol>
+
+<h3>Words for attitudes</h3>
+
+<table>
+    <tr><th>Positive</th><th>Negative</th><th>Mixed</th></tr>
+    <tr><td>admiring</td><td>critical</td><td>ambivalent</td></tr>
+    <tr><td>enthusiastic</td><td>bitter</td><td>resigned</td></tr>
+    <tr><td>amused</td><td>horrified</td><td>uneasy</td></tr>
+    <tr><td>nostalgic</td><td>ashamed</td><td>sceptical</td></tr>
+    <tr><td>proud</td><td>frustrated</td><td>reluctant</td></tr>
+</table>
+
+<p><strong>Ambivalent</strong> means having mixed feelings. <strong>Resigned</strong> means accepting something bad because you cannot change it. <strong>Sceptical</strong> means doubting that something is true.</p>
+
+<p>Try to use two words for each writer. "Amused but uneasy" is more precise than "negative".</p>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Text A: From a magazine article, 2022</div>
+    At 8,700 metres, I stood in a queue. It was the most dangerous queue of my life, and it moved like the one in the post office. Ahead of me a hundred climbers in bright jackets were clipped to a single rope, shuffling towards the top of the world. Each of us had paid as much as a new car would cost. We had cooks, tents and oxygen carried up for us by people whose names most of us had not bothered to learn. When I reached the summit I had four minutes there. I took a photograph of myself. Behind me, someone asked me to hurry up.
+</div>
+
+<div class="passage">
+    <div class="passage-label">Text B: From a climber's diary written in the style of 1864</div>
+    We left the hut at two in the morning, by the light of one lantern. My guide, Peter Aufmatt, has climbed this mountain since he was a boy and speaks of it as one speaks of an uncertain uncle. I had nails in my boots, a rope of doubtful age, and my wife's scarf. For seven hours we met no living creature. At the summit there was nothing above us and no sound at all. I wept, and was not ashamed of it, and Peter looked kindly at another mountain until I had finished. We stayed an hour. I do not expect to be so happy again.
+</div>
+
+<p><strong>Compare what the writers think and feel about reaching the summit, and how they get their views across. (10 marks)</strong></p>
+
+<div class="answer">
+    <p>The writer of Text A finds the summit disappointing, but the writer of Text B is overwhelmed with happiness. In Text A the climber has "four minutes there" and spends them taking "a photograph of myself". The short, flat sentences make it sound like a job that has to be finished. In Text B the climber "wept, and was not ashamed of it", and stays for "an hour". His honesty about crying makes his joy feel real.</p>
+    <p>Their surroundings explain a lot of this. In Text A the mountain is crowded: there is a "queue" that moves "like the one in the post office". This comparison makes the climb seem ordinary and a little ridiculous. In Text B there was "nothing above us and no sound at all", and the simple words suit the silence.</p>
+    <p>The writers also treat their helpers differently. The writer of Text A admits that most climbers "had not bothered to learn" the names of the people who carried their equipment, and "bothered" shows guilt. In Text B the guide has a name, Peter Aufmatt, and the detail that he "looked kindly at another mountain" shows gratitude and respect.</p>
+    <p>Both texts end on the same subject, which is time. Text A ends with somebody asking the writer "to hurry up", so the moment is spoiled. Text B ends with "I do not expect to be so happy again". One writer cannot leave soon enough, and the other knows that nothing will ever match it.</p>
+</div>
+
+<p><strong>Why this reaches the top band:</strong> it is always clear which text is being discussed. Each paragraph compares the views, and each one comments on how those views are shown.</p>
+
+<h2>Building comparative sentences</h2>
+
+<ul>
+    <li>Both writers..., but A... whereas B...</li>
+    <li>While A is..., B seems more...</li>
+    <li>A presents... as a problem. For B, it is...</li>
+    <li>Like A, the writer of B notices..., yet...</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Writing about one text and then the other, with no comparison.</li>
+    <li>Comparing the facts and forgetting what the writers think.</li>
+    <li>Leaving out <strong>how</strong> the views are shown.</li>
+    <li>Not making it clear which text you mean.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>10 marks, about 12 minutes, both texts.</li>
+    <li>Compare what they think and how they show it.</li>
+    <li>Put both writers in every paragraph, and name them.</li>
+</ul>
+
+</div>
+</body>
+</html>

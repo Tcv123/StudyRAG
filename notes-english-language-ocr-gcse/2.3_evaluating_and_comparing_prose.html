@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.3 — Evaluating and Comparing Prose</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Evaluating and Comparing Prose</h1>
+<p class="spec-ref">OCR GCSE English Language (J351) &mdash; Paper 2 (Exploring Effects and Impact), Question 4 (18 marks)</p>
+
+<p>This works in the same way as Question 4 on Paper 1. The statement is about how both writers present a feeling, a person or a situation.</p>
+
+<h2>What Question 4 asks</h2>
+
+<ul>
+    <li>It is worth <strong>18 marks</strong>. Spend about <strong>30 minutes</strong> on it.</li>
+    <li>It uses <strong>both texts</strong>, and you must quote from both.</li>
+    <li>It gives a <strong>statement</strong>, such as "Both texts powerfully present loneliness", and asks how far you agree.</li>
+    <li><strong>Bullet points</strong> tell you what to cover, and one of them asks you to <strong>compare</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Marks</th><th>Skill</th><th>Assessment objective</th></tr>
+    <tr><td>12</td><td>Evaluating how true the statement is and the effect on the reader</td><td>AO4</td></tr>
+    <tr><td>6</td><td>Comparing the writers' ideas and how they are shown</td><td>AO3</td></tr>
+</table>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Evaluation</th><th>Comparison</th><th>What it looks like</th></tr>
+    <tr><td>11 to 12</td><td>6</td><td>Sustained and perceptive. Comparison is detailed and runs through the answer.</td></tr>
+    <tr><td>9 to 10</td><td>5</td><td>Perceptive judgements and comparison</td></tr>
+    <tr><td>7 to 8</td><td>4</td><td>Developed</td></tr>
+    <tr><td>5 to 6</td><td>3</td><td>Clear</td></tr>
+    <tr><td>3 to 4</td><td>2</td><td>Straightforward</td></tr>
+    <tr><td>1 to 2</td><td>1</td><td>Mostly description, with simple comparison</td></tr>
+</table>
+
+<h2>The three things every paragraph needs</h2>
+
+<ol>
+    <li><strong>Judgement.</strong> Do you agree with this part of the statement, and how strongly?</li>
+    <li><strong>Evidence.</strong> A short quotation or a precise reference.</li>
+    <li><strong>Method.</strong> How the writer's choices lead you to that judgement. This can be about language, structure, dialogue, setting or character.</li>
+</ol>
+
+<p>Leave out the first and you have only analysed language. Leave out the third and you have written a book review.</p>
+
+<div class="exam-tip">After each paragraph, look back at the statement. If you cannot say which words in the statement your paragraph is about, change it.</div>
+
+<p>For this question, add a fourth thing: a <strong>link</strong> to the other text.</p>
+
+<h2>A method</h2>
+
+<ol>
+    <li><strong>Underline the key words</strong> in the statement. If it says "powerfully", you have to decide <strong>how</strong> powerfully.</li>
+    <li><strong>Decide how far you agree for each text.</strong></li>
+    <li><strong>Pick two or three moments from each text</strong>, including the endings.</li>
+    <li><strong>Cover every bullet point.</strong></li>
+    <li><strong>Compare inside your paragraphs</strong> and not only at the end.</li>
+    <li><strong>Finish with an overall judgement.</strong></li>
+</ol>
+
+<h2>Ways to show how far you agree</h2>
+
+<table>
+    <tr><th>Strength</th><th>Phrases</th></tr>
+    <tr><td>Fully</td><td>I strongly agree; this is clearly true; the writer leaves us in no doubt</td></tr>
+    <tr><td>Mostly</td><td>I agree to a large extent; for most of the passage this is true</td></tr>
+    <tr><td>Partly</td><td>To some extent; this is true at first, but; I agree with the first part, although</td></tr>
+    <tr><td>Hardly</td><td>I find this hard to accept; there is little evidence that; the opposite seems true</td></tr>
+</table>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Text A (fiction)</div>
+    The lamp had gone out at a quarter past nine. Edda knew the time exactly because she had been winding the clock when the window turned black. She climbed the tower with one hand on the wall, which sweated salt water and was as cold as a fish. Ninety-one steps. She had counted them every night for six years, but tonight there seemed to be more. Below her, the sea threw itself at the rocks again and again. At the top the glass was whole, the oil was full, and the wick had been cut clean through. Beside it lay her father's knife, which she had buried with him in the spring.
+</div>
+
+<div class="passage">
+    <div class="passage-label">Text B (fiction)</div>
+    Thirty metres down, colour gives up. Red goes first, then orange, until even your own blood would look green. Ines knew this. She had written it on a whiteboard for a hundred nervous beginners. She checked her gauge: plenty of air. She checked her line: tight. The wreck lay on its side below her like something asleep. She swam along the hull, letting her torch slide over rust and weed, and she felt the old, quiet joy of it. A shoal of silver fish turned all together, like one page. Then the line went slack. She pulled, and it came to her easily, metre after metre, much too easily, until she was holding the end of it in her glove.
+</div>
+
+<p><strong>"In both texts a brave character is made to feel helpless." How far do you agree with this statement?</strong></p>
+
+<ul>
+    <li>discuss how the characters are shown to be brave</li>
+    <li>explain how far they become helpless</li>
+    <li>compare how the writers present the danger</li>
+</ul>
+
+<div class="answer">
+    <p>I agree that both characters are brave, although they show it in different ways. Edda in Text A climbs "with one hand on the wall" in total darkness, and she does it alone. She has done it "every night for six years", so her courage has become a habit. Ines in Text B is brave because she is skilled. She has taught "a hundred nervous beginners", and her two quick checks, "plenty of air" and "tight", show somebody who is in control.</p>
+    <p>Both writers then take that control away, and I think that Ines is the more helpless of the two. When she pulls the line it comes "much too easily", and the long final sentence stretches out until she is holding "the end of it in her glove". She is thirty metres down and nothing connects her to the surface. Her skill cannot help her. Edda has had a terrible shock, but she can still walk back down the stairs.</p>
+    <p>The kinds of danger are different too. In Text A there is a person behind it, because the wick has been "cut clean through". The word "clean" suggests a careful hand, and the knife, which was "buried", makes the threat feel personal and even supernatural. In Text B we do not know if anybody is to blame. The writer has made the sea beautiful, with fish that turn "like one page", so the danger seems to come from nowhere.</p>
+    <p>Both writers save the worst detail until the last line, so we share the moment when each character understands. Overall I agree with the statement completely for Ines and to a large extent for Edda, who is frightened but not yet trapped.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> it separates the two characters and does not simply say "yes" to both (evaluation, 12 marks), and each paragraph sets one text against the other (comparison, 6 marks).</p>
+
+<h2>Making a comment perceptive</h2>
+
+<p>A <strong>clear</strong> comment explains what most readers would notice. A <strong>perceptive</strong> comment notices something less obvious. Try these questions:</p>
+
+<ul>
+    <li>Is there a reason why the character does <strong>not</strong> say something?</li>
+    <li>Does a detail mean two things at once?</li>
+    <li>Does my view at the end differ from my view at the start?</li>
+    <li>Is the narrator being fair?</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Retelling both stories.</li>
+    <li>Comparing the plots and forgetting how the writers tell them.</li>
+    <li>Saying "I agree" for both texts for exactly the same reason.</li>
+    <li>Quoting from only one text.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>18 marks, about 30 minutes, both texts.</li>
+    <li>12 for evaluating, 6 for comparing.</li>
+    <li>Your view can be different for each text.</li>
+    <li>Finish by weighing up the statement.</li>
+</ul>
+
+</div>
+</body>
+</html>

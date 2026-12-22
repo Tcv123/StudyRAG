@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3 — Evaluating Non-fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Evaluating Non-fiction</h1>
+<p class="spec-ref">Eduqas GCSE English Language (C700) &mdash; Component 2, Section A, question A4 (10 marks)</p>
+
+<p>This question wants <strong>your</strong> response. You say what you think and feel about the writer's views and the way they are presented, and you prove it from the text.</p>
+
+<h2>What question A4 asks</h2>
+
+<ul>
+    <li>It is worth <strong>10 marks</strong>. Spend about <strong>12 minutes</strong> on it.</li>
+    <li>It uses <strong>one text</strong>, which is not the one in question A2.</li>
+    <li>The wording is close to: "What do you think and feel about the writer's views on...?"</li>
+    <li>You should comment on <strong>what</strong> is said and <strong>how</strong> it is said, and refer to the text.</li>
+    <li>It tests <strong>AO4</strong>: evaluating texts critically and supporting this with references to the text.</li>
+</ul>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>9 to 10</td><td>A persuasive, well-considered judgement, with convincing evidence</td></tr>
+    <tr><td>7 to 8</td><td>A critical judgement, with well-chosen evidence</td></tr>
+    <tr><td>5 to 6</td><td>A clear judgement that is explained, with relevant evidence</td></tr>
+    <tr><td>3 to 4</td><td>A personal opinion with some evidence</td></tr>
+    <tr><td>1 to 2</td><td>A simple opinion with little evidence</td></tr>
+</table>
+
+<h2>Starting your sentences</h2>
+
+<table>
+    <tr><th>To show what you think</th><th>To show what you feel</th></tr>
+    <tr><td>I find this convincing because</td><td>I feel sorry for</td></tr>
+    <tr><td>I am not sure that this is fair, since</td><td>I was amused by</td></tr>
+    <tr><td>This makes me question</td><td>I was shocked that</td></tr>
+    <tr><td>The strongest point is</td><td>I admire the way that</td></tr>
+</table>
+
+<div class="exam-tip">"I agree" is not enough on its own. Say which part you agree with, and what in the text made you agree.</div>
+
+<h2>Responding to a 19th-century text</h2>
+
+<p>You can say that a view seems old-fashioned or unfair to you. Then look again. Is the writer unusual for the time? Is there anything that you respect in spite of the difference? A response that notices both sides is stronger than one that only complains.</p>
+
+<h2>Worked example</h2>
+
+<p><strong>What do you think and feel about the writer's views on food waste?</strong></p>
+
+<div class="passage">
+    <div class="passage-label">From a charity leaflet, 2024</div>
+    Open your fridge. Go on, we will wait. Is there half a pepper in there? A bag of salad turning quietly into soup? You are not a bad person. You are normal, and that is exactly the problem. The average family bins the equivalent of eight meals every week. We would never walk out of a supermarket with five bags of shopping and drop two of them in the car park, but that is, in effect, what we do. So start small. Plan three dinners. Freeze the bread. Eat the pepper.
+</div>
+
+<div class="answer">
+    <p>I think that the leaflet is very successful at making people want to change, mainly because it does not tell them off. It begins with a command, "Open your fridge", but follows it with "Go on, we will wait", which sounds like a friend with a sense of humour. Readers are drawn into doing something before they have had time to feel lectured.</p>
+    <p>The writer then deals with the biggest danger in a text like this, which is guilt. "You are not a bad person. You are normal, and that is exactly the problem." The first sentence comforts us and the second one surprises us. I find this convincing, because it moves the blame from one person to a habit that everybody shares, and a habit can be changed.</p>
+    <p>The comparison with a car park is the strongest part of the argument. Dropping "two" of our five bags on the ground would be ridiculous, and nobody can defend it. The image makes a hidden problem visible. The figure of "eight meals every week" is less effective on its own, since we are not told where it comes from, but the car park helps us to believe it.</p>
+    <p>The ending works because it is so small. "Plan three dinners. Freeze the bread. Eat the pepper." After a large problem, the solution is three short sentences long. The last one also takes us back to the "half a pepper" at the beginning, so the leaflet finishes with a smile. Overall I think that it would change what many readers do, at least for a week.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> it gives a clear personal judgement and keeps to it, it comments on <strong>what</strong> is said and <strong>how</strong>, and it notices that some parts are more convincing than others.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Giving your opinion about the subject and forgetting the text.</li>
+    <li>Writing a list of techniques with no response.</li>
+    <li>Saying that you feel something without a reason.</li>
+    <li>Bringing in the other text.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>10 marks, about 12 minutes, one text.</li>
+    <li>What you think and feel, and why.</li>
+    <li>What is said <strong>and</strong> how it is said.</li>
+    <li>Short quotations all the way through.</li>
+</ul>
+
+</div>
+</body>
+</html>

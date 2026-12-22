@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.2 — Language and Structure in Fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Language and Structure in Fiction</h1>
+<p class="spec-ref">Edexcel GCSE English Language (1EN0) &mdash; Paper 1, Question 3 (6 marks)</p>
+
+<p>This question asks how the writer creates an effect in a short section of the story. You must write about <strong>both</strong> language (the words) and structure (the order and shape).</p>
+
+<h2>What Question 3 asks</h2>
+
+<ul>
+    <li>It is worth <strong>6 marks</strong>. Spend about <strong>10 minutes</strong> on it.</li>
+    <li>It names a few lines, which are printed on the question paper.</li>
+    <li>The wording is close to: "How does the writer use language and structure to show...?"</li>
+    <li>It tests <strong>AO2</strong>: explaining how writers use language and structure to achieve effects, using the right terms.</li>
+</ul>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Level</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>3</td><td>5 to 6</td><td>Analyses both language and structure, with well-chosen references and terms</td></tr>
+    <tr><td>2</td><td>3 to 4</td><td>Explains both, with suitable references and terms</td></tr>
+    <tr><td>1</td><td>1 to 2</td><td>Comments on language or structure, with limited support</td></tr>
+</table>
+
+<div class="exam-tip">If you write about only one of the two, you cannot get out of Level 1, however good your comments are.</div>
+
+<h2>Terms worth knowing</h2>
+
+<h3>Words</h3>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Noun</td><td>Names a thing, person, place or idea</td><td>"bruise"</td></tr>
+    <tr><td>Verb</td><td>An action or state</td><td>"fumbled"</td></tr>
+    <tr><td>Adjective</td><td>Describes a noun</td><td>"wet"</td></tr>
+    <tr><td>Adverb</td><td>Describes a verb</td><td>"softly"</td></tr>
+    <tr><td>Connotation</td><td>The ideas that a word suggests</td><td>"bone" suggests death</td></tr>
+    <tr><td>Semantic field</td><td>A group of words on one subject</td><td>"crown", "throne", "kingdom"</td></tr>
+</table>
+
+<h3>Imagery and sound</h3>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Simile</td><td>A comparison using "like" or "as"</td><td>"as cold as a fish"</td></tr>
+    <tr><td>Metaphor</td><td>Says that one thing is another</td><td>"the harbour wall was a pencil line"</td></tr>
+    <tr><td>Personification</td><td>Gives human qualities to a thing</td><td>"Ivy had put its fingers through the letterbox"</td></tr>
+    <tr><td>Onomatopoeia</td><td>A word that sounds like its meaning</td><td>"crackled"</td></tr>
+    <tr><td>Alliteration</td><td>Words close together that start with the same sound</td><td>"tobacco tins"</td></tr>
+    <tr><td>Sibilance</td><td>Repeated "s" sounds</td><td>"the soft, slow sea"</td></tr>
+</table>
+
+<h3>Sentence forms</h3>
+
+<table>
+    <tr><th>Form</th><th>Possible effect</th></tr>
+    <tr><td>Short sentence</td><td>Shock, certainty, or a sudden stop</td></tr>
+    <tr><td>Long sentence with many clauses</td><td>Building up, rushing, or feeling overwhelmed</td></tr>
+    <tr><td>List</td><td>Amount, chaos or routine</td></tr>
+    <tr><td>Question</td><td>Doubt or curiosity</td></tr>
+    <tr><td>Repetition</td><td>Emphasis, or a thought that a character cannot escape</td></tr>
+</table>
+
+<div class="exam-tip">These are possible effects, not fixed ones. A short sentence does not always create tension. Say what <strong>this</strong> short sentence does in <strong>this</strong> place.</div>
+
+<h2>Structure</h2>
+
+<p>Structure is how the text is put together. These are the features that come up most often:</p>
+
+<table>
+    <tr><th>Feature</th><th>What to say about it</th></tr>
+    <tr><td>Opening</td><td>What does the writer show us first, and why?</td></tr>
+    <tr><td>Shift in focus</td><td>Where does our attention move: from a place to a person, or from outside to inside?</td></tr>
+    <tr><td>Order of information</td><td>What is held back? What is told early?</td></tr>
+    <tr><td>Contrast</td><td>What is placed next to its opposite?</td></tr>
+    <tr><td>Repetition</td><td>What comes back, and has it changed?</td></tr>
+    <tr><td>Sentence length</td><td>Where do the sentences become short, or suddenly long?</td></tr>
+    <tr><td>Ending</td><td>Does it answer our questions, or leave them open?</td></tr>
+</table>
+
+<div class="exam-tip">If you could make the same point after shuffling the sentences, it is a language point. If shuffling would destroy it, it is a structure point.</div>
+
+<h2>A method for each paragraph</h2>
+
+<ol>
+    <li><strong>Point.</strong> Say what impression the writer creates. Use the focus of the question.</li>
+    <li><strong>Quotation.</strong> Choose a few words, not a whole sentence.</li>
+    <li><strong>Term.</strong> Name the word type or technique, if you are sure of it.</li>
+    <li><strong>Zoom in.</strong> Pick one word and explain what it suggests.</li>
+    <li><strong>Go further.</strong> Add a second meaning, or link it to another detail.</li>
+</ol>
+
+<p>The middle steps can come in any order. What matters is that most of your words are spent on steps 4 and 5.</p>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">From a story written in the style of 1850</div>
+    The coach set Miss Harrow down at the gate and was gone before she could thank the driver, as though the horses knew the place and did not care to linger in it. She had one trunk, one letter and eleven shillings. Before her stood Thornley Hall, its forty windows staring out over the moor like the eyes of a congregation when a stranger enters late. Not one of them was lit. She told herself that she was not a child to be frightened by glass and stone. She told herself so twice. Then she lifted the great iron knocker, which was shaped like a hand, and found to her astonishment that it was warm.
+</div>
+
+<p><strong>In this passage, how does the writer use language and structure to make the house seem threatening? (6 marks)</strong></p>
+
+<div class="answer">
+    <p>The writer makes the house seem alive and hostile. Its windows are "staring" at Miss Harrow "like the eyes of a congregation when a stranger enters late". The verb "staring" is rude and human, and the simile suggests a large crowd that has already judged her. She has done nothing wrong, but we feel that she is not wanted.</p>
+    <p>The structure leads us closer and closer to the building, from the gate, to the windows, to the door. The short sentence "Not one of them was lit." stops us on the way, as if it were a warning. The most frightening detail is saved for the last word: the knocker "was warm". A long, slow sentence delays it, and it changes the threat completely. Until now the house has only looked alive. At the end, something in it may really be.</p>
+</div>
+
+<p><strong>Why this gets full marks:</strong> there are two developed points, one mostly about language and one mostly about structure. In the exam you have about eight minutes for this question, so two or three points like these are enough.</p>
+
+<h2>Phrases that help and phrases that waste time</h2>
+
+<table>
+    <tr><th>Try</th><th>Avoid</th></tr>
+    <tr><td>This suggests that...</td><td>This makes the reader want to read on.</td></tr>
+    <tr><td>The verb "..." implies...</td><td>This creates a picture in your head.</td></tr>
+    <tr><td>It has connotations of...</td><td>This makes it more interesting.</td></tr>
+    <tr><td>It is as though...</td><td>This is effective.</td></tr>
+    <tr><td>At the same time, it hints that...</td><td>The writer uses lots of techniques.</td></tr>
+</table>
+
+<p>The phrases on the right could be written about any text ever printed. That is why they earn so little.</p>
+
+<h2>If you do not know the term</h2>
+
+<p>You can still do well. "The word 'clawed' makes the wind sound like an animal" is a better comment than "the writer uses an adverb" with no explanation. A wrong term does not cancel a good comment, but do not guess one just to fill a space. Writing "the word" or "the phrase" is fine.</p>
+
+<h2>Turning retelling into analysis</h2>
+
+<ul>
+    <li><strong>Retelling:</strong> "First he sweeps the platform and then he hears a voice."</li>
+    <li><strong>Better:</strong> "The writer lists his jobs first, so that the voice breaks a routine."</li>
+    <li><strong>Best:</strong> "The writer lets the routine become almost boring, so that when the voice breaks it we feel the same shock as Mr Pell."</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Writing three points about words and none about structure.</li>
+    <li>Naming a technique without saying what it does.</li>
+    <li>Writing more than a page. There are only 6 marks.</li>
+    <li>Using lines that the question did not name.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>6 marks, about 10 minutes.</li>
+    <li>Two or three developed points, with at least one on structure.</li>
+    <li>Point, short quotation, effect.</li>
+</ul>
+
+</div>
+</body>
+</html>
