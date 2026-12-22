@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3 — Biological Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3 Biological Psychology</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 1, Section C (Topic 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Biological psychology explains behaviour by the brain, neurotransmitters, hormones, genes and evolution. The main behaviour in this topic is <strong>aggression</strong>. You compare the biological view with <strong>Freud's</strong> view. You also need the effect of drugs on the brain, brain scans, <strong>correlations</strong>, the classic study by Raine and one contemporary study.</p>
+
+<h2>1. The central nervous system</h2>
+
+<p>The <strong>central nervous system (CNS)</strong> is the brain and the spinal cord.</p>
+
+<h2>2. Neurons</h2>
+
+<div class="definition">
+    A <strong>neuron</strong> is a nerve cell that passes on signals.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 250" style="width:100%;max-width:700px;height:auto" role="img" aria-label="A motor neuron with its parts labelled" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="neuron" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<g stroke="#9a3412" stroke-width="3" fill="none" stroke-linecap="round"><path d="M95,95 L45,45 M62,62 L40,72 M85,120 L25,120 M50,120 L30,100 M95,145 L45,195 M62,178 L38,170 M120,85 L118,40 M119,60 L100,42"/></g><line x1="150" y1="120" x2="560" y2="120" stroke="#9a3412" stroke-width="5"/><rect x="185" y="108" width="68" height="24" rx="12" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><rect x="267" y="108" width="68" height="24" rx="12" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><rect x="349" y="108" width="68" height="24" rx="12" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><rect x="431" y="108" width="68" height="24" rx="12" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><circle cx="120" cy="120" r="38" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><circle cx="120" cy="120" r="13" fill="#ea580c"/><g stroke="#9a3412" stroke-width="3" fill="#ffedd5"><path d="M560,120 L615,80 M560,120 L622,120 M560,120 L615,160"/><circle cx="620" cy="77" r="8"/><circle cx="630" cy="120" r="8"/><circle cx="620" cy="163" r="8"/></g><line x1="60" y1="190" x2="60" y2="222" stroke="#6b7280" stroke-width="1"/><text x="60" y="238" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Dendrites</text><line x1="120" y1="133" x2="160" y2="222" stroke="#6b7280" stroke-width="1"/><text x="165" y="238" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Nucleus</text><line x1="140" y1="88" x2="175" y2="48" stroke="#6b7280" stroke-width="1"/><text x="195" y="40" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Cell body</text><line x1="301" y1="108" x2="301" y2="62" stroke="#6b7280" stroke-width="1"/><text x="301" y="52" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Myelin sheath</text><line x1="342" y1="124" x2="342" y2="192" stroke="#6b7280" stroke-width="1"/><text x="342" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Node of Ranvier</text><line x1="520" y1="117" x2="490" y2="62" stroke="#6b7280" stroke-width="1"/><text x="480" y="52" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Axon</text><line x1="620" y1="172" x2="600" y2="206" stroke="#6b7280" stroke-width="1"/><text x="600" y="222" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Terminal buttons</text><line x1="390" y1="160" x2="460" y2="160" stroke="#9a3412" stroke-width="2" marker-end="url(#neuron)"/><text x="425" y="180" text-anchor="middle" font-size="12" font-weight="400" fill="#6b7280">Direction of the impulse</text>
+</svg></div>
+
+<table>
+    <tr><th>Type</th><th>Carries signals</th><th>Shape</th><th>Where found</th></tr>
+    <tr><td>Sensory</td><td>From the senses to the CNS</td><td>Long dendrites, short axon</td><td>Outside the CNS, in clusters called ganglia</td></tr>
+    <tr><td>Relay</td><td>Between sensory and motor neurons, or other relay neurons</td><td>Short dendrites, short axon</td><td>Almost all in the CNS</td></tr>
+    <tr><td>Motor</td><td>From the CNS to muscles and glands (effectors)</td><td>Short dendrites, long axon</td><td>Cell bodies in the CNS, axons outside it</td></tr>
+</table>
+
+<p><strong>Structure.</strong> The <strong>cell body</strong> contains the nucleus. <strong>Dendrites</strong> bring signals in. The <strong>axon</strong> carries the impulse away. A fatty <strong>myelin sheath</strong> protects the axon and speeds the signal up. Gaps in it, called <strong>nodes of Ranvier</strong>, make the signal jump and go even faster. <strong>Terminal buttons</strong> at the end pass the signal on.</p>
+
+<p><strong>Electrical transmission.</strong> At rest, the inside of a neuron is negatively charged. When it is stimulated, it becomes positive for a moment. This is an <strong>action potential</strong>, and it travels along the axon as an electrical impulse.</p>
+
+<h2>3. Synaptic transmission</h2>
+
+<p>Signals within a neuron are electrical. Signals <strong>between</strong> neurons are chemical. The gap is the <strong>synapse</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 640 330" style="width:100%;max-width:640px;height:auto" role="img" aria-label="A synapse: neurotransmitters cross the gap to receptors" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="synapse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<path d="M225,5 L225,55 C150,75 150,150 200,160 L380,160 C430,150 430,75 355,55 L355,5" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><circle cx="230" cy="100" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="224" cy="96" r="3.5" fill="#ea580c"/><circle cx="236" cy="96" r="3.5" fill="#ea580c"/><circle cx="230" cy="106" r="3.5" fill="#ea580c"/><circle cx="290" cy="80" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="284" cy="76" r="3.5" fill="#ea580c"/><circle cx="296" cy="76" r="3.5" fill="#ea580c"/><circle cx="290" cy="86" r="3.5" fill="#ea580c"/><circle cx="345" cy="105" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="339" cy="101" r="3.5" fill="#ea580c"/><circle cx="351" cy="101" r="3.5" fill="#ea580c"/><circle cx="345" cy="111" r="3.5" fill="#ea580c"/><circle cx="290" cy="128" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="284" cy="124" r="3.5" fill="#ea580c"/><circle cx="296" cy="124" r="3.5" fill="#ea580c"/><circle cx="290" cy="134" r="3.5" fill="#ea580c"/><circle cx="235" cy="178" r="3.5" fill="#ea580c"/><circle cx="262" cy="192" r="3.5" fill="#ea580c"/><circle cx="290" cy="180" r="3.5" fill="#ea580c"/><circle cx="318" cy="195" r="3.5" fill="#ea580c"/><circle cx="345" cy="180" r="3.5" fill="#ea580c"/><circle cx="250" cy="208" r="3.5" fill="#ea580c"/><circle cx="305" cy="212" r="3.5" fill="#ea580c"/><path d="M170,325 L170,240 L410,240 L410,325" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/><path d="M204,226 L204,244 L226,244 L226,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><path d="M254,226 L254,244 L276,244 L276,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><path d="M304,226 L304,244 L326,244 L326,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><path d="M354,226 L354,244 L376,244 L376,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><line x1="290" y1="10" x2="290" y2="50" stroke="#9a3412" stroke-width="2" marker-end="url(#synapse)"/><line x1="290" y1="262" x2="290" y2="312" stroke="#9a3412" stroke-width="2" marker-end="url(#synapse)"/><line x1="362" y1="105" x2="445" y2="85" stroke="#6b7280" stroke-width="1"/><text x="450" y="89" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Vesicle</text><line x1="348" y1="180" x2="445" y2="175" stroke="#6b7280" stroke-width="1"/><text x="450" y="179" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Neurotransmitter</text><text x="450" y="207" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Synaptic gap</text><line x1="322" y1="206" x2="445" y2="203" stroke="#6b7280" stroke-width="1"/><line x1="378" y1="236" x2="445" y2="240" stroke="#6b7280" stroke-width="1"/><text x="450" y="244" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Receptor</text><text x="160" y="40" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">Presynaptic</text><text x="160" y="57" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">neuron</text><text x="160" y="280" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">Postsynaptic</text><text x="160" y="297" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">neuron</text>
+</svg></div>
+
+<ol>
+    <li>The impulse reaches the terminal button of the <strong>presynaptic</strong> neuron.</li>
+    <li><strong>Vesicles</strong> release <strong>neurotransmitters</strong> into the synapse.</li>
+    <li>They diffuse across the gap and fit into <strong>receptors</strong> on the <strong>postsynaptic</strong> neuron, like a key in a lock.</li>
+    <li>The chemical signal is turned back into an electrical impulse.</li>
+    <li>What is left is broken down by enzymes or taken back up (<strong>reuptake</strong>).</li>
+</ol>
+
+<p>Signals go <strong>one way only</strong>, because vesicles are on one side and receptors are on the other.</p>
+
+<table>
+    <tr><th>Effect</th><th>What it does</th><th>Example</th></tr>
+    <tr><td>Excitation</td><td>Makes the next neuron more positive, so <strong>more</strong> likely to fire</td><td>Adrenaline</td></tr>
+    <tr><td>Inhibition</td><td>Makes the next neuron more negative, so <strong>less</strong> likely to fire</td><td>Serotonin</td></tr>
+</table>
+
+<p><strong>Summation.</strong> A neuron receives both kinds at once. They are added up. It fires only if the total is excitatory and reaches a <strong>threshold</strong>.</p>
+
+<h2>4. How recreational drugs change transmission</h2>
+
+<p>Most addictive drugs raise <strong>dopamine</strong> in the brain's reward pathway. They do this in different ways.</p>
+
+<table>
+    <tr><th>Drug</th><th>What it does at the synapse</th><th>Effect</th></tr>
+    <tr><td>Cocaine</td><td>Blocks the reuptake of dopamine</td><td>Dopamine stays in the gap, giving energy and pleasure</td></tr>
+    <tr><td>Heroin</td><td>Binds to opioid receptors and stops the release of GABA, which normally limits dopamine</td><td>More dopamine is released, giving calm and pleasure</td></tr>
+    <tr><td>Nicotine</td><td>Copies acetylcholine and binds to nicotinic receptors</td><td>Dopamine is released, so attention and mood lift</td></tr>
+    <tr><td>Alcohol</td><td>Increases the effect of GABA</td><td>The nervous system slows down</td></tr>
+</table>
+
+<p>With regular use, receptors become fewer or less sensitive. The person needs more for the same effect. This is <strong>tolerance</strong>. Without the drug, they feel ill. This is <strong>withdrawal</strong>.</p>
+
+<h2>5. Brain structure and aggression</h2>
+
+<ul>
+    <li>The <strong>limbic system</strong> deals with emotion. The <strong>amygdala</strong> reacts to threat and can start aggression.</li>
+    <li>The <strong>prefrontal cortex</strong> plans and controls impulses. It acts as a brake on the amygdala.</li>
+    <li>The <strong>hypothalamus</strong> helps to control hormones and is linked to attack in animals.</li>
+</ul>
+
+<p>If the brake is weak, or the alarm is too strong, aggression is more likely.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Raine et al. (1997)</strong> found low activity in the prefrontal cortex of people charged with murder.</li>
+    <li><strong>Animal studies.</strong> Damage to the amygdala makes animals calmer. But humans are more complex.</li>
+    <li><strong>Case studies.</strong> Phineas Gage became rude and impulsive after damage to the front of his brain. One case is hard to generalise.</li>
+    <li><strong>Cause and effect.</strong> Scans show a link, not a cause.</li>
+</ul>
+
+<h2>6. Evolution and aggression</h2>
+
+<p><strong>Natural selection</strong> means that genes which help survival and reproduction are passed on. Aggression may have helped early humans to win food, land and mates, and to protect their families. Men may be more physically aggressive because they competed for women.</p>
+
+<ul>
+    <li><strong>Strength.</strong> It explains why aggression is found in every culture and in many animals.</li>
+    <li><strong>Weakness.</strong> We can't test what early humans did. It also struggles to explain peaceful cultures.</li>
+</ul>
+
+<h2>7. Hormones and aggression</h2>
+
+<p><strong>Testosterone</strong> is made mainly in the testes. It is linked to dominance and competition. In animals, castration lowers aggression, and giving testosterone raises it again. Dabbs (1987) found higher levels in male prisoners who had committed violent crimes than in those who had not.</p>
+
+<ul>
+    <li><strong>Weakness.</strong> Human studies are mostly correlations. Winning a contest can itself raise testosterone.</li>
+    <li><strong>Other hormones matter.</strong> Low <strong>cortisol</strong> may allow testosterone to have more effect.</li>
+</ul>
+
+<h2>8. Freud's explanation of aggression</h2>
+
+<table>
+    <tr><th>Part</th><th>What it does</th></tr>
+    <tr><td>Id</td><td>Instincts. Wants pleasure now. Holds aggressive energy</td></tr>
+    <tr><td>Ego</td><td>Deals with reality. Finds safe ways to meet the id's needs</td></tr>
+    <tr><td>Superego</td><td>Morals. Makes us feel guilty</td></tr>
+</table>
+
+<p>Most of this is <strong>unconscious</strong>. Aggressive energy builds up and must be released. The release is <strong>catharsis</strong>, for example through sport. If the superego is weak, the id is not held back.</p>
+
+<h3>Comparing the two views</h3>
+
+<table>
+    <tr><th></th><th>Biological</th><th>Psychodynamic</th></tr>
+    <tr><td>Cause</td><td>Brain, hormones, genes</td><td>The id and early childhood</td></tr>
+    <tr><td>Evidence</td><td>Scans and experiments</td><td>Case studies</td></tr>
+    <tr><td>Scientific?</td><td>Yes, it can be measured</td><td>No, the unconscious can't be measured</td></tr>
+    <tr><td>Treatment</td><td>Drugs</td><td>Therapy, or a safe release</td></tr>
+</table>
+
+<p>Research does not support catharsis. Bushman (2002) found that people who hit a punchbag while angry became more aggressive.</p>
+
+<h2>9. Individual differences and development</h2>
+
+<ul>
+    <li>Brain damage is not the same in any two people, so case studies must be used with care.</li>
+    <li>Freud said that personality differs because the balance of id, ego and superego differs.</li>
+    <li>Hormones shape development, for example in the womb and at puberty.</li>
+</ul>
+
+<h2>10. Classic study: Raine et al. (1997)</h2>
+
+<p><strong>Aim.</strong> To see if people charged with murder who plead insanity have differences in the brain.</p>
+
+<p><strong>Procedure.</strong> 41 people (39 men, 2 women) were matched with 41 controls by age and sex. Six had schizophrenia, and they were matched with controls who also had it. They took no medication for two weeks. A radioactive tracer was injected. They then did a visual task for 32 minutes before a <strong>PET scan</strong>.</p>
+
+<p><strong>Findings.</strong> Compared with controls, the murderers had:</p>
+
+<ul>
+    <li>less activity in the <strong>prefrontal cortex</strong>, the parietal area and the <strong>corpus callosum</strong></li>
+    <li>less activity on the left and more on the right in the <strong>amygdala</strong> and thalamus</li>
+    <li>more activity in the occipital lobe.</li>
+</ul>
+
+<p>They did the task just as well.</p>
+
+<p><strong>Conclusion.</strong> There may be a biological link to violence in this group. The authors said that this does not mean that biology alone causes violence.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> Large for a scanning study, but only people who pleaded insanity.</li>
+    <li><strong>Reliability.</strong> PET scans and the task were standardised.</li>
+    <li><strong>Application.</strong> It may help in court or in treatment.</li>
+    <li><strong>Validity.</strong> The task had nothing to do with violence. Scans were done after the crime.</li>
+    <li><strong>Ethics.</strong> It is socially sensitive. It could suggest that people are born violent.</li>
+</ul>
+
+<h2>11. Contemporary study: Brendgen et al. (2005)</h2>
+
+<p>You need one of three.</p>
+
+<p><strong>Aim.</strong> To see how far genes and environment affect physical and social aggression.</p>
+
+<p><strong>Procedure.</strong> 234 pairs of twins from Canada were studied at age 6. Teachers rated their aggression. Classmates also chose which children fitted descriptions, such as "gets into fights" or "tells others not to play with a child".</p>
+
+<p><strong>Findings.</strong> Genes explained about 50% to 60% of physical aggression. For social aggression they explained about 20%. Another 20% came from the shared home, and about 60% from experiences that the twins did not share.</p>
+
+<p><strong>Conclusion.</strong> Social aggression is mostly learned. Children who are physically aggressive may turn to social aggression as they grow.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Two sources of data</strong>, teachers and classmates, gave similar results.</li>
+    <li><strong>Large sample</strong>, but twins may be treated differently from other children.</li>
+    <li><strong>Useful.</strong> Stopping physical aggression early may prevent social aggression later.</li>
+</ul>
+
+<h3>The other two contemporary studies</h3>
+
+<table>
+    <tr><th>Study</th><th>What they did</th><th>What they found</th></tr>
+    <tr><td>Li et al. (2013)</td><td>fMRI scans of 14 men in treatment for heroin and 15 healthy men, at rest and while they saw drug images</td><td>Drug images made the posterior cingulate cortex more active in heroin users, and it was more linked to reward areas</td></tr>
+    <tr><td>Van den Oever et al. (2008)</td><td>Trained rats to take heroin with a cue, stopped it for three weeks, then showed the cue</td><td>The cue removed AMPA receptors in the prefrontal cortex. Blocking this reduced heroin-seeking</td></tr>
+</table>
+
+<h2>12. Methods: correlations</h2>
+
+<div class="definition">
+    A <strong>correlation</strong> looks at the relationship between two <strong>co-variables</strong>. Nothing is changed by the researcher.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 690 205" style="width:100%;max-width:690px;height:auto" role="img" aria-label="Three scattergrams: positive, negative and zero correlation" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="scatter" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<g transform="translate(25,10)"><path d="M8,5 L8,120 L168,120" fill="none" stroke="#1f2937" stroke-width="1.5"/><circle cx="20" cy="105" r="4" fill="#ea580c"/><circle cx="35" cy="92" r="4" fill="#ea580c"/><circle cx="48" cy="98" r="4" fill="#ea580c"/><circle cx="62" cy="78" r="4" fill="#ea580c"/><circle cx="78" cy="72" r="4" fill="#ea580c"/><circle cx="92" cy="60" r="4" fill="#ea580c"/><circle cx="104" cy="62" r="4" fill="#ea580c"/><circle cx="120" cy="42" r="4" fill="#ea580c"/><circle cx="136" cy="34" r="4" fill="#ea580c"/><circle cx="150" cy="22" r="4" fill="#ea580c"/></g><text x="113" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Positive correlation</text><text x="113" y="175" text-anchor="middle" font-size="12" font-weight="400" fill="#6b7280">Both go up together</text><g transform="translate(253,10)"><path d="M8,5 L8,120 L168,120" fill="none" stroke="#1f2937" stroke-width="1.5"/><circle cx="20" cy="24" r="4" fill="#ea580c"/><circle cx="34" cy="38" r="4" fill="#ea580c"/><circle cx="48" cy="34" r="4" fill="#ea580c"/><circle cx="62" cy="52" r="4" fill="#ea580c"/><circle cx="78" cy="58" r="4" fill="#ea580c"/><circle cx="92" cy="72" r="4" fill="#ea580c"/><circle cx="106" cy="68" r="4" fill="#ea580c"/><circle cx="120" cy="86" r="4" fill="#ea580c"/><circle cx="136" cy="92" r="4" fill="#ea580c"/><circle cx="150" cy="106" r="4" fill="#ea580c"/></g><text x="341" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Negative correlation</text><text x="341" y="175" text-anchor="middle" font-size="12" font-weight="400" fill="#6b7280">One goes up, one goes down</text><g transform="translate(481,10)"><path d="M8,5 L8,120 L168,120" fill="none" stroke="#1f2937" stroke-width="1.5"/><circle cx="22" cy="40" r="4" fill="#ea580c"/><circle cx="38" cy="92" r="4" fill="#ea580c"/><circle cx="50" cy="24" r="4" fill="#ea580c"/><circle cx="64" cy="70" r="4" fill="#ea580c"/><circle cx="80" cy="106" r="4" fill="#ea580c"/><circle cx="92" cy="36" r="4" fill="#ea580c"/><circle cx="104" cy="82" r="4" fill="#ea580c"/><circle cx="118" cy="54" r="4" fill="#ea580c"/><circle cx="136" cy="98" r="4" fill="#ea580c"/><circle cx="150" cy="30" r="4" fill="#ea580c"/></g><text x="569" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Zero correlation</text><text x="569" y="175" text-anchor="middle" font-size="12" font-weight="400" fill="#6b7280">No relationship</text>
+</svg></div>
+
+<ul>
+    <li><strong>Positive:</strong> both go up together. <strong>Negative:</strong> one goes up as the other goes down.</li>
+    <li>The coefficient runs from −1 to +1. The further from 0, the stronger the link.</li>
+    <li><strong>Strength.</strong> It can study things that would be unethical to change.</li>
+    <li><strong>Weakness.</strong> It can't show cause. A <strong>third variable</strong> may explain the link.</li>
+</ul>
+
+<h3>Spearman's rho</h3>
+
+<p>Use it for a <strong>relationship</strong>, with data that are at least <strong>ordinal</strong>.</p>
+
+<ol>
+    <li>Rank each set of scores.</li>
+    <li>Find the difference (d) between the ranks for each person.</li>
+    <li>Square each d and add them up.</li>
+    <li>Use rho = 1 − 6Σd² ÷ n(n² − 1).</li>
+    <li>The result is significant if rho is <strong>equal to or more than</strong> the critical value.</li>
+</ol>
+
+<div class="exam-tip">For Mann-Whitney U and Wilcoxon, small is significant. For Spearman's rho and chi-squared, large is significant.</div>
+
+<h2>13. Methods: scans, twins and adoption</h2>
+
+<table>
+    <tr><th>Scan</th><th>How it works</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>CAT</td><td>X-rays from many angles</td><td>Quick and shows damage</td><td>Structure only, and uses radiation</td></tr>
+    <tr><td>PET</td><td>A radioactive tracer shows active areas</td><td>Shows activity</td><td>Injection of a tracer, so few repeats</td></tr>
+    <tr><td>fMRI</td><td>Magnets track oxygen in the blood</td><td>Clear images, no radiation</td><td>Costly, and people must lie still</td></tr>
+</table>
+
+<ul>
+    <li><strong>Twin studies</strong> compare identical (MZ) twins with non-identical (DZ) twins. <strong>Gottesman and Shields (1966)</strong> found that both twins had schizophrenia in about 42% of MZ and 9% of DZ pairs, with a strict definition.</li>
+    <li><strong>Adoption studies</strong> compare children with their biological and adoptive families. <strong>Ludeke et al. (2013)</strong> studied twins raised apart and found that genes play a part in traditional attitudes.</li>
+    <li><strong>Problem.</strong> MZ twins may be treated more alike, and adoption agencies may choose similar families.</li>
+</ul>
+
+<h2>14. Issues and debates in this topic</h2>
+
+<table>
+    <tr><th>Issue</th><th>Example</th></tr>
+    <tr><td>Ethics</td><td>Using rats in heroin research</td></tr>
+    <tr><td>Reductionism</td><td>Explaining violence by one brain area</td></tr>
+    <tr><td>Psychology as a science</td><td>Scans and controlled experiments</td></tr>
+    <tr><td>Nature and nurture</td><td>Brendgen's twins</td></tr>
+    <tr><td>Social control</td><td>Drugs to control aggression</td></tr>
+    <tr><td>Socially sensitive research</td><td>Linking brains or genes to crime</td></tr>
+</table>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>How do cocaine and heroin raise dopamine?</li>
+    <li>What does the prefrontal cortex do?</li>
+    <li>Give two findings from Raine et al.</li>
+    <li>How much of social aggression did genes explain in Brendgen's study?</li>
+    <li>When is Spearman's rho significant?</li>
+</ul>
+
+</div>
+</body>
+</html>

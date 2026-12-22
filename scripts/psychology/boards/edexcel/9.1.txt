@@ -1,0 +1,55 @@
+# Topic 9.1 Research methods
+## green
+@7.green 1-13,15-17
+What are primary data? | Data that the researcher collects first-hand | Data that have been published before | Data that are made up only of numbers | Data from the first participant
+What does a matched pairs design do? | Pairs different people who are alike on key features | Uses the same people in each condition | Puts people into groups by chance alone | Pairs each person with their own twin
+What is nominal data? | Data in categories, such as yes or no | Data that are put in order, such as race places | Data on a scale with equal gaps | Data made up of long written answers
+What does the standard deviation show? | How spread out scores are around the mean | The middle score in a set of data | The most common score in a set of data | The gap between two conditions
+## amber
+@7.amber 1,4-20
+What is a histogram used for? | Continuous data in intervals, with bars that touch | Data in separate categories, with gaps between bars | Two co-variables, with a point for each person | The themes that were found in an interview
+In a normal distribution, about what share of scores is within one standard deviation of the mean? | 68% | 50% | 95% | 99%
+## red
+@7.red 3,4,6-8
+Chi-squared is used on a table with 3 rows and 2 columns. How many degrees of freedom are there? | 2 | 6 | 5 | 1
+Observed U is 12 and the critical value is 12. Is the result significant? | Yes, because U can be equal to or less than the critical value | No, because U must always be less than the critical value | Yes, because U must be more than the critical value | No, because the two values must be different
+Which pair of tests needs the observed value to be equal to or more than the critical value? | Spearman's rho and chi-squared | Mann-Whitney U and Wilcoxon | Wilcoxon and chi-squared | Spearman's rho and Mann-Whitney U
+A researcher reports p ≤ .01 for a one-tailed test. What does this mean? | There is a 1% or smaller chance of the result if there is no real effect | There is a 1% chance that the hypothesis is right | There is a 99% difference between the scores in the two conditions | There is a 10% or smaller chance that the sample was biased
+How does grounded theory differ from an experiment? | The theory comes out of the data and not before them | The theory is tested with a null hypothesis and a statistic | The data are numbers that are compared with a critical value | The researcher changes one variable to see its effect
+## w-green
+@7.w-green 1-4
+## w-amber
+@7.w-amber 1,2,4
+6 | A researcher compares how happy 8 people feel before and after a week without social media, using a rating from 1 to 20. The differences (after minus before) are +4, +2, −1, +5, 0, +3, +6 and −2. Carry out a Wilcoxon test. The critical value for N = 7 at p ≤ .05, one-tailed, is 3. | Leave out the 0, so N = 7; Ranks of the differences, ignoring signs: 1 is rank 1, the two 2s share rank 2.5, 3 is rank 4, 4 is rank 5, 5 is rank 6 and 6 is rank 7; Sum of negative ranks = 1 + 2.5 = 3.5; Sum of positive ranks = 24.5; T = 3.5; T is more than 3, so the result is not significant | 1 mark for N, 2 marks for the ranks, 1 mark for the sums, 1 mark for T and 1 mark for a correct conclusion.
+## w-red
+8 | Design a laboratory experiment to test if people solve puzzles faster when they are alone or when they are being watched. Include the hypothesis, the design, the sampling method, one control and the statistical test. | There will be a difference in the time in seconds to solve five puzzles between people who are alone and people who are watched; Independent groups, so that nobody sees the puzzles twice; An opportunity sample of 30 students, put into groups at random; Control: the same puzzles in the same order in the same room; Tell people that they may be watched, and get their consent; Compare the times with a Mann-Whitney U test, because it is a test of difference with independent groups and data that are at least ordinal | D8
+12 | Evaluate the use of experiments in psychology. Refer to laboratory and field experiments. | In a laboratory, the researcher changes one variable and controls the others; This allows claims about cause and effect; Standardised steps make it easy to repeat, which raises reliability; Baddeley and Loftus and Palmer are examples; Tasks are often artificial, so ecological validity is low; Demand characteristics can change behaviour; Field experiments use natural settings, so behaviour is more real; But extraneous variables are harder to control; People in field experiments may not have given consent; Both give quantitative data that can be tested; Qualitative methods explain why people behave as they do, which experiments often can't | E12
+## practice
+@7.practice 2-6,9,10,12-20,22-25,28,31-36
+3 | Explain | Explain what is meant by levels of measurement. Use an example for each of three levels. | Nominal data are in categories, such as eye colour (1); Ordinal data can be put in order, such as places in a race (1); Interval data have equal gaps between points, such as time in seconds (1)
+4 | Calculate | The scores of five people are 2, 4, 4, 6 and 9. The mean is 5. Calculate the standard deviation, using n − 1. Give your answer to two decimal places. | Differences from the mean: −3, −1, −1, 1 and 4 (1); Squares: 9, 1, 1, 1 and 16, which add up to 28 (1); 28 ÷ 4 = 7 (1); Square root of 7 = 2.65 (1)
+4 | Calculate | In a study, 30 of 50 people in one group helped a stranger, and 20 of 50 in another group did. The expected frequency is 25 for each cell. Calculate chi-squared. | Each (O − E) is 5 or −5 (1); Each squared is 25 (1); 25 ÷ 25 = 1 for each of the four cells (1); Chi-squared = 4 (1)
+3 | Explain | Chi-squared is 4.0 with one degree of freedom. The critical value is 3.84 at p ≤ .05, two-tailed. Explain what the researcher should conclude. | The result is significant (1), because 4.0 is more than 3.84 (1); The null hypothesis should be rejected (1)
+4 | Explain | Explain the difference between internal validity, predictive validity and ecological validity. | Internal validity is whether the study really tested what it set out to test (1); Predictive validity is whether the result predicts later behaviour (1); Ecological validity is whether it applies to real settings (1); One suitable example (1)
+4 | Describe | Describe grounded theory as a way of analysing qualitative data. | The researcher starts with data and not with a theory (1); Data are coded line by line, and codes are grouped into categories (1); New data are collected to fill the gaps (1); This goes on until nothing new appears and a theory has been built (1)
+4 | Compare | Compare structured and naturalistic observations. | Both record behaviour that can be seen (1); In a structured observation the researcher sets up the situation, but in a naturalistic one they do not (1); A structured one is easier to repeat (1); A naturalistic one has higher ecological validity (1)
+3 | Describe | Describe three rules in the Scientific Procedures Act (1986) or Home Office guidelines for animal research. | The researcher, the project and the place must each have a licence (1); Pain and distress must be kept as low as possible, for example with anaesthetic (1); As few animals as possible should be used, and only when there is no other way (1). Credit other correct rules
+4 | Explain | A researcher plans to interview people about losing a job. Explain how a risk assessment could be used. | List what could go wrong, such as people becoming upset (1); Judge how likely and how serious it is (1); Plan how to lower the risk, such as a break or a list of support services (1); Go ahead only if the risk is no greater than in daily life or is well managed (1)
+4 | Explain | A researcher interviews 12 nurses and codes the answers alone. Explain two problems with this and how each could be reduced. | The researcher's own views may affect the codes, which is researcher bias (1), so a second person should code the answers too (1); Twelve nurses may not represent all nurses (1), so a larger sample from several hospitals should be used (1)
+4 | Explain | A researcher compares the number of errors made by the same drivers with and without a passenger. The data are treated as ordinal. Name a suitable test and give three reasons. | Wilcoxon (1); It is a test of difference (1); The same drivers are in both conditions, so it is repeated measures (1); The data are ordinal (1)
+4 | Interpret | A researcher tests a non-directional hypothesis with two separate groups of 8. U is 15. The critical values are 15 for p ≤ .10 and 13 for p ≤ .05. Explain what the researcher can conclude. | At p ≤ .05 the result is not significant (1), because 15 is more than 13 (1); At p ≤ .10 it is significant, because 15 is equal to the critical value (1); As .05 is the usual level, the null hypothesis should be kept (1)
+3 | Describe | Describe the purpose of an abstract, a method section and a discussion in a research report. | Abstract: a short summary of the whole study (1); Method: enough detail for others to repeat it (1); Discussion: what the results mean, with limits and links to other research (1)
+## cards
+Which test: difference, independent groups, ordinal data? ~~ Mann-Whitney U.
+Which test: difference, repeated measures, ordinal data? ~~ Wilcoxon.
+Which test: relationship, ordinal data? ~~ Spearman's rho.
+Which test: nominal data, independent groups? ~~ Chi-squared.
+For which tests must the observed value be equal to or less than the critical value? ~~ Mann-Whitney U and Wilcoxon.
+For which tests must the observed value be equal to or more than the critical value? ~~ Spearman's rho and chi-squared.
+What is a Type I error? ~~ Rejecting the null hypothesis when it is true. A false alarm.
+What are the degrees of freedom for chi-squared? ~~ (Rows − 1) × (columns − 1).
+What are the sections of a research report, in order? ~~ Abstract, introduction, aims and hypotheses, method, results, discussion.
+What is the difference between thematic analysis and grounded theory? ~~ Thematic analysis finds themes in data. Grounded theory builds a new theory from data as they are collected.
+What are the three Rs for animal research? ~~ Replace, reduce and refine.
+What is a cross-sectional design? ~~ Comparing different groups, such as ages, at one point in time.
+What is a longitudinal design? ~~ Following the same people over a long time.

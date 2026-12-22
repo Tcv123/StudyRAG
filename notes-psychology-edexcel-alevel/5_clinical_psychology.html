@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 5 — Clinical Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5 Clinical Psychology</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 2, Section A (Topic 5)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Clinical psychology is about explaining, diagnosing and treating mental disorders. Everyone studies this topic. It is worth 54 of the 90 marks on Paper 2. You need the <strong>four Ds</strong>, the <strong>DSM and ICD</strong>, <strong>schizophrenia</strong>, and <strong>one more disorder</strong> from anorexia nervosa, OCD and unipolar depression. You also need the classic study by Rosenhan and two contemporary studies: one on schizophrenia and one on your other disorder.</p>
+
+<h2>1. Diagnosis: the four Ds</h2>
+
+<table>
+    <tr><th>D</th><th>Question to ask</th><th>Example</th></tr>
+    <tr><td>Deviance</td><td>Is it unusual or against social norms?</td><td>Talking to people who are not there</td></tr>
+    <tr><td>Dysfunction</td><td>Does it stop daily life?</td><td>Unable to work or wash</td></tr>
+    <tr><td>Distress</td><td>Does it upset the person?</td><td>Constant fear</td></tr>
+    <tr><td>Danger</td><td>Could it harm the person or others?</td><td>Not eating for days</td></tr>
+</table>
+
+<ul>
+    <li><strong>Strength.</strong> Using all four gives a fuller picture than using one.</li>
+    <li><strong>Weakness.</strong> They are subjective. Clinicians may not agree on what is deviant, and norms differ between cultures.</li>
+</ul>
+
+<h2>2. Classification: DSM and ICD</h2>
+
+<table>
+    <tr><th></th><th>DSM-5</th><th>ICD</th></tr>
+    <tr><td>Published by</td><td>American Psychiatric Association</td><td>World Health Organization</td></tr>
+    <tr><td>Covers</td><td>Mental disorders only</td><td>All diseases</td></tr>
+    <tr><td>Used mostly in</td><td>The USA, and research</td><td>The rest of the world</td></tr>
+</table>
+
+<p>Clinicians match symptoms to a list, and check how long they have lasted.</p>
+
+<ul>
+    <li><strong>Reliability</strong> means that two clinicians give the same diagnosis. Trials of DSM-5 found good agreement for some disorders, but poor agreement for depression.</li>
+    <li><strong>Validity</strong> means that the diagnosis is correct and leads to the right treatment. Overlapping symptoms and having two disorders at once make this harder.</li>
+    <li><strong>Culture</strong> matters. Hearing voices is seen as normal in some cultures. A clinician from another culture may call it a symptom.</li>
+</ul>
+
+<h2>3. Schizophrenia: symptoms</h2>
+
+<p>Schizophrenia affects about 1% of people. It usually starts between the late teens and mid-thirties.</p>
+
+<table>
+    <tr><th>Symptom</th><th>Meaning</th></tr>
+    <tr><td>Thought insertion</td><td>Believing that someone has put thoughts into your mind</td></tr>
+    <tr><td>Hallucinations</td><td>Sensing things that are not there, such as voices</td></tr>
+    <tr><td>Delusions</td><td>Firm beliefs that are not true</td></tr>
+    <tr><td>Disordered thinking</td><td>Ideas jump about, so speech is hard to follow</td></tr>
+</table>
+
+<p>These are <strong>positive</strong> symptoms, because they are added to normal experience. <strong>Negative</strong> symptoms are losses, such as low motivation or little speech.</p>
+
+<h2>4. Biological explanations</h2>
+
+<h3>Genetics</h3>
+
+<p><strong>Family studies.</strong> Gottesman (1991) found that the risk rises with the share of genes.</p>
+
+<table>
+    <tr><th>Relationship</th><th>Risk</th></tr>
+    <tr><td>General population</td><td>1%</td></tr>
+    <tr><td>Aunt or uncle</td><td>2%</td></tr>
+    <tr><td>Sibling</td><td>9%</td></tr>
+    <tr><td>Non-identical twin</td><td>17%</td></tr>
+    <tr><td>Identical twin</td><td>48%</td></tr>
+</table>
+
+<p><strong>Candidate genes.</strong> Schizophrenia is <strong>polygenic</strong>. Ripke and others (2014) compared 37,000 people with schizophrenia with 113,000 controls and found <strong>108</strong> genetic variations linked with a slightly raised risk. Many affect neurotransmitters such as dopamine. Different combinations can lead to it.</p>
+
+<p><strong>Mutation.</strong> It can occur with no family history. Brown and others (2002) found a risk of about 0.7% with fathers under 25 and over 2% with fathers over 50.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Adoption studies.</strong> Tienari and others (2004) found that children of mothers with schizophrenia were still at higher risk when they were adopted.</li>
+    <li><strong>Environment matters.</strong> Mørkved and others (2017) found that 67% of people with schizophrenia and related disorders had had at least one childhood trauma, compared with 38% of a group with other disorders.</li>
+    <li><strong>Useful.</strong> Genetic counselling can tell people about risk. But it gives only an average.</li>
+</ul>
+
+<h3>Neural correlates: the dopamine hypothesis</h3>
+
+<div class="definition">
+    A <strong>neural correlate</strong> is a pattern of brain structure or activity that occurs with an experience and may be part of its cause.
+</div>
+
+<ul>
+    <li><strong>Original version:</strong> high dopamine activity (<strong>hyperdopaminergia</strong>) in the subcortex. Too many receptors on the path to Broca's area may cause speech problems and voices.</li>
+    <li><strong>Updated version</strong> (Davis and others, 1991): also low dopamine (<strong>hypodopaminergia</strong>) in the prefrontal cortex. This may explain negative symptoms and problems with thinking.</li>
+    <li>Howes and others (2017) linked both genes and early stress to these dopamine changes.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Amphetamines raise dopamine and make symptoms worse. Antipsychotics lower it and reduce symptoms.</li>
+    <li><strong>Glutamate.</strong> McCutcheon and others (2020) found raised glutamate in the brains of people with schizophrenia. Dopamine is not the full story.</li>
+    <li><strong>Cause or effect?</strong> The brain differences may be caused by the disorder or by drugs.</li>
+</ul>
+
+<h2>5. Schizophrenia: a social explanation</h2>
+
+<p>Schizophrenia is more common in cities, in poorer areas and among some groups of migrants.</p>
+
+<ul>
+    <li><strong>Social causation</strong> says that stress from poverty, crowding, isolation and unfair treatment brings on the disorder in people who are at risk.</li>
+    <li><strong>Social drift</strong> says the opposite. People who are ill lose jobs and move to poorer areas.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support.</strong> Rates are higher in people born and raised in cities, even before they become ill.</li>
+    <li><strong>Cause and effect</strong> is hard to untangle.</li>
+    <li><strong>It is not enough alone.</strong> Most people in cities never become ill. A gene and stress view fits best.</li>
+</ul>
+
+<h2>6. Drug therapy</h2>
+
+<table>
+    <tr><th></th><th>Typical antipsychotics</th><th>Atypical antipsychotics</th></tr>
+    <tr><td>Since</td><td>1950s</td><td>1970s</td></tr>
+    <tr><td>Examples</td><td>Chlorpromazine</td><td>Clozapine, risperidone</td></tr>
+    <tr><td>How they work</td><td><strong>Block</strong> dopamine receptors (antagonists)</td><td>Block dopamine receptors and also act on serotonin and, for clozapine, glutamate</td></tr>
+    <tr><td>Help with</td><td>Positive symptoms; also calm people</td><td>Positive symptoms; clozapine can also improve mood and thinking</td></tr>
+    <tr><td>Side effects</td><td>Dizziness, stiff jaw, <strong>tardive dyskinesia</strong> (uncontrolled face movements), and rarely <strong>neuroleptic malignant syndrome</strong>, which can be fatal</td><td>Weight gain. Clozapine can cause <strong>agranulocytosis</strong>, a dangerous loss of white blood cells, so blood tests are needed</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> Thornley and others (2003) reviewed 13 trials with 1,121 people. Chlorpromazine gave better functioning and fewer symptoms than a placebo. Meltzer (2012) found that clozapine worked in 30 to 50% of cases where typical drugs had failed.</li>
+    <li><strong>Questions about the evidence.</strong> Healy (2012) said that most studies are short and that some positive results were published more than once. Drugs also calm people, which may look like a cure.</li>
+    <li><strong>Side effects</strong> may lead people to stop.</li>
+    <li><strong>The theory behind it.</strong> The original hypothesis says that dopamine is too <strong>high</strong>. If it is too <strong>low</strong> in some areas, blocking it should not help. This questions the explanation.</li>
+    <li><strong>Ethics.</strong> Some believe that drugs are used to make patients easier for staff to manage.</li>
+</ul>
+
+<h2>7. Psychological therapies</h2>
+
+<p><strong>CBT</strong> usually takes five to 20 sessions, alone or in a group. It helps people to see how their beliefs affect their feelings. Someone who hears voices may learn that this is an extension of ordinary thinking (<strong>normalisation</strong>), so it is less frightening. Delusions can be tested against reality.</p>
+
+<p><strong>Family therapy</strong> takes place with the whole family. It reduces EE, anger and guilt, improves problem-solving, and helps relatives to keep a balance between caring and their own lives. Burbach (2018) described phases, from sharing information to preventing relapse.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>CBT helps a little.</strong> Jauhar and others (2014) reviewed 34 studies and found small but significant effects on positive and negative symptoms. Thomas (2015) pointed out that studies use different techniques with different people, so it is hard to predict who will benefit.</li>
+    <li><strong>It is not a cure.</strong> It improves quality of life. That still matters.</li>
+    <li><strong>Family therapy works well.</strong> McFarlane (2016) found that relapse rates fell by 50 to 60%.</li>
+    <li><strong>It helps the family and the economy.</strong> Relatives give most of the care, and fewer relapses mean fewer hospital stays.</li>
+</ul>
+
+<h2>8. Your second disorder</h2>
+
+<p>You study <strong>one</strong> of these. Learn its symptoms, one biological and one non-biological explanation, and one treatment of each kind.</p>
+
+<table>
+    <tr><th></th><th>Depression</th><th>OCD</th><th>Anorexia nervosa</th></tr>
+    <tr><td>Symptoms</td><td>Low mood, loss of interest, poor sleep, low self-worth</td><td>Obsessions (thoughts) and compulsions (acts)</td><td>Very low weight, fear of weight gain, seeing the body as larger than it is</td></tr>
+    <tr><td>Biological explanation</td><td>Low serotonin and noradrenaline</td><td>Genes, low serotonin, an overactive orbitofrontal cortex</td><td>Genes. Twin studies suggest that they play a large part</td></tr>
+    <tr><td>Non-biological explanation</td><td>Beck's negative triad</td><td>Learning: rituals reduce anxiety, so they are reinforced</td><td>Social learning from thin models in the media</td></tr>
+    <tr><td>Biological treatment</td><td>SSRIs</td><td>SSRIs, often at a higher dose</td><td>Drugs such as olanzapine may help weight and anxiety, but evidence is weak</td></tr>
+    <tr><td>Psychological treatment</td><td>CBT</td><td>CBT with exposure and response prevention</td><td>CBT for eating disorders, or family therapy for teenagers</td></tr>
+</table>
+
+<h2>9. Depression in more detail</h2>
+
+<h3>Beck's negative triad</h3>
+
+<p>Beck (1967) said that some people think in ways that make depression more likely.</p>
+
+<ul>
+    <li><strong>Faulty information processing:</strong> paying attention to the negative and ignoring the positive, or thinking in black and white.</li>
+    <li><strong>Negative self-schema:</strong> a bundle of negative ideas about yourself. You interpret everything through it.</li>
+    <li><strong>The negative triad:</strong> negative views of the <strong>self</strong> ("I'm useless"), the <strong>world</strong> ("everyone is against me") and the <strong>future</strong> ("it will never get better").</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Cohen and others (2019) followed 473 adolescents and found that cognitive vulnerability predicted later depression.</li>
+    <li><strong>Useful.</strong> Young people can be screened to find those most at risk, and the ideas are used in CBT.</li>
+    <li><strong>Partial.</strong> It explains patterns of thinking but not every symptom, such as extreme anger or hallucinations.</li>
+</ul>
+
+<h3>Treatment: cognitive behaviour therapy (CBT)</h3>
+
+<p>CBT helps clients to find irrational or negative thoughts and to challenge them. It also encourages them to be more active.</p>
+
+<ul>
+    <li><strong>Beck's CBT:</strong> the client acts as a "scientist" and tests negative thoughts. <em>Homework:</em> write down each time someone is nice to you. If you then say, "Nobody likes me," the therapist can show you the evidence.</li>
+    <li><strong>Ellis's REBT:</strong> adds <strong>D</strong> for dispute and <strong>E</strong> for effect. An <strong>empirical dispute</strong> asks if there is evidence. A <strong>logical dispute</strong> asks if the thought follows from the facts.</li>
+    <li><strong>Behavioural activation:</strong> the client does more of the things that they used to enjoy.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> March and others (2007) compared CBT, drugs and both together in 327 depressed teenagers. After 36 weeks, 81% of the CBT group, 81% of the drugs group and 86% of the combined group had improved.</li>
+    <li><strong>Not for everyone.</strong> People with severe depression may not have the motivation. Sturmey (2005) said that talking therapies may not suit people with learning disabilities, although more recent work suggests that they can help.</li>
+    <li><strong>Relapse.</strong> Ali and others (2017) followed 439 clients. 42% relapsed within six months of the end of treatment, and 53% within a year.</li>
+</ul>
+
+<h3>Biological explanation and treatment</h3>
+
+<p>The <strong>monoamine hypothesis</strong> says that low serotonin and noradrenaline cause depression. <strong>SSRIs</strong> block the reuptake of serotonin, so more stays in the synapse.</p>
+
+<ul>
+    <li><strong>Support.</strong> Drugs that raise serotonin help many people with severe depression.</li>
+    <li><strong>Against.</strong> Serotonin rises within hours, but mood takes weeks to lift. A drug that helps does not prove what the cause was.</li>
+</ul>
+
+<h2>10. OCD in more detail</h2>
+
+<h3>Genetic explanation</h3>
+
+<p>Genes make some people more <strong>vulnerable</strong> to OCD. Lewis (1936) found that 37% of his patients had a parent with OCD and 21% had a sibling with it. OCD is <strong>polygenic</strong>: Taylor (2013) found that up to 230 genes may be involved. Different genes may lead to it in different people. One <strong>candidate gene</strong> is 5HT1-D beta, which affects how serotonin crosses synapses.</p>
+
+<ul>
+    <li><strong>Support.</strong> Nestadt and others (2010) reviewed twin studies. 68% of identical twins shared OCD, compared with 31% of non-identical twins.</li>
+    <li><strong>Environment matters too.</strong> Cromer and others (2007) found that over half of the people with OCD in their sample had been through a traumatic event, and that their OCD was more severe.</li>
+</ul>
+
+<h3>Neural explanation</h3>
+
+<ul>
+    <li><strong>Serotonin.</strong> Low levels mean that signals about mood are not passed on normally.</li>
+    <li><strong>Decision-making.</strong> The frontal lobes may not work normally, which could affect hoarding and decisions. The <strong>orbitofrontal cortex</strong> sends worry signals, and in OCD these may not be switched off.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Drugs that raise serotonin reduce OCD symptoms.</li>
+    <li><strong>Not unique to OCD.</strong> Many people with OCD also have depression, which is linked to serotonin too. Low serotonin may be part of the depression.</li>
+    <li><strong>Cause or effect?</strong> Differences in the brain may be a result of OCD and not its cause.</li>
+</ul>
+
+<h3>Treatment: drug therapy</h3>
+
+<p><strong>SSRIs</strong> (selective serotonin reuptake inhibitors) such as fluoxetine stop the presynaptic neuron from taking serotonin back. More stays in the synapse and keeps stimulating the next neuron. They take three to four months to have much effect and are often used with CBT. If they do not help, other drugs may be tried: <strong>tricyclics</strong> (such as clomipramine), which have worse side effects, or <strong>SNRIs</strong>, which also raise noradrenaline.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> Soomro and others (2009) reviewed 17 studies and found that SSRIs were better than placebos in all of them. Symptoms usually fall for about 70% of people.</li>
+    <li><strong>Cheap and easy.</strong> Drugs cost less than therapy and do not disrupt people's lives.</li>
+    <li><strong>Side effects.</strong> These include indigestion, blurred vision and loss of sex drive. They are usually temporary, but some people stop taking the drug.</li>
+    <li><strong>Not always the best choice.</strong> Skapinakis and others (2016) found that cognitive and behavioural therapies were more effective than SSRIs for OCD.</li>
+    <li><strong>Biased evidence?</strong> Some research is paid for by drug companies, which may not publish poor results.</li>
+</ul>
+
+<h2>11. Individual differences and development</h2>
+
+<ul>
+    <li><strong>Culture</strong> can change how a disorder looks and how it is diagnosed. This affects reliability and validity.</li>
+    <li><strong>Genes and biochemistry</strong> can shape development. Someone may be born at risk of schizophrenia, and symptoms appear only when the brain matures.</li>
+</ul>
+
+<h2>12. Classic study: Rosenhan (1973)</h2>
+
+<p><strong>Aim.</strong> To see if hospital staff can tell sane people from insane people.</p>
+
+<p><strong>Procedure.</strong> Eight sane people, the <strong>pseudopatients</strong>, called 12 hospitals in five US states. They said that they heard voices saying "empty", "hollow" and "thud". Once admitted, they behaved normally and said that the voices had gone. They wrote notes on what they saw.</p>
+
+<p><strong>Findings.</strong> All were admitted, and nearly all were diagnosed with schizophrenia. They stayed 7 to 52 days, with an average of 19. Staff saw normal acts, such as writing, as symptoms. But 35 of 118 other patients said that they thought the pseudopatients were not ill.</p>
+
+<p><strong>Second study.</strong> A hospital was told that pseudopatients would come. Staff judged 41 of 193 patients to be fakes. None had been sent.</p>
+
+<p><strong>Conclusion.</strong> Staff could not reliably tell the sane from the insane. Labels stick, and they change how people are seen.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> The hospitals were varied, but all were in the USA.</li>
+    <li><strong>Reliability.</strong> Each pseudopatient said the same thing, but their time inside was not controlled.</li>
+    <li><strong>Application.</strong> It pushed the DSM to give clearer criteria.</li>
+    <li><strong>Validity.</strong> Staff behaved naturally. But a doctor who believes a patient that hears voices is being careful, not foolish.</li>
+    <li><strong>Ethics.</strong> Staff were deceived. Real patients may have lost some care.</li>
+</ul>
+
+<h2>13. Contemporary studies</h2>
+
+<p>You need Carlsson or another study on schizophrenia, and one on your second disorder.</p>
+
+<table>
+    <tr><th>Study</th><th>What they did</th><th>What they found</th></tr>
+    <tr><td>Carlsson et al. (2000), schizophrenia</td><td>Reviewed studies of neurotransmitters</td><td>Low glutamate can change dopamine levels. New drugs could act on glutamate</td></tr>
+    <tr><td>Kroenke et al. (2008), depression</td><td>Telephone survey of nearly 200,000 US adults with the PHQ-8</td><td>A score of 10 or more was a good sign of depression. 8.6% reached it</td></tr>
+    <tr><td>Williams et al. (2013), depression</td><td>69 adults had online training in positive thinking and then internet CBT, or waited</td><td>Depression fell more in the treated group</td></tr>
+    <tr><td>Scott-Van Zeeland et al. (2013), anorexia</td><td>Compared the genes of about 1,200 people with anorexia and about 1,900 without</td><td>Variants of EPHX2, a gene linked to cholesterol, were more common</td></tr>
+    <tr><td>Guardia et al. (2012), anorexia</td><td>25 women with anorexia and 25 without judged if they could fit through a doorway</td><td>Women with anorexia thought that they needed more space than they did, but judged others correctly</td></tr>
+    <tr><td>Masellis et al. (2003), OCD</td><td>43 people with OCD answered questionnaires on symptoms and quality of life</td><td>Obsessions and depression harmed quality of life. Compulsions did not predict it</td></tr>
+    <tr><td>POTS team (2004), OCD</td><td>112 young people had CBT, sertraline, both, or a placebo for 12 weeks</td><td>Recovered: both 53.6%, CBT 39.3%, sertraline 21.4%, placebo 3.6%</td></tr>
+</table>
+
+<h2>14. Methods in clinical psychology</h2>
+
+<table>
+    <tr><th>Method</th><th>Meaning</th><th>Note</th></tr>
+    <tr><td>Longitudinal</td><td>Follow the same people over time</td><td>Shows change, but people drop out</td></tr>
+    <tr><td>Cross-sectional</td><td>Compare groups at one time</td><td>Quick, but groups may differ</td></tr>
+    <tr><td>Cross-cultural</td><td>Compare cultures</td><td>Shows what is universal. Beware of bias</td></tr>
+    <tr><td>Meta-analysis</td><td>Combine many studies</td><td>Large sample. Unpublished studies may be missed</td></tr>
+    <tr><td>Case study</td><td>One person or group in depth. <strong>Lavarenne et al. (2013)</strong> studied a group for people with psychosis</td><td>Rich, but hard to generalise</td></tr>
+    <tr><td>Interview</td><td><strong>Vallentine et al. (2010)</strong> asked patients in a secure hospital about a group on mental illness</td><td>Gives the patient's view</td></tr>
+</table>
+
+<ul>
+    <li><strong>Primary data</strong> are collected first-hand. <strong>Secondary data</strong> already exist.</li>
+    <li><strong>Thematic analysis</strong> finds themes in what people say. <strong>Grounded theory</strong> builds a theory from the data as they come in.</li>
+    <li>Clinical psychologists must follow the <strong>HCPC</strong> standards. They must be registered, keep information private and act in the patient's interest.</li>
+</ul>
+
+<h2>15. Issues and debates in this topic</h2>
+
+<table>
+    <tr><th>Issue</th><th>Example</th></tr>
+    <tr><td>Ethics</td><td>Labels, and consent when someone is very ill</td></tr>
+    <tr><td>Nature and nurture</td><td>Genes or city life in schizophrenia</td></tr>
+    <tr><td>Culture</td><td>Different views of hearing voices</td></tr>
+    <tr><td>Reductionism</td><td>Dopamine alone</td></tr>
+    <tr><td>Social control</td><td>Using drugs to keep people calm</td></tr>
+    <tr><td>Changes over time</td><td>New versions of the DSM</td></tr>
+</table>
+
+<div class="exam-tip">Section A of Paper 2 has a <strong>20-mark essay</strong>. 8 marks are for knowledge and 12 are for evaluation. So spend more of your time on strengths, weaknesses and comparisons.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What are the four Ds?</li>
+    <li>How do the DSM and the ICD differ?</li>
+    <li>What are thought insertion and delusions?</li>
+    <li>What did Rosenhan find in each of his two studies?</li>
+    <li>What did the study on your second disorder find?</li>
+</ul>
+
+</div>
+</body>
+</html>

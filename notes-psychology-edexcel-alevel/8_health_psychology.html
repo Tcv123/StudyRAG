@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 8 — Health Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>8 Health Psychology</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 2, Section B option (Topic 8)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of three options. You study it if your class has chosen <strong>health psychology</strong>. It covers addiction to <strong>alcohol, heroin and nicotine</strong>: why it happens, how it is treated and how campaigns try to prevent it. The classic study is Olds and Milner (1954).</p>
+
+<h2>1. Describing addiction</h2>
+
+<table>
+    <tr><th>Feature</th><th>What it means</th><th>Example</th></tr>
+    <tr><td><strong>Physical dependence</strong></td><td>The body needs the substance to work normally. We know that it exists when withdrawal occurs</td><td>Shaking without alcohol</td></tr>
+    <tr><td><strong>Psychological dependence</strong></td><td>A compulsion to keep going because of the pleasure or relief</td><td>"I can't relax without a cigarette"</td></tr>
+    <tr><td><strong>Tolerance</strong></td><td>A larger dose is needed for the same effect</td><td>Needing six drinks and not two</td></tr>
+    <tr><td><strong>Withdrawal syndrome</strong></td><td>Symptoms when use stops. They are usually the opposite of the drug's effects</td><td>Anxiety and poor sleep after a calming drug</td></tr>
+</table>
+
+<p>Two other terms: <strong>behavioural tolerance</strong> is learning to adjust your actions to a drug, such as walking slowly when drunk. <strong>Cross-tolerance</strong> is when tolerance to one drug lowers the effect of another.</p>
+
+<div class="exam-tip">Withdrawal is the clearest sign of <strong>physical</strong> dependence. People can also be physically dependent on a prescribed drug without being addicted to it.</div>
+
+<h2>2. Biological explanations</h2>
+
+<p>All three drugs raise <strong>dopamine</strong> in the reward pathway, but in different ways. This is their <strong>mode of action</strong>.</p>
+
+<table>
+    <tr><th>Drug</th><th>Mode of action</th><th>What happens over time</th></tr>
+    <tr><td>Alcohol</td><td>Increases the effect of GABA, which calms the brain, and reduces glutamate. Dopamine rises too</td><td>The brain adapts. Without alcohol it is over-active, so there is shaking and anxiety</td></tr>
+    <tr><td>Heroin</td><td>Turns into morphine and binds to opioid receptors. This stops GABA from limiting dopamine</td><td>The brain makes fewer natural opioids. Without heroin there is pain and craving</td></tr>
+    <tr><td>Nicotine</td><td>Binds to nicotinic acetylcholine receptors and triggers dopamine</td><td>Receptors shut down and then recover overnight, so the first cigarette of the day feels strongest</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support.</strong> Olds and Milner found reward centres in the brain. Genes matter too: Kendler et al. (2012) found more addiction in adopted people whose biological parent had one.</li>
+    <li><strong>Scientific.</strong> It can be tested with scans and animals.</li>
+    <li><strong>Reductionist.</strong> Many people try drugs and never become addicted.</li>
+    <li><strong>Useful.</strong> It has led to methadone and nicotine patches.</li>
+</ul>
+
+<h2>3. Learning explanations</h2>
+
+<table>
+    <tr><th>Theory</th><th>How it explains addiction</th></tr>
+    <tr><td>Operant conditioning</td><td>The high is <strong>positive reinforcement</strong>. Later, using the drug stops withdrawal, which is <strong>negative reinforcement</strong></td></tr>
+    <tr><td>Classical conditioning</td><td>Places, people and objects are paired with the drug. These <strong>cues</strong> then cause craving</td></tr>
+    <tr><td>Social learning</td><td>People copy friends, family or famous people who seem to be rewarded</td></tr>
+</table>
+
+<p>Apply them to each drug.</p>
+
+<ul>
+    <li><strong>Alcohol.</strong> A first drink may be copied from friends. Confidence at a party is a reward. Later, a drink stops the shakes.</li>
+    <li><strong>Heroin.</strong> The rush is a very strong reward. Avoiding withdrawal keeps people using it. Needles become cues.</li>
+    <li><strong>Nicotine.</strong> The effect comes within seconds, so it is a quick reward. Coffee or a break becomes a cue.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support.</strong> Carter and Tiffany (1999) reviewed 41 studies and found that smokers react strongly to cues.</li>
+    <li><strong>Explains relapse</strong> when people go back to old places.</li>
+    <li><strong>Leaves out biology.</strong> It does not explain why some people are more at risk.</li>
+    <li><strong>Useful.</strong> It has led to aversion therapy.</li>
+</ul>
+
+<h2>4. Treatments</h2>
+
+<p>You need two for each drug, and one of them must be <strong>aversion therapy</strong>.</p>
+
+<table>
+    <tr><th>Drug</th><th>Aversion therapy</th><th>Another treatment</th></tr>
+    <tr><td>Alcohol</td><td>Pair alcohol with a drug that causes sickness, or take disulfiram</td><td>CBT, or a self-help group such as Alcoholics Anonymous</td></tr>
+    <tr><td>Heroin</td><td>Pair images or thoughts of heroin with something unpleasant</td><td>Methadone</td></tr>
+    <tr><td>Nicotine</td><td>Rapid smoking: a puff every few seconds until it is unpleasant</td><td>Nicotine replacement, such as patches</td></tr>
+</table>
+
+<h3>Aversion therapy</h3>
+
+<p>It uses classical conditioning. The drug is paired with something unpleasant, such as sickness. After many pairings, the drug alone causes the bad feeling.</p>
+
+<ul>
+    <li><strong>Strength.</strong> It can work quickly to stop the habit.</li>
+    <li><strong>Weaknesses.</strong> It is unpleasant, so many people drop out. The effect can fade. It does not deal with the cause.</li>
+</ul>
+
+<h3>Methadone</h3>
+
+<p>It acts on the same receptors as heroin, but more slowly and with no strong high. It is taken by mouth each day.</p>
+
+<ul>
+    <li><strong>Strengths.</strong> It keeps people in treatment, and lowers crime and disease.</li>
+    <li><strong>Weaknesses.</strong> It is addictive, and it can be sold or misused.</li>
+</ul>
+
+<h3>Nicotine replacement</h3>
+
+<p>Patches and gum give a steady dose without the harm of smoke. The dose is then cut down.</p>
+
+<ul>
+    <li><strong>Strength.</strong> Stead et al. (2012) reviewed 150 studies. It raised the chance of stopping by 50% or more.</li>
+    <li><strong>Weakness.</strong> It does not deal with cues or habits.</li>
+</ul>
+
+<h3>Cognitive behaviour therapy</h3>
+
+<p>It helps people to spot triggers, challenge thoughts such as "one won't hurt", and practise new ways to cope. It takes effort, but the skills can last.</p>
+
+<h2>5. An anti-drug campaign: Stoptober</h2>
+
+<p><strong>Stoptober</strong> began in England in 2012. It asks people to stop smoking for 28 days in October.</p>
+
+<table>
+    <tr><th>Strategy</th><th>How it is used</th></tr>
+    <tr><td>A small, clear goal</td><td>28 days seems possible. People who manage it are much more likely to stop for good</td></tr>
+    <tr><td>Social support</td><td>Many people do it together and share stories</td></tr>
+    <tr><td>Models</td><td>Adverts show ordinary people who are doing it</td></tr>
+    <tr><td>Rewards</td><td>Messages count the days and the money saved</td></tr>
+</table>
+
+<p>Other campaigns use <strong>fear</strong>, such as pictures of damaged lungs. Fear works best when people are also told what they can do about it. Too much fear makes some people look away.</p>
+
+<ul>
+    <li><strong>Strength.</strong> It reaches many people at low cost.</li>
+    <li><strong>Weakness.</strong> It is hard to prove that the campaign caused people to stop.</li>
+</ul>
+
+<h2>6. Individual differences and development</h2>
+
+<ul>
+    <li><strong>Personality.</strong> People who are impulsive may be more likely to try drugs.</li>
+    <li><strong>Biology.</strong> Genes affect how the body deals with a drug.</li>
+    <li><strong>Development.</strong> Young people learn from family and friends. Mundt et al. suggest that they also choose friends who already drink like them.</li>
+</ul>
+
+<h2>7. Classic study: Olds and Milner (1954)</h2>
+
+<p><strong>Aim.</strong> To see if stimulating parts of a rat's brain acts as a reward.</p>
+
+<p><strong>Procedure.</strong> Electrodes were placed in the brains of 15 rats. Each was put in a box with a lever. When it pressed the lever, a small current went to its brain. At times the current was turned off. Later the brains were examined to see where each electrode had been.</p>
+
+<p><strong>Findings.</strong> Rats with electrodes in the <strong>septal area</strong> pressed the lever for 75% to 92% of the time. One pressed about 7,500 times in 12 hours. When the current was off, they soon stopped. In other areas the effect was weak, or the rats avoided it.</p>
+
+<p><strong>Conclusion.</strong> Some parts of the brain act as reward centres.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> Rats have a similar reward pathway, but human addiction also involves thoughts and social life.</li>
+    <li><strong>Reliability.</strong> The set-up was controlled and has been repeated.</li>
+    <li><strong>Application.</strong> It helped us to understand addiction.</li>
+    <li><strong>Validity.</strong> Comparing current on and off shows a clear effect.</li>
+    <li><strong>Ethics.</strong> Surgery harmed the rats. It would need a licence in the UK today.</li>
+</ul>
+
+<h2>8. Contemporary study: Mundt et al. (2012)</h2>
+
+<p>You need one of three.</p>
+
+<p><strong>Aim.</strong> To see if teenagers drink like their friends because of influence, or because they choose friends who are like them.</p>
+
+<p><strong>Procedure.</strong> Data on 2,563 students from 13 US schools were used. They named their friends and said how often they drank, twice, about a year apart. A computer model tracked how friendships and drinking changed.</p>
+
+<p><strong>Findings.</strong> Students were 3.6 times more likely to choose friends who drank as often as they did. Friends' drinking did not clearly change a student's own drinking.</p>
+
+<p><strong>Conclusion.</strong> Choosing similar friends matters more than peer pressure.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Large sample</strong>, followed over time.</li>
+    <li><strong>Self-report.</strong> Teenagers may not be honest about drinking.</li>
+    <li><strong>The data are from the 1990s in the USA.</strong></li>
+    <li><strong>Useful.</strong> Teaching children to "say no" to friends may not be enough.</li>
+</ul>
+
+<h3>The other two contemporary studies</h3>
+
+<table>
+    <tr><th>Study</th><th>What they did</th><th>What they found</th></tr>
+    <tr><td>Dixit et al. (2012)</td><td>Asked 848 people aged 15 and over in and around Aligarh, India, about alcohol</td><td>13.4% had used it. This was linked to age, sex, income, religion, caste and parents' use</td></tr>
+    <tr><td>Pengpid et al. (2012)</td><td>Put 392 risky drinkers at South African hospitals into two groups: a leaflet, or a leaflet and brief counselling</td><td>Drinking fell in both. After a year there was no significant difference</td></tr>
+</table>
+
+<h2>9. Methods in this topic</h2>
+
+<ul>
+    <li><strong>Animal experiments</strong> give control, and drugs can be tested early. But animals are different from us. UK law needs a licence, and suffering must be kept low.</li>
+    <li><strong>Human methods</strong> include surveys and brain scans. Surveys reach many people, but answers about drugs may not be honest. Scans are objective but costly.</li>
+    <li><strong>Ethics with humans.</strong> Never give illegal drugs to people who do not use them. Keep answers private. Offer support.</li>
+    <li><strong>Cross-cultural research</strong> helps to separate nature from nurture.</li>
+</ul>
+
+<h2>10. Issues and debates in this topic</h2>
+
+<table>
+    <tr><th>Issue</th><th>Example</th></tr>
+    <tr><td>Ethics</td><td>Aversion therapy, and animals in research</td></tr>
+    <tr><td>Nature and nurture</td><td>Dopamine or learning</td></tr>
+    <tr><td>Reductionism</td><td>Reducing addiction to one brain pathway</td></tr>
+    <tr><td>Culture</td><td>Rules on alcohol differ between religions</td></tr>
+    <tr><td>Social control</td><td>Making treatment a condition of a court order</td></tr>
+    <tr><td>Socially sensitive research</td><td>Asking about illegal acts</td></tr>
+</table>
+
+<div class="exam-tip">Section B is worth 36 marks. You answer <strong>all</strong> of the questions on your one option. Leave the other two options alone.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is the difference between tolerance and withdrawal?</li>
+    <li>How does each of the three drugs raise dopamine?</li>
+    <li>What is aversion therapy?</li>
+    <li>What strategies does Stoptober use?</li>
+    <li>What did Olds and Milner's rats do?</li>
+</ul>
+
+</div>
+</body>
+</html>

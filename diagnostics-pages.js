@@ -84,6 +84,7 @@
     'English Language_Edexcel|gcse': 'diagnostics/english-language-edexcel-gcse-diagnostic.html',
     'English Language_OCR|gcse': 'diagnostics/english-language-ocr-gcse-diagnostic.html',
     'English Language_Eduqas|gcse': 'diagnostics/english-language-eduqas-gcse-diagnostic.html',
+    'Psychology_Edexcel|alevel': 'diagnostics/psychology-edexcel-alevel-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

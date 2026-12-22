@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 9.3 — Issues and Debates</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>9.3 Issues and Debates</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 1 Section E and Paper 3 Section C (Topic 9.3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>There are <strong>11 issues and debates</strong>. They run through every topic. They are worth 20 marks on Paper 1 and 32 marks on Paper 3, all in essays. You don't learn new studies here. You use the ones that you know to argue a point.</p>
+
+<h2>1. The 11 issues at a glance</h2>
+
+<table>
+    <tr><th>Issue</th><th>Key question</th><th>Good examples</th></tr>
+    <tr><td>1. Ethics</td><td>Was anyone harmed or deceived?</td><td>Little Albert, Milgram, rats in drug research</td></tr>
+    <tr><td>2. Practical issues</td><td>What made it hard to do?</td><td>Matching murderers, measuring memory</td></tr>
+    <tr><td>3. Reductionism</td><td>Is it too simple?</td><td>Dopamine and schizophrenia</td></tr>
+    <tr><td>4. Comparisons</td><td>How do explanations differ?</td><td>Hormones or social learning for aggression</td></tr>
+    <tr><td>5. Psychology as a science</td><td>Is it objective and testable?</td><td>Baddeley and Freud</td></tr>
+    <tr><td>6. Culture and gender</td><td>Is it fair to all groups?</td><td>Strange Situation, DSM</td></tr>
+    <tr><td>7. Nature and nurture</td><td>Born or made?</td><td>Raine, Watson and Rayner</td></tr>
+    <tr><td>8. Development over time</td><td>What has changed?</td><td>Multi-store to working memory</td></tr>
+    <tr><td>9. Social control</td><td>Who has the power?</td><td>Drugs, token economies</td></tr>
+    <tr><td>10. Use in society</td><td>Does it help people?</td><td>Cognitive interview, CBT</td></tr>
+    <tr><td>11. Socially sensitive research</td><td>Could findings harm a group?</td><td>Genes, race and crime</td></tr>
+</table>
+
+<h2>2. Ethics</h2>
+
+<p><strong>Humans.</strong> The BPS code asks for respect, consent, privacy, and protection from harm. Clinical psychologists follow the HCPC.</p>
+
+<p><strong>Animals.</strong> UK law needs a licence, and as little suffering as possible.</p>
+
+<ul>
+    <li><strong>For strict rules.</strong> They protect people and keep trust.</li>
+    <li><strong>Against.</strong> They can limit what we learn. Full knowledge of the aim may change behaviour.</li>
+    <li><strong>Cost-benefit.</strong> Committees weigh harm against benefit. But both are hard to predict.</li>
+</ul>
+
+<h2>3. Practical issues in research</h2>
+
+<ul>
+    <li><strong>Measuring.</strong> Memory and attitudes can't be seen, so we measure them by a task or by self-report.</li>
+    <li><strong>Sampling.</strong> Murderers and twins are hard to find, so samples may be small or odd.</li>
+    <li><strong>Control or realism.</strong> More of one often means less of the other.</li>
+    <li><strong>Honesty.</strong> Social desirability affects questionnaires on drugs or prejudice.</li>
+</ul>
+
+<h2>4. Reductionism</h2>
+
+<div class="definition">
+    <strong>Reductionism</strong> means explaining complex behaviour by simple parts. <strong>Holism</strong> means looking at the whole person or situation.
+</div>
+
+<ul>
+    <li><strong>For.</strong> Simple parts can be tested. This has led to drugs and to systematic desensitisation.</li>
+    <li><strong>Against.</strong> It can miss social causes. Drugs do not help everyone with schizophrenia.</li>
+    <li><strong>Judgement.</strong> It is useful as a first step but is rarely a full answer.</li>
+</ul>
+
+<h2>5. Comparing explanations</h2>
+
+<p>Pick one behaviour and explain it from two topics.</p>
+
+<table>
+    <tr><th>Behaviour</th><th>One view</th><th>Another view</th></tr>
+    <tr><td>Aggression</td><td>Brain and hormones</td><td>Copying models</td></tr>
+    <tr><td>Phobias</td><td>Learned by association</td><td>Fear of snakes helped us to survive</td></tr>
+    <tr><td>Schizophrenia</td><td>Dopamine and genes</td><td>City life and stress</td></tr>
+    <tr><td>Addiction</td><td>Dopamine and receptors</td><td>Rewards and cues</td></tr>
+</table>
+
+<p>Compare the evidence, how scientific each is, and what treatment each suggests.</p>
+
+<h2>6. Psychology as a science</h2>
+
+<p>A science is <strong>objective</strong> and <strong>controlled</strong>. Its studies can be <strong>replicated</strong>, and its theories can be shown to be wrong (<strong>falsifiable</strong>).</p>
+
+<table>
+    <tr><th>More scientific</th><th>Less scientific</th></tr>
+    <tr><td>Biological: scans and drug trials</td><td>Freud: the unconscious can't be tested</td></tr>
+    <tr><td>Learning: behaviour that can be seen</td><td>Case studies: one person, and partly subjective</td></tr>
+    <tr><td>Cognitive: laboratory experiments</td><td>Unstructured interviews</td></tr>
+</table>
+
+<ul>
+    <li><strong>Problem.</strong> People change when they are watched, and they differ across cultures and over time.</li>
+</ul>
+
+<h2>7. Culture and gender</h2>
+
+<ul>
+    <li><strong>Ethnocentrism</strong> is judging other cultures by your own. The Strange Situation and the DSM were made in the West.</li>
+    <li><strong>Gender bias</strong> can come from using only men, as in Sherif and in Milgram's first study.</li>
+    <li><strong>Getting better.</strong> Becker worked in Fiji. Van IJzendoorn and Kroonenberg compared eight countries. The DSM-5 has notes on culture.</li>
+</ul>
+
+<h2>8. Nature and nurture</h2>
+
+<div class="definition">
+    <strong>Nature</strong> means inherited influences, or <strong>heredity</strong>. <strong>Nurture</strong> means the influence of the environment, from before birth.
+</div>
+
+<p><strong>Measuring nature.</strong> Concordance rates in twins show how far a characteristic is inherited. For OCD, the rates are 68% for identical and 31% for non-identical twins, so both matter.</p>
+
+<p><strong>The interactionist approach.</strong> Most psychologists now ask <strong>how</strong> nature and nurture work together, not which one wins.</p>
+
+<ul>
+    <li><strong>Diathesis-stress model:</strong> a genetic vulnerability is triggered by something in the environment. This is used to explain schizophrenia.</li>
+    <li><strong>Epigenetics:</strong> experience can change how genes work without changing the genes themselves. Smoking, diet or trauma can leave "marks" on DNA, and these may be passed on. Dias and Ressler (2014) gave male mice a shock with a certain smell. Their young and their grandchildren also feared the smell.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Adoption studies help.</strong> They separate genes from upbringing. Rhee and Waldman (2002) found that genes explained 41% of the variation in aggression.</li>
+    <li><strong>But the two can't be fully separated.</strong> Plomin called it <strong>niche-picking</strong>: people choose environments that suit their genes. An aggressive child may choose aggressive friends.</li>
+    <li><strong>Real-life use.</strong> Someone with a high genetic risk of a disorder can be helped to manage stress.</li>
+    <li><strong>Social effects.</strong> Extreme beliefs in nature have been used to defend eugenics. Extreme beliefs in nurture could be used to justify attempts to "shape" people.</li>
+</ul>
+
+<h2>9. How understanding develops over time</h2>
+
+<ul>
+    <li><strong>Memory.</strong> The multi-store model (1968) led to the working memory model (1974), with a new part added in 2000.</li>
+    <li><strong>Obedience.</strong> Burger (2009) tested Milgram (1963) again.</li>
+    <li><strong>Diagnosis.</strong> After Rosenhan, the DSM gave clearer criteria.</li>
+    <li><strong>Schizophrenia.</strong> Carlsson added glutamate to dopamine.</li>
+</ul>
+
+<p>This shows that psychology corrects itself. But newer is not always better.</p>
+
+<h2>10. Social control</h2>
+
+<p>Psychology can be used to change how people behave.</p>
+
+<table>
+    <tr><th>Use</th><th>Benefit</th><th>Risk</th></tr>
+    <tr><td>Drugs for schizophrenia</td><td>Less distress</td><td>May be used to keep people quiet</td></tr>
+    <tr><td>Token economies</td><td>Teach new habits</td><td>Staff decide what is good</td></tr>
+    <tr><td>Knowledge of obedience</td><td>Train staff to question orders</td><td>Make people obey</td></tr>
+    <tr><td>Advice on day care</td><td>Helps parents</td><td>Tells mothers what to do</td></tr>
+</table>
+
+<h2>11. Use of psychology in society</h2>
+
+<ul>
+    <li><strong>Clinical:</strong> CBT, drugs and systematic desensitisation.</li>
+    <li><strong>Cognitive:</strong> police interviews, and help for people with dementia.</li>
+    <li><strong>Social:</strong> shared goals to reduce conflict.</li>
+    <li><strong>Child:</strong> open visiting in hospitals.</li>
+</ul>
+
+<h2>12. Social sensitivity</h2>
+
+<div class="definition">
+    <strong>Socially sensitive research</strong> has possible consequences for the people in it or for the group they represent. (Sieber and Stanley, 1988)
+</div>
+
+<p>Researchers should think about:</p>
+
+<ul>
+    <li><strong>the question:</strong> how it is worded can cause harm or suggest a problem</li>
+    <li><strong>the participants:</strong> they may be labelled or upset</li>
+    <li><strong>the findings:</strong> they may be used to support prejudice or a policy</li>
+    <li><strong>the audience:</strong> the media may report them in a misleading way</li>
+</ul>
+
+<p><em>Examples:</em> race and intelligence, mothers who work (Bowlby), genes and crime, sexual orientation.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>It can help.</strong> Kinsey's report (1948) showed that homosexuality was common. It helped to change attitudes, and homosexuality was later removed from the list of mental disorders.</li>
+    <li><strong>It can harm.</strong> Burt (1955) said that intelligence was 77% inherited. This influenced the 11-plus exam. His data are now thought to have been made up.</li>
+    <li><strong>Governments use it.</strong> Good research can lead to better policy, for example on childcare or crime.</li>
+    <li><strong>Avoiding it is not the answer.</strong> Aronson said that psychologists have a duty to do such research. Ignoring a topic would leave some groups without help.</li>
+</ul>
+
+<h2>13. Planning an issues essay</h2>
+
+<ol>
+    <li><strong>Define the issue</strong> in one sentence.</li>
+    <li><strong>Choose two or three topics</strong> with clear evidence for and against.</li>
+    <li><strong>One idea in each paragraph:</strong> point, study, what it shows, and a "however".</li>
+    <li><strong>Judge</strong> at the end. Answer the exact question, such as "to what extent".</li>
+</ol>
+
+<table>
+    <tr><th>Marks</th><th>Knowledge</th><th>Evaluation</th></tr>
+    <tr><td>8</td><td>4</td><td>4</td></tr>
+    <tr><td>12</td><td>6</td><td>6</td></tr>
+    <tr><td>16</td><td>6</td><td>10</td></tr>
+    <tr><td>20</td><td>8</td><td>12</td></tr>
+</table>
+
+<div class="exam-tip">If the question has a scenario, some of the marks are for using it. Refer to it in every paragraph.</div>
+
+<h2>14. Model paragraph</h2>
+
+<p><strong>Question.</strong> To what extent is psychology a science?</p>
+
+<div class="answer">
+    <p>Cognitive psychology is scientific in its methods. Baddeley used standard word lists and fixed timing, so others can repeat his study and check it. His idea that long-term memory codes by meaning could have been shown to be wrong, so it was falsifiable. However, memory itself can't be seen. Baddeley had to infer how it works from what people wrote down. In contrast, Raine measured brain activity directly, which is more objective, but he could not choose who was a murderer, so he can't say what caused what. So even the more scientific parts of psychology have limits.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name all 11 issues?</li>
+    <li>Give one study for nature and one for nurture.</li>
+    <li>What makes a theory falsifiable?</li>
+    <li>Give one benefit and one risk of social control.</li>
+    <li>How many marks are for evaluation in a 20-mark essay?</li>
+</ul>
+
+</div>
+</body>
+</html>

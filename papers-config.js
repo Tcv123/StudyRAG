@@ -48766,6 +48766,47 @@ window.SUBJECTS = [
   {
     name: 'Psychology', icon: '🧠',
     boards: [
+      // ── Edexcel A-level Psychology 9PS0 — QP/MS links on qualifications.pearson.com, every one checked to
+      // return a PDF on 2026-12-22. Print-only: links, no transcribed questions. June 2023 Paper 2 is left
+      // out because its mark scheme could not be found. These papers were 2 hours; 1 and 2 are now 2h 15m.
+      { board: 'Edexcel', specCode: '9PS0', level: 'alevel',
+        officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/psychology-2015.html',
+        papers: [
+          { id: 'psych-edexcel-9ps0-25j-p1', year: 'June 2025', paperName: 'Paper 1 — Foundations in Psychology', paperCode: '9PS0/01', totalMarks: 90, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-que-20250517.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-rms-20250814.pdf' },
+          { id: 'psych-edexcel-9ps0-25j-p2', year: 'June 2025', paperName: 'Paper 2 — Applications of Psychology', paperCode: '9PS0/02', totalMarks: 90, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-02-que-20250522.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-02-rms-20250814.pdf' },
+          { id: 'psych-edexcel-9ps0-25j-p3', year: 'June 2025', paperName: 'Paper 3 — Psychological Skills', paperCode: '9PS0/03', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-que-20250610.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-rms-20250814.pdf' },
+          { id: 'psych-edexcel-9ps0-24j-p1', year: 'June 2024', paperName: 'Paper 1 — Foundations in Psychology', paperCode: '9PS0/01', totalMarks: 90, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-que-20240518.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-rms-20240815.pdf' },
+          { id: 'psych-edexcel-9ps0-24j-p2', year: 'June 2024', paperName: 'Paper 2 — Applications of Psychology', paperCode: '9PS0/02', totalMarks: 90, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-02-que-20240523.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-02-rms-20240815.pdf' },
+          { id: 'psych-edexcel-9ps0-24j-p3', year: 'June 2024', paperName: 'Paper 3 — Psychological Skills', paperCode: '9PS0/03', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-que-20240604.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-rms-20240815.pdf' },
+          { id: 'psych-edexcel-9ps0-23j-p1', year: 'June 2023', paperName: 'Paper 1 — Foundations in Psychology', paperCode: '9PS0/01', totalMarks: 90, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-que-20230520.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-rms-20230817.pdf' },
+          { id: 'psych-edexcel-9ps0-23j-p3', year: 'June 2023', paperName: 'Paper 3 — Psychological Skills', paperCode: '9PS0/03', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-que-20230606.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-rms-20230817.pdf' },
+          { id: 'psych-edexcel-9ps0-22j-p1', year: 'June 2022', paperName: 'Paper 1 — Foundations in Psychology', paperCode: '9PS0/01', totalMarks: 90, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-que-20220525.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-01-rms-20220818.pdf' },
+          { id: 'psych-edexcel-9ps0-22j-p2', year: 'June 2022', paperName: 'Paper 2 — Applications of Psychology', paperCode: '9PS0/02', totalMarks: 90, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-02-que-20220609.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-02-rms-20220818.pdf' },
+          { id: 'psych-edexcel-9ps0-22j-p3', year: 'June 2022', paperName: 'Paper 3 — Psychological Skills', paperCode: '9PS0/03', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-22',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-que-20220617.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Psychology/2015/Exam-materials/9ps0-03-rms-20220818.pdf' },
+        ],
+      },
       // ── AQA A-level Psychology 7182 — QP/MS links from AQA's 7182 assessment-resources page, every one
       // checked to return a PDF on 2026-12-22. Print-only: links, no transcribed questions.
       // These papers are from before the updated specification (first exams summer 2027), so a few

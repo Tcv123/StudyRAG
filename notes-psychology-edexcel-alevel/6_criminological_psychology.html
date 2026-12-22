@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6 — Criminological Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6 Criminological Psychology</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 2, Section B option (Topic 6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of three options. You study it if your class has chosen <strong>criminological psychology</strong>. It covers why people offend, how offenders are treated, <strong>eyewitness testimony</strong>, and how <strong>juries</strong> decide. The classic study is Loftus and Palmer (1974).</p>
+
+<h2>1. Biological explanations of crime</h2>
+
+<table>
+    <tr><th>Explanation</th><th>How it may lead to crime</th><th>How strong is it?</th></tr>
+    <tr><td>Brain injury</td><td>Damage to the prefrontal cortex weakens control of impulses</td><td>Head injury is common in prisoners. But most people with one never offend</td></tr>
+    <tr><td>Amygdala</td><td>It reacts to threat. If it is overactive, a person may lash out. If it is underactive, they may feel no fear or empathy</td><td>Raine found unequal activity in murderers. The evidence is a link, not a cause</td></tr>
+    <tr><td>XYY</td><td>An extra Y chromosome in about 1 in 1,000 males</td><td>Weak. Theilgaard (1984) found little difference in aggression</td></tr>
+    <tr><td>Personality</td><td>Eysenck: high extraversion, neuroticism and psychoticism, which are partly inherited</td><td>Mixed. Some offenders score high on only one</td></tr>
+</table>
+
+<h3>Eysenck's theory of the criminal personality</h3>
+
+<p>Eysenck said that personality comes from the type of nervous system that we inherit.</p>
+
+<table>
+    <tr><th>Dimension</th><th>High scorers</th><th>Biological basis</th></tr>
+    <tr><td>Extraversion (E)</td><td>Seek excitement, take risks</td><td>Underactive nervous system</td></tr>
+    <tr><td>Neuroticism (N)</td><td>Nervous, unstable, overreact</td><td>Highly reactive nervous system</td></tr>
+    <tr><td>Psychoticism (P)</td><td>Cold, no empathy, aggressive</td><td>Possibly testosterone</td></tr>
+</table>
+
+<p>The <strong>criminal personality</strong> is high on all three. Such people are hard to <strong>condition</strong>, so they do not learn to link antisocial acts with anxiety. They are immature and want things now.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Eysenck and Eysenck (1977) found that 2,070 male prisoners scored higher than 2,422 controls on all three.</li>
+    <li><strong>Evidence against.</strong> Farrington and others (1982) reviewed studies and found that offenders scored high on P but not on E or N.</li>
+    <li><strong>Too simple.</strong> Digman's (1990) <strong>five-factor model</strong> adds other traits. Moffitt (1993) said that offending that continues into adulthood is different from teenage offending.</li>
+    <li><strong>Culture.</strong> Bartol and Holanchock (1979) studied Hispanic and African American offenders in New York. They were <strong>less</strong> extravert than controls.</li>
+</ul>
+
+<h2>2. Social explanations of crime</h2>
+
+<h3>Labelling</h3>
+
+<p>People with power decide what is deviant. Once someone is labelled as a criminal, others see only that. They may lose friends and jobs. They may then accept the label and offend again.</p>
+
+<h3>Self-fulfilling prophecy</h3>
+
+<ol>
+    <li>Others expect someone to be bad.</li>
+    <li>They treat them as if they are.</li>
+    <li>The person comes to believe it.</li>
+    <li>They act that way, so the belief comes true.</li>
+</ol>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support.</strong> Jahoda (1954) studied the Ashanti people. Boys born on a Wednesday were expected to be aggressive, and had more arrests for violence than boys born on a Monday.</li>
+    <li><strong>Schools.</strong> Rosenthal and Jacobson (1968) found that teachers' beliefs can change how well pupils do.</li>
+    <li><strong>It can't explain the first offence</strong>, before there was a label.</li>
+    <li><strong>Some people fight the label</strong> and prove others wrong.</li>
+    <li><strong>Hard to test.</strong> It would be wrong to label someone as a criminal for a study.</li>
+</ul>
+
+<h2>3. Eyewitness testimony</h2>
+
+<h3>Leading questions</h3>
+
+<p>A <strong>leading question</strong> suggests a certain answer. <strong>Loftus and Palmer (1974)</strong> showed 45 students films of car crashes and asked how fast the cars were going. Only the verb changed.</p>
+
+<table>
+    <tr><th>Verb</th><th>Smashed</th><th>Collided</th><th>Bumped</th><th>Hit</th><th>Contacted</th></tr>
+    <tr><td>Mean estimate (mph)</td><td>40.8</td><td>39.3</td><td>38.1</td><td>34.0</td><td>31.8</td></tr>
+</table>
+
+<ul>
+    <li><strong>Response bias:</strong> the wording affects the answer but not the memory.</li>
+    <li><strong>Substitution:</strong> the wording changes the memory itself. In a second study, people who had heard "smashed" were more likely to say a week later that they saw broken glass. There was none.</li>
+</ul>
+
+<h3>Post-event discussion</h3>
+
+<p>Witnesses who talk to each other may change what they remember. <strong>Gabbert and others (2003)</strong> had pairs watch films of the same crime from different angles, so each saw things that the other did not. After they talked, 71% reported details that they had not seen themselves. In a control group with no discussion, nobody did.</p>
+
+<ul>
+    <li><strong>Memory contamination:</strong> other people's information mixes with our own memory.</li>
+    <li><strong>Memory conformity:</strong> we go along with others because we want their approval or think that they are right.</li>
+</ul>
+
+<p><strong>Evaluation of misleading information</strong></p>
+
+<ul>
+    <li><strong>Practical value.</strong> The police now take care with how they word questions. This protects innocent people from being found guilty because of poor testimony.</li>
+    <li><strong>Not every detail is affected.</strong> Sutherland and Hayne (2001) found that people's memory of the central details of an event was more accurate than for small details, even after misleading questions.</li>
+    <li><strong>Low external validity.</strong> Foster and others (1994) pointed out that what witnesses say in real life has serious effects. People in a laboratory may take less care.</li>
+    <li><strong>Demand characteristics.</strong> Participants may guess an answer to be helpful.</li>
+</ul>
+
+<h3>Anxiety</h3>
+
+<table>
+    <tr><th>Effect</th><th>Study</th><th>Finding</th></tr>
+    <tr><td>Negative: weapon focus</td><td>Johnson and Scott (1976)</td><td>People in a waiting room saw a man with a pen and greasy hands, or with a bloody knife after a heated argument. 49% identified the man with the pen, and 33% the man with the knife</td></tr>
+    <tr><td>Positive: better alertness</td><td>Yuille and Cutshall (1986)</td><td>13 witnesses to a real shooting were interviewed four to five months later. They were very accurate. Those who had been most stressed were about 88% accurate, and the less stressed about 75%</td></tr>
+</table>
+
+<p>One way to explain both is the <strong>inverted-U</strong> of Yerkes and Dodson. Recall improves as anxiety rises to a medium level and then falls when it is too high.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>It may be surprise and not anxiety.</strong> Pickel (1998) used scissors, a handgun, a wallet or a raw chicken in a hairdresser's. Accuracy was poorest when the object was unusual there, such as the chicken.</li>
+    <li><strong>Support for a negative effect.</strong> Valentine and Mesout (2009) measured the heart rate of visitors to the London Dungeon. Those with high anxiety were less able to describe an actor.</li>
+    <li><strong>Field studies lack control.</strong> Yuille and Cutshall could not control what happened to witnesses in the months before the interviews.</li>
+</ul>
+
+<h3>Weapon focus</h3>
+
+<p>Witnesses look at the weapon, and so remember less about the face. Loftus et al. (1987) tracked people's eyes. They looked at a gun more than at a cheque, and were worse at picking out the man. Pickel (1998) suggested that this is due to <strong>surprise</strong> and not fear, because an odd object such as a raw chicken had a similar effect.</p>
+
+<h2>4. Interviewing witnesses and suspects</h2>
+
+<h2>5. The cognitive interview (CI)</h2>
+
+<p>Fisher and Geiselman (1992) used what we know about memory to help witnesses recall more.</p>
+
+<table>
+    <tr><th>Technique</th><th>What the witness does</th><th>Why it helps</th></tr>
+    <tr><td>Report everything</td><td>Includes every detail, even if it seems unimportant</td><td>A small detail may be a cue for a bigger one</td></tr>
+    <tr><td>Reinstate the context</td><td>Pictures the scene and how they felt</td><td>Uses context and state cues</td></tr>
+    <tr><td>Reverse the order</td><td>Describes events from the end to the start, or from the middle</td><td>Stops them from relying on what they expect. It also makes it harder to lie</td></tr>
+    <tr><td>Change perspective</td><td>Describes it from another person's point of view</td><td>Disrupts the effect of schemas</td></tr>
+</table>
+
+<p>The <strong>enhanced cognitive interview</strong> adds social skills, such as when to make eye contact, how to reduce anxiety and asking open questions.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>It works.</strong> Köhnken and others (1999) combined 55 studies. The CI gave an average of 41% more correct information than a standard interview.</li>
+    <li><strong>More errors too.</strong> The same review found more incorrect details, especially with the enhanced version. Police should treat the information with care.</li>
+    <li><strong>Some parts are more useful.</strong> Milne and Bull (2002) found that report everything and context reinstatement together gave better recall than any other technique alone. Forces can use these if time is short.</li>
+    <li><strong>It takes time and training.</strong> Many forces have not had enough of either to use it in full.</li>
+</ul>
+
+<h2>6. Ethical interview techniques: the PEACE model</h2>
+
+<p>Police in England and Wales use <strong>PEACE</strong>. The aim is to gather facts, not to force a confession.</p>
+
+<table>
+    <tr><th>Letter</th><th>Stage</th></tr>
+    <tr><td>P</td><td>Planning and preparation</td></tr>
+    <tr><td>E</td><td>Engage and explain</td></tr>
+    <tr><td>A</td><td>Account: let the person tell their story, then ask questions</td></tr>
+    <tr><td>C</td><td>Closure: sum up and check</td></tr>
+    <tr><td>E</td><td>Evaluation: what was learned?</td></tr>
+</table>
+
+<ul>
+    <li><strong>Strength.</strong> Fewer false confessions, and better trust.</li>
+    <li><strong>Weakness.</strong> It takes time and training.</li>
+</ul>
+
+<h2>7. Psychological formulation</h2>
+
+<p>A <strong>formulation</strong> is an explanation of why one person offends. The psychologist gathers facts on their past, thoughts, feelings and situation. They look for the <strong>function</strong> of the crime, such as gaining status or control. Treatment is then planned to fit that person. It should be shared with the offender and updated as more is learned.</p>
+
+<h2>8. Treating offenders</h2>
+
+<h3>A cognitive-behavioural treatment: anger management</h3>
+
+<h3>Anger management</h3>
+
+<p>Novaco (1975) said that anger comes from how we interpret events. It is a form of CBT with three stages.</p>
+
+<ol>
+    <li><strong>Cognitive preparation:</strong> learn what triggers anger and that the response is irrational.</li>
+    <li><strong>Skills acquisition:</strong> learn to cope, for example by positive self-talk, relaxation or communication.</li>
+    <li><strong>Application practice:</strong> role play in a safe setting.</li>
+</ol>
+
+<ul>
+    <li><strong>Support.</strong> Keen and others (2000) found that young offenders aged 17 to 21 were more aware of their anger and had more self-control after an eight-session course.</li>
+    <li><strong>Better than behaviour modification.</strong> It deals with thoughts, so change may last.</li>
+    <li><strong>Limits.</strong> Blackburn (1993) said that there is little evidence that it reduces <strong>reoffending</strong>. It is expensive and needs offenders who want to change.</li>
+    <li><strong>Anger is not always the cause.</strong> Loza and Loza-Fanous (1999) found no differences in anger between violent and non-violent offenders.</li>
+</ul>
+
+<h3>A biological treatment: improved diet</h3>
+
+<p>A lack of vitamins, minerals and fatty acids may affect how the brain works. <strong>Gesch et al. (2002)</strong> gave supplements or a placebo to 231 young prisoners. Those on supplements committed about 26% fewer offences in prison.</p>
+
+<ul>
+    <li><strong>Strengths.</strong> Cheap, safe and easy to give. There was a placebo group.</li>
+    <li><strong>Weaknesses.</strong> Diet is only one factor. It is hard to control what people eat after release.</li>
+</ul>
+
+<h3>A biological treatment: hormone treatment</h3>
+
+<p>Drugs lower testosterone and so reduce sex drive in some sexual offenders.</p>
+
+<ul>
+    <li><strong>Strength.</strong> Some studies find fewer repeat offences.</li>
+    <li><strong>Weaknesses.</strong> Side effects such as weight gain and thinner bones. It does not deal with crimes that are about power. If people feel forced, consent is not real.</li>
+</ul>
+
+<h2>9. Jury decisions</h2>
+
+<table>
+    <tr><th>Factor</th><th>What research suggests</th></tr>
+    <tr><td>Attractiveness</td><td>Attractive defendants are often treated less harshly. This is the <strong>halo effect</strong>. It can reverse if they used their looks, for example in fraud</td></tr>
+    <tr><td>Ethnicity</td><td>Jurors may be harsher on people from another group</td></tr>
+    <tr><td>Accent</td><td>Dixon et al. (2002) found that a Birmingham accent was rated as more guilty than a standard one</td></tr>
+    <tr><td>Pre-trial publicity</td><td>Steblay et al. (1999) found that negative news makes a guilty verdict more likely</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Mock juries</strong> are used because real juries can't be studied in the UK. This gives control. But no one will really go to prison, so people may not take the same care.</li>
+    <li><strong>Real trial records</strong>, as used by Bradbury and Williams, have higher validity but less control.</li>
+    <li><strong>Useful.</strong> It supports careful jury selection and rules on what the press can print.</li>
+</ul>
+
+<h2>10. Individual differences and development</h2>
+
+<ul>
+    <li>Personality differs, so people with the same upbringing may not all offend.</li>
+    <li>Not everybody who is labelled takes on the label.</li>
+    <li><strong>Social learning</strong> gives another account. Children may copy crime from family, friends or the media.</li>
+</ul>
+
+<h2>11. Classic study: Loftus and Palmer (1974)</h2>
+
+<p><strong>Aim.</strong> To see if the wording of a question changes what witnesses report.</p>
+
+<p><strong>Experiment 1.</strong> 45 students saw seven clips of car crashes. They were asked, "About how fast were the cars going when they ___ each other?"</p>
+
+<table>
+    <tr><th>Verb</th><th>Average speed (mph)</th></tr>
+    <tr><td>Smashed</td><td>40.8</td></tr>
+    <tr><td>Collided</td><td>39.3</td></tr>
+    <tr><td>Bumped</td><td>38.1</td></tr>
+    <tr><td>Hit</td><td>34.0</td></tr>
+    <tr><td>Contacted</td><td>31.8</td></tr>
+</table>
+
+<p><strong>Experiment 2.</strong> 150 students saw a crash. Some were asked with "smashed", some with "hit", and some were not asked about speed. A week later they were asked if they saw broken glass. There was none. Of 50 in each group, 16 said yes after "smashed", 7 after "hit" and 6 in the control group.</p>
+
+<p><strong>Conclusion.</strong> Information after an event can become part of the memory of it.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> All were students, who drive less than other adults.</li>
+    <li><strong>Reliability.</strong> Same clips and questions for all, so it is easy to repeat.</li>
+    <li><strong>Application.</strong> Police are trained not to lead witnesses.</li>
+    <li><strong>Validity.</strong> High control. But clips carry no real fear.</li>
+    <li><strong>Ethics.</strong> Little harm. The aim was hidden, but a debrief can deal with that.</li>
+</ul>
+
+<h2>12. Contemporary study: Valentine and Mesout (2009)</h2>
+
+<p>You need one of three.</p>
+
+<p><strong>Aim.</strong> To see if anxiety affects memory for a person in a real setting.</p>
+
+<p><strong>Procedure.</strong> 56 visitors to the London Dungeon took part in return for a lower price. In the Horror Labyrinth an actor stepped in front of them. Later they filled in an anxiety scale, described him, and tried to pick him out from nine photos.</p>
+
+<p><strong>Findings.</strong> People with high anxiety gave fewer correct details. Only 17% of them picked him out, compared with 75% of people with lower anxiety.</p>
+
+<p><strong>Conclusion.</strong> High anxiety harms eyewitness memory.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Realistic setting</strong>, with a check that heart rate and the anxiety scale matched.</li>
+    <li><strong>Not a crime.</strong> People had chosen to be scared.</li>
+    <li><strong>Useful.</strong> Courts should be careful with witnesses who were terrified.</li>
+</ul>
+
+<h3>The other two contemporary studies</h3>
+
+<table>
+    <tr><th>Study</th><th>What they did</th><th>What they found</th></tr>
+    <tr><td>Bradbury and Williams (2013)</td><td>Looked at records of real US trials with Black defendants</td><td>A higher share of White jurors made a conviction more likely</td></tr>
+    <tr><td>Howells et al. (2005)</td><td>Male offenders in Australia had a 20-hour anger management course or waited</td><td>They learned about anger, but other gains were small. Those who were ready to change gained most</td></tr>
+</table>
+
+<h2>13. Methods in this topic</h2>
+
+<ul>
+    <li><strong>Laboratory experiments</strong> on witnesses have control but low ecological validity. <strong>Field experiments</strong> are the other way round.</li>
+    <li><strong>Case studies</strong> give depth on one offender.</li>
+    <li>Know the four sampling methods, and the tests: chi-squared, Spearman's rho, Mann-Whitney U and Wilcoxon.</li>
+    <li>Follow the <strong>BPS</strong> code and <strong>HCPC</strong> rules on formulation and treatment.</li>
+</ul>
+
+<h2>14. Issues and debates in this topic</h2>
+
+<table>
+    <tr><th>Issue</th><th>Example</th></tr>
+    <tr><td>Ethics</td><td>Causing fear in witness studies</td></tr>
+    <tr><td>Nature and nurture</td><td>XYY or labelling</td></tr>
+    <tr><td>Reductionism</td><td>Blaming one brain area</td></tr>
+    <tr><td>Social control</td><td>Drugs for offenders</td></tr>
+    <tr><td>Use in society</td><td>Better police interviews</td></tr>
+    <tr><td>Socially sensitive research</td><td>Race and juries</td></tr>
+</table>
+
+<div class="exam-tip">Section B is worth 36 marks. You answer <strong>all</strong> of the questions on your one option. Leave the other two options alone.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why is the evidence for XYY weak?</li>
+    <li>What are the four steps of a self-fulfilling prophecy?</li>
+    <li>What does PEACE stand for?</li>
+    <li>How did "smashed" and "contacted" change speed estimates?</li>
+    <li>What did Valentine and Mesout find about anxiety?</li>
+</ul>
+
+</div>
+</body>
+</html>

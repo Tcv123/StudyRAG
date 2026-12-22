@@ -166,6 +166,7 @@ const SPECS = [
   edexcel('Economics',           'Edexcel B', 'alevel', [['Paper 1 — Markets and How They Work', '9EB0/01'], ['Paper 2 — Competing in the Global Economy', '9EB0/02'], ['Paper 3 — The Economic Environment & Business', '9EB0/03']]),
   edexcel('Geography',           'Edexcel',   'alevel', [['Paper 1', '9GE0/01'], ['Paper 2', '9GE0/02'], ['Paper 3', '9GE0/03']]),
   edexcel('English Language',    'Edexcel',   'alevel', [['Paper 1 — Language Variation', '9EN0/01'], ['Paper 2 — Child Language', '9EN0/02'], ['Paper 3 — Investigating Language', '9EN0/03']]),
+  edexcel('Psychology',          'Edexcel',   'alevel', [['Paper 1 — Foundations in Psychology', '9PS0/01'], ['Paper 2 — Applications of Psychology', '9PS0/02'], ['Paper 3 — Psychological Skills', '9PS0/03']]),
   edexcel('Politics',            'Edexcel',   'alevel', [['Paper 1 — UK Politics and Core Political Ideas', '9PL0/01'], ['Paper 2 — UK Government and Non-core Political Ideas', '9PL0/02'],
                                                          ['Paper 3 — Comparative Politics (3A USA or 3B Global)', '9PL0/3A', '9PL0/3B']]),
   edexcel('Business Studies',    'Edexcel',   'alevel', [['Paper 1 — Marketing, People & Global Businesses', '9BS0/01'], ['Paper 2 — Business Activities, Decisions & Strategy', '9BS0/02'], ['Paper 3 — Investigating Business', '9BS0/03']]),

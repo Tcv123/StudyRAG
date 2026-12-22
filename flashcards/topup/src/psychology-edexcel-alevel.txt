@@ -1,0 +1,355 @@
+deck: Psychology|Edexcel|alevel
+# Edexcel A-level Psychology (9PS0).
+# Made by scripts/build-psychology-boards.js from scripts/psychology/boards/edexcel/.
+
+## 1
+What are the two states in Milgram's agency theory? ~~ The autonomous state, where you feel responsible, and the agentic state, where you act for someone else.
+What is moral strain? ~~ The discomfort of doing something that goes against your own morals.
+Social impact theory: what are the three factors? ~~ Strength, immediacy and number of the sources.
+What is the psychosocial law in social impact theory? ~~ Each extra source adds to the impact, but by less than the one before.
+Milgram Experiment 7: what changed and what happened? ~~ Orders were given by telephone. Obedience fell to about 21%.
+Milgram Experiment 10: what changed and what happened? ~~ It took place in a run-down office block. Obedience fell to 47.5%.
+Milgram Experiment 13: what changed and what happened? ~~ An ordinary man gave the orders. Obedience fell to 20%.
+What did Tajfel's minimal groups studies show? ~~ People favour their own group even when groups are formed for no real reason.
+Sherif (1954/1961): who took part? ~~ 22 boys aged about 11, all white, Protestant and middle-class, at a summer camp.
+Sherif: what were the three stages? ~~ Forming groups, competition, then shared goals that reduced conflict.
+Burger (2009): what was the main result? ~~ 70% were ready to go past 150 volts, close to Milgram's 82.5%.
+How did Burger make his study more ethical? ~~ Two-stage screening, a stop at 150 volts, a 15-volt sample shock and a quick debrief.
+Reicher and Haslam (2006): what was the main conclusion? ~~ People act on a role only when they identify with the group. Failing groups make tyranny more likely.
+Cohrs et al. (2012): what was special about the method? ~~ It compared self-reports with reports from a person who knew the participant well.
+What is right-wing authoritarianism (RWA)? ~~ An attitude that values obedience, tradition and punishing people who break rules.
+What is obedience? ~~ Following a direct order from an authority figure.
+What percentage of Milgram's participants went to 450 volts in his first study? ~~ 65%.
+Who was the "learner" in Milgram's study? ~~ A confederate who pretended to be shocked.
+What is the agentic state? ~~ Feeling that you act for someone else and are not responsible.
+Which scale did Adorno use to measure the Authoritarian Personality? ~~ The F-scale.
+What is an opportunity sample? ~~ People who are available at the time.
+What is an open question? ~~ One that people can answer in their own words.
+What is quantitative data? ~~ Data in the form of numbers.
+Which theory says that the effect of other people depends on their strength, immediacy and number? ~~ Social impact theory.
+Who proposed social impact theory? ~~ Latané.
+What is prejudice? ~~ An attitude towards someone because of the group that they belong to.
+What is discrimination? ~~ Treating people unfairly because of the group that they belong to.
+What are the three stages of social identity theory, in order? ~~ Categorisation, identification, comparison.
+What does realistic conflict theory say causes prejudice? ~~ Competition between groups for limited resources.
+What were the two groups in the Robbers Cave study called? ~~ The Rattlers and the Eagles.
+
+## 2
+Working memory: what does the phonological loop do? ~~ It holds sounds for a short time and repeats them by silent speech.
+Working memory: what does the visuo-spatial sketchpad do? ~~ It holds images and where things are.
+Working memory: what does the central executive do? ~~ It directs attention and controls the other parts. It has little capacity of its own.
+Baddeley (1966b): what was the main finding? ~~ Words with similar meanings were hardest to learn, so long-term memory codes by meaning.
+Bartlett (1932): what happened to the War of the Ghosts story? ~~ It became shorter, simpler and closer to the reader's own culture.
+What are the three features of the multi-store model that you compare across stores? ~~ Encoding, capacity and duration.
+Sebastián and Hernández-Gil (2012): what was digit span at 5 and at 17? ~~ 3.76 at age 5 and 5.91 at age 17.
+Schmolck et al. (2002): what was the main conclusion? ~~ Knowledge of meaning depends on the outer temporal lobe, not on the hippocampus.
+Steyvers and Hemmer (2012): what was the main conclusion? ~~ In natural scenes, expectations often make memory more accurate.
+When do you use Mann-Whitney U? ~~ A test of difference, independent groups, data at least ordinal.
+When do you use Wilcoxon? ~~ A test of difference, repeated measures or matched pairs, data at least ordinal.
+For Mann-Whitney and Wilcoxon, when is a result significant? ~~ When the observed value is equal to or less than the critical value.
+What is a Type II error? ~~ Keeping the null hypothesis when there is a real effect. It is a miss.
+What is counterbalancing? ~~ Half do condition A then B and half do B then A, to spread order effects.
+What does coding mean in memory research? ~~ The form in which information is stored.
+What does capacity mean? ~~ How much a store can hold.
+What does duration mean? ~~ How long information stays in a store.
+Which is the first store in the multi-store model? ~~ The sensory register.
+What moves information from the sensory register to short-term memory? ~~ Attention.
+How is information mainly coded in short-term memory? ~~ By sound.
+How is information mainly coded in long-term memory? ~~ By meaning.
+Who proposed the working memory model? ~~ Baddeley and Hitch.
+Which part of working memory directs attention? ~~ The central executive.
+Which part of working memory deals with images and where things are? ~~ The visuo-spatial sketchpad.
+What is maintenance rehearsal? ~~ Repeating information over and over.
+What is a schema? ~~ A mental framework of beliefs and expectations.
+What is episodic memory? ~~ Memory for events that have happened to you.
+What is semantic memory? ~~ Memory for facts, meanings and general knowledge.
+Who suggested that long-term memory is split into episodic and semantic memory? ~~ Tulving.
+Which story did Bartlett ask people to recall? ~~ The War of the Ghosts.
+
+## 3
+What makes up the central nervous system? ~~ The brain and the spinal cord.
+What happens at the synapse when an impulse arrives? ~~ Vesicles release neurotransmitter, which crosses the gap and binds to receptors on the next neuron.
+What is reuptake? ~~ The first neuron takes neurotransmitter back from the synapse.
+How does cocaine act at the synapse? ~~ It blocks the reuptake of dopamine, so more stays in the gap.
+How does heroin act in the brain? ~~ It binds to opioid receptors, which removes the brake on dopamine.
+What does the prefrontal cortex do? ~~ It plans, makes decisions and holds back impulses.
+Raine et al. (1997): who took part? ~~ 41 people charged with murder who pleaded insanity, and 41 matched controls.
+Raine et al. (1997): what was the main finding? ~~ Less activity in the prefrontal cortex, and unequal activity in the amygdala.
+Brendgen et al. (2005): what was the main finding? ~~ Genes explain over half of physical aggression but only about 20% of social aggression.
+Li et al. (2013): what was the main finding? ~~ Drug images made the posterior cingulate cortex more active in heroin users.
+For Spearman's rho, when is the result significant? ~~ When the observed value is equal to or more than the critical value.
+Why can a correlation not show cause? ~~ Either variable could cause the other, or a third variable could cause both.
+What is the main strength of twin studies? ~~ They help to separate the effect of genes from the effect of the environment.
+What does a sensory neuron do? ~~ Carries messages from the senses to the central nervous system.
+What does a motor neuron do? ~~ Carries messages from the central nervous system to muscles and glands.
+What is a synapse? ~~ The gap between two neurons.
+What are neurotransmitters? ~~ Chemicals that carry signals across a synapse.
+What does fMRI measure? ~~ Changes in blood oxygen and flow in the brain.
+What is brain plasticity? ~~ The brain's ability to change and adapt.
+Which brain system is linked with emotion and aggression? ~~ The limbic system.
+Which part of the limbic system is most linked to aggression? ~~ The amygdala.
+Which hormone is most often linked to aggression? ~~ Testosterone.
+Which part of the personality works on the pleasure principle? ~~ The Id.
+Which part of the personality acts as a moral guide? ~~ The Superego.
+What is dopamine? ~~ A neurotransmitter linked with pleasure and reward.
+What did Freud call the release of built-up energy or anger? ~~ Catharsis.
+What does a correlation study? ~~ The relationship between two co-variables.
+Which graph is used to show a correlation? ~~ A scatter diagram.
+What does a PET scan use? ~~ A small amount of radioactive tracer.
+What does a CAT (CT) scan use? ~~ X-rays taken from many angles.
+
+## 4
+What are the UCS, UCR, CS and CR in Pavlov's study? ~~ UCS food, UCR salivation to food, CS the sound, CR salivation to the sound.
+What is spontaneous recovery? ~~ An extinguished response comes back after a rest.
+What are the four schedules of partial reinforcement? ~~ Fixed ratio, variable ratio, fixed interval and variable interval.
+What is the difference between reinforcement and punishment? ~~ Reinforcement makes a behaviour more likely. Punishment makes it less likely.
+Bandura (1961): what was the main finding? ~~ Children copied an aggressive adult, and boys copied a male model most.
+Bandura (1963): what was the main finding? ~~ Filmed and cartoon aggression was copied as much as live aggression.
+Bandura (1965): what was the main finding? ~~ Children who saw the model punished copied least, until they were offered a reward.
+Watson and Rayner (1920): what was the main finding? ~~ Fear can be learned by association, and it spreads to similar things.
+Becker et al. (2002): what was the main finding? ~~ Disordered eating attitudes in Fijian girls rose after television arrived.
+Bastian et al. (2011): what was the main finding? ~~ Playing a violent game made players see themselves as less human.
+Capafóns et al. (1998): what was the main finding? ~~ Systematic desensitisation reduced fear of flying in most of the people treated.
+When do you use chi-squared? ~~ Nominal data in independent groups, to test for a difference or an association.
+What did Pavlov study? ~~ How dogs learned to salivate to a sound.
+What is operant conditioning? ~~ Learning through the consequences of behaviour.
+What is positive reinforcement? ~~ Receiving something pleasant for a behaviour.
+What is negative reinforcement? ~~ A behaviour is repeated because it avoids something unpleasant.
+Who carried out the Bobo doll studies? ~~ Bandura.
+What is vicarious reinforcement? ~~ Seeing someone else rewarded for a behaviour.
+Which theory says that babies attach to the person who feeds them? ~~ Learning theory.
+What is a phobia? ~~ An extreme and irrational fear of an object or situation.
+What are the two processes in the two-process model? ~~ Classical and operant conditioning.
+What is an anxiety hierarchy? ~~ A list of feared situations in order from least to most frightening.
+What is flooding? ~~ Facing the most feared situation straight away.
+Which therapy teaches relaxation and then moves up a hierarchy? ~~ Systematic desensitisation.
+What is an unconditioned stimulus (UCS)? ~~ Something that causes a response without any learning.
+What is extinction in classical conditioning? ~~ The conditioned response fades when the two stimuli are no longer paired.
+What is stimulus generalisation? ~~ Responding to things that are like the conditioned stimulus.
+What is a primary reinforcer? ~~ Something that meets a basic need, such as food.
+What is shaping? ~~ Rewarding small steps towards the behaviour that you want.
+What are the four stages of social learning, in order? ~~ Attention, retention, reproduction, motivation.
+
+## 5
+What are the four Ds? ~~ Deviance, dysfunction, distress and danger.
+What is the difference between reliability and validity in diagnosis? ~~ Reliable: clinicians agree. Valid: the diagnosis is correct.
+Rosenhan (1973): what happened to the pseudopatients? ~~ All were admitted, nearly all as having schizophrenia, and stayed 19 days on average.
+Rosenhan: what happened in the second study? ~~ Staff judged 41 of 193 real patients to be fakes, although none had been sent.
+Carlsson et al. (2000): what was the main conclusion? ~~ Glutamate, serotonin and GABA matter in schizophrenia as well as dopamine.
+Kroenke et al. (2008): what did it test? ~~ If the PHQ-8, a short questionnaire, is a good measure of depression. It was.
+POTS team (2004): what worked best for children with OCD? ~~ CBT together with sertraline.
+What do antipsychotic drugs do? ~~ They block dopamine receptors, which reduces positive symptoms.
+What is a meta-analysis? ~~ Combining the results of many studies on one question.
+What is primary data? ~~ Data that the researcher collects first-hand for the study.
+What is secondary data? ~~ Data that already exist, collected by someone else.
+What is schizophrenia? ~~ A serious mental disorder in which contact with reality may be lost.
+What is a positive symptom? ~~ An experience that is added to normal experience.
+What is a negative symptom? ~~ A loss of normal ability or experience.
+What are hallucinations? ~~ Sensing things that are not there.
+What are delusions? ~~ False beliefs that are held strongly.
+Which neurotransmitter is most often linked to schizophrenia? ~~ Dopamine.
+What is the general population's risk of schizophrenia? ~~ About 1%.
+What are typical antipsychotics? ~~ The first generation of drugs for schizophrenia.
+What are obsessions? ~~ Unwanted thoughts that keep coming back.
+What are compulsions? ~~ Repeated actions that a person feels driven to do.
+What is the main aim of CBT for depression? ~~ To identify and challenge irrational thoughts.
+What does SSRI stand for? ~~ Selective serotonin reuptake inhibitor.
+What are the four Ds of diagnosis? ~~ Deviance, dysfunction, distress and danger.
+What does dysfunction mean in the four Ds? ~~ Behaviour gets in the way of daily life.
+What are DSM and ICD? ~~ Systems for classifying disorders.
+Which organisation publishes the ICD? ~~ The World Health Organization.
+What does it mean if a diagnosis is reliable? ~~ Different clinicians give the same diagnosis.
+What is thought insertion? ~~ Believing that thoughts have been put into your mind.
+Who carried out "On being sane in insane places"? ~~ Rosenhan.
+
+## 6
+Loftus and Palmer (1974): what were the highest and lowest speed estimates? ~~ "Smashed" 40.8 mph and "contacted" 31.8 mph.
+Loftus and Palmer: what did the second experiment show? ~~ People who heard "smashed" were more likely to say that they saw broken glass. There was none.
+Valentine and Mesout (2009): what was the main finding? ~~ Highly anxious visitors were much worse at picking out the actor: 17% against 75%.
+Howells et al. (2005): what was the main finding? ~~ Anger management had small effects. Offenders who were ready to change gained most.
+Bradbury and Williams (2013): what was the main finding? ~~ Juries with more White members were more likely to convict Black defendants.
+What are the parts of the cognitive interview? ~~ Report everything, reinstate the context, change the order and change the perspective.
+What does PEACE stand for? ~~ Planning and preparation, Engage and explain, Account, Closure, Evaluation.
+What are the three stages of anger management? ~~ Cognitive preparation, learning skills and practising them.
+How does a poor diet link to offending? ~~ A lack of vitamins, minerals and fatty acids may affect self-control. Gesch found fewer offences with supplements.
+What is the halo effect in court? ~~ Jurors think that an attractive person must also be a good person.
+What did Jahoda (1954) find about Ashanti names? ~~ Boys born on Wednesday were expected to be aggressive, and had more arrests for violence.
+What do genetic explanations say about offending? ~~ People may inherit genes that make crime more likely.
+Which part of the brain is linked with poor control of impulses in offenders? ~~ The prefrontal cortex.
+What does recidivism mean? ~~ Offending again.
+Which hormone is most often linked to aggression? ~~ Testosterone.
+What is the MAOA gene involved in? ~~ Breaking down neurotransmitters such as serotonin.
+What is a leading question? ~~ One whose wording suggests a certain answer.
+What is post-event discussion? ~~ Witnesses talking to each other about what they saw.
+What is the cognitive interview? ~~ A method for helping witnesses to recall more.
+What is the XYY pattern? ~~ A man has an extra Y chromosome.
+What is labelling? ~~ Giving someone a name or category that changes how others treat them.
+What is a self-fulfilling prophecy? ~~ A belief about someone leads them to act in a way that makes it true.
+What is weapon focus? ~~ Witnesses look at the weapon and remember less about other details.
+What is post-event information? ~~ Information that a witness gets after the event and that may change their memory.
+What is a mock jury? ~~ A group of people who act as a jury in a study.
+What is psychological formulation? ~~ Working out why a person offends, so that treatment can fit them.
+What does anger management aim to do? ~~ Help people to notice and control their anger.
+How many verbs did Loftus and Palmer use in their first experiment? ~~ Five.
+What is pre-trial publicity? ~~ News about a case that a jury may see before the trial.
+What does ACE stand for in the PEACE model of interviewing? ~~ Account, closure and evaluation.
+
+## 7
+What are Bowlby's main ideas? ~~ Attachment is innate, to one main person, in a critical period, and it shapes later relationships.
+What are the three attachment types? ~~ Secure (B), insecure-avoidant (A) and insecure-resistant (C).
+Van IJzendoorn and Kroonenberg (1988): what was the main finding? ~~ Secure was most common in all eight countries, and differences within countries were greater than between them.
+Cassibba et al. (2013): what was the main finding? ~~ Secure was most common in Italy, but avoidant was higher than the US norm.
+Gagnon-Oosterwaal et al. (2012): what was the main finding? ~~ Hardship before adoption was linked to problems at age 7.
+Li et al. (2013, child care): what was the main finding? ~~ Children did best with high-quality care both as infants and before school.
+What did Bowlby's 44 thieves study find? ~~ 14 were affectionless psychopaths, and 12 of these had been apart from their mothers for a long time.
+What is the Sally-Anne test? ~~ A test of theory of mind. The child says where Sally will look for her moved marble.
+What are two rights of children in research? ~~ To take part and be heard, and to be protected from harm.
+Which UK study found gains from good preschool? ~~ EPPE, which followed about 3,000 children.
+What is attachment? ~~ A close two-way emotional bond between two people.
+Who proposed the monotropic theory of attachment? ~~ Bowlby.
+What does "monotropic" mean in Bowlby's theory? ~~ One attachment is more important than all the others.
+What is a critical period? ~~ A time in which attachment must form if it is to form at all.
+What is an internal working model? ~~ A mental picture of what relationships are like.
+What are social releasers? ~~ Cute behaviours that make adults care for a baby.
+Who designed the Strange Situation? ~~ Ainsworth.
+What was the Strange Situation designed to measure? ~~ The quality of a baby's attachment.
+Which attachment type is shown by a baby who is upset when the caregiver leaves but easily comforted on their return? ~~ Secure.
+Which attachment type is shown by a baby who does not seem to mind when the caregiver leaves or returns? ~~ Insecure-avoidant.
+Which attachment type is shown by a baby who is very upset by separation and resists comfort on reunion? ~~ Insecure-resistant.
+What did van IJzendoorn study? ~~ Differences in attachment between countries.
+What does maternal deprivation mean? ~~ Losing a mother's care for a long time in early life.
+What is institutionalisation? ~~ The effects of living in a place such as an orphanage.
+What is privation? ~~ Never having formed an attachment.
+What are the three stages of short-term deprivation, in order? ~~ Protest, despair, detachment.
+What is day care? ~~ Care for a child during the day by someone other than a parent or legal guardian.
+What is autism? ~~ A lifelong condition that affects communication and social interaction.
+What does UNCRC stand for? ~~ United Nations Convention on the Rights of the Child.
+What is a cross-sectional study? ~~ One that compares children of different ages at one time.
+
+## 8
+What is the mode of action of alcohol? ~~ It increases the effect of GABA and reduces glutamate, which slows the nervous system. It also raises dopamine.
+What is the mode of action of heroin? ~~ It binds to opioid receptors and stops GABA, so more dopamine is released.
+What is the mode of action of nicotine? ~~ It binds to nicotinic acetylcholine receptors, which triggers dopamine.
+How does operant conditioning keep an addiction going? ~~ Pleasure rewards use, and use removes withdrawal, which is negative reinforcement.
+Olds and Milner (1954): what was the main finding? ~~ Rats pressed a lever again and again for stimulation of the septal area, so the brain has reward centres.
+Mundt et al. (2012): what was the main finding? ~~ Teenagers choose friends who drink like them. There was no clear effect of peer influence.
+Dixit et al. (2012): what was the main finding? ~~ 13.4% had used alcohol, linked to age, sex, income, religion, caste and parents' use.
+Pengpid et al. (2012): what was the main finding? ~~ Drinking fell in both groups, so brief advice was no better than screening and a leaflet.
+What are two treatments for nicotine addiction? ~~ Nicotine replacement and aversion therapy, such as rapid smoking.
+What is Stoptober? ~~ A campaign in England that asks people to stop smoking for 28 days in October.
+What is AUDIT? ~~ A short questionnaire that health workers use to find risky drinking.
+What is addiction? ~~ A disorder in which someone keeps using a substance or doing something despite harm.
+What is physical dependence? ~~ The body needs the substance to avoid withdrawal.
+What is psychological dependence? ~~ A strong craving for the experience a substance or activity gives.
+What is tolerance? ~~ Needing more of a substance to get the same effect.
+What is withdrawal syndrome? ~~ Symptoms that appear when a substance is stopped or reduced.
+Which drug is in tobacco? ~~ Nicotine.
+Which neurotransmitter gives the feeling of reward from nicotine? ~~ Dopamine.
+What is cue reactivity? ~~ Craving set off by things linked with a substance.
+What is aversion therapy based on? ~~ Classical conditioning.
+Which neurotransmitter does alcohol increase the effect of? ~~ GABA.
+What does "mode of action" mean for a drug? ~~ How it changes the way that the brain works.
+What is methadone used for? ~~ Treating heroin addiction.
+What does a nicotine patch do? ~~ Gives a steady, low dose of nicotine through the skin.
+Who carried out the classic study of rats that pressed a lever for brain stimulation? ~~ Olds and Milner.
+What is an anti-drug campaign? ~~ A planned effort to persuade people not to use drugs.
+What is the main ingredient of cigarette smoke that leads to addiction? ~~ Nicotine.
+Which test is used by health workers to screen for risky drinking? ~~ AUDIT.
+What is a randomised controlled trial? ~~ A study that puts people into treatment and control groups by chance.
+What is a placebo? ~~ A fake treatment with no active ingredient.
+
+## 9.1
+Which test: difference, independent groups, ordinal data? ~~ Mann-Whitney U.
+Which test: difference, repeated measures, ordinal data? ~~ Wilcoxon.
+Which test: relationship, ordinal data? ~~ Spearman's rho.
+Which test: nominal data, independent groups? ~~ Chi-squared.
+For which tests must the observed value be equal to or less than the critical value? ~~ Mann-Whitney U and Wilcoxon.
+For which tests must the observed value be equal to or more than the critical value? ~~ Spearman's rho and chi-squared.
+What is a Type I error? ~~ Rejecting the null hypothesis when it is true. A false alarm.
+What are the degrees of freedom for chi-squared? ~~ (Rows − 1) × (columns − 1).
+What are the sections of a research report, in order? ~~ Abstract, introduction, aims and hypotheses, method, results, discussion.
+What is the difference between thematic analysis and grounded theory? ~~ Thematic analysis finds themes in data. Grounded theory builds a new theory from data as they are collected.
+What are the three Rs for animal research? ~~ Replace, reduce and refine.
+What is a cross-sectional design? ~~ Comparing different groups, such as ages, at one point in time.
+What is a longitudinal design? ~~ Following the same people over a long time.
+What is the independent variable? ~~ The variable that the researcher changes.
+What is the dependent variable? ~~ The variable that the researcher measures.
+What is an extraneous variable? ~~ Any other variable that could affect the results if it is not controlled.
+What is operationalisation? ~~ Defining variables so that they can be measured.
+What is a directional hypothesis? ~~ It says which way the results will go.
+What is a laboratory experiment? ~~ An experiment carried out under controlled conditions.
+What is a field experiment? ~~ One in a natural setting where the researcher changes the variable.
+What is an opportunity sample? ~~ People who are available at the time.
+What is a covert observation? ~~ People do not know that they are being watched.
+What is an open question? ~~ One that people can answer in their own words.
+What is the mode? ~~ The most common score.
+What is quantitative data? ~~ Data in the form of numbers.
+What is a pilot study? ~~ A small trial run before the main study.
+What are primary data? ~~ Data that the researcher collects first-hand.
+What does a matched pairs design do? ~~ Pairs different people who are alike on key features.
+What is nominal data? ~~ Data in categories, such as yes or no.
+What does the standard deviation show? ~~ How spread out scores are around the mean.
+
+## 9.2
+Which are the five classic studies for Paper 3? ~~ Sherif, Baddeley, Raine, Watson and Rayner, and Rosenhan.
+Sherif: one strength and one weakness? ~~ A real setting with several methods. But all the boys were from one background.
+Baddeley: one strength and one weakness? ~~ Tight control. But learning the order of word lists is artificial.
+Raine: one strength and one weakness? ~~ Objective scans with matched controls. But it can't show cause.
+Watson and Rayner: one strength and one weakness? ~~ Planned and filmed. But only one baby, who was harmed.
+Rosenhan: one strength and one weakness? ~~ Natural behaviour in varied hospitals. But staff were deceived.
+Which classic study best supports nature, and which best supports nurture? ~~ Raine for nature. Watson and Rayner for nurture.
+Which classic study is most scientific? ~~ Baddeley, because it had high control and is easy to repeat.
+Which classic study is most reductionist? ~~ Raine, because it looks only at brain activity.
+How did Sherif's study change society? ~~ It showed that shared goals can reduce conflict between groups.
+How did Rosenhan's study change society? ~~ It pushed the DSM to give clearer criteria for diagnosis.
+How should you use an unseen study in an answer? ~~ Compare its sample, method, findings and ethics with a study that you know.
+Which classic study took place at a summer camp? ~~ Sherif et al. (1954/1961).
+Which classic study used PET scans? ~~ Raine et al. (1997).
+Which classic study had one baby as its participant? ~~ Watson and Rayner (1920).
+Which classic study tested the coding of long-term memory? ~~ Baddeley (1966b).
+Which classic study sent healthy people to psychiatric hospitals? ~~ Rosenhan (1973).
+Which topic does Sherif's classic study belong to? ~~ Social psychology.
+Which topic does Watson and Rayner's classic study belong to? ~~ Learning theories.
+How many boys took part in Sherif's Robbers Cave study? ~~ 22.
+How many people were charged with murder in Raine et al.'s study? ~~ 41.
+How many pseudopatients were there in Rosenhan's first study? ~~ 8.
+What did Watson and Rayner strike to make a loud noise? ~~ A steel bar.
+How many words were in each of Baddeley's lists? ~~ 10.
+What did Raine's participants do while the tracer was taken up? ~~ A visual task that needed attention.
+What reduced conflict in Sherif's study? ~~ Superordinate goals.
+What was the most common diagnosis in Rosenhan's first study? ~~ Schizophrenia.
+Which was the main cause of hostility in Sherif's study? ~~ Competition for prizes.
+What does GRAVE stand for? ~~ Generalisability, reliability, application, validity, ethics.
+What is a synoptic question? ~~ One that asks you to link ideas from different topics.
+
+## 9.3
+What are the 11 issues and debates? ~~ Ethics, practical issues, reductionism, comparisons, science, culture and gender, nature-nurture, change over time, social control, use in society and socially sensitive research.
+Ethics: give one example with humans and one with animals. ~~ Humans: Little Albert's distress. Animals: surgery on Olds and Milner's rats.
+Reductionism: give one example. ~~ Explaining schizophrenia by dopamine alone.
+Science: which evidence supports psychology as a science? ~~ Controlled experiments such as Baddeley's, and objective scans such as Raine's.
+Science: which evidence goes against it? ~~ Freud's unconscious can't be tested, and people change when they are studied.
+Culture: give one example of bias. ~~ Using the American Strange Situation to judge babies in Japan.
+Gender: give one example of bias. ~~ Sherif and Milgram's first study used only boys or men.
+Nature-nurture: give one study for each side. ~~ Raine for nature, and Watson and Rayner for nurture.
+Change over time: give one example. ~~ Burger found obedience close to that in Milgram's study.
+Social control: give one example. ~~ Drugs or token economies used to manage behaviour in hospitals or prisons.
+Use in society: give one example. ~~ The cognitive interview used by police.
+Socially sensitive research: give one example. ~~ Linking brain differences to murder.
+What is gender bias? ~~ Research that does not fairly represent men and women.
+What is androcentrism? ~~ Treating male behaviour as the normal standard.
+What is ethnocentrism? ~~ Judging other cultures by the standards of your own.
+What is cultural relativism? ~~ The view that behaviour should be understood in its own culture.
+What is meant by "nature" in the nature-nurture debate? ~~ Inherited influences on behaviour.
+What is meant by "nurture"? ~~ The influence of the environment.
+What is holism? ~~ Looking at the person as a whole.
+What is reductionism? ~~ Explaining behaviour by breaking it into simpler parts.
+What is socially sensitive research? ~~ Research that may have consequences for the people it represents.
+What is informed consent? ~~ Agreeing to take part after being told what is involved.
+What is meant by psychology as a science? ~~ Using controlled, objective methods to test hypotheses.
+What does falsifiable mean? ~~ A theory can be tested and shown to be wrong.
+What is social control? ~~ Using psychology to influence or manage people's behaviour.
+Which is an example of using psychology in society? ~~ Training police in the cognitive interview.
+Which study shows change over time by updating Milgram? ~~ Burger (2009).
+Which topic area gives explanations closest to the nature side? ~~ Biological psychology.
+Which topic area gives explanations closest to the nurture side? ~~ Learning theories.
+What do the BPS and HCPC do? ~~ Set standards for how psychologists should behave.

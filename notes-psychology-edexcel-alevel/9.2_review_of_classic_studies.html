@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 9.2 — Review of Classic Studies</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>9.2 Review of Classic Studies</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 3, Section B (Topic 9.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Section B of Paper 3 is worth 24 of the 80 marks. It asks about <strong>psychological studies</strong>. Some questions give you a study that you have not seen. One essay is about the <strong>classic studies</strong> from Topics 1 to 5. <strong>Synoptic</strong> means that you link ideas from different topics.</p>
+
+<h2>1. The five classic studies at a glance</h2>
+
+<table>
+    <tr><th>Study</th><th>Aim</th><th>Method</th><th>Main finding</th></tr>
+    <tr><td>Sherif et al. (1954/1961), social</td><td>Does competition create prejudice?</td><td>Field experiment with 22 boys at a camp</td><td>Competition created hostility. Shared goals reduced it</td></tr>
+    <tr><td>Baddeley (1966b), cognitive</td><td>How does long-term memory code?</td><td>Laboratory experiment with word lists</td><td>By meaning</td></tr>
+    <tr><td>Raine et al. (1997), biological</td><td>Do murderers' brains differ?</td><td>PET scans of 41 murderers and 41 controls</td><td>Less activity in the prefrontal cortex</td></tr>
+    <tr><td>Watson and Rayner (1920), learning</td><td>Can fear be learned?</td><td>One baby, 11 months old</td><td>Yes, and it spreads to similar things</td></tr>
+    <tr><td>Rosenhan (1973), clinical</td><td>Can staff tell sane from insane?</td><td>Eight pseudopatients at 12 hospitals</td><td>No. Labels stick</td></tr>
+</table>
+
+<div class="exam-tip">Learn one or two exact figures for each study. They show that your knowledge is accurate.</div>
+
+<h2>2. Comparing them with GRAVE</h2>
+
+<table>
+    <tr><th></th><th>Sherif</th><th>Baddeley</th><th>Raine</th><th>Watson and Rayner</th><th>Rosenhan</th></tr>
+    <tr><td>Generalisability</td><td>Low: boys from one background</td><td>Fair: volunteers</td><td>Fair: large, but only insanity pleas</td><td>Low: one baby</td><td>Good: varied hospitals</td></tr>
+    <tr><td>Reliability</td><td>Fair: planned stages</td><td>High: standard lists</td><td>High: standard scans</td><td>Fair: filmed</td><td>Low: each stay differed</td></tr>
+    <tr><td>Application</td><td>Reduce conflict</td><td>Better revision</td><td>Courts and treatment</td><td>Treat phobias</td><td>Better diagnosis</td></tr>
+    <tr><td>Validity</td><td>High ecological</td><td>High internal</td><td>Good control, artificial task</td><td>Good control</td><td>High ecological</td></tr>
+    <tr><td>Ethics</td><td>Boys deceived</td><td>Few problems</td><td>Consent may be in doubt</td><td>Baby harmed</td><td>Staff deceived</td></tr>
+</table>
+
+<h2>3. Comparing them by issue</h2>
+
+<table>
+    <tr><th>Issue</th><th>Links to make</th></tr>
+    <tr><td>Nature and nurture</td><td>Raine is nature. Watson and Rayner is nurture. But Raine's brain differences could come from injury or abuse</td></tr>
+    <tr><td>Science</td><td>Baddeley is the most controlled. Sherif and Rosenhan gave up control for realism</td></tr>
+    <tr><td>Reductionism</td><td>Raine looks at brain areas. Baddeley breaks memory into parts. Sherif looks at the whole group</td></tr>
+    <tr><td>Culture</td><td>Most were carried out in the USA. Baddeley was in the UK</td></tr>
+    <tr><td>Social control</td><td>Raine could be used to pick out "dangerous" people</td></tr>
+    <tr><td>Use in society</td><td>All five have been useful</td></tr>
+    <tr><td>Changes over time</td><td>We now know that long-term memory also uses images, and that we learn some fears more easily</td></tr>
+    <tr><td>Socially sensitive</td><td>Raine (are people born violent?) and Rosenhan (can we trust doctors?)</td></tr>
+</table>
+
+<h2>4. Control or realism?</h2>
+
+<p>The five studies show a choice that all researchers face.</p>
+
+<ul>
+    <li><strong>More control</strong> (Baddeley) means that you can say what caused the result. But the task may not be like real life.</li>
+    <li><strong>More realism</strong> (Sherif, Rosenhan) means that behaviour is natural. But other things may have caused the result.</li>
+</ul>
+
+<p>A good essay does not say that one is best. It says which one fits the aim.</p>
+
+<h2>5. How to deal with an unseen study</h2>
+
+<ol>
+    <li><strong>Read it for the basics.</strong> Who took part? What was changed or measured? What was found?</li>
+    <li><strong>Spot the method.</strong> Is it like a study that you know?</li>
+    <li><strong>Compare.</strong> Use words such as "both", "but" and "in contrast".</li>
+    <li><strong>Evaluate</strong> with GRAVE, and use details from the text.</li>
+    <li><strong>Conclude.</strong> Does it support, challenge or add to the study that you know?</li>
+</ol>
+
+<h3>Example</h3>
+
+<p><strong>Unseen study.</strong> 60 doctors read the same notes. Half are told that the patient has been in a psychiatric hospital. They rate the patient as more unwell.</p>
+
+<div class="answer">
+    <p>This supports Rosenhan, because in both studies a label changed how staff saw a person. However, the new study changed one thing and kept the rest the same, so it can say more clearly that the label was the cause. Rosenhan's staff were dealing with people they thought were real patients, so his study has higher ecological validity. Reading notes is a simpler task than meeting someone. The new study is also more ethical, because the doctors could give consent.</p>
+</div>
+
+<h2>6. Planning the essay</h2>
+
+<table>
+    <tr><th>Part</th><th>What to do</th></tr>
+    <tr><td>Choose</td><td>Pick studies that differ on the issue in the question</td></tr>
+    <tr><td>Knowledge</td><td>Give short, exact facts. Do not tell the whole story</td></tr>
+    <tr><td>Evaluation</td><td>Compare in every paragraph</td></tr>
+    <tr><td>Judgement</td><td>End with a reasoned conclusion</td></tr>
+</table>
+
+<div class="exam-tip">Do not write about one study and then the other. Take one point, such as control, and deal with both studies in the same paragraph.</div>
+
+<h2>7. Model paragraph</h2>
+
+<p><strong>Question.</strong> Evaluate the classic studies from two topics in terms of validity.</p>
+
+<div class="answer">
+    <p>Baddeley's study has higher internal validity than Sherif's. He used matched word lists and fixed timing, so differences in learning must be due to sound or meaning. Sherif had no group that did not compete, so other things, such as homesickness, could have added to the hostility. However, Sherif's boys were living together at a real camp, so their name-calling and raids were natural. Learning the order of ten words is something that people rarely do. So Baddeley tells us more about cause, and Sherif tells us more about real behaviour.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name the five classic studies and their topics.</li>
+    <li>Which one has the best control?</li>
+    <li>Which two took place in natural settings?</li>
+    <li>How could Raine's study be used in a harmful way?</li>
+    <li>What are the five steps for an unseen study?</li>
+</ul>
+
+</div>
+</body>
+</html>

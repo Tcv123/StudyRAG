@@ -1534,6 +1534,39 @@
         { id: '2.6', name: 'Transactional Writing', sub: 'Section B, two tasks of 20 marks' },
       ],
     },
+    'Psychology_Edexcel|alevel': {
+      label: 'Psychology — Edexcel (A-level)',
+      emoji: '🧠',
+      page: 'diagnostics/psychology-edexcel-alevel-diagnostic.html',
+      examinedTotal: 9,
+      /* A student sits one of the three Paper 2 options, so 9 of these 11 can
+         be examined. */
+      optionGroups: [
+        {
+          key: 'o1',
+          label: 'Paper 2 option',
+          prompt: 'Which Paper 2 option are you studying?',
+          choices: [
+            { value: '6', label: 'Criminological Psychology', prefix: '6' },
+            { value: '7', label: 'Child Psychology', prefix: '7' },
+            { value: '8', label: 'Health Psychology', prefix: '8' },
+          ],
+        },
+      ],
+      topics: [
+        { id: '1', name: 'Social Psychology', sub: 'Obedience, prejudice, questionnaires and interviews' },
+        { id: '2', name: 'Cognitive Psychology', sub: 'Models of memory, HM, experiments' },
+        { id: '3', name: 'Biological Psychology', sub: 'Aggression, drugs and the brain, correlations' },
+        { id: '4', name: 'Learning Theories', sub: 'Conditioning, social learning, phobias, observations' },
+        { id: '5', name: 'Clinical Psychology', sub: 'Diagnosis, schizophrenia, a second disorder, treatments' },
+        { id: '6', name: 'Criminological Psychology', sub: 'Causes of crime, treatment, eyewitnesses, juries — option, choose one of 6, 7 and 8' },
+        { id: '7', name: 'Child Psychology', sub: 'Attachment, deprivation, day care, autism — option, choose one of 6, 7 and 8' },
+        { id: '8', name: 'Health Psychology', sub: 'Alcohol, heroin and nicotine addiction — option, choose one of 6, 7 and 8' },
+        { id: '9.1', name: 'Research Methods', sub: 'Designs, sampling, statistics, ethics' },
+        { id: '9.2', name: 'Review of Classic Studies', sub: 'Comparing the five classic studies, unseen studies' },
+        { id: '9.3', name: 'Issues and Debates', sub: 'The 11 issues, also on Paper 1' },
+      ],
+    },
     'Politics_AQA|alevel': {
       label: 'Politics — AQA',
       emoji: '🏛️',

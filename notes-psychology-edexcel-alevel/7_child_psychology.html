@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 7 — Child Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>7 Child Psychology</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 2, Section B option (Topic 7)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of three options. You study it if your class has chosen <strong>child psychology</strong>. It covers <strong>attachment</strong>, what happens when it goes wrong, <strong>day care</strong> and <strong>autism</strong>. The classic study is van IJzendoorn and Kroonenberg (1988).</p>
+
+<h2>1. Bowlby's theory of maternal deprivation</h2>
+
+<div class="definition">
+    <strong>Separation</strong> means that the child is away from the caregiver. <strong>Deprivation</strong> means that the child loses emotional care over a long time.
+</div>
+
+<p>Bowlby (1951) said that a child needs continuous care from a mother or mother-substitute in the first two and a half years. Long separation without good substitute care leads to lasting damage:</p>
+
+<ul>
+    <li><strong>Intellectual development:</strong> low IQ. Goldfarb (1947) found lower IQs in children who had stayed in institutions than in those who were fostered.</li>
+    <li><strong>Emotional development:</strong> <strong>affectionless psychopathy</strong>, which means being unable to feel guilt or strong emotion for others.</li>
+</ul>
+
+<p><strong>The 44 thieves study (1944).</strong> Bowlby interviewed 44 teenage thieves and their families. 14 were affectionless psychopaths, and 12 of these had been separated from their mothers for a long time in their first two years. Only 5 of the other 30 had been. In a control group of 44 non-criminals, only 2 had been.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Poor evidence.</strong> Bowlby did the interviews and the diagnoses himself, so he may have seen what he expected. Goldfarb's children had also been through trauma in the war.</li>
+    <li><strong>Deprivation or privation?</strong> Rutter (1981) said that Bowlby mixed up two things. <strong>Deprivation</strong> is losing an attachment. <strong>Privation</strong> is never having one, and it causes more severe harm.</li>
+    <li><strong>Sensitive and not critical.</strong> Koluchová (1976) described Czech twin boys who were locked away and abused from 18 months to seven years. With excellent care later, they recovered fully. Damage is not always permanent.</li>
+    <li><strong>Real-life effect.</strong> The theory changed hospital rules, so that parents can now visit sick children freely.</li>
+</ul>
+
+<h2>2. Ainsworth's Strange Situation</h2>
+
+<p>The <strong>Strange Situation</strong> (1970) is a controlled observation of how secure a baby is. It takes place in a room with a two-way mirror. In a series of three-minute episodes, a caregiver and baby play, a stranger comes in, and the caregiver leaves and returns. Observers look at five things: seeking closeness, exploration with a secure base, stranger anxiety, separation anxiety and reunion behaviour.</p>
+
+<table>
+    <tr><th>Type</th><th>Exploration</th><th>When the caregiver leaves</th><th>At reunion</th><th>Share in Britain</th></tr>
+    <tr><td>Secure (B)</td><td>Explores and returns to the caregiver</td><td>Moderate anxiety</td><td>Easily comforted</td><td>About 60 to 75%</td></tr>
+    <tr><td>Insecure-avoidant (A)</td><td>Explores freely and does not return</td><td>Little reaction</td><td>Does not seek comfort</td><td>About 20 to 25%</td></tr>
+    <tr><td>Insecure-resistant (C)</td><td>Explores little and stays close</td><td>Great distress</td><td>Seeks comfort but also resists it</td><td>About 3%</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good reliability.</strong> Bick and others (2012) found that trained observers agreed 94% of the time.</li>
+    <li><strong>Predicts later behaviour.</strong> Secure babies tend to do better at school and in relationships.</li>
+    <li><strong>May be culture-bound.</strong> Takahashi (1986) found that Japanese babies became so upset that the test often had to stop. They were rarely apart from their mothers, so they were not used to it.</li>
+    <li><strong>May measure temperament.</strong> Kagan suggested that anxiety shows a baby's inborn personality and not the attachment.</li>
+    <li><strong>A type is missing.</strong> Main and Solomon (1986) found a <strong>disorganised</strong> type, a mix of avoidant and resistant, often linked to neglect or abuse.</li>
+</ul>
+
+<h2>3. Deprivation</h2>
+
+<div class="definition">
+    <strong>Deprivation</strong> is losing an attachment after it has formed. <strong>Privation</strong> is never having formed one.
+</div>
+
+<h3>Short-term effects</h3>
+
+<p>James and Joyce Robertson filmed young children who were apart from their parents. They saw three stages.</p>
+
+<ol>
+    <li><strong>Protest.</strong> The child cries and looks for the parent.</li>
+    <li><strong>Despair.</strong> The child is quiet and sad.</li>
+    <li><strong>Detachment.</strong> The child seems better, but may ignore the parent on return.</li>
+</ol>
+
+<h3>Long-term effects</h3>
+
+<p>Bowlby said that long separation in the first few years can lead to lower intelligence, problems with relationships and <strong>affectionless psychopathy</strong>, which is a lack of guilt.</p>
+
+<p>In his <strong>44 thieves</strong> study (1944), 14 of the thieves were affectionless psychopaths. 12 of these had been apart from their mothers for a long time. Only 2 of 44 children in the comparison group had.</p>
+
+<h3>Reducing the effects</h3>
+
+<ul>
+    <li>Keep contact with the parent, for example with open visiting in hospitals.</li>
+    <li>Give one warm and steady substitute carer.</li>
+    <li>Keep to the child's routine, with toys from home.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>It changed practice.</strong> Hospitals now let parents stay.</li>
+    <li><strong>Bias.</strong> Bowlby did the interviews and judged the results himself.</li>
+    <li><strong>Mixed up terms.</strong> Rutter said that Bowlby confused deprivation with privation, which is worse.</li>
+</ul>
+
+<h2>4. Privation: can it be reversed?</h2>
+
+<table>
+    <tr><th>Evidence</th><th>What happened</th><th>What it suggests</th></tr>
+    <tr><td>Genie (Curtiss, 1977)</td><td>Kept alone until 13. Later learned words but not full grammar</td><td>Some effects may last</td></tr>
+    <tr><td>Czech twins (Koluchová, 1972)</td><td>Badly neglected until 7, then fostered. Became normal in ability and relationships</td><td>Good care can reverse it</td></tr>
+    <tr><td>Romanian orphans (Rutter)</td><td>Those adopted before 6 months did best. Later adoption meant more problems</td><td>Age matters</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Case studies</strong> give detail, but each child is unusual. Genie may have had learning difficulties from birth. The twins had each other.</li>
+    <li><strong>Rutter's study</strong> was large and followed the children for years. But children were not placed at random. Healthier ones may have been adopted first.</li>
+</ul>
+
+<h2>5. Day care</h2>
+
+<div class="definition">
+    <strong>Day care</strong> is care for a child during the day by someone other than a parent, such as a nursery or childminder.
+</div>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Better social skills and language</td><td>Long hours in the first year may affect attachment</td></tr>
+    <tr><td>Helps children from poorer homes most</td><td>Slightly more aggression in some studies</td></tr>
+    <tr><td>Parents can work</td><td>Poor care gives each child little attention</td></tr>
+</table>
+
+<ul>
+    <li><strong>EPPE</strong> followed about 3,000 UK children. Good preschool was linked with better thinking and social skills, still seen in primary school.</li>
+    <li><strong>NICHD</strong> followed over 1,000 US children. Quality of care and the mother's sensitivity mattered most. Long hours were linked with a little more aggression.</li>
+    <li><strong>Belsky</strong> found more insecure attachment in babies who had over 20 hours a week in their first year.</li>
+</ul>
+
+<p><strong>Good care</strong> has few children for each adult, trained staff who stay, a key worker, and planned activities.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Longitudinal studies</strong> show change over time.</li>
+    <li><strong>Families choose their care</strong>, so home life may explain some results.</li>
+    <li><strong>Socially sensitive.</strong> Findings can make working parents feel guilty.</li>
+</ul>
+
+<h2>6. Attachment in different cultures</h2>
+
+<p>If attachment is <strong>innate</strong> (nature), the pattern should be alike everywhere. If it comes from <strong>parenting</strong> (nurture), it should differ.</p>
+
+<ul>
+    <li>Secure is the most common type in every country studied so far. This supports nature.</li>
+    <li>The insecure types differ. German parents value independence, so more babies look avoidant. Japanese babies are rarely left, so more look resistant. This supports nurture.</li>
+    <li>Using a US test in other cultures may be an <strong>imposed etic</strong>.</li>
+</ul>
+
+<h2>7. Autism</h2>
+
+<p>Autism is a lifelong condition. About 1 in 100 people in the UK are autistic. It is not an illness, and people differ greatly.</p>
+
+<p><strong>Features:</strong> differences in social communication, repeated behaviours and routines, strong interests, and being over- or under-sensitive to sound, light or touch.</p>
+
+<h3>Biological explanation: genes</h3>
+
+<p>Autism runs in families. Twin studies find a much higher concordance rate in identical than in non-identical twins. Many genes seem to be involved. They may affect how the brain grows before birth.</p>
+
+<ul>
+    <li><strong>For.</strong> Strong twin evidence.</li>
+    <li><strong>Against.</strong> Identical twins do not always share it, so other things matter too.</li>
+</ul>
+
+<h3>Another explanation: theory of mind</h3>
+
+<p><strong>Theory of mind</strong> is knowing that others have their own thoughts. <strong>Baron-Cohen et al. (1985)</strong> used the <strong>Sally-Anne test</strong>. Sally puts a marble in a basket and leaves. Anne moves it to a box. Where will Sally look? 80% of autistic children pointed to the box. About 85% of other children, and 86% of children with Down's syndrome, chose the basket.</p>
+
+<ul>
+    <li><strong>For.</strong> It explains problems with pretend play and conversation.</li>
+    <li><strong>Against.</strong> 20% passed. It does not explain repeated behaviour or special strengths.</li>
+</ul>
+
+<h3>Support and therapies</h3>
+
+<ul>
+    <li><strong>Applied behaviour analysis (ABA)</strong> breaks a skill into small steps and rewards each one. It can teach skills, but it takes many hours, and some autistic people say that it is stressful.</li>
+    <li><strong>PECS</strong> teaches children to swap picture cards for what they want. It can help those who do not speak.</li>
+</ul>
+
+<h2>8. Individual differences and development</h2>
+
+<ul>
+    <li><strong>Temperament.</strong> Some babies are easy to calm and some are not. This may affect their type in the Strange Situation.</li>
+    <li><strong>Day care</strong> affects children differently. Shy children may find it harder.</li>
+    <li>Deprivation, privation and day care can all shape development.</li>
+</ul>
+
+<h2>9. Classic study: van IJzendoorn and Kroonenberg (1988)</h2>
+
+<p><strong>Aim.</strong> To compare attachment types within and between cultures.</p>
+
+<p><strong>Procedure.</strong> A <strong>meta-analysis</strong> of 32 studies of the Strange Situation in eight countries, with nearly 2,000 babies. Each study had at least 35 babies under 24 months.</p>
+
+<p><strong>Findings.</strong></p>
+
+<table>
+    <tr><th>Country</th><th>Secure</th><th>Avoidant</th><th>Resistant</th></tr>
+    <tr><td>Great Britain</td><td>75%</td><td>22%</td><td>3%</td></tr>
+    <tr><td>USA</td><td>65%</td><td>21%</td><td>14%</td></tr>
+    <tr><td>Germany</td><td>57%</td><td>35%</td><td>8%</td></tr>
+    <tr><td>Japan</td><td>68%</td><td>5%</td><td>27%</td></tr>
+    <tr><td>Israel</td><td>64%</td><td>7%</td><td>29%</td></tr>
+    <tr><td>China</td><td>50%</td><td>25%</td><td>25%</td></tr>
+</table>
+
+<p>Secure was the most common type in all eight. Differences <strong>within</strong> countries were about 1.5 times greater than differences <strong>between</strong> them.</p>
+
+<p><strong>Conclusion.</strong> There may be a universal pattern, with some effect of culture and of income.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> Large sample, but 18 of the 32 studies were from the USA, and only one was from China.</li>
+    <li><strong>Reliability.</strong> The Strange Situation is standardised.</li>
+    <li><strong>Application.</strong> It warns us not to judge other ways of raising children.</li>
+    <li><strong>Validity.</strong> A US test may not measure the same thing everywhere.</li>
+    <li><strong>Ethics.</strong> It used past data, so no new babies were upset.</li>
+</ul>
+
+<h2>10. Contemporary study: Li et al. (2013)</h2>
+
+<p>You need one of three.</p>
+
+<p><strong>Aim.</strong> To see if the timing of high-quality child care affects development.</p>
+
+<p><strong>Procedure.</strong> 1,364 US families were followed from birth. Trained observers rated care at 6, 15, 24, 36 and 54 months. Children were tested on thinking at 24 months, and on memory, language, reading and maths at 54 months.</p>
+
+<p><strong>Findings.</strong> Good care for infants was linked with better thinking at 24 months. Good preschool care was linked with better language, reading and maths at 54 months. Children who had both did best.</p>
+
+<p><strong>Conclusion.</strong> Good care matters at both stages.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Large sample</strong> and direct observation.</li>
+    <li><strong>Not an experiment.</strong> Families were not placed at random, although statistics were used to adjust for this.</li>
+    <li><strong>Only the USA.</strong></li>
+    <li><strong>Useful</strong> for deciding where to spend money.</li>
+</ul>
+
+<h3>The other two contemporary studies</h3>
+
+<table>
+    <tr><th>Study</th><th>What they did</th><th>What they found</th></tr>
+    <tr><td>Cassibba et al. (2013)</td><td>A meta-analysis of attachment in Italy: 627 babies and 2,258 adults</td><td>About half of the babies were secure. More were avoidant than in the USA</td></tr>
+    <tr><td>Gagnon-Oosterwaal et al. (2012)</td><td>95 children adopted from abroad were studied at 7. Children and mothers reported on behaviour</td><td>More specific phobias than classmates. Problems were linked with poor nutrition and growth on arrival</td></tr>
+</table>
+
+<h2>11. Methods with children</h2>
+
+<ul>
+    <li><strong>Observation</strong> can be participant or non-participant, overt or covert. Use tallies and notes.</li>
+    <li><strong>Questionnaires and interviews</strong> need simple words. Children may say what they think an adult wants.</li>
+    <li><strong>Cross-cultural research</strong> shows what is universal.</li>
+    <li><strong>Ethics.</strong> The <strong>UNCRC (1989)</strong> gives children the right to take part and be heard, and the right to be protected. Parents must consent, and the child should agree too. Stop if the child is upset.</li>
+</ul>
+
+<h2>12. Issues and debates in this topic</h2>
+
+<table>
+    <tr><th>Issue</th><th>Example</th></tr>
+    <tr><td>Ethics</td><td>Upsetting babies in the Strange Situation</td></tr>
+    <tr><td>Nature and nurture</td><td>Attachment in different cultures</td></tr>
+    <tr><td>Culture</td><td>Judging others by US standards</td></tr>
+    <tr><td>Reductionism</td><td>One 20-minute test for a whole relationship</td></tr>
+    <tr><td>Use in society</td><td>Hospital visiting and nurseries</td></tr>
+    <tr><td>Socially sensitive research</td><td>Day care and working parents</td></tr>
+</table>
+
+<div class="exam-tip">Section B is worth 36 marks. You answer <strong>all</strong> of the questions on your one option. Leave the other two options alone.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is the difference between deprivation and privation?</li>
+    <li>What did the 44 thieves study find?</li>
+    <li>What makes day care good?</li>
+    <li>What happens in the Sally-Anne test?</li>
+    <li>Which was greater in van IJzendoorn and Kroonenberg's study: differences within countries or between them?</li>
+</ul>
+
+</div>
+</body>
+</html>

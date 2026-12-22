@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4 — Learning Theories</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4 Learning Theories</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 1, Section D (Topic 4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Learning theories say that behaviour comes from <strong>experience</strong>. You need three theories: <strong>classical conditioning</strong>, <strong>operant conditioning</strong> and <strong>social learning theory</strong>. You use them to explain and treat <strong>phobias</strong>. You also need <strong>observations</strong>, animal research, the classic study by Watson and Rayner and one contemporary study.</p>
+
+<h2>1. Classical conditioning</h2>
+
+<div class="definition">
+    <strong>Classical conditioning</strong> is learning by association. Two things happen together until one brings on the response to the other.
+</div>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>In Pavlov's study</th></tr>
+    <tr><td>Unconditioned stimulus (UCS)</td><td>Causes a response with no learning</td><td>Food</td></tr>
+    <tr><td>Unconditioned response (UCR)</td><td>The natural response</td><td>Saliva at the food</td></tr>
+    <tr><td>Neutral stimulus (NS)</td><td>Causes no response at first</td><td>The sound</td></tr>
+    <tr><td>Conditioned stimulus (CS)</td><td>The neutral stimulus after pairing</td><td>The sound</td></tr>
+    <tr><td>Conditioned response (CR)</td><td>The learned response</td><td>Saliva at the sound</td></tr>
+</table>
+
+<ul>
+    <li><strong>Extinction:</strong> the response fades when the pairing stops.</li>
+    <li><strong>Spontaneous recovery:</strong> the response comes back after a rest.</li>
+    <li><strong>Stimulus generalisation:</strong> the response spreads to similar things.</li>
+</ul>
+
+<h3>Pavlov (1927)</h3>
+
+<p><strong>Procedure.</strong> Dogs were held in a harness in a quiet room. A tube collected their saliva. A sound, such as a metronome, was followed by food. This was done many times.</p>
+
+<p><strong>Findings.</strong> In time, the sound alone caused saliva. With no more food, the response faded, and it could come back later.</p>
+
+<ul>
+    <li><strong>Strength.</strong> Tight control and an objective measure.</li>
+    <li><strong>Weakness.</strong> Dogs are not people. We also think about what events mean.</li>
+</ul>
+
+<h2>2. Operant conditioning</h2>
+
+<div class="definition">
+    <strong>Operant conditioning</strong> is learning from the results of what we do.
+</div>
+
+<table>
+    <tr><th></th><th>Add something</th><th>Take something away</th></tr>
+    <tr><td>Behaviour increases</td><td>Positive reinforcement: praise for tidying up</td><td>Negative reinforcement: the seatbelt alarm stops when you buckle up</td></tr>
+    <tr><td>Behaviour decreases</td><td>Positive punishment: a telling-off</td><td>Negative punishment: losing your phone</td></tr>
+</table>
+
+<ul>
+    <li><strong>Primary reinforcers</strong> meet a basic need, such as food. <strong>Secondary reinforcers</strong>, such as money, get their value by being linked to them.</li>
+</ul>
+
+<h3>Schedules of reinforcement</h3>
+
+<table>
+    <tr><th>Schedule</th><th>Reward comes</th><th>Example</th></tr>
+    <tr><td>Fixed ratio</td><td>After a set number of responses</td><td>A free coffee after ten</td></tr>
+    <tr><td>Variable ratio</td><td>After a number that changes</td><td>A fruit machine</td></tr>
+    <tr><td>Fixed interval</td><td>For a response after a set time</td><td>A weekly wage</td></tr>
+    <tr><td>Variable interval</td><td>For a response after a time that changes</td><td>Checking for messages</td></tr>
+</table>
+
+<p><strong>Variable ratio</strong> gives fast behaviour that is hard to extinguish.</p>
+
+<h3>Behaviour modification and shaping</h3>
+
+<p><strong>Shaping</strong> means rewarding small steps towards the behaviour that you want. It is used to train animals, and to teach speech to some autistic children.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good evidence.</strong> Skinner's work with rats and pigeons was well controlled.</li>
+    <li><strong>Useful.</strong> Token economies and star charts are based on it.</li>
+    <li><strong>Animals are not people.</strong> It ignores thinking and biology.</li>
+    <li><strong>It can't explain new behaviour</strong> that appears all at once, by copying.</li>
+</ul>
+
+<h2>3. Social learning theory</h2>
+
+<div class="definition">
+    <strong>Social learning</strong> is learning by watching and copying a <strong>model</strong>.
+</div>
+
+<p>We are more likely to copy models who are like us, who have status, or whom we see being rewarded. Seeing someone else rewarded is <strong>vicarious reinforcement</strong>.</p>
+
+<ol>
+    <li><strong>Attention.</strong> Notice the model.</li>
+    <li><strong>Retention.</strong> Remember what they did.</li>
+    <li><strong>Reproduction.</strong> Be able to do it.</li>
+    <li><strong>Motivation.</strong> Have a reason to do it.</li>
+</ol>
+
+<h3>Bandura's Bobo doll studies</h3>
+
+<table>
+    <tr><th>Study</th><th>What changed</th><th>Main finding</th></tr>
+    <tr><td>1961</td><td>An aggressive adult, a calm adult or no model, seen live</td><td>Children copied the aggressive adult. Boys were more physical and copied the man most</td></tr>
+    <tr><td>1963</td><td>A live model, a filmed model or a cartoon</td><td>All three raised aggression</td></tr>
+    <tr><td>1965</td><td>The filmed model was rewarded, punished or neither</td><td>Those who saw punishment copied least. When all were offered a reward, the difference went</td></tr>
+</table>
+
+<p>In 1961, 72 children aged 3 to 6 were matched on how aggressive they already were. After they saw the model, they were made a little angry. Then they were watched through a one-way mirror for 20 minutes.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good control.</strong> Children were matched, and observers agreed closely.</li>
+    <li><strong>Low validity?</strong> A Bobo doll is made to be hit. Children may have done what they thought was wanted.</li>
+    <li><strong>Short term.</strong> They were tested at once.</li>
+    <li><strong>Ethics.</strong> Children were upset and may have learned to be aggressive.</li>
+    <li><strong>Useful.</strong> It supports age limits on films, and the use of good role models.</li>
+</ul>
+
+<h2>4. Phobias: how they start and stay</h2>
+
+<ul>
+    <li><strong>Classical conditioning</strong> starts a phobia. Something harmless is paired with something frightening.</li>
+    <li><strong>Operant conditioning</strong> keeps it going. Avoiding the thing brings relief, which is negative reinforcement.</li>
+    <li><strong>Social learning</strong> can also start it. A child sees a parent scream at a spider and copies the fear.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support.</strong> Little Albert learned to fear a rat.</li>
+    <li><strong>Not the whole story.</strong> Many people can't recall a bad event. We fear snakes more than cars, so evolution may play a part. This is called <strong>preparedness</strong>.</li>
+    <li><strong>It works in practice.</strong> Treatments that are based on it help many people.</li>
+</ul>
+
+<h2>5. Treating phobias</h2>
+
+<table>
+    <tr><th></th><th>Systematic desensitisation</th><th>Flooding</th></tr>
+    <tr><td>Idea</td><td>You can't be afraid and relaxed at the same time</td><td>Fear can't last for ever. It fades if you can't escape</td></tr>
+    <tr><td>Steps</td><td>Learn to relax, make a list from least to most scary, work up it</td><td>Face the worst fear at once, with full consent</td></tr>
+    <tr><td>Strengths</td><td>Kind, and few drop out. <strong>Capafóns (1998)</strong> found that it worked for fear of flying</td><td>Quick and cheap</td></tr>
+    <tr><td>Weaknesses</td><td>Takes many sessions</td><td>Very stressful. Can make it worse if stopped early</td></tr>
+</table>
+
+<h2>6. Individual differences and development</h2>
+
+<ul>
+    <li>People have been rewarded and punished for different things, and have had different models. So they behave differently.</li>
+    <li>Children develop through patterns of reward and punishment, and by watching others.</li>
+</ul>
+
+<h2>7. Classic study: Watson and Rayner (1920)</h2>
+
+<p><strong>Aim.</strong> To see if fear can be learned through classical conditioning.</p>
+
+<p><strong>Procedure.</strong> "Little Albert" was a calm, healthy baby. At 9 months he showed no fear of a white rat, a rabbit, a dog or masks. At about 11 months, a steel bar was struck behind him when he touched the rat. This was done seven times over a week.</p>
+
+<p><strong>Findings.</strong> Albert cried and moved away from the rat, with no noise. Five days later he also reacted to a rabbit, a dog, a fur coat and cotton wool. After a month the reaction was weaker but still there.</p>
+
+<p><strong>Conclusion.</strong> Fear can be learned, and it can spread to similar things.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> Only one baby.</li>
+    <li><strong>Reliability.</strong> The steps were planned and filmed.</li>
+    <li><strong>Application.</strong> It led to treatments for phobias.</li>
+    <li><strong>Validity.</strong> Good control, but the room was strange to him.</li>
+    <li><strong>Ethics.</strong> He was distressed, and the fear was never removed.</li>
+</ul>
+
+<h2>8. Contemporary study: Becker et al. (2002)</h2>
+
+<p>You need one of three.</p>
+
+<p><strong>Aim.</strong> To see if television affects eating attitudes in Fijian girls.</p>
+
+<p><strong>Procedure.</strong> Girls with an average age of about 17 took a questionnaire, the <strong>EAT-26</strong>. There were 63 in 1995, weeks after television arrived in Nadroga, and 65 others in 1998. Some were also interviewed.</p>
+
+<p><strong>Findings.</strong> High scores rose from 12.7% to 29.2%. Making themselves sick to control weight rose from 0% to 11.3%. In interviews, many wanted to look like people on television.</p>
+
+<p><strong>Conclusion.</strong> Television may have had a strong effect on girls in a culture that had valued larger bodies.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Natural experiment</strong>, so it shows a real change.</li>
+    <li><strong>Different girls</strong> each time, and other things in Fiji changed too.</li>
+    <li><strong>Useful</strong> for debates on bodies in the media.</li>
+    <li><strong>Narrow sample.</strong> Girls from one area.</li>
+</ul>
+
+<h3>The other two contemporary studies</h3>
+
+<table>
+    <tr><th>Study</th><th>What they did</th><th>What they found</th></tr>
+    <tr><td>Bastian et al. (2011)</td><td>Students played a violent or a non-violent game for 15 to 20 minutes, then rated how human they and the other player seemed</td><td>After the violent game, players rated themselves as less human. They rated opponents as less human too, but not team-mates</td></tr>
+    <tr><td>Capafóns et al. (1998)</td><td>41 people with a fear of flying had systematic desensitisation or waited</td><td>Fear fell in most of the treated group. It hardly changed in those who waited</td></tr>
+</table>
+
+<h2>9. Methods: observations</h2>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th></tr>
+    <tr><td>Overt or covert</td><td>People know, or don't know, that they are watched</td></tr>
+    <tr><td>Participant or non-participant</td><td>The researcher joins in, or does not</td></tr>
+    <tr><td>Structured or naturalistic</td><td>Set up by the researcher, or in a normal setting</td></tr>
+    <tr><td>Event sampling</td><td>Tally each time the behaviour happens</td></tr>
+    <tr><td>Time sampling</td><td>Record at set times</td></tr>
+</table>
+
+<ul>
+    <li><strong>Content analysis</strong> counts how often things appear in media, such as adverts.</li>
+    <li>Two observers can compare tallies. If they agree, there is <strong>inter-observer reliability</strong>.</li>
+    <li>Covert observation is accepted only where people expect to be seen, such as in a street.</li>
+</ul>
+
+<h2>10. Methods: animals and chi-squared</h2>
+
+<p><strong>Animal research</strong> in the UK needs Home Office licences under the <strong>Animals (Scientific Procedures) Act 1986</strong>. Researchers should follow the three Rs: <strong>replace</strong> animals, <strong>reduce</strong> the number and <strong>refine</strong> the method to lower suffering.</p>
+
+<ul>
+    <li><strong>For.</strong> More control, short lives, and studies that can't be done on people.</li>
+    <li><strong>Against.</strong> Animals are different from us, and they can't consent.</li>
+</ul>
+
+<p><strong>Chi-squared</strong> is for <strong>nominal</strong> data (counts in categories) from independent groups.</p>
+
+<ol>
+    <li>Put the counts (O) in a table.</li>
+    <li>Expected (E) = row total × column total ÷ overall total.</li>
+    <li>Work out (O − E)² ÷ E for each cell and add them up.</li>
+    <li>Degrees of freedom = (rows − 1) × (columns − 1).</li>
+    <li>It is significant if chi-squared is <strong>equal to or more than</strong> the critical value.</li>
+</ol>
+
+<h2>11. Is it a science?</h2>
+
+<p>Learning theories are among the most scientific in psychology. They use controls, can be <strong>replicated</strong>, are <strong>objective</strong>, and make hypotheses that can be shown to be false. But they are <strong>reductionist</strong>, because they break complex behaviour into stimulus and response.</p>
+
+<h2>12. Issues and debates in this topic</h2>
+
+<table>
+    <tr><th>Issue</th><th>Example</th></tr>
+    <tr><td>Ethics</td><td>Little Albert, and animals in research</td></tr>
+    <tr><td>Reductionism</td><td>Stimulus and response only</td></tr>
+    <tr><td>Nature and nurture</td><td>Learning is nurture</td></tr>
+    <tr><td>Culture</td><td>Becker shows the effect of media on a culture</td></tr>
+    <tr><td>Social control</td><td>Token economies in prisons</td></tr>
+    <tr><td>Changes over time</td><td>From Pavlov to Skinner to Bandura</td></tr>
+</table>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What are the UCS, CS and CR in Pavlov's study?</li>
+    <li>Which schedule is hardest to extinguish?</li>
+    <li>What are the four stages of social learning?</li>
+    <li>What was different in Bandura's 1965 study?</li>
+    <li>When do you use chi-squared?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 9.1 — Research Methods</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>9.1 Research Methods</h1>
+<p class="spec-ref">Edexcel A-level Psychology (9PS0) &mdash; Paper 3, Section A (Topic 9.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Section A of Paper 3 tests <strong>research methods</strong>. It is worth 24 of the 80 marks. You are given a study that you have not seen before. You may need to name the design, work out a statistic, or suggest an improvement. Methods come up in Papers 1 and 2 too.</p>
+
+<h2>1. Types of data</h2>
+
+<table>
+    <tr><th></th><th>Meaning</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Quantitative</td><td>Numbers</td><td>Easy to compare and test</td><td>Lacks detail</td></tr>
+    <tr><td>Qualitative</td><td>Words</td><td>Rich detail</td><td>Slow to analyse, and more open to bias</td></tr>
+    <tr><td>Primary</td><td>Collected first-hand</td><td>Fits the aim</td><td>Takes time and money</td></tr>
+    <tr><td>Secondary</td><td>Already exist</td><td>Quick and cheap</td><td>May not fit the aim</td></tr>
+</table>
+
+<h2>2. Hypotheses</h2>
+
+<ul>
+    <li><strong>Null:</strong> there will be no difference or relationship.</li>
+    <li><strong>Alternate:</strong> there will be one. It is called <strong>experimental</strong> when the study is an experiment.</li>
+    <li><strong>Directional</strong> says which way. Use a <strong>one-tailed</strong> test. Choose it when past research points one way.</li>
+    <li><strong>Non-directional</strong> does not. Use a <strong>two-tailed</strong> test.</li>
+</ul>
+
+<p>Always <strong>operationalise</strong> both variables. Write "number of words recalled out of 20" and not "memory".</p>
+
+<h2>3. Sampling</h2>
+
+<table>
+    <tr><th>Method</th><th>How</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Random</td><td>Everyone has an equal chance, such as names from a hat</td><td>No researcher bias</td><td>Needs a full list</td></tr>
+    <tr><td>Stratified</td><td>Take from each subgroup in proportion</td><td>Represents the population</td><td>Slow</td></tr>
+    <tr><td>Volunteer</td><td>People reply to an advert</td><td>Willing people</td><td>They may not be typical</td></tr>
+    <tr><td>Opportunity</td><td>Whoever is there</td><td>Quick</td><td>Often biased</td></tr>
+</table>
+
+<h2>4. Experiments and designs</h2>
+
+<table>
+    <tr><th>Design</th><th>Meaning</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Independent groups</td><td>Different people in each condition</td><td>No order effects</td><td>Differences between people</td></tr>
+    <tr><td>Repeated measures</td><td>Same people in each condition</td><td>Fewer differences</td><td>Order effects</td></tr>
+    <tr><td>Matched pairs</td><td>Different people, paired on key features</td><td>Fewer of both problems</td><td>Slow</td></tr>
+</table>
+
+<p><strong>Control issues</strong></p>
+
+<ul>
+    <li><strong>Order effects:</strong> practice, tiredness or boredom. Use <strong>counterbalancing</strong> (half do A then B, half do B then A) or <strong>randomisation</strong>.</li>
+    <li><strong>Extraneous variables</strong> could affect the result. If they do, they are <strong>confounding variables</strong>. They can be <strong>situational</strong> (noise) or <strong>participant</strong> (age).</li>
+    <li><strong>Demand characteristics:</strong> clues to the aim. <strong>Experimenter effects:</strong> the researcher changes behaviour. <strong>Social desirability:</strong> people try to look good.</li>
+</ul>
+
+<h2>5. Other methods</h2>
+
+<table>
+    <tr><th>Method</th><th>What it is</th><th>Main weakness</th></tr>
+    <tr><td>Questionnaire</td><td>Open or closed questions in writing</td><td>May not be honest</td></tr>
+    <tr><td>Interview</td><td>Structured, semi-structured or unstructured</td><td>Interviewer effects</td></tr>
+    <tr><td>Observation</td><td>Overt or covert, participant or not, structured or naturalistic</td><td>Observer bias</td></tr>
+    <tr><td>Content analysis</td><td>Counting things in media</td><td>Categories are subjective</td></tr>
+    <tr><td>Correlation</td><td>Links between co-variables</td><td>No cause and effect</td></tr>
+    <tr><td>Case study</td><td>One person or group in depth</td><td>Can't generalise</td></tr>
+    <tr><td>Twin and adoption studies</td><td>Separate genes and environment</td><td>Twins are treated alike</td></tr>
+    <tr><td>Animal experiments</td><td>High control</td><td>Animals differ from us</td></tr>
+    <tr><td>Scans</td><td>CAT, PET, fMRI</td><td>Costly and artificial</td></tr>
+    <tr><td>Longitudinal</td><td>Same people over time</td><td>People drop out</td></tr>
+    <tr><td>Cross-sectional</td><td>Different groups at one time</td><td>Groups differ in other ways</td></tr>
+    <tr><td>Cross-cultural</td><td>Compares cultures</td><td>Cultural bias</td></tr>
+    <tr><td>Meta-analysis</td><td>Combines many studies</td><td>Unpublished studies are missed</td></tr>
+</table>
+
+<h2>6. Descriptive statistics</h2>
+
+<table>
+    <tr><th>Measure</th><th>Use it when</th><th>Problem</th></tr>
+    <tr><td>Mean</td><td>Scores have equal gaps and no extremes</td><td>Pulled by extreme scores</td></tr>
+    <tr><td>Median</td><td>There are extreme scores</td><td>Ignores most values</td></tr>
+    <tr><td>Mode</td><td>Data are in categories</td><td>There may be more than one</td></tr>
+    <tr><td>Range</td><td>You want a quick idea of spread</td><td>Uses only two scores</td></tr>
+    <tr><td>Standard deviation</td><td>You use the mean</td><td>Affected by extremes</td></tr>
+</table>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 215" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Normal, positively skewed and negatively skewed distributions" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="dist" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<g transform="translate(20,8)"><path d="M8.0,120.0 L10.9,119.9 L13.7,119.9 L16.6,119.8 L19.5,119.7 L22.3,119.6 L25.2,119.3 L28.1,119.0 L30.9,118.5 L33.8,117.8 L36.7,116.9 L39.5,115.6 L42.4,114.0 L45.3,111.9 L48.1,109.2 L51.0,105.8 L53.9,101.8 L56.7,96.9 L59.6,91.3 L62.5,85.0 L65.3,78.0 L68.2,70.5 L71.1,62.6 L73.9,54.6 L76.8,46.8 L79.7,39.5 L82.5,33.0 L85.4,27.5 L88.3,23.4 L91.1,20.9 L94.0,20.0 L96.9,20.9 L99.7,23.4 L102.6,27.5 L105.5,33.0 L108.3,39.5 L111.2,46.8 L114.1,54.6 L116.9,62.6 L119.8,70.5 L122.7,78.0 L125.5,85.0 L128.4,91.3 L131.3,96.9 L134.1,101.8 L137.0,105.8 L139.9,109.2 L142.7,111.9 L145.6,114.0 L148.5,115.6 L151.3,116.9 L154.2,117.8 L157.1,118.5 L159.9,119.0 L162.8,119.3 L165.7,119.6 L168.5,119.7 L171.4,119.8 L174.3,119.9 L177.1,119.9 L180.0,120.0 L180,120 L8,120 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><line x1="94" y1="14" x2="94" y2="126" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="94" y="137" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mean, median, mode</text></g><text x="114" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Normal</text><g transform="translate(250,8)"><path d="M8.0,120.0 L10.9,112.9 L13.7,101.0 L16.6,87.8 L19.5,74.8 L22.3,62.8 L25.2,52.2 L28.1,43.2 L30.9,35.7 L33.8,29.9 L36.7,25.5 L39.5,22.5 L42.4,20.7 L45.3,20.0 L48.1,20.3 L51.0,21.4 L53.9,23.1 L56.7,25.4 L59.6,28.2 L62.5,31.3 L65.3,34.7 L68.2,38.3 L71.1,42.1 L73.9,45.9 L76.8,49.7 L79.7,53.5 L82.5,57.3 L85.4,61.0 L88.3,64.6 L91.1,68.1 L94.0,71.5 L96.9,74.7 L99.7,77.8 L102.6,80.7 L105.5,83.5 L108.3,86.1 L111.2,88.6 L114.1,90.9 L116.9,93.1 L119.8,95.2 L122.7,97.1 L125.5,98.9 L128.4,100.6 L131.3,102.1 L134.1,103.6 L137.0,104.9 L139.9,106.2 L142.7,107.3 L145.6,108.4 L148.5,109.4 L151.3,110.3 L154.2,111.1 L157.1,111.9 L159.9,112.6 L162.8,113.2 L165.7,113.8 L168.5,114.4 L171.4,114.9 L174.3,115.3 L177.1,115.7 L180.0,116.1 L180,120 L8,120 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><line x1="45.84" y1="14" x2="45.84" y2="126" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="45.84" y="137" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mode</text><line x1="59.6" y1="14" x2="59.6" y2="140" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="59.6" y="151" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Median</text><line x1="73.36" y1="14" x2="73.36" y2="154" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="73.36" y="165" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mean</text></g><text x="344" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Positive skew</text><g transform="translate(480,8)"><path d="M8.0,116.1 L10.9,115.7 L13.7,115.3 L16.6,114.9 L19.5,114.4 L22.3,113.8 L25.2,113.2 L28.1,112.6 L30.9,111.9 L33.8,111.1 L36.7,110.3 L39.5,109.4 L42.4,108.4 L45.3,107.3 L48.1,106.2 L51.0,104.9 L53.9,103.6 L56.7,102.1 L59.6,100.6 L62.5,98.9 L65.3,97.1 L68.2,95.2 L71.1,93.1 L73.9,90.9 L76.8,88.6 L79.7,86.1 L82.5,83.5 L85.4,80.7 L88.3,77.8 L91.1,74.7 L94.0,71.5 L96.9,68.1 L99.7,64.6 L102.6,61.0 L105.5,57.3 L108.3,53.5 L111.2,49.7 L114.1,45.9 L116.9,42.1 L119.8,38.3 L122.7,34.7 L125.5,31.3 L128.4,28.2 L131.3,25.4 L134.1,23.1 L137.0,21.4 L139.9,20.3 L142.7,20.0 L145.6,20.7 L148.5,22.5 L151.3,25.5 L154.2,29.9 L157.1,35.7 L159.9,43.2 L162.8,52.2 L165.7,62.8 L168.5,74.8 L171.4,87.8 L174.3,101.0 L177.1,112.9 L180.0,120.0 L180,120 L8,120 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><line x1="114.64" y1="14" x2="114.64" y2="126" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="114.64" y="137" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mean</text><line x1="128.39999999999998" y1="14" x2="128.39999999999998" y2="140" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="128.39999999999998" y="151" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Median</text><line x1="142.16" y1="14" x2="142.16" y2="154" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="142.16" y="165" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mode</text></g><text x="574" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Negative skew</text>
+</svg></div>
+
+<ul>
+    <li><strong>Normal distribution:</strong> mean, median and mode are the same. About 68% of scores are within one standard deviation of the mean.</li>
+    <li><strong>Positive skew:</strong> most scores are low, and the mean is pulled up. <strong>Negative skew:</strong> most scores are high, and the mean is pulled down.</li>
+    <li><strong>Bar chart:</strong> categories, with gaps. <strong>Histogram:</strong> continuous data, no gaps. <strong>Scatter diagram:</strong> correlations.</li>
+    <li><strong>Sense-check</strong> your data. Is the mean between the lowest and highest scores?</li>
+</ul>
+
+<h3>Standard deviation, worked example</h3>
+
+<p>Scores: 2, 4, 4, 6, 9. The mean is 5.</p>
+
+<ol>
+    <li>Subtract the mean from each: −3, −1, −1, 1, 4.</li>
+    <li>Square them: 9, 1, 1, 1, 16. The total is 28.</li>
+    <li>Divide by n − 1: 28 ÷ 4 = 7.</li>
+    <li>Take the square root: 2.65.</li>
+</ol>
+
+<h2>7. Choosing a statistical test</h2>
+
+<p>Ask three questions. Is it a <strong>difference</strong> or a <strong>relationship</strong>? What is the <strong>design</strong>? What <strong>level</strong> are the data?</p>
+
+<table>
+    <tr><th></th><th>Nominal</th><th>Ordinal or interval</th></tr>
+    <tr><td>Difference, independent groups</td><td>Chi-squared</td><td>Mann-Whitney U</td></tr>
+    <tr><td>Difference, repeated measures or matched pairs</td><td>Not on this course</td><td>Wilcoxon</td></tr>
+    <tr><td>Relationship</td><td>Chi-squared (association)</td><td>Spearman's rho</td></tr>
+</table>
+
+<ul>
+    <li><strong>Nominal:</strong> categories. <strong>Ordinal:</strong> in order. <strong>Interval:</strong> equal gaps, such as seconds.</li>
+</ul>
+
+<h3>Is it significant?</h3>
+
+<table>
+    <tr><th>Test</th><th>Significant when the observed value is</th></tr>
+    <tr><td>Mann-Whitney U, Wilcoxon</td><td>Equal to or <strong>less</strong> than the critical value</td></tr>
+    <tr><td>Spearman's rho, chi-squared</td><td>Equal to or <strong>more</strong> than the critical value</td></tr>
+</table>
+
+<p>To find the critical value you need the significance level, one-tailed or two-tailed, and the number of people (or degrees of freedom for chi-squared).</p>
+
+<ul>
+    <li><strong>p ≤ .05</strong> is usual. There is a 5% or smaller chance of the result if there is no real effect.</li>
+    <li><strong>Type I error:</strong> you say there is an effect when there is not. It is more likely at p ≤ .10.</li>
+    <li><strong>Type II error:</strong> you miss a real effect. It is more likely at p ≤ .01.</li>
+</ul>
+
+<div class="exam-tip">A strong way to end an answer: "The observed value of 12 is less than the critical value of 23, so the result is significant at p ≤ .05 and the null hypothesis can be rejected."</div>
+
+<h2>8. Qualitative analysis</h2>
+
+<ul>
+    <li><strong>Thematic analysis.</strong> Read, code, group codes into themes, check them, and support them with quotations.</li>
+    <li><strong>Grounded theory.</strong> Start with no theory. Code the data, collect more to fill gaps, and stop when nothing new appears. The theory comes from the data.</li>
+</ul>
+
+<h2>9. Judging research</h2>
+
+<table>
+    <tr><th>Term</th><th>Question to ask</th></tr>
+    <tr><td>Reliability</td><td>Would it give the same result again?</td></tr>
+    <tr><td>Internal validity</td><td>Did it test what it set out to test?</td></tr>
+    <tr><td>Predictive validity</td><td>Does it predict later behaviour?</td></tr>
+    <tr><td>Ecological validity</td><td>Is it like real life?</td></tr>
+    <tr><td>Generalisability</td><td>Does it apply to other people?</td></tr>
+    <tr><td>Objectivity</td><td>Is it free from personal views?</td></tr>
+    <tr><td>Credibility</td><td>Can we trust it?</td></tr>
+</table>
+
+<h2>10. Reports and peer review</h2>
+
+<p>A report has an <strong>abstract</strong>, an <strong>introduction</strong>, <strong>aims and hypotheses</strong>, a <strong>method</strong>, <strong>results</strong> and a <strong>discussion</strong>. In <strong>peer review</strong>, other experts check it before it is published. This keeps standards high. But reviewers may be biased, and studies that find nothing are often not published.</p>
+
+<h2>11. Ethics</h2>
+
+<p><strong>Humans (BPS code).</strong> Get informed consent. Avoid deception where you can. Protect people from harm. Let them withdraw. Keep data private. Debrief them. Do a <strong>risk assessment</strong> first.</p>
+
+<p><strong>Animals (Scientific Procedures Act 1986 and Home Office rules).</strong> You need licences. Benefits must be greater than harm. Follow the three Rs: replace, reduce and refine.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>When do you use a one-tailed test?</li>
+    <li>Which test is for repeated measures and ordinal data?</li>
+    <li>For which tests must the observed value be small?</li>
+    <li>What is the difference between a Type I and a Type II error?</li>
+    <li>What is grounded theory?</li>
+</ul>
+
+</div>
+</body>
+</html>

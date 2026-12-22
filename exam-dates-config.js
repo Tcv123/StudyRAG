@@ -61,6 +61,12 @@ const EXAM_DATES = {
     { paper: 'Component 1 — 20th Century Literature Reading and Creative Prose Writing', date: '2027-05-24', time: 'AM', duration: '1h 45m' },
     { paper: 'Component 2 — 19th and 21st Century Non-Fiction Reading and Transactional Writing', date: '2027-06-08', time: 'AM', duration: '2h' },
   ],
+  // Edexcel 9PS0, from Pearson's June 2027 GCE timetable. Papers 1 and 2 are 2h 15m since summer 2026.
+  'Psychology_Edexcel|alevel': [
+    { paper: 'Paper 1 — Foundations in Psychology', date: '2027-05-18', time: 'AM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Applications of Psychology', date: '2027-05-25', time: 'AM', duration: '2h 15m' },
+    { paper: 'Paper 3 — Psychological Skills', date: '2027-06-09', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
