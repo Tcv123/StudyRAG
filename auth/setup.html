@@ -577,6 +577,7 @@
       <p class="step-sub">Select all your subjects below, then choose your exam board for each one.</p>
 
       <div class="subjects-grid" id="subjectsGrid"></div>
+      <p id="combinedSciNote" hidden style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:12px;"><strong>Taking Combined Science?</strong> Choose Biology, Chemistry and Physics. They cover the Combined Science content plus some separate-science extras, so check topics against your specification.</p>
 
       <div id="selectedSection"></div>
 
@@ -773,6 +774,7 @@ function backToAvatar() {
 // ── Subject grid ─────────────────────────────────────────────────────────
 function renderGrid() {
   const grid = document.getElementById('subjectsGrid');
+  document.getElementById('combinedSciNote').hidden = selectedLevel !== 'gcse';
   const list = getSubjectsForLevel();
   grid.innerHTML = list.map(s => {
     const comingSoon = window.SUBJECTS_CONFIG.isComingSoonAlevel(s.name, selectedLevel);

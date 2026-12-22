@@ -222,6 +222,28 @@
     .btn-white { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
     .btn-white:hover { border-color: var(--border-hover); }
 
+    /* Inside the app: screenshots */
+    .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .shot { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 6px 24px rgba(37,99,235,0.08); }
+    .shot-wide { grid-column: 1 / -1; }
+    .shot a { display: block; }
+    .shot img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--border); }
+    .shot:not(.shot-wide) img { aspect-ratio: 960 / 700; object-fit: cover; object-position: top left; }
+    .shot-wide img { aspect-ratio: 1000 / 690; object-fit: cover; object-position: top; }
+    .shot figcaption { padding: 14px 18px; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+    .shot figcaption strong { color: var(--text); }
+    @media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
+
+    /* Level headings and note in the subjects section */
+    .level-h { font-family: var(--font-display); font-weight: 400; font-size: 22px; margin: 28px 0 12px; }
+    .level-note { font-size: 13.5px; color: var(--muted); line-height: 1.6; margin-top: 14px; }
+    .level-note strong { color: var(--text); }
+
+    /* GCSE / A Level switch on the hero card */
+    .preview-tabs { display: inline-flex; gap: 3px; padding: 3px; border-radius: 20px; background: var(--surface2); border: 1px solid var(--border); }
+    .preview-tab { font-family: var(--font-body); font-size: 11px; font-weight: 600; padding: 5px 12px; border: 0; border-radius: 20px; background: none; color: var(--muted); cursor: pointer; }
+    .preview-tab.active { background: var(--accent); color: #fff; }
+
     /* Hero preview card */
     .hero-right { animation: fadeUp 0.6s 0.12s ease both; }
     .preview-card {
@@ -791,14 +813,49 @@
       <div class="preview-card">
         <div class="preview-header">
           <div class="preview-title">Your subjects</div>
-          <div class="preview-badge">A Level</div>
+          <div class="preview-tabs" role="tablist" aria-label="Level">
+            <button type="button" class="preview-tab active" role="tab" aria-selected="true" aria-controls="preview-gcse" data-level="gcse">GCSE</button>
+            <button type="button" class="preview-tab" role="tab" aria-selected="false" aria-controls="preview-alevel" data-level="alevel">A Level</button>
+          </div>
         </div>
-        <div class="subj-row g"><div class="subj-dot"></div><div class="subj-name">Biology</div><div class="subj-board">AQA</div></div>
-        <div class="subj-row a"><div class="subj-dot"></div><div class="subj-name">Chemistry</div><div class="subj-board">Edexcel</div></div>
-        <div class="subj-row r subj-morph"><div class="subj-dot"></div><div class="subj-name">Maths</div><div class="subj-board">OCR</div></div>
-        <div class="subj-row a subj-morph2"><div class="subj-dot"></div><div class="subj-name">Physics</div><div class="subj-board">AQA</div></div>
-        <div class="subj-row g"><div class="subj-dot"></div><div class="subj-name">Computer Science</div><div class="subj-board">OCR</div></div>
+        <div class="preview-set" id="preview-gcse" role="tabpanel" aria-label="GCSE example">
+          <div class="subj-row g"><div class="subj-dot"></div><div class="subj-name">Maths</div><div class="subj-board">Edexcel</div></div>
+          <div class="subj-row a"><div class="subj-dot"></div><div class="subj-name">Biology</div><div class="subj-board">AQA</div></div>
+          <div class="subj-row r subj-morph"><div class="subj-dot"></div><div class="subj-name">Chemistry</div><div class="subj-board">AQA</div></div>
+          <div class="subj-row a subj-morph2"><div class="subj-dot"></div><div class="subj-name">Physics</div><div class="subj-board">OCR A</div></div>
+          <div class="subj-row g"><div class="subj-dot"></div><div class="subj-name">Geography</div><div class="subj-board">AQA</div></div>
+        </div>
+        <div class="preview-set" id="preview-alevel" role="tabpanel" aria-label="A Level example" hidden>
+          <div class="subj-row g"><div class="subj-dot"></div><div class="subj-name">Biology</div><div class="subj-board">AQA</div></div>
+          <div class="subj-row a"><div class="subj-dot"></div><div class="subj-name">Chemistry</div><div class="subj-board">Edexcel</div></div>
+          <div class="subj-row r subj-morph"><div class="subj-dot"></div><div class="subj-name">Maths</div><div class="subj-board">OCR</div></div>
+          <div class="subj-row a subj-morph2"><div class="subj-dot"></div><div class="subj-name">Physics</div><div class="subj-board">AQA</div></div>
+          <div class="subj-row g"><div class="subj-dot"></div><div class="subj-name">Computer Science</div><div class="subj-board">OCR</div></div>
+        </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Inside the app -->
+<section id="inside" class="section">
+  <div class="wrap">
+    <div class="section-tag">Inside the app</div>
+    <div class="section-h">See it before you sign up</div>
+    <p class="section-p">Real screens from RAG Learning, shown with an example student's progress. All three are in the free plan.</p>
+    <div class="shots">
+      <figure class="shot shot-wide">
+        <a href="img/app-breakdown.webp" target="_blank" rel="noopener"><img src="img/app-breakdown.webp" width="1000" height="690" loading="lazy" alt="Breakdown page for a GCSE student: 17 green, 10 amber and 5 red topics, with a coloured progress bar for each subject"></a>
+        <figcaption><strong>Every topic, colour-coded.</strong> See what is green, amber or red in each subject.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/app-practice.webp" target="_blank" rel="noopener"><img src="img/app-practice.webp" width="960" height="760" loading="lazy" alt="GCSE Physics practice question on electricity, worth 2 marks, with a timer and a box to write the answer"></a>
+        <figcaption><strong>Exam-style practice.</strong> GCSE Physics: answer, then check the mark scheme.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/app-notes.webp" target="_blank" rel="noopener"><img src="img/app-notes.webp" width="900" height="620" loading="lazy" alt="A Level Biology notes on cell structure, with a definition box and a table of organelles"></a>
+        <figcaption><strong>Notes for your board.</strong> A Level Biology, written to the AQA specification.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -890,8 +947,73 @@
 <section id="subjects" class="section section-white">
   <div class="wrap">
     <div class="section-tag">Subjects &amp; boards</div>
-    <div class="section-h">A Level subjects and boards</div>
-    <p class="section-p">Content is built board-by-board so specifications, terminology and past-paper style match exactly what you'll sit in the exam hall. Subjects marked <em>Soon</em> are next in the build queue. GCSE is live for six subjects — <a href="subjects.html" style="color:var(--accent);">see every GCSE and A Level subject</a>.</p>
+    <div class="section-h">GCSE and A Level, board by board</div>
+    <p class="section-p">Content is built board-by-board so specifications, terminology and past-paper style match exactly what you'll sit in the exam hall. Subjects marked <em>Soon</em> are next in the build queue.</p>
+    <h3 class="level-h">GCSE</h3>
+    <div class="grid-4" data-subject-grid="gcse">
+      <div class="subject-tile">
+        <div class="subject-icon" aria-hidden="true">🔢</div>
+        <div class="subject-name">Mathematics</div>
+        <div class="subject-boards">AQA · OCR · Edexcel</div>
+      </div>
+      <div class="subject-tile">
+        <div class="subject-icon" aria-hidden="true">⚛️</div>
+        <div class="subject-name">Physics</div>
+        <div class="subject-boards">AQA · Edexcel · OCR A · OCR B</div>
+      </div>
+      <div class="subject-tile">
+        <div class="subject-icon" aria-hidden="true">🧬</div>
+        <div class="subject-name">Biology</div>
+        <div class="subject-boards">AQA · Edexcel · Edexcel IGCSE · OCR A · OCR B</div>
+      </div>
+      <div class="subject-tile">
+        <div class="subject-icon" aria-hidden="true">🧪</div>
+        <div class="subject-name">Chemistry</div>
+        <div class="subject-boards">AQA · Edexcel · OCR A · OCR B</div>
+      </div>
+      <div class="subject-tile">
+        <div class="subject-icon" aria-hidden="true">🌍</div>
+        <div class="subject-name">Geography</div>
+        <div class="subject-boards">AQA · Edexcel · Eduqas · OCR</div>
+      </div>
+      <div class="subject-tile">
+        <div class="subject-icon" aria-hidden="true">💻</div>
+        <div class="subject-name">Computer Science</div>
+        <div class="subject-boards">AQA · OCR</div>
+      </div>
+      <div class="subject-tile soon">
+        <div class="subject-icon" aria-hidden="true">📖</div>
+        <div class="subject-name">English Literature<span class="soon-tag">Soon</span></div>
+        <div class="subject-boards">AQA · Edexcel · OCR · Eduqas</div>
+      </div>
+      <div class="subject-tile soon">
+        <div class="subject-icon" aria-hidden="true">📝</div>
+        <div class="subject-name">English Language<span class="soon-tag">Soon</span></div>
+        <div class="subject-boards">AQA · Edexcel · OCR · Eduqas</div>
+      </div>
+      <div class="subject-tile soon">
+        <div class="subject-icon" aria-hidden="true">📜</div>
+        <div class="subject-name">History<span class="soon-tag">Soon</span></div>
+        <div class="subject-boards">AQA · Edexcel · OCR · Eduqas</div>
+      </div>
+      <div class="subject-tile soon">
+        <div class="subject-icon" aria-hidden="true"><svg width="26" height="18" style="border-radius:3px;display:block;box-shadow:0 0 0 1px rgba(27,45,79,0.1);" viewBox="0 0 3 2"><rect width="1" height="2" x="0" fill="#002654"/><rect width="1" height="2" x="1" fill="#fff"/><rect width="1" height="2" x="2" fill="#ce1126"/></svg></div>
+        <div class="subject-name">French<span class="soon-tag">Soon</span></div>
+        <div class="subject-boards">AQA · Edexcel · Eduqas</div>
+      </div>
+      <div class="subject-tile soon">
+        <div class="subject-icon" aria-hidden="true"><svg width="26" height="18" style="border-radius:3px;display:block;box-shadow:0 0 0 1px rgba(27,45,79,0.1);" viewBox="0 0 5 3"><rect width="5" height="1" y="0" fill="#000"/><rect width="5" height="1" y="1" fill="#DD0000"/><rect width="5" height="1" y="2" fill="#FFCE00"/></svg></div>
+        <div class="subject-name">German<span class="soon-tag">Soon</span></div>
+        <div class="subject-boards">AQA · Edexcel · Eduqas</div>
+      </div>
+      <div class="subject-tile soon">
+        <div class="subject-icon" aria-hidden="true"><svg width="26" height="18" style="border-radius:3px;display:block;box-shadow:0 0 0 1px rgba(27,45,79,0.1);" viewBox="0 0 3 2"><rect width="3" height="0.5" y="0" fill="#AA151B"/><rect width="3" height="1" y="0.5" fill="#F1BF00"/><rect width="3" height="0.5" y="1.5" fill="#AA151B"/></svg></div>
+        <div class="subject-name">Spanish<span class="soon-tag">Soon</span></div>
+        <div class="subject-boards">AQA · Edexcel · Eduqas</div>
+      </div>
+    </div>
+    <p class="level-note"><strong>Taking Combined Science?</strong> Choose Biology, Chemistry and Physics. Between them they cover the Combined Science content, plus some extra that only separate-science students need, so check topics against your specification. Combined Science past papers aren't included yet.</p>
+    <h3 class="level-h">A Level</h3>
     <div class="grid-4" data-subject-grid="alevel">
       <div class="subject-tile">
         <div class="subject-icon" aria-hidden="true">🧬</div>
@@ -1187,6 +1309,18 @@
   </div>
 </div>
 
+  <script>
+    document.querySelectorAll('.preview-tab').forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        document.querySelectorAll('.preview-tab').forEach(function (t) {
+          var on = t === tab;
+          t.classList.toggle('active', on);
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+      });
+    });
+  </script>
   <script src="fit-to-screen.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.min.js"></script>
   <script src="level-config.js"></script>
