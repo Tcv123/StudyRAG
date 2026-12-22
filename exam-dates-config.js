@@ -172,6 +172,15 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Sections 6.2–8', date: '2026-06-01', time: 'AM', duration: '2h' },
     { paper: 'Paper 3 — Practical & Option', date: '2026-06-08', time: 'AM', duration: '2h' },
   ],
+  // AQA Trilogy 8464, from AQA's key-dates page for the May/June 2027 series.
+  'Combined Science_AQA|gcse': [
+    { paper: 'Biology Paper 1 — Topics 4.1–4.4', date: '2027-05-11', time: 'AM', duration: '1h 15m' },
+    { paper: 'Chemistry Paper 1 — Topics 5.1–5.5', date: '2027-05-17', time: 'AM', duration: '1h 15m' },
+    { paper: 'Physics Paper 1 — Topics 6.1–6.4', date: '2027-05-25', time: 'AM', duration: '1h 15m' },
+    { paper: 'Biology Paper 2 — Topics 4.5–4.7', date: '2027-06-10', time: 'AM', duration: '1h 15m' },
+    { paper: 'Chemistry Paper 2 — Topics 5.6–5.10', date: '2027-06-15', time: 'AM', duration: '1h 15m' },
+    { paper: 'Physics Paper 2 — Topics 6.5–6.7', date: '2027-06-18', time: 'AM', duration: '1h 15m' },
+  ],
   'Physics_AQA|gcse': [
     { paper: 'Paper 1 — Topics 4.1–4.4', date: '2026-05-22', time: 'AM', duration: '1h 45m' },
     { paper: 'Paper 2 — Topics 4.5–4.8', date: '2026-06-05', time: 'PM', duration: '1h 45m' },

@@ -55,6 +55,7 @@
     'Geography_AQA':                 'diagnostics/geography-aqa-diagnostic.html',
     'Geography_Edexcel':             'diagnostics/geography-edexcel-diagnostic.html',
     'Geography_Eduqas|alevel':       'diagnostics/geography-eduqas-alevel-diagnostic.html',
+    'Combined Science_AQA|gcse':     'diagnostics/combined-science-aqa-gcse-diagnostic.html',
     'Geography_AQA|gcse':            'diagnostics/geography-aqa-gcse-diagnostic.html',
     'Geography_Edexcel|gcse':        'diagnostics/geography-edexcel-gcse-diagnostic.html',
     'Geography_OCR|gcse':            'diagnostics/geography-ocr-gcse-diagnostic.html',
