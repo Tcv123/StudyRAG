@@ -175,9 +175,10 @@
       .cycle-btn { padding: 7px 9px; font-size: 11px; letter-spacing: 0.01em; gap: 4px; }
       .cycle-save { font-size: 9.5px; padding: 2px 5px; letter-spacing: 0; }
     }
+    /* Four plans do not fit here with the badges; the saving is on the card. */
+    @media (max-width: 370px) { .cycle-save { display: none; } }
     @media (max-width: 340px) {
       .cycle-btn { padding: 7px 7px; font-size: 10.5px; gap: 3px; }
-      .cycle-save { padding: 1px 4px; }
     }
 
     .plan-card {
@@ -396,6 +397,9 @@
     <div class="billing-toggle-wrap">
       <div class="billing-toggle" role="tablist" aria-label="Billing cycle">
         <button type="button" class="cycle-btn active" data-plan="monthly" role="tab" aria-selected="true">Monthly</button>
+        <button type="button" class="cycle-btn" data-plan="exam" role="tab" aria-selected="false">
+          3 months <span class="cycle-save">–17%</span>
+        </button>
         <button type="button" class="cycle-btn" data-plan="biannual" role="tab" aria-selected="false">
           6 months <span class="cycle-save">–7%</span>
         </button>
@@ -447,7 +451,7 @@
         <button type="button" class="btn btn-blue plan-btn" id="proCtaBtn" data-plan="monthly">
           Get RAG Pro
         </button>
-        <div class="plan-foot">Cancel any time · renews until you cancel</div>
+        <div class="plan-foot" id="proFoot">Cancel any time · renews until you cancel</div>
         <div class="plan-foot" style="margin-top:6px;"><strong>Full refund if you change your mind within 14 days</strong> of your first payment. <a href="terms.html#refunds" style="color:inherit;text-decoration:underline;">Refund terms</a></div>
         <div class="plan-foot" style="margin-top:6px;display:flex;align-items:center;justify-content:center;gap:5px;"><span aria-hidden="true">🔒</span>Payments are handled securely by Stripe — we never see or store your card details</div>
         <div class="plan-foot" style="margin-top:6px;">Under 18? Ask a parent or guardian before you pay.</div>
@@ -482,6 +486,7 @@
 <script>
   const PLAN_DETAILS = {
     monthly:  { amount: '£9.99',  period: '/ month',     sub: 'Cancel any time · renews automatically' },
+    exam:     { amount: '£24.99', period: '/ 3 months',  sub: 'Exam plan · one payment · save 17% · ends by itself', foot: 'One payment · nothing renews, nothing to cancel' },
     biannual: { amount: '£56.00', period: '/ 6 months',  sub: '£9.33/mo effective · save 7% · cancel any time' },
     annual:   { amount: '£100.00', period: '/ year',      sub: '£8.33/mo effective · save 17% · cancel any time' },
   };
@@ -491,6 +496,7 @@
   const amountEl  = document.getElementById('proPriceAmount');
   const periodEl  = document.getElementById('proPricePeriod');
   const subEl     = document.getElementById('proPriceSub');
+  const footEl    = document.getElementById('proFoot');
 
   function setPlan(plan) {
     if (!Object.prototype.hasOwnProperty.call(PLAN_DETAILS, plan)) return;
@@ -498,6 +504,7 @@
     amountEl.textContent = details.amount;
     periodEl.textContent = details.period;
     subEl.textContent    = details.sub;
+    footEl.textContent   = details.foot || 'Cancel any time · renews until you cancel';
     proCtaBtn.dataset.plan = plan;
     cycleBtns.forEach(b => {
       const active = b.dataset.plan === plan;
@@ -508,7 +515,7 @@
 
   cycleBtns.forEach(b => b.addEventListener('click', () => setPlan(b.dataset.plan)));
 
-  // ?plan=annual / ?plan=biannual deep link support
+  // ?plan=exam / ?plan=biannual / ?plan=annual deep link support
   const initialPlan = new URLSearchParams(location.search).get('plan');
   if (initialPlan && Object.prototype.hasOwnProperty.call(PLAN_DETAILS, initialPlan)) setPlan(initialPlan);
 

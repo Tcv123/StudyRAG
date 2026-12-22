@@ -745,10 +745,11 @@ function renderPlanCard(profile) {
   const cardEl     = document.getElementById('planCard');
   const proFeats   = document.getElementById('proFeatures');
 
-  // Only a real Stripe customer has anything to manage. Early adopters are
+  // The exam plan is one payment with no subscription, so nothing to manage.
+  // Otherwise only a real Stripe customer has anything to manage. Early adopters are
   // comped pro_monthly with no customer, and the portal 404s for them (G-05).
   const hasStripe = !!profile?.stripe_customer_id;
-  if (manageBtn) manageBtn.style.display = hasStripe && (isPro || status === 'past_due') ? 'inline-block' : 'none';
+  if (manageBtn) manageBtn.style.display = hasStripe && tier !== 'pro_exam' && (isPro || status === 'past_due') ? 'inline-block' : 'none';
 
   // A failed renewal keeps the subscription alive in Stripe while it retries.
   // Send them to fix the card, not to start a second subscription.
@@ -773,6 +774,7 @@ function renderPlanCard(profile) {
   // 2026-09-15 it fell through to the monthly branch and a customer paying
   // £56.00 every six months was told they were on £9.99/month.
   const PLANS = {
+    pro_exam:     { label: 'RAG Pro (3-month exam plan)', price: '£24.99, one payment' },
     pro_annual:   { label: 'RAG Pro (Annual)',   price: '£100.00/year (£8.33/mo)'  },
     pro_biannual: { label: 'RAG Pro (6 months)', price: '£56.00/6 months (£9.33/mo)' },
     pro_monthly:  { label: 'RAG Pro (Monthly)',  price: '£9.99/month'                },
@@ -805,7 +807,9 @@ function renderPlanCard(profile) {
       ? (expiresAt
           ? `Full access. Your first payment is taken on ${expiresAt.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}, when your free early-adopter Premium ends.`
           : 'Full access. Your first payment is taken when your free period ends.')
-      : 'Full access to past papers, AI feedback, mark schemes, and ad-free experience.';
+      : tier === 'pro_exam' && untilText
+        ? `Full access until ${untilText}. It ends by itself: nothing renews and you will not be charged again.`
+        : 'Full access to past papers, AI feedback, mark schemes, and ad-free experience.';
 
   // Add a subtle pro accent to the card
   cardEl.style.background   = 'linear-gradient(135deg, rgba(37,99,235,0.10), rgba(61,149,188,0.04))';

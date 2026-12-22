@@ -33,6 +33,46 @@ function mapTier(plan) {
   }
 }
 
+const EXAM_PLAN_MONTHS = 3;
+
+/* Same day of the month three months on, or the last day if that month is
+ * shorter (30 Nov -> 28 Feb, not 2 Mar). */
+function addMonths(date, months) {
+  const d = new Date(date);
+  const day = d.getUTCDate();
+  d.setUTCDate(1);
+  d.setUTCMonth(d.getUTCMonth() + months);
+  const lastDay = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate();
+  d.setUTCDate(Math.min(day, lastDay));
+  return d;
+}
+
+/* The 3-month exam plan is a single payment with no subscription behind it, so
+ * this event is the only thing that switches Pro on. The end date is worked
+ * out from the session, not the clock, so a retried delivery cannot extend it. */
+async function grantExamPlan(session) {
+  if (session.payment_status !== 'paid') return;
+  const userId = session.metadata?.supabase_user_id || session.client_reference_id;
+  if (!userId) {
+    console.error('exam plan paid with no user id, session', session.id);
+    return;
+  }
+  const from = new Date(session.metadata?.pro_from || session.created * 1000);
+  const { error } = await supabaseAdmin
+    .from('profiles')
+    .update({
+      stripe_customer_id:      session.customer,
+      subscription_tier:       'pro_exam',
+      subscription_status:     'active',
+      subscription_expires_at: addMonths(from, EXAM_PLAN_MONTHS).toISOString(),
+    })
+    .eq('id', userId);
+  if (error) {
+    console.error('exam plan grant error:', error, 'user', userId, 'session', session.id);
+    throw new Error('exam plan grant failed: ' + error.message);
+  }
+}
+
 function mapStatus(stripeStatus) {
   switch (stripeStatus) {
     case 'trialing':            return 'trialing';
@@ -100,6 +140,19 @@ async function syncSubscriptionToProfile(subscriptionId) {
    * leaving the tier set would keep Pro switched on for a cancelled account. */
   const live = status === 'active' || status === 'trialing' || status === 'past_due';
 
+  /* A late event for an old, dead subscription must not switch off an exam plan
+   * bought since. */
+  if (!live) {
+    const { data: current, error: readErr } = await supabaseAdmin
+      .from('profiles')
+      .select('subscription_tier, subscription_expires_at')
+      .eq('id', userId)
+      .maybeSingle();
+    if (readErr) throw new Error('profile read failed: ' + readErr.message);
+    if (current?.subscription_tier === 'pro_exam' &&
+        new Date(current.subscription_expires_at) > new Date()) return;
+  }
+
   const update = {
     stripe_customer_id:      subscription.customer,
     subscription_tier:       live ? mapTier(subscription.metadata?.plan) : 'free',
@@ -148,6 +201,8 @@ module.exports = async function handler(req, res) {
             });
           }
           await syncSubscriptionToProfile(sub.id);
+        } else if (session.mode === 'payment' && session.metadata?.plan === 'exam') {
+          await grantExamPlan(session);
         }
         break;
       }

@@ -1297,7 +1297,7 @@ function renderPlanCta(profile) {
     return;
   }
 
-  const planLabel = { pro_annual: 'RAG Pro · Annual', pro_biannual: 'RAG Pro · 6 months' }[tier] || 'RAG Pro · Monthly';
+  const planLabel = { pro_exam: 'RAG Pro · 3-month exam plan', pro_annual: 'RAG Pro · Annual', pro_biannual: 'RAG Pro · 6 months' }[tier] || 'RAG Pro · Monthly';
   const trialing  = status === 'trialing';
 
   if (titleEl) titleEl.textContent = trialing ? `✨ Free trial active` : `✨ You're on Pro`;

@@ -93,7 +93,7 @@
    * ready, which preselects it. Ids must match PLAN_DETAILS in the pricing
    * pages and create-checkout-session. */
   const PENDING_PLAN_KEY = 'rag_pending_plan';
-  const PLANS = ['monthly', 'biannual', 'annual'];
+  const PLANS = ['monthly', 'exam', 'biannual', 'annual'];
 
   function rememberPlan(plan) {
     if (!PLANS.includes(plan)) return;

@@ -22,6 +22,13 @@ const PRICE_IDS = {
   annual:    env('STRIPE_PRICE_ID_ANNUAL'),
 };
 
+/* The 3-month exam plan is one payment, not a subscription: nothing renews and
+ * there is nothing to cancel. Pro simply expires (EXAM_PLAN_MONTHS in
+ * stripe-webhook.js). The price is set here rather than as a Stripe price id,
+ * so keep it in step with pricing.html, pricing-app.html, settings.html and
+ * terms.html. */
+const EXAM_PLAN_PENCE = 2499;
+
 const TAX_ENABLED = process.env.STRIPE_TAX_ENABLED === 'true';
 
 module.exports = async function handler(req, res) {
@@ -40,8 +47,9 @@ module.exports = async function handler(req, res) {
     if (userErr || !user) return res.status(401).json({ error: 'invalid_token' });
 
     const { plan } = req.body || {};
+    const isExamPlan = plan === 'exam';
     const priceId = PRICE_IDS[plan];
-    if (!priceId) {
+    if (!isExamPlan && !priceId) {
       // Either the caller sent a plan we do not sell, or its price id is not
       // configured on this deployment. They look identical from the client.
       if (!(plan in PRICE_IDS)) return res.status(400).json({ error: 'invalid_plan' });
@@ -92,7 +100,7 @@ module.exports = async function handler(req, res) {
     if (customerId) {
       let stale = false;
       try {
-        if (profile?.is_early_adopter) {
+        if (profile?.is_early_adopter && profile.subscription_tier !== 'pro_exam') {
           const subs = await stripe.subscriptions.list({ customer: customerId, status: 'all', limit: 1 });
           stale = subs.data.length === 0;
         } else {
@@ -177,13 +185,39 @@ module.exports = async function handler(req, res) {
     const origin = siteOrigin(req);
 
     const sessionParams = {
-      mode: 'subscription',
       customer: customerId,
-      line_items: [{ price: priceId, quantity: 1 }],
-      subscription_data: {
-        metadata: { supabase_user_id: user.id, plan },
-        ...(trialEnd ? { trial_end: trialEnd } : {}),
-      },
+      ...(isExamPlan ? {
+        mode: 'payment',
+        // Card only, so the money has arrived by the time checkout completes.
+        payment_method_types: ['card'],
+        line_items: [{
+          quantity: 1,
+          price_data: {
+            currency: 'gbp',
+            unit_amount: EXAM_PLAN_PENCE,
+            tax_behavior: 'inclusive',
+            product_data: {
+              name: 'RAG Pro: 3-month exam plan',
+              description: 'One payment. Ends after 3 months and does not renew.',
+            },
+          },
+        }],
+        // The webhook reads these to know what was bought. pro_from keeps any
+        // free early-adopter time the buyer still has.
+        metadata: {
+          supabase_user_id: user.id,
+          plan,
+          ...(compEnds && compEnds > new Date() ? { pro_from: compEnds.toISOString() } : {}),
+        },
+        payment_intent_data: { metadata: { supabase_user_id: user.id, plan } },
+      } : {
+        mode: 'subscription',
+        line_items: [{ price: priceId, quantity: 1 }],
+        subscription_data: {
+          metadata: { supabase_user_id: user.id, plan },
+          ...(trialEnd ? { trial_end: trialEnd } : {}),
+        },
+      }),
       allow_promotion_codes: true,
       client_reference_id: user.id,
       success_url: `${origin}/auth/subscription-success.html?session_id={CHECKOUT_SESSION_ID}`,
