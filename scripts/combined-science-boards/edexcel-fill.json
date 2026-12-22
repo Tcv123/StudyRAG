@@ -951,6 +951,11 @@
      "aqa",
      "4.5",
      "Two teenagers have diabetes. One has Type 1 diabetes and the other has Type 2 diabetes.\n\nExplain the cause of each type of diabetes, how each is treated and why untreated diabetes changes blood glucose concentration after a meal."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Two people, X and Y, drank the same glucose drink. Their blood glucose was measured for two hours.\nPerson X: rose from 5 to 7 mmol/dm³, then returned to 5 mmol/dm³\nPerson Y: rose from 8 to 15 mmol/dm³, then fell slowly to 13 mmol/dm³\n(data written for this practice question)\n\nWhich person is likely to have diabetes?\nExplain your answer."
     ]
    ]
   }

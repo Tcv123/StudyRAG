@@ -1669,12 +1669,6 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_PRACTICE = {
     "markScheme": "• (as BMI increases) the percentage of adults with type 2 diabetes increases / positive correlation (1)\n• use of data e.g. 19.0% for BMI 35 and above compared with 2.5% for a healthy BMI / 7.6 times higher (1)\n• but correlation does not prove causation / other factors (such as age, genes, diet, lack of exercise) may be involved / some people with a healthy BMI have type 2 diabetes / obesity is a risk factor (1)"
    },
    {
-    "q": "A man has untreated type 2 diabetes. His blood glucose concentration is often very high, and a urine test shows glucose in his urine. In a healthy person, all the glucose in the filtrate is reabsorbed in the first coiled tubule of the nephron.\n\nExplain why glucose is found in the urine of this man.",
-    "marks": 3,
-    "command": "Explain",
-    "markScheme": "• his cells do not respond to insulin, so the blood glucose concentration is high (1)\n• so the filtrate (in the Bowman's capsule / nephron) contains a high concentration of glucose (1)\n• not all of the glucose can be reabsorbed (into the blood), so some passes to the urine (1)\nAccept: reabsorption is at its maximum / carriers are all in use\nDo not accept: glucose is not filtered"
-   },
-   {
     "q": "A person eats a large meal containing carbohydrates. After an hour, the concentration of glucose in their blood has increased.\n\nExplain how the blood glucose concentration is returned to normal.",
     "marks": 3,
     "command": "Explain",
@@ -1697,6 +1691,12 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_PRACTICE = {
     "marks": 3,
     "command": "Explain",
     "markScheme": "when blood glucose is too low, glucagon makes the liver change glycogen into glucose, which is released into the blood (1)\nwhen blood glucose is too high, insulin makes cells take in glucose and the liver store it as glycogen (1)\neach hormone reverses the change, so the concentration returns to the normal level (1)"
+   },
+   {
+    "q": "Two people, X and Y, drank the same glucose drink. Their blood glucose was measured for two hours.\nPerson X: rose from 5 to 7 mmol/dm³, then returned to 5 mmol/dm³\nPerson Y: rose from 8 to 15 mmol/dm³, then fell slowly to 13 mmol/dm³\n(data written for this practice question)\n\nWhich person is likely to have diabetes?\nExplain your answer.",
+    "marks": 3,
+    "command": "Explain",
+    "markScheme": "person Y (1)\nblood glucose rises much higher (to 15 mmol/dm³) (1)\nand stays high, as it does not return to the starting level within two hours (1)\nallow starts higher than person X for one mark"
    },
    {
     "q": "Two people, P and Q, did not eat for 12 hours. Each person then drank a solution containing 75 g of glucose. Their blood glucose concentrations were measured every 30 minutes (data written for this practice question).\n\nTime (minutes) | 0 | 30 | 60 | 90 | 120\nP (mg per 100 cm³) | 85 | 140 | 120 | 95 | 88\nQ (mg per 100 cm³) | 130 | 210 | 260 | 250 | 230\n\nPerson Q has diabetes.\n\nExplain the differences between the results for person P and person Q.",
