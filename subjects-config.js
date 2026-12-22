@@ -10,6 +10,7 @@
     { name: 'Further Mathematics', emoji: '∑'  },
     { name: 'Chemistry',           emoji: '🧪' },
     { name: 'Biology',             emoji: '🧬' },
+    { name: 'Combined Science',    emoji: '🔬' },
     { name: 'Computer Science',    emoji: '💻' },
     { name: 'Physics',             emoji: '⚛️' },
     { name: 'Economics',           emoji: '📈' },
@@ -34,6 +35,8 @@
     'Further Mathematics': ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Chemistry':           ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Biology':             ['AQA', 'Edexcel', 'Edexcel IGCSE', 'Edexcel A', 'Edexcel B', 'OCR A', 'OCR B'],
+    // GCSE only. AQA Trilogy (8464) is the one built.
+    'Combined Science':    ['AQA'],
     'Computer Science':    ['AQA', 'OCR'],
     'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],
@@ -80,7 +83,8 @@
   ];
 
   // GCSE subjects that are listed but have no notes or diagnostics yet.
-  // Live at GCSE: Maths, Physics, Biology, Chemistry, Geography, Computer Science.
+  // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
+  // Computer Science.
   const comingSoonGcse = [
     'English Literature',
     'English Language',
@@ -105,6 +109,7 @@
     'Physics',
     'Biology',
     'Chemistry',
+    'Combined Science',
     'Geography',
     'Computer Science',
     'English Literature',
@@ -117,6 +122,7 @@
 
   // Subjects that only have GCSE content — hidden at AS / A-Level.
   const gcseOnlySubjectNames = [
+    'Combined Science',
     'English Literature',
     'History',
     'French',
