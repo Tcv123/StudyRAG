@@ -95,3 +95,131 @@ What is irredentism? ~~ A claim to territory in another state on the basis of sh
 What is the role of the UN in border disputes? ~~ It mediates, sends peacekeepers and upholds international law on territorial integrity.
 What is a failed state? ~~ A state whose government cannot provide basic services, security or control over its territory.
 What is the role of power in shaping borders? ~~ Powerful states can influence or redraw borders through military force, economic pressure and diplomacy.
+
+## 3.1
+What is proxy evidence? Give two examples. ~~ Indirect evidence of past climate. Examples: ice cores, marine sediments, lake sediments, tree rings and fossils.
+What do ice cores show? ~~ Air bubbles show past carbon dioxide and methane. Oxygen isotopes show past temperature.
+What is the difference between greenhouse and icehouse Earth? ~~ Greenhouse: little or no polar ice. Icehouse: large ice sheets exist, as they do today.
+When and why did ice sheets form on Antarctica? ~~ About 35 million years ago. Carbon dioxide fell, and a cold ocean current formed around the continent.
+What are the Quaternary and the Holocene? ~~ Quaternary: the last 2.6 million years, with glacials and interglacials. Holocene: the current interglacial, from 11 700 years ago.
+Name the three Milankovitch cycles and their lengths. ~~ Eccentricity (about 100 000 years), obliquity (about 41 000 years) and precession (about 23 000 years).
+How do volcanoes affect climate? ~~ Sulphur droplets cool it for one or two years. Over millions of years, carbon dioxide from volcanoes warms it.
+How does plate tectonics affect climate? ~~ It moves continents, changes ocean currents and builds mountains. Weathering of new rock removes carbon dioxide.
+What is the Anthropocene? ~~ A proposed name for the current time, in which people have become a main influence on climate and ecosystems.
+How has carbon dioxide changed since before industry? ~~ From about 280 ppm to about 428 ppm in 2026, an increase of over 50%.
+How does the enhanced greenhouse effect work? ~~ Extra gases absorb more long-wave radiation and send some back down. Less energy leaves than arrives, so Earth warms.
+Give five pieces of evidence for recent warming. ~~ Warmer air, warmer oceans, higher sea level, shrinking glaciers and ice sheets, and less sea ice or snow cover.
+How have the UK's emissions changed? ~~ They peaked in the early 1970s and were about 50% below 1990 levels in 2025. The last coal power station closed in 2024.
+How have China's emissions changed? ~~ They grew very quickly after 2000 and are now about 32% of the world total. They fell by about 1% in 2026.
+Name four ways to measure a country's emissions. ~~ Total, per person, historical and consumption (which includes imported goods).
+What is the IPCC and what does it do? ~~ The Intergovernmental Panel on Climate Change, set up in 1988. It reviews published research and reports to governments.
+Why did debate over climate change last so long? ~~ Early science was uncertain, some companies paid for doubt, news gave sceptics equal time, and action is costly.
+What is positive feedback? Give an example. ~~ A process that makes a change larger. Ice melts, darker surfaces absorb more heat, and more ice melts.
+What warming do IPCC scenarios suggest by 2081–2100? ~~ From about 1.4 °C with very low emissions to 4.4 °C with very high emissions.
+What three things decide vulnerability to climate change? ~~ Exposure, sensitivity and capacity to adapt.
+What is the difference between mitigation and adaptation? ~~ Mitigation reduces the causes. Adaptation reduces the harm.
+List five types of mitigation. ~~ Energy efficiency, low-carbon energy, carbon capture and storage, forestry and geoengineering.
+What do retreat, accommodate and protect mean? ~~ Retreat: move away. Accommodate: live with the risk. Protect: keep the risk out, for example with walls.
+How is Bangladesh adapting to climate change? ~~ Cyclone shelters, early warnings, salt-tolerant rice, floating gardens and the Delta Plan 2100.
+How is the UK responding to climate change? ~~ Climate Change Act 2008, net zero by 2050, offshore wind, electric cars, and the Thames Estuary 2100 plan.
+What did the Kyoto Protocol do, and what were its limits? ~~ It set targets for ACs of about 5% below 1990. The USA did not join, and EDCs had no targets.
+What did the Paris Agreement do, and what are its limits? ~~ It aims to keep warming well below 2 °C, with a plan from every country. Targets are not binding.
+How does cap and trade work? ~~ A government limits total emissions. Companies need permits and can sell those that they do not use.
+What is a carbon credit, and what is its main problem? ~~ Payment for a project that cuts or stores carbon elsewhere. Some projects do not lead to real cuts.
+Give two examples of climate policy below national level. ~~ The C40 network of cities, California's car rules, or London's charge on polluting vehicles.
+
+## 3.2
+What is the difference between infectious and contagious? ~~ Infectious: caused by a pathogen. Contagious: passes easily from person to person. Malaria is infectious but not contagious.
+What is the difference between communicable and non-communicable disease? ~~ Communicable diseases spread between hosts. Non-communicable diseases, such as diabetes, do not.
+Define endemic, epidemic and pandemic. ~~ Endemic: always present. Epidemic: a sudden rise in a region. Pandemic: across many countries.
+What is a zoonotic disease? Give an example. ~~ One that passes from animals to people, such as rabies or bird flu.
+What is the difference between prevalence and incidence? ~~ Prevalence: people with the disease at one time. Incidence: new cases in a period.
+Where is malaria most common, and why? ~~ About 95% of cases are in sub-Saharan Africa, where it is hot and wet and many people are poor.
+Where is HIV most common? ~~ In eastern and southern Africa. About 41 million people live with HIV worldwide.
+Which countries have most tuberculosis? ~~ India has about a quarter of cases. Indonesia, the Philippines, China and Pakistan also have many.
+Name the four stages of Hägerstrand's model. ~~ Primary, diffusion, condensing and saturation.
+What is hierarchical diffusion? ~~ Spread from large cities to smaller places, often by air travel.
+Name two physical and two socio-economic barriers to disease. ~~ Physical: mountains, seas, deserts or cold. Socio-economic: borders, quarantine, vaccination or travel limits.
+How do temperature and rain affect malaria? ~~ The parasite needs about 18 °C or more, and mosquitoes breed in still water.
+How did West Nile virus spread? ~~ It is carried by mosquitoes and birds. It reached New York in 1999, crossed the USA, and is spreading in Europe.
+What caused the cholera outbreak in Haiti in 2010? ~~ Sewage from a UN camp entered a branch of the Artibonite River. Poor sanitation, crowding and no immunity helped it to spread.
+How large was Haiti's cholera outbreak? ~~ About 820 000 cases and nearly 10 000 deaths by 2019. It returned in 2022.
+What is the epidemiological transition? ~~ The change from communicable to non-communicable disease as the main cause of death when a country develops.
+What is a double burden of disease? ~~ Infections are still common while non-communicable diseases rise, as in many EDCs.
+How is air pollution linked to disease in China? ~~ PM2.5 from coal, factories and traffic adds to lung cancer, stroke and heart disease. PM2.5 fell by 41% from 2013 to 2022.
+Give three human causes of malaria in Ethiopia. ~~ War and displacement, movement of farm workers, and irrigation. Poor housing and few clinics also matter.
+How is Ethiopia dealing with malaria? ~~ Bed nets, spraying, village health workers, a vaccine in some districts, and money from international funds.
+What are the causes of type 2 diabetes in the UK? ~~ Diet, little activity, ageing, low income and genes.
+What are the impacts of diabetes in the UK? ~~ About 184 amputations a week, heart attacks and strokes, and a cost to the NHS of £10.7 billion a year.
+What does the WHO do? ~~ It collects data, warns of outbreaks, declares emergencies, supports research and works with governments.
+How did H1N1 spread in 2009? ~~ From Mexico and the USA by air to large cities, and then by contact. It reached over 70 countries in about seven weeks.
+What did MSF do in Liberia in 2014? ~~ It ran the largest Ebola centre, traced contacts, taught safe burial and warned the world that the outbreak was out of control.
+How has the world responded to HIV/AIDS? ~~ Screening, treatment for about 32 million people, international funding and education.
+What is the rosy periwinkle used for? ~~ Vincristine and vinblastine, which treat childhood leukaemia and Hodgkin's lymphoma.
+What is biopiracy? ~~ When companies profit from plants or local knowledge without fair payment to the place of origin.
+What did GSK do about malaria? ~~ It developed the first malaria vaccine, RTS,S, over more than 30 years, and is moving production to India to cut the price.
+Why was smallpox eradicated but not malaria? ~~ Smallpox had an effective vaccine, clear symptoms and no animal host. Malaria is carried by mosquitoes and the parasite is complex.
+
+## 3.3
+How much of Earth is covered by ocean, and which ocean is largest? ~~ About 71%. The Pacific is the largest, at about 165 million km².
+Name six relief features of an ocean basin. ~~ Continental shelf, continental slope, abyssal plain, mid-ocean ridge, trench and guyot.
+What is a guyot? ~~ An old underwater volcano. Waves cut its top flat when it was at the surface, and then it sank.
+Where is ocean salinity highest and lowest? ~~ Highest at 20° to 30° N and S and in the Red Sea (strong evaporation). Lowest near rain, ice and large rivers.
+What is the thermocline? ~~ The layer between about 200 m and 1000 m where temperature falls quickly.
+What drives surface currents and turns them? ~~ Wind drives them. The Coriolis effect turns them to the right in the north and left in the south.
+Why does water sink in the North Atlantic? ~~ It is cold and salty, so it is dense. This drives the thermohaline circulation.
+What is the photic zone? ~~ The top layer, about 200 m deep, where there is enough light for photosynthesis.
+What is upwelling and why is it important? ~~ Cold, deep water rises and brings nutrients, which support plankton and fish, as off Peru.
+How do deep-water animals get food? ~~ From "marine snow" that sinks, or from bacteria that use chemicals at hydrothermal vents.
+How is the krill fishery managed? ~~ CCAMLR stops fishing in the main area at 620 000 tonnes. The limit was reached early in 2025 and 2026.
+Why do people disagree about krill fishing? ~~ Companies say the catch is small. Scientists say it is too close to penguin colonies in one area.
+What is the tragedy of the commons? ~~ People overuse a shared resource, because each gains from taking more while the cost is shared.
+List the zones of the sea in UNCLOS. ~~ Territorial waters (12 nautical miles), contiguous zone (24), exclusive economic zone (200) and high seas.
+What does the High Seas Treaty do? ~~ In force since January 2026, it allows protected areas in international waters.
+What are the arguments about deep-sea mining? ~~ For: metals for batteries. Against: it destroys slow-growing life and spreads sediment.
+Name six types of ocean pollution. ~~ Carbon dioxide, plastic, heavy metals, fertiliser and sewage, nuclear waste and oil.
+What happened in the Deepwater Horizon spill? ~~ In 2010, 11 people died and oil flowed for 87 days. About 2100 km of coast was oiled.
+How was the Deepwater Horizon spill managed? ~~ Booms, skimmers, burning, dispersant and a relief well. BP paid over US$60 billion.
+What is the Great Pacific Garbage Patch? ~~ An area of 1.6 million km² in the North Pacific gyre with about 80 000 tonnes of plastic, mostly tiny pieces and nets.
+What is ocean acidification? ~~ The sea absorbs carbon dioxide, and pH falls (8.2 to 8.1 so far). Shells and corals grow more slowly.
+What are the two main causes of sea-level rise? ~~ Thermal expansion of warmer water, and melting of ice on land.
+How is Tuvalu adapting to sea-level rise? ~~ Rainwater tanks, raised beds, raised land and walls, and a treaty that lets 280 people a year move to Australia.
+Why is the loss of Arctic sea ice a feedback? ~~ Dark water absorbs more heat than ice, so more ice melts.
+What are the opportunities and threats in the Arctic? ~~ Opportunities: shipping, oil and gas. Threats: spills, conflict and damage to Inuit life.
+How important is shipping for trade? ~~ Ships carry about 80% of world trade by volume, over 12 billion tonnes a year.
+Name four choke points for shipping. ~~ Suez Canal, Strait of Malacca, Strait of Hormuz and Panama Canal.
+Give three home ports or overseas bases of the US Navy. ~~ Norfolk, San Diego, Pearl Harbor, Yokosuka (Japan), Bahrain or Rota (Spain).
+Why is the South China Sea disputed? ~~ Six governments claim parts of it for fish, oil, gas and shipping. China built bases on reefs and rejected a 2016 court decision.
+Where does piracy happen, and how is it managed? ~~ Singapore Strait, Gulf of Guinea and off Somalia. Responses: patrols, guards, sharing information and jobs on land.
+
+## 3.4
+What is food security? ~~ When all people, at all times, have enough safe and nutritious food for an active, healthy life.
+What are the three pillars of food security? ~~ Availability, access and use.
+How many people were undernourished in 2025? ~~ About 645 million, or 7.8% of the world. Africa had the highest share, at 20%.
+What is the Global Food Security Index? ~~ A score for each country based on affordability, availability, quality and safety, and sustainability.
+What are the physical requirements for growing food? ~~ Air, a suitable climate, soil and water.
+What is the difference between intensive and extensive farming? ~~ Intensive: high inputs on a small area. Extensive: low inputs on a large area.
+What is the difference between subsistence and commercial farming? ~~ Subsistence: food for the family. Commercial: food to sell for profit.
+Give three issues caused by the globalisation of food. ~~ Food miles, inequality between large companies and small farmers, and obesity. Price crises are another.
+Give three opportunities from the globalisation of food. ~~ New technology, quick relief in a crisis, and more choice for buyers.
+What did Malthus argue? ~~ Population grows faster than food, so famine, disease or war will reduce it.
+What did Boserup argue? ~~ A need for food makes people find new ways to grow more.
+What is land grabbing? ~~ Companies or governments buy or rent large areas, often abroad. Local people may lose land and water.
+Why is Sudan food insecure? ~~ Civil war since 2023, displaced farmers, blocked roads, high prices, drought and unreliable rain.
+What is a pinch point in the food system? Give two examples. ~~ A narrow place that much food passes through, such as the Suez Canal or the Turkish Straits.
+What is desertification? ~~ The loss of productive land in drylands, caused by climate and human activity.
+Give four human causes of desertification. ~~ Overgrazing, overcultivation, cutting trees and poor irrigation.
+Why is the Sahel at risk? ~~ Low, unreliable rain, fast population growth, overused land, conflict, land deals and climate change.
+What has restored land in Niger? ~~ Farmers protect young trees among their crops. About 5 million hectares have been restored.
+How does El Niño affect food? ~~ It can bring drought or floods. In 2024 Zambia lost about half of its maize.
+How do the Sami produce food? ~~ They herd reindeer between summer and winter pastures. The animals eat lichen under the snow.
+What threatens Sami reindeer herding? ~~ Rain that freezes on snow, and loss of pasture to mines, wind farms, roads and forestry.
+How does irrigation cause salinisation? ~~ The water table rises, water evaporates at the surface, and salt is left in the soil.
+What is eutrophication? ~~ Fertiliser in water makes algae grow. When they decay, oxygen falls and fish die.
+How has farming affected the Central Valley, California? ~~ Polluted wells, salty soil, lost wetland, and land that has sunk by up to 9 m because of pumping.
+How does food insecurity affect people in the UK? ~~ Use of food banks (over 2.6 million parcels in 2025), stress, poor diet and obesity.
+What does the WTO do for food? ~~ It tries to reduce tariffs and subsidies. In 2015 members agreed to end subsidies for food exports.
+What is appropriate aid? ~~ Help that suits local needs, such as cash, seed, tools or training, or food bought locally.
+What are the three main types of strategy for food security? ~~ Short-term relief, capacity building and long-term redesign of the system.
+What is Ethiopia's safety net programme? ~~ Since 2005 it has given cash or food to about 8 million people, who build terraces, ponds and roads in return.
+How is the UK trying to improve food security? ~~ Free school meals, Healthy Start cards, a tax on sugary drinks, food banks and payments for sustainable farming.

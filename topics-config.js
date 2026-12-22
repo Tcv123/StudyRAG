@@ -828,6 +828,31 @@
       label: 'Geography — OCR',
       emoji: '🌍',
       page: 'diagnostics/geography-ocr-diagnostic.html',
+      examinedTotal: 7,
+      /* Component 2 is ONE of 2.2 / 2.3 and ONE of 2.4 / 2.5. Component 3 is
+         TWO of the five debates (1.3 Hazardous Earth, 3.1 to 3.4), so 7 of
+         these 12 topics can be examined. The debates have no option group,
+         because a group records one choice and students choose two. */
+      optionGroups: [
+        {
+          key: 'gs',
+          label: 'Global systems option',
+          prompt: 'Which global systems option are you studying?',
+          choices: [
+            { value: '2.2', label: 'Trade in the contemporary world', prefix: '2.2' },
+            { value: '2.3', label: 'Global migration', prefix: '2.3' },
+          ],
+        },
+        {
+          key: 'gg',
+          label: 'Global governance option',
+          prompt: 'Which global governance option are you studying?',
+          choices: [
+            { value: '2.4', label: 'Human rights', prefix: '2.4' },
+            { value: '2.5', label: 'Power and borders', prefix: '2.5' },
+          ],
+        },
+      ],
       topics: [
         { id: '1.1', name: 'Landscape Systems', sub: 'Coastal landscapes, waves, erosion, management' },
         { id: '1.2', name: "Earth's Life Support Systems", sub: 'Water cycle, carbon cycle, climate change' },
@@ -837,6 +862,10 @@
         { id: '2.3', name: 'Global Migration', sub: 'Migration theories, push/pull, impacts' },
         { id: '2.4', name: 'Human Rights', sub: 'Development, health, gender, education' },
         { id: '2.5', name: 'Power & Borders', sub: 'Sovereignty, superpowers, global governance' },
+        { id: '3.1', name: 'Climate Change', sub: 'Past climates, human causes, debate, mitigation, adaptation, agreements — optional' },
+        { id: '3.2', name: 'Disease Dilemmas', sub: 'Disease patterns, diffusion, development, pandemics, medicine and eradication — optional' },
+        { id: '3.3', name: 'Exploring Oceans', sub: 'Ocean basins, resources, pollution, climate change, trade and conflict — optional' },
+        { id: '3.4', name: 'Future of Food', sub: 'Food security, inequality, threats, impacts of farming and strategies — optional' },
       ],
     },
     'Mathematics_AQA': {

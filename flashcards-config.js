@@ -646,6 +646,10 @@
       { num: '2.3', name: 'Global Migration' },
       { num: '2.4', name: 'Human Rights' },
       { num: '2.5', name: 'Power & Borders' },
+      { num: '3.1', name: 'Climate Change' },
+      { num: '3.2', name: 'Disease Dilemmas' },
+      { num: '3.3', name: 'Exploring Oceans' },
+      { num: '3.4', name: 'Future of Food' },
     ],
     'Geography|Eduqas|alevel': [
       { num: '1.1', name: 'Coastal Landscapes' },

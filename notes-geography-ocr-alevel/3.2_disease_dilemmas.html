@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — 3.2 Disease Dilemmas — OCR A-level Geography</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #ffffff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .definition strong { color: #1e3a5f; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip strong { color: #b45309; }
+  .case-study { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .case-study strong { color: #15803d; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-family: "Cambria Math", "Times New Roman", serif; font-size: 1.1rem; text-align: center; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 3px; font-size: 0.95em; }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .worked-example { background: #F0FDF4; border-left: 4px solid #22C55E; padding: 12px 16px; margin: 15px 0; border-radius: 0 8px 8px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+<h1>3.2 Disease Dilemmas</h1>
+<p>Component 3, Geographical Debates. You study two of the five debates. Use this page if your school has chosen disease.</p>
+
+<h2>1. What are the global patterns of disease?</h2>
+<h3>How diseases are classified</h3>
+<table>
+  <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+  <tr><td><strong>Infectious</strong></td><td>Caused by a pathogen, such as a virus, bacterium or parasite</td><td>Malaria, tuberculosis (TB)</td></tr>
+  <tr><td><strong>Non-infectious</strong></td><td>Not caused by a pathogen</td><td>Diabetes, most cancers</td></tr>
+  <tr><td><strong>Communicable</strong></td><td>Can spread from one host to another, directly or through a vector, water or food</td><td>HIV, cholera, malaria</td></tr>
+  <tr><td><strong>Non-communicable (NCD)</strong></td><td>Cannot spread from person to person</td><td>Cardiovascular disease (CVD)</td></tr>
+  <tr><td><strong>Contagious</strong></td><td>Spreads easily by contact or through the air. All contagious diseases are infectious</td><td>Influenza, Ebola</td></tr>
+  <tr><td><strong>Non-contagious</strong></td><td>Infectious, but does not pass directly between people</td><td>Malaria</td></tr>
+  <tr><td><strong>Endemic</strong></td><td>Always present in an area</td><td>Malaria in west Africa</td></tr>
+  <tr><td><strong>Epidemic</strong></td><td>A sudden rise in cases in a region</td><td>Ebola in west Africa, 2014</td></tr>
+  <tr><td><strong>Pandemic</strong></td><td>An epidemic that spreads across many countries</td><td>COVID-19</td></tr>
+  <tr><td><strong>Zoonotic</strong></td><td>Passes from animals to people</td><td>Rabies, bird flu</td></tr>
+</table>
+<div class="definition"><strong>Prevalence and incidence:</strong> prevalence is the number of people with a disease at one time. Incidence is the number of new cases in a period, usually a year.</div>
+<h3>Global distribution of five diseases</h3>
+<table>
+  <tr><th>Disease</th><th>Global total</th><th>Pattern</th></tr>
+  <tr><td><strong>Malaria</strong></td><td>About 287 million cases and 634 000 deaths in 2025</td><td>About 95% in sub-Saharan Africa, where it is hot and wet</td></tr>
+  <tr><td><strong>HIV</strong></td><td>41 million people living with HIV and about 570 000 deaths in 2025</td><td>Highest in eastern and southern Africa</td></tr>
+  <tr><td><strong>Tuberculosis</strong></td><td>About 1.1 million deaths in 2025</td><td>India has a quarter of cases; also Indonesia, the Philippines, China and Pakistan</td></tr>
+  <tr><td><strong>Diabetes</strong></td><td>About 590 million adults in 2024</td><td>Rising fastest in EDCs. The Middle East, Pakistan and Pacific islands have high rates</td></tr>
+  <tr><td><strong>CVD</strong></td><td>Nearly 20 million deaths a year, the world's largest cause of death</td><td>Over three-quarters of deaths are in EDCs and LIDCs, because they have most of the world's people and less treatment</td></tr>
+</table>
+<h3>How disease spreads: diffusion</h3>
+<p><strong>Hägerstrand's model</strong> describes how something new spreads through space and time.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 192" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Hägerstrand's stages of diffusion" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar4k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar4b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar4r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar4g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar4o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Hägerstrand's stages of diffusion</text>
+<line x1="30.0" y1="55.0" x2="30.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><line x1="30.0" y1="165.0" x2="162.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><polyline points="30.0,71.0 35.0,89.7 40.0,104.6 45.0,116.5 50.0,125.9 55.0,133.5 60.0,139.5 65.0,144.3 70.0,148.1 75.0,151.1 80.0,153.5 85.0,155.4 90.0,157.0 95.0,158.2 100.0,159.2 105.0,160.0 110.0,160.6 115.0,161.1 120.0,161.5 125.0,161.8 130.0,162.0 135.0,162.2 140.0,162.4 145.0,162.5 150.0,162.6 155.0,162.7 160.0,162.8" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="96" y="45" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">1. Primary</text><text x="96" y="180" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">distance from source</text><line x1="183.0" y1="55.0" x2="183.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><line x1="183.0" y1="165.0" x2="315.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><polyline points="183.0,79.0 188.0,87.2 193.0,94.5 198.0,101.1 203.0,107.0 208.0,112.2 213.0,117.0 218.0,121.2 223.0,124.9 228.0,128.3 233.0,131.3 238.0,134.0 243.0,136.4 248.0,138.6 253.0,140.5 258.0,142.3 263.0,143.8 268.0,145.2 273.0,146.4 278.0,147.6 283.0,148.5 288.0,149.4 293.0,150.2 298.0,150.9 303.0,151.6 308.0,152.2 313.0,152.7" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="249" y="45" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">2. Diffusion</text><text x="249" y="180" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">distance from source</text><line x1="336.0" y1="55.0" x2="336.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><line x1="336.0" y1="165.0" x2="468.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><polyline points="336.0,77.0 341.0,80.2 346.0,83.1 351.0,85.9 356.0,88.5 361.0,91.0 366.0,93.3 371.0,95.4 376.0,97.5 381.0,99.4 386.0,101.2 391.0,102.9 396.0,104.4 401.0,105.9 406.0,107.3 411.0,108.6 416.0,109.9 421.0,111.0 426.0,112.1 431.0,113.1 436.0,114.1 441.0,115.0 446.0,115.9 451.0,116.6 456.0,117.4 461.0,118.1 466.0,118.8" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="402" y="45" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">3. Condensing</text><text x="402" y="180" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">distance from source</text><line x1="489.0" y1="55.0" x2="489.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><line x1="489.0" y1="165.0" x2="621.0" y2="165.0" stroke="#1a1a2e" stroke-width="1.5"/><polyline points="489.0,72.0 494.0,72.3 499.0,72.6 504.0,72.9 509.0,73.2 514.0,73.5 519.0,73.8 524.0,74.1 529.0,74.4 534.0,74.7 539.0,75.0 544.0,75.3 549.0,75.6 554.0,75.9 559.0,76.2 564.0,76.5 569.0,76.8 574.0,77.1 579.0,77.4 584.0,77.7 589.0,78.0 594.0,78.3 599.0,78.6 604.0,78.9 609.0,79.2 614.0,79.5 619.0,79.8" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="555" y="45" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">4. Saturation</text><text x="555" y="180" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">distance from source</text><text x="18" y="110" font-size="10" text-anchor="middle" transform="rotate(-90 18 110)" fill="#1a1a2e" font-family="inherit">% infected</text>
+</svg></div>
+<ol>
+  <li><strong>Primary stage:</strong> cases begin near the source. There is a strong contrast with other areas.</li>
+  <li><strong>Diffusion stage:</strong> new centres appear further away, and the contrast is reduced.</li>
+  <li><strong>Condensing stage:</strong> numbers become more equal everywhere.</li>
+  <li><strong>Saturation stage:</strong> the spread slows, because few people are left to infect.</li>
+</ol>
+<table>
+  <tr><th>Type of diffusion</th><th>How it works</th></tr>
+  <tr><td><strong>Expansion</strong></td><td>Spreads outwards but stays strong at the source</td></tr>
+  <tr><td><strong>Relocation</strong></td><td>Leaves the source and moves to a new area</td></tr>
+  <tr><td><strong>Contagious</strong></td><td>Spreads through direct contact, so near places are reached first</td></tr>
+  <tr><td><strong>Hierarchical</strong></td><td>Moves from large cities to smaller ones, often by air travel</td></tr>
+</table>
+<p><strong>Barriers to diffusion.</strong> Physical barriers include mountains, seas, deserts and cold. Socio-economic barriers include borders, vaccination, quarantine and limits on travel. They usually slow a disease and rarely stop it.</p>
+
+<h2>2. Physical factors and disease</h2>
+<table>
+  <tr><th>Factor</th><th>Link with disease</th></tr>
+  <tr><td><strong>Temperature</strong></td><td>The malaria parasite needs about 18 °C or more to develop in the mosquito</td></tr>
+  <tr><td><strong>Precipitation</strong></td><td>Mosquitoes breed in still water. Floods wash sewage into drinking water</td></tr>
+  <tr><td><strong>Relief</strong></td><td>High areas are cooler, so there are fewer mosquitoes. Steep slopes drain water away</td></tr>
+  <tr><td><strong>Water sources</strong></td><td>Slow rivers and lakes suit the snails that carry bilharzia (schistosomiasis)</td></tr>
+</table>
+<div class="definition"><strong>Vector:</strong> a living thing that carries a pathogen from one host to another, such as a mosquito or a tick.</div>
+<p><strong>Seasons.</strong> In south Asia dengue and cholera rise with the monsoon rains. In the African "meningitis belt", the disease is worst in the dry, dusty season. Influenza peaks in winter.</p>
+<p><strong>Climate change and new places.</strong> <strong>West Nile virus</strong>, carried by mosquitoes, reached New York in 1999 and spread across the USA. It now appears in more of Europe each summer. The <strong>tsetse fly</strong>, which carries sleeping sickness, may move to higher and cooler areas of Africa. <strong>Ticks</strong> are active for longer, so Lyme disease is spreading north.</p>
+<p><strong>Zoonotic diseases</strong> spread to people where they live close to animals or enter wild habitats. Bird flu can pass from wild birds to poultry and then to farmers. Rabies spreads mostly through dog bites where dogs are not vaccinated. Clearing of forest, animal markets and crowded farms all increase the risk.</p>
+
+<h2>3. Natural hazards and disease: Haiti</h2>
+<div class="case-study"><strong>Case study: the 2010 earthquake and cholera in Haiti (LIDC).</strong> <strong>The hazard:</strong> a magnitude 7.0 earthquake hit near the capital, Port-au-Prince, in January 2010. Well over 100 000 people died and more than a million lost their homes. <strong>The disease:</strong> cholera, which spreads in water polluted by sewage, began in October 2010. Haiti had not recorded it before. Tests showed that it came from a camp of UN soldiers whose sewage entered a branch of the Artibonite River. By 2019 there had been about 820 000 cases and nearly 10 000 deaths.</div>
+<table>
+  <tr><th>Factor</th><th>How it increased risk</th></tr>
+  <tr><td><strong>Climate</strong></td><td>Warm water helps the bacteria to live. Hurricanes, such as Matthew in 2016, caused new peaks</td></tr>
+  <tr><td><strong>Water and sanitation</strong></td><td>Before the earthquake, fewer than one in five people had proper toilets. Many drank river water</td></tr>
+  <tr><td><strong>Population density</strong></td><td>Camps in the capital were very crowded</td></tr>
+  <tr><td><strong>Health care</strong></td><td>Hospitals were damaged. People had no immunity, and vaccine was scarce</td></tr>
+</table>
+<p><strong>Impacts on people:</strong> deaths, lost work and school, fear, anger at the UN, and less trust in aid workers.</p>
+<p><strong>Strategies.</strong> International: Médecins Sans Frontières (MSF) and Cuban doctors ran treatment centres, and the UN apologised in 2016 and promised money. National: the government had a ten-year plan for clean water and used oral vaccines from 2012. Deaths fell quickly once patients received simple salts and water. Haiti had no cases for over three years, but cholera returned in 2022, as gang violence cut off water, fuel and health care.</p>
+<p><strong>Was the earthquake the cause?</strong> Not directly. It started far from the damaged area. But poverty, poor sanitation and the arrival of outside help all made the outbreak possible.</p>
+
+<h2>4. Disease and economic development</h2>
+<h3>The epidemiological transition</h3>
+<div class="definition"><strong>Epidemiological transition:</strong> the change in the main causes of death as a country develops, from communicable to non-communicable disease.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 650 222" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The epidemiological transition" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar5k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar5r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar5g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar5o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="325.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The epidemiological transition</text>
+<line x1="60.0" y1="40.0" x2="60.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5"/><line x1="60.0" y1="190.0" x2="560.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="310" y="210" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">level of development / time</text><polyline points="60.0,61.8 70.0,62.1 80.0,62.5 90.0,62.9 100.0,63.5 110.0,64.1 120.0,64.8 130.0,65.6 140.0,66.6 150.0,67.7 160.0,69.0 170.0,70.4 180.0,72.1 190.0,74.1 200.0,76.3 210.0,78.7 220.0,81.5 230.0,84.6 240.0,88.0 250.0,91.7 260.0,95.7 270.0,100.0 280.0,104.5 290.0,109.3 300.0,114.1 310.0,119.0 320.0,123.9 330.0,128.7 340.0,133.5 350.0,138.0 360.0,142.3 370.0,146.3 380.0,150.0 390.0,153.4 400.0,156.5 410.0,159.3 420.0,161.7 430.0,163.9 440.0,165.9 450.0,167.6 460.0,169.0 470.0,170.3 480.0,171.4 490.0,172.4 500.0,173.2 510.0,173.9 520.0,174.5 530.0,175.1 540.0,175.5 550.0,175.9 560.0,176.2" fill="none" stroke="#2563eb" stroke-width="3"/><polyline points="60.0,168.3 70.0,168.0 80.0,167.6 90.0,167.2 100.0,166.7 110.0,166.1 120.0,165.5 130.0,164.7 140.0,163.8 150.0,162.7 160.0,161.5 170.0,160.1 180.0,158.5 190.0,156.6 200.0,154.6 210.0,152.2 220.0,149.6 230.0,146.6 240.0,143.4 250.0,139.9 260.0,136.1 270.0,132.0 280.0,127.7 290.0,123.2 300.0,118.7 310.0,114.0 320.0,109.3 330.0,104.8 340.0,100.3 350.0,96.0 360.0,91.9 370.0,88.1 380.0,84.6 390.0,81.4 400.0,78.4 410.0,75.8 420.0,73.4 430.0,71.4 440.0,69.5 450.0,67.9 460.0,66.5 470.0,65.3 480.0,64.2 490.0,63.3 500.0,62.5 510.0,61.9 520.0,61.3 530.0,60.8 540.0,60.4 550.0,60.0 560.0,59.7" fill="none" stroke="#dc2626" stroke-width="3"/><text x="566" y="180" text-anchor="start" font-family="system-ui" font-size="10" fill="#2563eb" font-weight="600">communicable</text><text x="566" y="62" text-anchor="start" font-family="system-ui" font-size="10" fill="#dc2626" font-weight="600">non-</text><text x="566" y="75" text-anchor="start" font-family="system-ui" font-size="10" fill="#dc2626" font-weight="600">communicable</text><text x="110" y="52" text-anchor="middle" font-family="system-ui" font-size="10" fill="#475569">stage 1</text><text x="235" y="52" text-anchor="middle" font-family="system-ui" font-size="10" fill="#475569">stage 2</text><text x="385" y="40" text-anchor="middle" font-family="system-ui" font-size="10" fill="#475569">stage 3</text><text x="510" y="40" text-anchor="middle" font-family="system-ui" font-size="10" fill="#475569">stage 4</text><line x1="170.0" y1="44.0" x2="170.0" y2="190.0" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3"/><line x1="310.0" y1="44.0" x2="310.0" y2="190.0" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3"/><line x1="450.0" y1="44.0" x2="450.0" y2="190.0" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3"/><text x="44" y="115" font-size="11" text-anchor="middle" transform="rotate(-90 44 115)" fill="#1a1a2e" font-family="inherit">share of deaths</text>
+</svg></div>
+<table>
+  <tr><th>Stage</th><th>Main features</th></tr>
+  <tr><td><strong>1. Pestilence and famine</strong></td><td>Life is short. Infections and hunger are the main causes of death</td></tr>
+  <tr><td><strong>2. Receding pandemics</strong></td><td>Better food, clean water and sanitation. Fewer children die</td></tr>
+  <tr><td><strong>3. Degenerative and human-made diseases</strong></td><td>Longer life. Heart disease, cancer and diabetes increase</td></tr>
+  <tr><td><strong>4. Delayed degenerative diseases</strong></td><td>Treatment lets people live longer with these diseases</td></tr>
+</table>
+<p>The model is simple. Many EDCs have a <strong>double burden</strong>: infections are still common, while NCDs rise quickly. HIV, COVID-19 and resistance to drugs show that infections can also return.</p>
+<h3>Why patterns differ</h3>
+<table>
+  <tr><th>LIDCs: "diseases of poverty"</th><th>ACs: "diseases of affluence"</th></tr>
+  <tr><td>Dirty water, poor sanitation</td><td>Diets high in sugar, salt and fat</td></tr>
+  <tr><td>Not enough food, so weaker immunity</td><td>Little physical activity</td></tr>
+  <tr><td>Few doctors, vaccines and medicines</td><td>Ageing populations</td></tr>
+  <tr><td>Crowded homes</td><td>Smoking and alcohol</td></tr>
+</table>
+<p>These labels can mislead. Within ACs, NCDs are most common among poorer people. Most deaths from NCDs now happen in EDCs and LIDCs.</p>
+<div class="case-study"><strong>Case study: air pollution and lung cancer in China (EDC).</strong> Rapid growth from the 1980s used huge amounts of coal. Factories, power stations and traffic produced fine particles called <strong>PM2.5</strong>, which go deep into the lungs. In January 2013 levels in Beijing were more than 30 times the World Health Organization (WHO) guideline. <strong>Impact:</strong> lung cancer is China's most common cancer. Smoking is still the largest cause, but polluted air also adds to deaths from lung cancer, stroke and heart disease. Northern cities, which burn coal for heating, have been worst. <strong>National solutions:</strong> a "war against pollution" from 2014: coal boilers closed, factories moved, limits on cars, and more electric transport. PM2.5 fell by <strong>41%</strong> between 2013 and 2022, and by over half in Beijing. <strong>Global solutions:</strong> WHO guidelines on air quality, the WHO treaty on tobacco control, and climate agreements that reduce coal use. Pollution is still several times higher than the WHO guideline.</div>
+
+<h2>5. How well are diseases dealt with?</h2>
+<div class="case-study"><strong>Communicable disease: malaria in Ethiopia (LIDC).</strong> <strong>Pattern:</strong> about 75% of the land has malaria, mostly below 2000 m. The high central areas are too cool. Peaks follow the rains, from September to December. Cases fell to about 900 000 in 2019, but rose to over 7.3 million in the first ten months of 2024. Oromia had 44% of these. <strong>Environmental causes:</strong> warm lowlands, seasonal rain, still water, and warming that lets mosquitoes live higher up. A new mosquito, Anopheles stephensi, breeds in city water tanks. <strong>Human causes:</strong> war and displacement, workers who move to lowland farms, irrigation, poor housing and few clinics. <strong>Impacts:</strong> missed work at harvest and school absence, cost of treatment, and pressure on hospitals. Malaria keeps families poor.</div>
+<table>
+  <tr><th>Response in Ethiopia</th><th>Type</th><th>Success</th></tr>
+  <tr><td>Bed nets and spraying of homes</td><td>Direct</td><td>Deaths fell by over half between 2000 and 2019. Insects are becoming resistant</td></tr>
+  <tr><td>About 40 000 health extension workers, who test and treat in villages</td><td>Direct</td><td>Reaches remote areas, but conflict has closed many clinics</td></tr>
+  <tr><td>Money from the Global Fund, the US and WHO supplies</td><td>International</td><td>Essential, but world funding fell by about 11% in 2025</td></tr>
+  <tr><td>Drainage, better housing and education</td><td>Indirect</td><td>Helps with many diseases but is slow</td></tr>
+  <tr><td>Malaria vaccine for young children</td><td>Direct</td><td>Introduced in some districts; it gives partial protection</td></tr>
+</table>
+<div class="case-study"><strong>Non-communicable disease: diabetes in the UK (AC).</strong> <strong>Pattern:</strong> about 4.7 million people have a diagnosis, and almost 6 million have the disease if undiagnosed cases are included. About 90% have <strong>type 2</strong>. Rates are higher in poorer areas, in older people, and in people of South Asian and Black heritage, who are two to four times more likely to develop it. <strong>Social causes:</strong> less active work and leisure, and an ageing population. <strong>Economic causes:</strong> processed food is often cheaper and easier to buy than fresh food. <strong>Cultural causes:</strong> large portions, sugary drinks and snacks. Genes also matter, and type 1 cannot be prevented. <strong>Impacts:</strong> every week there are about 184 amputations and 700 heart attacks linked to diabetes. It costs the NHS <strong>£10.7 billion</strong> a year, and 60% of this is spent on complications.</div>
+<table>
+  <tr><th>Response in the UK</th><th>Type</th><th>Success</th></tr>
+  <tr><td>NHS Diabetes Prevention Programme</td><td>Direct</td><td>Helps people at risk to lose weight; it reduces the risk for those who finish it</td></tr>
+  <tr><td>Medicines, glucose sensors and weight-loss drugs</td><td>Direct</td><td>Better control, but costly and not equal in all areas</td></tr>
+  <tr><td>Tax on sugary drinks (2018)</td><td>Indirect</td><td>Makers removed much of the sugar from drinks</td></tr>
+  <tr><td>Food labels, cycling routes, school food rules</td><td>Indirect</td><td>Slow change, and hard to measure</td></tr>
+  <tr><td>WHO targets on NCDs</td><td>International</td><td>Guides policy but is not binding</td></tr>
+</table>
+
+<h2>6. Can diseases be predicted and mitigated?</h2>
+<h3>International organisations</h3>
+<p><strong>The World Health Organization (WHO)</strong> is part of the UN. It:</p>
+<ul>
+  <li>collects data and gives early warning of outbreaks</li>
+  <li>can declare a <strong>global health emergency</strong></li>
+  <li>sends experts, sets standards and supports research</li>
+  <li>works with governments on vaccination and training.</li>
+</ul>
+<p>Its limits are that it has a small budget, depends on gifts, and cannot force governments to act. The USA left in January 2026.</p>
+<div class="case-study"><strong>A global outbreak: H1N1 "swine flu", 2009.</strong> The virus was found in Mexico and California in April 2009. Within about seven weeks it had reached over 70 countries, and the WHO declared a pandemic on 11 June. It moved by <strong>hierarchical</strong> diffusion between large cities with airports, and then by <strong>contagious</strong> diffusion in schools and homes. North America, Europe and Australia reported cases early. Africa reported few, partly because of less testing. Estimates of deaths in the first year are between about 150 000 and 575 000. Young people were affected more than usual.</div>
+<div class="case-study"><strong>An NGO: Médecins Sans Frontières and Ebola in Liberia, 2014.</strong> Ebola spread from Guinea to Liberia in March 2014. By December there were over 7700 cases and 3100 deaths. <strong>National level:</strong> MSF warned that the outbreak was out of control months before most governments acted. It trained health workers and advised the ministry. <strong>Local level:</strong> its centre in Monrovia, called ELWA 3, became the largest Ebola centre ever built, with about 250 beds. Teams traced contacts, ran an ambulance service, gave out home protection kits, and gave malaria medicine to over 500 000 people. Local staff explained why safe burials were needed. <strong>Success:</strong> cases fell quickly from late 2014. <strong>Limits:</strong> at first there were too few beds, so sick people were turned away. MSF could not replace a health system.</div>
+<h3>Physical barriers: help or problem?</h3>
+<table>
+  <tr><th>Barrier</th><th>Helps</th><th>Makes worse</th></tr>
+  <tr><td><strong>Relief and remoteness</strong></td><td>Isolated villages may escape infection</td><td>Vaccines and doctors arrive slowly, as in the mountains of Papua New Guinea</td></tr>
+  <tr><td><strong>Sea</strong></td><td>New Zealand used its island position to keep out COVID-19 in 2020</td><td>Supplies must come by air or ship</td></tr>
+  <tr><td><strong>Too much water</strong></td><td>–</td><td>Floods in Pakistan in 2022 blocked roads and led to malaria and cholera</td></tr>
+  <tr><td><strong>Hazards</strong></td><td>–</td><td>Earthquakes damage clinics and break supply lines</td></tr>
+</table>
+<h3>Dealing with pandemics: HIV/AIDS</h3>
+<ul>
+  <li><strong>Screening:</strong> free and home tests. Mothers are tested so that babies can be protected.</li>
+  <li><strong>Treatment:</strong> about 32 million people take antiretroviral medicine. It keeps them healthy and stops them passing on the virus.</li>
+  <li><strong>Funding:</strong> the Global Fund and the US programme PEPFAR paid for most of this in Africa. Large cuts in 2025 closed clinics.</li>
+  <li><strong>Education:</strong> condoms, preventive medicine, clean needles, and action against stigma. Uganda's open campaigns in the 1990s cut infections.</li>
+  <li><strong>Result:</strong> new infections are 65% below the peak in the mid-1990s, and deaths 73% below the peak in 2004. There is still no vaccine or widely used cure.</li>
+</ul>
+
+<h2>7. Can diseases ever be fully eradicated?</h2>
+<div class="definition"><strong>Eradication:</strong> the permanent end of a disease everywhere in the world. <strong>Elimination</strong> means that it has ended in one area.</div>
+<h3>Medicines from nature</h3>
+<p>Many medicines began as plants. The opium poppy gives morphine. Sweet wormwood gives artemisinin, the main treatment for malaria. Willow bark led to aspirin.</p>
+<div class="case-study"><strong>Case study: the rosy periwinkle.</strong> <strong>Growing conditions:</strong> it comes from Madagascar and grows best in warm places with sandy, well-drained soil and plenty of sun. It can survive drought, and it now grows across the tropics. <strong>Medical use:</strong> two medicines, <strong>vincristine</strong> and <strong>vinblastine</strong>, treat childhood leukaemia and Hodgkin's lymphoma. With other drugs, they helped to raise survival in childhood leukaemia from about 10% to about 90%. Hundreds of kilograms of dried leaves give less than 1 g of vincristine. <strong>Trade:</strong> leaves are grown in Madagascar, India and elsewhere and exported to drug companies. Madagascar has received very little of the profit. This is often called <strong>biopiracy</strong>. <strong>Sustainable use:</strong> it is easy to farm, so wild plants need not be taken.</div>
+<p><strong>Conservation issues.</strong> Other medicinal plants grow slowly and are at risk. African cherry bark and wild ginseng have been over-collected. Clearing of forest destroys species before they are studied, and genetic variety is lost. The <strong>CITES</strong> treaty limits trade in some species, and the <strong>Nagoya Protocol</strong> (2014) says that profits should be shared with the country of origin.</p>
+<h3>Top-down strategies</h3>
+<div class="case-study"><strong>Case study: GSK, a pharmaceutical TNC.</strong> GSK has its headquarters in London and sells in most countries. It earns most of its money in the USA and Europe. <strong>Patents</strong> last about 20 years. They let it earn back the cost of research, but they keep prices high. <strong>Breakthrough:</strong> it worked for over 30 years on the first <strong>malaria vaccine</strong>, RTS,S. More than 2 million children in Ghana, Kenya and Malawi received it between 2019 and 2023, and child deaths there fell by 13%. <strong>Manufacturing and distribution:</strong> production is moving to Bharat Biotech in India, and the price should fall below US$5 a dose by 2028. UNICEF and Gavi send doses to African countries. <strong>Debate:</strong> companies spend more on diseases of rich countries, because poor countries cannot pay high prices.</div>
+<table>
+  <tr><th>Disease</th><th>Status</th></tr>
+  <tr><td><strong>Smallpox</strong></td><td>Eradicated in 1980. The vaccine was cheap and stable, infected people were easy to see, and no animals carried it</td></tr>
+  <tr><td><strong>Polio</strong></td><td>Cases have fallen by over 99% since 1988. Wild polio remains only in Pakistan and Afghanistan, with about 50 cases in 2025. Conflict and mistrust block vaccination</td></tr>
+  <tr><td><strong>Guinea worm</strong></td><td>From about 3.5 million cases in 1986 to <strong>10</strong> in 2025. There is no vaccine: success came from water filters and education. Infected dogs make the last step hard</td></tr>
+</table>
+<h3>Bottom-up strategies</h3>
+<ul>
+  <li><strong>Education by local people</strong> is trusted more than orders from outside. In Guinea worm villages, volunteers teach families to filter water and report cases.</li>
+  <li><strong>The role of women.</strong> Women often collect water, prepare food and care for the sick. When they are educated, their children are more likely to be vaccinated and survive. In Bangladesh, women taught neighbours to make a drink of salt, sugar and water for diarrhoea, which cut child deaths.</li>
+  <li>In Ethiopia, women in the Health Development Army visit homes to promote toilets, nets and vaccines.</li>
+</ul>
+<p><strong>Overall:</strong> very few diseases can be eradicated. It needs an effective tool, no animal host, easy diagnosis, enough money and peace. The best results combine top-down science and money with bottom-up trust.</p>
+
+<h2>8. Skills</h2>
+<ul>
+  <li><strong>Choropleth</strong> and <strong>proportional symbol</strong> maps show patterns of disease. Rates per 100 000 people are fairer than totals.</li>
+  <li><strong>Spearman's rank</strong> can test a link, such as between income and a disease.</li>
+</ul>
+<div class="equation">incidence rate = new cases ÷ population × 100 000</div>
+<div class="worked-example"><strong>Worked example:</strong> A region has 3600 new TB cases and 2.4 million people. Rate = 3600 ÷ 2 400 000 × 100 000 = <strong>150 per 100 000</strong>.</div>
+
+<h2>Quick check</h2>
+<ol>
+  <li>What is the difference between an epidemic and a pandemic?</li>
+  <li>Name the four stages of Hägerstrand's model.</li>
+  <li>Why did cholera spread so quickly in Haiti?</li>
+  <li>What is the epidemiological transition?</li>
+  <li>Why was smallpox easier to eradicate than malaria?</li>
+</ol>
+<div class="worked-example"><strong>Answers:</strong> (1) An epidemic is a sudden rise in one region; a pandemic spreads across many countries. (2) Primary, diffusion, condensing and saturation. (3) Sewage polluted the river, few people had clean water or toilets, and nobody had immunity. (4) The change from communicable to non-communicable disease as a country develops. (5) It had a cheap, effective vaccine and no animal or insect carried it.</div>
+
+</div>
+</body>
+</html>
