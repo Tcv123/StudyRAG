@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — S1.5: Errors, Power, t-Tests and Confidence Intervals — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic S1.5</p>
+<h1>S1.5: Errors, Power, t-Tests and Confidence Intervals</h1>
+<div class="definition"><strong>Null hypothesis, \(H_0\):</strong> what we assume is true at the start of a test. We reject it only if the evidence is strong enough.</div>
+<div class="definition"><strong>Significance level:</strong> the greatest probability that we allow of rejecting \(H_0\) when it is true.</div>
+
+<h2>1. Two ways to be wrong</h2>
+<table>
+  <tr><th>Decision</th><th>\(H_0\) is true</th><th>\(H_0\) is false</th></tr>
+  <tr><td>Reject \(H_0\)</td><td><strong>Type I error</strong></td><td>Correct. Its probability is the <strong>power</strong></td></tr>
+  <tr><td>Do not reject \(H_0\)</td><td>Correct</td><td><strong>Type II error</strong></td></tr>
+</table>
+<div class="equation">$$\text{power}=1-P(\text{Type II error})$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 232" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Type I error, Type II error and power" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar18k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar18b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar18r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar18g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar18o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Type I error, Type II error and power</text>
+<polyline points="238.8,190.0 238.8,188.5 241.1,188.4 243.4,188.2 245.8,188.0 248.1,187.7 250.4,187.5 252.7,187.2 255.0,186.9 257.4,186.6 259.7,186.2 262.0,185.8 264.3,185.4 266.6,184.9 269.0,184.4 271.3,183.9 273.6,183.3 275.9,182.6 278.2,181.9 280.6,181.2 282.9,180.4 285.2,179.6 287.5,178.7 289.8,177.7 292.2,176.6 294.5,175.5 296.8,174.4 299.1,173.1 301.4,171.8 303.8,170.4 306.1,169.0 308.4,167.4 310.7,165.8 313.0,164.1 315.4,162.3 317.7,160.4 320.0,158.5 322.3,156.4 324.6,154.3 327.0,152.1 329.3,149.8 331.6,147.5 333.9,145.0 336.2,142.5 338.6,140.0 340.9,137.3 343.2,134.6 345.5,131.9 347.8,129.1 350.2,126.2 352.5,123.3 354.8,120.4 357.1,117.5 359.4,114.5 361.8,111.5 364.1,108.5 366.4,105.5 368.7,102.6 371.0,99.6 373.4,96.7 375.7,93.8 378.0,91.0 378.0,190.0" fill="#fde68a" stroke="none" stroke-width="0"/><polyline points="378.0,190.0 378.0,156.0 379.8,157.6 381.6,159.1 383.4,160.7 385.2,162.1 387.1,163.5 388.9,164.9 390.7,166.2 392.5,167.5 394.3,168.7 396.1,169.9 397.9,171.0 399.8,172.0 401.6,173.1 403.4,174.0 405.2,175.0 407.0,175.9 408.8,176.7 410.6,177.5 412.4,178.3 414.3,179.0 416.1,179.7 417.9,180.4 419.7,181.0 421.5,181.6 423.3,182.2 425.1,182.7 427.0,183.2 428.8,183.7 430.6,184.1 432.4,184.5 434.2,184.9 436.0,185.3 437.8,185.6 439.6,186.0 441.5,186.3 443.3,186.5 445.1,186.8 446.9,187.1 448.7,187.3 450.5,187.5 452.3,187.7 454.2,187.9 456.0,188.1 457.8,188.2 459.6,188.4 461.4,188.5 463.2,188.6 465.0,188.7 466.9,188.8 468.7,188.9 470.5,189.0 472.3,189.1 474.1,189.2 475.9,189.3 477.7,189.3 479.5,189.4 481.4,189.5 483.2,189.5 485.0,189.6 486.8,189.6 486.8,190.0" fill="#fca5a5" stroke="none" stroke-width="0"/><line x1="70.0" y1="190.0" x2="600.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar18k)"/><polyline points="90.0,188.5 93.3,188.3 96.6,188.0 99.9,187.7 103.2,187.3 106.5,186.9 109.8,186.4 113.1,185.8 116.5,185.2 119.8,184.5 123.1,183.7 126.4,182.8 129.7,181.9 133.0,180.8 136.3,179.6 139.6,178.3 142.9,176.9 146.2,175.3 149.5,173.6 152.8,171.7 156.1,169.7 159.4,167.5 162.7,165.2 166.1,162.7 169.4,160.0 172.7,157.2 176.0,154.2 179.3,151.0 182.6,147.7 185.9,144.2 189.2,140.6 192.5,136.8 195.8,133.0 199.1,129.0 202.4,124.9 205.7,120.7 209.0,116.5 212.3,112.3 215.7,108.0 219.0,103.8 222.3,99.6 225.6,95.4 228.9,91.4 232.2,87.4 235.5,83.7 238.8,80.0 242.1,76.6 245.4,73.4 248.7,70.5 252.0,67.8 255.3,65.5 258.6,63.4 261.9,61.7 265.3,60.3 268.6,59.3 271.9,58.6 275.2,58.4 278.5,58.5 281.8,58.9 285.1,59.8 288.4,61.0 291.7,62.5 295.0,64.4 298.3,66.6 301.6,69.1 304.9,71.9 308.2,75.0 311.5,78.3 314.9,81.8 318.2,85.5 321.5,89.4 324.8,93.4 328.1,97.5 331.4,101.7 334.7,105.9 338.0,110.1 341.3,114.4 344.6,118.6 347.9,122.8 351.2,126.9 354.5,131.0 357.8,134.9 361.1,138.7 364.5,142.4 367.8,146.0 371.1,149.4 374.4,152.6 377.7,155.7 381.0,158.6 384.3,161.4 387.6,163.9 390.9,166.4 394.2,168.6 397.5,170.7 400.8,172.7 404.1,174.4 407.4,176.1 410.7,177.6 414.1,179.0 417.4,180.2 420.7,181.3 424.0,182.4 427.3,183.3 430.6,184.1 433.9,184.9 437.2,185.5 440.5,186.1 443.8,186.6 447.1,187.1 450.4,187.5 453.7,187.8 457.0,188.1 460.3,188.4 463.7,188.7 467.0,188.9 470.3,189.0 473.6,189.2 476.9,189.3 480.2,189.4 483.5,189.5 486.8,189.6" fill="none" stroke="#1a73e8" stroke-width="2.5"/><polyline points="238.8,188.5 241.9,188.3 245.0,188.0 248.1,187.7 251.2,187.4 254.3,187.0 257.4,186.6 260.5,186.1 263.6,185.5 266.7,184.9 269.8,184.2 272.9,183.5 276.0,182.6 279.1,181.7 282.2,180.7 285.3,179.5 288.4,178.3 291.5,176.9 294.6,175.5 297.7,173.9 300.8,172.2 303.9,170.3 307.0,168.3 310.1,166.2 313.2,163.9 316.3,161.5 319.4,159.0 322.5,156.3 325.6,153.4 328.7,150.4 331.8,147.3 334.9,144.0 338.0,140.6 341.1,137.1 344.2,133.4 347.3,129.7 350.4,125.9 353.5,122.0 356.6,118.1 359.7,114.1 362.8,110.1 365.9,106.2 369.0,102.2 372.1,98.3 375.2,94.4 378.3,90.6 381.4,87.0 384.5,83.4 387.6,80.0 390.7,76.8 393.8,73.8 396.9,71.0 400.0,68.5 403.1,66.2 406.2,64.1 409.3,62.4 412.4,61.0 415.5,59.8 418.6,59.0 421.7,58.5 424.8,58.3 427.9,58.5 431.0,59.0 434.1,59.8 437.2,61.0 440.3,62.4 443.4,64.1 446.5,66.2 449.6,68.5 452.7,71.0 455.8,73.8 458.9,76.8 462.0,80.0 465.1,83.4 468.2,87.0 471.3,90.6 474.4,94.4 477.5,98.3 480.6,102.2 483.7,106.2 486.8,110.1 489.9,114.1 493.0,118.1 496.1,122.0 499.2,125.9 502.3,129.7 505.4,133.4 508.5,137.1 511.6,140.6 514.7,144.0 517.8,147.3 520.9,150.4 524.0,153.4 527.1,156.3 530.2,159.0 533.3,161.5 536.4,163.9 539.5,166.2 542.6,168.3 545.7,170.3 548.8,172.2 551.9,173.9 555.0,175.5 558.1,176.9 561.2,178.3 564.3,179.5 567.4,180.7 570.5,181.7 573.6,182.6 576.7,183.5 579.8,184.2 582.9,184.9 586.0,185.5 589.1,186.1 592.2,186.6 595.3,187.0 598.4,187.4 601.5,187.7 604.6,188.0 607.7,188.3 610.8,188.5" fill="none" stroke="#d97706" stroke-width="2.5"/><line x1="378.0" y1="196.0" x2="378.0" y2="44.0" stroke="#1a1a2e" stroke-width="1.6" stroke-dasharray="5 4"/><text x="377.98999999999995" y="38" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">critical value</text><text x="276" y="52" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a73e8" font-weight="600">H₀ true</text><text x="454.8" y="52" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b45309" font-weight="600">real mean</text><text x="334.9" y="180" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Type II</text><line x1="396.9" y1="184.0" x2="455.8" y2="216.0" stroke="#b91c1c" stroke-width="1.2"/><text x="458.90000000000003" y="220" text-anchor="start" font-family="system-ui" font-size="11" fill="#b91c1c" font-weight="600">Type I</text><text x="437.2" y="130" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">power</text><text x="176.8" y="212" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">do not reject H₀</text><text x="561.2" y="212" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">reject H₀</text>
+</svg></div>
+<p>You must be able to describe each error <strong>in context</strong>.</p>
+<div class="example"><strong>Worked example: errors in context</strong><br>A factory tests whether the mean mass of its bags has fallen below 1 kg.<br>Type I error: deciding that the mean mass has fallen when it has not.<br>Type II error: deciding that there is no evidence of a fall when the mean mass has in fact fallen.</div>
+
+<h2>2. The probability of a Type I error</h2>
+<p>\(P(\text{Type I error})\) is the probability that the result is in the critical region when \(H_0\) is <strong>true</strong>.</p>
+<table>
+  <tr><th>Test</th><th>\(P(\text{Type I error})\)</th></tr>
+  <tr><td>Normal (continuous)</td><td>Exactly the significance level</td></tr>
+  <tr><td>Binomial or Poisson (discrete)</td><td>The <strong>actual</strong> probability of the critical region, which is usually less than the significance level</td></tr>
+</table>
+<div class="example"><strong>Worked example: a binomial test</strong><br>\(X\sim B(20,p)\). \(H_0:p=0.3\), \(H_1:p>0.3\), 5% level.<br>\(P(X\ge9)=0.113\) and \(P(X\ge10)=0.0480\), so the critical region is \(X\ge10\).<br>\(P(\text{Type I error})=0.0480\)</div>
+
+<h2>3. Type II error and power</h2>
+<p>To find these you need the <strong>real</strong> value of the parameter. The question gives it to you.</p>
+<table>
+  <tr><th>Step</th><th>What to do</th></tr>
+  <tr><td>1</td><td>Find the critical region. Use the value in \(H_0\)</td></tr>
+  <tr><td>2</td><td>Use the <strong>real</strong> value to find the probability of a result that is <strong>not</strong> in the critical region. This is \(P(\text{Type II error})\)</td></tr>
+  <tr><td>3</td><td>Power \(=1-P(\text{Type II error})\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: binomial</strong><br>In the test above, the real value is \(p=0.5\).<br>\(P(\text{Type II error})=P(X\le9)\) with \(X\sim B(20,0.5)=0.412\).<br>Power \(=1-0.412=0.588\).</div>
+<div class="example"><strong>Worked example: Poisson</strong><br>\(H_0:\lambda=6\), \(H_1:\lambda>6\) has the critical region \(X\ge11\). The real mean is 9.<br>\(P(\text{Type II error})=P(X\le10)\) with \(X\sim\operatorname{Po}(9)=0.706\). Power \(=0.294\).</div>
+<div class="example"><strong>Worked example: normal</strong><br>A sample of 25 is taken from a normal distribution with \(\sigma=8\). \(H_0:\mu=100\), \(H_1:\mu>100\), 5% level. The real mean is 103.<br>Standard error \(=\dfrac8{\sqrt{25}}=1.6\). Reject \(H_0\) if \(\bar x>100+1.645\times1.6=102.63\).<br>\(P(\text{Type II error})=P(\bar X&lt;102.63)\) with \(\bar X\sim N(103,1.6^2)=0.409\). Power \(=0.591\).</div>
+<h3>How to increase the power</h3>
+<ul>
+  <li>Take a <strong>larger sample</strong>. This is the best way.</li>
+  <li>Use a larger significance level. But this also increases the probability of a Type I error.</li>
+</ul>
+<p>Power is also greater when the real value is further from the value in \(H_0\).</p>
+<div class="exam-tip"><strong>Exam tip:</strong> A Type I error needs \(H_0\) to be true. A Type II error needs \(H_0\) to be false. The same test can never give both.</div>
+
+<h2>4. Estimates from a sample</h2>
+<div class="definition"><strong>Unbiased estimate:</strong> an estimate that is right on average.</div>
+<div class="equation">$$\bar x=\frac{\sum x}n\qquad\qquad s^2=\frac1{n-1}\left(\sum x^2-\frac{(\sum x)^2}n\right)$$</div>
+<div class="definition"><strong>Standard error:</strong> the standard deviation of the sample mean. It is \(\dfrac\sigma{\sqrt n}\), or \(\dfrac s{\sqrt n}\) when we estimate it.</div>
+<p>On a calculator, choose the standard deviation that divides by \(n-1\).</p>
+
+<h2>5. The one-sample t-test</h2>
+<p>When \(\sigma\) is <strong>not known</strong> and we use \(s\), there is more uncertainty, above all for a small sample. The test statistic then has a <strong>t-distribution</strong> with \(\nu=n-1\) degrees of freedom.</p>
+<div class="equation">$$t=\frac{\bar x-\mu}{s/\sqrt n}$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 210" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The t-distribution has heavier tails than the normal" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar19k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar19b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar19r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar19g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar19o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="300.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The t-distribution has heavier tails than the normal</text>
+<line x1="40.0" y1="180.0" x2="560.0" y2="180.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar19k)"/><polyline points="52.0,180.0 56.1,179.9 60.3,179.9 64.4,179.9 68.5,179.9 72.7,179.8 76.8,179.8 80.9,179.7 85.1,179.7 89.2,179.6 93.3,179.5 97.5,179.3 101.6,179.2 105.7,179.0 109.9,178.8 114.0,178.5 118.1,178.2 122.3,177.8 126.4,177.3 130.5,176.8 134.7,176.1 138.8,175.4 142.9,174.5 147.1,173.5 151.2,172.4 155.3,171.1 159.5,169.6 163.6,167.9 167.7,166.1 171.9,164.0 176.0,161.6 180.1,159.1 184.3,156.2 188.4,153.2 192.5,149.8 196.7,146.2 200.8,142.3 204.9,138.1 209.1,133.7 213.2,129.1 217.3,124.2 221.5,119.2 225.6,114.0 229.7,108.6 233.9,103.2 238.0,97.7 242.1,92.3 246.3,86.8 250.4,81.5 254.5,76.3 258.7,71.4 262.8,66.7 266.9,62.3 271.1,58.4 275.2,54.8 279.3,51.7 283.5,49.1 287.6,47.0 291.7,45.6 295.9,44.7 300.0,44.4 304.1,44.7 308.3,45.6 312.4,47.0 316.5,49.1 320.7,51.7 324.8,54.8 328.9,58.4 333.1,62.3 337.2,66.7 341.3,71.4 345.5,76.3 349.6,81.5 353.7,86.8 357.9,92.3 362.0,97.7 366.1,103.2 370.3,108.6 374.4,114.0 378.5,119.2 382.7,124.2 386.8,129.1 390.9,133.7 395.1,138.1 399.2,142.3 403.3,146.2 407.5,149.8 411.6,153.2 415.7,156.2 419.9,159.1 424.0,161.6 428.1,164.0 432.3,166.1 436.4,167.9 440.5,169.6 444.7,171.1 448.8,172.4 452.9,173.5 457.1,174.5 461.2,175.4 465.3,176.1 469.5,176.8 473.6,177.3 477.7,177.8 481.9,178.2 486.0,178.5 490.1,178.8 494.3,179.0 498.4,179.2 502.5,179.3 506.7,179.5 510.8,179.6 514.9,179.7 519.1,179.7 523.2,179.8 527.3,179.8 531.5,179.9 535.6,179.9 539.7,179.9 543.9,179.9 548.0,180.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/><polyline points="52.0,177.7 56.1,177.6 60.3,177.4 64.4,177.2 68.5,177.0 72.7,176.8 76.8,176.6 80.9,176.3 85.1,176.0 89.2,175.7 93.3,175.4 97.5,175.1 101.6,174.7 105.7,174.3 109.9,173.8 114.0,173.3 118.1,172.8 122.3,172.2 126.4,171.5 130.5,170.8 134.7,170.1 138.8,169.3 142.9,168.4 147.1,167.4 151.2,166.3 155.3,165.1 159.5,163.8 163.6,162.4 167.7,160.9 171.9,159.3 176.0,157.5 180.1,155.5 184.3,153.4 188.4,151.1 192.5,148.6 196.7,145.9 200.8,143.0 204.9,139.9 209.1,136.5 213.2,133.0 217.3,129.2 221.5,125.1 225.6,120.9 229.7,116.4 233.9,111.8 238.0,107.0 242.1,102.1 246.3,97.1 250.4,92.0 254.5,87.0 258.7,82.0 262.8,77.2 266.9,72.6 271.1,68.3 275.2,64.4 279.3,60.9 283.5,58.0 287.6,55.6 291.7,53.9 295.9,52.9 300.0,52.5 304.1,52.9 308.3,53.9 312.4,55.6 316.5,58.0 320.7,60.9 324.8,64.4 328.9,68.3 333.1,72.6 337.2,77.2 341.3,82.0 345.5,87.0 349.6,92.0 353.7,97.1 357.9,102.1 362.0,107.0 366.1,111.8 370.3,116.4 374.4,120.9 378.5,125.1 382.7,129.2 386.8,133.0 390.9,136.5 395.1,139.9 399.2,143.0 403.3,145.9 407.5,148.6 411.6,151.1 415.7,153.4 419.9,155.5 424.0,157.5 428.1,159.3 432.3,160.9 436.4,162.4 440.5,163.8 444.7,165.1 448.8,166.3 452.9,167.4 457.1,168.4 461.2,169.3 465.3,170.1 469.5,170.8 473.6,171.5 477.7,172.2 481.9,172.8 486.0,173.3 490.1,173.8 494.3,174.3 498.4,174.7 502.5,175.1 506.7,175.4 510.8,175.7 514.9,176.0 519.1,176.3 523.2,176.6 527.3,176.8 531.5,177.0 535.6,177.2 539.7,177.4 543.9,177.6 548.0,177.7" fill="none" stroke="#1a73e8" stroke-width="2.5"/><polyline points="127.9,180.0 127.9,171.3 126.6,171.5 125.4,171.7 124.1,171.9 122.8,172.1 121.6,172.3 120.3,172.5 119.0,172.6 117.8,172.8 116.5,173.0 115.2,173.1 114.0,173.3 112.7,173.5 111.4,173.6 110.2,173.8 108.9,173.9 107.7,174.0 106.4,174.2 105.1,174.3 103.9,174.4 102.6,174.6 101.3,174.7 100.1,174.8 98.8,174.9 97.5,175.0 96.3,175.2 95.0,175.3 93.7,175.4 92.5,175.5 91.2,175.6 89.9,175.7 88.7,175.8 87.4,175.9 86.1,176.0 84.9,176.0 83.6,176.1 82.4,176.2 81.1,176.3 79.8,176.4 78.6,176.5 77.3,176.5 76.0,176.6 74.8,176.7 73.5,176.7 72.2,176.8 71.0,176.9 69.7,176.9 68.4,177.0 67.2,177.1 65.9,177.1 64.6,177.2 63.4,177.3 62.1,177.3 60.9,177.4 59.6,177.4 58.3,177.5 57.1,177.5 55.8,177.6 54.5,177.6 53.3,177.7 52.0,177.7 52.0,180.0" fill="#fca5a5" stroke="none" stroke-width="0"/><text x="127.888" y="197" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c">−2.776</text><text x="95.4" y="158" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c">2.5%</text><polyline points="472.1,180.0 472.1,171.3 473.4,171.5 474.6,171.7 475.9,171.9 477.2,172.1 478.4,172.3 479.7,172.5 481.0,172.6 482.2,172.8 483.5,173.0 484.8,173.1 486.0,173.3 487.3,173.5 488.6,173.6 489.8,173.8 491.1,173.9 492.3,174.0 493.6,174.2 494.9,174.3 496.1,174.4 497.4,174.6 498.7,174.7 499.9,174.8 501.2,174.9 502.5,175.0 503.7,175.2 505.0,175.3 506.3,175.4 507.5,175.5 508.8,175.6 510.1,175.7 511.3,175.8 512.6,175.9 513.9,176.0 515.1,176.0 516.4,176.1 517.6,176.2 518.9,176.3 520.2,176.4 521.4,176.5 522.7,176.5 524.0,176.6 525.2,176.7 526.5,176.7 527.8,176.8 529.0,176.9 530.3,176.9 531.6,177.0 532.8,177.1 534.1,177.1 535.4,177.2 536.6,177.3 537.9,177.3 539.1,177.4 540.4,177.4 541.7,177.5 542.9,177.5 544.2,177.6 545.5,177.6 546.7,177.7 548.0,177.7 548.0,180.0" fill="#fca5a5" stroke="none" stroke-width="0"/><text x="472.11199999999997" y="197" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c">2.776</text><text x="504.6" y="158" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c">2.5%</text><text x="384.2" y="74" text-anchor="start" font-family="system-ui" font-size="12" fill="#64748b">normal (dashed)</text><text x="415.4" y="132" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a73e8">t with 4 degrees of freedom</text>
+</svg></div>
+<p>The test needs:</p>
+<ul>
+  <li>a random sample</li>
+  <li>a population that is <strong>normally distributed</strong>.</li>
+</ul>
+<div class="example"><strong>Worked example: a t-test</strong><br>A machine should cut rods of mean length 50 mm. A random sample of 8 rods has \(\sum x=392.4\) and \(\sum x^2=19260.9\). Lengths are normally distributed. Test at the 5% level whether the mean is less than 50 mm.<br>\(H_0:\mu=50\), \(H_1:\mu&lt;50\)<br>\(\bar x=49.05\) and \(s^2=\tfrac17\left(19260.9-\tfrac{392.4^2}8\right)=1.954\), so \(s=1.398\).<br>\(t=\dfrac{49.05-50}{1.398/\sqrt8}=-1.92\)<br>\(\nu=7\). The critical value for one tail is \(-1.895\).<br>\(-1.92&lt;-1.895\), so reject \(H_0\). There is evidence that the mean length is less than 50 mm.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For a two-tailed test at the 5% level, use the 97.5% column of the table. For one tail, use the 95% column.</div>
+
+<h2>6. Confidence intervals</h2>
+<div class="definition"><strong>Confidence interval:</strong> a range of values that we use to estimate the population mean. A 95% confidence interval comes from a method that catches the true mean for 95% of samples.</div>
+<table>
+  <tr><th>What you know</th><th>Interval</th></tr>
+  <tr><td>Normal, \(\sigma\) known</td><td>\(\bar x\pm z\dfrac\sigma{\sqrt n}\)</td></tr>
+  <tr><td>Any distribution, <strong>large</strong> sample, \(\sigma\) not known</td><td>\(\bar x\pm z\dfrac s{\sqrt n}\)</td></tr>
+  <tr><td>Normal, <strong>small</strong> sample, \(\sigma\) not known</td><td>\(\bar x\pm t_{n-1}\dfrac s{\sqrt n}\)</td></tr>
+  <tr><td>Confidence</td><td>90%</td><td>95%</td><td>98%</td><td>99%</td></tr>
+  <tr><td>\(z\)</td><td>1.645</td><td>1.960</td><td>2.326</td><td>2.576</td></tr>
+</table>
+<p>For a large sample, the central limit theorem says that \(\bar X\) is approximately normal, even if the population is not.</p>
+<div class="example"><strong>Worked example: \(\sigma\) known</strong><br>\(\bar x=82.4\), \(\sigma=6\), \(n=36\). The 95% interval is \(82.4\pm1.96\times\dfrac6{\sqrt{36}}=(80.4,84.4)\).</div>
+<div class="example"><strong>Worked example: a small sample</strong><br>For the rods in section 5, \(t_7=2.365\) for 95%.<br>\(49.05\pm2.365\times\dfrac{1.398}{\sqrt8}=(47.9,50.2)\)</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 206" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Ten samples give ten different confidence intervals" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar20k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar20b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar20r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar20g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar20o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Ten samples give ten different confidence intervals</text>
+<line x1="300.0" y1="40.0" x2="300.0" y2="196.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><text x="300" y="36" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c" font-weight="600">true mean μ</text><line x1="222.0" y1="52.0" x2="342.0" y2="52.0" stroke="#1a73e8" stroke-width="2"/><circle cx="282.0" cy="52.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="264.0" y1="66.0" x2="384.0" y2="66.0" stroke="#1a73e8" stroke-width="2"/><circle cx="324.0" cy="66.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="246.0" y1="80.0" x2="366.0" y2="80.0" stroke="#1a73e8" stroke-width="2"/><circle cx="306.0" cy="80.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="200.0" y1="94.0" x2="320.0" y2="94.0" stroke="#1a73e8" stroke-width="2"/><circle cx="260.0" cy="94.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="271.0" y1="108.0" x2="391.0" y2="108.0" stroke="#1a73e8" stroke-width="2"/><circle cx="331.0" cy="108.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="232.0" y1="122.0" x2="352.0" y2="122.0" stroke="#1a73e8" stroke-width="2"/><circle cx="292.0" cy="122.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="322.0" y1="136.0" x2="442.0" y2="136.0" stroke="#dc2626" stroke-width="2"/><circle cx="382.0" cy="136.0" r="3.5" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="213.0" y1="150.0" x2="333.0" y2="150.0" stroke="#1a73e8" stroke-width="2"/><circle cx="273.0" cy="150.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="252.0" y1="164.0" x2="372.0" y2="164.0" stroke="#1a73e8" stroke-width="2"/><circle cx="312.0" cy="164.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="237.0" y1="178.0" x2="357.0" y2="178.0" stroke="#1a73e8" stroke-width="2"/><circle cx="297.0" cy="178.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><text x="456" y="140" text-anchor="start" font-family="system-ui" font-size="11" fill="#b91c1c">this interval misses μ</text>
+</svg></div>
+<h3>What an interval tells you</h3>
+<ul>
+  <li>If a claimed mean is <strong>inside</strong> the interval, the data agree with the claim.</li>
+  <li>If it is <strong>outside</strong>, there is evidence against the claim. This matches a two-tailed test.</li>
+  <li>The true mean is fixed. Do not say "the probability that \(\mu\) is in this interval is 95%". The interval is what changes from sample to sample.</li>
+</ul>
+<h3>The width</h3>
+<div class="equation">$$\text{width}=2\times z\frac\sigma{\sqrt n}$$</div>
+<p>The interval is narrower for a larger sample and wider for a higher confidence level. To halve the width, use a sample <strong>4 times</strong> as large.</p>
+<div class="example"><strong>Worked example: the sample size</strong><br>\(\sigma=12\). Find the smallest sample for a 95% interval with a width of less than 5.<br>\(2\times1.96\times\dfrac{12}{\sqrt n}&lt;5\), so \(\sqrt n>9.41\) and \(n>88.5\). The smallest sample is 89.</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using the \(H_0\) value for a Type II error</td><td>Use the real value</td></tr>
+  <tr><td>Saying that \(P(\text{Type I error})\) is always 5%</td><td>For a discrete test, find the actual probability</td></tr>
+  <tr><td>Using \(n\) degrees of freedom</td><td>Use \(n-1\)</td></tr>
+  <tr><td>Using \(z\) for a small sample with \(\sigma\) unknown</td><td>Use \(t\)</td></tr>
+  <tr><td>Forgetting \(\sqrt n\)</td><td>The mean has standard error \(\dfrac s{\sqrt n}\)</td></tr>
+  <tr><td>Rounding the sample size down</td><td>Always round up</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>Power is 0.85. What is \(P(\text{Type II error})\)?</li>
+  <li>A t-test uses a sample of 12. How many degrees of freedom are there?</li>
+  <li>\(\bar x=25\), \(\sigma=4\), \(n=64\). Find a 95% confidence interval.</li>
+  <li>A 95% interval for \(\mu\) is \((17.2,19.2)\). Do the data agree with the claim \(\mu=20\)?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 0.15. (2) 11. (3) \(25\pm0.98=(24.0,26.0)\). (4) No, because 20 is outside the interval.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

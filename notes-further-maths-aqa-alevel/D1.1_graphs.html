@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — D1.1: Graphs — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic D1.1</p>
+<h1>D1.1: Graphs</h1>
+<div class="definition"><strong>Graph:</strong> a set of points, called <strong>vertices</strong>, joined by lines, called <strong>edges</strong>. Only the connections matter. The shape of the drawing does not.</div>
+
+<h2>1. The language of graphs</h2>
+<table>
+  <tr><th>Word</th><th>Meaning</th></tr>
+  <tr><td>Vertex (or node)</td><td>A point</td></tr>
+  <tr><td>Edge (or arc)</td><td>A line that joins two vertices</td></tr>
+  <tr><td>Degree</td><td>The number of edge ends at a vertex. A loop counts twice</td></tr>
+  <tr><td>Simple graph</td><td>A graph with no loops, and at most one edge between any two vertices</td></tr>
+  <tr><td>Connected</td><td>You can get from any vertex to any other along edges</td></tr>
+  <tr><td>Subgraph</td><td>A graph made from some of the vertices and edges of another graph</td></tr>
+  <tr><td>Subdivision</td><td>A graph made by adding new vertices of degree 2 <strong>on</strong> existing edges</td></tr>
+</table>
+<h3>Ways to move around a graph</h3>
+<table>
+  <tr><th>Word</th><th>Meaning</th></tr>
+  <tr><td>Trail</td><td>Moves along edges and uses no edge twice</td></tr>
+  <tr><td>Path</td><td>A trail that also visits no vertex twice</td></tr>
+  <tr><td>Cycle</td><td>A closed path. It returns to its start</td></tr>
+</table>
+<h3>The handshaking rule</h3>
+<p>Each edge has two ends, so:</p>
+<div class="equation">$$\text{sum of the degrees}=2\times\text{number of edges}$$</div>
+<p>The sum is always even, so the number of vertices with an <strong>odd</strong> degree is always even.</p>
+<div class="example"><strong>Worked example: is the graph possible?</strong><br>Can a graph have five vertices with degrees 3, 3, 2, 2 and 1?<br>The sum is 11, which is odd. No such graph exists.</div>
+
+<h2>2. Special graphs</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 670 220" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Four types of graph" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar21k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar21b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar21r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar21g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar21o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="335.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Four types of graph</text>
+<line x1="95.0" y1="55.0" x2="147.3" y2="93.0" stroke="#64748b" stroke-width="1.8"/><line x1="95.0" y1="55.0" x2="127.3" y2="154.5" stroke="#64748b" stroke-width="1.8"/><line x1="95.0" y1="55.0" x2="62.7" y2="154.5" stroke="#64748b" stroke-width="1.8"/><line x1="95.0" y1="55.0" x2="42.7" y2="93.0" stroke="#64748b" stroke-width="1.8"/><line x1="147.3" y1="93.0" x2="127.3" y2="154.5" stroke="#64748b" stroke-width="1.8"/><line x1="147.3" y1="93.0" x2="62.7" y2="154.5" stroke="#64748b" stroke-width="1.8"/><line x1="147.3" y1="93.0" x2="42.7" y2="93.0" stroke="#64748b" stroke-width="1.8"/><line x1="127.3" y1="154.5" x2="62.7" y2="154.5" stroke="#64748b" stroke-width="1.8"/><line x1="127.3" y1="154.5" x2="42.7" y2="93.0" stroke="#64748b" stroke-width="1.8"/><line x1="62.7" y1="154.5" x2="42.7" y2="93.0" stroke="#64748b" stroke-width="1.8"/><circle cx="95.0" cy="55.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="95.0" y="59.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="147.3" cy="93.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="147.30810839623345" y="97.00406530937789" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="127.3" cy="154.5" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="127.32818887608602" y="158.4959346906221" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="62.7" cy="154.5" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="62.67181112391398" y="158.4959346906221" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><circle cx="42.7" cy="93.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="42.69189160376655" y="97.00406530937789" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">E</text><text x="95" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">K₅: complete</text><text x="95" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">every pair joined</text><line x1="224.0" y1="70.0" x2="224.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="224.0" y1="70.0" x2="270.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="224.0" y1="70.0" x2="316.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="70.0" x2="224.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="70.0" x2="270.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="70.0" x2="316.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="316.0" y1="70.0" x2="224.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="316.0" y1="70.0" x2="270.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="316.0" y1="70.0" x2="316.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><circle cx="224.0" cy="70.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="224.0" y="74" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="270.0" cy="70.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="270.0" y="74" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="316.0" cy="70.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="316.0" y="74" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="224.0" cy="150.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="224.0" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">X</text><circle cx="270.0" cy="150.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="270.0" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Y</text><circle cx="316.0" cy="150.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="316.0" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Z</text><text x="270" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">K₃,₃: bipartite</text><text x="270" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">edges only between the two sets</text><line x1="430.0" y1="60.0" x2="395.0" y2="105.0" stroke="#64748b" stroke-width="1.8"/><line x1="430.0" y1="60.0" x2="465.0" y2="105.0" stroke="#64748b" stroke-width="1.8"/><line x1="395.0" y1="105.0" x2="370.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="395.0" y1="105.0" x2="418.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="465.0" y1="105.0" x2="478.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><circle cx="430.0" cy="60.0" r="11" fill="#dbeafe" stroke="#16a34a" stroke-width="1.5"/><text x="430" y="64" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="395.0" cy="105.0" r="11" fill="#dbeafe" stroke="#16a34a" stroke-width="1.5"/><text x="395" y="109" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="465.0" cy="105.0" r="11" fill="#dbeafe" stroke="#16a34a" stroke-width="1.5"/><text x="465" y="109" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="370.0" cy="150.0" r="11" fill="#dbeafe" stroke="#16a34a" stroke-width="1.5"/><text x="370" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><circle cx="418.0" cy="150.0" r="11" fill="#dbeafe" stroke="#16a34a" stroke-width="1.5"/><text x="418" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">E</text><circle cx="478.0" cy="150.0" r="11" fill="#dbeafe" stroke="#16a34a" stroke-width="1.5"/><text x="478" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">F</text><text x="430" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Tree</text><text x="430" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">connected, no cycles</text><line x1="554.6" y1="74.6" x2="625.4" y2="74.6" stroke="#64748b" stroke-width="1.8"/><line x1="625.4" y1="74.6" x2="625.4" y2="145.4" stroke="#64748b" stroke-width="1.8"/><line x1="625.4" y1="145.4" x2="554.6" y2="145.4" stroke="#64748b" stroke-width="1.8"/><line x1="554.6" y1="74.6" x2="554.6" y2="145.4" stroke="#64748b" stroke-width="1.8"/><circle cx="554.6" cy="74.6" r="11" fill="#dbeafe" stroke="#9333ea" stroke-width="1.5"/><text x="554.6446609406727" y="78.64466094067262" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="625.4" cy="74.6" r="11" fill="#dbeafe" stroke="#9333ea" stroke-width="1.5"/><text x="625.3553390593274" y="78.64466094067262" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="625.4" cy="145.4" r="11" fill="#dbeafe" stroke="#9333ea" stroke-width="1.5"/><text x="625.3553390593274" y="149.35533905932738" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="554.6" cy="145.4" r="11" fill="#dbeafe" stroke="#9333ea" stroke-width="1.5"/><text x="554.6446609406727" y="149.35533905932738" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><text x="590" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Cycle C₄</text><text x="590" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">one closed loop</text>
+</svg></div>
+<table>
+  <tr><th>Graph</th><th>Definition</th><th>Number of edges</th></tr>
+  <tr><td>Complete graph, \(K_n\)</td><td>Simple, and every pair of vertices is joined</td><td>\(\tfrac12n(n-1)\)</td></tr>
+  <tr><td>Bipartite</td><td>Vertices are in two sets. Each edge joins one set to the other</td><td>Not fixed</td></tr>
+  <tr><td>Complete bipartite, \(K_{m,n}\)</td><td>Each vertex in one set is joined to all of the other set</td><td>\(mn\)</td></tr>
+  <tr><td>Tree</td><td>Connected, with no cycles</td><td>\(n-1\) for \(n\) vertices</td></tr>
+</table>
+<p>A graph is bipartite if and only if it has no cycle of <strong>odd</strong> length.</p>
+<h3>The complement</h3>
+<div class="definition"><strong>Complement, \(G'\):</strong> the graph with the same vertices as a simple graph \(G\). Two vertices are joined in \(G'\) only if they are <strong>not</strong> joined in \(G\).</div>
+<p>Together, \(G\) and \(G'\) make \(K_n\). So the number of edges in \(G'\) is \(\tfrac12n(n-1)-(\text{edges in }G)\).</p>
+
+<h2>3. Adjacency matrices</h2>
+<div class="definition"><strong>Adjacency matrix:</strong> a table that shows the number of edges between each pair of vertices.</div>
+<table>
+  <tr><th>  </th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+  <tr><td>A</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+  <tr><td>B</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+  <tr><td>C</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+  <tr><td>D</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+</table>
+<ul>
+  <li>The table is symmetrical, because an edge from A to C is also an edge from C to A.</li>
+  <li>The sum of a row is the degree of that vertex. Here C has degree 3.</li>
+  <li>A simple graph has only 0s and 1s, with 0s on the main diagonal.</li>
+</ul>
+
+<h2>4. Eulerian and Hamiltonian graphs</h2>
+<div class="definition"><strong>Eulerian graph:</strong> a connected graph with a closed trail that uses <strong>every edge</strong> once. This happens when <strong>every</strong> vertex has an even degree.</div>
+<div class="definition"><strong>Semi-Eulerian graph:</strong> a connected graph with a trail that uses every edge once but is not closed. This happens when <strong>exactly two</strong> vertices have an odd degree. The trail starts at one of them and ends at the other.</div>
+<div class="definition"><strong>Hamiltonian cycle:</strong> a cycle that visits <strong>every vertex</strong> once. A graph with such a cycle is Hamiltonian.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> <strong>E</strong>ulerian is about <strong>e</strong>dges. Hamiltonian is about vertices. There is no simple degree test for a Hamiltonian cycle, so you must find one.</div>
+<div class="example"><strong>Worked example: which type?</strong><br>\(K_5\): every vertex has degree 4, so it is Eulerian. It also has a Hamiltonian cycle, ABCDEA.<br>\(K_4\): every vertex has degree 3. There are four odd vertices, so it is neither Eulerian nor semi-Eulerian. But ABCDA is a Hamiltonian cycle.</div>
+
+<h2>5. Planar graphs and Euler's formula</h2>
+<div class="definition"><strong>Planar graph:</strong> a graph that can be drawn with no edges crossing. A <strong>face</strong> is a region of this drawing. The outside also counts as a face.</div>
+<div class="equation">$$V-E+F=2\qquad\text{for a connected planar graph}$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 660 204" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="K₄ is planar" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar22k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar22b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar22r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar22g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar22o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="330.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">K₄ is planar</text>
+<line x1="69.0" y1="64.0" x2="151.0" y2="64.0" stroke="#64748b" stroke-width="1.8"/><line x1="69.0" y1="64.0" x2="151.0" y2="146.0" stroke="#64748b" stroke-width="1.8"/><line x1="69.0" y1="64.0" x2="69.0" y2="146.0" stroke="#64748b" stroke-width="1.8"/><line x1="151.0" y1="64.0" x2="151.0" y2="146.0" stroke="#64748b" stroke-width="1.8"/><line x1="151.0" y1="64.0" x2="69.0" y2="146.0" stroke="#64748b" stroke-width="1.8"/><line x1="151.0" y1="146.0" x2="69.0" y2="146.0" stroke="#64748b" stroke-width="1.8"/><circle cx="69.0" cy="64.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="68.98780669118025" y="67.98780669118024" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="151.0" cy="64.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="151.01219330881975" y="67.98780669118025" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="151.0" cy="146.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="151.01219330881975" y="150.01219330881975" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="69.0" cy="146.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="68.98780669118025" y="150.01219330881975" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><text x="110" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">K₄ with a crossing</text><line x1="190.0" y1="105.0" x2="232.0" y2="105.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar22k)"/><text x="211" y="94" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">redraw</text><line x1="330.0" y1="50.0" x2="270.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="330.0" y1="50.0" x2="390.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="330.0" y1="50.0" x2="330.0" y2="112.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="150.0" x2="390.0" y2="150.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="150.0" x2="330.0" y2="112.0" stroke="#64748b" stroke-width="1.8"/><line x1="390.0" y1="150.0" x2="330.0" y2="112.0" stroke="#64748b" stroke-width="1.8"/><circle cx="330.0" cy="50.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="330" y="54" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="270.0" cy="150.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="270" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="390.0" cy="150.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="390" y="154" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="330.0" cy="112.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="330" y="116" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><text x="330" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">K₄ with no crossing</text><text x="306" y="116" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="700">1</text><text x="354" y="116" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="700">2</text><text x="330" y="138" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="700">3</text><text x="404" y="72" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="700">4 (outside)</text><text x="470" y="90" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">V = 4, E = 6, F = 4</text><text x="470" y="114" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="600">V − E + F = 4 − 6 + 4 = 2</text>
+</svg></div>
+<div class="example"><strong>Worked example: using the formula</strong><br>A connected planar graph has 8 vertices and 13 edges. How many faces does it have?<br>\(8-13+F=2\), so \(F=7\).</div>
+<h3>Prove that a graph is not planar</h3>
+<p>In a simple connected planar graph with at least 3 vertices, each face has at least 3 edges and each edge touches 2 faces. So \(3F\le2E\), which leads to:</p>
+<div class="equation">$$E\le3V-6$$</div>
+<p>If the graph has <strong>no triangles</strong>, each face has at least 4 edges. Then \(4F\le2E\), and \(E\le2V-4\).</p>
+<div class="example"><strong>Worked example: \(K_5\) is not planar</strong><br>\(V=5\) and \(E=10\). But \(3V-6=9\), and \(10>9\). So \(K_5\) is not planar.</div>
+<div class="example"><strong>Worked example: \(K_{3,3}\) is not planar</strong><br>It is bipartite, so it has no triangles. \(V=6\) and \(E=9\). But \(2V-4=8\), and \(9>8\). So \(K_{3,3}\) is not planar.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> These rules can only show that a graph is <strong>not</strong> planar. If \(E\le3V-6\), the graph may or may not be planar. To show that it is planar, draw it with no crossings.</div>
+
+<h2>6. Kuratowski's theorem</h2>
+<div class="definition"><strong>Kuratowski's theorem:</strong> a graph is planar if and only if it has <strong>no</strong> subgraph that is \(K_5\), \(K_{3,3}\) or a subdivision of one of them.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 610 220" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The two graphs that cannot be planar" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar23k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar23b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar23r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar23g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar23o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="305.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The two graphs that cannot be planar</text>
+<line x1="95.0" y1="49.0" x2="148.3" y2="87.7" stroke="#64748b" stroke-width="1.8"/><line x1="95.0" y1="49.0" x2="127.9" y2="150.3" stroke="#64748b" stroke-width="1.8"/><line x1="95.0" y1="49.0" x2="62.1" y2="150.3" stroke="#64748b" stroke-width="1.8"/><line x1="95.0" y1="49.0" x2="41.7" y2="87.7" stroke="#64748b" stroke-width="1.8"/><line x1="148.3" y1="87.7" x2="127.9" y2="150.3" stroke="#64748b" stroke-width="1.8"/><line x1="148.3" y1="87.7" x2="62.1" y2="150.3" stroke="#64748b" stroke-width="1.8"/><line x1="148.3" y1="87.7" x2="41.7" y2="87.7" stroke="#64748b" stroke-width="1.8"/><line x1="127.9" y1="150.3" x2="62.1" y2="150.3" stroke="#64748b" stroke-width="1.8"/><line x1="127.9" y1="150.3" x2="41.7" y2="87.7" stroke="#64748b" stroke-width="1.8"/><line x1="62.1" y1="150.3" x2="41.7" y2="87.7" stroke="#64748b" stroke-width="1.8"/><circle cx="95.0" cy="49.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="95.0" y="53.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="148.3" cy="87.7" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="148.2591649125286" y="91.69504831500295" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="127.9" cy="150.3" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="127.9159741283785" y="154.30495168499706" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="62.1" cy="150.3" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="62.08402587162151" y="154.30495168499706" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><circle cx="41.7" cy="87.7" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="41.740835087471396" y="91.69504831500295" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">E</text><text x="95" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">K₅</text><line x1="224.0" y1="65.0" x2="224.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="224.0" y1="65.0" x2="270.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="224.0" y1="65.0" x2="316.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="65.0" x2="224.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="65.0" x2="270.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="270.0" y1="65.0" x2="316.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="316.0" y1="65.0" x2="224.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="316.0" y1="65.0" x2="270.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="316.0" y1="65.0" x2="316.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><circle cx="224.0" cy="65.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="224.0" y="69" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="270.0" cy="65.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="270.0" y="69" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="316.0" cy="65.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="316.0" y="69" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="224.0" cy="145.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="224.0" y="149" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">X</text><circle cx="270.0" cy="145.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="270.0" y="149" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Y</text><circle cx="316.0" cy="145.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="316.0" y="149" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Z</text><text x="270" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">K₃,₃</text><line x1="420.0" y1="65.0" x2="480.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="420.0" y1="65.0" x2="540.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="480.0" y1="65.0" x2="420.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="480.0" y1="65.0" x2="480.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="480.0" y1="65.0" x2="540.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="540.0" y1="65.0" x2="420.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="540.0" y1="65.0" x2="480.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="540.0" y1="65.0" x2="540.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><line x1="420.0" y1="65.0" x2="420.0" y2="105.0" stroke="#64748b" stroke-width="1.8"/><line x1="420.0" y1="105.0" x2="420.0" y2="145.0" stroke="#64748b" stroke-width="1.8"/><circle cx="420.0" cy="65.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="420.0" y="69" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="480.0" cy="65.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="480.0" y="69" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="540.0" cy="65.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="540.0" y="69" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="420.0" cy="145.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="420.0" y="149" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">X</text><circle cx="480.0" cy="145.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="480.0" y="149" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Y</text><circle cx="540.0" cy="145.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="540.0" y="149" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Z</text><circle cx="420.0" cy="105.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="420.0" y="109" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">P</text><circle cx="420.0" cy="105.0" r="11" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/><text x="420.0" y="109" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">P</text><text x="480" y="190" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">a subdivision of K₃,₃</text><text x="480" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">vertex P is added on the edge AX</text>
+</svg></div>
+<p>To prove that a graph is not planar:</p>
+<ol>
+  <li>Look for a part with five vertices of degree 4 or more (\(K_5\)), or six of degree 3 or more (\(K_{3,3}\)).</li>
+  <li>List the edges and paths that make the subgraph.</li>
+  <li>Say which vertices are only "extra" points on an edge.</li>
+  <li>Name the theorem in your conclusion.</li>
+</ol>
+
+<h2>7. Isomorphic graphs</h2>
+<div class="definition"><strong>Isomorphic:</strong> two graphs are isomorphic if they have the same connections. You can match the vertices so that edges match edges.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 210" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Two isomorphic graphs" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar24k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar24b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar24r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar24g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar24o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Two isomorphic graphs</text>
+<line x1="120.0" y1="52.0" x2="175.2" y2="92.1" stroke="#64748b" stroke-width="1.8"/><line x1="175.2" y1="92.1" x2="154.1" y2="156.9" stroke="#64748b" stroke-width="1.8"/><line x1="154.1" y1="156.9" x2="85.9" y2="156.9" stroke="#64748b" stroke-width="1.8"/><line x1="85.9" y1="156.9" x2="64.8" y2="92.1" stroke="#64748b" stroke-width="1.8"/><line x1="64.8" y1="92.1" x2="120.0" y2="52.0" stroke="#64748b" stroke-width="1.8"/><line x1="120.0" y1="52.0" x2="154.1" y2="156.9" stroke="#64748b" stroke-width="1.8"/><circle cx="120.0" cy="52.0" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="120.0" y="56.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="175.2" cy="92.1" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="175.1612779451189" y="96.07701432625305" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="154.1" cy="156.9" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="154.09154463296343" y="160.92298567374695" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="85.9" cy="156.9" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="85.90845536703657" y="160.92298567374695" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><circle cx="64.8" cy="92.1" r="11" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="64.83872205488109" y="96.07701432625305" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">E</text><line x1="300.0" y1="60.0" x2="440.0" y2="155.0" stroke="#64748b" stroke-width="1.8"/><line x1="440.0" y1="155.0" x2="300.0" y2="155.0" stroke="#64748b" stroke-width="1.8"/><line x1="300.0" y1="155.0" x2="440.0" y2="60.0" stroke="#64748b" stroke-width="1.8"/><line x1="440.0" y1="60.0" x2="300.0" y2="60.0" stroke="#64748b" stroke-width="1.8"/><line x1="300.0" y1="60.0" x2="408.0" y2="88.0" stroke="#64748b" stroke-width="1.8"/><line x1="408.0" y1="88.0" x2="440.0" y2="155.0" stroke="#64748b" stroke-width="1.8"/><circle cx="300.0" cy="60.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="300" y="64" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">P</text><circle cx="440.0" cy="60.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="440" y="64" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Q</text><circle cx="300.0" cy="155.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="300" y="159" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">R</text><circle cx="440.0" cy="155.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="440" y="159" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">S</text><circle cx="408.0" cy="88.0" r="11" fill="#dbeafe" stroke="#d97706" stroke-width="1.5"/><text x="408" y="92" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">T</text><text x="120" y="196" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">G₁: degrees 3, 3, 2, 2, 2</text><text x="370" y="196" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">G₂: degrees 3, 3, 2, 2, 2</text><text x="495" y="84" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">A ↔ P</text><text x="495" y="104" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">C ↔ S</text><text x="495" y="124" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">B ↔ T</text><text x="495" y="144" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">D ↔ R,  E ↔ Q</text>
+</svg></div>
+<p><strong>To show that they are isomorphic:</strong> give the matching of the vertices, then check every edge.</p>
+<p><strong>To show that they are not:</strong> find one thing that is different, such as:</p>
+<ul>
+  <li>the number of vertices or edges</li>
+  <li>the list of degrees</li>
+  <li>the number of triangles or other cycles</li>
+  <li>which vertices are next to each other. For example, the two vertices of degree 3 are joined in one graph and not in the other.</li>
+</ul>
+<div class="exam-tip"><strong>Exam tip:</strong> The same list of degrees does <strong>not</strong> prove that two graphs are isomorphic. You must give the matching.</div>
+
+<h2>8. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Forgetting the outside face</td><td>Count it in \(F\)</td></tr>
+  <tr><td>"All degrees are even, so it is Hamiltonian"</td><td>Even degrees make it <strong>Eulerian</strong></td></tr>
+  <tr><td>Forgetting that the graph must be connected</td><td>Say it when you use an Euler result</td></tr>
+  <tr><td>"The degrees match, so they are isomorphic"</td><td>Give a matching and check the edges</td></tr>
+  <tr><td>"\(E\le3V-6\), so it is planar"</td><td>This does not prove it</td></tr>
+</table>
+
+<h2>9. Quick check</h2>
+<ol>
+  <li>How many edges does \(K_8\) have?</li>
+  <li>A tree has 12 vertices. How many edges does it have?</li>
+  <li>\(V=10\) and \(E=15\) for a connected planar graph. Find \(F\).</li>
+  <li>A connected graph has degrees 4, 3, 3, 2, 2. Is it Eulerian, semi-Eulerian or neither?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 28. (2) 11. (3) 7. (4) Semi-Eulerian, because exactly two vertices have an odd degree.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

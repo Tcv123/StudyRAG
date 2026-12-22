@@ -557,6 +557,22 @@
       label: 'Further Mathematics — AQA',
       emoji: '∑',
       page: 'diagnostics/further-maths-aqa-diagnostic.html',
+      examinedTotal: 19,
+      /* Papers 1 and 2 are the nine core topics. Paper 3 is TWO of three
+         options of five topics each, so 19 of these 24 can be examined.
+         A choice here is a pair, so it names what it hides, not one prefix. */
+      optionGroups: [
+        {
+          key: 'p3',
+          label: 'Paper 3 options',
+          prompt: 'Which two Paper 3 options are you studying?',
+          choices: [
+            { value: 'MS', label: 'Mechanics and Statistics', hides: ['D1.'] },
+            { value: 'MD', label: 'Mechanics and Discrete', hides: ['S1.'] },
+            { value: 'SD', label: 'Statistics and Discrete', hides: ['M1.'] },
+          ],
+        },
+      ],
       topics: [
         { id: '1.1', name: 'Complex Numbers', sub: 'Modulus-argument form, de Moivre\'s theorem, roots of unity, loci' },
         { id: '1.2', name: 'Matrices', sub: 'Operations, determinants, inverses, transformations, eigenvalues' },
@@ -567,6 +583,21 @@
         { id: '1.7', name: 'Polar Coordinates', sub: 'Curves, area, tangents in polar coordinates' },
         { id: '1.8', name: 'Hyperbolic Functions', sub: 'Definitions, identities, inverse hyp functions, integration' },
         { id: '1.9', name: 'Differential Equations', sub: '1st and 2nd order ODEs, coupled equations, modelling' },
+        { id: 'M1.1', name: 'Dimensional Analysis', sub: 'Dimensions of quantities, checking equations, predicting formulae — optional' },
+        { id: 'M1.2', name: 'Work, Energy and Power', sub: 'Work done, kinetic, potential and elastic energy, Hooke\'s law, power — optional' },
+        { id: 'M1.3', name: 'Momentum and Collisions', sub: 'Conservation of momentum, impulse, restitution, impact with a wall — optional' },
+        { id: 'M1.4', name: 'Circular Motion', sub: 'Angular speed, acceleration, conical pendulum, vertical circles — optional' },
+        { id: 'M1.5', name: 'Centres of Mass and Moments', sub: 'Particles, composite bodies, integration, couples, sliding and toppling — optional' },
+        { id: 'S1.1', name: 'Discrete Random Variables', sub: 'Distributions, mean and variance, functions of X, discrete uniform — optional' },
+        { id: 'S1.2', name: 'Poisson and Exponential Distributions', sub: 'Poisson model and test, exponential waiting times — optional' },
+        { id: 'S1.3', name: 'Continuous Random Variables', sub: 'pdf, cdf, median, mean and variance, rectangular distribution — optional' },
+        { id: 'S1.4', name: 'Chi-Squared Tests for Association', sub: 'Contingency tables, degrees of freedom, sources of association, Yates — optional' },
+        { id: 'S1.5', name: 'Errors, Power, t-Tests and Confidence Intervals', sub: 'Type I and II errors, power, one-sample t-test, intervals for a mean — optional' },
+        { id: 'D1.1', name: 'Graphs', sub: 'Eulerian, Hamiltonian, planar, bipartite and isomorphic graphs — optional' },
+        { id: 'D1.2', name: 'Networks and Network Flows', sub: 'Spanning trees, route inspection, travelling salesperson, maximum flow — optional' },
+        { id: 'D1.3', name: 'Critical Path Analysis', sub: 'Activity networks, float, Gantt charts, resource histograms and levelling — optional' },
+        { id: 'D1.4', name: 'Linear Programming and Game Theory', sub: 'Graphical method, Simplex, play-safe and mixed strategies — optional' },
+        { id: 'D1.5', name: 'Binary Operations and Groups', sub: 'Cayley tables, group axioms, subgroups, Lagrange\'s theorem, isomorphism — optional' },
       ],
     },
     'Further Mathematics_Edexcel': {
@@ -1595,6 +1626,9 @@
       for (const choice of group.choices) {
         if (choice.value !== chosen && choice.prefix) hidden.push(choice.prefix);
       }
+      // A choice that is a PAIR of options lists what it leaves out instead.
+      const picked = group.choices.find(c => c.value === chosen);
+      if (picked.hides) hidden.push(...picked.hides);
     }
     if (!hidden.length) return entry.topics;
     return entry.topics.filter(t => !hidden.some(p => String(t.id).startsWith(p)));

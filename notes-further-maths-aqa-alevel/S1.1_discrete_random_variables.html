@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — S1.1: Discrete Random Variables — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic S1.1</p>
+<h1>S1.1: Discrete Random Variables</h1>
+<div class="definition"><strong>Discrete random variable:</strong> a quantity that can take only separate values, each with its own probability. We use a capital letter, such as \(X\), for the variable and a small letter, \(x\), for one of its values.</div>
+<div class="definition"><strong>Expected value:</strong> the mean of the values we would get over a very large number of trials. We write it as \(E(X)\) or \(\mu\).</div>
+
+<h2>1. Probability distributions</h2>
+<p>A distribution can be given as a <strong>table</strong> or as a <strong>function</strong>. The probabilities always add up to 1.</p>
+<div class="equation">$$\sum P(X=x)=1$$</div>
+<table>
+  <tr><th>\(x\)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+  <tr><td>\(P(X=x)\)</td><td>0.1</td><td>0.2</td><td>0.4</td><td>0.3</td></tr>
+</table>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 236" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A discrete probability distribution" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar12k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar12b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar12r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar12g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar12o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A discrete probability distribution</text>
+<line x1="70.0" y1="190.0" x2="420.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar12k)"/><line x1="70.0" y1="190.0" x2="70.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar12k)"/><text x="245.0" y="222" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">score, x</text><text x="36" y="115.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,36,115.0)">P(X = x)</text><rect x="110" y="158.0" width="38" height="32.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="129" y="152.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.1</text><text x="129" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0</text><rect x="185" y="126.0" width="38" height="64.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="204" y="120.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.2</text><text x="204" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">1</text><rect x="260" y="62.0" width="38" height="128.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="290" y="56.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.4</text><text x="279" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">2</text><rect x="335" y="94.0" width="38" height="96.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="354" y="88.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.3</text><text x="354" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">3</text><line x1="271.5" y1="196.0" x2="271.5" y2="40.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><text x="264.5" y="38" text-anchor="end" font-family="system-ui" font-size="11" fill="#b91c1c">mean 1.9</text><text x="440" y="90" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">The heights add up to 1.</text><text x="440" y="112" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">The tallest bar is the mode.</text><text x="440" y="134" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">The mean is the balance point.</text>
+</svg></div>
+<div class="example"><strong>Worked example: finding \(k\) from a function</strong><br>\(P(X=x)=k(x+2)\) for \(x=1,2,3\). Find \(k\).<br>The probabilities are \(3k\), \(4k\) and \(5k\).<br>\(12k=1\), so \(k=\tfrac1{12}\).</div>
+<div class="example"><strong>Worked example: probabilities from a table</strong><br>For the table above, \(P(X\ge2)=0.4+0.3=0.7\) and \(P(1\le X&lt;3)=0.2+0.4=0.6\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Look carefully at the signs. \(X>2\) does not include 2, but \(X\ge2\) does.</div>
+
+<h2>2. Averages</h2>
+<table>
+  <tr><th>Measure</th><th>How to find it</th></tr>
+  <tr><td>Mode</td><td>The value with the highest probability</td></tr>
+  <tr><td>Median</td><td>The value where the running total of probability reaches 0.5</td></tr>
+  <tr><td>Mean</td><td>\(E(X)=\sum x\,P(X=x)\)</td></tr>
+</table>
+<p>For the table above, the mode is 2. The running totals are 0.1, 0.3, 0.7 and 1, so the median is 2.</p>
+<p>If the running total is <strong>exactly</strong> 0.5 at one value, the median is halfway between that value and the next one.</p>
+
+<h2>3. Mean, variance and standard deviation</h2>
+<div class="definition"><strong>Variance:</strong> a measure of how far the values are spread from the mean. The <strong>standard deviation</strong> is the square root of the variance.</div>
+<div class="equation">$$E(X)=\sum x\,P(X=x)\qquad E(X^2)=\sum x^2\,P(X=x)$$</div>
+<div class="equation">$$\operatorname{Var}(X)=E(X^2)-[E(X)]^2$$</div>
+<div class="example"><strong>Worked example: mean and variance</strong><br>For the table in section 1:<br>\(E(X)=0(0.1)+1(0.2)+2(0.4)+3(0.3)=1.9\)<br>\(E(X^2)=0+1(0.2)+4(0.4)+9(0.3)=4.5\)<br>\(\operatorname{Var}(X)=4.5-1.9^2=0.89\)<br>Standard deviation \(=\sqrt{0.89}=0.943\)</div>
+<div class="example"><strong>Worked example: two unknown probabilities</strong><br>\(X\) takes the values 1, 2 and 3 with probabilities \(a\), 0.5 and \(b\). \(E(X)=2.2\).<br>Total: \(a+b=0.5\). Mean: \(a+1+3b=2.2\), so \(a+3b=1.2\).<br>Subtract: \(2b=0.7\), so \(b=0.35\) and \(a=0.15\).</div>
+
+<h2>4. The expected value of a function</h2>
+<p>To find \(E(g(X))\), change each <strong>value</strong>. Do not change the probabilities.</p>
+<div class="equation">$$E(g(X))=\sum g(x)\,P(X=x)$$</div>
+<p>The spec asks you to do this for functions such as \(5X^3\), \(18X^{-3}\) and \(6X^{-1}\).</p>
+<div class="example"><strong>Worked example: \(E(6X^{-1})\)</strong><br>\(X\) takes the values 1, 2 and 3 with probabilities 0.5, 0.3 and 0.2.<br>\(E\!\left(\dfrac6X\right)=6(0.5)+3(0.3)+2(0.2)=4.3\)<br>But \(\dfrac{6}{E(X)}=\dfrac6{1.7}=3.53\). The two are <strong>not</strong> the same.</div>
+<div class="example"><strong>Worked example: the variance of a function</strong><br>For the same \(X\), let \(Y=\dfrac6X\). Then \(Y\) takes the values 6, 3 and 2.<br>\(E(Y^2)=36(0.5)+9(0.3)+4(0.2)=21.5\)<br>\(\operatorname{Var}(Y)=21.5-4.3^2=3.01\)</div>
+<p>A constant can be taken outside: \(E(5X^3)=5E(X^3)\) and \(\operatorname{Var}(5X^3)=25\operatorname{Var}(X^3)\).</p>
+
+<h2>5. Linear functions</h2>
+<div class="equation">$$E(aX+b)=aE(X)+b\qquad\qquad\operatorname{Var}(aX+b)=a^2\operatorname{Var}(X)$$</div>
+<ul>
+  <li>Adding \(b\) moves every value by the same amount, so it does not change the spread.</li>
+  <li>Multiplying by \(a\) multiplies the standard deviation by \(|a|\).</li>
+</ul>
+<div class="example"><strong>Worked example: a linear function</strong><br>\(E(X)=1.9\) and \(\operatorname{Var}(X)=0.89\). Let \(Y=10-4X\).<br>\(E(Y)=10-4(1.9)=2.4\)<br>\(\operatorname{Var}(Y)=(-4)^2(0.89)=14.24\)</div>
+<div class="example"><strong>Worked example: a game</strong><br>A player pays £3 and wins £2 for each point scored. The score \(X\) has mean 1.9.<br>Profit \(P=2X-3\), so \(E(P)=2(1.9)-3=0.8\). The player expects to gain 80p a game.</div>
+<h3>Two independent variables</h3>
+<p>If \(X\) and \(Y\) are independent, \(\operatorname{Var}(X+Y)\) and \(\operatorname{Var}(X-Y)\) are <strong>both</strong> \(\operatorname{Var}(X)+\operatorname{Var}(Y)\). Means add or subtract in the usual way.</p>
+
+<h2>6. The discrete uniform distribution</h2>
+<div class="definition"><strong>Discrete uniform distribution:</strong> each of the values \(1,2,3,\dots,n\) has the same probability, \(\dfrac1n\). The score on a fair dice is an example, with \(n=6\).</div>
+<div class="equation">$$E(X)=\frac{n+1}2\qquad\qquad\operatorname{Var}(X)=\frac{n^2-1}{12}$$</div>
+<p>You must be able to <strong>prove</strong> both results.</p>
+<div class="example"><strong>Worked example: proof of the mean</strong><br>\(E(X)=\sum_{r=1}^n r\times\dfrac1n=\dfrac1n\times\dfrac{n(n+1)}2=\dfrac{n+1}2\)</div>
+<div class="example"><strong>Worked example: proof of the variance</strong><br>\(E(X^2)=\dfrac1n\sum_{r=1}^n r^2=\dfrac1n\times\dfrac{n(n+1)(2n+1)}6=\dfrac{(n+1)(2n+1)}6\)<br>\(\operatorname{Var}(X)=\dfrac{(n+1)(2n+1)}6-\dfrac{(n+1)^2}4\)<br>\(=\dfrac{(n+1)[2(2n+1)-3(n+1)]}{12}=\dfrac{(n+1)(n-1)}{12}=\dfrac{n^2-1}{12}\)</div>
+<div class="example"><strong>Worked example: values that do not start at 1</strong><br>\(Y\) is equally likely to be any of 5, 8, 11, 14 or 17.<br>Write \(Y=3X+2\), where \(X\) is uniform on \(\{1,\dots,5\}\). \(E(X)=3\) and \(\operatorname{Var}(X)=2\).<br>\(E(Y)=3(3)+2=11\) and \(\operatorname{Var}(Y)=9(2)=18\).</div>
+<h3>When is it a good model?</h3>
+<p>Use it only when every value is <strong>equally likely</strong>. It suits a fair dice, a fair spinner or a random number generator. It does not suit the total of two dice, because 7 is much more likely than 2.</p>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Forgetting to square the mean in \(\operatorname{Var}(X)\)</td><td>\(E(X^2)-[E(X)]^2\)</td></tr>
+  <tr><td>Using \(a\operatorname{Var}(X)+b\)</td><td>\(a^2\operatorname{Var}(X)\), with no \(b\)</td></tr>
+  <tr><td>Saying \(E\!\left(\tfrac1X\right)=\dfrac1{E(X)}\)</td><td>Work it out value by value</td></tr>
+  <tr><td>Squaring the probabilities to find \(E(X^2)\)</td><td>Square only the values</td></tr>
+  <tr><td>Subtracting variances for \(X-Y\)</td><td>Variances always add</td></tr>
+  <tr><td>A negative variance</td><td>Check your working. A variance is never negative</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>\(P(X=x)=kx\) for \(x=1,2,3,4\). Find \(k\).</li>
+  <li>\(E(X)=3\) and \(E(X^2)=13\). Find the standard deviation of \(X\).</li>
+  <li>\(\operatorname{Var}(X)=5\). Find \(\operatorname{Var}(7-2X)\).</li>
+  <li>\(X\) is uniform on \(\{1,\dots,9\}\). Find its mean and variance.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(\tfrac1{10}\). (2) \(\sqrt{13-9}=2\). (3) \(4\times5=20\). (4) 5 and \(\tfrac{80}{12}=\tfrac{20}3\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

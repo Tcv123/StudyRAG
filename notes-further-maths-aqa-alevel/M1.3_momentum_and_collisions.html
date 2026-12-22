@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — M1.3: Momentum and Collisions — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic M1.3</p>
+<h1>M1.3: Momentum and Collisions</h1>
+<div class="definition"><strong>Momentum:</strong> mass × velocity. It is a vector, so its direction matters. The unit is N s (or kg m s⁻¹).</div>
+
+<h2>1. Conservation of momentum</h2>
+<p>If no external force acts, the total momentum before a collision equals the total momentum after it.</p>
+<div class="equation">$$m_1u_1+m_2u_2=m_1v_1+m_2v_2$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 156" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A direct collision (take one direction as positive)" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar5k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar5r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar5g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar5o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A direct collision (take one direction as positive)</text>
+<line x1="20.0" y1="120.0" x2="300.0" y2="120.0" stroke="#64748b" stroke-width="1.5"/><text x="160" y="40" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Before</text><circle cx="90.0" cy="98.0" r="22" fill="#bfdbfe" stroke="#1a1a2e" stroke-width="1.5"/><text x="90" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₁</text><circle cx="220.0" cy="98.0" r="22" fill="#fecaca" stroke="#1a1a2e" stroke-width="1.5"/><text x="220" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₂</text><line x1="68.0" y1="64.0" x2="116.0" y2="64.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar5b)"/><text x="92" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">u₁</text><line x1="200.0" y1="64.0" x2="232.0" y2="64.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar5r)"/><text x="216" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">u₂</text><line x1="340.0" y1="120.0" x2="620.0" y2="120.0" stroke="#64748b" stroke-width="1.5"/><text x="480" y="40" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">After</text><circle cx="410.0" cy="98.0" r="22" fill="#bfdbfe" stroke="#1a1a2e" stroke-width="1.5"/><text x="410" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₁</text><circle cx="540.0" cy="98.0" r="22" fill="#fecaca" stroke="#1a1a2e" stroke-width="1.5"/><text x="540" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₂</text><line x1="388.0" y1="64.0" x2="436.0" y2="64.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar5b)"/><text x="412" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">v₁</text><line x1="520.0" y1="64.0" x2="578.0" y2="64.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar5r)"/><text x="548" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">v₂</text><text x="160" y="142" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">speed of approach = u₁ − u₂</text><text x="480" y="142" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">speed of separation = v₂ − v₁</text>
+</svg></div>
+<p><strong>Method</strong></p>
+<ol>
+  <li>Draw "before" and "after" diagrams.</li>
+  <li>Choose one direction as <strong>positive</strong>. A velocity in the other direction is negative.</li>
+  <li>Write the momentum equation.</li>
+  <li>If the answer is negative, the particle moves in the negative direction.</li>
+</ol>
+<div class="example"><strong>Worked example: particles that join</strong><br>A 3 kg particle at 4 m s⁻¹ hits a 5 kg particle that moves towards it at 2 m s⁻¹. They join (coalesce).<br>\(3\times4+5\times(-2)=8v\), so \(v=0.25\) m s⁻¹ in the direction of the 3 kg particle.</div>
+<h3>In two dimensions</h3>
+<p>Momentum is conserved as a vector. Use \(\mathbf i\) and \(\mathbf j\) components, or resolve in two directions at right angles.</p>
+<div class="example"><strong>Worked example: vectors</strong><br>A 2 kg particle with velocity \((3\mathbf i+\mathbf j)\) m s⁻¹ hits a 1 kg particle with velocity \((-3\mathbf i+4\mathbf j)\) m s⁻¹. They coalesce.<br>\(2(3\mathbf i+\mathbf j)+(-3\mathbf i+4\mathbf j)=3\mathbf v\), so \(\mathbf v=(\mathbf i+2\mathbf j)\) m s⁻¹.<br>The speed is \(\sqrt5=2.24\) m s⁻¹.</div>
+<p><strong>Explosions.</strong> Momentum is also conserved when an object breaks up. If it was at rest, the total momentum after is zero.</p>
+
+<h2>2. Impulse</h2>
+<div class="definition"><strong>Impulse:</strong> the change in momentum that a force causes. The unit is N s.</div>
+<div class="equation">$$\mathbf I=\mathbf Ft=m\mathbf v-m\mathbf u$$</div>
+<p>In a collision, each particle gives the other an equal and opposite impulse. This is Newton's third law.</p>
+<div class="example"><strong>Worked example: a ball that bounces back</strong><br>A 0.2 kg ball hits a wall at 10 m s⁻¹ and returns at 7 m s⁻¹. Take away from the wall as positive.<br>\(I=0.2\times7-0.2\times(-10)=3.4\) N s. The velocities have opposite signs, so the sizes add.</div>
+<h3>Impulse of a variable force</h3>
+<p>If the force changes with time,</p>
+<div class="equation">$$I=\int_{t_1}^{t_2}F\,dt$$</div>
+<p>This is the area under a graph of force against time.</p>
+<div class="example"><strong>Worked example: a variable force</strong><br>A force of \(6t(2-t)\) N acts on a 4 kg particle for \(0\le t\le2\). The particle starts from rest.<br>\(I=\displaystyle\int_0^2(12t-6t^2)\,dt=\Big[6t^2-2t^3\Big]_0^2=8\) N s<br>\(4v=8\), so \(v=2\) m s⁻¹.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Integrate force with respect to <strong>time</strong> to get impulse (change in momentum). Integrate force with respect to <strong>distance</strong> to get work (change in energy).</div>
+
+<h2>3. Newton's experimental law</h2>
+<div class="definition"><strong>Coefficient of restitution, e:</strong> a number from 0 to 1 that compares the speed of separation with the speed of approach.</div>
+<div class="equation">$$e=\frac{\text{speed of separation}}{\text{speed of approach}}\qquad\qquad v_2-v_1=e(u_1-u_2)$$</div>
+<table>
+  <tr><th>Value</th><th>Name</th><th>What happens</th></tr>
+  <tr><td>\(e=1\)</td><td>Perfectly elastic</td><td>No kinetic energy is lost</td></tr>
+  <tr><td>\(0&lt;e&lt;1\)</td><td>Inelastic</td><td>Some kinetic energy is lost</td></tr>
+  <tr><td>\(e=0\)</td><td>Perfectly inelastic</td><td>The particles do not separate</td></tr>
+</table>
+<p><strong>To solve a direct collision,</strong> write two equations: momentum and restitution. Then solve them together.</p>
+<div class="example"><strong>Worked example: a direct collision</strong><br>Sphere A (2 kg, 6 m s⁻¹) hits sphere B (3 kg, 1 m s⁻¹), which moves in the same direction. \(e=0.5\).<br>Momentum: \(2\times6+3\times1=2v_A+3v_B\), so \(2v_A+3v_B=15\)<br>Restitution: \(v_B-v_A=0.5(6-1)=2.5\)<br>Solve: \(2v_A+3(v_A+2.5)=15\), so \(v_A=1.5\) and \(v_B=4\) m s⁻¹.<br>Impulse on B: \(3(4-1)=9\) N s.</div>
+<div class="example"><strong>Worked example: the kinetic energy lost</strong><br>Before: \(\tfrac12(2)(36)+\tfrac12(3)(1)=37.5\) J. After: \(\tfrac12(2)(2.25)+\tfrac12(3)(16)=26.25\) J. Loss \(=11.25\) J.</div>
+<h3>Bouncing on a floor or wall</h3>
+<p>A fixed surface does not move, so rebound speed \(=e\times\) impact speed. A ball dropped from height \(h\) hits the floor at \(\sqrt{2gh}\) and rises to a height of \(e^2h\). After \(n\) bounces the height is \(e^{2n}h\).</p>
+
+<h2>4. Oblique impact with a smooth surface</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 226" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Oblique impact with a smooth surface" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar6k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar6r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar6g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar6o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="280.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Oblique impact with a smooth surface</text>
+<rect x="20" y="150" width="520" height="18" rx="0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/><text x="280" y="163" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">smooth fixed surface</text><line x1="120.0" y1="40.0" x2="274.0" y2="144.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar6b)"/><line x1="286.0" y1="144.0" x2="470.0" y2="86.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar6r)"/><line x1="280.0" y1="150.0" x2="280.0" y2="40.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><text x="170" y="62" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a73e8" font-weight="600">u</text><text x="400" y="96" text-anchor="middle" font-family="system-ui" font-size="14" fill="#dc2626" font-weight="600">v</text><path d="M240,148 A40,40 0 0 1 246,126" fill="none" stroke="#1a1a2e" stroke-width="1.5"/><text x="228" y="140" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">α</text><path d="M330,148 A50,50 0 0 0 327,132" fill="none" stroke="#1a1a2e" stroke-width="1.5"/><text x="342" y="142" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">β</text><text x="30" y="196" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">Parallel to the surface: v cos β = u cos α (no change)</text><text x="30" y="214" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">Perpendicular to the surface: v sin β = e u sin α (reversed)</text>
+</svg></div>
+<p>A smooth surface can only push at right angles to itself. So there is no impulse along the surface.</p>
+<ul>
+  <li><strong>Parallel</strong> to the surface, the velocity does not change.</li>
+  <li><strong>Perpendicular</strong> to the surface, the velocity is reversed and multiplied by \(e\).</li>
+  <li>Dividing the two equations gives \(\tan\beta=e\tan\alpha\), where the angles are measured from the surface.</li>
+</ul>
+<div class="example"><strong>Worked example: an oblique impact</strong><br>A ball at 10 m s⁻¹ hits a smooth floor at 30° to the floor. \(e=0.6\).<br>Parallel: \(10\cos30°=8.66\). Perpendicular: \(0.6\times10\sin30°=3\).<br>Speed \(=\sqrt{8.66^2+3^2}=9.17\) m s⁻¹. Angle \(=\tan^{-1}\dfrac{3}{8.66}=19.1°\) to the floor.</div>
+<div class="example"><strong>Worked example: with vectors</strong><br>A ball with velocity \((4\mathbf i-3\mathbf j)\) m s⁻¹ hits a smooth wall parallel to \(\mathbf i\). \(e=\tfrac13\). The new velocity is \((4\mathbf i+\mathbf j)\) m s⁻¹.</div>
+
+<h2>5. More than one collision</h2>
+<p>Take one collision at a time. After each one, ask whether another will follow.</p>
+<ul>
+  <li>A follows B in the same direction: they collide again only if A is <strong>faster</strong> than B.</li>
+  <li>If B hits a wall and comes back towards A, they always meet if A is still or moves towards the wall.</li>
+  <li>If an answer contains \(e\), use \(0\le e\le1\) to decide on the direction.</li>
+</ul>
+<div class="example"><strong>Worked example: a direction that depends on e</strong><br>Sphere A (mass \(m\), speed \(u\)) hits sphere B (mass \(2m\), at rest).<br>\(u=v_A+2v_B\) and \(v_B-v_A=eu\), so \(v_A=\dfrac{u(1-2e)}{3}\).<br>A bounces back if \(v_A&lt;0\). This means \(e>\tfrac12\).</div>
+
+<h2>6. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Ignoring direction</td><td>Give each velocity a sign</td></tr>
+  <tr><td>Using kinetic energy as if it were conserved</td><td>It is conserved only if \(e=1\)</td></tr>
+  <tr><td>\(v_1-v_2=e(u_1-u_2)\)</td><td>The order swaps: \(v_2-v_1=e(u_1-u_2)\)</td></tr>
+  <tr><td>Changing the parallel component at a smooth wall</td><td>Only the perpendicular component changes</td></tr>
+  <tr><td>Forgetting the weight in a longer vertical impact</td><td>If the time is not very short, use (force − weight) × time</td></tr>
+</table>
+<p><strong>Assumptions.</strong> We model the objects as particles or smooth spheres of equal size, and we ignore air resistance and spin.</p>
+
+<h2>7. Quick check</h2>
+<ol>
+  <li>A 0.5 kg ball speeds up from 4 to 10 m s⁻¹ in a straight line. Find the impulse.</li>
+  <li>A 1 kg sphere at 6 m s⁻¹ hits a 2 kg sphere at rest. \(e=0.5\). Find both velocities.</li>
+  <li>A ball drops 2 m onto a floor and \(e=0.7\). How high does it bounce?</li>
+  <li>Why does a smooth wall not change the parallel component of velocity?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 3 N s. (2) \(6=v_1+2v_2\) and \(v_2-v_1=3\), so \(v_1=0\) and \(v_2=3\) m s⁻¹. (3) \(0.49\times2=0.98\) m. (4) It gives no impulse parallel to its surface.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

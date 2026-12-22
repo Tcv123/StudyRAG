@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — S1.4: Chi-Squared Tests for Association — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic S1.4</p>
+<h1>S1.4: Chi-Squared Tests for Association</h1>
+<div class="definition"><strong>Association:</strong> a link between two variables. If two variables are <strong>independent</strong>, knowing one tells you nothing about the other.</div>
+<div class="definition"><strong>Contingency table:</strong> a table of frequencies that classifies each person or item in two ways, such as age group and favourite sport. An \(n\times m\) table has \(n\) rows and \(m\) columns.</div>
+<div class="definition"><strong>Degrees of freedom:</strong> the number of cells that you can fill in freely before the totals fix the rest. We use the letter \(\nu\).</div>
+
+<h2>1. The idea</h2>
+<p>We compare the <strong>observed</strong> frequencies, \(O\), with the frequencies that we would <strong>expect</strong>, \(E\), if there were no association. A big difference suggests an association.</p>
+<table>
+  <tr><th>Hypothesis</th><th>Meaning</th></tr>
+  <tr><td>\(H_0\)</td><td>There is <strong>no</strong> association between the variables (they are independent)</td></tr>
+  <tr><td>\(H_1\)</td><td>There <strong>is</strong> an association between the variables</td></tr>
+</table>
+<div class="equation">$$X^2=\sum\frac{(O-E)^2}E$$</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Write both hypotheses in context, and use the names of the two variables.</div>
+
+<h2>2. Expected frequencies</h2>
+<div class="equation">$$E=\frac{\text{row total}\times\text{column total}}{\text{grand total}}$$</div>
+<p><strong>Why?</strong> If the variables are independent, \(P(\text{row and column})=P(\text{row})\times P(\text{column})\). Multiply this by the grand total.</p>
+<div class="equation">$$\nu=(\text{rows}-1)(\text{columns}-1)$$</div>
+
+<h2>3. The full test</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 226" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The chi-squared distribution with 4 degrees of freedom" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar17k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar17b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar17r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar17g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar17o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="300.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The chi-squared distribution with 4 degrees of freedom</text>
+<polyline points="363.6,180.0 363.6,166.8 366.6,167.3 369.5,167.7 372.4,168.2 375.4,168.6 378.3,169.0 381.3,169.4 384.2,169.8 387.1,170.1 390.1,170.5 393.0,170.8 396.0,171.2 398.9,171.5 401.8,171.8 404.8,172.1 407.7,172.4 410.7,172.7 413.6,173.0 416.5,173.2 419.5,173.5 422.4,173.7 425.4,173.9 428.3,174.2 431.2,174.4 434.2,174.6 437.1,174.8 440.0,175.0 443.0,175.2 445.9,175.4 448.9,175.5 451.8,175.7 454.7,175.9 457.7,176.0 460.6,176.2 463.6,176.3 466.5,176.5 469.4,176.6 472.4,176.7 475.3,176.8 478.3,177.0 481.2,177.1 484.1,177.2 487.1,177.3 490.0,177.4 493.0,177.5 495.9,177.6 498.8,177.7 501.8,177.8 504.7,177.9 507.7,177.9 510.6,178.0 513.5,178.1 516.5,178.2 519.4,178.2 522.4,178.3 525.3,178.4 528.2,178.4 531.2,178.5 534.1,178.6 537.1,178.6 540.0,178.7 540.0,180.0" fill="#fecaca" stroke="none" stroke-width="0"/><line x1="60.0" y1="180.0" x2="560.0" y2="180.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar17k)"/><line x1="60.0" y1="180.0" x2="60.0" y2="34.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar17k)"/><text x="310.0" y="212" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">value of X²</text><text x="26" y="107.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,26,107.0)"></text><polyline points="60.0,180.0 64.0,161.2 68.0,144.7 72.0,130.3 76.0,117.7 80.0,106.8 84.0,97.5 88.0,89.6 92.0,83.0 96.0,77.4 100.0,72.9 104.0,69.4 108.0,66.6 112.0,64.6 116.0,63.3 120.0,62.5 124.0,62.3 128.0,62.5 132.0,63.1 136.0,64.1 140.0,65.4 144.0,67.0 148.0,68.8 152.0,70.7 156.0,72.9 160.0,75.2 164.0,77.6 168.0,80.1 172.0,82.7 176.0,85.3 180.0,88.0 184.0,90.7 188.0,93.4 192.0,96.1 196.0,98.8 200.0,101.5 204.0,104.1 208.0,106.7 212.0,109.3 216.0,111.8 220.0,114.3 224.0,116.8 228.0,119.2 232.0,121.5 236.0,123.7 240.0,126.0 244.0,128.1 248.0,130.2 252.0,132.2 256.0,134.2 260.0,136.1 264.0,137.9 268.0,139.7 272.0,141.4 276.0,143.0 280.0,144.6 284.0,146.2 288.0,147.7 292.0,149.1 296.0,150.5 300.0,151.8 304.0,153.0 308.0,154.3 312.0,155.4 316.0,156.6 320.0,157.6 324.0,158.7 328.0,159.7 332.0,160.6 336.0,161.5 340.0,162.4 344.0,163.2 348.0,164.0 352.0,164.8 356.0,165.5 360.0,166.2 364.0,166.8 368.0,167.5 372.0,168.1 376.0,168.7 380.0,169.2 384.0,169.7 388.0,170.2 392.0,170.7 396.0,171.2 400.0,171.6 404.0,172.0 408.0,172.4 412.0,172.8 416.0,173.2 420.0,173.5 424.0,173.8 428.0,174.1 432.0,174.4 436.0,174.7 440.0,175.0 444.0,175.2 448.0,175.5 452.0,175.7 456.0,175.9 460.0,176.1 464.0,176.3 468.0,176.5 472.0,176.7 476.0,176.9 480.0,177.0 484.0,177.2 488.0,177.3 492.0,177.5 496.0,177.6 500.0,177.7 504.0,177.8 508.0,178.0 512.0,178.1 516.0,178.2 520.0,178.3 524.0,178.4 528.0,178.4 532.0,178.5 536.0,178.6 540.0,178.7" fill="none" stroke="#1a73e8" stroke-width="2.5"/><line x1="363.6" y1="180.0" x2="363.6" y2="90.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5 4"/><text x="363.616" y="196" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c" font-weight="600">9.488</text><text x="373.616" y="104" text-anchor="start" font-family="system-ui" font-size="12" fill="#b91c1c">critical region:</text><text x="373.616" y="120" text-anchor="start" font-family="system-ui" font-size="12" fill="#b91c1c">5% of the area, reject H₀</text><text x="200.8" y="150" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">do not reject H₀</text>
+</svg></div>
+<table>
+  <tr><th>Step</th><th>What to do</th></tr>
+  <tr><td>1</td><td>State \(H_0\) and \(H_1\) in context</td></tr>
+  <tr><td>2</td><td>Find the expected frequencies. Check that they are all greater than 5</td></tr>
+  <tr><td>3</td><td>Find each contribution \(\dfrac{(O-E)^2}E\) and add them</td></tr>
+  <tr><td>4</td><td>Find \(\nu\) and the critical value</td></tr>
+  <tr><td>5</td><td>Reject \(H_0\) if \(X^2\) is <strong>greater</strong> than the critical value</td></tr>
+  <tr><td>6</td><td>Write a conclusion in context</td></tr>
+</table>
+<div class="example"><strong>Worked example: a 2 × 3 table</strong><br>A random sample of 150 people is asked how they get most of their news.</div>
+<table>
+  <tr><th>Observed</th><th>Online</th><th>TV</th><th>Radio</th><th>Total</th></tr>
+  <tr><td>Under 40</td><td>34</td><td>16</td><td>10</td><td>60</td></tr>
+  <tr><td>40 or over</td><td>26</td><td>34</td><td>30</td><td>90</td></tr>
+  <tr><td>Total</td><td>60</td><td>50</td><td>40</td><td>150</td></tr>
+</table>
+<p>Test at the 5% level for an association between age and source of news.</p>
+<table>
+  <tr><th>Expected</th><th>Online</th><th>TV</th><th>Radio</th></tr>
+  <tr><td>Under 40</td><td>24</td><td>20</td><td>16</td></tr>
+  <tr><td>40 or over</td><td>36</td><td>30</td><td>24</td></tr>
+</table>
+<p>\(X^2=\dfrac{10^2}{24}+\dfrac{4^2}{20}+\dfrac{6^2}{16}+\dfrac{10^2}{36}+\dfrac{4^2}{30}+\dfrac{6^2}{24}=12.0\)</p>
+<p>\(\nu=(2-1)(3-1)=2\), and the 5% critical value is 5.991.</p>
+<p>\(12.0>5.991\), so reject \(H_0\). There is evidence of an association between age and main source of news.</p>
+<div class="exam-tip"><strong>Exam tip:</strong> Use frequencies, not percentages. A test on percentages gives the wrong value of \(X^2\).</div>
+
+<h2>4. Expected frequencies that are too small</h2>
+<p>The \(\chi^2\) distribution is only an approximation. It is good enough when every <strong>expected</strong> frequency is greater than 5. Look at \(E\), not at \(O\).</p>
+<p>If an expected frequency is 5 or less, <strong>combine</strong> two rows or two columns that make sense together. Then:</p>
+<ul>
+  <li>add the observed frequencies and add the expected frequencies</li>
+  <li>find \(\nu\) from the <strong>new</strong> table.</li>
+</ul>
+<div class="example"><strong>Worked example: combining columns</strong><br>In a survey, "very often" has expected frequencies of 3.2 and 4.8. Combine "very often" with "often". A 2 × 4 table becomes a 2 × 3 table, so \(\nu\) falls from 3 to 2.</div>
+<p>Choose columns that are alike. It makes sense to combine "often" and "very often", but not "never" and "very often".</p>
+
+<h2>5. Sources of association</h2>
+<p>After you reject \(H_0\), look at the contributions to say <strong>where</strong> the association comes from.</p>
+<ul>
+  <li>Find the cells with the largest values of \(\dfrac{(O-E)^2}E\).</li>
+  <li>Say if \(O\) is more or less than \(E\) in those cells, in context.</li>
+</ul>
+<div class="example"><strong>Worked example: sources of association</strong><br>In the news example, the largest contribution is \(\dfrac{(34-24)^2}{24}=4.17\), for people under 40 who use online news.<br>More people under 40 than expected get their news online (34, and 24 were expected). Fewer people aged 40 or over than expected do so (26, and 36 were expected).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> An association does not prove that one variable <strong>causes</strong> the other.</div>
+
+<h2>6. Yates' correction for a 2 × 2 table</h2>
+<p>A 2 × 2 table has only one degree of freedom. The approximation is then less good, so we subtract 0.5 from each difference.</p>
+<div class="equation">$$X^2_{\text{Yates}}=\sum\frac{(|O-E|-0.5)^2}E$$</div>
+<div class="definition"><strong>$:</strong> O-E|$|the size of the difference, without its sign. Take the size <strong>first</strong>, then subtract 0.5.</div>
+<div class="example"><strong>Worked example: a 2 × 2 table</strong><br>A sample of 80 people chose a seat by a window or an aisle.</div>
+<table>
+  <tr><th>Observed (expected)</th><th>Window</th><th>Aisle</th><th>Total</th></tr>
+  <tr><td>Travels for work</td><td>12 (18)</td><td>28 (22)</td><td>40</td></tr>
+  <tr><td>Travels for fun</td><td>24 (18)</td><td>16 (22)</td><td>40</td></tr>
+</table>
+<p>Every \(|O-E|=6\), so each corrected difference is \(5.5\).</p>
+<p>\(X^2=\dfrac{5.5^2}{18}+\dfrac{5.5^2}{22}+\dfrac{5.5^2}{18}+\dfrac{5.5^2}{22}=6.11\)</p>
+<p>\(\nu=1\), and the 5% critical value is 3.841. \(6.11>3.841\), so reject \(H_0\). There is evidence of an association between the reason for travel and the choice of seat.</p>
+<p>In a 2 × 2 table, \(|O-E|\) is the same in all four cells. This is a useful check.</p>
+<p>Yates' correction makes \(X^2\) <strong>smaller</strong>, so it makes us less likely to reject \(H_0\) by mistake.</p>
+
+<h2>7. Conditions and critical values</h2>
+<p>The test needs:</p>
+<ul>
+  <li>a <strong>random</strong> sample</li>
+  <li><strong>frequencies</strong> (counts), not percentages or means</li>
+  <li>each person or item in <strong>one</strong> cell only</li>
+</ul>
+<table>
+  <tr><th>\(\nu\)</th><th>1</th><th>2</th><th>3</th><th>4</th><th>6</th></tr>
+  <tr><td>10%</td><td>2.706</td><td>4.605</td><td>6.251</td><td>7.779</td><td>10.645</td></tr>
+  <tr><td>5%</td><td>3.841</td><td>5.991</td><td>7.815</td><td>9.488</td><td>12.592</td></tr>
+  <tr><td>1%</td><td>6.635</td><td>9.210</td><td>11.345</td><td>13.277</td><td>16.812</td></tr>
+</table>
+<p>The test always uses the <strong>upper</strong> tail, because a poor match between \(O\) and \(E\) gives a large \(X^2\).</p>
+
+<h2>8. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>\(H_0\): there is an association</td><td>\(H_0\) always says that there is <strong>no</strong> association</td></tr>
+  <tr><td>Dividing by \(O\)</td><td>Divide by \(E\)</td></tr>
+  <tr><td>Combining because an <strong>observed</strong> value is small</td><td>Check the <strong>expected</strong> values</td></tr>
+  <tr><td>Using the old \(\nu\) after you combine</td><td>Use the new table</td></tr>
+  <tr><td>Forgetting Yates' correction for 2 × 2</td><td>Subtract 0.5 from each \(|O-E|\)</td></tr>
+  <tr><td>"This proves an association"</td><td>"There is evidence of an association"</td></tr>
+</table>
+
+<h2>9. Quick check</h2>
+<ol>
+  <li>A table has 4 rows and 3 columns. Find \(\nu\).</li>
+  <li>A cell has row total 40, column total 30 and grand total 120. Find \(E\).</li>
+  <li>\(O=18\) and \(E=12\). Find the contribution to \(X^2\).</li>
+  <li>\(X^2=8.4\) and \(\nu=4\). What do you decide at the 5% level?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 6. (2) 10. (3) \(\tfrac{36}{12}=3\). (4) \(8.4&lt;9.488\), so do not reject \(H_0\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

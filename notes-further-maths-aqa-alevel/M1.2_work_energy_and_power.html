@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — M1.2: Work, Energy and Power — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic M1.2</p>
+<h1>M1.2: Work, Energy and Power</h1>
+<div class="definition"><strong>Energy:</strong> the ability to do work. In this topic it is kinetic, gravitational potential or elastic potential. All are measured in joules (J).</div>
+<p>In this topic, use \(g=9.8\) m s⁻² unless a question gives another value.</p>
+
+<h2>1. Work done by a constant force</h2>
+<div class="equation">$$W=Fd\cos\theta$$</div>
+<p>Here \(\theta\) is the angle between the force and the direction of motion.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 182" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Work done by a force at an angle" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar2k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar2b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar2r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar2g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar2o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="280.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Work done by a force at an angle</text>
+<line x1="20.0" y1="130.0" x2="520.0" y2="130.0" stroke="#64748b" stroke-width="1.5"/><rect x="120" y="84" width="70" height="46" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><line x1="190.0" y1="100.0" x2="290.0" y2="52.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar2r)"/><line x1="190.0" y1="100.0" x2="300.0" y2="100.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><text x="300" y="48" text-anchor="middle" font-family="system-ui" font-size="14" fill="#dc2626" font-weight="600">F</text><path d="M238,100 A48,48 0 0 0 233,79" fill="none" stroke="#1a1a2e" stroke-width="1.5"/><text x="252" y="92" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">θ</text><line x1="120.0" y1="150.0" x2="430.0" y2="150.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar2k)"/><text x="275" y="168" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">distance moved d</text><text x="420" y="76" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">part of F along the motion: F cos θ</text>
+</svg></div>
+<table>
+  <tr><th>Force</th><th>Work done</th></tr>
+  <tr><td>In the direction of motion</td><td>\(Fd\)</td></tr>
+  <tr><td>At angle \(\theta\) to the motion</td><td>\(Fd\cos\theta\)</td></tr>
+  <tr><td>At right angles, such as the normal reaction on a flat floor</td><td>0</td></tr>
+  <tr><td>Friction (opposite to the motion)</td><td>\(-F_rd\). We say "work done <strong>against</strong> friction is \(F_rd\)"</td></tr>
+</table>
+<div class="example"><strong>Worked example: pulling a crate</strong><br>A rope pulls a crate 10 m along a floor. The tension is 60 N at 30° above the horizontal.<br>\(W=60\times10\times\cos30°=520\) J (3 s.f.)</div>
+
+<h2>2. Kinetic and gravitational potential energy</h2>
+<div class="equation">$$E_k=\tfrac12mv^2\qquad\qquad E_p=mgh$$</div>
+<ul>
+  <li>\(h\) is measured from any level that you choose. Say which level is zero.</li>
+  <li>On a slope of length \(d\) at angle \(\alpha\), the height change is \(h=d\sin\alpha\).</li>
+</ul>
+<h3>The work–energy principle</h3>
+<div class="definition"><strong>Work–energy principle:</strong> the total work done by all the forces on a particle equals its change in kinetic energy.</div>
+<p>A useful form is:</p>
+<div class="equation">$$\text{energy at start}+\text{work done by driving force}-\text{work done against resistance}=\text{energy at end}$$</div>
+<p>If only gravity and elastic forces do work, then mechanical energy is <strong>conserved</strong>: \(E_k+E_p+E_e\) is constant.</p>
+<div class="example"><strong>Worked example: a rough slope</strong><br>A 5 kg box slides from rest 6 m down a slope at 30°. The friction is 10 N. Find its final speed.<br>Height lost: \(6\sin30°=3\) m, so \(E_p\) lost \(=5\times9.8\times3=147\) J.<br>Work done against friction: \(10\times6=60\) J.<br>\(\tfrac12\times5v^2=147-60=87\), so \(v=\sqrt{34.8}=5.90\) m s⁻¹.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Use energy when a question links speed and distance but does not ask for time. Include each energy only once: if you use \(mgh\), do not also include the work done by gravity.</div>
+
+<h2>3. Work done by a variable force</h2>
+<p>If the force \(F(x)\) changes with position, add up small pieces of work:</p>
+<div class="equation">$$W=\int_{x_1}^{x_2}F\,dx$$</div>
+<p>This is the area under a graph of force against distance.</p>
+<div class="example"><strong>Worked example: a variable force</strong><br>A force of \((6x+2)\) N moves a 2 kg particle from rest at \(x=0\) to \(x=3\) m on a smooth surface.<br>\(W=\displaystyle\int_0^3(6x+2)\,dx=\Big[3x^2+2x\Big]_0^3=33\) J<br>\(\tfrac12\times2v^2=33\), so \(v=5.74\) m s⁻¹.</div>
+
+<h2>4. Elastic strings and springs</h2>
+<div class="definition"><strong>Hooke's law:</strong> the tension in an elastic string or spring is proportional to its extension.</div>
+<div class="equation">$$T=kx\qquad\text{or}\qquad T=\frac{\lambda x}{l}$$</div>
+<table>
+  <tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr>
+  <tr><td>\(x\)</td><td>extension: stretched length − natural length</td><td>m</td></tr>
+  <tr><td>\(l\)</td><td>natural length</td><td>m</td></tr>
+  <tr><td>\(k\)</td><td>stiffness (spring constant)</td><td>N m⁻¹</td></tr>
+  <tr><td>\(\lambda\)</td><td>modulus of elasticity. It is a force: the tension that doubles the length</td><td>N</td></tr>
+</table>
+<p>Comparing the two forms gives \(k=\dfrac{\lambda}{l}\). A <strong>string</strong> can only pull: it is slack when its length is less than \(l\). A <strong>spring</strong> can also be compressed, and then it pushes.</p>
+<h3>Elastic potential energy</h3>
+<p>The work done in stretching from extension 0 to \(x\) is</p>
+<div class="equation">$$E_e=\int_0^x\frac{\lambda s}{l}\,ds=\frac{\lambda x^2}{2l}=\tfrac12kx^2$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 236" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Hooke's law and the energy stored" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar3k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar3g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar3o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Hooke's law and the energy stored</text>
+<line x1="70.0" y1="190.0" x2="330.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar3k)"/><line x1="70.0" y1="190.0" x2="70.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar3k)"/><text x="200.0" y="222" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">extension x (m)</text><text x="36" y="115.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,36,115.0)">tension (N)</text><polyline points="70.0,190.0 290.0,70.0" fill="none" stroke="#1a73e8" stroke-width="2.5"/><polyline points="70.0,190.0 250.0,92.0 250.0,190.0" fill="#bfdbfe" stroke="none" stroke-width="0"/><line x1="250.0" y1="92.0" x2="250.0" y2="190.0" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/><text x="196" y="172" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">area = energy stored</text><text x="300" y="64" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">T = λx / l</text><line x1="410.0" y1="50.0" x2="600.0" y2="50.0" stroke="#1a1a2e" stroke-width="3"/><polyline points="450.0,50.0 442.0,52.5 458.0,57.5 442.0,62.5 458.0,67.5 442.0,72.5 458.0,77.5 442.0,82.5 458.0,87.5 442.0,92.5 458.0,97.5 442.0,102.5 458.0,107.5 450.0,110.0" fill="none" stroke="#475569" stroke-width="1.8"/><polyline points="550.0,50.0 542.0,54.6 558.0,63.8 542.0,72.9 558.0,82.1 542.0,91.2 558.0,100.4 542.0,109.6 558.0,118.8 542.0,127.9 558.0,137.1 542.0,146.2 558.0,155.4 550.0,160.0" fill="none" stroke="#475569" stroke-width="1.8"/><rect x="535" y="160" width="30" height="22" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/><line x1="430.0" y1="110.0" x2="590.0" y2="110.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="590.0" y1="110.0" x2="590.0" y2="160.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar3r)"/><text x="596" y="140" text-anchor="start" font-family="system-ui" font-size="13" fill="#dc2626" font-weight="600">x</text><line x1="425.0" y1="52.0" x2="425.0" y2="108.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar3b)"/><text x="416" y="84" text-anchor="end" font-family="system-ui" font-size="13" fill="#1a73e8" font-weight="600">l</text>
+</svg></div>
+<div class="example"><strong>Worked example: equilibrium</strong><br>A 2 kg mass hangs at rest from a string with \(l=0.5\) m and \(\lambda=49\) N. Find the extension.<br>\(T=mg\), so \(\dfrac{49x}{0.5}=19.6\) and \(x=0.2\) m.</div>
+<div class="example"><strong>Worked example: maximum extension</strong><br>The same mass is now released from rest at the point where the string is fixed. Find the greatest extension \(x\).<br>It falls \((0.5+x)\) m. At the lowest point its speed is zero.<br>\(E_p\) lost \(=E_e\) gained: \(19.6(0.5+x)=\dfrac{49x^2}{2\times0.5}=49x^2\)<br>\(49x^2-19.6x-9.8=0\), so \(x=0.690\) m (the other root is negative).</div>
+<div class="example"><strong>Worked example: two extensions</strong><br>How much work is needed to stretch this string from an extension of 0.1 m to 0.3 m?<br>\(\dfrac{49}{2\times0.5}\left(0.3^2-0.1^2\right)=49\times0.08=3.92\) J. Do <strong>not</strong> use \((0.3-0.1)^2\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> At the lowest point the speed is zero, but the particle is <strong>not</strong> in equilibrium. Do not use \(T=mg\) there. The greatest speed is at the equilibrium position, where \(T=mg\).</div>
+
+<h2>5. Power</h2>
+<div class="definition"><strong>Power:</strong> the rate of doing work. The unit is the watt: 1 W = 1 J s⁻¹.</div>
+<div class="equation">$$P=\frac{\text{work done}}{\text{time}}\qquad\qquad P=Fv$$</div>
+<p>In \(P=Fv\), \(F\) is the <strong>driving force</strong> of the engine, and not the resultant force.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 700 204" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Forces on a car that climbs a hill" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar4k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar4b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar4r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar4g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar4o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="350.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Forces on a car that climbs a hill</text>
+<path d="M20,190 L520,190 L520,70 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="90" y="184" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">α</text><g transform="translate(290,122) rotate(-13.5)"><rect x="-45" y="-34" width="90" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><circle cx="-26.0" cy="-4.0" r="8" fill="#475569" stroke="none" stroke-width="1.5"/><circle cx="26.0" cy="-4.0" r="8" fill="#475569" stroke="none" stroke-width="1.5"/><line x1="46.0" y1="-20.0" x2="120.0" y2="-20.0" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar4g)"/><line x1="-46.0" y1="-20.0" x2="-105.0" y2="-20.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar4r)"/></g><line x1="286.0" y1="102.0" x2="286.0" y2="176.0" stroke="#1a1a2e" stroke-width="2.5" marker-end="url(#ar4k)"/><text x="296" y="172" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">mg</text><text x="420" y="66" text-anchor="middle" font-family="system-ui" font-size="12" fill="#15803d" font-weight="600">D = P / v</text><text x="180" y="112" text-anchor="middle" font-family="system-ui" font-size="13" fill="#b91c1c" font-weight="600">R</text><text x="540" y="120" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Up the hill:</text><text x="540" y="140" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">D − R − mg sin α = ma</text>
+</svg></div>
+<p><strong>Method for vehicles</strong></p>
+<ol>
+  <li>Find the driving force: \(D=\dfrac Pv\).</li>
+  <li>Draw all the forces along the road: \(D\), resistance \(R\) and, on a hill, \(mg\sin\alpha\).</li>
+  <li>Use \(F=ma\). At <strong>maximum speed</strong>, \(a=0\).</li>
+</ol>
+<div class="example"><strong>Worked example: a car on a flat road</strong><br>A 1200 kg car works at 36 kW. The resistance is 600 N.<br>At 20 m s⁻¹: \(D=\dfrac{36\,000}{20}=1800\) N, so \(a=\dfrac{1800-600}{1200}=1\) m s⁻².<br>Maximum speed: \(D=600\), so \(v=\dfrac{36\,000}{600}=60\) m s⁻¹.</div>
+<div class="example"><strong>Worked example: a car on a hill</strong><br>The same car goes up a hill with \(\sin\alpha=\tfrac1{20}\), with the same power and resistance. Find its maximum speed.<br>\(D=600+1200\times9.8\times\tfrac1{20}=1188\) N<br>\(v=\dfrac{36\,000}{1188}=30.3\) m s⁻¹</div>
+<div class="example"><strong>Worked example: a pump</strong><br>A pump lifts 20 kg of water each second through 5 m and sends it out at 6 m s⁻¹.<br>Power \(=mgh+\tfrac12mv^2\) for one second \(=20\times9.8\times5+\tfrac12\times20\times36=1340\) W.</div>
+<p><strong>Limits of the models.</strong> Resistance is often taken as constant, but it usually grows with speed. Real strings do not obey Hooke's law if stretched too far. Air resistance is often ignored.</p>
+
+<h2>6. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using the length of the string for \(x\)</td><td>\(x\) is the extension only</td></tr>
+  <tr><td>Forgetting the fall through the natural length</td><td>Total fall \(=l+x\)</td></tr>
+  <tr><td>Using \(P=Fv\) with the resultant force</td><td>Use the driving force</td></tr>
+  <tr><td>Forgetting to change kW to W</td><td>1 kW = 1000 W</td></tr>
+  <tr><td>Using \(g\) with a weight in newtons</td><td>Weight already includes \(g\)</td></tr>
+</table>
+
+<h2>7. Quick check</h2>
+<ol>
+  <li>A 3 kg particle speeds up from 2 to 6 m s⁻¹. How much work is done on it?</li>
+  <li>A spring has \(\lambda=80\) N and \(l=0.4\) m. Find its stiffness.</li>
+  <li>Find the energy stored in this spring when it is stretched by 0.1 m.</li>
+  <li>A car works at 24 kW at a steady 30 m s⁻¹. Find the resistance.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(\tfrac12\times3(36-4)=48\) J. (2) \(k=80\div0.4=200\) N m⁻¹. (3) \(\tfrac12\times200\times0.1^2=1\) J. (4) \(24\,000\div30=800\) N.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

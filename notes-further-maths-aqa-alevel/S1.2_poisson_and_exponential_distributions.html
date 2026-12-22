@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — S1.2: Poisson and Exponential Distributions — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic S1.2</p>
+<h1>S1.2: Poisson and Exponential Distributions</h1>
+<div class="definition"><strong>Poisson distribution:</strong> a model for the <strong>number</strong> of events in a fixed interval of time or space. We write \(X\sim\operatorname{Po}(\lambda)\), where \(\lambda\) is the mean number of events in that interval.</div>
+<div class="definition"><strong>Exponential distribution:</strong> a model for the <strong>gap</strong> between one event and the next. The same \(\lambda\) is its parameter.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 650 146" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Two ways to look at the same random events" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar13k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar13b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar13r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar13g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar13o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="325.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Two ways to look at the same random events</text>
+<line x1="40.0" y1="90.0" x2="600.0" y2="90.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar13k)"/><text x="606" y="108" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">time</text><circle cx="90.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="150.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="172.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="290.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="330.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="352.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="470.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="545.0" cy="90.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="172.0" y1="64.0" x2="290.0" y2="64.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar13b)"/><line x1="290.0" y1="64.0" x2="172.0" y2="64.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar13b)"/><text x="231" y="54" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a73e8" font-weight="600">gap T: exponential, parameter λ</text><rect x="300" y="76" width="180" height="28" rx="3" fill="none" stroke="#16a34a" stroke-width="1.5"/><text x="390" y="126" text-anchor="middle" font-family="system-ui" font-size="12" fill="#15803d" font-weight="600">number X in a fixed interval: Poisson</text><text x="66" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c">event</text><line x1="74.0" y1="60.0" x2="88.0" y2="80.0" stroke="#dc2626" stroke-width="1.3"/>
+</svg></div>
+
+<h2>1. When is a Poisson model suitable?</h2>
+<p>Events must happen:</p>
+<ul>
+  <li><strong>singly</strong>, so two events do not happen at the same moment</li>
+  <li><strong>independently</strong>, so one event does not change the chance of another</li>
+  <li><strong>at a constant average rate</strong></li>
+</ul>
+<p>Write these conditions <strong>in context</strong> in the exam.</p>
+<div class="example"><strong>Worked example: is the model suitable?</strong><br>Cars pass a point on a road. Give one reason why a Poisson model may not be suitable.<br>Cars may come in groups behind a slow vehicle, so they do not pass independently.</div>
+<p>A second check: for a Poisson variable, the <strong>mean equals the variance</strong>. If the mean and variance of real data are close, a Poisson model may be suitable.</p>
+
+<h2>2. Poisson probabilities</h2>
+<div class="equation">$$P(X=r)=\frac{e^{-\lambda}\lambda^r}{r!}\qquad r=0,1,2,\dots$$</div>
+<p>Your calculator gives \(P(X=r)\) and \(P(X\le r)\). Change every other question into one of these.</p>
+<table>
+  <tr><th>You want</th><th>You use</th></tr>
+  <tr><td>\(P(X&lt;5)\)</td><td>\(P(X\le4)\)</td></tr>
+  <tr><td>\(P(X\ge5)\)</td><td>\(1-P(X\le4)\)</td></tr>
+  <tr><td>\(P(X>5)\)</td><td>\(1-P(X\le5)\)</td></tr>
+  <tr><td>\(P(3\le X\le7)\)</td><td>\(P(X\le7)-P(X\le2)\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: direct use</strong><br>\(X\sim\operatorname{Po}(4.2)\). \(P(X=3)=\dfrac{e^{-4.2}\times4.2^3}{3!}=0.185\).</div>
+<h3>Change the interval</h3>
+<p>The mean is proportional to the size of the interval.</p>
+<div class="example"><strong>Worked example: a different interval</strong><br>Emails arrive at an average rate of 6 per hour. Find the probability of at most 1 email in 20 minutes.<br>20 minutes is \(\tfrac13\) of an hour, so \(\lambda=2\).<br>\(P(X\le1)=e^{-2}+2e^{-2}=3e^{-2}=0.406\)</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 660 238" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The shape of the Poisson distribution" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar14k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar14b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar14r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar14g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar14o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="330.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The shape of the Poisson distribution</text>
+<line x1="60.0" y1="190.0" x2="310.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><line x1="60.0" y1="190.0" x2="60.0" y2="44.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><text x="185" y="226" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">x</text><rect x="64" y="130.4524753758904" width="23" height="59.54752462410959" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="75.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">0</text><rect x="90" y="70.90495075178082" width="23" height="119.09504924821918" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="101.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">1</text><rect x="116" y="70.90495075178082" width="23" height="119.09504924821918" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="127.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">2</text><rect x="142" y="110.6033005011872" width="23" height="79.3966994988128" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="153.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">3</text><rect x="168" y="150.3016502505936" width="23" height="39.6983497494064" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="179.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">4</text><rect x="194" y="174.12066010023744" width="23" height="15.879339899762558" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="205.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">5</text><rect x="220" y="184.70688670007914" width="23" height="5.2931132999208526" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="231.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">6</text><rect x="246" y="188.48768191430833" width="23" height="1.512318085691672" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="257.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">7</text><rect x="272" y="189.6219204785771" width="23" height="0.378079521422918" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="283.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">8</text><text x="230" y="64" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e" font-weight="600">Po(2)</text><line x1="380.0" y1="190.0" x2="630.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><line x1="380.0" y1="190.0" x2="380.0" y2="44.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><text x="505" y="226" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">x</text><rect x="384" y="189.71150214000383" width="11" height="0.2884978599961602" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="389.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">0</text><rect x="398" y="187.69201712003073" width="11" height="2.3079828799692814" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="412" y="180.76806848012288" width="11" height="9.231931519877126" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="417.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">2</text><rect x="426" y="165.38151594699434" width="11" height="24.61848405300567" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="440" y="140.76303189398865" width="11" height="49.23696810601134" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="445.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">4</text><rect x="454" y="111.22085103038185" width="11" height="78.77914896961815" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="468" y="84.96113470717582" width="11" height="105.03886529282418" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="473.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">6</text><rect x="482" y="69.95558252248665" width="11" height="120.04441747751335" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="496" y="69.95558252248665" width="11" height="120.04441747751335" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="501.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">8</text><rect x="510" y="83.29385113109923" width="11" height="106.70614886890077" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="524" y="104.63508090487939" width="11" height="85.36491909512061" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="529.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">10</text><rect x="538" y="127.91642247627591" width="11" height="62.08357752372409" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="552" y="148.61094831751728" width="11" height="41.38905168248272" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="557.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">12</text><rect x="566" y="164.5298143492414" width="11" height="25.470185650758598" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="580" y="175.44560819956652" width="11" height="14.554391800433486" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="585.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">14</text><rect x="594" y="182.23765770643547" width="11" height="7.762342293564526" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="608" y="186.11882885321774" width="11" height="3.881171146782263" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="613.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">16</text><text x="550" y="64" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e" font-weight="600">Po(8)</text><text x="230" y="92" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">long tail to the right</text><text x="594" y="84" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">more symmetrical</text><text x="28" y="117" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,28,117)">probability</text>
+</svg></div>
+
+<h2>3. Mean, variance and sums</h2>
+<div class="equation">$$E(X)=\lambda\qquad\operatorname{Var}(X)=\lambda\qquad\text{standard deviation}=\sqrt\lambda$$</div>
+<p>If \(X\sim\operatorname{Po}(\lambda)\) and \(Y\sim\operatorname{Po}(\mu)\) are <strong>independent</strong>, then:</p>
+<div class="equation">$$X+Y\sim\operatorname{Po}(\lambda+\mu)$$</div>
+<div class="example"><strong>Worked example: a sum</strong><br>A shop sells an average of 1.6 kettles and 2 toasters a day, independently. The total has distribution \(\operatorname{Po}(3.6)\).<br>\(P(\text{total}\le3)=0.515\)</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Only the <strong>sum</strong> of independent Poisson variables is Poisson. \(X-Y\) and \(2X\) are not. For example, \(2X\) can only be even, and its mean \(2\lambda\) is not equal to its variance \(4\lambda\).</div>
+
+<h2>4. A hypothesis test for a Poisson mean</h2>
+<div class="definition"><strong>Significance level:</strong> the probability that we accept as "too unlikely". If the result is less likely than this, we reject \(H_0\).</div>
+<table>
+  <tr><th>Step</th><th>What to do</th></tr>
+  <tr><td>1</td><td>Write \(H_0\) and \(H_1\) using \(\lambda\). Say what \(\lambda\) is</td></tr>
+  <tr><td>2</td><td>State the distribution when \(H_0\) is true</td></tr>
+  <tr><td>3</td><td>Find the probability of the observed value <strong>or more extreme</strong></td></tr>
+  <tr><td>4</td><td>Compare with the significance level (half of it for a two-tailed test)</td></tr>
+  <tr><td>5</td><td>Decide, then write a conclusion in context</td></tr>
+</table>
+<div class="example"><strong>Worked example: a one-tailed test</strong><br>A machine has an average of 8 faults a month. After a repair there are 3 faults in a month. Test at the 5% level whether the mean has fallen.<br>\(H_0:\lambda=8\), \(H_1:\lambda&lt;8\), where \(\lambda\) is the mean number of faults a month.<br>When \(H_0\) is true, \(X\sim\operatorname{Po}(8)\). \(P(X\le3)=0.0424\).<br>\(0.0424&lt;0.05\), so reject \(H_0\). There is evidence that the mean number of faults has fallen.</div>
+<h3>Critical region</h3>
+<div class="definition"><strong>Critical region:</strong> the set of values of \(X\) that make us reject \(H_0\).</div>
+<div class="example"><strong>Worked example: finding a critical region</strong><br>\(H_0:\lambda=6\), \(H_1:\lambda>6\), 5% level.<br>\(P(X\ge10)=0.0839\), which is too large. \(P(X\ge11)=0.0426\), which is less than 0.05.<br>The critical region is \(X\ge11\). The actual significance level is 4.26%.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Never write "this proves". Write "there is evidence that…" or "there is not enough evidence that…".</div>
+
+<h2>5. The exponential distribution</h2>
+<p>Events happen at an average rate of \(\lambda\) per unit of time. The time \(T\) from one event to the next is continuous and has:</p>
+<div class="equation">$$f(t)=\lambda e^{-\lambda t}\quad(t\ge0)\qquad\qquad F(t)=P(T\le t)=1-e^{-\lambda t}$$</div>
+<div class="equation">$$P(T>t)=e^{-\lambda t}$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 480 236" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The exponential distribution" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar15k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar15b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar15r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar15g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar15o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="240.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The exponential distribution</text>
+<polyline points="154.0,190.0 154.0,138.5 158.5,141.2 163.0,143.7 167.4,146.1 171.9,148.4 176.4,150.6 180.9,152.6 185.4,154.5 189.8,156.4 194.3,158.1 198.8,159.8 203.3,161.4 207.8,162.8 212.2,164.3 216.7,165.6 221.2,166.9 225.7,168.1 230.2,169.2 234.6,170.3 239.1,171.3 243.6,172.3 248.1,173.2 252.6,174.1 257.0,174.9 261.5,175.7 266.0,176.4 270.5,177.1 275.0,177.8 279.4,178.4 283.9,179.0 288.4,179.6 292.9,180.1 297.4,180.7 301.8,181.1 306.3,181.6 310.8,182.0 315.3,182.4 319.8,182.8 324.2,183.2 328.7,183.6 333.2,183.9 337.7,184.2 342.2,184.5 346.6,184.8 351.1,185.1 355.6,185.3 360.1,185.6 364.6,185.8 369.0,186.0 373.5,186.2 378.0,186.4 382.5,186.6 387.0,186.8 391.4,187.0 395.9,187.1 400.4,187.3 404.9,187.4 409.4,187.5 413.8,187.7 418.3,187.8 422.8,187.9 422.8,190.0" fill="#bfdbfe" stroke="none" stroke-width="0"/><line x1="70.0" y1="190.0" x2="440.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar15k)"/><line x1="70.0" y1="190.0" x2="70.0" y2="34.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar15k)"/><text x="255.0" y="222" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">t</text><text x="36" y="112.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,36,112.0)">f(t)</text><polyline points="70.0,50.0 72.9,54.8 75.9,59.5 78.8,64.0 81.8,68.3 84.7,72.5 87.6,76.5 90.6,80.4 93.5,84.2 96.5,87.8 99.4,91.3 102.3,94.7 105.3,98.0 108.2,101.2 111.2,104.2 114.1,107.2 117.0,110.0 120.0,112.8 122.9,115.4 125.9,118.0 128.8,120.5 131.7,122.9 134.7,125.2 137.6,127.4 140.6,129.6 143.5,131.6 146.4,133.6 149.4,135.6 152.3,137.5 155.3,139.3 158.2,141.0 161.1,142.7 164.1,144.3 167.0,145.9 170.0,147.4 172.9,148.9 175.8,150.3 178.8,151.7 181.7,153.0 184.7,154.2 187.6,155.5 190.5,156.7 193.5,157.8 196.4,158.9 199.4,160.0 202.3,161.0 205.2,162.0 208.2,163.0 211.1,163.9 214.1,164.8 217.0,165.7 219.9,166.5 222.9,167.3 225.8,168.1 228.8,168.8 231.7,169.6 234.6,170.3 237.6,171.0 240.5,171.6 243.5,172.2 246.4,172.9 249.3,173.4 252.3,174.0 255.2,174.6 258.2,175.1 261.1,175.6 264.0,176.1 267.0,176.6 269.9,177.0 272.9,177.5 275.8,177.9 278.7,178.3 281.7,178.7 284.6,179.1 287.6,179.5 290.5,179.9 293.4,180.2 296.4,180.5 299.3,180.9 302.3,181.2 305.2,181.5 308.1,181.8 311.1,182.1 314.0,182.3 317.0,182.6 319.9,182.9 322.8,183.1 325.8,183.3 328.7,183.6 331.7,183.8 334.6,184.0 337.5,184.2 340.5,184.4 343.4,184.6 346.4,184.8 349.3,185.0 352.2,185.1 355.2,185.3 358.1,185.5 361.1,185.6 364.0,185.8 366.9,185.9 369.9,186.1 372.8,186.2 375.8,186.3 378.7,186.5 381.6,186.6 384.6,186.7 387.5,186.8 390.5,186.9 393.4,187.0 396.3,187.1 399.3,187.2 402.2,187.3 405.2,187.4 408.1,187.5 411.0,187.6 414.0,187.7 416.9,187.7 419.9,187.8 422.8,187.9" fill="none" stroke="#1a73e8" stroke-width="2.5"/><line x1="154.0" y1="190.0" x2="154.0" y2="138.5" stroke="#1a73e8" stroke-width="1.5"/><text x="154" y="205" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">a</text><text x="60" y="54.0" text-anchor="end" font-family="system-ui" font-size="13" fill="#1a1a2e">λ</text><text x="208" y="128" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">shaded area = P(T > a)</text><text x="290" y="70" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">starts at λ, falls towards 0</text>
+</svg></div>
+<p><strong>Why?</strong> "\(T>t\)" means that there are <strong>no</strong> events in a time \(t\). The number of events in that time is \(\operatorname{Po}(\lambda t)\), and \(P(0)=e^{-\lambda t}\).</p>
+<div class="example"><strong>Worked example: waiting for a bus</strong><br>Buses pass at random at an average rate of 6 per hour. Find the probability of waiting (a) more than 15 minutes, (b) between 5 and 15 minutes.<br>Work in hours with \(\lambda=6\).<br>(a) \(P(T>0.25)=e^{-1.5}=0.223\)<br>(b) \(P\!\left(\tfrac1{12}&lt;T&lt;\tfrac14\right)=e^{-0.5}-e^{-1.5}=0.383\)</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Make the units match. If \(\lambda\) is per hour, the time must be in hours.</div>
+<h3>Mean, variance and median</h3>
+<div class="equation">$$E(T)=\frac1\lambda\qquad\operatorname{Var}(T)=\frac1{\lambda^2}\qquad\text{standard deviation}=\frac1\lambda$$</div>
+<p>The median \(m\) satisfies \(e^{-\lambda m}=\tfrac12\), so \(m=\dfrac{\ln2}\lambda\). This is less than the mean.</p>
+<div class="example"><strong>Worked example: proof of the mean</strong><br>Integrate by parts.<br>\(E(T)=\int_0^\infty t\lambda e^{-\lambda t}\,dt=\Big[-te^{-\lambda t}\Big]_0^\infty+\int_0^\infty e^{-\lambda t}\,dt\)<br>\(=0+\Big[-\dfrac1\lambda e^{-\lambda t}\Big]_0^\infty=\dfrac1\lambda\)</div>
+<div class="example"><strong>Worked example: proof of the variance</strong><br>\(E(T^2)=\int_0^\infty t^2\lambda e^{-\lambda t}\,dt=\Big[-t^2e^{-\lambda t}\Big]_0^\infty+\int_0^\infty2te^{-\lambda t}\,dt\)<br>\(=0+\dfrac2\lambda E(T)=\dfrac2{\lambda^2}\)<br>\(\operatorname{Var}(T)=\dfrac2{\lambda^2}-\dfrac1{\lambda^2}=\dfrac1{\lambda^2}\)</div>
+<h3>No memory</h3>
+<p>\(P(T>s+t\mid T>s)=\dfrac{e^{-\lambda(s+t)}}{e^{-\lambda s}}=e^{-\lambda t}\). The time already waited makes no difference. This is why the model is poor for parts that <strong>wear out</strong>, because an old part is more likely to fail than a new one.</p>
+
+<h2>6. Poisson or exponential?</h2>
+<table>
+  <tr><th>Question asks about</th><th>Model</th><th>Type</th></tr>
+  <tr><td>How <strong>many</strong> events in an interval</td><td>Poisson</td><td>Discrete</td></tr>
+  <tr><td>How <strong>long</strong> until the next event</td><td>Exponential</td><td>Continuous</td></tr>
+</table>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using the hourly mean for 10 minutes</td><td>Scale \(\lambda\) to the interval in the question</td></tr>
+  <tr><td>\(P(X\ge5)=1-P(X\le5)\)</td><td>It is \(1-P(X\le4)\)</td></tr>
+  <tr><td>Finding only \(P(X=3)\) in a test</td><td>Find \(P(X\le3)\) or \(P(X\ge3)\)</td></tr>
+  <tr><td>Saying that the mean of an exponential variable is \(\lambda\)</td><td>It is \(\dfrac1\lambda\)</td></tr>
+  <tr><td>Forgetting independence when you add</td><td>State it as an assumption</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>\(X\sim\operatorname{Po}(5)\). Find \(P(X\le1)\).</li>
+  <li>Calls arrive at 9 per hour. What is \(\lambda\) for 40 minutes?</li>
+  <li>The mean gap between events is 4 minutes. What is \(\lambda\), per minute?</li>
+  <li>For question 3, find the probability that a gap is longer than 4 minutes.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(6e^{-5}=0.0404\). (2) 6. (3) 0.25. (4) \(e^{-1}=0.368\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

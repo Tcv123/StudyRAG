@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — D1.3: Critical Path Analysis — AQA Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-aqa-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">AQA Further Maths</a>
+</div>
+
+<p class="spec-ref">AQA A-Level Further Mathematics (7367) — Topic D1.3</p>
+<h1>D1.3: Critical Path Analysis</h1>
+<div class="definition"><strong>Project:</strong> a set of <strong>activities</strong>. Some activities cannot start until others have finished.</div>
+<div class="definition"><strong>Precedence table:</strong> a list of the activities, how long each one takes, and which activities must finish <strong>immediately before</strong> it can start.</div>
+<p>Critical path analysis finds the shortest time for the whole project, and shows which activities must not be late.</p>
+
+<h2>1. From table to network</h2>
+<table>
+  <tr><th>Activity</th><th>Duration (days)</th><th>Immediate predecessors</th><th>Workers</th></tr>
+  <tr><td>A</td><td>3</td><td>–</td><td>2</td></tr>
+  <tr><td>B</td><td>5</td><td>–</td><td>1</td></tr>
+  <tr><td>C</td><td>4</td><td>A</td><td>1</td></tr>
+  <tr><td>D</td><td>6</td><td>A, B</td><td>2</td></tr>
+  <tr><td>E</td><td>2</td><td>B</td><td>1</td></tr>
+  <tr><td>F</td><td>5</td><td>C, D</td><td>2</td></tr>
+  <tr><td>G</td><td>3</td><td>D, E</td><td>1</td></tr>
+</table>
+<p>AQA uses <strong>activity-on-node</strong> networks. Each activity is a box, and arrows show the order.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 670 248" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="An activity network" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar30k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar30b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar30r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar30g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar30o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="335.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">An activity network</text>
+<line x1="124.0" y1="72.0" x2="199.0" y2="72.0" stroke="#475569" stroke-width="1.6" marker-end="url(#ar30k)"/><line x1="124.0" y1="72.0" x2="199.0" y2="136.0" stroke="#475569" stroke-width="1.6" marker-end="url(#ar30k)"/><line x1="124.0" y1="172.0" x2="199.0" y2="148.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#ar30r)"/><line x1="124.0" y1="172.0" x2="199.0" y2="212.0" stroke="#475569" stroke-width="1.6" marker-end="url(#ar30k)"/><line x1="284.0" y1="72.0" x2="369.0" y2="86.0" stroke="#475569" stroke-width="1.6" marker-end="url(#ar30k)"/><line x1="284.0" y1="142.0" x2="369.0" y2="98.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#ar30r)"/><line x1="284.0" y1="142.0" x2="369.0" y2="186.0" stroke="#475569" stroke-width="1.6" marker-end="url(#ar30k)"/><line x1="284.0" y1="212.0" x2="369.0" y2="198.0" stroke="#475569" stroke-width="1.6" marker-end="url(#ar30k)"/><rect x="40" y="50" width="84" height="22" rx="0" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/><rect x="40" y="72" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="68" y="72" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="96" y="72" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><text x="82" y="65" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A</text><text x="54" y="87" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">0</text><text x="82" y="87" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">3</text><text x="110" y="87" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">5</text><rect x="40" y="150" width="84" height="22" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><rect x="40" y="172" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><rect x="68" y="172" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><rect x="96" y="172" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><text x="82" y="165" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">B</text><text x="54" y="187" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">0</text><text x="82" y="187" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">5</text><text x="110" y="187" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">5</text><rect x="200" y="50" width="84" height="22" rx="0" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/><rect x="200" y="72" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="228" y="72" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="256" y="72" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><text x="242" y="65" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">C</text><text x="214" y="87" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">3</text><text x="242" y="87" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">4</text><text x="270" y="87" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">11</text><rect x="200" y="120" width="84" height="22" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><rect x="200" y="142" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><rect x="228" y="142" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><rect x="256" y="142" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><text x="242" y="135" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">D</text><text x="214" y="157" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">5</text><text x="242" y="157" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">6</text><text x="270" y="157" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">11</text><rect x="200" y="190" width="84" height="22" rx="0" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/><rect x="200" y="212" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="228" y="212" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="256" y="212" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><text x="242" y="205" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">E</text><text x="214" y="227" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">5</text><text x="242" y="227" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">2</text><text x="270" y="227" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">13</text><rect x="370" y="70" width="84" height="22" rx="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><rect x="370" y="92" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><rect x="398" y="92" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><rect x="426" y="92" width="28" height="22" rx="0" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><text x="412" y="85" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">F</text><text x="384" y="107" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">11</text><text x="412" y="107" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">5</text><text x="440" y="107" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">16</text><rect x="370" y="170" width="84" height="22" rx="0" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/><rect x="370" y="192" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="398" y="192" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="426" y="192" width="28" height="22" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><text x="412" y="185" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">G</text><text x="384" y="207" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">11</text><text x="412" y="207" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">3</text><text x="440" y="207" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">16</text><text x="500" y="78" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">each box shows:</text><rect x="500" y="90" width="150" height="24" rx="0" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/><rect x="500" y="114" width="50" height="34" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="550" y="114" width="50" height="34" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><rect x="600" y="114" width="50" height="34" rx="0" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/><text x="575" y="106" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">activity</text><text x="525" y="128" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">earliest</text><text x="525" y="140" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">start</text><text x="575" y="134" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">duration</text><text x="625" y="128" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">latest</text><text x="625" y="140" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">finish</text><text x="500" y="178" text-anchor="start" font-family="system-ui" font-size="12" fill="#b91c1c">red = critical path</text>
+</svg></div>
+<ul>
+  <li>An activity with no predecessors starts at time 0.</li>
+  <li>If two or more activities can start at once, or end last, you can add a <strong>Start</strong> box or an <strong>End</strong> box with a duration of 0.</li>
+</ul>
+
+<h2>2. Earliest start times: go forward</h2>
+<div class="definition"><strong>Earliest start time:</strong> the first moment when an activity can begin. It must wait for <strong>all</strong> its predecessors.</div>
+<div class="equation">$$\text{earliest start}=\textbf{largest}\text{ of (earliest start + duration) of its predecessors}$$</div>
+<div class="example"><strong>Worked example: forward pass</strong><br>D must wait for A (finishes on day 3) <strong>and</strong> B (finishes on day 5). So D starts on day 5.<br>F must wait for C (\(3+4=7\)) and D (\(5+6=11\)). So F starts on day 11.<br>F finishes on day \(11+5=16\) and G on day \(11+3=14\). The project takes at least <strong>16 days</strong>.</div>
+<div class="definition"><strong>Minimum completion time:</strong> the largest value of (earliest start + duration) at the end of the network.</div>
+
+<h2>3. Latest finish times: go backward</h2>
+<div class="definition"><strong>Latest finish time:</strong> the last moment when an activity can end without making the project late.</div>
+<div class="equation">$$\text{latest finish}=\textbf{smallest}\text{ of (latest finish − duration) of the activities that follow}$$</div>
+<div class="example"><strong>Worked example: backward pass</strong><br>F and G must finish by day 16.<br>F must start by day \(16-5=11\) and G by day \(16-3=13\). D comes before both, so its latest finish is day 11.<br>B comes before D (must start by \(11-6=5\)) and E (must start by \(13-2=11\)). So the latest finish of B is day 5.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Forward, take the <strong>largest</strong>. Backward, take the <strong>smallest</strong>. Check that you get 0 as the latest start of at least one first activity.</div>
+
+<h2>4. Float and the critical path</h2>
+<div class="definition"><strong>Float:</strong> the time that an activity can be late without making the project late.</div>
+<div class="equation">$$\text{float}=\text{latest finish}-\text{duration}-\text{earliest start}$$</div>
+<table>
+  <tr><th>Activity</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr>
+  <tr><td>Float</td><td>2</td><td>0</td><td>4</td><td>0</td><td>6</td><td>0</td><td>2</td></tr>
+</table>
+<div class="definition"><strong>Critical activity:</strong> an activity with a float of 0. If it is late, the whole project is late.</div>
+<div class="definition"><strong>Critical path:</strong> a path of critical activities from start to end. It is the <strong>longest</strong> path. Here it is BDF: \(5+6+5=16\).</div>
+<p>A project can have more than one critical path.</p>
+<div class="example"><strong>Worked example: the effect of a delay</strong><br>C takes 6 days, not 4. It has a float of 4 days, so a delay of 2 days does not change the completion time.<br>D takes 1 day more. D is critical, so the project now takes 17 days.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Take care with a large delay. If the delay is greater than the float, the project is late by <strong>delay − float</strong>.</div>
+
+<h2>5. Gantt (cascade) charts</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 660 250" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A Gantt (cascade) chart" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar31k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar31b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar31r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar31g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar31o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="330.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A Gantt (cascade) chart</text>
+<line x1="60.0" y1="206.0" x2="541.4" y2="206.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar31k)"/><line x1="60.0" y1="206.0" x2="60.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="60" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">0</text><line x1="60.0" y1="40.0" x2="60.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="118.0" y1="206.0" x2="118.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="118" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">2</text><line x1="118.0" y1="40.0" x2="118.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="176.0" y1="206.0" x2="176.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="176" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">4</text><line x1="176.0" y1="40.0" x2="176.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="234.0" y1="206.0" x2="234.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="234" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">6</text><line x1="234.0" y1="40.0" x2="234.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="292.0" y1="206.0" x2="292.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="292" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">8</text><line x1="292.0" y1="40.0" x2="292.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="350.0" y1="206.0" x2="350.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="350" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">10</text><line x1="350.0" y1="40.0" x2="350.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="408.0" y1="206.0" x2="408.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="408" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">12</text><line x1="408.0" y1="40.0" x2="408.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="466.0" y1="206.0" x2="466.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="466" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">14</text><line x1="466.0" y1="40.0" x2="466.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><line x1="524.0" y1="206.0" x2="524.0" y2="211.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="524" y="223" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e">16</text><line x1="524.0" y1="40.0" x2="524.0" y2="206.0" stroke="#e2e8f0" stroke-width="1"/><text x="292" y="238" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">time (days)</text><rect x="60" y="44" width="145" height="24" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/><text x="132.5" y="60" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">B</text><rect x="205" y="44" width="174" height="24" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/><text x="292.0" y="60" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">D</text><rect x="379" y="44" width="145" height="24" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/><text x="451.5" y="60" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">F</text><rect x="60" y="76" width="87" height="24" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="147" y="76" width="58" height="24" fill="none" stroke="#1a73e8" stroke-width="1.5" stroke-dasharray="4 3"/><text x="103.5" y="92" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">A</text><rect x="147" y="108" width="116" height="24" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="263" y="108" width="116" height="24" fill="none" stroke="#1a73e8" stroke-width="1.5" stroke-dasharray="4 3"/><text x="205.0" y="124" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">C</text><rect x="205" y="140" width="58" height="24" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="263" y="140" width="174" height="24" fill="none" stroke="#1a73e8" stroke-width="1.5" stroke-dasharray="4 3"/><text x="234.0" y="156" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">E</text><rect x="379" y="172" width="87" height="24" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="466" y="172" width="58" height="24" fill="none" stroke="#1a73e8" stroke-width="1.5" stroke-dasharray="4 3"/><text x="422.5" y="188" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">G</text><text x="553" y="62" text-anchor="start" font-family="system-ui" font-size="11" fill="#b91c1c">critical</text><text x="553" y="94" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a73e8">dashed box = float</text>
+</svg></div>
+<ul>
+  <li>Put the critical activities on one line.</li>
+  <li>Draw every other activity from its earliest start time.</li>
+  <li>Show the float with a dashed box.</li>
+</ul>
+<p>A vertical line shows what can happen at one time. For example, halfway through day 7 (time 6.5), D <strong>must</strong> be happening, and C and E <strong>may</strong> be happening.</p>
+
+<h2>6. Resource histograms</h2>
+<div class="definition"><strong>Resource histogram:</strong> a graph of the number of workers (or machines) needed at each time.</div>
+<div class="example"><strong>Worked example: find the number of workers</strong><br>All activities start as early as possible.<br>Days 5 to 7: C (1), D (2) and E (1) happen together, so 4 workers are needed.</div>
+<h3>Resource levelling</h3>
+<div class="definition"><strong>Resource levelling:</strong> moving activities inside their float to make the histogram more even, or to keep below a limit.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 650 226" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Resource levelling with 3 workers" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar32k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar32b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar32r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar32g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar32o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="325.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Resource levelling with 3 workers</text>
+<line x1="50.0" y1="180.0" x2="312.0" y2="180.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar32k)"/><line x1="50.0" y1="180.0" x2="50.0" y2="46.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar32k)"/><rect x="50.0" y="90" width="46.5" height="90" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="96.5" y="120" width="31.0" height="60" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="127.5" y="60" width="31.0" height="120" rx="0" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/><rect x="158.5" y="120" width="62.0" height="60" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="220.5" y="90" width="46.5" height="90" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="267.0" y="120" width="31.0" height="60" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><line x1="50.0" y1="90.0" x2="305.0" y2="90.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/><text x="42" y="154" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">1</text><text x="42" y="124" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">2</text><text x="42" y="94" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">3</text><text x="42" y="64" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">4</text><text x="50.0" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">0</text><text x="127.5" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">5</text><text x="158.5" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">7</text><text x="220.5" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">11</text><text x="267.0" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">14</text><text x="298.0" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">16</text><text x="175" y="38" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">All start as early as possible</text><text x="175" y="214" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">time (days)</text><line x1="370.0" y1="180.0" x2="632.0" y2="180.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar32k)"/><line x1="370.0" y1="180.0" x2="370.0" y2="46.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar32k)"/><rect x="370.0" y="90" width="46.5" height="90" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="416.5" y="120" width="31.0" height="60" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="447.5" y="90" width="31.0" height="90" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="478.5" y="90" width="31.0" height="90" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="509.5" y="120" width="31.0" height="60" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="540.5" y="90" width="46.5" height="90" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><rect x="587.0" y="120" width="31.0" height="60" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><line x1="370.0" y1="90.0" x2="625.0" y2="90.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/><text x="362" y="154" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">1</text><text x="362" y="124" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">2</text><text x="362" y="94" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">3</text><text x="362" y="64" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">4</text><text x="370.0" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">0</text><text x="447.5" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">5</text><text x="478.5" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">7</text><text x="540.5" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">11</text><text x="587.0" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">14</text><text x="618.0" y="196" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">16</text><text x="495" y="38" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">E starts on day 7 instead of day 5</text><text x="495" y="214" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">time (days)</text><text x="22" y="115" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,22,115)">workers</text>
+</svg></div>
+<div class="example"><strong>Worked example: only 3 workers</strong><br>C, D and E need 4 workers from day 5 to day 7. D is critical, so it cannot move.<br>E has a float of 6 days. Start E on day 7. Now no day needs more than 3 workers, and the project still takes 16 days.</div>
+<h3>When there are too few workers</h3>
+<p>If the activities cannot fit below the limit, the project takes <strong>longer</strong>.</p>
+<p>A quick check for the smallest number of workers:</p>
+<div class="equation">$$\text{workers needed}\ge\frac{\text{total of (duration × workers)}}{\text{minimum completion time}}$$</div>
+<div class="example"><strong>Worked example: a lower limit for the workers</strong><br>Total work \(=3(2)+5(1)+4(1)+6(2)+2(1)+5(2)+3(1)=42\) worker-days.<br>\(42\div16=2.6\), so at least 3 workers are needed to finish in 16 days.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> The answer to this division is only a <strong>lower</strong> limit. You must still show a schedule that works.</div>
+
+<h2>7. Improve the model</h2>
+<p>The model assumes that:</p>
+<ul>
+  <li>every duration is known exactly</li>
+  <li>a worker can do any activity, and can move at once from one to the next</li>
+  <li>an activity, once started, does not stop.</li>
+</ul>
+<p>In practice, bad weather, illness or late deliveries can change the durations. A manager can use a range of values, or add more time for the critical activities.</p>
+
+<h2>8. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Taking the smallest value on the forward pass</td><td>Take the largest. All predecessors must finish</td></tr>
+  <tr><td>Taking the largest value on the backward pass</td><td>Take the smallest</td></tr>
+  <tr><td>Writing the latest <strong>start</strong> in the last part of the box</td><td>AQA uses the latest <strong>finish</strong></td></tr>
+  <tr><td>Forgetting the duration in the float</td><td>Float = latest finish − duration − earliest start</td></tr>
+  <tr><td>Moving a critical activity to level resources</td><td>It has no float. Move a non-critical one</td></tr>
+  <tr><td>Listing the critical path without checking its length</td><td>Its length must equal the completion time</td></tr>
+</table>
+
+<h2>9. Quick check</h2>
+<ol>
+  <li>X has predecessors that finish on days 6, 9 and 8. What is the earliest start of X?</li>
+  <li>An activity has earliest start 4, duration 5 and latest finish 12. Find its float.</li>
+  <li>The activity in question 2 is late by 5 days. How late is the project?</li>
+  <li>Total work is 50 worker-days and the project takes 12 days. What is the smallest possible number of workers?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 9. (2) 3. (3) \(5-3=2\) days. (4) \(50\div12=4.2\), so at least 5.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>
