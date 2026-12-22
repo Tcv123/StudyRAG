@@ -111,7 +111,7 @@ for (const [id, name] of Object.entries(TOPICS)) {
       if (c.length !== 5) throw new Error(`practice ${c.at}: ${c.length} cells, expected 5`);
       const [ref, marks, command, q, ms] = c;
       const [points, level] = ms.split(' @@ ');
-      return { q: withPassage(ref, q), marks: +marks, command,
+      return { q: withPassage(ref, q.replace(/\\n/g, '\n')), marks: +marks, command,
         markScheme: points.split(/;\s+/).join('\n') + (level ? `\n\n${scheme(level)}` : '') };
     }) };
   }

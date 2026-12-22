@@ -270,6 +270,12 @@
     .q-marks { font-size: 13px; font-weight: 600; color: var(--muted); }
     .q-counter { font-size: 13px; font-weight: 500; color: var(--muted2); }
 
+    .q-passage {
+      font-size: 16px; line-height: 1.75; color: var(--text);
+      background: var(--surface2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin-bottom: 20px;
+    }
+    .q-passage-label { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
     .q-text { font-size: 20px; font-weight: 700; line-height: 1.5; color: var(--text); margin-bottom: 28px; white-space: pre-line; }
 
     /* ── MCQ OPTIONS ── */
@@ -2486,6 +2492,18 @@ function escQ(s) {
   return String(s ?? '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 }
 
+// English Language questions carry their reading passage in front of the
+// question. Show it as body text, with the question itself in bold underneath.
+function questionHtml(text) {
+  const cut = text.lastIndexOf('\n\n');
+  if (cut < 0 || !/^(Passage|Source A)(:| \([^\n]*\):)\n/.test(text)) return `<div class="q-text">${escQ(text)}</div>`;
+  const passages = text.slice(0, cut).split('\n\n').map(p => {
+    const nl = p.indexOf('\n');
+    return `<div class="q-passage"><div class="q-passage-label">${escQ(p.slice(0, nl))}</div>${escQ(p.slice(nl + 1))}</div>`;
+  }).join('');
+  return `${passages}<div class="q-text">${escQ(text.slice(cut + 2))}</div>`;
+}
+
 function renderQuestion() {
   const q = questions[qIndex];
   const total = questions.length;
@@ -2513,7 +2531,7 @@ function renderQuestion() {
           <span class="q-badge written">✏️ Written</span>
           <span class="q-marks">[${q.marks} mark${q.marks > 1 ? 's' : ''}]</span>
         </div>
-        <div class="q-text">${escQ(q.q)}</div>
+        ${questionHtml(q.q)}
 
         ${q.diagram ? `<div class="diagram-area">
           <div class="draw-toolbar">
