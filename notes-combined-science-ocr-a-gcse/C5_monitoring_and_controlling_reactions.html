@@ -289,7 +289,7 @@ The ratio has tripled, so many more particles are exposed to collisions and the 
 </div>
 
 <h3>Catalysts</h3>
-<p>A catalyst increases the rate by providing an <strong>alternative reaction pathway with a lower activation energy</strong> (see C7.6). It does not increase the frequency of collisions; instead, a greater proportion of collisions now have enough energy to react.</p>
+<p>A catalyst increases the rate by providing an <strong>alternative reaction pathway with a lower activation energy</strong> (see C5.6). It does not increase the frequency of collisions; instead, a greater proportion of collisions now have enough energy to react.</p>
 
 <h3>Summary of the factors</h3>
 <table>
@@ -364,8 +364,66 @@ Mean rate (0–60 s) = 0.60 ÷ 60 = 0.010 g/s. Mean rate (60–120 s) = 0.18 ÷ 
 The rate falls because the acid is being used up, so its concentration decreases and collisions become less frequent.
 </div>
 
-<h2>C5.6 Catalysts</h2>
-<p>A catalyst increases the rate by providing an <strong>alternative reaction pathway with a lower activation energy</strong> (see C7.6). It does not increase the frequency of collisions; instead, a greater proportion of collisions now have enough energy to react.</p>
+<h2>C5.6 Catalysts and Enzymes</h2>
+<div class="definition">
+  A <strong>catalyst</strong> is a substance that <strong>speeds up</strong> the rate of a reaction <strong>without altering the products</strong> of the reaction, and is itself <strong>unchanged chemically and in mass</strong> at the end of the reaction.
+</div>
+<ul>
+  <li>Because it is not used up, only a <strong>small amount</strong> of catalyst is needed, and it can be reused.</li>
+  <li>A catalyst does <strong>not</strong> appear in the overall balanced equation (it may be written above the arrow).</li>
+  <li>A catalyst does <strong>not</strong> change the amount of product made, or the overall energy change of the reaction.</li>
+  <li>Different reactions need different catalysts. Many industrial catalysts are <strong>transition metals or their compounds</strong> (e.g. iron in the Haber process; vanadium(V) oxide in the Contact process; platinum/rhodium in catalytic converters).</li>
+  <li>Catalysts are economically important: reactions can be run at lower temperatures, saving energy and fuel costs, and making less pollution.</li>
+</ul>
+
+<h3>How a catalyst works</h3>
+<p>A catalyst provides an <strong>alternative reaction pathway</strong> with a <strong>lower activation energy</strong>. At the same temperature, a <strong>greater proportion of collisions</strong> have energy ≥ the (new, lower) activation energy, so there are more successful collisions per second.</p>
+
+<!-- Diagram: catalysed vs uncatalysed profile -->
+<svg viewBox="0 0 700 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="s6-s6-t7ArrCat" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+    <marker id="s6-s6-t7ArrEaU" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#dc2626"/></marker>
+    <marker id="s6-s6-t7ArrEaC" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#16a34a"/></marker>
+  </defs>
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Effect of a catalyst on the reaction profile (exothermic reaction)</text>
+  <line x1="80" y1="300" x2="80" y2="40" stroke="#334155" stroke-width="2" marker-end="url(#s6-s6-t7ArrCat)"/>
+  <line x1="80" y1="300" x2="640" y2="300" stroke="#334155" stroke-width="2" marker-end="url(#s6-s6-t7ArrCat)"/>
+  <text x="360" y="322" text-anchor="middle" font-size="12" fill="#334155">progress of reaction</text>
+  <text x="35" y="170" text-anchor="middle" font-size="12" fill="#334155" transform="rotate(-90 35 170)">energy</text>
+  <line x1="100" y1="200" x2="240" y2="200" stroke="#1a1a2e" stroke-width="3"/>
+  <line x1="520" y1="250" x2="630" y2="250" stroke="#1a1a2e" stroke-width="3"/>
+  <path d="M 240 200 C 300 200, 320 70, 370 70 C 420 70, 460 250, 520 250" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <path d="M 240 200 C 300 200, 325 140, 370 140 C 415 140, 460 250, 520 250" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="7,4"/>
+  <line x1="140" y1="70" x2="370" y2="70" stroke="#9ca3af" stroke-dasharray="3,3"/>
+  <line x1="185" y1="140" x2="370" y2="140" stroke="#9ca3af" stroke-dasharray="3,3"/>
+  <line x1="145" y1="198" x2="145" y2="74" stroke="#dc2626" stroke-width="2" marker-end="url(#s6-s6-t7ArrEaU)"/>
+  <line x1="190" y1="198" x2="190" y2="144" stroke="#16a34a" stroke-width="2" marker-end="url(#s6-s6-t7ArrEaC)"/>
+  <g font-size="11">
+    <text x="105" y="220" fill="#1a1a2e" font-weight="bold">reactants</text>
+    <text x="545" y="242" fill="#1a1a2e" font-weight="bold">products</text>
+    <text x="385" y="66" fill="#dc2626" font-weight="bold">without catalyst</text>
+    <text x="385" y="136" fill="#16a34a" font-weight="bold">with catalyst</text>
+    <text x="151" y="120" fill="#dc2626">Eₐ (uncatalysed)</text>
+    <text x="196" y="162" fill="#16a34a">Eₐ</text><text x="196" y="177" fill="#16a34a">(catalysed)</text>
+    <text x="500" y="285" fill="#64748b">overall energy change is the same</text>
+  </g>
+</svg>
+
+<h3>Enzymes</h3>
+<div class="definition">
+  <strong>Enzymes</strong> are <strong>biological catalysts</strong> — proteins made by living cells that speed up specific reactions.
+</div>
+<ul>
+  <li>Enzymes in <strong>yeast</strong> catalyse <strong>fermentation</strong>, which turns sugars (e.g. glucose) into ethanol and carbon dioxide. This is used in the <strong>production of alcoholic drinks</strong> such as beer and wine (and also in bread-making, where the CO₂ makes the dough rise).</li>
+</ul>
+<span class="eq">C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g) &nbsp; (enzymes in yeast)</span>
+<ul>
+  <li>Enzymes work best at a particular <strong>optimum temperature</strong> (for yeast fermentation about 30–40 °C). Too cold and the reaction is slow; too hot and the enzyme is <strong>denatured</strong> (its shape changes) and it stops working.</li>
+  <li>Enzymes also have an optimum pH.</li>
+</ul>
+
+<div class="exam-tip">Don't say an enzyme is "killed" at high temperature — enzymes are not alive. Say it is <strong>denatured</strong>.</div>
 
 <h2>C5.7 Reversible Reactions</h2>
 <div class="definition">
@@ -396,11 +454,11 @@ The rate falls because the acid is being used up, so its concentration decreases
 <!-- Rate vs time graph for equilibrium -->
 <svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
   <defs>
-    <marker id="s6-s7-t4arrAxisEq" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
+    <marker id="s7-s7-t4arrAxisEq" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker>
   </defs>
   <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Reaching dynamic equilibrium</text>
-  <line x1="90" y1="250" x2="620" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#s6-s7-t4arrAxisEq)"/>
-  <line x1="90" y1="250" x2="90" y2="45" stroke="#334155" stroke-width="2" marker-end="url(#s6-s7-t4arrAxisEq)"/>
+  <line x1="90" y1="250" x2="620" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#s7-s7-t4arrAxisEq)"/>
+  <line x1="90" y1="250" x2="90" y2="45" stroke="#334155" stroke-width="2" marker-end="url(#s7-s7-t4arrAxisEq)"/>
   <text x="600" y="275" text-anchor="end" font-size="13" fill="#334155">time</text>
   <text x="40" y="150" text-anchor="middle" font-size="13" fill="#334155" transform="rotate(-90 40 150)">rate of reaction</text>
   <path d="M92 60 C180 130 260 155 360 158 L610 158" fill="none" stroke="#dc2626" stroke-width="3"/>
@@ -434,7 +492,7 @@ The rate falls because the acid is being used up, so its concentration decreases
 <!-- Pressure / molecules diagram -->
 <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
   <defs>
-    <marker id="s7-s9-t4arrPress" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/></marker>
+    <marker id="s8-s9-t4arrPress" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/></marker>
   </defs>
   <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Why higher pressure favours ammonia</text>
   <rect x="40" y="45" width="230" height="130" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
@@ -445,7 +503,7 @@ The rate falls because the acid is being used up, so its concentration decreases
     <circle cx="210" cy="125" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="221" cy="125" r="6" fill="#e5e7eb" stroke="#334155"/>
     <circle cx="110" cy="145" r="6" fill="#e5e7eb" stroke="#334155"/><circle cx="121" cy="145" r="6" fill="#e5e7eb" stroke="#334155"/>
   </g>
-  <line x1="290" y1="110" x2="410" y2="110" stroke="#16a34a" stroke-width="3" marker-end="url(#s7-s9-t4arrPress)"/>
+  <line x1="290" y1="110" x2="410" y2="110" stroke="#16a34a" stroke-width="3" marker-end="url(#s8-s9-t4arrPress)"/>
   <text x="350" y="98" text-anchor="middle" font-size="12" fill="#16a34a" font-weight="bold">pressure ↑</text>
   <text x="350" y="130" text-anchor="middle" font-size="11" fill="#334155">shifts to fewer molecules</text>
   <rect x="430" y="45" width="230" height="130" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>

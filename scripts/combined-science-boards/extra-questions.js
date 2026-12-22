@@ -90,4 +90,25 @@ module.exports = {
       [4, 'Explain', 'Aircraft are refuelled through long hoses. Before fuel flows, a wire is connected from the aircraft to the ground.\n\nExplain why the wire is needed.', '• fuel rubbing against the hose transfers electrons / builds up charge (1)\n• a large charge could cause a spark (1)\n• which could set fire to the fuel vapour (1)\n• the wire lets the charge flow to the ground (1)'],
     ],
   },
+
+  // OCR B only: every object gives out radiation, and its temperature balance.
+  radiation: {
+    mg: [
+      ['Which objects give out electromagnetic radiation?', 'All objects', 'Only objects that are on fire', 'Only stars', 'Only objects hotter than 100 °C', 'Every object emits radiation. The hotter it is, the more it emits.'],
+    ],
+    ma: [
+      ['An object absorbs radiation faster than it emits it. What happens to its temperature?', 'It rises', 'It falls', 'It stays the same', 'It drops to 0 °C', 'More energy arrives each second than leaves, so the temperature goes up.'],
+      ['An iron bar is heated until it glows red, then white. What does the change in colour show?', 'As it gets hotter, the main wavelength it emits gets shorter', 'As it gets hotter, it stops emitting infrared', 'As it gets hotter, it absorbs more light than it emits', 'As it gets hotter, the waves travel faster', 'A hotter object emits more radiation of every wavelength, and the strongest wavelength is shorter.'],
+    ],
+    mr: [
+      ['The Earth’s mean temperature stays steady for many years. What must be true?', 'The Earth emits energy at the same rate as it absorbs it', 'The Earth absorbs no radiation from the Sun', 'The Earth emits no radiation at night', 'The atmosphere stops all radiation leaving', 'A steady temperature means the energy absorbed each second equals the energy emitted each second.'],
+    ],
+    wa: [
+      [3, 'Explain why a cup of tea cools until it reaches room temperature and then stays at that temperature.', '• The hot tea emits radiation faster than it absorbs it from the room (1)\n• So its temperature falls, and it then emits less each second (1)\n• At room temperature it emits and absorbs at the same rate, so the temperature stays constant (1)'],
+    ],
+    p: [
+      [2, 'Explain', 'A metal plate is left in bright sunshine. At first it gets hotter, and then its temperature stays the same.\n\nExplain why its temperature stops rising.', '• as it gets hotter it emits more radiation each second (1)\n• until it emits energy at the same rate as it absorbs it (1)'],
+      [3, 'Explain', 'Greenhouse gases in the atmosphere absorb some of the infrared radiation emitted by the Earth.\n\nExplain how more greenhouse gas affects the mean temperature of the Earth.', '• more of the infrared emitted by the surface is absorbed by the atmosphere (1)\n• some is emitted back towards the surface, so less energy leaves than arrives (1)\n• the temperature rises until the energy leaving matches the energy arriving again (1)'],
+    ],
+  },
 };

@@ -81,7 +81,7 @@ function build(board, course, page) {
     // [source page, heading, opts] on its own is a section with the source's title.
     const whole = typeof entry[0] === 'string' && entry[0].includes('-gcse/');
     const [title, ...parts] = whole ? [(entry[2] || {}).title || take(entry[0], entry[1], fail)[0].short, entry] : entry;
-    const section = { title, html: '' };
+    const section = { title, html: '', num: whole ? take(entry[0], entry[1], fail)[0].num : undefined };
     for (const part of parts) {
       if (typeof part === 'string') { section.html += `\n${part.trim()}\n`; continue; }
       const [ref, heading, opts = {}] = part;
@@ -106,14 +106,6 @@ function build(board, course, page) {
   let n = 0;
   const tail = /^(Key |Glossary|Summary|End-of-topic|Practical)/;
   let html = out.map(s => `<h2>${tail.test(s.title) ? s.title : `${page.id}.${++n} ${s.title}`}</h2>\n${s.html.trim()}`).join('\n\n');
-  // "(see 9.10)" in a source page means its own section 9.10: give the new number.
-  const renumbered = {};
-  let k = 0;
-  for (const s of out) if (!tail.test(s.title)) { k++; if (s.num) renumbered[s.num] = `${page.id}.${k}`; }
-  html = html.replace(/\b(see (?:section )?)(\d+\.\d+)(?!\d|\.\d)/gi, (m, lead, num) => {
-    if (!renumbered[num]) fail(`refers to a section that is not on the page: ${m}`);
-    return lead + renumbered[num];
-  });
   if (page.points) html += `\n\n<h2>Key Points Summary</h2>\n<ul>\n${page.points.map(p => `  <li>${p}</li>`).join('\n')}\n</ul>`;
 
   for (const [from, to] of [...(course.swap || []), ...(page.swap || [])]) {
@@ -122,6 +114,14 @@ function build(board, course, page) {
     else if (html.includes(from)) html = html.split(from).join(to);
     else if (!shared) fail(`text not found: ${from.slice(0, 80)}`);
   }
+  // "(see 9.10)" in a source page means its own section 9.10: give the new number.
+  const renumbered = {};
+  let k = 0;
+  for (const s of out) if (!tail.test(s.title)) { k++; if (s.num) renumbered[s.num] = `${page.id}.${k}`; }
+  html = html.replace(/\b(see (?:section )?)[BCP]?(\d+\.\d+)(?!\d|\.\d)/gi, (m, lead, num) => {
+    if (!renumbered[num]) fail(`refers to a section that is not on the page: ${m}`);
+    return lead + renumbered[num];
+  });
   // Single elements, found by some plain text inside them.
   for (const [tag, text] of page.cut || []) {
     const at = html.indexOf(text);

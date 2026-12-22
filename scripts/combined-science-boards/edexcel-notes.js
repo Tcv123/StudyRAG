@@ -12,6 +12,8 @@ module.exports = {
   title: 'Edexcel GCSE (9-1) Combined Science (1SC0)',
   short: 'Edexcel GCSE Combined Science',
   swap: [
+    [/<p>The core practical for specific heat capacity[^<]*is explained in <strong>6\.1 Energy<\/strong>\.<\/p>\s*/g, ''],
+    [' was covered in 5.4. It infects', ' infects'],
     [/Required Practical \d+/g, 'Core Practical'],
     [/required practical/g, 'core practical'],
   ],

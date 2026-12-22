@@ -1,6 +1,8 @@
 // Wording to change when a section of the Edexcel or AQA pages is used for
 // another board's notes. Shared by the OCR and Eduqas pages.
 module.exports = [
+  [' was covered in 5.4. It infects', ' infects'],
+  [/<p>The (core )?practical for specific heat capacity \((Core )?Practical[^)]*\) is explained in <strong>6\.1 Energy<\/strong>\.<\/p>\s*/g, ''],
   [' &mdash; Edexcel specifies a beaker of water heated with a <strong>Bunsen burner</strong> (on a tripod and gauze) to hold the temperature steady', ', or a beaker of water heated gently with a Bunsen burner'],
   [' &mdash; Edexcel does <em>not</em> require the full Calvin cycle or detailed biochemistry', ''],
   [/ Edexcel's own guidance uses <strong>algal balls<\/strong>[\s\S]*?accepted alternative\. Alternative: the/, ' You can also use algal balls (algae held in jelly) in hydrogencarbonate indicator and time the colour change, or the'],

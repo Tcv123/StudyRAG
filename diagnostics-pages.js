@@ -80,6 +80,7 @@
     'Psychology_AQA|alevel': 'diagnostics/psychology-aqa-alevel-diagnostic.html',
     'Combined Science_Edexcel|gcse': 'diagnostics/combined-science-edexcel-gcse-diagnostic.html',
     'Combined Science_OCR A|gcse': 'diagnostics/combined-science-ocr-a-gcse-diagnostic.html',
+    'Combined Science_OCR B|gcse': 'diagnostics/combined-science-ocr-b-gcse-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

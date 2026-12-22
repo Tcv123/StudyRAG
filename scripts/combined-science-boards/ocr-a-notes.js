@@ -66,7 +66,7 @@ module.exports = {
       c2('Pure Substances'), c1('Calculations: Formula'), c2('Separating Mixtures'), c2('Core Practical'), c2('Choosing a Separation'), a58('Purity, Formulations'),
       c1('The Periodic Table'), c1('Electronic Configuration'), c1('Ionic Bonding'), c1('Covalent Bonding'), c1('Structure, Bonding'),
       a52('Metallic Bonding'), a52('Structure and Bonding of Carbon'),
-    ]),
+    ], { swap: [['with moles &mdash; see C1.10.)', 'with moles, which are in C3 Chemical Reactions.)']] }),
     page('C3', 'chemical_reactions', 'Chemical Reactions', FIRST(3), [
       c1('Formulae, Equations'), a53('Conservation of Mass'), c1('The Mole'), a53('Use of Amount'), a58('Identification of Common Gases'),
       c7('Heat Energy'), c7('Exothermic'), c7('Reaction Profiles'), c7('Bond Breaking'), c7('Calculating Energy'),
@@ -77,7 +77,7 @@ module.exports = {
       c4('The Reactivity Series'), c4('Displacement'), c4('Why Metals'),
     ]),
     page('C5', 'monitoring_and_controlling_reactions', 'Monitoring and Controlling Chemical Reactions', FIRST(4), [
-      c7('What Is the Rate'), c7('Practical Methods'), c7('Core Practical'), c7('Collision Theory'), c7('Factors Affecting'), c7('Interpreting Rate'), c7('Catalysts'),
+      c7('What Is the Rate'), c7('Practical Methods'), c7('Core Practical'), c7('Collision Theory'), c7('Factors Affecting'), c7('Interpreting Rate'), c7('Catalysts and Enzymes'),
       c4('Reversible'), c4('Dynamic'), c4('Changing the Position'),
     ]),
     page('C6', 'global_challenges_chemistry', 'Global Challenges (Chemistry)', FIRST(4), [

@@ -39,6 +39,13 @@ const EXAM_DATES = {
     { paper: 'Paper 4 (10 Higher) — Chemistry C4–C6', date: '2027-06-15', time: 'AM', duration: '1h 10m' },
     { paper: 'Paper 6 (12 Higher) — Physics P4–P6', date: '2027-06-18', time: 'AM', duration: '1h 10m' },
   ],
+  // OCR J260, from OCR's June 2027 final exam timetable. Papers 1 to 4 are Foundation, 5 to 8 Higher.
+  'Combined Science_OCR B|gcse': [
+    { paper: 'Paper 1 (5 Higher) — Biology, B1–B6', date: '2027-05-11', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 2 (6 Higher) — Chemistry, C1–C6', date: '2027-05-17', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 3 (7 Higher) — Physics, P1–P6', date: '2027-05-25', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 4 (8 Higher) — Combined Science, all topics', date: '2027-06-10', time: 'AM', duration: '1h 45m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
