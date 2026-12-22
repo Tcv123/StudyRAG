@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.3 — Language Analysis in Non-fiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Language Analysis in Non-fiction</h1>
+<p class="spec-ref">AQA GCSE English Language (8700) &mdash; Paper 2, Question 3 (12 marks)</p>
+
+<p>This is the same skill as Paper 1 Question 2, with four more marks and a different kind of writing. The writer is a real person with something to say, so the key question becomes: how do these words make the reader see things the writer's way?</p>
+
+<h2>What Question 3 asks</h2>
+
+<ul>
+    <li>It is worth <strong>12 marks</strong>. Spend <strong>12 to 15 minutes</strong> on it.</li>
+    <li>It uses <strong>one source</strong>. The question tells you which one, and which part to look at.</li>
+    <li>The wording is close to: "How does the writer use language to describe...?"</li>
+    <li>It tests <strong>AO2</strong>: explaining and analysing how language creates effects.</li>
+</ul>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Level</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>4</td><td>10 to 12</td><td>Perceptive, detailed comments on the effect of well-chosen words</td></tr>
+    <tr><td>3</td><td>7 to 9</td><td>Clear explanations of the effect, with relevant quotations and terms</td></tr>
+    <tr><td>2</td><td>4 to 6</td><td>Some comments on the effect, with some suitable quotations</td></tr>
+    <tr><td>1</td><td>1 to 3</td><td>Simple comments, or naming features</td></tr>
+</table>
+
+<p>Aim for <strong>three or four</strong> developed points. That is one or two more than in Paper 1 Question 2.</p>
+
+<div class="exam-tip">The section may not be printed again under the question. Mark where it starts and ends on the source before you do anything else.</div>
+
+<h2>Terms for non-fiction</h2>
+
+<p>Everything in the Paper 1 language notes still applies: similes, metaphors, verbs and sentence forms. These features are more common in non-fiction.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th><th>What it can do</th></tr>
+    <tr><td>Direct address</td><td>Speaking to the reader as "you"</td><td>"You are not a bad person."</td><td>Makes it personal</td></tr>
+    <tr><td>Rhetorical question</td><td>A question asked for effect</td><td>"Is there half a pepper in there?"</td><td>Makes readers answer in their own heads</td></tr>
+    <tr><td>Imperative</td><td>A command</td><td>"Freeze the bread."</td><td>Sounds simple and possible</td></tr>
+    <tr><td>Triplet</td><td>Three words or phrases together</td><td>"Plan three dinners. Freeze the bread. Eat the pepper."</td><td>Gives rhythm and makes it easy to remember</td></tr>
+    <tr><td>Anecdote</td><td>A short personal story</td><td>The boy who could not say what a river was</td><td>Makes a big problem human</td></tr>
+    <tr><td>Statistic</td><td>A fact given as a number</td><td>"eight meals every week"</td><td>Makes a problem feel real and measurable</td></tr>
+    <tr><td>Hyperbole</td><td>Exaggeration for effect</td><td>"weighs as much as a sheep"</td><td>Humour or outrage</td></tr>
+    <tr><td>Irony</td><td>Meaning the opposite, or a result opposite to what we expect</td><td>Sea water is "excellent for the nerves", but hers are shaken</td><td>Mocks somebody without attacking them</td></tr>
+    <tr><td>Emotive language</td><td>Words chosen to make us feel</td><td>"prisoner"</td><td>Creates pity or anger</td></tr>
+    <tr><td>Understatement</td><td>Making something sound smaller than it is</td><td>"It does not seem a great deal to ask"</td><td>Makes the request sound reasonable</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Tone</strong> is the writer's attitude, as shown by the words. It might be angry, amused, bitter, fond or polite. Naming the tone, and saying when it changes, is one of the quickest ways to improve an answer.
+</div>
+
+<h2>A method for each paragraph</h2>
+
+<ol>
+    <li><strong>Point.</strong> What impression, feeling or attitude does the writer create?</li>
+    <li><strong>Quotation.</strong> A few words.</li>
+    <li><strong>Zoom in</strong> on one word or feature.</li>
+    <li><strong>Effect.</strong> How does it make the reader feel, think or see?</li>
+    <li><strong>Purpose.</strong> Why would this writer want that?</li>
+</ol>
+
+<p>Step 5 is what makes non-fiction different. A leaflet wants you to act. A diary wants to remember. A letter wants to amuse a friend.</p>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Source B: From a letter written in the style of 1870</div>
+    I have now been bathed, Harriet, and I do not intend to repeat it. One is shut up in a wooden hut upon wheels, which is dragged by a sulky horse into the waves. There one must change, in the dark, into a flannel gown that weighs as much as a sheep. A large woman named Mrs Gudge then seized me by the waist and put me under three times without a word of warning. The doctor declares that sea water is excellent for the nerves. Mine have never been so shaken. I have taken a chill, and I am writing this from my bed.
+</div>
+
+<p><strong>How does the writer use language to describe the experience of sea bathing?</strong></p>
+
+<h3>Choosing quotations</h3>
+
+<table>
+    <tr><th>Quotation</th><th>Why it is useful</th></tr>
+    <tr><td>"I have now been bathed"</td><td>Passive: it was done to her</td></tr>
+    <tr><td>"dragged by a sulky horse"</td><td>Personification and humour</td></tr>
+    <tr><td>"weighs as much as a sheep"</td><td>A comic comparison</td></tr>
+    <tr><td>"seized me by the waist"</td><td>A violent verb</td></tr>
+    <tr><td>"Mine have never been so shaken"</td><td>Irony</td></tr>
+</table>
+
+<div class="answer">
+    <p>The writer makes the bathing sound like something that was done to her and not something she chose. She begins, "I have now been bathed". The passive verb "been bathed" is how we might talk about a baby or a dog, so she seems to have lost her dignity as well as her freedom. The word "now" sounds like a duty that is finished with.</p>
+    <p>She builds on this with a series of heavy, unwilling details. The hut is "dragged" by a horse that is "sulky". Personifying the horse is funny, but it also mirrors her own mood, because neither of them wants to go into the waves. The gown "weighs as much as a sheep", and this ridiculous simile makes us imagine her as something clumsy and soaked. Humour lets her complain without seeming to feel sorry for herself.</p>
+    <p>The tone becomes more violent when Mrs Gudge arrives. "Seized" is a verb that we connect with arrests or attacks, and being put under "three times without a word of warning" makes the treatment sound like a punishment. The reader is amused, but also begins to feel some sympathy.</p>
+    <p>Finally, she uses irony to mock the doctor. He says that the sea is "excellent for the nerves", but hers "have never been so shaken". By placing his advice next to the result, she lets the reader see how foolish it was. The last detail, that she is writing "from my bed", completes the joke: the cure has made her ill.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> it follows how the tone changes, it looks closely at single words, and it explains what the humour is <strong>for</strong>.</p>
+
+<h2>19th-century language</h2>
+
+<p>If the question is about the older source, do not write "the writer uses old-fashioned language". Everybody wrote like that then. Ask how <strong>this</strong> writer's choices are different from the plain way of saying it. "I went into the sea" is plain. "I have now been bathed" is a choice.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Using the wrong source.</li>
+    <li>Comparing the two sources. That is Question 4.</li>
+    <li>Listing persuasive techniques as if you were ticking boxes.</li>
+    <li>Writing "this persuades the reader" and stopping there. Persuades them of what, and how?</li>
+    <li>Calling every question "rhetorical". "What did the boy say?" may be a real question.</li>
+    <li>Spending as long on this as on Question 4.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>12 marks, 12 to 15 minutes, one source.</li>
+    <li>Three or four points that zoom in on words.</li>
+    <li>Name the tone, and say when it changes.</li>
+    <li>Link the effect to what the writer wants.</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.4 — Comparing Viewpoints</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Comparing Viewpoints</h1>
+<p class="spec-ref">AQA GCSE English Language (8700) &mdash; Paper 2, Question 4 (16 marks)</p>
+
+<p>This is the biggest reading question on Paper 2. You compare what the two writers <strong>think and feel</strong> about a subject, and you comment on how they show it. It brings together everything else on the paper: inference, evidence, methods and comparison.</p>
+
+<h2>What Question 4 asks</h2>
+
+<ul>
+    <li>It is worth <strong>16 marks</strong>. Spend about <strong>20 minutes</strong> on it.</li>
+    <li>It uses <strong>both sources</strong>, and you can use the whole of each one.</li>
+    <li>It names a subject, such as the writers' views of the city, of work or of animals in captivity.</li>
+    <li>Since summer 2026, the focus is on comparing the writers' <strong>ideas and perspectives</strong>, and you <strong>comment on their methods</strong> as part of that.</li>
+    <li>It tests <strong>AO3</strong>: comparing writers' ideas and perspectives, and how these are conveyed, across two texts.</li>
+</ul>
+
+<div class="definition">
+    A <strong>perspective</strong> is the position somebody sees a subject from, together with what they think and feel about it. It depends on who they are, when they are writing and what has happened to them.
+</div>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Level</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>4</td><td>13 to 16</td><td>A perceptive, detailed comparison of perspectives, with comments on methods and well-chosen references to both texts</td></tr>
+    <tr><td>3</td><td>9 to 12</td><td>A clear comparison, with explained methods and relevant references to both</td></tr>
+    <tr><td>2</td><td>5 to 8</td><td>Some comparison, with some comments on methods and some references</td></tr>
+    <tr><td>1</td><td>1 to 4</td><td>Simple points about one or both texts</td></tr>
+</table>
+
+<h2>How this is different from Question 2</h2>
+
+<table>
+    <tr><th></th><th>Question 2</th><th>Question 4</th></tr>
+    <tr><td>Marks</td><td>8</td><td>16</td></tr>
+    <tr><td>About</td><td>What we can infer about a subject</td><td>What the writers think and feel about it</td></tr>
+    <tr><td>Methods</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Example</td><td>The bear is alone, but the lion travels with a show</td><td>A is ashamed of what the zoo does, but B is thrilled by it</td></tr>
+</table>
+
+<div class="exam-tip">The question that you must keep asking is: "What does the <strong>writer</strong> think?" It is easy to slip into comparing the facts, such as the bear and the lion, and forget the people who are describing them.</div>
+
+<h2>A method</h2>
+
+<ol>
+    <li><strong>Find each writer's overall view.</strong> Sum it up in a few words, such as "ashamed and angry" or "thrilled, with a small doubt".</li>
+    <li><strong>Find where it is shown.</strong> Choose two or three quotations from each source.</li>
+    <li><strong>Pair them up.</strong> Find points where they agree or disagree about the same thing.</li>
+    <li><strong>Write three paragraphs</strong>, each comparing <strong>both</strong> writers.</li>
+    <li><strong>Include a method for each writer</strong>: a word, an image, a tone, a story, or what they choose to leave out.</li>
+</ol>
+
+<h3>Words for attitudes</h3>
+
+<table>
+    <tr><th>Positive</th><th>Negative</th><th>Mixed</th></tr>
+    <tr><td>admiring</td><td>critical</td><td>ambivalent</td></tr>
+    <tr><td>enthusiastic</td><td>bitter</td><td>resigned</td></tr>
+    <tr><td>amused</td><td>horrified</td><td>uneasy</td></tr>
+    <tr><td>nostalgic</td><td>ashamed</td><td>sceptical</td></tr>
+    <tr><td>proud</td><td>frustrated</td><td>reluctant</td></tr>
+</table>
+
+<p><strong>Ambivalent</strong> means having mixed feelings. <strong>Resigned</strong> means accepting something bad because you cannot change it. <strong>Sceptical</strong> means doubting that something is true.</p>
+
+<p>Try to use two words for each writer. "Amused but uneasy" is more precise than "negative".</p>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Source A: From an opinion article, 2021</div>
+    The polar bear in our local zoo walks in a figure of eight. He does it all day long. My daughter thought he was dancing. I did not have the heart to tell her otherwise. The zoo's website says that he is an ambassador for his species, which is a grand title for a prisoner. I know the arguments. Zoos fund research, and they have saved several animals that would otherwise be gone. I accept that. But a bear that roams for thousands of miles in the wild has been given a painted iceberg and a paddling pool, and we have bought ice cream and called it education.
+</div>
+
+<div class="passage">
+    <div class="passage-label">Source B: From a visitor's account of a travelling menagerie, written in the style of 1861</div>
+    I took all four children to Wombell's show upon the green, and it was the finest sixpence I ever laid out. There was a lion! A true lion, not ten feet from us, with a mane like a judge's wig and a most dreadful smell. My youngest hid in my coat. A keeper in a red jacket put his whole head inside its jaws, and the crowd did not breathe until he had it back. I did remark that the cage was small and the poor beast rather thin. But the children have talked of nothing else for a week, and Edwin has declared that he will be a lion.
+</div>
+
+<p><strong>Compare how the writers convey their different perspectives on keeping animals for people to see.</strong></p>
+
+<h3>Planning</h3>
+
+<table>
+    <tr><th>Point</th><th>Source A</th><th>Source B</th></tr>
+    <tr><td>Overall view</td><td>Ashamed: "a grand title for a prisoner"</td><td>Thrilled: "the finest sixpence I ever laid out"</td></tr>
+    <tr><td>The children</td><td>"I did not have the heart to tell her"</td><td>"have talked of nothing else for a week"</td></tr>
+    <tr><td>The animal's suffering</td><td>It is the main point</td><td>It is mentioned and then dropped with "But"</td></tr>
+</table>
+
+<div class="answer">
+    <p>The writers have opposite views of what a visit like this is worth. The writer of Source A is ashamed of it. They call the zoo's word "ambassador" "a grand title for a prisoner", and the contrast between the two nouns accuses the zoo of hiding cruelty behind impressive language. The writer of Source B, on the other hand, calls the show "the finest sixpence I ever laid out". They measure it by the pleasure that it gave, and the exclamation "There was a lion!" makes them sound almost as excited as their children.</p>
+    <p>Both writers describe a child's reaction, but it leads them to different feelings. In A, the daughter thinks that the bear "was dancing", and the parent does not "have the heart" to correct her. This anecdote creates guilt, because the child's innocence shows us what the adult knows. In B, the youngest "hid in my coat" and Edwin wants to "be a lion". For this writer, the children's wonder is the proof that the visit was a success, and there is nothing to feel guilty about.</p>
+    <p>The most interesting comparison is how each writer deals with the animal's suffering. Both of them notice it. B does "remark that the cage was small and the poor beast rather thin", so the writer is not blind to it. However, the very next sentence begins with "But", and the thought is put aside. A does the reverse. They admit the arguments for zoos first, "I accept that", and then use "But" to turn to the bear's lost freedom. The same small word leads one writer away from the animal and the other one back to it. This may reflect the times: in 1861 seeing a lion was a marvel, while a modern writer can see one on a screen whenever they like.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> every paragraph is a comparison. It stays on what the writers think. The methods are used as evidence for the viewpoints. The third paragraph notices something that is not obvious.</p>
+
+<h2>Using the time when it was written</h2>
+
+<p>The gap between the sources can help to explain a difference, but keep it short and tie it to the text.</p>
+
+<ul>
+    <li><strong>Useful:</strong> "B's writer accepts the thin lion quickly, perhaps because few people at the time questioned such shows."</li>
+    <li><strong>Not useful:</strong> "In Victorian times everybody was poor and did not care about animals."</li>
+</ul>
+
+<p>Never say that all people in the past thought the same thing.</p>
+
+<h2>Building comparative sentences</h2>
+
+<ul>
+    <li>Both writers..., but A... whereas B...</li>
+    <li>While A is..., B seems more...</li>
+    <li>A presents... as a problem. For B, it is...</li>
+    <li>Like A, the writer of B notices..., yet...</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Writing one page on A, then one page on B, then a sentence that compares them.</li>
+    <li>Comparing techniques and not views: "A uses a metaphor and B uses a simile."</li>
+    <li>Comparing the facts and forgetting the writers.</li>
+    <li>Saying that a writer is only "positive" or "negative".</li>
+    <li>Writing much more about the source that you found easier.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>16 marks, about 20 minutes, both sources.</li>
+    <li>Compare what the writers think and feel.</li>
+    <li>Put both writers in every paragraph.</li>
+    <li>Use methods as evidence for the viewpoint.</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.3 — Structure Analysis</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Structure Analysis</h1>
+<p class="spec-ref">AQA GCSE English Language (8700) &mdash; Paper 1, Question 3 (8 marks)</p>
+
+<p>Language is about the words a writer chooses. <strong>Structure</strong> is about the order a writer puts things in: where the text begins, what we are shown next, what is held back, and how it ends. Think of yourself as a film director. Structure is where you point the camera, and when.</p>
+
+<h2>What Question 3 asks</h2>
+
+<ul>
+    <li>It is worth <strong>8 marks</strong>. Spend about <strong>10 minutes</strong> on it.</li>
+    <li>It covers the <strong>whole source</strong>.</li>
+    <li>Since summer 2026, the question <strong>names one effect</strong>, such as tension, mystery or sadness. You explain how the structure creates that effect.</li>
+    <li>It tests <strong>AO2</strong>, just like Question 2, but for structure and not for language.</li>
+</ul>
+
+<div class="definition">
+    <strong>Structure</strong> means how a text is organised, in what order things happen, and how the writer moves the reader's attention from one thing to another.
+</div>
+
+<p>Older papers ask how the writer has structured the text "to interest you as a reader". They are still useful. To practise the new version, choose an effect yourself and write about that.</p>
+
+<h2>How it is marked</h2>
+
+<table>
+    <tr><th>Level</th><th>Marks</th><th>What it looks like</th></tr>
+    <tr><td>4</td><td>7 to 8</td><td>Perceptive and detailed. It explains why each choice comes where it does.</td></tr>
+    <tr><td>3</td><td>5 to 6</td><td>Clear explanations of structural choices and how they create the effect.</td></tr>
+    <tr><td>2</td><td>3 to 4</td><td>Some comments on structure, with some link to the effect.</td></tr>
+    <tr><td>1</td><td>1 to 2</td><td>Mostly says what happens in the story.</td></tr>
+</table>
+
+<h2>Structural features to look for</h2>
+
+<h3>Across the whole text</h3>
+
+<table>
+    <tr><th>Feature</th><th>What it means</th><th>What it can do</th></tr>
+    <tr><td>Opening</td><td>What the writer shows us first</td><td>Sets a mood or raises a question</td></tr>
+    <tr><td>Shift in focus</td><td>Attention moves to something new</td><td>Surprises us or widens the picture</td></tr>
+    <tr><td>Zooming in</td><td>From a wide view to a small detail</td><td>Makes one thing feel important</td></tr>
+    <tr><td>Zooming out</td><td>From a detail to a wide view</td><td>Makes a person look small or alone</td></tr>
+    <tr><td>Change of time</td><td>A flashback or a jump forward</td><td>Explains the present, or shows what is lost</td></tr>
+    <tr><td>Change of place</td><td>Movement from outside to inside, for example</td><td>Can feel like a trap, or like safety</td></tr>
+    <tr><td>Contrast</td><td>Two different things side by side</td><td>Makes both of them stronger</td></tr>
+    <tr><td>Repetition</td><td>A detail comes back</td><td>Shows that it matters, or that it has changed</td></tr>
+    <tr><td>Withheld information</td><td>The writer does not tell us something</td><td>Creates mystery and tension</td></tr>
+    <tr><td>Cyclical structure</td><td>The end returns to the beginning</td><td>Shows change, or shows that nothing can change</td></tr>
+    <tr><td>Cliffhanger</td><td>It stops at a tense moment</td><td>Leaves the reader in suspense</td></tr>
+</table>
+
+<h3>At a smaller scale</h3>
+
+<ul>
+    <li>A <strong>single-sentence paragraph</strong> makes one moment stand out.</li>
+    <li>A <strong>short sentence after long ones</strong> breaks the rhythm.</li>
+    <li>A move from <strong>description to speech</strong> speeds the scene up or brings it to life.</li>
+</ul>
+
+<p>You can write about sentences here, but only if you say why they come <strong>at that point</strong>.</p>
+
+<h2>A method</h2>
+
+<ol>
+    <li><strong>Underline the effect</strong> that the question names.</li>
+    <li><strong>Divide the source into three or four parts.</strong> Write one or two words beside each, such as "calm routine" or "strange voice".</li>
+    <li><strong>Ask of each part:</strong> what is our attention on? What do we know? What are we waiting for?</li>
+    <li><strong>Choose three moments:</strong> one near the start, one where something changes, and the ending.</li>
+    <li><strong>For each one, write:</strong> what the writer does, where it comes, and how it creates the effect.</li>
+</ol>
+
+<div class="exam-tip">Use words that show position: "at the start", "by this point", "only then", "the writer waits until", "in the final sentence". They keep you writing about structure.</div>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Practice passage (fiction)</div>
+    The last train had left at 11.40, and Mr Pell was glad of it. He liked the station best when it belonged to him. He swept the platform from left to right, as he had swept it for thirty-one years, humming the same four bars of the same tune. He straightened the timetable. He told the pigeons, politely, to go to bed. At ten past twelve he switched off the waiting-room light and turned the key. That was when he heard the announcement. The speakers coughed, and a woman's voice, calm and rather tired, said that the 12.15 would shortly be arriving at platform three. Mr Pell stood quite still. The station had only ever had two.
+</div>
+
+<p><strong>How has the writer structured the text to create a sense of mystery?</strong></p>
+
+<h3>Planning</h3>
+
+<table>
+    <tr><th>Part</th><th>Focus</th><th>Effect</th></tr>
+    <tr><td>Start</td><td>The last train has gone. Mr Pell is alone.</td><td>Everything seems finished.</td></tr>
+    <tr><td>Middle</td><td>A list of small jobs</td><td>Safe and predictable</td></tr>
+    <tr><td>Change</td><td>He locks up and hears an announcement</td><td>Something impossible begins</td></tr>
+    <tr><td>End</td><td>There are only two platforms</td><td>The mystery is confirmed and not solved</td></tr>
+</table>
+
+<div class="answer">
+    <p>The writer begins with an ending. The first thing we learn is that "the last train had left at 11.40", so we believe that nothing else can happen tonight. This matters later, because the mystery depends on us being certain that the station is closed.</p>
+    <p>The middle of the text is a list of Mr Pell's jobs, given in the order in which he does them. The slow routine makes the station feel safe and predictable. It also delays the main event, so we begin to wonder why we are being shown such ordinary things. Then, just as he has "turned the key" and the story could stop, the focus shifts from what he is doing to what he can hear. The announcement comes at the exact moment when the station should be silent.</p>
+    <p>The most important fact is held back until the last sentence. The writer could have told us at the start that there were two platforms. Instead we find out only after the voice has said "platform three", so we realise at the same moment as Mr Pell that the announcement is impossible. The text stops there, with no explanation, and the mystery is left open.</p>
+</div>
+
+<p><strong>Why this reaches the top level:</strong> every paragraph says where something comes and why it works best there. The word "mystery" is linked to each point.</p>
+
+<h2>Structure or language?</h2>
+
+<table>
+    <tr><th>Comment</th><th>Which question?</th></tr>
+    <tr><td>"The verb 'coughed' makes the speakers sound alive"</td><td>Language, Question 2</td></tr>
+    <tr><td>"The voice interrupts just after he locks up"</td><td>Structure, Question 3</td></tr>
+    <tr><td>"The simile compares the wind to a cat"</td><td>Language, Question 2</td></tr>
+    <tr><td>"The harbour disappears in the last line, so there is no way back"</td><td>Structure, Question 3</td></tr>
+</table>
+
+<p>A quick test: if your point would still be true when the sentences were put in a different order, it is probably about language.</p>
+
+<h2>Turning retelling into analysis</h2>
+
+<ul>
+    <li><strong>Retelling:</strong> "First he sweeps the platform and then he hears a voice."</li>
+    <li><strong>Better:</strong> "The writer lists his jobs first, so that the voice breaks a routine."</li>
+    <li><strong>Best:</strong> "The writer lets the routine become almost boring, so that when the voice breaks it we feel the same shock as Mr Pell."</li>
+</ul>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Ignoring the named effect. An answer about "interest" will not do when the question says "sadness".</li>
+    <li>Writing only about the opening.</li>
+    <li>Naming a feature, such as "there is a flashback", and moving on.</li>
+    <li>Saying that paragraphs or short sentences "make it easier to read".</li>
+    <li>Writing "this makes the reader want to read on" without saying what we want to find out.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>8 marks, about 10 minutes, the whole source.</li>
+    <li>Write about the start, a turning point and the end.</li>
+    <li>Say what comes when, and why there.</li>
+    <li>Link every point to the effect in the question.</li>
+</ul>
+
+</div>
+</body>
+</html>

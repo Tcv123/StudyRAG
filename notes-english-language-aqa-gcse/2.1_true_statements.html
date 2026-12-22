@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.1 — True Statements</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .passage { background: #f8fafc; border: 1px solid #cbd5e1; padding: 16px 20px; margin: 16px 0; border-radius: 8px; font-family: Georgia, serif; break-inside: avoid; }
+        .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b7280; margin-bottom: 6px; }
+        .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 True Statements</h1>
+<p class="spec-ref">AQA GCSE English Language (8700) &mdash; Paper 2, Question 1 (4 marks)</p>
+
+<p>Paper 2 opens with four marks for careful reading. You are given eight statements about part of a source and you choose the four that are true. It looks easy, and it can be, as long as you check each statement against the text and not against your memory.</p>
+
+<h2>What Paper 2 looks like</h2>
+
+<p>Paper 2 is called <strong>Writers' Viewpoints and Perspectives</strong>. You get <strong>two non-fiction sources</strong> on a linked subject. One is from the 19th century. The other is from the 20th or 21st century. They could be letters, diaries, articles, speeches, travel writing or parts of a biography.</p>
+
+<table>
+    <tr><th>Question</th><th>What it asks</th><th>Marks</th><th>Sources</th><th>Rough time</th></tr>
+    <tr><td>Reading</td><td>Read both sources and the questions</td><td>0</td><td>A and B</td><td>10 to 15 minutes</td></tr>
+    <tr><td>Question 1</td><td>Choose four true statements</td><td>4</td><td>One</td><td>5 minutes</td></tr>
+    <tr><td>Question 2</td><td>What you can infer from both sources</td><td>8</td><td>A and B</td><td>10 minutes</td></tr>
+    <tr><td>Question 3</td><td>How the writer uses language</td><td>12</td><td>One</td><td>12 to 15 minutes</td></tr>
+    <tr><td>Question 4</td><td>Compare the writers' viewpoints</td><td>16</td><td>A and B</td><td>20 minutes</td></tr>
+    <tr><td>Question 5</td><td>Write to present a viewpoint</td><td>40</td><td>None</td><td>45 minutes</td></tr>
+</table>
+
+<p>The paper lasts 1 hour 45 minutes, is worth 80 marks and counts for <strong>50% of the GCSE</strong>.</p>
+
+<h2>What Question 1 asks</h2>
+
+<ul>
+    <li>It is worth <strong>4 marks</strong>: one for each true statement that you choose.</li>
+    <li>It covers a <strong>named section</strong> of one source.</li>
+    <li>There are <strong>eight statements</strong>, and exactly four of them are true.</li>
+    <li>It tests <strong>AO1</strong>, which includes both explicit and implicit information.</li>
+</ul>
+
+<p>Some statements are stated directly in the text. Others need a small inference, so "true" can mean "the text clearly shows this", even if the words are different.</p>
+
+<div class="exam-tip">Choose exactly four. Read the instructions on the paper to see how to mark your choice, and how to change it if you make a mistake.</div>
+
+<h2>A method that works</h2>
+
+<ol>
+    <li><strong>Draw a box</strong> around the lines named in the question.</li>
+    <li><strong>Read all eight statements</strong> before you choose any.</li>
+    <li><strong>Take them one at a time.</strong> Find the words in the source that prove the statement true or false.</li>
+    <li><strong>Mark each one</strong> T, F or ? in pencil.</li>
+    <li><strong>Return to the ? statements</strong> and look again.</li>
+    <li><strong>Count.</strong> You should have four.</li>
+</ol>
+
+<h2>How false statements are made</h2>
+
+<table>
+    <tr><th>Trick</th><th>The text says</th><th>The false statement</th></tr>
+    <tr><td>Swapped detail</td><td>"My hat was lost near Derby"</td><td>The writer's hat was lost near York.</td></tr>
+    <tr><td>Too strong</td><td>"Homework is still late"</td><td>Nobody at the school does any homework.</td></tr>
+    <tr><td>Mixed-up people</td><td>The gentleman prayed first and the writer joined in</td><td>The writer taught a gentleman to pray.</td></tr>
+    <tr><td>Turned around</td><td>"I would go again tomorrow"</td><td>The writer never wants to travel by train again.</td></tr>
+    <tr><td>Sensible, but not there</td><td>The passengers were wet</td><td>Several passengers became ill.</td></tr>
+</table>
+
+<p>Look out for words such as <strong>all</strong>, <strong>never</strong>, <strong>only</strong>, <strong>always</strong> and <strong>nobody</strong>. They make a statement much harder to prove.</p>
+
+<h2>Reading 19th-century writing</h2>
+
+<p>One source on this paper is about 150 to 200 years old. It is still English, but some of it will look strange.</p>
+
+<ul>
+    <li><strong>Long sentences.</strong> Find the main verb, and ask who is doing what. Then add the extra details.</li>
+    <li><strong>Old words.</strong> Use the words around them. "A groom" near "paid less than" is clearly a kind of worker.</li>
+    <li><strong>Politeness.</strong> Writers often hid strong feelings behind polite words. "I do not intend to repeat it" means "never again".</li>
+    <li><strong>Different attitudes.</strong> The writer may accept things that shock us now, such as children working at night.</li>
+</ul>
+
+<table>
+    <tr><th>You may see</th><th>It means</th></tr>
+    <tr><td>I shall</td><td>I will</td></tr>
+    <tr><td>upon</td><td>on</td></tr>
+    <tr><td>I confess</td><td>I admit</td></tr>
+    <tr><td>a guinea</td><td>an old amount of money, a little over £1</td></tr>
+    <tr><td>the master</td><td>the male teacher in charge</td></tr>
+    <tr><td>a servant</td><td>a person paid to work in somebody's home</td></tr>
+</table>
+
+<h2>Worked example</h2>
+
+<div class="passage">
+    <div class="passage-label">Source B: From a letter written in the style of 1845</div>
+    You ask how I liked the railway. I shall tell you when my ears have stopped ringing. We were packed eleven to an open carriage, and the rain found every one of us. My hat was lost near Derby. A stout gentleman beside me prayed aloud at each tunnel, and by the third I had joined him. And yet, dear sister, I must confess that when the sun broke out and the fields went flying past us like ribbons, I laughed like a child. We were nine hours upon the road, and I could not stand straight on arriving. I would go again tomorrow.
+</div>
+
+<p><strong>Which four of these statements are true?</strong></p>
+
+<table>
+    <tr><th>Statement</th><th>True or false?</th><th>Proof</th></tr>
+    <tr><td>A. The writer's ears hurt or ring after the journey.</td><td>True</td><td>"when my ears have stopped ringing"</td></tr>
+    <tr><td>B. The carriage had a roof.</td><td>False</td><td>It was an "open carriage" and "the rain found every one of us"</td></tr>
+    <tr><td>C. The writer lost a hat on the way.</td><td>True</td><td>"My hat was lost near Derby"</td></tr>
+    <tr><td>D. A gentleman was afraid of the tunnels.</td><td>True</td><td>He "prayed aloud at each tunnel"</td></tr>
+    <tr><td>E. The writer was never frightened.</td><td>False</td><td>"by the third I had joined him"</td></tr>
+    <tr><td>F. The journey took less than eight hours.</td><td>False</td><td>"We were nine hours upon the road"</td></tr>
+    <tr><td>G. The writer hated every minute.</td><td>False</td><td>"I laughed like a child"</td></tr>
+    <tr><td>H. The writer would travel by train again.</td><td>True</td><td>"I would go again tomorrow"</td></tr>
+</table>
+
+<p><strong>The answers are A, C, D and H.</strong></p>
+
+<p>Look at D. The text never says "afraid", but praying aloud at every tunnel makes it clear. That is the kind of small inference this question can ask for. Look at G as well. The word "every" makes it false, even though much of the journey was unpleasant.</p>
+
+<h2>Common mistakes</h2>
+
+<ul>
+    <li>Choosing a statement because it is true in real life.</li>
+    <li>Choosing a statement because it uses a word from the text.</li>
+    <li>Using details from the other source or from outside the named lines.</li>
+    <li>Rushing, and losing marks that are easier than any others on the paper.</li>
+</ul>
+
+<h2>Quick recap</h2>
+
+<ul>
+    <li>4 marks, about 5 minutes, one named section.</li>
+    <li>Exactly four statements are true.</li>
+    <li>Prove each one with words from the text.</li>
+    <li>Be suspicious of "all", "never" and "only".</li>
+</ul>
+
+</div>
+</body>
+</html>
