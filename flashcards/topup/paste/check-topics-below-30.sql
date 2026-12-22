@@ -109,6 +109,8 @@ WITH cfg(subject, exam_board, level, topic_id) AS (VALUES
   ('Computer Science', 'AQA', 'alevel', '4.8'),
   ('Computer Science', 'AQA', 'alevel', '4.9'),
   ('Computer Science', 'AQA', 'alevel', '4.10'),
+  ('Computer Science', 'AQA', 'alevel', '4.11'),
+  ('Computer Science', 'AQA', 'alevel', '4.12'),
   ('Computer Science', 'AQA', 'gcse', '3.1'),
   ('Computer Science', 'AQA', 'gcse', '3.2'),
   ('Computer Science', 'AQA', 'gcse', '3.3'),

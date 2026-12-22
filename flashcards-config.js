@@ -131,6 +131,8 @@
       { num: '4.8', name: 'Consequences of Uses of Computing' },
       { num: '4.9', name: 'Communication & Networking' },
       { num: '4.10', name: 'Fundamentals of Databases' },
+      { num: '4.11', name: 'Fundamentals of Big Data' },
+      { num: '4.12', name: 'Fundamentals of Functional Programming' },
     ],
     'Computer Science|AQA|gcse': [
       { num: '3.1', name: 'Fundamentals of Algorithms' },
