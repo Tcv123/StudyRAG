@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.10 — Using Resources</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.10 Using Resources</h1>
+<p class="spec-ref">AQA GCSE Combined Science: Trilogy (8464) &mdash; Chemistry Paper 2</p>
+
+<p>Industries use the Earth's natural resources to manufacture useful products. In order to operate sustainably, chemists seek to minimise the use of limited resources, the use of energy, waste and environmental impact in the manufacture of these products. Chemists also aim to develop ways of disposing of products at the end of their useful life in ways that ensure that materials and stored energy are utilised. Pollution, disposal of waste products and changing land use have a significant effect on the environment, and environmental chemists study how human activity has affected the Earth's natural cycles. Content marked <strong>(HT only)</strong> is Higher Tier.</p>
+
+<h2>5.10.1 Using the Earth's Resources and Obtaining Potable Water</h2>
+
+<h3>5.10.1.1 Using the Earth's Resources and Sustainable Development</h3>
+
+<p>Humans use the Earth's resources to provide <strong>warmth, shelter, food and transport</strong>.</p>
+
+<ul>
+    <li><strong>Natural resources</strong>, supplemented by agriculture, provide <strong>food, timber, clothing and fuels</strong> (e.g. cotton, wool, wood, rubber).</li>
+    <li><strong>Finite resources</strong> from the Earth, oceans and atmosphere are processed to provide energy and materials (e.g. crude oil, metal ores, limestone).</li>
+    <li>Chemistry plays an important role in improving agricultural and industrial processes to provide new products and in <strong>sustainable development</strong>.</li>
+    <li>In some cases, <strong>synthetic products</strong> can <strong>replace</strong> or supplement natural products (e.g. synthetic rubber for natural rubber, polyester and nylon for wool and cotton, synthetic fertilisers for manure).</li>
+</ul>
+
+<div class="definition">
+    <strong>Sustainable development</strong> is development that <strong>meets the needs of current generations without compromising the ability of future generations to meet their own needs</strong>.
+</div>
+
+<div class="definition">
+    <strong>Finite (non-renewable) resources</strong> will run out because they are used much faster than they are formed &mdash; e.g. fossil fuels, metal ores.<br>
+    <strong>Renewable resources</strong> can be replaced at the same rate as they are used &mdash; e.g. timber, crops, fresh water.
+</div>
+
+<p>Students should be able to state examples of natural products that are supplemented or replaced by agricultural and synthetic products, and distinguish between finite and renewable resources given appropriate information. They should also be able to extract and interpret information about resources from charts, graphs and tables, and use orders of magnitude to evaluate the significance of data.</p>
+
+<div class="exam-tip">The AQA definition of sustainable development is examined word-for-word. Learn it exactly: "meeting the needs of current generations without compromising the potential of future generations to meet their own needs."</div>
+
+<h3>5.10.1.2 Potable Water</h3>
+
+<div class="definition">
+    <strong>Potable water</strong> is water that is <strong>safe to drink</strong>. It is <strong>not pure water</strong> in the chemical sense because it contains <strong>dissolved substances</strong>.<br><br>
+    Water of appropriate quality is essential for life. For humans, drinking water should have <strong>sufficiently low levels of dissolved salts and microbes</strong>.
+</div>
+
+<div class="exam-tip">"Potable water is pure water" is <strong>wrong</strong>. Potable water contains dissolved salts (e.g. calcium and magnesium ions, small amounts of chlorine) &mdash; it is a <strong>mixture</strong>. Pure water in chemistry means only H<sub>2</sub>O molecules.</div>
+
+<h3>Methods to Produce Potable Water</h3>
+
+<p>Methods used depend on <strong>available supplies</strong> of water and <strong>local conditions</strong>.</p>
+
+<p>In the United Kingdom (UK), <strong>rain</strong> provides water with <strong>low levels of dissolved substances</strong> (fresh water) that collects in the ground and in lakes and rivers. Most potable water is produced by:</p>
+
+<ol>
+    <li><strong>Choosing an appropriate source of fresh water</strong> &mdash; ground water from aquifers (porous rock), reservoirs, lakes or rivers.</li>
+    <li><strong>Passing the water through filter beds</strong> &mdash; to remove any solids (leaves, twigs, sand, grit).</li>
+    <li><strong>Sterilising</strong> &mdash; to kill microbes. Sterilising agents used for potable water include <strong>chlorine</strong>, <strong>ozone</strong> or <strong>ultraviolet light</strong>.</li>
+</ol>
+
+<!-- Diagram 1: Water treatment -->
+<svg viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrWT" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Producing potable water from fresh water (UK)</text>
+
+  <!-- Stage 1 source -->
+  <rect x="15" y="50" width="160" height="160" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="95" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">1. Fresh water source</text>
+  <path d="M 30 150 Q 60 140 95 150 Q 130 160 160 150 L 160 195 L 30 195 Z" fill="#93c5fd"/>
+  <g stroke="#2563eb" stroke-width="1.5">
+    <line x1="60" y1="90" x2="55" y2="110"/><line x1="90" y1="85" x2="85" y2="105"/><line x1="120" y1="90" x2="115" y2="110"/>
+  </g>
+  <text x="95" y="132" text-anchor="middle" font-size="10" fill="#374151">rain</text>
+  <text x="95" y="225" text-anchor="middle" font-size="10" fill="#374151">reservoir, river, aquifer</text>
+
+  <line x1="178" y1="130" x2="210" y2="130" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrWT)"/>
+
+  <!-- Stage 2 filter -->
+  <rect x="215" y="50" width="160" height="160" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="295" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">2. Filter beds</text>
+  <rect x="235" y="90" width="120" height="25" fill="#93c5fd"/>
+  <rect x="235" y="115" width="120" height="30" fill="#fde68a"/>
+  <text x="295" y="134" text-anchor="middle" font-size="10" fill="#92400e">sand</text>
+  <rect x="235" y="145" width="120" height="30" fill="#d6d3d1"/>
+  <text x="295" y="164" text-anchor="middle" font-size="10" fill="#44403c">gravel</text>
+  <text x="295" y="198" text-anchor="middle" font-size="10" fill="#374151">removes solid particles</text>
+
+  <line x1="378" y1="130" x2="410" y2="130" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrWT)"/>
+
+  <!-- Stage 3 sterilise -->
+  <rect x="415" y="50" width="160" height="160" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="495" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">3. Sterilisation</text>
+  <rect x="445" y="95" width="100" height="70" rx="6" fill="#bfdbfe" stroke="#1e40af"/>
+  <text x="495" y="118" text-anchor="middle" font-size="10" fill="#1e40af">chlorine, ozone</text>
+  <text x="495" y="132" text-anchor="middle" font-size="10" fill="#1e40af">or UV light</text>
+  <text x="495" y="150" text-anchor="middle" font-size="10" fill="#1e40af">kills microbes</text>
+
+  <line x1="578" y1="130" x2="610" y2="130" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrWT)"/>
+
+  <!-- Output -->
+  <rect x="615" y="80" width="130" height="100" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="680" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">Potable</text>
+  <text x="680" y="138" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">water</text>
+  <text x="680" y="158" text-anchor="middle" font-size="9" fill="#166534">safe to drink, not pure</text>
+</svg>
+
+<h3>Desalination of Sea Water</h3>
+
+<p>If supplies of fresh water are limited (e.g. in dry countries such as those in the Middle East), <strong>desalination</strong> of salty water or sea water may be required. Desalination can be done by:</p>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Distillation</strong></td><td>Sea water is boiled; the water evaporates leaving the salts behind; the steam is condensed to give pure water.</td><td>Requires <strong>large amounts of energy</strong> to boil the water &mdash; expensive; usually uses fossil fuels.</td></tr>
+    <tr><td><strong>Reverse osmosis</strong></td><td>Sea water is forced under high pressure through a <strong>membrane</strong> that lets water molecules pass through but holds back the dissolved salts.</td><td>Requires <strong>large amounts of energy</strong> to create the high pressure; membranes are expensive and must be replaced.</td></tr>
+</table>
+
+<p>Both desalination processes are therefore expensive and are only used where fresh water is scarce. The water produced may need minerals added back and sterilisation before drinking.</p>
+
+<h3>Required Practical 13 &mdash; Analysis and Purification of Water Samples</h3>
+
+<p><strong>Aim:</strong> analyse and purify water samples from different sources, including <strong>pH</strong>, <strong>dissolved solids</strong> and <strong>distillation</strong>.</p>
+
+<ol>
+    <li><strong>pH:</strong> test each sample with universal indicator (compare with colour chart) or a calibrated <strong>pH meter</strong>.</li>
+    <li><strong>Mass of dissolved solids:</strong> weigh an empty evaporating basin; add a measured volume (e.g. 10 cm<sup>3</sup>) of the water; heat gently to evaporate the water; reweigh. The increase in mass is the mass of dissolved solids.</li>
+    <li><strong>Distillation:</strong> heat salty water in a flask; the steam passes into a <strong>condenser</strong> (cold water flowing in at the bottom and out at the top) and the condensed pure water is collected. Test the distillate: its pH should be 7, it should leave no residue when evaporated, and it should boil at 100 &deg;C.</li>
+</ol>
+
+<!-- Diagram 2: Distillation -->
+<svg viewBox="0 0 760 315" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrDs" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Simple distillation of salty water</text>
+
+  <!-- Flask -->
+  <circle cx="130" cy="180" r="55" fill="#fff" stroke="#374151" stroke-width="2"/>
+  <path d="M 80 200 A 55 55 0 0 0 180 200 Z" fill="#bfdbfe"/>
+  <rect x="118" y="80" width="24" height="52" fill="#fff" stroke="#374151" stroke-width="2"/>
+  <text x="130" y="215" text-anchor="middle" font-size="10" fill="#1e40af">salty water</text>
+  <!-- thermometer -->
+  <line x1="130" y1="55" x2="130" y2="98" stroke="#dc2626" stroke-width="3"/>
+  <circle cx="130" cy="100" r="4" fill="#dc2626"/>
+  <text x="140" y="60" font-size="10" fill="#991b1b">thermometer (100 &deg;C)</text>
+  <!-- Bunsen -->
+  <rect x="118" y="255" width="24" height="35" fill="#6b7280"/>
+  <path d="M 130 252 Q 116 245 130 236 Q 144 245 130 252 Z" fill="#60a5fa"/>
+  <text x="170" y="280" font-size="10" fill="#374151">heat</text>
+
+  <!-- Condenser sloping (jacket centred on the inner tube) -->
+  <polygon points="223.8,106.1 503.8,180.2 496.2,209.2 216.2,135.1" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+  <line x1="142" y1="100" x2="520" y2="200" stroke="#374151" stroke-width="3"/>
+  <text x="352" y="190" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af" transform="rotate(14.8 352 190)">Liebig condenser</text>
+  <!-- water in/out -->
+  <line x1="476" y1="242" x2="476" y2="207" stroke="#2563eb" stroke-width="2" marker-end="url(#arrDs)"/>
+  <text x="468" y="240" text-anchor="end" font-size="10" fill="#2563eb">cold water in</text>
+  <line x1="249" y1="114" x2="249" y2="84" stroke="#2563eb" stroke-width="2" marker-end="url(#arrDs)"/>
+  <text x="256" y="88" font-size="10" fill="#2563eb">water out</text>
+
+  <!-- Beaker collecting distillate -->
+  <path d="M 540 210 L 540 285 L 620 285 L 620 210" stroke="#374151" stroke-width="2" fill="none"/>
+  <rect x="542" y="255" width="76" height="28" fill="#e0f2fe"/>
+  <text x="580" y="303" text-anchor="middle" font-size="10" fill="#374151">pure water (distillate)</text>
+  <line x1="520" y1="200" x2="560" y2="225" stroke="#374151" stroke-width="3"/>
+
+  <text x="660" y="120" font-size="10" fill="#374151">Steam rises,</text>
+  <text x="660" y="134" font-size="10" fill="#374151">condenses in</text>
+  <text x="660" y="148" font-size="10" fill="#374151">the condenser;</text>
+  <text x="660" y="162" font-size="10" fill="#374151">salt stays in</text>
+  <text x="660" y="176" font-size="10" fill="#374151">the flask.</text>
+</svg>
+
+<div class="exam-tip">In the distillation set-up, cold water enters the condenser at the <strong>bottom</strong> (lower end) and leaves at the <strong>top</strong>, so the condenser jacket stays completely full of cold water. The thermometer bulb is at the side-arm, measuring the temperature of the vapour &mdash; 100 &deg;C confirms the distillate is water.</div>
+
+<h3>Worked Example 1 &mdash; Dissolved Solids</h3>
+
+<pre>
+Question: 25.0 cm³ of a water sample was evaporated to dryness.
+          Mass of empty basin = 41.62 g
+          Mass of basin + residue = 41.67 g
+          Calculate the concentration of dissolved solids in g/dm³.
+
+Mass of solids = 41.67 − 41.62 = 0.05 g
+Volume         = 25.0 cm³ = 25.0 ÷ 1000 = 0.0250 dm³
+Concentration  = mass ÷ volume = 0.05 ÷ 0.0250 = 2.0 g/dm³
+
+Answer:  2.0 g/dm³
+(Note: such a small mass difference has a large percentage
+ uncertainty — using a larger volume would improve accuracy.)
+</pre>
+
+<h3>5.10.1.3 Waste Water Treatment</h3>
+
+<p>Urban lifestyles and industrial processes produce large amounts of <strong>waste water</strong> that require treatment before being released into the environment.</p>
+
+<ul>
+    <li><strong>Sewage</strong> and <strong>agricultural waste water</strong> require removal of <strong>organic matter</strong> and <strong>harmful microbes</strong>.</li>
+    <li><strong>Industrial waste water</strong> may require removal of <strong>organic matter</strong> and <strong>harmful chemicals</strong> (e.g. heavy metals, detergents).</li>
+</ul>
+
+<p>Sewage treatment includes:</p>
+
+<ol>
+    <li><strong>Screening and grit removal</strong> &mdash; large objects (rags, plastics, twigs) and grit/sand are removed.</li>
+    <li><strong>Sedimentation</strong> &mdash; in large settlement tanks, heavier solids sink to produce <strong>sewage sludge</strong>; the lighter liquid on top is called <strong>effluent</strong>.</li>
+    <li><strong>Anaerobic digestion of sewage sludge</strong> &mdash; bacteria break down the organic matter in the sludge <strong>without oxygen</strong>. This produces <strong>biogas</strong> (mainly methane) that can be burned to generate electricity, and digested waste that can be used as <strong>fertiliser</strong>.</li>
+    <li><strong>Aerobic biological treatment of effluent</strong> &mdash; air is bubbled through the effluent so that aerobic bacteria break down the remaining organic matter and microbes. The clean water can then be released into rivers or the sea.</li>
+</ol>
+
+<!-- Diagram 3: Sewage treatment flowchart -->
+<svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrSw" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#374151"/></marker>
+  </defs>
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Sewage treatment</text>
+  <g font-size="11" text-anchor="middle">
+    <rect x="15" y="100" width="120" height="55" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+    <text x="75" y="124" font-weight="bold" fill="#111">Raw sewage</text>
+    <text x="75" y="140" font-size="9" fill="#374151">waste water</text>
+
+    <rect x="165" y="100" width="130" height="55" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="230" y="124" font-weight="bold" fill="#92400e">Screening &amp;</text>
+    <text x="230" y="140" font-weight="bold" fill="#92400e">grit removal</text>
+
+    <rect x="325" y="100" width="130" height="55" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="390" y="124" font-weight="bold" fill="#1e40af">Sedimentation</text>
+    <text x="390" y="140" font-size="9" fill="#374151">settlement tank</text>
+
+    <rect x="500" y="45" width="160" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="580" y="68" font-weight="bold" fill="#166534">Effluent: aerobic</text>
+    <text x="580" y="84" font-weight="bold" fill="#166534">biological treatment</text>
+    <text x="580" y="98" font-size="9" fill="#374151">air bubbled through</text>
+
+    <rect x="500" y="160" width="160" height="60" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="580" y="183" font-weight="bold" fill="#991b1b">Sludge: anaerobic</text>
+    <text x="580" y="199" font-weight="bold" fill="#991b1b">digestion</text>
+    <text x="580" y="213" font-size="9" fill="#374151">no oxygen</text>
+
+    <text x="668" y="70" font-size="10" fill="#166534" text-anchor="start">&rarr; clean</text>
+    <text x="668" y="84" font-size="10" fill="#166534" text-anchor="start">water to rivers</text>
+    <text x="668" y="185" font-size="10" fill="#991b1b" text-anchor="start">&rarr; biogas (CH&#8324;)</text>
+    <text x="668" y="200" font-size="10" fill="#991b1b" text-anchor="start">&rarr; fertiliser</text>
+  </g>
+  <g stroke="#374151" stroke-width="2">
+    <line x1="135" y1="127" x2="162" y2="127" marker-end="url(#arrSw)"/>
+    <line x1="295" y1="127" x2="322" y2="127" marker-end="url(#arrSw)"/>
+    <line x1="455" y1="118" x2="497" y2="80" marker-end="url(#arrSw)"/>
+    <line x1="455" y1="138" x2="497" y2="185" marker-end="url(#arrSw)"/>
+  </g>
+  <text x="466" y="96" text-anchor="end" font-size="9" fill="#374151">liquid</text>
+  <text x="470" y="173" text-anchor="end" font-size="9" fill="#374151">solids</text>
+  <text x="380" y="255" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">Industrial waste water may also need extra stages to remove harmful chemicals.</text>
+</svg>
+
+<h3>Comparing Sources of Potable Water</h3>
+
+<table>
+    <tr><th>Source</th><th>Processes needed</th><th>Energy / cost</th></tr>
+    <tr><td><strong>Ground water / fresh water</strong></td><td>Filtration and sterilisation</td><td>Lowest &mdash; the easiest to treat</td></tr>
+    <tr><td><strong>Waste water</strong></td><td>Screening, sedimentation, biological treatment, then further treatment and sterilisation</td><td>Medium &mdash; more stages; public may be reluctant to drink recycled sewage water</td></tr>
+    <tr><td><strong>Salt water (sea water)</strong></td><td>Desalination (distillation or reverse osmosis), then treatment</td><td>Highest &mdash; huge energy demand</td></tr>
+</table>
+
+<div class="exam-tip">Students should be able to comment on the relative ease of obtaining potable water from <strong>waste, ground and salt water</strong>. The usual ranking is ground water easiest, then waste water, then salt water (most energy-intensive). Always justify with <em>energy</em> and <em>number of processes</em>.</div>
+
+<h3>5.10.1.4 Alternative Methods of Extracting Metals (HT only)</h3>
+
+<p>The Earth's resources of metal ores are <strong>limited</strong>. Copper ores are becoming scarce, and new ways of extracting copper from <strong>low-grade ores</strong> (ores containing only small amounts of copper) are being researched to limit the environmental impacts of traditional mining (digging, moving and disposing of large amounts of rock).</p>
+
+<p>Copper can be extracted from low-grade ores using biological methods:</p>
+
+<table>
+    <tr><th>Method</th><th>How it works</th></tr>
+    <tr><td><strong>Phytomining</strong></td><td>Uses <strong>plants</strong> to absorb metal compounds from the soil. The plants are <strong>harvested and then burned</strong> to produce <strong>ash</strong> that contains metal compounds. The metal compounds are then processed to obtain the metal.</td></tr>
+    <tr><td><strong>Bioleaching</strong></td><td>Uses <strong>bacteria</strong> to produce <strong>leachate solutions</strong> that contain metal compounds (e.g. copper ions in solution).</td></tr>
+</table>
+
+<p>The metal compounds obtained by phytomining and bioleaching can then be processed to obtain the metal. For example, copper can be obtained from solutions of copper compounds by:</p>
+
+<ul>
+    <li><strong>Displacement using scrap iron</strong> (iron is more reactive than copper): <code>Fe + CuSO<sub>4</sub> &rarr; FeSO<sub>4</sub> + Cu</code><br>Ionic: <code>Fe(s) + Cu<sup>2+</sup>(aq) &rarr; Fe<sup>2+</sup>(aq) + Cu(s)</code></li>
+    <li><strong>Electrolysis</strong> &mdash; copper is deposited at the negative electrode (cathode): <code>Cu<sup>2+</sup> + 2e<sup>&minus;</sup> &rarr; Cu</code></li>
+</ul>
+
+<table>
+    <tr><th></th><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Phytomining</strong></td><td>Extracts metal from low-grade ores and contaminated land; less damage than mining; less waste rock; plants are renewable; can clean up polluted soil</td><td><strong>Very slow</strong> &mdash; plants take time to grow; depends on weather/seasons</td></tr>
+    <tr><td><strong>Bioleaching</strong></td><td>Uses low-grade ores; less energy than smelting; no need to dig/move large amounts of rock</td><td><strong>Slow</strong>; leachate can be <strong>toxic</strong> and acidic if it escapes into the environment</td></tr>
+</table>
+
+<div class="exam-tip">The examiner wants you to say these methods <strong>avoid traditional mining</strong>, which involves "digging, moving and disposing of large amounts of rock". Both methods are slow, so their main justification is that high-grade copper ores are running out. Remember the final step: scrap iron <strong>displacement</strong> or <strong>electrolysis</strong>.</div>
+
+<h2>5.10.2 Life Cycle Assessment and Recycling</h2>
+
+<h3>5.10.2.1 Life Cycle Assessment</h3>
+
+<div class="definition">
+    A <strong>life cycle assessment (LCA)</strong> is carried out to assess the <strong>environmental impact</strong> of products in each of these stages:<br>
+    &bull; <strong>extracting and processing raw materials</strong><br>
+    &bull; <strong>manufacturing and packaging</strong><br>
+    &bull; <strong>use and operation during its lifetime</strong><br>
+    &bull; <strong>disposal at the end of its useful life</strong>, including transport and distribution at each stage.
+</div>
+
+<!-- Diagram 4: LCA cycle -->
+<svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrLCA" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">The four stages of a life cycle assessment</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="240" y="40" width="220" height="60" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="350" y="65" font-weight="bold" fill="#991b1b">1. Raw materials</text>
+    <text x="350" y="83" font-size="10" fill="#374151">extracting &amp; processing</text>
+
+    <rect x="470" y="130" width="210" height="60" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <text x="575" y="155" font-weight="bold" fill="#92400e">2. Manufacture</text>
+    <text x="575" y="173" font-size="10" fill="#374151">and packaging</text>
+
+    <rect x="240" y="225" width="220" height="60" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="350" y="250" font-weight="bold" fill="#166534">3. Use</text>
+    <text x="350" y="268" font-size="10" fill="#374151">and operation during lifetime</text>
+
+    <rect x="20" y="130" width="210" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="125" y="155" font-weight="bold" fill="#1e40af">4. Disposal</text>
+    <text x="125" y="173" font-size="10" fill="#374151">landfill, incineration, recycling</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="2.5" fill="none">
+    <path d="M 460 80 Q 540 90 560 127" marker-end="url(#arrLCA)"/>
+    <path d="M 560 192 Q 540 235 463 250" marker-end="url(#arrLCA)"/>
+    <path d="M 238 250 Q 160 235 140 193" marker-end="url(#arrLCA)"/>
+    <path d="M 140 128 Q 160 90 237 75" stroke-dasharray="6,4" marker-end="url(#arrLCA)"/>
+  </g>
+  <text x="132" y="96" text-anchor="end" font-size="10" fill="#1e40af" font-style="italic">recycling returns</text>
+  <text x="132" y="109" text-anchor="end" font-size="10" fill="#1e40af" font-style="italic">materials to the start</text>
+  <text x="350" y="160" text-anchor="middle" font-size="11" font-weight="bold" fill="#374151">Transport &amp; energy</text>
+  <text x="350" y="176" text-anchor="middle" font-size="11" font-weight="bold" fill="#374151">at every stage</text>
+  <text x="350" y="310" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">At each stage, consider: use of water, resources, energy sources, and production of waste/pollution.</text>
+</svg>
+
+<h3>Limitations of LCAs</h3>
+
+<ul>
+    <li><strong>Use of water, resources, energy sources and production of some wastes</strong> can be fairly easily <strong>quantified</strong> (measured with numbers).</li>
+    <li><strong>Allocating numerical values to pollutant effects is less straightforward</strong> and requires <strong>value judgements</strong>, so LCA is not a purely objective process.</li>
+    <li><strong>Selective or abbreviated LCAs</strong> can be devised to evaluate a product, but these can be <strong>misused</strong> to reach pre-determined conclusions, e.g. in support of claims for <strong>advertising purposes</strong>.</li>
+</ul>
+
+<h3>Comparing Shopping Bags &mdash; an Example LCA</h3>
+
+<table>
+    <tr><th>Stage</th><th>Plastic (polythene) carrier bag</th><th>Paper carrier bag</th></tr>
+    <tr><td><strong>Raw materials</strong></td><td>Crude oil (finite) &mdash; fractional distillation, cracking, polymerisation</td><td>Timber (renewable) &mdash; but trees must be felled and pulped</td></tr>
+    <tr><td><strong>Manufacture</strong></td><td>Lower energy; little waste; bags are light</td><td>Pulping and processing use lots of energy and water; produce lots of waste</td></tr>
+    <tr><td><strong>Use</strong></td><td>Strong; can be reused many times; waterproof</td><td>Usually used only once; weak when wet</td></tr>
+    <tr><td><strong>Disposal</strong></td><td>Not biodegradable &mdash; persists in landfill for decades; litter harms wildlife; can be recycled</td><td>Biodegradable; non-toxic; easily recycled</td></tr>
+</table>
+
+<h3>Worked Example 2 &mdash; Interpreting LCA Data</h3>
+
+<pre>
+Data per bag:                        Plastic bag    Paper bag
+Raw materials                        crude oil      timber
+Fossil-fuel energy to make (MJ)          1.6           1.7
+Solid waste (g)                          14            50
+CO₂-equivalent emissions (g)            230           530
+Fresh water used (litres)                0.1           3.3
+
+Question: Use the data to compare the two bags.
+
+Answer:  The paper bag produces over 3 times more solid waste
+         (50 g vs 14 g), more than twice the greenhouse-gas
+         emissions (530 g vs 230 g) and uses 33 times more water.
+         Energy use is similar. However, the paper bag is made from
+         a renewable resource and is biodegradable, whereas the
+         plastic bag uses finite crude oil and persists for many
+         years. A reusable plastic bag used many times is likely
+         to have the lowest impact per use.
+
+(Figures are illustrative of typical published comparisons.)
+</pre>
+
+<div class="exam-tip">LCA questions nearly always give you a data table. Make <strong>direct numerical comparisons</strong> ("x is three times higher than y"), cover <strong>all four stages</strong>, and finish with a <strong>conclusion</strong>. For "evaluate" questions, also mention a <strong>limitation</strong> &mdash; e.g. the values for pollution involve value judgements, or the LCA may have been commissioned by a company with a vested interest.</div>
+
+<h3>5.10.2.2 Ways of Reducing the Use of Resources</h3>
+
+<p>The reduction in use, reuse and recycling of materials by end users <strong>reduces the use of limited resources</strong>, <strong>use of energy sources</strong>, <strong>waste</strong> and <strong>environmental impacts</strong>.</p>
+
+<ul>
+    <li><strong>Metals, glass, building materials, clay ceramics and most plastics</strong> are produced from <strong>limited raw materials</strong>.</li>
+    <li>Much of the <strong>energy</strong> for the processes comes from <strong>limited resources</strong> (fossil fuels).</li>
+    <li><strong>Obtaining raw materials from the Earth by quarrying and mining causes environmental impacts</strong> &mdash; noise, dust, destruction of habitats, visual scarring, waste heaps.</li>
+</ul>
+
+<table>
+    <tr><th>Material</th><th>Reuse / recycling method</th></tr>
+    <tr><td><strong>Glass</strong></td><td>Glass bottles can be <strong>reused</strong> (washed and refilled). Glass that is not reused is <strong>crushed and melted</strong> to make different glass products. Products that do not need clear glass (e.g. green bottles) can be made from mixed glass.</td></tr>
+    <tr><td><strong>Metals</strong></td><td>Recycled by <strong>melting and recasting or reforming</strong> into different products. The amount of separation required depends on the metal and the product &mdash; e.g. scrap steel can be added to iron from a blast furnace to reduce the amount of iron that needs to be extracted from iron ore.</td></tr>
+    <tr><td><strong>Plastics</strong></td><td>Sorted by type, washed, shredded, melted and remoulded.</td></tr>
+</table>
+
+<h3>Advantages and Disadvantages of Recycling</h3>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Conserves finite raw materials (ores, crude oil, sand)</td><td>Collection and transport of waste uses energy and costs money</td></tr>
+    <tr><td>Uses <strong>less energy</strong> than extraction (recycling aluminium uses about 5% of the energy needed to extract it from bauxite)</td><td>Sorting materials is labour-intensive and can be expensive</td></tr>
+    <tr><td>Less mining/quarrying &mdash; less environmental damage</td><td>Quality of recycled material may be lower (e.g. some plastics degrade)</td></tr>
+    <tr><td>Less waste going to landfill</td><td>Some materials (e.g. mixed composites) are hard to separate</td></tr>
+</table>
+
+<h2>Summary Checklist for 5.10 Using Resources</h2>
+
+<ul>
+    <li>State how humans use natural, agricultural, synthetic and finite resources; define sustainable development.</li>
+    <li>Distinguish between finite and renewable resources and interpret data about resources.</li>
+    <li>Define potable water and explain why it is not pure.</li>
+    <li>Describe how potable water is produced in the UK (source, filtration, sterilisation with chlorine, ozone or UV).</li>
+    <li>Describe desalination by distillation and reverse osmosis and explain why both need large amounts of energy.</li>
+    <li>Describe the water analysis and purification required practical (pH, dissolved solids, distillation).</li>
+    <li>Describe sewage treatment: screening, sedimentation, anaerobic digestion of sludge, aerobic treatment of effluent.</li>
+    <li>Compare the ease of obtaining potable water from ground, waste and salt water.</li>
+    <li><em>HT:</em> describe phytomining and bioleaching and how copper is then obtained by displacement with scrap iron or electrolysis.</li>
+    <li>Describe the four stages of a life cycle assessment; interpret LCA data; state the limitations of LCAs.</li>
+    <li>Describe how glass and metals are reused and recycled, and evaluate recycling.</li>
+    </ul>
+
+</div>
+</body>
+</html>
