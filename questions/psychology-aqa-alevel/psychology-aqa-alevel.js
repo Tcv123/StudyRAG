@@ -10,7 +10,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "What is conformity?",
     "options": [
-     "Following a direct order from someone in charge",
+     "Following a direct order from a person who is in charge",
      "A change in behaviour or belief because of group pressure",
      "Persuading a larger group to change its mind",
      "Refusing to go along with other people"
@@ -50,7 +50,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "What is informational social influence?",
     "options": [
-     "Conforming because you want to be liked",
+     "Conforming because you want other people to like you",
      "Conforming because you believe others are right",
      "Obeying because you fear being punished",
      "Conforming because you have a low IQ"
@@ -120,7 +120,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "Who was the \"learner\" in Milgram's study?",
     "options": [
-     "A volunteer who really was shocked",
+     "A volunteer who really was given the shocks",
      "The experimenter in a grey coat",
      "A confederate who pretended to be shocked",
      "A student from the university"
@@ -191,7 +191,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
     "q": "What is minority influence?",
     "options": [
      "A large group puts pressure on one person to agree",
-     "An authority figure gives an order to a small group",
+     "An authority figure gives an order to a small group of people",
      "A small group gives in to the views of the majority",
      "A small group or one person changes the views of the majority"
     ],
@@ -1029,7 +1029,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
     "q": "What is attachment?",
     "options": [
      "A fear that a baby has of all adults",
-     "A habit of copying a parent's behaviour",
+     "A habit of copying the way that a parent behaves",
      "A skill that babies learn at nursery",
      "A close two-way emotional bond between two people"
     ],
@@ -1199,7 +1199,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
     "q": "What did van Ijzendoorn study?",
     "options": [
      "Differences in feeding between monkeys",
-     "Differences in imprinting between birds",
+     "Differences in imprinting between types of bird",
      "Differences in attachment between countries",
      "Differences in memory between children"
     ],
@@ -1210,7 +1210,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
     "options": [
      "Being fed by someone other than the mother",
      "Losing a mother's care for a long time in early life",
-     "Having a mother who goes out to work each day",
+     "Having a mother who goes out to work for part of each day",
      "Having a mother who is strict about rules"
     ],
     "answer": 1
@@ -1472,7 +1472,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "Why did Rutter criticise Bowlby's use of the term \"deprivation\"?",
     "options": [
-     "Bowlby mixed up losing a father with losing a mother",
+     "Bowlby mixed up losing a father with the loss of a mother in infancy",
      "Bowlby mixed up being hungry with being lonely",
      "Bowlby mixed up short holidays with longer ones",
      "Bowlby mixed up losing an attachment with never having had one"
@@ -1772,7 +1772,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
      "Running away from the feared object",
      "Finding it hard to look away from the feared object",
      "Feeling panic near the feared object",
-     "Sweating when the feared object is close"
+     "Sweating heavily when the feared object is close by"
     ],
     "answer": 1
    },
@@ -1799,7 +1799,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
    {
     "q": "Which is a cognitive characteristic of OCD?",
     "options": [
-     "Checking a door lock again and again",
+     "Checking a door lock again and again before leaving home",
      "Avoiding places that might be dirty",
      "Knowing that the obsessive thoughts are not rational",
      "Feeling disgust at a dirty surface"
@@ -1862,7 +1862,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
      "The irrational belief about the event",
      "The event itself",
      "The genes a person inherits",
-     "The way a person was punished"
+     "The way that a person was punished as a child"
     ],
     "answer": 0
    },
@@ -1931,7 +1931,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
     "options": [
      "OCD is caused only by genes",
      "Genes make some people more vulnerable to OCD",
-     "OCD is learned from watching a relative",
+     "OCD is learned only from watching the way a relative acts",
      "Genes have no role in OCD"
     ],
     "answer": 1
@@ -3979,7 +3979,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
     "options": [
      "As evidence for biological determinism",
      "As evidence for free will",
-     "As evidence for cultural relativism",
+     "As evidence in support of cultural relativism",
      "As evidence for social sensitivity"
     ],
     "answer": 0
@@ -4020,7 +4020,7 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
      "Conforming to a social role within a group",
      "A reflex to a hot object",
      "A dog salivating at a bell",
-     "The effect of a drug on mood"
+     "The effect of an antidepressant drug on mood"
     ],
     "answer": 0
    },
@@ -4073,6 +4073,4587 @@ const PSYCHOLOGY_AQA_ALEVEL_QUESTIONS = {
      "It can reduce prejudice and help groups that have been ignored"
     ],
     "answer": 3
+   }
+  ]
+ },
+ "9": {
+  "name": "Relationships",
+  "green": [
+   {
+    "q": "What is self-disclosure?",
+    "options": [
+     "Hiding personal information from a partner",
+     "Revealing personal information about yourself",
+     "Finding out information about a partner in secret",
+     "Ending a relationship by telling the truth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which theory uses the idea of breadth and depth of self-disclosure?",
+    "options": [
+     "Social penetration theory",
+     "Social exchange theory",
+     "Equity theory",
+     "Filter theory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the matching hypothesis say?",
+    "options": [
+     "We choose partners who are far more attractive than we are",
+     "We choose partners who are the opposite of us in every way",
+     "We choose partners who have the most money",
+     "We choose partners who are about as attractive as we are"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the halo effect?",
+    "options": [
+     "Thinking that attractive people can't be trusted",
+     "Finding people more attractive the longer we know them",
+     "Thinking that attractive people have other good qualities",
+     "Finding people more attractive if they like us"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the first filter in filter theory?",
+    "options": [
+     "Similarity in attitudes",
+     "Social demography",
+     "Complementarity",
+     "Self-disclosure"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is social demography?",
+    "options": [
+     "Factors such as where people live, their class and their education",
+     "Factors such as a person's looks, height and voice",
+     "Factors such as a person's beliefs, values and attitudes",
+     "Factors such as a person's need to care or be cared for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does complementarity mean?",
+    "options": [
+     "Both partners have the same attitudes",
+     "Both partners live in the same area",
+     "Each partner says kind things to the other",
+     "Each partner has a trait that the other lacks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does social exchange theory say about relationships?",
+    "options": [
+     "People look for fairness above everything else",
+     "People stay only because of what they have invested",
+     "People weigh up the rewards and the costs",
+     "People choose a partner to help their genes survive"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does equity mean in a relationship?",
+    "options": [
+     "Sameness",
+     "Fairness",
+     "Honesty",
+     "Wealth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who proposed the investment model?",
+    "options": [
+     "Rusbult",
+     "Duck",
+     "Altman and Taylor",
+     "Thibaut and Kelley"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an investment in Rusbult's model?",
+    "options": [
+     "Something that makes another partner seem attractive",
+     "Something that a couple has not yet talked about",
+     "Something that makes a relationship feel unfair",
+     "Something that would be lost if the relationship ended"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who proposed the phase model of relationship breakdown?",
+    "options": [
+     "Rusbult",
+     "Walster",
+     "Duck",
+     "Bowlby"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the first phase of Duck's model?",
+    "options": [
+     "Dyadic",
+     "Intra-psychic",
+     "Social",
+     "Grave dressing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which phase do partners first talk to each other about the problems?",
+    "options": [
+     "Dyadic",
+     "Intra-psychic",
+     "Social",
+     "Grave dressing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which phase does a person create their own story of the break-up?",
+    "options": [
+     "Social",
+     "Dyadic",
+     "Intra-psychic",
+     "Grave dressing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"gate\" in a relationship?",
+    "options": [
+     "Something that helps two people to trust each other",
+     "Something that marks the end of a relationship",
+     "Something that can stop a relationship from starting",
+     "Something that makes two people equal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is absence of gating?",
+    "options": [
+     "Barriers such as looks matter more online",
+     "Barriers such as looks are hidden online",
+     "People can't lie about themselves online",
+     "People can't share personal details online"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a parasocial relationship?",
+    "options": [
+     "A one-sided relationship, often with a celebrity",
+     "A two-way relationship that began online",
+     "A relationship between two people who work together",
+     "A relationship between a parent and a child"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the lowest level of parasocial relationship?",
+    "options": [
+     "Intense-personal",
+     "Borderline pathological",
+     "Absorption",
+     "Entertainment-social"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which attachment type is most linked to parasocial relationships?",
+    "options": [
+     "Secure",
+     "Insecure-avoidant",
+     "Insecure-resistant",
+     "Disorganised"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Mo tells Fern small facts about his hobbies at first. Months later he talks about his fears. What has increased?",
+    "options": [
+     "The matching of attractiveness",
+     "The depth of self-disclosure",
+     "The comparison level",
+     "The social demography"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "According to Reis and Shaver, what must happen for self-disclosure to build a relationship?",
+    "options": [
+     "The other person must respond with interest and share as well",
+     "The other person must keep quiet and listen without a reply",
+     "The person must share everything at the first meeting",
+     "The person must share only things that are positive"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Walster find in her \"computer dance\" study?",
+    "options": [
+     "People liked partners who were similar to them in looks",
+     "People liked partners who had the same level of education",
+     "People liked partners who shared their attitudes the most",
+     "People liked attractive partners more, whatever their own looks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Feingold carried out a meta-analysis of studies of couples. What did he find?",
+    "options": [
+     "No link between the attractiveness of partners in real couples",
+     "A link between the income of partners in real couples",
+     "A link between the attractiveness of partners in real couples",
+     "No link between the ages of partners in real couples"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Kerckhoff and Davis found that one factor mattered most in the first 18 months of a relationship. Which was it?",
+    "options": [
+     "Complementarity of needs",
+     "Similarity of attitudes",
+     "Physical attractiveness",
+     "Equal incomes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In longer relationships, which filter did Kerckhoff and Davis find more important?",
+    "options": [
+     "Complementarity of needs",
+     "Social demography",
+     "Physical attractiveness",
+     "Living close together"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the comparison level in social exchange theory?",
+    "options": [
+     "What we could get from a different partner",
+     "What we have already put into a relationship",
+     "What we think our partner deserves",
+     "What we think we deserve from a relationship"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the comparison level for alternatives?",
+    "options": [
+     "Whether we get more than our partner does from the current relationship",
+     "Whether we get what we have come to expect from past relationships",
+     "Whether we could get more from another relationship or from being alone",
+     "Whether we have put more into the relationship than our partner has"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the correct order of the stages of relationship development in social exchange theory?",
+    "options": [
+     "Bargaining, sampling, institutionalisation, commitment",
+     "Sampling, bargaining, commitment, institutionalisation",
+     "Commitment, sampling, bargaining, institutionalisation",
+     "Sampling, commitment, institutionalisation, bargaining"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Kim does all of the housework and earns most of the money. She feels angry. Her partner feels guilty. Which theory explains both feelings best?",
+    "options": [
+     "Equity theory",
+     "Filter theory",
+     "Social penetration theory",
+     "Absorption addiction model"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "According to equity theory, what matters most?",
+    "options": [
+     "The amount of rewards is exactly the same for both partners",
+     "The number of rewards is as high as possible for one partner",
+     "The number of costs is zero for both partners",
+     "The ratio of rewards to costs is similar for both partners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which three factors affect commitment in the investment model?",
+    "options": [
+     "Attraction, similarity in attitudes and complementarity",
+     "Rewards, equity and self-disclosure",
+     "Satisfaction, comparison with alternatives and investment size",
+     "Entertainment, intensity and pathology"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A couple's shared house and friends are examples of what?",
+    "options": [
+     "Intrinsic investments",
+     "Extrinsic investments",
+     "Comparison levels",
+     "Gates"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best example of an intrinsic investment?",
+    "options": [
+     "Time and effort put in by one partner",
+     "A child that the couple has together",
+     "A house bought with a partner",
+     "Memories shared by the couple"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ana tells her friends that she wants to leave Ed. They take sides. Which phase is this?",
+    "options": [
+     "Dyadic",
+     "Intra-psychic",
+     "Grave dressing",
+     "Social"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the threshold for moving into the social phase of Duck's model?",
+    "options": [
+     "\"I can't stand this any more\"",
+     "\"It's now inevitable\"",
+     "\"I mean it\"",
+     "\"Time to get a new life\""
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does reduced cues theory say about online relationships?",
+    "options": [
+     "They lack physical gates, so more people are able to form relationships",
+     "They lack non-verbal cues, so people become more blunt or aggressive",
+     "They let people plan what they say, so they become more intimate",
+     "They let people hide their names, so they become more honest"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the hyperpersonal model say about online relationships?",
+    "options": [
+     "They can become more intimate more quickly than face-to-face ones",
+     "They are always less honest than face-to-face ones",
+     "They can never become as close as face-to-face ones",
+     "They last a shorter time because people can't see each other"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Joe believes that he and a pop star would fall in love if they met, and he spends his savings on something she once used. Which level is this?",
+    "options": [
+     "Entertainment-social",
+     "Intense-personal",
+     "Secure attachment",
+     "Borderline pathological"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In the absorption addiction model, what does \"addiction\" refer to?",
+    "options": [
+     "Taking drugs in order to feel closer to a celebrity",
+     "Watching a celebrity only for fun with a group of friends",
+     "Needing more and more involvement to keep feeling fulfilled",
+     "Losing interest in a celebrity after a short time"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why is evidence that couples have similar attitudes not proof that similarity causes attraction?",
+    "options": [
+     "Partners may become less alike over time",
+     "Partners may become more alike over time",
+     "Partners may not know each other's attitudes",
+     "Partners may have been randomly paired"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Tang found that people in the USA disclosed more about sex than people in China, but both had similar levels of satisfaction. What does this suggest?",
+    "options": [
+     "Self-disclosure theory may not apply equally in every culture",
+     "Self-disclosure is always needed for a happy relationship",
+     "Self-disclosure can't be measured in any culture",
+     "Self-disclosure has no effect on any relationship"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Online dating data analysed by Taylor showed that people often contacted others who were more attractive than themselves. What does this challenge?",
+    "options": [
+     "The halo effect",
+     "Filter theory's first filter",
+     "Social exchange theory",
+     "The matching hypothesis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Argyle argued that we look at costs and rewards only after we become unhappy. Which theory does this criticise?",
+    "options": [
+     "Filter theory",
+     "Duck's phase model",
+     "Social exchange theory",
+     "The absorption addiction model"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Clark and Mills separated two kinds of relationship. Which kind does not involve keeping count of rewards?",
+    "options": [
+     "Exchange relationships, such as those at work",
+     "Communal relationships, such as romantic ones",
+     "Parasocial relationships with a celebrity",
+     "Virtual relationships on a dating site"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Aumer-Ryan found that partners in some cultures were happiest when they got more than they put in. Which theory does this challenge?",
+    "options": [
+     "Equity theory",
+     "Social exchange theory",
+     "The investment model",
+     "Filter theory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Le and Agnew's meta-analysis of 52 studies find?",
+    "options": [
+     "Only satisfaction predicted whether couples would stay together",
+     "Investment predicted commitment for women but not for men",
+     "None of the factors in the model predicted commitment",
+     "Satisfaction, alternatives and investment all predicted commitment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is the investment model useful for explaining why some people stay with a violent partner?",
+    "options": [
+     "They may have low investment and many alternatives, although satisfaction is high",
+     "They may think that the relationship is equal, although it costs them a lot",
+     "They may have high investment and few alternatives, although satisfaction is low",
+     "They may be in the grave dressing phase, although they still live together"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Rollie and Duck add to the phase model in 2006?",
+    "options": [
+     "An attraction phase",
+     "A resurrection phase",
+     "A bargaining phase",
+     "A gating phase"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "McCutcheon found no link between attachment type and celebrity worship. What does this challenge?",
+    "options": [
+     "The attachment theory explanation of parasocial relationships",
+     "The levels of parasocial relationships found in earlier studies",
+     "The use of self-report to measure any kind of relationship",
+     "The view that parasocial relationships are more common in teenagers"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "10": {
+  "name": "Gender",
+  "green": [
+   {
+    "q": "Which chromosomes does a typical biological female have?",
+    "options": [
+     "XY",
+     "XXY",
+     "XX",
+     "X only"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which chromosomes does a typical biological male have?",
+    "options": [
+     "XX",
+     "XY",
+     "XXY",
+     "X only"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which gene on the Y chromosome leads to the development of testes?",
+    "options": [
+     "SRY",
+     "MAOA",
+     "SERT",
+     "BRCA1"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which hormone is found at higher levels in most males?",
+    "options": [
+     "Oestrogen",
+     "Oxytocin",
+     "Thyroxine",
+     "Testosterone"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which hormone controls the menstrual cycle?",
+    "options": [
+     "Testosterone",
+     "Adrenaline",
+     "Oestrogen",
+     "Cortisol"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which hormone is linked to bonding and breastfeeding?",
+    "options": [
+     "Testosterone",
+     "Oxytocin",
+     "Melatonin",
+     "Insulin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What chromosomes does a person with Klinefelter's syndrome have?",
+    "options": [
+     "XXY",
+     "X only",
+     "XX",
+     "XYY"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What chromosomes does a person with Turner syndrome have?",
+    "options": [
+     "XXY",
+     "XY",
+     "XYY",
+     "A single X"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does sex refer to?",
+    "options": [
+     "A person's own sense of being male or female",
+     "The clothes that a society expects people to wear",
+     "Biological characteristics such as chromosomes",
+     "The jobs that men and women usually do"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does gender identity refer to?",
+    "options": [
+     "A person's chromosomes",
+     "A person's own sense of their gender",
+     "A person's choice of partner",
+     "A person's level of hormones"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does non-binary mean?",
+    "options": [
+     "A gender identity that is not only male or only female",
+     "A gender identity that is always the same as biological sex",
+     "A biological sex that is caused by a missing chromosome",
+     "A biological sex that is caused by an extra chromosome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does gender fluid mean?",
+    "options": [
+     "A gender identity that is fixed at birth",
+     "A belief that gender does not exist",
+     "A belief that men and women are the same",
+     "A gender identity that can change over time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the Bem Sex Role Inventory measure?",
+    "options": [
+     "Testosterone, oestrogen and oxytocin",
+     "Gender identity, stability and constancy",
+     "Masculinity, femininity and androgyny",
+     "Attraction to men and to women"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is androgyny?",
+    "options": [
+     "A lack of any masculine or feminine traits",
+     "A mix of masculine and feminine traits",
+     "A condition caused by an extra chromosome",
+     "A wish to live as the other gender"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are the three stages in Kohlberg's theory?",
+    "options": [
+     "Gender identity, gender stability and gender constancy",
+     "Gender schema, gender role and gender identity",
+     "Gender attention, gender memory and gender imitation",
+     "Gender birth, gender growth and gender change"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which stage can a child first say if they are a boy or a girl?",
+    "options": [
+     "Gender stability",
+     "Gender constancy",
+     "Gender incongruence",
+     "Gender identity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who proposed gender schema theory?",
+    "options": [
+     "Kohlberg",
+     "Bem",
+     "Martin and Halverson",
+     "Bandura"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a gender schema?",
+    "options": [
+     "A set of genes that decide if a person is male or female",
+     "A set of ideas about what goes with being male or female",
+     "A set of questions that measure how masculine a person is",
+     "A set of rules that parents write down for their children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In social learning theory, how do children learn gender roles?",
+    "options": [
+     "By copying role models and seeing others rewarded",
+     "By going through fixed stages at certain ages",
+     "By inheriting genes that shape their brain",
+     "By becoming aware of unconscious wishes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is gender incongruence?",
+    "options": [
+     "A person's chromosomes do not match their sex hormones",
+     "A person's job does not match what society expects of their gender",
+     "A person's gender role does not match that of their parents",
+     "A person's gender identity does not match their sex at birth"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What happens in androgen insensitivity syndrome?",
+    "options": [
+     "A person with XX chromosomes produces too much testosterone",
+     "A person with XXY chromosomes produces no oestrogen",
+     "A person with XY chromosomes does not respond to testosterone",
+     "A person with one X chromosome does not respond to oestrogen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does a person with complete androgen insensitivity syndrome usually look at birth?",
+    "options": [
+     "Male, although they have XX chromosomes",
+     "Female, although they have XY chromosomes",
+     "Male, although they have only one X chromosome",
+     "Female, although they have XXY chromosomes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is a physical characteristic of Klinefelter's syndrome?",
+    "options": [
+     "Reduced body hair and some breast development",
+     "A short, webbed neck and low height",
+     "A lack of a womb with female appearance",
+     "A deep voice and the early growth of a full beard"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is a psychological characteristic of Klinefelter's syndrome?",
+    "options": [
+     "Higher than average reading ability",
+     "High levels of aggression",
+     "Very strong spatial ability",
+     "Poor language skills"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is a physical characteristic of Turner syndrome?",
+    "options": [
+     "Long arms and underdeveloped testes",
+     "A deep voice and wide shoulders",
+     "Webbed neck and underdeveloped ovaries",
+     "Tall height and breast tissue in men"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is a psychological characteristic of Turner syndrome?",
+    "options": [
+     "Good maths skills but weaker reading and speech",
+     "Good reading but weaker spatial and maths skills",
+     "Good spatial skills but weaker reading",
+     "Good memory for shapes but weaker speech"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Van Goozen studied people who were taking hormones as part of gender transition. What did she find in those taking testosterone?",
+    "options": [
+     "More aggression and better visuo-spatial skills",
+     "Less aggression and much better verbal skills",
+     "More aggression and better verbal skills",
+     "No change in behaviour or skills"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is the BSRI scored?",
+    "options": [
+     "People are rated by a partner on 20 traits as true or false",
+     "People choose from three pictures the one that is most like them",
+     "People have a blood test that measures two hormones",
+     "People rate themselves on 60 traits using a seven-point scale"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On the BSRI, what does a high masculine and a high feminine score show?",
+    "options": [
+     "Undifferentiated",
+     "Masculine",
+     "Androgyny",
+     "Feminine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "On the BSRI, what does a low masculine and a low feminine score show?",
+    "options": [
+     "Androgyny",
+     "Undifferentiated",
+     "Masculine",
+     "Feminine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Jake is four. He knows that he will grow up to be a man but thinks that a man in a dress has become a woman. Which stage is he at?",
+    "options": [
+     "Gender stability",
+     "Gender identity",
+     "Gender constancy",
+     "Gender schema"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At about what age does Kohlberg say that gender constancy begins?",
+    "options": [
+     "Two",
+     "Four",
+     "Twelve",
+     "Six"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Martin and Halverson's theory differ from Kohlberg's?",
+    "options": [
+     "Children look for information about gender only once it is seen as constant",
+     "Children do not think about gender until they have been rewarded for it",
+     "Children look for information about gender as soon as they know their own",
+     "Children do not think about gender until they become teenagers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is an \"ingroup\" schema for a girl?",
+    "options": [
+     "Her ideas about what boys do",
+     "Her ideas about what girls do",
+     "Her ideas about her family",
+     "Her ideas about adults"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Martin and Halverson showed children under six a picture of a boy cooking. A week later, what did many of them remember?",
+    "options": [
+     "A girl cooking",
+     "A boy playing football",
+     "A boy cooking",
+     "A girl playing football"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In social learning theory, what is differential reinforcement?",
+    "options": [
+     "Boys and girls are rewarded for the same behaviour",
+     "Boys copy more than girls when a model is rewarded",
+     "Boys are punished more than girls for all behaviour",
+     "Boys and girls are rewarded for different behaviour"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Smith and Lloyd find in their study of mothers with babies?",
+    "options": [
+     "Mothers gave babies dressed as boys a doll more often",
+     "Mothers gave every baby the same toy",
+     "Mothers gave babies dressed as boys a toy hammer more often",
+     "Mothers gave babies no toys if they did not know them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Mead report about the Tchambuli people of Papua New Guinea?",
+    "options": [
+     "Men were dominant and women did no work at all",
+     "Women were dominant and organised village life",
+     "Both men and women were very aggressive",
+     "Both men and women were gentle"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Williams and Best find in 30 countries?",
+    "options": [
+     "Broad agreement on which traits belong to men and to women",
+     "No agreement on which traits belong to men and to women",
+     "Women were seen as aggressive in most of the countries",
+     "Men were seen as gentle in most of the countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Bussey and Bandura find about the influence of media?",
+    "options": [
+     "Seeing people in non-traditional roles had no effect on any children",
+     "Seeing people in traditional roles removed stereotypes in children",
+     "Seeing people in traditional roles made children more androgynous",
+     "Seeing people in non-traditional roles reduced stereotypes in children"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Dabbs found that offenders with higher testosterone were more likely to have committed violent crimes. Why can't we say that testosterone caused the violence?",
+    "options": [
+     "The study is experimental, so testosterone was given to offenders",
+     "The study used women only, so it does not apply to men",
+     "The study is correlational, so aggression may raise testosterone",
+     "The study used a questionnaire, so testosterone was not measured"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In the case of David Reimer, a boy was raised as a girl from infancy but did not feel that he was one. What does this suggest?",
+    "options": [
+     "Upbringing alone decides gender identity",
+     "Biology has a strong influence on gender identity",
+     "Gender identity does not develop until the age of 18",
+     "Gender identity can't be studied by psychologists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the BSRI criticised for lack of temporal validity?",
+    "options": [
+     "Its traits were chosen in the 1970s, and views of gender have changed",
+     "Its scores change each time the same person takes the test again",
+     "Its results are different when the test is taken by post",
+     "Its questions take too long to answer for modern participants"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Bem's test-retest correlations were between +0.76 and +0.94. What does this show?",
+    "options": [
+     "The BSRI is valid",
+     "The BSRI is culturally biased",
+     "The BSRI is out of date",
+     "The BSRI is reliable"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Slaby and Frey found that children with higher gender constancy watched same-sex models more. Which theory does this support?",
+    "options": [
+     "Gender schema theory",
+     "Social learning theory",
+     "Kohlberg's theory",
+     "Biological theory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Bussey and Bandura found that four-year-olds felt good about playing with toys for their own gender. Which theory does this challenge?",
+    "options": [
+     "Gender schema theory, as it says this should come before the age of three",
+     "Kohlberg's theory, as it says this should come after constancy",
+     "Social learning theory, as it says that children have no feelings about toys",
+     "Biological theory, as it says that toys have no link with gender"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a strength of social learning theory in explaining changes in gender roles over time?",
+    "options": [
+     "Norms and models change, but biology has not changed in that time",
+     "Biology changes quickly, but norms and models stay the same",
+     "Stages of development change, but children do not notice norms",
+     "Genes change with each new generation, but models do not"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Heylens found that 39% of identical twins and none of the non-identical twins studied shared gender incongruence. What does this suggest?",
+    "options": [
+     "Genes are the only cause of gender incongruence",
+     "Genes play no part in gender incongruence",
+     "Genes affect gender incongruence only in women",
+     "Genes play some part in gender incongruence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why must results about the BSTc brain area in transgender people be treated with care?",
+    "options": [
+     "The area has never been found in a human brain by any researcher",
+     "The area is the same size in all men and all women",
+     "Hormone treatment may have caused the difference in some of the brains",
+     "The studies used very large samples of living people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Mead's research has been criticised by Freeman. What was his main concern?",
+    "options": [
+     "She may have used a sample that was too large to study in detail",
+     "She may have been influenced by what she expected to find",
+     "She may have changed the behaviour by paying the people",
+     "She may have copied the findings of an earlier researcher"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "11": {
+  "name": "Cognition and Development",
+  "green": [
+   {
+    "q": "What is a schema in Piaget's theory?",
+    "options": [
+     "A stage that all children go through at the same age",
+     "A mistake that young children make about quantity",
+     "A type of help given by an adult",
+     "A mental structure that holds knowledge about something"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is assimilation?",
+    "options": [
+     "Changing a schema to fit new information",
+     "Learning a skill with the help of an adult",
+     "Fitting new information into an existing schema",
+     "Seeing a problem from another person's view"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is accommodation?",
+    "options": [
+     "Fitting new information into a schema that a child already has",
+     "Changing a schema or making a new one to fit new information",
+     "Moving from one stage of development to the next stage",
+     "Copying the behaviour of an older child"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is equilibration?",
+    "options": [
+     "Restoring mental balance after something does not make sense",
+     "Giving a child less help as they learn",
+     "Understanding that an object still exists when it has been hidden",
+     "Knowing what another person is thinking"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is object permanence?",
+    "options": [
+     "Knowing that quantity stays the same when shape changes",
+     "Knowing that other people have different views",
+     "Knowing that an object belongs to a larger group",
+     "Knowing that an object still exists when it can't be seen"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is conservation?",
+    "options": [
+     "Knowing that objects still exist when they have been hidden from view",
+     "Knowing that people can hold false beliefs",
+     "Knowing that quantity stays the same when appearance changes",
+     "Knowing that a skill can be learned with help"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is egocentrism?",
+    "options": [
+     "Being selfish and refusing to share toys with others",
+     "Seeing the world only from your own point of view",
+     "Feeling upset when a routine is changed",
+     "Wanting to be better than other children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is class inclusion?",
+    "options": [
+     "Understanding that a group can be part of a larger group",
+     "Understanding that all children in a class can learn",
+     "Understanding that hidden objects still exist",
+     "Understanding that others have feelings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the first of Piaget's stages?",
+    "options": [
+     "Pre-operational",
+     "Concrete operational",
+     "Formal operational",
+     "Sensorimotor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At what age does the formal operational stage begin?",
+    "options": [
+     "About 2",
+     "About 7",
+     "About 11",
+     "About 18"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Vygotsky think was most important for learning?",
+    "options": [
+     "Exploring the world alone",
+     "Social interaction with more able people",
+     "Being given rewards for right answers",
+     "Growing older"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the zone of proximal development?",
+    "options": [
+     "The gap between what a child can do alone and with help",
+     "The place in a classroom where a child learns best with friends",
+     "The age at which a child moves to a new stage",
+     "The part of the brain that controls learning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is scaffolding?",
+    "options": [
+     "A test that measures how much a child already knows",
+     "A set of toys that is used in tests of a baby's object permanence",
+     "A step in the development of perspective-taking",
+     "Help from an expert that is reduced as the learner improves"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who studied babies with violation of expectation tasks?",
+    "options": [
+     "Vygotsky",
+     "Selman",
+     "Baillargeon",
+     "Piaget"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do babies do when they see an impossible event?",
+    "options": [
+     "Cry at once",
+     "Look at it for longer",
+     "Fall asleep",
+     "Look away more quickly"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is social cognition?",
+    "options": [
+     "How we understand other people's minds and actions",
+     "How we learn new facts at school with a teacher's help",
+     "How we understand how objects move and fall",
+     "How we remember lists of words"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Selman study?",
+    "options": [
+     "The development of language",
+     "The development of memory",
+     "The development of motor skills in babies",
+     "The development of perspective-taking"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is theory of mind?",
+    "options": [
+     "Understanding how the brain stores memories",
+     "Understanding how objects behave",
+     "Understanding what other people think and feel",
+     "Understanding how to add and subtract"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the Sally-Anne study test?",
+    "options": [
+     "Whether a child can conserve liquid",
+     "Whether a child understands a false belief",
+     "Whether a child can remember a list",
+     "Whether a child is securely attached to a parent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are mirror neurons?",
+    "options": [
+     "Brain cells that fire when we act and when we see others act",
+     "Brain cells that fire only when we see our own reflection",
+     "Brain cells that control the movement of our eyes",
+     "Brain cells that die when we do not use them"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "A toddler who knows dogs sees a cat and says \"dog\". What is this?",
+    "options": [
+     "Accommodation",
+     "Equilibration",
+     "Conservation",
+     "Assimilation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "The toddler is told, \"No, that's a cat,\" and forms a new schema for cats. What is this?",
+    "options": [
+     "Assimilation",
+     "Object permanence",
+     "Accommodation",
+     "Egocentrism"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is disequilibrium in Piaget's theory?",
+    "options": [
+     "A pleasant feeling when a child masters a new skill",
+     "An unpleasant feeling when something does not fit a schema",
+     "A period when a child stops learning for a few months",
+     "A gap between two children of different ages"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At about what age did Piaget say that object permanence develops?",
+    "options": [
+     "8 months",
+     "3 weeks",
+     "2 years",
+     "7 years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In Piaget's three mountains task, what did pre-operational children usually choose?",
+    "options": [
+     "The picture that showed the doll's view",
+     "The picture that showed the view from above",
+     "A different picture each time they were asked",
+     "The picture that showed their own view"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Piaget showed children five dogs and two cats and asked, \"Are there more dogs or more animals?\" What did most children under seven say?",
+    "options": [
+     "More animals",
+     "The same number",
+     "More dogs",
+     "More cats"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A child of eight can solve problems with real objects but not abstract ones. Which stage is this?",
+    "options": [
+     "Pre-operational",
+     "Concrete operational",
+     "Formal operational",
+     "Sensorimotor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which task tests formal operational thinking?",
+    "options": [
+     "The pendulum problem",
+     "The three mountains task",
+     "The counters task",
+     "The hidden blanket task"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did McGarrigle and Donaldson's \"naughty teddy\" study show?",
+    "options": [
+     "Children under six could not conserve number in any condition at all",
+     "Children under six could conserve only if an adult gave them the answer",
+     "Children under six could conserve liquid but could never conserve number",
+     "Children under six could conserve number if the change seemed accidental"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Hughes find with his policeman doll task?",
+    "options": [
+     "Most children of about four could see only their own view",
+     "Most children of nine could not see things from another view",
+     "Most children of about four could see things from another view",
+     "Most children of about four did not know what a policeman does"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the main difference between Piaget and Vygotsky?",
+    "options": [
+     "Piaget stressed learning from others and Vygotsky stressed exploring alone",
+     "Piaget stressed exploring alone and Vygotsky stressed learning from others",
+     "Piaget stressed language and Vygotsky stressed movement",
+     "Piaget stressed rewards and Vygotsky stressed punishment"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Roazzi and Bryant asked children to guess the number of sweets in a box. What did they find?",
+    "options": [
+     "Children who worked with an older child did better than those who worked alone",
+     "Children who worked alone did better than those who worked with an older child",
+     "Children did equally well in both conditions, whoever they worked with",
+     "Children did worse when they were allowed to look at the box"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In Wood, Bruner and Ross's work, what happens to the level of help as a child improves?",
+    "options": [
+     "It is increased",
+     "It stays the same",
+     "It stops after one session",
+     "It is reduced"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In Baillargeon's study with a tall and a short rabbit, what was the unexpected event?",
+    "options": [
+     "The short rabbit did not appear in the window as it passed behind a screen",
+     "The tall rabbit changed colour while it was passing behind a screen",
+     "The tall rabbit did not appear in the window as it passed behind a screen",
+     "The short rabbit moved much faster than the tall one behind a screen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Baillargeon's physical reasoning system refer to?",
+    "options": [
+     "A learned system that develops only after a child starts school",
+     "An innate system that helps babies to learn about the physical world",
+     "A system of rewards that teaches babies how to move their bodies",
+     "A system of stages that all children pass through by the age of 11"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In Selman's research, what was the story about Holly?",
+    "options": [
+     "She had promised not to climb trees, but a kitten was stuck",
+     "She had taken a sweet from a shop and was sorry about it",
+     "She had hidden a marble while her friend was out of the room",
+     "She had to share two glasses of juice with her brother"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At Selman's first level, socially egocentric, what can a child not do?",
+    "options": [
+     "Tell the difference between a boy and a girl",
+     "Tell the difference between a hidden and a visible object",
+     "Tell the difference between a true and a false story",
+     "Tell the difference between their own view and someone else's"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In the Sally-Anne study, where should a child with theory of mind say that Sally will look?",
+    "options": [
+     "In Anne's box",
+     "Under the table",
+     "In her basket",
+     "In Anne's pocket"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In Baron-Cohen's study, what percentage of autistic children passed the Sally-Anne task?",
+    "options": [
+     "50%",
+     "20%",
+     "85%",
+     "100%"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Baron-Cohen design to test theory of mind in adults?",
+    "options": [
+     "The Eyes Task",
+     "The three mountains task",
+     "The pendulum task",
+     "The Holly story"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best criticism of Piaget's conservation research by McGarrigle and Donaldson?",
+    "options": [
+     "Asking the same question twice may help children to remember what they saw at the start",
+     "Using real objects may make the task too simple for most children under the age of six",
+     "Using a large sample may hide how each child came to an answer",
+     "Asking the same question twice may make children think that they should change their answer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Piaget think that peer interaction could help learning?",
+    "options": [
+     "Peers give scaffolding within the zone",
+     "Peers reward correct answers",
+     "Disagreement creates disequilibrium",
+     "Watching peers activates mirror neurons"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence best supports Vygotsky's zone of proximal development?",
+    "options": [
+     "Children in the same class learn at different speeds",
+     "Children solve harder problems with help than they can alone",
+     "Children at the same age reach the same stage in all countries",
+     "Children look longer at events that are impossible"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Howe found that children who worked in groups of four on a physics problem all improved but did not learn the same things. Which theory does this support better?",
+    "options": [
+     "Piaget's, because each child built their own understanding",
+     "Vygotsky's, because each child took in the same shared knowledge",
+     "Baillargeon's, because each child used innate knowledge",
+     "Selman's, because each child took another person's view"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is violation of expectation thought to be a better test of object permanence than Piaget's method?",
+    "options": [
+     "It does not depend on a baby being able to look at an object for long",
+     "It depends on what parents say that their baby can understand",
+     "It depends on babies being able to follow spoken instructions",
+     "It does not depend on a baby being able or willing to reach for an object"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the main problem in interpreting how long babies look at an event?",
+    "options": [
+     "A longer look shows understanding but not necessarily interest",
+     "A longer look can't be timed in a reliable way by a researcher",
+     "A longer look shows interest but not necessarily understanding",
+     "A longer look happens only when a baby is hungry"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Fitzgerald found that aggressive children tended to be poor at perspective-taking, but Gasser and Keller found that bullies were not. What does this suggest?",
+    "options": [
+     "Perspective-taking always leads to kinder behaviour",
+     "Perspective-taking does not always lead to kinder behaviour",
+     "Perspective-taking can't be tested in children who are aggressive",
+     "Perspective-taking is fully developed at the age of three"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Children with Down's syndrome in Baron-Cohen's study mostly passed the Sally-Anne task. Why was this group included?",
+    "options": [
+     "To show that low intelligence did not explain the autistic children's results",
+     "To show that all children with a learning difficulty lack theory of mind",
+     "To show that theory of mind depends on how old a child is",
+     "To show that the task was too easy for children without autism"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is evidence for mirror neurons in humans limited?",
+    "options": [
+     "Humans have been shown to have none, so all findings come from other animals",
+     "Scans can't be used to study movement, so studies rely on questionnaires",
+     "Studies in humans are banned, so no evidence can be collected at all",
+     "Single cells can't usually be recorded in healthy people, so studies rely on scans"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is a strength of Piaget's theory in practice?",
+    "options": [
+     "It led to peer tutoring, where able children teach other children",
+     "It led to drug treatments for children with learning difficulties",
+     "It led to discovery learning, where children explore for themselves",
+     "It led to reading tests that measure a child's intelligence"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "12": {
+  "name": "Schizophrenia",
+  "green": [
+   {
+    "q": "What is schizophrenia?",
+    "options": [
+     "A serious mental disorder in which contact with reality may be lost",
+     "A disorder in which a person has two or more separate personalities",
+     "A disorder in which a person has a fear of one object",
+     "A disorder in which a person has very low mood only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a positive symptom?",
+    "options": [
+     "An experience that makes a person feel happy",
+     "A loss of normal ability",
+     "A sign that treatment is working",
+     "An experience that is added to normal experience"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a negative symptom?",
+    "options": [
+     "An experience that a person finds upsetting",
+     "An extra experience, such as hearing a voice",
+     "A loss of normal ability or experience",
+     "A sign that treatment has failed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are hallucinations?",
+    "options": [
+     "Believing things that are not true",
+     "Sensing things that are not there",
+     "Speaking very little",
+     "Having no motivation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are delusions?",
+    "options": [
+     "False beliefs that are held strongly",
+     "False sights and sounds",
+     "Short answers to simple questions",
+     "Problems with sleep"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of these is a negative symptom?",
+    "options": [
+     "Hearing voices",
+     "Delusions of control",
+     "Seeing faces in walls",
+     "Avolition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is speech poverty?",
+    "options": [
+     "A complete loss of hearing",
+     "Speaking too quickly to be understood",
+     "A reduction in the amount and quality of speech",
+     "Hearing voices that comment on what you do"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is avolition?",
+    "options": [
+     "Loss of the ability to see clearly",
+     "Loss of motivation to carry out everyday tasks",
+     "A belief that others are plotting against you",
+     "A feeling of being controlled by someone else"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is co-morbidity?",
+    "options": [
+     "Two or more conditions occurring together",
+     "Two doctors giving different diagnoses",
+     "Two relatives having the same condition",
+     "Two symptoms that cancel each other out"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is symptom overlap?",
+    "options": [
+     "One patient sees two different doctors",
+     "One symptom disappears when another begins",
+     "Two patients have different symptoms of one disorder",
+     "Two disorders share some of the same symptoms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which neurotransmitter is most often linked to schizophrenia?",
+    "options": [
+     "Melatonin",
+     "Adrenaline",
+     "Dopamine",
+     "Oxytocin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the general population's risk of schizophrenia?",
+    "options": [
+     "About 10%",
+     "About 1%",
+     "About 25%",
+     "About 48%"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which parenting style is linked to family dysfunction explanations?",
+    "options": [
+     "High expressed emotion",
+     "Authoritative",
+     "Permissive",
+     "Secure base"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who proposed the double-bind theory?",
+    "options": [
+     "Gottesman",
+     "Beck",
+     "Frith",
+     "Bateson"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are typical antipsychotics?",
+    "options": [
+     "The newest drugs for schizophrenia",
+     "Drugs used only for negative symptoms",
+     "The first generation of drugs for schizophrenia",
+     "Drugs used only for depression"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of these is a typical antipsychotic?",
+    "options": [
+     "Clozapine",
+     "Chlorpromazine",
+     "Risperidone",
+     "Fluoxetine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these is an atypical antipsychotic?",
+    "options": [
+     "Clozapine",
+     "Chlorpromazine",
+     "Haloperidol",
+     "Fluoxetine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does CBT aim to do in schizophrenia?",
+    "options": [
+     "Remove the genes that lead to the disorder",
+     "Lower the amount of dopamine in the brain",
+     "Teach relatives how to give medication",
+     "Help people to make sense of and challenge their symptoms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does family therapy aim to do?",
+    "options": [
+     "Find the relative whose behaviour caused the disorder",
+     "Move the person away from their family",
+     "Reduce stress and improve communication in the family",
+     "Test relatives for a genetic risk"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the diathesis-stress model say?",
+    "options": [
+     "Stress alone is enough to cause schizophrenia",
+     "A vulnerability and a stressful trigger are both needed",
+     "Genes alone are enough to cause schizophrenia",
+     "Neither genes nor stress are involved"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Ken believes that the secret service has put a camera in his tooth. What is this?",
+    "options": [
+     "A delusion",
+     "A hallucination",
+     "Avolition",
+     "Speech poverty"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Rosa has stopped washing, going out and seeing friends. She sits for hours doing nothing. Which symptom is this?",
+    "options": [
+     "Hallucination",
+     "Delusion of grandeur",
+     "Speech poverty",
+     "Avolition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which finding by Buckley is an example of co-morbidity?",
+    "options": [
+     "About half of people with schizophrenia had a twin with the disorder",
+     "About half of people with schizophrenia did not respond to drugs",
+     "About half of people with schizophrenia also had depression",
+     "About half of people with schizophrenia were wrongly diagnosed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Both schizophrenia and bipolar disorder can include delusions. Which problem is this?",
+    "options": [
+     "Gender bias",
+     "Symptom overlap",
+     "Culture bias",
+     "Co-morbidity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "People of African-Caribbean origin in Britain are several times more likely to be diagnosed with schizophrenia than white people. What might explain this?",
+    "options": [
+     "Culture bias in diagnosis",
+     "Symptom overlap with OCD",
+     "A higher rate in the Caribbean itself",
+     "Higher levels of dopamine in all African-Caribbean people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Cotton suggest about why women may be underdiagnosed?",
+    "options": [
+     "They tend to have more severe positive symptoms",
+     "They tend to avoid seeing any doctor",
+     "They tend to be treated only by female doctors",
+     "They tend to function better and have closer relationships"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Gottesman's family study find about the risk for identical twins?",
+    "options": [
+     "About 17%",
+     "About 9%",
+     "About 48%",
+     "About 1%"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does it mean to say that schizophrenia is polygenic?",
+    "options": [
+     "One gene causes every case",
+     "Many genes each add a small risk",
+     "It is passed on only by the mother",
+     "It is caused by a virus during pregnancy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is hyperdopaminergia in the subcortex thought to cause?",
+    "options": [
+     "Positive symptoms such as hearing voices",
+     "Negative symptoms such as speech poverty",
+     "Side effects such as a tremor",
+     "Recovery from positive symptoms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is hypodopaminergia in the prefrontal cortex thought to cause?",
+    "options": [
+     "Hallucinations",
+     "Delusions of control",
+     "High expressed emotion",
+     "Negative symptoms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a neural correlate?",
+    "options": [
+     "A gene that is found more often in one group",
+     "A drug that acts on a neurotransmitter",
+     "A pattern of brain activity that occurs with an experience",
+     "A family pattern that occurs with a disorder"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A mother tells her son to hug her and then pulls away. Which theory describes this mixed message?",
+    "options": [
+     "Expressed emotion",
+     "Double-bind theory",
+     "The dopamine hypothesis",
+     "Metacognition"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does expressed emotion include?",
+    "options": [
+     "Critical comments, hostility and emotional over-involvement",
+     "Praise, warmth and careful listening",
+     "Silence, distance and a lack of interest",
+     "Mixed messages, secrets and conflict between parents"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Expressed emotion is best used to explain which of these?",
+    "options": [
+     "The age at which schizophrenia first begins",
+     "The genes that people with schizophrenia inherit",
+     "The side effects of antipsychotic drugs",
+     "Relapse in people who already have schizophrenia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is metarepresentation dysfunction?",
+    "options": [
+     "Being unable to stop an automatic response",
+     "Being unable to remember past events",
+     "Being unable to recognise your own thoughts as your own",
+     "Being unable to recognise familiar faces"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is central control dysfunction?",
+    "options": [
+     "Being unable to know that your own thoughts belong to you",
+     "Being unable to stop automatic thoughts while doing something else",
+     "Being unable to move because of stiff muscles",
+     "Being unable to feel pleasure in everyday life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do typical antipsychotics work?",
+    "options": [
+     "They block dopamine receptors",
+     "They increase the amount of dopamine",
+     "They block serotonin reuptake",
+     "They destroy dopamine neurons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does clozapine differ from typical antipsychotics?",
+    "options": [
+     "It acts only on GABA receptors",
+     "It has no side effects",
+     "It increases dopamine throughout the brain",
+     "It also acts on serotonin and glutamate receptors"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is a serious side effect of long-term use of typical antipsychotics?",
+    "options": [
+     "Agranulocytosis",
+     "Diabetes insipidus",
+     "Tardive dyskinesia",
+     "Coeliac disease"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do people who take clozapine have regular blood tests?",
+    "options": [
+     "It can cause a dangerous rise in red blood cells",
+     "It can cause a dangerous fall in white blood cells",
+     "It can stop working if blood sugar is low",
+     "It can be detected only through blood"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Cheniaux found that two psychiatrists diagnosed very different numbers of the same 100 patients. What does this suggest about diagnosis?",
+    "options": [
+     "Low inter-rater reliability",
+     "High inter-rater reliability",
+     "High concurrent validity",
+     "High test-retest reliability"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Identical twins share 100% of their genes, but the concordance rate is about 48%. What is the best conclusion?",
+    "options": [
+     "Genes cause every case, so the figure must be wrong",
+     "Genes are not involved, as the figure is below 50%",
+     "Genes matter only for twins who are raised apart",
+     "Genes raise the risk, but the environment also matters"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Tienari studied adopted children whose biological mothers had schizophrenia. When were they most at risk?",
+    "options": [
+     "When the adoptive family had a low level of criticism and high empathy",
+     "When they were adopted by a family with another adopted child",
+     "When the adoptive family had a high level of criticism and low empathy",
+     "When they were adopted by a family with no other children"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Amphetamines raise dopamine and can cause symptoms like those of schizophrenia. What does this support?",
+    "options": [
+     "The double-bind theory",
+     "The dopamine hypothesis",
+     "The family dysfunction explanation",
+     "The cognitive explanation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the main problem with saying that drugs that block dopamine prove the dopamine hypothesis?",
+    "options": [
+     "A treatment that works does not show what caused the disorder",
+     "A treatment that works must be a placebo",
+     "A treatment that works on dopamine can't affect behaviour",
+     "A treatment that works will always have side effects"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Healy argued that data from antipsychotic trials had been published more than once. Why does this matter?",
+    "options": [
+     "It may hide how well the drugs work",
+     "It may make the drugs cost less to produce",
+     "It may make the side effects seem more serious",
+     "It may exaggerate how well the drugs work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why have family dysfunction explanations been called socially sensitive?",
+    "options": [
+     "They can seem to blame doctors and nurses",
+     "They can lead people to stop their medication",
+     "They can seem to blame parents, especially mothers",
+     "They can lead people to avoid genetic testing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Stirling found that people with schizophrenia took about twice as long as controls to name the ink colours of words. What does this support?",
+    "options": [
+     "Speech poverty",
+     "Dysfunctional thought processing",
+     "Expressed emotion",
+     "The genetic explanation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Jauhar's review found small effects of CBT on symptoms. What is the most reasonable conclusion?",
+    "options": [
+     "CBT helps some people but does not cure schizophrenia",
+     "CBT cures schizophrenia in nearly all cases",
+     "CBT has been shown to make symptoms worse",
+     "CBT should replace drugs for all patients"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Tarrier found that patients who had medication and therapy had fewer symptoms than those who had medication alone. What does this support?",
+    "options": [
+     "A purely biological approach to treatment",
+     "A purely psychological approach to treatment",
+     "The use of no treatment at all",
+     "An interactionist approach to treatment"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "13": {
+  "name": "Eating Behaviour",
+  "green": [
+   {
+    "q": "What does the evolutionary explanation say about our liking for sweet food?",
+    "options": [
+     "It is learned from adverts for sweets",
+     "It helped our ancestors to find food with energy",
+     "It is a reward given by our parents",
+     "It helped our ancestors to avoid poison"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is neophobia?",
+    "options": [
+     "A dislike of new foods",
+     "A dislike of sweet foods",
+     "A fear of gaining weight",
+     "A fear of eating in public"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is taste aversion?",
+    "options": [
+     "Avoiding a food that is expensive",
+     "Avoiding a food that you have never seen",
+     "Avoiding a food that your friends dislike",
+     "Avoiding a food that has made you ill"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might a dislike of bitter food have helped our ancestors to survive?",
+    "options": [
+     "Bitter foods have too much energy",
+     "Bitter foods are hard to find",
+     "Many poisons taste bitter",
+     "Many ripe fruits taste bitter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which part of the brain controls eating?",
+    "options": [
+     "The hippocampus",
+     "The hypothalamus",
+     "The occipital lobe",
+     "The cerebellum"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does ghrelin do?",
+    "options": [
+     "Makes us feel hungry",
+     "Makes us feel full",
+     "Makes us feel ill",
+     "Makes us feel tired"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does leptin do?",
+    "options": [
+     "Increases appetite",
+     "Speeds up digestion",
+     "Slows down breathing",
+     "Reduces appetite"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where is ghrelin made?",
+    "options": [
+     "The liver",
+     "Fat cells",
+     "The stomach",
+     "The brain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where is leptin made?",
+    "options": [
+     "The stomach",
+     "Fat cells",
+     "The pancreas",
+     "The muscles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is anorexia nervosa?",
+    "options": [
+     "An eating disorder with very low body weight and fear of weight gain",
+     "An eating disorder with episodes of overeating and no weight loss",
+     "A medical condition caused by an allergy to certain foods",
+     "A medical condition caused by a lack of iron in the diet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does enmeshment mean in family systems theory?",
+    "options": [
+     "Family members never speak to each other",
+     "Family members live in different homes",
+     "Family members eat at different times",
+     "Family members are too involved with each other"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does autonomy mean?",
+    "options": [
+     "Being hungry",
+     "Being thin",
+     "Being independent",
+     "Being anxious"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a cognitive distortion in anorexia?",
+    "options": [
+     "A faulty gene that affects body weight",
+     "A faulty way of thinking about the body or food",
+     "A fault in the part of the brain that controls hunger",
+     "A fault in the way that a family talks to each other"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How may the media affect eating disorders, according to social learning theory?",
+    "options": [
+     "It shows thin models whom people may copy",
+     "It changes the genes that control weight",
+     "It damages the hypothalamus",
+     "It makes parents too involved with children"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is obesity usually defined in adults?",
+    "options": [
+     "A body mass index of 25 or more",
+     "A body mass index of 18.5 or less",
+     "A body mass index of 20 or more",
+     "A body mass index of 30 or more"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is restrained eating?",
+    "options": [
+     "Eating only when others are eating",
+     "Eating whenever you feel stressed",
+     "Deliberately limiting what you eat",
+     "Eating only foods that you know"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is disinhibition in eating?",
+    "options": [
+     "Refusing to eat in front of other people",
+     "Losing control and eating more than planned",
+     "Feeling full after a very small meal",
+     "Following a diet without any difficulty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are the two boundaries in the boundary model?",
+    "options": [
+     "Hunger and satiety",
+     "Weight and height",
+     "Taste and smell",
+     "Cost and time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does satiety mean?",
+    "options": [
+     "Feeling hungry",
+     "Feeling guilty",
+     "Feeling ill",
+     "Feeling full"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is a social influence on food preference?",
+    "options": [
+     "Being born with more taste buds",
+     "Having a high level of ghrelin",
+     "Eating what friends eat",
+     "Having a damaged hypothalamus"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Steiner saw newborn babies smile at sugar and pull a face at bitter tastes. What does this suggest?",
+    "options": [
+     "Food preferences are all learned",
+     "Some food preferences are innate",
+     "Food preferences depend on culture",
+     "Food preferences do not exist in babies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At what age is neophobia usually strongest?",
+    "options": [
+     "Between two and six years",
+     "In the first month of life",
+     "Between 12 and 16 years",
+     "After the age of 65"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Garcia gave rats a sweet drink and then made them ill. What did they do later?",
+    "options": [
+     "They drank more of the sweet drink",
+     "They avoided all water",
+     "They showed no change",
+     "They avoided the sweet drink"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is taste aversion said to be an example of biological preparedness?",
+    "options": [
+     "It can be learned only after many bad experiences in a row",
+     "It can be learned only if the food is new to the person",
+     "It can be learned after one bad experience, even hours later",
+     "It can be learned only by watching another person become ill"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Birch let children sit near others who chose a vegetable that they disliked. What happened?",
+    "options": [
+     "Their liking for the vegetable decreased",
+     "Their liking for the vegetable increased",
+     "They refused to sit with the group",
+     "They stopped eating all vegetables"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A parent says, \"Eat your sprouts and then you can have ice cream.\" What may happen?",
+    "options": [
+     "The child may like sprouts less",
+     "The child may like sprouts more",
+     "The child may dislike ice cream",
+     "The child may stop feeling hungry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which part of the hypothalamus is thought to start eating?",
+    "options": [
+     "The ventromedial hypothalamus",
+     "The anterior hypothalamus",
+     "The posterior hypothalamus",
+     "The lateral hypothalamus"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Damage to a rat's ventromedial hypothalamus usually leads to what?",
+    "options": [
+     "A refusal to eat",
+     "A fear of new food",
+     "Overeating and weight gain",
+     "A loss of taste"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens to ghrelin levels after a meal?",
+    "options": [
+     "They rise",
+     "They fall",
+     "They stay the same",
+     "They double"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Holland studied anorexia in twins. What were the concordance rates for identical and non-identical twins?",
+    "options": [
+     "56% and 5%",
+     "5% and 56%",
+     "90% and 88%",
+     "25% and 25%"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Kaye linked anorexia to which neurotransmitter through high levels of its breakdown product after recovery?",
+    "options": [
+     "Adrenaline",
+     "Acetylcholine",
+     "GABA",
+     "Serotonin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In Minuchin's view, how does anorexia help the child in an enmeshed family?",
+    "options": [
+     "It gives the child more time alone with friends",
+     "It gives the parents a reason to separate",
+     "It gives the child a sense of control and independence",
+     "It gives the parents a chance to eat with the child"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which type of family did Minuchin link with anorexia?",
+    "options": [
+     "One that is distant and often argues in public",
+     "One that is overprotective and avoids conflict",
+     "One that is relaxed and has very few rules",
+     "One that is large and shares care among relatives"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Becker find in Fiji three years after television arrived?",
+    "options": [
+     "More girls wanted to be thin and tried to control their weight",
+     "Fewer girls wanted to be thin or tried to control their weight",
+     "Girls gained weight because they sat down for longer",
+     "Girls did not change their attitudes to eating at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Erin, who is dangerously thin, sees herself as overweight. What is this?",
+    "options": [
+     "A taste aversion",
+     "A lack of autonomy",
+     "A genetic marker",
+     "A body image distortion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "\"If I eat one biscuit, I'm a complete failure.\" What kind of thought is this?",
+    "options": [
+     "A realistic belief",
+     "A satiety signal",
+     "An irrational belief",
+     "A disinhibited act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Stunkard's adoption study suggest about obesity?",
+    "options": [
+     "Adopted people's weight was closer to that of their adoptive parents",
+     "Adopted people's weight was closer to that of their biological parents",
+     "Adopted people were more likely to be obese than other people",
+     "Adopted people were less likely to be obese than other people"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How may leptin be linked to obesity?",
+    "options": [
+     "The brain may stop responding to it, so people do not feel full",
+     "The brain may respond to it too strongly, so people always feel full",
+     "The stomach may make too much of it, so people feel hungry",
+     "The stomach may not make any of it, so food is not digested"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Herman and Mack gave people milkshakes and then ice cream. What did restrained eaters do?",
+    "options": [
+     "They ate less ice cream after more milkshake",
+     "They refused to eat any of the ice cream",
+     "They ate the same amount as unrestrained eaters",
+     "They ate more ice cream after more milkshake"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In the boundary model, what is the \"what the hell\" effect?",
+    "options": [
+     "Giving up on a diet before it has started",
+     "Eating less than usual after a large meal",
+     "Eating without limit after a diet has been broken",
+     "Ignoring signals of hunger for several days"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the best evidence that culture as well as evolution shapes what we eat?",
+    "options": [
+     "Many people like sweet foods from the time of their birth",
+     "Many people enjoy bitter or hot foods that babies reject",
+     "Many people avoid a food that has once made them ill",
+     "Many people prefer food that is high in fat when they are hungry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the idea of a simple \"feeding centre\" in the lateral hypothalamus too basic?",
+    "options": [
+     "Other brain areas, hormones and social cues also affect eating",
+     "Other animals do not have a hypothalamus that affects eating",
+     "The hypothalamus controls only body temperature and sleep",
+     "The hypothalamus is active only when a person is asleep"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Leptin injections helped a small number of people with obesity. Who were they?",
+    "options": [
+     "People who had eaten too much for a short period of time",
+     "People who had been on a diet for more than ten years",
+     "People born with a gene that made them produce too much leptin",
+     "People born with a gene that stopped them from making leptin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Twin studies of anorexia assume that identical and non-identical twins have equally similar environments. Why might this be wrong?",
+    "options": [
+     "Identical twins are always raised apart",
+     "Non-identical twins are always the same sex",
+     "Identical twins are often treated more alike",
+     "Non-identical twins share all of their genes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is it hard to know if serotonin problems cause anorexia?",
+    "options": [
+     "Serotonin has never been measured in people",
+     "Starvation itself may change brain chemistry",
+     "Starvation stops the brain from being scanned",
+     "Serotonin has no effect on mood or appetite"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the main weakness of family systems theory as an explanation of anorexia?",
+    "options": [
+     "Family problems may be a result of the illness and not its cause",
+     "Family problems are never found where someone has anorexia",
+     "Family problems can be studied only by a biological approach",
+     "Family problems affect only boys and not girls"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What can social learning theory not easily explain about anorexia?",
+    "options": [
+     "Why people who see thin models may want to copy them",
+     "Why anorexia is more common where thinness is valued",
+     "Why praise for weight loss may lead to more dieting",
+     "Why most people who see thin models do not develop it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Cornelissen found that women with anorexia and other women did not differ much in how accurately they estimated their body size. What does this challenge?",
+    "options": [
+     "The role of genetic factors",
+     "The role of enmeshed families",
+     "The role of cognitive distortions",
+     "The role of serotonin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Obesity rates have risen sharply in the last 50 years. Why is this a problem for a purely genetic explanation?",
+    "options": [
+     "Genes change very quickly from year to year",
+     "Genes can't change that quickly in a population",
+     "Genes affect only a person's height and eye colour",
+     "Genes can explain rises only in anorexia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Savage followed women for six years and found that those who restrained their eating gained more weight. What does this support?",
+    "options": [
+     "Restraint theory",
+     "Family systems theory",
+     "The evolutionary explanation",
+     "Social learning theory"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "14": {
+  "name": "Stress",
+  "green": [
+   {
+    "q": "What is stress?",
+    "options": [
+     "A response when we have plenty of time to finish a task",
+     "A disease that is passed from one person to another",
+     "A response when demands seem greater than our ability to cope",
+     "A disorder that is caused only by our genes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a stressor?",
+    "options": [
+     "A person who is easily stressed",
+     "Something that causes stress",
+     "A drug that reduces stress",
+     "A test that measures stress"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are the three stages of the general adaptation syndrome?",
+    "options": [
+     "Alarm, resistance, exhaustion",
+     "Alarm, exhaustion, recovery",
+     "Resistance, alarm, recovery",
+     "Fight, flight, freeze"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who proposed the general adaptation syndrome?",
+    "options": [
+     "Kobasa",
+     "Friedman",
+     "Holmes",
+     "Selye"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which hormone is released in the hypothalamic pituitary-adrenal system?",
+    "options": [
+     "Oestrogen",
+     "Melatonin",
+     "Cortisol",
+     "Insulin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which hormone is released by the sympathomedullary pathway?",
+    "options": [
+     "Cortisol",
+     "Adrenaline",
+     "Leptin",
+     "Oxytocin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which system deals with sudden, short-term stress?",
+    "options": [
+     "The sympathomedullary pathway",
+     "The hypothalamic pituitary-adrenal system",
+     "The digestive system",
+     "The reproductive system"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is immunosuppression?",
+    "options": [
+     "A strengthening of the immune system",
+     "A disease of the heart",
+     "A drug that treats infection",
+     "A weakening of the immune system"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are cardiovascular disorders?",
+    "options": [
+     "Disorders of the lungs and throat",
+     "Disorders of the stomach",
+     "Disorders of the heart and blood vessels",
+     "Disorders of the skin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are life changes?",
+    "options": [
+     "Small problems such as losing keys",
+     "Major events such as marriage or bereavement",
+     "Pleasant moments such as a kind word",
+     "Regular tasks such as going to work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are daily hassles?",
+    "options": [
+     "Minor irritations of everyday life",
+     "Major events such as divorce",
+     "Rewards given at work",
+     "Physical signs of illness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does SRRS stand for?",
+    "options": [
+     "Stress Response Rating System",
+     "Social Relationship Reaction Scale",
+     "Stress and Relaxation Research Survey",
+     "Social Readjustment Ratings Scale"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the skin conductance response measure?",
+    "options": [
+     "How fast a person breathes",
+     "How much cortisol a person has",
+     "How much a person sweats",
+     "How many life events a person has had"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which personality type is competitive, impatient and hostile?",
+    "options": [
+     "Type B",
+     "Type A",
+     "Type C",
+     "Hardy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which personality type is relaxed and easy-going?",
+    "options": [
+     "Type B",
+     "Type A",
+     "Type C",
+     "Type D"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which personality type hides negative feelings and tries to please others?",
+    "options": [
+     "Type A",
+     "Type B",
+     "Hardy",
+     "Type C"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are the three parts of hardiness?",
+    "options": [
+     "Consistency, commitment and flexibility",
+     "Anger, impatience and hostility",
+     "Commitment, challenge and control",
+     "Alarm, resistance and exhaustion"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which drugs are often used to reduce anxiety and stress quickly?",
+    "options": [
+     "Antipsychotics",
+     "Benzodiazepines",
+     "Antibiotics",
+     "Steroids"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does biofeedback teach people to do?",
+    "options": [
+     "Control body responses such as heart rate",
+     "Think in a more rational way",
+     "Take the correct amount of a drug",
+     "Ask friends for practical help"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is instrumental support?",
+    "options": [
+     "Listening with sympathy",
+     "Saying that someone is good at their job",
+     "Leaving someone alone",
+     "Practical help such as lending money"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Which is the correct order of events in the hypothalamic pituitary-adrenal system?",
+    "options": [
+     "ACTH, then cortisol, then CRF",
+     "Cortisol, then CRF, then ACTH",
+     "CRF, then ACTH, then cortisol",
+     "ACTH, then CRF, then cortisol"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does cortisol do in the body during stress?",
+    "options": [
+     "Lowers glucose in the blood and strengthens the immune system",
+     "Releases glucose for energy but can weaken the immune system",
+     "Slows the heart and helps the body to digest food",
+     "Widens the pupils and makes the muscles tense"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is the level of cortisol controlled?",
+    "options": [
+     "By negative feedback to the hypothalamus and pituitary gland",
+     "By positive feedback to the adrenal medulla and the heart",
+     "By messages from the somatic nervous system to the muscles",
+     "By the release of adrenaline from the adrenal cortex"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which stage of the general adaptation syndrome do stress-related illnesses usually appear?",
+    "options": [
+     "Alarm",
+     "Resistance",
+     "Recovery",
+     "Exhaustion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Kiecolt-Glaser took blood from medical students before and during exams. What did she find?",
+    "options": [
+     "Natural killer cell activity was higher during exams",
+     "Natural killer cell activity did not change",
+     "Natural killer cell activity was lower during exams",
+     "Natural killer cells were found only during exams"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In another study by Kiecolt-Glaser, how did the wounds of people caring for relatives with dementia heal?",
+    "options": [
+     "More quickly than those of a control group",
+     "More slowly than those of a control group",
+     "At the same speed as those of a control group",
+     "Only when they stopped being carers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The INTERHEART study compared 15,000 people who had had a heart attack with a control group. What did it find about stress?",
+    "options": [
+     "It was a strong predictor of a heart attack",
+     "It was not linked to a heart attack",
+     "It protected people from a heart attack",
+     "It was linked to heart attacks only in women"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"life change unit\"?",
+    "options": [
+     "A count of how many people are affected by an event",
+     "A measure of how long an event lasts in days",
+     "A record of how often a small problem happens",
+     "A score for how much adjustment an event needs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Rahe studied sailors before a tour of duty. What did he find?",
+    "options": [
+     "A strong negative correlation between life changes and illness",
+     "No link of any kind between life changes and illness",
+     "A small positive correlation between life changes and illness",
+     "A perfect positive correlation between life changes and illness"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Kanner compared daily hassles with life changes. What did the study find?",
+    "options": [
+     "Life changes were a better predictor of psychological symptoms",
+     "Hassles were a better predictor of psychological symptoms",
+     "Neither of them was linked with psychological symptoms",
+     "Both of them reduced psychological symptoms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the job demands-control model suggest?",
+    "options": [
+     "Having control can reduce the effect of a high workload",
+     "Having control can increase the effect of a high workload",
+     "Workload matters only for people in senior positions",
+     "Workload matters only for people who work in an office"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Marmot find in the Bosma study of civil servants?",
+    "options": [
+     "High workload was the only cause of heart disease",
+     "High job control was linked with more heart disease",
+     "Low workload was the only cause of heart disease",
+     "Low job control was linked with more heart disease"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In Johansson's sawmill study, who had the most stress and illness?",
+    "options": [
+     "Cleaners, who had little responsibility and a flexible pace",
+     "Managers, who had control over the pace of all the machines",
+     "Finishers, who had responsibility and little control over the pace",
+     "Drivers, who worked outside and alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the Hassles and Uplifts Scale measure?",
+    "options": [
+     "Major events in the last twelve months",
+     "Irritations and pleasant moments in daily life",
+     "Sweat on the skin while a person is talking",
+     "Beliefs about control and challenge"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Friedman and Rosenman's study of about 3,000 men find?",
+    "options": [
+     "Type A men were about twice as likely to have heart disease",
+     "Type B men were about twice as likely to have heart disease",
+     "Type A and Type B men had the same rate of heart disease",
+     "Type C men had the lowest rate of heart disease"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which illness has been linked with Type C behaviour?",
+    "options": [
+     "Heart disease",
+     "Asthma",
+     "Diabetes",
+     "Cancer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Nadia's company is closing. She says, \"It's a chance to learn something new.\" Which part of hardiness is this?",
+    "options": [
+     "Commitment",
+     "Control",
+     "Challenge",
+     "Consistency"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do beta blockers reduce stress?",
+    "options": [
+     "They increase the effect of GABA in the brain",
+     "They stop adrenaline from speeding up the heart",
+     "They stop serotonin from being taken back up",
+     "They increase the release of cortisol"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are the three phases of stress inoculation therapy?",
+    "options": [
+     "Conceptualisation, skills acquisition and rehearsal, application",
+     "Alarm, resistance and rehearsal, exhaustion",
+     "Structured training, relaxation, transfer to a hospital",
+     "Commitment, challenge and practice, control"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Taylor say about how women often respond to stress?",
+    "options": [
+     "They fight or run away",
+     "They freeze and hide",
+     "They avoid other people",
+     "They tend and befriend"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Selye studied rats and saw the same reaction to many different stressors. Which claim did Mason's research with monkeys question?",
+    "options": [
+     "That the body responds to stress by releasing hormones",
+     "That the adrenal gland is involved in responses to stress",
+     "That the body responds in the same way to every stressor",
+     "That long-lasting stress can lead to illness"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Some short-term stress seems to increase immune activity. What does this mean for the link between stress and illness?",
+    "options": [
+     "The effect is always harmful, whatever the length",
+     "The effect depends on how long the stress lasts",
+     "The effect is found only in people who are already ill",
+     "The effect is always helpful, whatever the length"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Life changes scores are often based on memory of the past year. What is the main problem?",
+    "options": [
+     "People who are ill may recall more negative events",
+     "People who are well may recall more negative events",
+     "People who are ill may refuse to fill in the scale",
+     "People who are well may have had no events at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is it a weakness that the SRRS gives the same score to an event for everybody?",
+    "options": [
+     "The same event may happen on different days of the week",
+     "The same event may be recorded by a different researcher",
+     "The same event may be found on two different scales",
+     "The same event may be a relief for one person and a shock for another"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Kivimäki's review found that Type A was a poor predictor of heart disease. Which part of Type A is now thought to matter most?",
+    "options": [
+     "Impatience",
+     "Competitiveness",
+     "Hostility",
+     "Hard work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is a problem with skin conductance as a measure of stress?",
+    "options": [
+     "People can easily lie about how much they are sweating",
+     "People also sweat for other reasons, such as heat or excitement",
+     "People sweat only when they have been stressed for many months",
+     "People stop sweating when they know that they are being tested"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Kobasa found that managers with high stress but little illness scored highly on hardiness. Why is cause and effect not certain?",
+    "options": [
+     "Being well may make people feel more committed and in control",
+     "Being well may make people report many more life changes",
+     "Being ill may make people work for longer in the same job",
+     "Being ill may make people enjoy a challenge more"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might biofeedback be a better long-term choice than drugs?",
+    "options": [
+     "It works within minutes and needs no effort at all",
+     "It needs no equipment or trained staff at any time in the treatment",
+     "It has been shown to work equally well for everyone",
+     "It teaches a skill that can be used without side effects"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Matud found that women reported using emotion-focused coping more than men did. Why might this difference be exaggerated?",
+    "options": [
+     "It relies on blood tests, which may be affected by food",
+     "It relies on observation, which may be affected by the setting",
+     "It relies on self-report, which may be affected by stereotypes",
+     "It relies on animals, which may not behave like humans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Nabi found that people with more Facebook friends reported less stress. What must we be careful about?",
+    "options": [
+     "The finding is an experiment, so it lacks any ecological validity",
+     "The finding is a correlation, so it does not prove that friends reduce stress",
+     "The finding is a case study, so it applies to only one person",
+     "The finding is a meta-analysis, so the sample may be too small"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "15": {
+  "name": "Aggression",
+  "green": [
+   {
+    "q": "Which brain system is linked with emotion and aggression?",
+    "options": [
+     "The digestive system",
+     "The endocrine system",
+     "The somatic system",
+     "The limbic system"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which part of the limbic system is most linked to aggression?",
+    "options": [
+     "The cerebellum",
+     "The occipital lobe",
+     "The amygdala",
+     "The brain stem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which neurotransmitter is linked to aggression when its levels are low?",
+    "options": [
+     "Adrenaline",
+     "Serotonin",
+     "Oxytocin",
+     "Acetylcholine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which hormone is most often linked to aggression?",
+    "options": [
+     "Testosterone",
+     "Oestrogen",
+     "Melatonin",
+     "Leptin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the MAOA gene involved in?",
+    "options": [
+     "Making the hormone testosterone in the testes",
+     "Building the myelin sheath on neurons",
+     "Controlling the size of the amygdala at birth",
+     "Breaking down neurotransmitters such as serotonin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the ethological explanation study?",
+    "options": [
+     "Human behaviour in prisons",
+     "Thought processes in children",
+     "Animal behaviour in natural settings",
+     "The effects of computer games"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which ethologist wrote about aggression as an instinct?",
+    "options": [
+     "Bandura",
+     "Lorenz",
+     "Zimbardo",
+     "Eysenck"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an innate releasing mechanism?",
+    "options": [
+     "A built-in process in the brain that responds to a sign stimulus",
+     "A built-in process in the gut that responds to an empty stomach",
+     "A learned response that follows from watching another person",
+     "A learned response that follows from being rewarded"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a fixed action pattern?",
+    "options": [
+     "A plan of action that is thought out in advance",
+     "A behaviour that changes each time it is carried out",
+     "A behaviour that has to be taught by a parent",
+     "A set sequence of behaviour that is triggered by a stimulus"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the evolutionary explanation say about aggression?",
+    "options": [
+     "It is learned by copying other people",
+     "It is caused by the rules of a prison",
+     "It helped our ancestors to survive and reproduce",
+     "It is the result of playing violent games"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is frustration?",
+    "options": [
+     "The feeling when we lose our identity in a crowd",
+     "The feeling when something blocks us from a goal",
+     "The feeling when we see violence many times",
+     "The feeling when we copy someone we admire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the frustration-aggression hypothesis say?",
+    "options": [
+     "Frustration leads to aggression",
+     "Aggression leads to frustration",
+     "Watching aggression reduces frustration",
+     "Being in a crowd reduces frustration"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is de-individuation?",
+    "options": [
+     "Losing interest in violence after seeing it often",
+     "Learning to be aggressive by watching a model",
+     "Becoming aggressive because of a gene",
+     "Losing a sense of personal identity in a group"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of these can lead to de-individuation?",
+    "options": [
+     "Being called by your name",
+     "Being alone in a bright room",
+     "Wearing a mask or uniform",
+     "Having a close friend nearby"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is institutional aggression?",
+    "options": [
+     "Aggression between animals of one species",
+     "Aggression in places such as prisons",
+     "Aggression between romantic partners",
+     "Aggression in computer games"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a dispositional explanation?",
+    "options": [
+     "It says that the cause is within the person",
+     "It says that the cause is the place or situation",
+     "It says that the cause is a computer game",
+     "It says that the cause is an animal instinct"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a situational explanation?",
+    "options": [
+     "It says that the cause is a person's character",
+     "It says that the cause is a person's genes",
+     "It says that the cause is an inherited instinct",
+     "It says that the cause is the setting or environment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is desensitisation?",
+    "options": [
+     "Becoming more upset by violence after seeing it often",
+     "Becoming more aware of your own feelings",
+     "Becoming less affected by violence after seeing it often",
+     "Becoming less likely to copy other people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is cognitive priming?",
+    "options": [
+     "Media violence makes people forget their own identity",
+     "Media violence makes aggressive ideas easier to bring to mind",
+     "Media violence lowers the level of testosterone",
+     "Media violence makes people avoid other people"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is disinhibition in media violence?",
+    "options": [
+     "Normal limits on aggression are weakened",
+     "Normal limits on aggression are strengthened",
+     "People feel more guilty about aggression",
+     "People can no longer recognise aggression"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Gospic scanned people who were given unfair offers in a game. What did she find when they rejected the offers?",
+    "options": [
+     "A slow and reduced response in the amygdala",
+     "No activity at all in the limbic system",
+     "More activity in the visual area only",
+     "A fast and increased response in the amygdala"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might low serotonin lead to aggression?",
+    "options": [
+     "It increases self-control in the orbitofrontal cortex",
+     "It stops the body from making testosterone",
+     "It reduces self-control in the orbitofrontal cortex",
+     "It stops the hypothalamus from working"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Virkkunen compared violent impulsive offenders with others. What did he find?",
+    "options": [
+     "Higher levels of a serotonin breakdown product in violent impulsive offenders",
+     "Lower levels of a serotonin breakdown product in violent impulsive offenders",
+     "Lower levels of testosterone in all of the violent impulsive offenders",
+     "No difference in brain chemistry or in sleep between the groups"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Giammanco's review show about animals?",
+    "options": [
+     "Aggression rises when testosterone is higher, such as in the mating season",
+     "Aggression falls when testosterone is higher, such as in the mating season",
+     "Aggression is linked with testosterone only in female animals",
+     "Aggression in animals has no link with any hormone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the low-activity variant of the MAOA gene sometimes called?",
+    "options": [
+     "The silent gene",
+     "The SRY gene",
+     "The serotonin gene",
+     "The warrior gene"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Brunner studied a Dutch family with a faulty MAOA gene. What did many of the men do?",
+    "options": [
+     "They avoided all contact with other people",
+     "They showed very high levels of empathy",
+     "They acted violently, including assault and arson",
+     "They had very good control of their anger"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Tinbergen showed male sticklebacks wooden models. What made them attack?",
+    "options": [
+     "A fish-like shape",
+     "A red underside",
+     "A large size",
+     "A blue back"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "According to Lorenz, why does fighting between animals of the same species rarely end in death?",
+    "options": [
+     "Ritual signals and displays of submission stop the fight",
+     "Most animals are too weak to cause serious injury",
+     "Other animals in the group always step in to stop it",
+     "Animals do not fight members of the same species"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which evolutionary pressure may lead some men to be aggressive to partners?",
+    "options": [
+     "Being sure that they are the father of a child",
+     "Being unable to find food for the group",
+     "Being unable to recognise their own relatives",
+     "Being unsure that they are the father of a child"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is mate retention?",
+    "options": [
+     "Behaviour that aims to attract a new partner",
+     "Behaviour that helps to protect children from danger",
+     "Behaviour that aims to stop a partner from leaving",
+     "Behaviour that helps a couple to share resources"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might bullying have been adaptive, according to Volk?",
+    "options": [
+     "It gave the victims a reason to leave the group",
+     "It gave access to resources and a stronger reputation",
+     "It reduced the number of rivals for food by illness",
+     "It taught children to share with others"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Geen gave participants a puzzle that could not be solved. What happened next?",
+    "options": [
+     "They gave stronger shocks to a confederate",
+     "They gave weaker shocks to a confederate",
+     "They refused to take part in the shock task",
+     "They helped the confederate with the puzzle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Berkowitz and LePage find when weapons were in the room?",
+    "options": [
+     "Angry participants gave fewer shocks",
+     "Participants left the room more quickly",
+     "Participants gave no shocks at all",
+     "Angry participants gave more shocks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A child is shoved for the first time and sees that the bully gets the ball. Later the child shoves someone. Which explanation fits best?",
+    "options": [
+     "De-individuation",
+     "The ethological explanation",
+     "Social learning theory",
+     "The importation model"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Zimbardo's participants wore hoods and gave shocks. Compared with those who wore name badges, what did they do?",
+    "options": [
+     "Gave shocks for about half as long",
+     "Gave shocks for about twice as long",
+     "Gave shocks for the same length of time",
+     "Refused to give any shocks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "According to Dodd, what percentage of students gave antisocial answers when asked what they would do if nobody could identify them?",
+    "options": [
+     "36%",
+     "3%",
+     "66%",
+     "90%"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which model says that prisoners bring aggression in with them?",
+    "options": [
+     "The deprivation model",
+     "The disinhibition model",
+     "The boundary model",
+     "The importation model"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of these is part of the deprivation model of prison aggression?",
+    "options": [
+     "Membership of a gang before prison",
+     "A history of drug use before prison",
+     "Loss of freedom and goods",
+     "A lack of education before prison"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Weisz and Earls find about men who watched a sexually violent film?",
+    "options": [
+     "They were more sympathetic to a rape victim in a mock trial",
+     "They were less sympathetic to a rape victim in a mock trial",
+     "They reported more fear than women who watched the film",
+     "They were less likely to accept violence than other men"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Bartholow and Anderson find after ten minutes of a violent computer game?",
+    "options": [
+     "Players chose louder blasts of noise for an opponent",
+     "Players chose quieter blasts of noise for an opponent",
+     "Players had lower levels of testosterone than before",
+     "Players became more willing to help an opponent"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Testosterone and aggression are correlated in many studies. Which finding makes a causal link less certain?",
+    "options": [
+     "Carré and Mehta found that high testosterone led to aggression only when serotonin was high",
+     "Carré and Mehta found that low testosterone led to aggression in every person tested",
+     "Carré and Mehta found that testosterone was found only in men who had been in prison",
+     "Carré and Mehta found that high testosterone led to aggression only when cortisol was low"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Frazzetto found a link between the low-activity MAOA gene and aggression in men only under one condition. Which was it?",
+    "options": [
+     "They had been raised by both parents",
+     "They had a high level of serotonin",
+     "They had suffered trauma in childhood",
+     "They had a high level of education"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the MAOA and childhood trauma finding support?",
+    "options": [
+     "A purely genetic explanation of aggression",
+     "An interaction between genes and the environment",
+     "A purely environmental explanation of aggression",
+     "The idea that aggression can't be explained"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Goodall watched male chimpanzees kill all of the members of another group. Which claim does this challenge?",
+    "options": [
+     "Lorenz's claim that aggression within a species is mostly ritual",
+     "Tinbergen's claim that a sign stimulus can trigger an attack",
+     "Bandura's claim that aggression can be learned from a model",
+     "Dollard's claim that aggression always follows frustration"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Among the !Kung San, aggression is rare and leads to a loss of status. Which explanation does this challenge?",
+    "options": [
+     "Social learning theory, as people should copy models in their culture",
+     "De-individuation theory, as people should lose their identity in groups",
+     "The deprivation model, as people should react to a loss of freedom",
+     "The evolutionary explanation, as aggression should be useful everywhere"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Bushman found that people who hit a punchbag while thinking about someone who had angered them became angrier. Which idea does this challenge?",
+    "options": [
+     "That aggression can be learned from models",
+     "That aggression is controlled by the amygdala",
+     "That aggression is cathartic and reduces anger",
+     "That aggression rises when people are anonymous"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Johnson and Downing dressed participants as nurses, and shocks fell. What does this suggest about de-individuation?",
+    "options": [
+     "People always become more aggressive when anonymous",
+     "People follow the norms linked to the group or role",
+     "People become aggressive only if they are frustrated",
+     "People ignore what they wear when they make decisions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Camp and Gaes placed inmates at random in low- or high-security prisons. Rates of misconduct were 33% and 36%. What does this support?",
+    "options": [
+     "The importation model",
+     "The deprivation model",
+     "De-individuation",
+     "Cognitive priming"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do correlational studies of computer games not show that games cause aggression?",
+    "options": [
+     "Aggressive people may avoid violent games",
+     "Violent games are not played by enough people",
+     "Violent games are always played alone",
+     "Aggressive people may choose violent games"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is a problem with measuring aggression by blasts of noise in a laboratory?",
+    "options": [
+     "It may not be ethical, because the noise always causes lasting harm to hearing",
+     "It may not be reliable, because the noise can't be measured in decibels",
+     "It may not reflect real aggression, because there is no risk of being hurt in return",
+     "It may not be objective, because the researcher has to guess how loud it was"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "16": {
+  "name": "Forensic Psychology",
+  "green": [
+   {
+    "q": "What is offender profiling?",
+    "options": [
+     "Using evidence to work out what an unknown offender may be like",
+     "Using evidence to decide how long a sentence should be",
+     "Using a test to find out if a suspect is lying",
+     "Using therapy to stop a prisoner from offending again"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the top-down approach also known as?",
+    "options": [
+     "The data-driven approach",
+     "The geographical approach",
+     "The biological approach",
+     "The typology approach"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where was the typology approach developed?",
+    "options": [
+     "In Britain, by Canter",
+     "In Austria, by Freud",
+     "In the USA, by the FBI",
+     "In Italy, by Lombroso"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are the two types of offender in the typology approach?",
+    "options": [
+     "Marauder and commuter",
+     "Organised and disorganised",
+     "Extravert and introvert",
+     "Impulsive and planned"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which offender usually plans the crime?",
+    "options": [
+     "Organised",
+     "Disorganised",
+     "Impulsive",
+     "Commuter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is most linked with investigative psychology?",
+    "options": [
+     "Eysenck",
+     "Sutherland",
+     "Kohlberg",
+     "Canter"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does geographical profiling look at?",
+    "options": [
+     "The offender's handwriting",
+     "The offender's family tree",
+     "The locations of linked crimes",
+     "The victim's personality"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In geographical profiling, what is a marauder?",
+    "options": [
+     "An offender who travels away from home",
+     "An offender who works close to home",
+     "An offender who works with a group",
+     "An offender who never plans a crime"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do genetic explanations say about offending?",
+    "options": [
+     "People may inherit genes that make crime more likely",
+     "People learn to commit crime from their friends",
+     "People commit crime because of faulty thinking",
+     "People choose crime because it is exciting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which part of the brain is linked with poor control of impulses in offenders?",
+    "options": [
+     "The visual cortex",
+     "The brain stem",
+     "The auditory cortex",
+     "The prefrontal cortex"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which three dimensions make up Eysenck's criminal personality?",
+    "options": [
+     "Openness, honesty and agreeableness",
+     "Commitment, challenge and control",
+     "Extraversion, neuroticism and psychoticism",
+     "Hostility, impatience and competitiveness"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is hostile attribution bias?",
+    "options": [
+     "Making a crime seem less serious",
+     "Reading other people's actions as aggressive",
+     "Blaming a crime on the weather",
+     "Thinking that crime is always the right choice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is minimalisation?",
+    "options": [
+     "Making a crime seem less serious than it was",
+     "Seeing hostility in others where there is none",
+     "Reducing the length of a sentence",
+     "Hiding evidence from the police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who developed the levels of moral reasoning used to study offenders?",
+    "options": [
+     "Eysenck",
+     "Canter",
+     "Sutherland",
+     "Kohlberg"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who proposed differential association theory?",
+    "options": [
+     "Canter",
+     "Eysenck",
+     "Sutherland",
+     "Novaco"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does differential association theory say about crime?",
+    "options": [
+     "It is inherited from parents",
+     "It is learned from other people",
+     "It is caused by low serotonin",
+     "It is caused by being in prison"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is custodial sentencing?",
+    "options": [
+     "Being held in a prison or similar place",
+     "Being told to pay a sum of money to a court",
+     "Being given unpaid work to do",
+     "Being given a warning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does recidivism mean?",
+    "options": [
+     "Feeling sorry for a crime",
+     "Leaving prison early",
+     "Being found not guilty",
+     "Offending again"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a token economy?",
+    "options": [
+     "A system in which prisoners are paid a wage for making tokens",
+     "A system in which victims receive money from the offender",
+     "A system in which good behaviour earns tokens that can be exchanged",
+     "A system in which prisoners vote for the rules"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is restorative justice?",
+    "options": [
+     "A process in which an offender is sent back to prison for longer",
+     "A process in which offender and victim may communicate to repair harm",
+     "A process in which an offender is taught to control their anger",
+     "A process in which a victim decides on the offender's sentence"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "A murder scene is messy, the weapon was left behind and the victim was chosen by chance. Which type of offender does this suggest?",
+    "options": [
+     "Disorganised",
+     "Organised",
+     "Marauder",
+     "Commuter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is a typical feature of an organised offender?",
+    "options": [
+     "Below-average intelligence and no job",
+     "Living alone near the crime scene",
+     "Little control at the crime scene",
+     "Above-average intelligence and a skilled job"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How were the organised and disorganised types developed?",
+    "options": [
+     "From a study of 280 burglaries in one city",
+     "From a review of 100 cases by a computer",
+     "From interviews with 36 sexually motivated killers",
+     "From tests of 700 prisoners' personalities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is interpersonal coherence in investigative psychology?",
+    "options": [
+     "The way offenders travel may reflect how much money they earn",
+     "The way offenders act at the scene may reflect how they act in daily life",
+     "The way offenders speak may reflect where they went to school",
+     "The way offenders dress may reflect how old they are"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is smallest space analysis?",
+    "options": [
+     "A statistical method that finds patterns across many crimes",
+     "A method of finding the smallest item at a crime scene",
+     "A map that shows the shortest route to a crime scene",
+     "A scan that measures small areas of the brain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does circle theory say?",
+    "options": [
+     "Crimes always happen at the same time each month",
+     "Offenders usually return to the scene in a circular route",
+     "Offenders usually work in a circle of close friends",
+     "Crimes often form a circle around the offender's home"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Christiansen find about criminal behaviour in male twins?",
+    "options": [
+     "Concordance of 13% for identical and 35% for non-identical twins",
+     "Concordance of 98% for identical and 97% for non-identical twins",
+     "Concordance of 35% for identical and 13% for non-identical twins",
+     "Concordance of 5% for identical and 5% for non-identical twins"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Tiihonen studied Finnish offenders. Which two genes did he link with violent crime?",
+    "options": [
+     "SERT and COMT",
+     "MAOA and CDH13",
+     "SRY and FTO",
+     "BRCA1 and BRCA2"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Raine find in people with antisocial personality disorder?",
+    "options": [
+     "Less grey matter in the prefrontal cortex",
+     "More grey matter in the prefrontal cortex",
+     "Less grey matter in the visual cortex",
+     "No difference in any part of the brain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Keysers found that offenders with antisocial personality disorder showed empathy in one condition. When was it?",
+    "options": [
+     "When they were shown a real victim",
+     "When they were given a drug",
+     "When they were alone in a cell",
+     "When they were asked to feel it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "According to Eysenck, why do extraverts seek excitement?",
+    "options": [
+     "Their nervous system is overactive",
+     "They have high levels of testosterone",
+     "Their nervous system is underactive",
+     "They had a very strict upbringing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In Eysenck's theory, why may people with a criminal personality fail to learn from punishment?",
+    "options": [
+     "They have a low IQ",
+     "They are hard to condition",
+     "They have never been punished",
+     "They can't remember events"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which of Kohlberg's levels are offenders more likely to be?",
+    "options": [
+     "Pre-conventional",
+     "Conventional",
+     "Post-conventional",
+     "Formal operational"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A burglar says, \"I only took a few things. They're insured anyway.\" Which distortion is this?",
+    "options": [
+     "Hostile attribution bias",
+     "Differential association",
+     "Moral development",
+     "Minimalisation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Schönenberg and Jusyte showed violent offenders unclear facial expressions. What did they tend to see?",
+    "options": [
+     "Fear",
+     "Sadness",
+     "Anger",
+     "Happiness"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "According to Sutherland, what two things are learned from others?",
+    "options": [
+     "Fear of crime and ways to report it to the police",
+     "Attitudes towards crime and techniques for committing it",
+     "Genes for crime and the ability to pass them on",
+     "Reasons for a sentence and ways to reduce it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In Farrington's study of boys in London, what share of offenders was responsible for about half of all the crime?",
+    "options": [
+     "7%",
+     "50%",
+     "25%",
+     "70%"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is an aim of custodial sentencing?",
+    "options": [
+     "Desensitisation",
+     "Institutionalisation",
+     "De-individuation",
+     "Incapacitation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are the three stages of anger management?",
+    "options": [
+     "Conceptualisation, alarm, transfer practice",
+     "Arousal, resistance, exhaustion training",
+     "Cognitive preparation, skills acquisition, application practice",
+     "Sampling, bargaining, commitment practice"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Shapland find about restorative justice in a seven-year project?",
+    "options": [
+     "It cost about £8 for every £1 that was saved in reoffending",
+     "It saved about £8 for every £1 spent through less reoffending",
+     "It had no effect on reoffending or on the cost to the system",
+     "It raised reoffending but made victims feel more satisfied"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Canter analysed 100 murders by serial killers in the USA. What did he conclude about the typology approach?",
+    "options": [
+     "There was evidence of an organised type but not of a distinct disorganised type",
+     "There was evidence of a disorganised type but not of a distinct organised type",
+     "There was evidence of both types, and they never occurred together",
+     "There was evidence that all of the killers were of a third type"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Copson surveyed 48 police forces about profilers' advice. Which finding suggests that profiling must be used with care?",
+    "options": [
+     "83% found it useless, but only 3% said that it should be stopped",
+     "3% found it useful, but 83% said that it led to the offender",
+     "3% had used it, but 83% said that they would like to try it",
+     "83% found it useful, but only 3% said that it led to the offender"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Lundrigan and Canter find about 120 murder cases?",
+    "options": [
+     "Body locations were always close to a police station",
+     "Body locations had no pattern that a computer could find",
+     "Body locations formed a pattern around the killer's home",
+     "Body locations were always in a different country"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Mednick studied over 13,000 adopted people in Denmark. Which result best supports an interaction of genes and environment?",
+    "options": [
+     "Conviction was most likely when neither set of parents had a record",
+     "Conviction was most likely when both biological and adoptive parents had a record",
+     "Conviction was most likely when only the adoptive parents had a record",
+     "Conviction was equally likely, whatever the record of either set of parents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Farrington found that some offenders scored high on psychoticism but not on extraversion or neuroticism. What does this mean for Eysenck's theory?",
+    "options": [
+     "It is only partly supported",
+     "It is fully supported",
+     "It applies only to female offenders",
+     "It can't be tested"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Digman's five-factor model adds other traits, such as conscientiousness. How does this challenge Eysenck?",
+    "options": [
+     "It suggests that personality has nothing to do with whether people offend",
+     "It suggests that personality is fixed at birth and can't be measured",
+     "It suggests that three dimensions are too many to describe a criminal personality",
+     "It suggests that three dimensions are too few to describe a criminal personality"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Thornton and Reid found that people who robbed for money had lower moral reasoning than those convicted of assault. What does this suggest?",
+    "options": [
+     "Moral reasoning explains every crime equally well",
+     "Moral reasoning is not linked with crime at all",
+     "Moral reasoning may explain some crimes better than others",
+     "Moral reasoning is lower in people who are assaulted"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the main difficulty in testing differential association theory?",
+    "options": [
+     "It is hard to find people who have ever been convicted of a crime",
+     "It is hard to count how many pro-crime attitudes a person has met",
+     "It is hard to separate the crimes of men from the crimes of women",
+     "It is hard to record the length of a prison sentence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Bartol suggested that prison can be harmful and degrading. Which statistic would support this most directly?",
+    "options": [
+     "Suicide rates are higher among prisoners than in the general population",
+     "Education levels are lower among prisoners than in the general population",
+     "Average age is lower among prisoners than in the general population",
+     "Previous convictions are more common among prisoners than in the general population"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might gains from a token economy be lost when a prisoner is released?",
+    "options": [
+     "Rewards for good behaviour are doubled outside prison",
+     "Prisoners forget how to exchange their tokens for goods and services",
+     "Prisoners are not allowed to keep their old habits",
+     "Rewards for good behaviour are no longer given in the same way"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "17": {
+  "name": "Addiction",
+  "green": [
+   {
+    "q": "What is addiction?",
+    "options": [
+     "A disorder in which someone avoids a substance or activity because of a fear of harm",
+     "A disorder in which someone keeps using a substance or doing something despite harm",
+     "A habit that a person can stop at any time without help or discomfort",
+     "A preference for one activity over others that causes no problems"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is physical dependence?",
+    "options": [
+     "The body needs the substance to avoid withdrawal",
+     "The mind craves the pleasure of the substance",
+     "The person needs less of the substance each time",
+     "The person has tried the substance once"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is psychological dependence?",
+    "options": [
+     "A set of physical signs that appear when a substance is stopped",
+     "A need for a larger dose to get the same effect",
+     "A dislike of a substance after a bad experience",
+     "A strong craving for the experience a substance or activity gives"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is tolerance?",
+    "options": [
+     "Needing less of a substance to get the same effect",
+     "Feeling ill when a substance is stopped",
+     "Needing more of a substance to get the same effect",
+     "Being able to stop at any time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is withdrawal syndrome?",
+    "options": [
+     "Symptoms that appear when a person first tries a substance",
+     "Symptoms that appear when a substance is stopped or reduced",
+     "The pleasure that a person feels when they take a substance",
+     "The need for a larger amount of a substance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these is a risk factor for addiction?",
+    "options": [
+     "Genetic vulnerability",
+     "Regular exercise",
+     "A good night's sleep",
+     "A balanced diet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which drug is in tobacco?",
+    "options": [
+     "Caffeine",
+     "Morphine",
+     "Codeine",
+     "Nicotine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which neurotransmitter gives the feeling of reward from nicotine?",
+    "options": [
+     "Melatonin",
+     "Adrenaline",
+     "Dopamine",
+     "Histamine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is cue reactivity?",
+    "options": [
+     "Needing more of a substance over time",
+     "Craving set off by things linked with a substance",
+     "Feeling sick when a substance is taken",
+     "Being able to ignore reminders of a substance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is partial reinforcement?",
+    "options": [
+     "A reward is given only some of the time",
+     "A reward is given every time",
+     "A reward is never given",
+     "A reward is given before the behaviour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is variable reinforcement?",
+    "options": [
+     "The number of tries needed for a reward is always the same",
+     "The size of the reward gets smaller each time",
+     "The reward is given at the same time each day",
+     "The number of tries needed for a reward changes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a cognitive bias in gambling?",
+    "options": [
+     "A faulty machine that never pays out",
+     "A correct view of the odds of winning",
+     "A faulty way of thinking about chance",
+     "A gene that affects gambling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of these is a drug therapy for smoking?",
+    "options": [
+     "Covert sensitisation",
+     "Nicotine patches",
+     "Aversion therapy",
+     "Rapid smoking"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is aversion therapy based on?",
+    "options": [
+     "Classical conditioning",
+     "Social learning",
+     "Cognitive bias",
+     "Free will"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is covert sensitisation?",
+    "options": [
+     "Taking a drug that makes you sick",
+     "Talking to a group about an addiction",
+     "Being given a smaller dose each day",
+     "Imagining unpleasant results of an addiction"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does CBT for addiction aim to change?",
+    "options": [
+     "The genes that a person was born with",
+     "The number of dopamine receptors in the brain",
+     "Thoughts that lead to the addiction and skills for coping",
+     "The laws about the use of substances"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who developed the six-stage model of behaviour change?",
+    "options": [
+     "Atkinson and Shiffrin",
+     "Prochaska and DiClemente",
+     "Beck and Ellis",
+     "Holmes and Rahe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the first stage of the six-stage model?",
+    "options": [
+     "Precontemplation",
+     "Contemplation",
+     "Preparation",
+     "Action"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the last stage of the six-stage model?",
+    "options": [
+     "Maintenance",
+     "Action",
+     "Preparation",
+     "Termination"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which addiction is a behavioural addiction and does not involve a substance?",
+    "options": [
+     "Smoking",
+     "Alcohol",
+     "Gambling",
+     "Heroin"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Theo used to feel the effect of one drink. He now needs four. What is this?",
+    "options": [
+     "Withdrawal",
+     "Tolerance",
+     "Psychological dependence",
+     "Cue reactivity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Ines feels anxious, shaky and irritable a day after her last cigarette. What is this?",
+    "options": [
+     "Withdrawal syndrome",
+     "Tolerance",
+     "Cue reactivity",
+     "A cognitive bias"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is cross-tolerance?",
+    "options": [
+     "Tolerance in one person is passed on to a relative",
+     "Tolerance is lost when a person takes a break",
+     "Tolerance to one substance increases the effect of another",
+     "Tolerance to one substance reduces the effect of another"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might genes make a person more vulnerable to addiction?",
+    "options": [
+     "They may inherit a very large number of D2 dopamine receptors",
+     "They may inherit an immunity to all substances",
+     "They may inherit fewer D2 dopamine receptors",
+     "They may inherit a specific memory of a parent's addiction"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which enzyme, linked to a gene, breaks down nicotine in the body?",
+    "options": [
+     "MAOA",
+     "CYP2A6",
+     "Lactase",
+     "Amylase"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which personality trait is most strongly linked with addiction?",
+    "options": [
+     "Impulsivity",
+     "Shyness",
+     "Honesty",
+     "Patience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Barnes find about parents and teenagers' use of alcohol?",
+    "options": [
+     "Teenagers whose parents monitored them more were more likely to have problems",
+     "Parents had no influence on teenagers' use of alcohol at any age",
+     "Parents mattered only if they never drank alcohol themselves",
+     "Teenagers whose parents monitored them more were less likely to have problems"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "O'Connell identified three parts of peer influence on drinking. Which is one of them?",
+    "options": [
+     "Underestimating how much friends drink",
+     "Drinking only when alone",
+     "Overestimating how much friends drink",
+     "Drinking only with parents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are the acetylcholine receptors that nicotine binds to called?",
+    "options": [
+     "Dopamine receptors",
+     "Nicotinic receptors",
+     "GABA receptors",
+     "Serotonin receptors"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens to nicotinic receptors just after they are stimulated?",
+    "options": [
+     "They shut down for a time and become desensitised",
+     "They grow larger and become more sensitive",
+     "They turn into dopamine receptors",
+     "They leave the synapse and enter the blood"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is the first cigarette of the day often the most enjoyable?",
+    "options": [
+     "Receptors have been destroyed overnight",
+     "Nicotine has built up in the body overnight",
+     "Dopamine has stopped working overnight",
+     "Receptors have become sensitive again overnight"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A smoker lights up to stop feeling irritable. What type of reinforcement is this?",
+    "options": [
+     "Positive reinforcement",
+     "Partial reinforcement",
+     "Negative reinforcement",
+     "Vicarious reinforcement"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In learning theory, what are a lighter and the smell of smoke to a smoker?",
+    "options": [
+     "Primary reinforcers",
+     "Secondary reinforcers",
+     "Unconditioned responses",
+     "Withdrawal symptoms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Carter and Tiffany's meta-analysis of 41 studies show?",
+    "options": [
+     "Smokers had strong cravings and arousal when they saw smoking-related cues",
+     "Smokers had fewer cravings and less arousal when they saw smoking-related cues",
+     "Non-smokers had stronger cravings than smokers when they saw such cues",
+     "Smokers showed no change at all when they saw smoking-related cues"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does a variable ratio schedule make gambling hard to give up?",
+    "options": [
+     "The player knows exactly when the next win will come, so keeps playing",
+     "The player wins every time and has no reason to stop playing",
+     "The player never wins and so wants to prove the machine wrong",
+     "The player can't tell when the next win will come, so keeps playing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A gambler says, \"I've lost ten times, so I must win soon.\" What is this?",
+    "options": [
+     "Selective recall",
+     "An illusion of control",
+     "The gambler's fallacy",
+     "A ritual behaviour"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Griffiths find when regular gamblers talked aloud while they played fruit machines?",
+    "options": [
+     "They made fewer irrational statements than occasional gamblers",
+     "They made more irrational statements than occasional gamblers",
+     "They won much more money than occasional gamblers",
+     "They played for less time than occasional gamblers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does nicotine replacement therapy work?",
+    "options": [
+     "It gives a clean, controlled dose of nicotine that can be reduced over time",
+     "It blocks nicotine so that smoking gives the person no pleasure at all",
+     "It makes a person feel sick each time that they smoke a cigarette",
+     "It teaches a person to argue with the thoughts that make them smoke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which drug blocks the brain's opioid system and has been used for gambling addiction?",
+    "options": [
+     "Nicotine gum",
+     "Disulfiram",
+     "Chlorpromazine",
+     "Naltrexone"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Disulfiram makes a person feel very sick if they drink alcohol. Which treatment uses it?",
+    "options": [
+     "Covert sensitisation",
+     "Cognitive behaviour therapy",
+     "Aversion therapy",
+     "Nicotine replacement therapy"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Kendler studied adopted people and found more addiction in those with a biological parent who had an addiction. What does this support?",
+    "options": [
+     "Peer influence",
+     "Genetic vulnerability",
+     "Cognitive bias",
+     "Cue reactivity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is it hard to say that personality causes addiction?",
+    "options": [
+     "Most evidence is correlational, and addiction may change personality",
+     "Most evidence is experimental, and addiction can't be manipulated",
+     "Most evidence is from animals, and they have no personality",
+     "Most evidence is from twins, and they have the same personality"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "McEvoy found that a drug that blocks dopamine led people with schizophrenia to smoke more. How does this support the neurochemical explanation of nicotine addiction?",
+    "options": [
+     "They may smoke more to lower their dopamine",
+     "They may smoke more to increase their appetite",
+     "They may smoke more because the drug tastes unpleasant",
+     "They may smoke more to raise their dopamine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which finding is hardest for the neurochemical explanation of nicotine addiction to account for?",
+    "options": [
+     "Smokers feel pleasure soon after they inhale",
+     "Smokers feel worse when nicotine leaves the body",
+     "Not everyone who smokes becomes dependent",
+     "Nicotine patches can reduce cravings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does learning theory not fully explain gambling addiction?",
+    "options": [
+     "Many people gamble and always win but do not become addicted",
+     "Many people gamble and win sometimes but do not become addicted",
+     "Gambling can't be reinforced because it involves no substance",
+     "Gambling is never shown in the media, so it can't be copied"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Research into cognitive bias often uses self-report. Why might this be a problem in studies of gamblers?",
+    "options": [
+     "What they say out loud may not be what they really believe",
+     "What they say out loud is always more accurate than a scan",
+     "They are not able to speak while they are playing a game",
+     "They are not willing to take part in studies of any kind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Stead reviewed 150 studies of nicotine replacement therapy. What did the review find?",
+    "options": [
+     "It lowered the chance of giving up compared with a placebo or no treatment",
+     "It worked only if patches were combined with aversion therapy",
+     "It worked for six days and then had no effect on any of the smokers",
+     "It raised the chance of giving up compared with a placebo or no treatment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "McConaghy compared electric shock aversion therapy with covert sensitisation for gambling. What did the study find after a year?",
+    "options": [
+     "Aversion therapy led to less gambling than covert sensitisation",
+     "Both of the treatments led to an increase in gambling",
+     "Covert sensitisation led to less gambling than aversion therapy",
+     "Neither of the treatments had any effect on gambling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Cowlishaw found that CBT for gambling had good effects for up to three months but not after 9 to 12 months. What does this suggest?",
+    "options": [
+     "Its effects grow over time",
+     "Its effects may not last",
+     "It should never be used",
+     "It works only for drug addiction"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a common criticism of the six-stage model of behaviour change?",
+    "options": [
+     "The stages may be arbitrary, with no clear line between them",
+     "The stages are always completed in the same order by everyone",
+     "The stages take no account of whether a person is ready to change",
+     "The stages can be used only with people who smoke"
+    ],
+    "answer": 0
    }
   ]
  }

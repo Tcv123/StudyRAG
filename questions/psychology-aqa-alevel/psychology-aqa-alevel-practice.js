@@ -1710,6 +1710,12 @@ const PSYCHOLOGY_AQA_ALEVEL_PRACTICE = {
     "marks": 12,
     "command": "Design",
     "markScheme": "Design: a named design with a reason, such as independent groups to avoid order effects (3 marks)\nSampling: a named method with detail of how it would be done (3 marks)\nControl: a relevant variable, such as time to learn the words, and how it would be kept the same (3 marks)\nTest: a suitable choice with reasons, such as Mann-Whitney for a difference between independent groups with ordinal data (3 marks)\nIn each part: 1 mark for a basic point, 2 for some detail and 3 for full detail linked to this study"
+   },
+   {
+    "q": "In a survey, 18 of 72 people say that they sleep badly. Give this as a fraction in its simplest form and as a percentage. Show your working.",
+    "marks": 3,
+    "command": "Calculate",
+    "markScheme": "18/72 (1)\n1/4 (1)\n25% (1)"
    }
   ]
  },
@@ -1955,6 +1961,2211 @@ const PSYCHOLOGY_AQA_ALEVEL_PRACTICE = {
     "marks": 2,
     "command": "Suggest",
     "markScheme": "Students are usually young and well educated, so they differ from other people (1)\nThey come from an individualist culture, so findings may not apply to collectivist ones (1)"
+   }
+  ]
+ },
+ "9": {
+  "name": "Relationships",
+  "questions": [
+   {
+    "q": "Which one of these is a factor in filter theory?\nA. Investment size\nB. Complementarity\nC. Absence of gating\nD. Grave dressing",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "B"
+   },
+   {
+    "q": "Outline the role of self-disclosure in attraction.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "People reveal more about themselves as a relationship develops (1)\nBoth the breadth of topics and the depth increase (1)\nWhen it is returned by the other person, trust and closeness grow (1)"
+   },
+   {
+    "q": "On a first date, Ravi talks for an hour about his illness and family rows. His date does not reply to his messages afterwards. Explain this using your knowledge of self-disclosure.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Ravi shared very personal information too early (1)\nDepth of disclosure should increase gradually (1)\nToo much too soon can seem threatening or inappropriate (1)\nHis date did not share in return, so the disclosure was not reciprocal (1)"
+   },
+   {
+    "q": "Briefly evaluate self-disclosure as a factor in attraction.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Sprecher and Hendrick found that couples who disclosed more were more satisfied (1)\nThis supports the theory (1)\nThe evidence is correlational (1)\nHappy couples may simply disclose more, so the direction is not clear (1)"
+   },
+   {
+    "q": "Outline the role of physical attractiveness in romantic relationships.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "People see good looks as a sign of health and good genes (1)\nThe halo effect leads us to expect attractive people to be kind and sociable (1)\nWe may choose partners of a similar level to avoid rejection (1)"
+   },
+   {
+    "q": "Explain why people may choose partners who are similar to them in attractiveness. Refer to research.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "We want an attractive partner but fear being turned down (1)\nSo we choose someone we think is at our own level (1)\nFeingold's meta-analysis found a correlation between the attractiveness of partners in real couples (1)\nThis supports the matching hypothesis (1)"
+   },
+   {
+    "q": "Briefly evaluate the matching hypothesis.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Feingold's review used established couples, so it has some realism (1), which supports the idea (1)\nWalster's study found that people preferred attractive partners whatever their own looks (1), which challenges it (1)"
+   },
+   {
+    "q": "Discuss physical attractiveness as a factor in romantic relationships.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Evolutionary value, halo effect and matching hypothesis\nPalmer and Peterson found that attractive people were rated as more knowledgeable about politics\nWalster's findings\nFeingold\nTowhey found that some people are less affected by looks\nSimilar standards of beauty across cultures suggest a role for nature\nDanger that the halo effect influences elections\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline filter theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "We begin with a wide field of possible partners (1)\nSocial demography limits it to people we are likely to meet (1)\nSimilarity in attitudes matters most in the first 18 months (1)\nComplementarity of needs matters in longer relationships (1)"
+   },
+   {
+    "q": "Lucy and Tom live in the same town and met at university. They both care about the environment. Lucy likes to organise and Tom likes someone else to make plans. Explain their relationship using filter theory.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Same town and university are social demography (1)\nThis made it more likely that they would meet (1)\nCaring about the environment is similarity in attitudes (1)\nLucy organises and Tom likes that, which is complementarity (1)"
+   },
+   {
+    "q": "Briefly evaluate filter theory.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Kerckhoff and Davis's longitudinal study supported the second and third filters (1)\nThis gives the theory some validity (1)\nLevinger found that many later studies failed to repeat this (1)\nOnline dating has also reduced the role of social demography, so the theory may be out of date (1)"
+   },
+   {
+    "q": "Discuss filter theory as an explanation of attraction.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Field of availability and field of desirables\nThree filters\nWinch found that similar attitudes were common in happy couples\nFailure to replicate\nPartners may become more similar over time, as Davis and Rusbult found\nOnline dating\nShort-term and long-term relationships defined as 18 months\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss factors affecting attraction in romantic relationships.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Self-disclosure, physical attractiveness and filter theory\nEvidence for each\nCorrelational data\nCultural differences, as in Tang's study\nOnline dating has changed how people meet\nResearch has often used heterosexual students in Western countries\nA strong answer goes into depth and does not only list factors\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline social exchange theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "People try to gain rewards and avoid costs (1)\nThe comparison level is the amount of reward that they think they deserve (1)\nThe comparison level for alternatives is whether they could get more elsewhere (1)\nRelationships pass through sampling, bargaining, commitment and institutionalisation (1)"
+   },
+   {
+    "q": "Beth says, \"He makes me laugh and helps with my children, but he's often late and never saves money. Still, my last boyfriend was much worse.\" Explain Beth's view using social exchange theory.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Laughter and help are rewards (1)\nBeing late and not saving money are costs (1)\nShe compares him with her last boyfriend, which is her comparison level (1)\nHe is above that level, so she sees the relationship as worthwhile (1)"
+   },
+   {
+    "q": "Briefly evaluate social exchange theory.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Kurdek's study of gay, lesbian and heterosexual couples supported its predictions (1)\nThis suggests that it applies to different types of relationship (1)\nRewards and costs are vague (1)\nSo it is hard to measure them and test the theory (1)"
+   },
+   {
+    "q": "Outline equity theory.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "People expect fairness in the ratio of rewards to costs (1)\nA partner who under-benefits feels anger, and one who over-benefits feels guilt (1)\nThey try to put it right by changing what they do or how they see the relationship (1)"
+   },
+   {
+    "q": "Explain what equity theory predicts will happen when one partner feels that a relationship is unfair.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "They become dissatisfied, and more so if the unfairness is large (1)\nThey are motivated to make it fair (1)\nThey may change what they put in or ask more of their partner (1)\nOr they may change how they see the situation, for example by accepting it as normal (1)"
+   },
+   {
+    "q": "Briefly evaluate equity theory.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Utne found that newly married couples who felt equitable were more satisfied (1), which supports it (1)\nHuseman suggested that some people are happy to give more than they get (1), so not everyone is equally concerned with fairness (1)"
+   },
+   {
+    "q": "Outline Rusbult's investment model.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Commitment is the main factor in whether people stay (1)\nIt depends on satisfaction (1)\nIt depends on comparison with alternatives (1)\nIt depends on the size of investments that would be lost, such as time or a home (1)"
+   },
+   {
+    "q": "Mark is unhappy with his wife, but they have two children, a house and many shared friends. He has not met anyone else. Explain why Mark may stay, using the investment model.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "His satisfaction is low (1)\nBut he has large extrinsic investments in the children, house and friends (1)\nHe sees no better alternative (1)\nSo his commitment may still be high enough for him to stay (1)"
+   },
+   {
+    "q": "Discuss the investment model of commitment in relationships.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Three factors and commitment\nIntrinsic and extrinsic investment\nMaintenance behaviours\nLe and Agnew's 52 studies in five countries\nRusbult and Martz on abusive relationships\nGoodfriend and Agnew argued that future plans are also an investment\nCorrelational evidence\nSelf-report is suitable because beliefs about investment are what matter\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss two theories of romantic relationships.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Two of social exchange theory, equity theory, the investment model\nClear outlines\nDirect comparison, for example of fairness and profit\nEvidence such as Kurdek, Utne, and Le and Agnew\nCultural bias\nProblems with cause\nAbility to explain why people stay in unhappy relationships\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline what happens in the intra-psychic phase of relationship breakdown.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "One partner thinks privately about why they are unhappy (1)\nThey weigh up the good and bad points and may confide in one close friend (1)"
+   },
+   {
+    "q": "Read these comments. Nadia: \"I've told my mum and all my friends that it's over.\" Sean: \"We argued about it for hours last night.\" Identify the phase of breakdown for each and explain your answers.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Nadia is in the social phase (1), because she has made it public to family and friends (1)\nSean is in the dyadic phase (1), because the partners are discussing the problems with each other (1)"
+   },
+   {
+    "q": "Briefly evaluate Duck's phase model of relationship breakdown.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It can help to save relationships, because different support is useful at each phase (1)\nFor example, counselling may help in the dyadic phase (1)\nIt describes how relationships end but not why (1)\nResearch relies on people's memories of the breakdown, which may be inaccurate (1)"
+   },
+   {
+    "q": "Discuss Duck's phase model of relationship breakdown.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "The four phases and thresholds\nRollie and Duck's revision with a resurrection phase\nPractical uses in counselling\nRetrospective data\nIt explains how and not why, unlike the investment model\nMoghaddam argued that relationships in collectivist cultures are harder to end and involve the family\nReal break-ups may not follow a fixed order\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline how self-disclosure in online relationships may differ from that in face-to-face relationships.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "It may happen earlier and be more intimate (1)\nPeople may feel safe because they are anonymous (1)\nThey can edit what they say in order to appear more attractive, which is selective self-presentation (1)"
+   },
+   {
+    "q": "Explain two reasons why people may use deception in online relationships.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "They want to make a good impression (1), so they may change details such as age or height or use an old photograph (1)\nThey are less likely to be found out (1), because the other person can't see them or check the facts (1)"
+   },
+   {
+    "q": "Briefly evaluate research into absence of gating in online relationships.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "McKenna and Bargh found that about 70% of romantic relationships that began online between shy or anxious people lasted for more than two years (1)\nThis is higher than for many formed offline, so it supports the idea (1)\nOnline and offline life are now closely linked (1)\nSo findings from the early internet may lack temporal validity (1)"
+   },
+   {
+    "q": "Discuss online relationships.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Self-disclosure: reduced cues theory and the hyperpersonal model\nDeception\nAbsence of gating\nWhitty and Joinson found that online questions are often direct and personal\nWalther and Tidwell argued that emojis and timing replace missing cues\nMcKenna and Bargh\nFast change in technology\nFindings depend on the type of site\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss research into online relationships.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Theories of self-disclosure online\nUse of deception, such as Toma's finding that most dating profiles were inaccurate in some way\nAbsence of gating\nBenefits for shy people\nRisk of fraud\nEvidence from McKenna and Bargh\nTemporal validity\nEthical issues in the use of online data\nComparison with face-to-face relationships\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the three levels of parasocial relationship.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Entertainment-social: the celebrity is a source of fun and gossip (1)\nIntense-personal: the person has obsessive thoughts and strong feelings (1)\nBorderline pathological: fantasies can't be controlled and behaviour is extreme (1)"
+   },
+   {
+    "q": "Outline the attachment theory explanation of parasocial relationships.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They may come from difficulties in early attachment (1)\nInsecure-resistant people are most likely to form them (1)\nThey want closeness but fear rejection, and a celebrity can't reject them (1)\nInsecure-avoidant people prefer to avoid all relationships, so they are less likely to form them (1)"
+   },
+   {
+    "q": "Since her parents split up, Poppy, 14, has spent most of her time on fan sites for one actor. She says that he is the only person who understands her. Explain Poppy's behaviour using the absorption addiction model.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Poppy has a lack in her life since the break-up (1)\nShe has become absorbed in the actor to feel better (1)\nShe may need to spend more and more time on the sites, which is the addiction part (1)\nHer belief that he understands her suggests the intense-personal level (1)"
+   },
+   {
+    "q": "Briefly evaluate explanations of parasocial relationships.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Maltby found that intense interest was linked with anxiety and depression (1), which supports the absorption addiction model (1)\nMcCutcheon found that people with insecure attachment were not more likely to form parasocial relationships (1), which challenges the attachment explanation (1)"
+   },
+   {
+    "q": "Discuss explanations of parasocial relationships.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Levels of relationship\nAbsorption addiction model\nAttachment theory explanation\nMcCutcheon's scale\nMaltby\nMixed evidence on attachment\nCorrelational and self-report data\nDinkha found similar links in two different cultures, which suggests that attachment may be universal\nDescriptive or explanatory value\nReal-life use in identifying people who need support\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "A researcher asks 50 couples how satisfied they are and how much they disclose. The correlation is +0.61. Describe this correlation, name a suitable test for ordinal data and explain one limit of the conclusion.",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "Moderate to strong positive correlation, so more disclosure goes with more satisfaction (1)\nSpearman's rho (1)\nIt does not show cause (1)\nSatisfaction may lead people to disclose more (1)"
+   },
+   {
+    "q": "Suggest one ethical issue in research with couples whose relationship is breaking down and how to deal with it.",
+    "marks": 2,
+    "command": "Suggest",
+    "markScheme": "Answering questions may cause distress (1)\nRemind them that they can withdraw at any time and give them details of support (1)"
+   },
+   {
+    "q": "A researcher asks people to rate their happiness with their partner from 1 to 10. Name the level of measurement and give one reason for your answer.",
+    "marks": 2,
+    "command": "Name",
+    "markScheme": "Ordinal (1)\nThe scores can be put in order, but the gaps between them may not be equal because each person judges differently (1)"
+   }
+  ]
+ },
+ "10": {
+  "name": "Gender",
+  "questions": [
+   {
+    "q": "Which one of these is a pattern of chromosomes in Klinefelter's syndrome?\nA. XX\nB. XY\nC. XXY\nD. X",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "C"
+   },
+   {
+    "q": "Explain the difference between sex and gender.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "Sex is biological and includes chromosomes and hormones (1)\nGender is a psychological and social idea about being male, female or another identity (1)"
+   },
+   {
+    "q": "Outline the role of hormones in biological sex.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "At about eight weeks, a male embryo starts to produce testosterone (1)\nThis leads to male sex organs and affects the brain (1)\nOestrogen controls female sexual development and the menstrual cycle (1)\nOxytocin is linked to bonding and milk release (1)"
+   },
+   {
+    "q": "Briefly evaluate research into the role of hormones in gender behaviour.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Van Goozen's study found changes in behaviour with hormone treatment (1), which supports a role for hormones (1)\nTricker gave men testosterone or a placebo and found no difference in aggression (1), which suggests that the effect is weaker than was thought (1)"
+   },
+   {
+    "q": "Outline androgen insensitivity syndrome.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "A person has XY chromosomes (1)\nTheir body can't respond to testosterone and other androgens (1)\nWith the complete form, they look female at birth and are usually raised as girls, but have no womb (1)"
+   },
+   {
+    "q": "A doctor tests Chris, a tall boy of 15 with little body hair and some breast development. He has problems with reading. Identify the most likely condition and explain your answer.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Klinefelter's syndrome (1)\nHe would have an extra X chromosome, XXY (1)\nTall height, little body hair and breast development are physical signs (1)\nProblems with reading are a psychological sign (1)"
+   },
+   {
+    "q": "Explain how research into diversity in sex development can help us to understand gender.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "People with unusual chromosomes can be compared with those who have typical ones (1)\nDifferences in behaviour may then be linked to chromosomes (1)\nFor example, better reading in Turner syndrome suggests a biological effect (1)\nBut they may also be treated differently by others, so the environment can't be ruled out (1)"
+   },
+   {
+    "q": "Discuss the role of chromosomes and hormones in biological sex.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "SRY gene, testosterone, oestrogen and oxytocin\nDiversity such as Klinefelter's, Turner and androgen insensitivity\nEvidence from van Goozen\nTricker's findings\nReductionism\nInteraction with the environment\nEarly diagnosis leads to better support\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline the difference between binary, non-binary and gender fluid identities.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Binary means identifying as male or female (1)\nNon-binary means not identifying as only one of these (1)\nGender fluid means that a person's identity changes over time (1)"
+   },
+   {
+    "q": "Outline how gender is measured with the Bem Sex Role Inventory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "People rate how well 60 traits describe them (1)\nThey use a scale from one, never true, to seven, always true (1)\n20 traits are masculine, 20 are feminine and 20 are neutral (1)\nScores place them in one of four categories, such as androgynous (1)"
+   },
+   {
+    "q": "Amir scores 5.9 for masculinity and 6.1 for femininity on the BSRI. Leo scores 2.0 and 1.8. Explain what these scores show.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Amir scores highly on both (1), so he is androgynous (1)\nLeo scores low on both (1), so he is undifferentiated (1)"
+   },
+   {
+    "q": "Briefly evaluate the Bem Sex Role Inventory.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It was developed with a large sample, and scores match people's own view of their gender (1), so it has some validity (1)\nThe traits were chosen in America in the 1970s (1), so it may not fit other cultures or modern views (1)"
+   },
+   {
+    "q": "Discuss how psychologists have described and measured gender.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Binary, non-binary and gender fluid identities\nThe BSRI and androgyny\nBem linked androgyny with good mental health\nAdams and Sherer argued that masculine traits are more valued in Western society, so masculine people may be better adjusted\nReliability and temporal validity\nReducing gender to a score may be too simple\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline a biological explanation of gender development.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Chromosomes decide biological sex (1)\nThe SRY gene leads to testes, which release testosterone (1)\nHormones affect the brain before birth (1)\nThis leads to typical differences in behaviour, such as rough play or spatial skill (1)"
+   },
+   {
+    "q": "Explain how the case of David Reimer has been used in the debate about gender development.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "He was born a boy and was raised as a girl after an accident in a medical procedure (1)\nAs a child he did not feel that he was a girl, and he later lived as a man (1)\nThis suggests that biology is important (1)\nBut he was not raised as a girl from birth, and one case can't be generalised (1)"
+   },
+   {
+    "q": "Discuss biological explanations of gender development.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Chromosomes and hormones\nEvidence from hormone treatment and from animals\nReimer\nDiversity in sex development\nSocial explanations such as differential reinforcement\nMany studies are correlational\nRisk of supporting stereotypes, which is socially sensitive\nInteractionist view\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline Kohlberg's theory of gender development.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Children's understanding of gender develops with their thinking (1)\nGender identity: from about two, they know if they are a boy or a girl (1)\nGender stability: from about four, they know that this stays the same over time (1)\nGender constancy: from about six, they know that it stays the same in all situations, and they look for same-sex role models (1)"
+   },
+   {
+    "q": "Read what these children say. Ada, 3: \"I'm a girl. I might be a daddy when I grow up.\" Finn, 7: \"That man has long hair, but he's still a man.\" Identify the stage each child is at and explain your answer.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Ada is at the gender identity stage (1), because she can label herself but does not know that gender lasts over time (1)\nFinn is at the gender constancy stage (1), because he knows that a change in looks does not change gender (1)"
+   },
+   {
+    "q": "Briefly evaluate Kohlberg's theory of gender development.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Slaby and Frey's findings support the link between constancy and interest in same-sex models (1), which fits the theory (1)\nBussey and Bandura found gender-typed preferences at four (1), which is earlier than the theory predicts (1)"
+   },
+   {
+    "q": "Explain two differences between Kohlberg's theory and gender schema theory.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Kohlberg says that children look for same-sex models after constancy at about six (1), but schema theory says that they look for gender information from two or three (1)\nKohlberg describes stages (1), but schema theory describes how information is organised in memory (1)"
+   },
+   {
+    "q": "A child of five is shown a picture of a male nurse and a female doctor. A week later she says that the man was the doctor. Explain this using gender schema theory.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "She has a schema that doctors are men and nurses are women (1)\nThe picture did not fit her schema (1)\nChildren remember information that fits better (1)\nSo her memory was changed to match her schema (1)"
+   },
+   {
+    "q": "Discuss gender schema theory.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Schemas from two or three\nIngroup and outgroup\nSelective attention and memory\nMartin and Halverson's picture study\nZosuls found that some children used gender labels before the age of two, so schemas may form earlier\nIt explains why stereotypes last\nIt does not explain why schemas form in the first place\nRole of parents and culture\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss two explanations of gender development.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Any two, such as Kohlberg and social learning theory, or biological and gender schema theory\nAccurate outlines\nEvidence for and against each\nNature and nurture\nComparison of the role of thinking\nCultural change\nConclusion that several influences work together\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline social learning theory as applied to gender development.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Children observe role models of their own gender (1)\nThey identify with them and imitate them (1)\nThey see others rewarded or punished for gender behaviour, which is vicarious reinforcement (1)\nThey are themselves rewarded for behaviour that fits their gender, which is differential reinforcement (1)"
+   },
+   {
+    "q": "Briefly evaluate social learning theory as an explanation of gender development.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Smith and Lloyd found that mothers gave different toys to babies depending on their clothes (1), which supports differential reinforcement (1)\nThe theory does not explain why children of different ages respond differently (1), which Kohlberg's stages do explain (1)"
+   },
+   {
+    "q": "Discuss social learning theory as an explanation of gender development.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Models, identification, vicarious and differential reinforcement and mediational processes\nSmith and Lloyd\nExplains changing gender roles\nIgnores biology, as in the Reimer case\nDubin's point that a child may learn a behaviour but perform it only when able\nRole of the media\nCultural variation\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline one study of cultural differences in gender roles.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Mead studied three groups in Papua New Guinea (1)\nThe Arapesh were gentle, the Mundugumor were aggressive, and in the Tchambuli women were dominant (1)\nThis suggests that gender roles may be shaped by culture (1)"
+   },
+   {
+    "q": "Briefly evaluate Mead's research on culture and gender.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It was based on living with the people for a long time (1), so it gave detailed information (1)\nFreeman argued that she was influenced by her own expectations (1), so her findings may show observer bias and lack validity (1)"
+   },
+   {
+    "q": "A TV channel plans a children's show in which girls repair cars and boys bake. Explain how this could affect children's gender roles.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Characters act as role models (1)\nChildren may identify with those of their own gender and copy them (1)\nIf characters are praised, this is vicarious reinforcement (1)\nBussey and Bandura found that non-traditional models can reduce stereotypes (1)"
+   },
+   {
+    "q": "Discuss the influence of culture and media on gender roles.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Mead, Buss, and Williams and Best\nMedia role models and self-efficacy\nBussey and Bandura\nMcGhee and Frueh found that children who watched more TV held stronger stereotypes\nDirection of effect\nCounter-stereotypes\nWestern researchers and imposed etic\nNature and nurture\nConclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline one biological explanation of gender incongruence.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Brain sex theory looks at areas that differ between males and females, such as the BSTc (1)\nIt is about 40% larger in typical males (1)\nZhou found that in six transgender women it was a similar size to that of typical females (1)\nThis suggests that the brain may match gender identity and not biological sex (1)"
+   },
+   {
+    "q": "Outline one social or cultural explanation of gender incongruence.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Social constructionism says that gender is created by society and not by biology (1)\nA society that has only two genders makes people choose (1)\nPeople who do not fit may be described as having a problem (1)\nCultures with more than two recognised genders suggest that this is not universal (1)"
+   },
+   {
+    "q": "Briefly evaluate the biological explanation of gender incongruence.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Twin studies such as Heylens's suggest a genetic influence (1), because the rate was higher in identical twins (1)\nHulshoff Pol found that hormone treatment changed the size of the brain (1), so differences found after treatment may not be the cause (1)"
+   },
+   {
+    "q": "Discuss explanations of gender incongruence.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Brain sex theory and genetic evidence\nSocial constructionism and cultural differences\nSmall samples\nEffects of hormone treatment\nTwin rates well below 100%\nReductionism\nSocial sensitivity, as research can reduce or increase stigma\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss biological and social explanations of gender incongruence.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Clear account of both\nZhou and Heylens\nCriticism of brain evidence\nCultures with more than two genders\nFamily influences\nSingle explanations are unlikely to be enough\nSocial sensitivity and the need for respectful language\nInteractionist conclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "In a group of 60 adults, 15 are androgynous, 24 are feminine, 18 are masculine and the rest are undifferentiated. Calculate the percentage in each of the four categories.",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "Androgynous: 15 ÷ 60 = 25% (1)\nFeminine: 24 ÷ 60 = 40% (1)\nMasculine: 18 ÷ 60 = 30% (1)\nUndifferentiated: 3 ÷ 60 = 5% (1)"
+   },
+   {
+    "q": "A researcher counts how many boys and girls choose a car, a doll or a puzzle. Name a suitable statistical test and give two reasons for your choice.",
+    "marks": 3,
+    "command": "Explain",
+    "markScheme": "Chi-Squared (1)\nThe data are nominal, as children are counted in categories (1)\nIt looks for a difference or association between independent groups (1)"
+   },
+   {
+    "q": "Explain two ethical issues in research with people who experience gender incongruence.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Confidentiality: participants may not want others to know (1), so names and details must be removed (1)\nProtection from harm: questions or conclusions may cause distress or stigma (1), so the wording should be respectful and support should be offered (1)"
+   },
+   {
+    "q": "Explain one problem with asking three-year-olds about their understanding of gender.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "They may not have the language to explain what they know (1)\nSo a researcher may think that they understand less than they do, which lowers validity (1)"
+   },
+   {
+    "q": "Suggest one way in which a school could use research into gender roles.",
+    "marks": 2,
+    "command": "Suggest",
+    "markScheme": "Use books and visitors that show people in non-traditional roles (1)\nThese act as role models, so pupils may be less likely to limit their choices because of gender (1)"
+   }
+  ]
+ },
+ "11": {
+  "name": "Cognition and Development",
+  "questions": [
+   {
+    "q": "Which one of Piaget's stages covers children from about two to seven?\nA. Sensorimotor\nB. Pre-operational\nC. Concrete operational\nD. Formal operational",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "B"
+   },
+   {
+    "q": "Outline what is meant by a schema in Piaget's theory.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "A mental structure or set of ideas about an object or action (1)\nIt becomes more complex as a child gains experience (1)"
+   },
+   {
+    "q": "Oscar, 2, calls every four-legged animal \"horse\". On a farm he sees a pig, and his grandmother explains that it is not a horse. Explain Oscar's learning using three of Piaget's concepts.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Calling every animal a horse is assimilation, because he uses his existing schema (1)\nBeing told that he is wrong causes disequilibrium (1)\nHe makes a new schema for pigs, which is accommodation (1)\nThis returns him to balance, which is equilibration (1)"
+   },
+   {
+    "q": "Outline the four stages of intellectual development in Piaget's theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Sensorimotor, from birth to about two: learning through senses and movement, with object permanence (1)\nPre-operational, two to seven: language, but errors in conservation and egocentrism (1)\nConcrete operational, seven to 11: logical thinking about real objects (1)\nFormal operational, from 11: abstract reasoning (1)"
+   },
+   {
+    "q": "Outline how Piaget studied object permanence.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "He showed a baby an object and then hid it under a blanket (1)\nHe watched to see if the baby looked for it (1)\nBabies under about eight months did not search, so he concluded that they lacked object permanence (1)"
+   },
+   {
+    "q": "Outline how Piaget studied egocentrism.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Children sat in front of a model of three mountains (1)\nA doll was placed at a different side (1)\nThey were asked to choose the picture that showed what the doll could see, and younger children chose their own view (1)"
+   },
+   {
+    "q": "A researcher shows Jay, 6, four red flowers and two white flowers. She asks, \"Are there more red flowers or more flowers?\" Jay says, \"More red ones.\" Explain Jay's answer.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Jay lacks class inclusion (1)\nHe can't see that red flowers belong to the larger class of flowers at the same time (1)\nHe compares red with white (1)\nThis is typical of the pre-operational stage (1)"
+   },
+   {
+    "q": "Briefly evaluate Piaget's research into conservation.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "McGarrigle and Donaldson found that 62% of children aged four to six answered correctly when a \"naughty teddy\" moved the counters (1)\nIn the standard version only 16% did (1)\nThis suggests that Piaget's questions confused the children (1)\nSo he may have underestimated what they could do (1)"
+   },
+   {
+    "q": "Discuss Piaget's stages of intellectual development.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "The four stages with characteristics\nConservation, egocentrism and class inclusion\nMcGarrigle and Donaldson\nHughes\nSiegler and Svetina found that children could learn class inclusion with feedback\nSmith found that many teenagers do not reach formal thinking on some tasks\nSimilar order of stages across cultures\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss Piaget's theory of cognitive development. Refer to at least one other theory in your answer.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Schemas, assimilation, accommodation, equilibration and stages\nChallenges to his methods\nVygotsky's stress on other people\nBaillargeon's findings on object permanence\nPractical effect on schools\nRole of motivation\nComparison throughout\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline Vygotsky's view of how children learn.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Children learn first between people and then within themselves (1)\nThey learn from more knowledgeable others (1)\nThey take on the mental tools of their culture, especially language (1)"
+   },
+   {
+    "q": "Outline what is meant by scaffolding.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Help that supports a learner through the zone of proximal development (1)\nWood, Bruner and Ross described features such as keeping the child interested and simplifying the task (1)\nHelp may move from showing, to hints, to general prompts (1)\nIt is reduced as the learner becomes able to work alone (1)"
+   },
+   {
+    "q": "A teacher pairs older pupils with younger ones for reading practice. Use Vygotsky's theory to explain why this could help.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The older pupil is a more knowledgeable other (1)\nThey can work within the younger pupil's zone of proximal development (1)\nThey can scaffold by helping with hard words and then giving less help (1)\nThe younger pupil takes in the skill and can then read alone (1)"
+   },
+   {
+    "q": "Briefly evaluate Vygotsky's theory of cognitive development.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Roazzi and Bryant's findings support the value of an expert partner (1), as those children made better estimates (1)\nIf learning were only social, children in the same group would learn the same things (1), but Howe found that they did not (1)"
+   },
+   {
+    "q": "Compare Piaget's and Vygotsky's theories of cognitive development.",
+    "marks": 4,
+    "command": "Compare",
+    "markScheme": "Both see children as active learners who build knowledge (1)\nPiaget says that children learn mainly by exploring alone, but Vygotsky says that they learn from others (1)\nPiaget describes fixed stages, but Vygotsky does not (1)\nPiaget says that thought comes before language, but Vygotsky says that language shapes thought (1)"
+   },
+   {
+    "q": "Discuss Vygotsky's theory of cognitive development. Refer to its use in education.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Social learning, zone of proximal development and scaffolding\nEvidence from Roazzi and Bryant, and from van Keer and Verhaeghe\nPeer tutoring, group work and teaching assistants\nLiu and Matthews noted that very large classes in China can still learn well with little scaffolding\nComparison with Piaget's discovery learning\nLimits\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the procedure of one violation of expectation study.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Babies of about five months watched a tall and a short rabbit pass behind a screen (1)\nIn the expected event, the short rabbit could not be seen in a high window (1)\nIn the unexpected event, the tall rabbit could not be seen in it either (1)\nResearchers timed how long the babies looked at each (1)"
+   },
+   {
+    "q": "A baby of four months is shown a toy car rolling towards a wall. In one event it stops at the wall. In the other it seems to pass through. The baby looks at the second for much longer. Explain what Baillargeon would conclude.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The second event violates the baby's expectation (1)\nLooking longer suggests surprise (1)\nSo the baby knows that solid objects can't pass through each other (1)\nThis suggests an innate physical reasoning system (1)"
+   },
+   {
+    "q": "Briefly evaluate Baillargeon's explanation of early infant abilities.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It fits the finding that babies in all cultures understand the physical world (1), which suggests that it is innate (1)\nWe can't be sure what a longer look means (1), because babies can't tell us (1)"
+   },
+   {
+    "q": "Explain how Baillargeon's findings challenge Piaget's theory.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Piaget said that object permanence appears at about eight months (1)\nBaillargeon found signs of it at about five months or earlier (1)\nPiaget's task needed babies to search with their hands (1)\nThey may have lacked the motor skill or interest, not the understanding (1)"
+   },
+   {
+    "q": "Discuss Baillargeon's explanation of early infant abilities.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Violation of expectation\nPhysical reasoning system\nEvent categories, such as occlusion and support\nComparison with Piaget\nInference from looking time\nControl of variables\nEvidence for innateness from newborn studies\nResponse to an event is not the same as understanding it\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline Selman's levels of perspective-taking.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "There are five levels from about three years to adulthood (1)\nAt level 0, socially egocentric, a child can't separate their own view from others' (1)\nAt the middle levels, a child can understand another view and then look at themselves from it (1)\nAt the highest level, they see that social rules are needed because views differ (1)"
+   },
+   {
+    "q": "Selman tells a story: Holly promised her father not to climb trees, but her friend's kitten is stuck. Jin, 4, says, \"Her dad will be happy because he likes kittens.\" Explain Jin's answer using Selman's levels.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Jin is at level 0, socially egocentric (1)\nHe can name an emotion but can't see why different people may think differently (1)\nHe gives the father his own feeling about kittens (1)\nHe does not think about the promise from the father's point of view (1)"
+   },
+   {
+    "q": "Briefly evaluate Selman's levels of perspective-taking.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Selman found that the level went up with age in 225 children aged from four to 32 (1), and follow-up studies found few cases of going back (1)\nThe theory looks only at thinking (1), and other factors such as empathy and family also matter (1)"
+   },
+   {
+    "q": "Explain how theory of mind has been used to explain autism.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Many autistic people find it hard to understand what others think or feel (1)\nBaron-Cohen found that only 20% of autistic children passed the Sally-Anne task (1)\n85% of typical children and 86% of children with Down's syndrome passed (1)\nThis suggests that a difficulty with theory of mind may explain some features of autism (1)"
+   },
+   {
+    "q": "Briefly evaluate research into theory of mind.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "The Sally-Anne task may be hard for other reasons, such as memory (1), so a failure may not show a lack of theory of mind (1)\nSome autistic people pass (1), so theory of mind can't be a full explanation of autism (1)"
+   },
+   {
+    "q": "Mia sees her mother put chocolate in a cupboard. While her mother is out, her sister moves it to a drawer. Mia, 3, is asked where her mother will look and she says the drawer. Explain Mia's answer.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Mia knows where the chocolate is (1)\nShe does not understand that her mother has a false belief (1)\nShe thinks that everybody knows what she knows (1)\nTheory of mind for false beliefs usually develops at about four (1)"
+   },
+   {
+    "q": "Discuss theory of mind.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Definition and false belief\nSally-Anne findings\nThe Eyes Task\nLink with autism\nValidity of the tasks\nPerner suggested that it is innate and matures, but others stress social experience\nLiu's review found a similar order but different ages in China and North America\nIt does not explain strengths found in autism\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Briefly evaluate research into mirror neurons.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Brain scans show activity in the same areas when people feel and see disgust (1), which supports a role in empathy (1)\nScans show whole areas and not single cells (1), so there is little direct evidence of mirror neurons in humans (1)"
+   },
+   {
+    "q": "Discuss the role of the mirror neuron system in social cognition.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Rizzolatti's discovery in monkeys\nIntention, empathy and theory of mind\nHaker found activity in an area linked with mirror neurons when people caught a yawn\nThe \"broken mirror\" theory of autism\nEvidence from scans is indirect\nHickok questioned whether they are for understanding or for planning action\nMixed findings in autism\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss the development of social cognition.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Selman's levels, theory of mind and the mirror neuron system\nEvidence for each\nBiological and cognitive explanations\nAutism\nCorrelation and artificial tasks\nPractical use in social skills training\nNature and nurture\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Explain one difference between Selman's perspective-taking and Piaget's idea of egocentrism.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Piaget looked at physical perspective, such as what a doll can see (1)\nSelman looked at social perspective, such as what a person thinks or feels (1)\nSelman said that this develops separately (1)\nSo a child may understand what another can see before what another thinks (1)"
+   },
+   {
+    "q": "In a conservation study, 24 of 40 five-year-olds and 38 of 40 eight-year-olds gave the correct answer. Calculate the percentage for each age. What does this suggest about Piaget's theory?",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "Five-year-olds: 24 ÷ 40 × 100 = 60% (1)\nEight-year-olds: 38 ÷ 40 × 100 = 95% (1)\nConservation improves with age, which supports the theory (1)\nBut more than half of the five-year-olds were correct, so it may develop earlier than he thought (1)"
+   },
+   {
+    "q": "A researcher times how long the same 20 babies look at an expected and an unexpected event. Name the experimental design. Explain how to deal with order effects.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Repeated measures (1)\nUse counterbalancing (1)\nHalf of the babies see the expected event first and half see the unexpected one first (1)\nSo any effect of tiredness is spread evenly between the conditions (1)"
+   },
+   {
+    "q": "Explain one ethical issue in research with babies.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "They can't give consent themselves (1)\nSo consent must be given by a parent, who can stop the study if the baby becomes upset (1)"
+   },
+   {
+    "q": "Suggest three ways in which a primary school could use Piaget's theory.",
+    "marks": 3,
+    "command": "Suggest",
+    "markScheme": "Let children explore and find things out for themselves (1)\nUse real objects before abstract ideas (1)\nWait until children are ready before teaching certain ideas, such as formal reasoning (1)"
+   },
+   {
+    "q": "Explain what is meant by disequilibrium and how it leads to learning.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "A child meets something that they can't understand with their existing schemas, which feels unpleasant (1)\nThey are motivated to explore and change their schemas to restore balance (1)"
+   },
+   {
+    "q": "Two teachers disagree. One says, \"Let them work it out.\" The other says, \"Show them, then step back.\" Identify the theorist who would support each and explain why.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The first fits Piaget (1), because children should discover ideas for themselves (1)\nThe second fits Vygotsky (1), because an expert should scaffold and then withdraw help (1)"
+   },
+   {
+    "q": "Outline what is meant by the physical reasoning system.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "An innate system that gives babies a basic understanding of the physical world (1)\nIt lets them learn details more easily, for example that objects do not vanish when hidden (1)"
+   },
+   {
+    "q": "Explain one reason why Piaget's use of his own children in research may be a problem.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "The sample was very small and came from one well-educated family (1)\nSo the findings may not generalise, and he may have been biased in how he saw their behaviour (1)"
+   }
+  ]
+ },
+ "12": {
+  "name": "Schizophrenia",
+  "questions": [
+   {
+    "q": "Which one of these is a positive symptom of schizophrenia?\nA. Avolition\nB. Speech poverty\nC. Hallucinations\nD. Lack of emotion",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "C"
+   },
+   {
+    "q": "Outline what is meant by speech poverty.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "A reduction in the amount and quality of speech (1)\nFor example, long delays before short replies (1)"
+   },
+   {
+    "q": "Outline what is meant by delusions, with an example.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "Beliefs that have no basis in reality (1)\nFor example, believing that you are a famous historical figure or that you are being followed (1)"
+   },
+   {
+    "q": "A psychiatrist sees a patient with very low mood who also believes that he has a special mission from God. Explain two issues that could make diagnosis difficult.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Co-morbidity: he may have depression and schizophrenia together (1), so it is not clear if there is one disorder or two (1)\nSymptom overlap: delusions also occur in bipolar disorder (1), so he may be given the wrong diagnosis (1)"
+   },
+   {
+    "q": "Explain how culture bias may affect the diagnosis of schizophrenia.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Clinicians may judge behaviour by the norms of their own culture (1)\nIn some cultures, hearing the voices of ancestors is normal (1)\nThis may be seen as a hallucination by a Western clinician (1)\nSo people from some groups may be diagnosed too often (1)"
+   },
+   {
+    "q": "Explain how gender bias may affect the diagnosis of schizophrenia.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Since the 1980s, men have been diagnosed more often than women (1)\nWomen may function better at work and in relationships (1)\nSo their symptoms may be hidden or seen as less serious (1)\nThis means that they may not get the treatment that they need (1)"
+   },
+   {
+    "q": "Briefly evaluate the reliability of the diagnosis of schizophrenia.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Osório found agreement of +0.97 between pairs of clinicians using the DSM-5 (1), which shows excellent reliability (1)\nEarlier work such as Cheniaux's found low agreement (1), so reliability depends on the system and the training used (1)"
+   },
+   {
+    "q": "Discuss the reliability and validity of the diagnosis of schizophrenia.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Meaning of both terms in diagnosis\nOsório and Cheniaux\nCo-morbidity, overlap, and gender and culture bias\nConsequences of poor validity\nUse of clear criteria\nEscobar suggested that white psychiatrists may distrust or over-interpret what Black patients say\nImprovements over time\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss issues in the diagnosis of schizophrenia.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Reliability and validity\nAll four issues with evidence\nReal-life effects such as stigma\nSocial sensitivity\nImproved systems\nWhether schizophrenia is one disorder\nWays to reduce bias, such as training and more diverse clinicians\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the genetic explanation for schizophrenia.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Schizophrenia runs in families (1)\nThe closer the genetic link, the higher the risk (1)\nIt is polygenic, so different combinations of genes can lead to it (1)"
+   },
+   {
+    "q": "The risk of schizophrenia is about 1% in the general population, 9% for siblings, 17% for non-identical twins and 48% for identical twins. Explain what these figures suggest.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The risk rises as more genes are shared (1), which suggests a genetic influence (1)\nNon-identical twins have a higher risk than other siblings although they share the same proportion of genes (1), so a shared environment also matters (1)"
+   },
+   {
+    "q": "Briefly evaluate the genetic explanation for schizophrenia.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Adoption studies such as Tienari's separate genes from upbringing (1), and they still show a raised risk (1)\nThe rate for identical twins is well below 100% (1), so genes can't be a complete explanation (1)"
+   },
+   {
+    "q": "Outline the role of dopamine in schizophrenia.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The original hypothesis said that too much dopamine in the subcortex causes positive symptoms (1)\nFor example, high levels in areas linked with speech may lead to hearing voices (1)\nLater work added low dopamine in the prefrontal cortex (1)\nThis may explain negative symptoms and problems with thinking (1)"
+   },
+   {
+    "q": "Briefly evaluate the dopamine hypothesis.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Drugs that raise dopamine can make symptoms worse, and drugs that lower it can reduce them (1), which supports the hypothesis (1)\nOther neurotransmitters, such as glutamate, also seem to be involved (1), so it may be too simple (1)"
+   },
+   {
+    "q": "Explain what is meant by neural correlates of schizophrenia and give one example.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Patterns of brain structure or activity that occur with symptoms (1)\nThey may be part of the cause (1)\nFor example, low activity in the ventral striatum has been linked with avolition (1)\nThis is because the area is involved in expecting a reward (1)"
+   },
+   {
+    "q": "Discuss neural correlates of schizophrenia.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Original and updated dopamine hypothesis\nOther correlates, such as enlarged ventricles or low ventral striatum activity\nAmphetamine and drug evidence\nCorrelation is not cause\nEffects of medication on the brain\nGlutamate\nPractical value for treatment\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline the double-bind theory.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "A child often receives conflicting messages from a parent (1)\nThey fear doing the wrong thing and are punished with a loss of love (1)\nThey come to see the world as confusing and dangerous, which may lead to disorganised thinking and paranoia (1)"
+   },
+   {
+    "q": "Liam came home from hospital after treatment for schizophrenia. His parents criticise him daily, and his mother says that she has given up her life for him. Within two months he is back in hospital. Explain this using research into family dysfunction.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "His family shows high expressed emotion (1)\nDaily criticism and emotional over-involvement are examples of it (1)\nThis causes stress for Liam (1)\nStress can trigger a relapse in someone who is vulnerable (1)"
+   },
+   {
+    "q": "Briefly evaluate family dysfunction as an explanation for schizophrenia.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Read found that a large share of people with schizophrenia had been abused in childhood (1), which supports a link with family problems (1)\nThere is little evidence for the double bind (1), and such theories can lead to parents being blamed (1)"
+   },
+   {
+    "q": "Outline cognitive explanations for schizophrenia.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Schizophrenia is linked with problems in processing information (1)\nIn metarepresentation dysfunction, a person can't recognise their own thoughts, so hears them as voices (1)\nIn central control dysfunction, a person can't stop automatic thoughts (1)\nThis may explain disorganised speech, because each word triggers others (1)"
+   },
+   {
+    "q": "Briefly evaluate cognitive explanations for schizophrenia.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Stirling's Stroop findings support a problem with central control (1), as patients took about twice as long as controls (1)\nThey explain what is happening now but not why it began (1), so they are a proximal and not a distal explanation (1)"
+   },
+   {
+    "q": "Discuss psychological explanations for schizophrenia.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Double bind, expressed emotion and dysfunctional thought processing\nEvidence from Read, Tienari and Stirling\nRetrospective reports\nParent blaming\nSupport from the success of CBT and family therapy\nCognitive problems may themselves have a biological basis\nInteraction with genes\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss one biological and one psychological explanation for schizophrenia.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Accurate account of each\nResearch support and challenge\nNature and nurture\nDeterminism and reductionism\nImplications for treatment\nDiathesis-stress as a way to combine them\nReasoned conclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Explain two differences between typical and atypical antipsychotics.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Typical drugs act mainly on dopamine (1), but atypical ones also act on serotonin and other receptors (1)\nTypical drugs mainly reduce positive symptoms (1), but some atypical ones may also improve mood and thinking (1)"
+   },
+   {
+    "q": "Briefly evaluate the use of antipsychotic drugs.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "They allow many people to live outside hospital (1), and trials show that they work better than placebos (1)\nSide effects may be serious (1), so some people stop taking them and relapse (1)"
+   },
+   {
+    "q": "A doctor has given a patient a typical antipsychotic for a year. His voices have gone, but he has uncontrolled movements of his mouth and little motivation. Explain what may be happening and suggest what the doctor could do.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The drug has blocked dopamine, so his positive symptoms have fallen (1)\nThe movements may be tardive dyskinesia, a side effect of long-term use (1)\nTypical drugs do little for negative symptoms such as avolition (1)\nThe doctor could change to an atypical drug and offer therapy (1)"
+   },
+   {
+    "q": "Discuss drug therapy for schizophrenia.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Typical and atypical drugs and their action\nThornley and Meltzer\nHealy's concerns about data\nSide effects\nThe link to the dopamine hypothesis\nEthics of use to calm patients, or the \"chemical cosh\"\nCost compared with therapy\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline how CBT is used to treat schizophrenia.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It usually takes place over five to 20 sessions (1)\nIt helps people to understand where their symptoms come from (1)\nIrrational beliefs are challenged, for example by testing the evidence (1)\nPeople learn to cope with symptoms, such as seeing voices as less powerful (1)"
+   },
+   {
+    "q": "Briefly evaluate CBT as a treatment for schizophrenia.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Jauhar's review of 34 studies found small but significant effects (1), which supports its use (1)\nIt needs motivation and insight (1), so it may not suit people with severe negative symptoms (1)"
+   },
+   {
+    "q": "Outline how family therapy is used to treat schizophrenia.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The therapist works with the whole family (1)\nThey reduce anger and guilt and improve communication (1)\nThey teach the family about the disorder (1)\nThey help relatives to balance caring with their own lives, which lowers expressed emotion and relapse (1)"
+   },
+   {
+    "q": "Briefly evaluate family therapy as a treatment for schizophrenia.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "McFarlane's review found that it cut relapse rates by about 50 to 60% (1), which is a large benefit (1)\nIt saves money because fewer people return to hospital (1), and it also supports the relatives who give most of the care (1)"
+   },
+   {
+    "q": "Discuss psychological therapies for schizophrenia.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "CBT and family therapy described\nJauhar and McFarlane\nThey improve quality of life but do not cure\nCost and access to trained therapists\nOften studied alongside drugs, so the effects are hard to separate\nSuitability for different people\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Explain how the diathesis-stress model has changed since it was first proposed.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Meehl's early version said that the diathesis was a single gene (1)\nWe now know that many genes are involved and that early trauma can also create a vulnerability (1)\nStress was first seen as mainly from parenting (1)\nIt now includes anything that may trigger the disorder, such as heavy cannabis use (1)"
+   },
+   {
+    "q": "Discuss the interactionist approach to schizophrenia.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Diathesis-stress, old and new\nTienari\nTarrier's trial with 315 patients\nCombination of drugs and therapy\nMore realistic than single explanations\nWe do not fully know how the factors combine\nTreatment success does not prove the cause\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Hollie's mother has schizophrenia. Hollie was well until she went to university, where she smoked cannabis and struggled with exams. She now hears voices. Discuss the interactionist approach to explaining and treating schizophrenia. Refer to Hollie in your answer.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Hollie may have a genetic vulnerability from her mother\nExams, moving and cannabis are stressors that may have triggered it\nTienari supports this view\nTreatment should combine antipsychotics with CBT\nTarrier's findings\nFamily therapy could help if the home is stressful\nIt is not known exactly how genes and stress interact\nIt is better than a single explanation, which could not account for why she was well before\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge, 4 for using the material in the question and 6 for evaluation."
+   },
+   {
+    "q": "In a trial, 60 people had drugs only and 60 had drugs and family therapy. After a year, 27 in the first group and 12 in the second had relapsed. Calculate the relapse rate for each group and say what the results suggest.",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "Drugs only: 27 ÷ 60 × 100 = 45% (1)\nDrugs and family therapy: 12 ÷ 60 × 100 = 20% (1)\nRelapse was less common with family therapy added (1)\nThis supports combining treatments (1)"
+   },
+   {
+    "q": "Explain one ethical issue in research with people who have schizophrenia.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "They may not be able to give fully informed consent if they have severe symptoms (1)\nSo consent may also be needed from a relative or carer, and checked again when they are well (1)"
+   },
+   {
+    "q": "A researcher compares the number of symptoms, treated as ordinal data, before and after CBT in the same people. Name a suitable statistical test and give two reasons.",
+    "marks": 3,
+    "command": "Name",
+    "markScheme": "Wilcoxon (1)\nIt is a test of difference with a repeated measures design (1)\nThe data are ordinal (1)"
+   },
+   {
+    "q": "Outline what is meant by expressed emotion.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "The level of emotion, especially negative emotion, that relatives show towards a person with schizophrenia (1)\nIt includes critical comments, hostility and over-involvement, which can lead to relapse (1)"
+   },
+   {
+    "q": "Suggest how effective treatment for schizophrenia could benefit the economy.",
+    "marks": 2,
+    "command": "Suggest",
+    "markScheme": "Fewer people would need to stay in hospital, which costs a great deal (1)\nMore people with schizophrenia, and relatives who care for them, could work (1)"
+   }
+  ]
+ },
+ "13": {
+  "name": "Eating Behaviour",
+  "questions": [
+   {
+    "q": "Which one of these hormones signals that the body has enough stored fat?\nA. Ghrelin\nB. Leptin\nC. Cortisol\nD. Oxytocin",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "B"
+   },
+   {
+    "q": "Outline the evolutionary explanation for food preferences.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Our ancestors who liked energy-rich food such as sweet and fatty food were more likely to survive (1)\nThose who disliked bitter food avoided poison (1)\nThey passed these preferences on in their genes (1)"
+   },
+   {
+    "q": "A child of three refuses every new vegetable. Her baby sister pulls a face at grapefruit but smiles at banana. Explain the behaviour of both children using the evolutionary explanation.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The older child shows neophobia (1), which protected young children from unsafe food once they could move about (1)\nThe baby dislikes bitter food, which may be poisonous (1), and likes sweet food, which gives energy (1)"
+   },
+   {
+    "q": "Briefly evaluate the evolutionary explanation for food preferences.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Newborn babies show the same responses to tastes (1), which suggests that they are innate (1)\nCultures differ greatly in what they eat (1), so learning must also play a part (1)"
+   },
+   {
+    "q": "Outline the role of learning in food preferences.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Children link food with pleasant or unpleasant events through classical conditioning (1)\nThey are rewarded for eating certain foods, which is operant conditioning (1)\nThey copy parents and friends, which is social learning (1)\nCulture teaches which foods are normal or allowed (1)"
+   },
+   {
+    "q": "Explain how social and cultural influences can affect what children like to eat.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Parents decide which foods are in the home and act as models (1)\nFriends and people on television are also copied (1)\nCultures have rules about food, such as avoiding certain meats (1)\nMeals at special events link food with pleasure (1)"
+   },
+   {
+    "q": "Briefly evaluate the role of learning in food preferences.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Birch's studies found that children came to like a vegetable when others chose it (1), which supports social learning (1)\nIt is hard to teach children to like food by linking it with a flavour that they already like (1), so conditioning may have a limited effect (1)"
+   },
+   {
+    "q": "Discuss explanations for food preferences.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Evolution: sweet, salt, fat, bitter, neophobia and taste aversion\nLearning: conditioning, family, peers and culture\nSteiner\nGarcia\nBirch\nNature and nurture\nModern diets make some evolved preferences harmful\nAn interaction is likely\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss the evolutionary explanation for food preferences. Refer to one other explanation in your answer.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Preferences and their survival value\nNeophobia and taste aversion\nBabies' responses\nGarcia\nCultural variation\nChanges over a lifetime\nLearning explanation for comparison\nEvolutionary claims are hard to test directly\nConclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the role of the hypothalamus in eating behaviour.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "It keeps energy in the body in balance, which is homeostasis (1)\nThe lateral hypothalamus starts eating when glucose is low (1)\nThe ventromedial hypothalamus stops eating when glucose is high (1)"
+   },
+   {
+    "q": "A rat has a damaged ventromedial hypothalamus. Explain what is likely to happen to its eating and weight.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The ventromedial hypothalamus is the satiety centre (1)\nWhen it is damaged, the rat does not get the signal to stop eating (1)\nIt overeats (1)\nIts weight rises a great deal (1)"
+   },
+   {
+    "q": "Explain how ghrelin and leptin work together to control eating.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Ghrelin rises when the stomach is empty and signals hunger to the hypothalamus (1)\nIt falls after food is eaten (1)\nLeptin is released by fat cells (1)\nAs fat stores rise, more leptin reaches the brain and appetite is reduced (1)"
+   },
+   {
+    "q": "Briefly evaluate the dual-centre model of eating.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Early studies of rats with brain damage supported it (1), as different damage caused overeating or refusal to eat (1)\nLater work found that other areas and hormones are involved (1), so the model is too simple (1)"
+   },
+   {
+    "q": "Outline one genetic explanation for anorexia nervosa.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "People inherit genes that make them vulnerable, as shown by higher concordance in identical twins (1)\nMany genes are likely to be involved, for example one linked to how the body deals with cholesterol (1)"
+   },
+   {
+    "q": "In a study of twins, the concordance rate for anorexia was 56% for identical twins and 5% for non-identical twins. Explain what these results suggest and give one limitation.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The rate is much higher for identical twins, who share all of their genes (1), so genes seem to play a large part (1)\nIt is not 100%, so the environment matters too (1)\nIdentical twins may also be treated more alike, so some of the difference may not be genetic (1)"
+   },
+   {
+    "q": "Outline a neural explanation for anorexia nervosa.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Unusual levels of neurotransmitters may be involved (1)\nHigh serotonin activity may cause anxiety, and eating less reduces it (1)\nDopamine may also be affected, so food gives less pleasure (1)\nResearch measures their breakdown products after recovery, to rule out the effects of starvation (1)"
+   },
+   {
+    "q": "Discuss biological explanations for anorexia nervosa.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Genetic and neural explanations\nHolland's twin study\nKaye's findings on serotonin and dopamine\nCause or effect of starvation\nEqual environments assumption\nReductionism\nCultural differences\nDiathesis-stress\nLess blame on the person and family\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Mei's parents check her homework, choose her friends and read her messages. They say that there are no problems in the family. Mei has started to eat only 400 calories a day. Use family systems theory to explain Mei's behaviour.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The family is enmeshed, because there are few boundaries between them (1)\nThey are overprotective and deny conflict (1)\nMei lacks autonomy (1)\nControlling her food gives her a sense of independence and control (1)"
+   },
+   {
+    "q": "Briefly evaluate family systems theory as an explanation for anorexia.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Strauss and Ryan found that women with anorexia had less sense of autonomy than others (1), which supports the theory (1)\nOther studies have found that families of people with anorexia are not more enmeshed (1), so the evidence is mixed (1)"
+   },
+   {
+    "q": "Outline the cognitive explanation for anorexia nervosa.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "People have distorted ideas about their body, such as seeing themselves as overweight (1)\nThis leads them to misread how they feel as being fat (1)\nThey have irrational beliefs, such as perfectionism or all-or-nothing thinking (1)\nThese thoughts keep them dieting (1)"
+   },
+   {
+    "q": "Briefly evaluate the cognitive explanation for anorexia nervosa.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "CBT that targets these thoughts helps some people (1), which gives the explanation practical value (1)\nDistorted thoughts may be a result of starvation (1), so they may keep anorexia going but not start it (1)"
+   },
+   {
+    "q": "Briefly evaluate social learning theory as an explanation for anorexia nervosa.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Becker found that attitudes to eating changed in Fiji after television arrived (1), which supports the role of media models (1)\nAnorexia existed long before modern media (1), so models can't be the only cause (1)"
+   },
+   {
+    "q": "Discuss biological and psychological explanations for anorexia nervosa.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "One or more of each\nHolland, Kaye, Becker, and Strauss and Ryan\nNature and nurture\nCorrelation\nSocial sensitivity and blame\nTreatments that follow from each\nGender bias, because most research is on women\nInteractionist conclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline a neural explanation for obesity.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Low levels of dopamine or fewer receptors in the brain's reward system may mean that food gives less pleasure (1)\nPeople then eat more in order to feel the same reward (1)\nLow serotonin may also give the hypothalamus the wrong signal about being full (1)"
+   },
+   {
+    "q": "Briefly evaluate biological explanations for obesity.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Adoption and twin studies suggest a strong genetic influence (1), so obesity is not simply a lack of willpower (1)\nRates have risen quickly in recent years (1), which must be due to the environment (1)"
+   },
+   {
+    "q": "Explain how restraint theory can account for obesity.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "People who try to lose weight limit what they eat (1)\nThey think about food more and more (1)\nThey ignore their body's signals of hunger and fullness (1)\nWhen they lose control, they eat too much, so dieting can lead to weight gain (1)"
+   },
+   {
+    "q": "Tyler has been on a strict diet for a week. At a party he eats one slice of cake. He thinks, \"I've ruined it now,\" and eats five more slices. Explain Tyler's behaviour using the boundary model.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Tyler is a restrained eater who sets his own diet boundary (1)\nOne slice of cake takes him past it (1)\nThis leads to the \"what the hell\" effect and disinhibition (1)\nHe keeps eating until he reaches or passes the satiety boundary (1)"
+   },
+   {
+    "q": "Briefly evaluate restraint theory as an explanation for obesity.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Wardle and Beales found that women on a diet ate more in a later test than those who exercised (1), which supports the theory (1)\nMany people do lose weight by dieting (1), so different kinds of restraint, rigid and flexible, may have different effects (1)"
+   },
+   {
+    "q": "Discuss psychological explanations for obesity.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Restraint theory, disinhibition and the boundary model\nHerman and Mack\nSavage\nWardle and Beales\nRigid and flexible restraint\nSamples of women students\nBiological factors\nPractical advice about diets\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss explanations for obesity.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Genetic and neural\nRestraint, disinhibition and boundary model\nStunkard\nHerman and Mack\nEnvironment with cheap food and little exercise\nFree will and determinism\nSocial sensitivity of blame\nEconomic cost of obesity\nInteractionist conclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the procedure and findings of one study of disinhibition.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Herman and Mack gave participants no, one or two milkshakes (1)\nThey then asked them to taste ice cream and eat as much as they liked (1)\nRestrained eaters ate more ice cream after milkshakes, but unrestrained eaters ate less (1)"
+   },
+   {
+    "q": "Restrained eaters who had a milkshake ate a mean of 210 g of ice cream. Those who had no milkshake ate 150 g. Calculate the percentage increase and say what it suggests.",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "210 − 150 = 60 (1)\n60 ÷ 150 × 100 = 40% (1)\nRestrained eaters ate more after they had already eaten (1)\nThis suggests that breaking a diet leads to disinhibition (1)"
+   },
+   {
+    "q": "A researcher plans to study eating in teenagers. Explain two ethical issues and how each could be dealt with.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Questions about weight may cause harm or distress (1), so the wording should be careful and support should be offered (1)\nParticipants under 16 need consent from a parent (1), as well as agreeing to take part themselves (1)"
+   },
+   {
+    "q": "Explain one problem with using food diaries to measure what people eat.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "People may forget or lie because they feel embarrassed (1)\nThis is social desirability bias and lowers validity (1)"
+   },
+   {
+    "q": "Suggest one way in which research into food preferences could help parents.",
+    "marks": 2,
+    "command": "Suggest",
+    "markScheme": "Offer a new food many times and eat it in front of the child (1)\nThis reduces neophobia through familiarity and social learning (1)"
+   },
+   {
+    "q": "A researcher looks for a relationship between the number of diets a person has tried and their weight in kilograms. Both are treated as interval data and are normally distributed. Name a suitable statistical test and give a reason.",
+    "marks": 2,
+    "command": "Name",
+    "markScheme": "Pearson's r (1)\nIt tests a correlation with interval data (1)"
+   },
+   {
+    "q": "Explain why findings from research on eating in rats may not apply to humans.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "Human eating is affected by culture, media and beliefs as well as by hunger (1)\nSo biological findings from rats may give only part of the picture (1)"
+   },
+   {
+    "q": "Outline what is meant by autonomy in family systems theory.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "A person's experience of being an independent individual (1)\nIn an enmeshed family, the child's autonomy is limited, so they may use food to gain it (1)"
+   },
+   {
+    "q": "Outline what is meant by a taste aversion.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "Learning to dislike and avoid a food after becoming ill (1)\nIt can happen after one experience, which had survival value (1)"
+   },
+   {
+    "q": "Explain how findings about eating behaviour could be used to benefit the economy.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Obesity costs the health service a large amount of money (1)\nUnderstanding its causes can lead to better prevention, such as advice on flexible diets (1)\nFewer people would need treatment (1)\nHealthier people take less time off work, so productivity rises (1)"
+   }
+  ]
+ },
+ "14": {
+  "name": "Stress",
+  "questions": [
+   {
+    "q": "Which one of these is released by the adrenal cortex?\nA. ACTH\nB. Adrenaline\nC. CRF\nD. Cortisol",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "D"
+   },
+   {
+    "q": "Outline the sympathomedullary pathway.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "The hypothalamus activates the sympathetic branch of the nervous system (1)\nThe adrenal medulla releases adrenaline and noradrenaline (1)\nThese cause the fight or flight response, such as a faster heart rate (1)"
+   },
+   {
+    "q": "Explain two differences between the sympathomedullary pathway and the hypothalamic pituitary-adrenal system.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The first deals with sudden stress (1), but the second deals with long-term stress (1)\nThe first releases adrenaline from the adrenal medulla (1), but the second releases cortisol from the adrenal cortex (1)"
+   },
+   {
+    "q": "Priya's car skids on ice. Her heart pounds, but she feels calm again after half an hour. Tom has cared for his ill wife for two years and is often ill himself. Explain these cases using the physiology of stress.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Priya's sympathomedullary pathway released adrenaline (1), and the parasympathetic branch then returned her to normal (1)\nTom's stress is long-term, so it involves the hypothalamic pituitary-adrenal system and cortisol (1)\nThis can weaken the immune system, so he is ill more often (1)"
+   },
+   {
+    "q": "Briefly evaluate the general adaptation syndrome.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Selye found the same reaction in rats to different stressors such as cold and surgery (1), which supports a general response (1)\nMason found that monkeys' cortisol differed between stressors (1), so the response may not be the same for all (1)"
+   },
+   {
+    "q": "Outline the role of cortisol in the stress response.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is released by the adrenal cortex when stress continues (1)\nIt affects how glucose is used, which gives the body energy (1)\nIt suppresses the immune system when levels stay high (1)\nIts level is controlled by negative feedback (1)"
+   },
+   {
+    "q": "Discuss the physiology of stress.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "General adaptation syndrome\nBoth systems\nRole of cortisol\nSelye and Mason\nTend and befriend\nLazarus's point that how we appraise a stressor matters\nUse in treating people who have low cortisol\nResearch mostly on males\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline one study of stress and immunosuppression.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Kiecolt-Glaser took blood from 75 medical students a month before and during exams (1)\nShe measured natural killer cell activity and gave questionnaires on stress (1)\nActivity was lower during exams, most of all in lonely students (1)"
+   },
+   {
+    "q": "Explain how stress may lead to cardiovascular disorders.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Stress raises heart rate and blood pressure (1)\nHigh pressure can damage the lining of blood vessels (1)\nGlucose and fats released for energy may build up and block them (1)\nThis raises the risk of a heart attack or stroke (1)"
+   },
+   {
+    "q": "Briefly evaluate research into stress and illness.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Studies of real events such as exams have high ecological validity (1), so they apply to everyday stress (1)\nMany are correlational or natural experiments (1), so other factors such as poor sleep could explain the results (1)"
+   },
+   {
+    "q": "Outline the use of the Social Readjustment Ratings Scale to measure stress.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is a list of 43 life events (1)\nEach has a score in life change units, such as 100 for the death of a spouse (1)\nPeople tick the events that they have had in a set time, such as the last year (1)\nThe total shows how much stress they have had, and over 300 suggests a high risk of illness (1)"
+   },
+   {
+    "q": "Jess has had a divorce and a new job this year. Omar has had no big changes, but he loses things, argues with neighbours and sits in traffic every day. Use research into sources of stress to predict who is more likely to be unwell.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Jess has had life changes that need adjustment (1), and Rahe found a link between life changes and illness (1)\nOmar has many daily hassles (1), and Kanner found that hassles predicted symptoms better, so Omar may be more at risk (1)"
+   },
+   {
+    "q": "Briefly evaluate research into life changes as a source of stress.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Rahe's study of over 2,600 sailors measured events before the illness (1), so recall of the illness did not affect the scores (1)\nThe scale mixes positive and negative events (1), so a high score may not mean harmful stress (1)"
+   },
+   {
+    "q": "Briefly evaluate research into daily hassles as a source of stress.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Kanner and others have found that hassles predict symptoms better than life changes (1), so they are an important source of stress (1)\nPeople have to remember many small events (1), so they may forget or exaggerate them (1)"
+   },
+   {
+    "q": "Discuss life changes and daily hassles as sources of stress.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Definitions and the scales\nRahe\nKanner\nIndividual differences in how events are seen\nCorrelation\nLife changes may lead to more hassles\nRetrospective recall\nEffect of uplifts\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline the effects of workload and control on workplace stress.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "A high workload can cause stress and illness (1)\nLow control over how or when work is done also causes stress (1)\nThe two combine, as in the job demands-control model (1)\nHigh control may protect people from the effect of a high workload (1)"
+   },
+   {
+    "q": "Briefly evaluate research into workplace stress.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Bosma's study had a sample of over 10,000 civil servants of different grades (1), so findings are likely to be reliable (1)\nMeier found that control could increase stress in people who lacked confidence in their ability (1), so more control does not help everyone (1)"
+   },
+   {
+    "q": "Discuss research into workplace stress.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Workload and control\nBosma and Johansson\nJob demands-control model\nWarr's suggestion that too little work is also stressful\nCultural differences in the value placed on control\nChanges in work, such as working from home\nBenefits for employers and for the economy\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Compare the Social Readjustment Ratings Scale with the Hassles and Uplifts Scale.",
+    "marks": 4,
+    "command": "Compare",
+    "markScheme": "Both are self-report scales (1)\nThe first measures major life events, but the second measures small daily ones (1)\nThe first is about a long period, such as a year, but the second is about a shorter time, such as a month (1)\nThe second also measures positive events separately (1)"
+   },
+   {
+    "q": "Briefly evaluate the use of self-report scales to measure stress.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "They are quick and give numbers that can be compared (1), so large samples can be studied (1)\nPeople may not remember accurately or may not be honest (1), so validity is reduced (1)"
+   },
+   {
+    "q": "A researcher wants to measure stress in people who are watching a horror film. Suggest a suitable measure and explain your choice.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Skin conductance response (1)\nIt records changes from moment to moment (1)\nIt is linked to the sympathetic branch, which people can't easily control (1)\nA questionnaire would interrupt the film or depend on memory (1)"
+   },
+   {
+    "q": "Discuss ways of measuring stress.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Self-report scales: SRRS and Hassles and Uplifts\nPhysiological: skin conductance and others, such as cortisol in saliva or blood pressure\nReliability and validity\nLie detection use\nCost\nSubjective nature of stress\nCombining measures gives a fuller picture\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline Type A, Type B and Type C behaviour.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Type A: competitive, in a hurry and hostile (1), linked with heart disease (1)\nType B: relaxed and patient, with a lower risk (1)\nType C: holds back emotions and avoids conflict, and has been linked with cancer (1)"
+   },
+   {
+    "q": "Briefly evaluate research into Type A behaviour.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Friedman and Rosenman followed about 3,000 men for over eight years (1), so they could see who later became ill (1)\nLater studies found that hostility was the only part that mattered (1), so the Type A label is too broad (1)"
+   },
+   {
+    "q": "Two nurses work long shifts on a busy ward. Ava says, \"I love helping, and I can always find a way.\" Will says, \"There's no point trying, nothing I do makes a difference.\" Use hardiness to explain who is likely to cope better.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Ava is likely to cope better (1)\n\"I love helping\" shows commitment (1)\n\"I can always find a way\" shows control (1)\nWill lacks control, so he is more likely to feel stress and become ill (1)"
+   },
+   {
+    "q": "Discuss hardiness as a factor in stress.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Commitment, challenge and control\nKobasa's study of managers\nMaddi's study at Illinois Bell Telephone\nBartone's work with US special forces\nHardiness may simply be low negative feeling\nSelf-report and correlation\nTraining people to be hardy\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline how drug therapy is used to manage stress.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Benzodiazepines increase the effect of GABA (1)\nThis slows brain activity and makes people feel calm (1)\nBeta blockers block receptors for adrenaline (1)\nThis lowers heart rate and blood pressure without making people sleepy (1)"
+   },
+   {
+    "q": "Briefly evaluate drug therapy for stress.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Drugs work quickly and are easy to take (1), so they are useful for short-term stress (1)\nBenzodiazepines can lead to dependence (1), and drugs do not deal with the cause of the stress (1)"
+   },
+   {
+    "q": "Briefly evaluate stress inoculation therapy.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It gives people skills to use with future stressors (1), so the benefits can last (1)\nIt takes time and motivation (1), so some people leave before the end (1)"
+   },
+   {
+    "q": "Outline how biofeedback is used to manage stress.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "A machine shows the person a signal of a body response, such as heart rate (1)\nThey learn to change it by relaxing (1)\nSuccess is rewarding, so they repeat it, which is operant conditioning (1)\nThey then practise without the machine in daily life (1)"
+   },
+   {
+    "q": "Discuss two methods of managing stress.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Two of drug therapy, stress inoculation therapy and biofeedback\nEvidence such as Lemyre and Lalande-Markon on biofeedback for symptoms, or Saunders on stress inoculation\nSpeed, cost, side effects and lasting benefit compared\nCauses compared with symptoms\nSuitability for different people\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline gender differences in coping with stress.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Men are said to use more problem-focused coping, which deals with the stressor (1)\nWomen are said to use more emotion-focused coping, which deals with feelings (1)\nTaylor said that women are more likely to tend and befriend (1)\nThis may be linked to oxytocin, whose effects are increased by oestrogen (1)"
+   },
+   {
+    "q": "Briefly evaluate research into gender differences in coping with stress.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Tamres's review found that women used more coping methods of most kinds, not only emotional ones (1), which challenges a simple divide (1)\nMen and women may face different stressors (1), so differences may be due to the problem and not to gender (1)"
+   },
+   {
+    "q": "Kwame has lost his job. His sister lends him money. His friend listens to him for hours. His old boss tells him that he was the best worker she had. Identify three types of social support and explain how one may reduce stress.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The money is instrumental support (1)\nListening is emotional support (1)\nPraise from his boss is esteem support (1)\nFor example, esteem support raises his confidence, so he feels more able to cope with finding a new job (1)"
+   },
+   {
+    "q": "Discuss the role of social support in coping with stress.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Instrumental, emotional and esteem support\nCohen found that people who had more hugs were less likely to become ill after exposure to a virus\nOnline support\nBuffering hypothesis\nGender and cultural differences\nUnwanted support can increase stress\nCorrelation\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "A researcher finds a correlation of +0.12 between life change scores and days off sick. What does this show?",
+    "marks": 2,
+    "command": "Interpret",
+    "markScheme": "It is a weak positive correlation (1)\nAs life change scores go up, days off go up only slightly, so life changes explain very little of the illness (1)"
+   },
+   {
+    "q": "Explain one reason why negative feedback is important in the stress response.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "High cortisol is detected by the hypothalamus and pituitary gland, which then release less CRF and ACTH (1)\nThis stops cortisol from staying high, which could harm the body (1)"
+   },
+   {
+    "q": "Outline the use of the Hassles and Uplifts Scale to measure stress.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "People choose the hassles that they have had, from a list of 117 (1)\nThey choose uplifts from a list of 135 (1)\nThey rate how strong or frequent each one was, and the totals are compared (1)"
+   },
+   {
+    "q": "A nurse's resting heart rate is 64 beats per minute. During a stressful task it rises by 25%. Calculate her new heart rate. Name the branch of the nervous system that caused the change.",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "25% of 64 is 16 (1)\n64 + 16 = 80 beats per minute (1)\nSympathetic branch (1)\nOf the autonomic nervous system (1)"
+   },
+   {
+    "q": "Suggest one way in which an employer could use research into workplace stress.",
+    "marks": 2,
+    "command": "Suggest",
+    "markScheme": "Give staff more say in how and when they do their work (1)\nLow control is linked to illness, so this could reduce stress and days off sick (1)"
+   }
+  ]
+ },
+ "15": {
+  "name": "Aggression",
+  "questions": [
+   {
+    "q": "Which one of these is a situational explanation of prison aggression?\nA. A prisoner's violent past\nB. A prisoner's personality\nC. Overcrowding\nD. A prisoner's genes",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "C"
+   },
+   {
+    "q": "Outline the role of the limbic system in aggression.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "It is a group of structures in the brain that includes the amygdala and hypothalamus (1)\nIt is involved in emotional responses, including to threat (1)\nA more reactive amygdala is linked with more aggression (1)"
+   },
+   {
+    "q": "Outline the role of testosterone in aggression.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "It is a hormone found at higher levels in males (1)\nIt affects areas of the brain that are linked to social behaviour (1)\nHigher levels are linked with more aggression, for example in animals during the mating season (1)"
+   },
+   {
+    "q": "Briefly evaluate the role of testosterone in aggression.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Dolan found a positive correlation between testosterone and aggression in male offenders (1), which supports a link (1)\nCorrelation does not show cause (1), because aggressive acts may themselves raise testosterone (1)"
+   },
+   {
+    "q": "A drug that raises serotonin is given to 40 people and a placebo to 40 others. Those on the drug give weaker shocks to an opponent. Explain what this suggests and give one weakness of the study.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Raising serotonin reduced aggression (1), which suggests that serotonin helps to control aggressive impulses (1)\nGiving shocks in a laboratory is artificial (1), so results may not apply to real-life aggression (1)"
+   },
+   {
+    "q": "Discuss the role of neural mechanisms in aggression.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Limbic system and amygdala\nSerotonin and the orbitofrontal cortex\nGospic, Virkkunen and Berman\nInteraction with other areas\nCorrelational evidence\nDrug studies\nReductionism\nPractical use in treatment\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline the role of the MAOA gene in aggression.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "It controls an enzyme that breaks down neurotransmitters such as serotonin after a signal has been passed on (1)\nA low-activity variant leads to low levels of the enzyme (1)\nThis has been linked with aggressive behaviour, for example in Brunner's Dutch family (1)"
+   },
+   {
+    "q": "Two brothers have the low-activity variant of the MAOA gene. One was abused as a child and is often violent. The other was raised by loving relatives and is not. Explain this using research into genetic factors in aggression.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The gene may make both brothers more likely to be aggressive (1)\nIt does not act alone (1)\nFrazzetto found more aggression in men with the gene only if they had suffered trauma early in life (1)\nSo the environment decided whether the genetic risk led to violence (1)"
+   },
+   {
+    "q": "Briefly evaluate genetic explanations of aggression.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Twin studies such as Coccaro's found higher concordance for physical aggression in identical twins, at 50% compared with 19% (1), which suggests a genetic influence (1)\nMeasures of aggression differ between studies (1), so findings are hard to compare (1)"
+   },
+   {
+    "q": "Discuss genetic factors in aggression.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Twin and adoption studies\nMAOA\nCoccaro\nBrunner\nFrazzetto\nGene and environment interaction\nDifferent measures give different results, as Rhee and Waldman found with self-report\nLegal implications\nDeterminism\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline the ethological explanation of aggression.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Aggression is an instinct found in all members of a species (1)\nIt is adaptive because it spreads animals out and sets up dominance (1)\nA sign stimulus is recognised by an innate releasing mechanism (1)\nThis sets off a fixed action pattern, and fights are often ritual so few animals die (1)"
+   },
+   {
+    "q": "A male robin attacks a bunch of red feathers in its territory. It does so in the same way each time and does not stop until it has finished. Explain this using the ethological explanation.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Red feathers are a sign stimulus (1)\nThey activate an innate releasing mechanism in the robin's brain (1)\nThis sets off a fixed action pattern (1)\nThe behaviour is always the same and runs to its end once it has started (1)"
+   },
+   {
+    "q": "Briefly evaluate the ethological explanation of aggression.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Research on the MAOA gene and brain areas suggests an innate basis for aggression (1), which fits the explanation (1)\nNisbett found that aggression varied between regions of the USA because of a \"culture of honour\" (1), so learning can override instinct (1)"
+   },
+   {
+    "q": "Outline the evolutionary explanation of human aggression.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Aggression helped our ancestors to gain resources, status and mates (1)\nMen could not be sure that a child was theirs (1)\nJealousy led to mate retention, such as guarding or threats (1)\nMen who did this were more likely to pass on their own genes (1)"
+   },
+   {
+    "q": "Briefly evaluate the evolutionary explanation of human aggression.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Shackelford found that men who used mate retention were more likely to be violent to their partners (1), which supports the idea (1)\nLevels of aggression differ greatly between cultures (1), which would not be expected if it were adaptive for all humans (1)"
+   },
+   {
+    "q": "Discuss evolutionary explanations of human aggression.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Survival, sexual jealousy, mate retention and bullying\nShackelford\nVolk\nExplains why men are more often violent\nCultural differences such as the !Kung San\nSocial sensitivity, as it may seem to excuse violence\nHard to test\nAlternative explanations from socialisation\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss ethological and evolutionary explanations of aggression.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Main ideas of each\nLorenz and Tinbergen\nGoodall's challenge\nFixed or modal action patterns\nMate retention and Shackelford\nCultural variation\nHumans can think and choose\nNature and nurture\nComparison with social learning\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Chloe has queued for two hours when the shop closes early. She goes home and slams the door at her brother. Explain Chloe's behaviour using the frustration-aggression hypothesis.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Chloe was stopped from reaching her goal, which caused frustration (1)\nThis created an aggressive drive (1)\nShe could not be aggressive to the shop (1), so she displaced it onto her brother, who was a safer target (1)"
+   },
+   {
+    "q": "Briefly evaluate the frustration-aggression hypothesis.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Marcus-Newhall's review of 49 studies found that displaced aggression is a reliable effect (1), which supports part of it (1)\nFrustration does not always lead to aggression (1), so Berkowitz changed the theory to say that any negative feeling can lead to it if there are cues (1)"
+   },
+   {
+    "q": "Outline social learning theory as applied to human aggression.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Aggression can be learned directly through reinforcement (1)\nIt is more often learned by observing a model (1)\nVicarious reinforcement makes imitation more likely (1)\nAttention, retention, reproduction and motivation decide if it is copied, along with a belief that it will work, which is self-efficacy (1)"
+   },
+   {
+    "q": "Briefly evaluate social learning theory as an explanation of aggression.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Poulin and Boivin found that aggressive boys often made friends with other aggressive boys and gained rewards together (1), which supports learning from models (1)\nIt does not take account of biology such as testosterone (1), so it is incomplete (1)"
+   },
+   {
+    "q": "Briefly evaluate de-individuation as an explanation of aggression.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Douglas and McGarty found that the most hostile messages online were sent by people who hid their identity (1), which supports it (1)\nGergen put strangers in a dark room, and they became affectionate and not aggressive (1), so de-individuation does not always lead to aggression (1)"
+   },
+   {
+    "q": "Discuss de-individuation as an explanation of aggression.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Le Bon and crowds\nZimbardo\nPrivate and public self-awareness\nDodd's study\nDouglas and McGarty\nGergen\nJohnson and Downing\nSocial identity as another explanation\nUse in policing, such as wearing visible names or using CCTV\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss two social psychological explanations of human aggression.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Two of frustration-aggression, social learning theory and de-individuation\nClear outlines\nResearch evidence\nComparison\nLack of biology\nPractical use\nNature and nurture\nConclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline a dispositional explanation of aggression in prisons.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The importation model by Irwin and Cressey (1)\nPrisoners bring traits, values and experiences such as gang membership with them (1)\nThey use aggression to gain power and resources (1)\nSo they would be violent in any setting (1)"
+   },
+   {
+    "q": "Outline a situational explanation of aggression in prisons.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The deprivation model by Clemmer (1)\nPrisoners lose freedom, independence, goods, safety and close relationships (1)\nThis causes stress and frustration (1)\nAn unpredictable regime with frequent lock-ups makes aggression more likely (1)"
+   },
+   {
+    "q": "In one prison, violence rose after staff numbers were cut and prisoners were locked in their cells for 22 hours a day. Violence was highest among those who had been in gangs. Explain this using two explanations of institutional aggression.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The cuts and long lock-ups are part of the deprivation model (1), as loss of freedom and activity leads to frustration (1)\nGang membership fits the importation model (1), as those prisoners brought violent values with them (1)"
+   },
+   {
+    "q": "Briefly evaluate explanations of institutional aggression.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Camp and Gaes found similar misconduct in different types of prison (1), which supports importation (1)\nSteiner found that violence was more common in prisons with more staff turnover and crowding (1), which supports deprivation, so both may matter (1)"
+   },
+   {
+    "q": "Discuss explanations of institutional aggression in the context of prisons.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Importation and deprivation models\nCamp and Gaes\nSteiner\nDeLisi's critique of importation\nHensley's finding that private visits did not reduce aggression\nInteractionist model\nUses in running prisons\nSamples mostly of men in the USA\nFree will and determinism\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the role of desensitisation in the effect of media on aggression.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Violence normally causes anxiety and a rise in arousal (1)\nRepeated viewing reduces this response (1)\nPeople then see violence as normal, feel less sympathy for victims and may be more willing to use it (1)"
+   },
+   {
+    "q": "Outline the role of disinhibition in the effect of media on aggression.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Most people have learned that aggression is wrong (1)\nViolence in the media is often shown as justified or without punishment (1)\nThis weakens people's normal limits, so aggression seems more acceptable (1)"
+   },
+   {
+    "q": "Outline the role of cognitive priming in the effect of media on aggression.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Violent media gives people a script for how to behave (1)\nThis is stored in memory (1)\nIt is brought to mind by cues in a situation, often without the person knowing (1)"
+   },
+   {
+    "q": "Briefly evaluate the idea of desensitisation to media violence.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Krahé found that people who often used violent media had lower arousal when they watched violent films (1), which supports it (1)\nSome aggression was provoked and was not linked with lower arousal (1), so catharsis or another process may explain it better (1)"
+   },
+   {
+    "q": "A teenager listens to songs with violent lyrics on the way to a party. When someone bumps into him, he assumes that it was on purpose and shouts. Explain this using cognitive priming.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The lyrics have activated aggressive ideas in his memory (1)\nThese are ready to be used (1)\nThe bump is a cue (1)\nHe reads it as hostile and follows an aggressive script (1)"
+   },
+   {
+    "q": "Discuss the role of desensitisation, disinhibition and cognitive priming in the effect of media on aggression.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Clear outline of each\nWeisz and Earls\nKrahé\nBerkowitz and Alioto found that angry participants gave more shocks after a film in which aggression was shown as revenge\nFischer and Greitemeyer found that men who heard aggressive songs about women recalled more negative qualities\nLaboratory measures\nCartoon violence may work through learning and not disinhibition\nThird factors\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss media influences on aggression.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Computer games\nDesensitisation, disinhibition and priming\nBartholow and Anderson\nDeLisi\nRobertson's study linking hours of TV in childhood to later violent crime\nActive use of games may matter more than watching\nDirection of cause\nPublication bias\nAlternative causes\nPolicy implications\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "In an experiment, players of a violent game choose noise with a mean level of 6.2 and players of a non-violent game choose a mean of 5.0. Calculate the percentage difference compared with the non-violent game. State what the study suggests.",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "6.2 − 5.0 = 1.2 (1)\n1.2 ÷ 5.0 × 100 = 24% (1)\nPlayers of the violent game were more aggressive (1)\nThis suggests a short-term effect of violent games on aggression (1)"
+   },
+   {
+    "q": "Explain two ethical issues in research into aggression.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Participants may be harmed or upset if they are provoked or believe that they have hurt someone (1), so they should be debriefed fully (1)\nChildren may learn aggression from the study (1), so researchers should avoid showing them violent models (1)"
+   },
+   {
+    "q": "Explain why research into genes and aggression is socially sensitive.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "It could lead to people with a certain gene being treated as dangerous (1)\nIt could also be used in court to excuse violent crime (1)"
+   },
+   {
+    "q": "Outline what is meant by the importation model.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "Prisoners bring their own aggressive traits and experiences into prison with them (1)\nIt is a dispositional explanation of institutional aggression (1)"
+   }
+  ]
+ },
+ "16": {
+  "name": "Forensic Psychology",
+  "questions": [
+   {
+    "q": "Which one of these is a cognitive distortion?\nA. Extraversion\nB. Minimalisation\nC. Circle theory\nD. Incapacitation",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "B"
+   },
+   {
+    "q": "Outline the typology approach to offender profiling.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It was developed by the FBI from interviews with serial killers (1)\nEvidence from the crime scene is used to classify the offender (1)\nAn organised offender plans and leaves little evidence (1)\nA disorganised offender is impulsive and leaves evidence behind (1)"
+   },
+   {
+    "q": "Briefly evaluate the typology approach.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It was based on interviews with 36 killers (1), who may have lied and are not typical of all offenders (1)\nMany crimes show features of both types (1), so two categories are too simple (1)"
+   },
+   {
+    "q": "Outline the data-driven approach to offender profiling.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "A profile is built up from evidence with no fixed types (1)\nInvestigative psychology compares the crime with a database of others (1)\nInterpersonal coherence and forensic awareness may be considered (1)\nGeographical profiling uses the locations of crimes to suggest where the offender lives (1)"
+   },
+   {
+    "q": "An attacker speaks politely to his victims and uses gloves to avoid leaving fingerprints. Explain what this may suggest to an investigative psychologist.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Interpersonal coherence means that behaviour at the scene reflects everyday behaviour (1), so he may be polite in daily life (1)\nGloves show forensic awareness (1), so he may have been questioned by the police before (1)"
+   },
+   {
+    "q": "Briefly evaluate the data-driven approach to offender profiling.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Canter and Heritage found patterns of behaviour in 66 sexual assaults (1), which can show if crimes were committed by the same person (1)\nIt depends on the quality of police data (1), and many crimes are never reported (1)"
+   },
+   {
+    "q": "Discuss geographical profiling.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Circle theory\nMarauder and commuter\nJeopardy surface and the work of Rossmo\nLundrigan and Canter\nLimits when crimes are unreported\nOther factors such as timing and age matter too\nOther evidence is needed\nValue in cutting police time\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss offender profiling.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Typology and data-driven approaches\nInvestigative psychology and geographical profiling\nCompared for scientific basis and range of crimes\nCanter\nCopson\nRisk of misuse, as in the Rachel Nickell case in which the wrong man was pursued\nBest used with other evidence\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline a genetic explanation of offending behaviour.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Twin studies show higher concordance in identical twins (1)\nGenes such as MAOA and CDH13 have been linked with violent crime (1)\nA genetic risk may be triggered by the environment, as in the diathesis-stress model (1)"
+   },
+   {
+    "q": "Outline a neural explanation of offending behaviour.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "People with antisocial personality disorder have reduced empathy (1)\nRaine found lower activity and less grey matter in the prefrontal cortex (1)\nThis area controls emotion and impulses (1)"
+   },
+   {
+    "q": "Mednick found that 13.5% of adopted men had a conviction if none of their parents did, 20% if a biological parent did and 24.5% if both sets of parents did. Explain what these results suggest.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "A rise from 13.5% to 20% suggests a genetic influence (1), because these men were not raised by the biological parent (1)\nThe highest rate was found when both had a record (1), so genes and environment both matter (1)"
+   },
+   {
+    "q": "Briefly evaluate biological explanations of offending.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Kandel and Freed found links between damage to the frontal lobe and impulsive behaviour (1), which supports the neural explanation (1)\nFarrington found that many men with antisocial personality disorder had experienced risk factors such as neglect (1), so brain differences may be a result of the environment (1)"
+   },
+   {
+    "q": "Discuss biological explanations of offending behaviour.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Genetics and neural\nChristiansen, Mednick and Tiihonen\nRaine and Keysers\nTwin studies and equal environments\nDiathesis-stress\nDeterminism and the law\nReductionism\nSample issues\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Jade, 19, loves parties and fast cars. She gets upset easily and shows no guilt when she hurts people. She has just been arrested for theft. Explain Jade's behaviour using Eysenck's theory.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Loving parties and fast cars suggests extraversion (1)\nGetting upset easily suggests neuroticism (1)\nShowing no guilt suggests psychoticism (1)\nThis mix is the criminal personality, so she is hard to condition and seeks excitement (1)"
+   },
+   {
+    "q": "Briefly evaluate Eysenck's theory of the criminal personality.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Eysenck and Eysenck found that over 2,000 prisoners scored higher than controls on all three dimensions (1), which supports the theory (1)\nOther studies did not find this for extraversion (1), so not all offenders fit one personality type (1)"
+   },
+   {
+    "q": "Outline how level of moral reasoning has been used to explain offending.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Kohlberg said that moral reasoning develops through levels (1)\nOffenders are more likely to be at the pre-conventional level (1)\nThey think about avoiding punishment and gaining rewards (1)\nSo they may commit a crime if they think that they will not be caught (1)"
+   },
+   {
+    "q": "Asked why they would not steal, Rob says, \"I'd get caught.\" Lena says, \"It's wrong because we all need to trust each other.\" Explain who is more likely to offend, using levels of moral reasoning.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Rob is at the pre-conventional level (1), because he thinks only about punishment (1)\nLena is at a higher level, because she thinks about society (1)\nRob is more likely to offend if he believes that he can get away with it (1)"
+   },
+   {
+    "q": "Briefly evaluate cognitive explanations of offending.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Palmer and Hollin found that offenders showed less mature moral reasoning than non-offenders (1), which supports the theory (1)\nThey describe how offenders think but not why (1), so they do not explain the origin of the behaviour (1)"
+   },
+   {
+    "q": "Explain how hostile attribution bias and minimalisation could each play a part in a violent assault.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Hostile attribution bias: the offender may read a neutral look as a threat (1), so they attack first (1)\nMinimalisation: afterwards they may say that it was only a push (1), which reduces guilt and makes another attack more likely (1)"
+   },
+   {
+    "q": "Discuss cognitive explanations of offending behaviour.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Moral reasoning\nHostile attribution bias\nMinimalisation\nPalmer and Hollin\nSchönenberg and Jusyte\nBarbaree found that 54% of convicted rapists denied the offence\nUse in cognitive behaviour therapy\nType of offence\nDescriptive and not explanatory\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline differential association theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Offending is learned through interaction with close others (1)\nPeople learn attitudes towards crime and techniques (1)\nThey become offenders if pro-crime attitudes outnumber anti-crime ones (1)\nHow often, how long and how intense the contact is all matter (1)"
+   },
+   {
+    "q": "Briefly evaluate differential association theory.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It explains crime in all parts of society, including white-collar crime (1), so it has wide use (1)\nIt risks stereotyping people from areas with high crime (1), as not everyone exposed to crime becomes an offender (1)"
+   },
+   {
+    "q": "Discuss psychological explanations of offending behaviour.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Eysenck, cognitive explanations and differential association\nEvidence for each\nCompared on nature and nurture\nPractical uses, such as therapy or changing peer groups\nDeterminism\nCulture bias\nConclusion that crime has many causes\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss one biological and one psychological explanation of offending behaviour.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "A clear account of each\nResearch evidence\nDirect comparison\nNature and nurture\nDeterminism and responsibility\nTreatment implications\nInteractionist conclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline four aims of custodial sentencing.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deterrence: to put people off offending (1)\nIncapacitation: to protect the public by keeping offenders away (1)\nRetribution: to punish the offender in proportion to the crime (1)\nRehabilitation: to reform the offender (1)"
+   },
+   {
+    "q": "Outline three psychological effects of custodial sentencing.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "Stress and depression, with a risk of self-harm (1)\nInstitutionalisation, so that the person can't cope outside (1)\nPrisonisation, in which the person takes on the values of other prisoners (1)"
+   },
+   {
+    "q": "After 12 years in prison, Greg finds it hard to choose what to eat or to manage money. He has started to spend time with men he met inside and is planning a robbery. Explain two psychological effects of custodial sentencing shown by Greg.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Institutionalisation (1), as he has got used to having decisions made for him (1)\nPrisonisation (1), as he has taken on the attitudes of other prisoners and is ready to offend (1)"
+   },
+   {
+    "q": "Briefly evaluate custodial sentencing.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It can offer education and treatment (1), which may help offenders to find work and not offend again (1)\nHigh rates of reoffending within a year in Britain (1) suggest that prison does not always deter or reform (1)"
+   },
+   {
+    "q": "Discuss the psychological effects of custodial sentencing.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Stress and depression, institutionalisation and prisonisation\nSuicide rates\nIndividual differences in length of sentence and past experience\nMany prisoners had problems before prison, as in the importation model\nFamily contact\nValue of rehabilitation\nAlternatives such as community sentences\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline how behaviour modification is used in custody.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is based on operant conditioning (1)\nDesirable behaviours are chosen, such as following rules (1)\nTokens are given as secondary reinforcers and exchanged for rewards, such as phone calls (1)\nUndesirable behaviour leads to tokens being held back or removed (1)"
+   },
+   {
+    "q": "Briefly evaluate behaviour modification in custody.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Hobbs and Holt found that young offenders behaved better with a token economy than a control group (1), so it can work (1)\nChange may not last after release (1), as offenders do not have to think about their behaviour (1)"
+   },
+   {
+    "q": "A prison wants to reduce fights at mealtimes. Explain how a token economy could be used.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Define the target behaviour, such as sitting calmly through a meal (1)\nStaff give a token at once each time that a prisoner does this (1)\nTokens can be exchanged for something that prisoners want, such as extra gym time (1)\nAll staff must follow the same rules (1)"
+   },
+   {
+    "q": "Outline how anger management is used with offenders.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is based on Novaco's idea that anger comes before aggression and is triggered by thoughts (1)\nCognitive preparation: offenders reflect on what makes them angry (1)\nSkills acquisition: they learn techniques such as counting to ten or relaxing (1)\nApplication practice: they use these in role play with feedback (1)"
+   },
+   {
+    "q": "Discuss anger management programmes as a way of dealing with offending behaviour.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Three stages\nKeen's work with young offenders\nIreland found that most prisoners improved on at least one measure compared with a control group\nCompared with behaviour modification\nCost\nNot all crime involves anger\nRole play and real life\nLong-term evidence\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline the main features of restorative justice programmes.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "The offender accepts responsibility for the crime (1)\nOffender and victim may meet with a trained mediator, or communicate in another way (1)\nThe focus is on repairing the harm and not on punishment (1)"
+   },
+   {
+    "q": "Discuss two or more ways of dealing with offending behaviour.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Custodial sentencing, behaviour modification, anger management or restorative justice\nAims and methods\nEvidence such as Hobbs and Holt, Ireland, Shapland and Strang\nReoffending\nCost to society\nCauses and behaviour\nEthical issues such as withholding privileges\nJudgement on which is most effective\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Of 250 people released from one prison, 120 reoffended within a year. Of 80 who had taken part in restorative justice, 28 reoffended. Calculate each percentage and explain one reason for caution.",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "120 ÷ 250 × 100 = 48% (1)\n28 ÷ 80 × 100 = 35% (1)\nPeople were not randomly allocated (1), so those who took part may have been less likely to reoffend anyway (1)"
+   },
+   {
+    "q": "Explain one implication for the economy of research into reducing reoffending.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "Prison places are expensive (1)\nIf treatment reduces reoffending, less money is spent on prisons, courts and the police (1)"
+   },
+   {
+    "q": "Explain one problem with using only convicted offenders in research.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "They are the ones who were caught (1)\nSo findings may not apply to people who commit crimes and are not caught (1)"
+   },
+   {
+    "q": "Outline what is meant by interpersonal coherence.",
+    "marks": 2,
+    "command": "Outline",
+    "markScheme": "The idea that the way an offender behaves at the scene, including towards the victim, matches their everyday behaviour (1)\nSo it can give clues to the kind of person they are (1)"
+   }
+  ]
+ },
+ "17": {
+  "name": "Addiction",
+  "questions": [
+   {
+    "q": "Which one of these describes tolerance?\nA. Feeling ill when a drug is stopped\nB. Needing a larger dose for the same effect\nC. Wanting a drug when you see a reminder of it\nD. Thinking about a drug all day",
+    "marks": 1,
+    "command": "Which",
+    "markScheme": "B"
+   },
+   {
+    "q": "Outline what is meant by withdrawal syndrome.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "A set of symptoms that appear when a substance is stopped or reduced (1)\nThey are often the opposite of the substance's effects (1)\nThey show that a person is physically dependent, and there may be acute and longer phases (1)"
+   },
+   {
+    "q": "Mika drinks strong coffee all day. She used to have one cup but now has eight. If she misses one, she has a headache. She says that she can't enjoy her morning without it. Identify three features of addiction shown by Mika and explain one of them.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Tolerance, as she needs eight cups in place of one (1)\nWithdrawal, as she has a headache without it (1)\nPsychological dependence, as she feels that she can't enjoy her morning without it (1)\nTolerance happens because the body adapts, so the same amount has less effect (1)"
+   },
+   {
+    "q": "Outline genetic vulnerability as a risk factor in addiction.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "People do not inherit an addiction but a predisposition to it (1)\nThey may have fewer D2 receptors, so they feel less pleasure and use substances to make up for it (1)\nOthers inherit enzymes that break down nicotine quickly, so they smoke more (1)"
+   },
+   {
+    "q": "Outline personality as a risk factor in addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Some traits such as impulsivity and neuroticism are linked with addiction (1)\nAntisocial personality disorder has the strongest link (1)\nSuch people break rules and want pleasure at once (1)\nSo they are likely to try drugs at a young age (1)"
+   },
+   {
+    "q": "Outline social influences as a risk factor in addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Family: young people who think that their parents accept drug use are more likely to use drugs (1)\nHomes where a substance is always present may make its use seem normal (1)\nPeers: friends may offer it and approve of its use (1)\nPeople often overestimate how much their friends use it and try to keep up (1)"
+   },
+   {
+    "q": "Ellis's father was addicted to alcohol. Ellis is impulsive and spends most evenings with friends who drink heavily. Explain three risk factors for addiction shown by Ellis.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Genetic vulnerability, as he may have inherited a predisposition from his father (1)\nPersonality, as impulsive people are more likely to take risks (1)\nPeers, as his friends give him the chance to drink and make it seem normal (1)\nThese may combine to raise his risk (1)"
+   },
+   {
+    "q": "Briefly evaluate research into risk factors for addiction.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Much of it is correlational (1), so we can't be sure that a factor such as stress or personality caused the addiction (1)\nMayes and Suchman argued that factors can protect as well as harm, such as good parental monitoring (1), so research can guide prevention (1)"
+   },
+   {
+    "q": "Discuss risk factors in the development of addiction.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Genetic vulnerability, personality and social influences\nKendler\nSlutske found that a high level of extraversion in boys was linked with drinking later\nInteraction and combination of factors\nCorrelation\nPrevention, such as correcting ideas about how much others drink\nDeterminism\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss risk factors in the development of addiction. Refer to evidence in your answer.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "At least two factors in detail\nKendler on adoption\nImpulsivity and Ivanov's review\nBarnes on parental monitoring\nO'Connell on peers\nDirect and indirect effects\nGenes may work through personality\nPractical use in identifying people at risk\nSocial sensitivity of labelling\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the role of dopamine in nicotine addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Nicotine binds to nicotinic receptors on neurons in the ventral tegmental area (1)\nThis makes them release dopamine in the nucleus accumbens (1)\nDopamine passes to the frontal cortex and gives a feeling of pleasure (1)\nThe smoker links this pleasure with smoking and repeats it (1)"
+   },
+   {
+    "q": "Explain how nicotine leads to tolerance and withdrawal.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Nicotine stimulates its receptors and then they shut down, which is desensitisation (1)\nWith regular smoking, some receptors stay desensitised, so more nicotine is needed (1)\nWhen nicotine leaves the body, receptors become sensitive again (1)\nWith no nicotine to act on them, the smoker feels anxious and irritable (1)"
+   },
+   {
+    "q": "Briefly evaluate the neurochemical explanation of nicotine addiction.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It has led to nicotine replacement products (1), which have helped many people to stop smoking (1)\nIt leaves out social and psychological factors (1), such as why some people smoke for years without dependence (1)"
+   },
+   {
+    "q": "Outline learning theory as applied to nicotine addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The pleasure from nicotine is positive reinforcement (1)\nSmoking also removes withdrawal symptoms, which is negative reinforcement (1)\nObjects and places linked with smoking become secondary reinforcers (1)\nThese cues cause craving, which is cue reactivity (1)"
+   },
+   {
+    "q": "Briefly evaluate learning theory as an explanation of nicotine addiction.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Levin found that rats licked a nicotine water spout more and more over 24 days (1), which supports positive reinforcement (1)\nHumans have thoughts and beliefs about smoking (1), so findings from rats may be too simple (1)"
+   },
+   {
+    "q": "A smoker sees an advert that shows a hand holding a lighter. His heart beats faster and he wants a cigarette. Explain this using learning theory.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The lighter has been present each time he smoked (1)\nIt has been paired with the pleasure of nicotine through classical conditioning (1)\nIt now produces a similar response by itself (1)\nThis is cue reactivity, shown by craving and a faster heart rate (1)"
+   },
+   {
+    "q": "Discuss learning theory as an explanation of nicotine addiction.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Positive and negative reinforcement\nPrimary and secondary reinforcers\nCue reactivity\nLevin\nCarter and Tiffany\nCalvert found more activity in the brain's reward areas when smokers saw cigarette packets\nTreatment uses\nCognitive factors\nIndividual differences\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline learning theory as applied to gambling addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "A person may start after seeing others win, which is vicarious reinforcement (1)\nWinning gives pleasure and excitement, which is positive reinforcement (1)\nGambling may also distract from problems, which is negative reinforcement (1)\nPartial and variable reinforcement keep it going even after many losses (1)"
+   },
+   {
+    "q": "Briefly evaluate learning theory as an explanation of gambling addiction.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Dickerson watched people in betting shops and found that heavy gamblers placed bets in the last moments before a race (1), which suggests that the excitement is reinforcing (1)\nIt does not explain why only some people become addicted (1), so other factors such as thinking must matter (1)"
+   },
+   {
+    "q": "Outline cognitive theory as applied to gambling addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Gamblers have biased beliefs about luck and chance (1)\nThey may believe that they have special skill, or that rituals affect the outcome (1)\nThey remember wins and forget losses, which is selective recall (1)\nThey have faulty ideas, such as the gambler's fallacy, so they keep playing (1)"
+   },
+   {
+    "q": "Briefly evaluate cognitive theory as an explanation of gambling addiction.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Michalczuk found that people treated for gambling addiction had more cognitive biases than controls (1), which supports it (1)\nThe biases may result from years of gambling (1), so they may not be the cause (1)"
+   },
+   {
+    "q": "Explain the difference between partial reinforcement and variable reinforcement in gambling.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Partial reinforcement means that only some bets are rewarded (1), so behaviour takes longer to fade when rewards stop (1)\nVariable reinforcement is a type of partial reinforcement in which the number of bets between wins changes (1), so a gambler can't predict the next win (1)"
+   },
+   {
+    "q": "Discuss one explanation of gambling addiction.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Learning or cognitive theory in depth\nEvidence such as Dickerson, or Griffiths and Michalczuk\nStarting and continuing compared\nTypes of gambling\nSelf-report\nIndividual differences\nTreatment uses\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss explanations of gambling addiction.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Learning theory with partial and variable reinforcement\nCognitive theory with types of bias\nDickerson, Griffiths and Michalczuk\nWhich explains starting and which explains continuing\nBiological factors such as dopamine or genes\nFree will and determinism\nTreatments\nComparison and conclusion\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Outline the use of drug therapy to reduce addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Aversives, such as disulfiram, make the person ill if they use the substance (1)\nAgonists give a safer substitute, such as methadone for heroin (1)\nAntagonists block the effect, such as naltrexone (1)\nNicotine replacement gives a controlled dose that is reduced over two to three months (1)"
+   },
+   {
+    "q": "Briefly evaluate drug therapy for addiction.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "Reviews show that nicotine replacement works better than a placebo (1), so it saves lives (1)\nDrugs may have side effects such as sleep problems and dizziness (1), so some people stop using them (1)"
+   },
+   {
+    "q": "Outline the use of covert sensitisation to reduce addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The person relaxes and imagines using the substance (1)\nThey then imagine unpleasant results, such as being sick over themselves (1)\nThe more vivid the scene, the better (1)\nThey then imagine turning away from the substance and feeling relief (1)"
+   },
+   {
+    "q": "Explain two differences between aversion therapy and covert sensitisation.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Aversion therapy uses a real unpleasant stimulus (1), but covert sensitisation uses an imagined one (1)\nAversion therapy can be harmful or humiliating (1), but covert sensitisation has fewer ethical problems, so people are more likely to stay in treatment (1)"
+   },
+   {
+    "q": "Discuss behavioural interventions for reducing addiction.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Aversion therapy and covert sensitisation\nClassical conditioning\nMcConaghy's comparison\nDrop-out\nEthics\nSymptom and not cause\nLong-term effects\nComparison with CBT or drugs\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Outline the use of cognitive behaviour therapy to reduce addiction.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Functional analysis identifies thoughts before, during and after the behaviour (1)\nBiased thoughts are challenged, such as beliefs about luck (1)\nSkills training teaches ways to cope with cravings or social pressure (1)\nThis may include assertiveness or relapse prevention (1)"
+   },
+   {
+    "q": "Carl gambles when he is lonely. He tells himself, \"One more bet won't hurt.\" Explain how a CBT therapist could help Carl.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Use functional analysis to find that loneliness and the thought about one more bet come first (1)\nChallenge the thought by looking at what happened last time (1)\nTeach skills such as calling a friend or joining a group when he is lonely (1)\nPractise saying no in role play and plan for high-risk moments (1)"
+   },
+   {
+    "q": "Discuss cognitive behaviour therapy as a way of reducing addiction.",
+    "marks": 8,
+    "command": "Discuss",
+    "markScheme": "Functional analysis and skills training\nPetry found that gamblers who had CBT gambled less than those who only attended meetings\nCowlishaw on long-term effects\nDrop-out rates\nRelapse prevention\nDeals with thinking\nCombination with drugs\n\nLevel 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   },
+   {
+    "q": "Discuss two or more ways of reducing addiction.",
+    "marks": 16,
+    "command": "Discuss",
+    "markScheme": "Drug therapy, behavioural interventions and CBT\nMechanism of each\nStead, McConaghy, Petry and Cowlishaw\nSide effects and ethics\nStigma may be reduced by a biological view\nIndividual differences in what works\nCauses and symptoms\nConclusion that combined treatment may be best\n\nLevel 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Read these comments. Asha: \"I know I should cut down, but I'm not sure I'm ready.\" Ben: \"I haven't smoked for eight months, and I avoid places where I used to.\" Identify the stage of Prochaska's model for each and explain your answers.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "Asha is at contemplation (1), because she is thinking about change but has not decided (1)\nBen is at maintenance (1), because he has kept up the change for more than six months and is trying to avoid relapse (1)"
+   },
+   {
+    "q": "Explain how a health worker could use Prochaska's model to help someone at the precontemplation stage.",
+    "marks": 4,
+    "command": "Explain",
+    "markScheme": "The person is not thinking about change in the near future, through denial or lack of motivation (1)\nIt would be a waste to push treatment at this stage (1)\nThe worker should help them to see the need for change (1), for example by asking what they like and do not like about smoking (1)"
+   },
+   {
+    "q": "Briefly evaluate Prochaska's model.",
+    "marks": 4,
+    "command": "Evaluate",
+    "markScheme": "It accepts that relapse is common and part of the process (1), which gives a realistic view of recovery (1)\nWest argued that it should be dropped because evidence for it is weak (1), so practitioners should be careful about relying on it (1)"
+   },
+   {
+    "q": "Outline the difference between preparation and action in Prochaska's model.",
+    "marks": 3,
+    "command": "Outline",
+    "markScheme": "In preparation, a person has decided to change within the next month but has not yet planned exactly how (1)\nIn action, they have done something to change in the last six months (1)\nFor example, they have thrown away their cigarettes or started CBT (1)"
+   },
+   {
+    "q": "In a trial, 34 of 200 people who used nicotine patches had stopped smoking after six months, compared with 20 of 200 who used a placebo. Calculate each percentage. What do these results suggest?",
+    "marks": 4,
+    "command": "Calculate",
+    "markScheme": "Patches: 34 ÷ 200 × 100 = 17% (1)\nPlacebo: 20 ÷ 200 × 100 = 10% (1)\nPatches raised the chance of stopping (1)\nBut most people did not stop, so more help is needed (1)"
+   },
+   {
+    "q": "Explain one ethical issue in the use of aversion therapy.",
+    "marks": 2,
+    "command": "Explain",
+    "markScheme": "It causes pain, sickness or embarrassment (1)\nSo the person must give fully informed consent and be free to stop (1)"
+   },
+   {
+    "q": "Suggest one way in which research into cue reactivity could be used to help people stop smoking.",
+    "marks": 2,
+    "command": "Suggest",
+    "markScheme": "Remove reminders such as lighters and ashtrays, or keep cigarettes out of sight in shops (1)\nThis means that fewer cues set off a craving, so relapse is less likely (1)"
    }
   ]
  }

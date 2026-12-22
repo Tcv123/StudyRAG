@@ -1,6 +1,6 @@
 # 3.1.3 Attachment
 ## green
-What is attachment? | A close two-way emotional bond between two people | A fear that a baby has of all adults | A habit of copying a parent's behaviour | A skill that babies learn at nursery
+What is attachment? | A close two-way emotional bond between two people | A fear that a baby has of all adults | A habit of copying the way that a parent behaves | A skill that babies learn at nursery
 Which animals did Lorenz study? | Geese | Monkeys | Dogs | Pigeons
 What is imprinting? | A young animal following the first moving object it sees | A young animal copying the food choices of its mother | A mother recognising her young by their smell | A baby crying when a stranger comes near
 Which animals did Harlow study? | Rhesus monkeys | Greylag geese | Laboratory rats | Domestic cats
@@ -17,8 +17,8 @@ Which attachment type is shown by a baby who is upset when the caregiver leaves 
 Which attachment type is shown by a baby who does not seem to mind when the caregiver leaves or returns? | Insecure-avoidant | Secure | Insecure-resistant | Privated
 Which attachment type is shown by a baby who is very upset by separation and resists comfort on reunion? | Insecure-resistant | Secure | Insecure-avoidant | Independent
 Which type of attachment is most common in Britain? | Secure | Insecure-avoidant | Insecure-resistant | None of them
-What did van Ijzendoorn study? | Differences in attachment between countries | Differences in feeding between monkeys | Differences in imprinting between birds | Differences in memory between children
-What does maternal deprivation mean? | Losing a mother's care for a long time in early life | Being fed by someone other than the mother | Having a mother who goes out to work each day | Having a mother who is strict about rules
+What did van Ijzendoorn study? | Differences in attachment between countries | Differences in feeding between monkeys | Differences in imprinting between types of bird | Differences in memory between children
+What does maternal deprivation mean? | Losing a mother's care for a long time in early life | Being fed by someone other than the mother | Having a mother who goes out to work for part of each day | Having a mother who is strict about rules
 What is institutionalisation? | The effects of living in a place such as an orphanage | The effects of starting school at a very young age | The effects of being raised by a single parent | The effects of moving house many times as a child
 ## amber
 Half of Lorenz's eggs hatched with him and not with their mother. What did these goslings do? | They followed Lorenz everywhere | They followed the mother goose | They followed no one at all | They followed the other goslings only
@@ -46,7 +46,7 @@ Why must we be careful when we apply Lorenz's findings to humans? | Mammals form
 Harlow's two mothers had different heads as well as different bodies. What problem does this create? | It is a confounding variable, because the head may have affected the choice | It is a demand characteristic, because the monkeys may have guessed the aim | It is a sampling bias, because only one kind of monkey was used | It is an investigator effect, because the heads showed what was expected
 Schaffer and Emerson found that many babies were most attached to a person who did not feed them. Which theory does this challenge? | Learning theory | Monotropic theory | The internal working model | Maternal deprivation theory
 Bailey found that mothers who had poor attachments to their own parents were more likely to have poor attachments to their babies. What does this support? | The internal working model | The law of continuity | Learning theory | Imprinting
-Why did Rutter criticise Bowlby's use of the term "deprivation"? | Bowlby mixed up losing an attachment with never having had one | Bowlby mixed up losing a father with losing a mother | Bowlby mixed up being hungry with being lonely | Bowlby mixed up short holidays with longer ones
+Why did Rutter criticise Bowlby's use of the term "deprivation"? | Bowlby mixed up losing an attachment with never having had one | Bowlby mixed up losing a father with the loss of a mother in infancy | Bowlby mixed up being hungry with being lonely | Bowlby mixed up short holidays with longer ones
 In Bowlby's 44 thieves study, he carried out the interviews and made the diagnoses himself. What is the main problem? | Researcher bias, because he knew what he hoped to find | Low temporal validity, because crime has changed since then | Demand characteristics, because the thieves knew the aim | Lack of consent, because the thieves were all adults
 Which argument suggests that the Strange Situation is culture-bound? | In Japan babies are rarely separated from their mothers, so the test is unusually stressful | In Japan babies are often left alone, so the test does not make them feel anxious enough | In Japan mothers refused to take part in research, so no results are available at all | In Japan babies have no attachments, so the test can't be used to measure them
 Bick found over 90% agreement between observers in the Strange Situation. What does this show? | High inter-observer reliability | High test-retest reliability | High ecological validity | High concurrent validity

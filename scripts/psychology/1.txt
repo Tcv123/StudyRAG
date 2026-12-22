@@ -1,24 +1,24 @@
 # 3.1.1 Social influence
 ## green
-What is conformity? | A change in behaviour or belief because of group pressure | Following a direct order from someone in charge | Persuading a larger group to change its mind | Refusing to go along with other people
+What is conformity? | A change in behaviour or belief because of group pressure | Following a direct order from a person who is in charge | Persuading a larger group to change its mind | Refusing to go along with other people
 What is compliance? | Going along in public but privately disagreeing | Agreeing with a group in public and in private | Following an order from an authority figure | Refusing to change your mind under pressure
 What is internalisation? | Accepting a group's view as your own, in public and in private | Copying a group's view only while its members are watching you | Carrying out an order without taking responsibility | Changing your mind because of a reward
 What is normative social influence? | Conforming in order to be liked or accepted | Conforming because others seem to know more | Obeying because someone has a uniform | Conforming because of your personality
-What is informational social influence? | Conforming because you believe others are right | Conforming because you want to be liked | Obeying because you fear being punished | Conforming because you have a low IQ
+What is informational social influence? | Conforming because you believe others are right | Conforming because you want other people to like you | Obeying because you fear being punished | Conforming because you have a low IQ
 What task did Asch use to study conformity? | Matching the length of lines | Giving electric shocks | Estimating beans in a jar | Naming the colour of slides
 What were the actors in Asch's study called? | Confederates | Controls | Volunteers | Observers
 On average, how often did participants conform on Asch's critical trials? | About 37% of the time | About 5% of the time | About 65% of the time | About 90% of the time
 Which three variables did Asch investigate? | Group size, unanimity and task difficulty | Proximity, location and uniform | Consistency, commitment and flexibility | Age, gender and culture
 What is obedience? | Following a direct order from an authority figure | Agreeing with the majority in order to be liked | Changing a majority's view over time | Copying someone who has been rewarded
 What percentage of Milgram's participants went to 450 volts in his first study? | 65% | 37% | 25% | 100%
-Who was the "learner" in Milgram's study? | A confederate who pretended to be shocked | A volunteer who really was shocked | The experimenter in a grey coat | A student from the university
+Who was the "learner" in Milgram's study? | A confederate who pretended to be shocked | A volunteer who really was given the shocks | The experimenter in a grey coat | A student from the university
 What is the agentic state? | Feeling that you act for someone else and are not responsible | Feeling fully responsible for the things that you choose to do | Being hostile to people of a lower status | Being confident enough to resist an order
 What is meant by legitimacy of authority? | Accepting that some people have a right to give orders | Believing that every order should be questioned | Having a job that involves wearing a uniform | Giving orders in a loud and confident voice
 Which of these is a situational variable that affects obedience? | Location | Personality | Upbringing | Self-esteem
 Which scale did Adorno use to measure the Authoritarian Personality? | The F-scale | The Bem Inventory | The Hassles Scale | The Likert test
 What is locus of control? | How far people believe they control what happens to them | How far people are controlled by those in authority | How much control a researcher has over a study | How well people can control their emotions
 How does social support help people to resist pressure? | Another person who does not go along makes it easier to refuse | Another person who goes along makes it harder to refuse | A large group makes everyone feel less responsible | A person in charge gives everyone permission to leave
-What is minority influence? | A small group or one person changes the views of the majority | A large group puts pressure on one person to agree | An authority figure gives an order to a small group | A small group gives in to the views of the majority
+What is minority influence? | A small group or one person changes the views of the majority | A large group puts pressure on one person to agree | An authority figure gives an order to a small group of people | A small group gives in to the views of the majority
 Which three behaviours help a minority to be influential? | Consistency, commitment and flexibility | Proximity, location and uniform | Unanimity, group size and difficulty | Obedience, conformity and support
 ## amber
 In Asch's variations, what happened to conformity when the group had three confederates and not two? | It rose sharply, to about 32% | It fell to almost nothing | It stayed at about 5% | It rose to nearly 100%

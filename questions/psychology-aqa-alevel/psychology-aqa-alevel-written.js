@@ -627,6 +627,708 @@ const PSYCHOLOGY_AQA_ALEVEL_WRITTEN = {
     "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
    }
   ]
+ },
+ "9": {
+  "green": [
+   {
+    "q": "Outline what is meant by the matching hypothesis.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• People choose partners who are similar to them in physical attractiveness\n• This is because they balance wanting an attractive partner with the risk of being rejected",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Name the three filters in filter theory in the correct order.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Social demography\n• Similarity in attitudes\n• Complementarity",
+    "marks_scheme": "1 mark for each filter, up to 3. Take off 1 mark if the order is wrong."
+   },
+   {
+    "q": "Outline one difference between social exchange theory and equity theory.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Social exchange theory says that people want to get the most reward for the least cost\n• Equity theory says that people want the balance to be fair for both partners",
+    "marks_scheme": "1 mark for each part of the comparison, up to 2."
+   },
+   {
+    "q": "Outline what is meant by a parasocial relationship.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A one-sided relationship in which one person has strong feelings for another who does not know them\n• It is often with a celebrity",
+    "marks_scheme": "1 mark for each point, up to 2."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Yusuf is shy in groups and worries about his looks. He has made close friends through an online game. Explain this using the idea of absence of gating.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Shyness and worries about looks are gates that can stop a relationship from starting face to face\n• Online, these can't be seen, so they do not get in the way\n• Yusuf can focus on what he shares with other people\n• Self-disclosure can then grow until the friendships are strong enough to survive meeting in person",
+    "marks_scheme": "1 mark for each point applied to Yusuf, up to 4."
+   },
+   {
+    "q": "Outline Duck's phase model of relationship breakdown.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Intra-psychic: one partner thinks about their unhappiness in private\n• Dyadic: the partners talk about the problems\n• Social: they tell friends and family, who may take sides\n• Grave dressing: each partner creates a favourable story of the break-up",
+    "marks_scheme": "1 mark for each phase with a brief explanation, up to 4."
+   },
+   {
+    "q": "Outline and evaluate the investment model of relationships.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• Commitment depends on satisfaction, comparison with alternatives and investment\n• Investments may be intrinsic, such as time, or extrinsic, such as a shared home\n• Committed partners work to keep the relationship going, for example by forgiving\n• Le and Agnew's review of 52 studies supported all three factors\n• Rusbult and Martz found that women with few alternatives and a lot invested were most likely to return to violent partners\n• Most evidence is correlational, so we can't be sure of cause",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Explain the difference between the comparison level and the comparison level for alternatives. Use an example.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• The comparison level is what a person thinks they deserve, based on past relationships\n• If the current relationship is above it, they are satisfied\n• The comparison level for alternatives is whether another relationship, or being single, would give more\n• For example, a person may stay with an unhelpful partner because they believe that nobody better is available",
+    "marks_scheme": "Up to 2 marks for each term. At least 1 mark must be for an example. Total 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss one or more theories of romantic relationships.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Social exchange theory: people seek high rewards and low costs and judge a relationship against the comparison level and alternatives\n• Equity theory: people want fairness, and both over-benefiting and under-benefiting cause distress\n• Rusbult's model adds investment, which explains why unhappy partners stay\n• Kurdek found that couples who saw more rewards, fewer costs and fewer alternatives were more committed\n• Utne found that couples who felt equitable were more satisfied\n• Rewards and costs are hard to define, because they mean different things to different people\n• Aumer-Ryan's findings suggest that equity is not equally important in every culture\n• Much of the evidence is correlational and based on self-report",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss the absorption addiction model of parasocial relationships.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• People turn to celebrities because of a lack in their own lives\n• Absorption gives them a sense of identity\n• Addiction means that they need more and more to stay satisfied\n• This can lead from entertainment-social to intense-personal and borderline pathological levels\n• Maltby found that girls with an intense-personal interest in a celebrity's body tended to have a poor body image\n• This supports a link with poor mental health\n• Most studies are correlational, so poor mental health may be the result or the cause\n• The model describes levels better than it explains why they develop",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "10": {
+  "green": [
+   {
+    "q": "Outline the role of chromosomes in biological sex.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Biological females usually have XX and biological males usually have XY\n• The Y chromosome carries the SRY gene\n• This makes the gonads of the embryo develop into testes, and without it they become ovaries",
+    "marks_scheme": "1 mark for each point, up to 3."
+   },
+   {
+    "q": "Outline one physical and one psychological characteristic of Turner syndrome.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Physical: for example, short height, a webbed neck or underdeveloped ovaries\n• Psychological: for example, higher reading ability but weaker spatial skills",
+    "marks_scheme": "1 mark for each characteristic, up to 2."
+   },
+   {
+    "q": "Outline what is meant by a non-binary gender identity.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A person does not identify only as male or only as female\n• They may feel that they are both, neither or somewhere between",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline what is meant by gender constancy.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A child understands that gender stays the same over time and in different situations\n• For example, a man who wears a dress is still a man",
+    "marks_scheme": "1 mark for each point, up to 2."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Outline Martin and Halverson's gender schema theory.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Children develop a gender schema after they know their own gender, at about two or three\n• The schema holds ideas about what is right for boys and girls\n• They look for information that fits it and take more notice of their own group\n• Information that does not fit is ignored or misremembered",
+    "marks_scheme": "1 mark for each point, up to 4."
+   },
+   {
+    "q": "Ivy, 3, copies her aunt, a nurse, by bandaging her toys. Her family says how kind she is. Her brother is told not to play with bandages. Use social learning theory to explain Ivy's behaviour.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Her aunt is a role model with whom she identifies\n• Ivy imitates the behaviour\n• Her family's praise is direct reinforcement, so she is more likely to repeat it\n• Her brother is treated differently, which is differential reinforcement of gender behaviour",
+    "marks_scheme": "1 mark for each point applied to Ivy, up to 4."
+   },
+   {
+    "q": "Outline and evaluate the Bem Sex Role Inventory as a way of measuring gender.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• People rate themselves on 60 traits with a seven-point scale\n• There are 20 masculine, 20 feminine and 20 neutral traits\n• Scores classify people as masculine, feminine, androgynous or undifferentiated\n• It has high test-retest reliability\n• The items were chosen by American students in the 1970s, so it may be out of date and culturally biased\n• It relies on self-report, so answers may be affected by how people want to be seen",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Explain one biological and one social explanation of gender incongruence.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Biological: it may be linked to brain structure\n• Zhou found that the BSTc in six transgender women was similar in size to that of typical females\n• Social: gender is shaped by the society in which a person lives\n• For example, some cultures recognise more than two genders, which suggests that a strict two-gender system creates the conflict",
+    "marks_scheme": "Up to 2 marks for each explanation. Total 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss cognitive explanations of gender development.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Kohlberg: children pass through gender identity, stability and constancy as their thinking matures\n• Martin and Halverson: children form gender schemas from two or three and use them to guide behaviour\n• Slaby and Frey found that children with higher constancy watched same-sex models more, which supports Kohlberg\n• Bussey and Bandura found gender-typed preferences at age four, before constancy, which fits schema theory better\n• Martin and Little found strong gender stereotypes in children under four\n• Kohlberg's stages were based on interviews with young children, who may not be able to explain what they understand\n• Schema theory explains why stereotypes are hard to change\n• Both say little about biology or about the influence of parents and media",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss the influence of culture and media on gender roles.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• Mead found different gender roles in three groups in Papua New Guinea, which suggests that culture shapes them\n• Williams and Best and also Buss found many similarities between cultures, which suggests a role for biology\n• The media offers role models who are often stereotyped\n• Furnham and Farragher found that men in TV adverts were more often shown in independent roles\n• Repeated viewing may strengthen stereotypes, but the media may also reflect existing views\n• It can be used to challenge stereotypes\n• It is hard to separate the effect of media from other influences, because almost everyone is exposed to it",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "11": {
+  "green": [
+   {
+    "q": "Explain the difference between assimilation and accommodation.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Assimilation means adding new information to a schema that already exists\n• Accommodation means changing a schema or making a new one because the information does not fit",
+    "marks_scheme": "1 mark for each term, up to 2."
+   },
+   {
+    "q": "Outline what is meant by object permanence.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Understanding that an object continues to exist when it is out of sight\n• Piaget said that this develops at about eight months",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline what is meant by the zone of proximal development.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• The gap between what a child can do alone and what they can do with help\n• Help comes from someone with more knowledge, such as a teacher",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline the Sally-Anne study.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Children saw Sally put a marble in her basket and leave\n• Anne moved the marble to her box\n• The child was asked where Sally would look, and a child with theory of mind says the basket",
+    "marks_scheme": "1 mark for each point, up to 3."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Lily, 5, watches her mother pour juice from a short wide glass into a tall thin one. Lily says that there is now more juice. Identify Lily's stage and explain her answer using Piaget's theory.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• She is in the pre-operational stage\n• She can't conserve\n• She does not understand that the amount stays the same when the shape changes\n• She focuses on the height of the juice and ignores the width of the glass",
+    "marks_scheme": "1 mark for the stage and 1 mark for each point applied to Lily, up to 4."
+   },
+   {
+    "q": "A father helps his daughter with a jigsaw. First he puts in some pieces and points to others. Later he only says, \"Try the corners.\" In the end he just watches. Explain this using Vygotsky's theory.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• The father is a more knowledgeable other\n• The jigsaw is in her zone of proximal development, as she can do it with help but not alone\n• His help is scaffolding\n• He reduces it as she improves, from showing her to giving a hint to no help at all",
+    "marks_scheme": "1 mark for each point applied to the example, up to 4."
+   },
+   {
+    "q": "Outline and evaluate Baillargeon's research into early infant abilities.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• Babies of about five months saw a tall and a short rabbit pass behind a screen with a window\n• They looked for longer when the tall rabbit did not appear in the window, with means of about 33 seconds and 25 seconds\n• This suggests that they had object permanence before the age that Piaget gave\n• The method does not need babies to reach, so it may be a more valid test\n• Looking longer shows only that they saw a difference, not that they understood it\n• We can't ask babies what they think, so the conclusion is an inference",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Outline the role of the mirror neuron system in social cognition.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Mirror neurons fire when we carry out an action and when we see someone else do it\n• Rizzolatti found them in the motor area of monkeys\n• They may let us experience another person's action and understand their intention\n• This may be the basis of empathy and theory of mind, and problems with them have been linked to autism",
+    "marks_scheme": "1 mark for each point, up to 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss Piaget's theory of cognitive development.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Children build schemas through assimilation and accommodation and are motivated by disequilibrium\n• There are four stages: sensorimotor, pre-operational, concrete operational and formal operational\n• Conservation, egocentrism and class inclusion mark the pre-operational stage\n• McGarrigle and Donaldson found that children could conserve earlier when the change seemed accidental\n• Hughes found that children of about four could take another view when the task made sense\n• This suggests that Piaget's methods made children seem less able than they are\n• Dasen found that the ages differ between cultures, but the order is similar\n• The theory changed teaching through discovery learning\n• It says less about language and other people than Vygotsky's theory does",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss Vygotsky's theory of cognitive development.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• Learning is social, and children take in the knowledge and tools of their culture\n• The zone of proximal development shows what can be learned with help\n• Scaffolding is reduced as the child gains skill\n• Roazzi and Bryant found that children did better with an expert peer\n• Wood and Middleton watched mothers give more or less help as the child needed it\n• The theory has led to peer tutoring and teaching assistants, and van Keer and Verhaeghe found that tutored children improved more\n• It says little about how thinking matures or why children taught together learn different things\n• Ideas about learning may not apply to every culture or every type of learning",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "12": {
+  "green": [
+   {
+    "q": "Explain the difference between a positive and a negative symptom of schizophrenia.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A positive symptom is an extra experience, such as a hallucination\n• A negative symptom is a loss of ability, such as speech poverty",
+    "marks_scheme": "1 mark for each with an example, up to 2."
+   },
+   {
+    "q": "Outline what is meant by co-morbidity.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Two or more conditions occur together in the same person\n• For example, about half of people with schizophrenia also have depression, which makes diagnosis harder",
+    "marks_scheme": "1 mark for the definition and 1 mark for detail, up to 2."
+   },
+   {
+    "q": "Outline the dopamine hypothesis.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Schizophrenia is linked to unusual levels of dopamine\n• High dopamine activity in the subcortex may cause positive symptoms\n• Low dopamine in the prefrontal cortex may cause negative symptoms",
+    "marks_scheme": "1 mark for each point, up to 3."
+   },
+   {
+    "q": "Outline the diathesis-stress model of schizophrenia.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A person has a vulnerability, such as certain genes\n• The disorder develops only when it is triggered by stress",
+    "marks_scheme": "1 mark for each point, up to 2."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Dev, 22, hears two voices that argue about him. He is sure that his neighbours can read his mind. He rarely speaks and has stopped going to work. Identify four symptoms of schizophrenia shown by Dev.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Hearing voices is a hallucination\n• Believing that neighbours can read his mind is a delusion\n• Rarely speaking is speech poverty\n• Not going to work is avolition",
+    "marks_scheme": "1 mark for each symptom matched to evidence, up to 4."
+   },
+   {
+    "q": "Outline two ways in which family dysfunction may be linked to schizophrenia.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Double bind: a child receives mixed messages and feels trapped\n• They may come to see the world as confusing and dangerous, which may lead to paranoid delusions\n• Expressed emotion: relatives are critical, hostile or over-involved\n• This causes stress, which may trigger a relapse",
+    "marks_scheme": "Up to 2 marks for each. Total 4."
+   },
+   {
+    "q": "Outline and evaluate the use of drug therapy for schizophrenia.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• Typical antipsychotics such as chlorpromazine block dopamine receptors and reduce positive symptoms\n• Atypical ones such as clozapine also act on serotonin and glutamate and can improve mood\n• Thornley's review found that chlorpromazine gave better functioning than a placebo\n• Meltzer found that clozapine helped 30 to 50% of people who had not responded to typical drugs\n• Side effects include tardive dyskinesia and weight gain\n• Drugs treat symptoms and do not cure the disorder",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Explain how CBT could help a person with schizophrenia who believes that their food is being poisoned.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• The therapist would build trust and ask how the belief began\n• They would explain that it may be a symptom, which reduces fear\n• They would help the person to look for evidence for and against it\n• They could suggest other explanations or test the belief in small steps, such as eating food that others are eating",
+    "marks_scheme": "1 mark for each point applied to the belief, up to 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss biological explanations for schizophrenia.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Genetic: risk rises with the share of genes, from 1% in the population to 48% for identical twins\n• It is polygenic, and Ripke found 108 genetic variations linked with it\n• Dopamine hypothesis: too much in the subcortex and too little in the prefrontal cortex\n• Tienari's adoption study supports a genetic risk\n• Amphetamines can produce similar symptoms, and drugs that block dopamine reduce them\n• Relatives also share an environment, so family studies are hard to interpret\n• McCutcheon noted a rise in glutamate in the brains of people with schizophrenia, so dopamine is not the full story\n• Mørkved found that most people with schizophrenia reported childhood trauma, which biology alone does not explain\n• An interactionist view is stronger",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss issues in the diagnosis of schizophrenia.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• Co-morbidity makes it hard to tell one disorder from another\n• Symptom overlap with bipolar disorder\n• Gender bias: men are diagnosed more often, perhaps because women function better\n• Culture bias: people of African-Caribbean origin in Britain are much more likely to be diagnosed\n• Hearing voices is accepted in some cultures\n• Osório found very high agreement between clinicians with the DSM-5, so reliability has improved\n• Validity may still be low, as Cheniaux found different rates with two systems\n• A wrong diagnosis can lead to stigma and to the wrong treatment",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "13": {
+  "green": [
+   {
+    "q": "Outline what is meant by neophobia.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A reluctance to eat new or unfamiliar food\n• It may have protected our ancestors from food that was unsafe",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline the roles of ghrelin and leptin in eating.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Ghrelin is released by the stomach and increases hunger\n• Leptin is released by fat cells and reduces appetite",
+    "marks_scheme": "1 mark for each hormone, up to 2."
+   },
+   {
+    "q": "Outline three features of family systems theory of anorexia.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Enmeshment: family members are too involved and have few boundaries\n• Autonomy: the child can't become independent\n• Control: the child controls food in order to feel independent",
+    "marks_scheme": "1 mark for each feature with a brief explanation, up to 3."
+   },
+   {
+    "q": "Outline what is meant by disinhibition in eating.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A loss of control over how much a person eats\n• It can be triggered by things such as adverts, stress or having already broken a diet",
+    "marks_scheme": "1 mark for each point, up to 2."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Marta was sick after eating prawns at a wedding, although the real cause was a virus. Now even the smell of prawns makes her feel ill. Explain this using taste aversion.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• The virus was an unconditioned stimulus that made her feel sick\n• Prawns were a neutral stimulus that became linked with the sickness\n• Prawns are now a conditioned stimulus that makes her feel ill\n• Such learning can happen after one event because it helped our ancestors to avoid poison",
+    "marks_scheme": "1 mark for each point applied to Marta, up to 4."
+   },
+   {
+    "q": "Outline the boundary model of eating.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Eating is controlled by a boundary for hunger and a boundary for satiety\n• Between them is a zone in which social and cognitive factors affect how much we eat\n• Restrained eaters have a wider zone, because they have a lower hunger and a higher satiety boundary, and they set their own diet limit\n• Once they cross the limit, they carry on until they are full or beyond it",
+    "marks_scheme": "1 mark for each point, up to 4."
+   },
+   {
+    "q": "Outline and evaluate a genetic explanation for obesity.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• Obesity tends to run in families\n• Twin studies suggest that 40 to 70% or more of the difference in body mass index may be due to genes\n• Many genes are involved, so it is polygenic, with the FTO gene as one example\n• Stunkard's adoption study found that weight was linked to that of biological parents and not adoptive ones\n• Obesity has risen too quickly for genes alone to explain it\n• An interaction between genes and an environment with plenty of cheap food is more likely",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Sofia, 15, follows many fashion models online. When she lost some weight, her friends told her how good she looked. She now skips most meals. Use social learning theory to explain Sofia's behaviour.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• The models are role models with whom Sofia identifies\n• She imitates their thin bodies\n• Their success is vicarious reinforcement\n• Her friends' praise is direct positive reinforcement, so she continues to lose weight",
+    "marks_scheme": "1 mark for each point applied to Sofia, up to 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss psychological explanations for anorexia nervosa.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Family systems theory: enmeshment stops a child from becoming independent, so they use food to gain control\n• Social learning theory: people copy thin models in the media and are rewarded for weight loss\n• Cognitive theory: distorted views of the body and irrational beliefs such as perfectionism keep the disorder going\n• Becker's study in Fiji supports the role of media\n• Family-based treatment can help, but this does not prove that families are the cause\n• Findings on enmeshment are mixed, and the idea can lead to blame of parents\n• Most people who see thin models do not develop anorexia, so other factors must matter\n• Twin studies suggest a genetic risk, so an interactionist view such as diathesis-stress is stronger",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss the role of neural and hormonal mechanisms in the control of eating behaviour.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• The lateral hypothalamus starts eating and the ventromedial hypothalamus stops it, which is a dual-centre model\n• Ghrelin from the stomach signals hunger, and leptin from fat cells signals that there is enough stored energy\n• Damage to these areas in rats changes eating and weight in the way expected\n• Wren found that people given ghrelin ate about 28% more\n• The model is too simple, because many other hormones and brain areas are involved\n• Much research was done on rats, whose eating is less affected by culture\n• People often eat for social reasons when they are not hungry\n• The research may lead to treatments for obesity",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "14": {
+  "green": [
+   {
+    "q": "Outline the general adaptation syndrome.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Alarm: the body reacts to a stressor and the sympathetic branch is activated\n• Resistance: the body tries to adapt and uses up its resources\n• Exhaustion: resources run out, and illness may follow",
+    "marks_scheme": "1 mark for each stage, up to 3."
+   },
+   {
+    "q": "Outline the difference between life changes and daily hassles.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Life changes are major events that need a lot of adjustment and do not happen often\n• Daily hassles are small and frequent irritations",
+    "marks_scheme": "1 mark for each, up to 2."
+   },
+   {
+    "q": "Outline what is meant by emotional support.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Helping someone to feel better by showing care and sympathy\n• For example, listening to a friend after a break-up",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline the three parts of hardiness.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Commitment: being deeply involved in life and having a sense of purpose\n• Challenge: seeing change as an opportunity\n• Control: believing that you can influence events",
+    "marks_scheme": "1 mark for each part, up to 3."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Outline the role of the hypothalamic pituitary-adrenal system in the response to stress.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• The hypothalamus releases CRF\n• This makes the pituitary gland release ACTH into the blood\n• ACTH makes the adrenal cortex release cortisol\n• Cortisol releases glucose for energy, and negative feedback lowers the response when there is enough",
+    "marks_scheme": "1 mark for each step, up to 4."
+   },
+   {
+    "q": "Hal works in a call centre. Calls are timed, he can't choose his breaks and there is always a queue. He often has colds and headaches. Use research into workplace stress to explain Hal's health.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Hal has a high workload because of the constant queue\n• He has low control, because he can't choose when to rest\n• The job demands-control model says that high demand with low control causes the most stress\n• Stress can weaken the immune system, which may explain his colds\n• Bosma linked low control to poor health in civil servants",
+    "marks_scheme": "1 mark for each point applied to Hal, up to 4."
+   },
+   {
+    "q": "Outline and evaluate one physiological measure of stress.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• Skin conductance response measures sweat on the fingers\n• Two electrodes are attached and a tiny current is passed between them\n• When the sympathetic branch is active, sweat increases and conducts better\n• It is objective, because people can't easily control it\n• People differ in how much they sweat even when calm\n• Sweating can be caused by other emotions or heat, so a baseline and careful control are needed",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Rae is scared of public speaking and has to give a talk next month. Explain how stress inoculation therapy could help Rae.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Conceptualisation: Rae and the therapist discuss what she fears and see it as a problem that can be solved\n• Skills acquisition: she learns skills such as relaxation and positive self-talk\n• Rehearsal: she practises the talk with the therapist, for example in role play\n• Application: she gives short talks in real life, starting with a small group, and builds up to the full talk",
+    "marks_scheme": "1 mark for each point applied to Rae, up to 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss the role of stress in illness.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Short-term stress activates the sympathomedullary pathway, and long-term stress activates the hypothalamic pituitary-adrenal system\n• Cortisol can reduce the work of the immune system\n• Kiecolt-Glaser found lower natural killer cell activity in students during exams and slower healing in carers\n• Raised blood pressure and adrenaline can damage blood vessels, which may lead to heart disease\n• The INTERHEART study found that stress was a strong risk factor for heart attacks\n• Dhabhar found that short-term stress improved immune responses in rats, so stress is not always harmful\n• Stress may act indirectly through smoking, drinking or poor sleep\n• Much of the evidence is correlational\n• Personality and social support change the effect, so it is not the same for everyone",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss personality as a factor in individual differences in stress.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• Type A people are competitive, impatient and hostile, and Friedman and Rosenman linked this to heart disease\n• Type B people are calm, and Type C people hide their feelings\n• Hardiness includes commitment, challenge and control and may protect against stress\n• Maddi found that people with high hardiness did well when their company lost many jobs\n• Later reviews found that only hostility predicted heart disease, so Type A is too broad\n• Hardiness may not be one single trait, because control seems to matter most\n• Most studies used American men\n• People can learn hardiness, so the idea is useful",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "15": {
+  "green": [
+   {
+    "q": "Outline the role of the amygdala in aggression.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• It is part of the limbic system and helps us to judge and respond to threats\n• The more it reacts, the more aggressive a person is likely to be",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline what is meant by de-individuation.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A loss of personal identity and responsibility, usually in a crowd\n• It makes people less likely to control their behaviour, so aggression is more likely",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline the frustration-aggression hypothesis.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Frustration happens when we are stopped from reaching a goal\n• This creates an aggressive drive\n• Aggression reduces the drive, and it may be displaced onto a weaker target",
+    "marks_scheme": "1 mark for each point, up to 3."
+   },
+   {
+    "q": "Outline the difference between a dispositional and a situational explanation of prison aggression.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Dispositional: prisoners bring their own traits and experiences with them\n• Situational: conditions in the prison cause aggression",
+    "marks_scheme": "1 mark for each, up to 2."
+   }
+  ],
+  "amber": [
+   {
+    "q": "At a football match, a normally quiet man in his team's colours throws bottles with a large group. Later he says, \"I don't know what came over me.\" Explain his behaviour using de-individuation.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• He was part of a large crowd dressed in the same way, so he was anonymous\n• He lost his sense of personal identity\n• Private self-awareness fell, so he paid less attention to his own values, and public self-awareness fell, so he worried less about being judged\n• This weakened his normal controls, so he was aggressive",
+    "marks_scheme": "1 mark for each point applied to the man, up to 4."
+   },
+   {
+    "q": "Explain the difference between an innate releasing mechanism and a fixed action pattern. Use an example.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• An innate releasing mechanism is a network in the brain that recognises a sign stimulus\n• It triggers a fixed action pattern\n• This is a set sequence of behaviour that runs to its end and is the same in all members of the species\n• For example, a red underside triggers an attack by a male stickleback",
+    "marks_scheme": "Up to 3 marks for explaining both terms and their link, and 1 mark for an example. Total 4."
+   },
+   {
+    "q": "Outline and evaluate the role of serotonin in aggression.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• Serotonin usually has a calming effect and helps with self-control\n• Low levels in the orbitofrontal cortex may reduce the control of impulses\n• Virkkunen found lower levels of a serotonin breakdown product in violent impulsive offenders\n• Berman gave a drug that raises serotonin, and participants gave fewer and weaker shocks than those who took a placebo\n• This is stronger evidence, because it is an experiment\n• Aggression also depends on hormones and the environment, so serotonin is only part of the explanation",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Explain how desensitisation and cognitive priming could each lead a person who often watches violent films to act aggressively.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Desensitisation: at first violence causes arousal such as a faster heart rate\n• With repeated viewing this response weakens, so the person feels less upset by violence and may see it as normal\n• Priming: violent films store ideas or scripts for aggression in memory\n• A cue such as an argument can bring these to mind, so the person reacts aggressively",
+    "marks_scheme": "Up to 2 marks for each process. Total 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss neural and hormonal mechanisms in aggression.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• The limbic system, especially the amygdala, responds to threats\n• Low serotonin reduces self-control\n• High testosterone is linked with aggression\n• Gospic found a fast amygdala response when people rejected unfair offers, and a drug that lowered arousal reduced both\n• Berman's experiment with a serotonin drug supports a causal role\n• Dolan found a positive correlation between testosterone and aggression in 60 male offenders\n• Carré and Mehta's dual-hormone hypothesis says that cortisol also matters, so the link is not simple\n• Other brain areas, such as the orbitofrontal cortex, work with the amygdala\n• Much evidence is from animals or correlations\n• Social factors must also be considered, so biological explanations alone are reductionist",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss research into the effects of computer games on aggression.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• Bartholow and Anderson found that players of a violent game chose louder noise for an opponent, with means of about 5.97 and 4.60 decibels\n• DeLisi found a link between violent games and aggression in 227 young offenders\n• Anderson's review of 136 studies found a link in both sexes and in different cultures\n• Experiments can show cause, but noise blasts are not like real violence\n• Correlational studies are more realistic, but aggressive people may choose violent games\n• Longitudinal studies take account of change but lose participants\n• Publication bias may exaggerate the effect\n• Games may matter less than family or friends",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "16": {
+  "green": [
+   {
+    "q": "Outline three differences between an organised and a disorganised offender.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• An organised offender plans, but a disorganised one acts on impulse\n• An organised offender leaves little evidence, but a disorganised one leaves more\n• An organised offender usually has a job and a partner, but a disorganised one often lives alone and is unemployed",
+    "marks_scheme": "1 mark for each clear difference, up to 3."
+   },
+   {
+    "q": "Outline what is meant by hostile attribution bias.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• A tendency to see other people's actions as aggressive when they are not\n• This can lead to a violent reaction to a neutral act, such as a look",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline one aim of custodial sentencing.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Rehabilitation: prison should reform offenders\n• For example, it can offer education and treatment so that they do not offend again",
+    "marks_scheme": "1 mark for naming an aim and 1 mark for detail. Accept deterrence, incapacitation or retribution."
+   },
+   {
+    "q": "Outline what is meant by geographical profiling.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Using the locations of linked crimes to work out where an offender may live or work\n• It assumes that offenders operate in areas that they know",
+    "marks_scheme": "1 mark for each point, up to 2."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Police plot five burglaries on a map. They form a rough circle about two miles wide. All took place on weekday mornings with careful entry through back windows. Explain how two types of profiling could be used.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Geographical profiling: the pattern suggests that the offender may be a marauder who lives inside the circle\n• Police could look for suspects near its centre\n• Investigative psychology: details are compared with a database of past burglaries to find patterns\n• Weekday mornings may show that the offender is free at that time, and careful entry may suggest experience",
+    "marks_scheme": "Up to 2 marks for each type applied to the burglaries. Total 4."
+   },
+   {
+    "q": "Explain how Eysenck's theory accounts for offending behaviour.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Personality has a biological basis in the nervous system\n• Extraverts need excitement and take risks, and neurotic people are unstable and overreact\n• People high in psychoticism are cold and lack empathy\n• Such people are hard to condition, so they do not learn to link antisocial acts with anxiety and are more likely to offend",
+    "marks_scheme": "1 mark for each point, up to 4."
+   },
+   {
+    "q": "Outline and evaluate anger management as a way of dealing with offending.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• In cognitive preparation, offenders learn what triggers their anger\n• In skills acquisition, they learn to stay calm and communicate\n• In application practice, they use the skills in role play\n• Keen found that young offenders gained self-awareness and self-control from a programme\n• It tackles the causes and not only the behaviour\n• Blackburn argued that there is little evidence that it cuts reoffending in the long term, and it is expensive",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Kieran, 17, grew up with an uncle and cousins who stole cars. They praised him when he learned how to start an engine without a key. He says that everyone he knows does it. Explain this using differential association theory.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Kieran learned from people close to him\n• He was exposed to more attitudes in favour of crime than against it\n• He also learned techniques, such as how to start a car without a key\n• Praise and approval from the group reinforced his behaviour, so he sees crime as normal",
+    "marks_scheme": "1 mark for each point applied to Kieran, up to 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss the typology approach to offender profiling.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Offenders are fitted into one of two ready-made types, organised or disorganised\n• Steps are data assimilation, crime scene classification, crime reconstruction and profile generation\n• Canter's analysis of 100 murders found support for an organised type only\n• Godwin argued that most killers show a mix of both, so it is more like a scale\n• The interviews were with only 36 killers in the USA and had no standard questions, so the basis is weak\n• Meketa reported that it helped to solve more burglaries in three US states, so it may apply to other crimes\n• It assumes that behaviour is the same across situations, which Mischel questioned\n• The data-driven approach has a stronger scientific basis",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss restorative justice programmes as a way of dealing with offending behaviour.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• An offender takes responsibility and, if both agree, meets or writes to the victim with a trained mediator\n• The aim is to repair harm and reduce reoffending\n• Shapland found that 85% of victims were satisfied with the process\n• Strang found less reoffending among those who took part compared with those who went to prison\n• It can be cheaper than prison\n• Success depends on the offender being sincere, and some may take part to get a lighter sentence\n• It may not be suitable for crimes such as domestic abuse\n• Some of the public see it as a soft option",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
+ },
+ "17": {
+  "green": [
+   {
+    "q": "Outline the difference between physical dependence and psychological dependence.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Physical dependence means that the body needs the substance, and withdrawal symptoms appear without it\n• Psychological dependence means a mental and emotional craving for it",
+    "marks_scheme": "1 mark for each, up to 2."
+   },
+   {
+    "q": "Outline what is meant by tolerance.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• The response to a substance falls after repeated use\n• So a larger dose is needed for the same effect",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Outline what is meant by cue reactivity.",
+    "marks": 2,
+    "tier": "green",
+    "modelAnswer": "• Things that have been present with a substance become linked with it\n• Seeing or smelling them sets off a craving, even when the substance is not there",
+    "marks_scheme": "1 mark for each point, up to 2."
+   },
+   {
+    "q": "Name the six stages of Prochaska's model in order.",
+    "marks": 3,
+    "tier": "green",
+    "modelAnswer": "• Precontemplation, contemplation\n• Preparation, action\n• Maintenance, termination",
+    "marks_scheme": "1 mark for each correct pair in the right order, up to 3."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Lou gave up smoking a month ago. Whenever she has coffee with friends outside her old café, she badly wants a cigarette. Explain this using cue reactivity.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Nicotine is a primary reinforcer because it gives pleasure\n• Coffee, friends and the café were present when she smoked, so became linked with nicotine\n• They are now secondary reinforcers or conditioned stimuli\n• They produce a craving and bodily arousal even though there is no nicotine",
+    "marks_scheme": "1 mark for each point applied to Lou, up to 4."
+   },
+   {
+    "q": "Explain how partial and variable reinforcement can lead to a gambling addiction.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• A win is positive reinforcement, so the person gambles again\n• Wins happen only some of the time, which is partial reinforcement\n• The number of bets needed for a win keeps changing, which is a variable schedule\n• This makes the behaviour very persistent, because the next bet could always be the winner",
+    "marks_scheme": "1 mark for each point, up to 4."
+   },
+   {
+    "q": "Outline and evaluate aversion therapy as a way of reducing addiction.",
+    "marks": 6,
+    "tier": "amber",
+    "modelAnswer": "• It is based on classical conditioning, and the addiction is paired with something unpleasant\n• For alcohol, a drug such as disulfiram makes the person very sick if they drink\n• For gambling, a mild electric shock may be given with gambling phrases\n• Many people drop out because it is unpleasant\n• This makes it hard to know how well it works\n• Hajek and Stead found that most of the 25 studies they reviewed had problems with their methods, and it raises ethical issues because it causes discomfort",
+    "marks_scheme": "Up to 3 marks for the outline and up to 3 marks for evaluation. Total 6."
+   },
+   {
+    "q": "Pete places a bet every day. He always wears the same hat and says, \"I study the form, so I'm better at this than most people. I nearly won last week.\" Explain Pete's gambling using cognitive theory.",
+    "marks": 4,
+    "tier": "amber",
+    "modelAnswer": "• Pete has cognitive biases about chance\n• Studying the form gives him an illusion of control over the result, as he overestimates his skill\n• Wearing the same hat is a ritual, because he believes that it affects his luck\n• He recalls near wins and may ignore his losses, so he keeps gambling",
+    "marks_scheme": "1 mark for each point applied to Pete, up to 4."
+   }
+  ],
+  "red": [
+   {
+    "q": "Discuss explanations for nicotine addiction.",
+    "marks": 16,
+    "tier": "red",
+    "modelAnswer": "• Neurochemistry: nicotine binds to nicotinic receptors, which leads to the release of dopamine in the nucleus accumbens and a feeling of pleasure\n• Receptors are desensitised and more are made, so tolerance and withdrawal follow\n• Learning theory: pleasure is positive reinforcement and relief from withdrawal is negative reinforcement\n• Cue reactivity explains craving when a smoker sees a lighter or smells smoke\n• McEvoy's findings on a dopamine blocker support the first explanation\n• Carter and Tiffany's review of 41 studies supports cue reactivity\n• Other neurotransmitters are involved, so a focus on dopamine is too narrow\n• Most people who try smoking do not become addicted, so individual differences matter\n• Both have led to treatments, such as nicotine replacement and exposure to cues",
+    "marks_scheme": "Level 4 (13 to 16 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (9 to 12): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (5 to 8): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 4): limited knowledge, with little or no useful discussion.\nAbout 6 marks are for knowledge and 10 are for evaluation."
+   },
+   {
+    "q": "Discuss Prochaska's six-stage model of behaviour change.",
+    "marks": 8,
+    "tier": "red",
+    "modelAnswer": "• People move through precontemplation, contemplation, preparation, action, maintenance and termination\n• The model says that people differ in how ready they are and that treatment should suit the stage\n• It sees behaviour change as a process and not an event\n• It treats relapse as normal, although it takes it seriously\n• This gives it face validity with people who have an addiction\n• Taylor's review for NICE found that it was no more effective than other approaches\n• The line between stages may be arbitrary, as Sutton argued that one day can move a person to a new stage\n• The model may still be useful to health workers when they plan help",
+    "marks_scheme": "Level 4 (7 to 8 marks): accurate and detailed knowledge, with thorough and effective discussion. The answer is clear and focused.\nLevel 3 (5 to 6): mostly accurate knowledge, with discussion that is mostly effective. There may be small gaps.\nLevel 2 (3 to 4): some knowledge, but mainly description, or discussion that is only partly effective.\nLevel 1 (1 to 2): limited knowledge, with little or no useful discussion.\nAbout 3 marks are for knowledge and 5 are for evaluation."
+   }
+  ]
  }
 };
 
