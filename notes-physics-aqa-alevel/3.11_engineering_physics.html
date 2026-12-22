@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — 3.11 Engineering Physics (Option) — AQA A-level Physics</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; background: #fff; color: #1a1a1a; line-height: 1.65; padding: 40px 24px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1a1a2e; padding-bottom: 8px; margin-bottom: 24px; }
+  h2 { font-size: 1.45rem; color: #16213e; margin: 32px 0 14px; }
+  h3 { font-size: 1.15rem; color: #1a1a2e; margin: 22px 0 10px; }
+  h4 { font-size: 1.05rem; color: #334155; margin: 16px 0 8px; }
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0 8px 24px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; }
+  th, td { border: 1px solid #cbd5e1; padding: 8px 12px; text-align: left; }
+  th { background: #e8eef6; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .def-box { background: #e8f0fe; border-left: 4px solid #1a73e8; padding: 14px 18px; border-radius: 6px; margin: 14px 0; }
+  .tip-box { background: #fef7e0; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 14px 0; }
+  .worked-example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 14px 0; }
+  .eq { text-align: center; font-size: 1.15rem; margin: 12px 0; font-family: "Cambria Math", "Times New Roman", serif; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 3px; font-size: 0.95em; }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+<h1>3.11 Engineering Physics (Option)</h1>
+<p>Paper 3 Section B. This is one of the five AQA options. You answer questions on only one option, so use this page if your school has chosen Engineering physics.</p>
+
+<h2>1. Rotational motion</h2>
+<h3>Angular quantities</h3>
+<table>
+  <tr><th>Linear quantity</th><th>Rotational quantity</th><th>Link</th></tr>
+  <tr><td>Displacement s / m</td><td>Angular displacement θ / rad</td><td>s = rθ</td></tr>
+  <tr><td>Velocity v / m s<sup>−1</sup></td><td>Angular velocity ω / rad s<sup>−1</sup></td><td>v = rω</td></tr>
+  <tr><td>Acceleration a / m s<sup>−2</sup></td><td>Angular acceleration α / rad s<sup>−2</sup></td><td>a = rα</td></tr>
+  <tr><td>Mass m / kg</td><td>Moment of inertia I / kg m<sup>2</sup></td><td>I = Σmr<sup>2</sup></td></tr>
+  <tr><td>Force F / N</td><td>Torque T / N m</td><td>T = Fr</td></tr>
+  <tr><td>Momentum p = mv</td><td>Angular momentum L = Iω / kg m<sup>2</sup> s<sup>−1</sup> (or N m s)</td></tr>
+  <tr><td>Kinetic energy ½mv<sup>2</sup></td><td>Rotational kinetic energy ½Iω<sup>2</sup> / J</td></tr>
+</table>
+<p>Every rotational equation has the same form as a linear one. If you know one you can write down the other.</p>
+<div class="def-box"><strong>Angular speed and angular velocity:</strong> the rate of change of angle. Angular velocity also has a direction, clockwise or anticlockwise.</div>
+<div class="eq">ω = Δθ / Δt&emsp;&emsp;&emsp;&emsp;α = Δω / Δt</div>
+<p>To change revolutions per minute (rev min<sup>−1</sup>) into rad s<sup>−1</sup>, multiply by 2π and divide by 60.</p>
+<h3>Equations for uniform angular acceleration</h3>
+<div class="eq">ω<sub>2</sub> = ω<sub>1</sub> + αt&emsp;&emsp;&emsp;&emsp;θ = ½(ω<sub>1</sub> + ω<sub>2</sub>)t</div>
+<div class="eq">θ = ω<sub>1</sub>t + ½αt<sup>2</sup>&emsp;&emsp;&emsp;&emsp;ω<sub>2</sub><sup>2</sup> = ω<sub>1</sub><sup>2</sup> + 2αθ</div>
+<div class="worked-example"><strong>Worked example:</strong> A turntable speeds up uniformly from rest to 45 rev min<sup>−1</sup> in 1.5 s. ω<sub>2</sub> = 45 × 2π ÷ 60 = 4.71 rad s<sup>−1</sup>. α = 4.71 ÷ 1.5 = <strong>3.1 rad s<sup>−2</sup></strong>. θ = ½ × 4.71 × 1.5 = 3.53 rad, which is 3.53 ÷ 2π = <strong>0.56 revolutions</strong>.</div>
+<h3>Graphs</h3>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 250" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Angular velocity against time" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar13k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar13b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar13r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar13g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar13o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Angular velocity against time</text>
+<line x1="40.0" y1="200.0" x2="195.0" y2="200.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar13k)"/><line x1="40.0" y1="200.0" x2="40.0" y2="50.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar13k)"/><text x="28" y="60" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">ω</text><text x="190" y="216" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">t</text><text x="115" y="234" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e" font-weight="600">uniform acceleration</text><polygon points="40,200 40.0,180.0 180.0,70.0 180.0,200" fill="#dbeafe"/><polyline points="40.0,180.0 180.0,70.0" fill="none" stroke="#1a73e8" stroke-width="2"/><text x="130" y="172" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">area = θ</text><line x1="235.0" y1="200.0" x2="390.0" y2="200.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar13k)"/><line x1="235.0" y1="200.0" x2="235.0" y2="50.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar13k)"/><text x="223" y="60" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">ω</text><text x="385" y="216" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">t</text><text x="310" y="234" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e" font-weight="600">constant angular velocity</text><polygon points="235,200 235.0,110.0 375.0,110.0 375.0,200" fill="#dbeafe"/><polyline points="235.0,110.0 375.0,110.0" fill="none" stroke="#1a73e8" stroke-width="2"/><text x="325" y="172" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">area = θ</text><line x1="430.0" y1="200.0" x2="585.0" y2="200.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar13k)"/><line x1="430.0" y1="200.0" x2="430.0" y2="50.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar13k)"/><text x="418" y="60" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">ω</text><text x="580" y="216" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">t</text><text x="505" y="234" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#1a1a2e" font-weight="600">non-uniform acceleration</text><polygon points="430,200 430.0,200.0 434.0,188.9 438.0,178.8 442.0,169.6 446.0,161.1 450.0,153.4 454.0,146.3 458.0,139.8 462.0,133.8 466.0,128.4 470.0,123.4 474.0,118.9 478.0,114.7 482.0,110.9 486.0,107.5 490.0,104.3 494.0,101.4 498.0,98.7 502.0,96.2 506.0,94.0 510.0,92.0 514.0,90.1 518.0,88.4 522.0,86.8 526.0,85.4 530.0,84.1 534.0,82.9 538.0,81.8 542.0,80.8 546.0,79.9 550.0,79.0 554.0,78.3 558.0,77.6 562.0,76.9 566.0,76.3 570.0,75.8 570.0,200" fill="#dbeafe"/><polyline points="430.0,200.0 434.0,188.9 438.0,178.8 442.0,169.6 446.0,161.1 450.0,153.4 454.0,146.3 458.0,139.8 462.0,133.8 466.0,128.4 470.0,123.4 474.0,118.9 478.0,114.7 482.0,110.9 486.0,107.5 490.0,104.3 494.0,101.4 498.0,98.7 502.0,96.2 506.0,94.0 510.0,92.0 514.0,90.1 518.0,88.4 522.0,86.8 526.0,85.4 530.0,84.1 534.0,82.9 538.0,81.8 542.0,80.8 546.0,79.9 550.0,79.0 554.0,78.3 558.0,77.6 562.0,76.9 566.0,76.3 570.0,75.8" fill="none" stroke="#1a73e8" stroke-width="2"/><text x="520" y="172" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">area = θ</text>
+</svg><p style="font-size:0.9rem;color:#475569;">The gradient gives α and the shaded area gives θ.</p></div>
+<ul>
+  <li>The gradient of a graph of angular displacement against time is the angular velocity.</li>
+  <li>The gradient of a graph of angular velocity against time is the angular acceleration, and the <strong>area under it</strong> is the angular displacement.</li>
+  <li>If the acceleration is not uniform the line is curved. Draw a tangent to find α at one moment, and count squares to find θ.</li>
+</ul>
+
+<h2>2. Moment of inertia</h2>
+<div class="def-box"><strong>Moment of inertia, I:</strong> a measure of how hard it is to change an object's rotation. For a point mass m at a distance r from the axis, I = mr<sup>2</sup>. For an extended object, I = Σmr<sup>2</sup>.</div>
+<p>It depends on:</p>
+<ul>
+  <li>the <strong>total mass</strong> of the object;</li>
+  <li><strong>how the mass is spread out</strong> around the axis: mass far from the axis counts for much more, because r is squared;</li>
+  <li>the <strong>position of the axis</strong> of rotation.</li>
+</ul>
+<p>Two wheels of the same mass and radius can have different moments of inertia. A hoop, with all its mass at the rim, has I = MR<sup>2</sup>. A solid disc has only ½MR<sup>2</sup>. Exam questions give you the formula for any shape that needs one.</p>
+<div class="worked-example"><strong>Worked example:</strong> A light rod carries two small 0.40 kg masses, each 0.30 m from the axis at its centre. I = 2 × 0.40 × 0.30<sup>2</sup> = <strong>0.072 kg m<sup>2</sup></strong>. The masses are moved in to 0.15 m. Now I = 0.018 kg m<sup>2</sup>, which is <strong>a quarter</strong> of its first value.</div>
+
+<h2>3. Rotational kinetic energy and flywheels</h2>
+<div class="eq">E<sub>k</sub> = ½Iω<sup>2</sup></div>
+<div class="def-box"><strong>Flywheel:</strong> a heavy wheel with a large moment of inertia that stores energy as rotational kinetic energy.</div>
+<h3>How to store more energy</h3>
+<ul>
+  <li>Increase the <strong>angular speed</strong>. The energy depends on ω<sup>2</sup>, so this has the greatest effect.</li>
+  <li>Increase the <strong>moment of inertia</strong>: use a larger radius, a greater mass, and put most of the mass at the <strong>rim</strong> with spokes in the middle.</li>
+  <li>Limit friction: run it in a <strong>vacuum</strong>, on <strong>magnetic or superconducting bearings</strong>.</li>
+</ul>
+<p>The top speed is limited by strength. The rim needs a large centripetal force, and if the material is not strong enough the wheel breaks apart. Fast modern flywheels are made from <strong>carbon fibre composite</strong>, which is strong and light.</p>
+<div class="worked-example"><strong>Worked example:</strong> A steel disc flywheel has mass 120 kg and radius 0.40 m. I = ½MR<sup>2</sup> = 9.6 kg m<sup>2</sup>. At 6000 rev min<sup>−1</sup>, ω = 628 rad s<sup>−1</sup>. E = ½ × 9.6 × 628<sup>2</sup> = <strong>1.9 × 10<sup>6</sup> J</strong>.</div>
+<h3>Uses of flywheels</h3>
+<table>
+  <tr><th>Use</th><th>How the flywheel helps</th></tr>
+  <tr><td>Smoothing torque and speed</td><td>An engine delivers torque in pulses. The flywheel takes in energy when the torque is above average and gives it out when it is below, so the speed changes less. A larger I gives a smaller change in speed</td></tr>
+  <tr><td>Energy storage in vehicles</td><td>In regenerative braking the kinetic energy of the vehicle is passed to a flywheel. It is returned when the vehicle speeds up, so less fuel is used</td></tr>
+  <tr><td>Production machines</td><td>In a punch or press, a small motor speeds up the flywheel between strokes. The flywheel then gives a large amount of energy in a very short time</td></tr>
+  <tr><td>Electricity supply</td><td>Flywheels store energy when demand is low and return it quickly when demand rises</td></tr>
+</table>
+<p><strong>Advantages over batteries:</strong> long life, fast to charge and discharge, no harmful chemicals. <strong>Disadvantages:</strong> heavy, lose energy to friction over time, dangerous if they break, and they resist changes in direction in a moving vehicle.</p>
+
+<h2>4. Torque and angular acceleration</h2>
+<div class="def-box"><strong>Torque, T:</strong> the turning effect of a force or couple. The unit is N m.</div>
+<div class="eq">T = Fr&emsp;&emsp;&emsp;&emsp;T = Iα</div>
+<p>In rotating machines there is always a <strong>frictional torque</strong> in the bearings and from air resistance.</p>
+<div class="eq">resultant torque = driving torque − frictional torque = Iα</div>
+<div class="worked-example"><strong>Worked example:</strong> A flywheel with I = 2.5 kg m<sup>2</sup> turns at 80 rad s<sup>−1</sup>. The motor is switched off and it stops in 40 s. α = −80 ÷ 40 = −2.0 rad s<sup>−2</sup>, so the frictional torque is 2.5 × 2.0 = <strong>5.0 N m</strong>. To speed it up at 6.0 rad s<sup>−2</sup> the motor must provide 2.5 × 6.0 + 5.0 = <strong>20 N m</strong>.</div>
+<div class="worked-example"><strong>Worked example:</strong> <strong>A falling mass.</strong> A 0.50 kg mass hangs from a string wound round an axle of radius 0.020 m on a wheel. It falls from rest with acceleration 0.12 m s<sup>−2</sup>. The tension is F = m(g − a) = 0.50 × (9.81 − 0.12) = 4.85 N. The torque is 4.85 × 0.020 = 0.097 N m. α = a/r = 6.0 rad s<sup>−2</sup>. If friction is ignored, I = T/α = <strong>0.016 kg m<sup>2</sup></strong>.</div>
+<div class="tip-box"><strong>Exam tip:</strong> In falling mass questions the tension is <strong>not</strong> equal to mg, because the mass is accelerating.</div>
+
+<h2>5. Angular momentum</h2>
+<div class="def-box"><strong>Angular momentum:</strong> the product of moment of inertia and angular velocity, Iω. The unit is kg m<sup>2</sup> s<sup>−1</sup> or N m s.</div>
+<div class="def-box"><strong>Conservation of angular momentum:</strong> the total angular momentum of a system stays constant if no external torque acts on it.</div>
+<p>A spinning ice skater pulls in their arms. Mass moves closer to the axis, so I falls. No external torque acts, so Iω stays constant and ω rises. The rotational kinetic energy <strong>increases</strong>, because the skater does work to pull the arms in. A diver tucks in to spin quickly and stretches out before entering the water to slow the rotation.</p>
+<div class="worked-example"><strong>Worked example:</strong> A disc with I = 0.030 kg m<sup>2</sup> turns freely at 12 rad s<sup>−1</sup>. A second disc with I = 0.018 kg m<sup>2</sup>, at rest, is dropped on to it and they turn together. 0.030 × 12 = 0.048 × ω, so ω = <strong>7.5 rad s<sup>−1</sup></strong>. The kinetic energy falls from 2.16 J to 1.35 J, because friction between the discs transfers energy by heating.</div>
+<h3>Angular impulse</h3>
+<div class="eq">angular impulse = TΔt = Δ(Iω)&emsp;&emsp;(for constant T)</div>
+<p>It has the same unit as angular momentum. The area under a graph of torque against time is the angular impulse.</p>
+<div class="worked-example"><strong>Worked example:</strong> A brake applies a constant torque of 15 N m for 0.80 s to a wheel with I = 0.40 kg m<sup>2</sup> that turns at 50 rad s<sup>−1</sup>. Change in ω = 15 × 0.80 ÷ 0.40 = 30 rad s<sup>−1</sup>. The new speed is <strong>20 rad s<sup>−1</sup></strong>.</div>
+
+<h2>6. Work and power</h2>
+<div class="eq">W = Tθ&emsp;&emsp;&emsp;&emsp;P = Tω</div>
+<p>When a machine runs at a <strong>steady</strong> speed, all of the driving torque is used to balance friction and the load.</p>
+<div class="worked-example"><strong>Worked example:</strong> A motor turns a drum of radius 0.15 m at 8.0 rad s<sup>−1</sup> to lift a load of 600 N at a steady speed. The frictional torque is 10 N m. Torque needed = 600 × 0.15 + 10 = 100 N m. P = 100 × 8.0 = <strong>800 W</strong>. In 5.0 s the drum turns through 40 rad, so the work done is <strong>4000 J</strong>.</div>
+
+<h2>7. The first law of thermodynamics</h2>
+<div class="def-box"><strong>System:</strong> the matter that we are studying, such as the gas in a cylinder.</div>
+<div class="def-box"><strong>Internal energy, U:</strong> the sum of the randomly distributed kinetic and potential energies of all the particles. For an ideal gas it depends only on temperature.</div>
+<div class="eq">Q = ΔU + W</div>
+<table>
+  <tr><th>Symbol</th><th>Meaning</th><th>Positive when</th></tr>
+  <tr><td>Q</td><td>Energy transferred <strong>to</strong> the system by heating</td><td>Heat goes in</td></tr>
+  <tr><td>ΔU</td><td>Increase in internal energy</td><td>Temperature rises</td></tr>
+  <tr><td>W</td><td>Work done <strong>by</strong> the system</td><td>The gas expands</td></tr>
+</table>
+<div class="tip-box"><strong>Exam tip:</strong> Decide the sign of each quantity before you put numbers in. If a gas is compressed, W is negative. If heat leaves, Q is negative.</div>
+<div class="worked-example"><strong>Worked example:</strong> A gas is given 500 J by heating and does 200 J of work. ΔU = Q − W = 500 − 200 = <strong>+300 J</strong>, so the temperature rises.</div>
+
+<h2>8. Non-flow processes</h2>
+<p>In a <strong>non-flow process</strong> the same fixed mass of gas stays in the system the whole time. For an ideal gas pV = nRT at every point.</p>
+<table>
+  <tr><th>Process</th><th>What stays the same</th><th>Equation</th><th>First law</th></tr>
+  <tr><td>Isothermal</td><td>Temperature</td><td>pV = constant</td><td>ΔU = 0, so Q = W</td></tr>
+  <tr><td>Adiabatic</td><td>No heat in or out</td><td>pV<sup>γ</sup> = constant</td><td>Q = 0, so ΔU = −W</td></tr>
+  <tr><td>Constant pressure</td><td>Pressure</td><td>V/T = constant, W = pΔV</td><td>Q = ΔU + pΔV</td></tr>
+  <tr><td>Constant volume</td><td>Volume</td><td>p/T = constant</td><td>W = 0, so Q = ΔU</td></tr>
+</table>
+<ul>
+  <li>An <strong>isothermal</strong> change has to be slow and in a container that conducts heat well, so that heat can flow in or out and keep the temperature constant.</li>
+  <li>An <strong>adiabatic</strong> change has to be very quick or in an insulated container, so that there is no time or no way for heat to flow. In an adiabatic compression the temperature <strong>rises</strong>, because work is done on the gas. In an adiabatic expansion it <strong>falls</strong>.</li>
+  <li><strong>γ</strong> is the adiabatic index. It is about 1.4 for air. Questions give its value.</li>
+</ul>
+<div class="worked-example"><strong>Worked example:</strong> Air in a diesel engine is compressed adiabatically to 1/18 of its volume. At the start p = 1.0 × 10<sup>5</sup> Pa and T = 293 K; γ = 1.4. p<sub>2</sub> = p<sub>1</sub>(V<sub>1</sub>/V<sub>2</sub>)<sup>γ</sup> = 1.0 × 10<sup>5</sup> × 18<sup>1.4</sup> = <strong>5.7 × 10<sup>6</sup> Pa</strong>. Using pV/T = constant, T<sub>2</sub> = 293 × (57.2 ÷ 18) = <strong>930 K</strong>. This is hot enough to ignite diesel fuel without a spark.</div>
+
+<h2>9. The p–V diagram</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 570 322" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Four processes that start from the same state" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar14k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar14b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar14r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar14g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar14o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="285.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Four processes that start from the same state</text>
+<line x1="70.0" y1="280.0" x2="540.0" y2="280.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><line x1="70.0" y1="280.0" x2="70.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><text x="305.0" y="312" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Volume</text><text x="36" y="160.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,36,160.0)">Pressure</text><polyline points="160.0,72.0 164.5,81.9 169.0,90.9 173.5,99.1 178.0,106.7 182.5,113.6 187.0,120.0 191.5,125.9 196.0,131.4 200.5,136.6 205.0,141.3 209.5,145.8 214.0,150.0 218.5,153.9 223.0,157.6 227.5,161.1 232.0,164.4 236.5,167.6 241.0,170.5 245.5,173.3 250.0,176.0 254.5,178.5 259.0,181.0 263.5,183.3 268.0,185.5 272.5,187.6 277.0,189.6 281.5,191.5 286.0,193.3 290.5,195.1 295.0,196.8 299.5,198.4 304.0,200.0 308.5,201.5 313.0,203.0 317.5,204.4 322.0,205.7 326.5,207.0 331.0,208.3 335.5,209.5 340.0,210.7 344.5,211.8 349.0,212.9 353.5,214.0 358.0,215.0 362.5,216.0 367.0,217.0 371.5,217.9 376.0,218.8 380.5,219.7 385.0,220.6 389.5,221.4 394.0,222.2 398.5,223.0 403.0,223.8 407.5,224.5 412.0,225.3 416.5,226.0 421.0,226.7 425.5,227.3 430.0,228.0 434.5,228.6 439.0,229.3 443.5,229.9 448.0,230.5 452.5,231.1" fill="none" stroke="#1a73e8" stroke-width="2"/><polyline points="160.0,72.0 164.5,85.7 169.0,98.0 173.5,109.0 178.0,118.9 182.5,127.8 187.0,135.9 191.5,143.4 196.0,150.1 200.5,156.4 205.0,162.1 209.5,167.4 214.0,172.3 218.5,176.8 223.0,181.0 227.5,185.0 232.0,188.7 236.5,192.1 241.0,195.3 245.5,198.3 250.0,201.2 254.5,203.9 259.0,206.4 263.5,208.8 268.0,211.0 272.5,213.2 277.0,215.2 281.5,217.1 286.0,218.9 290.5,220.7 295.0,222.3 299.5,223.9 304.0,225.4 308.5,226.8 313.0,228.2 317.5,229.5 322.0,230.8 326.5,232.0 331.0,233.2 335.5,234.3 340.0,235.3 344.5,236.3 349.0,237.3 353.5,238.3 358.0,239.2 362.5,240.1 367.0,240.9 371.5,241.7 376.0,242.5 380.5,243.3 385.0,244.0 389.5,244.7 394.0,245.4 398.5,246.0 403.0,246.7 407.5,247.3 412.0,247.9 416.5,248.5 421.0,249.1 425.5,249.6 430.0,250.1 434.5,250.6 439.0,251.1 443.5,251.6 448.0,252.1 452.5,252.6" fill="none" stroke="#DC2626" stroke-width="2"/><line x1="160.0" y1="72.0" x2="340.0" y2="72.0" stroke="#16A34A" stroke-width="2"/><line x1="160.0" y1="72.0" x2="160.0" y2="238.4" stroke="#D97706" stroke-width="2"/><circle cx="160.0" cy="72.0" r="4" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="348" y="76" text-anchor="start" font-family="system-ui" font-size="11" fill="#16A34A">constant pressure</text><text x="152" y="176" text-anchor="middle" font-family="system-ui" font-size="11" fill="#D97706" transform="rotate(-90,152,176)">constant volume</text><text x="295.0" y="178.60000000000002" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a73e8">isothermal</text><text x="227.5" y="230.6" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626">adiabatic</text>
+</svg><p style="font-size:0.9rem;color:#475569;">The adiabatic curve is steeper than the isothermal curve.</p></div>
+<ul>
+  <li>Each point on the diagram is one state of the gas.</li>
+  <li>The <strong>area under a line</strong> is the work done. If the volume increases, work is done <strong>by</strong> the gas. If it decreases, work is done <strong>on</strong> the gas.</li>
+  <li>Constant pressure is a horizontal line. Constant volume is a vertical line with no area below it, so no work is done.</li>
+  <li>An <strong>adiabatic curve is steeper</strong> than an isothermal curve through the same point. In an expansion the temperature drops as well, so the pressure falls more.</li>
+  <li>In a <strong>cycle</strong> the gas goes back to where it started. The <strong>area of the loop is the net work done in each cycle</strong>. Clockwise means net work is done by the gas (an engine). Over a whole cycle ΔU = 0.</li>
+</ul>
+<p>To estimate an area, count squares and multiply by the work that one square represents: (p scale) × (V scale).</p>
+<div class="worked-example"><strong>Worked example:</strong> On a p–V diagram each square is 0.20 × 10<sup>5</sup> Pa by 1.0 × 10<sup>−4</sup> m<sup>3</sup>. One square is worth 2.0 J. A loop covers about 145 squares, so the net work done is about <strong>290 J</strong> in each cycle.</div>
+
+<h2>10. Engine cycles</h2>
+<div class="def-box"><strong>Indicator diagram:</strong> a p–V diagram for the gas in an engine cylinder, recorded as the engine runs.</div>
+<p>In a <strong>four-stroke</strong> engine there is one power stroke for every four strokes, which is <strong>two turns</strong> of the crankshaft. So the number of cycles each second is half the number of revolutions each second.</p>
+<h3>The petrol engine</h3>
+<ol>
+  <li><strong>Induction:</strong> the piston moves down and draws in a mixture of petrol and air at just below atmospheric pressure.</li>
+  <li><strong>Compression:</strong> both valves are closed. The piston moves up and work is done on the gas. Just before the top, a <strong>spark</strong> ignites the mixture, and temperature and pressure rise sharply at almost constant volume.</li>
+  <li><strong>Expansion (power):</strong> the hot gas pushes the piston down and does work.</li>
+  <li><strong>Exhaust:</strong> the valve opens and the pressure drops. The piston moves up and pushes the burnt gas out at just above atmospheric pressure.</li>
+</ol>
+<h3>The diesel engine</h3>
+<p>Only <strong>air</strong> is drawn in. It is compressed much more, so it becomes hot enough to ignite the fuel. Diesel is <strong>sprayed in</strong> at the top of the stroke and burns as the piston begins to move down, at almost constant pressure. There is no spark plug.</p>
+<h3>Theoretical and real indicator diagrams</h3>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 282" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Theoretical and real indicator diagrams" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar15k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar15b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar15r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar15g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar15o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Theoretical and real indicator diagrams</text>
+<line x1="60.0" y1="250.0" x2="285.0" y2="250.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar15k)"/><line x1="60.0" y1="250.0" x2="60.0" y2="45.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar15k)"/><text x="170" y="268" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Volume</text><text x="46" y="150" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,46,150)">Pressure</text><polyline points="245.0,228.7 241.7,228.4 238.4,228.2 235.1,228.0 231.8,227.7 228.5,227.5 225.2,227.2 221.9,226.9 218.6,226.6 215.3,226.3 212.0,226.0 208.7,225.6 205.4,225.2 202.1,224.8 198.8,224.4 195.5,223.9 192.2,223.4 188.9,222.8 185.6,222.3 182.3,221.6 179.0,221.0 175.7,220.2 172.4,219.4 169.1,218.6 165.8,217.6 162.5,216.6 159.2,215.5 155.9,214.2 152.6,212.8 149.3,211.2 146.0,209.5 142.7,207.5 139.4,205.3 136.1,202.7 132.8,199.8 129.5,196.3 126.2,192.3 122.9,187.5 119.6,181.8 116.3,174.8 113.0,166.0 113.0,166.0 113.0,64.5 113.0,64.5 116.3,85.9 119.6,103.1 122.9,117.2 126.2,128.9 129.5,138.8 132.8,147.2 136.1,154.4 139.4,160.7 142.7,166.2 146.0,171.0 149.3,175.3 152.6,179.1 155.9,182.6 159.2,185.7 162.5,188.5 165.8,191.0 169.1,193.3 172.4,195.4 175.7,197.4 179.0,199.2 182.3,200.8 185.6,202.3 188.9,203.8 192.2,205.1 195.5,206.3 198.8,207.5 202.1,208.5 205.4,209.5 208.7,210.5 212.0,211.4 215.3,212.2 218.6,213.0 221.9,213.7 225.2,214.5 228.5,215.1 231.8,215.8 235.1,216.4 238.4,216.9 241.7,217.5 245.0,218.0 245.0,228.7" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><path d="M240.04999999999998,226.445 C162.5,222.77 124.55000000000001,201.0 117.125,162.5 C115.475,87.25 121.25,87.25 129.5,145.0 C146.0,183.5 187.25,210.77482696650623 233.45000000000002,219.78381733561113 Q245,225.1892115570741 240.04999999999998,226.445 Z" fill="none" stroke="#DC2626" stroke-width="1.8"/><text x="185" y="58" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">Petrol</text><line x1="360.0" y1="250.0" x2="585.0" y2="250.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar15k)"/><line x1="360.0" y1="250.0" x2="360.0" y2="45.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar15k)"/><text x="470" y="268" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Volume</text><text x="346" y="150" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,346,150)">Pressure</text><polyline points="545.0,225.4 541.7,225.1 538.4,224.8 535.1,224.4 531.8,224.1 528.5,223.7 525.2,223.3 521.9,222.9 518.6,222.5 515.3,222.0 512.0,221.5 508.7,221.0 505.4,220.4 502.1,219.8 498.8,219.2 495.5,218.5 492.2,217.8 488.9,217.0 485.6,216.2 482.3,215.3 479.0,214.3 475.7,213.3 472.4,212.1 469.1,210.9 465.8,209.5 462.5,208.0 459.2,206.4 455.9,204.6 452.6,202.5 449.3,200.3 446.0,197.8 442.7,194.9 439.4,191.7 436.1,188.0 432.8,183.7 429.5,178.8 426.2,173.0 422.9,166.1 419.6,157.8 416.3,147.7 413.0,135.1 409.7,119.1 406.4,98.1 403.1,69.8 403.1,69.8 429.5,69.8 429.5,69.8 432.4,82.4 435.3,93.5 438.2,103.3 441.1,112.0 443.9,119.8 446.8,126.8 449.7,133.1 452.6,138.7 455.5,143.9 458.4,148.6 461.3,152.9 464.1,156.9 467.0,160.6 469.9,163.9 472.8,167.0 475.7,169.9 478.6,172.6 481.5,175.1 484.4,177.5 487.2,179.7 490.1,181.7 493.0,183.7 495.9,185.5 498.8,187.2 501.7,188.8 504.6,190.3 507.5,191.8 510.4,193.1 513.2,194.4 516.1,195.7 519.0,196.8 521.9,197.9 524.8,199.0 527.7,200.0 530.6,201.0 533.5,201.9 536.3,202.8 539.2,203.6 542.1,204.4 545.0,205.2 545.0,225.4" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><path d="M540.05,224.33905923912738 C462.5,220.09871714426458 416.3,157.25 408.05,110.0 C409.7,75.0 424.55,75.0 434.45,116.99999999999999 C454.25,169.5 495.5,197.4839782224379 533.45,206.7278234490528 Q545,217.5123095467702 540.05,224.33905923912738 Z" fill="none" stroke="#DC2626" stroke-width="1.8"/><text x="485" y="58" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="700">Diesel</text><line x1="200.0" y1="85.0" x2="220.0" y2="85.0" stroke="#1a73e8" stroke-width="2.5"/><text x="225" y="89" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">theoretical</text><line x1="200.0" y1="102.0" x2="220.0" y2="102.0" stroke="#DC2626" stroke-width="2.5"/><text x="225" y="106" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">real</text>
+</svg><p style="font-size:0.9rem;color:#475569;">The small pumping loop for induction and exhaust is not shown.</p></div>
+<table>
+  <tr><th>Theoretical petrol cycle (Otto)</th><th>Theoretical diesel cycle</th></tr>
+  <tr><td>Adiabatic compression</td><td>Adiabatic compression</td></tr>
+  <tr><td>Heat added at constant volume</td><td>Heat added at constant pressure</td></tr>
+  <tr><td>Adiabatic expansion</td><td>Adiabatic expansion</td></tr>
+  <tr><td>Heat removed at constant volume</td><td>Heat removed at constant volume</td></tr>
+</table>
+<p>The theoretical cycles assume that the same ideal gas goes round the cycle again and again, that the changes are perfectly adiabatic, that heat comes from an outside source, and that there is no friction. A real diagram is different because:</p>
+<ul>
+  <li>corners are <strong>rounded</strong>, because valves take time to open and close and burning takes time;</li>
+  <li>the heating is not at exactly constant volume, because the piston does not stop moving;</li>
+  <li>there is a small <strong>pumping loop</strong> for induction and exhaust, which has to be subtracted from the work done;</li>
+  <li>the area is smaller, because heat is lost to the cylinder walls and the fuel does not all burn.</li>
+</ul>
+<h3>Petrol compared with diesel</h3>
+<p>A diesel engine has a higher <strong>compression ratio</strong> (about 18 : 1, against 10 : 1) so it is more efficient and uses less fuel. It has to be stronger and heavier to stand the high pressures, and it makes more nitrogen oxides and soot. A petrol engine cannot use such a high ratio, because the fuel would ignite too soon.</p>
+<h3>Power and efficiency</h3>
+<div class="eq">input power = calorific value × fuel flow rate</div>
+<div class="eq">indicated power = (area of p–V loop) × (cycles per second) × (number of cylinders)</div>
+<div class="eq">output (brake) power P = Tω&emsp;&emsp;&emsp;&emsp;friction power = indicated power − brake power</div>
+<div class="def-box"><strong>Calorific value:</strong> the energy released when unit mass (or volume) of a fuel burns completely, in J kg<sup>−1</sup> (or J m<sup>−3</sup>).</div>
+<table>
+  <tr><th>Efficiency</th><th>Equation</th><th>What it tells you</th></tr>
+  <tr><td>Thermal</td><td>indicated power ÷ input power</td><td>How well the energy in the fuel is changed into work on the pistons</td></tr>
+  <tr><td>Mechanical</td><td>brake power ÷ indicated power</td><td>How much of that work gets past friction to the output shaft</td></tr>
+  <tr><td>Overall</td><td>brake power ÷ input power</td><td>Thermal efficiency × mechanical efficiency</td></tr>
+</table>
+<div class="worked-example"><strong>Worked example:</strong> A four-cylinder, four-stroke engine runs at 3000 rev min<sup>−1</sup>. The loop area is 420 J for each cylinder. Fuel of calorific value 45 MJ kg<sup>−1</sup> is used at 2.6 × 10<sup>−3</sup> kg s<sup>−1</sup>. The output torque is 115 N m. Cycles per second = 50 ÷ 2 = 25. Indicated power = 420 × 25 × 4 = <strong>42 kW</strong>. Brake power = 115 × 314 = <strong>36 kW</strong>. Friction power = <strong>6 kW</strong>. Input power = 117 kW. Thermal efficiency = <strong>36%</strong>, mechanical efficiency = <strong>86%</strong>, overall efficiency = <strong>31%</strong>.</div>
+<div class="tip-box"><strong>Exam tip:</strong> Check whether the question gives revolutions per second or cycles per second. For a four-stroke engine, forgetting to divide by two is the most common mistake.</div>
+
+<h2>11. The second law and engines</h2>
+<div class="def-box"><strong>Heat engine:</strong> a device that takes in energy by heating from a hot source and turns some of it into work.</div>
+<p>The first law would allow all the heat to become work. Experience shows this never happens.</p>
+<div class="def-box"><strong>Second law of thermodynamics:</strong> a heat engine must operate between a hot source and a cold sink. It can never turn all of the heat it takes in into work.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 280" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Heat engine" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar16k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar16b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar16r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar16g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar16o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="280.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Heat engine</text>
+<rect x="170" y="45" width="220" height="40" rx="4" fill="#fee2e2" stroke="#DC2626" stroke-width="1.5"/><text x="280" y="70" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Hot source at T<tspan font-size="75%" dy="3">H</tspan><tspan dy="-3">​</tspan></text><rect x="170" y="225" width="220" height="40" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="280" y="250" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Cold sink at T<tspan font-size="75%" dy="3">C</tspan><tspan dy="-3">​</tspan></text><circle cx="280.0" cy="155.0" r="34" fill="#fff" stroke="#1a1a2e" stroke-width="1.5"/><text x="280" y="159" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Engine</text><line x1="280.0" y1="85.0" x2="280.0" y2="119.0" stroke="#DC2626" stroke-width="3" marker-end="url(#ar16r)"/><text x="292" y="107" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Q<tspan font-size="75%" dy="3">H</tspan><tspan dy="-3">​</tspan></text><line x1="280.0" y1="189.0" x2="280.0" y2="223.0" stroke="#1a73e8" stroke-width="3" marker-end="url(#ar16b)"/><text x="292" y="211" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Q<tspan font-size="75%" dy="3">C</tspan><tspan dy="-3">​</tspan> = Q<tspan font-size="75%" dy="3">H</tspan><tspan dy="-3">​</tspan> − W</text><line x1="314.0" y1="155.0" x2="410.0" y2="155.0" stroke="#16A34A" stroke-width="3" marker-end="url(#ar16g)"/><text x="420" y="159" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">W (work out)</text>
+</svg></div>
+<div class="eq">efficiency = W / Q<sub>H</sub> = (Q<sub>H</sub> − Q<sub>C</sub>) / Q<sub>H</sub></div>
+<div class="eq">maximum theoretical efficiency = (T<sub>H</sub> − T<sub>C</sub>) / T<sub>H</sub>&emsp;&emsp;(T in kelvin)</div>
+<div class="worked-example"><strong>Worked example:</strong> A power station takes in steam at 550 °C (823 K) and rejects heat at 27 °C (300 K). Maximum efficiency = (823 − 300) ÷ 823 = <strong>64%</strong>. The real value is about 40%.</div>
+<h3>Why real engines are less efficient</h3>
+<ul>
+  <li>Heat is lost to the surroundings through the cylinder walls and exhaust.</li>
+  <li>Friction between moving parts turns work into heat, and power is needed for pumps and valves.</li>
+  <li>The fuel does not burn completely.</li>
+  <li>The gas does not follow the ideal cycle, and the highest temperature is reached for only a moment.</li>
+</ul>
+<h3>Making better use of the heat</h3>
+<p>A <strong>combined heat and power (CHP)</strong> scheme uses the rejected heat Q<sub>C</sub> to warm homes, offices or greenhouses near the power station. The efficiency of making electricity does not rise, but much more of the energy in the fuel is used. It works best where users are close, because heat is lost from long pipes.</p>
+
+<h2>12. Reversed heat engines</h2>
+<p>If work is done <strong>on</strong> the system, heat can be moved from a cold space to a hot space. The second law is not broken, because work has to be put in.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 280" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Reversed heat engine: refrigerator or heat pump" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar17k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar17b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar17r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar17g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar17o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="280.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Reversed heat engine: refrigerator or heat pump</text>
+<rect x="170" y="45" width="220" height="40" rx="4" fill="#fee2e2" stroke="#DC2626" stroke-width="1.5"/><text x="280" y="70" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Hot space at T<tspan font-size="75%" dy="3">H</tspan><tspan dy="-3">​</tspan></text><rect x="170" y="225" width="220" height="40" rx="4" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="280" y="250" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Cold space at T<tspan font-size="75%" dy="3">C</tspan><tspan dy="-3">​</tspan></text><circle cx="280.0" cy="155.0" r="34" fill="#fff" stroke="#1a1a2e" stroke-width="1.5"/><text x="280" y="159" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Pump</text><line x1="280.0" y1="121.0" x2="280.0" y2="87.0" stroke="#DC2626" stroke-width="3" marker-end="url(#ar17r)"/><text x="292" y="107" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Q<tspan font-size="75%" dy="3">H</tspan><tspan dy="-3">​</tspan> = Q<tspan font-size="75%" dy="3">C</tspan><tspan dy="-3">​</tspan> + W</text><line x1="280.0" y1="225.0" x2="280.0" y2="191.0" stroke="#1a73e8" stroke-width="3" marker-end="url(#ar17b)"/><text x="292" y="211" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Q<tspan font-size="75%" dy="3">C</tspan><tspan dy="-3">​</tspan></text><line x1="410.0" y1="155.0" x2="316.0" y2="155.0" stroke="#16A34A" stroke-width="3" marker-end="url(#ar17g)"/><text x="420" y="159" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">W (work in)</text>
+</svg></div>
+<table>
+  <tr><th>Device</th><th>Purpose</th><th>Useful heat</th></tr>
+  <tr><td>Refrigerator</td><td>Takes heat from a cold space</td><td>Q<sub>C</sub></td></tr>
+  <tr><td>Heat pump</td><td>Delivers heat to a warm space, such as a house</td><td>Q<sub>H</sub></td></tr>
+</table>
+<div class="def-box"><strong>Coefficient of performance (COP):</strong> the useful heat transferred divided by the work put in. It has no unit and is usually more than 1.</div>
+<div class="eq">COP<sub>ref</sub> = Q<sub>C</sub> / W = Q<sub>C</sub> / (Q<sub>H</sub> − Q<sub>C</sub>) = T<sub>C</sub> / (T<sub>H</sub> − T<sub>C</sub>)</div>
+<div class="eq">COP<sub>hp</sub> = Q<sub>H</sub> / W = Q<sub>H</sub> / (Q<sub>H</sub> − Q<sub>C</sub>) = T<sub>H</sub> / (T<sub>H</sub> − T<sub>C</sub>)</div>
+<p>The versions with temperatures give the <strong>maximum</strong> possible value. Since Q<sub>H</sub> = Q<sub>C</sub> + W, COP<sub>hp</sub> = COP<sub>ref</sub> + 1 for the same machine.</p>
+<div class="worked-example"><strong>Worked example:</strong> A heat pump gives 9.0 kW to a house and its motor uses 2.5 kW. COP = 9.0 ÷ 2.5 = <strong>3.6</strong>. It takes 6.5 kW from the ground outside. An electric heater would need 9.0 kW of electricity to do the same job. If the ground is at 5 °C (278 K) and the heating at 45 °C (318 K), the maximum COP is 318 ÷ 40 = <strong>8.0</strong>.</div>
+<div class="tip-box"><strong>Exam tip:</strong> A COP above 1 is not "over 100% efficient". The heat pump moves heat that is already there. It does not create it.</div>
+<p>A heat pump works best when the temperature difference is small. In very cold weather T<sub>C</sub> falls, so the COP falls just when the most heat is needed.</p>
+
+<h2>Quick check</h2>
+<ol>
+  <li>A wheel slows from 60 rad s<sup>−1</sup> to 20 rad s<sup>−1</sup> while it turns through 400 rad. What is α?</li>
+  <li>How does the kinetic energy of a flywheel change if its speed is tripled?</li>
+  <li>A gas does 80 J of work in an adiabatic expansion. What is ΔU?</li>
+  <li>A four-stroke engine runs at 2400 rev min<sup>−1</sup>. How many cycles does each cylinder complete each second?</li>
+  <li>What is the maximum efficiency of an engine that works between 600 K and 300 K?</li>
+</ol>
+<div class="worked-example"><strong>Answers:</strong> (1) (20<sup>2</sup> − 60<sup>2</sup>) ÷ (2 × 400) = −4.0 rad s<sup>−2</sup>. (2) It becomes 9 times as large. (3) −80 J, so the gas cools. (4) 40 ÷ 2 = 20. (5) 300 ÷ 600 = 50%.</div>
+
+</div>
+</body>
+</html>

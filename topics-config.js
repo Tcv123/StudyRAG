@@ -1002,6 +1002,23 @@
       label: 'Physics — AQA',
       emoji: '⚛️',
       page: 'diagnostics/physics-aqa-diagnostic.html',
+      examinedTotal: 9,
+      /* Paper 3 Section B: a student sits ONE of the five options, so 9 of
+         these 13 topics can be examined. An unrecorded choice shows all. */
+      optionGroups: [
+        {
+          key: 'p3',
+          label: 'Paper 3 option',
+          prompt: 'Which Paper 3 option are you studying?',
+          choices: [
+            { value: '3.9', label: 'Astrophysics', prefix: '3.9' },
+            { value: '3.10', label: 'Medical Physics', prefix: '3.10' },
+            { value: '3.11', label: 'Engineering Physics', prefix: '3.11' },
+            { value: '3.12', label: 'Turning Points in Physics', prefix: '3.12' },
+            { value: '3.13', label: 'Electronics', prefix: '3.13' },
+          ],
+        },
+      ],
       topics: [
         { id: '3.1', name: 'Measurements and Their Errors', sub: 'SI units, uncertainties, errors' },
         { id: '3.2', name: 'Particles and Radiation', sub: 'Quarks, leptons, photoelectric effect, energy levels' },
@@ -1011,6 +1028,11 @@
         { id: '3.6', name: 'Further Mechanics and Thermal Physics', sub: 'Circular motion, SHM, gas laws, kinetic theory' },
         { id: '3.7', name: 'Fields and Their Consequences', sub: 'Gravitational, electric, magnetic fields, capacitance' },
         { id: '3.8', name: 'Nuclear Physics', sub: 'Radioactivity, nuclear energy, binding energy' },
+        { id: '3.9', name: 'Astrophysics (Option)', sub: 'Telescopes, classifying stars, HR diagram, cosmology' },
+        { id: '3.10', name: 'Medical Physics (Option)', sub: 'The eye and ear, ECG, ultrasound, MR, X-rays, radionuclides' },
+        { id: '3.11', name: 'Engineering Physics (Option)', sub: 'Rotational dynamics, thermodynamics, engines, heat pumps' },
+        { id: '3.12', name: 'Turning Points in Physics (Option)', sub: 'The electron, wave–particle duality, special relativity' },
+        { id: '3.13', name: 'Electronics (Option)', sub: 'Semiconductor devices, op-amps, digital logic, communication' },
       ],
     },
     'Combined Science_AQA|gcse': {

@@ -189,6 +189,11 @@
       { num: '3.6', name: 'Further Mechanics and Thermal Physics' },
       { num: '3.7', name: 'Fields and Their Consequences' },
       { num: '3.8', name: 'Nuclear Physics' },
+      { num: '3.9', name: 'Astrophysics (Option)' },
+      { num: '3.10', name: 'Medical Physics (Option)' },
+      { num: '3.11', name: 'Engineering Physics (Option)' },
+      { num: '3.12', name: 'Turning Points in Physics (Option)' },
+      { num: '3.13', name: 'Electronics (Option)' },
     ],
     'Combined Science|AQA|gcse': [
       { num: '4.1', name: 'Cell Biology' },
