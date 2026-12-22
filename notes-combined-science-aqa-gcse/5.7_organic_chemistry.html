@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.7 — Organic Chemistry</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.7 Organic Chemistry</h1>
+<p class="spec-ref">AQA GCSE Combined Science: Trilogy (8464) &mdash; Chemistry Paper 2</p>
+
+<p>Organic chemistry is the chemistry of <strong>carbon compounds</strong>. Carbon atoms can form four covalent bonds and can join to each other to make chains and rings of almost any length, so there are millions of organic compounds &mdash; far more than the compounds of every other element put together. This topic covers crude oil, the alkanes, the fuels made by fractional distillation, how the size of a molecule affects its properties, and cracking. Everything on this page is needed for both <strong>Foundation and Higher Tier</strong>.</p>
+
+<h2>5.7.1 Carbon Compounds as Fuels and Feedstock</h2>
+
+<h3>5.7.1.1 Crude Oil, Hydrocarbons and Alkanes</h3>
+
+<div class="definition">
+    <strong>Crude oil</strong> is a <strong>finite resource</strong> found in rocks. It is the remains of an ancient biomass consisting mainly of <strong>plankton</strong> that was buried in mud millions of years ago and subjected to heat and pressure.<br><br>
+    Crude oil is a <strong>mixture</strong> of a very large number of compounds. Most of the compounds in crude oil are <strong>hydrocarbons</strong>.
+</div>
+
+<div class="definition">
+    A <strong>hydrocarbon</strong> is a compound made of <strong>hydrogen and carbon atoms only</strong>.
+</div>
+
+<p>Because crude oil is a <em>mixture</em> (not a compound), the substances in it are not chemically bonded to one another. Each keeps its own properties &mdash; including its own boiling point &mdash; which is why the mixture can be separated by a physical process (fractional distillation).</p>
+
+<p>Most of the hydrocarbons in crude oil are <strong>alkanes</strong>. The alkanes are a <strong>homologous series</strong>.</p>
+
+<div class="definition">
+    A <strong>homologous series</strong> is a family of compounds that:
+    <ul style="margin-top:8px;margin-bottom:0;">
+        <li>have the same <strong>general formula</strong>;</li>
+        <li>differ from the next member by a <strong>CH<sub>2</sub></strong> unit;</li>
+        <li>have the same <strong>functional group</strong> and so similar <strong>chemical</strong> reactions;</li>
+        <li>show a <strong>gradual trend</strong> in physical properties (e.g. boiling point rises as the chain gets longer).</li>
+    </ul>
+</div>
+
+<div class="definition">
+    <strong>Alkanes</strong> have the general formula <code>C<sub>n</sub>H<sub>2n+2</sub></code>.<br><br>
+    They are <strong>saturated</strong> hydrocarbons &mdash; every carbon atom is joined to four other atoms by <strong>single covalent bonds</strong>; there are no C=C double bonds. This makes alkanes fairly unreactive (apart from combustion).
+</div>
+
+<h3>The First Four Alkanes</h3>
+
+<table>
+    <tr><th>Name</th><th>Molecular formula</th><th>Condensed structural formula</th><th>Boiling point</th><th>State at room temperature</th></tr>
+    <tr><td><strong>Methane</strong></td><td>CH<sub>4</sub></td><td>CH<sub>4</sub></td><td>&minus;162 &deg;C</td><td>Gas</td></tr>
+    <tr><td><strong>Ethane</strong></td><td>C<sub>2</sub>H<sub>6</sub></td><td>CH<sub>3</sub>CH<sub>3</sub></td><td>&minus;89 &deg;C</td><td>Gas</td></tr>
+    <tr><td><strong>Propane</strong></td><td>C<sub>3</sub>H<sub>8</sub></td><td>CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub></td><td>&minus;42 &deg;C</td><td>Gas</td></tr>
+    <tr><td><strong>Butane</strong></td><td>C<sub>4</sub>H<sub>10</sub></td><td>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></td><td>&minus;1 &deg;C</td><td>Gas</td></tr>
+</table>
+
+<p>A useful memory aid for the prefixes: <strong>M</strong>onkeys <strong>E</strong>at <strong>P</strong>eanut <strong>B</strong>utter &mdash; <strong>meth-</strong> (1 C), <strong>eth-</strong> (2 C), <strong>prop-</strong> (3 C), <strong>but-</strong> (4 C). You do not need the names of any other alkanes.</p>
+
+<h3>Displayed Formulae of the First Four Alkanes</h3>
+
+<p>A <strong>displayed formula</strong> shows every atom and every bond as a line. You must be able to recognise and draw these for methane, ethane, propane and butane.</p>
+
+<pre>
+       H              H   H             H   H   H            H   H   H   H
+       |              |   |             |   |   |            |   |   |   |
+   H — C — H      H — C — C — H     H — C — C — C — H    H — C — C — C — C — H
+       |              |   |             |   |   |            |   |   |   |
+       H              H   H             H   H   H            H   H   H   H
+
+    methane          ethane            propane                  butane
+     CH₄              C₂H₆               C₃H₈                    C₄H₁₀
+</pre>
+
+<div class="exam-tip">Check a displayed formula by counting bonds: every <strong>carbon must have exactly four bonds</strong> and every <strong>hydrogen exactly one</strong>. Then check the formula fits C<sub>n</sub>H<sub>2n+2</sub>. For example, an alkane with 8 carbons has 2(8) + 2 = 18 hydrogens: C<sub>8</sub>H<sub>18</sub> (octane, a major component of petrol).</div>
+
+<h3>5.7.1.2 Fractional Distillation and Petrochemicals</h3>
+
+<p>The many hydrocarbons in crude oil can be separated into <strong>fractions</strong>, each of which contains molecules with a <strong>similar number of carbon atoms</strong> and therefore similar boiling points. This is done by <strong>fractional distillation</strong>.</p>
+
+<h3>How Fractional Distillation Works</h3>
+
+<ol>
+    <li>Crude oil is <strong>heated</strong> to about 350&ndash;400 &deg;C so that most of it <strong>evaporates</strong> (vaporises).</li>
+    <li>The vapours enter the bottom of a tall <strong>fractionating column</strong>, which has a <strong>temperature gradient</strong> &mdash; it is <strong>hottest at the bottom</strong> and <strong>coolest at the top</strong>.</li>
+    <li>The vapours <strong>rise</strong> up the column through trays fitted with bubble caps.</li>
+    <li>As the vapours rise, they cool. Each hydrocarbon <strong>condenses</strong> when it reaches a level where the temperature is <strong>below its boiling point</strong>; the liquid is collected from that tray.</li>
+    <li><strong>Long-chain</strong> hydrocarbons have high boiling points, so they condense <strong>low down</strong> in the column (or never evaporate and are drained from the bottom as a residue).</li>
+    <li><strong>Short-chain</strong> hydrocarbons have low boiling points, so they rise to the <strong>top</strong> and leave as gases.</li>
+</ol>
+
+<!-- Diagram 1: Fractionating column -->
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:760px;margin:20px auto;display:block;">
+  <defs>
+    <marker id="arrOC" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+    <marker id="arrOCred" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+  </defs>
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Fractional distillation of crude oil</text>
+
+  <!-- Temperature gradient bar -->
+  <defs>
+    <linearGradient id="tempGradOC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#fecaca"/>
+    </linearGradient>
+  </defs>
+  <!-- Column -->
+  <rect x="260" y="45" width="140" height="380" rx="14" fill="url(#tempGradOC)" stroke="#1e3a5f" stroke-width="2.5"/>
+  <!-- Trays -->
+  <g stroke="#1e3a5f" stroke-width="1.5">
+    <line x1="260" y1="100" x2="400" y2="100"/>
+    <line x1="260" y1="155" x2="400" y2="155"/>
+    <line x1="260" y1="210" x2="400" y2="210"/>
+    <line x1="260" y1="265" x2="400" y2="265"/>
+    <line x1="260" y1="320" x2="400" y2="320"/>
+    <line x1="260" y1="375" x2="400" y2="375"/>
+  </g>
+
+  <!-- Temperature labels on left -->
+  <text x="245" y="68" text-anchor="end" font-size="11" font-weight="bold" fill="#1e40af">COOL ~25 &deg;C</text>
+  <text x="245" y="398" text-anchor="end" font-size="11" font-weight="bold" fill="#991b1b">HOT ~350 &deg;C</text>
+  <line x1="200" y1="380" x2="200" y2="82" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arrOC)"/>
+  <text x="190" y="240" text-anchor="middle" font-size="10" fill="#6b7280" transform="rotate(-90 190 240)">temperature decreases upwards</text>
+
+  <!-- Heater + crude oil input -->
+  <rect x="60" y="405" width="110" height="36" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="115" y="420" text-anchor="middle" font-size="10" font-weight="bold" fill="#991b1b">Crude oil</text>
+  <text x="115" y="433" text-anchor="middle" font-size="9" fill="#991b1b">heated &amp; vaporised</text>
+  <line x1="170" y1="422" x2="258" y2="410" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrOCred)"/>
+
+  <!-- Outputs on the right -->
+  <g font-size="11">
+    <line x1="400" y1="72" x2="455" y2="72" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOC)"/>
+    <text x="462" y="69" font-weight="bold" fill="#1e40af">Refinery gases (C1&ndash;C4)</text>
+    <text x="462" y="83" font-size="9" fill="#374151">bottled gas, LPG for heating &amp; cooking</text>
+
+    <line x1="400" y1="128" x2="455" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOC)"/>
+    <text x="462" y="125" font-weight="bold" fill="#1e40af">Petrol / gasoline (C5&ndash;C10)</text>
+    <text x="462" y="139" font-size="9" fill="#374151">fuel for cars</text>
+
+    <line x1="400" y1="183" x2="455" y2="183" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOC)"/>
+    <text x="462" y="180" font-weight="bold" fill="#1e40af">Naphtha (C8&ndash;C12)</text>
+    <text x="462" y="194" font-size="9" fill="#374151">feedstock for petrochemicals</text>
+
+    <line x1="400" y1="238" x2="455" y2="238" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOC)"/>
+    <text x="462" y="235" font-weight="bold" fill="#1e40af">Kerosene / paraffin (C10&ndash;C16)</text>
+    <text x="462" y="249" font-size="9" fill="#374151">jet fuel, paraffin heaters</text>
+
+    <line x1="400" y1="293" x2="455" y2="293" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOC)"/>
+    <text x="462" y="290" font-weight="bold" fill="#1e40af">Diesel oil / gas oil (C14&ndash;C20)</text>
+    <text x="462" y="304" font-size="9" fill="#374151">fuel for lorries, trains, some cars</text>
+
+    <line x1="400" y1="348" x2="455" y2="348" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOC)"/>
+    <text x="462" y="345" font-weight="bold" fill="#1e40af">Fuel oil (C20&ndash;C40)</text>
+    <text x="462" y="359" font-size="9" fill="#374151">ships, power stations</text>
+
+    <line x1="400" y1="405" x2="455" y2="405" stroke="#2563eb" stroke-width="2" marker-end="url(#arrOC)"/>
+    <text x="462" y="402" font-weight="bold" fill="#1e40af">Bitumen / residue (C40+)</text>
+    <text x="462" y="416" font-size="9" fill="#374151">road surfaces, roofing</text>
+  </g>
+
+  <!-- Chain length arrow -->
+  <text x="420" y="458" text-anchor="middle" font-size="10" fill="#374151" font-style="italic">Lower in the column: longer chains, higher boiling point, more viscous, less flammable</text>
+</svg>
+
+<h3>Uses of Fractions &mdash; Fuels and Feedstock</h3>
+
+<p>Many of the fractions are used as <strong>fuels</strong>. The modern way of life depends on fuels from crude oil &mdash; petrol, diesel oil, kerosene, heavy fuel oil and liquefied petroleum gases.</p>
+
+<p>Fractions are also processed in the <strong>petrochemical industry</strong> to produce <strong>feedstock</strong> (raw materials) for making many other useful materials, such as:</p>
+
+<ul>
+    <li><strong>solvents</strong> (e.g. for paints and glues);</li>
+    <li><strong>lubricants</strong> (engine oils, greases);</li>
+    <li><strong>polymers</strong> (plastics such as poly(ethene) and poly(propene));</li>
+    <li><strong>detergents</strong>.</li>
+</ul>
+
+<p>The vast array of natural and synthetic carbon compounds exists because carbon atoms can form <strong>families of similar compounds</strong> &mdash; chains, branched chains and rings.</p>
+
+<div class="exam-tip">When asked to <em>explain</em> how fractional distillation works, you must mention all of: <strong>heat/evaporate</strong> the crude oil; <strong>temperature gradient</strong> (hot at the bottom, cool at the top); vapours <strong>rise and cool</strong>; each fraction <strong>condenses at its boiling point</strong> and is collected at a different height. "The oil is separated by boiling points" on its own scores very little.</div>
+
+<h3>5.7.1.3 Properties of Hydrocarbons</h3>
+
+<p>Some properties of hydrocarbons depend on the <strong>size of their molecules</strong> (the length of the carbon chain). These properties influence how hydrocarbons are used as fuels.</p>
+
+<table>
+    <tr><th>Property</th><th>Trend as chain length <strong>increases</strong></th><th>Reason</th></tr>
+    <tr><td><strong>Boiling point</strong></td><td>Increases</td><td>Larger molecules have stronger <strong>intermolecular forces</strong> between them, so more energy is needed to separate the molecules.</td></tr>
+    <tr><td><strong>Viscosity</strong> (how thick / slow-flowing a liquid is)</td><td>Increases</td><td>Long chains have stronger intermolecular forces and can tangle, so they flow less easily.</td></tr>
+    <tr><td><strong>Flammability</strong> (how easily it ignites)</td><td>Decreases</td><td>Long-chain molecules are less volatile &mdash; fewer molecules evaporate to mix with oxygen and catch fire.</td></tr>
+    <tr><td><strong>Volatility</strong> (how readily it evaporates)</td><td>Decreases</td><td>Higher boiling point means fewer molecules escape from the liquid at a given temperature.</td></tr>
+</table>
+
+<p>So short-chain hydrocarbons make the best fuels &mdash; they are <strong>runny, volatile and very flammable</strong> with clean flames. Long-chain fractions are thick, hard to ignite and burn with a smoky flame, which is why there is a much greater demand for short-chain fractions than for long-chain ones.</p>
+
+<div class="exam-tip">Do not say that boiling point increases because "the covalent bonds get stronger" &mdash; boiling a hydrocarbon does <strong>not</strong> break any covalent bonds. It overcomes the weak <strong>intermolecular forces</strong> between molecules, and these get stronger as the molecules get bigger. This is one of the most frequently penalised errors in the whole of GCSE Chemistry.</div>
+
+<h3>Combustion of Hydrocarbon Fuels</h3>
+
+<p>The combustion of hydrocarbon fuels releases energy (it is <strong>exothermic</strong>). During combustion, the carbon and hydrogen in the fuel are <strong>oxidised</strong>.</p>
+
+<div class="definition">
+    <strong>Complete combustion</strong> (plenty of oxygen) of a hydrocarbon produces <strong>carbon dioxide and water</strong>:<br><br>
+    <code>hydrocarbon + oxygen &rarr; carbon dioxide + water</code>
+</div>
+
+<p>Examples you should be able to balance:</p>
+
+<pre>
+methane:   CH₄  + 2O₂   →  CO₂  + 2H₂O
+propane:   C₃H₈ + 5O₂   →  3CO₂ + 4H₂O
+butane:   2C₄H₁₀ + 13O₂ →  8CO₂ + 10H₂O
+octane:   2C₈H₁₈ + 25O₂ → 16CO₂ + 18H₂O
+</pre>
+
+<h3>Worked Example 1 &mdash; Balancing a Combustion Equation</h3>
+
+<pre>
+Question: Write a balanced equation for the complete combustion
+          of pentane, C₅H₁₂.
+
+Step 1:  Carbon  — 5 C on the left, so 5CO₂ on the right.
+Step 2:  Hydrogen — 12 H on the left, so 6H₂O on the right.
+Step 3:  Oxygen on the right = (5 × 2) + (6 × 1) = 16 O atoms
+         → 8 O₂ molecules needed on the left.
+
+Answer:  C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O
+
+Shortcut for alkanes CₙH₂ₙ₊₂: O₂ needed = n + (n+1)/2.
+If this is a half number, double everything (as for butane above).
+</pre>
+
+<p>Incomplete combustion (when oxygen is limited) produces <strong>carbon monoxide</strong> and/or <strong>soot</strong> (carbon particles) as well as water &mdash; this is covered in 5.9 Chemistry of the Atmosphere.</p>
+
+<h3>5.7.1.4 Cracking and Alkenes</h3>
+
+<p>Fractional distillation produces far more long-chain hydrocarbons than are needed, and not enough of the short-chain fractions (such as petrol) that are in high demand. <strong>Cracking</strong> solves this problem.</p>
+
+<div class="definition">
+    <strong>Cracking</strong> is the breaking down of <strong>long-chain hydrocarbons</strong> into <strong>shorter, more useful molecules</strong>. It is a <strong>thermal decomposition</strong> reaction. The products of cracking include <strong>alkanes</strong> and another type of hydrocarbon called <strong>alkenes</strong>.
+</div>
+
+<h3>Two Methods of Cracking</h3>
+
+<table>
+    <tr><th>Method</th><th>Conditions</th></tr>
+    <tr><td><strong>Catalytic cracking</strong></td><td>The heavy fraction is <strong>vaporised</strong> and the vapour is passed over a <strong>hot catalyst</strong> (a powdered zeolite or aluminium oxide) at around 550 &deg;C.</td></tr>
+    <tr><td><strong>Steam cracking</strong></td><td>The vaporised hydrocarbons are <strong>mixed with steam</strong> and heated to a <strong>very high temperature</strong> (around 800&ndash;850 &deg;C). No catalyst is needed.</td></tr>
+</table>
+
+<!-- Diagram 2: Lab cracking apparatus -->
+<svg viewBox="0 0 740 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:740px;margin:20px auto;display:block;">
+  <text x="370" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Cracking liquid paraffin in the laboratory</text>
+
+  <!-- Boiling tube (horizontal) -->
+  <rect x="60" y="110" width="260" height="46" rx="22" fill="#f8fafc" stroke="#374151" stroke-width="2"/>
+  <!-- Mineral wool soaked in paraffin at left end -->
+  <rect x="72" y="118" width="55" height="30" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="1"/>
+  <text x="99" y="178" text-anchor="middle" font-size="10" fill="#92400e">mineral wool soaked</text>
+  <text x="99" y="191" text-anchor="middle" font-size="10" fill="#92400e">in liquid paraffin</text>
+  <!-- Catalyst in middle -->
+  <g fill="#9ca3af" stroke="#4b5563" stroke-width="0.6">
+    <circle cx="190" cy="124" r="5"/><circle cx="202" cy="132" r="5"/><circle cx="214" cy="124" r="5"/>
+    <circle cx="196" cy="142" r="5"/><circle cx="210" cy="144" r="5"/><circle cx="224" cy="136" r="5"/>
+    <circle cx="232" cy="124" r="5"/><circle cx="238" cy="144" r="5"/><circle cx="184" cy="142" r="5"/>
+  </g>
+  <text x="212" y="88" text-anchor="middle" font-size="10" font-weight="bold" fill="#374151">porous pot / aluminium oxide</text>
+  <text x="212" y="101" text-anchor="middle" font-size="10" fill="#374151">(catalyst) heated strongly</text>
+
+  <!-- Bunsen flame under catalyst -->
+  <rect x="198" y="220" width="28" height="50" fill="#6b7280"/>
+  <path d="M 212 218 Q 196 196 210 170 Q 214 188 222 182 Q 228 200 212 218 Z" fill="#60a5fa" stroke="#2563eb" stroke-width="1"/>
+  <text x="212" y="288" text-anchor="middle" font-size="10" fill="#374151">Bunsen burner</text>
+
+  <!-- Delivery tube to water trough -->
+
+  <!-- Trough -->
+  <rect x="440" y="190" width="240" height="85" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="560" y="268" text-anchor="middle" font-size="10" fill="#1e40af">water</text>
+  <!-- Inverted test tube collecting gas -->
+  <rect x="510" y="120" width="34" height="120" rx="12" fill="#fff" stroke="#374151" stroke-width="2"/>
+  <rect x="512" y="200" width="30" height="38" fill="#dbeafe"/>
+  <!-- delivery tube runs under the water and up into the collecting tube -->
+  <path d="M 320 133 L 460 133 L 460 258 L 527 258 L 527 222" stroke="#374151" stroke-width="3" fill="none"/>
+  <text x="600" y="140" font-size="10" font-weight="bold" fill="#16a34a">gaseous alkene</text>
+  <text x="600" y="153" font-size="10" fill="#16a34a">(e.g. ethene) collected</text>
+  <text x="600" y="166" font-size="10" fill="#16a34a">over water</text>
+
+  <text x="370" y="60" text-anchor="middle" font-size="10" fill="#991b1b" font-style="italic">Remove the delivery tube from the water before stopping heating, to prevent suck-back.</text>
+</svg>
+
+<h3>Writing Cracking Equations</h3>
+
+<p>In any cracking equation, the <strong>number of carbon atoms and hydrogen atoms must balance</strong>. Typically one product is a shorter alkane (C<sub>n</sub>H<sub>2n+2</sub>) and at least one is an alkene (C<sub>n</sub>H<sub>2n</sub>).</p>
+
+<pre>
+C₁₀H₂₂   →   C₈H₁₈    +   C₂H₄
+decane       octane       ethene
+(alkane)     (alkane,     (alkene, used to
+             for petrol)   make poly(ethene))
+
+C₁₂H₂₆   →   C₆H₁₄  +  C₄H₈  +  C₂H₄
+                       butene   ethene
+</pre>
+
+<h3>Worked Example 2 &mdash; Completing a Cracking Equation</h3>
+
+<pre>
+Question: Hexadecane, C₁₆H₃₄, is cracked to give octane, C₈H₁₈,
+          and one other product. Identify the other product.
+
+Carbon:    16 − 8  = 8
+Hydrogen:  34 − 18 = 16
+Other product = C₈H₁₆
+
+C₈H₁₆ fits CₙH₂ₙ (16 = 2 × 8), so it is an ALKENE — octene.
+
+Equation: C₁₆H₃₄ → C₈H₁₈ + C₈H₁₆
+</pre>
+
+<h3>Alkenes and the Test for Alkenes</h3>
+
+<p><strong>Alkenes are more reactive than alkanes</strong> because they contain a carbon&ndash;carbon double bond. This allows them to be identified using <strong>bromine water</strong>.</p>
+
+<div class="definition">
+    <strong>Test for alkenes:</strong> shake the substance with <strong>bromine water</strong>.<br>
+    &bull; <strong>Alkene</strong> present: bromine water turns from <strong>orange to colourless</strong> (it is decolourised).<br>
+    &bull; <strong>Alkane</strong>: bromine water <strong>stays orange</strong> (no reaction).
+</div>
+
+<div class="exam-tip">The colour change is <strong>orange to colourless</strong>. Never write "clear" &mdash; clear means transparent, and orange bromine water is already clear. Writing "clear" loses the mark every time.</div>
+
+<h3>Why Cracking Is Useful</h3>
+
+<ul>
+    <li>It converts low-demand long-chain fractions into <strong>high-demand</strong> shorter alkanes such as <strong>petrol</strong> &mdash; matching supply to demand.</li>
+    <li>The <strong>alkenes</strong> produced are used to make <strong>polymers</strong> (e.g. ethene &rarr; poly(ethene); propene &rarr; poly(propene)) and as <strong>starting materials</strong> for the production of many other chemicals.</li>
+    <li>Students should be able to use data on supply and demand to explain why cracking is carried out.</li>
+</ul>
+
+<h3>Worked Example 3 &mdash; Supply and Demand</h3>
+
+<pre>
+Fraction        Supply from crude oil (%)    Demand (%)
+Gases                    2                       4
+Petrol                  16                      27
+Kerosene                13                       8
+Diesel                  19                      23
+Fuel oil & bitumen      50                      38
+
+Question: Use the data to explain why cracking is needed.
+
+Answer: Demand for petrol (27%) is greater than the supply from
+        fractional distillation (16%). Supply of fuel oil and
+        bitumen (50%) exceeds demand (38%). Cracking converts the
+        surplus long-chain fuel oil into shorter-chain molecules
+        such as petrol, so supply better matches demand. It also
+        produces alkenes needed to make polymers.
+</pre>
+<p>(Figures are illustrative, in the style of exam data questions.)</p>
+
+<h2>Summary Checklist for 5.7 Organic Chemistry</h2>
+
+<ul>
+    <li>Describe crude oil as a finite mixture of hydrocarbons formed from ancient plankton.</li>
+    <li>Recall the general formula of alkanes, C<sub>n</sub>H<sub>2n+2</sub>, and name and draw methane, ethane, propane and butane.</li>
+    <li>Explain how fractional distillation separates crude oil, and name the main fractions and their uses.</li>
+    <li>Describe how boiling point, viscosity and flammability change with chain length, using intermolecular forces.</li>
+    <li>Write balanced equations for the complete combustion of hydrocarbons.</li>
+    <li>Describe catalytic and steam cracking; balance cracking equations; explain why cracking is needed using supply/demand data.</li>
+    <li>Describe the bromine-water test for alkenes (orange &rarr; colourless).</li>
+    </ul>
+
+</div>
+</body>
+</html>
