@@ -53,6 +53,10 @@
         only. Checked in EVERY file the sweep loads, whatever its shape,
         and always a failure.
 
+     7. BLANK MODEL ANSWERS — written banks use modelAnswer or marks_scheme.
+        A diagnostic page that reads only modelAnswer shows "undefined" for
+        the other kind (four pages did). Full sweep only.
+
        node scripts/check-bank.js
        node scripts/check-bank.js questions/politics/politics-edexcel-alevel.js
 
@@ -482,6 +486,23 @@ for (const file of files) {
   for (const w of warnings.slice(0, 6)) console.log(`       warn: ${w}`);
   if (warnings.length > 6) console.log(`       warn: ... and ${warnings.length - 6} more`);
   if (warnings.length) warned++;
+}
+
+/* Every diagnostic page must be able to show the model answers its own
+   written bank holds, whichever of the two field names they use. */
+if (process.argv.length < 3) {
+  const dir = path.join(ROOT, 'diagnostics');
+  for (const page of fs.readdirSync(dir).filter(f => f.endsWith('.html'))) {
+    const html = fs.readFileSync(path.join(dir, page), 'utf8');
+    if (!html.includes('q.modelAnswer') || html.includes('q.marks_scheme')) continue;
+    for (const src of new Set(html.match(/questions\/[\w./-]+-written\.js/g) || [])) {
+      const { bank } = loadBank(path.join(ROOT, src));
+      const blank = Object.values(bank || {}).flatMap(t => TIERS.flatMap(k => t[k] || [])).filter(q => !q.modelAnswer);
+      if (!blank.length) continue;
+      console.log(`FAIL diagnostics/${page}: ${blank.length} questions in ${src} have no modelAnswer and the page has no marks_scheme fallback`);
+      failed++;
+    }
+  }
 }
 
 console.log(failed

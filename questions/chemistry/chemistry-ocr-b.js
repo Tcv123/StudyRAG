@@ -387,7 +387,6 @@ const CHEMISTRY_OCR_B_QUESTIONS = {
       { "q": "Nylon-6,6 is made from 1,6-diaminohexane and which other monomer?", "options": ["Decanedioic acid", "Hexanedioic acid", "6-aminohexanoic acid", "Benzene-1,4-dicarboxylic acid"], "answer": 1 },
     ],
     amber: [
-      { "q": "A chiral centre is a carbon atom bonded to:", "options": ["Three different groups", "Two different groups", "Four identical groups", "Four different groups"], "answer": 3 },
       { "q": "A racemic mixture contains:", "options": ["Structural isomers", "Geometric isomers", "Equal amounts of two enantiomers", "Only one enantiomer"], "answer": 2 },
       { "q": "Amines are basic because:", "options": ["The lone pair on nitrogen can accept a proton", "They contain an OH group that accepts H+ ions from water", "They donate protons", "They are ionic compounds"], "answer": 0 },
       { "q": "The reaction of an amine with an acyl chloride produces:", "options": ["A carboxylic acid and ammonium chloride", "An amide (N-substituted)", "An ester", "An alcohol"], "answer": 1 },
@@ -406,6 +405,7 @@ const CHEMISTRY_OCR_B_QUESTIONS = {
       { "q": "In the 1H NMR spectrum of ethyl ethanoate the CH2 signal is at delta 4.12 rather than near delta 2. Why?", "options": ["The CH2 protons are split into a quartet by the three protons on the adjacent carbon", "The CH2 group is bonded to the ester oxygen, which withdraws electron density", "The CH2 group lies closer to the carbonyl carbon than either methyl group does", "The CH2 group carries two protons where each methyl group carries three"], "answer": 1 },
       { "q": "Which of the interactions holding the tertiary structure of a protein is covalent?", "options": ["A hydrogen bond between two polar side chains", "The disulfide bridge", "An ionic attraction between charged side chains", "An instantaneous dipole-induced dipole bond"], "answer": 1 },
       { "q": "Which polymer has the repeat unit -[NH(CH2)5CO]- ?", "options": ["Nylon-6,10", "Nylon-6,6", "Nylon-6", "Kevlar"], "answer": 2 },
+      { q: 'Which molecule has a chiral carbon atom?', options: ['Aminoethanoic acid', '2-aminopropanoic acid', 'Propan-2-ol', 'Propanone'], answer: 1 },
     ],
     red: [
       { "q": "A compound shows a doublet at delta 2.2 ppm (3H) and a quartet at delta 9.8 ppm (1H) in ^1H NMR, with a strong absorption at 1720 cm^-1 in IR. The compound is most likely:", "options": ["Ethanal (CH3CHO)", "Ethanol", "Propanone", "Methanoic acid (HCOOH)"], "answer": 0 },

@@ -86,6 +86,13 @@
     ...EDEXCEL_MCQ_M3_M7
   };
 
+  // Some files key by topic but hold one flat list per topic (P17-P21, S1-S5,
+  // M3-M7). Without this they have no green/amber/red and the diagnostic
+  // serves only the written question.
+  for (const [key, val] of Object.entries(MATHS_EDEXCEL_QUESTIONS)) {
+    if (Array.isArray(val)) Object.assign(MATHS_EDEXCEL_QUESTIONS, flatToGrouped(val.map(q => ({ ...q, topic: key })), [key]));
+  }
+
   // Ensure all topics have the name field (for grouped files that might lack it)
   for (const [key, val] of Object.entries(MATHS_EDEXCEL_QUESTIONS)) {
     if (!val.name && TOPIC_NAMES[key]) val.name = TOPIC_NAMES[key];
@@ -251,7 +258,7 @@ const W = { green: 1, amber: 2, red: 3, written_full: 3, written_partial: 1.5 };
 // (worth 3) replaces an MCQ of a random tier, so the maximum is 9, 10 or 11;
 // 0.8 / 0.4 keep the original 8 / 4 cut-offs at the middle maximum of 10.
 const THRESHOLD = { green: 0.8, amber: 0.4 };
-const KATEX_DELIMITERS = [{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}];
+const KATEX_DELIMITERS = [{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}];
 function renderMath() { setTimeout(() => renderMathInElement(document.getElementById('cardWrapper'), {delimiters: KATEX_DELIMITERS}), 50); }
 
 function shuffleOptions(q) {

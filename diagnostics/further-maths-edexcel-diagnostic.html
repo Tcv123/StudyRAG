@@ -236,7 +236,7 @@ const W = { green: 1, amber: 2, red: 3, written_full: 3, written_partial: 1.5 };
 // 0.8 / 0.4 keep the original 8 / 4 cut-offs at the middle maximum of 10.
 const THRESHOLD = { green: 0.8, amber: 0.4 };
 
-const KATEX_DELIMITERS = [{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}];
+const KATEX_DELIMITERS = [{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}];
 function renderMath() {
   setTimeout(() => renderMathInElement(document.getElementById('cardWrapper'), {delimiters: KATEX_DELIMITERS}), 50);
 }

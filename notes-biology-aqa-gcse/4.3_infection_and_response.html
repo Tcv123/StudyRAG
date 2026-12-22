@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AQA 4.3 — Infection and Response</title>
+    <title>RAG Learning — AQA 4.3 — Infection and Response</title>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
-        .container { max-width: 820px; margin: 0 auto; }
+        .container { max-width: 800px; margin: 0 auto; }
         h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
         .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
         h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
@@ -21,9 +23,9 @@
         .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-        figure { margin: 20px auto; text-align: center; }
-        figcaption { font-size: 0.85rem; color: #6b7280; margin-top: 6px; }
-        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, figure { break-inside: avoid; } h2 { break-after: avoid; } }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
   table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
@@ -41,213 +43,478 @@
 
 <div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
 
+
 <h1>4.3 Infection and Response</h1>
 <p class="spec-ref">AQA GCSE Biology (8461) &mdash; Paper 1</p>
 
-<h2>4.3.1 Communicable Diseases</h2>
+<p>Pathogens are microorganisms that cause infectious disease. This topic looks at how they get into the body, how they make us ill, how the body fights back, and how vaccines and medicines help. You also need to know how new medicines are discovered and tested. Everything on this page is needed for both <strong>Foundation and Higher Tier</strong>.</p>
+
+<h2>4.3.1.1 Communicable (Infectious) Diseases</h2>
 
 <div class="definition">
-    <strong>Pathogens</strong> are microorganisms that cause <strong>communicable (infectious)</strong> diseases — diseases that can be passed between individuals. Pathogens reproduce rapidly inside the host. Four main types: <strong>bacteria, viruses, fungi, protists</strong>.
+    A <strong>pathogen</strong> is a microorganism that causes infectious disease. Pathogens may infect <strong>plants or animals</strong>. The four types are <strong>viruses, bacteria, protists and fungi</strong>.
+</div>
+
+<div class="definition">
+    A <strong>communicable disease</strong> is a disease that can be <strong>passed from one organism to another</strong>. A non-communicable disease, such as coronary heart disease, cannot be passed on.
+</div>
+
+<h3>How Pathogens Make Us Ill</h3>
+
+<p>Once inside the body, bacteria and viruses can reproduce rapidly. They cause illness in different ways:</p>
+
+<table>
+    <tr><th>Feature</th><th>Bacteria</th><th>Viruses</th></tr>
+    <tr><td><strong>Size</strong></td><td>Small cells, about 1 &mu;m long (much smaller than animal cells)</td><td>Much smaller than bacteria. They are not cells</td></tr>
+    <tr><td><strong>Where they reproduce</strong></td><td>In the body, often outside our cells</td><td>Only <strong>inside living cells</strong></td></tr>
+    <tr><td><strong>How they cause illness</strong></td><td>They may produce <strong>poisons (toxins)</strong> that damage tissues and make us feel ill</td><td>They reproduce inside cells, which <strong>damages the cells</strong></td></tr>
+    <tr><td><strong>Killed by antibiotics?</strong></td><td>Yes, unless they are resistant</td><td>No</td></tr>
+</table>
+
+<!-- Diagram 1: bacteria v virus -->
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Bacteria release toxins that damage cells. Viruses reproduce inside cells and burst them.">
+  <rect x="5" y="5" width="345" height="220" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <rect x="370" y="5" width="345" height="220" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="177" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Bacteria: release toxins</text>
+  <text x="542" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">Viruses: reproduce inside cells</text>
+  <rect x="30" y="70" width="62" height="26" rx="13" fill="#86efac" stroke="#166534" stroke-width="2"/>
+  <rect x="45" y="125" width="62" height="26" rx="13" fill="#86efac" stroke="#166534" stroke-width="2"/>
+  <g fill="#dc2626"><circle cx="118" cy="82" r="4"/><circle cx="138" cy="92" r="4"/><circle cx="158" cy="84" r="4"/><circle cx="128" cy="136" r="4"/><circle cx="150" cy="128" r="4"/><circle cx="172" cy="116" r="4"/></g>
+  <text x="140" y="172" text-anchor="middle" font-size="12" fill="#b91c1c">toxins</text>
+  <circle cx="260" cy="108" r="52" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-dasharray="10 5"/>
+  <circle cx="260" cy="108" r="16" fill="#f59e0b"/>
+  <text x="260" y="182" text-anchor="middle" font-size="12" fill="#92400e">damaged body cell</text>
+  <text x="177" y="211" text-anchor="middle" font-size="12" fill="#111">Toxins damage tissues and make us feel ill</text>
+  <circle cx="445" cy="108" r="46" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <circle cx="445" cy="108" r="13" fill="#f59e0b"/>
+  <g fill="#7c3aed"><circle cx="420" cy="85" r="5"/><circle cx="470" cy="90" r="5"/><circle cx="423" cy="132" r="5"/><circle cx="468" cy="130" r="5"/><circle cx="445" cy="78" r="5"/></g>
+  <text x="445" y="182" text-anchor="middle" font-size="12" fill="#5b21b6">virus copies inside cell</text>
+  <line x1="500" y1="108" x2="548" y2="108" stroke="#111" stroke-width="2"/><path d="M548 102 L560 108 L548 114 Z" fill="#111"/>
+  <path d="M585 80 A46 46 0 0 1 660 85" fill="none" stroke="#b45309" stroke-width="2"/><path d="M590 142 A46 46 0 0 0 658 135" fill="none" stroke="#b45309" stroke-width="2"/>
+  <g fill="#7c3aed"><circle cx="575" cy="108" r="5"/><circle cx="600" cy="98" r="5"/><circle cx="625" cy="112" r="5"/><circle cx="650" cy="106" r="5"/><circle cx="680" cy="98" r="5"/><circle cx="676" cy="122" r="5"/><circle cx="610" cy="126" r="5"/></g>
+  <text x="625" y="182" text-anchor="middle" font-size="12" fill="#92400e">cell bursts</text>
+  <text x="542" y="211" text-anchor="middle" font-size="12" fill="#111">New viruses go on to infect other cells</text>
+</svg>
+
+<h3>How Pathogens Spread, and How to Stop Them</h3>
+
+<table>
+    <tr><th>Route</th><th>How it happens</th><th>Example</th><th>How spread can be reduced</th></tr>
+    <tr><td><strong>Air</strong></td><td>Droplets from coughs and sneezes are breathed in</td><td>Measles</td><td>Vaccination; covering coughs and sneezes; keeping infected people apart from others</td></tr>
+    <tr><td><strong>Water or food</strong></td><td>Eating or drinking something that contains the pathogen</td><td>Salmonella</td><td>Clean water; washing hands; cooking food fully; preparing food hygienically</td></tr>
+    <tr><td><strong>Direct contact</strong></td><td>Touching an infected organism or surface, or sexual contact</td><td>Gonorrhoea, HIV, tobacco mosaic virus</td><td>Condoms; not sharing needles; removing infected plants</td></tr>
+    <tr><td><strong>Vector</strong></td><td>Another organism carries the pathogen</td><td>Malaria (mosquito)</td><td>Mosquito nets; stopping mosquitoes from breeding</td></tr>
+</table>
+
+<div class="exam-tip">If you are asked how to <em>reduce the spread</em> of a disease, your answer must match <strong>how that disease spreads</strong>. "Wash your hands" is a good answer for Salmonella but earns nothing for malaria.</div>
+
+<h2>4.3.1.2 Viral Diseases</h2>
+
+<p>You need to know three viral diseases: measles, HIV and tobacco mosaic virus (TMV).</p>
+
+<h3>Measles</h3>
+<ul>
+    <li><strong>Symptoms:</strong> fever and a red skin rash.</li>
+    <li><strong>Spread:</strong> breathing in droplets from an infected person's coughs and sneezes.</li>
+    <li><strong>Why it is serious:</strong> it can be fatal if there are complications.</li>
+    <li><strong>Control:</strong> most young children are vaccinated against measles.</li>
+</ul>
+
+<h3>HIV and AIDS</h3>
+<ul>
+    <li><strong>First symptoms:</strong> a flu-like illness.</li>
+    <li><strong>What it does:</strong> the virus attacks the body's <strong>immune cells</strong>, unless it is controlled with <strong>antiretroviral drugs</strong>.</li>
+    <li><strong>Late stage:</strong> late-stage HIV infection, or <strong>AIDS</strong>, is when the immune system is so badly damaged that it can no longer deal with other infections or cancers.</li>
+    <li><strong>Spread:</strong> sexual contact, or exchange of body fluids such as blood (for example, when drug users share needles).</li>
+    <li><strong>Control:</strong> condoms, not sharing needles, and antiretroviral drugs.</li>
+</ul>
+
+<div class="exam-tip">HIV is the <strong>virus</strong>. AIDS is the <strong>late stage of the infection</strong>. Antiretroviral drugs control HIV, but they are not a cure and they are <strong>not antibiotics</strong>.</div>
+
+<h3>Tobacco Mosaic Virus (TMV)</h3>
+<ul>
+    <li><strong>What it infects:</strong> many species of plant, including tomatoes.</li>
+    <li><strong>Symptoms:</strong> a "mosaic" pattern of discolouration on the leaves.</li>
+    <li><strong>Effect:</strong> the discoloured areas <strong>photosynthesise less</strong>, so the plant makes less glucose and <strong>grows less</strong>.</li>
+</ul>
+
+<h2>4.3.1.3 Bacterial Diseases</h2>
+
+<h3>Salmonella Food Poisoning</h3>
+<ul>
+    <li><strong>Cause:</strong> bacteria eaten in food, or on food prepared in unhygienic conditions.</li>
+    <li><strong>Symptoms:</strong> fever, abdominal cramps, vomiting and diarrhoea. These are caused by the bacteria and the <strong>toxins</strong> they release.</li>
+    <li><strong>Control:</strong> in the UK, <strong>poultry are vaccinated</strong> against Salmonella to control its spread. Cooking food fully and keeping raw meat away from other food also help.</li>
+</ul>
+
+<h3>Gonorrhoea</h3>
+<ul>
+    <li><strong>Cause:</strong> a bacterium passed on by <strong>sexual contact</strong>. It is a sexually transmitted disease (STD).</li>
+    <li><strong>Symptoms:</strong> a thick yellow or green discharge from the vagina or penis, and pain when urinating.</li>
+    <li><strong>Treatment:</strong> it was easily treated with the antibiotic <strong>penicillin</strong> until many <strong>resistant strains</strong> appeared. Other antibiotics are now used.</li>
+    <li><strong>Control:</strong> treatment with antibiotics, or a barrier method of contraception such as a <strong>condom</strong>.</li>
+</ul>
+
+<h2>4.3.1.4 Fungal Diseases</h2>
+
+<h3>Rose Black Spot</h3>
+<ul>
+    <li><strong>Symptoms:</strong> purple or black spots on the leaves. The leaves often turn <strong>yellow and drop early</strong>.</li>
+    <li><strong>Effect:</strong> with fewer healthy leaves, the plant <strong>photosynthesises less</strong>, so its growth is affected.</li>
+    <li><strong>Spread:</strong> in the environment by <strong>water or wind</strong>.</li>
+    <li><strong>Treatment:</strong> <strong>fungicides</strong>, and removing and destroying the affected leaves.</li>
+</ul>
+
+<h2>4.3.1.5 Protist Diseases</h2>
+
+<h3>Malaria</h3>
+
+<div class="definition">
+    A <strong>vector</strong> is an organism that carries a pathogen from one host to another without the pathogen making it ill. The <strong>mosquito</strong> is the vector for malaria. The <strong>pathogen</strong> is a protist.
+</div>
+
+<!-- Diagram 2: malaria cycle -->
+<svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Malaria cycle: a mosquito bites an infected person, picks up the protist, then bites and infects a healthy person.">
+  <g font-size="12" text-anchor="middle">
+  <rect x="10" y="45" width="150" height="70" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="85" y="76" fill="#991b1b" font-weight="700">Infected person</text><text x="85" y="94" fill="#991b1b">protist in blood</text>
+  <rect x="285" y="45" width="150" height="70" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="360" y="76" fill="#92400e" font-weight="700">Mosquito (vector)</text><text x="360" y="94" fill="#92400e">carries the protist</text>
+  <rect x="560" y="45" width="150" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="635" y="76" fill="#166534" font-weight="700">Healthy person</text><text x="635" y="94" fill="#166534">becomes infected</text>
+  <line x1="162" y1="80" x2="270" y2="80" stroke="#111" stroke-width="2"/><path d="M270 74 L283 80 L270 86 Z" fill="#111"/><text x="222" y="70" fill="#111">feeds on blood</text>
+  <line x1="437" y1="80" x2="545" y2="80" stroke="#111" stroke-width="2"/><path d="M545 74 L558 80 L545 86 Z" fill="#111"/><text x="497" y="70" fill="#111">bites again</text>
+  <line x1="360" y1="117" x2="360" y2="142" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3"/><text x="360" y="160" fill="#1e40af">Control 1: stop mosquitoes breeding</text><text x="360" y="177" fill="#1e40af">(for example, drain still water)</text>
+  <line x1="600" y1="117" x2="600" y2="142" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 3"/><text x="610" y="160" fill="#1e40af">Control 2: mosquito nets</text><text x="610" y="177" fill="#1e40af">stop people being bitten</text>
+  </g>
+</svg>
+
+<ul>
+    <li><strong>Symptoms:</strong> repeated (recurrent) episodes of <strong>fever</strong>. It can be fatal.</li>
+    <li><strong>Life cycle:</strong> the malaria protist has a life cycle that includes the mosquito.</li>
+    <li><strong>Control:</strong> prevent the mosquitoes from <strong>breeding</strong>, and use <strong>mosquito nets</strong> to avoid being bitten.</li>
+</ul>
+
+<div class="exam-tip">Never write that mosquitoes <em>cause</em> malaria. The <strong>protist</strong> causes it, and the mosquito <strong>carries</strong> it. Mixing these up is a common way to lose a mark.</div>
+
+<h3>All the Named Diseases in One Table</h3>
+
+<table>
+    <tr><th>Disease</th><th>Pathogen</th><th>Main symptoms</th><th>How it spreads</th><th>Control</th></tr>
+    <tr><td><strong>Measles</strong></td><td>Virus</td><td>Fever, red skin rash</td><td>Droplets in the air</td><td>Vaccination</td></tr>
+    <tr><td><strong>HIV</strong></td><td>Virus</td><td>Flu-like illness at first; AIDS in the late stage</td><td>Sexual contact, body fluids</td><td>Condoms, no shared needles, antiretroviral drugs</td></tr>
+    <tr><td><strong>TMV</strong></td><td>Virus</td><td>Mosaic pattern on leaves, less growth</td><td>Contact between plants</td><td>Remove infected plants, wash hands and tools</td></tr>
+    <tr><td><strong>Salmonella</strong></td><td>Bacterium</td><td>Fever, cramps, vomiting, diarrhoea</td><td>Contaminated food</td><td>Vaccinate poultry, cook and prepare food safely</td></tr>
+    <tr><td><strong>Gonorrhoea</strong></td><td>Bacterium</td><td>Yellow or green discharge, pain when urinating</td><td>Sexual contact</td><td>Antibiotics, condoms</td></tr>
+    <tr><td><strong>Rose black spot</strong></td><td>Fungus</td><td>Purple or black spots, yellow leaves that drop early</td><td>Water and wind</td><td>Fungicide, remove affected leaves</td></tr>
+    <tr><td><strong>Malaria</strong></td><td>Protist</td><td>Repeated fever</td><td>Mosquito (vector)</td><td>Nets, stop mosquitoes breeding</td></tr>
+</table>
+
+<h2>4.3.1.6 Human Defence Systems</h2>
+
+<h3>Non-Specific Defences: Keeping Pathogens Out</h3>
+
+<p>These defences work against <strong>all</strong> pathogens, so they are called <strong>non-specific</strong>.</p>
+
+<table>
+    <tr><th>Part of the body</th><th>How it defends you</th></tr>
+    <tr><td><strong>Skin</strong></td><td>A barrier that covers the body. It forms scabs over cuts and releases substances that kill bacteria.</td></tr>
+    <tr><td><strong>Nose</strong></td><td>Hairs and mucus trap particles that may contain pathogens.</td></tr>
+    <tr><td><strong>Trachea and bronchi</strong></td><td>Cells make sticky mucus that traps pathogens. Tiny hairs called <strong>cilia</strong> waft the mucus up to the throat, where it is swallowed.</td></tr>
+    <tr><td><strong>Stomach</strong></td><td>Makes <strong>hydrochloric acid</strong>, which kills pathogens in food, drink and swallowed mucus.</td></tr>
+</table>
+
+<h3>The Immune System: Destroying Pathogens That Get In</h3>
+
+<p>If a pathogen enters the body, the <strong>immune system</strong> tries to destroy it. White blood cells defend the body in <strong>three</strong> ways:</p>
+
+<!-- Diagram 3: white blood cells -->
+<svg viewBox="0 0 720 235" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Three jobs of white blood cells: phagocytosis, producing antibodies and producing antitoxins.">
+  <g font-size="12" text-anchor="middle">
+  <rect x="5" y="5" width="228" height="225" rx="10" fill="#eff6ff" stroke="#93c5fd"/><text x="119" y="28" font-size="14" font-weight="700" fill="#1e40af">1. Phagocytosis</text>
+  <path d="M150 75 A45 45 0 1 0 150 145 Q128 128 136 110 Q128 92 150 75 Z" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/><circle cx="98" cy="110" r="15" fill="#1e40af"/>
+  <rect x="140" y="101" width="34" height="17" rx="8.5" fill="#dc2626"/>
+  <text x="119" y="178" fill="#111">The cell surrounds the</text><text x="119" y="194" fill="#111">pathogen, takes it in</text><text x="119" y="210" fill="#111">and digests it</text>
+  <rect x="246" y="5" width="228" height="225" rx="10" fill="#f0fdf4" stroke="#86efac"/><text x="360" y="28" font-size="14" font-weight="700" fill="#166534">2. Antibodies</text>
+  <circle cx="300" cy="105" r="30" fill="#bbf7d0" stroke="#166534" stroke-width="2"/><circle cx="300" cy="105" r="12" fill="#166534"/>
+  <rect x="396" y="95" width="46" height="22" rx="11" fill="#dc2626"/>
+  <g stroke="#166534" stroke-width="3" fill="none"><path d="M345 78 v10 M345 88 l-7 8 M345 88 l7 8"/><path d="M412 70 v12 M412 82 l-6 9 M412 82 l6 9"/><path d="M426 142 v-12 M426 130 l-6 -9 M426 130 l6 -9"/><path d="M350 140 v-10 M350 130 l-7 -8 M350 130 l7 -8"/></g>
+  <text x="360" y="178" fill="#111">Antibodies fit one type of</text><text x="360" y="194" fill="#111">pathogen and lead to it</text><text x="360" y="210" fill="#111">being destroyed</text>
+  <rect x="487" y="5" width="228" height="225" rx="10" fill="#fffbeb" stroke="#fcd34d"/><text x="601" y="28" font-size="14" font-weight="700" fill="#92400e">3. Antitoxins</text>
+  <circle cx="540" cy="105" r="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><circle cx="540" cy="105" r="12" fill="#b45309"/>
+  <g><circle cx="625" cy="85" r="8" fill="#dc2626"/><circle cx="625" cy="85" r="13" fill="none" stroke="#b45309" stroke-width="3"/><circle cx="665" cy="108" r="8" fill="#dc2626"/><circle cx="665" cy="108" r="13" fill="none" stroke="#b45309" stroke-width="3"/><circle cx="622" cy="132" r="8" fill="#dc2626"/><circle cx="622" cy="132" r="13" fill="none" stroke="#b45309" stroke-width="3"/></g>
+  <text x="601" y="178" fill="#111">Antitoxins cancel out the</text><text x="601" y="194" fill="#111">poisons (toxins) made</text><text x="601" y="210" fill="#111">by bacteria</text>
+  </g>
+</svg>
+
+<div class="definition">
+    <strong>Phagocytosis</strong> &mdash; a white blood cell surrounds, takes in and digests a pathogen.<br><br>
+    <strong>Antibodies</strong> &mdash; proteins made by white blood cells. Each antibody fits <strong>one specific</strong> type of pathogen.<br><br>
+    <strong>Antitoxins</strong> &mdash; substances made by white blood cells that <strong>neutralise toxins</strong> released by bacteria.
+</div>
+
+<h3>Antigens and Why Antibodies Are Specific</h3>
+
+<p>Every pathogen has unique molecules called <strong>antigens</strong> on its surface. White blood cells make antibodies with a shape that fits one antigen. An antibody against measles does not fit the antigens on Salmonella, so it cannot protect you against it.</p>
+
+<p>The first time you meet a pathogen, it takes several days to make enough of the right antibody. During that time you may feel ill. Afterwards, some white blood cells remain that can make the same antibody <strong>quickly</strong>. If the pathogen returns, it is destroyed before you become ill. You are now <strong>immune</strong> to that disease.</p>
+
+<div class="exam-tip">Be precise with words. <strong>Antigens</strong> are on the pathogen. <strong>Antibodies</strong> are made by you. <strong>Antibiotics</strong> are medicines. And antitoxins <em>neutralise</em> toxins: they do not "kill" them, because toxins are not alive.</div>
+
+<h2>4.3.1.7 Vaccination</h2>
+
+<div class="definition">
+    A <strong>vaccine</strong> contains a small quantity of a <strong>dead or inactive</strong> form of a pathogen. It stimulates white blood cells to produce <strong>antibodies</strong>, without making you ill with the disease.
+</div>
+
+<h3>How a Vaccine Protects You</h3>
+<ol>
+    <li>A small amount of the dead or inactive pathogen is put into the body.</li>
+    <li>White blood cells detect its antigens and make the matching antibodies.</li>
+    <li>If the same pathogen enters the body later, white blood cells respond <strong>quickly</strong>.</li>
+    <li>They make the correct antibodies faster and in larger amounts.</li>
+    <li>The pathogen is destroyed <strong>before it can cause illness</strong>.</li>
+</ol>
+
+<!-- Diagram 4: antibody graph -->
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Graph of antibody level against time. The rise after vaccination is slow and small. The rise after infection is fast and large.">
+  <line x1="70" y1="225" x2="690" y2="225" stroke="#111" stroke-width="2"/><line x1="70" y1="225" x2="70" y2="25" stroke="#111" stroke-width="2"/>
+  <text x="380" y="268" text-anchor="middle" font-size="13" fill="#111">Time</text>
+  <text x="30" y="125" text-anchor="middle" font-size="13" fill="#111" transform="rotate(-90 30 125)">Antibodies in blood</text>
+  <path d="M70 222 L130 222 C185 222 200 165 235 160 C275 156 290 200 400 208" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <path d="M400 208 C420 206 428 60 458 50 C500 42 540 110 680 130" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <line x1="130" y1="225" x2="130" y2="236" stroke="#dc2626" stroke-width="2"/><text x="130" y="250" text-anchor="middle" font-size="12" fill="#b91c1c">Vaccination</text>
+  <line x1="400" y1="225" x2="400" y2="236" stroke="#dc2626" stroke-width="2"/><text x="400" y="250" text-anchor="middle" font-size="12" fill="#b91c1c">Real infection</text>
+  <text x="235" y="135" text-anchor="middle" font-size="12" fill="#1e40af">slow rise, low peak</text>
+  <text x="610" y="50" text-anchor="middle" font-size="12" fill="#166534">fast rise, high peak,</text><text x="610" y="66" text-anchor="middle" font-size="12" fill="#166534">stays high for longer</text>
+</svg>
+
+<h3>How Vaccination Protects a Whole Population</h3>
+
+<p>If a <strong>large proportion</strong> of people are immune, the pathogen cannot pass easily from person to person. This also protects people who have not been vaccinated, such as very young babies. It is sometimes called <strong>herd immunity</strong>.</p>
+
+<h3>Worked Example 1 &mdash; Vaccination Data</h3>
+<pre>
+Question: A town has 40 000 people. 38 000 are vaccinated against
+          measles. Experts say 95% must be immune to stop it
+          spreading. Is the town protected?
+
+Step 1:  38 000 ÷ 40 000 = 0.95
+Step 2:  0.95 × 100 = 95%
+
+Answer:  The town just reaches 95%, but only if the vaccine works
+         for everyone who has it. If it fails for some people, fewer
+         than 95% are immune and measles could still spread.
+</pre>
+
+<h3>Evaluating Vaccination</h3>
+<table>
+    <tr><th>Advantages</th><th>Points to consider</th></tr>
+    <tr><td>Protects individuals from serious diseases</td><td>A vaccine does not give everyone complete immunity</td></tr>
+    <tr><td>Reduces the spread of disease in the population</td><td>Many people must be vaccinated in every country for a disease to be controlled worldwide</td></tr>
+    <tr><td>Prevents illness, which often costs less than treating it</td><td>Making, storing and transporting vaccines costs money, which is harder for poorer countries</td></tr>
+</table>
+
+<p>You do <strong>not</strong> need to learn vaccination schedules or side effects.</p>
+
+<h2>4.3.1.8 Antibiotics and Painkillers</h2>
+
+<div class="definition">
+    <strong>Antibiotics</strong>, such as <strong>penicillin</strong>, are medicines that help to cure <strong>bacterial</strong> disease by killing infective bacteria <strong>inside the body</strong>.
+</div>
+
+<div class="definition">
+    <strong>Painkillers</strong> and similar medicines treat the <strong>symptoms</strong> of a disease. They do <strong>not</strong> kill pathogens.
 </div>
 
 <table>
-    <tr><th>Type</th><th>How it causes disease</th><th>Example</th></tr>
-    <tr><td>Bacteria</td><td>Reproduce rapidly; some produce toxins that damage cells</td><td>Salmonella, TB, gonorrhoea</td></tr>
-    <tr><td>Virus</td><td>Enter host cells, take over machinery to make copies, then burst (lyse) the cell</td><td>Measles, HIV, influenza, TMV</td></tr>
-    <tr><td>Fungus</td><td>Grow on skin/surfaces; produce spores</td><td>Rose black spot, athlete's foot</td></tr>
-    <tr><td>Protist</td><td>Single-celled eukaryotes; often spread by vectors</td><td>Malaria (Plasmodium)</td></tr>
+    <tr><th></th><th>Antibiotics</th><th>Painkillers</th></tr>
+    <tr><td><strong>Kill bacteria?</strong></td><td>Yes</td><td>No</td></tr>
+    <tr><td><strong>Kill viruses?</strong></td><td>No</td><td>No</td></tr>
+    <tr><td><strong>Treat symptoms?</strong></td><td>Not directly. Symptoms go as the bacteria are killed</td><td>Yes</td></tr>
+    <tr><td><strong>Example</strong></td><td>Penicillin</td><td>Aspirin, paracetamol</td></tr>
 </table>
 
-<h3>Ways Pathogens Spread</h3>
 <ul>
-    <li><strong>Direct contact</strong> (skin/fluids) — HIV, athlete's foot.</li>
-    <li><strong>Air (droplets)</strong> — flu, measles (coughs/sneezes).</li>
-    <li><strong>Water or food</strong> — cholera, salmonella.</li>
-    <li><strong>Vectors</strong> (other organisms) — mosquitoes carry malaria parasite.</li>
-</ul>
-
-<h3>Key Diseases — AQA Named Examples</h3>
-
-<table>
-    <tr><th>Disease</th><th>Pathogen</th><th>Symptoms</th><th>Spread &amp; Prevention</th></tr>
-    <tr><td>Measles</td><td>Virus</td><td>Fever, red rash</td><td>Droplets; prevented by vaccination</td></tr>
-    <tr><td>HIV</td><td>Virus</td><td>Flu-like then AIDS (immune damage)</td><td>Body fluids, mother-to-child; controlled by antiretrovirals</td></tr>
-    <tr><td>TMV</td><td>Virus</td><td>Mosaic discolouration, reduced yield</td><td>Contact between plants; control insect vectors</td></tr>
-    <tr><td>Salmonella</td><td>Bacterium</td><td>Fever, cramps, vomiting, diarrhoea</td><td>Contaminated food; vaccinate poultry, cook food thoroughly</td></tr>
-    <tr><td>Gonorrhoea</td><td>Bacterium</td><td>Thick discharge, pain urinating</td><td>STI; treated with antibiotics (resistance rising); barrier contraceptives</td></tr>
-    <tr><td>Rose black spot</td><td>Fungus</td><td>Purple/black spots on leaves, yellowing, leaf drop</td><td>Spread by water/wind; remove leaves, fungicides</td></tr>
-    <tr><td>Malaria</td><td>Protist</td><td>Recurrent fever</td><td>Mosquito vectors; nets, insecticides, antimalarials</td></tr>
-</table>
-
-<h2>4.3.2 Human Defences Against Pathogens</h2>
-
-<h3>Non-Specific Defences (First Line)</h3>
-<ul>
-    <li><strong>Skin</strong> — physical barrier; produces antimicrobial secretions; clots seal wounds.</li>
-    <li><strong>Nose</strong> — hairs and mucus trap pathogens.</li>
-    <li><strong>Trachea &amp; bronchi</strong> — mucus traps particles; cilia sweep them up to the throat.</li>
-    <li><strong>Stomach</strong> — hydrochloric acid kills most pathogens in swallowed mucus/food.</li>
-</ul>
-
-<h3>White Blood Cells (Second Line)</h3>
-
-<figure>
-    <svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;">
-        <!-- Phagocytosis -->
-        <circle cx="130" cy="110" r="55" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
-        <circle cx="130" cy="110" r="20" fill="#1e40af"/>
-        <circle cx="190" cy="80" r="10" fill="#dc2626" stroke="#7f1d1d"/>
-        <text x="130" y="195" text-anchor="middle" font-size="11" fill="#1e40af">Phagocyte engulfs pathogen</text>
-        <!-- Antibodies -->
-        <circle cx="360" cy="110" r="55" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
-        <circle cx="360" cy="110" r="20" fill="#166534"/>
-        <g transform="translate(420, 90)">
-            <path d="M 0 0 L 10 -10 L 20 0 L 10 10 Z" fill="none" stroke="#166534"/>
-        </g>
-        <circle cx="440" cy="85" r="7" fill="#dc2626" stroke="#7f1d1d"/>
-        <g transform="translate(430, 110)">
-            <line x1="0" y1="0" x2="8" y2="-8" stroke="#166534" stroke-width="1.5"/>
-            <line x1="0" y1="0" x2="8" y2="8" stroke="#166534" stroke-width="1.5"/>
-        </g>
-        <text x="360" y="195" text-anchor="middle" font-size="11" fill="#166534">Lymphocyte produces antibodies</text>
-        <!-- Antitoxins -->
-        <circle cx="600" cy="110" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="600" cy="110" r="20" fill="#b45309"/>
-        <text x="600" y="195" text-anchor="middle" font-size="11" fill="#b45309">Lymphocyte produces antitoxins</text>
-        <text x="600" y="208" text-anchor="middle" font-size="9" fill="#b45309">to neutralise bacterial toxins</text>
-    </svg>
-    <figcaption>Fig 1: Three roles of white blood cells — phagocytosis, antibody production, antitoxin production.</figcaption>
-</figure>
-
-<h3>Immunity and Vaccination</h3>
-
-<div class="definition">
-    <strong>Vaccination</strong> introduces a small amount of dead/inactive/weakened pathogen (or its antigens) into the body. White blood cells produce antibodies and <strong>memory lymphocytes</strong> which remain. On later exposure, the secondary immune response is rapid and large — destroying the pathogen before symptoms develop.
-</div>
-
-<figure>
-    <svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;">
-        <!-- Axes -->
-        <line x1="60" y1="200" x2="680" y2="200" stroke="#111" stroke-width="1.5"/>
-        <line x1="60" y1="200" x2="60" y2="30" stroke="#111" stroke-width="1.5"/>
-        <text x="370" y="225" text-anchor="middle" font-size="11">Time →</text>
-        <text x="20" y="110" font-size="11" transform="rotate(-90 20 110)">Antibody level</text>
-        <!-- Primary response -->
-        <path d="M 100 200 Q 150 200 180 150 L 220 120 L 260 160 L 300 200" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-        <text x="200" y="110" font-size="10" fill="#1e40af">1st exposure</text>
-        <text x="200" y="125" font-size="9" fill="#1e40af">(slow, small)</text>
-        <!-- Secondary response -->
-        <path d="M 440 200 L 460 50 L 490 100 L 540 200" fill="none" stroke="#16a34a" stroke-width="2.5"/>
-        <text x="470" y="40" font-size="10" fill="#166534">2nd exposure</text>
-        <text x="470" y="55" font-size="9" fill="#166534">(rapid, large)</text>
-        <!-- Arrows indicate exposures -->
-        <line x1="120" y1="200" x2="120" y2="210" stroke="#dc2626" stroke-width="2"/>
-        <text x="120" y="220" text-anchor="middle" font-size="9" fill="#dc2626">Infection</text>
-        <line x1="450" y1="200" x2="450" y2="210" stroke="#dc2626" stroke-width="2"/>
-        <text x="450" y="220" text-anchor="middle" font-size="9" fill="#dc2626">Re-infection</text>
-    </svg>
-    <figcaption>Fig 2: Primary vs secondary immune response. Memory cells explain why vaccines give long-term immunity.</figcaption>
-</figure>
-
-<h3>Herd Immunity</h3>
-<p>If a high proportion of a population is vaccinated, the pathogen cannot spread easily. Those who cannot be vaccinated (young babies, immunocompromised) are indirectly protected.</p>
-
-<h2>4.3.3 Antibiotics and Painkillers</h2>
-
-<ul>
-    <li><strong>Antibiotics</strong> kill bacteria inside the body (e.g. <em>penicillin</em>). They do <strong>not</strong> kill viruses because viruses live and reproduce inside host cells.</li>
-    <li><strong>Painkillers</strong> (aspirin, paracetamol) treat <em>symptoms</em> only — they do not kill pathogens.</li>
+    <li>Specific bacteria need to be treated with <strong>specific antibiotics</strong>.</li>
+    <li>Antibiotics have <strong>greatly reduced deaths</strong> from infectious bacterial diseases.</li>
+    <li><strong>Antibiotics cannot kill viruses.</strong> Viruses live and reproduce inside body cells, so it is difficult to develop drugs that kill them without also <strong>damaging the body's tissues</strong>.</li>
 </ul>
 
 <h3>Antibiotic Resistance</h3>
-<p>Random mutations sometimes give bacteria resistance. When antibiotics are used, non-resistant bacteria die and resistant ones survive and reproduce — natural selection. Resistance spreads as the bacteria divide and via plasmids.</p>
-<p>Reducing resistance:</p>
-<ul>
-    <li>Only prescribe antibiotics when needed.</li>
-    <li>Patients must <strong>complete the full course</strong>.</li>
-    <li>Limit use in farming.</li>
-    <li>Developing new antibiotics — slow and expensive.</li>
-</ul>
 
-<h2>4.3.4 Discovery and Development of Drugs</h2>
-
-<table>
-    <tr><th>Drug</th><th>Origin</th><th>Use</th></tr>
-    <tr><td>Aspirin</td><td>Willow bark</td><td>Painkiller</td></tr>
-    <tr><td>Digitalis</td><td>Foxgloves</td><td>Heart drug</td></tr>
-    <tr><td>Penicillin</td><td>Penicillium mould (discovered by Alexander Fleming)</td><td>Antibiotic</td></tr>
-</table>
-
-<h3>Stages of Drug Testing</h3>
+<p>Strains of bacteria that are <strong>resistant</strong> to antibiotics are emerging, which is of great concern. This happens by natural selection:</p>
 <ol>
-    <li><strong>Preclinical</strong> — tested on cells, tissues and animals for efficacy &amp; toxicity.</li>
-    <li><strong>Phase 1</strong> — small group of healthy volunteers, low dose — safety.</li>
-    <li><strong>Phase 2</strong> — larger group of patients — effectiveness &amp; optimal dose.</li>
-    <li><strong>Phase 3</strong> — large scale <strong>double-blind, randomised, placebo-controlled</strong> trial.</li>
-    <li><strong>Phase 4</strong> — monitoring after approval for rare/long-term effects.</li>
+    <li>A random <strong>mutation</strong> makes one bacterium resistant.</li>
+    <li>The antibiotic kills the bacteria that are not resistant.</li>
+    <li>The resistant bacterium <strong>survives and reproduces</strong>, with less competition.</li>
+    <li>The resistant strain spreads, because people are not immune to it and there is no effective treatment.</li>
 </ol>
 
+<p>To slow this down, doctors should not prescribe antibiotics for mild or viral infections, patients should <strong>finish the course</strong>, and farmers should use fewer antibiotics. There is more on this in 4.6 Inheritance, Variation and Evolution.</p>
+
+<div class="exam-tip">Write that <strong>bacteria</strong> become resistant, not people. And do not say bacteria "get used to" an antibiotic. Resistance comes from a <strong>random mutation</strong>, and the antibiotic then selects the bacteria that have it.</div>
+
+<h2>4.3.1.9 Discovery and Development of Drugs</h2>
+
+<h3>Where Drugs Come From</h3>
+
+<p>Traditionally, drugs were extracted from plants and microorganisms:</p>
+
+<table>
+    <tr><th>Drug</th><th>Where it came from</th><th>Used for</th></tr>
+    <tr><td><strong>Digitalis</strong></td><td>Foxgloves</td><td>Heart conditions</td></tr>
+    <tr><td><strong>Aspirin</strong></td><td>Willow</td><td>Pain relief</td></tr>
+    <tr><td><strong>Penicillin</strong></td><td><em>Penicillium</em> mould, discovered by <strong>Alexander Fleming</strong></td><td>Bacterial infections</td></tr>
+</table>
+
+<p>Most new drugs are now <strong>synthesised</strong> (made) by chemists in the pharmaceutical industry. The starting point may still be a chemical extracted from a plant.</p>
+
+<h3>Testing New Drugs</h3>
+
+<p>New medical drugs must be tested and trialled before they are used, to check that they are <strong>safe and effective</strong>.</p>
+
 <div class="definition">
-    <strong>Placebo</strong> — dummy treatment; controls for the placebo effect.<br>
-    <strong>Double-blind</strong> — neither the doctor nor the patient knows which is being given; controls bias.<br>
-    <strong>Randomised</strong> — patients assigned to groups randomly.
+    <strong>Toxicity</strong> &mdash; is it safe, or does it harm the body?<br>
+    <strong>Efficacy</strong> &mdash; does it work?<br>
+    <strong>Dose</strong> &mdash; how much should be given?
 </div>
 
-<h2>4.3.5 Monoclonal Antibodies (Separate Biology)</h2>
+<!-- Diagram 5: stages of testing -->
+<svg viewBox="0 0 720 190" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Stages of drug testing: preclinical, healthy volunteers, patients to find the best dose, double-blind trial, peer review.">
+  <g font-size="12" text-anchor="middle">
+  <rect x="5" y="40" width="128" height="105" rx="8" fill="#ede9fe" stroke="#7c3aed"/><text x="69" y="62" font-weight="700" fill="#5b21b6">Preclinical</text><text x="69" y="84">In a laboratory:</text><text x="69" y="101">cells, tissues,</text><text x="69" y="118">live animals</text>
+  <rect x="151" y="40" width="128" height="105" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="215" y="62" font-weight="700" fill="#1e40af">Clinical: step 1</text><text x="215" y="84">Healthy volunteers,</text><text x="215" y="101">very low dose:</text><text x="215" y="118">is it safe?</text>
+  <rect x="297" y="40" width="128" height="105" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="361" y="62" font-weight="700" fill="#1e40af">Clinical: step 2</text><text x="361" y="84">Patients:</text><text x="361" y="101">does it work, and</text><text x="361" y="118">what dose is best?</text>
+  <rect x="443" y="40" width="128" height="105" rx="8" fill="#dcfce7" stroke="#16a34a"/><text x="507" y="62" font-weight="700" fill="#166534">Double-blind trial</text><text x="507" y="84">Some patients get</text><text x="507" y="101">the drug, others</text><text x="507" y="118">get a placebo</text>
+  <rect x="589" y="40" width="126" height="105" rx="8" fill="#fef3c7" stroke="#b45309"/><text x="652" y="62" font-weight="700" fill="#92400e">Peer review</text><text x="652" y="84">Other scientists</text><text x="652" y="101">check the results</text><text x="652" y="118">before publishing</text>
+  <g fill="#111"><path d="M135 88 l14 5 l-14 5z"/><path d="M281 88 l14 5 l-14 5z"/><path d="M427 88 l14 5 l-14 5z"/><path d="M573 88 l14 5 l-14 5z"/></g>
+  </g>
+</svg>
 
-<p>Monoclonal antibodies are identical antibodies produced from a single clone of lymphocytes (hybridoma cells), targeting one specific antigen.</p>
+<h3>Placebos and Double-Blind Trials</h3>
+
+<div class="definition">
+    A <strong>placebo</strong> looks like the real treatment but contains <strong>no active drug</strong>.<br><br>
+    In a <strong>double-blind trial</strong>, some patients are given the drug and others are given a placebo. <strong>Neither the patients nor the doctors</strong> know who has which until the trial is over.
+</div>
+
+<ul>
+    <li>The placebo group shows how many people get better <strong>without</strong> the drug. Some people feel better just because they expect to.</li>
+    <li>Patients are put into the groups <strong>at random</strong>, so the groups are similar.</li>
+    <li>Because the doctors do not know either, they cannot treat the groups differently or record results in a biased way.</li>
+</ul>
+
+<h3>Worked Example 2 &mdash; Judging a Drug Trial</h3>
+<pre>
+Question: 250 patients took a new drug and 175 improved.
+          250 took a placebo and 100 improved.
+          Does the drug work?
+
+Drug group:     175 ÷ 250 × 100 = 70% improved
+Placebo group:  100 ÷ 250 × 100 = 40% improved
+Difference:     70 − 40 = 30 percentage points
+
+Answer:  Yes, the data suggests that it works. Many more people
+         improved with the drug than with the placebo. The groups
+         were equal in size and quite large, which makes the result
+         more reliable. The side effects should also be checked.
+</pre>
+
+<h3>Peer Review</h3>
+<p>The results of testing and trials are published only after <strong>scrutiny by peer review</strong>. Other scientists check the method, data and conclusions. This helps to prevent false claims.</p>
+
+<div class="exam-tip">For "describe how a new drug is tested", give the stages <strong>in order</strong> and say <strong>what is being checked</strong> at each one: cells, tissues and animals first; then healthy volunteers at a very low dose for safety; then patients to find the best dose; then a double-blind trial with a placebo.</div>
+
+<h2>4.3.2 Monoclonal Antibodies (Biology only, Higher)</h2>
+
+<div class="definition">
+    <strong>Monoclonal antibodies</strong> are identical antibodies made from a single clone of cells. They are specific to one binding site on one protein antigen, so they can target one chemical or one type of cell in the body.
+</div>
 
 <h3>How They Are Made</h3>
+
 <ol>
-    <li>Mouse is injected with the antigen → mouse produces lymphocytes with antibodies.</li>
-    <li>Lymphocytes are collected and <strong>fused with tumour (myeloma) cells</strong> — this creates <strong>hybridoma cells</strong>, which divide rapidly and produce antibodies.</li>
-    <li>Hybridomas are screened; selected cells are cloned.</li>
-    <li>Cultured in large numbers to produce large quantities of antibodies.</li>
+    <li>A mouse is injected with an antigen, and its lymphocytes start to make the matching antibody.</li>
+    <li>The lymphocytes are combined with a type of tumour cell to make a <strong>hybridoma</strong> cell. Lymphocytes make antibodies but do not divide; tumour cells divide quickly. The hybridoma does both.</li>
+    <li>A single hybridoma cell is cloned to give many identical cells that all make the same antibody.</li>
+    <li>The antibody is collected and purified.</li>
 </ol>
 
 <h3>Uses</h3>
-<ul>
-    <li><strong>Pregnancy tests</strong> — detect the hormone hCG in urine.</li>
-    <li><strong>Diagnosing disease</strong> — detecting specific molecules in blood or tissue.</li>
-    <li><strong>Treating cancer</strong> — antibodies target antigens on cancer cells; may carry drugs, radiation or block growth signals.</li>
-    <li><strong>Research</strong> — locating particular molecules in cells.</li>
-</ul>
-
-<div class="exam-tip">Monoclonal antibodies have more side effects than originally expected, are expensive to produce, and are produced in mice — raising ethical/allergy issues. They are still not as widely used in treatment as once hoped. Mention all of these when evaluating.</div>
-
-<h2>4.3.6 Plant Diseases and Defences (Separate Biology)</h2>
-
-<h3>Detecting Plant Disease</h3>
-<ul>
-    <li>Visual symptoms: stunted growth, spots, discolouration, decay, abnormal growths, malformed stems/leaves, presence of pests.</li>
-    <li>Laboratory tests: DNA analysis; monoclonal antibodies.</li>
-    <li>Gardening manuals, websites, testing kits.</li>
-</ul>
-
-<h3>Plant Mineral Deficiencies</h3>
-<ul>
-    <li><strong>Nitrate</strong> deficiency → stunted growth (no amino acids → no proteins).</li>
-    <li><strong>Magnesium</strong> deficiency → chlorosis (yellow leaves; no chlorophyll).</li>
-</ul>
-
-<h3>Plant Defences</h3>
 
 <table>
-    <tr><th>Physical barriers</th><th>Chemical defences</th><th>Mechanical adaptations</th></tr>
-    <tr><td>Cellulose cell wall</td><td>Antibacterial substances (mint, witch hazel)</td><td>Thorns and hairs</td></tr>
-    <tr><td>Waxy cuticle</td><td>Poisons to deter herbivores (caffeine, nicotine)</td><td>Leaves that droop/curl when touched (mimosa)</td></tr>
-    <tr><td>Bark / layers of dead cells</td><td>&nbsp;</td><td>Mimicry (appear unhealthy/unpalatable)</td></tr>
+    <tr><th>Use</th><th>How it works</th></tr>
+    <tr><td>Pregnancy tests</td><td>Antibodies bind to the hormone hCG in urine and a coloured line appears</td></tr>
+    <tr><td>Measuring substances in blood</td><td>Laboratories find levels of hormones or detect pathogens</td></tr>
+    <tr><td>Research</td><td>Antibodies with a fluorescent dye bind to a molecule and show where it is in a cell or tissue</td></tr>
+    <tr><td>Treating some diseases, such as cancer</td><td>The antibody is joined to a radioactive substance, a toxic drug or a chemical that stops cells dividing. It delivers this to cancer cells and does not harm other cells in the body</td></tr>
 </table>
 
-<h2>Summary — 4.3</h2>
+<p>Monoclonal antibodies create more <strong>side effects</strong> than were first expected, so they are not yet as widely used as people hoped.</p>
+
+<div class="exam-tip">In an "evaluate" question on monoclonal antibodies, give at least one benefit (targets only certain cells), at least one drawback (side effects, cost, use of mice) and a conclusion.</div>
+
+<h2>4.3.3 Plant Disease (Biology only)</h2>
+
+<h3>4.3.3.1 Detecting and Identifying Plant Diseases</h3>
+
+<p>Signs of disease include stunted growth, spots on leaves, areas of decay (rot), growths, malformed stems or leaves, discolouration and the presence of pests.</p>
+
+<p>The disease can be identified by using a gardening manual or website, by taking infected plants to a laboratory to find the pathogen, or by testing kits that contain monoclonal antibodies (Higher).</p>
+
+<table>
+    <tr><th>Cause</th><th>Example</th></tr>
+    <tr><td>Virus</td><td>Tobacco mosaic virus: a mosaic pattern of discoloured leaves, so less photosynthesis</td></tr>
+    <tr><td>Fungus</td><td>Rose black spot: purple or black spots, and leaves turn yellow and drop</td></tr>
+    <tr><td>Insect</td><td><strong>Aphids</strong> suck sap from the phloem, so the plant grows less. They can also carry viruses. Ladybirds can be used to control them</td></tr>
+    <tr><td>Nitrate deficiency</td><td><strong>Stunted growth</strong>, because nitrate ions are needed to make amino acids and so proteins</td></tr>
+    <tr><td>Magnesium deficiency</td><td><strong>Chlorosis</strong> (yellow leaves), because magnesium ions are needed to make chlorophyll</td></tr>
+</table>
+
+<h3>4.3.3.2 Plant Defence Responses</h3>
+
+<table>
+    <tr><th>Physical</th><th>Chemical</th><th>Mechanical</th></tr>
+    <tr><td>Cellulose cell walls</td><td>Antibacterial chemicals, as in mint and witch hazel</td><td>Thorns and hairs deter animals</td></tr>
+    <tr><td>Tough waxy cuticle on leaves</td><td>Poisons that deter herbivores, as in foxgloves and tobacco</td><td>Leaves droop or curl when touched, as in <em>Mimosa</em></td></tr>
+    <tr><td>Layers of dead cells around stems (bark), which fall off</td><td></td><td><strong>Mimicry</strong> to trick animals: passion flowers have spots that look like butterfly eggs</td></tr>
+</table>
+
+<h2>Exam-Style Question With a Full Answer</h2>
+
+<div class="definition">
+    <strong>Question (6 marks):</strong> Explain how vaccination can protect both a person and a population against measles.
+</div>
 <ul>
-    <li>Pathogens: bacteria, viruses, fungi, protists. Key named examples.</li>
-    <li>Human defences: skin, mucus/cilia, stomach acid, white blood cells (phagocytosis, antibodies, antitoxins).</li>
-    <li>Vaccines use memory cells — herd immunity protects those not vaccinated.</li>
-    <li>Antibiotics target bacteria; overuse → resistance (natural selection).</li>
-    <li>Drug discovery: willow bark (aspirin), foxglove (digitalis), Penicillium (penicillin).</li>
-    <li>Trials: preclinical → Phase 1–3 (double-blind, placebo-controlled) → Phase 4.</li>
-    <li>Monoclonal antibodies: hybridoma cells → pregnancy tests, cancer treatment.</li>
+    <li>The vaccine contains a dead or inactive form of the measles virus.</li>
+    <li>White blood cells respond by making antibodies that are specific to measles.</li>
+    <li>If the person is later infected, white blood cells make the correct antibodies quickly and in large amounts.</li>
+    <li>The virus is destroyed before the person becomes ill.</li>
+    <li>If a large proportion of people are immune, the virus cannot spread easily from person to person.</li>
+    <li>So people who have not been vaccinated are also less likely to catch measles.</li>
+</ul>
+
+<h2>Common Mistakes</h2>
+<table>
+    <tr><th>Mistake</th><th>What to write instead</th></tr>
+    <tr><td>"Antibiotics kill viruses"</td><td>Antibiotics kill bacteria. They cannot kill viruses.</td></tr>
+    <tr><td>"The vaccine contains antibodies"</td><td>The vaccine contains dead or inactive pathogens. <strong>You</strong> make the antibodies.</td></tr>
+    <tr><td>"White blood cells eat the disease"</td><td>White blood cells engulf and digest the <strong>pathogen</strong>.</td></tr>
+    <tr><td>"The person became resistant to the antibiotic"</td><td>The <strong>bacteria</strong> became resistant.</td></tr>
+    <tr><td>"A placebo is a weaker drug"</td><td>A placebo contains no active drug at all.</td></tr>
+</table>
+
+<h2>Summary Checklist for 4.3 Infection and Response</h2>
+<ul>
+    <li>Name the four types of pathogen, and explain how bacteria and viruses make us ill.</li>
+    <li>Describe how pathogens spread and how spread can be reduced.</li>
+    <li>Give the pathogen, symptoms, spread and control of measles, HIV, TMV, Salmonella, gonorrhoea, rose black spot and malaria.</li>
+    <li>Describe the non-specific defences of the skin, nose, trachea, bronchi and stomach.</li>
+    <li>Explain the three ways white blood cells defend the body.</li>
+    <li>Explain how vaccination protects individuals and populations.</li>
+    <li>Explain what antibiotics and painkillers can and cannot do, and why antibiotic resistance is a concern.</li>
+    <li>Give the sources of digitalis, aspirin and penicillin.</li>
+    <li>Describe the stages of drug testing, including placebos, double-blind trials and peer review.</li>
+    <li>Describe how monoclonal antibodies are made and used (Biology only, Higher).</li>
+    <li>Describe signs of plant disease, mineral deficiencies and plant defences (Biology only).</li>
 </ul>
 
 </div>

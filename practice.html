@@ -2579,7 +2579,7 @@ function renderQuestion() {
   setTimeout(initCanvas, 50);
 
   // Render KaTeX maths if present
-  setTimeout(() => { if (typeof renderMathInElement === 'function') renderMathInElement(document.getElementById('contentBody'), {delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}]}); }, 50);
+  setTimeout(() => { if (typeof renderMathInElement === 'function') renderMathInElement(document.getElementById('contentBody'), {delimiters:[{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}]}); }, 50);
 }
 
 /* ═══════════════════════════════════════

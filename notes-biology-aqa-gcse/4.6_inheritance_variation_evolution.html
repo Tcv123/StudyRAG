@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AQA 4.6 — Inheritance, Variation and Evolution</title>
+    <title>RAG Learning — AQA 4.6 — Inheritance, Variation and Evolution</title>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
-        .container { max-width: 820px; margin: 0 auto; }
+        .container { max-width: 800px; margin: 0 auto; }
         h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
         .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
         h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
@@ -19,14 +21,11 @@
         th { background: #f0fdf4; color: #166534; font-weight: 600; }
         tr:nth-child(even) { background: #f9fafb; }
         .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        .punnett { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 320px; margin: 16px auto; border: 2px solid #166534; }
-        .punnett > div { padding: 12px; text-align: center; border: 1px solid #166534; font-weight: 600; font-size: 1.1em; background: #f0fdf4; }
-        .punnett > div.header { background: #166534; color: #fff; }
         .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-        figure { margin: 20px auto; text-align: center; }
-        figcaption { font-size: 0.85rem; color: #6b7280; margin-top: 6px; }
-        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, figure, .punnett { break-inside: avoid; } h2 { break-after: avoid; } }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
   table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
@@ -44,200 +43,577 @@
 
 <div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
 
+
 <h1>4.6 Inheritance, Variation and Evolution</h1>
 <p class="spec-ref">AQA GCSE Biology (8461) &mdash; Paper 2</p>
 
-<h2>4.6.1 Reproduction</h2>
+<p>This topic explains how characteristics are passed on, why individuals are different, and how those differences lead to evolution. It also covers how people change plants and animals on purpose. Points marked <strong>(Higher)</strong> are for Higher Tier only.</p>
+
+<h2>4.6.1.1 Sexual and Asexual Reproduction</h2>
 
 <table>
-    <tr><th>Type</th><th>Cells involved</th><th>Offspring</th><th>Examples</th></tr>
-    <tr><td>Sexual</td><td>Two parents; fusion of haploid gametes (fertilisation)</td><td>Genetically different (variation)</td><td>Humans, flowering plants</td></tr>
-    <tr><td>Asexual</td><td>One parent; mitosis only</td><td>Genetically identical (clones)</td><td>Bacteria, strawberry runners</td></tr>
+    <tr><th></th><th>Sexual reproduction</th><th>Asexual reproduction</th></tr>
+    <tr><td><strong>Parents</strong></td><td>Two</td><td>One</td></tr>
+    <tr><td><strong>Gametes</strong></td><td>Male and female gametes <strong>fuse</strong></td><td>No gametes, no fusion</td></tr>
+    <tr><td><strong>Genes</strong></td><td>A <strong>mix</strong> from both parents</td><td>All from one parent</td></tr>
+    <tr><td><strong>Offspring</strong></td><td><strong>Varied</strong></td><td><strong>Clones</strong>: genetically identical</td></tr>
+    <tr><td><strong>Cell division</strong></td><td><strong>Meiosis</strong> makes the gametes</td><td><strong>Mitosis</strong> only</td></tr>
 </table>
 
-<h3>Meiosis</h3>
-<p>Gametes are produced by <strong>meiosis</strong>. Meiosis halves the chromosome number (diploid → haploid) and produces <strong>four genetically different</strong> daughter cells. Fertilisation restores the diploid number.</p>
-
-<figure>
-    <svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;">
-        <!-- Parent cell -->
-        <circle cx="80" cy="110" r="40" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <line x1="65" y1="95" x2="95" y2="95" stroke="#6b21a8" stroke-width="2"/>
-        <line x1="65" y1="105" x2="95" y2="105" stroke="#2563eb" stroke-width="2"/>
-        <line x1="65" y1="115" x2="95" y2="115" stroke="#16a34a" stroke-width="2"/>
-        <line x1="65" y1="125" x2="95" y2="125" stroke="#dc2626" stroke-width="2"/>
-        <text x="80" y="170" text-anchor="middle" font-size="10">Diploid (2n)</text>
-        <text x="80" y="185" text-anchor="middle" font-size="10">parent cell</text>
-        <!-- Division 1 -->
-        <line x1="130" y1="110" x2="180" y2="110" stroke="#111" stroke-width="1.5" marker-end="url(#ar2)"/>
-        <circle cx="220" cy="70" r="26" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="220" cy="150" r="26" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <line x1="210" y1="65" x2="230" y2="65" stroke="#6b21a8" stroke-width="2"/>
-        <line x1="210" y1="75" x2="230" y2="75" stroke="#2563eb" stroke-width="2"/>
-        <line x1="210" y1="145" x2="230" y2="145" stroke="#16a34a" stroke-width="2"/>
-        <line x1="210" y1="155" x2="230" y2="155" stroke="#dc2626" stroke-width="2"/>
-        <text x="220" y="205" text-anchor="middle" font-size="10">Division 1</text>
-        <!-- Division 2 -->
-        <line x1="260" y1="110" x2="310" y2="110" stroke="#111" stroke-width="1.5" marker-end="url(#ar2)"/>
-        <circle cx="370" cy="45" r="20" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="430" cy="45" r="20" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="370" cy="170" r="20" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="430" cy="170" r="20" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <line x1="363" y1="45" x2="377" y2="45" stroke="#6b21a8" stroke-width="2"/>
-        <line x1="423" y1="45" x2="437" y2="45" stroke="#2563eb" stroke-width="2"/>
-        <line x1="363" y1="170" x2="377" y2="170" stroke="#16a34a" stroke-width="2"/>
-        <line x1="423" y1="170" x2="437" y2="170" stroke="#dc2626" stroke-width="2"/>
-        <text x="400" y="210" text-anchor="middle" font-size="10">4 haploid (n) gametes, each genetically different</text>
-        <defs><marker id="ar2" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#111"/></marker></defs>
-    </svg>
-    <figcaption>Fig 1: Meiosis produces 4 genetically different haploid gametes. Random assortment and crossing over create variation.</figcaption>
-</figure>
-
-<h2>4.6.2 DNA and the Genome</h2>
-
 <div class="definition">
-    The <strong>genome</strong> is the entire genetic material of an organism. DNA is a polymer made of two strands forming a <strong>double helix</strong>, contained in chromosomes in the nucleus. A <strong>gene</strong> is a small section of DNA that codes for a particular sequence of amino acids, and therefore a specific protein.
+    <strong>Gametes</strong> are sex cells: <strong>sperm and egg</strong> cells in animals, and <strong>pollen and egg</strong> cells in flowering plants.
 </div>
 
-<p>Each DNA strand is made of nucleotides. Four bases: <strong>A, T, C, G</strong> — they pair A–T and C–G (complementary base pairs).</p>
+<h2>4.6.1.2 Meiosis</h2>
 
-<h3>Protein Synthesis (Separate Biology)</h3>
-<p>The sequence of bases in a gene determines the order of amino acids in a protein. Each set of three bases (codon) codes for one amino acid. mRNA carries the code to ribosomes where amino acids are joined.</p>
+<div class="definition">
+    <strong>Meiosis</strong> is the cell division that makes <strong>gametes</strong> in the reproductive organs. It <strong>halves</strong> the number of chromosomes.
+</div>
 
-<h2>4.6.3 Genetic Inheritance</h2>
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meiosis" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Meiosis</text>
+<circle cx="70" cy="165" r="42" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="58" y1="150" x2="58" y2="170" stroke="#dc2626" stroke-width="5"/>
+<line x1="82" y1="158" x2="82" y2="178" stroke="#2563eb" stroke-width="5"/>
+<circle cx="220" cy="165" r="48" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="201" y1="151" x2="207" y2="173" stroke="#dc2626" stroke-width="5"/><line x1="207" y1="151" x2="201" y2="173" stroke="#dc2626" stroke-width="5"/>
+<line x1="235" y1="157" x2="241" y2="179" stroke="#2563eb" stroke-width="5"/><line x1="241" y1="157" x2="235" y2="179" stroke="#2563eb" stroke-width="5"/>
+<circle cx="385" cy="95" r="40" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="382" y1="84" x2="388" y2="106" stroke="#dc2626" stroke-width="5"/><line x1="388" y1="84" x2="382" y2="106" stroke="#dc2626" stroke-width="5"/>
+<circle cx="385" cy="235" r="40" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="382" y1="224" x2="388" y2="246" stroke="#2563eb" stroke-width="5"/><line x1="388" y1="224" x2="382" y2="246" stroke="#2563eb" stroke-width="5"/>
+<circle cx="550" cy="55" r="27" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><line x1="550" y1="45" x2="550" y2="65" stroke="#dc2626" stroke-width="5"/>
+<circle cx="550" cy="125" r="27" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><line x1="550" y1="115" x2="550" y2="135" stroke="#dc2626" stroke-width="5"/>
+<circle cx="550" cy="205" r="27" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><line x1="550" y1="195" x2="550" y2="215" stroke="#2563eb" stroke-width="5"/>
+<circle cx="550" cy="275" r="27" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><line x1="550" y1="265" x2="550" y2="285" stroke="#2563eb" stroke-width="5"/>
+<line x1="116" y1="165" x2="161" y2="165" stroke="#1f2937" stroke-width="2.5"/><polygon points="168,165 158,160.5 158,169.5" fill="#1f2937"/>
+<line x1="270" y1="150" x2="335.8" y2="115.3" stroke="#1f2937" stroke-width="2.5"/><polygon points="342,112 331,112.7 335.2,120.7" fill="#1f2937"/>
+<line x1="270" y1="180" x2="335.9" y2="216.6" stroke="#1f2937" stroke-width="2.5"/><polygon points="342,220 335.4,211.2 331,219" fill="#1f2937"/>
+<line x1="428" y1="88" x2="512.3" y2="62.1" stroke="#1f2937" stroke-width="2.5"/><polygon points="519,60 508.1,58.7 510.7,67.2" fill="#1f2937"/>
+<line x1="428" y1="102" x2="512.1" y2="119.6" stroke="#1f2937" stroke-width="2.5"/><polygon points="519,121 510.1,114.6 508.3,123.3" fill="#1f2937"/>
+<line x1="428" y1="228" x2="512.1" y2="210.4" stroke="#1f2937" stroke-width="2.5"/><polygon points="519,209 508.3,206.7 510.1,215.4" fill="#1f2937"/>
+<line x1="428" y1="242" x2="512.3" y2="267.9" stroke="#1f2937" stroke-width="2.5"/><polygon points="519,270 510.7,262.8 508.1,271.3" fill="#1f2937"/>
+<text x="70" y="235" text-anchor="middle" font-size="13" fill="#1f2937">one pair</text>
+<text x="220" y="240" text-anchor="middle" font-size="13" fill="#1f2937">DNA copied</text>
+<text x="385" y="295" text-anchor="middle" font-size="13" fill="#1f2937">first division</text>
+<text x="550" y="320" text-anchor="middle" font-size="13" fill="#1f2937">second division</text>
+<text x="590" y="160" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937">four gametes,</text>
+<text x="590" y="178" text-anchor="start" font-size="13" fill="#1f2937">each with half</text>
+<text x="590" y="195" text-anchor="start" font-size="13" fill="#1f2937">the chromosomes</text>
+</svg>
+
+<ol>
+    <li>The genetic information is <strong>copied</strong>.</li>
+    <li>The cell divides <strong>twice</strong>, making <strong>four gametes</strong>.</li>
+    <li>Each gamete has a <strong>single set</strong> of chromosomes, which is half the normal number.</li>
+    <li>All the gametes are <strong>genetically different</strong> from each other.</li>
+</ol>
+
+<p>At <strong>fertilisation</strong>, two gametes join and the normal number of chromosomes is restored. In humans, 23 + 23 = 46. The new cell then divides by <strong>mitosis</strong>. As the embryo grows, its cells <strong>differentiate</strong>.</p>
+
+<table>
+    <tr><th></th><th>Mitosis</th><th>Meiosis</th></tr>
+    <tr><td><strong>Used for</strong></td><td>Growth, repair, asexual reproduction</td><td>Making gametes</td></tr>
+    <tr><td><strong>Number of divisions</strong></td><td>One</td><td>Two</td></tr>
+    <tr><td><strong>Cells made</strong></td><td>Two</td><td>Four</td></tr>
+    <tr><td><strong>Chromosomes in each</strong></td><td>Full number</td><td><strong>Half</strong> the number</td></tr>
+    <tr><td><strong>Genetically</strong></td><td>Identical</td><td>All different</td></tr>
+</table>
+
+<div class="exam-tip">Spelling matters here. If the examiner cannot tell <strong>mitosis</strong> from <strong>meiosis</strong>, the mark is lost. A way to remember: m<strong>ei</strong>osis makes <strong>e</strong>ggs.</div>
+
+<h2>4.6.1.3 Advantages and Disadvantages of Sexual and Asexual Reproduction (Biology only)</h2>
+
+<table>
+    <tr><th>Sexual reproduction</th><th>Asexual reproduction</th></tr>
+    <tr><td>Produces variation in the offspring</td><td>Only one parent is needed</td></tr>
+    <tr><td>Variation gives a survival advantage by natural selection if the environment changes</td><td>More efficient in time and energy, because no mate has to be found</td></tr>
+    <tr><td>Humans can speed up natural selection by selective breeding to increase food production</td><td>Faster than sexual reproduction, with many identical offspring when conditions are good</td></tr>
+</table>
+
+<p>Some organisms use both methods.</p>
+
+<ul>
+    <li><strong>Malarial parasites</strong> reproduce asexually in the human host and sexually in the mosquito.</li>
+    <li>Many <strong>fungi</strong> reproduce asexually by spores, and also sexually to give variation.</li>
+    <li>Many <strong>plants</strong> make seeds sexually and also reproduce asexually, by runners in strawberry plants or by bulb division in daffodils.</li>
+</ul>
+
+<h2>4.6.1.4 DNA and the Genome</h2>
+
+<div class="definition">
+    <strong>DNA</strong> is a <strong>polymer</strong> made of <strong>two strands</strong> forming a <strong>double helix</strong>. It is found in structures called <strong>chromosomes</strong>.
+</div>
+
+<div class="definition">
+    A <strong>gene</strong> is a <strong>small section of DNA</strong> on a chromosome. Each gene <strong>codes for a particular sequence of amino acids</strong>, to make a <strong>specific protein</strong>.
+</div>
+
+<div class="definition">
+    The <strong>genome</strong> is the <strong>entire genetic material</strong> of an organism.
+</div>
+
+<p>The whole human genome has been studied. This is important because it helps scientists to:</p>
+
+<ul>
+    <li><strong>search for genes</strong> linked to different types of disease</li>
+    <li><strong>understand and treat</strong> inherited disorders</li>
+    <li><strong>trace human migration</strong> patterns from the past</li>
+</ul>
+
+<h2>4.6.1.5 DNA Structure and Protein Synthesis (Biology only)</h2>
+
+<p>DNA is a <strong>polymer</strong> of repeating units called <strong>nucleotides</strong>. Each nucleotide has a sugar, a phosphate group and one of four bases: <strong>A, C, G or T</strong>. The sugar and phosphate groups alternate to form the backbone.</p>
+
+<p>A sequence of <strong>three bases</strong> is the code for one amino acid. The order of the bases controls the order of the amino acids in a protein.</p>
+
+<p>In the complementary strands a C is always linked to a G on the opposite strand, and a T to an A (Higher).</p>
+
+<h3>Making Proteins (Higher)</h3>
+
+<ol>
+    <li>The code of a gene is copied to make a template (mRNA) in the nucleus.</li>
+    <li>The template leaves the nucleus and joins a <strong>ribosome</strong> in the cytoplasm.</li>
+    <li>Carrier molecules bring specific amino acids in the correct order.</li>
+    <li>When the chain is complete it folds into a unique shape. This shape lets the protein work as an <strong>enzyme</strong>, a <strong>hormone</strong> or a <strong>structural protein</strong> such as collagen.</li>
+</ol>
+
+<h3>Mutations (Higher)</h3>
+
+<p>Mutations happen all the time. Most do not change the protein, or change it only slightly. A few code for a protein with a different shape: an enzyme's substrate may no longer fit, or a structural protein may lose its strength. Not all parts of DNA code for proteins. <strong>Non-coding</strong> parts can switch genes on and off, so changes there may affect how genes are expressed.</p>
+
+<h2>4.6.1.6 Genetic Inheritance</h2>
 
 <table>
     <tr><th>Term</th><th>Meaning</th></tr>
-    <tr><td>Gene</td><td>Section of DNA coding for a protein</td></tr>
-    <tr><td>Allele</td><td>Different version of a gene</td></tr>
-    <tr><td>Genotype</td><td>Combination of alleles an organism has</td></tr>
-    <tr><td>Phenotype</td><td>Observable characteristic</td></tr>
-    <tr><td>Homozygous</td><td>Two identical alleles (e.g. BB or bb)</td></tr>
-    <tr><td>Heterozygous</td><td>Two different alleles (e.g. Bb)</td></tr>
-    <tr><td>Dominant</td><td>Allele expressed even when only one copy (capital letter)</td></tr>
-    <tr><td>Recessive</td><td>Allele expressed only when both copies are present (lowercase)</td></tr>
+    <tr><td><strong>Allele</strong></td><td>One of the different forms of a gene</td></tr>
+    <tr><td><strong>Dominant</strong></td><td>An allele that is <strong>always expressed</strong>, even if only <strong>one</strong> copy is present. Shown by a capital letter</td></tr>
+    <tr><td><strong>Recessive</strong></td><td>An allele that is only expressed if <strong>two</strong> copies are present. Shown by a small letter</td></tr>
+    <tr><td><strong>Homozygous</strong></td><td>Two alleles the <strong>same</strong>, such as BB or bb</td></tr>
+    <tr><td><strong>Heterozygous</strong></td><td>Two <strong>different</strong> alleles, such as Bb</td></tr>
+    <tr><td><strong>Genotype</strong></td><td>The alleles present, such as Bb</td></tr>
+    <tr><td><strong>Phenotype</strong></td><td>The characteristic that you see, such as brown fur</td></tr>
 </table>
 
-<h3>Worked Example: Pea Plant Cross</h3>
-<p>Two heterozygous tall pea plants (Tt × Tt). Tall (T) is dominant over short (t).</p>
+<p>Some characteristics are controlled by a <strong>single gene</strong>, such as fur colour in mice and red-green colour blindness in humans. Most are the result of <strong>many genes interacting</strong>.</p>
 
-<div class="punnett">
-    <div class="header"></div>
-    <div class="header">T</div>
-    <div class="header">t</div>
-    <div class="header">T</div>
-    <div>TT</div>
-    <div>Tt</div>
-    <div class="header">t</div>
-    <div>Tt</div>
-    <div>tt</div>
-</div>
+<h3>Worked Example 1: A Punnett Square</h3>
 
-<p>Genotype ratio: 1 TT : 2 Tt : 1 tt. Phenotype ratio: <strong>3 tall : 1 short</strong> (75% tall, 25% short).</p>
+<pre>
+Question: In mice, black fur (B) is dominant to brown (b).
+          Two heterozygous mice breed. What is the probability
+          that an offspring is brown?
 
-<h3>Inherited Disorders</h3>
+                 B      b
+          B     BB     Bb
+          b     Bb     bb
+
+BB, Bb and Bb are black. bb is brown.
+
+Answer: 1 in 4, which is 0.25 or 25%.
+        The ratio of black to brown is 3 : 1.
+</pre>
+
+<div class="exam-tip">A Punnett square gives a <strong>probability</strong>, not a promise. Four offspring will not always be three black and one brown, because <strong>fertilisation is random</strong>. Small samples often do not match the expected ratio.</div>
+
+<h2>4.6.1.7 Inherited Disorders</h2>
 
 <table>
-    <tr><th>Disease</th><th>Allele</th><th>Inheritance</th></tr>
-    <tr><td>Cystic fibrosis</td><td>f recessive</td><td>Two carriers (Ff × Ff) → 25% affected (ff)</td></tr>
-    <tr><td>Polydactyly</td><td>P dominant</td><td>One copy enough (Pp) to show extra fingers/toes</td></tr>
+    <tr><th>Disorder</th><th>What it is</th><th>Caused by</th><th>Who has it</th></tr>
+    <tr><td><strong>Polydactyly</strong></td><td>Having <strong>extra fingers or toes</strong></td><td>A <strong>dominant</strong> allele</td><td>Anyone with <strong>one</strong> copy, such as Pp</td></tr>
+    <tr><td><strong>Cystic fibrosis</strong></td><td>A disorder of <strong>cell membranes</strong></td><td>A <strong>recessive</strong> allele</td><td>Only people with <strong>two</strong> copies, ff</td></tr>
 </table>
 
-<div class="exam-tip">Always define the alleles at the top of a Punnett square question, draw the 2×2 grid neatly, and write the ratio below. Missing the ratio loses easy marks.</div>
-
-<h3>Sex Determination</h3>
-<p>Females <strong>XX</strong>, males <strong>XY</strong>. Egg cells always carry X; sperm cells carry X or Y. Sex is determined by the father's gamete (Y = male; X = female), giving a 50:50 ratio.</p>
-
-<h2>4.6.4 Variation and Mutation</h2>
-
 <div class="definition">
-    Variation within a species can be caused by: <strong>genes</strong> (inherited), <strong>environment</strong> (conditions during life), or a <strong>combination</strong> of both.
+    A <strong>carrier</strong> has one copy of a recessive allele. They do not have the disorder, but they can pass the allele on.
 </div>
 
-<p>Mutations are random changes in DNA. Most mutations have little or no effect on the phenotype. A few alter the protein — these can be harmful, neutral, or <strong>beneficial</strong> (the raw material of evolution).</p>
+<svg viewBox="0 0 680 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two inherited disorders" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+<text x="340" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Two inherited disorders</text>
+<text x="155" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Cystic fibrosis: two carriers</text><text x="110" y="85" text-anchor="middle" font-size="18" font-weight="bold" fill="#2563eb">F</text><text x="200" y="85" text-anchor="middle" font-size="18" font-weight="bold" fill="#2563eb">f</text><text x="48" y="128" text-anchor="middle" font-size="18" font-weight="bold" fill="#dc2626">F</text><text x="48" y="188" text-anchor="middle" font-size="18" font-weight="bold" fill="#dc2626">f</text><rect x="66" y="95" width="88" height="58" rx="0" fill="#dcfce7" stroke="#6b7280" stroke-width="2"/><text x="110" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">FF</text><text x="110" y="142" text-anchor="middle" font-size="12" fill="#1f2937">unaffected</text><rect x="156" y="95" width="88" height="58" rx="0" fill="#fef3c7" stroke="#6b7280" stroke-width="2"/><text x="200" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Ff</text><text x="200" y="142" text-anchor="middle" font-size="12" fill="#1f2937">carrier</text><rect x="66" y="155" width="88" height="58" rx="0" fill="#fef3c7" stroke="#6b7280" stroke-width="2"/><text x="110" y="182" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Ff</text><text x="110" y="202" text-anchor="middle" font-size="12" fill="#1f2937">carrier</text><rect x="156" y="155" width="88" height="58" rx="0" fill="#fecaca" stroke="#6b7280" stroke-width="2"/><text x="200" y="182" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">ff</text><text x="200" y="202" text-anchor="middle" font-size="12" fill="#1f2937">affected</text><text x="155" y="240" text-anchor="middle" font-size="13" fill="#1f2937">1 in 4 affected (25%)</text>
+<text x="505" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Polydactyly: one parent Pp</text><text x="460" y="85" text-anchor="middle" font-size="18" font-weight="bold" fill="#2563eb">P</text><text x="550" y="85" text-anchor="middle" font-size="18" font-weight="bold" fill="#2563eb">p</text><text x="398" y="128" text-anchor="middle" font-size="18" font-weight="bold" fill="#dc2626">p</text><text x="398" y="188" text-anchor="middle" font-size="18" font-weight="bold" fill="#dc2626">p</text><rect x="416" y="95" width="88" height="58" rx="0" fill="#fecaca" stroke="#6b7280" stroke-width="2"/><text x="460" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Pp</text><text x="460" y="142" text-anchor="middle" font-size="12" fill="#1f2937">affected</text><rect x="506" y="95" width="88" height="58" rx="0" fill="#dcfce7" stroke="#6b7280" stroke-width="2"/><text x="550" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">pp</text><text x="550" y="142" text-anchor="middle" font-size="12" fill="#1f2937">unaffected</text><rect x="416" y="155" width="88" height="58" rx="0" fill="#fecaca" stroke="#6b7280" stroke-width="2"/><text x="460" y="182" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Pp</text><text x="460" y="202" text-anchor="middle" font-size="12" fill="#1f2937">affected</text><rect x="506" y="155" width="88" height="58" rx="0" fill="#dcfce7" stroke="#6b7280" stroke-width="2"/><text x="550" y="182" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">pp</text><text x="550" y="202" text-anchor="middle" font-size="12" fill="#1f2937">unaffected</text><text x="505" y="240" text-anchor="middle" font-size="13" fill="#1f2937">1 in 2 affected (50%)</text>
+</svg>
 
-<h2>4.6.5 Evolution and Natural Selection</h2>
+<h3>Reading a Family Tree</h3>
+
+<ul>
+    <li>If <strong>two unaffected parents</strong> have an <strong>affected child</strong>, the disorder is <strong>recessive</strong>, and both parents are <strong>carriers</strong>.</li>
+    <li>If the disorder is <strong>dominant</strong>, every affected person has at least one affected parent.</li>
+</ul>
+
+<h3>Embryo Screening</h3>
+
+<p>Embryos can be tested for alleles that cause disorders.</p>
+
+<table>
+    <tr><th>For screening</th><th>Against screening</th></tr>
+    <tr><td>May prevent suffering</td><td>May suggest that people with a disorder are less wanted</td></tr>
+    <tr><td>Treating disorders costs a lot of money</td><td>Screening is expensive, and results are not always right</td></tr>
+    <tr><td>Parents can make an informed choice</td><td>Embryos may be destroyed; some fear it will lead to choosing other features</td></tr>
+</table>
+
+<h2>4.6.1.8 Sex Determination</h2>
+
+<p>Human body cells have <strong>23 pairs</strong> of chromosomes. <strong>22 pairs</strong> control characteristics. The 23rd pair carries the genes that <strong>decide sex</strong>.</p>
 
 <div class="definition">
-    <strong>The theory of evolution by natural selection</strong> (Darwin) states that all species of living things have evolved from simple life forms that first developed more than 3 billion years ago. Individuals with traits best suited to the environment are more likely to survive and reproduce — their alleles become more common over generations.
+    <strong>Females are XX. Males are XY.</strong>
 </div>
 
-<p>Key steps:</p>
+<h3>Worked Example 2: Boy or Girl?</h3>
+
+<pre>
+                 X      X      (mother's eggs)
+          X     XX     XX
+          Y     XY     XY
+   (father's sperm)
+
+Half are XX and half are XY.
+
+Answer: the probability of a boy is 0.5 (50%, or 1 : 1)
+        for every pregnancy, however many children came before.
+</pre>
+
+<h2>4.6.2.1 Variation</h2>
+
+<div class="definition">
+    <strong>Variation</strong> is the differences in the <strong>characteristics of individuals</strong> in a population.
+</div>
+
+<table>
+    <tr><th>Cause</th><th>Example</th></tr>
+    <tr><td><strong>Genes</strong> they have inherited</td><td>Natural eye colour, blood group</td></tr>
+    <tr><td><strong>Environment</strong> in which they developed</td><td>Scars, language, accent</td></tr>
+    <tr><td><strong>Both together</strong></td><td>Height, body mass, skin colour</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>mutation</strong> is a change in DNA. Mutations happen <strong>continuously</strong>. Most have <strong>no effect</strong> on the phenotype, some <strong>influence</strong> it, and <strong>very few</strong> decide it.
+</div>
+
+<p>If a mutation gives a new phenotype that <strong>suits a change in the environment</strong>, it can lead to a <strong>fairly rapid change</strong> in the species.</p>
+
+<h2>4.6.2.2 Evolution</h2>
+
+<div class="definition">
+    <strong>Evolution</strong> is a <strong>change in the inherited characteristics of a population over time</strong>, through <strong>natural selection</strong>. It may result in a <strong>new species</strong>.
+</div>
+
+<p>All living species have evolved from <strong>simple life forms</strong> that first developed <strong>more than three billion years ago</strong>.</p>
+
+<h3>Natural Selection</h3>
+
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Natural selection in beetles on dark tree bark" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Natural selection in beetles on dark tree bark</text>
+<ellipse cx="50" cy="75" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="50" y1="66" x2="50" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="33.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="92" cy="75" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="92" y1="66" x2="92" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="75.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="134" cy="75" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="134" y1="66" x2="134" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="117.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="50" cy="117" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="50" y1="108" x2="50" y2="126" stroke="#1f2937" stroke-width="1.2"/><circle cx="33.0" cy="117.0" r="4" fill="#1f2937"/><ellipse cx="92" cy="117" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="92" y1="108" x2="92" y2="126" stroke="#1f2937" stroke-width="1.2"/><circle cx="75.0" cy="117.0" r="4" fill="#1f2937"/><ellipse cx="134" cy="117" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="134" y1="108" x2="134" y2="126" stroke="#1f2937" stroke-width="1.2"/><circle cx="117.0" cy="117.0" r="4" fill="#1f2937"/><ellipse cx="50" cy="159" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="50" y1="150" x2="50" y2="168" stroke="#1f2937" stroke-width="1.2"/><circle cx="33.0" cy="159.0" r="4" fill="#1f2937"/><ellipse cx="92" cy="159" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="92" y1="150" x2="92" y2="168" stroke="#1f2937" stroke-width="1.2"/><circle cx="75.0" cy="159.0" r="4" fill="#1f2937"/><ellipse cx="134" cy="159" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="134" y1="150" x2="134" y2="168" stroke="#1f2937" stroke-width="1.2"/><circle cx="117.0" cy="159.0" r="4" fill="#1f2937"/>
+<ellipse cx="300" cy="75" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="300" y1="66" x2="300" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="283.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="342" cy="75" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="342" y1="66" x2="342" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="325.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="384" cy="75" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="384" y1="66" x2="384" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="367.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="300" cy="117" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="300" y1="108" x2="300" y2="126" stroke="#1f2937" stroke-width="1.2"/><circle cx="283.0" cy="117.0" r="4" fill="#1f2937"/>
+<ellipse cx="550" cy="75" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="550" y1="66" x2="550" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="533.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="592" cy="75" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="592" y1="66" x2="592" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="575.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="634" cy="75" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="634" y1="66" x2="634" y2="84" stroke="#1f2937" stroke-width="1.2"/><circle cx="617.0" cy="75.0" r="4" fill="#1f2937"/><ellipse cx="550" cy="117" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="550" y1="108" x2="550" y2="126" stroke="#1f2937" stroke-width="1.2"/><circle cx="533.0" cy="117.0" r="4" fill="#1f2937"/><ellipse cx="592" cy="117" rx="15" ry="10" fill="#a3e635" stroke="#1f2937" stroke-width="2"/><line x1="592" y1="108" x2="592" y2="126" stroke="#1f2937" stroke-width="1.2"/><circle cx="575.0" cy="117.0" r="4" fill="#1f2937"/><ellipse cx="634" cy="117" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="634" y1="108" x2="634" y2="126" stroke="#1f2937" stroke-width="1.2"/><circle cx="617.0" cy="117.0" r="4" fill="#1f2937"/><ellipse cx="550" cy="159" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="550" y1="150" x2="550" y2="168" stroke="#1f2937" stroke-width="1.2"/><circle cx="533.0" cy="159.0" r="4" fill="#1f2937"/><ellipse cx="592" cy="159" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="592" y1="150" x2="592" y2="168" stroke="#1f2937" stroke-width="1.2"/><circle cx="575.0" cy="159.0" r="4" fill="#1f2937"/><ellipse cx="634" cy="159" rx="15" ry="10" fill="#92400e" stroke="#1f2937" stroke-width="2"/><line x1="634" y1="150" x2="634" y2="168" stroke="#1f2937" stroke-width="1.2"/><circle cx="617.0" cy="159.0" r="4" fill="#1f2937"/>
+<line x1="180" y1="117" x2="243" y2="117" stroke="#1f2937" stroke-width="2.5"/><polygon points="250,117 240,112.5 240,121.5" fill="#1f2937"/>
+<line x1="430" y1="117" x2="493" y2="117" stroke="#1f2937" stroke-width="2.5"/><polygon points="500,117 490,112.5 490,121.5" fill="#1f2937"/>
+<text x="92" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Variation</text>
+<text x="92" y="218" text-anchor="middle" font-size="12" fill="#6b7280">green and brown</text>
+<text x="342" y="200" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Birds eat more green ones</text>
+<text x="342" y="218" text-anchor="middle" font-size="12" fill="#6b7280">brown ones are hidden</text>
+<text x="592" y="200" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Many generations later</text>
+<text x="592" y="218" text-anchor="middle" font-size="12" fill="#6b7280">most are brown</text>
+</svg>
+
 <ol>
-    <li><strong>Variation</strong> — individuals differ due to genes/mutations.</li>
-    <li><strong>Competition</strong> — more offspring are produced than survive.</li>
-    <li><strong>Survival of the fittest</strong> — best-adapted survive.</li>
-    <li><strong>Reproduction</strong> — survivors pass their alleles to offspring.</li>
-    <li>Over many generations, favourable alleles increase in frequency → <strong>evolution</strong>.</li>
+    <li>Individuals in a population show <strong>variation</strong>, because of differences in their genes.</li>
+    <li>There is <strong>competition</strong>, and also predators and disease.</li>
+    <li>Those with characteristics <strong>best suited to the environment</strong> are <strong>more likely to survive and breed</strong>.</li>
+    <li>They <strong>pass on the alleles</strong> for those characteristics.</li>
+    <li>Over many <strong>generations</strong>, the characteristic becomes <strong>more common</strong>.</li>
 </ol>
 
-<h3>Evidence for Evolution</h3>
-<ul>
-    <li><strong>Fossils</strong> show change in species over time and transitional forms (e.g. Archaeopteryx).</li>
-    <li><strong>Antibiotic-resistant bacteria</strong> — observable evolution in our lifetime (MRSA, drug-resistant TB).</li>
-    <li><strong>Comparative anatomy</strong> — similar limb structures in mammals suggest common ancestor.</li>
-    <li><strong>DNA evidence</strong> — closer species share more base sequence similarity.</li>
-</ul>
+<div class="definition">
+    Two populations have become <strong>different species</strong> when they are so different that they can <strong>no longer interbreed to produce fertile offspring</strong>.
+</div>
 
-<h3>Speciation (Separate Biology)</h3>
-<p>New species form when populations become isolated (geographically or reproductively), experience different selection pressures, and accumulate enough genetic differences that they can no longer interbreed to produce fertile offspring.</p>
+<div class="exam-tip">Animals do <strong>not</strong> choose to adapt. Never write "the giraffes grew longer necks to reach the leaves". Write that <strong>some already had</strong> longer necks, because of <strong>variation</strong>, and that they were <strong>more likely to survive and pass on the alleles</strong>.</div>
 
-<h3>Lamarck vs Darwin</h3>
-<p>Lamarck proposed inheritance of acquired characteristics (e.g. giraffes stretch their necks and pass longer necks to offspring). This is wrong — changes to body cells are not passed to gametes. Darwin's theory is consistent with genetics: the mechanism is <strong>natural selection acting on heritable variation</strong>.</p>
+<h2>4.6.2.3 Selective Breeding</h2>
 
-<h2>4.6.6 Selective Breeding and Genetic Engineering</h2>
+<div class="definition">
+    <strong>Selective breeding</strong> (artificial selection) is when <strong>humans</strong> breed plants and animals for <strong>particular genetic characteristics</strong>.
+</div>
 
-<h3>Selective Breeding (Artificial Selection)</h3>
-<p>Humans choose parents with desirable traits to breed. Over many generations those traits become common. Examples: dairy cows (high milk), disease-resistant wheat, domestic dogs with specific temperaments.</p>
-<p><strong>Disadvantage:</strong> reduced gene pool (inbreeding) — populations may be less able to resist new diseases or environmental change.</p>
-
-<h3>Genetic Engineering</h3>
-<p>Transferring a gene from one organism to another so the recipient expresses a desired trait. Example: human insulin gene inserted into bacteria using restriction enzymes and ligase. Bacteria grow in fermenters and produce large amounts of insulin.</p>
-
-<p>Other GM applications:</p>
-<ul>
-    <li>Herbicide-resistant crops (e.g. soya, maize).</li>
-    <li>Pest-resistant crops (Bt maize).</li>
-    <li>Improved nutrition (golden rice with β-carotene → vitamin A).</li>
-    <li>Potential gene therapy to treat inherited disorders.</li>
-</ul>
-
-<p><strong>Concerns</strong>: effects on wild species, transfer of genes to wild plants, long-term health effects, economics and accessibility.</p>
-
-<h2>4.6.7 Cloning (Separate Biology)</h2>
-
-<ul>
-    <li><strong>Tissue culture</strong> — small plant pieces grown in nutrient medium produce clones.</li>
-    <li><strong>Cuttings</strong> — simple, low-tech cloning of plants.</li>
-    <li><strong>Embryo transplants</strong> — split an embryo into several clones before implantation.</li>
-    <li><strong>Adult cell cloning</strong> — nucleus from an adult body cell → empty egg cell → embryo → surrogate (Dolly the sheep).</li>
-</ul>
-
-<h2>4.6.8 Classification</h2>
-
-<p><strong>Linnaean system</strong>: Kingdom → Phylum → Class → Order → Family → Genus → Species. The <strong>binomial name</strong> uses genus and species (e.g. <em>Homo sapiens</em>).</p>
-
-<h3>Three-Domain System (Woese)</h3>
-<p>Molecular evidence (rRNA) divides life into:</p>
 <ol>
-    <li><strong>Archaea</strong> — primitive bacteria (often in extreme environments).</li>
-    <li><strong>Bacteria</strong> — true bacteria.</li>
-    <li><strong>Eukaryota</strong> — protists, fungi, plants, animals.</li>
+    <li>Choose parents that have the <strong>desired characteristic</strong> from a mixed population.</li>
+    <li><strong>Breed</strong> them together.</li>
+    <li>Choose the <strong>best offspring</strong> and breed them together.</li>
+    <li><strong>Repeat over many generations</strong>, until all the offspring show the characteristic.</li>
 </ol>
+
+<p><strong>Examples:</strong> disease resistance in food crops; animals that produce more meat or milk; dogs with a gentle nature; large or unusual flowers.</p>
+
+<p><strong>The main risk</strong> is <strong>inbreeding</strong>. Breeding closely related individuals means some breeds are prone to <strong>disease or inherited defects</strong>. There is also <strong>less variation</strong>, so a new disease could affect them all.</p>
+
+<h2>4.6.2.4 Genetic Engineering</h2>
+
+<div class="definition">
+    <strong>Genetic engineering</strong> means changing the <strong>genome</strong> of an organism by <strong>introducing a gene from another organism</strong> to give a desired characteristic.
+</div>
+
+<ul>
+    <li><strong>Plant crops</strong> have been engineered to resist <strong>diseases</strong>, <strong>insects</strong> or <strong>herbicides</strong>, or to give bigger, better fruits. They are called <strong>genetically modified (GM)</strong> crops, and generally give <strong>higher yields</strong>.</li>
+    <li><strong>Bacteria</strong> have been engineered to make <strong>human insulin</strong> to treat diabetes.</li>
+    <li>Medical research is looking at ways to use genetic modification to overcome some <strong>inherited disorders</strong>.</li>
+</ul>
+
+<h3>The Main Steps (Higher)</h3>
+
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Making human insulin with bacteria" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Making human insulin with bacteria</text>
+<line x1="30" y1="110" x2="130" y2="110" stroke="#2563eb" stroke-width="7"/>
+<line x1="62" y1="110" x2="98" y2="110" stroke="#dc2626" stroke-width="7"/>
+<text x="80" y="90" text-anchor="middle" font-size="13" fill="#dc2626">insulin gene</text>
+<text x="80" y="135" text-anchor="middle" font-size="13" fill="#2563eb">human DNA</text>
+<line x1="145" y1="110" x2="198" y2="110" stroke="#1f2937" stroke-width="2.5"/><polygon points="205,110 195,105.5 195,114.5" fill="#1f2937"/>
+<circle cx="260" cy="110" r="34" fill="none" stroke="#15803d" stroke-width="2"/>
+<path d="M 243 80.5 A 34 34 0 0 1 277 80.5" fill="none" stroke="#dc2626" stroke-width="7"/>
+<text x="260" y="115" text-anchor="middle" font-size="12" fill="#1f2937">plasmid</text>
+<line x1="310" y1="110" x2="363" y2="110" stroke="#1f2937" stroke-width="2.5"/><polygon points="370,110 360,105.5 360,114.5" fill="#1f2937"/>
+<rect x="385" y="75" width="120" height="70" rx="35" fill="#fefce8" stroke="#a16207" stroke-width="4"/>
+<circle cx="445" cy="110" r="18" fill="none" stroke="#15803d" stroke-width="2"/>
+<path d="M 436 94.4 A 18 18 0 0 1 454 94.4" fill="none" stroke="#dc2626" stroke-width="5"/>
+<line x1="520" y1="110" x2="568" y2="110" stroke="#1f2937" stroke-width="2.5"/><polygon points="575,110 565,105.5 565,114.5" fill="#1f2937"/>
+<rect x="590" y="60" width="50" height="28" rx="14" fill="#fefce8" stroke="#a16207" stroke-width="2"/><circle cx="615.0" cy="74.0" r="5" fill="#dc2626"/>
+<rect x="650" y="60" width="50" height="28" rx="14" fill="#fefce8" stroke="#a16207" stroke-width="2"/><circle cx="675.0" cy="74.0" r="5" fill="#dc2626"/>
+<rect x="590" y="105" width="50" height="28" rx="14" fill="#fefce8" stroke="#a16207" stroke-width="2"/><circle cx="615.0" cy="119.0" r="5" fill="#dc2626"/>
+<rect x="650" y="105" width="50" height="28" rx="14" fill="#fefce8" stroke="#a16207" stroke-width="2"/><circle cx="675.0" cy="119.0" r="5" fill="#dc2626"/>
+<rect x="590" y="150" width="50" height="28" rx="14" fill="#fefce8" stroke="#a16207" stroke-width="2"/><circle cx="615.0" cy="164.0" r="5" fill="#dc2626"/>
+<rect x="650" y="150" width="50" height="28" rx="14" fill="#fefce8" stroke="#a16207" stroke-width="2"/><circle cx="675.0" cy="164.0" r="5" fill="#dc2626"/>
+<text x="80" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">1. Enzymes cut</text><text x="80" y="228" text-anchor="middle" font-size="13" fill="#1f2937">out the gene</text>
+<text x="260" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">2. Gene put into</text><text x="260" y="228" text-anchor="middle" font-size="13" fill="#1f2937">a vector</text>
+<text x="445" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">3. Vector put into</text><text x="445" y="228" text-anchor="middle" font-size="13" fill="#1f2937">a bacterium</text>
+<text x="645" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">4. Bacteria multiply</text><text x="645" y="228" text-anchor="middle" font-size="13" fill="#1f2937">and make insulin</text>
+</svg>
+
+<ol>
+    <li><strong>Enzymes</strong> are used to <strong>isolate</strong> (cut out) the required gene.</li>
+    <li>The gene is inserted into a <strong>vector</strong>, usually a bacterial <strong>plasmid</strong> or a <strong>virus</strong>.</li>
+    <li>The vector is used to <strong>insert the gene into the required cells</strong>.</li>
+    <li>Genes are transferred to cells of animals, plants or microorganisms at an <strong>early stage</strong> of development, so that they develop with the desired characteristics.</li>
+</ol>
+
+<table>
+    <tr><th>Benefits of GM crops</th><th>Concerns about GM crops</th></tr>
+    <tr><td>Higher yields, so more food</td><td>Possible effects on <strong>wild flowers and insects</strong></td></tr>
+    <tr><td>Less insecticide needed if crops resist insects</td><td>Effects of eating them on <strong>human health</strong> have not been fully explored</td></tr>
+    <tr><td>Can add nutrients that people lack</td><td>Genes might spread to wild plants; seeds can be expensive</td></tr>
+</table>
+
+<h2>4.6.2.5 Cloning (Biology only)</h2>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Used for</th></tr>
+    <tr><td><strong>Tissue culture</strong></td><td>Small groups of cells from part of a plant are grown in sterile conditions</td><td>Preserving rare plants; nurseries growing many identical plants</td></tr>
+    <tr><td><strong>Cuttings</strong></td><td>A piece of a plant is cut off and grown into a new plant</td><td>Gardeners making identical plants cheaply</td></tr>
+    <tr><td><strong>Embryo transplants</strong></td><td>Cells are split apart from a developing animal embryo before they become specialised, and the embryos are put into host mothers</td><td>Many offspring from the best animals</td></tr>
+    <tr><td><strong>Adult cell cloning</strong></td><td>See the steps below</td><td>Copying an adult animal</td></tr>
+</table>
+
+<h3>Steps in Adult Cell Cloning</h3>
+
+<ol>
+    <li>The nucleus is removed from an unfertilised egg cell.</li>
+    <li>The nucleus from an adult body cell, such as a skin cell, is put into the egg cell.</li>
+    <li>An electric shock makes the egg cell divide to form an embryo.</li>
+    <li>The embryo has the same genetic information as the adult skin cell.</li>
+    <li>When it is a ball of cells it is put into the womb of an adult female to continue developing.</li>
+</ol>
+
+<p>Benefits include saving endangered species and copying animals with useful features. Concerns are a smaller gene pool, so one disease could kill all the clones, a high failure rate, health problems in clones, and worries about human cloning.</p>
+
+<h2>4.6.3.1 Theory of Evolution (Biology only)</h2>
+
+<p><strong>Charles Darwin</strong> proposed the theory of evolution by natural selection after a round-the-world expedition and years of experiments and discussion. He published <em>On the Origin of Species</em> in 1859. The theory was only slowly accepted because:</p>
+
+<ul>
+    <li>it challenged the idea that God made all the animals and plants on Earth</li>
+    <li>there was not enough evidence at the time</li>
+    <li>the mechanism of inheritance and variation was not known until about 50 years later.</li>
+</ul>
+
+<p><strong>Jean-Baptiste Lamarck</strong> thought that changes in an organism during its life could be inherited, such as a giraffe stretching its neck. We now know that in the vast majority of cases this cannot happen, because such changes do not alter the genes in gametes.</p>
+
+<h2>4.6.3.2 Speciation (Biology only)</h2>
+
+<p><strong>Alfred Russel Wallace</strong> independently proposed evolution by natural selection. He published joint writings with Darwin in 1858, which prompted Darwin to publish his book. Wallace is best known for his work on <strong>warning colouration</strong> in animals and his theory of <strong>speciation</strong>.</p>
+
+<p>How a new species forms:</p>
+
+<ol>
+    <li>Two populations of one species are <strong>isolated</strong>, for example by a mountain range or a river.</li>
+    <li>Alleles vary within each population.</li>
+    <li>The environments differ, so natural selection favours different characteristics in each.</li>
+    <li>Over many generations the populations become so different that they can no longer interbreed to produce <strong>fertile</strong> offspring. They are now separate species.</li>
+</ol>
+
+<h2>4.6.3.3 The Understanding of Genetics (Biology only)</h2>
+
+<table>
+    <tr><th>When</th><th>What was discovered</th></tr>
+    <tr><td>Mid-19th century</td><td><strong>Gregor Mendel</strong> carried out breeding experiments on pea plants. He saw that inheritance is determined by "units" that are passed on unchanged</td></tr>
+    <tr><td>Late 19th century</td><td>The behaviour of chromosomes in cell division was observed</td></tr>
+    <tr><td>Early 20th century</td><td>Chromosomes and Mendel's units were seen to behave in similar ways, so the units (now called <strong>genes</strong>) must be on chromosomes</td></tr>
+    <tr><td>Mid-20th century</td><td>The structure of DNA was worked out and the way genes work was found</td></tr>
+</table>
+
+<p>Mendel's work was not recognised until after his death, because nobody knew about genes, chromosomes or DNA at the time.</p>
+
+<h2>4.6.3.4 Evidence for Evolution</h2>
+
+<p>Darwin's theory is now <strong>widely accepted</strong>. The evidence includes:</p>
+
+<ul>
+    <li>characteristics are passed on to offspring in <strong>genes</strong></li>
+    <li>the <strong>fossil record</strong></li>
+    <li>the way <strong>resistance to antibiotics</strong> evolves in <strong>bacteria</strong></li>
+</ul>
+
+<h2>4.6.3.5 Fossils</h2>
+
+<div class="definition">
+    <strong>Fossils</strong> are the <strong>remains of organisms</strong> from <strong>millions of years ago</strong>, found in rocks.
+</div>
+
+<table>
+    <tr><th>How fossils form</th><th>Example</th></tr>
+    <tr><td>Parts <strong>did not decay</strong>, because one or more of the conditions needed for decay was missing</td><td>A mammoth in ice; an insect in amber</td></tr>
+    <tr><td>Parts were <strong>replaced by minerals</strong> as they decayed</td><td>Bones, shells</td></tr>
+    <tr><td><strong>Traces</strong> were preserved</td><td>Footprints, burrows, rootlet traces</td></tr>
+</table>
+
+<p><strong>Why the record is incomplete:</strong> many early life forms were <strong>soft-bodied</strong>, so they left few traces. What traces there were have mainly been <strong>destroyed by geological activity</strong>. This is why scientists cannot be certain about how life began on Earth.</p>
+
+<p>Fossils show <strong>how much, or how little</strong>, organisms have changed as life developed.</p>
+
+<h2>4.6.3.6 Extinction</h2>
+
+<div class="definition">
+    <strong>Extinction</strong> is when there are <strong>no individuals of a species still alive</strong>.
+</div>
+
+<p>Causes include <strong>new predators</strong>, <strong>new diseases</strong>, <strong>new competitors</strong> that are more successful, <strong>changes to the environment</strong> such as climate, <strong>loss of habitat</strong>, and a <strong>single catastrophic event</strong> such as an asteroid hitting the Earth.</p>
+
+<h2>4.6.3.7 Resistant Bacteria</h2>
+
+<p>Bacteria can evolve <strong>quickly</strong>, because they <strong>reproduce at a fast rate</strong>.</p>
+
+<ol>
+    <li><strong>Mutations</strong> produce new strains of bacteria.</li>
+    <li>Some strains may be <strong>resistant</strong> to an antibiotic, so they are <strong>not killed</strong> by it.</li>
+    <li>They <strong>survive and reproduce</strong>, so the population of the resistant strain <strong>rises</strong>.</li>
+    <li>The strain <strong>spreads</strong>, because people are not immune to it and there is no effective treatment.</li>
+</ol>
+
+<div class="definition">
+    <strong>MRSA</strong> is a strain of bacteria that is resistant to antibiotics.
+</div>
+
+<p><strong>To slow down resistance:</strong></p>
+
+<ul>
+    <li>Doctors should not prescribe antibiotics <strong>inappropriately</strong>, such as for viral infections or for ones that are not serious.</li>
+    <li>Patients should <strong>complete their course</strong>, so that all the bacteria are killed and none survive to form resistant strains.</li>
+    <li>The use of antibiotics in <strong>farming</strong> should be restricted.</li>
+</ul>
+
+<p>Developing new antibiotics is <strong>costly and slow</strong>. It is unlikely to keep up with the emergence of new resistant strains.</p>
+
+<div class="exam-tip">The antibiotic does <strong>not cause</strong> the mutation. Mutations happen by <strong>chance</strong>. The antibiotic kills the non-resistant bacteria, so the resistant ones have <strong>no competition</strong>. And it is the <strong>bacteria</strong> that become resistant, not the person.</div>
+
+<h2>4.6.4 Classification</h2>
+
+<p><strong>Carl Linnaeus</strong> classified living things by their <strong>structure and characteristics</strong>:</p>
+
+<div class="definition">
+    kingdom, phylum, class, order, family, genus, species
+</div>
+
+<p>One way to remember it: <strong>K</strong>eep <strong>P</strong>onds <strong>C</strong>lean <strong>O</strong>r <strong>F</strong>rogs <strong>G</strong>et <strong>S</strong>ick.</p>
+
+<p>Organisms are named with the <strong>binomial system</strong>: <strong>genus</strong> then <strong>species</strong>. Humans are <em>Homo sapiens</em>. The genus has a capital letter and the species does not.</p>
+
+<p>As <strong>microscopes</strong> improved, scientists learned more about the inside of cells. Understanding of <strong>biochemistry</strong> improved too. So <strong>new models</strong> of classification were proposed. <strong>Carl Woese</strong> used <strong>chemical analysis</strong> to develop the <strong>three-domain system</strong>:</p>
+
+<table>
+    <tr><th>Domain</th><th>What is in it</th></tr>
+    <tr><td><strong>Archaea</strong></td><td>Primitive bacteria, usually living in <strong>extreme environments</strong></td></tr>
+    <tr><td><strong>Bacteria</strong></td><td>True bacteria</td></tr>
+    <tr><td><strong>Eukaryota</strong></td><td>Protists, fungi, plants and animals</td></tr>
+</table>
 
 <h3>Evolutionary Trees</h3>
-<p>Based on comparing characteristics and DNA. Show branching relationships, with a shared branch point representing a common ancestor.</p>
 
-<h2>Summary — 4.6</h2>
+<svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An evolutionary tree" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">An evolutionary tree</text>
+<line x1="60" y1="160" x2="140" y2="160" stroke="#1f2937" stroke-width="3"/>
+<line x1="140" y1="90" x2="140" y2="215" stroke="#1f2937" stroke-width="3"/>
+<line x1="140" y1="215" x2="480" y2="215" stroke="#1f2937" stroke-width="3"/>
+<line x1="140" y1="90" x2="260" y2="90" stroke="#1f2937" stroke-width="3"/>
+<line x1="260" y1="60" x2="260" y2="140" stroke="#1f2937" stroke-width="3"/>
+<line x1="260" y1="140" x2="480" y2="140" stroke="#1f2937" stroke-width="3"/>
+<line x1="260" y1="60" x2="380" y2="60" stroke="#1f2937" stroke-width="3"/>
+<line x1="380" y1="45" x2="380" y2="85" stroke="#1f2937" stroke-width="3"/>
+<line x1="380" y1="45" x2="480" y2="45" stroke="#1f2937" stroke-width="3"/>
+<line x1="380" y1="85" x2="480" y2="85" stroke="#1f2937" stroke-width="3"/>
+<text x="490" y="50" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">Chimpanzee</text>
+<text x="490" y="90" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">Human</text>
+<text x="490" y="145" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">Gorilla</text>
+<text x="490" y="220" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">Orangutan</text>
+<circle cx="380.0" cy="60.0" r="6" fill="#dc2626"/>
+<text x="370" y="78" text-anchor="end" font-size="12" fill="#dc2626">most recent</text>
+<text x="370" y="93" text-anchor="end" font-size="12" fill="#dc2626">common ancestor</text>
+<circle cx="140.0" cy="160.0" r="6" fill="#2563eb"/>
+<text x="150" y="165" text-anchor="start" font-size="12" fill="#2563eb">common ancestor of all four</text>
+<line x1="60" y1="255" x2="473" y2="255" stroke="#6b7280" stroke-width="2"/><polygon points="480,255 470,250.5 470,259.5" fill="#6b7280"/>
+<text x="270" y="276" text-anchor="middle" font-size="14" fill="#6b7280">time</text>
+</svg>
+
+<p><strong>Evolutionary trees</strong> show how scientists believe organisms are related. They use <strong>current classification data</strong> for living organisms and <strong>fossil data</strong> for extinct ones. The <strong>more recent</strong> the common ancestor of two species, the <strong>more closely related</strong> they are.</p>
+
+<h2>Exam-Style Question</h2>
+
+<p><strong>Some insects become resistant to an insecticide. Explain how this happens by natural selection. (4 marks)</strong></p>
+
 <ul>
-    <li>Sexual reproduction (meiosis, 4 gametes, variation) vs asexual (mitosis, clones).</li>
-    <li>Genome, gene, allele, genotype, phenotype, homo-/heterozygous.</li>
-    <li>Use Punnett squares to predict offspring ratios.</li>
-    <li>Cystic fibrosis (recessive); polydactyly (dominant); sex determination XX/XY.</li>
-    <li>Variation genetic/environmental; mutation → raw material for evolution.</li>
-    <li>Darwin: natural selection. Evidence: fossils, antibiotic resistance, DNA.</li>
-    <li>Selective breeding vs genetic engineering — weigh advantages vs disadvantages.</li>
-    <li>Linnaean binomial naming; three-domain system (Archaea, Bacteria, Eukaryota).</li>
+    <li>There is variation. A mutation makes some insects resistant. (1)</li>
+    <li>When the insecticide is used, non-resistant insects die and resistant ones survive. (1)</li>
+    <li>The survivors breed and pass on the allele for resistance. (1)</li>
+    <li>Over many generations, the proportion of resistant insects increases. (1)</li>
+</ul>
+
+<h2>Common Mistakes</h2>
+
+<table>
+    <tr><th>Mistake</th><th>Correct version</th></tr>
+    <tr><td>"Animals adapt because they need to"</td><td>Those that already have a useful variation survive and breed</td></tr>
+    <tr><td>"People become resistant to antibiotics"</td><td><strong>Bacteria</strong> become resistant</td></tr>
+    <tr><td>"Meiosis makes two cells"</td><td>It makes <strong>four</strong>, all different</td></tr>
+    <tr><td>"A carrier has a mild form of the disorder"</td><td>A carrier does <strong>not</strong> have the disorder</td></tr>
+    <tr><td>"Dominant means more common"</td><td>It means it is expressed even with one copy</td></tr>
+</table>
+
+<h2>Summary Checklist for 4.6 Inheritance, Variation and Evolution</h2>
+
+<ul>
+    <li>Compare sexual and asexual reproduction, and mitosis and meiosis.</li>
+    <li>Define DNA, gene, chromosome and genome, and say why studying the human genome is useful.</li>
+    <li>Use the words allele, dominant, recessive, homozygous, heterozygous, genotype and phenotype.</li>
+    <li>Draw and read Punnett squares and family trees.</li>
+    <li>Describe polydactyly and cystic fibrosis, and discuss embryo screening.</li>
+    <li>Explain how sex is determined.</li>
+    <li>Describe the causes of variation, and explain natural selection step by step.</li>
+    <li>Describe selective breeding and genetic engineering, with benefits and risks; (Higher) give the steps of genetic engineering.</li>
+    <li>Describe the evidence for evolution, including fossils and resistant bacteria.</li>
+    <li>Give causes of extinction, and describe how to slow down antibiotic resistance.</li>
+    <li>Describe the Linnaean system, the three-domain system and evolutionary trees.</li>
+    <li>Compare sexual and asexual reproduction, and describe the structure of DNA (Biology only).</li>
+    <li>Describe four methods of cloning (Biology only).</li>
+    <li>Describe the work of Darwin, Lamarck, Wallace and Mendel, and explain speciation (Biology only).</li>
 </ul>
 
 </div>

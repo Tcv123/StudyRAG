@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AQA 4.1 — Cell Biology</title>
+    <title>RAG Learning — AQA 4.1 — Cell Biology</title>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
-        .container { max-width: 820px; margin: 0 auto; }
+        .container { max-width: 800px; margin: 0 auto; }
         h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
         .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
         h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
@@ -21,10 +23,9 @@
         .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-        .maths { background: #eef2ff; border-left: 4px solid #4f46e5; padding: 14px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; font-family: 'Consolas', monospace; }
-        figure { margin: 20px auto; text-align: center; }
-        figcaption { font-size: 0.85rem; color: #6b7280; margin-top: 6px; }
-        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, figure, .maths { break-inside: avoid; } h2 { break-after: avoid; } }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
   table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
@@ -42,266 +43,578 @@
 
 <div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
 
+
 <h1>4.1 Cell Biology</h1>
 <p class="spec-ref">AQA GCSE Biology (8461) &mdash; Paper 1</p>
 
-<h2>4.1.1 Cell Structure</h2>
+<p>All living things are made of cells. This topic looks at what is inside cells, how we see them, how they divide, and how substances get in and out of them. It comes up in every other biology topic, so it is worth learning well. Everything on this page is needed for both <strong>Foundation and Higher Tier</strong>.</p>
+
+<h2>4.1.1.1 Eukaryotes and Prokaryotes</h2>
 
 <div class="definition">
-    <strong>Cells</strong> are the smallest unit of life. All living things are made of cells. Most cells are so small they can only be viewed under a microscope. Biology divides all cells into two broad groups: <strong>eukaryotic</strong> (cells with a nucleus — plants, animals, fungi, protists) and <strong>prokaryotic</strong> (cells without a true nucleus — bacteria).
+    A <strong>eukaryotic cell</strong> has its genetic material (DNA) inside a <strong>nucleus</strong>. Animal, plant, fungal and protist cells are eukaryotic.
 </div>
 
-<h3>Animal and Plant (Eukaryotic) Cells</h3>
+<div class="definition">
+    A <strong>prokaryotic cell</strong> has <strong>no nucleus</strong>. Its DNA is loose in the cytoplasm. Bacteria are prokaryotic.
+</div>
+
+<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A bacterial cell" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">A bacterial cell</text>
+<rect x="150" y="70" width="280" height="130" rx="65" fill="#fef9c3" stroke="#a16207" stroke-width="7"/><rect x="160" y="80" width="260" height="110" rx="55" fill="#fefce8" stroke="#15803d" stroke-width="2.5"/>
+<path d="M 230 130 C 210 95, 270 95, 280 120 S 340 100, 330 135 S 280 175, 265 150 S 215 165, 230 130 Z" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="375" cy="125" r="10" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="358" cy="158" r="8" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="200.0" cy="110.0" r="3" fill="#1f2937"/>
+<circle cx="195.0" cy="150.0" r="3" fill="#1f2937"/>
+<circle cx="230.0" cy="175.0" r="3" fill="#1f2937"/>
+<circle cx="320.0" cy="170.0" r="3" fill="#1f2937"/>
+<circle cx="345.0" cy="100.0" r="3" fill="#1f2937"/>
+<circle cx="300.0" cy="95.0" r="3" fill="#1f2937"/>
+<path d="M 150 135 C 120 105, 100 165, 70 135 S 40 120, 25 140" fill="none" stroke="#b45309" stroke-width="3"/>
+<line x1="330" y1="135" x2="470" y2="92" stroke="#6b7280" stroke-width="1.2"/><text x="475" y="97" text-anchor="start" font-size="14" fill="#1f2937">single loop of DNA</text>
+<line x1="385" y1="125" x2="470" y2="122" stroke="#6b7280" stroke-width="1.2"/><text x="475" y="127" text-anchor="start" font-size="14" fill="#1f2937">plasmid (small ring)</text>
+<line x1="420" y1="150" x2="470" y2="152" stroke="#6b7280" stroke-width="1.2"/><text x="475" y="157" text-anchor="start" font-size="14" fill="#1f2937">cell membrane</text>
+<line x1="422" y1="175" x2="470" y2="184" stroke="#6b7280" stroke-width="1.2"/><text x="475" y="189" text-anchor="start" font-size="14" fill="#1f2937">cell wall</text>
+<line x1="200" y1="150" x2="180" y2="235" stroke="#6b7280" stroke-width="1.2"/><text x="175" y="252" text-anchor="middle" font-size="14" fill="#1f2937">ribosome</text>
+<line x1="290" y1="185" x2="320" y2="235" stroke="#6b7280" stroke-width="1.2"/><text x="315" y="252" text-anchor="middle" font-size="14" fill="#1f2937">cytoplasm</text>
+<text x="75" y="105" text-anchor="middle" font-size="13" fill="#1f2937">flagellum</text>
+<text x="75" y="180" text-anchor="middle" font-size="12" fill="#6b7280">(some bacteria)</text>
+</svg>
 
 <table>
-    <tr><th>Organelle</th><th>Function</th><th>Animal</th><th>Plant</th></tr>
-    <tr><td>Nucleus</td><td>Contains DNA (chromosomes) which controls cell activities</td><td>✓</td><td>✓</td></tr>
-    <tr><td>Cytoplasm</td><td>Jelly-like fluid where chemical reactions occur</td><td>✓</td><td>✓</td></tr>
-    <tr><td>Cell membrane</td><td>Partially permeable — controls what enters/leaves</td><td>✓</td><td>✓</td></tr>
-    <tr><td>Mitochondria</td><td>Site of aerobic respiration (releases energy)</td><td>✓</td><td>✓</td></tr>
-    <tr><td>Ribosomes</td><td>Site of protein synthesis</td><td>✓</td><td>✓</td></tr>
-    <tr><td>Cell wall (cellulose)</td><td>Strong support, prevents bursting</td><td>✗</td><td>✓</td></tr>
-    <tr><td>Chloroplasts</td><td>Contain chlorophyll — photosynthesis</td><td>✗</td><td>✓</td></tr>
-    <tr><td>Permanent vacuole</td><td>Filled with cell sap — support</td><td>✗</td><td>✓</td></tr>
+    <tr><th>Feature</th><th>Eukaryotic cell</th><th>Prokaryotic cell</th></tr>
+    <tr><td><strong>Size</strong></td><td>Larger, about 10 to 100 μm</td><td>Much smaller, about 0.1 to 5 μm</td></tr>
+    <tr><td><strong>Where the DNA is</strong></td><td>In chromosomes inside a nucleus</td><td>A single loop of DNA in the cytoplasm</td></tr>
+    <tr><td><strong>Plasmids</strong></td><td>Not usually</td><td>Often: one or more small rings of DNA</td></tr>
+    <tr><td><strong>Cell membrane and cytoplasm</strong></td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Cell wall</strong></td><td>Plants and algae (made of cellulose) and fungi</td><td>Yes, but not made of cellulose</td></tr>
+    <tr><td><strong>Mitochondria and chloroplasts</strong></td><td>Mitochondria in most; chloroplasts in some plant cells</td><td>Neither</td></tr>
 </table>
 
-<figure>
-    <svg viewBox="0 0 780 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:780px;">
-        <!-- Animal cell -->
-        <ellipse cx="180" cy="160" rx="140" ry="110" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <text x="180" y="40" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">Animal Cell</text>
-        <circle cx="180" cy="160" r="34" fill="#e9d5ff" stroke="#6b21a8" stroke-width="2"/>
-        <circle cx="180" cy="160" r="10" fill="#6b21a8"/>
-        <text x="180" y="210" text-anchor="middle" font-size="10" fill="#6b21a8">Nucleus</text>
-        <ellipse cx="110" cy="120" rx="20" ry="10" fill="#fca5a5" stroke="#991b1b"/>
-        <text x="60" y="115" font-size="10" fill="#991b1b">Mitochondrion</text>
-        <ellipse cx="245" cy="115" rx="15" ry="8" fill="#fca5a5" stroke="#991b1b"/>
-        <circle cx="120" cy="215" r="3" fill="#166534"/>
-        <circle cx="150" cy="230" r="3" fill="#166534"/>
-        <circle cx="220" cy="220" r="3" fill="#166534"/>
-        <text x="60" y="240" font-size="10" fill="#166534">Ribosomes</text>
-        <text x="300" y="280" font-size="10" fill="#7c2d12">Cell membrane</text>
-        <line x1="300" y1="275" x2="260" y2="235" stroke="#7c2d12" stroke-width="1"/>
-        <!-- Plant cell -->
-        <rect x="420" y="50" width="300" height="220" fill="#dcfce7" stroke="#166534" stroke-width="3" rx="10"/>
-        <rect x="430" y="60" width="280" height="200" fill="#ecfccb" stroke="#65a30d" stroke-width="1.5" rx="6"/>
-        <text x="570" y="40" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Plant Cell</text>
-        <rect x="470" y="90" width="200" height="140" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5" rx="6"/>
-        <text x="570" y="165" text-anchor="middle" font-size="10" fill="#1e40af">Large Vacuole</text>
-        <circle cx="520" cy="115" r="22" fill="#e9d5ff" stroke="#6b21a8" stroke-width="2"/>
-        <circle cx="520" cy="115" r="7" fill="#6b21a8"/>
-        <text x="520" y="85" text-anchor="middle" font-size="10" fill="#6b21a8">Nucleus</text>
-        <ellipse cx="620" cy="110" rx="14" ry="8" fill="#22c55e" stroke="#15803d"/>
-        <ellipse cx="640" cy="225" rx="14" ry="8" fill="#22c55e" stroke="#15803d"/>
-        <ellipse cx="470" cy="225" rx="14" ry="8" fill="#22c55e" stroke="#15803d"/>
-        <text x="660" y="110" font-size="10" fill="#15803d">Chloroplast</text>
-        <text x="400" y="55" font-size="10" fill="#166534">Cell wall</text>
-        <line x1="418" y1="60" x2="425" y2="80" stroke="#166534" stroke-width="1"/>
-    </svg>
-    <figcaption>Fig 1: Animal vs plant cell — note that only plant cells have a cell wall, chloroplasts and a large permanent vacuole.</figcaption>
-</figure>
-
-<h3>Prokaryotic Cells (Bacteria)</h3>
-
-<p>Prokaryotes are <strong>much smaller</strong> than eukaryotic cells (0.1–5 μm vs 10–100 μm) and have simpler internal organisation.</p>
-
-<ul>
-    <li><strong>No nucleus</strong> — their DNA is a single loop in the cytoplasm.</li>
-    <li><strong>Plasmids</strong> — small rings of extra DNA. Often carry antibiotic resistance genes.</li>
-    <li>No membrane-bound organelles. Ribosomes are present.</li>
-    <li>Surrounded by a <strong>cell wall</strong> (not made of cellulose).</li>
-    <li>Some have a <strong>flagellum</strong> (tail for movement) or a <strong>slime capsule</strong> (protection).</li>
-</ul>
-
-<div class="exam-tip">When comparing cells, learn the three key features of eukaryotic cells: (1) a true nucleus, (2) genetic material enclosed inside it, (3) membrane-bound organelles. Prokaryotes lack all three.</div>
-
-<h3>Specialised Cells</h3>
-<p>During an organism's development, cells <strong>differentiate</strong> into specialised forms with specific functions. Most animal cells do this early; plant cells retain the ability to differentiate throughout life.</p>
+<h3>Units of Size</h3>
 
 <table>
-    <tr><th>Cell</th><th>Function</th><th>Key adaptations</th></tr>
-    <tr><td>Sperm cell</td><td>Fertilise an egg</td><td>Tail (flagellum) for swimming; many mitochondria for energy; enzymes in acrosome to penetrate egg; haploid nucleus</td></tr>
-    <tr><td>Nerve cell (neurone)</td><td>Transmit electrical impulses</td><td>Long axon for rapid transmission; dendrites connect to many cells; myelin insulation</td></tr>
-    <tr><td>Muscle cell</td><td>Contract to produce movement</td><td>Packed with contractile proteins; many mitochondria</td></tr>
-    <tr><td>Root hair cell</td><td>Absorb water &amp; mineral ions</td><td>Long projection — large surface area; thin wall; many mitochondria for active transport</td></tr>
-    <tr><td>Xylem cell</td><td>Transport water up the plant</td><td>Dead cells; lignin-strengthened walls; hollow tubes; no end walls</td></tr>
-    <tr><td>Phloem cell</td><td>Transport sugars around the plant</td><td>Living sieve tube cells; porous sieve plates; supported by companion cells</td></tr>
-</table>
-
-<h2>4.1.2 Microscopy</h2>
-
-<h3>Light vs Electron Microscope</h3>
-
-<table>
-    <tr><th>Feature</th><th>Light microscope</th><th>Electron microscope</th></tr>
-    <tr><td>Source</td><td>Light</td><td>Beam of electrons</td></tr>
-    <tr><td>Max magnification</td><td>~×1500</td><td>~×2 000 000</td></tr>
-    <tr><td>Max resolution</td><td>~200 nm</td><td>~0.2 nm</td></tr>
-    <tr><td>Cost &amp; use</td><td>Cheap, simple, can view living cells</td><td>Expensive, complex, cannot view living cells</td></tr>
+    <tr><th>Unit</th><th>Symbol</th><th>In metres</th><th>How to convert</th></tr>
+    <tr><td>centimetre</td><td>cm</td><td>1 × 10⁻² m</td><td>1 cm = 10 mm</td></tr>
+    <tr><td>millimetre</td><td>mm</td><td>1 × 10⁻³ m</td><td>1 mm = 1000 μm</td></tr>
+    <tr><td>micrometre</td><td>μm</td><td>1 × 10⁻⁶ m</td><td>1 μm = 1000 nm</td></tr>
+    <tr><td>nanometre</td><td>nm</td><td>1 × 10⁻⁹ m</td><td></td></tr>
 </table>
 
 <div class="definition">
-    <strong>Magnification</strong> = how much larger the image looks.<br>
-    <strong>Resolution</strong> = how far apart two points can be and still be distinguished as separate. Electron microscopes have much better resolution — they can reveal ribosomes, inner mitochondrial membranes and detailed structure.
+    An <strong>order of magnitude</strong> is a factor of 10. If one cell is about 100 times longer than another, it is <strong>2 orders of magnitude</strong> bigger, because 100 = 10².
 </div>
 
-<div class="maths">
-    <strong>Magnification equation:</strong><br>
-    Magnification = size of image ÷ size of real object<br>
-    (keep units the same, e.g. both in μm)
-</div>
+<h3>Worked Example 1: Order of Magnitude</h3>
 
-<h3>Standard Form and Units</h3>
-<ul>
-    <li>1 millimetre (mm) = 1 × 10⁻³ m = 1000 μm</li>
-    <li>1 micrometre (μm) = 1 × 10⁻⁶ m = 1000 nm</li>
-    <li>1 nanometre (nm) = 1 × 10⁻⁹ m</li>
-</ul>
+<pre>
+Question: An animal cell is 20 μm long. A bacterium is 2 μm long.
+          How many orders of magnitude bigger is the animal cell?
 
-<p><strong>Worked example:</strong> A cell has a real diameter of 20 μm. On a photograph it measures 80 mm. Calculate the magnification.</p>
-<div class="maths">
-Step 1 — same units: 80 mm = 80 000 μm.<br>
-Step 2 — divide: 80 000 ÷ 20 = <strong>×4000</strong>.
-</div>
+20 ÷ 2 = 10 = 10¹
 
-<h2>4.1.3 Cell Division by Mitosis</h2>
+Answer: 1 order of magnitude
+</pre>
 
-<div class="definition">
-    <strong>Mitosis</strong> is the division of a body cell to produce <strong>two genetically identical diploid daughter cells</strong>. It is used for growth, repair of damaged tissue and asexual reproduction.
-</div>
+<div class="exam-tip">Say "<strong>no nucleus</strong>", not "no DNA", when you describe a bacterium. Bacteria do have DNA. It is just not inside a nucleus.</div>
 
-<p>Mitosis is part of the <strong>cell cycle</strong>, which has three main phases:</p>
+<h2>4.1.1.2 Animal and Plant Cells</h2>
+
+<svg viewBox="0 0 720 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An animal cell and a plant cell" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">An animal cell and a plant cell</text>
+<text x="170" y="52" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Animal cell</text>
+<text x="545" y="52" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Plant cell</text>
+<path d="M 90 130 C 100 70, 220 60, 255 120 S 270 260, 190 270 S 70 230, 90 130 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="175" cy="165" r="32" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<ellipse cx="120" cy="160" rx="16" ry="8" fill="#fed7aa" stroke="#c2410c" stroke-width="2" transform="rotate(60 120 160)"/>
+<ellipse cx="220" cy="215" rx="16" ry="8" fill="#fed7aa" stroke="#c2410c" stroke-width="2" transform="rotate(-30 220 215)"/>
+<ellipse cx="150" cy="235" rx="16" ry="8" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<circle cx="130.0" cy="115.0" r="3" fill="#1f2937"/>
+<circle cx="200.0" cy="105.0" r="3" fill="#1f2937"/>
+<circle cx="230.0" cy="160.0" r="3" fill="#1f2937"/>
+<circle cx="185.0" cy="230.0" r="3" fill="#1f2937"/>
+<circle cx="115.0" cy="205.0" r="3" fill="#1f2937"/>
+<rect x="430" y="70" width="230" height="220" fill="#bbf7d0" stroke="#15803d" stroke-width="8"/><rect x="439" y="79" width="212" height="202" fill="#f0fdf4" stroke="#2563eb" stroke-width="2"/><rect x="480" y="125" width="110" height="110" rx="20" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<circle cx="620" cy="110" r="22" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<ellipse cx="465" cy="105" rx="18" ry="10" fill="#4ade80" stroke="#15803d" stroke-width="2" transform="rotate(70 465 105)"/>
+<ellipse cx="530" cy="100" rx="18" ry="10" fill="#4ade80" stroke="#15803d" stroke-width="2"/>
+<ellipse cx="460" cy="200" rx="18" ry="10" fill="#4ade80" stroke="#15803d" stroke-width="2" transform="rotate(90 460 200)"/>
+<ellipse cx="560" cy="260" rx="18" ry="10" fill="#4ade80" stroke="#15803d" stroke-width="2"/>
+<ellipse cx="625" cy="205" rx="18" ry="10" fill="#4ade80" stroke="#15803d" stroke-width="2" transform="rotate(90 625 205)"/>
+<ellipse cx="490" cy="260" rx="16" ry="8" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<ellipse cx="622" cy="160" rx="16" ry="8" fill="#fed7aa" stroke="#c2410c" stroke-width="2" transform="rotate(80 622 160)"/>
+<circle cx="500.0" cy="110.0" r="3" fill="#1f2937"/>
+<circle cx="575.0" cy="105.0" r="3" fill="#1f2937"/>
+<circle cx="600.0" cy="250.0" r="3" fill="#1f2937"/>
+<circle cx="460.0" cy="150.0" r="3" fill="#1f2937"/>
+<line x1="200" y1="160" x2="300" y2="110" stroke="#6b7280" stroke-width="1.2"/><text x="305" y="115" text-anchor="start" font-size="14" fill="#1f2937">nucleus</text><line x1="600" y1="105" x2="365" y2="105" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="236" y1="210" x2="300" y2="170" stroke="#6b7280" stroke-width="1.2"/><text x="305" y="175" text-anchor="start" font-size="14" fill="#1f2937">mitochondrion</text><line x1="476" y1="258" x2="398" y2="175" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="265" y1="190" x2="300" y2="222" stroke="#6b7280" stroke-width="1.2"/><text x="305" y="227" text-anchor="start" font-size="14" fill="#1f2937">cell membrane</text><line x1="440" y1="230" x2="405" y2="224" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="200" y1="250" x2="300" y2="262" stroke="#6b7280" stroke-width="1.2"/><text x="305" y="267" text-anchor="start" font-size="14" fill="#1f2937">cytoplasm</text><line x1="448" y1="272" x2="375" y2="264" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="115" y1="205" x2="90" y2="305" stroke="#6b7280" stroke-width="1.2"/><text x="85" y="322" text-anchor="middle" font-size="14" fill="#1f2937">ribosome</text>
+<line x1="545" y1="268" x2="470" y2="325" stroke="#6b7280" stroke-width="1.2"/><text x="465" y="342" text-anchor="middle" font-size="14" fill="#1f2937">chloroplast</text>
+<line x1="550" y1="225" x2="575" y2="325" stroke="#6b7280" stroke-width="1.2"/><text x="570" y="342" text-anchor="middle" font-size="14" fill="#1f2937">permanent vacuole</text>
+<line x1="660" y1="285" x2="680" y2="325" stroke="#6b7280" stroke-width="1.2"/><text x="675" y="342" text-anchor="middle" font-size="14" fill="#1f2937">cell wall</text>
+</svg>
+
+<table>
+    <tr><th>Part</th><th>What it does</th><th>Animal</th><th>Plant</th></tr>
+    <tr><td><strong>Nucleus</strong></td><td>Contains the DNA and controls what the cell does</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Cytoplasm</strong></td><td>Where most of the chemical reactions happen</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Cell membrane</strong></td><td>Controls what goes in and out</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Mitochondria</strong></td><td>Where <strong>aerobic respiration</strong> happens, which transfers energy</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Ribosomes</strong></td><td>Where <strong>proteins</strong> are made</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td><strong>Chloroplasts</strong></td><td>Absorb light for <strong>photosynthesis</strong>. They contain green chlorophyll</td><td>No</td><td>Often</td></tr>
+    <tr><td><strong>Permanent vacuole</strong></td><td>Filled with <strong>cell sap</strong>. Keeps the cell firm</td><td>No</td><td>Yes</td></tr>
+    <tr><td><strong>Cell wall</strong></td><td>Made of <strong>cellulose</strong>. Strengthens the cell</td><td>No</td><td>Yes</td></tr>
+</table>
+
+<div class="exam-tip">Mitochondria do not "make" energy, because energy cannot be made. Write that they are where <strong>aerobic respiration</strong> happens, and that this <strong>transfers</strong> energy. Also, not every plant cell has chloroplasts: root hair cells are underground in the dark, so they have none.</div>
+
+<h3>Required Practical 1: Using a Light Microscope</h3>
+
+<p><strong>Aim:</strong> to observe, draw and label plant and animal cells, and to give the magnification.</p>
 
 <ol>
-    <li><strong>Interphase</strong> — cell grows, organelles duplicate, DNA replicates so each chromosome has two sister chromatids.</li>
-    <li><strong>Mitosis</strong> — the nucleus divides: chromosomes line up, then sister chromatids are pulled apart to opposite poles.</li>
-    <li><strong>Cytokinesis</strong> — cytoplasm and cell membrane divide giving two daughter cells.</li>
+    <li>Peel a <strong>thin layer</strong> of onion skin, so that light can pass through it.</li>
+    <li>Lay it flat on a slide in a drop of water, and add a drop of <strong>iodine solution</strong> to stain the cells so they can be seen.</li>
+    <li>Lower a <strong>cover slip</strong> slowly at an angle, to avoid trapping air bubbles.</li>
+    <li>Put the slide on the stage and choose the <strong>lowest power</strong> objective lens.</li>
+    <li>Look from the side and move the lens close to the slide. Then look through the eyepiece and turn the <strong>coarse focus</strong> to move the lens <strong>away</strong> from the slide until the cells come into view.</li>
+    <li>Use the <strong>fine focus</strong> to make the image sharp. Then change to a higher power lens and focus again.</li>
+    <li>Draw what you see with a <strong>sharp pencil</strong> and <strong>single clear lines</strong>, with no shading. Label with straight lines, and add the magnification.</li>
 </ol>
 
-<figure>
-    <svg viewBox="0 0 780 170" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:780px;">
-        <!-- Interphase -->
-        <circle cx="80" cy="85" r="45" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="80" cy="85" r="20" fill="#e9d5ff" stroke="#6b21a8"/>
-        <text x="80" y="150" text-anchor="middle" font-size="11" fill="#111">Interphase</text>
-        <text x="80" y="165" text-anchor="middle" font-size="9" fill="#6b7280">(DNA replicated)</text>
-        <!-- Prophase/metaphase -->
-        <circle cx="230" cy="85" r="45" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <line x1="195" y1="75" x2="265" y2="75" stroke="#6b21a8" stroke-width="2"/>
-        <line x1="195" y1="85" x2="265" y2="85" stroke="#6b21a8" stroke-width="2"/>
-        <line x1="195" y1="95" x2="265" y2="95" stroke="#6b21a8" stroke-width="2"/>
-        <text x="230" y="150" text-anchor="middle" font-size="11" fill="#111">Line up at equator</text>
-        <!-- Anaphase -->
-        <circle cx="380" cy="85" r="45" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <line x1="350" y1="65" x2="350" y2="105" stroke="#6b21a8" stroke-width="2"/>
-        <line x1="410" y1="65" x2="410" y2="105" stroke="#6b21a8" stroke-width="2"/>
-        <text x="380" y="150" text-anchor="middle" font-size="11" fill="#111">Chromatids pulled apart</text>
-        <!-- Telophase / cytokinesis -->
-        <circle cx="530" cy="85" r="45" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <line x1="530" y1="40" x2="530" y2="130" stroke="#b45309" stroke-width="2" stroke-dasharray="4 3"/>
-        <circle cx="510" cy="85" r="12" fill="#e9d5ff" stroke="#6b21a8"/>
-        <circle cx="550" cy="85" r="12" fill="#e9d5ff" stroke="#6b21a8"/>
-        <text x="530" y="150" text-anchor="middle" font-size="11" fill="#111">Cytokinesis</text>
-        <!-- Daughter cells -->
-        <circle cx="670" cy="60" r="22" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="670" cy="60" r="8" fill="#e9d5ff" stroke="#6b21a8"/>
-        <circle cx="720" cy="110" r="22" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <circle cx="720" cy="110" r="8" fill="#e9d5ff" stroke="#6b21a8"/>
-        <text x="695" y="150" text-anchor="middle" font-size="11" fill="#111">2 identical cells</text>
-    </svg>
-    <figcaption>Fig 2: Main stages of mitosis. Each daughter cell receives a full copy of every chromosome.</figcaption>
-</figure>
-
-<h3>Binary Fission in Bacteria</h3>
-<p>Bacteria reproduce <strong>asexually</strong> by binary fission: the DNA loop is copied, the cell elongates and splits in two. In ideal conditions a bacterium can divide every 20 minutes, producing millions within a day.</p>
-
-<div class="maths">
-<strong>Bacterial growth:</strong> number of bacteria = 2<sup>n</sup>, where n = number of divisions.<br>
-Example: 1 bacterium dividing every 20 min; after 2 h (120 min) → n = 6 divisions → 2<sup>6</sup> = 64 bacteria.
-</div>
-
-<h2>4.1.4 Stem Cells</h2>
+<p>For <strong>animal cells</strong>, such as cheek cells, methylene blue is often used as the stain.</p>
 
 <div class="definition">
-    A <strong>stem cell</strong> is an undifferentiated cell that can divide by mitosis to form more of the same type of cell and can differentiate into specialised cells.
+    <strong>Total magnification</strong> = eyepiece lens magnification × objective lens magnification. For example, a ×10 eyepiece and a ×40 objective give ×400.
+</div>
+
+<h2>4.1.1.3 Cell Specialisation</h2>
+
+<div class="definition">
+    A <strong>specialised cell</strong> has a structure that suits it to its job.
 </div>
 
 <table>
-    <tr><th>Source</th><th>Potential</th><th>Uses</th></tr>
-    <tr><td>Embryonic stem cells</td><td>Can become almost any cell type (pluripotent)</td><td>Potential treatment for many conditions</td></tr>
-    <tr><td>Adult stem cells (e.g. bone marrow)</td><td>Limited range of cell types</td><td>Treating blood disorders, leukaemia</td></tr>
-    <tr><td>Meristem tissue (plants)</td><td>Can become any plant cell</td><td>Cloning rare plants, disease-free crops</td></tr>
+    <tr><th>Cell</th><th>Job</th><th>How it is adapted</th></tr>
+    <tr><td><strong>Sperm cell</strong></td><td>Carries the father's DNA to the egg</td><td>A <strong>tail</strong> to swim; many <strong>mitochondria</strong> to transfer energy for swimming; <strong>enzymes</strong> in the head to get into the egg</td></tr>
+    <tr><td><strong>Nerve cell</strong></td><td>Carries electrical impulses</td><td>A <strong>long</strong> axon to carry impulses over distance; branched ends to connect with other cells; a fatty sheath that insulates it</td></tr>
+    <tr><td><strong>Muscle cell</strong></td><td>Contracts to cause movement</td><td>Protein fibres that <strong>shorten</strong>; many <strong>mitochondria</strong> to transfer energy</td></tr>
+    <tr><td><strong>Root hair cell</strong></td><td>Absorbs water and mineral ions</td><td>A long hair that gives a <strong>large surface area</strong>; mitochondria for active transport; thin wall</td></tr>
+    <tr><td><strong>Xylem cell</strong></td><td>Carries water and mineral ions up the plant</td><td><strong>Dead and hollow</strong>, with no end walls, so water flows freely; strengthened by <strong>lignin</strong></td></tr>
+    <tr><td><strong>Phloem cell</strong></td><td>Carries dissolved sugars around the plant</td><td><strong>Pores in the end walls</strong> let cell sap move through; few sub-cellular structures; neighbouring cells supply energy</td></tr>
 </table>
 
-<h3>Therapeutic Cloning</h3>
-<p>An embryo is produced with the same genes as the patient, so stem cells obtained from it would not be rejected by the immune system. <strong>Advantages</strong>: personalised treatment, no rejection. <strong>Disadvantages</strong>: ethical concerns (destroying embryos), risk of tumours, high cost.</p>
+<div class="exam-tip">Every adaptation needs a <strong>reason</strong>. "It has many mitochondria" gets one mark. "It has many mitochondria <strong>to transfer the energy it needs to swim</strong>" gets two.</div>
 
-<div class="exam-tip">AQA expects balanced evaluation of stem cell use. Learn one benefit (e.g. paralysis, type 1 diabetes) and one objection (destruction of embryos / religious/ethical views) — you must mention both for full marks in a "discuss" question.</div>
+<h2>4.1.1.4 Cell Differentiation</h2>
 
-<h2>4.1.5 Transport In and Out of Cells</h2>
-
-<h3>Diffusion</h3>
 <div class="definition">
-    <strong>Diffusion</strong> — the <em>net</em> movement of particles from a region of <strong>higher</strong> concentration to a region of <strong>lower</strong> concentration, down a concentration gradient. It is passive (no energy required).
+    <strong>Differentiation</strong> is how a cell becomes specialised. As it differentiates, it gains the sub-cellular structures it needs for its job.
 </div>
 
-<p>Factors affecting diffusion rate: <strong>steeper concentration gradient</strong>, <strong>higher temperature</strong>, <strong>larger surface area</strong>, <strong>thinner membrane</strong>.</p>
-
-<h3>Osmosis</h3>
-<div class="definition">
-    <strong>Osmosis</strong> — the net movement of <strong>water</strong> across a <strong>partially permeable membrane</strong> from a more dilute solution (higher water concentration) to a more concentrated solution (lower water concentration).
-</div>
-
-<figure>
-    <svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;">
-        <!-- Hypotonic -->
-        <rect x="20" y="60" width="200" height="140" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
-        <text x="120" y="50" text-anchor="middle" font-size="12" font-weight="bold">Pure water (hypotonic)</text>
-        <circle cx="120" cy="130" r="40" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <text x="120" y="195" text-anchor="middle" font-size="10" fill="#b45309">Water enters → cell swells / bursts</text>
-        <!-- Isotonic -->
-        <rect x="260" y="60" width="200" height="140" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <text x="360" y="50" text-anchor="middle" font-size="12" font-weight="bold">Same conc. (isotonic)</text>
-        <circle cx="360" cy="130" r="30" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <text x="360" y="195" text-anchor="middle" font-size="10" fill="#b45309">No net change</text>
-        <!-- Hypertonic -->
-        <rect x="500" y="60" width="200" height="140" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
-        <text x="600" y="50" text-anchor="middle" font-size="12" font-weight="bold">Strong sugar (hypertonic)</text>
-        <circle cx="600" cy="130" r="22" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
-        <text x="600" y="195" text-anchor="middle" font-size="10" fill="#b45309">Water leaves → cell shrinks (plasmolysis)</text>
-    </svg>
-    <figcaption>Fig 3: Three cases of osmosis — water movement depends on relative concentrations.</figcaption>
-</figure>
-
-<h3>Active Transport</h3>
-<div class="definition">
-    <strong>Active transport</strong> moves substances <strong>against</strong> their concentration gradient (low → high). It requires <strong>energy from respiration (ATP)</strong> and uses <strong>carrier proteins</strong> in the membrane.
-</div>
-
-<p>Two examples:</p>
 <ul>
-    <li><strong>Root hair cells</strong> absorb mineral ions from the soil even when ion concentration is higher inside the cell than out.</li>
-    <li><strong>Small intestine</strong> absorbs glucose into the blood when blood glucose is already higher.</li>
+    <li>Most <strong>animal</strong> cells differentiate at an <strong>early</strong> stage. In mature animals, cells divide mainly for <strong>repair and replacement</strong>.</li>
+    <li>Many <strong>plant</strong> cells keep the ability to differentiate <strong>throughout life</strong>. This is why you can grow a whole plant from a cutting.</li>
+</ul>
+
+<h2>4.1.1.5 Microscopy</h2>
+
+<table>
+    <tr><th></th><th>Light microscope</th><th>Electron microscope</th></tr>
+    <tr><td><strong>Uses</strong></td><td>Light and lenses</td><td>Beams of electrons</td></tr>
+    <tr><td><strong>Magnification</strong></td><td>Lower, up to about ×2000</td><td>Much higher, up to about ×2 000 000</td></tr>
+    <tr><td><strong>Resolving power</strong></td><td>Lower</td><td>Much higher</td></tr>
+    <tr><td><strong>Can you see living cells?</strong></td><td>Yes</td><td>No</td></tr>
+    <tr><td><strong>What it shows</strong></td><td>Whole cells, nuclei, chloroplasts</td><td>Fine detail inside mitochondria and chloroplasts, and also ribosomes</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Magnification</strong> is how many times bigger the image is than the real object. <strong>Resolution</strong> is the ability to tell two close points apart, so it is how clear the detail is.
+</div>
+
+<p>Electron microscopes let scientists see sub-cellular structures in much finer detail. This helped them understand how those structures work.</p>
+
+<div class="definition">
+    <code>magnification = size of image ÷ size of real object</code>
+</div>
+
+<h3>Worked Example 2: Magnification</h3>
+
+<pre>
+Question: A cell in a photo is 45 mm wide. The real cell is
+          90 μm wide. Calculate the magnification.
+
+Step 1: use the same units.   45 mm = 45 × 1000 = 45 000 μm
+Step 2: magnification = image ÷ real = 45 000 ÷ 90 = 500
+
+Answer: ×500   (magnification has no units)
+</pre>
+
+<h3>Worked Example 3: Real Size in Standard Form</h3>
+
+<pre>
+Question: A mitochondrion is 30 mm long in an image with a
+          magnification of ×15 000. Find its real length in metres.
+
+real size = image ÷ magnification
+          = 30 ÷ 15 000 = 0.002 mm
+0.002 mm  = 0.000 002 m = 2 × 10⁻⁶ m
+
+Answer: 2 × 10⁻⁶ m   (this is 2 μm)
+</pre>
+
+<div class="exam-tip">Most lost marks here are for <strong>units</strong>. Convert the image and the real size to the <strong>same unit</strong> before you divide. If you get a magnification below 1, you have divided the wrong way round.</div>
+
+<h2>4.1.1.6 Culturing Microorganisms (Biology only)</h2>
+
+<p>Bacteria multiply by <strong>binary fission</strong> (simple cell division) as often as once every 20 minutes if they have enough nutrients and a suitable temperature. They can be grown in a nutrient broth solution or as colonies on an agar gel plate.</p>
+
+<h3>Aseptic Technique</h3>
+
+<p><strong>Aseptic technique</strong> stops unwanted microorganisms getting into the culture and stops the culture getting out.</p>
+
+<table>
+    <tr><th>Step</th><th>Why it is done</th></tr>
+    <tr><td>Sterilise Petri dishes and culture media before use</td><td>Kills microorganisms already there</td></tr>
+    <tr><td>Pass the inoculating loop through a flame</td><td>Sterilises the loop</td></tr>
+    <tr><td>Lift the lid as little as possible, near a flame</td><td>Stops microorganisms in the air getting in</td></tr>
+    <tr><td>Secure the lid with tape, but do not seal it all the way round</td><td>Oxygen can get in, so harmful anaerobic bacteria do not grow</td></tr>
+    <tr><td>Store the dish upside down</td><td>Condensation does not drip on the colonies</td></tr>
+    <tr><td>Incubate at a maximum of 25 °C in schools</td><td>Human pathogens are less likely to grow</td></tr>
+</table>
+
+<h3>Required Practical 2: Antiseptics or Antibiotics</h3>
+
+<ul>
+    <li>Spread bacteria evenly on an agar plate.</li>
+    <li>Place paper discs soaked in different antiseptics or antibiotics on the agar, with a control disc soaked in sterile water.</li>
+    <li>Tape the lid and incubate at 25 °C for 48 hours.</li>
+    <li>Measure the diameter of the clear <strong>zone of inhibition</strong> around each disc in two directions and find the mean.</li>
+    <li>Work out the area using πr². A larger area means the substance is more effective.</li>
+</ul>
+
+<h3>Worked Example: Zone of Inhibition</h3>
+
+<p><strong>Question:</strong> A clear zone has a diameter of 18 mm. Calculate its area.</p>
+
+<p>Radius = 18 ÷ 2 = 9 mm. Area = π × 9² = <strong>254 mm²</strong> (3 significant figures).</p>
+
+<h3>Worked Example: Growth of a Population</h3>
+
+<p><strong>Question:</strong> Bacteria divide every 30 minutes. How many bacteria come from one cell in 5 hours?</p>
+
+<p>Number of divisions = 5 × 60 ÷ 30 = 10. Number of bacteria = 2¹⁰ = 1,024 = <strong>1.02 × 10³</strong>.</p>
+
+<p><strong>Serial dilution</strong> can be used to make a range of concentrations: for example, 1 cm³ of a solution mixed with 9 cm³ of water is ten times more dilute. Repeating this gives 1 in 100, then 1 in 1,000.</p>
+
+<h2>4.1.2.1 Chromosomes</h2>
+
+<ul>
+    <li>The nucleus contains <strong>chromosomes</strong>, made of <strong>DNA</strong> molecules.</li>
+    <li>Each chromosome carries a large number of <strong>genes</strong>.</li>
+    <li>In body cells, chromosomes are normally found in <strong>pairs</strong>. Human body cells have 23 pairs, which is 46 chromosomes.</li>
+</ul>
+
+<h2>4.1.2.2 Mitosis and the Cell Cycle</h2>
+
+<div class="definition">
+    <strong>Mitosis</strong> is a type of cell division that makes <strong>two genetically identical</strong> cells from one.
+</div>
+
+<svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mitosis" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Mitosis</text>
+<text x="75" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Start</text>
+<text x="230" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">DNA copied</text>
+<text x="395" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Pulled to each end</text>
+<text x="610" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Two identical cells</text>
+<circle cx="75" cy="120" r="46" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="62" y1="108" x2="62" y2="128" stroke="#dc2626" stroke-width="5"/>
+<line x1="86" y1="112" x2="86" y2="132" stroke="#2563eb" stroke-width="5"/>
+<circle cx="230" cy="120" r="52" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="211" y1="107" x2="217" y2="129" stroke="#dc2626" stroke-width="5"/><line x1="217" y1="107" x2="211" y2="129" stroke="#dc2626" stroke-width="5"/>
+<line x1="243" y1="111" x2="249" y2="133" stroke="#2563eb" stroke-width="5"/><line x1="249" y1="111" x2="243" y2="133" stroke="#2563eb" stroke-width="5"/>
+<ellipse cx="395" cy="120" rx="66" ry="50" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="352" y1="98" x2="352" y2="118" stroke="#dc2626" stroke-width="5"/>
+<line x1="352" y1="124" x2="352" y2="144" stroke="#2563eb" stroke-width="5"/>
+<line x1="438" y1="98" x2="438" y2="118" stroke="#dc2626" stroke-width="5"/>
+<line x1="438" y1="124" x2="438" y2="144" stroke="#2563eb" stroke-width="5"/>
+<line x1="382" y1="120" x2="371" y2="120" stroke="#1f2937" stroke-width="1.5"/><polygon points="364,120 374,124.5 374,115.5" fill="#1f2937"/>
+<line x1="408" y1="120" x2="419" y2="120" stroke="#1f2937" stroke-width="1.5"/><polygon points="426,120 416,115.5 416,124.5" fill="#1f2937"/>
+<circle cx="565" cy="120" r="40" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="655" cy="120" r="40" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<line x1="555" y1="108" x2="555" y2="128" stroke="#dc2626" stroke-width="5"/>
+<line x1="576" y1="112" x2="576" y2="132" stroke="#2563eb" stroke-width="5"/>
+<line x1="645" y1="108" x2="645" y2="128" stroke="#dc2626" stroke-width="5"/>
+<line x1="666" y1="112" x2="666" y2="132" stroke="#2563eb" stroke-width="5"/>
+<line x1="126" y1="120" x2="165" y2="120" stroke="#1f2937" stroke-width="2.5"/><polygon points="172,120 162,115.5 162,124.5" fill="#1f2937"/>
+<line x1="286" y1="120" x2="317" y2="120" stroke="#1f2937" stroke-width="2.5"/><polygon points="324,120 314,115.5 314,124.5" fill="#1f2937"/>
+<line x1="466" y1="120" x2="513" y2="120" stroke="#1f2937" stroke-width="2.5"/><polygon points="520,120 510,115.5 510,124.5" fill="#1f2937"/>
+<text x="360" y="228" text-anchor="middle" font-size="12" fill="#6b7280">Only two chromosomes are shown. Human body cells have 46.</text>
+</svg>
+
+<p>The cell cycle has three overall stages:</p>
+
+<ol>
+    <li><strong>Growth and DNA replication.</strong> The cell grows and makes more sub-cellular structures, such as <strong>ribosomes and mitochondria</strong>. The DNA <strong>replicates</strong>, making two copies of each chromosome.</li>
+    <li><strong>Mitosis.</strong> One set of chromosomes is pulled to each end of the cell, and the <strong>nucleus divides</strong>.</li>
+    <li><strong>The cytoplasm and cell membrane divide</strong>, making two identical cells.</li>
+</ol>
+
+<p><strong>Why mitosis matters:</strong> it is needed for the <strong>growth and development</strong> of multicellular organisms. It also repairs tissue and replaces worn-out cells.</p>
+
+<div class="exam-tip">You do not need the names of the phases of mitosis. You do need the <strong>order</strong>, and you must say that the DNA is copied <strong>before</strong> mitosis starts.</div>
+
+<h3>Worked Example 4: How Long Does Mitosis Take?</h3>
+
+<pre>
+Question: A student looks at 200 cells. 16 are in mitosis.
+          The whole cell cycle takes 24 hours. Estimate how
+          long mitosis lasts, in minutes.
+
+Fraction in mitosis = 16 ÷ 200 = 0.08
+Time                = 0.08 × 24 = 1.92 hours
+                    = 1.92 × 60 = 115 minutes (3 s.f.)
+
+Answer: about 115 minutes
+</pre>
+
+<h2>4.1.2.3 Stem Cells</h2>
+
+<div class="definition">
+    A <strong>stem cell</strong> is an <strong>undifferentiated</strong> cell. It can make many more cells of the same type, and it can differentiate into certain other types of cell.
+</div>
+
+<table>
+    <tr><th>Type of stem cell</th><th>Where it is found</th><th>What it can become</th></tr>
+    <tr><td><strong>Embryonic</strong></td><td>Human embryos</td><td><strong>Most</strong> types of human cell. They can be cloned</td></tr>
+    <tr><td><strong>Adult</strong></td><td>Bone marrow</td><td><strong>Many</strong> types of cell, including blood cells</td></tr>
+    <tr><td><strong>Plant</strong></td><td>Meristems, at the tips of roots and shoots</td><td><strong>Any</strong> type of plant cell, throughout the plant's life</td></tr>
+</table>
+
+<h3>Using Stem Cells</h3>
+
+<ul>
+    <li>They may be able to help with conditions such as <strong>diabetes</strong> and <strong>paralysis</strong>.</li>
+    <li>In <strong>therapeutic cloning</strong>, an embryo is made with the <strong>same genes as the patient</strong>. Stem cells from it are <strong>not rejected</strong> by the patient's body.</li>
+    <li>Plant stem cells can make <strong>clones of plants quickly and cheaply</strong>. This saves <strong>rare species</strong> from extinction, and gives farmers large numbers of identical crop plants with useful features such as <strong>disease resistance</strong>.</li>
 </ul>
 
 <table>
-    <tr><th>Process</th><th>Direction</th><th>Energy?</th><th>Example</th></tr>
-    <tr><td>Diffusion</td><td>High → low</td><td>No</td><td>O₂ into lung cells</td></tr>
-    <tr><td>Osmosis</td><td>High water → low water</td><td>No</td><td>Water into root hair cells</td></tr>
-    <tr><td>Active transport</td><td>Low → high</td><td>Yes (ATP)</td><td>Mineral ions into roots</td></tr>
+    <tr><th>For using embryonic stem cells</th><th>Against</th></tr>
+    <tr><td>Could treat serious illness and reduce suffering</td><td>Viruses could be passed on to the patient</td></tr>
+    <tr><td>Can become most types of cell</td><td>Some people object for ethical or religious reasons, because an embryo is destroyed</td></tr>
+    <tr><td>Spare embryos from fertility treatment would otherwise be thrown away</td><td>Treatments are still being tested, and are expensive</td></tr>
 </table>
 
-<div class="exam-tip">When giving examples of active transport, always name the substance, the type of cell and the direction. "Glucose absorbed from the small intestine into the blood, against the concentration gradient" earns full marks.</div>
+<div class="exam-tip">"Evaluate" means giving <strong>both sides</strong> and then a <strong>conclusion with a reason</strong>. "It is unethical" is not enough. Say why some people think so.</div>
 
-<h2>Key Definitions — 4.1 Summary</h2>
+<h2>4.1.3.1 Diffusion</h2>
+
+<div class="definition">
+    <strong>Diffusion</strong> is the spreading out of the particles of a gas or a dissolved substance, giving a <strong>net movement</strong> from an area of <strong>higher concentration</strong> to an area of <strong>lower concentration</strong>.
+</div>
+
+<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diffusion" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Diffusion</text>
+<rect x="30" y="50" width="240" height="125" rx="4" fill="#f8fafc" stroke="#6b7280" stroke-width="2"/><circle cx="50.0" cy="70.0" r="6" fill="#2563eb"/><circle cx="65.0" cy="95.0" r="6" fill="#2563eb"/><circle cx="55.0" cy="125.0" r="6" fill="#2563eb"/><circle cx="80.0" cy="80.0" r="6" fill="#2563eb"/><circle cx="85.0" cy="115.0" r="6" fill="#2563eb"/><circle cx="70.0" cy="145.0" r="6" fill="#2563eb"/><circle cx="100.0" cy="100.0" r="6" fill="#2563eb"/><circle cx="100.0" cy="140.0" r="6" fill="#2563eb"/><circle cx="115.0" cy="75.0" r="6" fill="#2563eb"/><circle cx="60.0" cy="155.0" r="6" fill="#2563eb"/><circle cx="90.0" cy="160.0" r="6" fill="#2563eb"/><circle cx="120.0" cy="120.0" r="6" fill="#2563eb"/><text x="150" y="198" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">At the start</text>
+<rect x="370" y="50" width="240" height="125" rx="4" fill="#f8fafc" stroke="#6b7280" stroke-width="2"/><circle cx="395.0" cy="75.0" r="6" fill="#2563eb"/><circle cx="440.0" cy="100.0" r="6" fill="#2563eb"/><circle cx="410.0" cy="140.0" r="6" fill="#2563eb"/><circle cx="480.0" cy="70.0" r="6" fill="#2563eb"/><circle cx="520.0" cy="110.0" r="6" fill="#2563eb"/><circle cx="560.0" cy="80.0" r="6" fill="#2563eb"/><circle cx="590.0" cy="140.0" r="6" fill="#2563eb"/><circle cx="545.0" cy="150.0" r="6" fill="#2563eb"/><circle cx="470.0" cy="150.0" r="6" fill="#2563eb"/><circle cx="500.0" cy="135.0" r="6" fill="#2563eb"/><circle cx="580.0" cy="100.0" r="6" fill="#2563eb"/><circle cx="430.0" cy="160.0" r="6" fill="#2563eb"/><text x="490" y="198" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Later: evenly spread</text>
+<line x1="140" y1="110" x2="228" y2="110" stroke="#dc2626" stroke-width="2.5"/><polygon points="235,110 225,105.5 225,114.5" fill="#dc2626"/>
+<text x="190" y="98" text-anchor="middle" font-size="12" fill="#dc2626">net movement</text>
+<line x1="285" y1="112" x2="348" y2="112" stroke="#1f2937" stroke-width="2.5"/><polygon points="355,112 345,107.5 345,116.5" fill="#1f2937"/>
+</svg>
+
+<p><strong>Examples:</strong> oxygen and carbon dioxide move by diffusion in gas exchange. <strong>Urea</strong> diffuses from cells into the blood plasma, and the kidneys then excrete it.</p>
+
+<table>
+    <tr><th>Factor</th><th>Effect on the rate of diffusion</th><th>Why</th></tr>
+    <tr><td><strong>Concentration gradient</strong> (difference in concentration)</td><td>Bigger difference, faster</td><td>More particles move one way than the other</td></tr>
+    <tr><td><strong>Temperature</strong></td><td>Higher temperature, faster</td><td>Particles have more kinetic energy and move faster</td></tr>
+    <tr><td><strong>Surface area of the membrane</strong></td><td>Bigger area, faster</td><td>More particles can cross at the same time</td></tr>
+</table>
+
+<h3>Surface Area to Volume Ratio</h3>
+
+<p>A single-celled organism has a <strong>large surface area compared with its volume</strong>. Enough substances can diffuse through its surface to meet its needs. As an organism gets bigger, its surface area to volume ratio gets <strong>smaller</strong>, and the distance to its middle gets longer. That is why large organisms need <strong>exchange surfaces</strong> and a <strong>transport system</strong>.</p>
+
+<h3>Worked Example 5: Surface Area to Volume Ratio</h3>
+
+<pre>
+Question: Compare cubes with sides of 1 cm and 3 cm.
+
+Side 1 cm:  surface area = 6 × (1 × 1) = 6 cm²
+            volume       = 1 × 1 × 1  = 1 cm³
+            ratio        = 6 : 1
+
+Side 3 cm:  surface area = 6 × (3 × 3) = 54 cm²
+            volume       = 3 × 3 × 3  = 27 cm³
+            ratio        = 54 : 27 = 2 : 1
+
+Answer: the smaller cube has the larger ratio
+</pre>
+
+<h3>Exchange Surfaces</h3>
+
+<p>A good exchange surface has a <strong>large surface area</strong>, a <strong>thin membrane</strong> (a short diffusion path) and, in animals, an <strong>efficient blood supply</strong> and, for gas exchange, <strong>ventilation</strong>.</p>
+
+<table>
+    <tr><th>Exchange surface</th><th>How it is adapted</th></tr>
+    <tr><td><strong>Small intestine</strong></td><td>Millions of <strong>villi</strong> give a large surface area; each villus has a wall one cell thick and a good blood supply</td></tr>
+    <tr><td><strong>Lungs</strong></td><td>Millions of <strong>alveoli</strong> give a large surface area; thin walls; many capillaries; breathing keeps the air fresh</td></tr>
+    <tr><td><strong>Fish gills</strong></td><td>Many thin filaments give a large surface area; a good blood supply; water flows over them all the time</td></tr>
+    <tr><td><strong>Plant roots</strong></td><td><strong>Root hairs</strong> give a large surface area</td></tr>
+    <tr><td><strong>Plant leaves</strong></td><td>Flat and thin; <strong>stomata</strong> let gases in and out; air spaces inside</td></tr>
+</table>
+
+<h2>4.1.3.2 Osmosis</h2>
+
+<div class="definition">
+    <strong>Osmosis</strong> is the diffusion of <strong>water</strong> from a <strong>dilute</strong> solution to a <strong>concentrated</strong> solution through a <strong>partially permeable membrane</strong>.
+</div>
+
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Osmosis" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Osmosis</text>
+<rect x="60" y="50" width="520" height="160" rx="4" fill="#e0f2fe" stroke="#2563eb" stroke-width="2"/>
+<line x1="320" y1="54" x2="320" y2="66" stroke="#1f2937" stroke-width="5"/>
+<line x1="320" y1="76" x2="320" y2="88" stroke="#1f2937" stroke-width="5"/>
+<line x1="320" y1="98" x2="320" y2="110" stroke="#1f2937" stroke-width="5"/>
+<line x1="320" y1="120" x2="320" y2="132" stroke="#1f2937" stroke-width="5"/>
+<line x1="320" y1="142" x2="320" y2="154" stroke="#1f2937" stroke-width="5"/>
+<line x1="320" y1="164" x2="320" y2="176" stroke="#1f2937" stroke-width="5"/>
+<line x1="320" y1="186" x2="320" y2="198" stroke="#1f2937" stroke-width="5"/>
+<circle cx="90.0" cy="75.0" r="5" fill="#2563eb"/>
+<circle cx="130.0" cy="100.0" r="5" fill="#2563eb"/>
+<circle cx="105.0" cy="140.0" r="5" fill="#2563eb"/>
+<circle cx="160.0" cy="70.0" r="5" fill="#2563eb"/>
+<circle cx="180.0" cy="130.0" r="5" fill="#2563eb"/>
+<circle cx="220.0" cy="90.0" r="5" fill="#2563eb"/>
+<circle cx="150.0" cy="175.0" r="5" fill="#2563eb"/>
+<circle cx="210.0" cy="170.0" r="5" fill="#2563eb"/>
+<circle cx="260.0" cy="75.0" r="5" fill="#2563eb"/>
+<circle cx="270.0" cy="130.0" r="5" fill="#2563eb"/>
+<circle cx="245.0" cy="185.0" r="5" fill="#2563eb"/>
+<circle cx="100.0" cy="190.0" r="5" fill="#2563eb"/>
+<circle cx="360.0" cy="80.0" r="5" fill="#2563eb"/>
+<circle cx="420.0" cy="185.0" r="5" fill="#2563eb"/>
+<circle cx="500.0" cy="70.0" r="5" fill="#2563eb"/>
+<circle cx="550.0" cy="150.0" r="5" fill="#2563eb"/>
+<circle cx="380.0" cy="140.0" r="5" fill="#2563eb"/>
+<circle cx="190.0" cy="105.0" r="11" fill="#b45309"/>
+<circle cx="120.0" cy="165.0" r="11" fill="#b45309"/>
+<circle cx="380.0" cy="105.0" r="11" fill="#b45309"/>
+<circle cx="430.0" cy="80.0" r="11" fill="#b45309"/>
+<circle cx="460.0" cy="130.0" r="11" fill="#b45309"/>
+<circle cx="400.0" cy="170.0" r="11" fill="#b45309"/>
+<circle cx="510.0" cy="110.0" r="11" fill="#b45309"/>
+<circle cx="540.0" cy="80.0" r="11" fill="#b45309"/>
+<circle cx="490.0" cy="180.0" r="11" fill="#b45309"/>
+<circle cx="545.0" cy="185.0" r="11" fill="#b45309"/>
+<line x1="275" y1="105" x2="361" y2="105" stroke="#dc2626" stroke-width="4"/><polygon points="368,105 358,100.5 358,109.5" fill="#dc2626"/>
+<text x="190" y="232" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Dilute solution: more water</text>
+<text x="450" y="232" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Concentrated solution: less water</text>
+<text x="320" y="44" text-anchor="middle" font-size="12" fill="#6b7280">partially permeable membrane</text>
+<circle cx="170.0" cy="258.0" r="5" fill="#2563eb"/>
+<text x="182" y="263" text-anchor="start" font-size="13" fill="#1f2937">water</text>
+<circle cx="260.0" cy="258.0" r="9" fill="#b45309"/>
+<text x="276" y="263" text-anchor="start" font-size="13" fill="#1f2937">solute, such as sugar: too big to cross</text>
+</svg>
+
+<p>A dilute solution has a lot of water and little solute. A concentrated solution has less water and more solute. So water moves <strong>towards the side with more solute</strong>.</p>
+
+<h3>Required Practical 3: Osmosis in Plant Tissue</h3>
+
+<p><strong>Aim:</strong> to find how the concentration of a salt or sugar solution affects the mass of plant tissue.</p>
+
+<ol>
+    <li>Use a <strong>cork borer</strong> to cut potato cylinders of the same width. Trim them to the same length with a scalpel, and remove any skin.</li>
+    <li><strong>Dry</strong> each one gently with a paper towel, then measure its <strong>mass</strong> and length.</li>
+    <li>Put each in a boiling tube with the same volume of a different concentration of sugar solution, such as 0.0, 0.25, 0.5, 0.75 and 1.0 mol/dm³.</li>
+    <li>Leave them all for the same time, such as 30 minutes or overnight.</li>
+    <li>Remove them, <strong>dry the surface again</strong>, and measure the new mass.</li>
+    <li>Calculate the <strong>percentage change in mass</strong> and plot it against concentration.</li>
+</ol>
+
+<table>
+    <tr><th>Variable</th><th>In this experiment</th></tr>
+    <tr><td><strong>Independent</strong> (you change)</td><td>Concentration of the solution</td></tr>
+    <tr><td><strong>Dependent</strong> (you measure)</td><td>Change in mass of the potato</td></tr>
+    <tr><td><strong>Control</strong> (you keep the same)</td><td>Volume of solution, temperature, time, size and type of potato</td></tr>
+</table>
+
+<p><strong>Reading the graph:</strong> where the line crosses <strong>zero change</strong>, the solution has the <strong>same concentration</strong> as the potato cells, so there is no net movement of water.</p>
+
+<h3>Worked Example 6: Percentage Change in Mass</h3>
+
+<pre>
+Question: A potato cylinder has a mass of 2.50 g before and
+          2.15 g after. Calculate the percentage change.
+
+change     = 2.15 − 2.50 = −0.35 g
+% change   = (−0.35 ÷ 2.50) × 100 = −14%
+
+Answer: −14%   (it lost mass, so water moved out)
+</pre>
+
+<div class="exam-tip">Why use <strong>percentage</strong> change? The cylinders do not all start with the same mass, so percentages make the comparison fair. Why <strong>dry</strong> them? Water on the surface would add to the mass.</div>
+
+<h2>4.1.3.3 Active Transport</h2>
+
+<div class="definition">
+    <strong>Active transport</strong> moves substances from a more <strong>dilute</strong> solution to a more <strong>concentrated</strong> solution, <strong>against the concentration gradient</strong>. It needs <strong>energy from respiration</strong>.
+</div>
+
 <ul>
-    <li><strong>Diffusion</strong> — net movement of particles down a concentration gradient.</li>
-    <li><strong>Osmosis</strong> — diffusion of water across a partially permeable membrane.</li>
-    <li><strong>Active transport</strong> — movement against a gradient, requires ATP.</li>
-    <li><strong>Mitosis</strong> — cell division producing two identical diploid cells.</li>
-    <li><strong>Differentiation</strong> — how cells become specialised during development.</li>
-    <li><strong>Stem cell</strong> — undifferentiated cell capable of becoming different cell types.</li>
-    <li><strong>Magnification</strong> = image size ÷ real size.</li>
+    <li><strong>Root hair cells</strong> absorb <strong>mineral ions</strong> from very dilute solutions in the soil. Plants need these ions for healthy growth.</li>
+    <li><strong>Sugar molecules</strong> are absorbed from lower concentrations in the gut into the blood, which has a higher sugar concentration. The sugar is used in respiration.</li>
+</ul>
+
+<table>
+    <tr><th></th><th>Diffusion</th><th>Osmosis</th><th>Active transport</th></tr>
+    <tr><td><strong>What moves</strong></td><td>Gases and dissolved particles</td><td>Water only</td><td>Dissolved particles</td></tr>
+    <tr><td><strong>Direction</strong></td><td>High to low concentration</td><td>Dilute to concentrated solution</td><td><strong>Low to high</strong> concentration</td></tr>
+    <tr><td><strong>Needs a membrane?</strong></td><td>No</td><td>Yes, partially permeable</td><td>Yes</td></tr>
+    <tr><td><strong>Needs energy from respiration?</strong></td><td>No</td><td>No</td><td><strong>Yes</strong></td></tr>
+</table>
+
+<h2>Exam-Style Question</h2>
+
+<p><strong>Explain why root hair cells contain many mitochondria but no chloroplasts. (4 marks)</strong></p>
+
+<ul>
+    <li>Mitochondria are where aerobic respiration happens. (1)</li>
+    <li>Respiration transfers the energy needed for active transport of mineral ions into the root. (1)</li>
+    <li>The ions are moved against the concentration gradient. (1)</li>
+    <li>Roots are underground where there is no light, so the cells cannot photosynthesise and do not need chloroplasts. (1)</li>
+</ul>
+
+<h2>Common Mistakes</h2>
+
+<table>
+    <tr><th>Mistake</th><th>Correct version</th></tr>
+    <tr><td>"Osmosis is water moving from high to low concentration"</td><td>Say from a <strong>dilute</strong> to a <strong>concentrated</strong> solution, through a partially permeable membrane</td></tr>
+    <tr><td>"Bacteria have no DNA"</td><td>They have DNA, but no nucleus</td></tr>
+    <tr><td>"Mitochondria make energy"</td><td>They are where aerobic respiration transfers energy</td></tr>
+    <tr><td>"Mitosis makes different cells"</td><td>It makes two <strong>identical</strong> cells</td></tr>
+    <tr><td>Mixing mm and μm in a magnification sum</td><td>Convert to the same unit first: × 1000 from mm to μm</td></tr>
+</table>
+
+<h2>Summary Checklist for 4.1 Cell Biology</h2>
+
+<ul>
+    <li>Compare eukaryotic and prokaryotic cells, and convert between cm, mm, μm and nm.</li>
+    <li>Name the parts of animal, plant and bacterial cells and say what each does.</li>
+    <li>Describe how to use a light microscope (Required Practical 1).</li>
+    <li>Explain how sperm, nerve, muscle, root hair, xylem and phloem cells are adapted.</li>
+    <li>Compare light and electron microscopes, and use the magnification equation.</li>
+    <li>Describe the three stages of the cell cycle and explain why mitosis is needed.</li>
+    <li>Define a stem cell, and discuss the benefits and risks of using stem cells.</li>
+    <li>Explain the factors that affect diffusion, and calculate surface area to volume ratios.</li>
+    <li>Explain osmosis, and describe Required Practical 3.</li>
+    <li>Compare diffusion, osmosis and active transport.</li>
+    <li>Describe aseptic technique, and work out the area of a zone of inhibition (Biology only).</li>
 </ul>
 
 </div>

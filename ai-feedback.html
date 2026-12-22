@@ -7,6 +7,9 @@
   <title>RAG Learning — AI Feedback</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2"></script>
   <script src="level-config.js"></script>
   <script src="supabase-config.js"></script>
@@ -690,6 +693,19 @@
     });
   }
 
+  // Maths questions and the answers to them can hold LaTeX.
+  function renderMath(el) {
+    if (!el || typeof renderMathInElement !== 'function') return;
+    renderMathInElement(el, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '\\[', right: '\\]', display: true },
+        { left: '\\(', right: '\\)', display: false },
+      ],
+      throwOnError: false,
+    });
+  }
+
   function rerenderQuestion() {
     saveDraftNow();   // keep the answer to the question being left
     const badge = document.getElementById('marksBadge');
@@ -697,6 +713,7 @@
       const q = topicQuestions[questionIndex % topicQuestions.length];
       currentQuestion = q;
       questionText.textContent = q.q;   // plain text: code and inequalities use < and >
+      renderMath(questionText);
       restoreDraft();
       const m = q.marks || 0;
       state.marks = m;
@@ -1012,6 +1029,7 @@
         </div>
       </div>`;
     feedbackPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    renderMath(feedbackBody);
   }
 
   // Non-JSON error bodies are usually a host HTML error page, so they go to
@@ -1107,6 +1125,7 @@
           AI-generated · use as a guide for what a full-mark answer looks like, not as something to memorise.
         </div>
       </div>`;
+    renderMath(el);
   }
 
   function appendShowModelButton() {
@@ -1242,6 +1261,7 @@
         </div>
       </div>`;
     feedbackPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    renderMath(feedbackBody);
   }
 
   showModelBtn.addEventListener('click', async () => {
