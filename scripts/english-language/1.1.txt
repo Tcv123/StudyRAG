@@ -1,0 +1,66 @@
+## green
+F1 | At what time did the lamp go out? | A quarter past nine | Half past nine | Nine o'clock | A quarter to nine
+F1 | What was Edda doing when the window turned black? | Winding the clock | Climbing the tower | Filling the lamp with oil | Watching the sea
+F1 | How many steps are there up to the lamp? | Ninety-one | Nineteen | Sixty-one | A hundred and one
+F2 | What does Mina plan to buy? | Bread and onions | Oranges and bread | An old radio | Onions and pigeons
+F2 | What colour is the door? | Grey | White | Black | Brown
+F2 | What is the woman who walks past carrying? | A basket of oranges | A bag of coins | A crackling radio | A loaf of bread
+F3 | What colour does the sky in the west turn? | Yellow | Purple | Grey | Red
+F3 | What does Uncle Joss tell Tam to do? | Take down the sail | Turn the boat around | Hold on to the side | Untie the anchor
+F4 | Why is Daniel's blazer too big? | His mother expects him to grow into it | It used to belong to an older brother | The school shop had run out of his size | He picked up the wrong one by mistake
+F4 | What does the girl have on her chin? | Ink | Paint | Mud | Floor polish
+F5 | What has the woman eaten in the last two days? | A crust and some berries | Berries and nothing else | A crust and some fish | Heather and river water
+F5 | Which part of the woman's body is hurt? | Her ankle | Her back | Her cheek | Her wrist
+F6 | What is kept in the tobacco tins? | Screws | Brass wheels | Clock hands | Tobacco
+F6 | What is written on the back of the small clock? | The narrator's name | Grandad's name | The word CHARITY | The name of a shop
+F7 | What time did the last train leave? | 11.40 | 12.10 | 12.15 | 11.14
+F7 | How long has Mr Pell swept the platform? | Thirty-one years | Thirteen years | Twenty-one years | Forty years
+F8 | What had grown through the letterbox? | Ivy | Grass | Roses | Mould
+F8 | How many left-hand gloves did they find? | Eleven | A hundred | Seven | Twelve
+F9 | Which colour disappears first under water? | Red | Orange | Green | Blue
+F10 | Where does Kwame practise his speech? | In the bath, on the bus and to the cat | In the corridor, on the bus and at school | In the bath, in bed and to a friend | On the stage, at home and to the cat
+## amber
+F1 | What does the passage tell us about the lamp when Edda reaches it? | Its wick has been cut | Its glass has been broken | Its oil has run out | It has been stolen
+F1 | How long has Edda been counting the steps? | For six years | Since the spring | For ninety-one nights | Since that night
+F2 | What stops when Mina gets close to the door? | The radio | The dog's barking | The traders' shouting | The whole market
+F2 | What is unusual about how the door is made? | It has no handle | It has no hinges | It has two locks | It is carved from bone
+F2 | Where is the door? | Past the last stall in the square | Behind the bread stall | Beside the pigeons in the middle | Inside a trader's shop
+F3 | How does Tam know that the situation is serious? | Joss speaks quietly | Joss starts to shout | Joss takes over the ropes | Joss says it is dangerous
+F3 | Which of these does Joss usually shout about? | The price of diesel | The colour of the sky | Tam's slow fingers | The harbour wall
+F3 | What happens to the first wave? | It comes into the boat | It breaks before it reaches them | It passes under the boat | It knocks Tam over
+F4 | Why does Daniel read the notice board? | To look as though he is busy | To find out about netball | To look for a map of the school | To check the time of the bell
+F4 | What do we learn about the girl? | She was lost herself for a year | She started school that morning | She knows Daniel's mother | She is captain of the netball team
+F5 | What does the dog do after it sees the woman? | It lies down beside her | It barks for the men | It runs back into the fog | It licks her hurt ankle
+F5 | What does the woman expect the dog to do? | Bark and give her away | Bite her on the leg | Lead her to the river | Bring her some food
+F6 | What has Mum done to the workshop? | Packed the tins into a box | Sold the brass wheels | Locked the bottom drawer | Finished making the clock
+F6 | What is special about the date on the clock? | It is the narrator's next birthday | It is the day Grandad died | It is the day it was finished | It is Grandad's birthday
+F7 | Which of these does Mr Pell do before turning the key? | He straightens the timetable | He feeds the pigeons | He answers the telephone | He locks platform three
+F7 | What is impossible about the announcement? | The station has no platform three | The station has no speakers | The 12.15 left an hour ago | The announcer is Mr Pell
+F8 | What does Rosa's brother expect? | That the job will take the morning | That the house will be empty | That they will find the keys | That the job will take all week
+F8 | What do they find that has no labels? | A drawer full of keys | A hundred paper bags | Eleven gloves | A box of tins
+F9 | What does the passage tell us about Ines's job? | She teaches people to dive | She repairs sunken ships | She photographs fish | She makes diving equipment
+F10 | How many people are watching Kwame on the stage? | Three | Eight | Nine | One
+## red
+F1 | Which statement about Edda is true, based on the passage? | Her father has died | She has lived there all her life | She cut the wick herself | She is afraid of the sea
+F2 | Which statement is true, based on the passage? | Only Mina appears to notice the door | The door opens when Mina gets near | Mina visits the door every week | The traders warn Mina about the door
+F3 | Which detail tells us that the harbour can no longer be seen? | "somebody rubbed it out" | "a pencil line" | "Now it stopped playing" | "climbed in with them"
+F4 | Which statement about the girl's words "You're lost" is true? | She already knows the answer | She is asking Daniel for help | She is repeating what he said | She is making fun of his blazer
+F5 | What can we work out about the woman? | She is hiding from the men | She owns the dog | She has just crossed the river that morning | She is waiting to be rescued
+F6 | What can we work out about Grandad? | He was making the clock as a present | He never liked visitors in the workshop | He had asked for his things to be sold | He could not remember where things came from
+F7 | How does Mr Pell feel when the last train has gone? | Pleased to have the station to himself | Worried about being there alone | Bored with doing the same jobs | Sorry that the passengers have left
+F8 | Why is the cup of tea surprising? | It is hot, but the house has been shut up | It is cold, but the bed is warm | It has been knocked over on the table | It is in the kitchen, not the bedroom
+F9 | What has happened by the end of the passage? | The line is no longer attached to anything | The air in the tank has run out | The torch has stopped working | The wreck has begun to move
+F10 | What has happened by the end of the passage? | Kwame has forgotten his speech | Kwame has finished his speech | Kwame has been sent away | Kwame has lost his voice from practising
+## w-green
+F3 | 4 | List four things from the passage about the weather or the sea. | The wind had been pushing the boat about all afternoon; The sky in the west turned yellow; The first wave slapped the side and came into the boat; The second wave was taller than the first | 1 mark for each correct detail, up to 4. Short quotations or your own words are both fine. The details must be about the weather or the sea, so nothing about Joss or Tam's fingers.
+F8 | 4 | List four things that Rosa and her brother find in the house. | A hundred folded paper bags; Eleven left-hand gloves; A drawer full of keys with no labels; A made bed with a dented pillow, or a cup of hot tea | 1 mark for each correct item, up to 4. Also accept dust, or the post on the floor. Do not accept ivy, which is at the letterbox and is not something they find while clearing.
+F7 | 4 | List four things that Mr Pell does before he hears the announcement. | He sweeps the platform; He hums a tune; He straightens the timetable; He tells the pigeons to go to bed | 1 mark for each correct action, up to 4. Also accept that he switches off the waiting-room light or turns the key.
+F4 | 2 | Give two reasons why Daniel feels out of place at his new school. | Everybody else seems to know where to go; The other pupils are in groups of two or three and he is alone | 1 mark for each reason, up to 2. Also accept that his blazer does not fit.
+## w-amber
+F1 | 4 | Give two things that are normal about the lamp and two things that are strange, using details from the passage. | Normal: the glass is not broken; Normal: it is full of oil; Strange: the wick has been cut right through; Strange: the knife beside it was buried with Edda's father | 1 mark for each correct detail, up to 4. Two must be normal and two must be strange.
+F9 | 4 | List four facts the passage gives about diving or being deep under water. | Red is the first colour to disappear; Orange goes after red; Blood would look green at that depth; Divers check their air on a gauge | 1 mark for each fact, up to 4. Also accept that divers check their line. Do not accept Ines's feelings, because they are not facts about diving.
+F10 | 4 | Give four details that show how the people leaving the audition behave or how Kwame behaves while he waits. | Some come out smiling; Some come out shrugging; Some walk away very fast; Kwame stands up, sits down and stands up again | 1 mark for each detail, up to 4.
+F5 | 4 | The question asks for four things about the dog. A student writes: "It is grey. It has amber eyes. The woman is hungry. It is friendly." Give a mark out of 4 and explain your decision. | The mark is 3; "It is grey" is correct because the muzzle is grey; "It has amber eyes" is correct; "The woman is hungry" is about the woman, so it gets no mark | 1 mark for giving 3 out of 4. 1 mark for each explanation, up to 3. "It is friendly" can be accepted because the dog lies down against her and does not bark.
+## w-red
+F6 | 6 | What does the passage tell us about Grandad? Give three points and support each one with a short quotation. | He is organised, because each kind of thing has its place: "Screws slept in tobacco tins"; He loves his collection and enjoys talking about it: he could tell you where he bought each piece "and usually did"; He cares about the narrator, because he was making a clock "with my name scratched on the back" | 1 mark for each clear point and 1 mark for each quotation that supports it, up to 6. A quotation on its own does not earn the mark for the point.
+F2 | 6 | What do we learn about the door in this passage? Give three points and explain what each one suggests. | It has no handle, which suggests that it is not meant to be opened from this side; Mina has never noticed it before, which suggests that it has only just appeared or has been hidden; Nobody else looks at it, even when they walk right past, which suggests that only Mina can see it | 1 mark for each correct detail and 1 mark for a sensible suggestion about it, up to 6. Accept other details, such as the colour, or the radio stopping.
