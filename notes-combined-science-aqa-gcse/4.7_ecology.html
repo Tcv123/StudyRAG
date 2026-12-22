@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.7 — Ecology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.7 Ecology</h1>
+<p class="spec-ref">AQA GCSE Combined Science: Trilogy (8464) &mdash; Biology Paper 2</p>
+
+<p>Ecology is the study of how living things interact with each other and with their surroundings. This topic covers communities, how to sample them, how carbon and water are recycled, and how people affect biodiversity. Everything on this page is needed for both <strong>Foundation and Higher Tier</strong>.</p>
+
+<h2>4.7.1.1 Communities</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Individual</strong></td><td>One organism</td></tr>
+    <tr><td><strong>Population</strong></td><td>All the organisms of <strong>one species</strong> in a habitat</td></tr>
+    <tr><td><strong>Community</strong></td><td>All the populations of <strong>different species</strong> in a habitat</td></tr>
+    <tr><td><strong>Habitat</strong></td><td>The place where an organism lives</td></tr>
+    <tr><td><strong>Ecosystem</strong></td><td>The <strong>interaction</strong> of a <strong>community</strong> of living organisms with the <strong>non-living</strong> parts of their environment</td></tr>
+</table>
+
+<h3>Competition</h3>
+
+<p>To survive and reproduce, organisms need materials from their surroundings and from other living things.</p>
+
+<ul>
+    <li><strong>Plants</strong> compete for <strong>light, space, water and mineral ions</strong> from the soil.</li>
+    <li><strong>Animals</strong> compete for <strong>food, mates and territory</strong>.</li>
+</ul>
+
+<h3>Interdependence</h3>
+
+<div class="definition">
+    <strong>Interdependence</strong> means that each species in a community <strong>depends on others</strong> for things such as <strong>food, shelter, pollination and seed dispersal</strong>. If one species is removed, it can affect the <strong>whole community</strong>.
+</div>
+
+<div class="definition">
+    A <strong>stable community</strong> is one where all the species and environmental factors are <strong>in balance</strong>, so that population sizes stay <strong>fairly constant</strong>.
+</div>
+
+<h3>Worked Example 1: Effects on a Food Web</h3>
+
+<pre>
+Question: Grass is eaten by rabbits and by voles. Foxes eat both.
+          A disease kills most of the rabbits. Suggest what might
+          happen to the number of voles.
+
+One answer:  Voles may INCREASE, because there is less
+             competition for grass.
+Another:     Voles may DECREASE, because foxes have fewer
+             rabbits to eat, so they eat more voles.
+
+Either gets the marks, if you give the reason.
+</pre>
+
+<h2>4.7.1.2 Abiotic Factors</h2>
+
+<div class="definition">
+    An <strong>abiotic factor</strong> is a <strong>non-living</strong> factor that affects a community.
+</div>
+
+<table>
+    <tr><th>Abiotic factor</th><th>Example of its effect</th></tr>
+    <tr><td><strong>Light intensity</strong></td><td>Few plants can grow on a dark forest floor</td></tr>
+    <tr><td><strong>Temperature</strong></td><td>Affects the rate of photosynthesis and which species can live there</td></tr>
+    <tr><td><strong>Moisture levels</strong></td><td>Some plants cannot grow in waterlogged or very dry soil</td></tr>
+    <tr><td><strong>Soil pH and mineral content</strong></td><td>Low nitrate levels stunt plant growth</td></tr>
+    <tr><td><strong>Wind intensity and direction</strong></td><td>Strong wind makes plants lose water faster</td></tr>
+    <tr><td><strong>Carbon dioxide levels</strong> (for plants)</td><td>Affects the rate of photosynthesis</td></tr>
+    <tr><td><strong>Oxygen levels</strong> (for aquatic animals)</td><td>Fish die if there is too little oxygen in the water</td></tr>
+</table>
+
+<h2>4.7.1.3 Biotic Factors</h2>
+
+<div class="definition">
+    A <strong>biotic factor</strong> is a <strong>living</strong> factor that affects a community.
+</div>
+
+<ul>
+    <li>the <strong>availability of food</strong></li>
+    <li><strong>new predators</strong> arriving</li>
+    <li><strong>new pathogens</strong> (disease)</li>
+    <li>one species <strong>outcompeting</strong> another, so that there are too few left to breed. For example, grey squirrels have outcompeted red squirrels in most of the UK.</li>
+</ul>
+
+<div class="exam-tip">To explain a change in a community, build a <strong>chain of reasons</strong>: what changed, which organism it affects first, and what that does to the next one. "It would affect the food chain" is not enough.</div>
+
+<h2>4.7.1.4 Adaptations</h2>
+
+<div class="definition">
+    An <strong>adaptation</strong> is a feature that lets an organism <strong>survive in the conditions</strong> where it normally lives.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Examples</th></tr>
+    <tr><td><strong>Structural</strong></td><td>A feature of the <strong>body</strong></td><td>A polar bear's thick white fur; a cactus's spines</td></tr>
+    <tr><td><strong>Behavioural</strong></td><td>How the organism <strong>acts</strong></td><td>Birds flying south for winter; huddling to keep warm</td></tr>
+    <tr><td><strong>Functional</strong></td><td>A process <strong>inside</strong> the body</td><td>A camel producing very little urine; hibernation</td></tr>
+</table>
+
+<p><strong>A cactus in a desert</strong> has spines instead of leaves, which reduces water loss; a thick stem that stores water; and shallow, wide-spreading roots that absorb water over a large area.</p>
+
+<div class="definition">
+    <strong>Extremophiles</strong> live in very <strong>extreme</strong> environments, such as places with <strong>high temperature, high pressure or high salt concentration</strong>. Bacteria that live in <strong>deep sea vents</strong> are extremophiles.
+</div>
+
+<h2>4.7.2.1 Levels of Organisation</h2>
+
+<div class="definition">
+    <strong>Producers</strong> make their own food. They are <strong>photosynthetic organisms</strong>, usually green plants or algae, and they make the <strong>biomass</strong> for life on Earth.
+</div>
+
+<div class="definition">
+    <code>producer → primary consumer → secondary consumer → tertiary consumer</code>
+</div>
+
+<p>For example: grass → grasshopper → frog → hawk. The arrow means "<strong>is eaten by</strong>". It shows the direction in which <strong>biomass and energy</strong> move.</p>
+
+<p><strong>Predators</strong> kill and eat other animals. The animals that are eaten are <strong>prey</strong>.</p>
+
+<h3>Predator-Prey Cycles</h3>
+
+<svg viewBox="0 0 660 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Predator and prey numbers" style="width:100%;max-width:660px;margin:20px auto;display:block;">
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Predator and prey numbers</text>
+<line x1="80" y1="260" x2="613" y2="260" stroke="#1f2937" stroke-width="2"/><polygon points="620,260 610,255.5 610,264.5" fill="#1f2937"/><line x1="80" y1="260" x2="80" y2="62" stroke="#1f2937" stroke-width="2"/><polygon points="80,55 75.5,65 84.5,65" fill="#1f2937"/><text x="350" y="302" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Time</text><text transform="translate(34,157.5) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Number of animals</text>
+<polyline points="80,190 88.3,175.6 96.7,159.7 105,143.6 113.3,128.2 121.7,114.6 130,103.8 138.3,96.5 146.7,93.2 155,94.1 163.3,99.1 171.7,107.9 180,120 188.3,134.4 196.7,150.3 205,166.4 213.3,181.8 221.7,195.4 230,206.2 238.3,213.5 246.7,216.8 255,215.9 263.3,210.9 271.7,202.1 280,190 288.3,175.6 296.7,159.7 305,143.6 313.3,128.2 321.7,114.6 330,103.8 338.3,96.5 346.7,93.2 355,94.1 363.3,99.1 371.7,107.9 380,120 388.3,134.4 396.7,150.3 405,166.4 413.3,181.8 421.7,195.4 430,206.2 438.3,213.5 446.7,216.8 455,215.9 463.3,210.9 471.7,202.1 480,190 488.3,175.6 496.7,159.7 505,143.6 513.3,128.2 521.7,114.6 530,103.8 538.3,96.5 546.7,93.2 555,94.1 563.3,99.1 571.7,107.9 580,120" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="80,235.7 88.3,235.7 96.7,233.2 105,228.5 113.3,221.9 121.7,213.7 130,204.6 138.3,195.2 146.7,186.2 155,178 163.3,171.4 171.7,166.7 180,164.3 188.3,164.3 196.7,166.8 205,171.5 213.3,178.1 221.7,186.3 230,195.4 238.3,204.8 246.7,213.8 255,222 263.3,228.6 271.7,233.3 280,235.7 288.3,235.7 296.7,233.2 305,228.5 313.3,221.9 321.7,213.7 330,204.6 338.3,195.2 346.7,186.2 355,178 363.3,171.4 371.7,166.7 380,164.3 388.3,164.3 396.7,166.8 405,171.5 413.3,178.1 421.7,186.3 430,195.4 438.3,204.8 446.7,213.8 455,222 463.3,228.6 471.7,233.3 480,235.7 488.3,235.7 496.7,233.2 505,228.5 513.3,221.9 521.7,213.7 530,204.6 538.3,195.2 546.7,186.2 555,178 563.3,171.4 571.7,166.7 580,164.3" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="585" y="84" text-anchor="start" font-size="14" font-weight="bold" fill="#2563eb">prey</text>
+<text x="585" y="190" text-anchor="start" font-size="14" font-weight="bold" fill="#dc2626">predator</text>
+</svg>
+
+<p>In a stable community, the numbers of predators and prey <strong>rise and fall in cycles</strong>:</p>
+
+<ol>
+    <li>If the number of <strong>prey</strong> rises, there is more food for the predators.</li>
+    <li>So the number of <strong>predators</strong> rises a little <strong>later</strong>.</li>
+    <li>More predators eat more prey, so the number of prey <strong>falls</strong>.</li>
+    <li>Then there is less food, so the number of predators <strong>falls</strong> too. The cycle starts again.</li>
+</ol>
+
+<div class="exam-tip">The predator line always <strong>lags behind</strong> the prey line, because it takes time for predators to breed. The predator line is usually <strong>lower</strong> too.</div>
+
+<h3>Sampling</h3>
+
+<div class="definition">
+    <strong>Abundance</strong> is <strong>how many</strong> organisms there are. <strong>Distribution</strong> is <strong>where</strong> they are.
+</div>
+
+<div class="definition">
+    A <strong>quadrat</strong> is a square frame used to <strong>sample</strong> an area. A <strong>transect</strong> is a line across a habitat, used to see how the distribution <strong>changes</strong> along it.
+</div>
+
+<svg viewBox="0 0 680 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two ways to sample a field" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+<text x="340" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Two ways to sample a field</text>
+<rect x="30" y="50" width="270" height="160" rx="0" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<rect x="50" y="70" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="120" y="150" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="190" y="80" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="240" y="160" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="90" y="100" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="160" y="175" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="255" y="65" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<text x="165" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Random quadrats</text>
+<text x="165" y="254" text-anchor="middle" font-size="13" fill="#6b7280">to estimate how many there are</text>
+<defs><linearGradient id="shade"><stop offset="0" stop-color="#14532d" stop-opacity="0.55"/><stop offset="1" stop-color="#f0fdf4"/></linearGradient></defs><rect x="380" y="50" width="270" height="160" fill="url(#shade)" stroke="#16a34a" stroke-width="2"/>
+<line x1="390" y1="130" x2="640" y2="130" stroke="#b45309" stroke-width="4"/>
+<rect x="398" y="104" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="448" y="104" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="498" y="104" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="548" y="104" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<rect x="598" y="104" width="24" height="24" rx="0" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+<text x="400" y="72" text-anchor="start" font-size="14" font-weight="bold" fill="#fff">shade</text>
+<text x="638" y="72" text-anchor="end" font-size="14" font-weight="bold" fill="#1f2937">sun</text>
+<text x="515" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Transect</text>
+<text x="515" y="254" text-anchor="middle" font-size="13" fill="#6b7280">to see how distribution changes</text>
+</svg>
+
+<h3>Required Practical 7: Field Investigation</h3>
+
+<p><strong>Part 1. Estimate the size of a population</strong></p>
+
+<ol>
+    <li>Use two tape measures to mark out an area.</li>
+    <li>Use a <strong>random number generator</strong> to pick coordinates, so that you do not choose where to sample. This avoids <strong>bias</strong>.</li>
+    <li>Put the quadrat at each point and <strong>count</strong> the plants, such as daisies.</li>
+    <li>Repeat at least <strong>10 times</strong>, and calculate the <strong>mean</strong> per quadrat.</li>
+    <li>Scale up to the whole area.</li>
+</ol>
+
+<div class="definition">
+    <code>estimated population = (total area ÷ area of one quadrat) × mean number per quadrat</code>
+</div>
+
+<p><strong>Part 2. How does a factor affect distribution?</strong></p>
+
+<ol>
+    <li>Lay a tape measure as a <strong>transect</strong>, for example from the shade of a tree out into the open.</li>
+    <li>Put a quadrat down at <strong>regular intervals</strong>, such as every 2 m, and count the plants.</li>
+    <li>At each point, measure an <strong>abiotic factor</strong>, such as light intensity with a <strong>light meter</strong>.</li>
+    <li>Repeat with more transects and calculate means.</li>
+</ol>
+
+<h3>Worked Example 2: Estimating a Population</h3>
+
+<pre>
+Question: A field is 60 m by 40 m. A student uses a quadrat
+          measuring 0.5 m by 0.5 m. The mean number of daisies
+          per quadrat is 3.2. Estimate the number in the field.
+
+Area of field    = 60 × 40   = 2400 m²
+Area of quadrat  = 0.5 × 0.5 = 0.25 m²
+Quadrats that fit = 2400 ÷ 0.25 = 9600
+Population       = 9600 × 3.2 = 30 720
+
+Answer: about 31 000 daisies
+</pre>
+
+<div class="exam-tip">Know when to use each method. Use <strong>random</strong> quadrats to <strong>estimate a number</strong>. Use a <strong>transect</strong> when you expect a <strong>change</strong> across the area. A quadrat of side 0.5 m has an area of <strong>0.25 m²</strong>, not 0.5 m².</div>
+
+<h3>Mean, Median and Mode</h3>
+
+<pre>
+Data: 2, 5, 3, 5, 10
+
+Mean:    (2 + 5 + 3 + 5 + 10) ÷ 5 = 5
+Median:  in order 2, 3, 5, 5, 10, so the middle value is 5
+Mode:    5 is the most common
+</pre>
+
+<h2>4.7.2.2 How Materials are Cycled</h2>
+
+<p>All materials in the living world are <strong>recycled</strong>. They provide the building blocks for future organisms.</p>
+
+<h3>The Carbon Cycle</h3>
+
+<svg viewBox="0 0 720 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The carbon cycle" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">The carbon cycle</text>
+<rect x="240" y="40" width="240" height="50" rx="8" fill="#e0f2fe" stroke="#2563eb" stroke-width="2"/><text x="360" y="70" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Carbon dioxide in the air</text>
+<rect x="20" y="180" width="130" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="85" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Plants</text>
+<rect x="230" y="180" width="130" height="50" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="295" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Animals</text>
+<rect x="230" y="300" width="200" height="50" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="330" y="321.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Microorganisms</text><text x="330" y="338.5" text-anchor="middle" font-size="13" fill="#1f2937">(decomposers)</text>
+<rect x="570" y="180" width="130" height="50" rx="8" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/><text x="635" y="201.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Fossil fuels</text><text x="635" y="218.5" text-anchor="middle" font-size="13" fill="#1f2937">and wood</text>
+<line x1="238" y1="65" x2="65.9" y2="174.2" stroke="#15803d" stroke-width="3"/><polygon points="60,178 70.9,176.4 66.1,168.8" fill="#15803d"/>
+<text x="80" y="105" text-anchor="middle" font-size="13" font-weight="bold" fill="#15803d">photosynthesis</text>
+<line x1="115" y1="178" x2="255.9" y2="96.5" stroke="#dc2626" stroke-width="2.5"/><polygon points="262,93 251.1,94.1 255.6,101.9" fill="#dc2626"/>
+<text x="190" y="168" text-anchor="middle" font-size="13" fill="#dc2626">respiration</text>
+<line x1="300" y1="178" x2="327.7" y2="99.6" stroke="#dc2626" stroke-width="2.5"/><polygon points="330,93 322.4,101 330.9,104" fill="#dc2626"/>
+<text x="326" y="150" text-anchor="start" font-size="13" fill="#dc2626">respiration</text>
+<line x1="152" y1="205" x2="221" y2="205" stroke="#1f2937" stroke-width="2.5"/><polygon points="228,205 218,200.5 218,209.5" fill="#1f2937"/>
+<text x="190" y="222" text-anchor="middle" font-size="13" fill="#1f2937">feeding</text>
+<line x1="85" y1="232" x2="222.1" y2="321.2" stroke="#1f2937" stroke-width="2"/><polygon points="228,325 222,315.8 217.1,323.3" fill="#1f2937"/>
+<text x="120" y="300" text-anchor="middle" font-size="13" fill="#1f2937">death, waste</text>
+<line x1="300" y1="232" x2="314.4" y2="291.2" stroke="#1f2937" stroke-width="2"/><polygon points="316,298 318,287.2 309.3,289.3" fill="#1f2937"/>
+<text x="318" y="262" text-anchor="start" font-size="13" fill="#1f2937">death, waste</text>
+<path d="M 432 325 C 510 300, 500 160, 440 98" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="436,93 438.3,103.8 445.5,98.5" fill="#dc2626"/>
+<text x="494" y="262" text-anchor="start" font-size="13" fill="#dc2626">respiration</text>
+<line x1="630" y1="178" x2="476.2" y2="96.3" stroke="#dc2626" stroke-width="2.5"/><polygon points="470,93 476.8,101.7 481,93.8" fill="#dc2626"/>
+<text x="590" y="130" text-anchor="start" font-size="13" fill="#dc2626">combustion</text>
+</svg>
+
+<table>
+    <tr><th>Process</th><th>What it does to carbon</th></tr>
+    <tr><td><strong>Photosynthesis</strong></td><td><strong>Removes</strong> carbon dioxide from the air. Plants use it to make glucose</td></tr>
+    <tr><td><strong>Feeding</strong></td><td>Passes carbon compounds along the food chain</td></tr>
+    <tr><td><strong>Respiration</strong> (plants, animals and microorganisms)</td><td><strong>Returns</strong> carbon dioxide to the air</td></tr>
+    <tr><td><strong>Decay</strong> by microorganisms</td><td>Breaks down dead matter and waste. The microorganisms respire, returning carbon dioxide</td></tr>
+    <tr><td><strong>Combustion</strong> of fossil fuels and wood</td><td><strong>Returns</strong> carbon dioxide to the air</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Microorganisms</strong> (decomposers) are vital. They return <strong>carbon</strong> to the atmosphere as <strong>carbon dioxide</strong>, and <strong>mineral ions</strong> to the <strong>soil</strong> for plants to use.
+</div>
+
+<div class="exam-tip"><strong>Photosynthesis is the only process</strong> in the cycle that takes carbon dioxide <strong>out</strong> of the air. When you explain decay, say that the microorganisms <strong>respire</strong>. That is how the carbon dioxide gets back.</div>
+
+<h3>The Water Cycle</h3>
+
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The water cycle" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">The water cycle</text>
+<circle cx="660" cy="62" r="26" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+<path d="M 20 290 L 20 230 L 130 130 L 220 210 L 330 262 L 440 290 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<path d="M 330 262 L 440 290 L 700 290 L 700 262 Z" fill="#93c5fd"/>
+<text x="570" y="282" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">sea</text>
+<path d="M 140 90 a 26 26 0 0 1 48 -16 a 30 30 0 0 1 56 4 a 22 22 0 0 1 4 42 l -96 0 a 20 20 0 0 1 -12 -30 z" fill="#f1f5f9" stroke="#6b7280" stroke-width="2"/>
+<text x="195" y="104" text-anchor="middle" font-size="13" fill="#1f2937">clouds</text>
+<line x1="160" y1="130" x2="152" y2="160" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="180" y1="130" x2="172" y2="160" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="200" y1="130" x2="192" y2="160" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="220" y1="130" x2="212" y2="160" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="245" y="155" text-anchor="start" font-size="13" font-weight="bold" fill="#2563eb">3. precipitation</text>
+<line x1="560" y1="250" x2="560" y2="167" stroke="#dc2626" stroke-width="2.5"/><polygon points="560,160 555.5,170 564.5,170" fill="#dc2626"/>
+<text x="572" y="205" text-anchor="start" font-size="13" font-weight="bold" fill="#dc2626">1. evaporation</text>
+<line x1="540" y1="95" x2="277" y2="92.1" stroke="#6b7280" stroke-width="2.5"/><polygon points="270,92 280,96.6 280.1,87.6" fill="#6b7280"/>
+<text x="410" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">2. rises, cools and condenses</text>
+<line x1="240" y1="232" x2="323.6" y2="269.2" stroke="#2563eb" stroke-width="2.5"/><polygon points="330,272 322.6,263.8 319,272" fill="#2563eb"/>
+<text x="150" y="262" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">4. rivers and</text>
+<text x="150" y="278" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">groundwater</text>
+<line x1="300" y1="235" x2="300" y2="187" stroke="#15803d" stroke-width="2.5"/><polygon points="300,180 295.5,190 304.5,190" fill="#15803d"/>
+<text x="310" y="215" text-anchor="start" font-size="13" fill="#15803d">transpiration</text>
+</svg>
+
+<ol>
+    <li>Energy from the Sun makes water <strong>evaporate</strong> from seas, rivers and lakes. Plants release water vapour by <strong>transpiration</strong>.</li>
+    <li>The water vapour rises, cools and <strong>condenses</strong> to form clouds.</li>
+    <li>It falls as <strong>precipitation</strong>: rain, snow or hail.</li>
+    <li>It runs through rivers and the ground, and <strong>drains into the seas</strong>.</li>
+</ol>
+
+<p>The water cycle provides <strong>fresh water</strong> for plants and animals on land.</p>
+
+<h2>4.7.3.1 Biodiversity</h2>
+
+<div class="definition">
+    <strong>Biodiversity</strong> is the <strong>variety of all the different species</strong> of organisms on Earth, or within an ecosystem.
+</div>
+
+<p>A <strong>great biodiversity</strong> makes ecosystems <strong>stable</strong>. Each species depends <strong>less</strong> on any one other species for food, shelter and keeping the environment right. If one is lost, there are others.</p>
+
+<p>The future of humans depends on a good level of biodiversity. Many human activities are <strong>reducing</strong> it, and only recently have measures been taken to try to stop this.</p>
+
+<h2>4.7.3.2 Waste Management</h2>
+
+<p>The human <strong>population is growing</strong> and <strong>living standards are rising</strong>. So we use <strong>more resources</strong> and make <strong>more waste</strong>. If waste is not handled properly, it causes <strong>pollution</strong>:</p>
+
+<table>
+    <tr><th>Where</th><th>Pollution from</th></tr>
+    <tr><td><strong>Water</strong></td><td>Sewage, fertiliser, toxic chemicals</td></tr>
+    <tr><td><strong>Air</strong></td><td>Smoke and acidic gases</td></tr>
+    <tr><td><strong>Land</strong></td><td>Landfill and toxic chemicals</td></tr>
+</table>
+
+<p>Pollution <strong>kills plants and animals</strong>, which can <strong>reduce biodiversity</strong>.</p>
+
+<h2>4.7.3.3 Land Use</h2>
+
+<p>Humans reduce the land available for other species by <strong>building, quarrying, farming and dumping waste</strong>.</p>
+
+<p><strong>Peat bogs</strong> are destroyed to make garden <strong>compost</strong> cheaply. This:</p>
+
+<ul>
+    <li><strong>reduces the area</strong> of this habitat, and so the variety of plants, animals and microorganisms that live there</li>
+    <li><strong>releases carbon dioxide</strong> when the peat decays or is burned</li>
+</ul>
+
+<p>There is a <strong>conflict</strong> here. Cheap compost helps people to grow more food, but peat bogs need to be kept as habitats and as stores of carbon.</p>
+
+<h2>4.7.3.4 Deforestation</h2>
+
+<div class="definition">
+    <strong>Deforestation</strong> is the large-scale cutting down of trees.
+</div>
+
+<p>In <strong>tropical areas</strong> it is done to:</p>
+
+<ul>
+    <li>provide land for <strong>cattle</strong> and <strong>rice fields</strong></li>
+    <li>grow crops for <strong>biofuels</strong></li>
+</ul>
+
+<p><strong>Effects:</strong> habitats are lost, so biodiversity falls. Fewer trees take in carbon dioxide by photosynthesis. Burning the wood, and microorganisms that decay it, <strong>release carbon dioxide</strong>.</p>
+
+<h2>4.7.3.5 Global Warming</h2>
+
+<p>Levels of <strong>carbon dioxide</strong> and <strong>methane</strong> in the atmosphere are <strong>increasing</strong>, and they contribute to <strong>global warming</strong>.</p>
+
+<p><strong>Biological consequences:</strong></p>
+
+<ul>
+    <li><strong>Loss of habitat</strong>, for example as sea levels rise and ice melts.</li>
+    <li>Changes in <strong>distribution</strong>. Species move to places where the temperature or rainfall now suits them.</li>
+    <li>Changes in <strong>migration</strong> patterns.</li>
+    <li>Some species may become <strong>extinct</strong>, so biodiversity falls.</li>
+</ul>
+
+<p>Scientists agree about global warming on the basis of <strong>thousands of peer-reviewed publications</strong>.</p>
+
+<h2>4.7.3.6 Maintaining Biodiversity</h2>
+
+<table>
+    <tr><th>Programme</th><th>How it helps</th></tr>
+    <tr><td><strong>Breeding programmes</strong> for endangered species</td><td>Raise numbers, so that animals can be released into the wild</td></tr>
+    <tr><td><strong>Protecting and regenerating rare habitats</strong></td><td>Keeps the places that rare species need</td></tr>
+    <tr><td><strong>Field margins and hedgerows</strong> on farms that grow only one crop</td><td>Give food and shelter to more species</td></tr>
+    <tr><td><strong>Reducing deforestation and carbon dioxide emissions</strong></td><td>Protects habitats and slows global warming</td></tr>
+    <tr><td><strong>Recycling</strong> instead of dumping waste in landfill</td><td>Uses less land and fewer raw materials</td></tr>
+</table>
+
+<p><strong>Conflicting pressures:</strong> these programmes cost money. Protecting land can affect the jobs and food of local people. Farmers lose some crop land to hedgerows. A good answer weighs up both sides.</p>
+
+<h2>Exam-Style Question</h2>
+
+<p><strong>Explain how cutting down and burning a large area of tropical forest increases carbon dioxide in the atmosphere. (4 marks)</strong></p>
+
+<ul>
+    <li>Burning the wood releases carbon dioxide. (1)</li>
+    <li>Microorganisms decay the dead plant material. (1)</li>
+    <li>They respire, which releases carbon dioxide. (1)</li>
+    <li>There are fewer trees to take in carbon dioxide by photosynthesis. (1)</li>
+</ul>
+
+<h2>Common Mistakes</h2>
+
+<table>
+    <tr><th>Mistake</th><th>Correct version</th></tr>
+    <tr><td>"A community is all of one species"</td><td>That is a <strong>population</strong>. A community is all the different species</td></tr>
+    <tr><td>Arrow in a food chain pointing to what is eaten</td><td>It points to <strong>the eater</strong></td></tr>
+    <tr><td>"Plants compete for food"</td><td>Plants compete for light, space, water and mineral ions</td></tr>
+    <tr><td>"Throw the quadrat at random"</td><td>Use a <strong>random number generator</strong> to pick coordinates</td></tr>
+    <tr><td>"Decomposers release carbon dioxide by decaying"</td><td>They <strong>respire</strong>, which releases it</td></tr>
+</table>
+
+<h2>Summary Checklist for 4.7 Ecology</h2>
+
+<ul>
+    <li>Define population, community, habitat and ecosystem.</li>
+    <li>Give what plants and animals compete for, and explain interdependence.</li>
+    <li>List abiotic and biotic factors, and explain how a change in one affects a community.</li>
+    <li>Give structural, behavioural and functional adaptations, and describe extremophiles.</li>
+    <li>Describe food chains and explain predator-prey cycles.</li>
+    <li>Describe Required Practical 7, and estimate a population from quadrat data.</li>
+    <li>Describe the carbon and water cycles, and the role of microorganisms.</li>
+    <li>Explain why biodiversity matters, and how waste, land use, deforestation and global warming reduce it.</li>
+    <li>Evaluate programmes that maintain biodiversity.</li>
+</ul>
+
+</div>
+</body>
+</html>

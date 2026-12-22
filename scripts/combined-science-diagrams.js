@@ -1,4 +1,7 @@
-/* Physics diagrams for the Combined Science notes, drawn from a few helpers. */
+/*
+ * Physics diagrams for the Combined Science notes, drawn from a few helpers.
+ * `draw` exports the helpers for combined-science-diagrams-biology.js.
+ */
 const BLUE = '#2563eb', NAVY = '#1e40af', RED = '#dc2626', GREEN = '#15803d', AMBER = '#b45309', INK = '#1f2937', GREY = '#6b7280';
 const n = v => Math.round(v * 10) / 10;
 
@@ -60,7 +63,8 @@ const shell = (x, y, r, count, start = -90) => C(x, y, r, 'none', '#93c5fd') +
 const pole = (x, y, w, h, t, red) => R(x, y, w, h, red ? '#fee2e2' : '#dbeafe', red ? RED : BLUE, 0) + T(x + w / 2, y + h / 2 + 6, t, { bold: true, size: 18, fill: red ? RED : BLUE });
 const wave = (x0, y0, len, a, cycles) => curve(t => [x0 + len * t, y0 - a * Math.sin(2 * Math.PI * cycles * t)], 0, 1);
 
-const d = module.exports = {};
+const d = {};
+module.exports = Object.assign(d, { draw: { T, L, A, R, C, D, W, curve, axes, svg, head } });
 
 d.symbols = svg('Circuit symbols you need to know', 700, 420, ...symbols.map(([name, draw], i) => {
   const x = 95 + (i % 4) * 170, y = 80 + Math.floor(i / 4) * 95;

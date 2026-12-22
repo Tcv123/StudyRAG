@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.5 — Homeostasis and Response</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.5 Homeostasis and Response</h1>
+<p class="spec-ref">AQA GCSE Combined Science: Trilogy (8464) &mdash; Biology Paper 2</p>
+
+<p>Your cells only work well in a narrow range of conditions. This topic is about how the body detects changes and responds to them, using the <strong>nervous system</strong> for fast responses and <strong>hormones</strong> for slower ones. Points marked <strong>(Higher)</strong> are for Higher Tier only.</p>
+
+<h2>4.5.1 Homeostasis</h2>
+
+<div class="definition">
+    <strong>Homeostasis</strong> is the regulation of the <strong>internal conditions</strong> of a cell or organism, to keep the <strong>best conditions</strong> for it to work, in response to <strong>internal and external changes</strong>.
+</div>
+
+<p>Homeostasis keeps conditions right for <strong>enzyme action</strong> and all cell functions. In the human body it controls:</p>
+
+<ul>
+    <li><strong>blood glucose concentration</strong></li>
+    <li><strong>body temperature</strong></li>
+    <li><strong>water levels</strong></li>
+</ul>
+
+<p>These automatic control systems may use <strong>nervous</strong> responses or <strong>chemical</strong> responses (hormones). Every one has three parts:</p>
+
+<table>
+    <tr><th>Part</th><th>What it does</th><th>Examples</th></tr>
+    <tr><td><strong>Receptor</strong></td><td>Detects a <strong>stimulus</strong> (a change in the environment)</td><td>Cells in the skin or eyes</td></tr>
+    <tr><td><strong>Coordination centre</strong></td><td>Receives and processes the information</td><td>Brain, spinal cord, pancreas</td></tr>
+    <tr><td><strong>Effector</strong></td><td>Brings about the <strong>response</strong> that restores the best conditions</td><td>Muscles and glands</td></tr>
+</table>
+
+<div class="exam-tip">If you are asked what homeostasis is, do not only write "keeping things the same". The mark scheme wants <strong>internal conditions</strong>, kept at the <strong>optimum</strong>, in response to <strong>changes</strong>.</div>
+
+<h2>4.5.2 The Human Nervous System</h2>
+
+<p>The nervous system lets you <strong>react to your surroundings</strong> and <strong>coordinate your behaviour</strong>.</p>
+
+<div class="definition">
+    The <strong>central nervous system (CNS)</strong> is the <strong>brain and spinal cord</strong>. Information travels along <strong>neurones</strong> as <strong>electrical impulses</strong>.
+</div>
+
+<div class="definition">
+    <code>stimulus → receptor → coordinator → effector → response</code>
+</div>
+
+<h3>The Reflex Arc</h3>
+
+<div class="definition">
+    A <strong>reflex action</strong> is <strong>automatic</strong> and <strong>rapid</strong>. It does <strong>not involve the conscious part of the brain</strong>. Reflexes matter because they <strong>protect the body from harm</strong>.
+</div>
+
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A reflex arc" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">A reflex arc</text>
+<rect x="20" y="60" width="130" height="46" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="85" y="79.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Receptor</text><text x="85" y="96.5" text-anchor="middle" font-size="13" fill="#1f2937">in the skin</text>
+<rect x="20" y="240" width="130" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="85" y="259.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Effector</text><text x="85" y="276.5" text-anchor="middle" font-size="13" fill="#1f2937">a muscle</text>
+<ellipse cx="560" cy="175" rx="130" ry="125" fill="#f8fafc" stroke="#6b7280" stroke-width="2"/>
+<text x="560" y="72" text-anchor="middle" font-size="14" font-weight="bold" fill="#6b7280">spinal cord</text>
+<line x1="152" y1="83" x2="500" y2="110" stroke="#dc2626" stroke-width="4"/>
+<line x1="300" y1="94.5" x2="323" y2="96.4" stroke="#dc2626" stroke-width="4"/><polygon points="330,97 320.4,91.7 319.6,100.6" fill="#dc2626"/>
+<text x="290" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">sensory neurone</text>
+<line x1="520" y1="122" x2="572" y2="158" stroke="#7c3aed" stroke-width="4"/>
+<line x1="572" y1="158" x2="558" y2="212" stroke="#7c3aed" stroke-width="4"/>
+<text x="582" y="172" text-anchor="start" font-size="13" font-weight="bold" fill="#7c3aed">relay neurone</text>
+<line x1="540" y1="226" x2="161" y2="261.3" stroke="#2563eb" stroke-width="4"/><polygon points="154,262 164.4,265.5 163.6,256.6" fill="#2563eb"/>
+<text x="300" y="285" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">motor neurone</text>
+<circle cx="510" cy="116" r="11" fill="none" stroke="#b45309" stroke-width="2"/>
+<circle cx="549" cy="220" r="11" fill="none" stroke="#b45309" stroke-width="2"/>
+<text x="540" y="98" text-anchor="middle" font-size="13" fill="#b45309">synapse</text>
+<text x="585" y="243" text-anchor="middle" font-size="13" fill="#b45309">synapse</text>
+<text x="85" y="45" text-anchor="middle" font-size="13" fill="#1f2937">stimulus: heat</text>
+<text x="85" y="308" text-anchor="middle" font-size="13" fill="#1f2937">response: hand moves</text>
+</svg>
+
+<p>What happens when you touch something hot:</p>
+
+<ol>
+    <li><strong>Receptors</strong> in the skin detect the heat (the stimulus).</li>
+    <li>An impulse passes along a <strong>sensory neurone</strong> to the spinal cord.</li>
+    <li>At a <strong>synapse</strong>, a <strong>chemical</strong> is released. It diffuses across the gap and starts an impulse in the <strong>relay neurone</strong>.</li>
+    <li>The impulse crosses another synapse to a <strong>motor neurone</strong>.</li>
+    <li>The motor neurone carries it to the <strong>effector</strong>, a muscle.</li>
+    <li>The muscle <strong>contracts</strong> and pulls your hand away (the response).</li>
+</ol>
+
+<div class="definition">
+    A <strong>synapse</strong> is a <strong>gap</strong> between two neurones. Electrical impulses cannot cross it, so a <strong>chemical diffuses</strong> across.
+</div>
+
+<div class="exam-tip">Say <strong>impulse</strong> or <strong>electrical impulse</strong>. "Message" and "signal" may not get the mark. Learn the order: <strong>s</strong>ensory, <strong>r</strong>elay, <strong>m</strong>otor.</div>
+
+<h3>Required Practical 6: Reaction Time</h3>
+
+<p><strong>Aim:</strong> to find how a factor, such as caffeine, affects human reaction time.</p>
+
+<ol>
+    <li>Person A sits with their arm resting on a table and their hand over the edge.</li>
+    <li>Person B holds a ruler vertically with the <strong>0 cm mark</strong> level with the top of person A's thumb.</li>
+    <li>Person B <strong>drops the ruler without warning</strong>. Person A catches it as quickly as they can.</li>
+    <li>Record the distance at the <strong>top of the thumb</strong>. Repeat and calculate a <strong>mean</strong>.</li>
+    <li>Person A has a drink containing caffeine. Wait about 15 minutes, then repeat the test.</li>
+    <li>Use a conversion table to turn distances into reaction times.</li>
+</ol>
+
+<table>
+    <tr><th>Variable</th><th>In this experiment</th></tr>
+    <tr><td><strong>Independent</strong></td><td>Whether the person has had caffeine</td></tr>
+    <tr><td><strong>Dependent</strong></td><td>Distance the ruler falls, or reaction time</td></tr>
+    <tr><td><strong>Control</strong></td><td>Same person, same hand, same ruler, same starting position</td></tr>
+</table>
+
+<p><strong>Improvements:</strong> a <strong>computer test</strong> is more precise and removes the error from reading the ruler. Practice makes people faster, so give the same number of practice goes each time.</p>
+
+<h3>Worked Example 1: Speed of an Impulse</h3>
+
+<pre>
+Question: An impulse travels 0.9 m along a neurone in 0.015 s.
+          Calculate its speed.
+
+speed = distance ÷ time = 0.9 ÷ 0.015 = 60 m/s
+
+Answer: 60 m/s
+</pre>
+
+<h2>4.5.3.1 Human Endocrine System</h2>
+
+<div class="definition">
+    <strong>Hormones</strong> are <strong>chemicals</strong> made by <strong>glands</strong> and released <strong>directly into the blood</strong>. The blood carries them to a <strong>target organ</strong>, where they have an effect.
+</div>
+
+<table>
+    <tr><th>Gland</th><th>Where it is</th><th>Hormone (examples)</th></tr>
+    <tr><td><strong>Pituitary</strong></td><td>In the brain</td><td>FSH, LH, and hormones that act on other glands</td></tr>
+    <tr><td><strong>Thyroid</strong></td><td>In the neck</td><td>Thyroxine</td></tr>
+    <tr><td><strong>Adrenal glands</strong></td><td>Above the kidneys</td><td>Adrenaline</td></tr>
+    <tr><td><strong>Pancreas</strong></td><td>Below the stomach</td><td>Insulin; (Higher) glucagon</td></tr>
+    <tr><td><strong>Ovaries</strong> (female)</td><td>Lower abdomen</td><td>Oestrogen, progesterone</td></tr>
+    <tr><td><strong>Testes</strong> (male)</td><td>In the scrotum</td><td>Testosterone</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>pituitary gland</strong> is the "<strong>master gland</strong>". It releases several hormones in response to body conditions. These act on <strong>other glands</strong> and make them release hormones too.
+</div>
+
+<table>
+    <tr><th></th><th>Nervous system</th><th>Hormones</th></tr>
+    <tr><td><strong>How it travels</strong></td><td>Electrical impulses along neurones</td><td>Chemicals in the blood</td></tr>
+    <tr><td><strong>Speed</strong></td><td>Very fast</td><td>Slower</td></tr>
+    <tr><td><strong>How long it lasts</strong></td><td>Short</td><td>Longer</td></tr>
+    <tr><td><strong>Where it acts</strong></td><td>A very precise area</td><td>Target organs, often more general</td></tr>
+</table>
+
+<h2>4.5.3.2 Control of Blood Glucose</h2>
+
+<p>Blood glucose is monitored and controlled by the <strong>pancreas</strong>.</p>
+
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Controlling blood glucose" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Controlling blood glucose</text>
+<rect x="270" y="125" width="160" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="350" y="155" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Normal level</text>
+<rect x="20" y="45" width="150" height="50" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="95" y="66.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Too high</text><text x="95" y="83.5" text-anchor="middle" font-size="13" fill="#1f2937">after a meal</text>
+<rect x="275" y="45" width="150" height="50" rx="8" fill="#fff" stroke="#dc2626" stroke-width="2"/><text x="350" y="66.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Pancreas releases</text><text x="350" y="83.5" text-anchor="middle" font-size="13" fill="#1f2937">insulin</text>
+<rect x="520" y="45" width="165" height="50" rx="8" fill="#fff" stroke="#dc2626" stroke-width="2"/><text x="602.5" y="66.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Glucose into cells</text><text x="602.5" y="83.5" text-anchor="middle" font-size="13" fill="#1f2937">stored as glycogen</text>
+<line x1="172" y1="70" x2="266" y2="70" stroke="#dc2626" stroke-width="2.5"/><polygon points="273,70 263,65.5 263,74.5" fill="#dc2626"/>
+<line x1="427" y1="70" x2="511" y2="70" stroke="#dc2626" stroke-width="2.5"/><polygon points="518,70 508,65.5 508,74.5" fill="#dc2626"/>
+<line x1="600" y1="97" x2="441.8" y2="138.2" stroke="#dc2626" stroke-width="2.5"/><polygon points="435,140 445.9,141.8 443.6,133.1" fill="#dc2626"/>
+<line x1="268" y1="140" x2="116.8" y2="100.8" stroke="#dc2626" stroke-width="2.5"/><polygon points="110,99 118.6,105.9 120.8,97.2" fill="#dc2626"/>
+<text x="560" y="134" text-anchor="start" font-size="13" fill="#dc2626">level falls</text>
+<rect x="20" y="210" width="150" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="95" y="231.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Too low</text><text x="95" y="248.5" text-anchor="middle" font-size="13" fill="#1f2937">after exercise</text>
+<rect x="275" y="210" width="150" height="50" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="350" y="231.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Pancreas releases</text><text x="350" y="248.5" text-anchor="middle" font-size="13" fill="#1f2937">glucagon (Higher)</text>
+<rect x="520" y="210" width="165" height="50" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="602.5" y="231.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Glycogen changed</text><text x="602.5" y="248.5" text-anchor="middle" font-size="13" fill="#1f2937">back to glucose</text>
+<line x1="172" y1="235" x2="266" y2="235" stroke="#2563eb" stroke-width="2.5"/><polygon points="273,235 263,230.5 263,239.5" fill="#2563eb"/>
+<line x1="427" y1="235" x2="511" y2="235" stroke="#2563eb" stroke-width="2.5"/><polygon points="518,235 508,230.5 508,239.5" fill="#2563eb"/>
+<line x1="600" y1="208" x2="441.7" y2="163.9" stroke="#2563eb" stroke-width="2.5"/><polygon points="435,162 443.5,169 445.9,160.4" fill="#2563eb"/>
+<line x1="268" y1="162" x2="116.7" y2="204.1" stroke="#2563eb" stroke-width="2.5"/><polygon points="110,206 120.9,207.6 118.5,199" fill="#2563eb"/>
+<text x="560" y="180" text-anchor="start" font-size="13" fill="#2563eb">level rises</text>
+</svg>
+
+<p><strong>When blood glucose is too high:</strong> the pancreas releases <strong>insulin</strong> into the blood. Insulin makes <strong>glucose move from the blood into the cells</strong>. In the <strong>liver and muscles</strong>, extra glucose is changed into <strong>glycogen</strong> and stored.</p>
+
+<p><strong>(Higher) When blood glucose is too low:</strong> the pancreas releases <strong>glucagon</strong>. This makes the liver change <strong>glycogen back into glucose</strong> and release it into the blood. Insulin and glucagon work together in a <strong>negative feedback cycle</strong>.</p>
+
+<div class="exam-tip">Three words look alike. <strong>Glucose</strong> is the sugar. <strong>Glycogen</strong> is the store in the liver and muscles. <strong>Glucagon</strong> is the hormone. If the examiner cannot tell which one you wrote, you will not get the mark.</div>
+
+<h3>Diabetes</h3>
+
+<table>
+    <tr><th></th><th>Type 1</th><th>Type 2</th></tr>
+    <tr><td><strong>What is wrong</strong></td><td>The pancreas does not make <strong>enough insulin</strong></td><td>The body's cells <strong>no longer respond</strong> to insulin</td></tr>
+    <tr><td><strong>Effect</strong></td><td>Uncontrolled <strong>high</strong> blood glucose</td><td>Blood glucose stays high</td></tr>
+    <tr><td><strong>When it starts</strong></td><td>Often in childhood</td><td>Usually later in life</td></tr>
+    <tr><td><strong>Risk factor</strong></td><td>Not caused by lifestyle</td><td><strong>Obesity</strong></td></tr>
+    <tr><td><strong>Main treatment</strong></td><td><strong>Insulin injections</strong></td><td><strong>Carbohydrate-controlled diet</strong> and <strong>exercise</strong></td></tr>
+</table>
+
+<h3>Reading a Blood Glucose Graph</h3>
+
+<p>After a meal, blood glucose rises in everyone. In a person <strong>without</strong> diabetes, it rises a little and soon falls back to normal, because insulin is released. In a person <strong>with</strong> diabetes, it rises <strong>higher</strong>, stays high for <strong>longer</strong>, and often <strong>starts higher</strong> too.</p>
+
+<h2>4.5.3.3 Hormones in Human Reproduction</h2>
+
+<p>During <strong>puberty</strong>, reproductive hormones cause <strong>secondary sex characteristics</strong> to develop.</p>
+
+<ul>
+    <li><strong>Oestrogen</strong> is the main female reproductive hormone. It is made in the <strong>ovaries</strong>. At puberty, eggs begin to mature, and one is released about every <strong>28 days</strong>. This is <strong>ovulation</strong>.</li>
+    <li><strong>Testosterone</strong> is the main male reproductive hormone. It is made in the <strong>testes</strong> and stimulates <strong>sperm production</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Hormone</th><th>Made in</th><th>What it does in the menstrual cycle</th></tr>
+    <tr><td><strong>FSH</strong> (follicle stimulating hormone)</td><td>Pituitary</td><td>Causes an <strong>egg to mature</strong> in an ovary</td></tr>
+    <tr><td><strong>LH</strong> (luteinising hormone)</td><td>Pituitary</td><td>Stimulates the <strong>release of the egg</strong></td></tr>
+    <tr><td><strong>Oestrogen</strong></td><td>Ovaries</td><td>Helps to build up and <strong>maintain the uterus lining</strong></td></tr>
+    <tr><td><strong>Progesterone</strong></td><td>Ovaries</td><td><strong>Maintains the uterus lining</strong></td></tr>
+</table>
+
+<h3>How the Hormones Interact (Higher)</h3>
+
+<svg viewBox="0 0 700 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hormone levels in the menstrual cycle" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Hormone levels in the menstrual cycle</text>
+<line x1="80" y1="250" x2="633" y2="250" stroke="#1f2937" stroke-width="2"/><polygon points="640,250 630,245.5 630,254.5" fill="#1f2937"/><line x1="80" y1="250" x2="80" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="80,50 75.5,60 84.5,60" fill="#1f2937"/><text x="360" y="292" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Day of the cycle</text><text transform="translate(34,150) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Hormone level</text>
+<polyline points="80,227.9 88.9,225.2 97.7,222.3 106.6,219.4 115.5,216.9 124.3,215.1 133.2,214.1 142.1,214.2 150.9,215.3 159.8,217.3 168.7,219.8 177.5,222.7 186.4,225.6 195.3,228.3 204.1,230.5 213,232.3 221.9,233.6 230.7,234.5 239.6,235.1 248.5,235.5 257.3,235.7 266.2,235.9 275.1,235.9 283.9,235.7 292.8,234.5 301.7,230.2 310.5,219.6 319.4,201.8 328.3,183.3 337.1,176 346,185.6 354.9,204.6 363.7,221.6 372.6,231.1 381.5,234.8 390.3,235.8 399.2,236 408.1,236 416.9,236 425.8,236 434.7,236 443.5,236 452.4,236 461.3,236 470.1,236 479,236 487.9,236 496.7,236 505.6,236 514.5,236 523.3,236 532.2,236 541.1,236 549.9,236 558.8,236 567.7,236 576.5,236 585.4,236 594.3,236 603.1,236 612,236" fill="none" stroke="#15803d" stroke-width="3"/>
+<polyline points="80,238 88.9,238 97.7,238 106.6,238 115.5,238 124.3,238 133.2,238 142.1,238 150.9,238 159.8,238 168.7,238 177.5,238 186.4,238 195.3,238 204.1,238 213,238 221.9,238 230.7,238 239.6,238 248.5,238 257.3,238 266.2,238 275.1,238 283.9,238 292.8,238 301.7,237.8 310.5,235.8 319.4,223.3 328.3,181.7 337.1,111.9 346,73 354.9,111.9 363.7,181.7 372.6,223.3 381.5,235.8 390.3,237.8 399.2,238 408.1,238 416.9,238 425.8,238 434.7,238 443.5,238 452.4,238 461.3,238 470.1,238 479,238 487.9,238 496.7,238 505.6,238 514.5,238 523.3,238 532.2,238 541.1,238 549.9,238 558.8,238 567.7,238 576.5,238 585.4,238 594.3,238 603.1,238 612,238" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<polyline points="80,232 88.9,232 97.7,232 106.6,232 115.5,232 124.3,232 133.2,232 142.1,232 150.9,232 159.8,232 168.7,231.9 177.5,231.7 186.4,231.4 195.3,230.7 204.1,229.5 213,227.3 221.9,223.6 230.7,218 239.6,210 248.5,199.1 257.3,185.6 266.2,169.9 275.1,153.6 283.9,138.2 292.8,125.9 301.7,118.4 310.5,116.8 319.4,121.5 328.3,131.4 337.1,145 346,160.2 354.9,175.1 363.7,187.8 372.6,197.5 381.5,203.7 390.3,206.6 399.2,206.7 408.1,204.4 416.9,200.5 425.8,195.6 434.7,190.3 443.5,185.2 452.4,180.6 461.3,177 470.1,174.8 479,174 487.9,174.8 496.7,177.1 505.6,180.7 514.5,185.4 523.3,190.7 532.2,196.5 541.1,202.2 549.9,207.7 558.8,212.7 567.7,217.1 576.5,220.8 585.4,223.8 594.3,226.2 603.1,228 612,229.3" fill="none" stroke="#dc2626" stroke-width="3"/>
+<polyline points="80,244 88.9,244 97.7,244 106.6,244 115.5,244 124.3,244 133.2,244 142.1,244 150.9,244 159.8,244 168.7,244 177.5,244 186.4,244 195.3,244 204.1,244 213,244 221.9,244 230.7,244 239.6,244 248.5,244 257.3,244 266.2,244 275.1,244 283.9,243.9 292.8,243.8 301.7,243.7 310.5,243.5 319.4,243.1 328.3,242.5 337.1,241.6 346,240.3 354.9,238.3 363.7,235.6 372.6,231.8 381.5,226.8 390.3,220.4 399.2,212.6 408.1,203.2 416.9,192.5 425.8,180.7 434.7,168.3 443.5,155.9 452.4,144.2 461.3,134.1 470.1,126.1 479,120.9 487.9,119 496.7,120.5 505.6,125.2 514.5,132.8 523.3,142.7 532.2,154.2 541.1,166.5 549.9,179 558.8,190.9 567.7,201.8 576.5,211.3 585.4,219.4 594.3,226 603.1,231.2 612,235.1" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="99" y="268" text-anchor="middle" font-size="12" fill="#1f2937">1</text>
+<text x="213" y="268" text-anchor="middle" font-size="12" fill="#1f2937">7</text>
+<text x="346" y="268" text-anchor="middle" font-size="12" fill="#1f2937">14</text>
+<text x="479" y="268" text-anchor="middle" font-size="12" fill="#1f2937">21</text>
+<text x="612" y="268" text-anchor="middle" font-size="12" fill="#1f2937">28</text>
+<line x1="346" y1="250" x2="346" y2="60" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="366" y="74" text-anchor="start" font-size="14" font-weight="bold" fill="#7c3aed">LH</text>
+<text x="366" y="58" text-anchor="start" font-size="12" fill="#6b7280">ovulation, day 14</text>
+<text x="251" y="140" text-anchor="end" font-size="14" font-weight="bold" fill="#dc2626">oestrogen</text>
+<text x="498" y="112" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">progesterone</text>
+<text x="137" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">FSH</text>
+</svg>
+
+<ol>
+    <li><strong>FSH</strong> makes an egg mature. It also makes the ovaries produce <strong>oestrogen</strong>.</li>
+    <li><strong>Oestrogen</strong> makes the lining grow. It <strong>inhibits FSH</strong>, so that usually only one egg matures, and it <strong>stimulates LH</strong>.</li>
+    <li>A peak of <strong>LH</strong> causes ovulation at about day 14.</li>
+    <li>The empty follicle in the ovary makes <strong>progesterone</strong>. This keeps the lining thick, and <strong>inhibits FSH and LH</strong>.</li>
+    <li>If the egg is not fertilised, <strong>progesterone falls</strong>, the lining breaks down (menstruation), and the cycle starts again.</li>
+</ol>
+
+<h2>4.5.3.4 Contraception</h2>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Good points</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Oral contraceptive (the pill)</strong></td><td>Hormones <strong>inhibit FSH</strong>, so no eggs mature</td><td>Very effective if taken properly</td><td>Must be taken every day; possible side effects; no protection from STDs</td></tr>
+    <tr><td><strong>Injection, implant or skin patch</strong></td><td>Slow release of <strong>progesterone</strong> stops eggs maturing and being released</td><td>Lasts for months or years</td><td>Possible side effects; no protection from STDs</td></tr>
+    <tr><td><strong>Condom or diaphragm</strong></td><td>A <strong>barrier</strong> that stops sperm reaching an egg</td><td>Condoms also protect against STDs; no hormones</td><td>Can split or slip</td></tr>
+    <tr><td><strong>Intrauterine device (IUD)</strong></td><td>Stops an embryo <strong>implanting</strong>, or releases a hormone</td><td>Lasts for years</td><td>Must be fitted by a trained person</td></tr>
+    <tr><td><strong>Spermicide</strong></td><td><strong>Kills or disables</strong> sperm</td><td>Easy to get</td><td>Not very effective by itself</td></tr>
+    <tr><td><strong>Abstaining</strong> when an egg may be in the oviduct</td><td>No sperm are present when there is an egg</td><td>No cost or side effects</td><td>Unreliable, because it is hard to know when ovulation happens</td></tr>
+    <tr><td><strong>Sterilisation</strong></td><td>Surgery on the male or female</td><td>Permanent and very effective</td><td>Hard to reverse; needs an operation</td></tr>
+</table>
+
+<div class="exam-tip">People choose contraception for personal, religious, medical and social reasons. <strong>Science can say how well a method works</strong>, but it cannot say what someone <strong>should</strong> do. Questions on this want both facts and values.</div>
+
+<h2>4.5.3.5 Treating Infertility with Hormones (Higher)</h2>
+
+<p><strong>A fertility drug</strong> containing <strong>FSH and LH</strong> can be given to a woman. She may then become pregnant in the normal way.</p>
+
+<p><strong>In vitro fertilisation (IVF):</strong></p>
+
+<ol>
+    <li>The mother is given <strong>FSH and LH</strong> so that <strong>several eggs mature</strong>.</li>
+    <li>The eggs are <strong>collected</strong> from the ovaries.</li>
+    <li>They are <strong>fertilised</strong> by sperm from the father in a laboratory.</li>
+    <li>The fertilised eggs <strong>develop into embryos</strong>.</li>
+    <li>When they are <strong>tiny balls of cells</strong>, <strong>one or two embryos</strong> are put into the mother's <strong>uterus</strong>.</li>
+</ol>
+
+<table>
+    <tr><th>For IVF</th><th>Against IVF</th></tr>
+    <tr><td>Lets people with fertility problems have a child</td><td>Emotionally and physically <strong>stressful</strong></td></tr>
+    <tr><td>Embryos can be checked for some inherited disorders</td><td><strong>Success rates are not high</strong>, and it is expensive</td></tr>
+    <tr><td></td><td>Can lead to <strong>multiple births</strong>, a risk to the babies and the mother</td></tr>
+    <tr><td></td><td>Unused embryos may be destroyed, which some people think is wrong</td></tr>
+</table>
+
+<h2>4.5.3.6 Feedback Systems (Higher)</h2>
+
+<div class="definition">
+    In <strong>negative feedback</strong>, a change away from the normal level sets off a response that <strong>brings the level back</strong> to normal.
+</div>
+
+<p><strong>Thyroxine</strong> is made by the <strong>thyroid gland</strong>. It stimulates the <strong>basal metabolic rate</strong>, which is how fast the body's reactions happen at rest. It is important in <strong>growth and development</strong>.</p>
+
+<svg viewBox="0 0 700 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Negative feedback: thyroxine" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Negative feedback: thyroxine</text>
+<rect x="15" y="65" width="150" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="90" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Thyroxine falls</text><text x="90" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">below normal</text>
+<rect x="195" y="65" width="150" height="56" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="270" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Pituitary releases</text><text x="270" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">more TSH</text>
+<rect x="375" y="65" width="150" height="56" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="450" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Thyroid makes</text><text x="450" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">more thyroxine</text>
+<rect x="555" y="65" width="130" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="620" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Back to</text><text x="620" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">normal</text>
+<line x1="167" y1="93" x2="186" y2="93" stroke="#1f2937" stroke-width="2.5"/><polygon points="193,93 183,88.5 183,97.5" fill="#1f2937"/>
+<line x1="347" y1="93" x2="366" y2="93" stroke="#1f2937" stroke-width="2.5"/><polygon points="373,93 363,88.5 363,97.5" fill="#1f2937"/>
+<line x1="527" y1="93" x2="546" y2="93" stroke="#1f2937" stroke-width="2.5"/><polygon points="553,93 543,88.5 543,97.5" fill="#1f2937"/>
+<path d="M 620 123 C 620 165, 270 165, 270 128" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="270,123 265.5,133 274.5,133" fill="#dc2626"/>
+<text x="445" y="178" text-anchor="middle" font-size="13" fill="#dc2626">enough thyroxine: the pituitary releases less TSH</text>
+</svg>
+
+<p><strong>Adrenaline</strong> is made by the <strong>adrenal glands</strong> in times of <strong>fear or stress</strong>. It increases the <strong>heart rate</strong> and boosts the delivery of <strong>oxygen and glucose</strong> to the brain and muscles. This gets the body ready for "<strong>fight or flight</strong>". Adrenaline is <strong>not</strong> controlled by negative feedback.</p>
+
+<h2>Exam-Style Question</h2>
+
+<p><strong>Describe how insulin lowers blood glucose concentration after a meal. (4 marks)</strong></p>
+
+<ul>
+    <li>The pancreas detects that blood glucose is too high. (1)</li>
+    <li>It releases insulin into the blood. (1)</li>
+    <li>Insulin causes glucose to move from the blood into cells. (1)</li>
+    <li>In liver and muscle cells, excess glucose is converted to glycogen for storage. (1)</li>
+</ul>
+
+<h2>Common Mistakes</h2>
+
+<table>
+    <tr><th>Mistake</th><th>Correct version</th></tr>
+    <tr><td>"The impulse jumps across the synapse"</td><td>A <strong>chemical diffuses</strong> across it</td></tr>
+    <tr><td>"Insulin turns glucose into glucagon"</td><td>Glucose is stored as <strong>glycogen</strong></td></tr>
+    <tr><td>"Type 2 diabetics make no insulin"</td><td>Their cells <strong>no longer respond</strong> to insulin</td></tr>
+    <tr><td>"LH matures the egg"</td><td><strong>FSH</strong> matures the egg. LH <strong>releases</strong> it</td></tr>
+    <tr><td>"The pill kills eggs"</td><td>It <strong>inhibits FSH</strong>, so eggs do not mature</td></tr>
+</table>
+
+<h2>Summary Checklist for 4.5 Homeostasis and Response</h2>
+
+<ul>
+    <li>Define homeostasis, and name what it controls and the three parts of a control system.</li>
+    <li>Describe the reflex arc in order, and explain how a synapse works.</li>
+    <li>Describe Required Practical 6.</li>
+    <li>Name the main glands and hormones, and compare hormones with nerves.</li>
+    <li>Explain how insulin controls blood glucose; (Higher) with glucagon and negative feedback.</li>
+    <li>Compare Type 1 and Type 2 diabetes and their treatments.</li>
+    <li>Give the roles of FSH, LH, oestrogen and progesterone; (Higher) explain how they interact.</li>
+    <li>Evaluate methods of contraception.</li>
+    <li>(Higher) Describe the steps of IVF and evaluate it.</li>
+    <li>(Higher) Explain the roles of thyroxine and adrenaline.</li>
+</ul>
+
+</div>
+</body>
+</html>

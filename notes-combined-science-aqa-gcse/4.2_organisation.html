@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.2 — Organisation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dcfce7; }
+        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdf4; color: #166534; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 Organisation</h1>
+<p class="spec-ref">AQA GCSE Combined Science: Trilogy (8464) &mdash; Biology Paper 1</p>
+
+<p>This topic is about how cells are built up into tissues, organs and whole systems. You look at the digestive system, the heart, lungs and blood, what can go wrong with them, and how plants move water and sugars around. Everything on this page is needed for both <strong>Foundation and Higher Tier</strong>.</p>
+
+<h2>4.2.1 Principles of Organisation</h2>
+
+<div class="definition">
+    <strong>Cells</strong> are the basic building blocks of all living organisms. A <strong>tissue</strong> is a group of cells with a similar structure and function. An <strong>organ</strong> is a group of tissues working together to do a job. An <strong>organ system</strong> is a group of organs that work together. Organ systems make up an <strong>organism</strong>.
+</div>
+
+<table>
+    <tr><th>Level</th><th>Example in humans</th><th>Example in plants</th></tr>
+    <tr><td><strong>Cell</strong></td><td>Muscle cell</td><td>Palisade cell</td></tr>
+    <tr><td><strong>Tissue</strong></td><td>Muscle tissue</td><td>Palisade mesophyll</td></tr>
+    <tr><td><strong>Organ</strong></td><td>Stomach</td><td>Leaf</td></tr>
+    <tr><td><strong>Organ system</strong></td><td>Digestive system</td><td>Roots, stem and leaves (transport system)</td></tr>
+</table>
+
+<h2>4.2.2.1 The Human Digestive System</h2>
+
+<p>Digestion breaks large, insoluble food molecules into <strong>small, soluble</strong> molecules that can be absorbed into the blood.</p>
+
+<table>
+    <tr><th>Organ</th><th>What it does</th></tr>
+    <tr><td><strong>Mouth and salivary glands</strong></td><td>Teeth break food up; saliva contains amylase</td></tr>
+    <tr><td><strong>Stomach</strong></td><td>Churns food; makes protease; makes hydrochloric acid, which kills bacteria and gives the low pH that this protease needs</td></tr>
+    <tr><td><strong>Liver</strong></td><td>Makes <strong>bile</strong></td></tr>
+    <tr><td><strong>Gall bladder</strong></td><td>Stores bile</td></tr>
+    <tr><td><strong>Pancreas</strong></td><td>Makes amylase, protease and lipase, and releases them into the small intestine</td></tr>
+    <tr><td><strong>Small intestine</strong></td><td>Makes amylase, protease and lipase; finishes digestion; absorbs the products into the blood</td></tr>
+    <tr><td><strong>Large intestine</strong></td><td>Absorbs water, leaving faeces</td></tr>
+</table>
+
+<h3>How Enzymes Work</h3>
+
+<div class="definition">
+    An <strong>enzyme</strong> is a <strong>biological catalyst</strong>. It speeds up a reaction in a living organism and is not used up. Enzymes are proteins.
+</div>
+
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The lock and key model" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">The lock and key model</text>
+<path d="M 50 90 L 80 90 L 95 118 L 110 90 L 140 90 C 165 130, 135 175, 95 175 S 25 130, 50 90 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<path d="M 300 90 L 330 90 L 345 118 L 360 90 L 390 90 C 415 130, 385 175, 345 175 S 275 130, 300 90 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<path d="M 560 90 L 590 90 L 605 118 L 620 90 L 650 90 C 675 130, 645 175, 605 175 S 535 130, 560 90 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="78,48 95,80 112,48" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/><polygon points="331,90 345,117 359,90" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/><polygon points="575,45 588,72 588,45" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/><polygon points="622,45 622,72 635,45" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+<line x1="180" y1="130" x2="258" y2="130" stroke="#1f2937" stroke-width="2.5"/><polygon points="265,130 255,125.5 255,134.5" fill="#1f2937"/>
+<line x1="430" y1="130" x2="518" y2="130" stroke="#1f2937" stroke-width="2.5"/><polygon points="525,130 515,125.5 515,134.5" fill="#1f2937"/>
+<text x="95" y="205" text-anchor="middle" font-size="13" fill="#1f2937">Substrate fits the</text>
+<text x="95" y="222" text-anchor="middle" font-size="13" fill="#1f2937">active site</text>
+<text x="345" y="205" text-anchor="middle" font-size="13" fill="#1f2937">Enzyme and substrate</text>
+<text x="345" y="222" text-anchor="middle" font-size="13" fill="#1f2937">joined, reaction happens</text>
+<text x="605" y="205" text-anchor="middle" font-size="13" fill="#1f2937">Products leave.</text>
+<text x="605" y="222" text-anchor="middle" font-size="13" fill="#1f2937">Enzyme is unchanged</text>
+<text x="130" y="62" text-anchor="start" font-size="13" fill="#dc2626">substrate</text>
+<text x="95" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">enzyme</text>
+</svg>
+
+<ul>
+    <li>Each enzyme has an <strong>active site</strong> with a particular shape.</li>
+    <li>Only one type of <strong>substrate</strong> fits it, like a key in a lock. This is why enzymes are <strong>specific</strong>.</li>
+    <li>The products leave, and the enzyme can be used again.</li>
+</ul>
+
+<h3>Temperature and pH</h3>
+
+<svg viewBox="0 0 680 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How temperature and pH affect an enzyme" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+<text x="340" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">How temperature and pH affect an enzyme</text>
+<line x1="50" y1="230" x2="283" y2="230" stroke="#1f2937" stroke-width="2"/><polygon points="290,230 280,225.5 280,234.5" fill="#1f2937"/><line x1="50" y1="230" x2="50" y2="67" stroke="#1f2937" stroke-width="2"/><polygon points="50,60 45.5,70 54.5,70" fill="#1f2937"/><polyline points="50,220 53.7,219.8 57.3,219.4 61,218.7 64.7,217.8 68.3,216.8 72,215.5 75.7,214.1 79.3,212.5 83,210.7 86.7,208.8 90.3,206.7 94,204.4 97.7,202 101.3,199.4 105,196.7 108.7,193.9 112.3,190.8 116,187.7 119.7,184.4 123.3,180.9 127,177.3 130.7,173.6 134.3,169.7 138,165.7 141.7,161.6 145.3,157.3 149,152.9 152.7,148.4 156.3,143.7 160,138.9 163.7,134 167.3,128.9 171,123.8 174.7,118.4 178.3,113 182,107.4 185.7,101.8 189.3,95.9 193,90 196.7,91.2 200.3,94.7 204,100.5 207.7,108.5 211.3,118.4 215,130 218.7,143 222.3,157.2 226,172.1 229.7,187.3 233.3,202.3 237,216.5 240.7,228.4 244.3,230 248,230 251.7,230 255.3,230 259,230 262.7,230 266.3,230 270,230" fill="none" stroke="#2563eb" stroke-width="3"/><text x="170" y="268" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Temperature</text><text transform="translate(36,145) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Rate</text><line x1="193" y1="90" x2="193" y2="230" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/><text x="193" y="248" text-anchor="middle" font-size="12" fill="#b45309">optimum</text>
+<line x1="390" y1="230" x2="623" y2="230" stroke="#1f2937" stroke-width="2"/><polygon points="630,230 620,225.5 620,234.5" fill="#1f2937"/><line x1="390" y1="230" x2="390" y2="67" stroke="#1f2937" stroke-width="2"/><polygon points="390,60 385.5,70 394.5,70" fill="#1f2937"/><polyline points="390,229.9 393.7,229.8 397.3,229.7 401,229.5 404.7,229.2 408.3,228.9 412,228.3 415.7,227.6 419.3,226.6 423,225.3 426.7,223.6 430.3,221.3 434,218.4 437.7,214.9 441.3,210.5 445,205.2 448.7,199 452.3,191.9 456,183.8 459.7,174.8 463.3,165.1 467,154.9 470.7,144.4 474.3,134 478,123.9 481.7,114.5 485.3,106.2 489,99.4 492.7,94.2 496.3,91.1 500,90 503.7,91.1 507.3,94.2 511,99.4 514.7,106.2 518.3,114.5 522,123.9 525.7,134 529.3,144.4 533,154.9 536.7,165.1 540.3,174.8 544,183.8 547.7,191.9 551.3,199 555,205.2 558.7,210.5 562.3,214.9 566,218.4 569.7,221.3 573.3,223.6 577,225.3 580.7,226.6 584.3,227.6 588,228.3 591.7,228.9 595.3,229.2 599,229.5 602.7,229.7 606.3,229.8 610,229.9" fill="none" stroke="#2563eb" stroke-width="3"/><text x="510" y="268" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">pH</text><text transform="translate(376,145) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Rate</text><line x1="500" y1="90" x2="500" y2="230" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/><text x="500" y="248" text-anchor="middle" font-size="12" fill="#b45309">optimum</text>
+<text x="245" y="110" text-anchor="start" font-size="12" fill="#dc2626">denatures</text>
+</svg>
+
+<ul>
+    <li><strong>Below the optimum temperature</strong>, a rise in temperature makes the reaction faster. The molecules have more kinetic energy, so they collide more often.</li>
+    <li><strong>Above the optimum</strong>, the enzyme <strong>denatures</strong>. Its active site changes shape, so the substrate no longer fits and the reaction stops.</li>
+    <li>Each enzyme also has an <strong>optimum pH</strong>. If the pH is too high or too low, the active site changes shape in the same way. Protease in the stomach works best at about pH 2. Enzymes in the small intestine work best at about pH 8.</li>
+</ul>
+
+<div class="exam-tip">Enzymes are not alive, so never write that they are "<strong>killed</strong>". Write that they are <strong>denatured</strong>, and that the <strong>active site changes shape</strong> so the <strong>substrate no longer fits</strong>. That is often three marks. Cold does not denature an enzyme. It only slows it down.</div>
+
+<h3>The Digestive Enzymes</h3>
+
+<table>
+    <tr><th>Enzyme</th><th>Where it is made</th><th>What it breaks down</th><th>Products</th></tr>
+    <tr><td><strong>Amylase</strong> (a carbohydrase)</td><td>Salivary glands, pancreas, small intestine</td><td>Starch</td><td>Simple sugars</td></tr>
+    <tr><td><strong>Protease</strong></td><td>Stomach, pancreas, small intestine</td><td>Proteins</td><td>Amino acids</td></tr>
+    <tr><td><strong>Lipase</strong></td><td>Pancreas, small intestine</td><td>Lipids (fats and oils)</td><td>Glycerol and fatty acids</td></tr>
+</table>
+
+<p>The products are used to build new carbohydrates, proteins and lipids. Some of the <strong>glucose</strong> is used in <strong>respiration</strong>.</p>
+
+<h3>Bile</h3>
+
+<p>Bile is made in the <strong>liver</strong> and stored in the <strong>gall bladder</strong>. It is <strong>not an enzyme</strong>. It does two jobs:</p>
+
+<ol>
+    <li>It is <strong>alkaline</strong>, so it <strong>neutralises</strong> the hydrochloric acid from the stomach. This gives the best pH for the enzymes in the small intestine.</li>
+    <li>It <strong>emulsifies</strong> fat, breaking it into small droplets. This gives a <strong>larger surface area</strong>, so lipase breaks it down faster.</li>
+</ol>
+
+<h3>Required Practical 3: Food Tests</h3>
+
+<p>Grind the food with distilled water, then filter it to get a solution to test.</p>
+
+<table>
+    <tr><th>Testing for</th><th>Reagent</th><th>Method</th><th>Positive result</th></tr>
+    <tr><td><strong>Starch</strong></td><td>Iodine solution</td><td>Add a few drops</td><td>Orange-brown to <strong>blue-black</strong></td></tr>
+    <tr><td><strong>Sugars</strong> (reducing)</td><td>Benedict's solution</td><td>Add, then heat in a water bath at about 80 °C for five minutes</td><td>Blue to <strong>green, yellow or brick red</strong>. Red means the most sugar</td></tr>
+    <tr><td><strong>Protein</strong></td><td>Biuret solution</td><td>Add and shake gently</td><td>Blue to <strong>purple</strong></td></tr>
+    <tr><td><strong>Lipids</strong></td><td>Ethanol</td><td>Shake with ethanol, then pour into water</td><td>A <strong>cloudy white</strong> layer. Keep ethanol away from flames</td></tr>
+</table>
+
+<h3>Required Practical 4: Effect of pH on Amylase</h3>
+
+<ol>
+    <li>Put one drop of <strong>iodine solution</strong> in each well of a spotting tile.</li>
+    <li>Put amylase solution, starch solution and a <strong>buffer solution</strong> in separate tubes in a <strong>water bath at 30 °C</strong>. Wait for them to reach that temperature.</li>
+    <li>Mix the amylase and buffer with the starch, and start a stopclock.</li>
+    <li><strong>Every 30 seconds</strong>, take out a drop with a pipette and add it to a fresh drop of iodine.</li>
+    <li>Stop when the iodine <strong>stays orange-brown</strong>. All the starch has now been broken down. Record the time.</li>
+    <li>Repeat with buffers of different pH values.</li>
+</ol>
+
+<p>A <strong>buffer</strong> keeps the pH constant. The water bath controls the <strong>temperature</strong>. The shortest time shows the pH nearest to the optimum.</p>
+
+<h3>Worked Example 1: Rate of an Enzyme Reaction</h3>
+
+<pre>
+Question: At pH 7, amylase breaks down all the starch in
+          80 seconds. Calculate the rate using rate = 1000 ÷ time.
+
+rate = 1000 ÷ 80 = 12.5 s⁻¹
+
+Answer: 12.5 s⁻¹   (a shorter time gives a bigger rate)
+</pre>
+
+<div class="exam-tip">A common question is how to make the pH practical <strong>more accurate</strong>. Testing every 30 seconds means the end time could be up to 30 seconds out. Sample <strong>every 10 seconds</strong> instead, or test <strong>more pH values</strong> close to the optimum.</div>
+
+<h2>4.2.2.2 The Heart and Blood Vessels</h2>
+
+<div class="definition">
+    The heart is an organ that pumps blood around the body in a <strong>double circulatory system</strong>. The <strong>right ventricle</strong> pumps blood to the <strong>lungs</strong>. The <strong>left ventricle</strong> pumps blood to the <strong>rest of the body</strong>.
+</div>
+
+<svg viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The heart (as if facing the person)" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">The heart (as if facing the person)</text>
+<path d="M 230 130 L 340 130 L 340 330 C 270 310, 215 250, 230 130 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="7"/>
+<path d="M 360 130 L 470 130 C 490 250, 440 320, 350 335 L 360 330 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="7"/>
+<path d="M 470 135 C 488 250, 440 318, 352 335" fill="none" stroke="#dc2626" stroke-width="18"/>
+<line x1="350" y1="125" x2="350" y2="335" stroke="#1f2937" stroke-width="8"/>
+<line x1="233" y1="205" x2="338" y2="205" stroke="#1f2937" stroke-width="2" stroke-dasharray="10 6"/>
+<line x1="362" y1="205" x2="468" y2="205" stroke="#1f2937" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="285" y="172" text-anchor="middle" font-size="13" fill="#1f2937">right atrium</text>
+<text x="292" y="245" text-anchor="middle" font-size="13" fill="#1f2937">right</text>
+<text x="292" y="261" text-anchor="middle" font-size="13" fill="#1f2937">ventricle</text>
+<text x="415" y="172" text-anchor="middle" font-size="13" fill="#1f2937">left atrium</text>
+<text x="405" y="245" text-anchor="middle" font-size="13" fill="#1f2937">left</text>
+<text x="405" y="261" text-anchor="middle" font-size="13" fill="#1f2937">ventricle</text>
+<line x1="255" y1="60" x2="255" y2="121" stroke="#2563eb" stroke-width="6"/><polygon points="255,128 259.5,118 250.5,118" fill="#2563eb"/>
+<line x1="320" y1="128" x2="320" y2="67" stroke="#2563eb" stroke-width="6"/><polygon points="320,60 315.5,70 324.5,70" fill="#2563eb"/>
+<line x1="380" y1="128" x2="380" y2="67" stroke="#dc2626" stroke-width="6"/><polygon points="380,60 375.5,70 384.5,70" fill="#dc2626"/>
+<line x1="445" y1="60" x2="445" y2="121" stroke="#dc2626" stroke-width="6"/><polygon points="445,128 449.5,118 440.5,118" fill="#dc2626"/>
+<text x="195" y="58" text-anchor="end" font-size="14" font-weight="bold" fill="#2563eb">vena cava</text>
+<text x="195" y="76" text-anchor="end" font-size="12" fill="#1f2937">from the body</text>
+<line x1="200" y1="62" x2="246" y2="80" stroke="#6b7280" stroke-width="1"/>
+<text x="195" y="112" text-anchor="end" font-size="14" font-weight="bold" fill="#2563eb">pulmonary artery</text>
+<text x="195" y="130" text-anchor="end" font-size="12" fill="#1f2937">to the lungs</text>
+<line x1="200" y1="108" x2="312" y2="92" stroke="#6b7280" stroke-width="1"/>
+<text x="510" y="58" text-anchor="start" font-size="14" font-weight="bold" fill="#dc2626">pulmonary vein</text>
+<text x="510" y="76" text-anchor="start" font-size="12" fill="#1f2937">from the lungs</text>
+<line x1="505" y1="62" x2="454" y2="80" stroke="#6b7280" stroke-width="1"/>
+<text x="510" y="112" text-anchor="start" font-size="14" font-weight="bold" fill="#dc2626">aorta</text>
+<text x="510" y="130" text-anchor="start" font-size="12" fill="#1f2937">to the body</text>
+<line x1="505" y1="108" x2="388" y2="92" stroke="#6b7280" stroke-width="1"/>
+<line x1="465" y1="205" x2="510" y2="195" stroke="#6b7280" stroke-width="1.2"/><text x="515" y="200" text-anchor="start" font-size="14" fill="#1f2937">valve</text>
+<line x1="478" y1="260" x2="510" y2="245" stroke="#6b7280" stroke-width="1.2"/><text x="515" y="250" text-anchor="start" font-size="14" fill="#1f2937">thicker muscle wall</text>
+<text x="350" y="366" text-anchor="middle" font-size="13" fill="#6b7280">Blue: blood with little oxygen. Red: blood with a lot of oxygen.</text>
+</svg>
+
+<p><strong>The path of the blood:</strong> body, <strong>vena cava</strong>, right atrium, right ventricle, <strong>pulmonary artery</strong>, lungs, <strong>pulmonary vein</strong>, left atrium, left ventricle, <strong>aorta</strong>, body.</p>
+
+<ul>
+    <li><strong>Valves</strong> stop blood flowing backwards.</li>
+    <li>The <strong>left ventricle has a thicker muscle wall</strong>, because it pumps blood all around the body at higher pressure. The right ventricle only pumps to the lungs.</li>
+    <li>The <strong>coronary arteries</strong> supply the heart muscle itself with oxygen and glucose.</li>
+    <li>The resting heart rate is controlled by a group of cells in the <strong>right atrium</strong> that act as a <strong>pacemaker</strong>. If the rhythm is irregular, an <strong>artificial pacemaker</strong> can be fitted. This is a small electrical device.</li>
+</ul>
+
+<div class="exam-tip">In diagrams, the heart is drawn as if you are facing the person, so <strong>their left is on your right</strong>. Remember: <strong>A</strong>rteries carry blood <strong>A</strong>way from the heart. The pulmonary artery is the only artery in an adult that carries blood with little oxygen.</div>
+
+<h3>Blood Vessels</h3>
+
+<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Blood vessels cut across (not to scale)" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Blood vessels cut across (not to scale)</text>
+<circle cx="110" cy="110" r="62" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+<circle cx="110" cy="110" r="26" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+<circle cx="320" cy="110" r="62" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="320" cy="110" r="48" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="530" cy="110" r="18" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+<text x="110" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Artery</text>
+<text x="320" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Vein</text>
+<text x="530" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Capillary</text>
+<text x="110" y="218" text-anchor="middle" font-size="12" fill="#6b7280">thick wall, small space</text>
+<text x="320" y="218" text-anchor="middle" font-size="12" fill="#6b7280">thin wall, large space</text>
+<text x="530" y="218" text-anchor="middle" font-size="12" fill="#6b7280">wall one cell thick</text>
+</svg>
+
+<table>
+    <tr><th>Vessel</th><th>Job</th><th>Structure</th><th>Why</th></tr>
+    <tr><td><strong>Artery</strong></td><td>Carries blood <strong>away</strong> from the heart</td><td><strong>Thick</strong> walls with muscle and elastic fibres; small space inside</td><td>Withstands <strong>high pressure</strong>; stretches and springs back</td></tr>
+    <tr><td><strong>Vein</strong></td><td>Carries blood <strong>to</strong> the heart</td><td>Thinner walls; large space inside; <strong>valves</strong></td><td>Blood is at <strong>low pressure</strong>; valves stop it flowing backwards</td></tr>
+    <tr><td><strong>Capillary</strong></td><td>Exchanges substances with cells</td><td>Walls <strong>one cell thick</strong>; very narrow</td><td><strong>Short diffusion path</strong> for oxygen, glucose and waste</td></tr>
+</table>
+
+<h3>Worked Example 2: Rate of Blood Flow</h3>
+
+<pre>
+Question: 1650 cm³ of blood passes through an artery in
+          5 minutes. Calculate the rate of blood flow.
+
+rate = volume ÷ time = 1650 ÷ 5 = 330 cm³/min
+
+Answer: 330 cm³/min
+</pre>
+
+<h3>The Lungs</h3>
+
+<p>Air goes down the <strong>trachea</strong>, into two <strong>bronchi</strong>, and on to millions of tiny air sacs called <strong>alveoli</strong>. The alveoli are covered in a network of <strong>capillaries</strong>. Oxygen diffuses from the air into the blood, and carbon dioxide diffuses the other way.</p>
+
+<p><strong>Alveoli are adapted for gas exchange:</strong> there are millions of them, which gives a very <strong>large surface area</strong>; their walls are <strong>one cell thick</strong>, which gives a short diffusion path; and they have a <strong>good blood supply</strong> and are <strong>ventilated</strong>, which keeps the concentration gradients steep.</p>
+
+<h2>4.2.2.3 Blood</h2>
+
+<div class="definition">
+    Blood is a <strong>tissue</strong> made of <strong>plasma</strong>, in which red blood cells, white blood cells and platelets are suspended.
+</div>
+
+<table>
+    <tr><th>Part</th><th>Job</th><th>How it is adapted</th></tr>
+    <tr><td><strong>Plasma</strong></td><td>Carries dissolved carbon dioxide, urea, glucose, amino acids, hormones and blood cells</td><td>A straw-coloured liquid</td></tr>
+    <tr><td><strong>Red blood cells</strong></td><td>Carry <strong>oxygen</strong> from the lungs to the cells</td><td><strong>Biconcave</strong> shape gives a large surface area; contain <strong>haemoglobin</strong>, which binds to oxygen; <strong>no nucleus</strong>, so there is more room for haemoglobin</td></tr>
+    <tr><td><strong>White blood cells</strong></td><td>Defend the body against pathogens</td><td>Have a nucleus; some change shape to engulf pathogens; some make antibodies or antitoxins</td></tr>
+    <tr><td><strong>Platelets</strong></td><td>Help blood to <strong>clot</strong> at a wound</td><td>Small fragments of cells with no nucleus</td></tr>
+</table>
+
+<h2>4.2.2.4 Coronary Heart Disease</h2>
+
+<div class="definition">
+    In <strong>coronary heart disease (CHD)</strong>, layers of <strong>fatty material</strong> build up inside the coronary arteries and <strong>narrow</strong> them. Less blood flows through, so <strong>less oxygen</strong> reaches the heart muscle.
+</div>
+
+<table>
+    <tr><th>Treatment</th><th>How it works</th><th>Benefits</th><th>Risks and drawbacks</th></tr>
+    <tr><td><strong>Stent</strong></td><td>A mesh tube that keeps the coronary artery <strong>open</strong></td><td>Quick to recover from; lasts a long time</td><td>Risk of infection or a blood clot; the narrowing may come back</td></tr>
+    <tr><td><strong>Statins</strong></td><td>Drugs that <strong>lower blood cholesterol</strong>, so fat builds up more slowly</td><td>No surgery; easy to take</td><td>Must be taken long term; can have side effects; work slowly</td></tr>
+    <tr><td><strong>Replacement valve</strong> (biological or mechanical)</td><td>Replaces a valve that does not open fully or that <strong>leaks</strong></td><td>Can last many years</td><td>Needs surgery; mechanical valves need drugs to stop clots; biological valves wear out sooner</td></tr>
+    <tr><td><strong>Heart transplant</strong>, sometimes with lungs</td><td>A donor heart replaces one that is failing</td><td>Can give many more years of life</td><td>Shortage of donors; major surgery; risk of <strong>rejection</strong>, so drugs are needed for life</td></tr>
+    <tr><td><strong>Artificial heart</strong></td><td>A machine that pumps blood</td><td>Keeps a patient alive while they <strong>wait for a transplant</strong>, or lets the heart rest</td><td>Short term; risk of clots and infection</td></tr>
+</table>
+
+<h2>4.2.2.5 Health Issues</h2>
+
+<div class="definition">
+    <strong>Health</strong> is the state of <strong>physical and mental well-being</strong>.
+</div>
+
+<p>Diseases, both communicable and non-communicable, are major causes of ill health. <strong>Diet, stress and life situations</strong> also affect health.</p>
+
+<p>Different types of disease can <strong>interact</strong>:</p>
+
+<ul>
+    <li>A weak <strong>immune system</strong> makes a person more likely to catch infectious diseases.</li>
+    <li><strong>Viruses</strong> living in cells can be the <strong>trigger for cancers</strong>.</li>
+    <li>Immune reactions caused by a pathogen can trigger <strong>allergies</strong>, such as skin rashes and asthma.</li>
+    <li>Severe physical illness can lead to <strong>depression</strong> and other mental illness.</li>
+</ul>
+
+<h2>4.2.2.6 Lifestyle and Non-Communicable Diseases</h2>
+
+<div class="definition">
+    A <strong>risk factor</strong> is something linked to an <strong>increased rate</strong> of a disease. It can be part of a person's <strong>lifestyle</strong>, or a <strong>substance</strong> in their body or environment.
+</div>
+
+<table>
+    <tr><th>Risk factor</th><th>Disease or effect</th></tr>
+    <tr><td>Poor diet, smoking and lack of exercise</td><td>Cardiovascular disease</td></tr>
+    <tr><td>Obesity</td><td>Type 2 diabetes</td></tr>
+    <tr><td>Alcohol</td><td>Damage to the liver and brain</td></tr>
+    <tr><td>Smoking</td><td>Lung disease and lung cancer</td></tr>
+    <tr><td>Smoking and alcohol in pregnancy</td><td>Harm to unborn babies</td></tr>
+    <tr><td><strong>Carcinogens</strong>, including ionising radiation</td><td>Cancer</td></tr>
+</table>
+
+<p>Many diseases are caused by <strong>several factors interacting</strong>. These diseases cost people their health and income, and cost families, health services and countries a great deal of money.</p>
+
+<div class="definition">
+    A <strong>correlation</strong> is a pattern between two things. A <strong>causal mechanism</strong> explains <strong>how</strong> one thing causes the other. A correlation alone does not prove a cause.
+</div>
+
+<div class="exam-tip">If a graph shows that two things rise together, write "there is a <strong>positive correlation</strong>". Only say that one <strong>causes</strong> the other if there is a mechanism. For example, tar in cigarette smoke contains carcinogens that damage DNA in lung cells. To judge a study, ask whether the <strong>sample was large</strong> and <strong>chosen fairly</strong>.</div>
+
+<h2>4.2.2.7 Cancer</h2>
+
+<div class="definition">
+    <strong>Cancer</strong> is the result of changes in cells that lead to <strong>uncontrolled growth and division</strong>.
+</div>
+
+<table>
+    <tr><th></th><th>Benign tumour</th><th>Malignant tumour</th></tr>
+    <tr><td><strong>Is it cancer?</strong></td><td>No</td><td>Yes</td></tr>
+    <tr><td><strong>Where it grows</strong></td><td>In one area, usually inside a membrane</td><td><strong>Invades</strong> nearby tissues</td></tr>
+    <tr><td><strong>Does it spread?</strong></td><td>No</td><td>Yes. Cells travel in the <strong>blood</strong> to other parts of the body and form <strong>secondary tumours</strong></td></tr>
+</table>
+
+<p><strong>Risk factors</strong> for cancers include lifestyle factors, such as smoking, and <strong>genetic</strong> risk factors for some cancers.</p>
+
+<h2>4.2.3.1 Plant Tissues</h2>
+
+<svg viewBox="0 0 700 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Inside a leaf" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Inside a leaf</text>
+<rect x="40" y="50" width="400" height="8" fill="#a3e635"/>
+<rect x="40" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="90" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="140" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="190" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="240" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="290" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="340" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="390" y="58" width="50" height="26" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="42" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="49.0" cy="100.0" r="4" fill="#16a34a"/><circle cx="63.0" cy="95.0" r="4" fill="#16a34a"/><circle cx="49.0" cy="116.0" r="4" fill="#16a34a"/><circle cx="63.0" cy="111.0" r="4" fill="#16a34a"/><circle cx="49.0" cy="132.0" r="4" fill="#16a34a"/><circle cx="63.0" cy="127.0" r="4" fill="#16a34a"/><circle cx="49.0" cy="146.0" r="4" fill="#16a34a"/><circle cx="63.0" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="72.6" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="79.6" cy="100.0" r="4" fill="#16a34a"/><circle cx="93.6" cy="95.0" r="4" fill="#16a34a"/><circle cx="79.6" cy="116.0" r="4" fill="#16a34a"/><circle cx="93.6" cy="111.0" r="4" fill="#16a34a"/><circle cx="79.6" cy="132.0" r="4" fill="#16a34a"/><circle cx="93.6" cy="127.0" r="4" fill="#16a34a"/><circle cx="79.6" cy="146.0" r="4" fill="#16a34a"/><circle cx="93.6" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="103.2" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="110.2" cy="100.0" r="4" fill="#16a34a"/><circle cx="124.2" cy="95.0" r="4" fill="#16a34a"/><circle cx="110.2" cy="116.0" r="4" fill="#16a34a"/><circle cx="124.2" cy="111.0" r="4" fill="#16a34a"/><circle cx="110.2" cy="132.0" r="4" fill="#16a34a"/><circle cx="124.2" cy="127.0" r="4" fill="#16a34a"/><circle cx="110.2" cy="146.0" r="4" fill="#16a34a"/><circle cx="124.2" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="133.8" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="140.8" cy="100.0" r="4" fill="#16a34a"/><circle cx="154.8" cy="95.0" r="4" fill="#16a34a"/><circle cx="140.8" cy="116.0" r="4" fill="#16a34a"/><circle cx="154.8" cy="111.0" r="4" fill="#16a34a"/><circle cx="140.8" cy="132.0" r="4" fill="#16a34a"/><circle cx="154.8" cy="127.0" r="4" fill="#16a34a"/><circle cx="140.8" cy="146.0" r="4" fill="#16a34a"/><circle cx="154.8" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="164.4" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="171.4" cy="100.0" r="4" fill="#16a34a"/><circle cx="185.4" cy="95.0" r="4" fill="#16a34a"/><circle cx="171.4" cy="116.0" r="4" fill="#16a34a"/><circle cx="185.4" cy="111.0" r="4" fill="#16a34a"/><circle cx="171.4" cy="132.0" r="4" fill="#16a34a"/><circle cx="185.4" cy="127.0" r="4" fill="#16a34a"/><circle cx="171.4" cy="146.0" r="4" fill="#16a34a"/><circle cx="185.4" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="195" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="202.0" cy="100.0" r="4" fill="#16a34a"/><circle cx="216.0" cy="95.0" r="4" fill="#16a34a"/><circle cx="202.0" cy="116.0" r="4" fill="#16a34a"/><circle cx="216.0" cy="111.0" r="4" fill="#16a34a"/><circle cx="202.0" cy="132.0" r="4" fill="#16a34a"/><circle cx="216.0" cy="127.0" r="4" fill="#16a34a"/><circle cx="202.0" cy="146.0" r="4" fill="#16a34a"/><circle cx="216.0" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="225.60000000000002" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="232.6" cy="100.0" r="4" fill="#16a34a"/><circle cx="246.6" cy="95.0" r="4" fill="#16a34a"/><circle cx="232.6" cy="116.0" r="4" fill="#16a34a"/><circle cx="246.6" cy="111.0" r="4" fill="#16a34a"/><circle cx="232.6" cy="132.0" r="4" fill="#16a34a"/><circle cx="246.6" cy="127.0" r="4" fill="#16a34a"/><circle cx="232.6" cy="146.0" r="4" fill="#16a34a"/><circle cx="246.6" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="256.20000000000005" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="263.2" cy="100.0" r="4" fill="#16a34a"/><circle cx="277.2" cy="95.0" r="4" fill="#16a34a"/><circle cx="263.2" cy="116.0" r="4" fill="#16a34a"/><circle cx="277.2" cy="111.0" r="4" fill="#16a34a"/><circle cx="263.2" cy="132.0" r="4" fill="#16a34a"/><circle cx="277.2" cy="127.0" r="4" fill="#16a34a"/><circle cx="263.2" cy="146.0" r="4" fill="#16a34a"/><circle cx="277.2" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="286.8" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="293.8" cy="100.0" r="4" fill="#16a34a"/><circle cx="307.8" cy="95.0" r="4" fill="#16a34a"/><circle cx="293.8" cy="116.0" r="4" fill="#16a34a"/><circle cx="307.8" cy="111.0" r="4" fill="#16a34a"/><circle cx="293.8" cy="132.0" r="4" fill="#16a34a"/><circle cx="307.8" cy="127.0" r="4" fill="#16a34a"/><circle cx="293.8" cy="146.0" r="4" fill="#16a34a"/><circle cx="307.8" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="317.40000000000003" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="324.4" cy="100.0" r="4" fill="#16a34a"/><circle cx="338.4" cy="95.0" r="4" fill="#16a34a"/><circle cx="324.4" cy="116.0" r="4" fill="#16a34a"/><circle cx="338.4" cy="111.0" r="4" fill="#16a34a"/><circle cx="324.4" cy="132.0" r="4" fill="#16a34a"/><circle cx="338.4" cy="127.0" r="4" fill="#16a34a"/><circle cx="324.4" cy="146.0" r="4" fill="#16a34a"/><circle cx="338.4" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="348" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="355.0" cy="100.0" r="4" fill="#16a34a"/><circle cx="369.0" cy="95.0" r="4" fill="#16a34a"/><circle cx="355.0" cy="116.0" r="4" fill="#16a34a"/><circle cx="369.0" cy="111.0" r="4" fill="#16a34a"/><circle cx="355.0" cy="132.0" r="4" fill="#16a34a"/><circle cx="369.0" cy="127.0" r="4" fill="#16a34a"/><circle cx="355.0" cy="146.0" r="4" fill="#16a34a"/><circle cx="369.0" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="378.6" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="385.6" cy="100.0" r="4" fill="#16a34a"/><circle cx="399.6" cy="95.0" r="4" fill="#16a34a"/><circle cx="385.6" cy="116.0" r="4" fill="#16a34a"/><circle cx="399.6" cy="111.0" r="4" fill="#16a34a"/><circle cx="385.6" cy="132.0" r="4" fill="#16a34a"/><circle cx="399.6" cy="127.0" r="4" fill="#16a34a"/><circle cx="385.6" cy="146.0" r="4" fill="#16a34a"/><circle cx="399.6" cy="141.0" r="4" fill="#16a34a"/>
+<rect x="409.20000000000005" y="86" width="28" height="70" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><circle cx="416.2" cy="100.0" r="4" fill="#16a34a"/><circle cx="430.2" cy="95.0" r="4" fill="#16a34a"/><circle cx="416.2" cy="116.0" r="4" fill="#16a34a"/><circle cx="430.2" cy="111.0" r="4" fill="#16a34a"/><circle cx="416.2" cy="132.0" r="4" fill="#16a34a"/><circle cx="430.2" cy="127.0" r="4" fill="#16a34a"/><circle cx="416.2" cy="146.0" r="4" fill="#16a34a"/><circle cx="430.2" cy="141.0" r="4" fill="#16a34a"/>
+<circle cx="70" cy="185" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="64.0" cy="180.0" r="4" fill="#16a34a"/><circle cx="76.0" cy="190.0" r="4" fill="#16a34a"/>
+<circle cx="115" cy="210" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="109.0" cy="205.0" r="4" fill="#16a34a"/><circle cx="121.0" cy="215.0" r="4" fill="#16a34a"/>
+<circle cx="165" cy="180" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="159.0" cy="175.0" r="4" fill="#16a34a"/><circle cx="171.0" cy="185.0" r="4" fill="#16a34a"/>
+<circle cx="80" cy="240" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="74.0" cy="235.0" r="4" fill="#16a34a"/><circle cx="86.0" cy="245.0" r="4" fill="#16a34a"/>
+<circle cx="140" cy="245" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="134.0" cy="240.0" r="4" fill="#16a34a"/><circle cx="146.0" cy="250.0" r="4" fill="#16a34a"/>
+<circle cx="350" cy="180" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="344.0" cy="175.0" r="4" fill="#16a34a"/><circle cx="356.0" cy="185.0" r="4" fill="#16a34a"/>
+<circle cx="400" cy="205" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="394.0" cy="200.0" r="4" fill="#16a34a"/><circle cx="406.0" cy="210.0" r="4" fill="#16a34a"/>
+<circle cx="340" cy="230" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="334.0" cy="225.0" r="4" fill="#16a34a"/><circle cx="346.0" cy="235.0" r="4" fill="#16a34a"/>
+<circle cx="410" cy="250" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="404.0" cy="245.0" r="4" fill="#16a34a"/><circle cx="416.0" cy="255.0" r="4" fill="#16a34a"/>
+<circle cx="300" cy="250" r="19" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><circle cx="294.0" cy="245.0" r="4" fill="#16a34a"/><circle cx="306.0" cy="255.0" r="4" fill="#16a34a"/>
+<ellipse cx="245" cy="205" rx="45" ry="32" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+<circle cx="230" cy="195" r="9" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<circle cx="252" cy="193" r="9" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<circle cx="236" cy="219" r="7" fill="#fdba74" stroke="#b45309" stroke-width="2"/>
+<circle cx="256" cy="217" r="7" fill="#fdba74" stroke="#b45309" stroke-width="2"/>
+<rect x="40" y="275" width="50" height="24" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="90" y="275" width="50" height="24" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="140" y="275" width="50" height="24" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="290" y="275" width="50" height="24" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="340" y="275" width="50" height="24" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<rect x="390" y="275" width="50" height="24" rx="2" fill="#f7fee7" stroke="#65a30d" stroke-width="2"/>
+<ellipse cx="205" cy="287" rx="13" ry="11" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<ellipse cx="275" cy="287" rx="13" ry="11" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<line x1="240" y1="325" x2="240" y2="269" stroke="#2563eb" stroke-width="2"/><polygon points="240,262 235.5,272 244.5,272" fill="#2563eb"/>
+<line x1="440" y1="54" x2="480" y2="48" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="53" text-anchor="start" font-size="14" fill="#1f2937">waxy cuticle</text>
+<line x1="440" y1="71" x2="480" y2="74" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="79" text-anchor="start" font-size="14" fill="#1f2937">upper epidermis</text>
+<line x1="436" y1="120" x2="480" y2="118" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="123" text-anchor="start" font-size="14" fill="#1f2937">palisade mesophyll</text>
+<line x1="418" y1="205" x2="480" y2="178" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="183" text-anchor="start" font-size="14" fill="#1f2937">spongy mesophyll</text>
+<line x1="258" y1="190" x2="480" y2="204" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="209" text-anchor="start" font-size="14" fill="#1f2937">xylem</text>
+<line x1="262" y1="219" x2="480" y2="230" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="235" text-anchor="start" font-size="14" fill="#1f2937">phloem</text>
+<line x1="440" y1="287" x2="480" y2="262" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="267" text-anchor="start" font-size="14" fill="#1f2937">lower epidermis</text>
+<line x1="288" y1="290" x2="480" y2="294" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="299" text-anchor="start" font-size="14" fill="#1f2937">guard cell</text>
+<line x1="244" y1="300" x2="480" y2="322" stroke="#6b7280" stroke-width="1.2"/><text x="485" y="327" text-anchor="start" font-size="14" fill="#1f2937">stoma (gases in and out)</text>
+</svg>
+
+<table>
+    <tr><th>Tissue</th><th>Job</th><th>How it is adapted</th></tr>
+    <tr><td><strong>Epidermis</strong></td><td>Protects the surface</td><td>Covered by a <strong>waxy cuticle</strong> that reduces water loss; the upper layer is transparent, so light passes through</td></tr>
+    <tr><td><strong>Palisade mesophyll</strong></td><td>Most <strong>photosynthesis</strong> happens here</td><td>Packed with <strong>chloroplasts</strong>, near the top of the leaf</td></tr>
+    <tr><td><strong>Spongy mesophyll</strong></td><td>Gas exchange</td><td><strong>Air spaces</strong> let gases diffuse</td></tr>
+    <tr><td><strong>Xylem</strong></td><td>Carries water and mineral ions up from the roots</td><td>Hollow tubes strengthened by lignin</td></tr>
+    <tr><td><strong>Phloem</strong></td><td>Carries dissolved sugars</td><td>Tubes of elongated cells with pores in the end walls</td></tr>
+    <tr><td><strong>Guard cells</strong></td><td>Open and close the <strong>stomata</strong></td><td>Swell to open the pore; go floppy to close it</td></tr>
+    <tr><td><strong>Meristem</strong></td><td>Makes new cells for growth</td><td>Found at the <strong>tips of shoots and roots</strong>; cells can differentiate</td></tr>
+</table>
+
+<h2>4.2.3.2 Transport in Plants</h2>
+
+<div class="definition">
+    <strong>Transpiration</strong> is the loss of <strong>water vapour</strong> from a plant, mainly by <strong>evaporation</strong> inside the leaves and diffusion out through the stomata.
+</div>
+
+<p>As water leaves, more is pulled up through the <strong>xylem</strong> from the roots. This is the <strong>transpiration stream</strong>. <strong>Root hair cells</strong> take in water by <strong>osmosis</strong> and mineral ions by <strong>active transport</strong>.</p>
+
+<div class="definition">
+    <strong>Translocation</strong> is the movement of <strong>dissolved sugars</strong> through the <strong>phloem</strong>, from the leaves to the rest of the plant. The sugars are used straight away or stored.
+</div>
+
+<table>
+    <tr><th></th><th>Xylem</th><th>Phloem</th></tr>
+    <tr><td><strong>Carries</strong></td><td>Water and mineral ions</td><td>Dissolved sugars</td></tr>
+    <tr><td><strong>Direction</strong></td><td>Up only</td><td>Up and down</td></tr>
+    <tr><td><strong>Cells</strong></td><td>Dead, hollow, no end walls, with lignin</td><td>Living, with pores in the end walls</td></tr>
+</table>
+
+<h3>What Affects the Rate of Transpiration?</h3>
+
+<table>
+    <tr><th>Factor</th><th>Effect</th><th>Why</th></tr>
+    <tr><td><strong>Higher temperature</strong></td><td>Faster</td><td>Water evaporates and diffuses faster</td></tr>
+    <tr><td><strong>Higher humidity</strong></td><td><strong>Slower</strong></td><td>The air is already moist, so the concentration gradient is smaller</td></tr>
+    <tr><td><strong>More air movement</strong></td><td>Faster</td><td>Wind carries water vapour away, keeping a steep gradient</td></tr>
+    <tr><td><strong>Higher light intensity</strong></td><td>Faster</td><td>Stomata open wider to let in carbon dioxide for photosynthesis</td></tr>
+</table>
+
+<p>A <strong>potometer</strong> measures how fast a cut shoot <strong>takes up water</strong>. This is used to <strong>estimate</strong> the rate of transpiration. It is an estimate because a little of the water is used in photosynthesis and to keep cells firm.</p>
+
+<h3>Worked Example 3: Rate of Water Uptake</h3>
+
+<pre>
+Question: The bubble in a potometer moves 60 mm in 5 minutes.
+          The tube has a cross-sectional area of 0.8 mm².
+          Calculate the rate of water uptake in mm³/min.
+
+Volume = area × distance = 0.8 × 60 = 48 mm³
+Rate   = 48 ÷ 5 = 9.6 mm³/min
+
+Answer: 9.6 mm³/min
+</pre>
+
+<h2>Exam-Style Question</h2>
+
+<p><strong>Explain how a red blood cell is adapted to carry oxygen. (4 marks)</strong></p>
+
+<ul>
+    <li>It has a biconcave shape, which gives a large surface area for oxygen to diffuse in and out. (1)</li>
+    <li>It contains haemoglobin, which binds to oxygen. (1)</li>
+    <li>It has no nucleus, so there is more room for haemoglobin. (1)</li>
+    <li>It is small and flexible, so it can pass through narrow capillaries. (1)</li>
+</ul>
+
+<h2>Common Mistakes</h2>
+
+<table>
+    <tr><th>Mistake</th><th>Correct version</th></tr>
+    <tr><td>"High temperatures kill enzymes"</td><td>They <strong>denature</strong> enzymes</td></tr>
+    <tr><td>"Bile digests fat"</td><td>Bile <strong>emulsifies</strong> fat. Lipase digests it</td></tr>
+    <tr><td>"Arteries carry blood with oxygen"</td><td>Arteries carry blood <strong>away from the heart</strong>. The pulmonary artery carries blood with little oxygen</td></tr>
+    <tr><td>"Xylem carries sugar"</td><td>Xylem carries water and mineral ions. <strong>Phloem</strong> carries sugars</td></tr>
+    <tr><td>"A correlation proves a cause"</td><td>It suggests a link. You also need a causal mechanism</td></tr>
+</table>
+
+<h2>Summary Checklist for 4.2 Organisation</h2>
+
+<ul>
+    <li>Put cells, tissues, organs, organ systems and organisms in order, with examples.</li>
+    <li>Describe how the digestive system works, and the job of bile.</li>
+    <li>Explain enzyme action with the lock and key model, and the effects of temperature and pH.</li>
+    <li>Give the sites of production, substrates and products of amylase, protease and lipase.</li>
+    <li>Describe Required Practical 3 (food tests) and Required Practical 4 (pH and amylase).</li>
+    <li>Describe the route of blood through the heart, and compare arteries, veins and capillaries.</li>
+    <li>Explain how alveoli and the parts of blood are adapted.</li>
+    <li>Evaluate stents, statins, replacement valves and transplants.</li>
+    <li>Describe risk factors, and tell apart a correlation and a cause.</li>
+    <li>Compare benign and malignant tumours.</li>
+    <li>Describe the tissues in a leaf, and explain transpiration and translocation.</li>
+</ul>
+
+</div>
+</body>
+</html>
