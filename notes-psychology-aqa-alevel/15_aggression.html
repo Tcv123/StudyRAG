@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 15 — Aggression</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>15 Aggression</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section D option (spec section 3.3.8)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Aggression</strong> is behaviour that is meant to harm someone or something.
+</div>
+
+<ul>
+    <li><strong>Reactive (hot)</strong> aggression is angry and impulsive.</li>
+    <li><strong>Proactive (cold)</strong> aggression is planned and used to get something.</li>
+</ul>
+
+<p>You need biological, ethological, evolutionary and social psychological explanations, and then two applications: prisons and the media.</p>
+
+<h2>1. Neural and hormonal mechanisms</h2>
+
+<table>
+    <tr><th>Mechanism</th><th>Role</th><th>Evidence</th></tr>
+    <tr><td><strong>Limbic system</strong>, most of all the <strong>amygdala</strong></td><td>Decides quickly how to respond to a threat. A more reactive amygdala means more aggression</td><td>Gospic and others (2011): when people rejected unfair offers in a game, the amygdala responded fast. A drug that lowers arousal halved the rejections and lowered its activity</td></tr>
+    <tr><td><strong>Serotonin</strong></td><td>Normal levels in the <strong>orbitofrontal cortex</strong> help self-control. Low levels make impulsive behaviour more likely</td><td>Virkkunen and others (1994): violent impulsive offenders had lower levels of a serotonin breakdown product than non-impulsive ones</td></tr>
+    <tr><td><strong>Testosterone</strong></td><td>High levels are linked with aggression, mostly in males</td><td>Giammanco and others (2005): in many species, aggression rises in the mating season. Dolan and others (2001): a positive correlation in 60 male offenders</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>An experiment supports serotonin.</strong> Berman and others (2009) gave people a drug that raises serotonin (paroxetine) or a placebo. In a lab game, those given the drug gave fewer and weaker shocks. This was true only of people with a history of aggression.</li>
+    <li><strong>More than one area.</strong> Coccaro and others (2007) showed that the orbitofrontal cortex and the amygdala work together.</li>
+    <li><strong>Testosterone is not enough.</strong> Carré and Mehta's (2011) <strong>dual-hormone hypothesis</strong> says that high testosterone leads to aggression only when <strong>cortisol</strong> is low.</li>
+    <li><strong>Correlation.</strong> Aggressive acts may raise testosterone.</li>
+</ul>
+
+<h2>2. Genetic factors</h2>
+
+<ul>
+    <li><strong>Twin studies.</strong> Coccaro and others (1997) found concordance for physical aggression of 50% in identical twins and 19% in non-identical twins.</li>
+    <li><strong>Adoption studies.</strong> Rhee and Waldman (2002) found that genes explained about 41% of differences in antisocial behaviour.</li>
+    <li><strong>The MAOA gene.</strong> It makes an enzyme, monoamine oxidase A, that breaks down neurotransmitters such as serotonin. The <strong>low-activity version (MAOA-L)</strong> is linked with aggression. Brunner and others (1993) studied 28 men in a Dutch family with a history of violent crime. They had very low levels of the enzyme and a faulty gene.</li>
+    <li><strong>Gene and environment.</strong> Frazzetto and others (2007) found that men with MAOA-L were more aggressive <strong>only if</strong> they had had serious trauma in childhood.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for MAOA.</strong> Mertins and others (2011) found that men with the high-activity gene were more generous in a money game. But those with MAOA-L were also cooperative when others were.</li>
+    <li><strong>Hard to separate.</strong> The gene may have an effect only in some environments.</li>
+    <li><strong>Measures differ.</strong> Rhee and Waldman found higher genetic effects with self-report than with reports by parents or teachers.</li>
+    <li><strong>Socially sensitive.</strong> Some lawyers have used the gene in court. This raises questions about <strong>free will and determinism</strong>.</li>
+</ul>
+
+<h2>3. The ethological explanation</h2>
+
+<div class="definition">
+    <strong>Ethology</strong> is the study of animals in their natural setting.
+</div>
+
+<p>Lorenz (1966) said that aggression is an <strong>instinct</strong> that helps a species to survive.</p>
+
+<ul>
+    <li>It spreads animals out, so there is less competition for food.</li>
+    <li>It sets up <strong>dominance hierarchies</strong>.</li>
+    <li>It is mostly <strong>ritual</strong>: animals show teeth or claws. The loser uses an <strong>appeasement display</strong>, so few are killed.</li>
+</ul>
+
+<div class="definition">
+    An <strong>innate releasing mechanism (IRM)</strong> is a built-in network in the brain that recognises a <strong>sign stimulus</strong>. It releases a <strong>fixed action pattern (FAP)</strong>, a set sequence of behaviour.
+</div>
+
+<p>Lea (1984) listed six features of FAPs: stereotyped, universal, not affected by learning, ballistic (once started, it finishes), single-purpose and a response to one specific stimulus.</p>
+
+<p><strong>Tinbergen (1951)</strong> showed male sticklebacks wooden models. They attacked any model with a <strong>red</strong> underside, whatever its shape. They ignored realistic ones without red.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Brunner's work on the MAOA gene and research on the limbic system suggest an inborn basis.</li>
+    <li><strong>Culture.</strong> Nisbett and others (1996) found that when they were insulted, white men from the South of the USA were more aggressive than those from the North. A "culture of honour" is learned.</li>
+    <li><strong>Not always ritual.</strong> Goodall (2010) saw male chimpanzees kill all of the males of a nearby group, although their victims showed no threat.</li>
+    <li><strong>FAPs are not so fixed.</strong> Hunt (1973) said that they vary, so <strong>modal action pattern</strong> is a better name.</li>
+</ul>
+
+<h2>4. Evolutionary explanations of human aggression</h2>
+
+<p>Men can never be sure that a child is theirs. If a partner is unfaithful, a man risks <strong>cuckoldry</strong>: using his resources on another man's child. <strong>Sexual jealousy</strong> evolved to prevent this.</p>
+
+<ul>
+    <li><strong>Mate retention strategies</strong> (Wilson and Daly, 1996): <strong>direct guarding</strong> (checking where she is) and <strong>negative inducements</strong> (threats).</li>
+    <li><strong>Bullying</strong> may be adaptive. In men, it shows strength and gives access to partners. In women, it may help to keep a partner (Volk and others, 2012).</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Shackelford and others (2005) studied 107 married couples. Men's mate retention was strongly linked with violence towards their wives.</li>
+    <li><strong>Culture.</strong> The !Kung San discourage aggression from childhood and it is rare. In other societies it has been much more common. An evolved behaviour should not vary so much.</li>
+    <li><strong>Useful.</strong> Rigby (2010) described programmes in which bullies are given roles of responsibility, so that they get status in another way.</li>
+    <li><strong>Social sensitivity.</strong> It must not be used to excuse violence. An evolved tendency does not make it acceptable, and people can choose.</li>
+</ul>
+
+<h2>5. Social psychological explanations</h2>
+
+<h3>The frustration-aggression hypothesis</h3>
+
+<p>Dollard and others (1939) said that frustration <strong>always</strong> leads to aggression, and aggression is always the result of frustration. When we are stopped from reaching a goal, an aggressive drive builds up. Aggression releases it (<strong>catharsis</strong>).</p>
+
+<p>It may be <strong>displaced</strong> on to something else, because the real cause is abstract (such as the economy), too powerful or not there.</p>
+
+<p><strong>Geen (1968)</strong> gave students a jigsaw. It was impossible, or time ran out, or a confederate insulted them. All three groups later gave stronger shocks to the confederate than a control group. Those who were insulted gave the strongest.</p>
+
+<p><strong>Berkowitz and LePage (1967)</strong> found that angry students gave more shocks when a gun was on the table (mean 6.07) than when there was nothing (4.67). This is the <strong>weapon effect</strong>: cues in the environment matter.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for displacement.</strong> Marcus-Newhall and others (2000) reviewed 49 studies and found that it is a reliable effect.</li>
+    <li><strong>Catharsis is doubtful.</strong> Bushman (2002) found that people who hit a punchbag became <strong>more</strong> angry.</li>
+    <li><strong>Revised.</strong> Berkowitz (1989) said that frustration is just one of many unpleasant things that cause negative feelings. These may lead to aggression.</li>
+</ul>
+
+<h3>Social learning theory</h3>
+
+<ul>
+    <li>We learn aggression <strong>directly</strong> when it is rewarded, and <strong>indirectly</strong> by watching models.</li>
+    <li><strong>Vicarious reinforcement</strong> makes copying more likely.</li>
+    <li>We need <strong>attention, retention, motor reproduction</strong> and <strong>motivation</strong>.</li>
+    <li><strong>Self-efficacy:</strong> we learn to believe that aggression works for us.</li>
+    <li><strong>Bandura and others (1961):</strong> children copied an adult who attacked a Bobo doll.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Poulin and Boivin (2000) found that aggressive boys aged 9 to 12 formed groups. They were models for each other, and their success was a reward.</li>
+    <li><strong>Weaker for reactive aggression.</strong> Angry outbursts often bring no reward.</li>
+    <li><strong>Useful.</strong> If children see good models and gain from other behaviour, aggression can fall.</li>
+</ul>
+
+<h3>De-individuation</h3>
+
+<div class="definition">
+    <strong>De-individuation</strong> is losing our sense of individual identity in a crowd, so that we feel less responsible for our actions.
+</div>
+
+<ul>
+    <li><strong>Causes:</strong> being anonymous, darkness, uniforms, masks, alcohol or drugs.</li>
+    <li><strong>Private self-awareness</strong> falls because attention moves away from our own thoughts. <strong>Public self-awareness</strong> falls because we stop caring what others think (Prentice-Dunn and Rogers, 1982).</li>
+    <li><strong>Dodd (1985)</strong> asked students what they would do if no one could identify them. 36% of answers were antisocial, 26% were criminal, and 9% were helpful.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Douglas and McGarty (2001) found that people who hid their identity sent the most hostile messages online.</li>
+    <li><strong>Evidence against.</strong> Gergen and others (1973) put strangers in a dark room for an hour. They became affectionate and not aggressive.</li>
+    <li><strong>It depends on the norms.</strong> Johnson and Downing (1979) dressed women as Ku Klux Klan members or as nurses. In the first group shocks went up. In the second they went down.</li>
+</ul>
+
+<h2>6. Institutional aggression in prisons</h2>
+
+<table>
+    <tr><th></th><th>Dispositional: <strong>importation model</strong></th><th>Situational: <strong>deprivation model</strong></th></tr>
+    <tr><td>Who</td><td>Irwin and Cressey (1962)</td><td>Clemmer (1958)</td></tr>
+    <tr><td>Idea</td><td>Prisoners <strong>bring in</strong> their traits, beliefs, gang membership and history</td><td>The <strong>prison</strong> itself causes aggression</td></tr>
+    <tr><td>Causes</td><td>Anger, addiction, lack of education</td><td>Loss of freedom, goods, safety and relationships; an unpredictable routine</td></tr>
+    <tr><td>For</td><td>Camp and Gaes (2005): 561 similar male inmates were placed at random in low- or high-security prisons. Misconduct was 33% and 36%</td><td>Steiner (2009): in 512 US prisons, violence was more common with more staff turnover, crowding and staff who were women</td></tr>
+    <tr><td>Against</td><td>DeLisi (2011): it ignores how prisons are run</td><td>Hensley and others (2002): private visits from partners did not reduce aggression</td></tr>
+</table>
+
+<p><strong>Interactionist view.</strong> The two may work together. Dobbs and Waid (2004) said that what people bring leads to violence only if the prison also deprives them.</p>
+
+<div class="exam-tip">Zimbardo's prison study is a situational explanation, but it belongs to social influence. Use the deprivation model as your main point here.</div>
+
+<h2>7. Media influences</h2>
+
+<p><strong>Computer games</strong></p>
+
+<ul>
+    <li><strong>Experiment.</strong> Bartholow and Anderson (2002): after ten minutes of a violent game (<em>Mortal Kombat</em>), students chose louder blasts of noise for an opponent (mean 5.97 decibels) than after a golf game (4.60).</li>
+    <li><strong>Correlation.</strong> DeLisi and others (2013): in 227 young offenders, aggression was linked with how often they played violent games.</li>
+    <li><strong>Meta-analysis.</strong> Anderson and others (2010): 136 studies found a link for both sexes and in different cultures.</li>
+    <li><strong>But</strong> Hilgard and others (2017) said that <strong>publication bias</strong> makes the effect look bigger than it is.</li>
+</ul>
+
+<table>
+    <tr><th>Process</th><th>What it means</th><th>Evidence</th></tr>
+    <tr><td><strong>Desensitisation</strong></td><td>After repeated violence, we feel less arousal and less sympathy</td><td>Weisz and Earls (1995): men who watched a film with a rape scene showed less sympathy for a victim in a mock trial. Krahé and others (2011): people who used violent media often had less arousal</td></tr>
+    <tr><td><strong>Disinhibition</strong></td><td>Our normal limits on aggression loosen, because violence is shown as normal, justified or unpunished</td><td>Berkowitz and Alioto (1973): angry men gave more shocks after a film that showed aggression as revenge</td></tr>
+    <tr><td><strong>Cognitive priming</strong></td><td>Violent media give us a "script" that is ready to be triggered</td><td>Fischer and Greitemeyer (2006): men who heard songs with lyrics that were hostile to women recalled more negative things about women</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Unrealistic measures.</strong> Blasts of noise in a lab are not like real violence.</li>
+    <li><strong>Direction of cause.</strong> Aggressive people may choose violent media.</li>
+    <li><strong>Useful.</strong> If games prime us, playing violent games less, or games that are less realistic, may lower the risk.</li>
+</ul>
+
+<h2>8. Model answer</h2>
+
+<p><em>Explain one limitation of de-individuation as an explanation of aggression. (3 marks)</em></p>
+
+<div class="answer">
+    <p>One limitation is that de-individuation does not always lead to aggression. Gergen put groups of strangers in a completely dark room, where they could not be identified. They soon began to touch and kiss each other and were not aggressive. This suggests that anonymity makes people follow the norms of the situation, so de-individuation alone can't explain aggression.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>How is low serotonin linked with aggression?</li>
+    <li>In what conditions did Frazzetto find an effect of MAOA-L?</li>
+    <li>What is the difference between an IRM and a FAP?</li>
+    <li>What is cuckoldry, and how does it relate to aggression?</li>
+    <li>What is displacement?</li>
+    <li>How do the importation and deprivation models differ?</li>
+    <li>Define desensitisation, disinhibition and cognitive priming.</li>
+</ol>
+
+</div>
+</body>
+</html>

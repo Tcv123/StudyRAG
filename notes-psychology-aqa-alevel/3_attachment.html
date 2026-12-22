@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3 — Attachment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3 Attachment</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 1, Section C (spec section 3.1.3)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Attachment</strong> is a close, two-way emotional bond between two people. Each looks to the other for security.
+</div>
+
+<p>This topic looks at animal studies, why babies attach, how attachment is measured, how it differs between cultures, and what happens when it is missing or goes wrong.</p>
+
+<h2>1. Animal studies</h2>
+
+<h3>Lorenz and imprinting</h3>
+
+<p><strong>Procedure.</strong> Lorenz (1935) divided a clutch of goose eggs. Half hatched with their mother. Half hatched in an incubator, where the first moving object that they saw was Lorenz.</p>
+
+<p><strong>Findings.</strong> The incubator group followed Lorenz everywhere, even when mixed with the others. This is <strong>imprinting</strong>: birds that can move from birth attach to the first moving object they see. It happens in a <strong>critical period</strong>, which may be only a few hours after hatching. If it does not happen then, the chick does not attach to a mother figure.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Regolin and Vallortigara (1995) showed chicks moving shapes. They later followed the shape they had seen first. This suggests an innate mechanism.</li>
+    <li><strong>Hard to apply to humans.</strong> Mammals have a more emotional, two-way attachment and may form it at any time. Findings from birds may not generalise.</li>
+</ul>
+
+<h3>Harlow and contact comfort</h3>
+
+<p><strong>Procedure.</strong> Harlow (1958) raised 16 baby rhesus monkeys with two model mothers, one of bare wire and one covered in soft cloth. For half of them, the wire mother gave milk.</p>
+
+<p><strong>Findings.</strong> The monkeys clung to the cloth mother, whichever one gave milk. When frightened, they ran to the cloth one. <strong>Contact comfort</strong> mattered more than food. As adults, they were more aggressive, less sociable and poor at mating, and some neglected or killed their young. Harlow said that there was a critical period of about 90 days.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Practical value.</strong> The findings helped social workers to see the risks of neglect, and zoos to care for baby monkeys.</li>
+    <li><strong>Confounding variable.</strong> The two models had different heads. The monkeys may have preferred the more attractive one.</li>
+    <li><strong>Ethics.</strong> The monkeys suffered severe and lasting harm. They are similar enough to us for the findings to be useful, which also means that their suffering was probably like ours.</li>
+</ul>
+
+<h2>2. Explanations of attachment</h2>
+
+<h3>Learning theory</h3>
+
+<p>Learning theory says that babies learn to love the person who feeds them. It is sometimes called "cupboard love".</p>
+
+<p><strong>Classical conditioning</strong></p>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th></tr>
+    <tr><td>Before</td><td>Food (unconditioned stimulus) gives pleasure (unconditioned response). The caregiver is a neutral stimulus</td></tr>
+    <tr><td>During</td><td>The caregiver is present each time the baby is fed</td></tr>
+    <tr><td>After</td><td>The caregiver (conditioned stimulus) gives pleasure (conditioned response)</td></tr>
+</table>
+
+<p><strong>Operant conditioning.</strong> Crying brings food and comfort, so the baby is <strong>positively reinforced</strong>. The caregiver's reward is that the crying stops, which is <strong>negative reinforcement</strong>. Hunger is a <strong>primary drive</strong>. Attachment is a <strong>secondary drive</strong>, learned because the caregiver satisfies hunger.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Animal evidence against it.</strong> Lorenz's geese imprinted before they were fed. Harlow's monkeys chose comfort over food.</li>
+    <li><strong>Human evidence against it.</strong> Schaffer and Emerson (1964) found that many babies were most attached to someone who did not usually feed them. What mattered was how well the adult responded to the baby.</li>
+    <li><strong>Some conditioning is possible.</strong> A baby may link a caregiver with warmth and comfort, so learning could still play a part.</li>
+</ul>
+
+<h3>Bowlby's monotropic theory</h3>
+
+<p>Bowlby (1969) said that attachment is <strong>innate</strong>. It evolved because babies who stayed close to an adult were safer and more likely to survive.</p>
+
+<ul>
+    <li><strong>Monotropy:</strong> one attachment, usually to the mother, is different from and more important than the others.</li>
+    <li><strong>Law of continuity:</strong> the more constant a child's care, the better the attachment.</li>
+    <li><strong>Law of accumulated separation:</strong> the effects of each separation add up.</li>
+    <li><strong>Social releasers:</strong> babies have innate behaviours, such as smiling and cooing, that make adults care for them.</li>
+    <li><strong>Critical period:</strong> about two years. Bowlby later called it a <strong>sensitive period</strong>. If no attachment forms, it will be much harder to form one later.</li>
+    <li><strong>Internal working model:</strong> the child forms a mental picture of the first relationship. It is a template for later ones, and for their own parenting.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for social releasers.</strong> Brazelton and others (1975) told caregivers to ignore their babies' signals. The babies became upset, and some curled up and lay still.</li>
+    <li><strong>Support for the internal working model.</strong> Bailey and others (2007) studied 99 mothers. Those with poor attachments to their own parents were more likely to have poor attachments to their babies.</li>
+    <li><strong>Monotropy may be wrong.</strong> Schaffer and Emerson found that some babies form several attachments at the same time. The first may just be stronger, and not different in kind.</li>
+    <li><strong>Socially sensitive.</strong> The theory can make mothers feel guilty for going to work. On the other hand, it drew attention to how important caring for a baby is.</li>
+</ul>
+
+<h2>3. Ainsworth's Strange Situation</h2>
+
+<p>The <strong>Strange Situation</strong> (1970) is a controlled observation of how secure a baby is. It takes place in a room with a two-way mirror. In a series of three-minute episodes, a caregiver and baby play, a stranger comes in, and the caregiver leaves and returns. Observers look at five things: seeking closeness, exploration with a secure base, stranger anxiety, separation anxiety and reunion behaviour.</p>
+
+<table>
+    <tr><th>Type</th><th>Exploration</th><th>When the caregiver leaves</th><th>At reunion</th><th>Share in Britain</th></tr>
+    <tr><td>Secure (B)</td><td>Explores and returns to the caregiver</td><td>Moderate anxiety</td><td>Easily comforted</td><td>About 60 to 75%</td></tr>
+    <tr><td>Insecure-avoidant (A)</td><td>Explores freely and does not return</td><td>Little reaction</td><td>Does not seek comfort</td><td>About 20 to 25%</td></tr>
+    <tr><td>Insecure-resistant (C)</td><td>Explores little and stays close</td><td>Great distress</td><td>Seeks comfort but also resists it</td><td>About 3%</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good reliability.</strong> Bick and others (2012) found that trained observers agreed 94% of the time.</li>
+    <li><strong>Predicts later behaviour.</strong> Secure babies tend to do better at school and in relationships.</li>
+    <li><strong>May be culture-bound.</strong> Takahashi (1986) found that Japanese babies became so upset that the test often had to stop. They were rarely apart from their mothers, so they were not used to it.</li>
+    <li><strong>May measure temperament.</strong> Kagan suggested that anxiety shows a baby's inborn personality and not the attachment.</li>
+    <li><strong>A type is missing.</strong> Main and Solomon (1986) found a <strong>disorganised</strong> type, a mix of avoidant and resistant, often linked to neglect or abuse.</li>
+</ul>
+
+<h2>4. Cultural variations</h2>
+
+<p><strong>Van Ijzendoorn and Kroonenberg (1988)</strong> combined 32 studies that used the Strange Situation in eight countries, with 1,990 children.</p>
+
+<ul>
+    <li><strong>Secure</strong> was the most common type everywhere, from 50% in China to 75% in Britain.</li>
+    <li><strong>Insecure-avoidant</strong> was most common in Germany.</li>
+    <li><strong>Insecure-resistant</strong> was more common in Japan and Israel.</li>
+    <li>Variation <strong>within</strong> countries was 1.5 times greater than variation <strong>between</strong> them.</li>
+</ul>
+
+<p>This suggests that attachment is innate and universal, but that culture affects it.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Large sample.</strong> A big sample makes the findings less likely to be distorted by one odd study.</li>
+    <li><strong>Countries are not cultures.</strong> A country contains many ways of raising children. Van Ijzendoorn and Sagi (2001) found that babies in Tokyo were like Western ones, but babies in a rural area showed more resistance.</li>
+    <li><strong>Imposed etic.</strong> The test was designed in America. In Germany, a lack of reaction may show independence and not insecurity.</li>
+</ul>
+
+<div class="exam-tip">Remember the 1.5 figure. It is an easy way to show detailed knowledge.</div>
+
+<h2>5. Bowlby's theory of maternal deprivation</h2>
+
+<div class="definition">
+    <strong>Separation</strong> means that the child is away from the caregiver. <strong>Deprivation</strong> means that the child loses emotional care over a long time.
+</div>
+
+<p>Bowlby (1951) said that a child needs continuous care from a mother or mother-substitute in the first two and a half years. Long separation without good substitute care leads to lasting damage:</p>
+
+<ul>
+    <li><strong>Intellectual development:</strong> low IQ. Goldfarb (1947) found lower IQs in children who had stayed in institutions than in those who were fostered.</li>
+    <li><strong>Emotional development:</strong> <strong>affectionless psychopathy</strong>, which means being unable to feel guilt or strong emotion for others.</li>
+</ul>
+
+<p><strong>The 44 thieves study (1944).</strong> Bowlby interviewed 44 teenage thieves and their families. 14 were affectionless psychopaths, and 12 of these had been separated from their mothers for a long time in their first two years. Only 5 of the other 30 had been. In a control group of 44 non-criminals, only 2 had been.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Poor evidence.</strong> Bowlby did the interviews and the diagnoses himself, so he may have seen what he expected. Goldfarb's children had also been through trauma in the war.</li>
+    <li><strong>Deprivation or privation?</strong> Rutter (1981) said that Bowlby mixed up two things. <strong>Deprivation</strong> is losing an attachment. <strong>Privation</strong> is never having one, and it causes more severe harm.</li>
+    <li><strong>Sensitive and not critical.</strong> Koluchová (1976) described Czech twin boys who were locked away and abused from 18 months to seven years. With excellent care later, they recovered fully. Damage is not always permanent.</li>
+    <li><strong>Real-life effect.</strong> The theory changed hospital rules, so that parents can now visit sick children freely.</li>
+</ul>
+
+<h2>6. Institutionalisation</h2>
+
+<div class="definition">
+    <strong>Institutionalisation</strong> is the effect of living in a place such as an orphanage, where there is little emotional care.
+</div>
+
+<p>In Romania, the government pushed people to have large families. Many could not cope, and thousands of children were left in poor orphanages. After 1989, many were adopted abroad.</p>
+
+<p><strong>The English and Romanian Adoptees project.</strong> Rutter and others (2011) followed 165 Romanian orphans adopted in Britain and compared them with 52 British adoptees.</p>
+
+<table>
+    <tr><th>Age at adoption</th><th>Mean IQ at age 11</th></tr>
+    <tr><td>Before 6 months</td><td>102</td></tr>
+    <tr><td>6 months to 2 years</td><td>86</td></tr>
+    <tr><td>After 2 years</td><td>77</td></tr>
+</table>
+
+<p>Children adopted after six months often showed <strong>disinhibited attachment</strong>: they were as friendly to strangers as to people they knew. Rutter said that this was an adaptation to having many carers. Those adopted before six months rarely showed it.</p>
+
+<p><strong>Zeanah and others (2005)</strong> used the Strange Situation with 95 children who had spent most of their lives in institutions and 50 who had not. 19% of the first group were secure, compared with 74% of the second. 44% showed signs of disinhibited attachment, compared with fewer than 20%.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Real-life value.</strong> Large orphanages are now avoided, and each child has one or two <strong>key workers</strong>. Fostering and adoption are preferred.</li>
+    <li><strong>Fewer confounding variables.</strong> Many orphans in earlier studies had been through loss or abuse first. Romanian babies had often been handed over by loving parents.</li>
+    <li><strong>Unusual conditions.</strong> The orphanages were so poor that the findings may not apply to better ones.</li>
+    <li><strong>Long-term effects are not clear.</strong> The children were followed to their twenties. Some may still catch up, and others may have problems later.</li>
+    <li><strong>No random allocation.</strong> Rutter did not control who was adopted early. More sociable babies may have been chosen first.</li>
+</ul>
+
+<h2>7. Early attachment and later relationships</h2>
+
+<p>The <strong>internal working model</strong> says that the first relationship sets expectations for later ones.</p>
+
+<ul>
+    <li><strong>Childhood.</strong> Secure babies tend to form better friendships. Myron-Wilson and Smith (1998) gave questionnaires to 196 children aged 7 to 11. Secure children were least likely to be involved in bullying. Avoidant children were most likely to be victims, and resistant children were most likely to be bullies.</li>
+    <li><strong>Adult love.</strong> Hazan and Shaver (1987) printed a "love quiz" in a newspaper and analysed 620 replies. 56% were secure and tended to have good, longer relationships. Avoidant people (25%) were jealous and feared closeness.</li>
+    <li><strong>Parenting.</strong> People tend to raise their children as they were raised, as Bailey's study suggests.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Mixed evidence.</strong> Some studies find continuity from infancy. Regensburg's longitudinal study (Becker-Stoll and others, 2008) followed 43 people from age one and found no link with attachment at 16.</li>
+    <li><strong>Validity.</strong> Most studies use questionnaires years later. People may not remember or may not be honest.</li>
+    <li><strong>Correlation.</strong> A child's temperament might affect both the early attachment and later relationships.</li>
+    <li><strong>Too determinist.</strong> An insecure start raises the risk of problems but does not decide a person's future. Being told otherwise could be harmful.</li>
+</ul>
+
+<h2>8. Model answer</h2>
+
+<p><em>Outline what is meant by the critical period in attachment. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The critical period is the time in which an attachment must form if it is to form at all. Bowlby said that for humans this is about the first two years, and that a child who has not attached by then will find it much harder to do so later.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What did Harlow's monkeys do when they were frightened, and why does it matter?</li>
+    <li>In classical conditioning, what is the caregiver before and after learning?</li>
+    <li>Explain monotropy and the internal working model.</li>
+    <li>How do secure, avoidant and resistant babies behave at reunion?</li>
+    <li>What did van Ijzendoorn find about variation within countries?</li>
+    <li>What is the difference between deprivation and privation?</li>
+    <li>What were the mean IQs in Rutter's three groups?</li>
+</ol>
+
+</div>
+</body>
+</html>

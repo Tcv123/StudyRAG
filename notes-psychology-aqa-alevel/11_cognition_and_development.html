@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 11 — Cognition and Development</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>11 Cognition and Development</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section B option (spec section 3.3.4)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Cognitive development</strong> is how our thinking, reasoning and understanding of the world change as we grow.
+</div>
+
+<p>You need three accounts of how children think (Piaget, Vygotsky, Baillargeon) and three areas of <strong>social cognition</strong>: perspective-taking, theory of mind and mirror neurons.</p>
+
+<h2>1. Piaget's theory</h2>
+
+<p>Piaget said that children do not just know <strong>less</strong> than adults. They think in a <strong>different way</strong>. They learn by exploring the world for themselves.</p>
+
+<h3>How children learn</h3>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Schema</td><td>A mental structure that holds ideas about something</td><td>A child's idea of "dog"</td></tr>
+    <tr><td>Assimilation</td><td>Adding new information to a schema that already exists</td><td>Seeing a poodle and calling it a dog</td></tr>
+    <tr><td>Disequilibrium</td><td>An unpleasant feeling when something does not fit</td><td>Seeing a cat, which does not bark</td></tr>
+    <tr><td>Accommodation</td><td>Changing a schema or making a new one</td><td>Making a new schema for "cat"</td></tr>
+    <tr><td>Equilibration</td><td>Getting back to a balance once we understand</td><td>Knowing the difference between cats and dogs</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Howe and others (1992) put children aged 9 to 12 in groups of four to discuss how things slide down a slope. They all learned, but did not come to the same view. Each had built their own understanding, as Piaget said.</li>
+    <li><strong>Useful.</strong> It led to <strong>discovery learning</strong> in schools. But Lazonder and Harmsen (2016) found that it needs guidance from a teacher to work well.</li>
+    <li><strong>Others matter more than he thought.</strong> Piaget saw teachers as helpers. Vygotsky and others have shown that learning is better with an expert.</li>
+    <li><strong>Too much about motivation?</strong> Piaget studied clever children from a university nursery. Not all children are so curious.</li>
+</ul>
+
+<h3>The four stages</h3>
+
+<table>
+    <tr><th>Stage</th><th>Age</th><th>Main features</th></tr>
+    <tr><td>Sensorimotor</td><td>0 to 2</td><td>Learns through senses and movement. <strong>Object permanence</strong> develops at about 8 months</td></tr>
+    <tr><td>Pre-operational</td><td>2 to 7</td><td>Uses language, but reasoning has gaps: no <strong>conservation</strong>, <strong>egocentrism</strong>, no <strong>class inclusion</strong></td></tr>
+    <tr><td>Concrete operational</td><td>7 to 11</td><td>Reasons logically about real objects. Can conserve</td></tr>
+    <tr><td>Formal operational</td><td>11+</td><td>Reasons about abstract ideas and forms, such as "All yellow cats have two heads. I have a yellow cat. How many heads does it have?"</td></tr>
+</table>
+
+<h3>Piaget's tasks</h3>
+
+<table>
+    <tr><th>Task</th><th>What he did</th><th>What he found</th><th>A challenge</th></tr>
+    <tr><td>Object permanence</td><td>Hid a toy under a blanket</td><td>Babies under 8 months did not look for it</td><td>Bower and Wishart (1972): babies still reached for a toy when the lights went out</td></tr>
+    <tr><td>Conservation</td><td>Moved one of two equal rows of counters apart; poured water into a taller glass</td><td>Children under 7 thought that there was now more</td><td>McGarrigle and Donaldson (1974): when a "naughty teddy" moved the counters by accident, 62% of children aged 4 to 6 were right, compared with 16% in the usual task</td></tr>
+    <tr><td>Egocentrism</td><td><strong>Three mountains</strong>: what can the doll see?</td><td>Children under 7 chose their own view</td><td>Hughes (1975): when a doll hid from policeman dolls, children of about 4 were right 90% of the time</td></tr>
+    <tr><td>Class inclusion</td><td>Showed five dogs and two cats. "Are there more dogs or animals?"</td><td>Children under 7 said more dogs</td><td>Siegler and Svetina (2006): five-year-olds learned it when given a true explanation</td></tr>
+</table>
+
+<p><strong>Evaluation of the stages</strong></p>
+
+<ul>
+    <li><strong>He may have underestimated children.</strong> The tasks used odd questions. Asking the same thing twice can suggest that the first answer was wrong.</li>
+    <li><strong>Is it one general process?</strong> Piaget said that all abilities develop together. Autistic children may be behind in some areas (such as egocentrism) but not in others (such as reasoning).</li>
+    <li><strong>Formal thinking is not universal.</strong> Smith and others (1998) noted that many people never pass such tests.</li>
+</ul>
+
+<div class="exam-tip">When you use McGarrigle and Donaldson or Hughes, always say <strong>why</strong> it matters: Piaget's <strong>method</strong> made children seem less able than they are.</div>
+
+<h2>2. Vygotsky's theory</h2>
+
+<p>Vygotsky agreed that children are active learners. But he said that learning is <strong>social</strong>. It happens first <strong>between</strong> people and then <strong>inside</strong> the child. Children pick up the mental tools of their <strong>culture</strong>, most of all language.</p>
+
+<div class="definition">
+    The <strong>zone of proximal development (ZPD)</strong> is the gap between what a child can do alone and what they can do with help from someone who knows more.
+</div>
+
+<div class="definition">
+    <strong>Scaffolding</strong> is the help that takes a child through the ZPD. It is reduced as they improve.
+</div>
+
+<p>Wood, Bruner and Ross (1976) named features of good scaffolding, such as keeping the child interested, breaking the task into steps, pointing out what matters and showing how to do it. Wood and Middleton (1975) described levels of help:</p>
+
+<table>
+    <tr><th>Level</th><th>Type of help</th><th>Example (drawing)</th></tr>
+    <tr><td>5</td><td>Demonstration</td><td>The mother draws with a crayon</td></tr>
+    <tr><td>4</td><td>Preparation</td><td>She helps the child to hold the crayon</td></tr>
+    <tr><td>3</td><td>Showing materials</td><td>She points to the crayons</td></tr>
+    <tr><td>2</td><td>Specific instructions</td><td>"How about the green one?"</td></tr>
+    <tr><td>1</td><td>General prompts</td><td>"Now draw something else"</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for the ZPD.</strong> Roazzi and Bryant (1998) asked children aged 4 to 5 to guess how many sweets were in a box. Those who worked with an older child did better than those alone.</li>
+    <li><strong>Support for scaffolding.</strong> Conner and Cross (2003) followed 45 children from 16 to 54 months. Mothers gave less and less direct help as the children grew.</li>
+    <li><strong>Used in schools.</strong> Group work, <strong>peer tutoring</strong> and teaching assistants are based on it. Van Keer and Verhaeghe (2005) found that 7-year-olds tutored by 10-year-olds, as well as taught in class, improved their reading more than those with only class teaching.</li>
+    <li><strong>Not everywhere.</strong> Liu and Matthews (2005) noted that in China, classes of up to 50 learn very well in lectures with little scaffolding.</li>
+    <li><strong>Individual learning.</strong> If learning were just taken in from others, children in the same group would learn the same things. Howe found that they did not.</li>
+</ul>
+
+<h3>Comparing Piaget and Vygotsky</h3>
+
+<table>
+    <tr><th></th><th>Piaget</th><th>Vygotsky</th></tr>
+    <tr><td>How children learn</td><td>By exploring</td><td>From others</td></tr>
+    <tr><td>Role of the teacher</td><td>Sets up activities</td><td>Guides and scaffolds</td></tr>
+    <tr><td>Culture</td><td>Less important; stages are universal</td><td>Very important</td></tr>
+    <tr><td>Language</td><td>Follows thinking</td><td>Shapes thinking</td></tr>
+    <tr><td>Stages</td><td>Yes</td><td>No</td></tr>
+</table>
+
+<h2>3. Baillargeon's explanation of early abilities</h2>
+
+<p>Baillargeon said that Piaget's babies may have understood more than they could show. A baby may not be able to reach, or may lose interest.</p>
+
+<div class="definition">
+    <strong>Violation of expectation (VOE)</strong> is a method in which babies see a possible and an impossible event. If they look longer at the impossible one, they are thought to be surprised, so they must know something about how the world works.
+</div>
+
+<p><strong>Baillargeon and Graber (1987).</strong> 24 babies aged 5 to 6 months saw a tall or a short rabbit pass behind a screen with a window.</p>
+
+<table>
+    <tr><th>Event</th><th>What they saw</th><th>Mean time looking</th></tr>
+    <tr><td>Expected</td><td>The short rabbit could not be seen in the window</td><td>25.11 seconds</td></tr>
+    <tr><td>Unexpected</td><td>The tall rabbit could not be seen in it either</td><td>33.07 seconds</td></tr>
+</table>
+
+<p>She concluded that babies have object permanence at about five months. She said that we are born with a <strong>physical reasoning system (PRS)</strong>. It includes <strong>object persistence</strong>, the idea that an object does not vanish. We then learn about <strong>event categories</strong>, such as <strong>occlusion</strong> (one object blocks another).</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Better validity.</strong> The method does not depend on motor skills, so it may be a fairer test than Piaget's.</li>
+    <li><strong>Why is the PRS thought to be innate?</strong> Hespos and van Marle (2012) said that everyone, whatever their culture, has a basic understanding of objects.</li>
+    <li><strong>What does looking mean?</strong> A longer look shows only that babies see a difference or find it interesting. It may not be surprise. We can't ask them.</li>
+    <li><strong>Response is not understanding.</strong> Bremner (2013) said that acting on a principle is not the same as being aware of it.</li>
+</ul>
+
+<h2>4. Selman's levels of perspective-taking</h2>
+
+<div class="definition">
+    <strong>Social cognition</strong> is how we think about and understand other people. <strong>Perspective-taking</strong> is seeing a situation from someone else's view.
+</div>
+
+<p>Selman (1971) told children stories. <strong>Holly</strong> promised her father not to climb trees, but her friend's kitten is stuck in one. How would Holly, her friend and her father feel if she climbed it?</p>
+
+<table>
+    <tr><th>Level</th><th>Age</th><th>What the child can do</th></tr>
+    <tr><td>0 Socially egocentric</td><td>3 to 6</td><td>Can name emotions but can't see why others may think differently</td></tr>
+    <tr><td>1 Social information</td><td>6 to 8</td><td>Knows that others have different views but focuses on one at a time</td></tr>
+    <tr><td>2 Self-reflective</td><td>8 to 10</td><td>Can put themselves in another's place, one at a time</td></tr>
+    <tr><td>3 Mutual</td><td>10 to 12</td><td>Can look at both views at the same time</td></tr>
+    <tr><td>4 Social and conventional system</td><td>12+</td><td>Knows that views may never fully meet, so society needs rules</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Selman (1971) tested 60 children and found that levels rise with age. Later studies followed children over time and found few who went back.</li>
+    <li><strong>Mixed evidence on behaviour.</strong> Fitzgerald and White (2003) found that children with better perspective-taking were less aggressive. Gasser and Keller (2009) found that bullies had no problem with it.</li>
+    <li><strong>Useful.</strong> It is used in social skills training. Marton and others (2009) found that children with ADHD did worse on such tasks.</li>
+    <li><strong>Too cognitive.</strong> Empathy, family and friends also matter.</li>
+</ul>
+
+<h2>5. Theory of mind</h2>
+
+<div class="definition">
+    <strong>Theory of mind (ToM)</strong> is the understanding that other people have their own thoughts, beliefs and feelings.
+</div>
+
+<p><strong>The Sally-Anne study</strong> (Baron-Cohen and others, 1985)</p>
+
+<ol>
+    <li>Sally puts a marble in her basket and leaves.</li>
+    <li>Anne moves the marble to her box.</li>
+    <li>Sally comes back. <em>Where will she look?</em></li>
+</ol>
+
+<p>The correct answer is the <strong>basket</strong>, because Sally has a <strong>false belief</strong>.</p>
+
+<table>
+    <tr><th>Group</th><th>Correct</th></tr>
+    <tr><td>Children without a disability (about 4)</td><td>85%</td></tr>
+    <tr><td>Children with Down's syndrome</td><td>86%</td></tr>
+    <tr><td>Autistic children</td><td>20%</td></tr>
+</table>
+
+<p>Baron-Cohen said that autism may involve a difficulty with ToM. This explains problems with social communication. The children with Down's syndrome had lower intelligence but passed, so intelligence was not the reason.</p>
+
+<p>For adults, he used the <strong>Eyes Task</strong>: work out an emotion from a picture of the eyes. Autistic adults found it harder.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Useful.</strong> It has helped people to understand autism.</li>
+    <li><strong>Low validity of false belief tasks.</strong> They need memory too. Bloom and German (2000) said that children may fail for reasons other than ToM.</li>
+    <li><strong>Not a full explanation.</strong> Some autistic people pass. It does not explain strengths such as attention to detail. More recent work also suggests that non-autistic people find autistic people hard to understand, so the difficulty goes both ways.</li>
+    <li><strong>Hard to separate from perspective-taking.</strong> The tasks may measure both.</li>
+</ul>
+
+<h2>6. The mirror neuron system</h2>
+
+<div class="definition">
+    <strong>Mirror neurons</strong> fire both when we do something and when we see someone else do it.
+</div>
+
+<p><strong>Discovery.</strong> Rizzolatti and others (2002) were recording activity in a monkey's motor cortex. When a researcher reached for his lunch, the monkey's neurons fired as if it were reaching itself.</p>
+
+<ul>
+    <li><strong>Understanding intention.</strong> Gallese and Goldman (1998) said that we <strong>simulate</strong> others' actions in our own motor system, so we feel what they mean to do.</li>
+    <li><strong>Empathy and perspective-taking.</strong> The same may be true of emotions.</li>
+    <li><strong>Human evolution.</strong> Ramachandran (2011) said that mirror neurons were vital for living in large groups.</li>
+    <li><strong>Autism.</strong> The <strong>broken mirror theory</strong> (Ramachandran and Oberman, 2006) says that problems in this system may explain difficulty with imitation and social communication.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Haker and others (2012) scanned people as they watched others yawn. An area linked with mirror neurons was active when they yawned too. Mouras and others (2008) found similar activity just before sexual arousal in men watching films.</li>
+    <li><strong>Indirect evidence.</strong> We can't put electrodes in healthy people's brains. Scans show areas and not single cells.</li>
+    <li><strong>What are they for?</strong> Hickok (2009) said that they may help us to plan our own actions and not to understand others.</li>
+    <li><strong>Mixed evidence on autism.</strong> Hadjikhani (2007) found a thinner area linked with mirror neurons in autistic people, but other studies have not been able to repeat such findings.</li>
+</ul>
+
+<h2>7. Model answer</h2>
+
+<p><em>Explain how Piaget's and Vygotsky's views on learning would lead to different lessons. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Piaget said that children learn by exploring, so a teacher would set up activities that cause disequilibrium and let children discover the answer themselves. For example, they might test which objects float. Vygotsky said that children learn from people who know more. A teacher would find each child's zone of proximal development and scaffold the task, for example by asking questions and giving hints, and would then reduce the help as the child improved.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What is the difference between assimilation and accommodation?</li>
+    <li>Match each of Piaget's four stages to its age.</li>
+    <li>What did the "naughty teddy" study show?</li>
+    <li>What is the ZPD?</li>
+    <li>Why did babies look longer at the tall rabbit event?</li>
+    <li>What is the correct answer to the Sally-Anne question, and why?</li>
+    <li>Why is evidence for human mirror neurons indirect?</li>
+</ol>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 9 — Relationships</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>9 Relationships</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section B option (spec section 3.3.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic asks why people are attracted to each other, why they stay together, why relationships end, and how relationships work online or with celebrities.</p>
+
+<h2>1. Factors affecting attraction</h2>
+
+<h3>Self-disclosure</h3>
+
+<div class="definition">
+    <strong>Self-disclosure</strong> is revealing personal information about yourself.
+</div>
+
+<p><strong>Social penetration theory</strong> (Altman and Taylor, 1973) says that relationships grow as partners share more. Think of an onion. At first we reveal only the outer layers.</p>
+
+<ul>
+    <li><strong>Breadth:</strong> the number of topics. It is narrow at first, because many topics are "off limits".</li>
+    <li><strong>Depth:</strong> how personal the information is. It increases with trust.</li>
+    <li><strong>Reciprocity:</strong> Reis and Shaver (1988) said that a partner must also share, and must respond with understanding.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Sprecher and Hendrick (2004) found strong correlations between self-disclosure and satisfaction in heterosexual couples. Sprecher and others (2013) found that taking turns to disclose led to more liking.</li>
+    <li><strong>Correlation only.</strong> Satisfied couples may disclose more, or a third factor such as time together may explain both.</li>
+    <li><strong>Useful.</strong> Haas and Stafford (1998) found that 57% of gay men and women said that open self-disclosure was a main way to keep a relationship strong. Couples can learn this skill.</li>
+    <li><strong>Culture.</strong> Tang and others (2013) found that people in the USA disclosed more sexual thoughts than people in China, but both had similar satisfaction. The theory may not apply to every culture.</li>
+</ul>
+
+<h3>Physical attractiveness</h3>
+
+<ul>
+    <li><strong>Evolution.</strong> Shackelford and Larsen (1997) found that people with <strong>symmetrical</strong> faces are seen as more attractive. It may be a sign of good genes. <strong>Neotenous</strong> (baby-like) features, such as big eyes, may trigger a wish to protect.</li>
+    <li><strong>The halo effect.</strong> We think that attractive people have other good qualities. Dion and others (1972) found that they were rated as kinder, stronger and more successful.</li>
+    <li><strong>The matching hypothesis</strong> (Walster and others, 1966). We choose people who are about as attractive as we are. We balance wanting the best partner with a fear of rejection.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for the halo effect.</strong> Palmer and Peterson (2012) found that attractive people were rated as more politically informed, even when they had no special knowledge. This may be a danger to democracy.</li>
+    <li><strong>Mixed support for matching.</strong> In Walster's own "computer dance", students liked attractive partners most, whatever their own looks. But Feingold's (1988) review of 17 studies found a correlation between the looks of partners in real couples.</li>
+    <li><strong>Online dating.</strong> Taylor and others (2011) found that people sought dates with others more attractive than themselves.</li>
+    <li><strong>Not everyone cares equally.</strong> Towhey (1979) found that people with sexist attitudes were more influenced by looks.</li>
+</ul>
+
+<h3>Filter theory</h3>
+
+<p>Kerckhoff and Davis (1962) said that we use three filters to narrow a <strong>field of availables</strong> to a <strong>field of desirables</strong>.</p>
+
+<table>
+    <tr><th>Filter</th><th>What it means</th><th>Example</th></tr>
+    <tr><td>1. Social demography</td><td>Factors that decide who we are likely to meet: where we live, class, education, religion</td><td>You date someone from your college</td></tr>
+    <tr><td>2. Similarity in attitudes</td><td>Shared beliefs and values. Most important in the first 18 months</td><td>You both care about animal rights</td></tr>
+    <tr><td>3. Complementarity</td><td>Each has traits that the other lacks. Most important in longer relationships</td><td>One likes to talk, the other to listen</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Kerckhoff and Davis's own longitudinal study found that similarity mattered in short relationships and complementarity in longer ones.</li>
+    <li><strong>Poor replication.</strong> Levinger (1974) said that many studies failed to repeat this. It is hard to decide what counts as "long-term".</li>
+    <li><strong>Cause or effect?</strong> Davis and Rusbult (2001) found that partners' attitudes become more alike over time. Similarity may be a result of attraction.</li>
+    <li><strong>Social change.</strong> Dating apps have made social demography less important.</li>
+</ul>
+
+<h2>2. Theories of romantic relationships</h2>
+
+<h3>Social exchange theory (SET)</h3>
+
+<p>Thibaut and Kelley (1959) said that people act like economists. They try to get the most <strong>rewards</strong> (such as love, fun and support) for the least <strong>cost</strong> (such as time, stress and compromise). This is the <strong>minimax</strong> principle.</p>
+
+<ul>
+    <li><strong>Comparison level (CL):</strong> what you believe that you deserve. It comes from past relationships and from what you see around you. If the relationship is above your CL, it is worth keeping.</li>
+    <li><strong>Comparison level for alternatives (CLalt):</strong> could you get more from someone else, or from being alone?</li>
+    <li><strong>Stages:</strong> sampling, bargaining, commitment, institutionalisation.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Kurdek (1995) studied gay, lesbian and heterosexual couples. The most committed saw the most rewards, the fewest costs and the least attractive alternatives.</li>
+    <li><strong>Vague terms.</strong> Rewards and costs differ from person to person, so they are hard to measure.</li>
+    <li><strong>Direction of cause.</strong> Argyle (1987) said that we only count costs after we become unhappy.</li>
+    <li><strong>Too businesslike.</strong> Clark and Mills (2011) said that partners in <strong>communal</strong> relationships do not keep score. Only <strong>exchange</strong> relationships, such as at work, work like this.</li>
+    <li><strong>Ignores equity.</strong> Many people care about fairness more than profit.</li>
+</ul>
+
+<h3>Equity theory</h3>
+
+<p>Walster and others (1978) said that people want <strong>fairness</strong>. Each partner's <strong>ratio</strong> of rewards to costs should be similar. It does not mean that both put in the same.</p>
+
+<ul>
+    <li><strong>Under-benefited</strong> partners feel anger and resentment.</li>
+    <li><strong>Over-benefited</strong> partners feel guilt and shame.</li>
+    <li>The greater the inequity, the greater the dissatisfaction. The partner who loses out tries to restore balance by <strong>changing behaviour</strong> or by <strong>changing how they see it</strong>.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Utne and others (1984) surveyed 118 newly married couples. Those who felt equitable were more satisfied.</li>
+    <li><strong>Mixed evidence.</strong> Berg and McQuinn (1986) found that equity did not increase over time and did not predict who would break up. Self-disclosure mattered more.</li>
+    <li><strong>Culture.</strong> Aumer-Ryan and others (2007) found that people in individualist cultures were happiest with equity, but people in collectivist cultures were happiest when they over-benefited.</li>
+    <li><strong>Individuals.</strong> Huseman and others (1987) described <strong>benevolents</strong>, who are happy to give more, and <strong>entitleds</strong>, who believe that they deserve more.</li>
+</ul>
+
+<h3>Rusbult's investment model</h3>
+
+<p>Rusbult (2011) built on SET. <strong>Commitment</strong> is what keeps people together, and it depends on three things.</p>
+
+<table>
+    <tr><th>Factor</th><th>Effect on commitment</th></tr>
+    <tr><td>Satisfaction</td><td>Higher satisfaction, more commitment</td></tr>
+    <tr><td>Comparison with alternatives</td><td>Fewer good alternatives, more commitment</td></tr>
+    <tr><td>Investment size</td><td>More to lose, more commitment</td></tr>
+</table>
+
+<ul>
+    <li><strong>Intrinsic investments:</strong> put directly in, such as time, money and effort.</li>
+    <li><strong>Extrinsic investments:</strong> come from the relationship, such as shared friends, children or a house.</li>
+    <li><strong>Maintenance mechanisms:</strong> committed partners forgive, accommodate, make sacrifices, think positively about each other and look down on tempting alternatives.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Strong support.</strong> Le and Agnew (2003) reviewed 52 studies with about 11,000 people in five countries. All three factors predicted commitment, and commitment predicted staying together.</li>
+    <li><strong>Explains staying in abusive relationships.</strong> Rusbult and Martz (1995) studied women in shelters. Those who returned to a violent partner had invested the most and had the fewest alternatives.</li>
+    <li><strong>Correlation.</strong> We can't say that the factors <strong>cause</strong> commitment. Committed people may invest more.</li>
+    <li><strong>Too simple.</strong> Goodfriend and Agnew (2008) said that couples also invest in <strong>future plans</strong>.</li>
+</ul>
+
+<h2>3. Duck's phase model of breakdown</h2>
+
+<p>Duck (2007) said that breaking up is a process. Each phase ends when a <strong>threshold</strong> is reached.</p>
+
+<table>
+    <tr><th>Phase</th><th>What happens</th><th>Threshold to the next</th></tr>
+    <tr><td>Intra-psychic</td><td>One partner thinks privately about why they are unhappy. They may tell one trusted friend</td><td>"I'd be justified in leaving"</td></tr>
+    <tr><td>Dyadic</td><td>The partners talk or argue. They may try to repair it</td><td>"I mean it"</td></tr>
+    <tr><td>Social</td><td>It becomes public. Friends take sides</td><td>"It's now inevitable"</td></tr>
+    <tr><td>Grave dressing</td><td>Each creates a favourable story about the end and tidies away memories</td><td>"Time to get a new life"</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>An extra phase.</strong> Rollie and Duck (2006) added a <strong>resurrection</strong> phase. People use what they have learned in the next relationship. They also said that partners may go back to an earlier phase.</li>
+    <li><strong>Useful.</strong> It suggests what helps at each phase. In the intra-psychic phase, a person could be encouraged to think about their partner's good points.</li>
+    <li><strong>Memory.</strong> People are asked about a break-up after it is over. They may not recall the early phases well.</li>
+    <li><strong>How and not why.</strong> Felmlee (1995) found that the traits that attract us, such as being fun, can later annoy us. This helps to explain why relationships end.</li>
+    <li><strong>Culture.</strong> Moghaddam and others (1993) said that relationships in collectivist cultures are often harder to end and involve the family.</li>
+</ul>
+
+<h2>4. Online relationships</h2>
+
+<p><strong>Self-disclosure online</strong></p>
+
+<table>
+    <tr><th>Theory</th><th>What it says</th></tr>
+    <tr><td>Reduced cues theory (Sproull and Kiesler, 1986)</td><td>Online talk lacks non-verbal cues such as facial expression. People feel less like individuals, so they may be blunt or aggressive and disclose less</td></tr>
+    <tr><td>Hyperpersonal model (Walther, 1996)</td><td>Online relationships can become <strong>more</strong> intimate, more quickly. People have time to plan what they say (<strong>selective self-presentation</strong>), and being anonymous makes them feel safe</td></tr>
+</table>
+
+<p><strong>Use of deception.</strong> People may be "hyperhonest" or "hyperdishonest". Toma and others (2008) found that about 81% of dating profiles had at least one inaccuracy, such as weight, age or height. Most were small, because people expected to meet.</p>
+
+<p><strong>Absence of gating.</strong> A <strong>gate</strong> is a barrier, such as looks, a stammer or shyness, that can stop a relationship from starting. Online, gates are hidden, so people get to know each other first (McKenna and Bargh, 1999). It also means that people can create a false identity.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Cues are different, not absent.</strong> Walther and Tidwell (1995) said that people use timing, style and emojis instead.</li>
+    <li><strong>Support for the hyperpersonal model.</strong> Whitty and Joinson (2009) found that online questions are often very direct and personal.</li>
+    <li><strong>Support for absence of gating.</strong> McKenna and Bargh (2000) found that shy or anxious people could express their "true selves" online. 71% of romantic relationships that they formed online lasted more than two years, compared with 49% formed offline in another study.</li>
+    <li><strong>Out of date quickly.</strong> Technology changes fast, so findings may lack temporal validity.</li>
+</ul>
+
+<h2>5. Parasocial relationships</h2>
+
+<div class="definition">
+    A <strong>parasocial relationship</strong> is one-sided. A fan gives time and emotion, and the celebrity does not know that they exist.
+</div>
+
+<p><strong>Levels</strong> (McCutcheon and others, 2002)</p>
+
+<table>
+    <tr><th>Level</th><th>What it is like</th></tr>
+    <tr><td>Entertainment-social</td><td>Celebrities are fun to gossip about. This is the most common</td></tr>
+    <tr><td>Intense-personal</td><td>Obsessive thoughts, such as "my soulmate"</td></tr>
+    <tr><td>Borderline pathological</td><td>Uncontrolled fantasies and extreme behaviour, such as stalking</td></tr>
+</table>
+
+<p><strong>Absorption addiction model</strong> (McCutcheon, 2002). Someone who lacks fulfilment escapes into a celebrity's life. <strong>Absorption</strong> gives them a sense of identity. <strong>Addiction</strong> means that they need more and more to feel satisfied. A personal crisis may move them to a higher level.</p>
+
+<p><strong>Attachment theory explanation.</strong> <strong>Insecure-resistant</strong> people are most likely to form parasocial relationships. They want closeness without the risk of rejection. <strong>Insecure-avoidant</strong> people avoid relationships of any kind.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for the model.</strong> Maltby and others (2005) found that girls aged 14 to 16 with an intense-personal interest in a celebrity's body tended to have a poor body image.</li>
+    <li><strong>Evidence against attachment.</strong> McCutcheon and others (2006) studied 299 people. Insecure attachment was no more linked to celebrity attitudes than secure attachment.</li>
+    <li><strong>Universal?</strong> Dinkha and others (2015) found that insecure-resistant people in both Kuwait and the USA were more likely to form these relationships.</li>
+    <li><strong>Weak methods.</strong> Most studies are correlational and use self-report.</li>
+</ul>
+
+<h2>6. Model answer</h2>
+
+<p><em>Explain one strength of Rusbult's investment model. (3 marks)</em></p>
+
+<div class="answer">
+    <p>One strength is that it can explain why people stay in abusive relationships. Rusbult and Martz found that women who returned to violent partners had made the greatest investment and had the fewest alternatives. This shows that a person can be committed although they are not satisfied, which social exchange theory finds hard to explain.</p>
+</div>
+
+<div class="exam-tip">Theories of attraction (how it starts) and theories of relationships (why it lasts) are different. Read the question to see which one you need.</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What are breadth and depth in self-disclosure?</li>
+    <li>Put the three filters in order.</li>
+    <li>What is the difference between CL and CLalt?</li>
+    <li>How does equity differ from equality?</li>
+    <li>Give one intrinsic and one extrinsic investment.</li>
+    <li>Name Duck's four phases in order.</li>
+    <li>How does absence of gating help shy people?</li>
+</ol>
+
+</div>
+</body>
+</html>

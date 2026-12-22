@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5 — Approaches in Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5 Approaches in Psychology</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 2, Section A (spec section 3.2.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>An <strong>approach</strong> is a set of shared ideas about what causes behaviour and how to study it. You need six: behaviourist, social learning, cognitive, biological, psychodynamic and humanistic. You must also be able to compare them.</p>
+
+<h2>1. The behaviourist approach</h2>
+
+<h3>Assumptions</h3>
+
+<ul>
+    <li>Only behaviour that can be <strong>observed and measured</strong> should be studied.</li>
+    <li>All behaviour is <strong>learned</strong> from the environment. A baby's mind is a blank slate.</li>
+    <li>Animals and humans learn in the same ways, so animals can be used in research.</li>
+</ul>
+
+<h3>Classical conditioning: Pavlov</h3>
+
+<div class="definition">
+    <strong>Classical conditioning</strong> is learning by association. Two stimuli occur together until the second causes the response by itself.
+</div>
+
+<table>
+    <tr><th>Stage</th><th>Stimulus</th><th>Response</th></tr>
+    <tr><td>Before</td><td>Food (unconditioned stimulus, UCS)</td><td>Salivation (unconditioned response, UCR)</td></tr>
+    <tr><td>Before</td><td>Bell (neutral stimulus, NS)</td><td>None</td></tr>
+    <tr><td>During</td><td>Bell and food together, many times</td><td>Salivation</td></tr>
+    <tr><td>After</td><td>Bell (conditioned stimulus, CS)</td><td>Salivation (conditioned response, CR)</td></tr>
+</table>
+
+<h3>Operant conditioning: Skinner</h3>
+
+<div class="definition">
+    <strong>Operant conditioning</strong> is learning by consequences.
+</div>
+
+<table>
+    <tr><th>Consequence</th><th>What happens</th><th>Effect on behaviour</th><th>Example</th></tr>
+    <tr><td>Positive reinforcement</td><td>You receive something pleasant</td><td>More likely</td><td>Praise for homework</td></tr>
+    <tr><td>Negative reinforcement</td><td>You avoid something unpleasant</td><td>More likely</td><td>Doing homework to avoid a detention</td></tr>
+    <tr><td>Punishment</td><td>You receive something unpleasant</td><td>Less likely</td><td>A detention for talking</td></tr>
+</table>
+
+<p>Skinner (1953) put rats and pigeons in a box. A rat that pressed a lever by chance received food, and soon pressed it more often. Rats also learned to press a lever to avoid an electric shock.</p>
+
+<div class="exam-tip">Negative reinforcement is not punishment. <strong>Reinforcement</strong> always makes behaviour <strong>more</strong> likely.</div>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Scientific.</strong> It uses controlled laboratory methods and objective measures, which gave psychology more credibility.</li>
+    <li><strong>Real-life use.</strong> <strong>Token economies</strong> in prisons and hospitals are based on operant conditioning. Classical conditioning is used to treat phobias.</li>
+    <li><strong>Mechanistic.</strong> It treats people as passive and ignores thoughts. Social learning theory gives thinking a larger role.</li>
+    <li><strong>Environmental determinism.</strong> Skinner said that free will is an illusion. This leaves no room for choice.</li>
+    <li><strong>Ethics.</strong> Animals in Skinner's boxes were kept hungry and under stress. This may also have affected how they behaved.</li>
+</ul>
+
+<h2>2. Social learning theory (SLT)</h2>
+
+<p>Bandura agreed that we learn from experience, but said that we also learn by <strong>observing and imitating</strong> others.</p>
+
+<ul>
+    <li><strong>Modelling:</strong> showing a behaviour, or copying it from a <strong>role model</strong>.</li>
+    <li><strong>Identification:</strong> we are more likely to copy people whom we see as like us or want to be like. They are often attractive, or have high status.</li>
+    <li><strong>Vicarious reinforcement:</strong> we see someone else rewarded and expect the same.</li>
+    <li><strong>Mediational processes:</strong> thoughts that come between seeing a behaviour and copying it.</li>
+</ul>
+
+<table>
+    <tr><th>Process</th><th>Question it asks</th><th>Needed for</th></tr>
+    <tr><td>Attention</td><td>Did I notice it?</td><td>Learning</td></tr>
+    <tr><td>Retention</td><td>Do I remember it?</td><td>Learning</td></tr>
+    <tr><td>Motor reproduction</td><td>Can I do it?</td><td>Performance</td></tr>
+    <tr><td>Motivation</td><td>Do I want to do it?</td><td>Performance</td></tr>
+</table>
+
+<p><strong>Bandura's research.</strong> In 1961, children watched an adult hit a <strong>Bobo doll</strong> and shout at it, or play quietly. Those who saw aggression were later much more aggressive. In a later study, children saw the adult rewarded, punished or given no consequence. Those who saw the model <strong>punished</strong> copied the least.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Includes thinking.</strong> It is a fuller account than conditioning, because we store information and decide when to act.</li>
+    <li><strong>Explains culture.</strong> It shows how children learn the norms of their own society.</li>
+    <li><strong>Less determinist.</strong> <strong>Reciprocal determinism</strong> means that we also affect our environment, for example when we choose our friends.</li>
+    <li><strong>Artificial evidence.</strong> A Bobo doll is made to be hit. Children may have thought that it was what they were meant to do.</li>
+    <li><strong>Ignores biology.</strong> Boys were often more aggressive than girls. Testosterone may be part of the reason.</li>
+</ul>
+
+<h2>3. The cognitive approach</h2>
+
+<h3>Assumptions</h3>
+
+<ul>
+    <li><strong>Internal mental processes</strong> such as memory, perception and thinking can and should be studied scientifically.</li>
+    <li>They can't be seen, so we make <strong>inferences</strong>. We observe behaviour and work out what must be going on in the mind.</li>
+    <li><strong>Schemas</strong> guide how we process information.</li>
+    <li><strong>Models</strong> help us to explain and test how the mind works.</li>
+</ul>
+
+<div class="definition">
+    A <strong>schema</strong> is a package of beliefs and expectations built up from experience.
+</div>
+
+<p>Schemas let us process a lot of information quickly. They can also distort it. <strong>Bugelski and Alampay (1961)</strong> showed people an unclear picture that could be a rat or a man. People who had first seen animals saw a rat. People who had first seen faces saw a man.</p>
+
+<p><strong>Theoretical models</strong> describe steps, such as the multi-store model. <strong>Computer models</strong> compare the mind to a computer with input, storage and output.</p>
+
+<p><strong>Cognitive neuroscience</strong> is the study of how brain structures affect mental processes. In the 1860s, Broca linked damage in one area to loss of speech. Now fMRI and PET scans can show the brain at work. For example, scans have linked the parahippocampal gyrus to OCD.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Scientific.</strong> It uses controlled laboratory experiments that give reliable data.</li>
+    <li><strong>Real-life use.</strong> It has improved the treatment of depression and the way that witnesses are interviewed.</li>
+    <li><strong>Artificial tasks.</strong> Recalling word lists is not like everyday memory.</li>
+    <li><strong>Machine reductionism.</strong> People are not computers. Emotion affects how we think, for example when anxiety changes what a witness recalls.</li>
+    <li><strong>Soft determinism.</strong> It accepts that we are limited by what we know, but says that we can think before we act.</li>
+</ul>
+
+<h2>4. The biological approach</h2>
+
+<h3>Assumptions</h3>
+
+<ul>
+    <li>Everything psychological is first biological.</li>
+    <li>Behaviour is affected by <strong>genes</strong>, <strong>brain structures</strong> and <strong>neurochemistry</strong>.</li>
+    <li>The mind is in the physical brain.</li>
+</ul>
+
+<p><strong>Genetic basis.</strong> Psychologists compare <strong>concordance rates</strong> in twins. If identical twins (who share 100% of their genes) are more alike than non-identical twins (about 50%), there is probably a genetic influence.</p>
+
+<div class="definition">
+    <strong>Genotype</strong> is a person's set of genes. <strong>Phenotype</strong> is how the genes are expressed, once the environment has had an effect.
+</div>
+
+<p><em>Example:</em> identical twins have the same genotype, but one may be heavier because of diet.</p>
+
+<p><strong>Evolution.</strong> Darwin's <strong>natural selection</strong> says that behaviour that helps survival and reproduction is passed on. An example is staying close to a caregiver.</p>
+
+<p><strong>Biological structures.</strong> Damage to an area of the brain changes what it does. <strong>Neurochemistry</strong> means the chemicals that pass signals. Low serotonin has been linked to OCD.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Scientific methods.</strong> Brain scans, twin studies and drug trials give objective data.</li>
+    <li><strong>Real-life use.</strong> It has led to drugs that let people with serious disorders live normal lives. However, drugs do not work for everyone. Cipriani and others (2018) found that antidepressants were better than placebos, but the difference was mostly modest.</li>
+    <li><strong>Biological determinism.</strong> Genes can't be used as an excuse for crime. The law assumes that people are responsible.</li>
+    <li><strong>Nature and nurture are hard to separate.</strong> Identical twins look the same and are treated alike, so a high concordance may be due to the environment.</li>
+</ul>
+
+<h2>5. The psychodynamic approach</h2>
+
+<p>Freud said that much of our behaviour comes from the <strong>unconscious</strong>: the part of the mind that we are not aware of. It holds drives, instincts and painful memories. Below the surface of the conscious mind is the <strong>preconscious</strong>, which holds thoughts that we can bring to mind, for example through dreams or slips of the tongue.</p>
+
+<p><strong>Structure of personality</strong></p>
+
+<table>
+    <tr><th>Part</th><th>Principle</th><th>Develops</th><th>Role</th></tr>
+    <tr><td>Id</td><td>Pleasure</td><td>From birth</td><td>Selfish; wants its needs met at once</td></tr>
+    <tr><td>Ego</td><td>Reality</td><td>About two</td><td>Balances the Id and the Superego</td></tr>
+    <tr><td>Superego</td><td>Morality</td><td>About five, at the end of the phallic stage</td><td>Sense of right and wrong; causes guilt</td></tr>
+</table>
+
+<p><strong>Defence mechanisms</strong> are used by the Ego to protect us from anxiety. They work without our knowing, and they distort reality.</p>
+
+<ul>
+    <li><strong>Repression:</strong> forcing a painful memory out of the conscious mind.</li>
+    <li><strong>Denial:</strong> refusing to accept reality. <em>Example:</em> carrying on going to work after being made redundant.</li>
+    <li><strong>Displacement:</strong> moving feelings from their true source to a substitute. <em>Example:</em> slamming a door after a row with your boss.</li>
+</ul>
+
+<p><strong>Psychosexual stages.</strong> If a conflict is not resolved, the person can be <strong>fixated</strong> and carry behaviour into adult life.</p>
+
+<table>
+    <tr><th>Stage</th><th>Age</th><th>Focus</th><th>Possible result of fixation</th></tr>
+    <tr><td>Oral</td><td>0 to 1</td><td>Mouth</td><td>Smoking, biting nails, being critical</td></tr>
+    <tr><td>Anal</td><td>1 to 3</td><td>Anus, toilet training</td><td>Being too tidy, or too messy</td></tr>
+    <tr><td>Phallic</td><td>3 to 6</td><td>Genitals; Oedipus or Electra complex</td><td>Being reckless or vain</td></tr>
+    <tr><td>Latency</td><td>6 to puberty</td><td>Earlier conflicts are repressed</td><td>None</td></tr>
+    <tr><td>Genital</td><td>Puberty on</td><td>Sexual desire becomes conscious</td><td>Difficulty forming relationships</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Influence.</strong> Freud's <strong>psychoanalysis</strong> was the first talking treatment for mental disorders.</li>
+    <li><strong>Explanatory power.</strong> It draws attention to the effect of childhood on adult life.</li>
+    <li><strong>Untestable.</strong> Popper said that it is <strong>not falsifiable</strong>. Ideas such as the Id can't be shown to be wrong, so it is a pseudoscience.</li>
+    <li><strong>Case studies.</strong> The theory was built on a few people, such as Little Hans, and on Freud's own interpretations.</li>
+    <li><strong>Psychic determinism.</strong> Freud said that there are no accidents. Critics say that this leaves no free will.</li>
+</ul>
+
+<h2>6. Humanistic psychology</h2>
+
+<p>Humanistic psychology began in the 1950s in America with Maslow and Rogers. It says that people have <strong>free will</strong> and that each person is unique. It is <strong>person-centred</strong>, and it does not look for general laws.</p>
+
+<p><strong>Maslow's hierarchy of needs</strong></p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 640 300" style="width:100%;max-width:640px;height:auto" role="img" aria-label="Maslow's hierarchy of needs as a pyramid" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="maslow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<polygon points="170,8 250,8 279.68,61 140.32,61" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><text x="210" y="32" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2937">Self-</text><text x="210" y="47" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2937">actualisation</text><text x="424" y="40" text-anchor="start" font-size="12.5" font-weight="400" fill="#6b7280">Reaching your full potential</text><polygon points="138.07999999999998,65 281.92,65 311.6,118 108.39999999999999,118" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="210" y="97" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Self-esteem</text><text x="424" y="97" text-anchor="start" font-size="12.5" font-weight="400" fill="#6b7280">Respect, confidence</text><polygon points="106.16,122 313.84000000000003,122 343.52,175 76.47999999999999,175" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="210" y="154" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Love and belonging</text><text x="424" y="154" text-anchor="start" font-size="12.5" font-weight="400" fill="#6b7280">Friends, family, intimacy</text><polygon points="74.24000000000001,179 345.76,179 375.44,232 44.56,232" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="210" y="211" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Safety and security</text><text x="424" y="211" text-anchor="start" font-size="12.5" font-weight="400" fill="#6b7280">A safe home, health, money</text><polygon points="42.31999999999999,236 377.68,236 407.36,289 12.639999999999986,289" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="210" y="268" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">Physiological needs</text><text x="424" y="268" text-anchor="start" font-size="12.5" font-weight="400" fill="#6b7280">Food, water, warmth, sleep</text>
+</svg></div>
+
+<p>The lower four levels are <strong>deficiency needs</strong>. The top, <strong>self-actualisation</strong>, is a <strong>growth need</strong>: the wish to reach your full potential. You must meet the lower needs first.</p>
+
+<p><strong>Rogers and congruence.</strong> For personal growth, your <strong>self</strong> (how you see yourself) must be close to your <strong>ideal self</strong> (who you want to be). A match is <strong>congruence</strong>. A large gap is incongruence, and it lowers self-worth.</p>
+
+<p><strong>Conditions of worth.</strong> A parent may set limits on love, such as "I will only love you if you pass." This stores up problems. Rogers used <strong>client-centred therapy</strong>, or counselling. The therapist gives <strong>unconditional positive regard</strong>, empathy and genuineness.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Not reductionist.</strong> It is <strong>holistic</strong>: it looks at the whole person. This may make it more valid in real life.</li>
+    <li><strong>Positive.</strong> It sees people as good and able to change, unlike Freud.</li>
+    <li><strong>Limited use.</strong> It has influenced counselling and theories of motivation, but not much else. Its ideas are vague and hard to test.</li>
+    <li><strong>Cultural bias.</strong> Personal growth and independence fit individualist cultures such as America. They may matter less in collectivist ones.</li>
+</ul>
+
+<h2>7. Comparing the approaches</h2>
+
+<table>
+    <tr><th>Approach</th><th>Free will or determinism</th><th>Nature or nurture</th><th>Reductionist or holistic</th></tr>
+    <tr><td>Behaviourist</td><td>Environmental determinism</td><td>Nurture</td><td>Reductionist</td></tr>
+    <tr><td>Social learning</td><td>Reciprocal (softer) determinism</td><td>Mostly nurture</td><td>Partly reductionist</td></tr>
+    <tr><td>Cognitive</td><td>Soft determinism</td><td>Both</td><td>Machine reductionism</td></tr>
+    <tr><td>Biological</td><td>Biological determinism</td><td>Nature</td><td>Reductionist</td></tr>
+    <tr><td>Psychodynamic</td><td>Psychic determinism</td><td>Mostly nature, with parenting</td><td>Partly reductionist</td></tr>
+    <tr><td>Humanistic</td><td>Free will</td><td>Mostly nurture</td><td>Holistic</td></tr>
+</table>
+
+<table>
+    <tr><th>Approach</th><th>Idiographic or nomothetic</th><th>Scientific?</th><th>Treatment</th></tr>
+    <tr><td>Behaviourist</td><td>Nomothetic</td><td>Yes</td><td>Systematic desensitisation, token economy</td></tr>
+    <tr><td>Social learning</td><td>Nomothetic</td><td>Mostly</td><td>Modelling</td></tr>
+    <tr><td>Cognitive</td><td>Mostly nomothetic</td><td>Yes, with inference</td><td>CBT</td></tr>
+    <tr><td>Biological</td><td>Nomothetic</td><td>Yes</td><td>Drugs</td></tr>
+    <tr><td>Psychodynamic</td><td>Both</td><td>No</td><td>Psychoanalysis</td></tr>
+    <tr><td>Humanistic</td><td>Idiographic</td><td>No</td><td>Counselling</td></tr>
+</table>
+
+<p><strong>Where they overlap.</strong> Psychologists often combine approaches. This is called <strong>eclecticism</strong>. The diathesis-stress model, for example, combines genes with the environment.</p>
+
+<div class="exam-tip">In a "compare" question, write about the <strong>same</strong> issue for both approaches in one paragraph. "The behaviourist approach sees behaviour as learned, <strong>whereas</strong> the biological approach sees it as inherited." Two separate descriptions are not a comparison.</div>
+
+<h2>8. Model answer</h2>
+
+<p><em>Compare the behaviourist approach and the humanistic approach. (Part of an 8-mark answer)</em></p>
+
+<div class="answer">
+    <p>One difference is in their views on free will. Behaviourists take a position of hard environmental determinism. They say that what we do is the result of past reinforcement, so choice is an illusion. In contrast, humanistic psychologists say that we have free will and can choose to change our lives. This matters for treatment. A behaviourist would change the rewards in a person's environment, whereas a humanistic therapist would help the person to find their own way forward.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What were the neutral and conditioned stimuli in Pavlov's study?</li>
+    <li>What is the difference between negative reinforcement and punishment?</li>
+    <li>Which mediational processes are needed for learning?</li>
+    <li>How did the "rat-man" picture show the effect of schemas?</li>
+    <li>What is the difference between genotype and phenotype?</li>
+    <li>Match each part of the personality to its principle.</li>
+    <li>Why does a condition of worth stop congruence?</li>
+    <li>Which approach is the most holistic, and why?</li>
+</ol>
+
+</div>
+</body>
+</html>

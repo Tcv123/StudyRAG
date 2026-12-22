@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 13 — Eating Behaviour</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>13 Eating Behaviour</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section C option (spec section 3.3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to explain why we like some foods, how the body controls eating, and biological and psychological explanations for two problems: <strong>anorexia nervosa</strong> and <strong>obesity</strong>.</p>
+
+<h2>1. Explanations for food preferences</h2>
+
+<h3>The evolutionary explanation</h3>
+
+<p>Food preferences were shaped by natural selection. Our ancestors who liked the right foods were more likely to survive and pass on their genes.</p>
+
+<table>
+    <tr><th>Preference</th><th>Why it helped survival</th></tr>
+    <tr><td>Sweet</td><td>Ripe fruit is sweet and gives fast energy</td></tr>
+    <tr><td>Salt</td><td>Needed for cells to work</td></tr>
+    <tr><td>Fat</td><td>Has about twice the energy of protein or carbohydrate</td></tr>
+    <tr><td>Dislike of bitter and sour</td><td>Many poisons are bitter; sour can mean that food has gone off</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Neophobia</strong> is a dislike or avoidance of new foods. It protects us from things that might harm us. It is strongest between about two and six, when children start to move around more.
+</div>
+
+<div class="definition">
+    <strong>Taste aversion</strong> is a learned dislike of a food that made us ill. We learn it after <strong>one</strong> bad experience, even if the illness comes hours later.
+</div>
+
+<p>Seligman (1971) called this <strong>biological preparedness</strong>. We are born ready to link taste with sickness.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for inborn preferences.</strong> Steiner (1977) gave babies different tastes before they had much experience of food. They made happy faces for sweet and looked disgusted by bitter.</li>
+    <li><strong>Support for taste aversion.</strong> Garcia and Koelling (1966) found that rats easily linked a sweet taste with sickness, but not with an electric shock.</li>
+    <li><strong>Not useful today.</strong> Neophobia made sense when food could be dangerous. Now that food is mostly safe, it can stop children from having a varied diet.</li>
+    <li><strong>It can't explain variety.</strong> People in different cultures like very different things, including bitter tastes such as coffee.</li>
+</ul>
+
+<h3>Learning and culture</h3>
+
+<ul>
+    <li><strong>Classical conditioning.</strong> We come to like a new food when it is paired with a taste that we already like. This is <strong>flavour-flavour learning</strong>.</li>
+    <li><strong>Operant conditioning.</strong> Parents praise children for eating certain foods.</li>
+    <li><strong>Social influences.</strong> Children copy parents, siblings, friends and people on screen (vicarious reinforcement). Parents also decide which foods are in the home.</li>
+    <li><strong>Cultural influences.</strong> Cultures have <strong>norms</strong>, such as a Sunday roast or avoiding pork or beef. Culture also affects how we learn, for example by cooking with parents. Where meals are often taken outside the home, people get used to fast food.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for social learning.</strong> Birch (1980) sat children beside others who chose a vegetable that they did not like. After a few days, they began to choose it too, and they still did several weeks later.</li>
+    <li><strong>Weak support for conditioning.</strong> Baeyens and others (1996) had limited success in teaching people new likes through flavour-flavour learning.</li>
+    <li><strong>Interaction.</strong> An evolved taste for sweet things may decide what is easy to learn, and culture then decides the details.</li>
+</ul>
+
+<h2>2. Neural and hormonal control of eating</h2>
+
+<p>The <strong>hypothalamus</strong> keeps the body in balance (homeostasis). In the <strong>dual-centre model</strong>, two parts work in opposite ways.</p>
+
+<table>
+    <tr><th></th><th>Lateral hypothalamus (LH)</th><th>Ventromedial hypothalamus (VMH)</th></tr>
+    <tr><td>Role</td><td>"Feeding centre": starts eating</td><td>"Satiety centre": stops eating</td></tr>
+    <tr><td>Active when</td><td>Glucose falls</td><td>Glucose rises after a meal</td></tr>
+    <tr><td>If damaged in rats</td><td>Refuse to eat</td><td>Overeat and become very fat</td></tr>
+</table>
+
+<table>
+    <tr><th>Hormone</th><th>Made in</th><th>Effect</th></tr>
+    <tr><td>Ghrelin</td><td>The stomach</td><td>Raises hunger. It increases with the time since the last meal</td></tr>
+    <tr><td>Leptin</td><td>Fat cells</td><td>Lowers appetite. It increases with the amount of fat stored</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for ghrelin.</strong> Wren and others (2001) gave people ghrelin or salt water. Those given ghrelin ate about 28% more.</li>
+    <li><strong>Support for leptin.</strong> Licinio and others (2004) gave leptin to three people who were born without it. They lost weight and ate less.</li>
+    <li><strong>Too simple.</strong> Other areas of the brain, other hormones and neurotransmitters such as serotonin also matter.</li>
+    <li><strong>Eating is not just biology.</strong> We eat because of the time, the company or our mood. Woods (2004) said that we also eat <strong>before</strong> we need energy, so the body does not work like a simple thermostat.</li>
+</ul>
+
+<h2>3. Explanations for anorexia nervosa</h2>
+
+<div class="definition">
+    <strong>Anorexia nervosa</strong> is a serious mental disorder. A person limits what they eat, has a very low body weight, is very afraid of gaining weight and has a distorted view of their body.
+</div>
+
+<div class="exam-tip">This may be a difficult subject for you or someone you know. In exams, write about it with care. If you are worried about eating, talk to an adult you trust, your GP or the charity Beat.</div>
+
+<h3>Biological explanations</h3>
+
+<p><strong>Genetic.</strong> Holland and others (1988) found a concordance rate of 56% for identical twins and 5% for non-identical twins. Scott-Van Zeeland and others (2014) linked it to a gene called <strong>EPHX2</strong>, which affects how the body handles cholesterol. No single gene causes it.</p>
+
+<p><strong>Neural.</strong> Low levels of a breakdown product of <strong>serotonin</strong> and of <strong>dopamine</strong> have been found. They may be linked with anxiety, obsessive behaviour and less pleasure from food.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Equal environments.</strong> Identical twins are often treated more alike, for example by being dressed the same. Genes may seem more important than they are.</li>
+    <li><strong>Cause or effect?</strong> Kaye and others (1991) found that serotonin was low during the illness but higher than normal after recovery. Starvation itself changes the brain.</li>
+    <li><strong>Less blame.</strong> Biological explanations suggest that no one is at fault.</li>
+    <li><strong>They can't explain</strong> why it is more common in some cultures and times. A <strong>diathesis-stress</strong> view is more likely.</li>
+</ul>
+
+<h3>Psychological explanations</h3>
+
+<p><strong>Family systems theory</strong> (Minuchin and others, 1978). Anorexia comes from a "psychosomatic family".</p>
+
+<table>
+    <tr><th>Feature</th><th>What it means</th></tr>
+    <tr><td>Enmeshment</td><td>Family members are too involved with each other, with few boundaries</td></tr>
+    <tr><td>Overprotectiveness</td><td>They constantly protect each other, so there is no independence</td></tr>
+    <tr><td>Rigidity</td><td>They do not adapt, for example as a child grows up</td></tr>
+    <tr><td>Conflict avoidance</td><td>They deny problems or do not talk about them</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Autonomy</strong> is a person's sense of independence and control over their own life.
+</div>
+
+<p>Bruch (1978) said that the child feels that they can't become independent. Eating is one thing that they can <strong>control</strong>.</p>
+
+<p><strong>Social learning theory.</strong> People <strong>model</strong> themselves on thin people in their lives or in the <strong>media</strong>. Models are praised and successful (<strong>vicarious reinforcement</strong>). Losing weight brings compliments (<strong>direct reinforcement</strong>).</p>
+
+<p><strong>Cognitive theory.</strong> The person has <strong>distortions</strong>, such as believing that they are larger than they are, and <strong>irrational beliefs</strong>, such as "If I'm not thin, no one will like me" (all-or-nothing thinking) and <strong>perfectionism</strong>.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<table>
+    <tr><th>Explanation</th><th>For</th><th>Against</th></tr>
+    <tr><td>Family systems</td><td>Strauss and Ryan (1987): women with anorexia had less sense of autonomy</td><td>Aragona and others (2011): families were no more enmeshed than others. Problems may be a <strong>result</strong> of the illness</td></tr>
+    <tr><td>Social learning</td><td>Becker and others (2002): after TV came to an area of Fiji, teenage girls became more worried about their weight</td><td>Most people see thin models and never have anorexia. Cases were known long before modern media</td></tr>
+    <tr><td>Cognitive</td><td>Sachdev and others (2008): different parts of the brain were active when people with anorexia looked at pictures of their own body, but not of others'</td><td>Cornelissen and others (2013): women with and without anorexia did not differ much in how well they judged their body size</td></tr>
+</table>
+
+<p><strong>Socially sensitive.</strong> Family theories may lead to parents, most often mothers, being blamed. <strong>Gender bias:</strong> most research is on girls and women, so cases in boys and men may be missed.</p>
+
+<h2>4. Explanations for obesity</h2>
+
+<div class="definition">
+    <strong>Obesity</strong> is usually defined as a <strong>body mass index (BMI)</strong> of 30 or more.
+</div>
+
+<h3>Biological explanations</h3>
+
+<p><strong>Genetic.</strong> It is <strong>polygenic</strong>: many genes each add a little. Twin studies suggest that genes explain between about 40% and 70% of differences in BMI. The <strong>FTO</strong> gene is one example.</p>
+
+<p><strong>Neural.</strong> Wang and others (2001) found fewer <strong>D2 dopamine receptors</strong> in the brains of people with obesity. They may eat more to get the same pleasure. Low serotonin may also stop the hypothalamus from sensing fullness.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Stunkard and others (1986) studied 540 adopted adults. Their weight was linked to that of their biological parents and not that of their adoptive parents.</li>
+    <li><strong>Rates have changed too quickly.</strong> Obesity has risen a lot in the last 40 years, and genes can't change in that time. Cheap, high-energy food and less activity must matter.</li>
+    <li><strong>Small effects.</strong> Each known gene explains only a tiny part.</li>
+    <li><strong>Cause or effect?</strong> Overeating may reduce the number of receptors.</li>
+</ul>
+
+<h3>Psychological explanations</h3>
+
+<div class="definition">
+    <strong>Restraint</strong> means trying hard to limit how much you eat.
+</div>
+
+<ul>
+    <li><strong>Restraint theory</strong> (Herman and Polivy, 1975). Dieters set strict rules and stop listening to their body. They think about food more, and this can lead to overeating.</li>
+    <li><strong>Disinhibition.</strong> Something makes the dieter lose control, such as stress, alcohol or advertising. All-or-nothing thinking follows: "I've broken my diet, so I may as well carry on."</li>
+    <li><strong>The boundary model</strong> (Herman and Polivy, 1984). Eating lies between <strong>hunger</strong> and <strong>satiety</strong> (fullness). Dieters have a <strong>wider</strong> range between these two. They also have a <strong>cognitive</strong> boundary, the amount that they allow themselves. If they go past it, they eat until they are full or beyond. This is the <strong>"what the hell" effect</strong>.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Herman and Mack (1975) gave students no, one or two milkshakes and then ice cream. Restrained eaters ate <strong>more</strong> ice cream after more milkshake. Others ate less.</li>
+    <li><strong>Support over time.</strong> Savage and others (2009) followed 163 women for six years. Those who restrained their eating more put on weight.</li>
+    <li><strong>Support from an experiment.</strong> Wardle and Beales (1988) gave 27 women a diet, exercise or no treatment for seven weeks. In a later test, those on the diet ate the most.</li>
+    <li><strong>More than one kind of restraint.</strong> Westenhoefer and others (1999) said that <strong>rigid</strong> restraint leads to disinhibition, but <strong>flexible</strong> restraint can help people to keep weight off.</li>
+    <li><strong>Limited samples.</strong> Many studies used young women who were students.</li>
+</ul>
+
+<h2>5. Model answer</h2>
+
+<p><em>Outline the role of ghrelin and leptin in the control of eating. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Ghrelin is a hormone that is made in the stomach. Its level rises as time passes since the last meal, and it signals to the hypothalamus that we are hungry, so we start to eat. Leptin is made by fat cells. Its level rises as more fat is stored, and it signals to the satiety centre in the hypothalamus that there is enough energy, so appetite falls and we stop eating.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Why was a liking for fat useful to our ancestors?</li>
+    <li>How is taste aversion different from neophobia?</li>
+    <li>What happens to a rat with damage to its VMH?</li>
+    <li>What were Holland's concordance rates?</li>
+    <li>What is enmeshment?</li>
+    <li>How can a strict diet lead to weight gain?</li>
+    <li>What is the "what the hell" effect?</li>
+</ol>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 14 — Stress</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>14 Stress</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section C option (spec section 3.3.7)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Stress</strong> is a physical and mental response that occurs when we feel that the demands on us are greater than our ability to cope. A <strong>stressor</strong> is what causes it.
+</div>
+
+<p>You need how the body responds, how stress affects health, where it comes from, how to measure it, why people differ, and how it can be managed.</p>
+
+<h2>1. The physiology of stress</h2>
+
+<h3>General adaptation syndrome (GAS)</h3>
+
+<p>Selye (1936) saw rats respond in the same way to many different stressors. He said that there is one <strong>general</strong> response with three stages.</p>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th></tr>
+    <tr><td>Alarm reaction</td><td>The hypothalamus sees a threat. The body gets ready for fight or flight</td></tr>
+    <tr><td>Resistance</td><td>The body tries to adapt. It seems to cope, but its resources are being used up</td></tr>
+    <tr><td>Exhaustion</td><td>Resources run out. The adrenal glands may be damaged and the immune system is weakened, so illness follows</td></tr>
+</table>
+
+<h3>Two systems</h3>
+
+<table>
+    <tr><th></th><th>Sympathomedullary pathway (SAM)</th><th>Hypothalamic pituitary-adrenal system (HPA)</th></tr>
+    <tr><td>Type of stress</td><td>Acute (short-term)</td><td>Chronic (long-term)</td></tr>
+    <tr><td>Speed</td><td>Immediate</td><td>Slower</td></tr>
+    <tr><td>Steps</td><td>Hypothalamus activates the sympathetic branch, which signals the <strong>adrenal medulla</strong></td><td>Hypothalamus releases <strong>CRF</strong>, the pituitary releases <strong>ACTH</strong>, and this signals the <strong>adrenal cortex</strong></td></tr>
+    <tr><td>Hormones</td><td>Adrenaline and noradrenaline</td><td>Cortisol</td></tr>
+    <tr><td>Effects</td><td>Faster heart rate and breathing, less digestion</td><td>Energy is released from stored glucose; the immune system is weakened</td></tr>
+    <tr><td>Ending</td><td>The parasympathetic branch calms the body</td><td>A <strong>feedback</strong> system: high cortisol tells the brain to stop</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Cortisol</strong> is the main hormone of long-term stress. It helps to give a steady supply of energy, but too much for too long lowers the immune system.
+</div>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Selye (1936) gave rats stressors such as cold, surgery and too much exercise. The same signs appeared after 6 to 48 hours.</li>
+    <li><strong>Not so general.</strong> Mason (1971) found that different stressors changed cortisol in monkeys in different ways: extreme cold raised it, extreme heat lowered it and exercise did not change it.</li>
+    <li><strong>Useful.</strong> People with <strong>Addison's disease</strong> can't make enough cortisol. They now know to take more when they are under stress.</li>
+    <li><strong>Male bias.</strong> Much of the work was on males. Taylor and others (2000) said that females may <strong>tend and befriend</strong>: protect their young and seek support.</li>
+    <li><strong>Thinking matters.</strong> Lazarus and others said that the response depends on how we judge (<strong>appraise</strong>) the stressor. Biology alone is not enough.</li>
+</ul>
+
+<h2>2. Stress and illness</h2>
+
+<p><strong>Immunosuppression.</strong> The immune system works less well, most of all because of long-term cortisol.</p>
+
+<ul>
+    <li><strong>Kiecolt-Glaser and others (1984)</strong> took blood from 75 medical students a month before exams and on the first day. <strong>Natural killer (NK) cell</strong> activity was lower during exams. It was lowest in those who were lonely or had other stress.</li>
+    <li><strong>Kiecolt-Glaser and others (1991)</strong> found that people who cared for a relative with dementia had weaker immune systems and more infections.</li>
+</ul>
+
+<p><strong>Cardiovascular disorders</strong> affect the heart and blood vessels.</p>
+
+<ul>
+    <li>High blood pressure damages the lining of blood vessels. Fats and glucose released for energy can narrow them.</li>
+    <li><strong>Yusuf and others (2004)</strong>, in the <strong>INTERHEART</strong> study, compared 15,000 people in 52 countries who had had a heart attack with a control group. Stress was a stronger predictor than obesity.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Stress can also help.</strong> Dhabhar (2008) found that short stress <strong>increased</strong> immune cells in rats. The effect depends on how long it lasts.</li>
+    <li><strong>Indirect effects.</strong> Orth-Gomér and others (2000) found that problems in a marriage made a second heart attack almost three times more likely in women who already had heart disease. Stress may also lead people to smoke, drink or eat badly.</li>
+    <li><strong>Short studies.</strong> Many measure stress over weeks, but illness takes years to develop.</li>
+</ul>
+
+<h2>3. Sources of stress</h2>
+
+<table>
+    <tr><th>Source</th><th>What it is</th><th>Key study</th><th>Finding</th></tr>
+    <tr><td>Life changes</td><td>Big, rare events that need adjustment, such as marriage or bereavement</td><td>Rahe and others (1970), over 2,600 US sailors</td><td>More life changes in six months were linked with more illness at sea</td></tr>
+    <tr><td>Daily hassles</td><td>Small, frequent irritations, such as traffic</td><td>Kanner and others (1981), 100 adults for nine months</td><td>Hassles predicted symptoms such as anxiety better than life changes</td></tr>
+    <tr><td>Workplace</td><td>Workload and control</td><td>Bosma and others (1997), over 10,000 civil servants</td><td>Workload had no clear link, but low <strong>control</strong> was linked with heart disease</td></tr>
+</table>
+
+<p><strong>Workplace.</strong> Karasek's (1979) <strong>job demands-control model</strong> says that high demand is harmful, but control protects us. <strong>Johansson and others (1978)</strong> compared workers in a Swedish sawmill. The <strong>finishers</strong> had a repetitive job, the pace was set by a machine, and other people's pay depended on them. They had more stress hormones and more illness than the cleaners.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Life changes.</strong> The scale mixes good and bad events. Turner and Wheaton (1995) found that <strong>undesirable</strong> changes caused most of the stress. Individual differences are ignored.</li>
+    <li><strong>Hassles.</strong> People have to remember many small things over a month. Life changes may also <strong>cause</strong> hassles, so the two are linked.</li>
+    <li><strong>Control does not suit all.</strong> Meier and others (2008) found that more control was stressful for people who did not believe that they could cope.</li>
+    <li><strong>Culture.</strong> Györkös and others (2012) found that a lack of control was more stressful in individualist cultures.</li>
+    <li><strong>Correlation.</strong> Most studies can't show that stress <strong>causes</strong> the illness.</li>
+</ul>
+
+<h2>4. Measuring stress</h2>
+
+<table>
+    <tr><th>Measure</th><th>Type</th><th>How it works</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Social Readjustment Ratings Scale (SRRS), Holmes and Rahe (1967)</td><td>Self-report</td><td>43 life events, each with <strong>life change units</strong>. Death of a spouse is 100. Add up those from the last months</td><td>Quick; a score can be linked with illness</td><td>The same event affects people differently</td></tr>
+    <tr><td>Hassles and Uplifts Scale, Kanner and others (1981)</td><td>Self-report</td><td>117 hassles and 135 uplifts. Choose those that happened and rate them</td><td>Measures positive events as well</td><td>Very long, so people may lose focus</td></tr>
+    <tr><td>Skin conductance response</td><td>Physiological</td><td>Two electrodes on the fingers. Stress makes us sweat, so a tiny current passes more easily. Compared with a baseline</td><td>Objective; hard to fake</td><td>People differ, and other things such as heat or fear cause sweat</td></tr>
+</table>
+
+<p><strong>Evaluation.</strong> Dohrenwend and others (1990) said that people read the same item differently: "serious illness" might mean flu to one person. This lowers validity. Combining self-report and physiological measures gives a fuller picture.</p>
+
+<h2>5. Individual differences</h2>
+
+<h3>Personality types</h3>
+
+<table>
+    <tr><th>Type</th><th>What they are like</th><th>Linked with</th></tr>
+    <tr><td>A</td><td>Competitive, short of time, hostile</td><td>Heart disease</td></tr>
+    <tr><td>B</td><td>Relaxed, patient, tolerant</td><td>Lower risk</td></tr>
+    <tr><td>C</td><td>"Pathologically nice". Hide feelings, avoid conflict</td><td>Cancer, although the evidence is weak</td></tr>
+</table>
+
+<p><strong>Friedman and Rosenman (1974)</strong> followed about 3,000 men in California who were healthy at the start. After eight and a half years, 257 had heart disease, and 70% of these were Type A.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Type A is too broad.</strong> Dembroski and others (1989) found that <strong>hostility</strong> predicted heart disease. Being busy did not.</li>
+    <li><strong>Weak evidence.</strong> Kivimäki's review found that Type A was a poor predictor.</li>
+    <li><strong>Type C.</strong> Dattore and others (1980) studied 200 veterans, of whom 75 had cancer. Those with cancer reported more hidden feelings, but <strong>less</strong> depression.</li>
+    <li><strong>Sample.</strong> Friedman and Rosenman studied only middle-aged American men.</li>
+</ul>
+
+<h3>Hardiness</h3>
+
+<p>Kobasa (1979) said that hardy people have the <strong>three Cs</strong>.</p>
+
+<ul>
+    <li><strong>Commitment:</strong> a sense of purpose; being fully involved.</li>
+    <li><strong>Challenge:</strong> seeing change as a chance to develop.</li>
+    <li><strong>Control:</strong> believing that they can affect what happens.</li>
+</ul>
+
+<p><strong>Kobasa</strong> studied managers with many life changes. Those who stayed well were higher in hardiness. <strong>Maddi (1987)</strong> studied workers at Illinois Bell Telephone during a year of job losses. Two-thirds had health problems. The other third thrived, and they scored highly on all three.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Real use.</strong> Bartone and others (2008) found that people who passed training for US special forces were higher in hardiness. It can be taught.</li>
+    <li><strong>Is it one thing?</strong> Hull and others (1987) said that control and commitment matter but challenge does not.</li>
+    <li><strong>It may just be low negative emotion.</strong> People who are rarely anxious may score as "hardy".</li>
+</ul>
+
+<h2>6. Managing stress</h2>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Strengths</th><th>Limitations</th></tr>
+    <tr><td>Drug therapy: <strong>benzodiazepines (BZs)</strong></td><td>Increase the calming effect of <strong>GABA</strong> in the brain</td><td>Fast; easy to use. Baldwin and others (2013) found them better than a placebo</td><td>Drowsiness; dependence, so short use only; treats only symptoms</td></tr>
+    <tr><td>Drug therapy: <strong>beta blockers (BBs)</strong></td><td>Reduce the activity of adrenaline on the heart. They act on the body and not the brain</td><td>Keep the mind clear, so useful for musicians</td><td>Not for people with asthma or some with diabetes</td></tr>
+    <tr><td><strong>Stress inoculation therapy (SIT)</strong></td><td>A form of CBT by Meichenbaum: 1. <strong>conceptualisation</strong>, 2. <strong>skills acquisition and rehearsal</strong>, 3. <strong>application and follow-through</strong></td><td>Tackles causes; prepares people for the future. Saunders and others (1996) reviewed 37 studies and found less anxiety</td><td>Needs time, effort and motivation</td></tr>
+    <tr><td><strong>Biofeedback</strong></td><td>A machine shows signs such as heart rate as sound or pictures. The person relaxes, sees success and learns to do it without the machine</td><td>No side effects. Lemyre and Lalande-Markon (2009) found fewer symptoms</td><td>Needs equipment; may be no better than relaxation alone</td></tr>
+</table>
+
+<div class="exam-tip">BZs act on the <strong>central</strong> nervous system. BBs act mainly on the <strong>heart</strong>. Many students mix these up.</div>
+
+<h2>7. Gender differences and social support</h2>
+
+<p><strong>Gender.</strong> Folkman and Lazarus (1980) described two ways to cope.</p>
+
+<ul>
+    <li><strong>Problem-focused:</strong> deal with the cause.</li>
+    <li><strong>Emotion-focused:</strong> deal with how you feel.</li>
+</ul>
+
+<p>Men are said to use the first more and women the second. Matud (2004) studied almost 3,000 people in Spain and found support for this. Women may also use "tend and befriend", helped by oxytocin.</p>
+
+<ul>
+    <li><strong>But</strong> Tamres and others (2002) reviewed studies and found that women used <strong>more of most</strong> methods. Women may just face different stressors. Self-report may reflect stereotypes.</li>
+</ul>
+
+<p><strong>Social support</strong></p>
+
+<table>
+    <tr><th>Type</th><th>What it is</th><th>Example</th></tr>
+    <tr><td>Instrumental</td><td>Practical help</td><td>Giving someone a lift</td></tr>
+    <tr><td>Emotional</td><td>Showing care</td><td>Listening; a hug</td></tr>
+    <tr><td>Esteem</td><td>Raising confidence</td><td>"I know that you can do this"</td></tr>
+</table>
+
+<ul>
+    <li><strong>Support.</strong> Cohen and others (2015) studied 404 healthy adults and then exposed them to a cold virus. Those who had more hugs were less likely to become ill.</li>
+    <li><strong>Online.</strong> Nabi and others (2013) found that students with more Facebook friends reported less stress. This is a correlation.</li>
+    <li><strong>It can go wrong.</strong> Bolger and Amarel (2007) found that help that is obvious may raise stress, because it suggests that the person can't cope.</li>
+    <li><strong>Differences.</strong> Women may seek emotional support more than men, and people in collectivist cultures may seek support less openly.</li>
+</ul>
+
+<h2>8. Model answer</h2>
+
+<p><em>Explain one difference between the SAM and HPA responses. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The SAM pathway responds to acute stress and works immediately by releasing adrenaline from the adrenal medulla. The HPA system responds to chronic stress and works more slowly by releasing cortisol from the adrenal cortex.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Name the three stages of GAS.</li>
+    <li>Which gland releases adrenaline, and which part?</li>
+    <li>What did Kiecolt-Glaser find in students?</li>
+    <li>Which feature of work was linked with heart disease in Bosma's study?</li>
+    <li>Why is skin conductance an objective measure?</li>
+    <li>What are the three Cs?</li>
+    <li>Name the three phases of SIT.</li>
+</ol>
+
+</div>
+</body>
+</html>

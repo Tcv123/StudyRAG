@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 16 — Forensic Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>16 Forensic Psychology</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section D option (spec section 3.3.9)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Forensic psychology</strong> applies psychology to crime: finding offenders, explaining why people offend and dealing with them.
+</div>
+
+<h2>1. Offender profiling</h2>
+
+<div class="definition">
+    <strong>Offender profiling</strong> uses evidence to work out the likely characteristics of an unknown offender, so that the police can narrow the list of suspects.
+</div>
+
+<h3>The typology (top-down) approach</h3>
+
+<p>The FBI developed this in the USA in the 1970s, from interviews with 36 sexually motivated killers. Profilers start with <strong>two ready-made types</strong> and fit the crime to one of them.</p>
+
+<table>
+    <tr><th></th><th>Organised</th><th>Disorganised</th></tr>
+    <tr><td>Planning</td><td>Planned; victim chosen</td><td>Spontaneous</td></tr>
+    <tr><td>Control</td><td>High. Little evidence is left</td><td>Low. The body is often still at the scene</td></tr>
+    <tr><td>Offender</td><td>Above-average intelligence, skilled job, often married</td><td>Lower intelligence, unskilled or no job, lives alone, often close to the scene</td></tr>
+</table>
+
+<p><strong>Steps:</strong> data assimilation, crime scene classification, crime reconstruction, profile generation.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Canter and others (2004) analysed 100 murders by different serial killers. There was evidence for the <strong>organised</strong> type. But they found no clear <strong>disorganised</strong> type.</li>
+    <li><strong>Works for other crimes.</strong> Meketa (2017) said that it helped to solve more burglaries in three US states when two new types were added.</li>
+    <li><strong>Most are a mixture.</strong> Godwin (2002) asked how we would classify a killer who is intelligent but acts on impulse.</li>
+    <li><strong>Weak basis.</strong> The 36 offenders were not a random sample, and the interviews had no standard questions.</li>
+</ul>
+
+<h3>The data-driven (bottom-up) approach</h3>
+
+<p>This is the British approach. The profile is <strong>built up from the evidence</strong>, with no fixed types.</p>
+
+<p><strong>Investigative psychology</strong> (Canter) uses statistics and psychological theory. Details are compared with a database of past crimes.</p>
+
+<ul>
+    <li><strong>Interpersonal coherence:</strong> how an offender treats a victim may reflect how they treat people in daily life.</li>
+    <li><strong>Significance of time and place:</strong> may show where they live.</li>
+    <li><strong>Forensic awareness:</strong> people who hide their traces may have been questioned before.</li>
+</ul>
+
+<p><strong>Geographical profiling</strong> (Rossmo, 1997) uses the locations of linked crimes to work out where the offender may live. This is also called <strong>crime mapping</strong>.</p>
+
+<ul>
+    <li><strong>Circle theory</strong> (Canter and Larkin, 1993): crimes often form a circle around the offender's base.</li>
+    <li>A <strong>marauder</strong> works close to home. A <strong>commuter</strong> travels to another area.</li>
+    <li>A <strong>jeopardy surface</strong> is a map of the most likely places.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for investigative psychology.</strong> Canter and Heritage (1990) analysed 66 sexual assaults. Patterns of behaviour could help to show whether crimes were by the same person.</li>
+    <li><strong>Support for geographical profiling.</strong> Lundrigan and Canter (2001) studied 120 murder cases. The places where bodies were left formed a pattern with the killer's home in the centre.</li>
+    <li><strong>Data can be poor.</strong> Many crimes are not reported or recorded. Location alone may not be enough.</li>
+    <li><strong>Mixed success.</strong> Copson (1995) asked 48 police forces. 83% said that the advice was useful, but only 3% said that it led to the right person.</li>
+    <li><strong>Risk of error.</strong> In the Rachel Nickell case, the wrong man was pursued because he fitted a profile.</li>
+</ul>
+
+<table>
+    <tr><th></th><th>Typology</th><th>Data-driven</th></tr>
+    <tr><td>Direction</td><td>Start with types, fit the evidence</td><td>Start with evidence, build a profile</td></tr>
+    <tr><td>Basis</td><td>Interviews and experience</td><td>Statistics and theory</td></tr>
+    <tr><td>Range</td><td>Best for violent crimes such as murder</td><td>Many, including burglary</td></tr>
+</table>
+
+<h2>2. Biological explanations of offending</h2>
+
+<p><strong>Genetics</strong></p>
+
+<ul>
+    <li><strong>Twins.</strong> Christiansen (1977) studied over 3,500 pairs in Denmark. Concordance for crime in males was 35% for identical and 13% for non-identical twins.</li>
+    <li><strong>Candidate genes.</strong> Tiihonen and others (2015) studied almost 800 Finnish offenders. Two genes, <strong>MAOA</strong> and <strong>CDH13</strong>, were linked with violent crime. About 5 to 10% of severe violent crime in Finland was linked with them.</li>
+    <li><strong>Diathesis-stress.</strong> Genes may need a trigger, such as a harmful upbringing.</li>
+</ul>
+
+<p><strong>Neural</strong></p>
+
+<ul>
+    <li><strong>Prefrontal cortex.</strong> Raine and others (2000) found 11% less grey matter there in people with <strong>antisocial personality disorder (APD)</strong>. This area helps to control emotion.</li>
+    <li><strong>Mirror neurons.</strong> Keysers (2011) found that offenders with APD showed empathy only when they were <strong>asked</strong> to. Their "empathy switch" may be off most of the time.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for an interaction.</strong> Mednick and others (1984) studied over 13,000 adopted people in Denmark.</li>
+</ul>
+
+<table>
+    <tr><th>Parents with a conviction</th><th>Adopted sons convicted</th></tr>
+    <tr><td>None</td><td>13.5%</td></tr>
+    <tr><td>Biological only</td><td>20%</td></tr>
+    <tr><td>Biological and adoptive</td><td>24.5%</td></tr>
+</table>
+
+<ul>
+    <li><strong>Equal environments.</strong> Identical twins may be treated more alike.</li>
+    <li><strong>Other causes of brain differences.</strong> Farrington and others (2006) found that men with high APD scores had also had risks in childhood, such as a parent with a conviction and neglect.</li>
+    <li><strong>Determinism.</strong> If genes cause crime, can people be held responsible? The law assumes that they can.</li>
+</ul>
+
+<h2>3. Psychological explanations</h2>
+
+<h3>Eysenck's theory of the criminal personality</h3>
+
+<p>Eysenck said that personality comes from the type of nervous system that we inherit.</p>
+
+<table>
+    <tr><th>Dimension</th><th>High scorers</th><th>Biological basis</th></tr>
+    <tr><td>Extraversion (E)</td><td>Seek excitement, take risks</td><td>Underactive nervous system</td></tr>
+    <tr><td>Neuroticism (N)</td><td>Nervous, unstable, overreact</td><td>Highly reactive nervous system</td></tr>
+    <tr><td>Psychoticism (P)</td><td>Cold, no empathy, aggressive</td><td>Possibly testosterone</td></tr>
+</table>
+
+<p>The <strong>criminal personality</strong> is high on all three. Such people are hard to <strong>condition</strong>, so they do not learn to link antisocial acts with anxiety. They are immature and want things now.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Eysenck and Eysenck (1977) found that 2,070 male prisoners scored higher than 2,422 controls on all three.</li>
+    <li><strong>Evidence against.</strong> Farrington and others (1982) reviewed studies and found that offenders scored high on P but not on E or N.</li>
+    <li><strong>Too simple.</strong> Digman's (1990) <strong>five-factor model</strong> adds other traits. Moffitt (1993) said that offending that continues into adulthood is different from teenage offending.</li>
+    <li><strong>Culture.</strong> Bartol and Holanchock (1979) studied Hispanic and African American offenders in New York. They were <strong>less</strong> extravert than controls.</li>
+</ul>
+
+<h3>Cognitive explanations</h3>
+
+<p><strong>Level of moral reasoning.</strong> Kohlberg gave people moral dilemmas. Offenders are more likely to be at the <strong>pre-conventional</strong> level. They think about avoiding punishment and gaining rewards.</p>
+
+<div class="definition">
+    <strong>Cognitive distortions</strong> are faulty ways of thinking that help offenders to justify what they do.
+</div>
+
+<ul>
+    <li><strong>Hostile attribution bias:</strong> seeing others as threatening when they are not. Schönenberg and Jusyte (2014) showed 55 violent offenders unclear faces. They were more likely than controls to see anger.</li>
+    <li><strong>Minimalisation:</strong> playing down the crime. Barbaree (1991) found that 54% of 26 men convicted of rape denied it, and 40% more minimised the harm.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for moral reasoning.</strong> Palmer and Hollin (1998) found that 126 young offenders had less mature moral reasoning than 332 non-offenders.</li>
+    <li><strong>It depends on the crime.</strong> Thornton and Reid (1982) found that people who robbed for money were more likely to be pre-conventional than those convicted of assault.</li>
+    <li><strong>Useful.</strong> CBT helps offenders to face what they have done. Less denial is linked with less reoffending.</li>
+    <li><strong>Descriptive.</strong> These theories say how offenders think but not why they began.</li>
+</ul>
+
+<h3>Differential association theory</h3>
+
+<p>Sutherland (1939) said that offending is <strong>learned</strong> from people whom we are close to.</p>
+
+<ul>
+    <li>We learn <strong>attitudes</strong> towards crime. If we meet more attitudes that favour crime than oppose it, we will offend.</li>
+    <li>We learn <strong>techniques</strong>, such as how to disable an alarm.</li>
+    <li>The <strong>frequency, intensity and duration</strong> of contact should let us predict crime.</li>
+    <li>It explains reoffending, because prisoners learn from each other.</li>
+</ul>
+
+<p><strong>Farrington and others (2006)</strong> followed 411 boys from a poor area of South London from age 8 to 50. 41% had a conviction. About 7% were responsible for half of all the crime. Key risks were family crime, poverty and poor parenting.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>A new view.</strong> It moved blame from individuals to their social environment.</li>
+    <li><strong>Wide reach.</strong> It explains crime in all classes, including <strong>white-collar crime</strong>.</li>
+    <li><strong>Hard to test.</strong> We can't count attitudes.</li>
+    <li><strong>Stereotypes.</strong> It may suggest that everyone from a deprived area will offend. Many do not.</li>
+</ul>
+
+<h2>4. Dealing with offending behaviour</h2>
+
+<h3>Custodial sentencing</h3>
+
+<div class="definition">
+    <strong>Custodial sentencing</strong> means that a court sends an offender to prison or another closed institution.
+</div>
+
+<table>
+    <tr><th>Aim</th><th>Meaning</th></tr>
+    <tr><td>Deterrence</td><td>Puts off the offender and others</td></tr>
+    <tr><td>Incapacitation</td><td>Protects the public by removing the offender</td></tr>
+    <tr><td>Retribution</td><td>Society takes revenge: the offender should suffer in proportion to the crime</td></tr>
+    <tr><td>Rehabilitation</td><td>Offenders leave as better people, through education and treatment</td></tr>
+</table>
+
+<p><strong>Psychological effects:</strong> stress and depression, <strong>institutionalisation</strong> (unable to cope outside) and <strong>prisonisation</strong> (taking on the prisoner code).</p>
+
+<p><strong>Recidivism</strong> is reoffending. In the UK, over a third of people released from custody are convicted again within a year. Rates are lower in Norway, where there is more focus on skills.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Harm.</strong> Bartol (1995) said that prison can be "brutal". Suicide rates are far higher than outside.</li>
+    <li><strong>Training helps.</strong> Shirley (2019) said that offenders who take part in education are 43% less likely to reoffend.</li>
+    <li><strong>A school for crime.</strong> Prisoners may learn from others.</li>
+    <li><strong>Mixed aims.</strong> People do not agree on what prison is for.</li>
+</ul>
+
+<h3>Behaviour modification in custody</h3>
+
+<p>This is based on <strong>operant conditioning</strong>. In a <strong>token economy</strong>, prisoners get <strong>tokens</strong> (secondary reinforcers) for good behaviour, such as following rules. They exchange them for <strong>rewards</strong> (primary reinforcers), such as phone calls or food. Tokens can be removed.</p>
+
+<ul>
+    <li><strong>Support.</strong> Hobbs and Holt (1976) found better behaviour in three groups of young offenders than in a fourth, control, group.</li>
+    <li><strong>Easy to run.</strong> It needs no psychologist, but all staff must be consistent.</li>
+    <li><strong>Effects may not last.</strong> Blackburn (1993) said that it has "little rehabilitative value". Outside, good behaviour is not rewarded at once.</li>
+    <li><strong>Ethics.</strong> Some say that it manipulates people and takes away what they need.</li>
+</ul>
+
+<h3>Anger management</h3>
+
+<p>Novaco (1975) said that anger comes from how we interpret events. It is a form of CBT with three stages.</p>
+
+<ol>
+    <li><strong>Cognitive preparation:</strong> learn what triggers anger and that the response is irrational.</li>
+    <li><strong>Skills acquisition:</strong> learn to cope, for example by positive self-talk, relaxation or communication.</li>
+    <li><strong>Application practice:</strong> role play in a safe setting.</li>
+</ol>
+
+<ul>
+    <li><strong>Support.</strong> Keen and others (2000) found that young offenders aged 17 to 21 were more aware of their anger and had more self-control after an eight-session course.</li>
+    <li><strong>Better than behaviour modification.</strong> It deals with thoughts, so change may last.</li>
+    <li><strong>Limits.</strong> Blackburn (1993) said that there is little evidence that it reduces <strong>reoffending</strong>. It is expensive and needs offenders who want to change.</li>
+    <li><strong>Anger is not always the cause.</strong> Loza and Loza-Fanous (1999) found no differences in anger between violent and non-violent offenders.</li>
+</ul>
+
+<h3>Restorative justice</h3>
+
+<div class="definition">
+    <strong>Restorative justice</strong> brings an offender and a victim together to repair the harm. The victim plays an active part.
+</div>
+
+<p>Both must agree. A trained person leads the meeting. The offender hears how the crime affected the victim and may apologise, pay for the damage or do work. It can happen before, with or instead of prison.</p>
+
+<ul>
+    <li><strong>Support.</strong> Shapland and others (2008) found, over seven years, that 85% of victims were satisfied and that each £1 spent saved about £8.</li>
+    <li><strong>Less reoffending.</strong> Strang and others (2013) reviewed ten studies and found less reoffending, most of all for violent crime.</li>
+    <li><strong>It can be abused.</strong> Offenders may take part to avoid prison and not because they are sorry.</li>
+    <li><strong>Not for every crime.</strong> Many believe that it should not be used for domestic violence, because of the balance of power.</li>
+</ul>
+
+<div class="exam-tip">For a 16-mark question on dealing with offending, compare your method with another one on <strong>cost</strong>, <strong>long-term change</strong> and <strong>who it suits</strong>.</div>
+
+<h2>5. Model answer</h2>
+
+<p><em>Explain one difference between the typology and data-driven approaches to offender profiling. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The typology approach starts with fixed types, organised and disorganised, and matches the crime scene to one of them. In contrast, the data-driven approach has no fixed types and builds a profile from the evidence with statistics.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Give two features of an organised offender.</li>
+    <li>What is the difference between a marauder and a commuter?</li>
+    <li>Which two genes did Tiihonen link with violent crime?</li>
+    <li>Name Eysenck's three dimensions.</li>
+    <li>What is hostile attribution bias?</li>
+    <li>What two things are learned in differential association?</li>
+    <li>Name the four aims of custodial sentencing.</li>
+</ol>
+
+</div>
+</body>
+</html>

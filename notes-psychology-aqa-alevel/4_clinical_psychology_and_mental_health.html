@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4 — Clinical Psychology and Mental Health</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4 Clinical Psychology and Mental Health</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 1, Section D (spec section 3.1.4)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need four ways to define abnormality, the signs of three disorders, and one approach to explaining and treating each: the <strong>behavioural</strong> approach for phobias, the <strong>cognitive</strong> approach for depression and the <strong>biological</strong> approach for OCD.</p>
+
+<h2>1. Definitions of abnormality</h2>
+
+<table>
+    <tr><th>Definition</th><th>Someone is abnormal if</th><th>Example</th><th>Main strength</th><th>Main weakness</th></tr>
+    <tr><td>Statistical infrequency</td><td>Their characteristic is rare</td><td>About 2% of people have an IQ below 70</td><td>Objective, with a clear cut-off</td><td>Rare can be good, such as a high IQ</td></tr>
+    <tr><td>Deviation from social norms</td><td>They break a society's unwritten rules</td><td>Antisocial personality disorder</td><td>Used in real diagnosis</td><td>Norms change with time and place</td></tr>
+    <tr><td>Failure to function adequately</td><td>They can't cope with everyday life</td><td>Not washing, eating or keeping a job</td><td>Takes account of the person's own distress</td><td>Some people choose an unusual life</td></tr>
+    <tr><td>Deviation from ideal mental health</td><td>They lack features of good mental health</td><td>Very low self-esteem</td><td>Broad and positive</td><td>Almost nobody meets every criterion</td></tr>
+</table>
+
+<h3>More detail</h3>
+
+<p><strong>Statistical infrequency.</strong> Many characteristics follow a <strong>normal distribution</strong>. Most people are near the middle, and few are at the ends. It is useful, because intellectual disability is partly diagnosed with IQ. But a label may do more harm than good to someone who is happy and coping.</p>
+
+<p><strong>Deviation from social norms.</strong> Norms are specific to a culture. Homosexuality was once seen as a mental disorder in Britain. This shows how the definition can be used to control people. Hearing voices is accepted in some cultures and a sign of illness in others.</p>
+
+<p><strong>Failure to function adequately.</strong> Rosenhan and Seligman (1989) listed signs, such as severe distress, being a danger to yourself or others, and breaking rules about personal space. Around 25% of people in Britain have a mental health problem in any year, and this definition picks out those who need help. But it can be hard to tell this from a choice. Someone who lives off the grid is not ill.</p>
+
+<p><strong>Deviation from ideal mental health.</strong> Jahoda (1958) described good mental health: no distress, a rational and accurate view of ourselves, self-actualisation, coping with stress, a realistic view of the world, good self-esteem, independence, and being able to work, love and enjoy leisure. These ideas are <strong>culture-bound</strong>, because independence matters less in collectivist cultures.</p>
+
+<div class="exam-tip">If a question asks for a definition, do not just give an example. State the rule first, then the example.</div>
+
+<h2>2. Characteristics of three disorders</h2>
+
+<p>You must put each characteristic in the right column. <strong>Behavioural</strong> is what a person does. <strong>Emotional</strong> is what they feel. <strong>Cognitive</strong> is how they think.</p>
+
+<table>
+    <tr><th>Disorder</th><th>Behavioural</th><th>Emotional</th><th>Cognitive</th></tr>
+    <tr><td>Phobias</td><td>Panic (crying, running away), avoidance, or enduring the object with high anxiety</td><td>Anxiety, fear, and a response that is out of proportion</td><td>Selective attention, irrational beliefs, a distorted view of the object</td></tr>
+    <tr><td>Depression</td><td>Low energy, changes in sleep and appetite, aggression or self-harm</td><td>Low mood, anger, low self-esteem</td><td>Poor concentration, dwelling on the negative, all-or-nothing thinking</td></tr>
+    <tr><td>OCD</td><td>Repeated compulsions that reduce anxiety, avoidance</td><td>Anxiety and distress, low mood, guilt and disgust</td><td>Obsessive thoughts, strategies to cope with them, knowing that they are irrational</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>phobia</strong> is an extreme and irrational fear. <strong>Depression</strong> is a disorder with low mood and low energy. <strong>OCD</strong> is a disorder with obsessions (repeated thoughts) and compulsions (repeated actions).
+</div>
+
+<h2>3. Phobias: the behavioural approach</h2>
+
+<h3>Explaining phobias: the two-process model</h3>
+
+<p>Mowrer (1960) said that phobias are learned in two steps.</p>
+
+<ol>
+    <li><strong>They start by classical conditioning.</strong> Watson and Rayner (1920) gave a baby called <strong>Little Albert</strong> a white rat. He was not afraid. Each time he reached for it, they made a loud noise behind him. The noise (unconditioned stimulus) caused fear (unconditioned response). Soon the rat (conditioned stimulus) caused fear by itself (conditioned response). He was then also afraid of a rabbit and a fur coat, which is <strong>generalisation</strong>.</li>
+    <li><strong>They continue by operant conditioning.</strong> Avoiding the object reduces fear. This is <strong>negative reinforcement</strong>, so the person avoids it again and never learns that it is safe.</li>
+</ol>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Useful in practice.</strong> It explains why people must face their fear to recover. This idea is behind both treatments below.</li>
+    <li><strong>Evidence of a link with bad experiences.</strong> De Jongh and others (2006) found that 73% of people with a fear of dental treatment had had a traumatic experience, most of them with dentistry. In a control group it was 21%.</li>
+    <li><strong>Not all phobias follow a bad experience.</strong> Few people in Britain have been harmed by a snake, but many fear them.</li>
+    <li><strong>Evolution may matter.</strong> Seligman (1971) said that we are <strong>biologically prepared</strong> to fear things that were dangerous in our past, such as snakes and the dark. The model does not include this.</li>
+    <li><strong>It leaves out thinking.</strong> Phobias also involve irrational beliefs, such as "I will faint and everyone will laugh."</li>
+</ul>
+
+<h3>Treating phobias</h3>
+
+<p><strong>Systematic desensitisation (SD)</strong> replaces fear with relaxation, which is <strong>counterconditioning</strong>. We can't be afraid and relaxed at once, which is <strong>reciprocal inhibition</strong>.</p>
+
+<ol>
+    <li><strong>Anxiety hierarchy.</strong> The client and therapist list situations from least to most frightening.</li>
+    <li><strong>Relaxation.</strong> The client learns breathing exercises, mental imagery or meditation.</li>
+    <li><strong>Exposure.</strong> The client starts at the bottom and stays relaxed at each step before moving up.</li>
+</ol>
+
+<p><strong>Flooding</strong> is immediate exposure to the worst situation, without gradual build-up. The client can't avoid it and learns that it is harmless. The fear dies away, which is <strong>extinction</strong>. Sessions may last two to three hours, and one may be enough. Clients must give fully <strong>informed consent</strong>.</p>
+
+<table>
+    <tr><th></th><th>Systematic desensitisation</th><th>Flooding</th></tr>
+    <tr><td>Speed</td><td>Several sessions</td><td>Often one long session</td></tr>
+    <tr><td>Distress</td><td>Low</td><td>Very high</td></tr>
+    <tr><td>Evidence</td><td>Gilroy and others (2003): 42 people with a spider phobia were less afraid than a control group after 3 and 33 months</td><td>Works at least as well as other treatments for specific phobias, and quickly</td></tr>
+    <tr><td>Best for</td><td>Most people, including those with learning disabilities</td><td>People who want a quick treatment and can cope with the distress</td></tr>
+    <tr><td>Limits</td><td>Takes longer</td><td>Schumacher and others (2015) found that it was rated as much more stressful. More people drop out</td></tr>
+</table>
+
+<p>Both are less suited to <strong>social phobias</strong>, where thoughts play a large part.</p>
+
+<h2>4. Depression: the cognitive approach</h2>
+
+<h3>Beck's negative triad</h3>
+
+<p>Beck (1967) said that some people think in ways that make depression more likely.</p>
+
+<ul>
+    <li><strong>Faulty information processing:</strong> paying attention to the negative and ignoring the positive, or thinking in black and white.</li>
+    <li><strong>Negative self-schema:</strong> a bundle of negative ideas about yourself. You interpret everything through it.</li>
+    <li><strong>The negative triad:</strong> negative views of the <strong>self</strong> ("I'm useless"), the <strong>world</strong> ("everyone is against me") and the <strong>future</strong> ("it will never get better").</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Cohen and others (2019) followed 473 adolescents and found that cognitive vulnerability predicted later depression.</li>
+    <li><strong>Useful.</strong> Young people can be screened to find those most at risk, and the ideas are used in CBT.</li>
+    <li><strong>Partial.</strong> It explains patterns of thinking but not every symptom, such as extreme anger or hallucinations.</li>
+</ul>
+
+<h3>Ellis's ABC model</h3>
+
+<p>Ellis (1962) said that depression comes from <strong>irrational beliefs</strong>.</p>
+
+<table>
+    <tr><th>Letter</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>A</td><td>Activating event</td><td>Your friend does not say hello</td></tr>
+    <tr><td>B</td><td>Belief</td><td>"She must hate me" (irrational) or "She didn't see me" (rational)</td></tr>
+    <tr><td>C</td><td>Consequence</td><td>Feeling low, or feeling fine</td></tr>
+</table>
+
+<p>He named common irrational beliefs, such as <strong>musturbation</strong> (we must always succeed) and <strong>utopianism</strong> (the world must always be fair).</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Useful.</strong> It led to a therapy that challenges beliefs, with evidence that it can work.</li>
+    <li><strong>Limited.</strong> It explains depression after an event (<strong>reactive</strong> depression) but not depression with no clear cause (<strong>endogenous</strong> depression).</li>
+    <li><strong>Blame.</strong> It can suggest that a person is responsible for their depression. This may be unfair if their life really is hard.</li>
+</ul>
+
+<h3>Treatment: cognitive behaviour therapy (CBT)</h3>
+
+<p>CBT helps clients to find irrational or negative thoughts and to challenge them. It also encourages them to be more active.</p>
+
+<ul>
+    <li><strong>Beck's CBT:</strong> the client acts as a "scientist" and tests negative thoughts. <em>Homework:</em> write down each time someone is nice to you. If you then say, "Nobody likes me," the therapist can show you the evidence.</li>
+    <li><strong>Ellis's REBT:</strong> adds <strong>D</strong> for dispute and <strong>E</strong> for effect. An <strong>empirical dispute</strong> asks if there is evidence. A <strong>logical dispute</strong> asks if the thought follows from the facts.</li>
+    <li><strong>Behavioural activation:</strong> the client does more of the things that they used to enjoy.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> March and others (2007) compared CBT, drugs and both together in 327 depressed teenagers. After 36 weeks, 81% of the CBT group, 81% of the drugs group and 86% of the combined group had improved.</li>
+    <li><strong>Not for everyone.</strong> People with severe depression may not have the motivation. Sturmey (2005) said that talking therapies may not suit people with learning disabilities, although more recent work suggests that they can help.</li>
+    <li><strong>Relapse.</strong> Ali and others (2017) followed 439 clients. 42% relapsed within six months of the end of treatment, and 53% within a year.</li>
+</ul>
+
+<h2>5. OCD: the biological approach</h2>
+
+<h3>Genetic explanation</h3>
+
+<p>Genes make some people more <strong>vulnerable</strong> to OCD. Lewis (1936) found that 37% of his patients had a parent with OCD and 21% had a sibling with it. OCD is <strong>polygenic</strong>: Taylor (2013) found that up to 230 genes may be involved. Different genes may lead to it in different people. One <strong>candidate gene</strong> is 5HT1-D beta, which affects how serotonin crosses synapses.</p>
+
+<ul>
+    <li><strong>Support.</strong> Nestadt and others (2010) reviewed twin studies. 68% of identical twins shared OCD, compared with 31% of non-identical twins.</li>
+    <li><strong>Environment matters too.</strong> Cromer and others (2007) found that over half of the people with OCD in their sample had been through a traumatic event, and that their OCD was more severe.</li>
+</ul>
+
+<h3>Neural explanation</h3>
+
+<ul>
+    <li><strong>Serotonin.</strong> Low levels mean that signals about mood are not passed on normally.</li>
+    <li><strong>Decision-making.</strong> The frontal lobes may not work normally, which could affect hoarding and decisions. The <strong>orbitofrontal cortex</strong> sends worry signals, and in OCD these may not be switched off.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Drugs that raise serotonin reduce OCD symptoms.</li>
+    <li><strong>Not unique to OCD.</strong> Many people with OCD also have depression, which is linked to serotonin too. Low serotonin may be part of the depression.</li>
+    <li><strong>Cause or effect?</strong> Differences in the brain may be a result of OCD and not its cause.</li>
+</ul>
+
+<h3>Treatment: drug therapy</h3>
+
+<p><strong>SSRIs</strong> (selective serotonin reuptake inhibitors) such as fluoxetine stop the presynaptic neuron from taking serotonin back. More stays in the synapse and keeps stimulating the next neuron. They take three to four months to have much effect and are often used with CBT. If they do not help, other drugs may be tried: <strong>tricyclics</strong> (such as clomipramine), which have worse side effects, or <strong>SNRIs</strong>, which also raise noradrenaline.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> Soomro and others (2009) reviewed 17 studies and found that SSRIs were better than placebos in all of them. Symptoms usually fall for about 70% of people.</li>
+    <li><strong>Cheap and easy.</strong> Drugs cost less than therapy and do not disrupt people's lives.</li>
+    <li><strong>Side effects.</strong> These include indigestion, blurred vision and loss of sex drive. They are usually temporary, but some people stop taking the drug.</li>
+    <li><strong>Not always the best choice.</strong> Skapinakis and others (2016) found that cognitive and behavioural therapies were more effective than SSRIs for OCD.</li>
+    <li><strong>Biased evidence?</strong> Some research is paid for by drug companies, which may not publish poor results.</li>
+</ul>
+
+<h2>6. Model answer</h2>
+
+<p><em>Explain how a person could develop a phobia of dogs through classical conditioning. (4 marks)</em></p>
+
+<div class="answer">
+    <p>At first, a dog is a neutral stimulus, because it causes no fear. The person is then bitten. The bite is an unconditioned stimulus, and the pain and fear that it causes are an unconditioned response. Because the dog was present at the same time, it becomes linked with the bite. The dog is now a conditioned stimulus, and it causes fear, the conditioned response, even when the dog is friendly.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Which definition of abnormality uses a normal distribution?</li>
+    <li>Give one cognitive characteristic of each disorder.</li>
+    <li>How does avoidance keep a phobia going?</li>
+    <li>What are three differences between SD and flooding?</li>
+    <li>What are the three parts of the negative triad?</li>
+    <li>What do D and E stand for in Ellis's therapy?</li>
+    <li>How do SSRIs work?</li>
+</ol>
+
+</div>
+</body>
+</html>

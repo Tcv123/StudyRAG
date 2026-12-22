@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 17 — Addiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>17 Addiction</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section D option (spec section 3.3.10)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Addiction</strong> is a disorder in which a person takes a substance or carries out a behaviour that gives pleasure but, over time, becomes compulsive and harmful.
+</div>
+
+<p>You need to describe addiction, explain why some people are at risk, explain two examples (nicotine and gambling), and discuss how addiction can be reduced.</p>
+
+<h2>1. Describing addiction</h2>
+
+<table>
+    <tr><th>Feature</th><th>What it means</th><th>Example</th></tr>
+    <tr><td><strong>Physical dependence</strong></td><td>The body needs the substance to work normally. We know that it exists when withdrawal occurs</td><td>Shaking without alcohol</td></tr>
+    <tr><td><strong>Psychological dependence</strong></td><td>A compulsion to keep going because of the pleasure or relief</td><td>"I can't relax without a cigarette"</td></tr>
+    <tr><td><strong>Tolerance</strong></td><td>A larger dose is needed for the same effect</td><td>Needing six drinks and not two</td></tr>
+    <tr><td><strong>Withdrawal syndrome</strong></td><td>Symptoms when use stops. They are usually the opposite of the drug's effects</td><td>Anxiety and poor sleep after a calming drug</td></tr>
+</table>
+
+<p>Two other terms: <strong>behavioural tolerance</strong> is learning to adjust your actions to a drug, such as walking slowly when drunk. <strong>Cross-tolerance</strong> is when tolerance to one drug lowers the effect of another.</p>
+
+<div class="exam-tip">Withdrawal is the clearest sign of <strong>physical</strong> dependence. People can also be physically dependent on a prescribed drug without being addicted to it.</div>
+
+<h2>2. Risk factors</h2>
+
+<div class="definition">
+    A <strong>risk factor</strong> makes it more likely that someone will start or continue an addiction. It does not mean that they will.
+</div>
+
+<p><strong>Genetic vulnerability.</strong> People inherit a <strong>predisposition</strong> and not the addiction itself.</p>
+
+<ul>
+    <li><strong>Dopamine receptors.</strong> Fewer <strong>D2 receptors</strong> may mean less pleasure from everyday things, so people look for it elsewhere.</li>
+    <li><strong>Enzymes.</strong> Pianezza and others (1998) found that people who lack a working version of the enzyme <strong>CYP2A6</strong> smoke less, because they break down nicotine slowly.</li>
+    <li><strong>Kendler and others (2012)</strong> studied adults in Sweden who had been adopted away from families with an addicted parent. They were more likely to have an addiction (8.6%) than others who were adopted (4.2%).</li>
+</ul>
+
+<p><strong>Personality.</strong> There is no single "addictive personality". But <strong>impulsivity</strong> is important: taking risks, not planning, and choosing a quick reward. Ivanov and others (2008) found a strong link between impulsivity and substance abuse. Addiction is also linked with antisocial personality disorder.</p>
+
+<p><strong>Social influences</strong></p>
+
+<table>
+    <tr><th>Influence</th><th>How it raises risk</th><th>Evidence</th></tr>
+    <tr><td>Family</td><td>Relaxed attitudes to drugs, less checking on what teenagers do, alcohol in the home</td><td>Barnes and others (2000): more monitoring was linked with less alcohol abuse</td></tr>
+    <tr><td>Peers</td><td>Attitudes, more chances to use, and overestimating how much others do</td><td>O'Connell and others (2009): attitudes, experienced friends and overestimates all raise risk</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Correlation.</strong> Stress or friends may lead to addiction, or addiction may lead to stress and new friends.</li>
+    <li><strong>They interact.</strong> Mayes and Suchman (2006) said that a combination of factors matters most. Factors such as good parental monitoring can <strong>protect</strong> us. Genes may have the most direct influence.</li>
+    <li><strong>Useful.</strong> Schools can correct false beliefs about how much others drink. This is called <strong>social norms marketing</strong>.</li>
+    <li><strong>Support for personality.</strong> Slutske and others (2005) and others have found links between traits in youth and later addiction, but the same traits can come from genes.</li>
+</ul>
+
+<h2>3. Explanations for nicotine addiction</h2>
+
+<h3>Brain neurochemistry</h3>
+
+<ol>
+    <li>Nicotine binds to <strong>nicotinic acetylcholine receptors (nAChRs)</strong> in the <strong>ventral tegmental area (VTA)</strong>.</li>
+    <li><strong>Dopamine</strong> is sent to the <strong>nucleus accumbens</strong> and the frontal cortex. The smoker feels pleasure and calm.</li>
+    <li>The receptors then shut down (<strong>downregulation</strong> or <strong>desensitisation</strong>).</li>
+    <li>When the smoker does not smoke, for example overnight, the receptors become available and sensitive again (<strong>upregulation</strong>). With no nicotine, withdrawal begins.</li>
+    <li>The smoker lights up to stop it. This is why the first cigarette of the day feels best.</li>
+    <li>Over time, the number of active receptors changes, so <strong>tolerance</strong> develops.</li>
+</ol>
+
+<p>Schachter (1977) said that smokers keep the <strong>level of nicotine</strong> in the blood steady, to avoid withdrawal.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> McEvoy and others (1995) found that people with schizophrenia smoked more when they took haloperidol, a drug that blocks dopamine. They may have been trying to raise it.</li>
+    <li><strong>Useful.</strong> It led to <strong>nicotine replacement therapy (NRT)</strong>.</li>
+    <li><strong>Not only dopamine.</strong> Watkins and others (2000) said that GABA, serotonin and others also take part.</li>
+    <li><strong>Too simple.</strong> Shiffman and others (1995) studied <strong>"chippers"</strong>, who smoke for years without dependence. Biology alone does not explain this.</li>
+</ul>
+
+<h3>Learning theory</h3>
+
+<table>
+    <tr><th>Process</th><th>In smoking</th></tr>
+    <tr><td><strong>Positive reinforcement</strong></td><td>Pleasure from nicotine makes smoking more likely, most of all at the start</td></tr>
+    <tr><td><strong>Negative reinforcement</strong></td><td>Smoking takes away withdrawal, so the person continues</td></tr>
+    <tr><td><strong>Primary reinforcer</strong></td><td>Nicotine itself, because it acts on reward areas</td></tr>
+    <tr><td><strong>Secondary reinforcers</strong></td><td>Things that are present when smoking, such as a lighter, a pub or friends</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Cue reactivity</strong> is when cravings are triggered by things linked with the addiction. The cues bring a craving, arousal (such as a faster heart rate) and a wish to smoke.
+</div>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support from animals.</strong> Levin and others (2010) let rats lick two water spouts. They licked the one that gave nicotine more and more over 24 days.</li>
+    <li><strong>Support from people.</strong> Carter and Tiffany (1999) reviewed 41 studies. Dependent smokers reacted strongly to cues such as lighters.</li>
+    <li><strong>Useful.</strong> It led to aversion therapy and covert sensitisation.</li>
+    <li><strong>Leaves out thinking.</strong> People have beliefs about smoking, and most who try it do not become addicted.</li>
+</ul>
+
+<h2>4. Explanations for gambling addiction</h2>
+
+<h3>Learning theory</h3>
+
+<ul>
+    <li><strong>Vicarious reinforcement.</strong> People see others win or enjoy it.</li>
+    <li><strong>Direct reinforcement.</strong> Winning money and the "buzz" are positive. Escaping from worries is negative reinforcement.</li>
+    <li><strong>Partial reinforcement.</strong> Only <strong>some</strong> bets win. This makes behaviour much harder to stop than if every bet won.</li>
+    <li><strong>Variable reinforcement.</strong> The number of bets needed to win <strong>changes</strong> each time, for example after 3, then 20, then 8. This is the hardest of all to stop.</li>
+    <li><strong>Cue reactivity.</strong> The sounds, lights and adverts are secondary reinforcers.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Dickerson (1979) watched people in two betting shops. Heavy gamblers were more likely to bet in the <strong>last two minutes</strong> before a race, which may keep the excitement going for longer.</li>
+    <li><strong>Not all gambling.</strong> In games of skill, such as poker, the outcome is delayed, so conditioning should be weaker.</li>
+    <li><strong>Why only some?</strong> Many people gamble and stop. Learning theory does not explain this well.</li>
+</ul>
+
+<h3>Cognitive theory</h3>
+
+<p>People gamble because of what they expect and because they have <strong>cognitive biases</strong>: faulty thinking about chance. Rickwood and others (2010) described four kinds.</p>
+
+<table>
+    <tr><th>Bias</th><th>Example</th></tr>
+    <tr><td>Skill and judgement (illusion of control)</td><td>"I'm good at picking lottery numbers"</td></tr>
+    <tr><td>Personal traits or rituals</td><td>"I always win when I wear these socks"</td></tr>
+    <tr><td>Selective recall</td><td>Remembering wins and forgetting losses</td></tr>
+    <tr><td>Faulty perceptions (gambler's fallacy)</td><td>"I've lost ten times, so I must win soon"</td></tr>
+</table>
+
+<p><strong>Griffiths (1994)</strong> asked 30 regular and 30 occasional gamblers to <strong>think aloud</strong> while they used a fruit machine. Regular gamblers made almost six times as many <strong>irrational</strong> statements (14% compared with 2.5%). They did not win more.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Michalczuk and others (2011) found that 30 people treated for gambling addiction had more biases and were more impulsive than 30 controls.</li>
+    <li><strong>Think-aloud may not be valid.</strong> Dickerson and O'Connor (2006) said that people may not mean what they say while they play.</li>
+    <li><strong>Descriptive.</strong> It does not say where the biases come from. They may be a <strong>result</strong> of gambling.</li>
+    <li><strong>Useful.</strong> CBT can target these beliefs.</li>
+</ul>
+
+<h2>5. Reducing addiction</h2>
+
+<h3>Drug therapy</h3>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>Example</th></tr>
+    <tr><td><strong>Aversives</strong></td><td>Pair the substance with something unpleasant</td><td>Disulfiram: very sick after alcohol</td></tr>
+    <tr><td><strong>Agonists</strong></td><td>Activate the same receptors in a safer, controlled way</td><td>Methadone for heroin</td></tr>
+    <tr><td><strong>Antagonists</strong></td><td>Block receptors, so there is no pleasure</td><td>Naltrexone</td></tr>
+</table>
+
+<ul>
+    <li><strong>Nicotine:</strong> NRT gives a clean, controlled dose by gum, patch or inhaler. It is reduced over time.</li>
+    <li><strong>Gambling:</strong> no drug is officially approved. <strong>Opioid antagonists</strong> such as naltrexone reduce the release of dopamine (Kim and Grant, 2001).</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> Stead and others (2012) reviewed 150 studies and found that NRT users were up to 70% more likely to have stopped after six months than those with a placebo.</li>
+    <li><strong>Side effects</strong> include poor sleep and dizziness. Higher doses are needed for gambling, so they are worse.</li>
+    <li><strong>Less stigma.</strong> It shows that addiction has a biological basis. But it may also suggest that people have no control.</li>
+</ul>
+
+<h3>Behavioural interventions</h3>
+
+<table>
+    <tr><th></th><th>Aversion therapy</th><th>Covert sensitisation</th></tr>
+    <tr><td>Based on</td><td>Classical conditioning</td><td>Classical conditioning</td></tr>
+    <tr><td>The unpleasant event is</td><td><strong>Real</strong></td><td><strong>Imagined</strong></td></tr>
+    <tr><td>Alcohol</td><td>A drug makes the person vomit when they drink</td><td></td></tr>
+    <tr><td>Gambling</td><td>A mild electric shock as they read phrases about gambling</td><td></td></tr>
+    <tr><td>Nicotine</td><td><strong>Rapid smoking</strong>: a puff every few seconds</td><td>They imagine a cigarette covered in something disgusting, and then the relief of turning away</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Which is better?</strong> McConaghy and others (1983) compared them for gambling. A year later, 90% of those who had covert sensitisation gambled less, compared with 30% of those who had aversion therapy.</li>
+    <li><strong>Long-term effects of aversion are weak.</strong> McConaghy and others (1991) followed patients for up to nine years and found it no better than a placebo.</li>
+    <li><strong>Ethics.</strong> Aversion causes pain and shame, so many drop out. Covert sensitisation is safer.</li>
+    <li><strong>Symptoms only.</strong> Neither deals with the reasons for the addiction.</li>
+</ul>
+
+<h3>Cognitive behaviour therapy</h3>
+
+<ol>
+    <li><strong>Functional analysis.</strong> The client and therapist find the situations and thoughts that come before, during and after.</li>
+    <li><strong>Cognitive restructuring.</strong> They challenge biased beliefs, such as the gambler's fallacy.</li>
+    <li><strong>Skills training.</strong> The client learns to cope with high-risk situations, for example by assertiveness training or anger management. This helps to prevent <strong>relapse</strong>.</li>
+</ol>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Petry and others (2006) randomly placed gamblers in Gamblers Anonymous alone or with CBT. Those with CBT gambled less a year later.</li>
+    <li><strong>Effects may fade.</strong> Cowlishaw and others (2012) reviewed 11 studies and found clear benefits for up to three months but not after 9 to 12 months.</li>
+    <li><strong>Drop-out.</strong> Cuijpers and others (2008) said that people were up to five times more likely to leave CBT than other treatments.</li>
+    <li><strong>Prevents relapse</strong> by preparing people for problems.</li>
+</ul>
+
+<h2>6. Prochaska's six-stage model of behaviour change</h2>
+
+<p>Prochaska and DiClemente (1983) said that change is a <strong>process</strong> and not one event. People may go back to an earlier stage. Different help suits different stages.</p>
+
+<table>
+    <tr><th>Stage</th><th>What the person thinks</th><th>What helps</th></tr>
+    <tr><td>1. Precontemplation</td><td>Not thinking about change in the next six months</td><td>Help them to see that there is a need</td></tr>
+    <tr><td>2. Contemplation</td><td>Thinking about change in the next six months but unsure</td><td>Show that the benefits outweigh the costs</td></tr>
+    <tr><td>3. Preparation</td><td>Will change in the next month</td><td>Make a plan</td></tr>
+    <tr><td>4. Action</td><td>Has done something in the last six months</td><td>Coping skills and rewards</td></tr>
+    <tr><td>5. Maintenance</td><td>Has kept going for more than six months</td><td>Prevent relapse</td></tr>
+    <tr><td>6. Termination</td><td>No longer tempted</td><td>No more help is needed. Not everyone gets here</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>A dynamic model.</strong> It treats addiction as a continuing process, not as "all or nothing".</li>
+    <li><strong>A realistic view of relapse.</strong> DiClemente and others (2004) said that relapse is normal. This may help people to try again.</li>
+    <li><strong>Are the stages real?</strong> Kraft and others (1999) said that they can be reduced to two: precontemplation and all the others. The dividing lines are arbitrary.</li>
+    <li><strong>Mixed evidence.</strong> Velicer and others (2007) found that programmes based on it had a success rate of about 22 to 26%, which is good. But Taylor and others (2006) found it no better than other methods, and West (2005) said that it should be dropped.</li>
+</ul>
+
+<h2>7. Model answer</h2>
+
+<p><em>Tariq used to smoke five cigarettes a day. Now he smokes 20 and gets angry if he can't. Explain what is meant by tolerance and withdrawal syndrome. Refer to Tariq. (4 marks)</em></p>
+
+<div class="answer">
+    <p>Tolerance means that a person needs more of a substance to get the same effect. Tariq now needs 20 cigarettes and not five, because his brain has become less sensitive to nicotine. Withdrawal syndrome is a set of symptoms that occur when a person stops or cuts down. Tariq becomes angry when he can't smoke, which shows that he is having withdrawal and is likely to be physically dependent.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What is the difference between physical and psychological dependence?</li>
+    <li>What does CYP2A6 have to do with smoking?</li>
+    <li>Why is the first cigarette of the day often the best?</li>
+    <li>What is the difference between partial and variable reinforcement?</li>
+    <li>Give three cognitive biases in gambling.</li>
+    <li>How does covert sensitisation differ from aversion therapy?</li>
+    <li>Name Prochaska's six stages in order.</li>
+</ol>
+
+</div>
+</body>
+</html>

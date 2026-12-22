@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1 — Social Influence</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1 Social Influence</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 1, Section A (spec section 3.1.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Social influence is how other people change what we think and do. You need to know why people <strong>conform</strong> to a group, why they <strong>obey</strong> orders, why some people <strong>resist</strong>, and how a small group can change the views of a large one.</p>
+
+<h2>1. Types of conformity</h2>
+
+<div class="definition">
+    <strong>Conformity</strong> is a change in a person's behaviour or beliefs because of real or imagined pressure from a group.
+</div>
+
+<table>
+    <tr><th>Type</th><th>In public</th><th>In private</th><th>Does it last?</th><th>Example</th></tr>
+    <tr><td>Compliance</td><td>Agrees</td><td>Disagrees</td><td>No. It stops when the group is not there</td><td>Laughing at a joke you don't find funny</td></tr>
+    <tr><td>Internalisation</td><td>Agrees</td><td>Agrees</td><td>Yes. The belief becomes your own</td><td>Becoming vegetarian after your housemates convince you</td></tr>
+</table>
+
+<div class="exam-tip">Compliance and internalisation are often tested with a short story. Ask one question: has the person really changed their mind? If they have, it is internalisation.</div>
+
+<h2>2. Explanations for conformity</h2>
+
+<h3>Normative social influence (NSI)</h3>
+
+<p>People conform because they want to be <strong>liked</strong> and accepted, and want to avoid being laughed at or left out. It is an emotional process. It usually leads to <strong>compliance</strong>. It is strongest with people whose approval matters to us, such as friends, and when we want support.</p>
+
+<h3>Informational social influence (ISI)</h3>
+
+<p>People conform because they want to be <strong>right</strong>. They think that others know more than they do. It is a cognitive process, because it is about information. It usually leads to <strong>internalisation</strong>. It is strongest when a situation is new, unclear or urgent, or when an expert is present.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support for NSI.</strong> When Asch interviewed his participants, some said that they conformed because they were afraid of disapproval. When they wrote their answers down in private, conformity fell to about 12.5%. This shows that group pressure was the cause.</li>
+    <li><strong>Support for ISI.</strong> Lucas and others (2006) gave students easy and hard maths problems. They conformed more to wrong answers when the problems were hard, because they relied on what others seemed to know.</li>
+    <li><strong>The two are hard to separate.</strong> A dissenter in Asch's study may reduce NSI by giving support, or reduce ISI by giving another source of information. In real life both probably work together.</li>
+    <li><strong>Individual differences.</strong> Some people care more about being liked than others. They are called nAffiliators. NSI affects them more, so one explanation does not fit everybody equally.</li>
+</ul>
+
+<h2>3. Asch's research</h2>
+
+<p><strong>Aim.</strong> To find out if people will go along with a majority even when it is clearly wrong.</p>
+
+<p><strong>Procedure.</strong> Asch (1951) tested 123 American men. Each sat in a group of confederates, who were actors. The group had to say aloud which of three lines matched a standard line. The real participant answered last or next to last. On 12 of 18 trials, called critical trials, the confederates all gave the same wrong answer.</p>
+
+<p><strong>Findings.</strong> Participants conformed on about 37% of the critical trials. About 25% never conformed. In a control group with no pressure, mistakes were made less than 1% of the time.</p>
+
+<h3>Variables affecting conformity</h3>
+
+<table>
+    <tr><th>Variable</th><th>What Asch did</th><th>What he found</th><th>Why</th></tr>
+    <tr><td>Group size</td><td>Changed the number of confederates from 1 to 15</td><td>With two, conformity was about 13%. With three, it rose to about 32%. More than three made little difference</td><td>We are sensitive to the views of even a few people</td></tr>
+    <tr><td>Unanimity</td><td>Added a confederate who gave a different answer</td><td>Conformity fell to less than a quarter of its original level, even when the dissenter was also wrong</td><td>The participant felt free to be independent</td></tr>
+    <tr><td>Task difficulty</td><td>Made the lines more alike</td><td>Conformity rose</td><td>The answer was less clear, so ISI played a larger part</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Artificial task and situation.</strong> Judging lines is trivial, and there was no reason not to conform. The group did not behave like a group that matters in real life. Findings may not generalise to important situations.</li>
+    <li><strong>Limited sample.</strong> All of the participants were American men. Studies in collectivist cultures such as China often find higher rates of conformity, because the group matters more there. Findings may not apply to women or to other cultures.</li>
+    <li><strong>A child of its time.</strong> Perrin and Spencer (1980) repeated the study with engineering students in Britain and found only one conforming answer in 396 trials. The 1950s was a conformist time in America, so the findings may lack temporal validity.</li>
+    <li><strong>Ethics.</strong> Participants were deceived, because they thought that the confederates were real. However, a debrief was given and the harm was small compared with the value of the findings.</li>
+</ul>
+
+<h2>4. Obedience: Milgram's research</h2>
+
+<div class="definition">
+    <strong>Obedience</strong> is following a direct order from someone who is seen as having authority.
+</div>
+
+<p><strong>Procedure.</strong> Milgram (1963) recruited 40 American men through adverts for a "memory study". Each became the "teacher". A confederate was the "learner". The teacher was told to give a shock for every wrong answer, going up in 15-volt steps to 450 volts. The shocks were fake. If the teacher wanted to stop, an experimenter in a grey lab coat used prods such as "The experiment requires that you continue."</p>
+
+<p><strong>Findings.</strong> Everyone went to 300 volts. 65% went to 450 volts. Many sweated, trembled and stuttered, and three had seizures. Before the study, students had guessed that no more than 3% would go to the end.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Low internal validity?</strong> Orne and Holland (1968) argued that participants guessed that the shocks were fake. Perry (2013) listened to the tapes and found that only about half believed that they were real. However, Sheridan and King (1972) used real shocks on a puppy, and most participants still obeyed.</li>
+    <li><strong>Good external validity.</strong> Hofling (1966) found that 21 of 22 nurses began to obey a doctor's unjustified order by telephone. This suggests that the findings apply to real life.</li>
+    <li><strong>Ethical issues.</strong> Participants were deceived, could not give informed consent and were put under great stress. Milgram debriefed them, and most said that they were glad to have taken part.</li>
+</ul>
+
+<h2>5. Situational variables affecting obedience</h2>
+
+<table>
+    <tr><th>Variation</th><th>Obedience</th><th>What it shows</th></tr>
+    <tr><td>Original study</td><td>65%</td><td>Baseline</td></tr>
+    <tr><td>Proximity: teacher and learner in the same room</td><td>40%</td><td>It is harder to ignore the harm</td></tr>
+    <tr><td>Touch proximity: teacher forces the learner's hand onto a plate</td><td>30%</td><td>The effect of the harm is even clearer</td></tr>
+    <tr><td>Remote instruction: orders by telephone</td><td>About 21%</td><td>Authority is weaker at a distance</td></tr>
+    <tr><td>Location: a run-down office block</td><td>About 48%</td><td>A university gives legitimacy</td></tr>
+    <tr><td>Uniform: orders from a "member of the public" with no lab coat</td><td>20%</td><td>A uniform is a sign of authority</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Research support.</strong> Bickman (1974) had confederates give orders in the street in New York. People were about twice as likely to obey a man dressed as a guard as a man in a jacket and tie. This supports the effect of uniform.</li>
+    <li><strong>Good control.</strong> Milgram changed one variable at a time and tested over 1,000 people in all, so cause and effect is clearer.</li>
+    <li><strong>Participants may have seen through it.</strong> When a "member of the public" took over, some may have worked out that it was not real. They may have been responding to demand characteristics.</li>
+    <li><strong>An excuse for harm.</strong> Mandel (1998) argued that situational explanations offer an "alibi" for evil acts and are offensive to survivors of the Holocaust.</li>
+</ul>
+
+<h2>6. Explanations for obedience</h2>
+
+<h3>Agentic state</h3>
+
+<p>Milgram said that we usually act in an <strong>autonomous state</strong>, in which we feel responsible for what we do. In front of an authority figure, we may move to an <strong>agentic state</strong>. We see ourselves as an agent who acts for someone else, so we no longer feel responsible. This change is the <strong>agentic shift</strong>. <strong>Binding factors</strong>, such as blaming the learner or denying the damage, help people to stay in it and lower their "moral strain".</p>
+
+<ul>
+    <li><strong>Support.</strong> Blass and Schmitt (2001) showed a film of Milgram's study to students. They blamed the experimenter and not the participant, because he was the authority.</li>
+    <li><strong>Limit.</strong> It does not explain why some participants did not obey, or why Hofling's nurses showed little anxiety when they handed over responsibility.</li>
+</ul>
+
+<h3>Legitimacy of authority</h3>
+
+<p>Societies are organised in <strong>hierarchies</strong>. We learn from childhood that some people, such as teachers and police officers, have a right to give orders and to punish. We give up some independence to them. <strong>Destructive authority</strong> is when this power is used to harm others.</p>
+
+<ul>
+    <li><strong>Support from culture.</strong> Kilham and Mann (1974) found that only 16% of Australian women went to the top shock level. Mantell (1971) found 85% in Germany. Cultures differ in how far they teach respect for authority, which fits the explanation.</li>
+    <li><strong>Limit.</strong> It can't explain why some people disobey in a hierarchy that they accept. Some of Rank and Jacobson's nurses (1977) disobeyed a doctor's order for too high a dose.</li>
+</ul>
+
+<h3>Dispositional explanation: the Authoritarian Personality</h3>
+
+<p>Adorno and others (1950) studied over 2,000 middle-class white Americans. They used the <strong>F-scale</strong> (F for fascism) to measure the Authoritarian Personality. People with this personality:</p>
+
+<ul>
+    <li>have great respect for authority and obey it</li>
+    <li>look down on people of lower status</li>
+    <li>are rigid and see things as right or wrong</li>
+</ul>
+
+<p>Adorno said that it starts in childhood with <strong>harsh parenting</strong>: strict discipline, very high standards and love that depends on good behaviour. The child feels hostile but can't show it to their parents, so it is <strong>displaced</strong> onto weaker people. This is called scapegoating.</p>
+
+<ul>
+    <li><strong>Support.</strong> Milgram and Elms (1966) found that 20 very obedient participants scored higher on the F-scale than 20 disobedient ones.</li>
+    <li><strong>Correlation, not cause.</strong> Hyman and Sheatsley found that a lower level of education may lead to both obedience and a high F-score.</li>
+    <li><strong>Limited explanation.</strong> Millions of people in Germany obeyed, but it is very unlikely that they all had this personality. Social identity is a more likely explanation.</li>
+    <li><strong>Flawed measure.</strong> Every F-scale item is worded in the same direction, so people who tend to agree with everything get a high score.</li>
+</ul>
+
+<h2>7. Resistance to social influence</h2>
+
+<h3>Social support</h3>
+
+<p>People find it easier to resist when someone else does too. In conformity, a dissenter breaks the unanimity of the group. In obedience, a disobedient model shows that refusal is possible. In one of Milgram's variations, two confederates refused to carry on, and obedience fell from 65% to <strong>10%</strong>.</p>
+
+<ul>
+    <li><strong>Support.</strong> Allen and Levine (1971) found that conformity fell when there was a dissenter, even when he wore thick glasses and said that he could not see well.</li>
+    <li><strong>Support.</strong> Gamson and others (1982) asked groups to help an oil company to smear a man's name. 29 of 33 groups rebelled. Peer support helped them to do so.</li>
+</ul>
+
+<h3>Locus of control</h3>
+
+<p>Rotter (1966) described a scale. People with an <strong>internal</strong> locus believe that they control what happens to them. People with an <strong>external</strong> locus believe that it is down to luck, fate or others. Internals are more able to resist, because they take responsibility for what they do and need less approval.</p>
+
+<ul>
+    <li><strong>Support.</strong> Holland (1967) repeated Milgram's study. 37% of internals did not go to the top level, compared with 23% of externals.</li>
+    <li><strong>Contradictory evidence.</strong> Twenge and others (2004) looked at American data over 40 years. People became more resistant but also more external. The theory predicts the opposite.</li>
+    <li><strong>Limited role.</strong> Rotter said that locus of control matters mostly in new situations. In familiar ones, past experience matters more.</li>
+</ul>
+
+<h2>8. Minority influence</h2>
+
+<div class="definition">
+    <strong>Minority influence</strong> is when one person or a small group changes the beliefs of others. It usually leads to internalisation.
+</div>
+
+<table>
+    <tr><th>Behaviour</th><th>What it means</th><th>Why it works</th></tr>
+    <tr><td>Consistency</td><td>The minority keeps the same view over time and between its members</td><td>People start to rethink their own view</td></tr>
+    <tr><td>Commitment</td><td>Members make sacrifices or take risks</td><td>It shows that they are not acting from self-interest. This is the <strong>augmentation principle</strong></td></tr>
+    <tr><td>Flexibility</td><td>The minority is ready to compromise</td><td>It does not seem rigid or unreasonable</td></tr>
+</table>
+
+<p>These make people think more deeply about the issue. Over time more people change their minds. The speed of change grows until the minority view becomes the majority view. This is the <strong>snowball effect</strong>.</p>
+
+<p><strong>Moscovici (1969)</strong> asked groups of six to name the colour of blue slides. Two confederates said that they were green. When they said so every time, people agreed on about 8.4% of trials. When they were inconsistent, this fell to about 1.3%.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support for consistency.</strong> Moscovici's findings, and a review of almost 100 studies by Wood and others (1994), show that consistent minorities have most influence.</li>
+    <li><strong>Support for deeper processing.</strong> Martin and others (2003) found that people who had heard a minority view were less willing to change their minds later than those who had heard a majority view.</li>
+    <li><strong>Artificial tasks.</strong> Naming colours is far from arguing about something important, such as in a jury. External validity is low.</li>
+    <li><strong>Limited real-life use.</strong> Real majorities have more power and status, and real minorities are often committed because they face hostility. Studies rarely capture this.</li>
+</ul>
+
+<h2>9. How to answer a 16-mark question</h2>
+
+<p>A 16-mark "Discuss" question has 6 marks for knowledge (AO1) and 10 for evaluation (AO3). If there is a story in the question, there are 6 for knowledge, 4 for using the story (AO2) and 6 for evaluation. Spend more time on evaluation than on description.</p>
+
+<p>Here is an evaluation paragraph for "Discuss the Authoritarian Personality as an explanation for obedience."</p>
+
+<div class="answer">
+    <p>One limitation is that the Authoritarian Personality can't easily explain the obedience of a whole country. In Germany before the war, millions of people obeyed and showed hostility to minorities. They must have differed in many ways, and it is very unlikely that they all had harsh parents and the same personality. Most people may instead have identified with the Nazi state and blamed an "outgroup". This means that Adorno's theory is limited, because a social explanation is more realistic for large groups.</p>
+</div>
+
+<div class="exam-tip">Make a point, give evidence, explain it, and link back to the question. One paragraph like this is worth more than four short points in a list.</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What is the difference between compliance and internalisation?</li>
+    <li>What happened to conformity in Asch's study when one confederate disagreed?</li>
+    <li>Which three situational variables did Milgram study, and what did he find for each?</li>
+    <li>How did Adorno explain the origin of the Authoritarian Personality?</li>
+    <li>Why might an internal locus of control help someone to resist?</li>
+    <li>What is the augmentation principle?</li>
+</ol>
+
+</div>
+</body>
+</html>

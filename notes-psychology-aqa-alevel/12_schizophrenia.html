@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 12 — Schizophrenia</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>12 Schizophrenia</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section C option (spec section 3.3.5)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Schizophrenia</strong> is a serious mental disorder in which a person's contact with reality and their insight are affected. About 1% of people have it at some time in their lives.
+</div>
+
+<p>It is more often diagnosed in men, in cities and in people with a lower income. It does <strong>not</strong> mean having a "split personality".</p>
+
+<h2>1. Symptoms</h2>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Symptom</th><th>What it is like</th></tr>
+    <tr><td>Positive</td><td>An <strong>extra</strong> experience</td><td>Hallucinations</td><td>Sensing things that are not there, such as hearing voices or seeing distorted faces</td></tr>
+    <tr><td>Positive</td><td>An <strong>extra</strong> experience</td><td>Delusions</td><td>False beliefs, such as being a famous person, being followed, or being controlled by someone</td></tr>
+    <tr><td>Negative</td><td>A <strong>loss</strong> of a normal ability</td><td>Speech poverty (alogia)</td><td>Less speech, of lower quality, with long delays</td></tr>
+    <tr><td>Negative</td><td>A <strong>loss</strong> of a normal ability</td><td>Avolition</td><td>Loss of motivation: poor hygiene, giving up work or study, low energy</td></tr>
+</table>
+
+<p><strong>Diagnosis.</strong> Two systems are used. The <strong>DSM-5</strong> needs one positive symptom (delusions, hallucinations or disorganised speech) as part of the picture. The <strong>ICD</strong> system has been broader, and in ICD-10 two negative symptoms were enough.</p>
+
+<div class="exam-tip">"Positive" does not mean good. It means that something has been <strong>added</strong>.</div>
+
+<h2>2. Issues in diagnosis</h2>
+
+<p><strong>Reliability</strong> means that different clinicians reach the same diagnosis. <strong>Validity</strong> means that the diagnosis is right.</p>
+
+<table>
+    <tr><th>Issue</th><th>What it is</th><th>Evidence</th></tr>
+    <tr><td>Co-morbidity</td><td>Two or more disorders occur together, so they may really be one</td><td>Buckley and others (2009): about half also had depression, 47% had a substance abuse problem and 23% had OCD</td></tr>
+    <tr><td>Symptom overlap</td><td>Different disorders share symptoms</td><td>Bipolar disorder can include delusions and avolition</td></tr>
+    <tr><td>Gender bias</td><td>One gender is diagnosed more often because of the clinician or the criteria</td><td>Since the 1980s, more men are diagnosed. Cotton and others (2009): women seem to function better, so their symptoms are missed</td></tr>
+    <tr><td>Culture bias</td><td>Behaviour that is normal in one culture is seen as a symptom</td><td>Pinto and Jones (2008): British people of African-Caribbean origin are up to nine times more likely to be diagnosed. Hearing the voices of ancestors is accepted in some cultures</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good reliability.</strong> Osório and others (2019) found agreement of +0.97 between interviewers and +0.92 over time, using the DSM-5.</li>
+    <li><strong>Low validity.</strong> Cheniaux and others (2009) had two psychiatrists assess 100 patients. 68 were diagnosed with ICD-10 and 39 with DSM-IV. It is over-diagnosed in one or under-diagnosed in the other.</li>
+    <li><strong>Real effects.</strong> A wrong diagnosis brings stigma and the wrong treatment.</li>
+    <li><strong>Escobar (2012)</strong> suggested that white psychiatrists may over-interpret symptoms in Black patients.</li>
+</ul>
+
+<h2>3. Biological explanations</h2>
+
+<h3>Genetics</h3>
+
+<p><strong>Family studies.</strong> Gottesman (1991) found that the risk rises with the share of genes.</p>
+
+<table>
+    <tr><th>Relationship</th><th>Risk</th></tr>
+    <tr><td>General population</td><td>1%</td></tr>
+    <tr><td>Aunt or uncle</td><td>2%</td></tr>
+    <tr><td>Sibling</td><td>9%</td></tr>
+    <tr><td>Non-identical twin</td><td>17%</td></tr>
+    <tr><td>Identical twin</td><td>48%</td></tr>
+</table>
+
+<p><strong>Candidate genes.</strong> Schizophrenia is <strong>polygenic</strong>. Ripke and others (2014) compared 37,000 people with schizophrenia with 113,000 controls and found <strong>108</strong> genetic variations linked with a slightly raised risk. Many affect neurotransmitters such as dopamine. Different combinations can lead to it.</p>
+
+<p><strong>Mutation.</strong> It can occur with no family history. Brown and others (2002) found a risk of about 0.7% with fathers under 25 and over 2% with fathers over 50.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Adoption studies.</strong> Tienari and others (2004) found that children of mothers with schizophrenia were still at higher risk when they were adopted.</li>
+    <li><strong>Environment matters.</strong> Mørkved and others (2017) found that 67% of people with schizophrenia and related disorders had had at least one childhood trauma, compared with 38% of a group with other disorders.</li>
+    <li><strong>Useful.</strong> Genetic counselling can tell people about risk. But it gives only an average.</li>
+</ul>
+
+<h3>Neural correlates: the dopamine hypothesis</h3>
+
+<div class="definition">
+    A <strong>neural correlate</strong> is a pattern of brain structure or activity that occurs with an experience and may be part of its cause.
+</div>
+
+<ul>
+    <li><strong>Original version:</strong> high dopamine activity (<strong>hyperdopaminergia</strong>) in the subcortex. Too many receptors on the path to Broca's area may cause speech problems and voices.</li>
+    <li><strong>Updated version</strong> (Davis and others, 1991): also low dopamine (<strong>hypodopaminergia</strong>) in the prefrontal cortex. This may explain negative symptoms and problems with thinking.</li>
+    <li>Howes and others (2017) linked both genes and early stress to these dopamine changes.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Amphetamines raise dopamine and make symptoms worse. Antipsychotics lower it and reduce symptoms.</li>
+    <li><strong>Glutamate.</strong> McCutcheon and others (2020) found raised glutamate in the brains of people with schizophrenia. Dopamine is not the full story.</li>
+    <li><strong>Cause or effect?</strong> The brain differences may be caused by the disorder or by drugs.</li>
+</ul>
+
+<h2>4. Psychological explanations</h2>
+
+<h3>Family dysfunction</h3>
+
+<ul>
+    <li><strong>The schizophrenogenic mother</strong> (Fromm-Reichmann, 1948): cold and controlling, which leads to distrust and paranoid delusions.</li>
+    <li><strong>Double-bind theory</strong> (Bateson and others, 1972): a child gets mixed messages. They can't tell what is right and are punished by a loss of love. They come to see the world as confusing and dangerous. Bateson said that this is a <strong>risk factor</strong> and not the only cause.</li>
+    <li><strong>Expressed emotion (EE):</strong> negative emotion from carers, including <strong>criticism</strong>, <strong>hostility</strong> and <strong>emotional over-involvement</strong>. It is mainly an explanation for <strong>relapse</strong>.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Read and others (2005) reviewed 46 studies. 69% of women and 59% of men in hospital with schizophrenia had a history of physical or sexual abuse in childhood.</li>
+    <li><strong>Weak evidence.</strong> The first two theories came from observing patients and from their mothers' personalities. There is little firm evidence.</li>
+    <li><strong>Parent-blaming.</strong> Parents who already care for their child may feel blamed. This is socially sensitive.</li>
+</ul>
+
+<h3>Cognitive explanations</h3>
+
+<p>Schizophrenia involves <strong>dysfunctional thought processing</strong>. Frith and others (1992) described two kinds.</p>
+
+<ul>
+    <li><strong>Metarepresentation dysfunction.</strong> We can't recognise our own thoughts as ours. This explains hearing voices and the belief that thoughts have been put in our mind.</li>
+    <li><strong>Central control dysfunction.</strong> We can't stop automatic responses. Each word sets off others, which explains disorganised speech.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Stirling and others (2006) gave the Stroop task to 30 people with schizophrenia and 30 controls. They had to name ink colours and ignore the words. The patients took about twice as long (123 seconds compared with 58).</li>
+    <li><strong>Only a proximal explanation.</strong> It explains what is happening now, not the origin.</li>
+    <li><strong>Psychological or biological?</strong> The problems with thinking may come from the brain.</li>
+</ul>
+
+<h2>5. Drug therapy</h2>
+
+<table>
+    <tr><th></th><th>Typical antipsychotics</th><th>Atypical antipsychotics</th></tr>
+    <tr><td>Since</td><td>1950s</td><td>1970s</td></tr>
+    <tr><td>Examples</td><td>Chlorpromazine</td><td>Clozapine, risperidone</td></tr>
+    <tr><td>How they work</td><td><strong>Block</strong> dopamine receptors (antagonists)</td><td>Block dopamine receptors and also act on serotonin and, for clozapine, glutamate</td></tr>
+    <tr><td>Help with</td><td>Positive symptoms; also calm people</td><td>Positive symptoms; clozapine can also improve mood and thinking</td></tr>
+    <tr><td>Side effects</td><td>Dizziness, stiff jaw, <strong>tardive dyskinesia</strong> (uncontrolled face movements), and rarely <strong>neuroleptic malignant syndrome</strong>, which can be fatal</td><td>Weight gain. Clozapine can cause <strong>agranulocytosis</strong>, a dangerous loss of white blood cells, so blood tests are needed</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> Thornley and others (2003) reviewed 13 trials with 1,121 people. Chlorpromazine gave better functioning and fewer symptoms than a placebo. Meltzer (2012) found that clozapine worked in 30 to 50% of cases where typical drugs had failed.</li>
+    <li><strong>Questions about the evidence.</strong> Healy (2012) said that most studies are short and that some positive results were published more than once. Drugs also calm people, which may look like a cure.</li>
+    <li><strong>Side effects</strong> may lead people to stop.</li>
+    <li><strong>The theory behind it.</strong> The original hypothesis says that dopamine is too <strong>high</strong>. If it is too <strong>low</strong> in some areas, blocking it should not help. This questions the explanation.</li>
+    <li><strong>Ethics.</strong> Some believe that drugs are used to make patients easier for staff to manage.</li>
+</ul>
+
+<h2>6. Psychological therapies</h2>
+
+<p><strong>CBT</strong> usually takes five to 20 sessions, alone or in a group. It helps people to see how their beliefs affect their feelings. Someone who hears voices may learn that this is an extension of ordinary thinking (<strong>normalisation</strong>), so it is less frightening. Delusions can be tested against reality.</p>
+
+<p><strong>Family therapy</strong> takes place with the whole family. It reduces EE, anger and guilt, improves problem-solving, and helps relatives to keep a balance between caring and their own lives. Burbach (2018) described phases, from sharing information to preventing relapse.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>CBT helps a little.</strong> Jauhar and others (2014) reviewed 34 studies and found small but significant effects on positive and negative symptoms. Thomas (2015) pointed out that studies use different techniques with different people, so it is hard to predict who will benefit.</li>
+    <li><strong>It is not a cure.</strong> It improves quality of life. That still matters.</li>
+    <li><strong>Family therapy works well.</strong> McFarlane (2016) found that relapse rates fell by 50 to 60%.</li>
+    <li><strong>It helps the family and the economy.</strong> Relatives give most of the care, and fewer relapses mean fewer hospital stays.</li>
+</ul>
+
+<h2>7. The interactionist approach</h2>
+
+<div class="definition">
+    The <strong>diathesis-stress model</strong> says that a <strong>vulnerability</strong> (diathesis) and a <strong>trigger</strong> (stress) are both needed.
+</div>
+
+<table>
+    <tr><th></th><th>Old version (Meehl, 1962)</th><th>Modern version</th></tr>
+    <tr><td>Diathesis</td><td>One "schizogene"</td><td>Many genes, or early trauma that affects the developing brain</td></tr>
+    <tr><td>Stress</td><td>A schizophrenogenic mother</td><td>Anything that raises the risk, such as heavy <strong>cannabis</strong> use, which raises it by up to seven times</td></tr>
+</table>
+
+<p><strong>Treatment</strong> combines antipsychotics with therapy, most often CBT. This is standard in Britain. Turkington and others (2006) said that it is possible to believe in biological causes and still use CBT.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for vulnerability and trigger.</strong> Tienari and others (2004) followed 19,000 Finnish children whose mothers had schizophrenia. In adulthood, those who were adopted into families with high criticism and low empathy were most at risk. This was true only for those with the genetic risk.</li>
+    <li><strong>Support for combined treatment.</strong> Tarrier and others (2004) randomly allocated 315 patients to medication plus CBT, medication plus supportive counselling, or medication only. The first two groups had fewer symptoms, although hospital readmission was no different.</li>
+    <li><strong>We don't know exactly how it works.</strong> We can't yet say how genes and stress lead to symptoms.</li>
+    <li><strong>Treatment and causes.</strong> That a combined treatment works does not prove that the interactionist explanation is right. This is the <strong>treatment-causation fallacy</strong>.</li>
+</ul>
+
+<div class="exam-tip">In any essay on this topic, you can use the interactionist approach to <strong>evaluate</strong> a single explanation: "Genes alone can't explain it, because..."</div>
+
+<h2>8. Model answer</h2>
+
+<p><em>Outline one limitation of the genetic explanation for schizophrenia. (3 marks)</em></p>
+
+<div class="answer">
+    <p>One limitation is that genes can't be the only cause. Identical twins share all of their genes, but the concordance rate is only about 48%. Mørkved also found that 67% of people with schizophrenia and related disorders had been through childhood trauma. This suggests that the environment has an important role, so a diathesis-stress model is a better explanation.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What is the difference between a positive and a negative symptom?</li>
+    <li>What is the difference between co-morbidity and symptom overlap?</li>
+    <li>What is the risk of schizophrenia for an identical twin?</li>
+    <li>How did the dopamine hypothesis change?</li>
+    <li>What are the three parts of expressed emotion?</li>
+    <li>How does clozapine differ from chlorpromazine?</li>
+    <li>What did Tienari find?</li>
+</ol>
+
+</div>
+</body>
+</html>

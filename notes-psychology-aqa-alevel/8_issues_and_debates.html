@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 8 — Issues and Debates in Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>8 Issues and Debates in Psychology</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section A (spec section 3.3.1)</p>
+
+<h2>What this topic covers</h2>
+
+<p>These are big questions that run through the whole subject. You need to know each side, and you must use <strong>examples from other topics</strong>. This page suggests some that you already know.</p>
+
+<h2>1. Gender bias</h2>
+
+<div class="definition">
+    <strong>Universality</strong> is the aim of finding facts that apply to everyone, whatever their gender, culture or time. <strong>Bias</strong> gets in the way of it.
+</div>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Androcentrism</td><td>Male behaviour is taken as normal. Female behaviour is seen as different or abnormal</td><td>Milgram and Asch used only men in their main studies</td></tr>
+    <tr><td>Alpha bias</td><td>Differences between men and women are <strong>exaggerated</strong></td><td>Freud said that women have a weaker Superego</td></tr>
+    <tr><td>Beta bias</td><td>Differences are <strong>ignored</strong> or played down</td><td>Fight or flight was studied mostly in males, and it was assumed that females respond in the same way</td></tr>
+</table>
+
+<p>Alpha bias can sometimes favour women. Chodorow (1968) said that girls are closer to their mothers, so women are better at caring for others.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Differences may be presented as fixed facts.</strong> Maccoby and Jacklin (1974) said that girls have better verbal ability and boys better spatial ability because of the brain. Joel and others (2015) scanned brains and found no such clear differences. We should be careful when a social stereotype is presented as a biological fact.</li>
+    <li><strong>Sexism in research.</strong> There are fewer women in senior university posts in science. Research may not ask the questions that matter to women. Murphy and others (2014) described how lecturers are more likely to be men, although most psychology students are women.</li>
+    <li><strong>Research on gender bias is published less.</strong> Formanowicz and others (2018) looked at over 1,000 articles. Work on gender bias had less funding and appeared in less important journals.</li>
+    <li><strong>Beta bias can be positive.</strong> Treating men and women as the same has helped to give women equal treatment in law.</li>
+    <li><strong>How to reduce it.</strong> Use both sexes in samples, let women shape research, and use <strong>reflexivity</strong>, which means thinking about how your own values affect your work.</li>
+</ul>
+
+<h2>2. Cultural bias</h2>
+
+<p>Henrich and others (2010) found that 68% of participants in leading psychology journals came from the USA and 96% from industrialised nations. They called them <strong>WEIRD</strong>: westernised, educated, industrialised, rich and democratic.</p>
+
+<div class="definition">
+    <strong>Ethnocentrism</strong> is judging other cultures by the standards of your own. <strong>Cultural relativism</strong> is the view that behaviour makes sense only within its own culture.
+</div>
+
+<ul>
+    <li><strong>Example of ethnocentrism:</strong> the Strange Situation was based on American ideas about a good attachment. German babies who did not cry were seen as insecure.</li>
+    <li><strong>Etic and emic (Berry, 1969).</strong> An <strong>etic</strong> approach looks from outside a culture and tries to find universal behaviour. An <strong>emic</strong> approach works from inside a culture. Using a tool from one culture in another is an <strong>imposed etic</strong>.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Classic studies may be biased.</strong> Asch's study was done with American men. Studies in collectivist countries often find higher conformity (Smith and Bond, 1996).</li>
+    <li><strong>But not all are.</strong> Global media have made the split between individualist and collectivist less clear. Takano and Osaka (1999) found that 14 of 15 studies that compared the USA and Japan did not support it.</li>
+    <li><strong>It has caused real harm.</strong> Gould (1981) described how the US army's IQ tests in the First World War favoured white Americans. The results were used to argue that Black people and people from south-east Europe were less intelligent.</li>
+    <li><strong>Cultural psychology</strong> has grown. It takes an emic approach and often works with local researchers.</li>
+    <li><strong>Some behaviour is universal.</strong> Ekman suggested that basic facial expressions are recognised around the world. A fully relativist view would miss this.</li>
+</ul>
+
+<h2>3. Free will and determinism</h2>
+
+<div class="definition">
+    <strong>Free will</strong> is the idea that we choose what we do. <strong>Determinism</strong> is the idea that behaviour is caused by forces that we can't control.
+</div>
+
+<table>
+    <tr><th>Position</th><th>What it says</th><th>Example</th></tr>
+    <tr><td>Hard determinism</td><td>Every behaviour has a cause, and free will is an illusion</td><td>Skinner's view of conditioning</td></tr>
+    <tr><td>Soft determinism</td><td>Behaviour has causes, but we still have some choice</td><td>The cognitive approach: we can think before we act</td></tr>
+    <tr><td>Biological determinism</td><td>Genes, hormones and the brain are in control</td><td>Genes in OCD</td></tr>
+    <tr><td>Environmental determinism</td><td>Conditioning is in control</td><td>Phobias are learned</td></tr>
+    <tr><td>Psychic determinism</td><td>Unconscious conflicts are in control</td><td>Freud's slips of the tongue</td></tr>
+    <tr><td>Free will</td><td>We are free to choose</td><td>Humanistic psychology</td></tr>
+</table>
+
+<p><strong>The scientific emphasis on causal explanations.</strong> Science assumes that every event has a cause. In an experiment, the researcher changes the IV and controls everything else to find the cause of the DV. This lets us predict and control behaviour, and it fits determinism.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>For free will: it is good for us.</strong> Roberts and others (2000) found that teenagers who believed strongly in fate were more at risk of depression.</li>
+    <li><strong>Against free will: brain evidence.</strong> Libet and others (1983) asked people to move their wrist whenever they liked. Brain activity began about half a second <strong>before</strong> they said that they had decided. However, this may only show that it takes time for a decision to become conscious.</li>
+    <li><strong>For determinism: it is useful.</strong> It has led to treatments, such as antipsychotic drugs.</li>
+    <li><strong>Against determinism: the law.</strong> Courts hold people responsible for what they do.</li>
+    <li><strong>It can't be proved wrong.</strong> Hard determinism says that there is always a cause, even if it has not been found.</li>
+</ul>
+
+<h2>4. Nature and nurture</h2>
+
+<div class="definition">
+    <strong>Nature</strong> means inherited influences, or <strong>heredity</strong>. <strong>Nurture</strong> means the influence of the environment, from before birth.
+</div>
+
+<p><strong>Measuring nature.</strong> Concordance rates in twins show how far a characteristic is inherited. For OCD, the rates are 68% for identical and 31% for non-identical twins, so both matter.</p>
+
+<p><strong>The interactionist approach.</strong> Most psychologists now ask <strong>how</strong> nature and nurture work together, not which one wins.</p>
+
+<ul>
+    <li><strong>Diathesis-stress model:</strong> a genetic vulnerability is triggered by something in the environment. This is used to explain schizophrenia.</li>
+    <li><strong>Epigenetics:</strong> experience can change how genes work without changing the genes themselves. Smoking, diet or trauma can leave "marks" on DNA, and these may be passed on. Dias and Ressler (2014) gave male mice a shock with a certain smell. Their young and their grandchildren also feared the smell.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Adoption studies help.</strong> They separate genes from upbringing. Rhee and Waldman (2002) found that genes explained 41% of the variation in aggression.</li>
+    <li><strong>But the two can't be fully separated.</strong> Plomin called it <strong>niche-picking</strong>: people choose environments that suit their genes. An aggressive child may choose aggressive friends.</li>
+    <li><strong>Real-life use.</strong> Someone with a high genetic risk of a disorder can be helped to manage stress.</li>
+    <li><strong>Social effects.</strong> Extreme beliefs in nature have been used to defend eugenics. Extreme beliefs in nurture could be used to justify attempts to "shape" people.</li>
+</ul>
+
+<h2>5. Holism and reductionism</h2>
+
+<div class="definition">
+    <strong>Holism</strong> looks at the whole person. <strong>Reductionism</strong> breaks behaviour into smaller parts.
+</div>
+
+<p><strong>Levels of explanation.</strong> The same behaviour can be explained at different levels, from broad to narrow. For OCD:</p>
+
+<table>
+    <tr><th>Level</th><th>Explanation</th></tr>
+    <tr><td>Social and cultural</td><td>It disrupts relationships, and others see it as odd</td></tr>
+    <tr><td>Psychological</td><td>Obsessive thoughts and anxiety</td></tr>
+    <tr><td>Physical</td><td>Movements such as washing hands</td></tr>
+    <tr><td>Environmental or behavioural</td><td>Learned through conditioning</td></tr>
+    <tr><td>Physiological</td><td>Unusual activity in the frontal lobes</td></tr>
+    <tr><td>Neurochemical</td><td>Low serotonin</td></tr>
+</table>
+
+<ul>
+    <li><strong>Biological reductionism:</strong> genes, brain structures or chemicals. <em>Example:</em> OCD is due to low serotonin.</li>
+    <li><strong>Environmental (stimulus-response) reductionism:</strong> simple links that are learned. <em>Example:</em> attachment is due to food being linked with the mother.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>For reductionism: scientific.</strong> Variables can be defined and tested, as in the Strange Situation's behavioural categories.</li>
+    <li><strong>For reductionism: useful.</strong> It has led to drugs for serious disorders.</li>
+    <li><strong>Against reductionism: loses meaning.</strong> The act of pointing a finger is the same movement in every setting, but it may mean different things. Biology alone can't tell us which.</li>
+    <li><strong>For holism: some behaviour exists only in groups.</strong> Conformity and prison behaviour can't be understood by studying one person.</li>
+    <li><strong>Against holism: hard to use.</strong> If depression has ten causes, which should a therapist treat first?</li>
+</ul>
+
+<h2>6. Idiographic and nomothetic approaches</h2>
+
+<table>
+    <tr><th></th><th>Idiographic</th><th>Nomothetic</th></tr>
+    <tr><td>Focus</td><td>The individual</td><td>General laws</td></tr>
+    <tr><td>Methods</td><td>Case studies, unstructured interviews, thematic analysis</td><td>Experiments, large samples, statistics</td></tr>
+    <tr><td>Data</td><td>Mostly qualitative</td><td>Mostly quantitative</td></tr>
+    <tr><td>Examples</td><td>Humanistic psychology; Freud's Little Hans</td><td>Behaviourist, biological and cognitive approaches; Milgram</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Idiographic strength.</strong> Rich detail can support or challenge a general law. HM showed that short- and long-term memory differ.</li>
+    <li><strong>Idiographic weakness.</strong> Few people are studied, so it is hard to generalise, and interpretation can be biased.</li>
+    <li><strong>Nomothetic strength.</strong> It uses standard methods and allows prediction.</li>
+    <li><strong>Nomothetic weakness.</strong> It can lose the person. Knowing that there is a 1% risk of schizophrenia tells us nothing about what it is like.</li>
+    <li><strong>Best together.</strong> A case study may suggest a hypothesis, and a large study can test it.</li>
+</ul>
+
+<h2>7. Social sensitivity</h2>
+
+<div class="definition">
+    <strong>Socially sensitive research</strong> has possible consequences for the people in it or for the group they represent. (Sieber and Stanley, 1988)
+</div>
+
+<p>Researchers should think about:</p>
+
+<ul>
+    <li><strong>the question:</strong> how it is worded can cause harm or suggest a problem</li>
+    <li><strong>the participants:</strong> they may be labelled or upset</li>
+    <li><strong>the findings:</strong> they may be used to support prejudice or a policy</li>
+    <li><strong>the audience:</strong> the media may report them in a misleading way</li>
+</ul>
+
+<p><em>Examples:</em> race and intelligence, mothers who work (Bowlby), genes and crime, sexual orientation.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>It can help.</strong> Kinsey's report (1948) showed that homosexuality was common. It helped to change attitudes, and homosexuality was later removed from the list of mental disorders.</li>
+    <li><strong>It can harm.</strong> Burt (1955) said that intelligence was 77% inherited. This influenced the 11-plus exam. His data are now thought to have been made up.</li>
+    <li><strong>Governments use it.</strong> Good research can lead to better policy, for example on childcare or crime.</li>
+    <li><strong>Avoiding it is not the answer.</strong> Aronson said that psychologists have a duty to do such research. Ignoring a topic would leave some groups without help.</li>
+</ul>
+
+<h2>8. Matching debates to topics</h2>
+
+<table>
+    <tr><th>Topic</th><th>Good examples for debates</th></tr>
+    <tr><td>Social influence</td><td>Universality and gender bias (Asch, Milgram); determinism (agentic state)</td></tr>
+    <tr><td>Memory</td><td>Nomothetic (Loftus) and idiographic (HM); machine reductionism</td></tr>
+    <tr><td>Attachment</td><td>Culture bias (Strange Situation); social sensitivity (Bowlby); determinism (internal working model)</td></tr>
+    <tr><td>Mental health</td><td>Cultural relativism (definitions); biological reductionism (OCD); nature and nurture (twins)</td></tr>
+    <tr><td>Approaches</td><td>Every debate</td></tr>
+    <tr><td>Biopsychology</td><td>Biological determinism; beta bias (fight or flight)</td></tr>
+</table>
+
+<div class="exam-tip">A 16-mark question often says "Refer to one or more topics you have studied." Choose the topic <strong>before</strong> you start, and come back to it in every paragraph.</div>
+
+<h2>9. Model answer</h2>
+
+<p><em>Outline what is meant by soft determinism. Give an example. (3 marks)</em></p>
+
+<div class="answer">
+    <p>Soft determinism is the view that behaviour has causes, but that people can still make choices within limits. For example, the cognitive approach accepts that our thinking is limited by what we know and have experienced. A person with depression may have learned to think in a negative way, but with CBT they can choose to challenge those thoughts.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What is the difference between alpha and beta bias?</li>
+    <li>What is an imposed etic?</li>
+    <li>Name three types of determinism with an example of each.</li>
+    <li>How is the diathesis-stress model interactionist?</li>
+    <li>Give one strength and one weakness of reductionism.</li>
+    <li>Which approach in psychology is idiographic?</li>
+    <li>What did Sieber and Stanley mean by socially sensitive research?</li>
+</ol>
+
+</div>
+</body>
+</html>

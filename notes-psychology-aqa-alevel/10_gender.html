@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 10 — Gender</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>10 Gender</h1>
+<p class="spec-ref">AQA A-level Psychology (7182) &mdash; Paper 3, Section B option (spec section 3.3.3)</p>
+
+<h2>What this topic covers</h2>
+
+<div class="definition">
+    <strong>Sex</strong> is biological: chromosomes, hormones and anatomy. <strong>Gender</strong> is psychological and social: a person's sense of being male, female, both, neither or something else.
+</div>
+
+<p>You need the biology of sex, how gender identity is described and measured, and biological, cognitive and social explanations of gender.</p>
+
+<h2>1. Chromosomes and hormones</h2>
+
+<p><strong>Chromosomes.</strong> Humans have 23 pairs. The last pair is usually <strong>XX</strong> in biological females and <strong>XY</strong> in biological males. The Y chromosome carries the <strong>SRY gene</strong>. It makes the gonads of the embryo become <strong>testes</strong>. Without it, they become ovaries.</p>
+
+<p><strong>Hormones</strong></p>
+
+<table>
+    <tr><th>Hormone</th><th>Main effects</th></tr>
+    <tr><td>Testosterone</td><td>From about eight weeks in the womb, it leads to male sex organs. Later it affects muscle, hair and voice. Linked to aggression</td></tr>
+    <tr><td>Oestrogen</td><td>Controls female characteristics and the menstrual cycle. Linked to premenstrual changes in mood</td></tr>
+    <tr><td>Oxytocin</td><td>Released in large amounts in labour and after birth. It starts milk flow, lowers stress and helps bonding. Men and women make similar amounts during kissing and sex</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support.</strong> Van Goozen and others (1995) studied people having hormone treatment as part of gender transition. Those who took testosterone became more aggressive and did better on spatial tasks. Those who took hormones that lowered it changed in the other direction.</li>
+    <li><strong>Evidence against.</strong> Tricker and others (1996) gave 43 men testosterone or a placebo for ten weeks. There was no difference in aggression.</li>
+    <li><strong>Reductionist.</strong> Hormones alone can't explain gender behaviour. Society's expectations matter too.</li>
+</ul>
+
+<h2>2. Diversity in sex development</h2>
+
+<table>
+    <tr><th>Condition</th><th>Biology</th><th>Physical characteristics</th><th>Psychological characteristics</th></tr>
+    <tr><td>Androgen insensitivity syndrome (AIS)</td><td>XY, but the body can't respond to testosterone and other androgens</td><td>In the complete form, looks female at birth, with testes inside the body, no womb and no periods</td><td>Most people with the complete form are raised as girls and identify as female</td></tr>
+    <tr><td>Klinefelter's syndrome</td><td>XXY. About 1 in 600 males. Also called 47,XXY</td><td>Little body hair, some breast tissue, long limbs, small testes, low fertility</td><td>Poor language and reading skills; often shy and passive</td></tr>
+    <tr><td>Turner syndrome</td><td>One X (45,X). About 1 in 5,000 females</td><td>Short, webbed neck, high waist-to-hip ratio, no periods, ovaries that do not develop</td><td>Good reading; weaker spatial, visual memory and maths skills; may seem young for their age</td></tr>
+</table>
+
+<h3>What this tells us</h3>
+
+<ul>
+    <li><strong>It helps the nature-nurture debate.</strong> If people with unusual chromosomes behave differently, chromosomes may be the cause.</li>
+    <li><strong>But the environment is not ruled out.</strong> People may be treated differently because of how they look. A girl with Turner syndrome may be treated as younger than she is.</li>
+    <li><strong>Practical value.</strong> Herlihy and others (2011) found that people with Klinefelter's who were identified and treated early had better outcomes.</li>
+    <li><strong>Biased samples.</strong> People with the most severe signs are more likely to be found and studied.</li>
+</ul>
+
+<div class="exam-tip">Learn <strong>one</strong> clear physical and <strong>one</strong> clear psychological characteristic for each condition. Questions often ask for exactly that.</div>
+
+<h2>3. Gender identities</h2>
+
+<div class="definition">
+    <strong>Gender identity</strong> is a person's own sense of their gender.
+</div>
+
+<ul>
+    <li><strong>Binary:</strong> identifying as male or female.</li>
+    <li><strong>Non-binary:</strong> not identifying as only male or only female. A person may feel that they are both, neither or in between.</li>
+    <li><strong>Gender fluid:</strong> a gender identity that changes over time.</li>
+</ul>
+
+<h3>Measuring gender: the Bem Sex Role Inventory (BSRI)</h3>
+
+<p>Bem (1974) said that masculinity and femininity are <strong>not opposites</strong>. One person can have both. She asked 100 American students which traits were desirable in men and women. She used the results to build a list of 60 traits: 20 masculine (such as "acts as a leader"), 20 feminine (such as "gentle") and 20 neutral. People rate themselves from 1 (never true) to 7 (always true).</p>
+
+<table>
+    <tr><th></th><th>High masculinity</th><th>Low masculinity</th></tr>
+    <tr><td>High femininity</td><td>Androgynous</td><td>Feminine</td></tr>
+    <tr><td>Low femininity</td><td>Masculine</td><td>Undifferentiated</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Androgyny</strong> is a balance of masculine and feminine traits. Bem said that it is good for mental health, because the person can adapt to different situations.
+</div>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Reliable.</strong> Test-retest correlations over four weeks were between 0.76 and 0.94.</li>
+    <li><strong>Some validity.</strong> Bem's results matched how 1,000 other students saw their own gender.</li>
+    <li><strong>Out of date and culture-bound.</strong> The traits come from 1970s America. Hoffman and Borders (2001) asked people to rate the items again. Only two, "masculine" and "feminine", were still agreed on.</li>
+    <li><strong>Is androgyny best?</strong> Adams and Sherer (1985) said that masculine traits are more valued in Western society, so masculine people may be better adjusted.</li>
+    <li><strong>Self-report.</strong> People may not see themselves clearly. The scale may also be too simple for non-binary and gender fluid identities.</li>
+</ul>
+
+<h2>4. Biological explanations of gender development</h2>
+
+<p>Chromosomes and hormones affect the brain before birth. This leads to typical differences in behaviour. Boys have more testosterone in the womb, which may explain more rough play.</p>
+
+<ul>
+    <li><strong>The case of David Reimer.</strong> He was born a boy in 1965. His penis was destroyed in a medical accident, and he was raised as a girl called Brenda on the advice of the psychologist John Money. He never felt that he was a girl. He later lived as a man, and he died by suicide in 2004. This suggests that biology is important. But he lived as a boy for the first months, and one tragic case can't be generalised.</li>
+    <li><strong>Support.</strong> Dabbs and others (1995) found that offenders with the highest testosterone were more likely to have committed violent or sexual crimes. This is a correlation.</li>
+    <li><strong>Overlap.</strong> Maccoby and Jacklin found more differences <strong>within</strong> the sexes than <strong>between</strong> them.</li>
+    <li><strong>Social sensitivity.</strong> Claims about PMS or "natural" roles may support stereotypes.</li>
+</ul>
+
+<h2>5. Cognitive explanations</h2>
+
+<h3>Kohlberg's theory (1966)</h3>
+
+<p>A child's understanding of gender grows with their thinking, in three stages.</p>
+
+<table>
+    <tr><th>Stage</th><th>Age</th><th>What the child understands</th><th>Mistake they still make</th></tr>
+    <tr><td>Gender identity</td><td>About 2</td><td>"I am a girl"</td><td>May think that she could be a daddy one day</td></tr>
+    <tr><td>Gender stability</td><td>About 4</td><td>Gender stays the same over time</td><td>A man with long hair is a woman</td></tr>
+    <tr><td>Gender constancy</td><td>About 6</td><td>Gender stays the same in every situation</td><td>None</td></tr>
+</table>
+
+<p>After constancy, children look for <strong>same-sex role models</strong> to copy.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Slaby and Frey (1975) showed children a film of a man and a woman. Those with higher constancy spent longer watching the model of their own sex.</li>
+    <li><strong>Too late?</strong> Bussey and Bandura (1999) found that children as young as four felt good about playing with "gender-appropriate" toys and bad about others.</li>
+    <li><strong>Methods.</strong> Kohlberg interviewed children as young as two. They may understand more than they can say.</li>
+    <li><strong>Different degrees.</strong> Martin and others (2002) said that there may be a first, simpler constancy that motivates children earlier.</li>
+</ul>
+
+<h3>Gender schema theory</h3>
+
+<p>Martin and Halverson (1981) said that children have a <strong>gender schema</strong> from two or three, once they know their own gender. It holds ideas about what is right for boys and girls.</p>
+
+<ul>
+    <li>Children pay most attention to their <strong>ingroup</strong> (their own gender). They know more about it and see it as better. By about eight, they have schemas for both.</li>
+    <li>They look for information that fits, and ignore or change what does not. Martin and Halverson (1983) showed children under six pictures such as a boy playing with a doll. A week later, many remembered the child's gender as different, to match the stereotype.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Martin and Little (1990) found strong gender stereotypes in children under four, long before constancy. This supports schema theory over Kohlberg.</li>
+    <li><strong>May start earlier.</strong> Zosuls and others (2009) found that some children used gender labels at 19 months.</li>
+    <li><strong>Explains culture.</strong> Children learn the schemas of their own society.</li>
+    <li><strong>Leaves questions.</strong> It does not say why gender schemas form or why some children do not follow them.</li>
+</ul>
+
+<table>
+    <tr><th></th><th>Kohlberg</th><th>Martin and Halverson</th></tr>
+    <tr><td>When the child looks for gender information</td><td>After constancy, about 6</td><td>From 2 or 3</td></tr>
+    <tr><td>Stages?</td><td>Yes</td><td>No</td></tr>
+    <tr><td>Main idea</td><td>Understanding that gender is permanent</td><td>Organising information in memory</td></tr>
+</table>
+
+<h2>6. Social learning theory (SLT)</h2>
+
+<p>SLT says that gender behaviour is learned from other people.</p>
+
+<ul>
+    <li><strong>Direct reinforcement:</strong> children are praised for "right" behaviour. <strong>Differential reinforcement</strong> means that boys and girls are rewarded for different things.</li>
+    <li><strong>Vicarious reinforcement:</strong> if a girl sees her sister praised for wearing make-up, she may copy her.</li>
+    <li><strong>Identification and modelling:</strong> children copy people who are like them, attractive or of high status.</li>
+    <li><strong>Mediational processes:</strong> attention, retention, motor reproduction, motivation.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Smith and Lloyd (1978) dressed babies as boys or girls, whatever their sex. Mothers gave "boys" a hammer-shaped rattle and "girls" a doll.</li>
+    <li><strong>Explains change.</strong> Gender roles have changed greatly in 70 years. Biology has not, so models and rewards must matter.</li>
+    <li><strong>No account of age.</strong> SLT says that learning can happen at any age. It does not explain why younger and older children differ.</li>
+    <li><strong>Biology is missing.</strong> The Reimer case suggests that social learning can't override everything.</li>
+</ul>
+
+<h2>7. Culture and media</h2>
+
+<p><strong>Culture</strong></p>
+
+<ul>
+    <li><strong>Mead (1935)</strong> studied three groups in Papua New Guinea. The Arapesh were gentle, the Mundugumor were aggressive, and in the Tchambuli women were dominant. This suggests that culture shapes gender. <em>But</em> Freeman (1983) said that Mead was influenced by what she expected to find.</li>
+    <li><strong>Buss (1995)</strong> found similar patterns in mate choice in 37 countries, and <strong>Munroe and Munroe (1975)</strong> found that men are usually breadwinners and women nurturers. This suggests that biology matters too.</li>
+</ul>
+
+<p><strong>Media</strong></p>
+
+<ul>
+    <li>It offers role models. Furnham and Farragher (2000) found that men in TV adverts were more likely to be shown in independent roles.</li>
+    <li>It shows people that they can succeed, which raises <strong>self-efficacy</strong>.</li>
+    <li>McGhee and Frueh (1980) found that children who watched more TV had stronger stereotypes.</li>
+    <li><strong>Counter-stereotypes</strong> can help. Pingree (1978) found that stereotyping fell in children who saw adverts with women in non-traditional roles, although pre-teen boys reacted against them.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> The media may reflect norms and not create them. Almost everyone sees it, so there is no control group. Mead's work may show an imposed etic, because Western researchers judged other cultures.</p>
+
+<h2>8. Gender incongruence</h2>
+
+<div class="definition">
+    <strong>Gender incongruence</strong> is when a person's gender identity does not match the sex recorded at birth. When it causes distress, it is called <strong>gender dysphoria</strong>.
+</div>
+
+<p><strong>Biological explanations</strong></p>
+
+<ul>
+    <li><strong>Brain sex theory.</strong> The <strong>BSTc</strong> is about 40% larger in typical males. Zhou and others (1995) and Kruijver and others (2000) found that in six transgender women, it was similar to that of typical females.</li>
+    <li><strong>Genes.</strong> Heylens and others (2012) compared 23 pairs of identical twins and 21 pairs of non-identical twins in which one had gender dysphoria. In nine identical pairs (39%), both did. In non-identical pairs, none did.</li>
+</ul>
+
+<p><strong>Social and cultural explanations</strong></p>
+
+<ul>
+    <li><strong>Social constructionism.</strong> McClintock (2015) studied people in New Guinea with a genetic condition that makes some boys look female until puberty. Their culture has a third category, <em>kwolu-aatmwol</em>, for them. After contact with the West, it was seen as a disorder. This suggests that the conflict comes from societies that force a choice between two genders.</li>
+    <li><strong>Family explanations.</strong> Some writers have linked it to separation anxiety or to extreme closeness with a parent. The evidence is weak.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Hormones may explain brain differences.</strong> Hulshoff Pol and others (2006) found that hormone treatment changed brain size. Some people in the early studies had taken hormones.</li>
+    <li><strong>Twin rates vary.</strong> The rate is well below 100%, so the environment matters too.</li>
+    <li><strong>Other cultures.</strong> Many cultures recognise more than two genders, such as <em>fa'afafine</em> in Samoa. This supports a social view of gender.</li>
+    <li><strong>Social sensitivity.</strong> A biological explanation may reduce blame, but it may also suggest that a person's identity is a disorder. Careful, respectful wording matters.</li>
+</ul>
+
+<h2>9. Model answer</h2>
+
+<p><em>A man with long hair walks past. Zoe, 4, says, "Look at that lady." Explain this using Kohlberg's theory. (3 marks)</em></p>
+
+<div class="answer">
+    <p>Zoe is likely to be at the stage of gender stability. She knows that gender stays the same over time, but she does not yet understand that it stays the same when someone's appearance changes. She judges the man by his hair because she has not reached gender constancy, which develops at about six.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What does the SRY gene do?</li>
+    <li>Give one physical and one psychological characteristic of Klinefelter's syndrome.</li>
+    <li>What does a high score on both parts of the BSRI mean?</li>
+    <li>What are Kohlberg's three stages, with ages?</li>
+    <li>How does gender schema theory differ from Kohlberg's?</li>
+    <li>What is differential reinforcement?</li>
+    <li>What did Zhou find, and what is the main problem with it?</li>
+</ol>
+
+</div>
+</body>
+</html>
