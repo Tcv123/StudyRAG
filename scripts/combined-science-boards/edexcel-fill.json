@@ -1,0 +1,3266 @@
+{
+ "B1": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "4.2",
+     "Which enzyme breaks down proteins?"
+    ],
+    [
+     "aqa",
+     "4.2",
+     "Which enzyme breaks down fats (lipids)?"
+    ],
+    [
+     "aqa",
+     "4.1",
+     "Which of the following is a feature of prokaryotic cells?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.1",
+     "Potato cylinders gain 4% in mass in 0.2 mol/dm³ sugar solution and lose 4% in 0.4 mol/dm³. What is the best estimate of the concentration inside the potato cells?"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "aqa",
+     "4.2",
+     "State what is meant by an enzyme and describe the \"lock and key\" model."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.1",
+     "A student placed a piece of carrot in a concentrated salt solution for one hour.\nThe starting mass of the carrot was 6.40 g.\nThe final mass was 5.44 g.\n(data written for this practice question)\n\nCalculate the percentage change in mass of the carrot."
+    ],
+    [
+     "aqa",
+     "4.1",
+     "Bacterial cells and animal cells both contain DNA.\n\nDescribe two differences between the way DNA is stored in a bacterial cell and in an animal cell."
+    ],
+    [
+     "aqa",
+     "4.1",
+     "An electron microscope image shows a mitochondrion.\nThe length of the mitochondrion in the image is 45 mm.\nThe magnification of the image is × 15 000.\n1 mm = 1000 µm\n\nCalculate the real length of the mitochondrion in micrometres (µm)."
+    ],
+    [
+     "aqa",
+     "4.2",
+     "A student investigated the effect of pH on the rate of reaction of amylase.\nThe student mixed amylase solution, starch solution and a pH buffer in a boiling tube. Every 30 seconds a drop of the mixture was added to iodine solution on a spotting tile.\n\nGive two variables the student should control in this investigation."
+    ]
+   ]
+  }
+ },
+ "B2": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "4.5",
+     "What is a receptor?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "What is an effector?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "What is the correct order of a reflex arc?"
+    ],
+    [
+     "aqa",
+     "4.1",
+     "How many pairs of chromosomes does a normal human body cell contain?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "4.5",
+     "A person touches a hot pan and pulls their hand away. What is the effector in this response?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "How does a nerve signal cross a synapse?"
+    ],
+    [
+     "aqa",
+     "4.1",
+     "What happens during mitosis?"
+    ],
+    [
+     "aqa",
+     "4.1",
+     "Why do nerve cells have long extensions called axons?"
+    ],
+    [
+     "aqa",
+     "4.1",
+     "Why do cells become specialised during development?"
+    ],
+    [
+     "new",
+     "cells",
+     "A shoot tip is cut off a plant. Why does the shoot stop growing taller?"
+    ],
+    [
+     "new",
+     "cells",
+     "A percentile chart shows a baby moving from the 50th to the 9th percentile for mass. What should happen next?"
+    ],
+    [
+     "new",
+     "cells",
+     "Which change happens when a cell differentiates?"
+    ]
+   ],
+   "red": [
+    [
+     "new",
+     "cells",
+     "One cell divides by mitosis every 6 hours. How many cells are there after 24 hours?"
+    ],
+    [
+     "new",
+     "cells",
+     "An impulse travels 0.90 m along a sensory neurone in 15 ms. What is its speed?"
+    ],
+    [
+     "new",
+     "cells",
+     "A drug stops neurotransmitter being released. What happens in a reflex arc?"
+    ]
+   ]
+  },
+  "written": {
+   "red": [
+    [
+     "new",
+     "cells",
+     "Compare how a child grows with how a plant shoot grows. In your answer, write about cell division, elongation and differentiation."
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "4.1",
+     "Describe the events of mitosis, including a reference to chromosomes and sister chromatids."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.1",
+     "A human skin cell contains 46 chromosomes arranged in 23 pairs. The skin cell divides by mitosis.\n\nHow many chromosomes will each new cell contain?\n\nGive a reason for your answer."
+    ],
+    [
+     "aqa",
+     "4.1",
+     "The cell cycle is a series of stages in which cells divide.\n\nBefore a cell can divide by mitosis, the cell goes through a stage of growth.\n\nDescribe what happens in the cell during this stage."
+    ],
+    [
+     "aqa",
+     "4.1",
+     "Type 1 diabetes is caused when cells in the pancreas that produce insulin are destroyed.\n\nScientists are investigating whether stem cells from human embryos could be used to produce new insulin-producing cells for patients with Type 1 diabetes.\n\nGive one advantage and one disadvantage of using stem cells from embryos to treat Type 1 diabetes."
+    ],
+    [
+     "aqa",
+     "4.1",
+     "Cell differentiation is the process by which a cell becomes specialised.\n\nDescribe how cell differentiation in animals is different from cell differentiation in plants."
+    ],
+    [
+     "aqa",
+     "4.1",
+     "A student looked at a stained slide of an onion root tip using a light microscope.\n\nThe student counted 600 cells. 42 of the cells were in mitosis. (data written for this practice question)\n\nOne complete cell cycle in these cells takes 16 hours.\n\nThe proportion of cells in mitosis is the same as the proportion of time the cell cycle spends in mitosis.\n\nCalculate the time each cell spends in mitosis.\n\nGive your answer in minutes, to 2 significant figures."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "This question is about the nervous system.\nA person steps on a sharp pin and their leg moves away before they feel any pain.\n\nName the type of neurone that carries impulses from the pain receptor to the spinal cord."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "In a reflex arc, a relay neurone connects to a motor neurone at a synapse.\nThere is a small gap between the two neurones.\n\nDescribe how a nerve impulse passes across a synapse."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "A nerve impulse travels from a receptor in the toe to the spinal cord.\nDistance travelled = 1.2 m\nTime taken = 0.015 s\n(data written for this practice question)\n\nCalculate the speed of the nerve impulse in m/s."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "A person picks up a hot plate by mistake and drops it straight away.\nThis is a reflex action.\n\nDescribe the path taken by the nerve impulse from the receptor to the effector.\nInclude the names of the neurones."
+    ]
+   ]
+  }
+ },
+ "B3": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "4.6",
+     "What does DNA stand for?"
+    ],
+    [
+     "aqa",
+     "4.6",
+     "What does \"phenotype\" mean?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.6",
+     "Two black mice (black B is dominant, brown b is recessive) have 9 black babies and 3 brown babies. What are the genotypes of the parents?"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "aqa",
+     "4.6",
+     "State what is meant by a \"dominant\" and \"recessive\" allele."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.6",
+     "This question is about sex determination in humans.\n\nA karyotype is a picture of all the chromosomes in a body cell. A doctor looks at the karyotype of a baby boy.\n\nWhich pair of sex chromosomes would the doctor see?\n\nTick one box.\nXX\nXY\nYY\nX only"
+    ],
+    [
+     "aqa",
+     "4.6",
+     "The Human Genome Project was completed in 2003. Scientists worked out the sequence of the bases in all of the human DNA.\n\nWhat is meant by the genome of an organism?"
+    ],
+    [
+     "aqa",
+     "4.6",
+     "This question is about meiosis.\n\nA human body cell contains 46 chromosomes. Sperm cells and egg cells are produced by meiosis.\n\nExplain why it is important that gametes are produced by meiosis and not by mitosis."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "DNA is found in the nucleus of a cell.\n\nDescribe the structure of a DNA molecule."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "In pea plants, the allele for purple flowers (F) is dominant to the allele for white flowers (f).\n\nA pea plant has the genotype Ff.\n\nComplete the sentences.\nChoose answers from the box: dominant, heterozygous, homozygous, phenotype, recessive.\n\nThe plant is ________ for the flower colour gene.\nThe purple colour of the flowers is the ________ of the plant."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Polydactyly is an inherited disorder caused by a dominant allele (D). A person with polydactyly has extra fingers or toes.\n\nA man has the genotype Dd. His partner has the genotype dd.\n\nDetermine the probability that their first child will have polydactyly.\nYou may draw a Punnett square to help you."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Embryo screening can be used to check embryos produced by IVF for inherited disorders such as cystic fibrosis. Only embryos without the disorder are placed into the mother's uterus.\n\nGive one argument for and one argument against embryo screening."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Scientists have worked out the whole human genome.\n\nGive two ways that understanding the human genome is useful."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "A woman and a man have three daughters. They are expecting a fourth child.\n\nGive the probability that the fourth child will be a boy.\nExplain why having three daughters does not change this probability."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Cystic fibrosis is a disorder of cell membranes caused by a recessive allele (f). The dominant allele is F.\n\nTwo parents do not have cystic fibrosis. They are both carriers of the disorder.\n\nComplete a Punnett square diagram to show the possible genotypes of their children.\nGive the probability that a child of these parents will have cystic fibrosis."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "A family tree shows the inheritance of a disorder over three generations (data written for this practice question):\n• person 1 (male, unaffected) and person 2 (female, unaffected) have three children: person 3 (female, affected), person 4 (male, unaffected) and person 5 (male, unaffected)\n• person 4 has two children with person 6 (female, unaffected); neither child is affected.\n\nThe disorder is caused by either a dominant allele or a recessive allele.\n\nExplain how the family tree shows that the disorder is caused by a recessive allele."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Sexual reproduction in humans involves gametes produced by meiosis in the testes and ovaries.\n\nDescribe what happens during meiosis to produce gametes."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "In mice, black fur (B) is dominant to brown fur (b).\nA black mouse and a brown mouse were bred together. They had 4 black offspring and 5 brown offspring.\n\nExplain what this shows about the genotype of the black parent."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Polydactyly is caused by a dominant allele (D). The recessive allele is d.\n\nA woman with polydactyly has a father who does not have polydactyly. She has children with a man who does not have polydactyly.\n\nGive the genotype of the woman and explain how you know.\nDraw a Punnett square diagram to show the possible genotypes of the children.\nGive the ratio of children with polydactyly to children without polydactyly."
+    ],
+    [
+     "biology/ocr-a",
+     "B5.1",
+     "Polydactyly is an inherited condition that causes extra fingers or toes. It is caused by a dominant allele (D). The recessive allele is d.\n\nA father has polydactyly and his genotype is Dd. The mother does not have polydactyly.\n\nWhat is the probability that their first child will have polydactyly?\nShow your working.\n\nProbability = ______"
+    ],
+    [
+     "biology/ocr-a",
+     "B5.1",
+     "In cats, short fur (L) is dominant to long fur (l).\n\nA heterozygous short-furred cat is crossed with a long-furred cat.\n\nDraw a Punnett square to show this cross. Use it to give the expected ratio of short-furred to long-furred kittens.\n\nRatio = ______"
+    ],
+    [
+     "biology/ocr-a",
+     "B5.1",
+     "Brothers and sisters with the same parents usually look different from each other.\n\nExplain how meiosis and fertilisation cause children with the same parents to be genetically different."
+    ],
+    [
+     "biology/ocr-a",
+     "B5.1",
+     "Humans have 23 pairs of chromosomes. One pair are the sex chromosomes.\n\nUse a genetic diagram to explain why, in each pregnancy, there is an equal chance of having a boy or a girl."
+    ]
+   ]
+  }
+ },
+ "B4": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "4.6",
+     "What is a fossil?"
+    ],
+    [
+     "aqa",
+     "4.6",
+     "What is extinction?"
+    ],
+    [
+     "new",
+     "evolution",
+     "Fossils of which organism, about 4.4 million years old, are known as \"Ardi\"?"
+    ],
+    [
+     "new",
+     "evolution",
+     "What do scientists use to help date stone tools?"
+    ]
+   ],
+   "amber": [
+    [
+     "new",
+     "evolution",
+     "In which order did these human ancestors live, oldest first?"
+    ],
+    [
+     "new",
+     "evolution",
+     "How did stone tools change as humans evolved?"
+    ],
+    [
+     "new",
+     "evolution",
+     "Which step of genetic engineering uses sticky ends?"
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Explain selective breeding (artificial selection)."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Define genetic engineering."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "State one application of genetic engineering in crops."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "How does the fossil record support evolution?"
+    ],
+    [
+     "aqa",
+     "4.6",
+     "What is the first step in genetically engineering a bacterium to make human insulin?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.6",
+     "A scientist finds a fossil of a fish-like creature with leg-like fins. Explain the significance."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "The \"three-domain\" system differs from the \"five-kingdom\". Explain why Archaea are separated from Bacteria."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "On an evolutionary tree, species P and Q share a common ancestor 5 million years ago. P and R share one 20 million years ago. What does this show?"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "new",
+     "evolution",
+     "State three ways that the human ancestor Lucy was different from a modern human."
+    ]
+   ],
+   "amber": [
+    [
+     "new",
+     "evolution",
+     "Describe how a farmer could use selective breeding to produce cows that give more milk, and give one drawback."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.6",
+     "The lion has the binomial name Panthera leo. The tiger has the binomial name Panthera tigris.\n\nGive the genus of the lion."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Carl Woese developed a classification system using evidence from chemical analysis. In this system organisms are divided into three domains: Archaea, Bacteria and Eukaryota.\n\nAmoebas, fungi, plants and animals all have cells with a nucleus.\n\nWhich domain do these organisms belong to?"
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Human insulin can be made by genetically engineered bacteria.\n\nThe gene for human insulin is cut out of human DNA.\n\nDescribe how the insulin gene is then put into the bacterial cells."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "An evolutionary tree shows how closely related organisms are.\n\nIn one evolutionary tree (data written for this practice question):\n• species P and species Q share a common ancestor that lived 2 million years ago\n• species Q and species R share a common ancestor that lived 9 million years ago\n• species S shares a common ancestor with P, Q and R that lived 25 million years ago.\n\nWhich species is most closely related to species Q?\nGive a reason for your answer."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Wolves were bred over many generations to produce the many breeds of pet dog.\n\nGive two features that humans may have chosen when breeding dogs."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "A breed of dog has been produced by breeding closely related dogs for many years.\nMany of the dogs have breathing problems.\n\nExplain how selective breeding can lead to health problems like this."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Some crop plants have been genetically modified (GM).\n\nGive one benefit of growing GM crops and one concern that some people have about them."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Farmers have used selective breeding to increase the milk yield of dairy cows.\n\nThe table shows the mean milk yield per cow per year on one farm (data written for this practice question).\n\nYear | Mean milk yield per cow in kg per year\n1960 | 3600\n2020 | 8100\n\nCalculate the percentage increase in the mean milk yield between 1960 and 2020."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Scientists have produced genetically modified (GM) wheat plants that are resistant to a herbicide.\n\nThe gene for herbicide resistance was taken from a bacterium.\n\nDescribe how the herbicide-resistant wheat plants could be produced by genetic engineering."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Giraffes have very long necks. Fossils show that the ancestors of giraffes had shorter necks.\n\nExplain how natural selection could have led to giraffes with long necks."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "A plant breeder wants to produce strawberry plants with large, sweet fruit.\nThe breeder has one variety with large fruit and another variety with sweet fruit.\n\nDescribe how the breeder could use selective breeding to do this."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Warfarin is a poison that was used to kill rats. When warfarin was first used, almost all rats that ate it died.\n\nBy the 1960s scientists found that many rats in some areas of Britain were not killed by warfarin. These rats had an allele that gave resistance to warfarin.\n\nExplain how the population of warfarin-resistant rats developed.\n\nUse the theory of evolution by natural selection in your answer."
+    ],
+    [
+     "aqa",
+     "4.6",
+     "Scientists use fossils and antibiotic-resistant bacteria as evidence for evolution.\n\nExplain how each of these provides evidence for evolution, and why the fossil record is not complete."
+    ]
+   ]
+  }
+ },
+ "B5": {
+  "choice": {
+   "amber": [
+    [
+     "aqa",
+     "4.3",
+     "How do bacteria cause disease?"
+    ],
+    [
+     "aqa",
+     "4.3",
+     "How do viruses cause disease?"
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Why does using mosquito nets reduce the spread of malaria?"
+    ],
+    [
+     "aqa",
+     "4.3",
+     "How does the stomach help to defend the body against pathogens?"
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Why are drugs tested on cells and tissues before they are tested on people?"
+    ],
+    [
+     "aqa",
+     "4.3",
+     "What is the \"efficacy\" of a drug?"
+    ],
+    [
+     "aqa",
+     "4.3",
+     "A patient with a cold takes a painkiller. What effect does it have?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.3",
+     "A new painkiller is tested. 100 patients get the drug, 100 get a placebo, neither doctors nor patients know who gets which. Why is this design used?"
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Explain how the \"memory\" of the immune system allows vaccines to work for many years."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "In a trial, 200 people took a new drug and 150 improved. 200 took a placebo and 90 improved. What does this suggest?"
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.3",
+     "Malaria is spread from person to person by an animal.\nThe animal carries the pathogen but does not become ill.\n\nName the animal that is the vector for malaria."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Pathogens that cause lung diseases can enter the body in the air we breathe in.\n\nDescribe how the trachea and bronchi help to defend the body against these pathogens."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "A patient has a sore throat and a cough caused by a cold virus. The patient asks the doctor for antibiotics. The doctor tells the patient to take painkillers instead.\n\nExplain why the doctor does not prescribe antibiotics."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Scientists tested a new drug to treat high blood pressure. The patients were split into two groups. One group was given the new drug. The other group was given a placebo.\n\nExplain why one group of patients was given a placebo."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Malaria causes recurrent episodes of fever and can be fatal. The protist that causes malaria has a life cycle that includes the mosquito. Mosquitoes lay their eggs in standing water.\n\nHealth workers in one area drained areas of standing water and gave people mosquito nets to sleep under.\n\nExplain how these two methods reduce the number of cases of malaria."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Scientists have developed a new drug to treat malaria. Before it can be tested on humans, the drug goes through preclinical testing.\n\nDescribe what happens in preclinical testing and why it is carried out."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Scientists count the number of white blood cells in a patient's blood.\nThe number has risen because the patient has an infection.\n\nExplain three ways that white blood cells help to defend the body against pathogens."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Antibiotics such as penicillin have greatly reduced deaths from bacterial diseases.\nDoctors are told not to give antibiotics for every infection.\n\nExplain why it is difficult to develop drugs that kill viruses, and why specific bacterial infections should be treated with specific antibiotics."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Most pathogens that we come into contact with every day do not enter our bodies or cause disease. This is because of the body's non-specific defence systems.\n\nExplain how the skin, the nose and the stomach help to defend the body against pathogens."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "The table shows the results of a trial of a new drug to treat headaches. Each group had 200 patients.\nTable\nGroup given the drug: 148 patients felt better\nGroup given a placebo: 62 patients felt better\n(data written for this practice question)\n\nCalculate the difference between the percentages of patients who felt better in the two groups.\nExplain what the results show and why a placebo was used."
+    ],
+    [
+     "aqa",
+     "4.3",
+     "Scientists have found a chemical that may kill a pathogenic bacterium. They want to develop the chemical into a new antibiotic.\n\nDescribe how the new drug would be tested before doctors could prescribe it to patients."
+    ]
+   ]
+  }
+ },
+ "B6": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "4.4",
+     "Which three factors can limit the rate of photosynthesis?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "4.4",
+     "Explain why temperature affects the rate of photosynthesis."
+    ],
+    [
+     "aqa",
+     "4.4",
+     "In a commercial greenhouse, why are CO₂ levels sometimes artificially raised?"
+    ],
+    [
+     "aqa",
+     "4.4",
+     "Why is photosynthesis called an endothermic reaction?"
+    ],
+    [
+     "aqa",
+     "4.4",
+     "Predict: the rate of photosynthesis is 4 units at 0.5 m from the lamp. What is it at 1 m, assuming light is the only limiting factor?"
+    ],
+    [
+     "aqa",
+     "4.2",
+     "What is translocation?"
+    ],
+    [
+     "aqa",
+     "4.2",
+     "What is transpiration?"
+    ],
+    [
+     "new",
+     "plants",
+     "A leaf is kept in the dark. Which process carries on?"
+    ],
+    [
+     "new",
+     "plants",
+     "Why is a potometer reading only an estimate of transpiration?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.4",
+     "In a pondweed photosynthesis experiment, bubbles per minute doubled when bulb brightness doubled at constant CO₂ and temperature. What does this suggest?"
+    ],
+    [
+     "aqa",
+     "4.2",
+     "A student investigates transpiration with a potometer. Explain what the distance the air bubble moves represents."
+    ]
+   ]
+  },
+  "written": {
+   "amber": [
+    [
+     "new",
+     "plants",
+     "Explain how water moves from the soil to the leaves of a tree and out into the air."
+    ],
+    [
+     "aqa",
+     "4.4",
+     "Describe and explain the shape of a graph showing rate of photosynthesis against light intensity at constant temperature and CO₂."
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.4",
+     "An experiment measured bubbles per minute from pondweed at different distances from a lamp. At 10 cm, the rate was 36 bubbles/min. Predict, using the inverse-square law, the rate at 20 cm and evaluate this prediction."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.4",
+     "Plants make glucose by photosynthesis.\n\nComplete the word equation for photosynthesis.\ncarbon dioxide + __________ → glucose + __________"
+    ],
+    [
+     "aqa",
+     "4.4",
+     "Photosynthesis takes place in the chloroplasts of plant cells and algae.\n\nGive the balanced symbol equation for photosynthesis."
+    ],
+    [
+     "aqa",
+     "4.4",
+     "A student placed pondweed at different distances, d, from a lamp.\nThe student calculated the relative light intensity using the equation:\nrelative light intensity = 1 / d²\nwhere d is the distance in cm.\n\nCalculate the relative light intensity when the lamp was 25 cm from the pondweed.\nGive your answer in standard form."
+    ],
+    [
+     "aqa",
+     "4.4",
+     "A farmer grows lettuces in a large greenhouse during the winter. The lettuces grow slowly because the rate of photosynthesis is low.\n\nGive two ways the farmer could increase the rate of photosynthesis of the lettuces."
+    ],
+    [
+     "aqa",
+     "4.4",
+     "A student used a gas syringe to collect the oxygen produced by a piece of pondweed.\nThe student collected 2.4 cm³ of oxygen in 4 minutes.\n\nCalculate the rate of oxygen production in cm³ per hour."
+    ],
+    [
+     "aqa",
+     "4.4",
+     "Scientists measured the rate of photosynthesis of a crop plant at different light intensities under three sets of conditions (data written for this practice question).\n\nCondition A: 0.04% carbon dioxide at 15 °C\nCondition B: 0.04% carbon dioxide at 25 °C\nCondition C: 0.10% carbon dioxide at 25 °C\n\nThe results are described below.\n• At low light intensities, the rate increased as light intensity increased and was the same for all three conditions.\n• For condition A, the rate levelled off at 18 au.\n• For condition B, the rate levelled off at 27 au.\n• For condition C, the rate levelled off at 41 au.\n\nExplain the results."
+    ],
+    [
+     "aqa",
+     "4.2",
+     "A student counted the stomata on the lower surface of a leaf using a light microscope.\nThe area of the field of view was 0.2 mm².\nThe student counted 46 stomata in the field of view.\n(data written for this practice question)\n\nCalculate the number of stomata per mm²."
+    ],
+    [
+     "aqa",
+     "4.2",
+     "A student used a potometer to measure the rate of water uptake by a plant shoot.\nThe radius of the capillary tube was 0.5 mm. The air bubble moved 36 mm in 10 minutes.\nThe volume of water taken up can be calculated using: volume = π × r² × distance moved by the bubble.\n(data written for this practice question)\n\nCalculate the rate of water uptake in mm³/minute.\nUse π = 3.14\nGive your answer to 2 significant figures."
+    ],
+    [
+     "aqa",
+     "4.2",
+     "Xylem tissue transports water and mineral ions from the roots to the leaves.\n\nExplain how the structure of xylem tissue is adapted to its function."
+    ],
+    [
+     "aqa",
+     "4.2",
+     "Aphids are small insects that feed on plants. An aphid pushes its mouthparts into a plant stem. The aphid feeds on a liquid that contains sugar.\n\nName the tissue the aphid feeds from and explain how sugar reaches the stem from the leaves."
+    ]
+   ]
+  }
+ },
+ "B7": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "4.5",
+     "What is homeostasis?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Where are insulin and glucagon made?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "What is Type 1 diabetes?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Where is adrenaline produced?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Which main female reproductive hormone is produced in the ovaries?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Which main male reproductive hormone is produced in the testes?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "What is the role of FSH in the menstrual cycle?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "4.5",
+     "What is the role of LH in the menstrual cycle?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Oestrogen and progesterone in the menstrual cycle — what is each mainly responsible for?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "What is IVF?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Give one disadvantage of IVF."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "When blood glucose falls too low, what does glucagon cause?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Why are FSH and LH given to a woman at the start of IVF treatment?"
+    ],
+    [
+     "new",
+     "hormones",
+     "A man is 1.80 m tall and has a mass of 81 kg. What is his BMI?"
+    ],
+    [
+     "new",
+     "hormones",
+     "Two people have waist:hip ratios of 0.8 and 1.1. What does the higher ratio suggest?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.5",
+     "A diabetic patient skips a meal but takes their normal insulin dose. What risk does this create and why?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "A low level of thyroxine in the blood causes the pituitary to release more TSH. TSH makes the thyroid release thyroxine. What happens next, and why?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "On a graph of the menstrual cycle, LH peaks sharply on day 13. What is most likely to happen on about day 14?"
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Two people drink the same glucose solution. After 2 hours, person A is back to a normal blood glucose level. Person B is still high, but B has a high level of insulin. What is the most likely explanation?"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "aqa",
+     "4.5",
+     "Name the gland that releases each of these hormones: insulin, adrenaline and thyroxine."
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "4.5",
+     "Describe the roles of FSH, oestrogen, LH and progesterone in the menstrual cycle."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Compare the causes and treatments of Type 1 and Type 2 diabetes."
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.5",
+     "Evaluate the use of hormonal contraceptives for preventing pregnancy compared with intrauterine devices (IUDs) and barrier methods."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.5",
+     "A person has not eaten for several hours. Their blood glucose concentration has fallen below normal.\n\nDescribe how the body responds to bring the blood glucose concentration back to normal."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Diabetes is a condition in which the blood glucose concentration may become too high.\nPerson A has Type 1 diabetes. Person B has Type 2 diabetes.\n\nGive the usual treatment for each person."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "A woman is choosing a method of contraception.\nShe is considering either the oral contraceptive pill or condoms.\n\nGive one advantage and one disadvantage of the oral contraceptive pill compared with condoms."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "An athlete is waiting at the start of a race. The athlete's adrenal glands release adrenaline into the blood.\nAdrenaline increases heart rate.\n\nExplain how an increased heart rate prepares the athlete's body for the race."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "During puberty, reproductive hormones cause secondary sex characteristics to develop.\n\nName the main reproductive hormone in males and describe one of its jobs."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "A person eats a large meal containing carbohydrates. After an hour, the concentration of glucose in their blood has increased.\n\nExplain how the blood glucose concentration is returned to normal."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "The level of thyroxine in the blood is controlled by negative feedback.\nThe pituitary gland releases thyroid stimulating hormone (TSH), which stimulates the thyroid gland to release thyroxine.\n\nExplain what happens when the level of thyroxine in the blood rises above normal."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "(Higher tier) FSH, LH and oestrogen interact in the menstrual cycle.\n\nExplain how these three hormones interact to cause an egg to be released."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "(Higher tier) A person has not eaten for ten hours. Their pancreas releases glucagon.\n\nExplain how glucagon and insulin work together to control blood glucose concentration by negative feedback."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "It is important to control the concentration of glucose in the blood.\nA person ate a meal at 0 hours. Their blood glucose concentration was measured every 30 minutes (data written for this practice question).\n0 h: 4.5 mmol/dm³\n0.5 h: 6.8 mmol/dm³\n1.0 h: 7.4 mmol/dm³\n1.5 h: 5.6 mmol/dm³\n2.0 h: 4.4 mmol/dm³\n2.5 h: 3.9 mmol/dm³\n3.0 h: 4.5 mmol/dm³\n\nExplain the changes in the blood glucose concentration between 0 hours and 3 hours."
+    ],
+    [
+     "aqa",
+     "4.5",
+     "Two teenagers have diabetes. One has Type 1 diabetes and the other has Type 2 diabetes.\n\nExplain the cause of each type of diabetes, how each is treated and why untreated diabetes changes blood glucose concentration after a meal."
+    ]
+   ]
+  }
+ },
+ "B8": {
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.2",
+     "Arteries and veins are blood vessels.\nArteries carry blood away from the heart. Veins carry blood to the heart.\n\nGive two ways the structure of a vein is different from the structure of an artery."
+    ]
+   ]
+  }
+ },
+ "B9": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "4.7",
+     "Which of these do plants compete for?"
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Give an example of a recycling process in an ecosystem."
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "4.7",
+     "Give two reasons why biodiversity is important to humans."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "How does a belt transect differ from a random quadrat sampling?"
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Explain why maintaining hedgerows on farmland supports biodiversity."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "How do microorganisms help to cycle materials in an ecosystem?"
+    ],
+    [
+     "aqa",
+     "4.7",
+     "In the water cycle, what happens during condensation?"
+    ],
+    [
+     "aqa",
+     "4.7",
+     "The numbers of lynx and hares rise and fall in cycles. What normally happens after the number of hares rises?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "4.7",
+     "An invasive non-native species outcompetes natives. Use ecological reasoning to explain why."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "A field is 60 m by 50 m. Ten 1 m² quadrats contain a total of 35 clover plants. What is the best estimate of the clover population?"
+    ],
+    [
+     "aqa",
+     "4.7",
+     "All the bees are removed from a meadow. Which effect is most likely over the next few years?"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "aqa",
+     "4.7",
+     "State three reasons why biodiversity is important."
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "4.7",
+     "Describe how carbon in a dead leaf can become part of a new plant."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "4.7",
+     "A square metal frame is used to sample the plants growing in a field.\n\nWhat is this square frame called?"
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Red squirrels are native to the UK. The number of red squirrels in the UK has fallen since grey squirrels were introduced from North America.\n\nWhich two factors affecting the red squirrel population are biotic factors?\nTick two boxes.\n• Amount of rainfall\n• Competition from grey squirrels for food\n• Temperature in winter\n• Squirrelpox virus carried by grey squirrels\n• Wind speed"
+    ],
+    [
+     "aqa",
+     "4.7",
+     "A student counted the number of clover plants in 10 quadrats on a lawn.\nThe results were (data written for this practice question):\n3, 7, 2, 0, 5, 6, 3, 8, 1, 4\n\nCalculate the mean number of clover plants per quadrat."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Aphids are insects that feed on wheat plants. Ladybirds eat aphids.\nA farmer sprayed an insecticide on a wheat field. The insecticide killed most of the ladybirds but had little effect on the aphids.\n\nExplain why the yield of wheat in the field decreased."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Carbon is cycled between living organisms and the atmosphere.\nCarbon dioxide is removed from the atmosphere by photosynthesis.\n\nGive two processes that return carbon dioxide to the atmosphere."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "This question is about the water cycle.\nWater is taken up from the soil by the roots of trees in a rainforest.\n\nDescribe how this water can return to the soil as rain."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "The mean global temperature has increased over the last 100 years. Most scientists agree this is caused by increased levels of carbon dioxide and methane in the atmosphere.\n\nGive two biological consequences of global warming."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Large areas of tropical rainforest in South America have been cut down.\n\nGive two reasons why tropical rainforests are cut down."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Some farmers in the UK have planted hedgerows and left wide strips of wild flowers around the edges of their fields.\n\nExplain how this helps to maintain biodiversity on the farm."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "In a food chain, grass is eaten by rabbits and rabbits are eaten by foxes.\nA disease kills most of the rabbits.\n\nExplain what is likely to happen to the amount of grass and to the number of foxes."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Animals in a habitat compete with each other for resources.\n\nGive two resources that animals compete for."
+    ],
+    [
+     "aqa",
+     "4.7",
+     "Living things are made from materials taken from the environment.\nWhen they die, these materials must be returned.\n\nDescribe the part played by microorganisms in recycling carbon and mineral ions."
+    ],
+    [
+     "biology/ocr-a",
+     "B4.1",
+     "Some farmers grow clover in a field one year and then plough it into the soil before planting wheat the following year. They find they need to add less fertiliser to the wheat.\n\nExplain why growing clover means less fertiliser is needed."
+    ],
+    [
+     "biology/ocr-a",
+     "B4.1",
+     "In autumn, leaves fall from the trees in a woodland. By the next summer, most of the leaves on the woodland floor have disappeared.\n\nExplain how carbon in the fallen leaves is returned to the atmosphere."
+    ],
+    [
+     "biology/ocr-a",
+     "B4.1",
+     "A student uses a transect to study grass growing from the edge of a woodland into the wood. At each point she measures light intensity with a light meter and estimates the percentage cover of grass in a quadrat.\n\ndistance into wood (m): 0, 5, 10, 15, 20\nlight intensity (lux): 22 000, 15 000, 8000, 3500, 1200\npercentage cover of grass (%): 85, 60, 30, 10, 2\n(data written for this practice question)\n\nDescribe and explain the pattern shown by these results."
+    ]
+   ]
+  }
+ },
+ "P1": {
+  "choice": {
+   "green": [
+    [
+     "new",
+     "units",
+     "Which prefix means one thousand-millionth (10⁻⁹)?"
+    ],
+    [
+     "new",
+     "units",
+     "What does the prefix \"giga\" mean?"
+    ],
+    [
+     "new",
+     "units",
+     "What is the unit of frequency?"
+    ],
+    [
+     "new",
+     "units",
+     "What is the unit of electrical resistance?"
+    ]
+   ],
+   "amber": [
+    [
+     "new",
+     "units",
+     "Convert 45 μm into metres."
+    ],
+    [
+     "new",
+     "units",
+     "How many seconds are there in 1.5 hours?"
+    ],
+    [
+     "new",
+     "units",
+     "Convert 3.2 MW into watts."
+    ],
+    [
+     "new",
+     "units",
+     "Write 0.004 56 to 2 significant figures."
+    ]
+   ],
+   "red": [
+    [
+     "new",
+     "units",
+     "A square metal plate has sides of 20 cm. What is its area in m²?"
+    ],
+    [
+     "new",
+     "units",
+     "Light travels at 3.0 × 10⁸ m/s. How far does it travel in 2.0 μs?"
+    ]
+   ]
+  }
+ },
+ "P2": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.5",
+     "Stopping distance equals:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "On a distance-time graph, the gradient is:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "Weight is measured using a:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A typical walking speed is about:"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.5",
+     "A person walks 30 m east and then 10 m west. What is their displacement?"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A runner covers 1500 m in 250 s. What is the average speed?"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "Which of these would increase the braking distance of a car?"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A lorry moves at a steady speed in a straight line. What can be said about the forces on it?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.5",
+     "A 2 kg trolley moving at 3 m/s hits a stationary 1 kg trolley. They stick together. What is their speed afterwards?"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A velocity–time graph rises from 0 to 12 m/s in 4 s, then stays flat for 6 s. What is the total distance travelled?"
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "6.5",
+     "A skydiver jumps from a hovering helicopter.\nAfter some time the skydiver opens a parachute. The skydiver then falls until landing on the ground.\n\nExplain the changes in the velocity of the skydiver from leaving the helicopter until just before landing.\nYour answer should refer to the forces acting on the skydiver."
+    ]
+   ]
+  }
+ },
+ "P3": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.1",
+     "Which energy transfer pathway involves a force moving an object?"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "Efficiency is calculated as:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "The process by which energy spreads out to less useful stores is called:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "Which fuel is classified as a fossil fuel?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.1",
+     "A renewable resource used to generate electricity from ocean motion is:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "Which lists only renewable resources?"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "Thicker walls reduce heat loss because:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "For a falling object (ignoring air resistance), GPE → ?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.1",
+     "A pendulum of mass 0.2 kg is released from a height of 0.4 m. Its maximum speed at the lowest point is (g = 9.8):"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A 200 W lamp dissipates 160 W as heat. Its efficiency as a light source is:"
+    ]
+   ]
+  }
+ },
+ "P4": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.6",
+     "Sound is an example of a:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Water waves are an example of a:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "The wavelength of a wave is:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "The frequency of a wave is:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "In a sound wave, areas where the particles are close together are called:"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.6",
+     "A wave has frequency 50 Hz and wavelength 6 m. Speed:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A wave has period 0.02 s. Its frequency:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A wave of speed 340 m/s and frequency 170 Hz has wavelength:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Refraction happens because:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "At which boundary does refraction NOT occur?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A car horn of 440 Hz has period:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "What happens to the speed of light on entering glass?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A cork floats on a pond as ripples pass. It bobs up and down but does not move along. What does this show?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A person claps 85 m from a wall and hears the reflected sound 0.50 s later. What is the speed of sound?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.6",
+     "A sound wave (v = 340 m/s) has wavelength 0.85 m. Its frequency:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A 30 m long pool has water waves with wavelength 2 m and period 0.5 s. Speed:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A wave of speed 6 m/s and wavelength 0.5 m has period:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "In a ripple tank, 10 waves pass a point in 5 s and the distance across 4 wavelengths is 12 cm. What is the wave speed?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Wavefronts cross into a material at an angle and become closer together. The frequency does not change. What has happened?"
+    ]
+   ]
+  },
+  "written": {
+   "amber": [
+    [
+     "aqa",
+     "6.6",
+     "A sound wave has a frequency of 440 Hz. The speed of sound in air is 340 m/s. Calculate the wavelength."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Describe how to measure the speed of ripples in a ripple tank."
+    ],
+    [
+     "new",
+     "waves",
+     "Describe how two students could measure the speed of sound in air outdoors, using a distance and a time."
+    ]
+   ],
+   "red": [
+    [
+     "new",
+     "waves",
+     "Straight water waves cross from deep to shallow water at an angle. Explain what happens to the speed, wavelength, frequency and direction of the waves."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "6.6",
+     "A student dropped a small ball onto the surface of a pond. Ripples spread out across the water.\nA leaf floating on the pond moved up and down as the ripples passed it, but stayed in the same place.\n\nWhat does this show about the water waves?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student made a wave on a rope by moving one end up and down.\nThe student measured the vertical distance from the top of a crest to the bottom of a trough. This distance was 8.4 cm.\n(data written for this practice question)\n\nDetermine the amplitude of the wave.\nAmplitude = ______ cm"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Sound waves in air are an example of one type of wave.\n\nAre sound waves in air longitudinal or transverse?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A teacher used a slinky spring to demonstrate two types of wave.\nFor wave A the teacher moved the end of the slinky from side to side.\nFor wave B the teacher moved the end of the slinky backwards and forwards along its length.\n\nDescribe the difference between a transverse wave and a longitudinal wave."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student used a ripple tank to investigate water waves.\nA wooden bar touching the water moved up and down. This produced waves with a frequency of 4.0 Hz.\n\nCalculate the period of the waves.\nUse the Physics Equations Sheet.\nPeriod = ______ s"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Two students measured the speed of sound in air.\nStudent A stood 50 m from Student B and banged two blocks of wood together. Student B started a stopwatch when she saw the blocks hit and stopped it when she heard the sound.\nThe time recorded was 0.15 s.\n(data written for this practice question)\n\nExplain why the value for the speed of sound calculated from this measurement is likely to be inaccurate."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student used a ripple tank to measure the wavelength of water waves.\nA lamp above the tank projected the waves onto a sheet of paper on the floor.\nThe student measured the distance across 10 waves and divided this by 10.\n\nExplain why the student measured the distance across 10 waves rather than measuring one wavelength."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student investigated waves on a stretched string.\nThe frequency of the vibration generator was 60 Hz.\nThe wavelength of the waves on the string was 0.80 m.\n(data written for this practice question)\n\nCalculate the speed of the waves on the string.\nWave speed = ______ m/s"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "This question is about the properties of waves.\n\nWhat is meant by the wavelength of a wave and the frequency of a wave?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A guitar string makes a sound wave with a frequency of 440 Hz.\nSpeed of sound in air = 330 m/s\n\nCalculate the wavelength of the sound wave in air."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student measured the speed of sound in air.\nThe student found that a sound with a frequency of 2.5 kHz had a wavelength of 13.6 cm.\n(data written for this practice question)\n\nCalculate the speed of sound in air.\nSpeed = ______ m/s"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student used a ripple tank to investigate water waves.\nThe student counted 25 waves passing a point in 10 s.\nThe distance across 10 waves was 0.36 m.\n(data written for this practice question)\n\nCalculate the speed of the water waves.\nSpeed = ______ m/s"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A water wave has a time period of 0.40 s. The distance between one crest and the next crest is 0.12 m.\n(data written for this practice question)\n\nCalculate the frequency of the wave.\nCalculate the speed of the wave.\nUse the Physics Equations Sheet."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student used a ripple tank to measure the speed of water waves.\nThe ripple tank contained a vibrating bar to produce waves and a lamp above the tank so that the waves could be seen on a sheet of white paper below the tank.\n\nDescribe a method the student could use to determine the speed of the water waves.\nYou may include a labelled diagram."
+    ]
+   ]
+  }
+ },
+ "P5": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.6",
+     "Which EM wave has the highest frequency?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Which is used in mobile phone communication?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Which type of electromagnetic wave can our eyes detect?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Which type of electromagnetic wave is used for television and radio?"
+    ],
+    [
+     "new",
+     "em-waves",
+     "Which electromagnetic wave is used in security pens to mark belongings?"
+    ],
+    [
+     "new",
+     "em-waves",
+     "Which electromagnetic wave is used in airport luggage scanners?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.6",
+     "A radio wave has frequency 10⁸ Hz. Its wavelength in vacuum:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Which gives the correct danger of UV?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Microwave oven heats food by:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "IR is used in:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Dangers of X-rays and gamma rays include:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Which EM wave is responsible for tanning?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Which EM wave is used for satellite communication?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Which type of electromagnetic wave is used in optical fibres?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Why does the risk from X-rays depend on the dose?"
+    ],
+    [
+     "new",
+     "em-waves",
+     "Which harm can microwaves cause to the body?"
+    ],
+    [
+     "new",
+     "em-waves",
+     "Which harm can infrared radiation cause?"
+    ],
+    [
+     "new",
+     "em-waves",
+     "How does the potential danger of an electromagnetic wave depend on its frequency?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.6",
+     "Evaluate: \"All EM waves travel at the same speed, regardless of medium.\""
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A radio signal of frequency 90 MHz has wavelength in vacuum:"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Radio waves reach an aerial that is connected to a circuit. What happens in the circuit?"
+    ],
+    [
+     "new",
+     "em-waves",
+     "Green light has a wavelength of 5.0 × 10⁻⁷ m. What is its frequency? (c = 3.0 × 10⁸ m/s)"
+    ],
+    [
+     "new",
+     "em-waves",
+     "Light passes from air into glass along the normal. What happens?"
+    ]
+   ]
+  },
+  "written": {
+   "amber": [
+    [
+     "aqa",
+     "6.6",
+     "Explain how different parts of the electromagnetic spectrum are used in communications. Give two examples."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "6.6",
+     "Electromagnetic waves are grouped by wavelength and frequency.\n\nWhich type of electromagnetic wave has the longest wavelength?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "The human eye can detect only one type of electromagnetic wave.\n\nName this type."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A radio is tuned to a radio station.\nRadio waves from the transmitter are absorbed by the aerial of the radio.\n\nExplain what happens in the aerial when the radio waves are absorbed."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Satellite television signals are sent from a transmitter on the ground to a satellite orbiting the Earth.\nMicrowaves are used rather than radio waves with a long wavelength.\n\nExplain why microwaves are used to communicate with satellites."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Sunbeds emit ultraviolet radiation. Some people use sunbeds to get a tan.\n\nGive two risks to the user of using a sunbed.\n1 ______\n2 ______"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A hospital uses X-rays to produce an image of a broken arm.\nA detector is placed behind the arm.\n\nExplain why the bones can be seen on the X-ray image."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Infrared radiation is used in many homes.\n\nGive two uses of infrared radiation."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Optical fibres are used to send information over long distances.\n\nName one type of electromagnetic wave used in optical fibres and explain why it is suitable."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Electromagnetic waves all have some properties in common.\n\nGive two properties that are the same for radio waves and gamma rays."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Energy efficient lamps give out visible light when a coating inside the lamp absorbs ultraviolet radiation.\n\nExplain why people are not harmed by the ultraviolet radiation in the lamp, and give one harmful effect of too much ultraviolet radiation."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A radio station broadcasts using radio waves with a frequency of 97.6 MHz.\nThe speed of radio waves in air is 3.0 × 10⁸ m/s.\n\nCalculate the wavelength of the radio waves.\nGive your answer to 3 significant figures.\nWavelength = ______ m"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Light travels from air into a glass block. The light hits the boundary at an angle to the normal.\nThe light changes direction at the boundary.\n\nExplain why the light changes direction.\nYou should refer to wave fronts in your answer."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Gamma rays are used to sterilise surgical instruments after they have been sealed in plastic bags.\n\nExplain why gamma rays are used to sterilise the instruments."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A student shines a ray of light into a glass block at an angle to the normal. The light slows down when it enters the glass.\n\nDescribe what happens to the direction of the ray as it enters the glass and as it leaves the other side.\nWhat would happen if the ray entered along the normal?"
+    ],
+    [
+     "aqa",
+     "6.6",
+     "Red light has a wavelength of 6.5 × 10⁻⁷ m.\nSpeed of light = 3.0 × 10⁸ m/s\n\nCalculate the frequency of red light.\nGive your answer in standard form to 2 significant figures."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "(Higher tier) A mobile phone mast sends out radio waves.\n\nExplain how radio waves are produced by the mast, and how they can be used to carry a signal."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "X-rays and gamma rays are both used in hospitals.\n\nGive one use of each type of wave.\nExplain why hospital staff leave the room when they are used."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "A microwave oven and a grill can both be used to heat food.\nMicrowaves pass a few centimetres into food before they are absorbed. Infrared radiation is absorbed at the surface of the food.\n\nCompare how the two methods heat a thick piece of food.\nExplain why the surface of the food goes brown under a grill."
+    ],
+    [
+     "aqa",
+     "6.6",
+     "The table shows data about three electromagnetic waves. The speed of all of them is 3.0 × 10⁸ m/s.\nTable\nWave A: frequency 1.0 × 10⁸ Hz\nWave B: frequency 1.0 × 10¹⁰ Hz\nWave C: wavelength 3.0 × 10⁻¹⁰ m\n\nCalculate the wavelengths of waves A and B and the frequency of wave C.\nWhich wave transfers information to a satellite, and which one could damage living cells?"
+    ]
+   ]
+  }
+ },
+ "P6": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.4",
+     "Electrons have a charge of:"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Rutherford's scattering experiment showed:"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Contamination by radioactive material means:"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Which instrument can detect radiation from a source?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.4",
+     "An isotope of carbon with 6 protons and 8 neutrons has mass number:"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Which model came before Rutherford's nuclear model?"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Electron moving to a higher energy level absorbs:"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "When an electron falls back to a lower level, it emits:"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "How far does alpha radiation travel in air?"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "A count-rate falls from 640 to 160 counts per second in 12 minutes. What is the half-life?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.4",
+     "Uranium-238 (92 protons) undergoes alpha decay. The product has:"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "A sample activity falls from 1600 Bq to 100 Bq. How many half-lives have passed?"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Radium-226 (atomic number 88) emits an alpha particle. What are the mass number and atomic number of the new nucleus?"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "A source has a half-life of 8 days. What is the ratio of its final activity to its starting activity after 32 days?"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "In the alpha scattering experiment, about 1 in 8000 particles bounced back. What does this suggest about the nucleus?"
+    ]
+   ]
+  },
+  "written": {
+   "amber": [
+    [
+     "aqa",
+     "6.4",
+     "Describe how the nuclear model of the atom developed from the plum pudding model. Refer to the evidence from Rutherford's alpha scattering experiment."
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.4",
+     "A sample of a radioactive isotope has a count rate of 960 counts per second. After 15 hours the count rate has fallen to 120 counts per second. (a) Calculate the half-life of the isotope. (b) Calculate the count rate after a further 10 hours. (c) The isotope emits alpha radiation. Compare the hazard of being irradiated by this source with the hazard of being contaminated by it."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "6.4",
+     "The radius of a typical atom is about 1 × 10⁻¹⁰ m.\nMost of the mass of the atom is concentrated in the nucleus.\n\nWhich of the following is the best estimate for the radius of a nucleus?\n\nTick (✓) one box.\n\n☐ 1 × 10⁻⁴ m\n☐ 1 × 10⁻¹⁰ m\n☐ 1 × 10⁻¹⁴ m\n☐ 1 × 10⁻²⁰ m"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Carbon-12 and carbon-14 are two different forms of carbon.\nBoth have 6 protons in the nucleus. Carbon-14 has two more neutrons than carbon-12.\n\nComplete the sentence.\nChoose the answer from the box: ions / isotopes / molecules\n\nCarbon-12 and carbon-14 are ______ of carbon."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "In an atom, electrons are arranged at different distances from the nucleus (in different energy levels).\nAn atom absorbs electromagnetic radiation.\n\nWhat may happen to an electron in the atom?"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Potassium-40 is a radioactive isotope found in some foods, such as bananas.\nThe symbol for an atom of potassium-40 is ⁴⁰₁₉K.\n\nHow many protons and how many neutrons are in the nucleus of a potassium-40 atom?\n\nNumber of protons = ______\nNumber of neutrons = ______"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "In the alpha particle scattering experiment, alpha particles were fired at a very thin sheet of gold foil.\nMost of the alpha particles passed straight through the foil.\nA very small number of alpha particles were deflected through large angles. Some bounced back.\n\nGive two conclusions about the structure of the atom that can be made from these results."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "After the nuclear model was accepted, Niels Bohr adapted it.\nBohr's theoretical calculations agreed with experimental observations.\n\nDescribe how Bohr adapted the nuclear model of the atom."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Radium-226 decays by emitting an alpha particle and becomes radon.\n\nThe nuclear equation for the decay is:\n\n²²⁶₈₈Ra → ²²²ₓRn + ʸ₂He\n\nDetermine the values of x and y.\n\nx = ______\ny = ______"
+    ],
+    [
+     "aqa",
+     "6.4",
+     "A student measured the count rate from a radioactive sample every 2 hours.\nThe count rate had been corrected for background radiation.\n\nTable 1 (data written for this practice question):\nTime in hours | 0 | 2 | 4 | 6 | 8\nCount rate in counts/minute | 800 | 566 | 400 | 283 | 200\n\nDetermine the half-life of the sample.\nGive a reason for your answer."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Gamma radiation passing through the air can knock electrons out of atoms.\n\nExplain why an atom that loses an electron becomes a positive ion."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "The table shows information about three atoms.\nTable\nAtom P: 8 protons, 8 neutrons\nAtom Q: 8 protons, 10 neutrons\nAtom R: 7 protons, 8 neutrons\n\nWhich two atoms are isotopes of the same element?\nGive a reason for your answer."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Alpha particles and beta particles are both emitted from the nuclei of unstable atoms.\n\nDescribe what an alpha particle is made of and what a beta particle is."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "A hospital uses a radioactive source with a half-life of 6 hours.\nThe initial activity of the source is 1200 Bq.\n\nCalculate the activity of the source after 18 hours."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "The activity of a sample of a radioactive isotope fell from 6400 Bq to 400 Bq in 12 days.\n\nDetermine the half-life of the isotope."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "In the alpha particle scattering experiment, a very small number of alpha particles fired at gold foil bounced back towards the source.\nThis result could not be explained by the plum pudding model.\n\nExplain why a few alpha particles bounced back."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "A teacher investigated the radiation emitted by a radioactive source.\nThe teacher placed different absorbers between the source and a detector and measured the count rate.\nThe background count rate was 20 counts/minute.\n\nTable 2 (data written for this practice question):\nAbsorber | Count rate in counts/minute\nnone | 520\nsheet of paper | 518\n3 mm of aluminium | 22\n2 cm of lead | 20\n\nWhich type of radiation is emitted by the source?\nExplain your answer using the data in Table 2."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Radioactive decay is a random process.\n\nDescribe what is meant by 'random', and explain why the half-life of an isotope can still be measured."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Before 1909 most scientists accepted the plum pudding model of the atom.\nThe results of the alpha particle scattering experiment led to the plum pudding model being replaced by the nuclear model.\n\nExplain how the results of the alpha particle scattering experiment led to the nuclear model."
+    ],
+    [
+     "aqa",
+     "6.4",
+     "Alpha, beta and gamma are three types of nuclear radiation.\n\nCompare the three types of radiation. You should refer to:\n• what each is\n• how far each travels in air and what stops it\n• how ionising each is.\nExplain how a teacher could use paper and aluminium to show which type a source emits."
+    ]
+   ]
+  }
+ },
+ "P8": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.1",
+     "The formula for kinetic energy is:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "The formula for gravitational potential energy is:"
+    ],
+    [
+     "new",
+     "work-power",
+     "Which of these is a transfer of energy by a force doing work?"
+    ],
+    [
+     "new",
+     "work-power",
+     "Two motors lift the same load through the same height. Motor A is faster. Which is true?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.1",
+     "A car accelerates from rest to 20 m/s. Mass 1000 kg. Kinetic energy gained is:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A kettle transfers 60 000 J in 30 s. Its power is:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A 100 kg boulder falls 20 m. GPE lost (g = 9.8 N/kg):"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A 2000 W heater runs for 1 hour. Energy used (in J):"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.1",
+     "A pump lifts 200 kg of water 15 m in 10 s (g = 9.8). Power used is:"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A 60 kg person climbs stairs of vertical height 4 m in 8 s. Power output (g = 9.8):"
+    ]
+   ]
+  }
+ },
+ "P9": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.7",
+     "Magnetic forces are an example of:"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Which of these is an example of objects interacting without touching?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "What is the force on an object from the surface it rests on called?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "What is the name of the pulling force in a stretched rope?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "What does the length of a force arrow show?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Two electric charges are both positive. What force acts between them?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Which force always acts to oppose motion between two surfaces?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "What does a lubricant such as oil reduce?"
+    ]
+   ],
+   "amber": [
+    [
+     "new",
+     "force-basics",
+     "A box has a 50 N push to the right and 20 N of friction to the left. What is the resultant force?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A car travels at a steady speed. The driving force is 900 N. What is the total resistive force?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Which forces act on a ball falling through air?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "The Earth pulls an apple down with 1 N. What is the matching force in the pair?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A diagram shows only the forces acting on one object. What is it called?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Forces of 5 N up and 12 N to the right act on an object. What is the size of the resultant?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A scale drawing uses 1 cm for 4 N. The resultant arrow is 6.5 cm long. What is the resultant?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A book rests on a table. Which statement is correct?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Why does a machine waste energy when its moving parts rub together?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A magnet attracts a steel nail. What force does the nail exert on the magnet?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A boat has 400 N of thrust and 400 N of drag. What is it doing?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "What is meant by resolving a force?"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A 5 kg object on Earth (g = 9.8) has weight:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "Two equal and opposite 5 N forces on an object — resultant:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "In a parallelogram of forces, two 3 N forces at 90° give resultant:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "The mass of an object is:"
+    ]
+   ],
+   "red": [
+    [
+     "new",
+     "force-basics",
+     "Forces of 30 N north and 40 N east act on a boat. What is the size of the resultant?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A skydiver weighs 700 N and air resistance is 450 N. What is the resultant force?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A 20 N force acts at 60° above the horizontal. A scale drawing uses 1 cm = 4 N. The horizontal part of the triangle is 2.5 cm. What is the horizontal component?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Three forces act on a ring and it stays still. Two add to give 8 N to the left. What is the third?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A picture hangs from two strings. How do the vertical parts of the two tensions compare with the weight?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A 60 N force pulls a sledge at an angle above the ground. The vertical component is 30 N and the sledge weighs 200 N. What is the normal contact force?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A person stands on the floor. Which pair of forces is an interaction pair?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "Oiling a chain cuts the force needed to turn it from 25 N to 20 N. By what percentage does the force fall?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "On a scale drawing, two forces at right angles are drawn 6 cm and 8 cm long. The scale is 1 cm = 5 N. What is the resultant?"
+    ],
+    [
+     "new",
+     "force-basics",
+     "A lift is moving up at a steady speed. The lift weighs 5000 N. What is the tension in the cable? (ignore friction)"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "new",
+     "force-basics",
+     "State what is meant by a resultant force."
+    ],
+    [
+     "new",
+     "force-basics",
+     "Give one example of a contact force and one example of a non-contact force."
+    ],
+    [
+     "new",
+     "force-basics",
+     "State two features of the pair of forces when two objects interact."
+    ]
+   ],
+   "amber": [
+    [
+     "new",
+     "force-basics",
+     "A sledge is pulled to the right with a force of 80 N. Friction is 35 N. Calculate the resultant force, then explain what happens to the sledge."
+    ],
+    [
+     "new",
+     "force-basics",
+     "Describe the free body force diagram for a car travelling at constant velocity along a flat road. Name each force and say how the sizes compare."
+    ],
+    [
+     "new",
+     "force-basics",
+     "Explain two ways to reduce the energy wasted when a cyclist rides at speed."
+    ],
+    [
+     "new",
+     "force-basics",
+     "Two magnets are held apart with north poles facing. Explain, using fields and pairs of forces, what happens when they are let go."
+    ]
+   ],
+   "red": [
+    [
+     "new",
+     "force-basics",
+     "Two tugs pull a ship. One pulls with 6000 N north and the other with 8000 N east. Describe how to find the size and direction of the resultant force with a scale drawing, and give the size."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A parachutist falls at a constant velocity with the parachute open, then lands and stands still on the ground. Explain the forces acting in each situation."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "new",
+     "force-basics",
+     "A lamp hangs from a cable. The weight of the lamp is 15 N and the lamp is not moving.\n\nState the size of the tension in the cable."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A student rubs a plastic rod with a cloth and holds it near small pieces of paper. The paper jumps up to the rod.\n\nName the type of force that lifts the paper."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A sky lantern floats at the same height in still air.\n\nDescribe the vertical forces on the lantern and how they compare."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A dog pulls a toy to the left with a force of 42 N. A child pulls the toy to the right with a force of 30 N.\n\nCalculate the size and direction of the resultant force on the toy."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A door hinge squeaks. Putting oil on the hinge stops the squeak and makes the door easier to open.\n\nExplain why the door is easier to open."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A satellite orbits the Earth without touching it.\n\nExplain how the Earth can exert a force on the satellite."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A swimmer pushes backwards on the wall of a pool with a force of 300 N.\n\nState the size and direction of the force from the wall on the swimmer."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A skier moves down a slope at a steady speed.\n\nDraw a free body force diagram for the skier. Label three forces."
+    ],
+    [
+     "new",
+     "force-basics",
+     "Two forces act on a drone at right angles: 9.0 N upwards and 12 N to the right.\n\nCalculate the size of the resultant force."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A trolley is pushed along a level floor with a constant force. It moves at a constant velocity. The floor then becomes rougher.\n\nExplain what happens to the velocity of the trolley."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A kite string pulls a child with a force of 40 N at 50° above the horizontal.\n\nDescribe how to use a scale drawing to determine the horizontal and vertical components of this force."
+    ],
+    [
+     "new",
+     "force-basics",
+     "A cyclist rides along a flat road at a constant velocity. The cyclist then pedals harder.\n\nExplain, in terms of the forces acting, the motion of the cyclist before and after pedalling harder. Include contact and non-contact forces in your answer."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A box is being pulled across a floor by a rope.\nSeveral forces act on the box.\n\nWhich one of the following is a non-contact force?\nChoose the answer from the box: air resistance, friction, gravitational force, tension"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A motor boat is travelling in a straight line across a lake.\nThe horizontal forces acting on the boat are:\n• thrust from the engine = 3200 N forwards\n• water resistance = 1900 N backwards\n• air resistance = 450 N backwards\n\nDetermine the magnitude and direction of the resultant horizontal force on the boat."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A cyclist travelling downhill applies the brakes. The brake pads press against the wheel rims and the bicycle slows down.\nAfter braking, the brake pads are hot.\n\nExplain why the temperature of the brake pads increases."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A lamp hangs from the ceiling of a room on a cable.\nThe lamp is stationary.\n\nDraw a free body diagram for the lamp.\nYou should:\n• represent the lamp as a dot\n• draw and label an arrow for each force acting on the lamp."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A book rests on a table. The book is not moving.\n\nExplain why the book does not move. You should name the two forces acting on the book."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "Two tug boats pull a large ship that has broken down.\nTug boat A pulls the ship with a force of 4000 N due east.\nTug boat B pulls the ship with a force of 3000 N due north.\n\nDetermine the magnitude and direction of the resultant force of the two tug boats on the ship.\nYou should draw a scale vector diagram."
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A cyclist notices that the bicycle chain squeaks and gets warm. Energy is being wasted because of friction between the moving parts of the chain.\n\nGive one way the cyclist could reduce the unwanted energy transfer in the chain."
+    ],
+    [
+     "aqa",
+     "6.1",
+     "An electric motor is used to drive a conveyor belt in a factory. Some of the energy supplied to the motor is dissipated by heating the motor and its surroundings.\n\nSuggest two ways the efficiency of the motor could be increased."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "Two bar magnets are held with their south poles facing each other.\n\nWhat type of force acts between the two south poles?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "The region around a magnet where a force acts on another magnet has a name.\n\nWhat is this region called?"
+    ]
+   ]
+  }
+ },
+ "P10": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.2",
+     "UK mains frequency is:"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "The colour of the neutral wire is:"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "The colour of the earth wire is:"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "A 13A plug uses an earth wire primarily to:"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.2",
+     "A lamp uses 100 J when 20 C of charge flows. Its potential difference is:"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "In a series circuit of three lamps, if one breaks:"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "The I–V graph of a filament lamp is:"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "Doubling the current through a resistor (at constant R) changes power by:"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.2",
+     "Two resistors (4 Ω and 12 Ω) are connected in parallel to a 6 V battery. Total current drawn:"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "An electric kettle heats water using 360 000 J in 3 minutes. It runs at 230 V. Current is:"
+    ]
+   ]
+  }
+ },
+ "P12": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.7",
+     "Which of these is a magnetic material?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "Where is the magnetic field of a bar magnet strongest?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "The region around a magnet where a force acts on another magnet is its:"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "The force between a magnet and an unmagnetised piece of iron is always:"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.7",
+     "A steel paperclip near a magnet becomes magnetic while in the field — this is:"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A 20 cm wire carrying 0.5 A in a field of 0.4 T experiences force:"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "How could a student plot the magnetic field around a bar magnet?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "What happens to the strength of the magnetic field around a wire as you move away from it?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "What is the magnetic field like inside a solenoid?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "The current in a straight wire is reversed. What happens to the magnetic field around it?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "Why is an electromagnet useful in a scrapyard crane?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "Why does a compass needle point north when it is not near a magnet?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "Two iron nails hang side by side from the north pole of a magnet. What happens to the lower ends of the nails?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A wire carries 3.0 A at right angles to a 0.50 T field. 0.10 m of the wire is in the field. What is the force?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.7",
+     "A 0.25 m wire has a force of 0.60 N on it in a field of 0.40 T. The wire is at right angles to the field. What is the current?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A wire carries 2.0 A at right angles to a magnetic field. A 0.050 m length has a force of 0.030 N on it. What is the magnetic flux density?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "An electromagnet with 50 turns picks up 6 paper clips. The current stays the same. Which result is most likely with 100 turns?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A metal bar attracts both ends of a compass needle. What does this show?"
+    ]
+   ]
+  },
+  "written": {
+   "amber": [
+    [
+     "aqa",
+     "6.7",
+     "Describe the magnetic field pattern around a current-carrying solenoid, and state two ways to make the field stronger."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "Explain the difference between a permanent magnet and an induced magnet."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "6.7",
+     "A student is given three metal bars that look identical. One bar is a permanent magnet, one bar is iron and one bar is copper.\nThe student also has a bar magnet with its poles labelled N and S.\n\nDescribe how the student could use the labelled bar magnet to identify which bar is the permanent magnet."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A student made a drawing of the magnetic field pattern around a bar magnet using a plotting compass.\nThe field lines in her drawing are closest together at the two ends of the magnet and spread further apart away from the magnet.\n\nWhat can the student conclude about the strength of the magnetic field?\nGive a reason for your answer."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A crane in a scrapyard uses a large electromagnet to lift old cars and move them to a crusher.\n\nExplain why an electromagnet is used instead of a permanent magnet."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A student investigated how the number of turns on an electromagnet affects the number of paper clips it can hold.\nThe student wound the coil around an iron nail and connected it to a power supply. She counted how many paper clips hung from the end of the nail.\n\nGive two variables the student should control."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "Magnetic field lines are drawn around a bar magnet. Each line has an arrow.\n\nWhat does the arrow show, and where is the magnetic field strongest?"
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A student placed a bar magnet on a sheet of paper. She put a plotting compass at different positions around the magnet to find the magnetic field pattern.\n\nDescribe how she could use the plotting compass to draw one magnetic field line, starting near the north pole of the magnet."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A student makes a solenoid from a long piece of insulated wire. When there is a current, a compass needle near the end of the solenoid moves.\n\nExplain why shaping the wire into a solenoid makes the magnetic field stronger, and describe the field inside the solenoid."
+    ],
+    [
+     "aqa",
+     "6.7",
+     "A student wants to investigate how the current in an electromagnet affects its strength.\nThe student has: an iron nail wound with 50 turns of insulated wire, a variable dc power supply, a variable resistor, an ammeter, connecting leads and a box of identical steel paper clips.\n\nDescribe a method the student could use to carry out this investigation.\nYou may include a labelled diagram."
+    ]
+   ]
+  }
+ },
+ "P13": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.1",
+     "In the National Grid, step-up transformers:"
+    ],
+    [
+     "new",
+     "transformers",
+     "What does a step-up transformer increase?"
+    ],
+    [
+     "new",
+     "transformers",
+     "What is the National Grid?"
+    ],
+    [
+     "new",
+     "transformers",
+     "Where are step-down transformers used in the National Grid?"
+    ],
+    [
+     "new",
+     "transformers",
+     "Which metal are transformer cores made from?"
+    ],
+    [
+     "new",
+     "transformers",
+     "What are the two coils of a transformer called?"
+    ],
+    [
+     "new",
+     "transformers",
+     "A magnet is held still inside a coil. What is the induced potential difference?"
+    ],
+    [
+     "new",
+     "transformers",
+     "Which type of current is needed for a transformer to work?"
+    ],
+    [
+     "new",
+     "transformers",
+     "Which equation links power, potential difference and current?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.1",
+     "The National Grid uses high voltage transmission because:"
+    ],
+    [
+     "new",
+     "transformers",
+     "A magnet pushed into a coil gives +2 V. How could you get −2 V?"
+    ],
+    [
+     "new",
+     "transformers",
+     "Which change makes the induced potential difference in a coil bigger?"
+    ],
+    [
+     "new",
+     "transformers",
+     "How is energy transferred from the primary to the secondary coil?"
+    ],
+    [
+     "new",
+     "transformers",
+     "A transformer has an input of 230 V and 2.0 A. It is 100% efficient. What is the output power?"
+    ],
+    [
+     "new",
+     "transformers",
+     "An ideal transformer has 12 V and 10 A at the output. The input p.d. is 240 V. What is the input current?"
+    ],
+    [
+     "new",
+     "transformers",
+     "Why is electricity not sent to homes at 400 000 V?"
+    ],
+    [
+     "new",
+     "transformers",
+     "Why do transmission cables get warm?"
+    ],
+    [
+     "new",
+     "transformers",
+     "The current in a cable is halved. What happens to the power wasted by heating?"
+    ],
+    [
+     "new",
+     "transformers",
+     "What does an induced current in a coil always do?"
+    ],
+    [
+     "aqa",
+     "6.2",
+     "Why are step-up transformers used before transmission?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.2",
+     "Evaluate: \"Doubling voltage in transmission lines quarters power loss as heat (at constant power).\""
+    ],
+    [
+     "aqa",
+     "6.2",
+     "A transformer is 100% efficient. The primary has 230 V and 0.50 A. The secondary has 11.5 V. What is the secondary current?"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "new",
+     "transformers",
+     "State two ways of increasing the potential difference induced in a coil when a magnet moves into it."
+    ],
+    [
+     "new",
+     "transformers",
+     "State where step-up and step-down transformers are used in the National Grid."
+    ]
+   ],
+   "amber": [
+    [
+     "new",
+     "transformers",
+     "Explain how an alternating current in the primary coil of a transformer causes a current in the secondary coil."
+    ],
+    [
+     "new",
+     "transformers",
+     "A transformer has a primary p.d. of 25 000 V and a primary current of 800 A. The secondary p.d. is 400 000 V. Assume it is 100% efficient. Calculate the secondary current."
+    ],
+    [
+     "new",
+     "transformers",
+     "Explain why electricity is transmitted across the country at a high potential difference."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "new",
+     "transformers",
+     "A transformer is used in a television.\n\nState the type of current that must be supplied to the primary coil."
+    ],
+    [
+     "new",
+     "transformers",
+     "Electricity travels from a power station along cables held up by pylons. It passes through a transformer before it reaches a house.\n\nName the type of transformer used just before the house."
+    ],
+    [
+     "new",
+     "transformers",
+     "An electric train takes a current of 160 A from a 25 000 V supply.\n\nCalculate the power supplied to the train. Use the equation P = V × I."
+    ],
+    [
+     "new",
+     "transformers",
+     "A student moves a coil towards a fixed magnet and sees the needle of a sensitive meter move to the left.\n\nState two ways to make the needle move to the right."
+    ],
+    [
+     "new",
+     "transformers",
+     "The two coils of a transformer are not connected to each other by wires.\n\nExplain how the secondary coil can still have a current in it."
+    ],
+    [
+     "new",
+     "transformers",
+     "A transformer in a model railway has a primary p.d. of 230 V. The secondary p.d. is 16 V and the secondary current is 2.3 A. The transformer is 100% efficient.\n\nCalculate the current in the primary coil."
+    ],
+    [
+     "new",
+     "transformers",
+     "A student pushes a magnet into a coil and the meter reads 5 mV. The student then holds the magnet still in the coil.\n\nExplain what the meter reads while the magnet is held still."
+    ],
+    [
+     "new",
+     "transformers",
+     "A transmission cable has a resistance of 5.0 Ω. The current in it is 40 A.\n\nCalculate the power wasted by heating in the cable. Use the equation P = I² × R."
+    ],
+    [
+     "new",
+     "transformers",
+     "A substation raises the potential difference from 25 kV to 275 kV for transmission. The power stays the same.\n\nExplain how this change affects the current and the energy wasted in the cables."
+    ],
+    [
+     "new",
+     "transformers",
+     "Electricity is generated at a power station and used in homes many kilometres away.\n\nExplain how transformers in the National Grid make the transfer of electrical energy both efficient and safe."
+    ],
+    [
+     "aqa",
+     "6.2",
+     "The National Grid transmits electricity across the country at a potential difference of up to 400 000 V.\n\nTransformers are used to connect the transmission cables to homes.\n\nExplain why a step-down transformer is used before electricity reaches homes."
+    ],
+    [
+     "aqa",
+     "6.2",
+     "A long extension lead is used to power a lawnmower.\n\nThe current in the cable is 4.0 A.\nThe total resistance of the wires in the cable is 0.15 Ω.\n\nCalculate the power wasted heating the cable."
+    ],
+    [
+     "aqa",
+     "6.2",
+     "Power stations transfer electrical power to the National Grid. A step-up transformer is used between the power station and the transmission cables.\n\nExplain how using a step-up transformer makes the National Grid an efficient way to transfer energy."
+    ]
+   ]
+  }
+ },
+ "P14": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.3",
+     "During a change of state, mass is:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "At higher temperature, gas particles move:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "The unit of specific latent heat is:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "Melting is the change from:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "Changes of state are:"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.3",
+     "An aluminium cube (ρ = 2700 kg/m³) has volume 0.01 m³. Its mass is:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "Why does temperature remain constant during a change of state?"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "A 2 kg block of ice (L_f = 334 000 J/kg) melts. Energy needed:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "The main reason gases are compressible is:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "A 0.2 kg block (c = 900 J/kg°C) absorbs 9000 J. Temperature rise:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "A stone is lowered into a full displacement can and 30 cm³ of water comes out. The stone has a mass of 75 g. What is its density?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.3",
+     "To heat 0.3 kg of water from 15°C to 100°C AND boil it all (c = 4200, L_v = 2.26 × 10⁶):"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "Water (mass 2 kg, c = 4200 J/kg°C) at 20°C absorbs 30 000 J of energy. Its temperature rise is:"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "Compare specific heat capacity of water (4200) vs iron (450). Which heats up faster per kg for same energy input?"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "A heating graph shows a substance staying at 60 °C for 300 s while a 50 W heater supplies energy. The sample has a mass of 0.10 kg. What is the specific latent heat?"
+    ],
+    [
+     "aqa",
+     "6.3",
+     "The gas in a sealed can is cooled. Its volume does not change. Why does the pressure fall?"
+    ]
+   ]
+  },
+  "written": {
+   "red": [
+    [
+     "aqa",
+     "6.3",
+     "A 2.0 kW kettle contains 0.80 kg of water at 20 °C. Specific heat capacity of water = 4200 J/kg°C, specific latent heat of vaporisation of water = 2,260,000 J/kg. (a) Calculate the time taken to heat the water to 100 °C, assuming no losses. (b) Calculate the additional time to boil 0.20 kg of the water into steam. (c) Explain why the actual time would be longer than your answer."
+    ],
+    [
+     "aqa",
+     "6.3",
+     "A student heats a beaker of wax steadily and records a heating curve (temperature against time). The curve shows the temperature rising, then staying constant, then rising again. Explain the shape of this graph in terms of energy transfer and particle behaviour, and state what the flat section represents."
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "aqa",
+     "6.3",
+     "A bicycle tyre is filled with air. The air inside the tyre exerts a pressure on the inside surface of the tyre.\n\nExplain how the air particles exert a pressure on the tyre."
+    ],
+    [
+     "aqa",
+     "6.3",
+     "Water can be a solid, a liquid or a gas.\n\nCompare the arrangement and movement of the particles in ice with the particles in steam."
+    ],
+    [
+     "aqa",
+     "6.3",
+     "A gas is kept in a sealed container with a fixed volume. The gas is cooled from 60 °C to 10 °C.\n\nExplain what happens to the pressure of the gas. Use the particle model."
+    ],
+    [
+     "aqa",
+     "6.3",
+     "A student heats a solid at a steady rate and plots temperature against time. The graph rises, stays flat for four minutes, then rises again.\n\nExplain the shape of the graph. You should refer to the internal energy of the substance and the energy of the particles."
+    ]
+   ]
+  }
+ },
+ "P15": {
+  "choice": {
+   "green": [
+    [
+     "aqa",
+     "6.1",
+     "The formula for elastic potential energy stored in a spring is:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "Hooke's law is:"
+    ],
+    [
+     "new",
+     "springs",
+     "How many forces are needed to stretch a spring?"
+    ],
+    [
+     "new",
+     "springs",
+     "What is the extension of a spring?"
+    ],
+    [
+     "new",
+     "springs",
+     "Which of these shows elastic distortion?"
+    ],
+    [
+     "new",
+     "springs",
+     "Which of these shows inelastic distortion?"
+    ],
+    [
+     "new",
+     "springs",
+     "In F = k × x, what does x stand for?"
+    ],
+    [
+     "new",
+     "springs",
+     "Which type of store holds energy in a stretched spring?"
+    ],
+    [
+     "new",
+     "springs",
+     "Which spring is the stiffest?"
+    ],
+    [
+     "new",
+     "springs",
+     "Which piece of apparatus measures the extension of a spring?"
+    ],
+    [
+     "new",
+     "springs",
+     "What name is given to pushing the ends of a spring together?"
+    ],
+    [
+     "new",
+     "springs",
+     "What shape is the force–extension graph of a spring that obeys F = kx?"
+    ],
+    [
+     "new",
+     "springs",
+     "What is needed to bend a ruler?"
+    ]
+   ],
+   "amber": [
+    [
+     "aqa",
+     "6.1",
+     "A spring of spring constant 200 N/m is extended by 0.1 m. Its elastic potential energy is:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A spring extends 0.02 m with a 4 N force. Spring constant is:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A stretched spring goes back to its original length when the force is removed. This is:"
+    ],
+    [
+     "new",
+     "springs",
+     "A spring is 6.0 cm long. With a load it is 9.5 cm long. What is the extension?"
+    ],
+    [
+     "new",
+     "springs",
+     "A spring has k = 30 N/m. What force gives an extension of 0.20 m?"
+    ],
+    [
+     "new",
+     "springs",
+     "A force of 12 N stretches a spring by 0.30 m. What is the spring constant?"
+    ],
+    [
+     "new",
+     "springs",
+     "A load of 4 N stretches a spring by 5 cm. How far does an 8 N load stretch it? (still a linear spring)"
+    ],
+    [
+     "new",
+     "springs",
+     "A spring extends by 40 mm with a load of 2.0 N. What is the spring constant in N/m?"
+    ],
+    [
+     "new",
+     "springs",
+     "Which graph shows a non-linear relationship?"
+    ],
+    [
+     "new",
+     "springs",
+     "What does the gradient of a force (y) against extension (x) graph give?"
+    ],
+    [
+     "new",
+     "springs",
+     "What does the area under a force–extension graph give?"
+    ],
+    [
+     "new",
+     "springs",
+     "Why should you wear eye protection when stretching a spring?"
+    ],
+    [
+     "new",
+     "springs",
+     "Why is the pointer on a spring level with the ruler when you take a reading?"
+    ],
+    [
+     "new",
+     "springs",
+     "Two springs have the same load. Spring A extends 2 cm and spring B extends 6 cm. Which is true?"
+    ],
+    [
+     "new",
+     "springs",
+     "How much energy is stored in a spring with k = 80 N/m when it is stretched by 0.50 m?"
+    ]
+   ],
+   "red": [
+    [
+     "aqa",
+     "6.1",
+     "A spring (k = 400 N/m) stretches 0.05 m. EPE stored is:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A spring (k = 100 N/m) has an EPE of 2 J stored. Extension:"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A spring has a spring constant of 200 N/m and is stretched by 0.10 m. How much elastic potential energy does it store?"
+    ],
+    [
+     "new",
+     "springs",
+     "A spring stores 3.2 J when stretched by 0.40 m. What is its spring constant?"
+    ],
+    [
+     "new",
+     "springs",
+     "The extension of a linear spring is doubled. What happens to the energy stored?"
+    ],
+    [
+     "new",
+     "springs",
+     "A spring is 12.0 cm long with a 2 N load and 15.0 cm long with a 5 N load. What is the spring constant?"
+    ],
+    [
+     "new",
+     "springs",
+     "A mass of 0.50 kg hangs from a spring with k = 25 N/m. What is the extension? (g = 10 N/kg)"
+    ],
+    [
+     "new",
+     "springs",
+     "A spring (k = 200 N/m) is squashed by 0.10 m, then fires a 0.020 kg ball. What is the greatest speed of the ball?"
+    ]
+   ]
+  },
+  "written": {
+   "green": [
+    [
+     "new",
+     "springs",
+     "State the difference between elastic and inelastic distortion."
+    ],
+    [
+     "new",
+     "springs",
+     "State the equation that links force, spring constant and extension, and give the unit of the spring constant."
+    ],
+    [
+     "new",
+     "springs",
+     "Explain why one force is not enough to stretch a spring."
+    ]
+   ],
+   "amber": [
+    [
+     "new",
+     "springs",
+     "A spring is 0.080 m long. A 6.0 N load makes it 0.120 m long. Calculate the spring constant."
+    ],
+    [
+     "new",
+     "springs",
+     "Describe the force–extension graph of a metal spring that is stretched until it no longer springs back."
+    ]
+   ],
+   "red": [
+    [
+     "new",
+     "springs",
+     "Describe an investigation into the extension of a spring and the work done in stretching it. Say how you would use the results."
+    ],
+    [
+     "new",
+     "springs",
+     "A toy uses a spring with k = 400 N/m, squashed by 0.050 m, to launch a 0.010 kg dart upwards. Calculate the greatest height the dart could reach, and explain why the real height is less. (g = 10 N/kg)"
+    ]
+   ]
+  },
+  "practice": {
+   "all": [
+    [
+     "new",
+     "springs",
+     "A student stretches a rubber band. It returns to its original length when it is let go.\n\nState the type of distortion shown by the rubber band."
+    ],
+    [
+     "new",
+     "springs",
+     "A student records the length of a spring before any weights are added, and again after each weight is added.\n\nState how the extension is worked out from these lengths."
+    ],
+    [
+     "new",
+     "springs",
+     "The spring in a bicycle saddle has a spring constant of 15 000 N/m. It is compressed by 0.020 m.\n\nCalculate the force on the spring. Use the equation F = k × x."
+    ],
+    [
+     "new",
+     "springs",
+     "A gymnast stands in the middle of a beam. The beam bends slightly.\n\nDescribe the forces that make the beam bend."
+    ],
+    [
+     "new",
+     "springs",
+     "A student hangs weights on a spring and measures its length with a ruler.\n\nGive two ways to make the measurements more accurate."
+    ],
+    [
+     "new",
+     "springs",
+     "A car spring is overloaded. When the load is removed, the spring is longer than it was before.\n\nExplain what has happened to the spring."
+    ],
+    [
+     "new",
+     "springs",
+     "A spring has an original length of 5.0 cm. When a 3.0 N weight is hung from it, its length is 11.0 cm.\n\nCalculate the spring constant in N/m."
+    ],
+    [
+     "new",
+     "springs",
+     "A spring with a spring constant of 120 N/m is stretched by 15 cm.\n\nCalculate the energy transferred in stretching the spring."
+    ],
+    [
+     "new",
+     "springs",
+     "A student plots force against extension for a spring and for a rubber band. The spring gives a straight line. The rubber band gives a curve.\n\nDescribe what these graphs show about the two objects."
+    ],
+    [
+     "new",
+     "springs",
+     "A catapult stores 4.5 J of energy when its elastic is stretched by 0.30 m. Assume that the elastic behaves like a linear spring.\n\nCalculate the spring constant of the elastic."
+    ],
+    [
+     "new",
+     "springs",
+     "A student has a spring, a clamp stand, a metre rule and a set of 1.0 N weights.\n\nDescribe how the student can find out whether the extension of the spring is directly proportional to the force."
+    ],
+    [
+     "new",
+     "springs",
+     "A 0.25 kg toy is pushed against a spring with a spring constant of 200 N/m. The spring is compressed by 0.10 m. When it is released, all the energy stored is transferred to the toy.\n\nCalculate the speed of the toy."
+    ],
+    [
+     "new",
+     "springs",
+     "A student has a steel spring and a strip of modelling clay. The student stretches both with the same steadily increasing force and then removes the force.\n\nCompare how the spring and the clay behave. Write about the forces needed, the shape of the force–extension graph and what happens when the force is removed."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A student investigated how the extension of a spring depends on the force applied to it.\nAt first the extension was directly proportional to the force. When larger forces were added, the extension increased by more each time.\n\nWhat name is given to the point beyond which the extension of a spring is no longer directly proportional to the force applied?"
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A student investigated how the extension of a spring depends on the force applied to it.\nThe spring hung from a clamp. The student added masses to a hook at the bottom of the spring and used a metre rule to measure the length of the spring each time.\n\nDescribe how the student should use the metre rule to obtain accurate values for the extension of the spring."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A student hung a 3.0 N weight from a spring.\nThe extension of the spring was 6.0 cm.\nThe spring did not go past its limit of proportionality.\n\nCalculate the spring constant of the spring.\nGive your answer in N/m."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A toy launcher uses a spring to fire a small plastic ball.\nThe spring constant of the spring is 40 N/m.\nThe spring is compressed by 15 cm before the ball is fired.\nThe spring does not go past its limit of proportionality.\n\nCalculate the elastic potential energy stored in the compressed spring.\nUse the Physics Equations Sheet."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A spring has a spring constant of 25 N/m. A student hangs a mass of 0.20 kg from the spring. The spring does not go past its limit of proportionality.\ngravitational field strength = 9.8 N/kg\n\nCalculate the extension of the spring.\nGive your answer to 2 significant figures."
+    ],
+    [
+     "aqa",
+     "6.5",
+     "A student hung different weights from a spring and measured the extension each time.\nThe table shows the results (data written for this practice question).\n\nForce in N: 0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0\nExtension in cm: 0, 2.5, 5.0, 7.5, 10.0, 13.5, 18.0\n\nThe student concluded that the spring went past its limit of proportionality.\n\nGive the range of force within which the limit of proportionality was passed.\nThen determine the spring constant of the spring in N/m."
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A child stretches the elastic band of a toy catapult.\n\nThe spring constant of the elastic band is 40 N/m.\nThe extension of the elastic band is 0.15 m.\nThe limit of proportionality of the elastic band is not exceeded.\n\nCalculate the elastic potential energy stored in the elastic band.\n\nUse the equation:\n\nelastic potential energy = 0.5 × spring constant × (extension)²"
+    ],
+    [
+     "aqa",
+     "6.1",
+     "A spring in a pinball machine is compressed before it is released to launch a ball.\n\nThe spring stores 0.90 J of elastic potential energy.\nThe spring constant of the spring is 80 N/m.\nThe limit of proportionality is not exceeded.\n\nCalculate the compression of the spring.\n\nUse the equation:\n\nelastic potential energy = 0.5 × spring constant × (extension)²"
+    ]
+   ]
+  }
+ }
+}

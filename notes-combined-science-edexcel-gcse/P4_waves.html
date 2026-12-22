@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — Edexcel GCSE Combined Science — P4 Waves</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>P4 Waves</h1>
+<p class="spec-ref">Edexcel GCSE (9-1) Combined Science (1SC0) &mdash; Physics Paper 1</p>
+
+<h2>P4.1 Transverse and Longitudinal Waves</h2>
+<div class="definition">
+    A <strong>wave</strong> is a repeating oscillation (vibration) that transfers energy from one place to another without permanently moving the matter itself. Only the energy travels; particles oscillate about fixed positions and return to equilibrium.
+</div>
+
+<h3>Transverse Waves</h3>
+<p>In a <strong>transverse wave</strong>, particles of the medium oscillate <strong>perpendicular (at right angles) to the direction of energy transfer</strong>. As the wave moves forward, particles move up and down (or side to side).</p>
+
+<p><strong>Examples of transverse waves:</strong></p>
+<ul>
+    <li>Water ripples and ocean waves (water particles bob up and down)</li>
+    <li>Waves on a rope or string (particles move side to side)</li>
+    <li><strong>All electromagnetic (EM) waves:</strong> light, radio waves, X-rays, etc. (electric and magnetic fields oscillate perpendicular to direction of travel)</li>
+</ul>
+
+<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transverse wave" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Transverse wave</text>
+<polyline points="60,120 68,107.6 76,96.5 84,87.6 92,82 100,80 108,82 116,87.6 124,96.5 132,107.6 140,120 148,132.4 156,143.5 164,152.4 172,158 180,160 188,158 196,152.4 204,143.5 212,132.4 220,120 228,107.6 236,96.5 244,87.6 252,82 260,80 268,82 276,87.6 284,96.5 292,107.6 300,120 308,132.4 316,143.5 324,152.4 332,158 340,160 348,158 356,152.4 364,143.5 372,132.4 380,120 388,107.6 396,96.5 404,87.6 412,82 420,80 428,82 436,87.6 444,96.5 452,107.6 460,120 468,132.4 476,143.5 484,152.4 492,158 500,160 508,158 516,152.4 524,143.5 532,132.4 540,120" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="60" y1="120" x2="560" y2="120" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="560" y1="60" x2="623" y2="60" stroke="#15803d" stroke-width="2.5"/><polygon points="630,60 620,55.5 620,64.5" fill="#15803d"/>
+<text x="545" y="65" text-anchor="end" font-size="14" fill="#15803d">energy moves this way</text>
+<line x1="100" y1="118" x2="100" y2="89" stroke="#b45309" stroke-width="2.5"/><polygon points="100,82 95.5,92 104.5,92" fill="#b45309"/>
+<text x="92" y="72" text-anchor="middle" font-size="14" fill="#b45309">amplitude</text>
+<line x1="268" y1="180" x2="415" y2="180" stroke="#1e40af" stroke-width="2"/><polygon points="422,180 412,175.5 412,184.5" fill="#1e40af"/>
+<line x1="422" y1="180" x2="269" y2="180" stroke="#1e40af" stroke-width="2"/><polygon points="262,180 272,184.5 272,175.5" fill="#1e40af"/>
+<line x1="260" y1="80" x2="260" y2="190" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="420" y1="80" x2="420" y2="190" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="340" y="202" text-anchor="middle" font-size="14" fill="#1e40af">one wavelength (λ)</text>
+<line x1="220" y1="125" x2="220" y2="153" stroke="#dc2626" stroke-width="2"/><polygon points="220,160 224.5,150 215.5,150" fill="#dc2626"/>
+<line x1="220" y1="115" x2="220" y2="89" stroke="#dc2626" stroke-width="2"/><polygon points="220,82 215.5,92 224.5,92" fill="#dc2626"/>
+<text x="150" y="208" text-anchor="middle" font-size="13" fill="#dc2626">particles move up and down</text>
+</svg>
+
+<h3>Longitudinal Waves</h3>
+<p>In a <strong>longitudinal wave</strong>, particles of the medium oscillate <strong>parallel (in the same direction) to the direction of energy transfer</strong>. The wave consists of alternating regions of compression (particles pushed together) and rarefaction (particles spread apart).</p>
+
+<p><strong>Examples of longitudinal waves:</strong></p>
+<ul>
+    <li>Sound waves in air, water, and solids (compressions and rarefactions of the particles)</li>
+    </ul>
+
+<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Longitudinal wave" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Longitudinal wave</text>
+<line x1="60" y1="80" x2="60" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="70.1" y1="80" x2="70.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="80" y1="80" x2="80" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="89.5" y1="80" x2="89.5" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="98.3" y1="80" x2="98.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="106.3" y1="80" x2="106.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="113.4" y1="80" x2="113.4" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="119.6" y1="80" x2="119.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="124.8" y1="80" x2="124.8" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="129.1" y1="80" x2="129.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="132.7" y1="80" x2="132.7" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="135.6" y1="80" x2="135.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="138.1" y1="80" x2="138.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="140.5" y1="80" x2="140.5" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="142.9" y1="80" x2="142.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="145.5" y1="80" x2="145.5" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="148.7" y1="80" x2="148.7" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="152.5" y1="80" x2="152.5" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="157.2" y1="80" x2="157.2" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="162.8" y1="80" x2="162.8" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="169.3" y1="80" x2="169.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="176.8" y1="80" x2="176.8" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="185.1" y1="80" x2="185.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="194.2" y1="80" x2="194.2" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="203.9" y1="80" x2="203.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="213.9" y1="80" x2="213.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="224.1" y1="80" x2="224.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="234.1" y1="80" x2="234.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="243.9" y1="80" x2="243.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="253.1" y1="80" x2="253.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="261.6" y1="80" x2="261.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="269.3" y1="80" x2="269.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="276" y1="80" x2="276" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="281.8" y1="80" x2="281.8" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="286.6" y1="80" x2="286.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="290.6" y1="80" x2="290.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="293.9" y1="80" x2="293.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="296.6" y1="80" x2="296.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="299.1" y1="80" x2="299.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="301.4" y1="80" x2="301.4" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="303.9" y1="80" x2="303.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="306.7" y1="80" x2="306.7" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="310.1" y1="80" x2="310.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="314.3" y1="80" x2="314.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="319.3" y1="80" x2="319.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="325.3" y1="80" x2="325.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="332.2" y1="80" x2="332.2" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="340" y1="80" x2="340" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="348.7" y1="80" x2="348.7" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="358" y1="80" x2="358" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="367.9" y1="80" x2="367.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="378" y1="80" x2="378" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="388.1" y1="80" x2="388.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="398.1" y1="80" x2="398.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="407.7" y1="80" x2="407.7" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="416.6" y1="80" x2="416.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="424.8" y1="80" x2="424.8" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="432.1" y1="80" x2="432.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="438.4" y1="80" x2="438.4" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="443.8" y1="80" x2="443.8" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="448.3" y1="80" x2="448.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="452" y1="80" x2="452" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="455" y1="80" x2="455" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="457.6" y1="80" x2="457.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="460" y1="80" x2="460" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="462.4" y1="80" x2="462.4" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="465" y1="80" x2="465" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="468" y1="80" x2="468" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="471.7" y1="80" x2="471.7" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="476.2" y1="80" x2="476.2" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="481.6" y1="80" x2="481.6" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="487.9" y1="80" x2="487.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="495.2" y1="80" x2="495.2" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="503.4" y1="80" x2="503.4" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="512.3" y1="80" x2="512.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="521.9" y1="80" x2="521.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="531.9" y1="80" x2="531.9" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="542" y1="80" x2="542" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="552.1" y1="80" x2="552.1" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="562" y1="80" x2="562" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="571.3" y1="80" x2="571.3" y2="130" stroke="#2563eb" stroke-width="1.6"/>
+<text x="140" y="68" text-anchor="middle" font-size="14" fill="#1e40af">compression</text>
+<text x="220" y="68" text-anchor="middle" font-size="14" fill="#b45309">rarefaction</text>
+<line x1="140" y1="135" x2="140" y2="160" stroke="#6b7280" stroke-width="1"/>
+<line x1="300" y1="135" x2="300" y2="160" stroke="#6b7280" stroke-width="1"/>
+<line x1="220" y1="155" x2="148" y2="155" stroke="#1e40af" stroke-width="2"/><polygon points="141,155 151,159.5 151,150.5" fill="#1e40af"/>
+<line x1="220" y1="155" x2="292" y2="155" stroke="#1e40af" stroke-width="2"/><polygon points="299,155 289,150.5 289,159.5" fill="#1e40af"/>
+<text x="220" y="176" text-anchor="middle" font-size="14" fill="#1e40af">one wavelength (λ)</text>
+<line x1="540" y1="155" x2="613" y2="155" stroke="#15803d" stroke-width="2.5"/><polygon points="620,155 610,150.5 610,159.5" fill="#15803d"/>
+<text x="530" y="160" text-anchor="end" font-size="14" fill="#15803d">energy moves this way</text>
+<text x="330" y="205" text-anchor="middle" font-size="13" fill="#dc2626">Particles move forwards and backwards, in line with the wave</text>
+</svg>
+
+<div class="exam-tip">The key difference: transverse = particles move PERPENDICULAR to wave travel; longitudinal = particles move PARALLEL to wave travel. Remember: light and string waves are transverse; sound waves are longitudinal. These cannot be confused in exam questions.</div>
+
+<h3>Evidence that the Wave Moves, not the Material</h3>
+<ul>
+    <li><strong>Water ripples:</strong> a floating cork or toy duck bobs up and down as ripples pass. It does not travel along with them.</li>
+    <li><strong>Sound:</strong> when a person speaks, sound reaches you, but there is no wind of air moving from them to you.</li>
+</ul>
+
+<h2>P4.2 Properties of Waves</h2>
+<h3>Amplitude, Wavelength, Frequency, and Period</h3>
+<div class="definition">
+    <strong>Amplitude (A)</strong> is the maximum displacement of a particle from its equilibrium position. It is the height of a peak (or depth of a trough) from the centre line. Measured in metres (m).
+</div>
+
+<div class="definition">
+    <strong>Wavelength (λ, lambda)</strong> is the distance from one point on a wave to the next equivalent point — typically measured from peak to peak, or trough to trough, or compression to compression. Measured in metres (m).
+</div>
+
+<div class="definition">
+    <strong>Frequency (f)</strong> is the number of complete waves (oscillations) produced in one second. Measured in hertz (Hz). 1 Hz = 1 wave per second.
+</div>
+
+<div class="definition">
+    <strong>Period (T)</strong> is the time taken for one complete oscillation or one complete wave to pass a point. Measured in seconds (s). Relationship: <code>T = 1 / f</code>
+</div>
+
+<h3>The Wave Equation</h3>
+<div class="definition">
+    The <strong>wave speed (v)</strong> is related to frequency and wavelength by:
+    <p style="margin: 10px 0;"><code>v = f × λ</code></p>
+    where <strong>v</strong> is wave speed (m/s), <strong>f</strong> is frequency (Hz), and <strong>λ</strong> is wavelength (m).
+</div>
+
+<h3>Worked Examples</h3>
+<p><strong>Example 1:</strong> A wave on a string has a wavelength of 2 m and a frequency of 50 Hz. Calculate the wave speed.</p>
+<pre>v = f × λ = 50 × 2 = 100 m/s</pre>
+
+<p><strong>Example 2:</strong> A sound wave in air travels at 340 m/s with a frequency of 680 Hz. Calculate the wavelength.</p>
+<pre>v = f × λ
+340 = 680 × λ
+λ = 340 / 680 = 0.5 m</pre>
+
+<p><strong>Example 3:</strong> A ripple tank generates waves with a period of 0.2 s and wavelength of 4 m. Find the wave speed.</p>
+<pre>First find frequency: f = 1 / T = 1 / 0.2 = 5 Hz
+Then: v = f × λ = 5 × 4 = 20 m/s</pre>
+
+<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reading a wave diagram" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Reading a wave diagram</text>
+<polyline points="60,115 68,101.1 76,88.5 84,78.6 92,72.2 100,70 108,72.2 116,78.6 124,88.5 132,101.1 140,115 148,128.9 156,141.5 164,151.4 172,157.8 180,160 188,157.8 196,151.4 204,141.5 212,128.9 220,115 228,101.1 236,88.5 244,78.6 252,72.2 260,70 268,72.2 276,78.6 284,88.5 292,101.1 300,115 308,128.9 316,141.5 324,151.4 332,157.8 340,160 348,157.8 356,151.4 364,141.5 372,128.9 380,115 388,101.1 396,88.5 404,78.6 412,72.2 420,70 428,72.2 436,78.6 444,88.5 452,101.1 460,115 468,128.9 476,141.5 484,151.4 492,157.8 500,160 508,157.8 516,151.4 524,141.5 532,128.9 540,115" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="50" y1="115" x2="560" y2="115" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="100" y1="113" x2="100" y2="78" stroke="#b45309" stroke-width="2.5"/><polygon points="100,71 95.5,81 104.5,81" fill="#b45309"/>
+<text x="20" y="64" text-anchor="start" font-size="12" fill="#b45309">amplitude</text>
+<line x1="260" y1="60" x2="260" y2="70" stroke="#6b7280" stroke-width="1"/>
+<line x1="420" y1="60" x2="420" y2="70" stroke="#6b7280" stroke-width="1"/>
+<line x1="340" y1="56" x2="268" y2="56" stroke="#1e40af" stroke-width="2"/><polygon points="261,56 271,60.5 271,51.5" fill="#1e40af"/>
+<line x1="340" y1="56" x2="412" y2="56" stroke="#1e40af" stroke-width="2"/><polygon points="419,56 409,51.5 409,60.5" fill="#1e40af"/>
+<text x="340" y="47" text-anchor="middle" font-size="14" fill="#1e40af">one wavelength: peak to peak</text>
+<text x="300" y="195" text-anchor="middle" font-size="13" fill="#6b7280">Measure amplitude from the middle line, not from the bottom to the top</text>
+</svg>
+
+<div class="exam-tip">In calculations, always ensure units match: if wavelength is in metres, frequency in Hz, then speed comes out in m/s. If you're given wavelength in cm, convert to m first. Period T and frequency f are reciprocals: T = 1/f and f = 1/T — never mix them up.</div>
+
+<h3>Measuring the Speed of Sound in Air</h3>
+<ol>
+    <li>Two people stand a measured distance apart, at least 100 m, in an open space.</li>
+    <li>One bangs two blocks of wood together, so that the other can see it as well as hear it.</li>
+    <li>The other starts a stopwatch when they <strong>see</strong> the blocks meet and stops it when they <strong>hear</strong> the bang.</li>
+    <li>Repeat, calculate a mean time, then use <strong>speed = distance &divide; time</strong>. The answer should be about 330 m/s.</li>
+</ol>
+
+<p>Reaction time is the biggest error. A longer distance makes it matter less. Two microphones connected to a data logger avoid the problem altogether.</p>
+
+<h2>P4.3 Waves at a Boundary</h2>
+<p>When a wave meets the boundary between two materials, some or all of these can happen:</p>
+<ul>
+  <li><strong>Reflection</strong>: the wave bounces back from the boundary.</li>
+  <li><strong>Refraction</strong>: the wave changes speed, and changes direction if it arrives at an angle.</li>
+  <li><strong>Transmission</strong>: the wave passes through the material.</li>
+  <li><strong>Absorption</strong>: energy is transferred from the wave to the material, which warms up.</li>
+</ul>
+<p>Which of these happens most depends on the material and on the <strong>wavelength</strong>. Glass transmits visible light but absorbs much ultraviolet. Thick curtains absorb high-pitched sounds much better than low-pitched ones.</p>
+
+
+
+<h3>Refraction</h3>
+<div class="definition">
+    <strong>Refraction</strong> is the bending of a wave as it enters a different medium. The wave changes direction because its speed changes in the new medium. Frequency stays the same, but wavelength and speed change. Hence: <code>v = f × λ</code> → if v decreases, λ must decrease (for constant f).
+</div>
+
+<h3>Rules for Refraction</h3>
+<p><strong>Entering a denser medium (slower):</strong> e.g. air → glass, air → water</p>
+<ul>
+    <li>Wave speed DECREASES</li>
+    <li>Wavelength DECREASES</li>
+    <li>Wave bends TOWARDS the normal</li>
+</ul>
+
+<p><strong>Entering a less dense medium (faster):</strong> e.g. glass → air, water → air</p>
+<ul>
+    <li>Wave speed INCREASES</li>
+    <li>Wavelength INCREASES</li>
+    <li>Wave bends AWAY FROM the normal</li>
+</ul>
+
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Refraction through a glass block" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Refraction through a glass block</text>
+<rect x="170" y="120" width="300" height="130" rx="0" fill="#e0f2fe" stroke="#2563eb" stroke-width="2"/>
+<line x1="270" y1="65" x2="270" y2="185" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="333" y1="190" x2="333" y2="310" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="200" y1="40" x2="232.4" y2="76.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="237,82 233.7,71.5 227,77.4" fill="#dc2626"/>
+<line x1="230" y1="74" x2="270" y2="120" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="270" y1="120" x2="333" y2="250" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="270" y1="120" x2="299.9" y2="181.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="303,188 302.7,177 294.6,180.9" fill="#dc2626"/>
+<line x1="333" y1="250" x2="398.4" y2="324.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="403,330 399.8,319.5 393,325.4" fill="#dc2626"/>
+<text x="190" y="62" text-anchor="end" font-size="14" fill="#1f2937">incident ray</text>
+<text x="310" y="175" text-anchor="start" font-size="12" fill="#1f2937">refracted ray</text>
+<text x="415" y="315" text-anchor="start" font-size="14" fill="#1f2937">emergent ray</text>
+<text x="278" y="78" text-anchor="start" font-size="12" fill="#6b7280">normal</text>
+<text x="325" y="305" text-anchor="end" font-size="12" fill="#6b7280">normal</text>
+<text x="185" y="235" text-anchor="start" font-size="14" fill="#1e40af">glass</text>
+<text x="185" y="108" text-anchor="start" font-size="14" fill="#1e40af">air</text>
+<text x="480" y="150" text-anchor="start" font-size="12" fill="#1f2937">Slows down going in:</text>
+<text x="480" y="166" text-anchor="start" font-size="12" fill="#1f2937">bends towards the normal</text>
+<text x="480" y="215" text-anchor="start" font-size="12" fill="#1f2937">Speeds up coming out:</text>
+<text x="480" y="231" text-anchor="start" font-size="12" fill="#1f2937">bends away from the normal</text>
+</svg>
+
+<h3>Wavefronts and Refraction</h3>
+<p>A wavefront is a line (or surface) perpendicular to the direction of wave travel, connecting all points oscillating in phase. When a wavefront crosses a boundary at an angle, one side enters the new medium first and slows down, causing the wavefront to bend. This geometric picture explains why rays also bend.</p>
+
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wavefronts slowing down at a boundary" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Wavefronts slowing down at a boundary</text>
+<rect x="20" y="170" width="600" height="110" fill="#e0f2fe"/>
+<line x1="20" y1="170" x2="620" y2="170" stroke="#1f2937" stroke-width="2"/>
+<line x1="170" y1="170" x2="261.9" y2="78.1" stroke="#2563eb" stroke-width="2"/>
+<line x1="170" y1="170" x2="52.3" y2="225.2" stroke="#dc2626" stroke-width="2"/>
+<line x1="221" y1="170" x2="312.9" y2="78.1" stroke="#2563eb" stroke-width="2"/>
+<line x1="221" y1="170" x2="103.3" y2="225.2" stroke="#dc2626" stroke-width="2"/>
+<line x1="272" y1="170" x2="363.9" y2="78.1" stroke="#2563eb" stroke-width="2"/>
+<line x1="272" y1="170" x2="154.3" y2="225.2" stroke="#dc2626" stroke-width="2"/>
+<line x1="323" y1="170" x2="414.9" y2="78.1" stroke="#2563eb" stroke-width="2"/>
+<line x1="323" y1="170" x2="205.3" y2="225.2" stroke="#dc2626" stroke-width="2"/>
+<line x1="374" y1="170" x2="465.9" y2="78.1" stroke="#2563eb" stroke-width="2"/>
+<line x1="374" y1="170" x2="256.3" y2="225.2" stroke="#dc2626" stroke-width="2"/>
+<line x1="425" y1="170" x2="516.9" y2="78.1" stroke="#2563eb" stroke-width="2"/>
+<line x1="425" y1="170" x2="307.3" y2="225.2" stroke="#dc2626" stroke-width="2"/>
+<line x1="210" y1="62" x2="257.1" y2="109.1" stroke="#15803d" stroke-width="2.5"/><polygon points="262,114 258.1,103.7 251.7,110.1" fill="#15803d"/>
+<line x1="410" y1="200" x2="431" y2="244.7" stroke="#15803d" stroke-width="2.5"/><polygon points="434,251 433.8,240 425.7,243.8" fill="#15803d"/>
+<text x="30" y="160" text-anchor="start" font-size="14" fill="#1f2937">air: faster</text>
+<text x="610" y="270" text-anchor="end" font-size="14" fill="#1f2937">glass: slower</text>
+<text x="200" y="58" text-anchor="end" font-size="14" fill="#15803d">direction of wave</text>
+<text x="320" y="305" text-anchor="middle" font-size="13" fill="#6b7280">The wavefronts are closer together in the glass: same frequency, shorter wavelength</text>
+</svg>
+
+<div class="exam-tip">In refraction, the normal is perpendicular to the surface, NOT parallel to it. Angles of incidence and refraction are measured from the normal. A common mistake is measuring from the surface — this gives wrong angles. Always draw the normal as a dashed perpendicular line.</div>
+
+<h2>P4.4 Core Practical: Waves in a Fluid and a Solid</h2>
+<div class="apparatus">Ripple tank with lamp and screen, motor-driven dipper connected to a low-voltage supply, stroboscope or phone camera, metre rule, stopwatch; metal rod, clamp stand with rubber-padded clamp, hammer, microphone connected to an oscilloscope or a frequency app.</div>
+
+<h3>Ripple tank method (waves in a fluid)</h3>
+<ol>
+  <li>Set up the tank with water to a constant depth (about 1 cm). Turn on the dipper; observe the ripples on a screen beneath.</li>
+  <li>Measure <strong>frequency</strong>: count the number of waves passing a fixed point in 10 s and divide by 10 (or adjust the stroboscope until the pattern appears frozen &mdash; the strobe frequency then equals the wave frequency).</li>
+  <li>Measure <strong>wavelength</strong>: photograph the pattern next to a ruler (or use the frozen image), measure across ~5 wavelengths and divide by the number of waves.</li>
+  <li>Calculate wave speed v = f × λ. You can also time one wave front over a measured distance: v = distance / time.</li>
+</ol>
+
+<h3>Metal rod method (waves in a solid)</h3>
+<ol>
+  <li>Support the rod horizontally at its centre in the padded clamp so it can vibrate freely.</li>
+  <li>Hit one end of the rod firmly with the hammer; hold the microphone near the other end.</li>
+  <li>Read the peak (loudest) frequency from the oscilloscope or frequency app.</li>
+  <li>Measure the length of the rod. For the main vibration, the wavelength is twice the length of the rod (λ = 2L).</li>
+  <li>Calculate v = f × λ and repeat several times for a mean.</li>
+</ol>
+
+<span class="eq">v = f × λ</span>
+
+<h3>Suitability of equipment</h3>
+<ul>
+  <li>Water waves are slow and have low frequency, so they can be seen, counted and photographed directly.</li>
+  <li>Sound waves in a solid travel several thousand m/s with frequencies of kHz, far too fast to count by eye &mdash; an electronic sensor (microphone and oscilloscope/app) is needed.</li>
+</ul>
+
+<div class="safety">Mop up spilt water straight away and keep the ripple-tank power supply and lamp away from water. Keep fingers clear when striking the rod.</div>
+<div class="exam-tip">Measure across <em>several</em> wavelengths to reduce uncertainty — the % error in a single wavelength reading is large.</div>
+
+<!-- ─── CP3 ─── -->
+
+<h2>Key Points Summary</h2>
+<ul>
+  <li>Waves transfer energy and information without transferring matter.</li>
+  <li>Transverse: vibrations at right angles to the direction of travel. Longitudinal: vibrations along it.</li>
+  <li>Wave speed = frequency × wavelength, and wave speed = distance ÷ time.</li>
+  <li>When a wave refracts, its speed and wavelength change but its frequency does not.</li>
+  <li>Materials can absorb, transmit, refract or reflect a wave, depending on its wavelength.</li>
+</ul>
+
+</div>
+</body>
+</html>

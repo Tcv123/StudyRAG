@@ -1,0 +1,590 @@
+{
+ "biology": {
+  "1": {
+   "choice": [
+    "Which food test gives a brick-red precipitate for reducing sugars?",
+    "Iodine solution turns what colour in the presence of starch?",
+    "The Biuret test for protein gives what colour?",
+    "A sample is tested with iodine (stays orange), Benedict's (turns brick-red) and Biuret (turns purple). What does the sample contain?"
+   ],
+   "written": [
+    "State the positive colour change seen in (a) the Benedict's test for reducing sugars, (b) the iodine test for starch, (c) the Biuret test for protein."
+   ],
+   "practice": [
+    "A student wanted to find out if a sample of cooked rice contained starch.\n\nThe student crushed the rice with a little water in a pestle and mortar.\n\nName the reagent the student should add to the rice to test for starch.",
+    "A student used calorimetry to find the energy in a piece of bread. The student burned the bread under a boiling tube containing 25 g of water.\n\nThe temperature of the water increased from 21 °C to 47 °C.\n\nCalculate the energy transferred to the water.\n\nUse the equation:\nenergy (J) = mass of water (g) × temperature change (°C) × 4.2",
+    "A student used calorimetry to measure the energy in a peanut. The student burned the peanut under a boiling tube of water and measured the temperature rise of the water.\n\nThe student's value for the energy in the peanut was much lower than the value on the food label.\n\nGive two reasons why the student's value was lower.",
+    "A student used calorimetry to find the energy content of a crisp.\n\nThe student burned 0.80 g of crisp under a boiling tube containing 20 g of water. The temperature of the water increased from 19.0 °C to 61.0 °C.\n\nCalculate the energy released per gram of crisp.\n\nUse the equation:\nenergy (J) = mass of water (g) × temperature change (°C) × 4.2"
+   ]
+  },
+  "2": {
+   "choice": [
+    "Which region of the brain controls balance and coordination?",
+    "Which part of the eye contains the photoreceptor cells?",
+    "Which type of lens is used to correct short-sightedness?",
+    "Which photoreceptors in the retina detect colour?",
+    "A patient has damage to the cerebellum. Which ability is most affected?",
+    "A stroke affects the medulla. Which function is most likely affected?",
+    "Why are brain disorders difficult to treat with drugs?",
+    "When focusing on a nearby book, what happens to the ciliary muscles?",
+    "When you look at a distant object, the lens becomes:",
+    "A person can see near objects clearly but distant ones are blurred. Which condition is this and which lens corrects it?",
+    "Hyperopia means light is focused:",
+    "In bright light the pupil becomes small. Which muscles in the iris cause this?",
+    "A student looks at a distant bird, then at a book. Compared with looking at the bird, when looking at the book the suspensory ligaments:",
+    "A PET scan shows that one region of the brain is much more active when a person listens to music. What does this evidence suggest?",
+    "Which combination of errors would produce the symptoms of myopia (short-sightedness)?"
+   ],
+   "written": [
+    "Explain how the eye accommodates to focus on a near object.",
+    "Describe the three main regions of the brain shown in a typical diagram and their functions. Explain why brain disorders (such as tumours) are difficult to treat."
+   ],
+   "practice": [
+    "This question is about the brain.\nThe brain controls many processes in the body that happen without conscious thought.\n\nName the part of the brain that controls heart rate and breathing rate.",
+    "When a person walks from a dark room into bright sunlight, their pupils become smaller.\n\nName the part of the eye that changes the size of the pupil.",
+    "A man had a stroke. Part of his cerebellum was damaged.\n\nDescribe two effects this damage could have on the man.",
+    "Doctors want to find out which parts of a patient's brain are active when the patient is speaking.\nThey can use either a CT scan or a PET scan.\n\nExplain why a PET scan would be more useful than a CT scan for this.",
+    "A student walks outside at night. The student finds it difficult to tell the colour of the flowers in a garden, but can still see their shapes.\n\nExplain why it is difficult to see colour in dim light.",
+    "A girl cannot see the board clearly from the back of her classroom. She can read her book clearly. An optician tells her that she is short-sighted.\n\nExplain how wearing glasses with concave lenses corrects short-sightedness.",
+    "An elderly man has a cataract in one eye. Everything he sees with this eye looks cloudy.\n\nDescribe how a cataract can be treated.",
+    "Parkinson's disease is a disorder of the brain. Researchers find it difficult to develop treatments for brain disorders.\n\nExplain why it is difficult to treat damage and disease in the brain.",
+    "A woman finds that when she reads a book, the words look blurred. She can see distant objects clearly.\n\nExplain the cause of her problem and how it can be corrected."
+   ]
+  },
+  "3": {
+   "choice": [
+    "How many parents are needed for sexual reproduction?",
+    "Which of these is an example of asexual reproduction?",
+    "A mutation in a non-coding region of DNA affects the phenotype by:"
+   ],
+   "written": [
+    "State three differences between sexual and asexual reproduction."
+   ],
+   "practice": [
+    "This question is about reproduction in plants.\n\nStrawberry plants grow long side stems called runners. New plants grow at the end of each runner. The new plants are genetically identical to the parent plant.\n\nState the type of reproduction shown by strawberry plants growing runners.",
+    "Almost all bananas sold in the UK are the Cavendish variety. Cavendish banana plants cannot produce seeds and are grown only from cuttings taken from other plants. A fungal disease called Panama disease is spreading through Cavendish banana plantations.\n\nExplain why Panama disease could destroy all Cavendish banana plants.",
+    "This question is about protein synthesis.\n\nInsulin is a protein made in cells of the pancreas. The gene for insulin is found in the nucleus.\n\nDescribe how transcription of the insulin gene takes place.",
+    "This question is about protein synthesis.\n\nDuring transcription, the DNA of a gene is used as a template in the nucleus. The molecule that is made then moves out of the nucleus to a ribosome.\n\nName the molecule that is made during transcription.",
+    "Red-green colour blindness is a sex-linked disorder. It is caused by a recessive allele, Xᵇ, on the X chromosome. The dominant allele, Xᴮ, gives normal colour vision.\n\nDescribe the phenotype of a female with the genotype XᴮXᵇ.",
+    "This question is about aphids.\n\nAphids are small insects that feed on plant sap. In summer, female aphids reproduce asexually and can produce many offspring very quickly. In autumn, aphids reproduce sexually.\n\nGive one advantage to aphids of asexual reproduction in summer and one advantage of sexual reproduction in autumn.",
+    "This question is about protein synthesis.\n\nTranslation takes place at a ribosome. Transfer RNA (tRNA) molecules are involved in translation.\n\nDescribe the role of tRNA in translation.",
+    "This question is about the genetic code.\n\nA section of mRNA that codes for a short protein is 213 bases long. Every three bases codes for one amino acid.\n\nCalculate the maximum number of amino acids that this section of mRNA could code for.",
+    "This question is about mutations.\n\nRNA polymerase binds to a region of non-coding DNA in front of a gene. A mutation occurs in this region of non-coding DNA.\n\nExplain how this mutation could reduce the amount of protein made from the gene.",
+    "Gregor Mendel carried out breeding experiments with pea plants and published his results in 1866. The importance of his work was not recognised until after his death.\n\nGive two reasons why the importance of Mendel's work was not recognised during his lifetime.",
+    "The ABO blood group gene has three alleles: Iᴬ, Iᴮ and Iᴼ. The alleles Iᴬ and Iᴮ are codominant. The allele Iᴼ is recessive.\n\nA person has the genotype IᴬIᴮ.\n\nExplain what is meant by the term codominant, using the blood group of this person.",
+    "A woman has blood group A with the genotype IᴬIᴬ. Her partner has blood group B with the genotype IᴮIᴼ.\n\nGive the possible blood groups of their children.",
+    "Red-green colour blindness is caused by a recessive allele on the X chromosome. In the UK about 8% of males are red-green colour blind, but only about 0.5% of females.\n\nExplain why red-green colour blindness is more common in males than in females.",
+    "Gregor Mendel crossed pea plants that produced round seeds with plants that produced wrinkled seeds. All of the first-generation plants produced round seeds. He then crossed the first-generation plants with each other.\n\nIn the second generation, Mendel counted 5474 round seeds and 1850 wrinkled seeds.\n\nCalculate the ratio of round seeds to wrinkled seeds and explain why it is close to 3:1.\n\nGive your ratio in the form x:1, to two decimal places.",
+    "This question is about reproduction.\n\nIn sexual reproduction, two parents produce offspring that are genetically different from each other. In asexual reproduction, one parent produces offspring that are genetically identical.\n\nExplain why sexual reproduction produces genetic variation in the offspring.",
+    "The ABO blood group gene has three alleles: Iᴬ, Iᴮ and Iᴼ. The alleles Iᴬ and Iᴮ are codominant and the allele Iᴼ is recessive.\n\nA man with the genotype IᴬIᴼ and a woman with the genotype IᴮIᴼ have a child.\n\nUse a genetic diagram to calculate the probability that their child will have blood group O.",
+    "Haemophilia is a sex-linked disorder caused by a recessive allele, Xʰ, on the X chromosome. The dominant allele, Xᴴ, allows normal blood clotting.\n\nA woman who is a carrier of haemophilia (XᴴXʰ) and a man who does not have haemophilia (XᴴY) are planning to have a child.\n\nCalculate the probability that their child will be a boy with haemophilia.",
+    "This question is about protein synthesis.\n\nAmylase is an enzyme made in cells of the salivary glands. An mRNA molecule for amylase has moved from the nucleus to a ribosome in the cytoplasm.\n\nExplain how the sequence of bases in the mRNA determines the sequence of amino acids in amylase."
+   ]
+  },
+  "4": {
+   "choice": [
+    "Who published the theory of evolution by natural selection in 1859?",
+    "Which of these is an example of tissue culture in plants?",
+    "Which three mineral elements are the main components of NPK fertilisers?",
+    "Biological control means:",
+    "Why are Galápagos finches used as evidence for evolution?",
+    "Why is Bt maize considered beneficial for farmers?",
+    "Which hormones are added to plant tissue culture media to stimulate growth?",
+    "Why is plant tissue culture useful for endangered species?",
+    "Why is nitrogen needed by plants?",
+    "Which is a benefit of biological control over chemical pesticides?",
+    "Which of these is a limitation of biological control?",
+    "Why might a farmer rotate crops rather than grow one species every year?",
+    "Bt maize expresses an insect-killing protein. If pollen from Bt maize blows onto milkweed eaten by monarch butterflies, the most likely ecological risk is:",
+    "Plant tissue culture from one orchid produces 10 000 plants. A fungal disease appears. Compared with a wild, seed-grown population, the cultured population is likely to:",
+    "Applying large amounts of inorganic NPK fertiliser in heavy rain often leads to eutrophication of nearby rivers. The process involves:"
+   ],
+   "written": [
+    "State three NPK mineral ions needed by plants and give one role of each in the plant.",
+    "Compare biological control and chemical pesticides as methods of controlling insect pests. Give two similarities and two differences."
+   ],
+   "practice": [
+    "The forelimbs of a human, a bat, a whale and a mole look very different and are used for different purposes. Each forelimb contains one upper bone, two lower bones, a group of wrist bones and five digits.\n\nState what this similarity in limb structure suggests about these four mammals.",
+    "A plant nursery produces orchid plants using tissue culture. Small pieces of tissue are cut from a parent orchid and placed on agar jelly containing nutrients and plant hormones.\n\nGive one reason why the agar jelly must be sterile.",
+    "This question is about evolution.\nCharles Darwin published his theory of evolution by natural selection in 1859, in the book 'On the Origin of Species'. Many people at the time did not accept his theory.\n\nGive two reasons why many people did not accept Darwin's theory in 1859.",
+    "Alfred Russel Wallace collected thousands of animal specimens in south-east Asia. He developed a theory of evolution by natural selection at the same time as Darwin. In 1858 Darwin and Wallace presented their ideas together.\n\nWallace also studied warning colouration in animals, such as brightly coloured caterpillars that taste unpleasant to birds.\n\nExplain how natural selection could lead to most caterpillars in a population having warning colouration.",
+    "The forelimbs of a human, a bat and a whale all have the same arrangement of bones, with five digits. The human uses its arm for grasping, the bat uses its wing for flying and the whale uses its flipper for swimming.\n\nExplain how the pentadactyl limb provides evidence for evolution.",
+    "A grower wants to produce 5000 banana plants that all have high resistance to a fungal disease. The grower could grow plants from seeds, or use tissue culture of cells taken from one resistant plant.\n\nGive two advantages of using tissue culture rather than growing the plants from seeds.",
+    "Scientists grow human skin cells in tissue culture. The cells are kept in flasks containing a nutrient solution at 37 °C.\n\nGive two reasons why tissue culture of animal cells is useful in medical research.",
+    "Bt cotton has been genetically modified to contain a gene from the bacterium Bacillus thuringiensis. This gene makes the plant produce a protein that kills insect pests.\n\nTable 4 shows the mean yield of cotton on farms in one region.\n\nTable 4 (data written for this practice question)\nType of cotton: non-Bt cotton; Bt cotton\nMean yield in kg per hectare: 1850; 2290\n\nCalculate the percentage increase in mean yield when Bt cotton is grown.\nGive your answer to 1 decimal place.",
+    "A farmer added different masses of nitrate fertiliser to five fields of wheat. All the fields had the same soil.\n\nTable 5 (data written for this practice question)\nMass of nitrate added in kg per hectare: 0, 50, 100, 150, 200\nYield of wheat in tonnes per hectare: 4.2, 6.1, 7.6, 8.1, 8.2\n\nExplain why adding nitrate fertiliser increased the yield of wheat.",
+    "A farmer added different masses of nitrate fertiliser to five fields of wheat.\n\nTable 5 (data written for this practice question)\nMass of nitrate added in kg per hectare: 0, 50, 100, 150, 200\nYield of wheat in tonnes per hectare: 4.2, 6.1, 7.6, 8.1, 8.2\n\nThe farmer decides to add 150 kg per hectare of nitrate in future, not 200 kg per hectare.\n\nSuggest two reasons for the farmer's decision.",
+    "A garden centre wants to produce many new plants of a rare flowering plant. It uses tissue culture.\n\nDescribe how tissue culture is used to produce new plants.",
+    "A student wants to find out how the concentration of nitrate fertiliser affects the growth of radish seedlings.\n\nDevise a method the student could use.\nYou may use standard laboratory equipment and the materials listed: radish seeds, compost, plant pots, fertiliser solutions of different nitrate concentrations, distilled water.",
+    "A government in a country with a growing population wants farmers to increase crop yields. Farmers have been offered three possible solutions:\n• growing a genetically modified (GM) variety of maize that is resistant to insect pests\n• using artificial fertilisers containing nitrates, phosphates and potassium\n• using biological control to reduce insect pests\n\n*Evaluate the benefits and risks of each of these solutions for increasing crop yields."
+   ]
+  },
+  "5": {
+   "choice": [
+    "The lytic cycle of a virus ends with:",
+    "In the lysogenic cycle the viral DNA:",
+    "Herd immunity occurs when:",
+    "Plants use waxy cuticles mainly as a:",
+    "Nicotine and caffeine are examples of plant:",
+    "Monoclonal antibodies are made by fusing B-lymphocytes with:",
+    "Pregnancy tests use monoclonal antibodies to detect:",
+    "In a village, only 60% of children are vaccinated against measles. Cases appear in unvaccinated children AND two infants too young to vaccinate. The best explanation is:",
+    "A monoclonal antibody is attached to a chemotherapy drug and given to a cancer patient. The biological advantage over normal chemotherapy is:",
+    "Fluid in the test window of a pregnancy test turns pink only if hCG is present. The correct explanation is:"
+   ],
+   "practice": [
+    "A student investigated the effect of an antiseptic on the growth of bacteria on agar plates.\n\nAfter inoculating each plate, the student fixed the lid to the Petri dish with two short pieces of sticky tape. The student did not seal all the way around the lid.\n\nGive one reason why the student did not seal all the way around the lid.",
+    "In 2014 there was a large outbreak of Ebola in West Africa. Ebola is a communicable disease caused by a virus. It causes haemorrhagic fever.\n\n(i) State what is meant by a communicable disease.\n(ii) Give one way the spread of Ebola can be reduced.",
+    "A farmer noticed that some tomato plants in a greenhouse had yellow, spotted leaves. The farmer sent leaf samples to a laboratory to find out which pathogen was causing the disease.\n\nDescribe two ways that scientists in the laboratory could identify the pathogen.",
+    "A baby is too young to be given the measles vaccine. In the area where the baby lives, 96% of children have been vaccinated against measles.\n\nExplain how vaccinating most children in the area protects the baby from measles.",
+    "Pregnancy test kits contain monoclonal antibodies. A pregnant woman produces a hormone called hCG, which is present in her urine.\n\nExplain why the monoclonal antibodies in the test bind to hCG but not to other substances in the urine.",
+    "Monoclonal antibodies are produced from hybridoma cells.\n\nDescribe how a hybridoma cell is produced.",
+    "A student investigated the effect of garlic extract on the growth of bacteria. The student placed a paper disc soaked in garlic extract on an agar plate covered in bacteria. After incubation, there was a circular clear zone around the disc.\n\nThe diameter of the clear zone was 14 mm.\n\nCalculate the area of the clear zone.\nUse the equation: area = πr²\nUse π = 3.14 or the π button on your calculator.\nGive your answer in mm².",
+    "A student investigated the effect of three different antibiotics on the growth of bacteria on agar plates.\n\nThe student was told to use aseptic techniques.\n\nDescribe two aseptic techniques the student should use when inoculating the agar plates.",
+    "Stomach ulcers can be caused by the bacterium Helicobacter pylori. Ebola is caused by a virus.\n\nExplain why antibiotics can be used to treat stomach ulcers caused by Helicobacter pylori but cannot be used to treat Ebola.",
+    "Some viruses infect bacteria. These viruses can reproduce by the lytic pathway.\n\nDescribe the stages of the lytic pathway after the virus attaches to the bacterial cell.",
+    "A student wanted to compare the effectiveness of three different antiseptics against bacteria.\n\nThe student was given:\n• agar plates\n• a culture of harmless bacteria\n• paper discs\n• solutions of three antiseptics\n• an incubator\n\nDevise a method the student could use to compare the effectiveness of the three antiseptics."
+   ]
+  },
+  "6": {
+   "choice": [
+    "Where are auxins made in a plant?",
+    "The palisade mesophyll is found near the top of the leaf because:",
+    "Why does the spongy mesophyll have air spaces?",
+    "The waxy cuticle on a leaf is important because it:",
+    "Auxin makes a shoot bend towards the light because:",
+    "Roots are positively gravitropic because auxin:",
+    "Selective weedkillers based on synthetic auxins work because:",
+    "Ripening bananas placed next to green tomatoes speeds up their ripening because:",
+    "Gibberellin can be used to:",
+    "A horizontal root tip is placed in a dark container. After 24 hours it bends downwards. The correct auxin explanation is:",
+    "A seedless grape variety is sprayed with gibberellin. The grapes grow larger than untreated ones because gibberellin:"
+   ],
+   "written": [
+    "Describe and explain how the structure of a palisade mesophyll cell is adapted to its function.",
+    "Explain how auxin causes a shoot to bend towards one-sided light.",
+    "Evaluate the use of plant hormones in commercial agriculture. Include auxins, gibberellins and ethene, and give examples of benefits and drawbacks."
+   ],
+   "practice": [
+    "Bananas are picked from the plants while they are still green and unripe. They are transported to the UK in containers. Before the bananas are sold, the containers are filled with a plant hormone that makes the bananas ripen.\n\nName this plant hormone.",
+    "This question is about leaf structure.\nThe spongy mesophyll layer of a leaf contains many air spaces between the cells.\n\nExplain how the air spaces help the leaf to carry out photosynthesis.",
+    "Cacti grow in hot deserts. A cactus has leaves that are thin spines and a thick, swollen green stem.\n\nExplain how having leaves that are spines helps a cactus to survive in a hot desert.",
+    "A farmer sprays a selective weedkiller on a field of wheat. The weedkiller contains a synthetic auxin. Wheat is a narrow-leaved plant. The weeds in the field, such as dandelions, are broad-leaved plants.\n\nExplain how the weedkiller kills the weeds but not the wheat.",
+    "Gibberellins are plant hormones. A fruit grower sprays gibberellins on grape plants so that the grapes grow larger. Brewers soak barley seeds in gibberellins.\n\nExplain why brewers add gibberellins to barley seeds.",
+    "A gardener takes cuttings from a geranium plant. She dips the cut end of each stem into rooting powder before planting it in compost. Rooting powder contains auxin.\n\nExplain why the gardener uses rooting powder.",
+    "Some oat seedlings were grown in a box. Light could only enter the box through a hole on one side. After two days the shoots had all grown towards the hole.\n\nExplain how auxin causes the shoots to grow towards the light.",
+    "A student germinated some bean seeds. When the roots were 2 cm long, the student placed one seedling on its side so that its root was horizontal. After 24 hours the tip of the root had grown downwards.\n\nExplain how auxin causes the root to grow downwards.",
+    "Ripe fruits release ethene. A supermarket stores unripe bananas at a low temperature in a room with very little oxygen. A few days before the bananas are to be sold, they are moved to a warm room and ethene gas is added.\n\nExplain why the supermarket stores and then treats the bananas in this way.",
+    "This question is about leaf structure.\nA leaf has a waxy cuticle, an upper epidermis, a palisade mesophyll layer, a spongy mesophyll layer and a lower epidermis with stomata. A leaf is usually broad and thin.\n\nExplain how the structure of a leaf is adapted for photosynthesis."
+   ]
+  },
+  "7": {
+   "choice": [
+    "Where are the adrenal glands located?",
+    "ADH acts on the:",
+    "Urea is produced in the:",
+    "Which part of the nephron is the site of ultrafiltration?",
+    "Which structure carries urine from the kidney to the bladder?",
+    "When we are too hot, blood vessels in the skin:",
+    "Shivering when we are cold releases heat because:",
+    "When blood is too concentrated, the pituitary releases:",
+    "If you drink a lot of water, ADH levels:",
+    "During ultrafiltration, which of the following does NOT normally leave the blood?",
+    "In selective reabsorption, which substance is reabsorbed 100%?",
+    "Urea is formed from the breakdown of:",
+    "Dialysis fluid contains the same concentration of glucose and mineral ions as normal blood because:",
+    "A major disadvantage of a kidney transplant is:",
+    "When we are cold, hairs stand up because erector muscles contract. This helps because:",
+    "A marathon runner finishes a race on a hot day and produces very little, dark-yellow urine. The best explanation is:",
+    "A dialysis machine is designed so blood and dialysis fluid flow in opposite directions (countercurrent). The reason is:",
+    "A patient with kidney failure gains 2 kg between dialysis sessions. The most likely explanation is:",
+    "In a very cold environment, a person's fingers turn white and feel numb. The physiological reason is:"
+   ],
+   "written": [
+    "State where urea is produced in the body and where it is excreted.",
+    "Explain how ADH controls water balance in the body.",
+    "Compare kidney dialysis and kidney transplant as treatments for kidney failure. Give one advantage and one disadvantage of each.",
+    "Describe the structure of a nephron and explain how it produces urine. Include the terms ultrafiltration and selective reabsorption."
+   ],
+   "practice": [
+    "A cyclist is riding on a hot day. The temperature of the blood flowing through the brain rises above 37 °C.\n\nName the part of the brain that detects this change in blood temperature.",
+    "Homeostasis keeps internal conditions in the body constant. The core body temperature of a healthy person stays close to 37 °C.\n\nExplain why it is important that core body temperature does not rise to 42 °C.",
+    "The urinary system contains the kidneys, the ureters, the bladder and the urethra.\n\nDescribe the route taken by urine from where it is made to where it leaves the body.",
+    "In a healthy person, the concentration of urea in the blood plasma is 0.03 g per 100 cm³ and the concentration of urea in the urine is 2.00 g per 100 cm³ (data written for this practice question).\n\nCalculate how many times more concentrated urea is in the urine than in the blood plasma.",
+    "After a long run on a hot day, a runner's blood has a high solute concentration. The pituitary gland releases more of the hormone ADH.\n\nExplain how ADH affects the volume of urine produced.",
+    "During kidney dialysis, a patient's blood flows on one side of a partially permeable membrane and dialysis fluid flows on the other side. The dialysis fluid contains glucose at the same concentration as normal blood plasma but contains no urea.\n\nExplain why the dialysis fluid contains glucose at the same concentration as normal blood plasma.",
+    "A person eats a meal that contains much more protein than the body needs. The excess amino acids cannot be stored and are broken down. A waste product is then removed from the blood by the kidneys.\n\nDescribe how this waste product, urea, is produced in the body.",
+    "A hospital compared the costs of treating a patient with kidney failure by dialysis or by a kidney transplant (data written for this practice question).\n\nDialysis: £30 000 per year\nKidney transplant: £17 000 for the operation, then £5000 per year for immunosuppressant drugs\n\nCalculate how much money would be saved over 5 years by giving one patient a kidney transplant instead of dialysis.",
+    "A runner's face becomes red during a race on a hot day.\n\nExplain how this change helps to keep the runner's body temperature constant.",
+    "A student wanted to investigate how sweating helps to cool the body. The student used two boiling tubes of hot water as models of the body. One tube was wrapped in a dry paper towel and the other in a paper towel soaked in water.\n\nDevise a method the student could use to find out whether the wet paper towel increases the rate of cooling.\n\nYou may use standard laboratory equipment.",
+    "A woman runs a long-distance race on a hot day. During the race she sweats a lot and does not drink any water.\n\n*Explain how her body responds to keep both her core body temperature and the water content of her blood constant."
+   ]
+  },
+  "8": {
+   "practice": [
+    "Higher tier\nFick's law states that the rate of diffusion is proportional to:\nsurface area × difference in concentration ÷ thickness of membrane\nIn a lung infection, fluid collects in the alveoli. This increases the diffusion distance from the air to the blood from 1 µm to 3 µm (data written for this practice question). The surface area and the difference in concentration stay the same.\n\nUse Fick's law to describe the effect of this change on the rate of diffusion of oxygen into the blood."
+   ]
+  },
+  "9": {
+   "choice": [
+    "Approximately what percentage of energy is transferred between trophic levels?",
+    "Which is NOT a reason for energy loss between trophic levels?",
+    "Grass contains 20 000 kJ m⁻² yr⁻¹ and rabbits contain 1800 kJ m⁻² yr⁻¹. What is the efficiency of energy transfer?",
+    "Using the Lincoln index, 50 beetles marked and released; 80 recaptured, 20 marked. Estimated population:",
+    "Why is there an inverted pyramid of numbers for \"oak tree → caterpillars → birds\"?",
+    "Which factor would slow decomposition?",
+    "The optimum temperature for most decomposers is about:",
+    "Biological pest control uses:",
+    "200 limpets are marked; 150 are recaptured later, 30 marked. Lincoln estimate of population:",
+    "A student measures decomposition by leaf mass loss; after 4 weeks the leaves lose 60% of their mass in warm, moist soil but only 8% in a sealed anaerobic bag. The best explanation is:",
+    "If 100% of energy from producers could be transferred to humans, the world could support far more people. A partial way to approach this is to:"
+   ],
+   "written": [
+    "State the word equation/formula for (a) the percentage efficiency of energy transfer between trophic levels and (b) the Lincoln index for estimating population size.",
+    "Explain why only about 10% of energy is transferred from one trophic level to the next."
+   ],
+   "practice": [
+    "Lichens grow on the bark of trees. Scientists counted the number of different species of lichen growing on trees in two areas.\n\nArea P had 14 species of lichen. Area Q had 2 species of lichen.\n\nState what these results suggest about the air in area P compared with the air in area Q.",
+    "A student investigated the effect of temperature on the rate of decay of fresh milk.\n\nThe student put a test tube containing milk, sodium carbonate solution and phenolphthalein indicator into a water bath at 30 °C. The student left the test tube in the water bath for 10 minutes before adding lipase solution.\n\nGive one reason why the student left the test tube in the water bath for 10 minutes before adding the lipase.",
+    "Scientists measured the biomass at each trophic level in a grassland (data written for this practice question).\n\nProducers: 2400 g per m²\nPrimary consumers: 216 g per m²\nSecondary consumers: 26 g per m²\n\nCalculate the efficiency of biomass transfer from the producers to the primary consumers.",
+    "Rabbits eat grass. Only about 10% of the energy in the grass eaten by a rabbit population is transferred to the biomass of the rabbits.\n\nExplain why the rest of the energy is not transferred to the biomass of the rabbits.",
+    "This question is about a food chain in an oak woodland.\n\noak tree → aphids → ladybirds\n\nThe biomass at each trophic level is (data written for this practice question):\noak tree: 9000 g per m²\naphids: 600 g per m²\nladybirds: 50 g per m²\n\nDraw a pyramid of biomass for this food chain.",
+    "Salmon are farmed in large net cages in sea lochs in Scotland. Thousands of salmon are kept in each cage and fed on pellets of food.\n\nGive two ways that fish farms like this can reduce biodiversity in the sea loch.",
+    "Food security means that all people have access to enough safe, nutritious food.\n\nThe human population of the world is increasing.\n\nGive two other factors that can threaten food security.",
+    "A gardener put 450 g of grass cuttings into a compost bin. After 6 weeks, the mass of the grass cuttings in the bin was 315 g.\n\nCalculate the rate of decay of the grass cuttings in grams per week.",
+    "A student investigated the effect of temperature on the rate of decay of fresh milk.\n\nThe student mixed milk, sodium carbonate solution and phenolphthalein indicator in a test tube. The mixture was pink. The student added lipase solution and timed how long it took for the pink colour to disappear.\n\nThe student repeated the investigation at different temperatures.\n\nGive two variables the student should control in this investigation.",
+    "A student investigated the effect of temperature on the rate of decay of fresh milk.\n\nThe student mixed milk, sodium carbonate solution and phenolphthalein indicator, then added lipase. Lipase breaks down fats in the milk into fatty acids and glycerol. The student recorded the time taken for the pink colour of the indicator to disappear.\n\nThe results are shown in the table (data written for this practice question).\n\nTemperature (°C) | 15 | 25 | 35 | 45 | 55\nTime for pink colour to disappear (s) | 900 | 420 | 210 | 360 | colour did not disappear\n\nExplain these results.",
+    "In a woodland ecosystem, the producers trap 85 000 kJ of energy per m² per year (data written for this practice question).\n\nThe efficiency of energy transfer from the producers to the primary consumers is 12%.\nThe efficiency of energy transfer from the primary consumers to the secondary consumers is 15%.\n\nCalculate the energy transferred to the secondary consumers per m² per year.",
+    "Stonefly nymphs are only found in water with a high concentration of dissolved oxygen.\n\nA farmer allowed animal waste to drain into a stream. Stonefly nymphs that had lived in the stream disappeared from the part of the stream below where the waste entered.\n\nExplain why the stonefly nymphs disappeared from this part of the stream.",
+    "A gardener noticed that grass cuttings in a compost bin decayed much faster in summer than in winter.\n\nThe gardener also turned the compost over with a fork every week and added water when it was dry.\n\nExplain how these conditions increase the rate of decay of the grass cuttings.",
+    "In many countries, people are eating more meat as they become wealthier. Most of the animals farmed for meat are fed on crops such as soya and wheat.\n\nExplain why an increase in meat eating could reduce food security.",
+    "*Fresh milk decays when microorganisms break down the fats in the milk. Lipase is an enzyme that breaks down fats into fatty acids and glycerol.\n\nA student was given fresh full-fat milk, lipase solution, sodium carbonate solution, phenolphthalein indicator (pink in alkaline solution and colourless in neutral or acidic solution), test tubes, measuring cylinders, a thermometer, water baths and a stop clock.\n\nDescribe how the student could use this apparatus to investigate the effect of temperature on the rate of decay of fresh milk."
+   ]
+  }
+ },
+ "physics": {
+  "2": {
+   "practice": [
+    "*The Highway Code gives typical stopping distances for cars on dry roads.\nAt 30 mph (13 m/s): thinking distance 9 m, braking distance 14 m.\nAt 50 mph (22 m/s): thinking distance 15 m, braking distance 38 m.\nAt 70 mph (31 m/s): thinking distance 21 m, braking distance 75 m.\n\nExplain how the stopping distance of a car depends on its speed, and why other factors may make stopping distances in an emergency longer than these values.\nYou should use the data in your answer."
+   ]
+  },
+  "4": {
+   "choice": [
+    "Sound travels fastest in…",
+    "Ultrasound is…",
+    "Ultrasound imaging works by measuring…",
+    "Seismic P-waves are…",
+    "Seismic S-waves are…",
+    "Diffraction is largest when…",
+    "Ultrasound of frequency 2 MHz travels at 1500 m/s in tissue. Wavelength =",
+    "A submarine emits sonar and receives an echo 0.6 s later. Sound speed in water = 1500 m/s. Distance to sea bed?",
+    "Why does an S-wave \"shadow\" on the opposite side of the Earth provide evidence for a liquid outer core?"
+   ],
+   "written": [
+    "A ship emits sonar and receives the echo 0.40 s later. The speed of sound in water is 1500 m/s. Calculate the depth of the seabed.",
+    "Describe how ultrasound is used in medical imaging.",
+    "Explain why seismic S-waves cannot travel through the Earth's liquid outer core, but P-waves can.",
+    "Discuss the advantages and disadvantages of using ultrasound compared with X-rays for medical imaging."
+   ],
+   "practice": [
+    "Bats find insects by sending out sounds that are too high in frequency for humans to hear.\n\nComplete the sentence.\nUltrasound is sound with a frequency higher than ______ Hz.",
+    "Earthquakes produce seismic waves that travel through the Earth.\n\nWhich of these is a longitudinal wave?\nPut a cross (☒) in the box next to your answer.\nA  a ripple on the surface of a pond\nB  a seismic P wave\nC  a seismic S wave\nD  a radio wave",
+    "A student watches water waves passing a post in a harbour.\nShe counts 30 waves passing the post in 12 s.\n\nCalculate the frequency of the water waves.\nfrequency = ______ Hz",
+    "Sound waves travel through the air into a person's ear and the person hears the sound.\n\nDescribe how the sound wave in the air causes vibrations in the ear.",
+    "Most young people can hear sounds in the range 20 Hz to 20 000 Hz. A dog whistle makes a sound of frequency 30 000 Hz, which people cannot hear.\n\nExplain why humans cannot hear sounds with a frequency higher than 20 000 Hz.",
+    "Doctors use ultrasound to produce images of a foetus (unborn baby) in the womb. Doctors do not use X-rays to produce images of a foetus.\n\nExplain why ultrasound is used rather than X-rays for scanning a foetus.",
+    "Scientists use sensitive microphones to detect infrasound from volcanoes. The infrasound can be detected many kilometres from the volcano.\n\nState what is meant by infrasound and give one other use of infrasound.",
+    "An earthquake happens on one side of the Earth. Seismometers on the opposite side of the Earth detect P waves but do not detect S waves.\n\nExplain why S waves are not detected on the opposite side of the Earth.",
+    "Seismic waves from an earthquake are detected by seismometers around the world. The two main types of seismic wave that travel through the Earth are P waves and S waves.\n\nGive one similarity and one difference between P waves and S waves.",
+    "A ship uses sonar to measure the depth of the sea. A pulse of ultrasound is sent straight down from the ship. The echo from the seabed is detected 0.80 s after the pulse is sent.\nThe speed of sound in seawater is 1500 m/s.\n\nCalculate the depth of the sea below the ship.\ndepth = ______ m",
+    "A railway worker puts his ear against a steel rail. Another worker, 680 m away, hits the rail with a hammer. The first worker hears the sound through the rail, and then hears the sound through the air a short time later.\nspeed of sound in air = 340 m/s\nspeed of sound in steel rail = 5100 m/s\n(data written for this practice question)\n\nCalculate the time between the worker hearing the sound through the rail and hearing it through the air.\ntime = ______ s",
+    "An ultrasound scanner sends a short pulse of ultrasound into the body. Part of the pulse is reflected at the boundary between two types of tissue. The echo is detected 65 μs after the pulse is sent.\nThe speed of ultrasound in body tissue is 1540 m/s.\n\nCalculate the depth of the tissue boundary below the scanner.\nGive your answer in cm.\ndepth = ______ cm",
+    "An earthquake happens directly below a town. A seismometer at a station some distance away detects the P waves first. The S waves arrive 60 s after the P waves.\nspeed of P waves = 8.0 km/s\nspeed of S waves = 4.0 km/s\n(data written for this practice question)\nAssume both types of wave travel in straight lines at constant speed from the earthquake to the station.\n\nCalculate the distance between the earthquake and the seismometer station.\ndistance = ______ km",
+    "*Seismometers around the world detect seismic waves from a large earthquake.\nThe table shows some information about the waves.\n(data written for this practice question)\nangle around the Earth from the earthquake | waves detected\n0° to 103° | P waves and S waves\n103° to 142° | no P waves and no S waves\n142° to 180° | P waves only\nThe paths of the waves through the mantle are curved, not straight.\n\nExplain how the detection of P waves and S waves provides evidence for the structure of the Earth."
+   ]
+  },
+  "5": {
+   "choice": [
+    "A convex lens is…",
+    "A real image formed by a lens…",
+    "A converging lens forms a real inverted image when the object is…",
+    "A ray passing through the optical centre of a thin lens…",
+    "Opaque red object looks red because it…",
+    "A blue filter allows through…",
+    "Which of these describes reflection from a rough surface?",
+    "Critical angle is when the angle of refraction in the less dense medium is…",
+    "Total internal reflection occurs when…",
+    "A real image formed by a lens is…",
+    "An object is placed 30 cm from a convex lens of focal length 10 cm. The image is…",
+    "A camera forms a real image of distant scenery. Which statement is true?",
+    "An optical fibre works by…"
+   ],
+   "written": [
+    "Describe how total internal reflection is used in optical fibres to send data."
+   ],
+   "practice": [
+    "A student has two converging lenses, X and Y.\nLens Y is more powerful than lens X.\n\nState how the focal length of lens Y compares with the focal length of lens X.",
+    "A stage designer shines a beam of green light onto a book with a red cover.\nThe rest of the theatre is dark.\n\nComplete the sentence.\nIn the green light, the red cover of the book appears ______",
+    "A student uses a Leslie cube to investigate how the type of surface affects the amount of infrared radiation emitted.\nThe cube is filled with hot water. Each of the four vertical faces has a different surface: matt black, shiny black, matt white and shiny silver.\nThe student uses an infrared detector to measure the radiation emitted by each face.\n\nState the independent variable in this investigation.",
+    "A ray of light is incident on a plane mirror.\nA normal is drawn at the point where the ray meets the mirror.\nThe angle between the incident ray and the normal is 35°.\n\nDraw the reflected ray. Label the angle of reflection with its size.",
+    "A smooth sheet of polished metal and a rough painted wall both reflect light.\nA person can see an image of their face in the polished metal but not in the painted wall.\n\nExplain why the painted wall does not form an image.",
+    "A student wears a white T-shirt with a red logo on it.\nA friend looks at the T-shirt through a blue filter in white light.\n\nExplain the colours the friend sees for the T-shirt and for the logo.",
+    "A lighting technician places a red filter in front of a white spotlight. She then places a green filter in front of the red filter.\nNo light reaches the stage.\n\nExplain why no light reaches the stage.",
+    "Light travels along an optical fibre made of glass.\nThe critical angle for the glass is 42°.\nA ray of light inside the fibre hits the inner surface of the glass at an angle of incidence of 55°.\n\nExplain what happens to the ray at this surface.",
+    "A student uses a converging lens as a magnifying glass to look at the print in a book.\nThe book is closer to the lens than the principal focus, F.\n\nGive two properties of the image the student sees.",
+    "A jeweller uses a converging lens to look at a ring.\nThe height of a stone on the ring is 1.4 mm. The height of the image of the stone is 4.2 mm.\n\nCalculate the magnification produced by the lens.\nUse the equation\nmagnification = height of image ÷ height of object",
+    "A diverging lens is placed on a principal axis. A principal focus, F, is marked 4 cm from the lens on the left-hand side.\nTwo rays of light travel from the left, parallel to the principal axis, and meet the lens.\n\nComplete the ray diagram to show what happens to the two rays after they pass through the lens.",
+    "A filament lamp is connected to a variable power supply. The potential difference is increased so that the temperature of the filament increases. The filament glows dull red at first and then becomes white.\n\nDescribe how the radiation emitted by the filament changes as its temperature increases.",
+    "A student uses a Leslie cube filled with hot water and an infrared detector. She measures the infrared radiation emitted by each of the four faces in turn.\n\nExplain why the detector must be placed at the same distance from each face.",
+    "The Earth absorbs radiation from the Sun and emits radiation into space.\nFor a period of time, the Earth absorbs radiation at a greater rate than it emits radiation.\n\nExplain what happens to the temperature of the Earth during this time.",
+    "A student draws a ray diagram for a converging lens on squared paper.\nThe lens is on a principal axis. A principal focus, F, is marked 2 cm from the lens on each side, and 2F is marked 4 cm from the lens on each side.\nAn upright object, 1 cm tall, stands on the principal axis 6 cm to the left of the lens (beyond 2F).\n\nComplete the ray diagram to show how the image is formed. Draw the image.",
+    "An astronomer observes two stars. Star A appears red. Star B appears blue-white.\nBoth stars can be treated as bodies that emit radiation because of their temperature.\n\nExplain which star has the higher surface temperature.",
+    "Doctors use an endoscope to see inside a patient's stomach. The endoscope contains a bundle of glass optical fibres.\nThe critical angle for the glass is 42°.\nLight travelling along a fibre hits the inside surface of the glass at angles of incidence of about 70°.\n\nExplain how light is able to travel along the curved optical fibres to the doctor's eye.\nYour answer should refer to the critical angle.",
+    "A student uses a Leslie cube filled with water at 80 °C. She uses an infrared detector, placed 5 cm from each face, to measure the infrared radiation emitted. She takes three readings for each face.\nHer results are (data written for this practice question).\nmatt black: 410, 416, 413\nshiny black: 298, 295, 301\nmatt white: 284, 290, 287\nshiny silver: 46, 49, 52\n(readings in arbitrary units)\nShe concludes that matt black surfaces are the best emitters of infrared radiation.\n\nDiscuss whether her results support her conclusion.\nYou should include a calculation of the mean reading for the matt black surface.",
+    "*The average temperature of the Earth depends on the balance between the radiation it absorbs and the radiation it emits.\nAbout 30% of the radiation from the Sun that reaches the Earth is reflected back into space by clouds, ice and the ground. The rest is absorbed and warms the Earth.\nThe warm Earth emits infrared radiation. Some of this is absorbed by gases in the atmosphere, such as carbon dioxide and water vapour, and is re-emitted in all directions.\n\nExplain how the temperature of the Earth is affected by the radiation it absorbs and emits, and how changes such as increased carbon dioxide or reduced ice cover could change this temperature."
+   ]
+  },
+  "6": {
+   "choice": [
+    "Which use is most suitable for an alpha source?",
+    "Which radiation is most suitable for sterilising medical equipment?",
+    "Why is inverse-square behaviour important for handling gamma sources?",
+    "Which benefit and drawback best describe nuclear fission as an energy source?",
+    "The iodine-131 used in medicine has a half-life of about 8 days. Why is this useful?"
+   ],
+   "written": [
+    "Describe two ways radioactive sources are used in medicine.",
+    "Evaluate whether nuclear fission is a suitable energy source for the UK compared with wind energy."
+   ],
+   "practice": [
+    "Some foods, such as spices, are exposed to gamma radiation from a cobalt-60 source to kill bacteria. This is called irradiation of food.\n\nGive the reason why the irradiated food does not become radioactive.",
+    "This question is about nuclear fission in a nuclear reactor.\n\nThe fuel in the reactor contains uranium-235. A uranium-235 nucleus can be made to split into two smaller nuclei.\n\nName the particle that must be absorbed by a uranium-235 nucleus to make it split.",
+    "Iodine-131 is a radioactive isotope used in hospitals to treat thyroid cancer. It decays by emitting a beta minus particle to form xenon-131.\n\nComplete the nuclear equation for this decay.\n\n¹³¹₅₃I → ¹³¹[ ]Xe + ⁰[ ]β\n\n(Fill in the two blank boxes: the lower numbers for Xe and β.)",
+    "A household smoke detector contains a small sample of americium-241. The americium-241 emits alpha particles into the air inside the detector.\n\nWhen an alpha particle collides with an atom in the air, the atom can become a positive ion.\n\nExplain how the atom becomes a positive ion.",
+    "In a paper factory, a beta source is placed above a moving sheet of paper and a detector is placed below the paper. The reading on the detector is used to control the thickness of the paper.\n\nExplain why a beta source is used rather than an alpha source.",
+    "Fluorine-18 is a radioactive isotope used as a tracer in PET scanners. Its half-life is about 110 minutes. Fluorine-18 is made in a machine called a cyclotron.\n\nExplain why hospitals with PET scanners need to be close to a cyclotron.",
+    "A patient with a tumour is treated with external radiotherapy. A beam of gamma rays is directed at the tumour from outside the body. The beam is moved around the patient so that it enters the body from many different directions but always passes through the tumour.\n\nExplain why the beam is moved around the patient.",
+    "A nuclear reactor contains control rods made of boron. The control rods can be moved further into or out of the reactor core.\n\nExplain how the control rods are used to control the reactor.",
+    "The core of a nuclear reactor contains a moderator such as graphite or water surrounding the fuel rods.\n\nExplain the purpose of the moderator.",
+    "Scientists are trying to build power stations that use nuclear fusion. In fusion, two hydrogen nuclei join to form a helium nucleus.\n\nExplain why fusion only happens at very high temperatures.",
+    "In a nuclear power station, thermal energy released by fission in the reactor is used to generate electricity.\n\nThe thermal power of a reactor is 3400 MW. The electrical power output of the power station is 1200 MW (data written for this practice question).\n\nCalculate the efficiency of the power station.\n\nUse the equation\nefficiency = (useful power output ÷ total power input) × 100%",
+    "Some countries generate a large share of their electricity in nuclear power stations. Other countries generate most of their electricity by burning coal.\n\nGive one advantage and one disadvantage of generating electricity in nuclear power stations compared with burning coal.",
+    "Plastic syringes are sealed in packets and then exposed to gamma radiation from a cobalt-60 source. This sterilises the syringes.\n\nExplain why gamma radiation is used rather than alpha radiation to sterilise the sealed syringes.",
+    "A doctor injects a patient with a tracer containing technetium-99m to look at the patient's kidneys. Technetium-99m emits gamma radiation only and has a half-life of 6 hours. A gamma camera outside the body detects the radiation.\n\nExplain why technetium-99m is a suitable tracer for this use.",
+    "In a nuclear reactor, a uranium-235 nucleus absorbs a neutron and undergoes fission.\n\n²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n\n\nExplain how this fission reaction can lead to a chain reaction.",
+    "Spent fuel rods taken from a nuclear reactor are highly radioactive. They contain isotopes with very long half-lives.\n\nExplain why disposing of spent fuel safely is a problem.",
+    "Nuclear fission is used in power stations today. Scientists are developing power stations that use nuclear fusion.\n\nCompare the processes of nuclear fission and nuclear fusion.\nYour answer should include why fusion power stations are difficult to build.",
+    "*A nuclear power station uses the fission of uranium-235 to generate electricity. The reactor core contains fuel rods, control rods and a moderator. A coolant carries thermal energy away from the core to a heat exchanger.\n\nExplain how a nuclear power station generates electricity and how the rate of the reaction in the reactor is kept steady."
+   ]
+  },
+  "9": {
+   "choice": [
+    "Turning effect of a force is called a…",
+    "The equation for a moment is…",
+    "Moment unit is…",
+    "A see-saw balances when…",
+    "A 30 N force acting at the end of a 0.4 m spanner creates a moment of…",
+    "A force of 15 N is applied 2 m from a pivot. Moment =",
+    "A see-saw has a 400 N child 1.5 m from the pivot. To balance, a 600 N child must sit…",
+    "When two gears mesh, the gear with fewer teeth rotates…",
+    "When a small driving gear turns a larger gear, the larger gear provides…",
+    "The centre of mass of a uniform rod is…",
+    "Extension of a spring is proportional to applied force up to the…",
+    "Hooke's Law equation is…",
+    "A spring constant k has units…",
+    "If a spring with k = 40 N/m is stretched 0.20 m, the force =",
+    "Elastic behaviour means…",
+    "Inelastic behaviour means…",
+    "A 0.50 m uniform beam of weight 20 N rests on a pivot at its centre. A 30 N weight is placed 0.20 m to the left of the pivot. What force downward must be applied at the right end to balance?",
+    "A spring extends 5 cm with a 2.5 N load. Spring constant =",
+    "Energy stored in a spring stretched to extension x is…",
+    "A spring k = 200 N/m is stretched 0.05 m. Elastic PE =",
+    "Why do bicycles have low gears for hills?",
+    "Evaluate: \"As long as a spring returns roughly to its original shape it has not exceeded the limit of proportionality.\" Which is the best response?",
+    "On a graph of force (y-axis) against extension (x-axis) for a spring, the gradient of the straight-line section gives…",
+    "A truck door needs a large moment to close against a strong wind. Which adjustment most effectively increases the moment?"
+   ],
+   "written": [
+    "Define the moment of a force and give its unit.",
+    "State the principle of moments.",
+    "State Hooke's law.",
+    "A see-saw has a child of weight 300 N sat 2.0 m from the pivot. Where must a child of weight 500 N sit to balance it?",
+    "A spring extends by 0.08 m under a load of 4.0 N. Calculate the spring constant and the energy stored.",
+    "Explain the difference between elastic and inelastic deformation.",
+    "Describe how to find the centre of mass of a flat, irregular piece of card using a plumb line.",
+    "A uniform beam of length 2.0 m and weight 100 N rests on a pivot 0.60 m from its left end. A 150 N weight hangs from the left end. What weight at the right end keeps the beam balanced? State any assumptions.",
+    "Explain why the force-extension graph for a spring becomes non-linear beyond the limit of proportionality, and discuss the difference between the limit of proportionality and the elastic limit."
+   ],
+   "practice": [
+    "A mechanic cannot loosen a tight wheel nut using a short spanner. She cannot push any harder on the spanner.\n\nState how she could increase the moment on the nut without increasing the force she applies.",
+    "In a hand drill, a large input gear on the handle meshes directly with a small output gear on the drill shaft. The user turns the input gear clockwise.\n\nState the direction in which the output gear turns.",
+    "A mechanic uses a torque wrench to tighten the bolts on a car engine. The wrench displays the moment applied to each bolt.\n\nState the unit the wrench would use to display the moment.",
+    "A student pushes a door open by applying a force of 15 N at right angles to the door. The force acts 0.80 m from the hinge.\n\nCalculate the moment of the force about the hinge.",
+    "A cyclist needs to apply a moment of 36 N m to undo a nut on her bicycle. She uses a spanner and pushes at right angles to the spanner, 0.24 m from the centre of the nut.\n\nCalculate the minimum force she must apply.",
+    "A gardener uses a wheelbarrow to carry a heavy load of soil. The wheel acts as the pivot. The gardener lifts the handles, which are much further from the wheel than the soil is.\n\nExplain why the long handles make it easier to lift the load.",
+    "In a kitchen mixer, an electric motor turns an input gear with 15 teeth. The input gear meshes with an output gear with 45 teeth.\n\nCalculate the number of turns the output gear makes when the input gear makes 60 turns.",
+    "A small gear with a radius of 2 cm drives a large gear with a radius of 8 cm. The teeth of the small gear push on the teeth of the large gear with a force F.\n\nExplain why the moment on the large gear is greater than the moment on the small gear.",
+    "A student tries to push open a heavy door. When she pushes near the hinge, the door hardly moves. When she pushes with the same force near the handle, on the side furthest from the hinge, the door opens easily.\n\nExplain why.",
+    "A tower crane has a long jib carrying the load on one side of the tower and a short arm with a large concrete counterweight on the other side.\n\nExplain why the counterweight is needed.",
+    "On a bicycle, the pedals turn a front gear wheel with 50 teeth. A chain links the front gear wheel to a rear gear wheel with 20 teeth. The rear gear wheel is fixed to the back wheel.\n\nCalculate how many times the back wheel turns when the pedals make one complete turn.",
+    "A student investigates the principle of moments. He balances a metre rule on a pivot at its centre. He hangs a 1.0 N weight at different distances from the pivot on the left and moves a 2.0 N weight on the right until the rule balances again.\n\nGive the independent variable and one control variable in this investigation.",
+    "A nutcracker is made of two metal arms joined by a hinge at one end. A walnut is placed between the arms and the user squeezes the far ends of the arms.\n\nExplain why the walnut cracks more easily when it is placed close to the hinge.",
+    "Two children sit on a seesaw that is pivoted at its centre. Child A has a weight of 300 N and sits 1.2 m from the pivot on the left. Child B has a weight of 400 N and sits on the right. The seesaw is balanced.\n\nCalculate the distance of child B from the pivot.",
+    "A child of mass 32 kg sits on a playground roundabout bar 1.5 m from the pivot. Her weight acts at right angles to the bar.\n\nThe gravitational field strength is 10 N/kg.\n\nCalculate the moment of her weight about the pivot.",
+    "A builder uses a crowbar to lift the edge of a heavy paving slab. The pivot is a brick under the crowbar. The builder pushes down with a force of 200 N, 1.2 m from the pivot. The other end of the crowbar is under the slab, 0.15 m from the pivot.\n\nCalculate the force the crowbar exerts on the slab.",
+    "A student uses a metre rule, balanced at its 50 cm mark on a pivot, to determine the weight of a small rock. The student hangs a 2.0 N weight from the 10 cm mark. She hangs the rock from the other side of the pivot and moves it until the rule balances. The rule balances when the rock hangs from the 80 cm mark.\n\n(data written for this practice question)\n\nCalculate the weight of the rock.",
+    "In a winch, a small input gear meshes with a large output gear. The input gear has 12 teeth and a radius of 0.020 m. The output gear has 48 teeth and a radius of 0.080 m. A motor applies a moment of 3.0 N m to the input gear.\n\nCalculate the moment on the output gear.\nAssume that no energy is wasted.",
+    "A uniform plank is 4.0 m long and has a weight of 200 N. The plank rests on a pivot 1.2 m from its left-hand end. The weight of the plank acts at its centre. A bucket of sand is placed on the left-hand end so that the plank balances horizontally.\n\nThe gravitational field strength is 10 N/kg.\n\nCalculate the mass of the bucket of sand.",
+    "A wheelbarrow and its load have a total weight of 600 N. This weight acts 0.40 m horizontally from the axle of the wheel. A gardener holds the handles 1.5 m horizontally from the axle and lifts them so that the wheelbarrow is held still with its legs just off the ground. The gardener's force acts vertically upwards.\n\nCalculate the force exerted by the gardener and the upward force exerted by the ground on the wheel.",
+    "*A student wants to show that the principle of moments is true for a balanced metre rule.\n\nShe has a metre rule with a hole drilled at the 50 cm mark, a pivot that fits through the hole, a clamp stand, a set of 1 N slotted weights with hangers, and loops of string.\n\nDescribe how the student could use this apparatus to show that the principle of moments is true.",
+    "*A cyclist rides up a steep hill. She changes from a large front gear wheel to a small front gear wheel, so the chain now runs from a small front gear wheel to a large rear gear wheel. She pushes on the pedals, which are on cranks fixed to the front gear wheel.\n\nExplain how the pedals, cranks, chain and gear wheels transmit the rotational effect of her push to the back wheel, and why changing gear makes it easier to climb the hill.\n\nYour answer should refer to moments."
+   ]
+  },
+  "12": {
+   "choice": [
+    "An electric motor works because forces on opposite sides of a current loop in a field…",
+    "Without a split-ring commutator, a simple DC motor would…",
+    "The split-ring commutator in a DC motor…",
+    "A larger current in a motor coil gives…",
+    "In a loudspeaker, an AC in a coil in a magnetic field creates…",
+    "Increasing the separation between magnets in a motor generally…",
+    "A bike dynamo converts…",
+    "In a simple DC motor, doubling the magnetic field strength and keeping everything else the same…"
+   ],
+   "written": [
+    "Explain how a simple DC motor works.",
+    "Describe how a loudspeaker converts an electrical signal into sound."
+   ],
+   "practice": [
+    "The coil of a loudspeaker is in a radial magnetic field that is at right angles to the wire everywhere.\nThe magnetic flux density is 0.80 T.\nThe total length of wire in the coil is 4.5 m.\nAt one instant, the current in the coil is 0.50 A.\n\nCalculate the force on the coil at this instant.\nUse the equation\nF = B × I × l",
+    "A model fan in a toy is driven by a small d.c. electric motor. The motor contains a coil of wire between the poles of a permanent magnet.\n\nState two changes that would make the motor spin faster.",
+    "A d.c. electric motor in a toy car turns clockwise.\n\nGive two ways of making the motor turn anticlockwise.",
+    "A loudspeaker has a coil of wire attached to a paper cone. The coil sits in the magnetic field of a permanent magnet. An alternating current from an amplifier passes through the coil.\n\nExplain why the cone vibrates.",
+    "A simple d.c. motor has a rectangular coil of 50 turns between the poles of a magnet. Each side of the coil that lies across the field is 0.060 m long and is at right angles to the field.\nThe magnetic flux density is 0.12 T.\nThe current in the coil is 0.80 A.\n\nCalculate the total force on one side of the coil.\nUse the equation\nF = B × I × l",
+    "In a simple electric motor, a rectangular coil of wire is placed between the poles of a magnet. Two sides of the coil are at right angles to the magnetic field.\n\nExplain why the coil turns when there is a current in it.",
+    "A small d.c. motor has a coil that spins between the poles of a permanent magnet. The ends of the coil are connected to a split-ring commutator. Carbon brushes press against the commutator and connect it to a battery.\n\nExplain how the split-ring commutator makes the coil keep turning in the same direction.",
+    "*A loudspeaker contains a permanent magnet and a coil of wire attached to a paper cone. The coil is in the gap between the poles of the magnet, with the wire at right angles to the magnetic field. The coil is connected to an amplifier that gives an alternating current.\n\nExplain how the loudspeaker produces a sound wave.\nYour answer should refer to\n• the force on the coil\n• the movement of the cone\n• the frequency and loudness of the sound."
+   ]
+  },
+  "13": {
+   "choice": [
+    "The induced EMF direction can be found using…",
+    "A dynamo generates…",
+    "An alternator generates…",
+    "A microphone converts…",
+    "A loudspeaker uses…",
+    "A step-up transformer has primary 100 turns and secondary 1000 turns. If 12 V AC is supplied to primary, the output is…",
+    "Doubling turns of the primary coil alone…",
+    "A bicycle dynamo stops producing electricity when…",
+    "In an AC generator, the output voltage is maximum when…",
+    "Using laminated cores in transformers reduces…",
+    "Increasing the number of turns on a generator coil generally…",
+    "A moving coil microphone produces a signal that…"
+   ],
+   "written": [
+    "State two ways of increasing the induced EMF in a generator.",
+    "State the transformer equation relating turns and voltages.",
+    "A step-up transformer has 500 turns on its primary coil and 5000 on its secondary coil. The primary voltage is 230 V. Calculate the secondary voltage and, if the primary current is 20 A, the ideal secondary current.",
+    "Describe how a simple AC generator (alternator) works.",
+    "Explain why eddy currents can cause losses in a transformer and how they can be reduced."
+   ],
+   "practice": [
+    "A cyclist has a lamp on her bicycle. The lamp is powered by a small generator that is turned by the bicycle wheel. The generator has a split-ring commutator, so the current in the lamp is always in the same direction.\n\nGive the name of this type of generator.",
+    "A small transformer is used to power a 12 V lamp from the 230 V mains supply.\nThe primary coil has 1150 turns. The secondary coil has 60 turns.\n\nCalculate the potential difference across the secondary coil.\nUse the equation\nVp / Vs = Np / Ns",
+    "A doorbell is powered by a transformer connected to the 230 V mains supply.\nThe primary coil has 2000 turns. The secondary coil has 72 turns.\n\nCalculate the output potential difference of the transformer.\nGive your answer to 2 significant figures.\nUse the equation\nVp / Vs = Np / Ns",
+    "This question is about the National Grid.\nAt a substation, a transformer changes the potential difference from 400 kV to 132 kV.\n\nCalculate the turns ratio\nnumber of turns on primary coil ÷ number of turns on secondary coil\nGive your answer to 2 significant figures.",
+    "A transformer is used to charge a laptop. The potential difference across the primary coil is 230 V and the current in the primary coil is 0.40 A.\nThe potential difference across the secondary coil is 20 V.\nThe transformer is 100% efficient.\n\nCalculate the current in the secondary coil.\nUse the equation\nVp × Ip = Vs × Is",
+    "A transformer has 400 turns on its primary coil and 100 turns on its secondary coil.\n\nExplain whether this is a step-up transformer or a step-down transformer.",
+    "A student turns the handle of a small hand-operated alternator. The alternator is connected to an oscilloscope, which shows how the output potential difference changes with time.\n\nThe student turns the handle faster.\nDescribe two ways the trace on the oscilloscope changes.",
+    "A generator in a power station has a coil that rotates in a magnetic field. The coil rotates 3000 times every minute.\n\nCalculate the frequency of the alternating potential difference produced.",
+    "A wind turbine drives an alternator. The alternator contains a coil that rotates in a magnetic field. The ends of the coil are connected to slip rings.\n\nExplain why the current produced by the alternator is an alternating current.",
+    "This question is about microphones.\nA singer sings a louder note into a moving-coil microphone. The pitch of the note does not change.\n\nState and explain how the current produced by the microphone changes.",
+    "A student turns a simple alternator at a steady rate. The peak output potential difference is 4.0 V and the coil makes 5 complete turns every second.\n\nSketch a graph of the output potential difference against time for 0.4 s. Label the axes with values.",
+    "A bicycle dynamo and a car alternator both use electromagnetic induction. The dynamo is connected to the circuit by a split-ring commutator. The alternator is connected by slip rings.\n\nExplain how the output of the dynamo is different from the output of the alternator.",
+    "This question is about microphones.\nA moving-coil microphone contains a diaphragm attached to a coil of wire. The coil is around one pole of a permanent magnet.\n\nExplain how the microphone converts the pressure variations in a sound wave into variations in current."
+   ]
+  },
+  "14": {
+   "choice": [
+    "Compressing a gas at constant temperature increases…",
+    "A gas has pressure 100 kPa and volume 0.5 m³. At constant temperature it is compressed to 0.25 m³. New pressure =",
+    "Doing work on a gas (compressing it quickly)…",
+    "Explain why heating a gas at constant pressure makes it expand.",
+    "A gas of 2.0 m³ at 200 kPa is compressed at constant temperature to 1.0 m³. New pressure =",
+    "Why does a bicycle pump become hot when you pump rapidly?"
+   ],
+   "written": [
+    "Explain how doing work on a gas (e.g. by compressing it rapidly in a pump) can increase its temperature, using particle ideas.",
+    "Evaluate the statement: \"If the volume of a gas halves at constant temperature, the pressure doubles.\""
+   ],
+   "practice": [
+    "A gas syringe contains 120 cm³ of air at a pressure of 100 kPa. The plunger is pushed in slowly until the volume of the air is 40 cm³. The temperature of the air does not change.\n\nCalculate the new pressure of the air.\nUse the equation\nP₁ × V₁ = P₂ × V₂",
+    "A student uses a bicycle pump to pump up a tyre. She pushes the handle of the pump in quickly many times. She notices that the end of the pump becomes warm.\n\nExplain why the air in the pump becomes warmer.",
+    "A student holds a finger over the end of a sealed syringe full of air. She slowly pushes the plunger in, so the temperature of the air stays the same. The pressure of the air increases.\n\nExplain, in terms of particles, why the pressure increases.",
+    "A scuba diver breathes out an air bubble deep in the sea. The bubble has a volume of 1.5 cm³ where the pressure is 250 kPa. The bubble rises to the surface, where the pressure is 101 kPa. The temperature of the air in the bubble stays the same.\n\nCalculate the volume of the bubble at the surface.\nUse the equation\nP₁ × V₁ = P₂ × V₂"
+   ]
+  },
+  "15": {
+   "choice": [
+    "Pressure formula is p =…",
+    "Unit of pressure is…",
+    "Atmospheric pressure acts…",
+    "Pressure in a fluid increases with…",
+    "Upthrust is the upward force on an object due to…",
+    "An object floats when…",
+    "A dense object sinks because…",
+    "Pressure underwater increases with depth because…",
+    "Pascal (Pa) equals…",
+    "A force of 30 N acts on an area of 0.02 m². Pressure =",
+    "A sharp knife cuts more easily than a blunt one because…",
+    "Elephant feet are large to…",
+    "Pressure at depth h in a fluid of density ρ is…",
+    "Diving to twice the depth approximately…",
+    "A swimmer at 10 m depth (ρ=1000, g=10) experiences fluid pressure of…",
+    "Hot-air balloons rise because…",
+    "A submarine dives by…",
+    "Atmospheric pressure at sea level is about…",
+    "The force on a dam wall at the base is greater than at the top because…",
+    "A tyre pressure rises in hot weather because…",
+    "A diver experiences water pressure 3.0 × 10⁵ Pa in sea water of density 1030 kg/m³ (ignoring atmospheric). Depth ≈ (g=10)",
+    "Why does a drinking straw work?",
+    "Evaluate: \"A boat made of steel can't float because steel is denser than water.\" Correct response:",
+    "A 50 N force on a heel of area 1 cm² gives pressure =",
+    "Why do dams have triangular cross-sections (thicker at the base)?",
+    "A hydraulic press uses a small input force on a small piston and produces a large output force on a bigger piston. Why?"
+   ],
+   "written": [
+    "Define pressure and state its unit.",
+    "State the equation for pressure in a fluid column of depth h.",
+    "Define upthrust and state when an object floats.",
+    "Explain why pressure in a fluid increases with depth, using particle ideas.",
+    "Explain why a hot-air balloon rises.",
+    "A diver descends 30 m into sea water of density 1030 kg/m³ (g = 10). Calculate the pressure due to the water and discuss the effect on air-filled spaces in the body.",
+    "Evaluate the design of a large dam, explaining why its cross-section is wider at the base."
+   ],
+   "practice": [
+    "A diver swims down from the surface of a lake to the bottom of the lake.\n\nWhich of these changes would increase the pressure on the diver?\nPut a cross in the box next to your answer.\nA swimming in a liquid of lower density at the same depth\nB swimming at a smaller depth in the same liquid\nC swimming at a greater depth in the same liquid\nD swimming horizontally at the same depth in the same liquid",
+    "A diver is swimming at a depth of 12 m in the sea.\nThe density of sea water is 1030 kg/m³.\nThe gravitational field strength, g, is 10 N/kg.\n\nCalculate the pressure on the diver due to the column of sea water above her.\nUse the equation\nP = h × ρ × g",
+    "A box of books rests on the floor. The weight of the box is 600 N. The base of the box has an area of 0.25 m².\n\nCalculate the pressure exerted by the box on the floor.",
+    "A student hangs a metal block from a newton meter. In air, the newton meter reads 7.2 N. The student then lowers the block until it is fully under water. The newton meter now reads 4.8 N.\n\nExplain why the reading on the newton meter is smaller when the block is in water.",
+    "A block of wood floats on the surface of a pond. The mass of the block is 0.60 kg.\nThe gravitational field strength, g, is 10 N/kg.\n\nCalculate the upthrust on the block.\nGive a reason for your answer.",
+    "A student has small blocks of five different materials. Figure 1 is a table of the density of each material (data written for this practice question).\ncork: 240 kg/m³\naluminium: 2700 kg/m³\nice: 920 kg/m³\nPVC plastic: 1380 kg/m³\npine wood: 510 kg/m³\nThe density of water is 1000 kg/m³.\n\nUsing the table in Figure 1, name the materials that would float in water.\nGive a reason for your answer.",
+    "Figure 3 shows how atmospheric pressure varies with height above sea level.\nheight above sea level in km: 0, 2, 4, 6, 8\natmospheric pressure in kPa: 101, 79, 62, 47, 36\n\nDescribe how atmospheric pressure changes with height above sea level.",
+    "A student makes three small holes, one above the other, in the side of a tall plastic bottle. She fills the bottle with water. Water comes out of all three holes. The water from the lowest hole travels the furthest from the bottle.\n\nExplain why the water from the lowest hole travels the furthest.",
+    "A dam holds back the water in a deep reservoir. The wall of the dam is much thicker at the bottom than at the top.\n\nExplain why the wall of the dam needs to be thicker at the bottom.",
+    "A cargo ship floats in a harbour. Containers are loaded onto the ship. The ship floats lower in the water when it is loaded.\n\nExplain why the ship floats lower in the water when it is loaded.",
+    "A diver measures the pressure due to the water at the bottom of a lake. The pressure due to the water is 45 kPa.\nThe density of the water is 1000 kg/m³.\nThe gravitational field strength, g, is 10 N/kg.\n\nCalculate the depth of the lake.\nUse the equation\nP = h × ρ × g",
+    "A student uses a pressure sensor to measure the pressure due to a liquid in a tall measuring cylinder. At a depth of 0.40 m below the surface, the pressure due to the liquid is 3600 Pa.\nThe gravitational field strength, g, is 10 N/kg.\n\nCalculate the density of the liquid.\nUse the equation\nP = h × ρ × g",
+    "A walker crosses deep, soft snow. He sinks into the snow when he wears ordinary boots, but he does not sink very far when he wears snowshoes. Snowshoes have a much larger area in contact with the snow than boots.\n\nExplain why the walker sinks less far into the snow when he wears snowshoes.",
+    "A child holds a balloon filled with helium. When the child lets go of the balloon, it rises into the air.\n\nExplain why the balloon rises.",
+    "A submarine is at a depth of 150 m in the sea. A window in the submarine has an area of 0.040 m².\nThe density of sea water is 1030 kg/m³.\nThe gravitational field strength, g, is 10 N/kg.\n\nCalculate the force on the window due to the sea water.\nUse the equation\nP = h × ρ × g",
+    "A student hangs a stone from a newton meter. In air the newton meter reads 7.2 N. When the stone is fully under water the newton meter reads 4.8 N.\nThe density of water is 1000 kg/m³.\nThe gravitational field strength, g, is 10 N/kg.\n\nCalculate the volume of the stone.",
+    "A party balloon is filled with helium. The volume of the balloon is 0.012 m³. The total mass of the balloon, including the helium inside it, is 0.010 kg.\nThe density of the air is 1.2 kg/m³.\nThe gravitational field strength, g, is 10 N/kg.\n\nThe upthrust on an object is equal to the weight of the fluid it displaces.\nShow, by calculation, that the balloon will rise when it is released.",
+    "A climber notices that it is harder to breathe near the top of a high mountain. This is because atmospheric pressure is lower at the top of the mountain than at sea level.\n\nExplain why atmospheric pressure decreases as height above the surface of the Earth increases.",
+    "An aircraft flies at a height of 10 km. The air pressure inside the cabin is 75 kPa. The air pressure outside the aircraft is 25 kPa. A window in the cabin has an area of 0.080 m² (data written for this practice question).\n\nCalculate the resultant force on the window due to the difference in air pressure.",
+    "A solid cube with sides of 0.10 m is held fully under water. The top face of the cube is horizontal and is 0.20 m below the surface. The bottom face is 0.30 m below the surface.\nThe density of water is 1000 kg/m³.\nThe gravitational field strength, g, is 10 N/kg.\n\n(i) Calculate the difference between the force on the bottom face and the force on the top face of the cube due to the water.\nUse the equation\nP = h × ρ × g\n(ii) Explain how this difference in force gives the cube an upthrust.",
+    "*A solid steel block sinks when it is placed in water. A ship made of the same steel floats.\nThe same ship floats slightly lower in fresh river water than in sea water. Sea water has a higher density than fresh water.\n\nExplain why the steel block sinks but the ship floats, and why the ship floats lower in fresh water than in sea water."
+   ]
+  }
+ }
+}

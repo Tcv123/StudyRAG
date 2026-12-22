@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — Edexcel GCSE Combined Science — P8 Energy: Forces Doing Work</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>P8 Energy: Forces Doing Work</h1>
+<p class="spec-ref">Edexcel GCSE (9-1) Combined Science (1SC0) &mdash; Physics Paper 2</p>
+
+<h2>P8.1 Ways to Transfer Energy</h2>
+<p>The energy of a system can be changed by:</p>
+<ul>
+  <li><strong>work done by forces</strong>, for example lifting a box or braking a car</li>
+  <li><strong>electrical equipment</strong>, for example a motor or a heater</li>
+  <li><strong>heating</strong>, for example a pan on a hob</li>
+</ul>
+
+<h2>P8.2 Work Done</h2>
+<div class="definition">
+    <strong>Work (W)</strong> is done when a force causes an object to move in the direction of that force. It is calculated as:
+    
+    where <strong>F</strong> is the force (N), <strong>d</strong> is the distance moved (m) <strong>along the line of action of the force</strong>.
+    <p style="margin: 10px 0;"><code>W = F × d</code></p>
+    Work is measured in joules (J). 1 joule = 1 newton metre (1 N·m).
+</div>
+
+<p><strong>Key points:</strong></p>
+<ul>
+    <li>Work is a scalar — it has magnitude but no direction</li>
+    
+    <li>If force and displacement are perpendicular (θ = 90°), no work is done</li>
+    <li>Work done can increase kinetic energy, potential energy, or thermal energy</li>
+</ul>
+
+<p><strong>Worked example:</strong> A person pushes a box 5 metres along a horizontal surface with a horizontal force of 20 N. Calculate the work done.</p>
+<pre>W = F × d = 20 × 5 = 100 J</pre>
+
+<p><strong>Energy transfer via work:</strong> When friction acts on a moving object, work is done against friction, and the mechanical energy is converted to thermal energy (heat). This is why brakes get hot and why it takes effort to drag objects across rough surfaces.</p>
+
+<div class="exam-tip">Always link work to an <strong>energy transfer</strong>. Work done against friction raises the temperature of the object and its surroundings. Convert distances to metres first, and remember that 1 N m is the same as 1 J.</div>
+
+<h2>P8.3 Kinetic and Gravitational Potential Energy</h2>
+<span class="eq">KE = ½ × m × v²</span>
+<span class="eq">GPE = m × g × h</span>
+
+<div class="worked">
+A 0.2 kg ball is dropped from 5 m (g = 10, no air resistance). Find the speed on landing.<br>
+GPE = 0.2 × 10 × 5 = 10 J = KE = ½ × 0.2 × v² → v² = 100 → <strong>v = 10 m/s</strong>.
+</div>
+
+<h3>Worked Example 1 — Kinetic Energy</h3>
+<pre>
+Question: A 1500 kg car is driving at 15 m/s. Calculate its kinetic energy.
+
+Given:   m = 1500 kg,   v = 15 m/s
+Formula: E_k = ½ m v²
+Working: E_k = 0.5 × 1500 × 15²
+         E_k = 0.5 × 1500 × 225
+         E_k = 750 × 225
+         E_k = 168 750 J   (or 168.75 kJ)
+
+Answer:  168 750 J (to 5 s.f.)
+</pre>
+
+<p>Notice that because speed is <strong>squared</strong>, doubling the speed gives <em>four</em> times the kinetic energy. This is why braking distances grow so rapidly at high speed.</p>
+
+<h3>Worked Example 2 — Gravitational Potential Energy</h3>
+<pre>
+Question: A 70 kg person climbs a 2 m ladder. How much
+          gravitational potential energy do they gain?
+
+Given:   m = 70 kg,   g = 9.8 N/kg,   h = 2 m
+Formula: ΔE_p = m g h
+Working: ΔE_p = 70 × 9.8 × 2
+         ΔE_p = 1372 J
+
+Answer:  1372 J
+</pre>
+
+<h2>P8.4 Power</h2>
+<div class="definition">
+    <strong>Power</strong> is the rate at which energy is transferred, or equivalently the rate at which work is done.<br><br>
+    <code>P = E / t</code> &nbsp;&nbsp;&nbsp; or &nbsp;&nbsp;&nbsp; <code>P = W / t</code><br><br>
+    where <code>P</code> = power in <strong>watts (W)</strong>, <code>E</code> or <code>W</code> = energy transferred / work done in joules (J), <code>t</code> = time in seconds (s).
+</div>
+
+<p>The <strong>watt</strong> is named after James Watt, the 18th-century Scottish engineer who improved the steam engine. <strong>1 watt = 1 joule per second.</strong> A 100 W light bulb transfers 100 joules of energy every second.</p>
+
+<p>Useful multiples:</p>
+<ul>
+    <li><strong>1 kilowatt (kW) = 1000 W</strong> &mdash; a typical electric kettle is around 2&ndash;3 kW.</li>
+    <li><strong>1 megawatt (MW) = 1 000 000 W</strong> &mdash; a single wind turbine is typically 2&ndash;5 MW.</li>
+    <li><strong>1 gigawatt (GW) = 10<sup>9</sup> W</strong> &mdash; large nuclear power stations output 1&ndash;3 GW.</li>
+</ul>
+
+<h3>Worked Example 3 — Energy Transferred by a Light Bulb</h3>
+<pre>
+Question: A 60 W light bulb is left on for 5 minutes. How much
+          energy is transferred?
+
+Given:   P = 60 W,   t = 5 min = 300 s
+Formula: P = E / t   →   E = P × t
+Working: E = 60 × 300
+           = 18 000 J
+           = 18 kJ
+
+Answer:  18 000 J  (18 kJ)
+</pre>
+
+<h3>Worked Example 4 — Power of a Person Climbing Stairs</h3>
+<pre>
+Question: A person of mass 60 kg climbs 30 steps, each 0.2 m high,
+          in 10 seconds. Calculate (a) the work done against gravity,
+          and (b) their average power.
+
+Given:   m = 60 kg,   number of steps × height = 30 × 0.2 = 6 m
+         g = 9.8 N/kg,   t = 10 s
+
+(a) Work done = force × distance = weight × height gained
+    Weight = m × g = 60 × 9.8 = 588 N
+    W = F × d = 588 × 6 = 3528 J
+
+(b) Power   = energy / time
+    P = 3528 ÷ 10
+      = 352.8 W
+
+Answer:  (a) 3528 J    (b) 352.8 W (≈ 350 W)
+
+For comparison: a professional cyclist sustains ~400 W for
+an hour; an elite sprinter peaks briefly above 2000 W.
+</pre>
+
+<div class="exam-tip">If a question asks for the <strong>useful</strong> power output, make sure you use the useful energy output &mdash; not the total energy input. If the device is 60% efficient and uses 100 W from the mains, its useful power output is only 60 W. Units: always convert minutes and hours to seconds before substituting into <code>P = E / t</code>. Forgetting this is a very common source of lost marks.</div>
+
+<h2>P8.5 Efficiency</h2>
+<div class="definition">
+    <strong>Efficiency</strong> is the proportion of input energy that is transferred usefully.<br><br>
+    <code>efficiency = useful output energy transfer &divide; total input energy transfer</code><br><br>
+    It can also be calculated using power:<br>
+    <code>efficiency = useful output power &divide; total input power</code><br><br>
+    Efficiency is a ratio, so it has no units. It is expressed as a decimal (0 to 1) or multiplied by 100 to give a percentage (0% to 100%).
+</div>
+
+<h3>Worked Example 5 — Efficiency</h3>
+<pre>
+Question: An electric motor is supplied with 100 J of electrical
+          energy. It transfers 60 J usefully as kinetic energy.
+          Calculate its efficiency.
+
+Given:   Useful output = 60 J,   Total input = 100 J
+Formula: efficiency = useful output ÷ total input
+Working: efficiency = 60 ÷ 100
+                    = 0.6
+                    = 60%
+
+Where did the other 40 J go?
+  → 40 J dissipated as thermal energy (friction in bearings,
+     heating of coils) and some as sound.
+</pre>
+
+<h2>Key Points Summary</h2>
+<ul>
+  <li>Work done = force × distance moved in the direction of the force. 1 J = 1 N m.</li>
+  <li>Work done = energy transferred.</li>
+  <li>Kinetic energy = ½ × m × v². Change in gravitational potential energy = m × g × Δh.</li>
+  <li>Power is the rate of doing work: P = E ÷ t. 1 W = 1 J/s.</li>
+  <li>Friction and air resistance mean every machine wastes some energy, mostly by heating.</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — Edexcel GCSE Combined Science — P5 Light and the Electromagnetic Spectrum</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>P5 Light and the Electromagnetic Spectrum</h1>
+<p class="spec-ref">Edexcel GCSE (9-1) Combined Science (1SC0) &mdash; Physics Paper 1</p>
+
+<h2>P5.1 The Electromagnetic Spectrum</h2>
+<div class="definition">
+    The <strong>electromagnetic (EM) spectrum</strong> is the entire range of electromagnetic waves, ordered by wavelength or frequency. All EM waves are transverse, are produced by oscillating electric and magnetic fields, and travel at the speed of light in vacuum (<strong>3 × 10⁸ m/s</strong>).
+</div>
+
+<h3>Order of the EM Spectrum (Long to Short Wavelength)</h3>
+<p>From longest wavelength to shortest (or lowest to highest frequency):</p>
+
+<ol>
+    <li><strong>Radio waves</strong> — lowest frequency, longest wavelength</li>
+    <li><strong>Microwaves</strong></li>
+    <li><strong>Infrared (heat) radiation</strong></li>
+    <li><strong>Visible light</strong> (narrow band: red → orange → yellow → green → blue → indigo → violet)</li>
+    <li><strong>Ultraviolet (UV)</strong></li>
+    <li><strong>X-rays</strong></li>
+    <li><strong>Gamma (γ) rays</strong> — highest frequency, shortest wavelength</li>
+</ol>
+
+<h3>Key Property: Constant Speed</h3>
+<p>All EM waves travel at the same speed in vacuum: <strong>c = 3 × 10⁸ m/s</strong>. Since <code>v = f × λ</code>, waves with higher frequency have shorter wavelength, and vice versa.</p>
+
+<h3>Uses of the EM Spectrum</h3>
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Wavelength (approx)</th>
+        <th>Uses</th>
+    </tr>
+    <tr>
+        <td><strong>Radio waves</strong></td>
+        <td>1 m – 1 km (and longer)</td>
+        <td>Television and radio</td>
+    </tr>
+    <tr>
+        <td><strong>Microwaves</strong></td>
+        <td>1 mm – 1 m</td>
+        <td>Satellite communication (TV, phones), microwave ovens (heat water molecules), radar</td>
+    </tr>
+    <tr>
+        <td><strong>Infrared (IR)</strong></td>
+        <td>700 nm – 1 mm</td>
+        <td>Electric heaters, cooking food, infrared cameras</td>
+    </tr>
+    <tr>
+        <td><strong>Visible light</strong></td>
+        <td>380 – 700 nm</td>
+        <td>Fibre optic communications</td>
+    </tr>
+    <tr>
+        <td><strong>Ultraviolet (UV)</strong></td>
+        <td>10 – 380 nm</td>
+        <td>Fluorescent lamps, sunbeds, sterilisation (kill bacteria), security marks (invisible inks), tanning</td>
+    </tr>
+    <tr>
+        <td><strong>X-rays</strong></td>
+        <td>0.01 – 10 nm</td>
+        <td>Medical imaging (X-ray photographs of bones/lungs), airport security scanners, industrial inspection</td>
+    </tr>
+    <tr>
+        <td><strong>Gamma rays</strong></td>
+        <td>&lt; 0.01 nm</td>
+        <td>Cancer treatment (radiotherapy), sterilising medical equipment, medical tracers, nuclear research</td>
+    </tr>
+</table>
+
+<h3>Why Each Wave Suits Its Use (Higher)</h3>
+<table>
+    <tr><th>Wave</th><th>Why it is suitable</th></tr>
+    <tr><td>Radio waves</td><td>Travel long distances through air and can spread around hills and buildings</td></tr>
+    <tr><td>Microwaves</td><td>Some pass through the atmosphere to reach satellites; some are absorbed by water in food and heat it</td></tr>
+    <tr><td>Infrared</td><td>Absorbed by the surface of food and objects, so it warms them; given out by warm objects, so cameras can detect it</td></tr>
+    <tr><td>Visible light</td><td>Passes along glass fibres with little loss, and carries a lot of information</td></tr>
+    <tr><td>Ultraviolet</td><td>Makes some coatings glow, so lamps can give out visible light without wasting much energy as heat</td></tr>
+    <tr><td>X-rays</td><td>Pass through soft tissue but are absorbed by bone, so they make an image of the inside of the body</td></tr>
+    <tr><td>Gamma rays</td><td>Pass right through the body, so tracers can be detected outside it; high doses kill cancer cells</td></tr>
+</table>
+
+<h3>Making and Detecting Radio Waves (Higher)</h3>
+<p>Radio waves can be produced by <strong>oscillations in electrical circuits</strong>. When radio waves are absorbed by an aerial, they can create an <strong>alternating current</strong> in it with the <strong>same frequency</strong> as the wave. This is how a radio picks up a signal.</p>
+
+<h3>Where Electromagnetic Waves Come From</h3>
+<p>Changes in <strong>atoms</strong> and in the <strong>nuclei</strong> of atoms can make electromagnetic waves be given out or absorbed, over a wide range of frequencies. <strong>Gamma rays</strong> come from changes in the <strong>nucleus</strong>.</p>
+
+<h3>Dangers of EM Radiation (Higher Frequency = More Dangerous)</h3>
+<div class="definition">
+    <strong>Ultraviolet, X-rays and gamma rays</strong> can harm human tissue. How much harm they do depends on the <strong>type</strong> of radiation and the size of the <strong>dose</strong>. X-rays and gamma rays are <strong>ionising</strong>: they can knock electrons off atoms, which can change (mutate) genes and cause cancer.
+</div>
+
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Danger</th>
+    </tr>
+    <tr>
+        <td><strong>Ultraviolet</strong></td>
+        <td>Makes skin age early and increases the risk of <strong>skin cancer</strong>. It can also damage the eyes.</td>
+    </tr>
+    <tr>
+        <td><strong>X-rays and Gamma rays</strong></td>
+        <td>Ionising radiation causes DNA damage → mutations → cancer. Acute exposure causes radiation sickness. Can damage bone marrow and reproductive organs.</td>
+    </tr>
+</table>
+
+<h2>P5.2 Refraction of Light</h2>
+<p>Light travels more slowly in glass and water than in air. When a ray goes from air into glass at an angle, it slows down and bends <strong>towards the normal</strong>. When it leaves the glass, it speeds up and bends <strong>away from the normal</strong>. A ray along the normal does not bend.</p>
+<p>Different wavelengths are slowed by slightly different amounts, so a prism spreads white light into a spectrum. Violet is refracted most and red least.</p>
+
+<h2>P5.3 Core Practical: Refraction in a Glass Block</h2>
+<div class="apparatus">Rectangular glass block, ray box with slit, protractor, white paper, sharp pencil, ruler.</div>
+
+<h3>Method</h3>
+<ol>
+  <li>Place the block on white paper; draw round it.</li>
+  <li>Shine a ray into the block at an angle. Mark three points on the incident ray before the block and three after exit.</li>
+  <li>Remove the block; draw the incident, refracted and emerging rays.</li>
+  <li>Draw the normal at the point of entry; measure angle of incidence (i) and angle of refraction (r).</li>
+  <li>Repeat for at least 6 different values of i from 10° to 70°.</li>
+  <li>Plot sin i against sin r — the gradient = refractive index (extension).</li>
+</ol>
+
+<h3>What you should see</h3>
+<ul>
+  <li>Entering the glass (air → glass), light slows down and bends <strong>towards</strong> the normal, so r is smaller than i.</li>
+  <li>Leaving the glass (glass → air), light speeds up and bends <strong>away from</strong> the normal. The emerging ray is parallel to the incident ray.</li>
+  <li>A ray along the normal (i = 0°) passes straight through without changing direction.</li>
+</ul>
+
+<div class="safety">The ray box gets hot — let it cool before handling. Work in a dimmed room carefully, keeping bags and stools out of walkways.</div>
+<div class="exam-tip">Always measure angles <strong>from the normal</strong>, not from the surface. Use a sharp pencil for accurate ray lines.</div>
+
+<!-- ─── CP4 ─── -->
+
+<h2>Key Points Summary</h2>
+<ul>
+  <li>Electromagnetic waves are transverse and all travel at the same speed in a vacuum.</li>
+  <li>Order from longest wavelength: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.</li>
+  <li>Our eyes detect only visible light.</li>
+  <li>The higher the frequency, the greater the possible danger.</li>
+  <li>Microwaves heat cells inside the body, infrared burns skin, ultraviolet damages skin and eyes, and X-rays and gamma rays can cause mutations.</li>
+  <li>Radio waves are produced by, and can cause, oscillations in electrical circuits (Higher).</li>
+</ul>
+
+</div>
+</body>
+</html>

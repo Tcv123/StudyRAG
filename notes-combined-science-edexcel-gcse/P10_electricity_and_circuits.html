@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — Edexcel GCSE Combined Science — P10 Electricity and Circuits</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>P10 Electricity and Circuits</h1>
+<p class="spec-ref">Edexcel GCSE (9-1) Combined Science (1SC0) &mdash; Physics Paper 2</p>
+
+<h2>P10.1 Circuit Symbols</h2>
+<p>You must be able to recognise, draw, and understand all of these circuit symbols. The exam often includes circuits you have not seen before &mdash; reading them correctly depends on knowing your symbols.</p>
+
+<!-- SVG 1: Circuit symbols grid -->
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circuit symbols you need to know" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Circuit symbols you need to know</text>
+<line x1="50" y1="80" x2="79" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="111" y1="80" x2="140" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="79" y1="80" x2="108" y2="64" stroke="#1e40af" stroke-width="2"/><circle cx="79" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><circle cx="111" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="95" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Switch (open)</text>
+<line x1="220" y1="80" x2="310" y2="80" stroke="#1e40af" stroke-width="2"/><circle cx="249" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><circle cx="281" cy="80" r="3" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="265" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Switch (closed)</text>
+<line x1="390" y1="80" x2="430" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="440" y1="80" x2="480" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="430" y1="65" x2="430" y2="95" stroke="#1e40af" stroke-width="2"/><line x1="440" y1="72" x2="440" y2="88" stroke="#1e40af" stroke-width="5"/><text x="435" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Cell</text>
+<line x1="560" y1="80" x2="582" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="628" y1="80" x2="650" y2="80" stroke="#1e40af" stroke-width="2"/><line x1="594" y1="80" x2="616" y2="80" stroke="#1e40af" stroke-width="2" stroke-dasharray="4 4"/><line x1="582" y1="65" x2="582" y2="95" stroke="#1e40af" stroke-width="2"/><line x1="592" y1="72" x2="592" y2="88" stroke="#1e40af" stroke-width="5"/><line x1="618" y1="65" x2="618" y2="95" stroke="#1e40af" stroke-width="2"/><line x1="628" y1="72" x2="628" y2="88" stroke="#1e40af" stroke-width="5"/><text x="605" y="122" text-anchor="middle" font-size="14" fill="#1f2937">Battery</text>
+<line x1="50" y1="175" x2="140" y2="175" stroke="#1e40af" stroke-width="2"/><rect x="67" y="164" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="95" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Resistor</text>
+<line x1="220" y1="175" x2="310" y2="175" stroke="#1e40af" stroke-width="2"/><rect x="237" y="164" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="241" y1="196" x2="285.7" y2="157.6" stroke="#1e40af" stroke-width="2"/><polygon points="291,153 280.5,156.1 286.3,162.9" fill="#1e40af"/><text x="265" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Variable resistor</text>
+<rect x="407" y="164" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="390" y1="175" x2="480" y2="175" stroke="#1e40af" stroke-width="2"/><text x="435" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Fuse</text>
+<line x1="560" y1="175" x2="650" y2="175" stroke="#1e40af" stroke-width="2"/><circle cx="605" cy="175" r="15" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="594.4" y1="164.4" x2="615.6" y2="185.6" stroke="#1e40af" stroke-width="2"/><line x1="594.4" y1="185.6" x2="615.6" y2="164.4" stroke="#1e40af" stroke-width="2"/><text x="605" y="217" text-anchor="middle" font-size="14" fill="#1f2937">Lamp</text>
+<line x1="50" y1="270" x2="140" y2="270" stroke="#1e40af" stroke-width="2"/><circle cx="95" cy="270" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="95" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">A</text><text x="95" y="312" text-anchor="middle" font-size="14" fill="#1f2937">Ammeter</text>
+<line x1="220" y1="270" x2="310" y2="270" stroke="#1e40af" stroke-width="2"/><circle cx="265" cy="270" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="265" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">V</text><text x="265" y="312" text-anchor="middle" font-size="14" fill="#1f2937">Voltmeter</text>
+<line x1="390" y1="270" x2="480" y2="270" stroke="#1e40af" stroke-width="2"/><polygon points="425,259 425,281 444,270" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="444" y1="259" x2="444" y2="281" stroke="#1e40af" stroke-width="2"/><line x1="425" y1="270" x2="444" y2="270" stroke="#1e40af" stroke-width="2"/><text x="435" y="312" text-anchor="middle" font-size="14" fill="#1f2937">Diode</text>
+<line x1="560" y1="270" x2="650" y2="270" stroke="#1e40af" stroke-width="2"/><polygon points="595,259 595,281 614,270" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="614" y1="259" x2="614" y2="281" stroke="#1e40af" stroke-width="2"/><line x1="595" y1="270" x2="614" y2="270" stroke="#1e40af" stroke-width="2"/><line x1="607" y1="257" x2="614.4" y2="248.3" stroke="#1e40af" stroke-width="1.5"/><polygon points="619,243 609.1,247.7 615.9,253.5" fill="#1e40af"/><line x1="618" y1="259" x2="625.4" y2="250.3" stroke="#1e40af" stroke-width="1.5"/><polygon points="630,245 620.1,249.7 626.9,255.5" fill="#1e40af"/><text x="605" y="312" text-anchor="middle" font-size="14" fill="#1f2937">LED</text>
+<line x1="50" y1="365" x2="140" y2="365" stroke="#1e40af" stroke-width="2"/><rect x="67" y="354" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="59" y1="385" x2="73" y2="385" stroke="#1e40af" stroke-width="2"/><line x1="73" y1="385" x2="119" y2="345" stroke="#1e40af" stroke-width="2"/><text x="95" y="407" text-anchor="middle" font-size="14" fill="#1f2937">Thermistor</text>
+<line x1="220" y1="365" x2="310" y2="365" stroke="#1e40af" stroke-width="2"/><rect x="237" y="354" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/><line x1="241" y1="332" x2="250.7" y2="344.5" stroke="#1e40af" stroke-width="1.5"/><polygon points="255,350 252.4,339.3 245.3,344.8" fill="#1e40af"/><line x1="257" y1="332" x2="266.7" y2="344.5" stroke="#1e40af" stroke-width="1.5"/><polygon points="271,350 268.4,339.3 261.3,344.8" fill="#1e40af"/><text x="265" y="407" text-anchor="middle" font-size="14" fill="#1f2937">LDR</text>
+</svg>
+
+<div class="definition">
+    A <strong>circuit symbol</strong> is a standardised graphical representation of a component. Using standard symbols allows circuits to be drawn, shared, and understood by anyone, anywhere, regardless of language. All symbols in the grid above are defined by British Standards (BS 3939) and used worldwide.
+</div>
+
+<h2>P10.2 Current and Charge</h2>
+<div class="definition">
+    <strong>Electric current</strong> is the rate of flow of electric charge. It is measured in <strong>amperes (A)</strong>.<br><br>
+    <code>I = Q / t</code><br><br>
+    where <code>I</code> = current in amperes (A), <code>Q</code> = charge in coulombs (C), <code>t</code> = time in seconds (s).
+</div>
+
+<p>One ampere means one coulomb of charge flowing past a point in the circuit every second. A smartphone charger delivers around 2 A; a kettle draws around 13 A; a small LED might use only 10 mA (milliamps = 0.01 A).</p>
+
+<div class="definition">
+    In a <strong>series circuit</strong>, there is only one path for the current. The same current flows through every component &mdash; charge flows out of one end of a battery, through all the components in sequence, and back into the other end.
+</div>
+
+<p>This is a key fact: in a series loop, <code>I</code> is identical at every point. If you measure the current through a lamp, then measure it again after the lamp, you will get the same value. Charge cannot accumulate anywhere &mdash; it must enter and leave every component at the same rate.</p>
+
+<h3>Worked Example 1 — Charge and Current</h3>
+<pre>
+Question: A 2 A current flows for 30 seconds. How much charge
+          has been transferred?
+
+Given:   I = 2 A,   t = 30 s
+Formula: I = Q / t   →   Q = I × t
+Working: Q = 2 × 30
+           = 60 C
+
+Answer:  60 coulombs (C)
+</pre>
+
+<div class="exam-tip">Remember that 1 coulomb is quite a large amount of charge. A typical AA battery contains about 7000 C (roughly 2 amp-hours; 1 Ah = 1 A × 3600 s = 3600 C). Always use seconds, not minutes or hours, in the formula <code>Q = I t</code> unless the question specifically gives time in other units.</div>
+
+<h2>P10.3 Potential Difference and Resistance</h2>
+<div class="definition">
+    <strong>Potential difference (voltage)</strong> is the energy transferred per unit charge. Symbol: <code>V</code>, measured in <strong>volts (V)</strong>.<br><br>
+    <code>V = W / Q</code><br><br>
+    where <code>V</code> = potential difference in volts (V), <code>W</code> = energy transferred (or work done) in joules (J), <code>Q</code> = charge in coulombs (C). Note: <code>1 V = 1 J/C</code>.
+</div>
+
+<p>A 12 V battery transfers 12 joules of energy to every coulomb of charge that flows through it. A 230 V mains socket transfers 230 joules per coulomb. This is why high voltages are dangerous &mdash; they transfer large amounts of energy to charge carriers (and, if you touch them, to you).</p>
+
+<div class="definition">
+    <strong>Resistance</strong> is a measure of how much a component opposes the flow of current. Symbol: <code>R</code>, measured in <strong>ohms (Ω)</strong>.
+</div>
+
+<div class="definition">
+    <strong>Ohm's Law:</strong> For a component at constant temperature,<br>
+    <code>V = I R</code><br><br>
+    where <code>V</code> = potential difference (V), <code>I</code> = current (A), <code>R</code> = resistance (Ω).
+</div>
+
+<p>Ohm's Law is an experimental relationship, not a law of nature. It works for many materials (copper wire, a resistor) at constant temperature. But it fails for filament lamps (resistance increases as it heats), diodes (resistance depends on direction), and many other real devices.</p>
+
+<h3>Measuring Resistance in a Circuit</h3>
+<p>To measure the resistance of a component, we need to know both the voltage across it and the current through it. The standard circuit for this is:</p>
+
+<!-- SVG 2: Circuit to measure resistance -->
+<svg viewBox="0 0 560 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Finding resistance: ammeter in series, voltmeter in parallel" style="width:100%;max-width:560px;margin:20px auto;display:block;">
+<text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Finding resistance: ammeter in series, voltmeter in parallel</text>
+<line x1="255" y1="60" x2="100" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="60" x2="100" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="170" x2="460" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="170" x2="460" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="60" x2="265" y2="60" stroke="#1e40af" stroke-width="2"/>
+<rect x="256" y="55" width="8" height="10" fill="#fff"/>
+<line x1="255" y1="45" x2="255" y2="75" stroke="#1e40af" stroke-width="2"/><line x1="265" y1="52" x2="265" y2="68" stroke="#1e40af" stroke-width="5"/>
+<circle cx="180" cy="170" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="180" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">A</text>
+<line x1="260" y1="170" x2="260" y2="225" stroke="#1e40af" stroke-width="2"/><line x1="260" y1="225" x2="420" y2="225" stroke="#1e40af" stroke-width="2"/><line x1="420" y1="225" x2="420" y2="170" stroke="#1e40af" stroke-width="2"/>
+<rect x="312" y="159" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<circle cx="340" cy="225" r="17" fill="#fff" stroke="#1e40af" stroke-width="2"/><text x="340" y="230" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">V</text>
+<text x="340" y="150" text-anchor="middle" font-size="13" fill="#1f2937">component being tested</text>
+</svg>
+
+<h3>Worked Example 2 — Ohm's Law</h3>
+<pre>
+Question: A filament lamp is connected to a 12 V power supply.
+          The ammeter reads 0.5 A. Calculate its resistance.
+
+Given:   V = 12 V,   I = 0.5 A
+Formula: V = I R   →   R = V / I
+Working: R = 12 ÷ 0.5
+           = 24 Ω
+
+Answer:  24 ohms
+</pre>
+
+<h2>P10.4 Series and Parallel Circuits</h2>
+<h3>Series Circuits</h3>
+<div class="definition">
+    In a <strong>series circuit</strong>, components are connected one after another in a single loop. There is only one path for the current.
+
+    <ul style="margin-top:10px;">
+        <li><strong>Current:</strong> The same current flows through every component. <code>I = I<sub>1</sub> = I<sub>2</sub> = I<sub>3</sub></code></li>
+        <li><strong>Voltage:</strong> The supply voltage is divided among the components. <code>V<sub>supply</sub> = V<sub>1</sub> + V<sub>2</sub> + V<sub>3</sub></code></li>
+        <li><strong>Resistance:</strong> Resistances add. <code>R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> + …</code></li>
+    </ul>
+</div>
+
+<!-- SVG 6: Series circuit -->
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Series circuit" style="width:100%;max-width:560px;margin:20px auto;display:block;">
+<text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Series circuit</text>
+<line x1="255" y1="60" x2="100" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="60" x2="100" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="170" x2="460" y2="170" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="170" x2="460" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="60" x2="265" y2="60" stroke="#1e40af" stroke-width="2"/>
+<line x1="255" y1="45" x2="255" y2="75" stroke="#1e40af" stroke-width="2"/><line x1="265" y1="52" x2="265" y2="68" stroke="#1e40af" stroke-width="5"/>
+<text x="260" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">9 V</text>
+<rect x="172" y="159" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<rect x="322" y="159" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<text x="200" y="150" text-anchor="middle" font-size="14" fill="#1f2937">3 Ω</text>
+<text x="350" y="150" text-anchor="middle" font-size="14" fill="#1f2937">6 Ω</text>
+<text x="280" y="205" text-anchor="middle" font-size="14" fill="#1f2937">Total resistance = 3 + 6 = 9 Ω, so current = 9 ÷ 9 = 1 A everywhere</text>
+<text x="280" y="228" text-anchor="middle" font-size="14" fill="#1f2937">P.d. across 3 Ω = 1 × 3 = 3 V. P.d. across 6 Ω = 1 × 6 = 6 V. Total 9 V.</text>
+</svg>
+
+<h3>Parallel Circuits</h3>
+<div class="definition">
+    In a <strong>parallel circuit</strong>, components are connected across each other so that there are multiple paths for the current.
+
+    <ul style="margin-top:10px;">
+        <li><strong>Voltage:</strong> The same voltage appears across each component. <code>V = V<sub>1</sub> = V<sub>2</sub> = V<sub>3</sub></code></li>
+        <li><strong>Current:</strong> The total current is divided among the branches. <code>I<sub>total</sub> = I<sub>1</sub> + I<sub>2</sub> + I<sub>3</sub> + …</code></li>
+        </ul>
+</div>
+
+<!-- SVG 7: Parallel circuit -->
+<svg viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallel circuit" style="width:100%;max-width:560px;margin:20px auto;display:block;">
+<text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Parallel circuit</text>
+<line x1="255" y1="60" x2="100" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="60" x2="100" y2="150" stroke="#1e40af" stroke-width="2"/><line x1="100" y1="150" x2="180" y2="150" stroke="#1e40af" stroke-width="2"/>
+<line x1="265" y1="60" x2="460" y2="60" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="60" x2="460" y2="150" stroke="#1e40af" stroke-width="2"/><line x1="460" y1="150" x2="380" y2="150" stroke="#1e40af" stroke-width="2"/>
+<line x1="255" y1="45" x2="255" y2="75" stroke="#1e40af" stroke-width="2"/><line x1="265" y1="52" x2="265" y2="68" stroke="#1e40af" stroke-width="5"/>
+<text x="260" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">12 V</text>
+<line x1="180" y1="120" x2="380" y2="120" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="190" x2="380" y2="190" stroke="#1e40af" stroke-width="2"/>
+<line x1="180" y1="120" x2="180" y2="190" stroke="#1e40af" stroke-width="2"/>
+<line x1="380" y1="120" x2="380" y2="190" stroke="#1e40af" stroke-width="2"/>
+<rect x="252" y="109" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<rect x="252" y="179" width="56" height="22" rx="0" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+<text x="350" y="112" text-anchor="middle" font-size="14" fill="#1f2937">4 Ω</text>
+<text x="350" y="182" text-anchor="middle" font-size="14" fill="#1f2937">12 Ω</text>
+<circle cx="180" cy="150" r="4" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
+<circle cx="380" cy="150" r="4" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
+<text x="280" y="245" text-anchor="middle" font-size="14" fill="#1f2937">Each branch has the full 12 V</text>
+<text x="280" y="268" text-anchor="middle" font-size="14" fill="#1f2937">Currents: 12 ÷ 4 = 3 A and 12 ÷ 12 = 1 A, so 4 A from the battery</text>
+</svg>
+
+<h3>Worked Example 3 — Series Resistance</h3>
+<pre>
+Question: Three resistors of 5 Ω, 10 Ω, and 15 Ω are connected
+          in series to a 60 V supply. Calculate the total
+          resistance and the current.
+
+Given:   R₁ = 5 Ω,   R₂ = 10 Ω,   R₃ = 15 Ω,   V = 60 V
+Formula: R_total = R₁ + R₂ + R₃
+Working: R_total = 5 + 10 + 15
+                 = 30 Ω
+         I = V / R_total
+           = 60 / 30
+           = 2 A
+
+Answer:  R_total = 30 Ω,   I = 2 A (through all three)
+</pre>
+
+<h3>Worked Example 4 — Parallel Resistance and Current Division</h3>
+<pre>
+Question: Two resistors, 4 Ω and 12 Ω, are connected in parallel
+          to a 12 V supply. Find the current in each branch and
+          the total current from the supply.
+
+Each branch gets the full 12 V, so use I = V / R on each one.
+
+    I₁ = 12 / 4  = 3 A
+    I₂ = 12 / 12 = 1 A
+    I_total = 3 + 1 = 4 A
+
+Answer: 3 A and 1 A in the branches, 4 A in total
+
+What this tells you: the supply gives 4 A at 12 V, so the total
+resistance is 12 / 4 = 3 Ω. That is less than the smaller resistor.
+</pre>
+
+<div class="exam-tip">You do <strong>not</strong> have to calculate the total resistance of resistors in parallel. You do have to <strong>explain</strong> why it goes down: each extra branch gives the charge another path, so the total current from the supply is bigger for the same potential difference, and R = V &divide; I gets smaller. In series, the charge has to pass through every resistor in turn, so each one added makes the total bigger.</div>
+
+<h2>P10.5 How Current Changes with Potential Difference</h2>
+<p>An I-V characteristic graph plots current (I) on the vertical axis and voltage (V) on the horizontal axis. The shape of the graph reveals how the resistance of a component changes with voltage.</p>
+
+<!-- SVG 3: I-V curves for three components -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="I-V graphs" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">I-V graphs</text>
+<line x1="30" y1="140" x2="210" y2="140" stroke="#1f2937" stroke-width="1.5"/><line x1="120" y1="230" x2="120" y2="50" stroke="#1f2937" stroke-width="1.5"/><text x="204" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">V</text><text x="134" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">I</text><polyline points="45,215 47.5,212.5 50,210 52.5,207.5 55,205 57.5,202.5 60,200 62.5,197.5 65,195 67.5,192.5 70,190 72.5,187.5 75,185 77.5,182.5 80,180 82.5,177.5 85,175 87.5,172.5 90,170 92.5,167.5 95,165 97.5,162.5 100,160 102.5,157.5 105,155 107.5,152.5 110,150 112.5,147.5 115,145 117.5,142.5 120,140 122.5,137.5 125,135 127.5,132.5 130,130 132.5,127.5 135,125 137.5,122.5 140,120 142.5,117.5 145,115 147.5,112.5 150,110 152.5,107.5 155,105 157.5,102.5 160,100 162.5,97.5 165,95 167.5,92.5 170,90 172.5,87.5 175,85 177.5,82.5 180,80 182.5,77.5 185,75 187.5,72.5 190,70 192.5,67.5 195,65" fill="none" stroke="#2563eb" stroke-width="3"/><text x="120" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Resistor</text>
+<line x1="260" y1="140" x2="440" y2="140" stroke="#1f2937" stroke-width="1.5"/><line x1="350" y1="230" x2="350" y2="50" stroke="#1f2937" stroke-width="1.5"/><text x="434" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">V</text><text x="364" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">I</text><polyline points="270,217.9 272.7,217.2 275.3,216.4 278,215.5 280.7,214.6 283.3,213.6 286,212.6 288.7,211.4 291.3,210.2 294,208.9 296.7,207.4 299.3,205.9 302,204.2 304.7,202.4 307.3,200.5 310,198.5 312.7,196.2 315.3,193.9 318,191.3 320.7,188.5 323.3,185.5 326,182.3 328.7,178.9 331.3,175.2 334,171.2 336.7,166.9 339.3,162.3 342,157.3 344.7,152 347.3,146.2 350,140 352.7,133.8 355.3,128 358,122.7 360.7,117.7 363.3,113.1 366,108.8 368.7,104.8 371.3,101.1 374,97.7 376.7,94.5 379.3,91.5 382,88.7 384.7,86.1 387.3,83.8 390,81.5 392.7,79.5 395.3,77.6 398,75.8 400.7,74.1 403.3,72.6 406,71.1 408.7,69.8 411.3,68.6 414,67.4 416.7,66.4 419.3,65.4 422,64.5 424.7,63.6 427.3,62.8 430,62.1" fill="none" stroke="#2563eb" stroke-width="3"/><text x="350" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Filament lamp</text>
+<line x1="490" y1="140" x2="670" y2="140" stroke="#1f2937" stroke-width="1.5"/><line x1="580" y1="230" x2="580" y2="50" stroke="#1f2937" stroke-width="1.5"/><text x="664" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">V</text><text x="594" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">I</text><polyline points="500,140 502.3,140 504.7,140 507,140 509.3,140 511.7,140 514,140 516.3,140 518.7,140 521,140 523.3,140 525.7,140 528,140 530.3,140 532.7,140 535,140 537.3,140 539.7,140 542,140 544.3,140 546.7,140 549,140 551.3,140 553.7,140 556,140 558.3,140 560.7,140 563,140 565.3,140 567.7,140 570,140 572.3,140 574.7,140 577,140 579.3,140 581.7,140 584,140 586.3,140 588.7,140 591,140 593.3,140 595.7,140 598,140 600.3,140 602.7,140 605,140 607.3,140 609.7,140 612,140 614.3,140 616.7,139.7 619,137.1 621.3,132.6 623.7,126.8 626,119.8 628.3,111.7 630.7,102.7 633,92.8 635.3,82 637.7,70.4 640,58" fill="none" stroke="#2563eb" stroke-width="3"/><text x="580" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Diode</text>
+<text x="120" y="280" text-anchor="middle" font-size="12" fill="#6b7280">resistance stays the same</text>
+<text x="350" y="280" text-anchor="middle" font-size="12" fill="#6b7280">resistance rises as it heats up</text>
+<text x="580" y="280" text-anchor="middle" font-size="12" fill="#6b7280">current flows one way only</text>
+</svg>
+
+<h3>Key Points on I-V Characteristics</h3>
+<div class="definition">
+    A <strong>fixed resistor</strong> is <strong>ohmic</strong> &mdash; its I-V graph is a straight line through the origin. Its resistance is constant and does not change with voltage or current (provided temperature is held constant).
+</div>
+
+<div class="definition">
+    A <strong>filament lamp</strong> is <strong>non-ohmic</strong> &mdash; its I-V graph is a curve whose gradient decreases as the p.d. increases (it flattens off). As the lamp gets brighter, its filament heats up, its resistance increases, and more voltage is needed to drive the same current. At low voltages, the filament is cool and resistance is low; at high voltages, it is hot and resistance is high.
+</div>
+
+<div class="definition">
+    A <strong>diode</strong> is a one-way valve for current. When biased forward (positive end toward positive terminal), it conducts readily (low resistance, steep curve). When biased reverse (negative end toward positive terminal), it blocks current almost completely (very high resistance, flat curve at zero current). A diode turns on sharply at a threshold voltage (about 0.6 V for silicon).
+</div>
+
+<h3>Light-Dependent Resistor (LDR)</h3>
+<p>An LDR (or photoresistor) changes resistance depending on the light falling on it. In darkness, its resistance is very high (mega-ohms); in bright light, it drops to a few hundred ohms. This is used in automatic lighting systems, security lights, and camera light meters.</p>
+
+<!-- SVG 4: LDR resistance vs. light intensity -->
+<svg viewBox="0 0 520 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LDR: resistance falls as light gets brighter" style="width:100%;max-width:520px;margin:20px auto;display:block;">
+<text x="260" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">LDR: resistance falls as light gets brighter</text>
+<line x1="90" y1="260" x2="463" y2="260" stroke="#1f2937" stroke-width="2"/><polygon points="470,260 460,255.5 460,264.5" fill="#1f2937"/><line x1="90" y1="260" x2="90" y2="57" stroke="#1f2937" stroke-width="2"/><polygon points="90,50 85.5,60 94.5,60" fill="#1f2937"/><text x="280" y="302" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Light intensity</text><text transform="translate(44,155) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Resistance</text>
+<polyline points="100,65 105.8,76.9 111.7,88.1 117.5,98.5 123.3,108.3 129.2,117.4 135,126 140.8,134 146.7,141.5 152.5,148.5 158.3,155 164.2,161.1 170,166.9 175.8,172.2 181.7,177.3 187.5,181.9 193.3,186.3 199.2,190.4 205,194.3 210.8,197.9 216.7,201.2 222.5,204.4 228.3,207.3 234.2,210.1 240,212.6 245.8,215.1 251.7,217.3 257.5,219.4 263.3,221.4 269.2,223.2 275,225 280.8,226.6 286.7,228.1 292.5,229.5 298.3,230.8 304.2,232.1 310,233.2 315.8,234.3 321.7,235.3 327.5,236.3 333.3,237.1 339.2,238 345,238.8 350.8,239.5 356.7,240.2 362.5,240.8 368.3,241.4 374.2,241.9 380,242.5 385.8,242.9 391.7,243.4 397.5,243.8 403.3,244.2 409.2,244.6 415,244.9 420.8,245.3 426.7,245.6 432.5,245.9 438.3,246.1 444.2,246.4 450,246.6" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="105" y="278" text-anchor="start" font-size="13" fill="#6b7280">dark</text>
+<text x="445" y="278" text-anchor="end" font-size="13" fill="#6b7280">bright</text>
+</svg>
+
+<h3>Thermistor</h3>
+<p>A thermistor is a resistor whose resistance changes with temperature. There are two types: NTC (negative temperature coefficient) thermistors have resistance that <em>decreases</em> with temperature (the common type); PTC thermistors increase resistance with temperature (rare, used in self-regulating heaters). For GCSE, assume NTC unless stated otherwise.</p>
+
+<!-- SVG 5: Thermistor resistance vs. temperature -->
+<svg viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;">
+  <text x="250" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">NTC thermistor: resistance decreases with temperature</text>
+
+  <!-- Axes -->
+  <line x1="80" y1="240" x2="80" y2="40" stroke="#374151" stroke-width="1.5"/>
+  <line x1="80" y1="240" x2="480" y2="240" stroke="#374151" stroke-width="1.5"/>
+
+  <!-- Labels -->
+  <text x="35" y="140" text-anchor="middle" font-size="10" fill="#374151" transform="rotate(-90 35 140)">Resistance (Ω)</text>
+  <text x="280" y="265" text-anchor="middle" font-size="10" fill="#374151">Temperature (°C)</text>
+
+  <!-- Scale -->
+  <text x="75" y="245" text-anchor="end" font-size="9" fill="#374151">0</text>
+  <text x="75" y="140" text-anchor="end" font-size="9" fill="#374151">5k</text>
+  <text x="75" y="60" text-anchor="end" font-size="9" fill="#374151">10k</text>
+
+  <text x="80" y="255" text-anchor="start" font-size="9" fill="#374151">−20</text>
+  <text x="460" y="255" text-anchor="end" font-size="9" fill="#374151">+80</text>
+
+  <!-- Grid -->
+  <line x1="80" y1="140" x2="480" y2="140" stroke="#e5e7eb" stroke-width="0.8"/>
+
+  <!-- Curve: decreasing (inverse power law) -->
+  <path d="M 90 50 Q 180 200 470 225" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+</svg>
+
+<h3>Using LDRs and Thermistors</h3>
+<table>
+    <tr><th>Component</th><th>What changes</th><th>Where it is used</th></tr>
+    <tr><td><strong>Thermistor</strong></td><td>Resistance falls as the temperature rises</td><td>Thermostats: the change in resistance switches heating on or off</td></tr>
+    <tr><td><strong>LDR</strong></td><td>Resistance falls as the light gets brighter</td><td>Lights that switch on when it gets dark</td></tr>
+</table>
+
+<p>In a <strong>series sensing circuit</strong>, the potential difference is shared in proportion to resistance. If an LDR is in series with a fixed resistor and it gets dark, the LDR's resistance goes up, so it takes a <strong>bigger share</strong> of the potential difference. A lamp connected across the LDR would then come on.</p>
+
+<h2>P10.6 Core Practical: Resistance, Lamps and Circuits</h2>
+<div class="apparatus">Cell(s) and battery pack (or variable DC power supply), ammeters, voltmeters, fixed resistor, filament lamps, variable resistor (rheostat), connecting leads and switch.</div>
+
+<h3>Part a — resistor and filament lamp</h3>
+<ol>
+  <li>Connect the component in series with the ammeter and variable resistor.</li>
+  <li>Connect the voltmeter in parallel across the component.</li>
+  <li>Adjust the variable resistor to get a range of currents; record V and I at each.</li>
+  <li>Reverse the connections to the cell to get negative values of V and I; repeat readings.</li>
+  <li>Replace the resistor with a filament lamp and repeat.</li>
+  <li>Plot I (y-axis) against V (x-axis) and calculate R = V / I for each pair of readings.</li>
+</ol>
+
+<span class="eq">V = I × R</span>
+
+<h3>Expected graphs</h3>
+<ul>
+  <li><strong>Resistor</strong>: straight line through origin (Ohm's law).</li>
+  <li><strong>Filament lamp</strong>: curve — resistance increases with temperature.</li>
+  <li><strong>Diode</strong> (not part of this core practical, but you must explain its I–V graph, 10.18): conducts above ≈ 0.6 V forward bias only; nearly no current otherwise.</li>
+</ul>
+
+<h3>Part b — series and parallel circuits</h3>
+<ol>
+  <li>Build a series circuit of two filament lamps (or resistors) with an ammeter. Measure the current at different points and use a voltmeter to measure the p.d. across each lamp and across the supply.</li>
+  <li>Build a parallel circuit with the same components, with ammeters in each branch and in the main circuit, and voltmeters across each lamp.</li>
+  <li>Compare the readings, and use V = I × R to work out the resistance of each lamp and of the whole circuit.</li>
+</ol>
+<ul>
+  <li><strong>Series</strong>: current is the same everywhere; the supply p.d. is shared between the components; total resistance is the sum of the individual resistances.</li>
+  <li><strong>Parallel</strong>: p.d. across each branch equals the supply p.d.; the branch currents add up to the total current; total resistance is less than the smallest branch resistance.</li>
+</ul>
+
+<div class="safety">Keep currents low and switch off between readings &mdash; resistors and lamps become hot.</div>
+
+<!-- ─── CP6 ─── -->
+
+<h2>P10.7 Energy and Power in Circuits</h2>
+<p>Electrical energy is transferred whenever current flows through a potential difference. The rate at which energy is transferred is power.</p>
+
+<div class="definition">
+    <strong>Electrical power:</strong> <code>P = V I</code><br><br>
+    where <code>P</code> = power in watts (W), <code>V</code> = potential difference (V), <code>I</code> = current (A).
+</div>
+
+<p>A 230 V kettle drawing 13 A consumes <code>P = 230 × 13 = 2990 W</code> (about 3 kW). A USB phone charger at 5 V, 2 A uses <code>P = 5 × 2 = 10 W</code>.</p>
+
+<div class="definition">
+    Putting V = I R into P = V I gives a second equation:<br>
+    <code>P = I² R</code><br>
+    This is the one to use for the energy wasted in cables: halving the current cuts the heating to a <strong>quarter</strong>.
+</div>
+
+<div class="definition">
+    <strong>Electrical energy:</strong> <code>E = P t = V I t = Q V</code><br><br>
+    where <code>E</code> = energy in joules (J), <code>t</code> = time in seconds (s), <code>Q</code> = charge in coulombs (C).
+</div>
+
+<h3>Worked Example 5 — Mains Power Calculation</h3>
+<pre>
+Question: A kettle is rated 230 V, 13 A. Calculate its power
+          rating and the energy transferred in 30 seconds.
+
+Given:   V = 230 V,   I = 13 A,   t = 30 s
+Formula: P = V I
+         E = P t
+Working: P = 230 × 13
+           = 2990 W (≈ 3.0 kW)
+         E = 2990 × 30
+           = 89 700 J (≈ 90 kJ or 0.090 MJ)
+
+Answer:  Power = 2990 W (3.0 kW),   Energy = 89 700 J (90 kJ)
+</pre>
+
+<h3>The Heating Effect of a Current</h3>
+<p>When electrons flow through a metal, they collide with the ions in the lattice. Energy is transferred to the ions, so they vibrate more and the metal gets hotter.</p>
+<ul>
+  <li><strong>Useful</strong>: kettles, toasters, hair dryers and electric fires.</li>
+  <li><strong>Not useful</strong>: wires, computers and motors warm up and waste energy.</li>
+</ul>
+<p>Wires with a low resistance waste less energy.</p>
+
+<h2>P10.8 Mains Electricity</h2>
+<h3>UK Mains Supply</h3>
+<div class="definition">
+    The UK mains electricity supply is <strong>alternating current (a.c.)</strong> at <strong>230 volts</strong> and <strong>50 Hz</strong> (fifty complete cycles per second).
+</div>
+
+<p>Alternating current means the voltage and current reverse direction 100 times per second (50 Hz cycle = 2 reversals per cycle). This is different from direct current (d.c.) from a battery, which flows only one way. A.c. is used for the mains because it is efficient to transmit over long distances via transformers.</p>
+
+<h3>Three-Wire Plug and Cable</h3>
+<p>A mains cable has three separate conductors, each with a different purpose and colour (in the UK):</p>
+
+<table>
+    <tr><th>Wire</th><th>Colour</th><th>Voltage</th><th>Purpose</th></tr>
+    <tr><td><strong>Live</strong></td><td>Brown</td><td>Alternating p.d. of 230 V (at 50 Hz)</td><td>Carries the current to the device. Always dangerous if touched.</td></tr>
+    <tr><td><strong>Neutral</strong></td><td>Blue</td><td>Approximately 0 V (ground reference)</td><td>Completes the circuit, carrying current back. It is at or close to earth potential.</td></tr>
+    <tr><td><strong>Earth</strong></td><td>Green + Yellow (striped)</td><td>Approximately 0 V (ground reference)</td><td>Safety wire. Normally carries no current. If the live wire touches the metal casing, earth provides a low-resistance path to ground, triggering a fuse or circuit breaker.</td></tr>
+</table>
+
+<!-- SVG 8: 3-pin plug cutaway -->
+<svg viewBox="0 0 600 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Inside a UK mains cable" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Inside a UK mains cable</text>
+<rect x="20" y="70" width="170" height="100" rx="10" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text x="105" y="125" text-anchor="middle" font-size="14" fill="#1f2937">outer plastic</text>
+<line x1="190" y1="90" x2="320" y2="90" stroke="#92400e" stroke-width="12"/><line x1="320" y1="90" x2="345" y2="90" stroke="#ca8a04" stroke-width="5"/><text x="358" y="91" text-anchor="start" font-size="14" font-weight="bold" fill="#92400e">Live: brown</text><text x="358" y="105" text-anchor="start" font-size="12" fill="#6b7280">about 230 V</text>
+<line x1="190" y1="120" x2="320" y2="120" stroke="#15803d" stroke-width="12"/><line x1="190" y1="120" x2="320" y2="120" stroke="#facc15" stroke-width="4" stroke-dasharray="14 10"/><line x1="320" y1="120" x2="345" y2="120" stroke="#ca8a04" stroke-width="5"/><text x="358" y="121" text-anchor="start" font-size="14" font-weight="bold" fill="#15803d">Earth: green and yellow</text><text x="358" y="135" text-anchor="start" font-size="12" fill="#6b7280">0 V, only carries current in a fault</text>
+<line x1="190" y1="150" x2="320" y2="150" stroke="#2563eb" stroke-width="12"/><line x1="320" y1="150" x2="345" y2="150" stroke="#ca8a04" stroke-width="5"/><text x="358" y="151" text-anchor="start" font-size="14" font-weight="bold" fill="#2563eb">Neutral: blue</text><text x="358" y="165" text-anchor="start" font-size="12" fill="#6b7280">close to 0 V</text>
+</svg>
+
+<h3>Why the Live Wire is Dangerous</h3>
+<p>Your body is at 0 V. If you touch the live wire there is a potential difference of about 230 V across you, so a current flows through your body to earth. This is an <strong>electric shock</strong>, and it can kill.</p>
+
+<p>The live wire can be dangerous <strong>even when the appliance's switch is off</strong>, because the part of the wire before the switch is still at 230 V. Any connection between the live wire and earth gives a low-resistance path, so a very large current can flow and start a fire.</p>
+
+<h3>Electrical Safety: Fuses and Circuit Breakers</h3>
+<div class="definition">
+    A <strong>fuse</strong> is a safety device containing a thin wire that melts if the current exceeds a safe value. Common ratings in the UK are 3 A (for low-power devices), 13 A (for household appliances), and 32 A (for cookers). When the wire melts, the circuit is broken and current stops.
+</div>
+
+<p>A fuse protects against two main dangers:</p>
+
+<ol>
+    <li><strong>Overload:</strong> If a device draws too much current (e.g., a short circuit), the fuse melts and disconnects the device before wires overheat and catch fire.</li>
+    <li><strong>Earth fault:</strong> If the live wire touches the metal casing (due to damaged insulation), current flows directly to earth via the earth wire and metal casing. The resistance is very low, so current is enormous, and the fuse melts almost instantly. This disconnects the device, leaving the casing at 0 V and safe to touch.</li>
+</ol>
+
+<div class="definition">
+    A <strong>circuit breaker</strong> is an automatic switch that turns the supply off very quickly if the current gets too large. Unlike a fuse it does not melt, so it can be reset instead of replaced.
+</div>
+
+<div class="definition">
+    <strong>Double insulation</strong> (shown by the symbol ⧠ on a device) means the casing is made of a non-conducting material (plastic, not metal). There is no risk of touching live metal, so an earth wire is not necessary. These devices typically have only two wires (live and neutral) in the plug.
+</div>
+
+<h2>Key Points Summary</h2>
+<ul>
+  <li>Charge = current × time (Q = I × t). Current is the same all the way round a series circuit.</li>
+  <li>Potential difference = current × resistance (V = I × R). An ammeter goes in series and a voltmeter in parallel.</li>
+  <li>Adding resistors in series raises the total resistance. Adding them in parallel lowers it.</li>
+  <li>A filament lamp’s resistance rises as it heats up. A thermistor’s falls when it warms, and an LDR’s falls in bright light.</li>
+  <li>P = V × I = I² × R, and E = I × V × t.</li>
+  <li>UK mains is a.c. at 230 V and 50 Hz. Fuses, circuit breakers and earth wires protect people and equipment.</li>
+</ul>
+
+</div>
+</body>
+</html>
