@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FS1.2: Geometric, Negative Binomial and PGFs — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FS1.2</p>
+<h1>FS1.2: Geometric, Negative Binomial and PGFs</h1>
+<div class="definition"><strong>Geometric distribution:</strong> a model for the number of trials up to and including the <strong>first</strong> success. We write \(X\sim\operatorname{Geo}(p)\).</div>
+<div class="definition"><strong>Negative binomial distribution:</strong> a model for the number of trials up to and including the <strong>\(r\)th</strong> success.</div>
+<div class="definition"><strong>Probability generating function (PGF):</strong> a function that holds all the probabilities of a discrete variable as the coefficients of powers of \(t\).</div>
+
+<h2>1. The conditions</h2>
+<p>For both models, the trials must:</p>
+<ul>
+  <li>have only two outcomes, success and failure</li>
+  <li>be independent</li>
+  <li>have the same probability \(p\) of success each time.</li>
+</ul>
+<p>The number of trials is <strong>not</strong> fixed. This is the difference from the binomial distribution.</p>
+<table>
+  <tr><th>Model</th><th>What is fixed</th><th>What you count</th></tr>
+  <tr><td>Binomial</td><td>The number of trials</td><td>The successes</td></tr>
+  <tr><td>Geometric</td><td>One success</td><td>The trials</td></tr>
+  <tr><td>Negative binomial</td><td>\(r\) successes</td><td>The trials</td></tr>
+</table>
+
+<h2>2. The geometric distribution</h2>
+<p>To need exactly \(x\) trials, you have \(x-1\) failures and then a success. Write \(q=1-p\).</p>
+<div class="equation">$$P(X=x)=p(1-p)^{x-1}\qquad x=1,2,3,\dots$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 240" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The geometric distribution with p = 0.25" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar8k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar8b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar8r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar8g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar8o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The geometric distribution with p = 0.25</text>
+<line x1="70.0" y1="200.0" x2="560.0" y2="200.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar8k)"/><line x1="70.0" y1="200.0" x2="70.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar8k)"/><text x="315.0" y="232" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">number of trials, x</text><text x="36" y="120.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,36,120.0)">P(X = x)</text><rect x="84" y="50.0" width="28" height="150.0" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="98" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">1</text><rect x="122" y="87.5" width="28" height="112.5" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="136" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">2</text><rect x="160" y="115.625" width="28" height="84.375" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="174" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">3</text><rect x="198" y="136.71875" width="28" height="63.28125" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="212" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">4</text><rect x="236" y="152.5390625" width="28" height="47.4609375" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="250" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">5</text><rect x="274" y="164.404296875" width="28" height="35.595703125" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="288" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">6</text><rect x="312" y="173.30322265625" width="28" height="26.69677734375" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="326" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">7</text><rect x="350" y="179.9774169921875" width="28" height="20.0225830078125" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="364" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">8</text><rect x="388" y="184.98306274414062" width="28" height="15.016937255859375" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="402" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">9</text><rect x="426" y="188.73729705810547" width="28" height="11.262702941894531" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="440" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">10</text><rect x="464" y="191.5529727935791" width="28" height="8.447027206420898" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="478" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">11</text><rect x="502" y="193.66472959518433" width="28" height="6.335270404815674" rx="1" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="516" y="214" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">12</text><text x="360" y="80" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">each bar is (1 − p) times the one before</text><text x="360" y="100" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">the mode is always 1</text>
+</svg></div>
+<table>
+  <tr><th>You want</th><th>Formula</th><th>Why</th></tr>
+  <tr><td>\(P(X>x)\)</td><td>\((1-p)^x\)</td><td>The first \(x\) trials all fail</td></tr>
+  <tr><td>\(P(X\le x)\)</td><td>\(1-(1-p)^x\)</td><td>The opposite of the line above</td></tr>
+  <tr><td>\(P(X\ge x)\)</td><td>\((1-p)^{x-1}\)</td><td>The first \(x-1\) trials all fail</td></tr>
+</table>
+<div class="equation">$$E(X)=\frac1p\qquad\qquad\operatorname{Var}(X)=\frac{1-p}{p^2}$$</div>
+<div class="example"><strong>Worked example: throwing a six</strong><br>A fair dice is thrown until a six appears.<br>\(P(X=4)=\tfrac16\left(\tfrac56\right)^3=0.0965\)<br>\(P(X>10)=\left(\tfrac56\right)^{10}=0.162\)<br>\(E(X)=6\) and \(\operatorname{Var}(X)=\dfrac{5/6}{1/36}=30\).</div>
+<div class="example"><strong>Worked example: use logarithms</strong><br>Find the smallest \(n\) with \(P(X\le n)>0.9\) for this dice.<br>\(1-\left(\tfrac56\right)^n>0.9\), so \(\left(\tfrac56\right)^n&lt;0.1\)<br>\(n>\dfrac{\ln0.1}{\ln\frac56}=12.6\), so \(n=13\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> \(\ln\tfrac56\) is negative. When you divide an inequality by it, the sign turns around.</div>
+<p>The geometric distribution has <strong>no memory</strong>. If the first 4 trials fail, the number of further trials has the same distribution as at the start.</p>
+
+<h2>3. The negative binomial distribution</h2>
+<p>To need exactly \(x\) trials for \(r\) successes, the last trial must be a success, and the first \(x-1\) trials must contain \(r-1\) successes.</p>
+<div class="equation">$$P(X=x)=\binom{x-1}{r-1}p^r(1-p)^{x-r}\qquad x=r,r+1,\dots$$</div>
+<div class="equation">$$E(X)=\frac rp\qquad\qquad\operatorname{Var}(X)=\frac{r(1-p)}{p^2}$$</div>
+<p>A negative binomial variable is the sum of \(r\) independent geometric variables. This is why the mean and variance are \(r\) times as large.</p>
+<div class="example"><strong>Worked example: the third success</strong><br>A player scores with probability 0.4 at each shot. Find the probability that her 3rd goal comes on her 7th shot.<br>\(\binom62(0.4)^3(0.6)^4=15\times0.064\times0.1296=0.124\)<br>The mean number of shots for 3 goals is \(\dfrac3{0.4}=7.5\).</div>
+<div class="example"><strong>Worked example: at most</strong><br>Find the probability that she needs at most 5 shots for 3 goals.<br>This is the same as at least 3 goals in 5 shots. With \(Y\sim B(5,0.4)\), \(P(Y\ge3)=0.317\).</div>
+<div class="example"><strong>Worked example: find p and r</strong><br>A negative binomial variable has mean 15 and variance 60.<br>\(\dfrac{1-p}p=\dfrac{60}{15}=4\), so \(p=0.2\) and \(r=15\times0.2=3\).</div>
+
+<h2>4. Probability generating functions</h2>
+<div class="equation">$$G_X(t)=E(t^X)=\sum P(X=x)\,t^x$$</div>
+<div class="example"><strong>Worked example: from a table</strong><br>\(X\) takes the values 0, 1 and 3 with probabilities 0.2, 0.5 and 0.3. Then \(G_X(t)=0.2+0.5t+0.3t^3\).</div>
+<table>
+  <tr><th>Fact</th><th>Reason</th></tr>
+  <tr><td>\(G_X(1)=1\)</td><td>The probabilities add up to 1</td></tr>
+  <tr><td>\(P(X=0)=G_X(0)\)</td><td>All the other terms are zero</td></tr>
+  <tr><td>\(P(X=x)\) is the coefficient of \(t^x\)</td><td>This is the definition</td></tr>
+</table>
+<h3>Standard PGFs</h3>
+<table>
+  <tr><th>Distribution</th><th>\(G_X(t)\)</th></tr>
+  <tr><td>\(B(n,p)\)</td><td>\((1-p+pt)^n\)</td></tr>
+  <tr><td>\(\operatorname{Po}(\lambda)\)</td><td>\(e^{\lambda(t-1)}\)</td></tr>
+  <tr><td>\(\operatorname{Geo}(p)\)</td><td>\(\dfrac{pt}{1-(1-p)t}\)</td></tr>
+  <tr><td>Negative binomial</td><td>\(\left(\dfrac{pt}{1-(1-p)t}\right)^r\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: derive the geometric PGF</strong><br>\(G_X(t)=pt+pqt^2+pq^2t^3+\dots\) is a geometric series with first term \(pt\) and ratio \(qt\). So \(G_X(t)=\dfrac{pt}{1-qt}\).</div>
+<div class="example"><strong>Worked example: derive the Poisson PGF</strong><br>\(G_X(t)=\displaystyle\sum\frac{e^{-\lambda}\lambda^xt^x}{x!}=e^{-\lambda}\sum\frac{(\lambda t)^x}{x!}=e^{-\lambda}e^{\lambda t}=e^{\lambda(t-1)}\).</div>
+
+<h2>5. Mean and variance from a PGF</h2>
+<div class="equation">$$E(X)=G'_X(1)\qquad\operatorname{Var}(X)=G''_X(1)+G'_X(1)-\left[G'_X(1)\right]^2$$</div>
+<p>Remember that \(G''_X(1)=E(X(X-1))\). It is <strong>not</strong> the variance.</p>
+<div class="example"><strong>Worked example: the Poisson distribution</strong><br>\(G'(t)=\lambda e^{\lambda(t-1)}\) and \(G''(t)=\lambda^2e^{\lambda(t-1)}\).<br>\(E(X)=\lambda\) and \(\operatorname{Var}(X)=\lambda^2+\lambda-\lambda^2=\lambda\).</div>
+<div class="example"><strong>Worked example: find a constant</strong><br>\(G_X(t)=k(1+2t)^3\).<br>\(G_X(1)=27k=1\), so \(k=\tfrac1{27}\).<br>\(G'_X(t)=\dfrac{6(1+2t)^2}{27}\), so \(E(X)=\dfrac{54}{27}=2\).<br>This is \(\left(\tfrac13+\tfrac23t\right)^3\), so \(X\sim B\!\left(3,\tfrac23\right)\).</div>
+
+<h2>6. Sums and linear changes</h2>
+<p>If \(X\) and \(Y\) are <strong>independent</strong>, then</p>
+<div class="equation">$$G_{X+Y}(t)=G_X(t)\times G_Y(t)$$</div>
+<p>If \(Y=aX+b\), then \(G_Y(t)=t^bG_X(t^a)\).</p>
+<div class="example"><strong>Worked example: the sum of two Poisson variables</strong><br>\(e^{\lambda(t-1)}\times e^{\mu(t-1)}=e^{(\lambda+\mu)(t-1)}\). This is the PGF of \(\operatorname{Po}(\lambda+\mu)\), so the sum is also Poisson.</div>
+<div class="example"><strong>Worked example: a linear change</strong><br>\(G_X(t)=(0.5+0.5t)^2\) and \(Y=3X+1\). Then \(G_Y(t)=t(0.5+0.5t^3)^2\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> A PGF belongs to only one distribution. So if you recognise the PGF, you can name the distribution.</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>\(P(X>x)=(1-p)^{x-1}\)</td><td>\(P(X>x)=(1-p)^x\)</td></tr>
+  <tr><td>\(\binom xr\) in the negative binomial</td><td>\(\binom{x-1}{r-1}\), because the last trial is fixed</td></tr>
+  <tr><td>\(\operatorname{Var}(X)=G''(1)\)</td><td>Add \(G'(1)-[G'(1)]^2\)</td></tr>
+  <tr><td>Adding PGFs for \(X+Y\)</td><td>Multiply them</td></tr>
+  <tr><td>Starting the geometric values at 0</td><td>The smallest value is 1</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>\(X\sim\operatorname{Geo}(0.25)\). Find \(P(X=3)\) and \(E(X)\).</li>
+  <li>Find the mean number of throws of a fair dice to get 4 sixes.</li>
+  <li>\(G_X(t)=0.3+0.3t+0.4t^2\). Find \(P(X=2)\) and \(E(X)\).</li>
+  <li>\(G_X(t)=e^{5t-5}\). Name the distribution of \(X\).</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(0.25\times0.75^2=0.141\), and 4. (2) \(4\div\tfrac16=24\). (3) 0.4, and \(0.3+0.8=1.1\). (4) \(\operatorname{Po}(5)\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

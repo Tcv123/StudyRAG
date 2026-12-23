@@ -604,6 +604,25 @@
       label: 'Further Mathematics — Edexcel',
       emoji: '∑',
       page: 'diagnostics/further-maths-edexcel-diagnostic.html',
+      examinedTotal: 25,
+      /* Papers 1 and 2 are the 17 Core Pure topics. Papers 3 and 4 are two
+         options of four topics each, so 25 topics can be examined. A choice
+         here is a pair, so it names what it hides, not one prefix. */
+      optionGroups: [
+        {
+          key: 'p34',
+          label: 'Paper 3 and 4 options',
+          prompt: 'Which two options are you studying?',
+          choices: [
+            { value: 'FP1FS1', label: 'Further Pure 1 and Further Statistics 1', hides: ['FM1.', 'D1.'] },
+            { value: 'FP1FM1', label: 'Further Pure 1 and Further Mechanics 1', hides: ['FS1.', 'D1.'] },
+            { value: 'FP1D1', label: 'Further Pure 1 and Decision 1', hides: ['FS1.', 'FM1.'] },
+            { value: 'FS1FM1', label: 'Further Statistics 1 and Further Mechanics 1', hides: ['FP1.', 'D1.'] },
+            { value: 'FS1D1', label: 'Further Statistics 1 and Decision 1', hides: ['FP1.', 'FM1.'] },
+            { value: 'FM1D1', label: 'Further Mechanics 1 and Decision 1', hides: ['FP1.', 'FS1.'] },
+          ],
+        },
+      ],
       topics: [
         { id: 'CP1.1', name: 'Complex Numbers', sub: 'Cartesian form, operations, complex conjugate' },
         { id: 'CP1.2', name: 'Argand Diagrams', sub: 'Modulus-argument form, loci in the complex plane' },
@@ -622,6 +641,22 @@
         { id: 'CP2.6', name: 'Hyperbolic Functions', sub: 'Definitions, identities, inverse hyperbolics' },
         { id: 'CP2.7', name: 'Methods in Differential Equations', sub: 'Integrating factor, 2nd-order linear, auxiliary equations' },
         { id: 'CP2.8', name: 'Modelling with DEs', sub: 'Simple harmonic motion, damped oscillations' },
+        { id: 'FP1.1', name: 't-Formulae and Further Calculus', sub: 't-formulae, Taylor series, limits, Leibnitz and L\'Hôpital — optional' },
+        { id: 'FP1.2', name: 'Differential Equations and Numerical Methods', sub: 'Series solutions, substitutions, step methods and Simpson\'s rule — optional' },
+        { id: 'FP1.3', name: 'Coordinate Systems', sub: 'Parabola, ellipse, hyperbola, tangents, normals and loci — optional' },
+        { id: 'FP1.4', name: 'Vectors and Inequalities', sub: 'Vector products, volumes, lines, planes and harder inequalities — optional' },
+        { id: 'FS1.1', name: 'Discrete and Poisson Distributions', sub: 'E(g(X)), Poisson model, binomial mean and variance, Poisson approximation — optional' },
+        { id: 'FS1.2', name: 'Geometric, Negative Binomial and PGFs', sub: 'Geometric and negative binomial models, probability generating functions — optional' },
+        { id: 'FS1.3', name: 'Chi-Squared Tests', sub: 'Goodness of fit tests and contingency tables — optional' },
+        { id: 'FS1.4', name: 'Hypothesis Tests, CLT and Errors', sub: 'Poisson and geometric tests, the central limit theorem, errors and power — optional' },
+        { id: 'FM1.1', name: 'Momentum and Impulse', sub: 'Impulse–momentum principle, conservation of momentum, vector form — optional' },
+        { id: 'FM1.2', name: 'Work, Energy and Power', sub: 'Work–energy principle, rough slopes, power, variable resistance — optional' },
+        { id: 'FM1.3', name: 'Elastic Strings and Springs', sub: 'Hooke\'s law, equilibrium, elastic potential energy, energy problems — optional' },
+        { id: 'FM1.4', name: 'Elastic Collisions', sub: 'Newton\'s law of restitution, successive impacts, oblique impacts — optional' },
+        { id: 'D1.1', name: 'Algorithms and Graphs', sub: 'Sorting, bin packing, graphs and the planarity algorithm — optional' },
+        { id: 'D1.2', name: 'Algorithms on Networks', sub: 'Spanning trees, shortest paths, route inspection and the travelling salesman — optional' },
+        { id: 'D1.3', name: 'Critical Path Analysis', sub: 'Activity networks, float, Gantt charts, histograms and scheduling — optional' },
+        { id: 'D1.4', name: 'Linear Programming', sub: 'Graphical methods, the Simplex algorithm, two-stage and big-M — optional' },
       ],
     },
     'Further Mathematics_OCR A': {

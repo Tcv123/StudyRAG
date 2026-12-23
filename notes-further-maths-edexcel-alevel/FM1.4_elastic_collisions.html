@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FM1.4: Elastic Collisions — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FM1.4</p>
+<h1>FM1.4: Elastic Collisions</h1>
+<div class="definition"><strong>Coefficient of restitution, e:</strong> a number from 0 to 1 that compares the speed of separation with the speed of approach. It depends on the materials.</div>
+<p>We model the objects as smooth spheres with the same radius, or as particles.</p>
+
+<h2>1. Newton's law of restitution</h2>
+<div class="equation">$$e=\frac{\text{speed of separation}}{\text{speed of approach}}\qquad\qquad v_2-v_1=e(u_1-u_2)$$</div>
+<table>
+  <tr><th>Value</th><th>Name</th><th>What happens</th></tr>
+  <tr><td>\(e=1\)</td><td>Perfectly elastic</td><td>No kinetic energy is lost</td></tr>
+  <tr><td>\(0&lt;e&lt;1\)</td><td>Inelastic</td><td>Some kinetic energy is lost</td></tr>
+  <tr><td>\(e=0\)</td><td>Perfectly inelastic</td><td>The objects do not separate</td></tr>
+</table>
+<p><strong>To solve a direct collision,</strong> write two equations: conservation of momentum and restitution. Then solve them together.</p>
+<div class="example"><strong>Worked example: a direct collision</strong><br>A (2 kg, 6 m s⁻¹) hits B (3 kg, 1 m s⁻¹), which moves in the same direction. \(e=0.5\).<br>Momentum: \(2\times6+3\times1=2v_A+3v_B\), so \(2v_A+3v_B=15\)<br>Restitution: \(v_B-v_A=0.5(6-1)=2.5\)<br>Solve: \(2v_A+3(v_A+2.5)=15\), so \(v_A=1.5\) and \(v_B=4\) m s⁻¹.</div>
+<div class="example"><strong>Worked example: spheres that move towards each other</strong><br>A (1 kg) moves at 5 m s⁻¹ and B (2 kg) moves at 3 m s⁻¹ towards it. \(e=\tfrac14\). Take the direction of A as positive.<br>Momentum: \(5-6=v_A+2v_B\). Speed of approach: \(5+3=8\), so \(v_B-v_A=2\).<br>\(v_A+2(v_A+2)=-1\), so \(v_A=-\tfrac53\) and \(v_B=\tfrac13\) m s⁻¹. Both have reversed.</div>
+<h3>Loss of kinetic energy</h3>
+<div class="example"><strong>Worked example: the kinetic energy lost</strong><br>In the first example, before: \(\tfrac12(2)(36)+\tfrac12(3)(1)=37.5\) J. After: \(\tfrac12(2)(2.25)+\tfrac12(3)(16)=26.25\) J. The loss is 11.25 J.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> In a question with letters, check that your answer for the energy lost has the factor \((1-e^2)\). When \(e=1\) it must be zero.</div>
+
+<h2>2. Impact with a fixed surface</h2>
+<p>A fixed surface does not move, so the rebound speed is \(e\times\) the impact speed.</p>
+<p>A ball that is dropped from height \(h\) hits the floor at \(\sqrt{2gh}\) and rises to a height of \(e^2h\). After \(n\) bounces, the height is \(e^{2n}h\).</p>
+<div class="example"><strong>Worked example: total distance</strong><br>A ball is dropped from 2 m, with \(e=0.5\). The bounce heights are 0.5, 0.125, … (ratio \(\tfrac14\)).<br>Total distance \(=2+2\times\dfrac{0.5}{1-\frac14}=3.33\) m.</div>
+
+<h2>3. Successive direct impacts</h2>
+<p>Take one collision at a time. After each one, ask whether another will follow.</p>
+<ul>
+  <li>A follows B in the same direction: they collide again only if A is <strong>faster</strong> than B.</li>
+  <li>If B hits a wall and comes back, it meets A again if A is at rest or moves towards the wall.</li>
+  <li>If A moves away from the wall, B catches it only if B is faster.</li>
+  <li>If an answer contains \(e\), use \(0\le e\le1\) to decide on the direction.</li>
+</ul>
+<div class="example"><strong>Worked example: a direction that depends on e</strong><br>A (mass \(m\), speed \(u\)) hits B (mass \(2m\), at rest).<br>\(u=v_A+2v_B\) and \(v_B-v_A=eu\), so \(v_A=\dfrac{u(1-2e)}{3}\) and \(v_B=\dfrac{u(1+e)}{3}\).<br>A bounces back if \(v_A&lt;0\). This means \(e>\tfrac12\).</div>
+<div class="example"><strong>Worked example: three spheres</strong><br>After this, B hits C (mass \(2m\), at rest) with the same \(e\). Then B has velocity \(\tfrac12v_B(1-e)=\dfrac{u(1-e^2)}6\).<br>A hits B again if \(\dfrac{1-2e}3>\dfrac{1-e^2}6\), so \(e^2-4e+1>0\) and \(e&lt;2-\sqrt3\).</div>
+
+<h2>4. Oblique impact with a fixed smooth surface</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 226" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Oblique impact with a smooth surface" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar16k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar16b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar16r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar16g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar16o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="280.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Oblique impact with a smooth surface</text>
+<rect x="20" y="150" width="520" height="18" rx="0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/><text x="280" y="163" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">smooth fixed surface</text><line x1="120.0" y1="40.0" x2="274.0" y2="144.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar16b)"/><line x1="286.0" y1="144.0" x2="470.0" y2="86.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar16r)"/><line x1="280.0" y1="150.0" x2="280.0" y2="40.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><text x="170" y="62" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a73e8" font-weight="600">u</text><text x="400" y="96" text-anchor="middle" font-family="system-ui" font-size="14" fill="#dc2626" font-weight="600">v</text><path d="M240,148 A40,40 0 0 1 246,126" fill="none" stroke="#1a1a2e" stroke-width="1.5"/><text x="228" y="140" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">α</text><path d="M330,148 A50,50 0 0 0 327,132" fill="none" stroke="#1a1a2e" stroke-width="1.5"/><text x="342" y="142" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">β</text><text x="30" y="196" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">Parallel to the surface: v cos β = u cos α (no change)</text><text x="30" y="214" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">Perpendicular to the surface: v sin β = e u sin α (reversed)</text>
+</svg></div>
+<p>A smooth surface can only push at right angles to itself.</p>
+<ul>
+  <li><strong>Parallel</strong> to the surface, the velocity does not change.</li>
+  <li><strong>Perpendicular</strong> to the surface, the velocity is reversed and multiplied by \(e\).</li>
+  <li>So \(\tan\beta=e\tan\alpha\), where the angles are measured from the surface.</li>
+</ul>
+<div class="example"><strong>Worked example: an oblique impact</strong><br>A ball at 10 m s⁻¹ hits a smooth floor at 30° to the floor. \(e=0.6\).<br>Parallel: \(10\cos30°=8.66\). Perpendicular: \(0.6\times10\sin30°=3\).<br>Speed \(=\sqrt{8.66^2+3^2}=9.17\) m s⁻¹. Angle \(=\tan^{-1}\dfrac{3}{8.66}=19.1°\) to the floor.</div>
+<p>The kinetic energy lost is only from the perpendicular part: \(\tfrac12m(u\sin\alpha)^2(1-e^2)\).</p>
+<h3>Walls in any direction</h3>
+<p>If the wall is parallel to a vector \(\mathbf d\), use the scalar product with a unit vector to find each component.</p>
+<div class="example"><strong>Worked example: a wall that is not parallel to i or j</strong><br>A ball with velocity \((7\mathbf i+\mathbf j)\) m s⁻¹ hits a wall parallel to \((3\mathbf i+4\mathbf j)\). \(e=\tfrac12\).<br>Unit vector along the wall: \(\tfrac15(3\mathbf i+4\mathbf j)\). Component along it: \(\tfrac15(21+4)=5\).<br>Unit vector at right angles: \(\tfrac15(4\mathbf i-3\mathbf j)\). Component: \(\tfrac15(28-3)=5\). After the impact it is \(-2.5\).<br>New velocity \(=5\times\tfrac15(3\mathbf i+4\mathbf j)-2.5\times\tfrac15(4\mathbf i-3\mathbf j)=(\mathbf i+5.5\mathbf j)\) m s⁻¹.</div>
+
+<h2>5. Successive oblique impacts</h2>
+<p>Treat each surface in turn. The angle of the second impact depends on the angle between the surfaces.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 700 234" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Two impacts in a corner (seen from above)" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar17k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar17b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar17r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar17g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar17o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="350.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Two impacts in a corner (seen from above)</text>
+<rect x="60" y="190" width="300" height="14" rx="0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/><rect x="360" y="40" width="14" height="164" rx="0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/><line x1="110.0" y1="60.0" x2="230.0" y2="184.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar17b)"/><line x1="234.0" y1="184.0" x2="354.0" y2="122.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar17b)"/><line x1="354.0" y1="118.0" x2="262.0" y2="72.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar17b)"/><text x="180" y="108" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="600">1</text><text x="290" y="140" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="600">2</text><text x="300" y="82" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="600">3</text><text x="200" y="222" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">first wall, coefficient e₁</text><text x="384" y="120" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">second wall, coefficient e₂</text><text x="520" y="60" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">1: velocity (p, −q)</text><text x="520" y="82" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">2: velocity (p, e₁q)</text><text x="520" y="104" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">3: velocity (−e₂p, e₁q)</text>
+</svg></div>
+<div class="example"><strong>Worked example: two walls at right angles</strong><br>A ball has velocity \((4\mathbf i-3\mathbf j)\) m s⁻¹. It hits a wall parallel to \(\mathbf i\), and then a wall parallel to \(\mathbf j\). \(e=\tfrac12\) for both.<br>After the first: \((4\mathbf i+1.5\mathbf j)\). After the second: \((-2\mathbf i+1.5\mathbf j)\) m s⁻¹.<br>This is \(-\tfrac12\) of the first velocity, so the ball returns parallel to its first path at half the speed.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> If the walls are not at right angles, draw the triangle that the path makes with the walls. Its angles add up to 180°.</div>
+
+<h2>6. Oblique collision of two spheres</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 252" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Oblique collision: B is at rest at first" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar18k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar18b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar18r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar18g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar18o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Oblique collision: B is at rest at first</text>
+<text x="150" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Before</text><line x1="20.0" y1="120.0" x2="290.0" y2="120.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="118.0" cy="120.0" r="22" fill="#bfdbfe" stroke="#1a1a2e" stroke-width="1.5"/><circle cx="162.0" cy="120.0" r="22" fill="#fecaca" stroke="#1a1a2e" stroke-width="1.5"/><text x="118" y="124" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">A</text><text x="162" y="124" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">B</text><text x="470" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">After</text><line x1="340.0" y1="120.0" x2="610.0" y2="120.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="438.0" cy="120.0" r="22" fill="#bfdbfe" stroke="#1a1a2e" stroke-width="1.5"/><circle cx="482.0" cy="120.0" r="22" fill="#fecaca" stroke="#1a1a2e" stroke-width="1.5"/><text x="438" y="124" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">A</text><text x="482" y="124" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">B</text><line x1="38.0" y1="60.0" x2="98.0" y2="106.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar18b)"/><text x="56" y="64" text-anchor="start" font-family="system-ui" font-size="14" fill="#1a73e8" font-weight="600">u</text><path d="M70,120 A40,40 0 0 1 78,94" fill="none" stroke="#1a1a2e" stroke-width="1.5"/><text x="58" y="110" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">α</text><line x1="438.0" y1="142.0" x2="448.0" y2="196.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar18b)"/><text x="456" y="184" text-anchor="start" font-family="system-ui" font-size="10.5" fill="#1a73e8">A turns away</text><line x1="506.0" y1="120.0" x2="580.0" y2="120.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar18r)"/><text x="570" y="108" text-anchor="middle" font-family="system-ui" font-size="12" fill="#dc2626" font-weight="600">B</text><text x="290" y="112" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e"></text><text x="228" y="136" text-anchor="middle" font-family="system-ui" font-size="10.5" fill="#475569">line of centres</text><text x="20" y="222" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">Along the line of centres: use momentum and restitution</text><text x="20" y="240" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">At right angles to it: each velocity stays the same</text>
+</svg></div>
+<p>The impulse acts along the <strong>line of centres</strong>, because the spheres are smooth.</p>
+<ol>
+  <li>Resolve each velocity along the line of centres and at right angles to it.</li>
+  <li>At right angles, each velocity is unchanged.</li>
+  <li>Along the line of centres, use momentum and restitution.</li>
+  <li>Put the two components of each velocity together again.</li>
+</ol>
+<div class="example"><strong>Worked example: with vectors</strong><br>A (2 kg) has velocity \((3\mathbf i+4\mathbf j)\) and B (1 kg) has velocity \((-\mathbf i+2\mathbf j)\) m s⁻¹. The line of centres is parallel to \(\mathbf i\), and \(e=0.5\).<br>The \(\mathbf j\) components stay as 4 and 2.<br>Momentum: \(6-1=2a+b\). Restitution: \(b-a=0.5\times4=2\). So \(a=1\) and \(b=3\).<br>A: \((\mathbf i+4\mathbf j)\) m s⁻¹. B: \((3\mathbf i+2\mathbf j)\) m s⁻¹.</div>
+<div class="example"><strong>Worked example: one sphere at rest</strong><br>If B is at rest, it moves off <strong>along the line of centres</strong>. If the masses are equal and \(e=1\), A and B then move at right angles.</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>\(v_1-v_2=e(u_1-u_2)\)</td><td>The order swaps: \(v_2-v_1=e(u_1-u_2)\)</td></tr>
+  <tr><td>Using kinetic energy as if it were conserved</td><td>It is conserved only if \(e=1\)</td></tr>
+  <tr><td>Changing the parallel component at a smooth wall</td><td>Only the perpendicular component changes</td></tr>
+  <tr><td>Using \(e\) with the full speeds in an oblique collision</td><td>Use only the components along the line of centres</td></tr>
+  <tr><td>Forgetting that \(e\le1\)</td><td>Check your final range of values</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>A 1 kg sphere at 6 m s⁻¹ hits a 2 kg sphere at rest. \(e=0.5\). Find both velocities.</li>
+  <li>A ball drops 2 m onto a floor and \(e=0.7\). How high does it bounce?</li>
+  <li>A ball with velocity \((4\mathbf i-3\mathbf j)\) m s⁻¹ hits a smooth wall parallel to \(\mathbf i\). \(e=\tfrac13\). Find its new velocity.</li>
+  <li>Why does a smooth sphere at rest move off along the line of centres when it is hit?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(6=v_1+2v_2\) and \(v_2-v_1=3\), so \(v_1=0\) and \(v_2=3\) m s⁻¹. (2) \(0.49\times2=0.98\) m. (3) \((4\mathbf i+\mathbf j)\) m s⁻¹. (4) The impulse on it acts along that line.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

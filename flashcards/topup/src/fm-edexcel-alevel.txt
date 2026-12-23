@@ -544,3 +544,515 @@ In a predator–prey model, what does x' = ax − bxy represent? ~~ Prey grow at
 How do you interpret the constants in a model? ~~ Relate each to a physical quantity or rate, e.g. k as a damping coefficient.
 What does it mean if a model gives negative populations? ~~ The model has broken down; it is only valid over a limited range.
 How can initial conditions be used in modelling DEs? ~~ They determine the constants and give the specific solution for the situation.
+
+## FP1.1
+What is t in the t-formulae? ~~ t = tan(θ/2).
+What is sin θ in terms of t = tan(θ/2)? ~~ 2t/(1 + t²).
+What is cos θ in terms of t = tan(θ/2)? ~~ (1 − t²)/(1 + t²).
+What is tan θ in terms of t = tan(θ/2)? ~~ 2t/(1 − t²).
+What does dx become in the substitution t = tan(x/2)? ~~ 2/(1 + t²) dt.
+Which solution can the t-formulae miss? ~~ θ = 180°, because tan 90° is not defined.
+When do you use the Weierstrass substitution? ~~ To integrate a fraction made from sin x and cos x.
+What are the limits for t = tan(x/2) when x goes from 0 to π/2? ~~ 0 to 1.
+What kind of integral does the Weierstrass substitution give? ~~ A fraction made from polynomials in t, often an arctan or a logarithm.
+What is the Taylor series of f(x) about x = a? ~~ f(a) + (x − a)f′(a) + (x − a)²f″(a)/2! + …
+What is the Taylor series for f(a + h)? ~~ f(a) + hf′(a) + h²f″(a)/2! + …
+What is a Taylor series about x = 0 called? ~~ A Maclaurin series.
+Why is a Taylor series about a point close to x useful? ~~ x − a is small, so you need only a few terms.
+What units must angles have in a Taylor series? ~~ Radians.
+Give the Taylor series of ln x about x = 1, up to the squared term. ~~ (x − 1) − ½(x − 1)².
+How do you find a limit of the form 0/0 with series? ~~ Write the top and bottom as series, divide by the lowest power of x, then let x → 0.
+What is L'Hôpital's rule? ~~ If f/g has the form 0/0 or ∞/∞, its limit equals the limit of f′/g′.
+When can you use L'Hôpital's rule? ~~ Only when the limit has the form 0/0 or ∞/∞.
+What do you do if L'Hôpital's rule gives 0/0 again? ~~ Use the rule again.
+How do you find the limit of a product of the form 0 × ∞? ~~ Write it as a fraction, such as f ÷ (1/g), then use L'Hôpital's rule.
+What is the limit of x ln x as x → 0⁺? ~~ 0.
+What is the limit of (1 − cos x)/x² as x → 0? ~~ ½.
+What is the limit of xⁿe⁻ˣ as x → ∞? ~~ 0, for any power n.
+What does Leibnitz's theorem find? ~~ The nth derivative of a product uv.
+State Leibnitz's theorem in words. ~~ Add the terms (n choose k) × (kth derivative of u) × ((n − k)th derivative of v), for k = 0 to n.
+Which function do you call u in Leibnitz's theorem? ~~ The polynomial, because its derivatives become 0.
+What is the kth derivative of e^(ax)? ~~ aᵏe^(ax).
+What is the 4th derivative of sin 2x? ~~ 16 sin 2x.
+How does Leibnitz's theorem help with a Maclaurin series? ~~ It gives the nth derivative at x = 0, and you divide this by n!.
+What is (1 − cos θ)/sin θ in terms of t? ~~ t, which is tan(θ/2).
+
+## FP1.2
+What is a series solution of a differential equation? ~~ A power series for y, found from the values of the derivatives at one point.
+How do you find the higher derivatives for a series solution? ~~ Differentiate the whole differential equation, then put in the known values.
+What is d/dx of y²? ~~ 2y dy/dx.
+What is d/dx of x dy/dx? ~~ dy/dx + x d²y/dx².
+What do you divide the rth derivative by in a series solution? ~~ r!
+Where is a series solution accurate? ~~ Near the point where the values are given.
+Why do we use a substitution in a differential equation? ~~ To change it into a type that we can solve.
+If y = vx, what is dy/dx? ~~ v + x dv/dx.
+If z = 1/y, what is dy/dx? ~~ −(1/z²) dz/dx.
+If v = x + y, what is dv/dx? ~~ 1 + dy/dx.
+If x = eᵘ, what is x dy/dx? ~~ dy/du.
+If x = eᵘ, what is x² d²y/dx²? ~~ d²y/du² − dy/du.
+How do you write e^(mu) in terms of x if x = eᵘ? ~~ xᵐ.
+What do you do at the end of a substitution question? ~~ Change back to the original variables, x and y.
+What is Euler's method? ~~ y₁ ≈ y₀ + h × (gradient at x₀).
+What is the midpoint method? ~~ y₁ ≈ y₋₁ + 2h × (gradient at x₀).
+What is the approximation for the second derivative at x₀? ~~ (y₁ − 2y₀ + y₋₁)/h².
+Why does the midpoint method need a different method for its first step? ~~ It needs two values of y to start.
+What do you do if a second-order equation gives y and dy/dx at x₀? ~~ Use both approximations at x₀ and remove y₋₁.
+How do you make a step method more accurate? ~~ Use a smaller step length, h.
+When does Euler's method give a value that is too small? ~~ When the solution curve bends upwards.
+What is Simpson's rule? ~~ ⅓h[ends + 4(odd values) + 2(even values)].
+What must be true of the number of strips in Simpson's rule? ~~ It must be even.
+How do you find h in Simpson's rule? ~~ h = (b − a) ÷ the number of strips.
+How many values of y do n strips need? ~~ n + 1.
+What does Simpson's rule fit to each pair of strips? ~~ A parabola.
+For which functions is Simpson's rule exact? ~~ Polynomials of degree 3 or less.
+How do you check that a Simpson's rule answer is accurate enough? ~~ Repeat it with more strips and see if the answer changes.
+What type of equation does z = 1/y give for dy/dx + Py = Qy²? ~~ A linear equation that you solve with an integrating factor.
+What must you do before you use a numerical method for the size of an error? ~~ Find the exact value, or a better estimate, to compare it with.
+
+## FP1.3
+What is a conic? ~~ A curve that you get when you cut a cone with a plane, such as a parabola, an ellipse or a hyperbola.
+What is the focus-directrix rule for a conic? ~~ PS = ePM: the distance to the focus is e times the distance to the directrix.
+What is the eccentricity of each conic? ~~ Parabola e = 1, ellipse 0 < e < 1, hyperbola e > 1.
+What are the focus and directrix of y² = 4ax? ~~ (a, 0) and x = −a.
+Give a parametric form of y² = 4ax. ~~ (at², 2at).
+Give a parametric form of an ellipse. ~~ (a cos θ, b sin θ).
+Give two parametric forms of a hyperbola. ~~ (a sec θ, b tan θ) and (±a cosh t, b sinh t).
+Give a parametric form of xy = c². ~~ (ct, c/t).
+What are the foci of an ellipse or a hyperbola? ~~ (±ae, 0).
+What are the directrices of an ellipse or a hyperbola? ~~ x = ±a/e.
+How are a, b and e linked for an ellipse? ~~ b² = a²(1 − e²).
+How are a, b and e linked for a hyperbola? ~~ b² = a²(e² − 1).
+What are the asymptotes of x²/a² − y²/b² = 1? ~~ y = ±(b/a)x.
+What are the asymptotes of xy = c²? ~~ The x- and y-axes.
+What is the eccentricity of a rectangular hyperbola? ~~ √2.
+What is PS + PS′ for a point P on an ellipse? ~~ 2a.
+What is |PS − PS′| for a point P on a hyperbola? ~~ 2a.
+Where are the foci of an ellipse if b > a? ~~ On the y-axis.
+What is the gradient of the tangent to y² = 4ax at (at², 2at)? ~~ 1/t.
+What is the tangent to y² = 4ax at (at², 2at)? ~~ ty = x + at².
+What is the gradient of the tangent to xy = c² at (ct, c/t)? ~~ −1/t².
+What is the tangent to xy = c² at (ct, c/t)? ~~ x + t²y = 2ct.
+What is the tangent to an ellipse at (a cos θ, b sin θ)? ~~ bx cos θ + ay sin θ = ab.
+When is y = mx + k a tangent to a curve? ~~ When the line and the curve give a quadratic with equal roots.
+What is the condition for y = mx + k to touch an ellipse? ~~ k² = a²m² + b².
+What is the condition for y = mx + k to touch a hyperbola? ~~ k² = a²m² − b².
+What is a locus? ~~ The path of a point that moves by a rule.
+How do you find a locus from parametric coordinates? ~~ Write x and y in terms of the parameter, then remove the parameter.
+What is true about the ends of a chord of y² = 4ax through the focus? ~~ Their parameters multiply to give −1.
+What shape does an ellipse approach as e gets close to 0? ~~ A circle.
+
+## FP1.4
+What type of quantity is a × b? ~~ A vector, at right angles to both a and b.
+What is |a × b|? ~~ |a||b| sin θ.
+What is b × a in terms of a × b? ~~ −(a × b).
+What does a × b = 0 tell you about two vectors that are not zero? ~~ They are parallel.
+How do you check a vector product? ~~ Its scalar product with each of the two vectors must be 0.
+What is the area of a parallelogram with sides a and b? ~~ |a × b|.
+What is the area of a triangle with sides a and b? ~~ ½|a × b|.
+What is the scalar triple product? ~~ a·(b × c), which is a number.
+What is the volume of a parallelepiped? ~~ |a·(b × c)|.
+What is the volume of a tetrahedron, from three edges at one corner? ~~ ⅙|a·(b × c)|.
+Why does a tetrahedron have the factor ⅙? ~~ ⅓ for a pyramid, times ½ because the base is a triangle.
+What does a·(b × c) = 0 tell you? ~~ The three vectors are coplanar.
+How can you find a scalar triple product with a matrix? ~~ It is the determinant with the three vectors as its rows.
+What is the vector product form of a line? ~~ (r − a) × b = 0.
+How do you find a normal to the plane ABC? ~~ Work out AB × AC.
+How do you find the direction of the line where two planes meet? ~~ Work out n₁ × n₂.
+How do you find a point on the line where two planes meet? ~~ Set one coordinate to 0 and solve for the other two.
+What are the direction ratios of a line? ~~ The three numbers in a direction vector.
+What are the direction cosines of a line? ~~ The cosines of its angles with the x-, y- and z-axes.
+How do you find direction cosines from a direction vector? ~~ Divide the vector by its size.
+What is l² + m² + n² for direction cosines? ~~ 1.
+What is a critical value? ~~ A value of x where an inequality can change from true to false.
+Which values are the critical values of a fraction? ~~ The zeros of the top and the zeros of the bottom.
+Why must you not multiply an inequality by x − 1? ~~ It may be negative, which would turn the inequality round.
+What can you multiply by to clear a denominator safely? ~~ The square of the denominator.
+Which values must you always leave out of the answer? ~~ Values that make a denominator 0.
+What does |f(x)| < k mean, for k > 0? ~~ −k < f(x) < k.
+What does |f(x)| > k mean, for k > 0? ~~ f(x) < −k or f(x) > k.
+When can you square both sides of an inequality? ~~ When both sides are never negative.
+What is the safest first step for a modulus inequality? ~~ Sketch both graphs and find where they cross.
+
+## FS1.1
+What is a discrete random variable? ~~ A variable that takes a countable set of values, each with a probability.
+What is E(X) for a discrete random variable? ~~ Σ x P(X = x).
+What is E(X²)? ~~ Σ x² P(X = x).
+What is Var(X)? ~~ E(X²) − [E(X)]².
+What is E(aX + b)? ~~ aE(X) + b.
+What is Var(aX + b)? ~~ a²Var(X).
+What is E(g(X))? ~~ Σ g(x) P(X = x).
+How do you find an unknown probability k in a distribution table? ~~ Use the fact that all probabilities sum to 1.
+Find E(X) if P(X = 1) = 0.2, P(X = 2) = 0.5, P(X = 3) = 0.3. ~~ 0.2 + 1 + 0.9 = 2.1.
+Find Var(X) for the distribution above. ~~ E(X²) = 0.2 + 2 + 2.7 = 4.9; Var = 4.9 − 4.41 = 0.49.
+What is the difference between E(6/X) and 6/E(X)? ~~ They are usually not equal. Work out E(6/X) as Σ (6/x) P(X = x).
+What is the Poisson probability formula? ~~ P(X = r) = e^(−λ) λʳ/r!.
+What is the mean of Po(λ)? ~~ λ.
+What is the variance of Po(λ)? ~~ λ.
+What are the conditions for a Poisson model? ~~ Events occur singly, randomly, independently, and at a constant average rate.
+How can you check whether data fit a Poisson distribution? ~~ Check whether the mean and variance are approximately equal.
+How do you find P(X ≥ 1)? ~~ 1 − P(X = 0).
+How do you change the interval for a Poisson rate? ~~ Scale λ proportionally, e.g. 3 per hour becomes 6 per 2 hours.
+Why can't the actual significance level be exactly 5% in a Poisson test? ~~ The distribution is discrete.
+If calls arrive at 4 per hour, what is P(no calls in 30 minutes)? ~~ λ = 2: e^(−2) ≈ 0.135.
+Why might a Poisson model be unsuitable? ~~ Events may cluster, or the rate may change over time.
+What happens to the shape as λ increases? ~~ It becomes more symmetrical, approaching a normal distribution.
+Is 2X a Poisson variable when X is? ~~ No. Its mean is 2λ but its variance is 4λ.
+What is the mean of B(n, p)? ~~ np.
+What is the variance of B(n, p)? ~~ np(1 − p).
+When can you use a Poisson approximation to a binomial? ~~ When n is large and p is small.
+What value of λ do you use to approximate B(n, p)? ~~ λ = np.
+Why does the Poisson approximation work when p is small? ~~ np(1 − p) is close to np, so the mean and variance are nearly equal.
+What is the sum of two independent Poisson variables? ~~ A Poisson variable. Its mean is the sum of the two means.
+How do you approximate B(n, p) when p is close to 1? ~~ Count the failures instead. Their probability is small.
+
+## FS1.2
+What is the geometric distribution? ~~ The number of trials up to and including the first success: P(X = r) = (1 − p)^(r−1) p.
+What is the mean of a geometric distribution? ~~ 1/p.
+What is the variance of a geometric distribution? ~~ (1 − p)/p².
+What is P(X > r) for a geometric distribution? ~~ (1 − p)ʳ.
+What conditions does a geometric model need? ~~ Two outcomes, independent trials and the same probability of success each time.
+How is a geometric variable different from a binomial one? ~~ The number of trials is not fixed. You count the trials to the first success.
+What is P(X ≤ x) for a geometric distribution? ~~ 1 − (1 − p)ˣ.
+What is the mode of a geometric distribution? ~~ 1.
+What does "no memory" mean for a geometric distribution? ~~ After some failures, the number of further trials has the same distribution as at the start.
+What is the negative binomial distribution? ~~ The number of trials needed to get r successes.
+What is the negative binomial probability formula? ~~ P(X = x) = (x−1)C(r−1) × pʳ(1 − p)ˣ⁻ʳ.
+Why is it (x−1)C(r−1) in the negative binomial formula? ~~ The last trial must be a success, so only the first x − 1 trials can be arranged.
+What is the mean of a negative binomial variable? ~~ r/p.
+What is the variance of a negative binomial variable? ~~ r(1 − p)/p².
+How is a negative binomial variable linked to geometric variables? ~~ It is the sum of r independent geometric variables.
+How do you find P(at most n trials for r successes)? ~~ It equals P(at least r successes in n trials), a binomial probability.
+What is a probability generating function? ~~ G(t) = E(tˣ), the sum of P(X = x) × tˣ.
+What is G(1) for any PGF? ~~ 1, because the probabilities add up to 1.
+How do you find P(X = 0) from a PGF? ~~ It is G(0), the constant term.
+How do you find P(X = x) from a PGF? ~~ It is the coefficient of tˣ.
+How do you find E(X) from a PGF? ~~ E(X) = G′(1).
+How do you find Var(X) from a PGF? ~~ G″(1) + G′(1) − [G′(1)]².
+What is G″(1) equal to? ~~ E(X(X − 1)).
+What is the PGF of B(n, p)? ~~ (1 − p + pt)ⁿ.
+What is the PGF of Po(λ)? ~~ e^(λ(t − 1)).
+What is the PGF of Geo(p)? ~~ pt ÷ (1 − (1 − p)t).
+What is the PGF of X + Y for independent X and Y? ~~ The product of the two PGFs.
+What is the PGF of aX + b? ~~ tᵇ × G(tᵃ).
+How can a PGF tell you the name of a distribution? ~~ Each PGF belongs to only one distribution, so match it to a standard one.
+Why is 2X not Poisson when X is? ~~ Its PGF is e^(λ(t² − 1)), which is not of the form e^(μ(t − 1)).
+
+## FS1.3
+What is a goodness of fit test? ~~ A test of whether a model is suitable for a set of observed frequencies.
+How do you find expected frequencies from a model? ~~ Multiply each probability from the model by the total frequency.
+How many degrees of freedom does a goodness of fit test have? ~~ Classes after combining, minus 1, minus the number of parameters estimated from the data.
+How do you estimate p for a binomial model? ~~ Divide the sample mean by n.
+How do you estimate p for a geometric model? ~~ p = 1 ÷ the sample mean.
+How do you estimate λ for a Poisson model? ~~ Use the sample mean.
+What is ν for a discrete uniform model with n classes? ~~ n − 1.
+Why must the last class of a Poisson or geometric model be "… or more"? ~~ These models have no largest value, and the expected frequencies must add up to the total.
+What is P(X ≥ r) for a geometric model? ~~ (1 − p)^(r − 1).
+What is the quick formula for X²? ~~ X² = Σ O²/E − N.
+When do you name the parameter in H₀? ~~ Only when its value is given, not when you estimate it from the data.
+Why does estimating a parameter cost a degree of freedom? ~~ It makes the expected frequencies agree with the data in one more way.
+How do you conclude when H₀ is not rejected in a goodness of fit test? ~~ There is no evidence that the model is unsuitable. This does not prove that it is right.
+What is the critical value for χ² with 3 degrees of freedom at 5%? ~~ 7.815.
+What is the critical value for χ² with 4 degrees of freedom at 5%? ~~ 9.488.
+What is the chi-squared test statistic? ~~ X² = Σ (O − E)²/E.
+What is the condition on expected frequencies? ~~ Each should be at least 5; combine classes if necessary.
+How are expected frequencies calculated in a contingency table? ~~ (Row total × column total) ÷ grand total.
+How many degrees of freedom does an r × c contingency table have? ~~ (r − 1)(c − 1).
+When do you reject H₀ in a chi-squared test? ~~ When the test statistic exceeds the critical value.
+Is a chi-squared test one-tailed or two-tailed? ~~ One-tailed (upper tail), since large values show poor fit.
+What is the critical value for χ² with 1 degree of freedom at 5%? ~~ 3.841.
+What is the critical value for χ² with 2 degrees of freedom at 5%? ~~ 5.991.
+What is the effect of combining classes? ~~ It reduces the degrees of freedom.
+What is the distribution of the test statistic under H₀? ~~ Approximately χ² with the appropriate degrees of freedom.
+What is a contingency table? ~~ A table of frequencies that classifies each person or item by two variables.
+What does the null hypothesis say in a test on a contingency table? ~~ There is no association between the two variables.
+How do you choose which columns to combine? ~~ Combine columns that are alike, such as "often" and "very often".
+How do you describe a source of association? ~~ Name the cell with the largest contribution, and say if O is more or less than E, in context.
+Why must percentages not be used in a chi-squared test? ~~ The value of X² depends on the size of the sample, so real frequencies are needed.
+
+## FS1.4
+What is the central limit theorem? ~~ For a large random sample from any distribution, the sample mean is approximately N(μ, σ²/n).
+What is the variance of a sample mean? ~~ σ²/n.
+When do you need the central limit theorem? ~~ When the population is not normal and the sample is large.
+Which values reject H₀ for a geometric test with H₁: p < p₀? ~~ Large values of X, because a small p means a long wait.
+Which values reject H₀ for a geometric test with H₁: p > p₀? ~~ Small values of X.
+What is P(X ≥ x) for a geometric variable? ~~ (1 − p)^(x − 1).
+What is P(X ≤ x) for a geometric variable? ~~ 1 − (1 − p)^x.
+What do you do if a Poisson test uses a different length of time? ~~ Multiply the mean so that it matches the new length of time.
+Which probability do you use if you observe x and H₁: λ > λ₀? ~~ P(X ≥ x), found with the mean λ₀.
+How do you do a two-tailed test at the 5% level? ~~ Compare the probability of one tail with 2.5%.
+What is the size of a test? ~~ The probability of rejecting H₀ when it is true.
+What is a power function? ~~ The power of a test written as a function of the real parameter.
+What does the power function give at the value in H₀? ~~ The size of the test.
+What is the power function if you reject H₀ when X ≥ c for Geo(p)? ~~ (1 − p)^(c − 1).
+What is the power function if you reject H₀ when X = 0 for Po(λ)? ~~ e^(−λ).
+How do you compare two tests? ~~ Compare their sizes and their power functions. More power is better if the sizes are similar.
+What happens to the power when the real value is further from H₀? ~~ It increases.
+Why is the size of a Poisson test usually less than 5%? ~~ The values are whole numbers, so a tail of exactly 5% is usually not possible.
+What are the mean and variance of Geo(p) for the central limit theorem? ~~ 1/p and (1 − p)/p².
+When can a geometric test with H₁: p > p₀ never reject H₀? ~~ When p₀ is more than the significance level, because even X = 1 is too likely.
+How do you find a geometric critical region with logarithms? ~~ Solve (1 − p)^(x − 1) < α, and turn the inequality round when you divide by ln(1 − p).
+What is a Type I error? ~~ Rejecting H₀ when it is true.
+What is a Type II error? ~~ Not rejecting H₀ when it is false.
+What is the power of a test? ~~ The probability of rejecting H₀ when it is false: 1 − P(Type II error).
+How do you increase the power of a test? ~~ Increase the sample size, or increase the significance level.
+Which value of the parameter do you use to find P(Type II error)? ~~ The real value given in the question, not the value in H₀.
+What is P(Type I error) for a binomial or Poisson test? ~~ The actual probability of the critical region when H₀ is true. It is usually less than the significance level.
+How are the probability of a Type II error and the power linked? ~~ They add up to 1.
+Which distribution gives an exactly normal sample mean? ~~ A normal population, for any sample size.
+What must the conclusion of a hypothesis test include? ~~ Whether to reject H₀, and what this means in context.
+
+## FM1.1
+What is momentum? ~~ Mass × velocity: p = mv (a vector).
+What is impulse? ~~ Force × time, or change in momentum: I = Ft = mv − mu.
+What is the unit of impulse? ~~ N s (equivalent to kg m/s).
+What is the principle of conservation of momentum? ~~ The total momentum of a system is constant if no external forces act.
+What happens in a perfectly inelastic collision? ~~ The objects coalesce (stick together).
+A 2 kg ball at 3 m/s hits a 1 kg ball at rest and they coalesce. Find the final speed. ~~ 6 = 3v, so v = 2 m/s.
+How do you find the loss in KE in a collision? ~~ KE before − KE after.
+What is the impulse on a ball of 0.2 kg that hits a wall at 10 m/s and rebounds at 8 m/s? ~~ 0.2 × (8 − (−10)) = 3.6 N s.
+What is impulse in 2D? ~~ A vector: I = m(v − u).
+What is the effect of an explosion on momentum? ~~ Momentum is conserved; if initially at rest, the fragments have equal and opposite momentum.
+What is the recoil of a gun? ~~ The gun moves backwards so that total momentum remains zero.
+What does a large impulse over a short time mean? ~~ A large force.
+Why do airbags reduce injury? ~~ They increase the collision time, reducing the force for the same impulse.
+What is the momentum of a 3 kg object at (2i − j) m/s? ~~ (6i − 3j) kg m/s.
+For e = 1, what happens when equal masses collide directly, one at rest? ~~ They exchange velocities.
+How is the impulse between two colliding bodies related? ~~ Equal and opposite by Newton's third law.
+Is momentum a scalar or a vector? ~~ A vector. Its direction is the direction of the velocity.
+What is the impulse–momentum principle? ~~ The impulse of the resultant force on a particle equals its change in momentum.
+What is the impulse of a constant force? ~~ Force × time: I = Ft.
+Why must you choose a positive direction? ~~ Velocities in opposite directions have opposite signs in the momentum equation.
+A 0.3 kg ball at 6 m/s is hit back at 9 m/s. What is the impulse? ~~ 0.3 × (9 + 6) = 4.5 N s.
+What does a negative answer for a velocity mean? ~~ The particle moves in the direction that you called negative.
+How do you find the size of a vector impulse? ~~ Use Pythagoras' theorem on its i and j components.
+When can you ignore the weight in a vertical impact? ~~ When the impact is very short, so the impulse of the weight is very small.
+How do you include the weight in a longer vertical impact? ~~ Use (upward force − weight) × time = change in momentum.
+What does "coalesce" mean? ~~ The particles join together and move with one velocity.
+Is kinetic energy conserved when two particles coalesce? ~~ No. Some kinetic energy is always lost.
+What happens to the total kinetic energy in an explosion? ~~ It increases. The energy comes from the explosive.
+How do you find an impulse when a path turns through an angle? ~~ Draw the triangle of mu, I and mv and use the cosine rule, or use components.
+What assumption do we make about the size of colliding objects? ~~ They are particles, so they do not turn and all the mass is at one point.
+
+## FM1.2
+What is work done by a constant force? ~~ W = Fs cos θ, where θ is the angle between the force and displacement.
+What is kinetic energy? ~~ ½mv².
+What is gravitational potential energy? ~~ mgh, relative to a chosen level.
+What is the work–energy principle? ~~ The work done by the resultant force equals the change in kinetic energy.
+What is power? ~~ The rate of doing work: P = W/t.
+What is the power of a force moving at velocity v? ~~ P = Fv.
+A car's engine works at 30 kW at a constant 20 m/s. What is the driving force? ~~ F = P/v = 1500 N.
+What is the maximum speed of a vehicle with power P against resistance R? ~~ When driving force = resistance: v = P/R.
+How is work done against friction calculated? ~~ Work = friction force × distance = μR × d.
+A 2 kg particle falls 5 m from rest. Find its speed (g = 9.8). ~~ ½ × 2 × v² = 2 × 9.8 × 5, so v = √98 ≈ 9.90 m/s.
+What is the unit of power? ~~ The watt (W), 1 J/s.
+What is the unit of work? ~~ The joule (J), 1 N m.
+What is a conservative force? ~~ A force for which the work done is independent of the path taken, e.g. gravity.
+What is a non-conservative force? ~~ A force such as friction, where the work done depends on the path, and energy is dissipated.
+How do you find the speed at the bottom of a rough slope? ~~ Initial energy − work done against friction = final KE + PE.
+A 1000 kg car accelerates at 0.5 m/s² at 10 m/s against 400 N resistance. What power is used? ~~ F = 1000 × 0.5 + 400 = 900 N; P = 900 × 10 = 9 kW.
+What is the work done by gravity when an object moves horizontally? ~~ Zero, since there is no vertical displacement.
+What is the work done by a normal reaction force? ~~ Zero, since it is perpendicular to the motion.
+What happens to mechanical energy when there is air resistance? ~~ It decreases; energy is transferred to heat and sound.
+How do you calculate average power over a journey? ~~ Total work done ÷ total time.
+Can work done be negative? ~~ Yes, when the force opposes the motion, e.g. friction.
+What is the height gained when you move d up a slope at angle α? ~~ d sin α.
+What is the normal reaction on a slope with no other forces? ~~ R = mg cos α.
+What is the friction on a sliding block on a slope? ~~ μR = μmg cos α.
+When does a block slide back down a rough slope? ~~ When tan α > μ.
+What is the driving force of a car with power P at speed v? ~~ P ÷ v.
+Which way does friction act when a block slides down a slope? ~~ Up the slope.
+Why can you not use suvat for a car at constant power? ~~ The driving force changes with speed, so the acceleration is not constant.
+What power does a pump need for m kg of water each second? ~~ mgh + ½mv², where h is the height and v is the speed of the water that comes out.
+What does "light inextensible string" mean for the energy of two connected particles? ~~ The string does no net work, so use the total energy of both particles.
+
+## FM1.3
+What is elastic potential energy in a string or spring? ~~ λx²/(2l), where λ is the modulus of elasticity, x the extension and l the natural length.
+What is Hooke's law in terms of λ? ~~ T = λx/l.
+What is the work done in stretching a string from extension a to b? ~~ λ(b² − a²)/(2l).
+How do you find the maximum extension of a spring when a mass is dropped onto it? ~~ Equate the loss in GPE to the gain in EPE (and any KE).
+What is the modulus of elasticity λ? ~~ The force required to double the length of a string or spring.
+What is the natural length of a string? ~~ Its length when nothing pulls or pushes it.
+What is the extension x? ~~ Stretched length minus natural length.
+What is the tension in a slack string? ~~ Zero.
+What can a spring do that a string cannot? ~~ It can push when it is compressed.
+What is the thrust in a spring compressed by x? ~~ λx/l, pushing outwards.
+A string has l = 2 m and λ = 30 N. What is the tension at length 2.4 m? ~~ 30 × 0.4 ÷ 2 = 6 N.
+What happens to λ if a string is cut in half? ~~ It stays the same. The natural length is halved.
+Where is the elastic energy on a graph of tension against extension? ~~ It is the area under the line.
+What happens to the energy stored if the extension doubles? ~~ It is multiplied by 4.
+What is true at the equilibrium position of a hanging particle? ~~ Tension = weight, so the acceleration is zero.
+Where is the speed of a particle on an elastic string greatest? ~~ At the equilibrium position.
+What is true at the lowest point of the motion? ~~ The speed is zero, but the acceleration is not zero.
+How far has a particle fallen from the fixed end when the extension is x? ~~ l + x.
+Can you use suvat equations while a string is stretched? ~~ No. The tension changes, so the acceleration is not constant.
+How do you find the acceleration at one position? ~~ Find the tension from Hooke's law, then use F = ma.
+What is the work–energy equation with an elastic string? ~~ KE + GPE + EPE at the start − work done against resistance = KE + GPE + EPE at the end.
+How do you find the speed when a string becomes slack? ~~ All the EPE has gone, so use energy with EPE = 0.
+A particle stops on a rough table with a stretched string. When does it move again? ~~ When the tension is greater than the limiting friction μR.
+How do you set up a particle between two strings in a line? ~~ Call one extension x and write the other in terms of x, using the total length.
+What is the tension in each string when two strings are joined end to end? ~~ The same in both, if the strings are light.
+What is the tension when a string is twice its natural length? ~~ λ, the modulus of elasticity.
+What does "light" mean for a string or spring? ~~ We ignore its mass.
+What are two limits of the elastic string model? ~~ Real strings do not obey Hooke's law if stretched too far, and air resistance is ignored.
+For half of a string of natural length l, what values do you use? ~~ Modulus λ and natural length l/2.
+A string stores 9 J at x = 0.3 m. What does it store at x = 0.1 m? ~~ 1 J, because the energy is proportional to x².
+
+## FM1.4
+What is Newton's experimental law (law of restitution)? ~~ Speed of separation = e × speed of approach.
+What is the coefficient of restitution e? ~~ A number between 0 and 1: e = 1 for perfectly elastic collisions, e = 0 for perfectly inelastic.
+Is kinetic energy conserved in a collision with e < 1? ~~ No, kinetic energy is lost.
+What is the rebound speed of a ball hitting a wall at u with coefficient e? ~~ eu.
+A ball is dropped from height h and rebounds with coefficient e. What height does it reach? ~~ e²h.
+What is an oblique collision with a smooth wall? ~~ The velocity component parallel to the wall is unchanged; the perpendicular component is multiplied by e and reversed.
+What are successive collisions? ~~ A series of collisions, such as a ball hitting another which then hits a third, analysed one at a time.
+How do you know if there will be a further collision? ~~ Compare the velocities after the collisions to see whether one object catches up with another.
+What is the direct impact of spheres? ~~ A collision where velocities are along the line of centres.
+What is the maximum KE loss in a collision? ~~ When e = 0 (the objects coalesce).
+What does e depend on? ~~ The materials of the colliding objects.
+How do the velocity components change when a ball hits a smooth wall? ~~ The parallel component does not change. The perpendicular component is reversed and multiplied by e.
+What two equations solve a direct collision? ~~ Conservation of momentum and Newton's law of restitution.
+What is the speed of approach of two objects that move towards each other? ~~ The sum of their speeds.
+What is the speed of approach when one object follows another? ~~ The difference of their speeds.
+What does e = 1 mean? ~~ The collision is perfectly elastic. No kinetic energy is lost.
+What is the height of a ball after n bounces from height h? ~~ e²ⁿh.
+Which component of velocity changes when a ball hits a smooth wall? ~~ Only the component at right angles to the wall.
+How are the angles with a smooth wall related? ~~ tan β = e tan α, measured from the wall.
+Why does the component parallel to a smooth surface not change? ~~ A smooth surface gives no impulse along itself.
+What is the line of centres? ~~ The line through the centres of two spheres when they touch.
+What stays the same for each sphere in an oblique collision? ~~ The component of its velocity at right angles to the line of centres.
+Where do you use restitution in an oblique collision? ~~ Along the line of centres only.
+In which direction does a sphere at rest move after an oblique collision? ~~ Along the line of centres.
+A ball hits two walls at right angles, with the same e. What is its final direction? ~~ Parallel to its first path, in the opposite direction, at e times the speed.
+What kinetic energy is lost in an oblique impact with a wall? ~~ ½m(u sin α)²(1 − e²), where α is the angle with the wall.
+How do you find components for a wall parallel to a vector d? ~~ Take the scalar product with a unit vector along d, and with one at right angles to d.
+When does A hit B again after B rebounds from a wall? ~~ If A is still, moves towards the wall, or moves away more slowly than B.
+How do you check a kinetic energy loss that contains e? ~~ It should have a factor (1 − e²), so it is zero when e = 1.
+What do we assume about the spheres? ~~ They are smooth and have the same radius.
+
+## D1.1
+What is an algorithm? ~~ A list of precise steps that solves a problem and comes to an end.
+What is a heuristic? ~~ A quick method that gives a good answer, but not always the best one.
+What is a trace table? ~~ A table that records the value of each variable as an algorithm runs.
+What does the order of an algorithm tell you? ~~ How the time grows as the size of the problem grows.
+A quadratic algorithm gets a list 5 times as long. How does the time change? ~~ It is multiplied by about 25.
+How does a bubble sort work? ~~ Compare neighbours from left to right and swap them if they are in the wrong order. Repeat until a pass has no swaps.
+What is the greatest number of comparisons in a bubble sort of n items? ~~ ½n(n − 1).
+What is the pivot in a quick sort? ~~ The middle item of each sublist (the one on the right if there are two).
+What happens in one pass of a quick sort? ~~ Items that go before the pivot are written on its left and the others on its right, in the same order as before.
+When is a quick sort complete? ~~ When every item has been a pivot.
+How do you find a lower bound in bin packing? ~~ Divide the total size by the size of a bin, and round up.
+How does first-fit work? ~~ Take the items in order and put each one in the first bin that has space.
+How does first-fit decreasing work? ~~ Sort the items from largest to smallest, then use first-fit.
+How does the full-bin method work? ~~ Find groups that fill a bin exactly, then pack the rest with first-fit.
+How do you show that a packing is optimal? ~~ Show that it uses the same number of bins as the lower bound.
+When can you use the planarity algorithm? ~~ When the graph has a Hamiltonian cycle.
+What are the steps of the planarity algorithm? ~~ Draw the Hamiltonian cycle, keep one other edge inside, move the edges that it crosses outside, and continue until there are no choices left.
+When does the planarity algorithm show that a graph is not planar? ~~ When two edges that must be on the same side of the cycle cross each other.
+How do you show that two graphs are isomorphic? ~~ Match every vertex of one with a vertex of the other, and check that every edge matches.
+What is the degree (order) of a vertex? ~~ The number of edges meeting at that vertex (a loop counts twice).
+What is the handshaking lemma? ~~ The sum of the degrees of all vertices is twice the number of edges, so there is an even number of odd vertices.
+What is a complete graph Kₙ? ~~ A simple graph where every vertex is joined to every other vertex.
+How many edges does Kₙ have? ~~ n(n − 1)/2.
+What is a tree? ~~ A connected graph with no cycles.
+How many edges does a tree with n vertices have? ~~ n − 1.
+What is a cycle? ~~ A closed path, returning to the start with no other repeated vertices.
+What is an Eulerian graph? ~~ A graph with a closed trail using every edge exactly once; all vertices have even degree.
+What is a semi-Eulerian graph? ~~ A graph with exactly two odd vertices, which has a trail using every edge once, starting and ending at the odd vertices.
+What is a Hamiltonian cycle? ~~ A cycle that visits every vertex exactly once.
+What is a planar graph? ~~ A graph that can be drawn with no edges crossing.
+
+## D1.2
+What is a network? ~~ A graph with a weight on each edge.
+How do you choose the next final value in Dijkstra's algorithm? ~~ Take the smallest working value in the whole network.
+How do you know that an edge is on the shortest path in Dijkstra's algorithm? ~~ Final value at one end − weight of the edge = final value at the other end.
+What are the two tables in Floyd's algorithm? ~~ The distance table and the route table.
+What does the route table look like before the first iteration of Floyd's algorithm? ~~ Each entry is the letter of its own column.
+What do you do in one iteration of Floyd's algorithm? ~~ Check if going through one chosen vertex makes any distance shorter, and change both tables if it does.
+How do you read a route from the route table? ~~ Go to the letter in row (start), column (end). Use that letter as the new row, and repeat until you reach the end.
+What are the orders of Dijkstra's and Floyd's algorithms? ~~ n² and n³.
+What is the triangle inequality in a network? ~~ The direct edge between two vertices is never longer than a route through a third vertex.
+How do you change a practical travelling salesman problem into a classical one? ~~ Make a complete network of the shortest distances.
+How does a minimum spanning tree give an upper bound for a tour? ~~ Double its length. You can make it shorter with shortcuts.
+What does a closed inspection route repeat? ~~ The shortest paths that join the odd vertices in the best pairing.
+What is a minimum spanning tree? ~~ A spanning tree with the smallest total edge weight.
+Describe Kruskal's algorithm. ~~ Sort edges by weight; add the shortest edge that doesn't form a cycle, until all vertices are connected.
+Describe Prim's algorithm. ~~ Start at any vertex; repeatedly add the shortest edge joining a vertex in the tree to one not in the tree.
+Why is Prim's algorithm suited to distance matrices? ~~ It works column by column, choosing the smallest entry in the rows of vertices already in the tree.
+What is the key difference between Prim's and Kruskal's? ~~ Kruskal's builds a forest that joins up; Prim's grows a single tree.
+Describe Dijkstra's algorithm. ~~ Label the start 0; repeatedly give a permanent label to the vertex with the smallest temporary label, updating neighbours' temporary labels.
+What does Dijkstra's algorithm find? ~~ The shortest path from a start vertex to all other vertices.
+What is Floyd's algorithm? ~~ An algorithm finding the shortest paths between all pairs of vertices using distance and route matrices.
+What is the route inspection (Chinese postman) problem? ~~ Finding the shortest route that travels every edge at least once and returns to the start.
+How do you solve the route inspection problem? ~~ Find the odd vertices, pair them to minimise the extra distance, add those paths, then total = sum of edges + extra.
+How many pairings are there for 4 odd vertices? ~~ 3.
+How many pairings are there for 6 odd vertices? ~~ 15.
+What is the travelling salesperson problem (TSP)? ~~ Finding the shortest route visiting every vertex and returning to the start.
+What is the classical TSP versus the practical TSP? ~~ Classical: each vertex visited exactly once. Practical: vertices can be revisited.
+How do you find an upper bound for the TSP? ~~ Use the nearest neighbour algorithm, or double the minimum spanning tree and use shortcuts.
+What is the nearest neighbour algorithm? ~~ From the current vertex, go to the nearest unvisited vertex; return to the start at the end.
+How do you find a lower bound for the TSP? ~~ Delete a vertex, find the MST of the rest, then add the two shortest edges from the deleted vertex.
+What does it mean if the upper and lower bounds are equal? ~~ The optimal solution has been found.
+
+## D1.3
+What is an activity-on-arc network? ~~ A network where each arc is an activity and each numbered vertex is an event.
+What is an event in critical path analysis? ~~ A point in time when activities finish and others can start.
+What is a dummy? ~~ An activity with a duration of 0, drawn as a dashed arc with an arrow.
+What are the two reasons for a dummy? ~~ To show the correct order, and to give each activity its own pair of events.
+How do you find an early event time? ~~ Go forward, add the durations, and take the largest value.
+How do you find a late event time? ~~ Go backward, subtract the durations, and take the smallest value.
+How do you calculate total float? ~~ Late time at the end − early time at the start − duration.
+Is an activity between two critical events always critical? ~~ No. Its total float must also be 0.
+What is scheduling? ~~ Giving the activities to workers when each activity needs one worker.
+How do you find a lower bound for the number of workers in a schedule? ~~ Divide the sum of the durations by the project time, and round up.
+Which activity do you schedule first when a worker is free? ~~ The available activity with the earliest late finish time.
+What happens to the float of the other activities on a path if one activity uses it? ~~ They lose it too, because activities on one path share their float.
+What are the start and end rules for an activity network? ~~ One start event and one end event, with every arc going from a lower to a higher number.
+What is a precedence table? ~~ A list of activities, their durations and their immediate predecessors.
+What is the minimum completion time? ~~ The largest (earliest start + duration) at the end of the network.
+What is a critical activity? ~~ An activity with a float of 0.
+What is a critical path? ~~ The longest path from start to end. All its activities have no float.
+Can a project have more than one critical path? ~~ Yes, if two or more paths have the greatest length.
+An activity has a float of 3 and is late by 5 days. How late is the project? ~~ 5 − 3 = 2 days.
+What happens to the project if a critical activity is late by 1 day? ~~ The project is late by 1 day.
+What is a Gantt (cascade) chart? ~~ A chart with a bar for each activity on a time scale, with float shown by dashed boxes.
+Where do you draw a non-critical activity on a Gantt chart? ~~ From its earliest start time, with its float after it.
+What is a resource histogram? ~~ A graph of the number of workers or machines needed at each time.
+What is resource levelling? ~~ Moving activities inside their float to use resources more evenly or to stay below a limit.
+Which activities can you move when you level resources? ~~ Non-critical ones, because they have float.
+Is that lower limit always enough workers? ~~ Not always. You must show a schedule that works.
+What happens if there are too few workers for the critical activities? ~~ The project takes longer than the minimum time.
+How do you tell what must be happening at a given time from a Gantt chart? ~~ Draw a vertical line. A critical activity that it crosses must be happening.
+Give two assumptions of critical path analysis. ~~ The durations are known exactly, and workers can move at once between activities.
+How can you improve a project model when durations are uncertain? ~~ Find the critical path for the shortest and longest likely durations.
+
+## D1.4
+What is an artificial variable for? ~~ It gives the Simplex algorithm a starting point when there is a ≥ constraint. It must be 0 at the end.
+How do you write a ≥ constraint as an equation? ~~ Subtract a surplus variable and add an artificial variable.
+What does stage 1 of the two-stage method do? ~~ It maximises I, the negative of the sum of the artificial variables.
+What does it mean if the maximum of I is less than 0? ~~ The problem has no feasible solution.
+What do you do at the start of stage 2? ~~ Remove the I row and the artificial columns, then maximise P.
+What is the objective in the big-M method? ~~ P − M × (sum of the artificial variables), where M is very large.
+What is linear programming? ~~ Optimising a linear objective function subject to linear constraints.
+What are decision variables? ~~ The variables whose values are chosen, e.g. x = number of chairs, y = number of tables.
+What is the objective function? ~~ The expression to be maximised or minimised, e.g. P = 3x + 5y.
+What are constraints? ~~ Linear inequalities that limit the values of the decision variables.
+What are non-negativity constraints? ~~ x ≥ 0, y ≥ 0.
+What is the feasible region? ~~ The region of the graph satisfying all the constraints.
+How is the optimal solution found graphically? ~~ Use an objective line (ruler method) or test each vertex of the feasible region.
+What is the ruler (objective line) method? ~~ Slide a line of the objective function across the feasible region; the last point it touches is optimal.
+Why does the optimum occur at a vertex? ~~ The objective function is linear, so its maximum or minimum over a convex polygon is at a vertex.
+What if integer solutions are required? ~~ Test integer points near the optimal vertex within the feasible region.
+What is the simplex algorithm? ~~ An algebraic method that moves between vertices of the feasible region, improving the objective each step.
+What is a slack variable? ~~ A variable added to a ≤ constraint to make it an equation, e.g. x + y + s = 10.
+What is a surplus variable? ~~ A variable subtracted from a ≥ constraint to make it an equation.
+How do you choose the pivot column in simplex? ~~ The column with the most negative value in the objective row (for maximisation).
+How do you choose the pivot row? ~~ The row with the smallest non-negative ratio of the value to the pivot column entry.
+When is the simplex tableau optimal? ~~ When there are no negative values in the objective row (for maximisation).
+How do you convert a minimisation problem for simplex? ~~ Maximise the negative of the objective function.
+What is a basic variable? ~~ A variable that is non-zero in the current solution (in the basis).
+What is a non-basic variable? ~~ A variable set to zero in the current solution.
+What does a slack variable's final value represent? ~~ The unused amount of that resource.
+Formulate: each chair uses 2 h and each table 3 h, with 60 h available. ~~ 2x + 3y ≤ 60.
+What is an unbounded LP problem? ~~ One where the objective can increase without limit because the feasible region is unbounded.
+What does an infeasible LP problem mean? ~~ No point satisfies all the constraints.
+How do you find the vertices of a feasible region? ~~ Solve pairs of boundary equations simultaneously.

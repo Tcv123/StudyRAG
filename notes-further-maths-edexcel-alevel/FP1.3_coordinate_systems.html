@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FP1.3: Coordinate Systems — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FP1.3</p>
+<h1>FP1.3: Coordinate Systems</h1>
+<div class="definition"><strong>Conic:</strong> a curve that you get when you cut a cone with a plane. The conics are the parabola, the ellipse and the hyperbola.</div>
+<div class="definition"><strong>Focus and directrix:</strong> a fixed point \(S\) and a fixed line. For every point \(P\) on a conic, the distance \(PS\) is \(e\) times the distance from \(P\) to the line.</div>
+<div class="definition"><strong>Eccentricity, \(e\):</strong> the constant \(\dfrac{PS}{PM}\), where \(M\) is the foot of the perpendicular from \(P\) to the directrix.</div>
+
+<h2>1. The standard curves</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 690 274" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar3k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar3g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar3o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="345.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700"></text>
+<line x1="20.0" y1="130.0" x2="195.0" y2="130.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><line x1="80.0" y1="222.0" x2="80.0" y2="40.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><text x="203" y="134" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">x</text><text x="71" y="44" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">y</text><path d="M172.0,224.4 L168.0,222.3 L164.0,220.2 L160.2,218.1 L156.4,216.0 L152.7,213.9 L149.1,211.8 L145.6,209.7 L142.2,207.6 L138.9,205.5 L135.7,203.4 L132.5,201.3 L129.5,199.2 L126.5,197.1 L123.7,195.0 L120.9,192.9 L118.2,190.8 L115.6,188.7 L113.1,186.6 L110.7,184.5 L108.4,182.4 L106.2,180.3 L104.0,178.2 L102.0,176.1 L100.0,174.0 L98.2,171.9 L96.4,169.8 L94.7,167.8 L93.1,165.7 L91.6,163.6 L90.2,161.5 L88.9,159.4 L87.7,157.3 L86.5,155.2 L85.5,153.1 L84.5,151.0 L83.7,148.9 L82.9,146.8 L82.2,144.7 L81.6,142.6 L81.1,140.5 L80.7,138.4 L80.4,136.3 L80.2,134.2 L80.0,132.1 L80.0,130.0 L80.0,127.9 L80.2,125.8 L80.4,123.7 L80.7,121.6 L81.1,119.5 L81.6,117.4 L82.2,115.3 L82.9,113.2 L83.7,111.1 L84.5,109.0 L85.5,106.9 L86.5,104.8 L87.7,102.7 L88.9,100.6 L90.2,98.5 L91.6,96.4 L93.1,94.3 L94.7,92.2 L96.4,90.2 L98.2,88.1 L100.0,86.0 L102.0,83.9 L104.0,81.8 L106.2,79.7 L108.4,77.6 L110.7,75.5 L113.1,73.4 L115.6,71.3 L118.2,69.2 L120.9,67.1 L123.7,65.0 L126.5,62.9 L129.5,60.8 L132.5,58.7 L135.7,56.6 L138.9,54.5 L142.2,52.4 L145.6,50.3 L149.1,48.2 L152.7,46.1 L156.4,44.0 L160.2,41.9 L164.0,39.8 L168.0,37.7 L172.0,35.6" fill="none" stroke="#1a73e8" stroke-width="2.4"/><line x1="55.8" y1="44.0" x2="55.8" y2="218.0" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5 4"/><circle cx="104.2" cy="130.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><text x="108.2" y="146" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="600">S</text><circle cx="124.1" cy="64.7" r="4" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="126.1045" y="55.65999999999998" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">P</text><line x1="124.1" y1="64.7" x2="55.8" y2="64.7" stroke="#475569" stroke-width="1.4"/><line x1="124.1" y1="64.7" x2="104.2" y2="130.0" stroke="#475569" stroke-width="1.4"/><text x="110" y="30" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e" font-weight="600">Parabola: e = 1</text><text x="110" y="240" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">SP = PM</text><line x1="218.0" y1="130.0" x2="455.0" y2="130.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><line x1="330.0" y1="222.0" x2="330.0" y2="40.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><text x="463" y="134" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">x</text><text x="321" y="44" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">y</text><path d="M415.0,130.0 L414.8,125.8 L414.2,121.7 L413.1,117.6 L411.7,113.6 L409.9,109.6 L407.7,105.8 L405.1,102.1 L402.1,98.5 L398.8,95.0 L395.1,91.8 L391.1,88.7 L386.9,85.8 L382.3,83.1 L377.5,80.7 L372.5,78.5 L367.3,76.5 L361.8,74.8 L356.3,73.4 L350.6,72.3 L344.8,71.4 L338.9,70.8 L333.0,70.5 L327.0,70.5 L321.1,70.8 L315.2,71.4 L309.4,72.3 L303.7,73.4 L298.2,74.8 L292.7,76.5 L287.5,78.5 L282.5,80.7 L277.7,83.1 L273.1,85.8 L268.9,88.7 L264.9,91.8 L261.2,95.0 L257.9,98.5 L254.9,102.1 L252.3,105.8 L250.1,109.6 L248.3,113.6 L246.9,117.6 L245.8,121.7 L245.2,125.8 L245.0,130.0 L245.2,134.2 L245.8,138.3 L246.9,142.4 L248.3,146.4 L250.1,150.4 L252.3,154.2 L254.9,157.9 L257.9,161.5 L261.2,165.0 L264.9,168.2 L268.9,171.3 L273.1,174.2 L277.7,176.9 L282.5,179.3 L287.5,181.5 L292.7,183.5 L298.2,185.2 L303.7,186.6 L309.4,187.7 L315.2,188.6 L321.1,189.2 L327.0,189.5 L333.0,189.5 L338.9,189.2 L344.8,188.6 L350.6,187.7 L356.3,186.6 L361.8,185.2 L367.3,183.5 L372.5,181.5 L377.5,179.3 L382.3,176.9 L386.9,174.2 L391.1,171.3 L395.1,168.2 L398.8,165.0 L402.1,161.5 L405.1,157.9 L407.7,154.2 L409.9,150.4 L411.7,146.4 L413.1,142.4 L414.2,138.3 L414.8,134.2 L415.0,130.0" fill="none" stroke="#1a73e8" stroke-width="2.4"/><circle cx="390.7" cy="130.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="449.0" y1="50.0" x2="449.0" y2="212.0" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5 4"/><circle cx="269.3" cy="130.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="211.0" y1="50.0" x2="211.0" y2="212.0" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5 4"/><text x="390.7021416426142" y="146" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="600">S</text><text x="269.2978583573858" y="146" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="600">S′</text><text x="330" y="30" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e" font-weight="600">Ellipse: 0 &lt; e &lt; 1</text><text x="330" y="240" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">SP = ePM</text><line x1="482.0" y1="130.0" x2="672.0" y2="130.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><line x1="575.0" y1="222.0" x2="575.0" y2="40.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><text x="680" y="134" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">x</text><text x="566" y="44" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">y</text><path d="M667.2,197.3 L664.5,194.9 L661.9,192.5 L659.4,190.2 L657.0,188.0 L654.7,185.9 L652.5,183.8 L650.3,181.7 L648.3,179.8 L646.3,177.8 L644.4,176.0 L642.6,174.1 L640.8,172.4 L639.1,170.6 L637.5,168.9 L635.9,167.3 L634.5,165.7 L633.0,164.1 L631.7,162.6 L630.4,161.1 L629.2,159.7 L628.0,158.2 L626.9,156.8 L625.8,155.5 L624.8,154.1 L623.8,152.8 L622.9,151.5 L622.1,150.3 L621.3,149.0 L620.6,147.8 L619.9,146.6 L619.2,145.4 L618.6,144.2 L618.0,143.1 L617.5,141.9 L617.1,140.8 L616.7,139.7 L616.3,138.6 L616.0,137.5 L615.7,136.4 L615.4,135.3 L615.2,134.3 L615.1,133.2 L615.0,132.1 L614.9,131.1 L614.9,130.0 L614.9,128.9 L615.0,127.9 L615.1,126.8 L615.2,125.7 L615.4,124.7 L615.7,123.6 L616.0,122.5 L616.3,121.4 L616.7,120.3 L617.1,119.2 L617.5,118.1 L618.0,116.9 L618.6,115.8 L619.2,114.6 L619.9,113.4 L620.6,112.2 L621.3,111.0 L622.1,109.7 L622.9,108.5 L623.8,107.2 L624.8,105.9 L625.8,104.5 L626.9,103.2 L628.0,101.8 L629.2,100.3 L630.4,98.9 L631.7,97.4 L633.0,95.9 L634.5,94.3 L635.9,92.7 L637.5,91.1 L639.1,89.4 L640.8,87.6 L642.6,85.9 L644.4,84.0 L646.3,82.2 L648.3,80.2 L650.3,78.3 L652.5,76.2 L654.7,74.1 L657.0,72.0 L659.4,69.8 L661.9,67.5 L664.5,65.1 L667.2,62.7" fill="none" stroke="#1a73e8" stroke-width="2.4"/><circle cx="626.3" cy="130.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="606.0" y1="50.0" x2="606.0" y2="212.0" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5 4"/><line x1="487.6" y1="200.8" x2="662.4" y2="59.2" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 3"/><path d="M482.8,197.3 L485.5,194.9 L488.1,192.5 L490.6,190.2 L493.0,188.0 L495.3,185.9 L497.5,183.8 L499.7,181.7 L501.7,179.8 L503.7,177.8 L505.6,176.0 L507.4,174.1 L509.2,172.4 L510.9,170.6 L512.5,168.9 L514.1,167.3 L515.5,165.7 L517.0,164.1 L518.3,162.6 L519.6,161.1 L520.8,159.7 L522.0,158.2 L523.1,156.8 L524.2,155.5 L525.2,154.1 L526.2,152.8 L527.1,151.5 L527.9,150.3 L528.7,149.0 L529.4,147.8 L530.1,146.6 L530.8,145.4 L531.4,144.2 L532.0,143.1 L532.5,141.9 L532.9,140.8 L533.3,139.7 L533.7,138.6 L534.0,137.5 L534.3,136.4 L534.6,135.3 L534.8,134.3 L534.9,133.2 L535.0,132.1 L535.1,131.1 L535.1,130.0 L535.1,128.9 L535.0,127.9 L534.9,126.8 L534.8,125.7 L534.6,124.7 L534.3,123.6 L534.0,122.5 L533.7,121.4 L533.3,120.3 L532.9,119.2 L532.5,118.1 L532.0,116.9 L531.4,115.8 L530.8,114.6 L530.1,113.4 L529.4,112.2 L528.7,111.0 L527.9,109.7 L527.1,108.5 L526.2,107.2 L525.2,105.9 L524.2,104.5 L523.1,103.2 L522.0,101.8 L520.8,100.3 L519.6,98.9 L518.3,97.4 L517.0,95.9 L515.5,94.3 L514.1,92.7 L512.5,91.1 L510.9,89.4 L509.2,87.6 L507.4,85.9 L505.6,84.0 L503.7,82.2 L501.7,80.2 L499.7,78.3 L497.5,76.2 L495.3,74.1 L493.0,72.0 L490.6,69.8 L488.1,67.5 L485.5,65.1 L482.8,62.7" fill="none" stroke="#1a73e8" stroke-width="2.4"/><circle cx="523.7" cy="130.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="544.0" y1="50.0" x2="544.0" y2="212.0" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5 4"/><line x1="487.6" y1="59.2" x2="662.4" y2="200.8" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="3 3"/><text x="632.3351731272039" y="146" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="600">S</text><text x="519.6648268727961" y="146" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="600">S′</text><text x="575" y="30" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e" font-weight="600">Hyperbola: e > 1</text><text x="575" y="240" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">SP = ePM</text><text x="345" y="262" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">red: focus      orange: directrix      grey: asymptotes</text>
+</svg></div>
+<table>
+  <tr><th>Curve</th><th>Equation</th><th>Parametric form</th></tr>
+  <tr><td>Parabola</td><td>\(y^2=4ax\)</td><td>\((at^2,\ 2at)\)</td></tr>
+  <tr><td>Ellipse</td><td>\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</td><td>\((a\cos\theta,\ b\sin\theta)\)</td></tr>
+  <tr><td>Hyperbola</td><td>\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</td><td>\((a\sec\theta,\ b\tan\theta)\) or \((\pm a\cosh t,\ b\sinh t)\)</td></tr>
+  <tr><td>Rectangular hyperbola</td><td>\(xy=c^2\)</td><td>\(\left(ct,\ \dfrac ct\right)\)</td></tr>
+</table>
+<p>To check a parametric form, put it in the equation. For example, \(\sec^2\theta-\tan^2\theta=1\) gives the hyperbola.</p>
+<p>The asymptotes of the hyperbola are \(y=\pm\dfrac bax\). The asymptotes of \(xy=c^2\) are the axes.</p>
+
+<h2>2. Focus, directrix and eccentricity</h2>
+<table>
+  <tr><th>Curve</th><th>Eccentricity</th><th>Link between \(a\), \(b\) and \(e\)</th><th>Foci</th><th>Directrices</th></tr>
+  <tr><td>Parabola</td><td>\(e=1\)</td><td>–</td><td>\((a,0)\)</td><td>\(x=-a\)</td></tr>
+  <tr><td>Ellipse</td><td>\(0&lt;e&lt;1\)</td><td>\(b^2=a^2(1-e^2)\)</td><td>\((\pm ae,0)\)</td><td>\(x=\pm\dfrac ae\)</td></tr>
+  <tr><td>Hyperbola</td><td>\(e>1\)</td><td>\(b^2=a^2(e^2-1)\)</td><td>\((\pm ae,0)\)</td><td>\(x=\pm\dfrac ae\)</td></tr>
+  <tr><td>Rectangular hyperbola</td><td>\(e=\sqrt2\)</td><td>–</td><td>\((\pm c\sqrt2,\pm c\sqrt2)\)</td><td>\(x+y=\pm c\sqrt2\)</td></tr>
+</table>
+<p>In the table, the ellipse has \(a>b\). If \(b>a\), the foci are on the \(y\)-axis, so swap \(a\) and \(b\) in the formulae.</p>
+<div class="example"><strong>Worked example: an ellipse</strong><br>\(\dfrac{x^2}{25}+\dfrac{y^2}9=1\) has \(a=5\) and \(b=3\).<br>\(9=25(1-e^2)\), so \(e^2=\tfrac{16}{25}\) and \(e=\tfrac45\).<br>The foci are \((\pm4,0)\). The directrices are \(x=\pm\dfrac5{4/5}=\pm\tfrac{25}4\).</div>
+<div class="example"><strong>Worked example: a hyperbola</strong><br>\(\dfrac{x^2}{16}-\dfrac{y^2}9=1\) has \(a=4\) and \(b=3\).<br>\(9=16(e^2-1)\), so \(e=\tfrac54\).<br>The foci are \((\pm5,0)\), the directrices are \(x=\pm\tfrac{16}5\) and the asymptotes are \(y=\pm\tfrac34x\).</div>
+<h3>Derive the equation of a parabola</h3>
+<p>Let \(P(x,y)\) be a point with \(PS=PM\), where \(S\) is \((a,0)\) and the directrix is \(x=-a\).</p>
+<p>\((x-a)^2+y^2=(x+a)^2\), so \(y^2=(x+a)^2-(x-a)^2=4ax\).</p>
+<h3>The sum and the difference of the distances</h3>
+<ul>
+  <li>On an ellipse, \(PS+PS'=2a\). <strong>Why?</strong> \(PS=ePM\) and \(PS'=ePM'\). So \(PS+PS'=e(PM+PM')=e\times\dfrac{2a}e=2a\).</li>
+  <li>On a hyperbola, \(|PS-PS'|=2a\).</li>
+</ul>
+
+<h2>3. Tangents and normals</h2>
+<p>Find the gradient with parametric or implicit differentiation. Then use \(y-y_1=m(x-x_1)\).</p>
+<table>
+  <tr><th>Curve and point</th><th>Gradient of the tangent</th><th>Tangent</th></tr>
+  <tr><td>\(y^2=4ax\) at \((at^2,2at)\)</td><td>\(\dfrac1t\)</td><td>\(ty=x+at^2\)</td></tr>
+  <tr><td>Ellipse at \((a\cos\theta,b\sin\theta)\)</td><td>\(-\dfrac{b\cos\theta}{a\sin\theta}\)</td><td>\(bx\cos\theta+ay\sin\theta=ab\)</td></tr>
+  <tr><td>Hyperbola at \((a\sec\theta,b\tan\theta)\)</td><td>\(\dfrac{b\sec\theta}{a\tan\theta}\)</td><td>\(bx\sec\theta-ay\tan\theta=ab\)</td></tr>
+  <tr><td>\(xy=c^2\) at \(\left(ct,\dfrac ct\right)\)</td><td>\(-\dfrac1{t^2}\)</td><td>\(x+t^2y=2ct\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: derive a tangent</strong><br>For \(y^2=4ax\): \(\dfrac{dx}{dt}=2at\) and \(\dfrac{dy}{dt}=2a\), so \(\dfrac{dy}{dx}=\dfrac1t\).<br>\(y-2at=\dfrac1t(x-at^2)\). Multiply by \(t\): \(ty=x+at^2\).</div>
+<div class="example"><strong>Worked example: derive a normal</strong><br>The normal to \(xy=c^2\) at \(\left(ct,\dfrac ct\right)\) has gradient \(t^2\).<br>\(y-\dfrac ct=t^2(x-ct)\). Multiply by \(t\): \(ty-c=t^3x-ct^4\), so \(t^3x-ty=c(t^4-1)\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> "Show that" questions want the <strong>derivation</strong>. Start with the derivative, and do not quote the result.</div>
+<h3>When is \(y=mx+k\) a tangent?</h3>
+<p>Put the line in the equation of the curve. The line is a tangent if the quadratic has <strong>equal roots</strong>, so its discriminant is 0.</p>
+<table>
+  <tr><th>Curve</th><th>Condition</th></tr>
+  <tr><td>\(y^2=4ax\)</td><td>\(k=\dfrac am\)</td></tr>
+  <tr><td>Ellipse</td><td>\(k^2=a^2m^2+b^2\)</td></tr>
+  <tr><td>Hyperbola</td><td>\(k^2=a^2m^2-b^2\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: tangents with a given gradient</strong><br>Find the tangents to \(\dfrac{x^2}9+\dfrac{y^2}4=1\) with gradient 2.<br>\(k^2=9(2^2)+4=40\), so the tangents are \(y=2x\pm2\sqrt{10}\).</div>
+
+<h2>4. Loci</h2>
+<p>A <strong>locus</strong> is the path of a point that moves by a rule.</p>
+<table>
+  <tr><th>Step</th><th>What to do</th></tr>
+  <tr><td>1</td><td>Write the coordinates of the moving point in terms of the parameter</td></tr>
+  <tr><td>2</td><td>Write \(x=\dots\) and \(y=\dots\)</td></tr>
+  <tr><td>3</td><td>Remove the parameter. Use algebra, or an identity such as \(\cos^2\theta+\sin^2\theta=1\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: a midpoint</strong><br>\(P(at^2,2at)\) is on \(y^2=4ax\), and \(S\) is the focus \((a,0)\). Find the locus of the midpoint of \(PS\).<br>\(x=\dfrac{at^2+a}2\) and \(y=at\), so \(t=\dfrac ya\).<br>\(2x=\dfrac{y^2}a+a\), so \(y^2=2ax-a^2=a(2x-a)\). This is another parabola.</div>
+<div class="example"><strong>Worked example: where two tangents meet</strong><br>The tangents to \(xy=c^2\) at the points \(p\) and \(q\) are \(x+p^2y=2cp\) and \(x+q^2y=2cq\).<br>Subtract: \((p^2-q^2)y=2c(p-q)\), so \(y=\dfrac{2c}{p+q}\) and \(x=\dfrac{2cpq}{p+q}\).<br>If \(pq=4\) all the time, then \(\dfrac xy=pq=4\). The point moves along the line \(y=\tfrac14x\).</div>
+
+<h2>5. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using \(b^2=a^2(1-e^2)\) for a hyperbola</td><td>For a hyperbola it is \(b^2=a^2(e^2-1)\)</td></tr>
+  <tr><td>Mixing up \(ae\) and \(\dfrac ae\)</td><td>The focus of an ellipse is <strong>inside</strong> it (\(ae&lt;a\)). The directrix is outside</td></tr>
+  <tr><td>Taking \(a=9\) from \(\dfrac{x^2}9\)</td><td>\(a^2=9\), so \(a=3\)</td></tr>
+  <tr><td>Leaving the parameter in the answer to a locus question</td><td>The answer must be an equation in \(x\) and \(y\)</td></tr>
+  <tr><td>Dividing by \(p-q\) without a comment</td><td>Say that \(p\ne q\), because the points are different</td></tr>
+</table>
+
+<h2>6. Quick check</h2>
+<ol>
+  <li>Find the focus and the directrix of \(y^2=12x\).</li>
+  <li>Find the eccentricity of \(\dfrac{x^2}{16}+\dfrac{y^2}{12}=1\).</li>
+  <li>Write down the tangent to \(xy=9\) at the point where \(t=2\).</li>
+  <li>\(x=3\cosh t\) and \(y=2\sinh t\). Which curve is this?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \((3,0)\) and \(x=-3\). (2) \(\tfrac12\). (3) \(x+4y=12\). (4) The branch of \(\dfrac{x^2}9-\dfrac{y^2}4=1\) with \(x>0\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

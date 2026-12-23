@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FS1.1: Discrete and Poisson Distributions — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FS1.1</p>
+<h1>FS1.1: Discrete and Poisson Distributions</h1>
+<div class="definition"><strong>Discrete random variable:</strong> a variable that takes separate values, each with its own probability.</div>
+<div class="definition"><strong>Poisson distribution:</strong> a model for the number of events in a fixed interval of time or space. We write \(X\sim\operatorname{Po}(\lambda)\).</div>
+
+<h2>1. Probability distributions</h2>
+<p>A distribution can be given as a <strong>table</strong> or as a <strong>function</strong>. The probabilities always add up to 1.</p>
+<div class="equation">$$\sum P(X=x)=1$$</div>
+<table>
+  <tr><th>\(x\)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+  <tr><td>\(P(X=x)\)</td><td>0.1</td><td>0.2</td><td>0.4</td><td>0.3</td></tr>
+</table>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 236" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A discrete probability distribution" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar6k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar6r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar6g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar6o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A discrete probability distribution</text>
+<line x1="70.0" y1="190.0" x2="420.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar6k)"/><line x1="70.0" y1="190.0" x2="70.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar6k)"/><text x="245.0" y="222" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">score, x</text><text x="36" y="115.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,36,115.0)">P(X = x)</text><rect x="110" y="158.0" width="38" height="32.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="129" y="152.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.1</text><text x="129" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0</text><rect x="185" y="126.0" width="38" height="64.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="204" y="120.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.2</text><text x="204" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">1</text><rect x="260" y="62.0" width="38" height="128.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="290" y="56.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.4</text><text x="279" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">2</text><rect x="335" y="94.0" width="38" height="96.0" rx="2" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="354" y="88.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">0.3</text><text x="354" y="206" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">3</text><line x1="271.5" y1="196.0" x2="271.5" y2="40.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><text x="264.5" y="38" text-anchor="end" font-family="system-ui" font-size="11" fill="#b91c1c">mean 1.9</text><text x="440" y="90" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">The heights add up to 1.</text><text x="440" y="112" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">The tallest bar is the mode.</text><text x="440" y="134" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">The mean is the balance point.</text>
+</svg></div>
+<div class="example"><strong>Worked example: finding \(k\) from a function</strong><br>\(P(X=x)=k(x+2)\) for \(x=1,2,3\). Find \(k\).<br>The probabilities are \(3k\), \(4k\) and \(5k\).<br>\(12k=1\), so \(k=\tfrac1{12}\).</div>
+<div class="example"><strong>Worked example: probabilities from a table</strong><br>For the table above, \(P(X\ge2)=0.4+0.3=0.7\) and \(P(1\le X&lt;3)=0.2+0.4=0.6\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Look carefully at the signs. \(X>2\) does not include 2, but \(X\ge2\) does.</div>
+
+<h2>2. Mean, variance and standard deviation</h2>
+<div class="definition"><strong>Variance:</strong> a measure of how far the values are spread from the mean. The <strong>standard deviation</strong> is the square root of the variance.</div>
+<div class="equation">$$E(X)=\sum x\,P(X=x)\qquad E(X^2)=\sum x^2\,P(X=x)$$</div>
+<div class="equation">$$\operatorname{Var}(X)=E(X^2)-[E(X)]^2$$</div>
+<div class="example"><strong>Worked example: mean and variance</strong><br>For the table in section 1:<br>\(E(X)=0(0.1)+1(0.2)+2(0.4)+3(0.3)=1.9\)<br>\(E(X^2)=0+1(0.2)+4(0.4)+9(0.3)=4.5\)<br>\(\operatorname{Var}(X)=4.5-1.9^2=0.89\)<br>Standard deviation \(=\sqrt{0.89}=0.943\)</div>
+<div class="example"><strong>Worked example: two unknown probabilities</strong><br>\(X\) takes the values 1, 2 and 3 with probabilities \(a\), 0.5 and \(b\). \(E(X)=2.2\).<br>Total: \(a+b=0.5\). Mean: \(a+1+3b=2.2\), so \(a+3b=1.2\).<br>Subtract: \(2b=0.7\), so \(b=0.35\) and \(a=0.15\).</div>
+
+<h2>3. The expected value of a function</h2>
+<p>To find \(E(g(X))\), change each <strong>value</strong>. Do not change the probabilities.</p>
+<div class="equation">$$E(g(X))=\sum g(x)\,P(X=x)$$</div>
+<p>This works for any function, such as \(5X^3\), \(18X^{-3}\) and \(6X^{-1}\).</p>
+<div class="example"><strong>Worked example: \(E(6X^{-1})\)</strong><br>\(X\) takes the values 1, 2 and 3 with probabilities 0.5, 0.3 and 0.2.<br>\(E\!\left(\dfrac6X\right)=6(0.5)+3(0.3)+2(0.2)=4.3\)<br>But \(\dfrac{6}{E(X)}=\dfrac6{1.7}=3.53\). The two are <strong>not</strong> the same.</div>
+<div class="example"><strong>Worked example: the variance of a function</strong><br>For the same \(X\), let \(Y=\dfrac6X\). Then \(Y\) takes the values 6, 3 and 2.<br>\(E(Y^2)=36(0.5)+9(0.3)+4(0.2)=21.5\)<br>\(\operatorname{Var}(Y)=21.5-4.3^2=3.01\)</div>
+<p>A constant can be taken outside: \(E(5X^3)=5E(X^3)\) and \(\operatorname{Var}(5X^3)=25\operatorname{Var}(X^3)\).</p>
+
+<h2>4. When is a Poisson model suitable?</h2>
+<p>Events must happen:</p>
+<ul>
+  <li><strong>singly</strong>, so two events do not happen at the same moment</li>
+  <li><strong>independently</strong>, so one event does not change the chance of another</li>
+  <li><strong>at a constant average rate</strong></li>
+</ul>
+<p>Write these conditions <strong>in context</strong> in the exam.</p>
+<div class="example"><strong>Worked example: is the model suitable?</strong><br>Cars pass a point on a road. Give one reason why a Poisson model may not be suitable.<br>Cars may come in groups behind a slow vehicle, so they do not pass independently.</div>
+<p>A second check: for a Poisson variable, the <strong>mean equals the variance</strong>. If the mean and variance of real data are close, a Poisson model may be suitable.</p>
+
+<h2>5. Poisson probabilities</h2>
+<div class="equation">$$P(X=r)=\frac{e^{-\lambda}\lambda^r}{r!}\qquad r=0,1,2,\dots$$</div>
+<p>Your calculator gives \(P(X=r)\) and \(P(X\le r)\). Change every other question into one of these.</p>
+<table>
+  <tr><th>You want</th><th>You use</th></tr>
+  <tr><td>\(P(X&lt;5)\)</td><td>\(P(X\le4)\)</td></tr>
+  <tr><td>\(P(X\ge5)\)</td><td>\(1-P(X\le4)\)</td></tr>
+  <tr><td>\(P(X>5)\)</td><td>\(1-P(X\le5)\)</td></tr>
+  <tr><td>\(P(3\le X\le7)\)</td><td>\(P(X\le7)-P(X\le2)\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: direct use</strong><br>\(X\sim\operatorname{Po}(4.2)\). \(P(X=3)=\dfrac{e^{-4.2}\times4.2^3}{3!}=0.185\).</div>
+<h3>Change the interval</h3>
+<p>The mean is proportional to the size of the interval.</p>
+<div class="example"><strong>Worked example: a different interval</strong><br>Emails arrive at an average rate of 6 per hour. Find the probability of at most 1 email in 20 minutes.<br>20 minutes is \(\tfrac13\) of an hour, so \(\lambda=2\).<br>\(P(X\le1)=e^{-2}+2e^{-2}=3e^{-2}=0.406\)</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 660 238" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="The shape of the Poisson distribution" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar7k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar7r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar7g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar7o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="330.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">The shape of the Poisson distribution</text>
+<line x1="60.0" y1="190.0" x2="310.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar7k)"/><line x1="60.0" y1="190.0" x2="60.0" y2="44.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar7k)"/><text x="185" y="226" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">x</text><rect x="64" y="130.4524753758904" width="23" height="59.54752462410959" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="75.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">0</text><rect x="90" y="70.90495075178082" width="23" height="119.09504924821918" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="101.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">1</text><rect x="116" y="70.90495075178082" width="23" height="119.09504924821918" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="127.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">2</text><rect x="142" y="110.6033005011872" width="23" height="79.3966994988128" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="153.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">3</text><rect x="168" y="150.3016502505936" width="23" height="39.6983497494064" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="179.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">4</text><rect x="194" y="174.12066010023744" width="23" height="15.879339899762558" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="205.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">5</text><rect x="220" y="184.70688670007914" width="23" height="5.2931132999208526" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="231.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">6</text><rect x="246" y="188.48768191430833" width="23" height="1.512318085691672" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="257.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">7</text><rect x="272" y="189.6219204785771" width="23" height="0.378079521422918" rx="0" fill="#bfdbfe" stroke="#1a73e8" stroke-width="1.5"/><text x="283.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">8</text><text x="230" y="64" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e" font-weight="600">Po(2)</text><line x1="380.0" y1="190.0" x2="630.0" y2="190.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar7k)"/><line x1="380.0" y1="190.0" x2="380.0" y2="44.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar7k)"/><text x="505" y="226" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">x</text><rect x="384" y="189.71150214000383" width="11" height="0.2884978599961602" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="389.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">0</text><rect x="398" y="187.69201712003073" width="11" height="2.3079828799692814" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="412" y="180.76806848012288" width="11" height="9.231931519877126" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="417.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">2</text><rect x="426" y="165.38151594699434" width="11" height="24.61848405300567" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="440" y="140.76303189398865" width="11" height="49.23696810601134" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="445.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">4</text><rect x="454" y="111.22085103038185" width="11" height="78.77914896961815" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="468" y="84.96113470717582" width="11" height="105.03886529282418" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="473.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">6</text><rect x="482" y="69.95558252248665" width="11" height="120.04441747751335" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="496" y="69.95558252248665" width="11" height="120.04441747751335" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="501.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">8</text><rect x="510" y="83.29385113109923" width="11" height="106.70614886890077" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="524" y="104.63508090487939" width="11" height="85.36491909512061" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="529.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">10</text><rect x="538" y="127.91642247627591" width="11" height="62.08357752372409" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="552" y="148.61094831751728" width="11" height="41.38905168248272" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="557.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">12</text><rect x="566" y="164.5298143492414" width="11" height="25.470185650758598" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="580" y="175.44560819956652" width="11" height="14.554391800433486" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="585.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">14</text><rect x="594" y="182.23765770643547" width="11" height="7.762342293564526" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="608" y="186.11882885321774" width="11" height="3.881171146782263" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><text x="613.5" y="205" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">16</text><text x="550" y="64" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e" font-weight="600">Po(8)</text><text x="230" y="92" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">long tail to the right</text><text x="594" y="84" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">more symmetrical</text><text x="28" y="117" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,28,117)">probability</text>
+</svg></div>
+
+<h2>6. Mean, variance and sums</h2>
+<div class="equation">$$E(X)=\lambda\qquad\operatorname{Var}(X)=\lambda\qquad\text{standard deviation}=\sqrt\lambda$$</div>
+<p>If \(X\sim\operatorname{Po}(\lambda)\) and \(Y\sim\operatorname{Po}(\mu)\) are <strong>independent</strong>, then:</p>
+<div class="equation">$$X+Y\sim\operatorname{Po}(\lambda+\mu)$$</div>
+<div class="example"><strong>Worked example: a sum</strong><br>A shop sells an average of 1.6 kettles and 2 toasters a day, independently. The total has distribution \(\operatorname{Po}(3.6)\).<br>\(P(\text{total}\le3)=0.515\)</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Only the <strong>sum</strong> of independent Poisson variables is Poisson. \(X-Y\) and \(2X\) are not. For example, \(2X\) can only be even, and its mean \(2\lambda\) is not equal to its variance \(4\lambda\).</div>
+
+<h2>7. Mean and variance of the binomial distribution</h2>
+<p>A binomial distribution \(B(n,p)\) counts the successes in \(n\) independent trials, each with probability \(p\) of success.</p>
+<div class="equation">$$E(X)=np\qquad\qquad\operatorname{Var}(X)=np(1-p)$$</div>
+<div class="example"><strong>Worked example: find n and p</strong><br>A binomial variable has mean 12 and variance 8.4.<br>\(1-p=\dfrac{8.4}{12}=0.7\), so \(p=0.3\) and \(n=\dfrac{12}{0.3}=40\).</div>
+<table>
+  <tr><th>Distribution</th><th>Mean</th><th>Variance</th></tr>
+  <tr><td>\(B(n,p)\)</td><td>\(np\)</td><td>\(np(1-p)\)</td></tr>
+  <tr><td>\(\operatorname{Po}(\lambda)\)</td><td>\(\lambda\)</td><td>\(\lambda\)</td></tr>
+</table>
+<p>For the binomial, the variance is always <strong>less</strong> than the mean. For the Poisson, they are equal.</p>
+
+<h2>8. The Poisson approximation to the binomial</h2>
+<p>If \(n\) is <strong>large</strong> and \(p\) is <strong>small</strong>, then \(B(n,p)\) is close to \(\operatorname{Po}(np)\).</p>
+<p><strong>Why it works.</strong> When \(p\) is small, \(1-p\) is close to 1, so \(np(1-p)\) is close to \(np\). The mean and the variance are nearly equal, as they are for a Poisson variable.</p>
+<div class="example"><strong>Worked example: an approximation</strong><br>1.5% of bolts are faulty. Find the probability of at most 2 faulty bolts in a box of 200.<br>\(X\sim B(200,0.015)\), so \(np=3\) and \(X\approx\operatorname{Po}(3)\).<br>\(P(X\le2)=0.423\). (The exact binomial value is 0.422.)</div>
+<div class="exam-tip"><strong>Exam tip:</strong> To justify the approximation, write both facts with their numbers: "\(n=200\) is large and \(p=0.015\) is small".</div>
+<div class="example"><strong>Worked example: when p is close to 1</strong><br>98% of seeds grow, and 150 are planted. Count the seeds that do <strong>not</strong> grow: \(B(150,0.02)\approx\operatorname{Po}(3)\).</div>
+
+<h2>9. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>\(E(X^2)=[E(X)]^2\)</td><td>Work out \(\sum x^2P(X=x)\)</td></tr>
+  <tr><td>\(\operatorname{Var}(aX+b)=a\operatorname{Var}(X)+b\)</td><td>\(\operatorname{Var}(aX+b)=a^2\operatorname{Var}(X)\)</td></tr>
+  <tr><td>\(P(X\ge5)=1-P(X\le5)\)</td><td>\(P(X\ge5)=1-P(X\le4)\)</td></tr>
+  <tr><td>Using the hourly mean for a different time</td><td>Change \(\lambda\) to match the interval</td></tr>
+  <tr><td>Using the approximation for any binomial</td><td>\(n\) must be large and \(p\) small</td></tr>
+</table>
+
+<h2>10. Quick check</h2>
+<ol>
+  <li>\(X\) takes the values 1 and 4, each with probability 0.5. Find \(E\!\left(\dfrac4X\right)\).</li>
+  <li>\(X\sim\operatorname{Po}(5)\). Find the standard deviation of \(X\).</li>
+  <li>\(X\sim B(500,0.004)\). Write down a suitable approximation.</li>
+  <li>A binomial variable has \(n=20\) and \(p=0.4\). Find its variance.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(4(0.5)+1(0.5)=2.5\). (2) \(\sqrt5=2.24\). (3) \(\operatorname{Po}(2)\). (4) \(20\times0.4\times0.6=4.8\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

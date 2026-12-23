@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FP1.1: The t-Formulae and Further Calculus — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FP1.1</p>
+<h1>FP1.1: The t-Formulae and Further Calculus</h1>
+<div class="definition"><strong>\(t\)-formulae:</strong> formulae that write \(\sin\theta\), \(\cos\theta\) and \(\tan\theta\) in terms of \(t=\tan\dfrac\theta2\).</div>
+<div class="definition"><strong>Taylor series:</strong> a power series for \(f(x)\) in powers of \((x-a)\). It is accurate near \(x=a\).</div>
+
+<h2>1. The t-formulae</h2>
+<p>Let \(t=\tan\dfrac\theta2\). Then:</p>
+<div class="equation">$$\sin\theta=\frac{2t}{1+t^2}\qquad\cos\theta=\frac{1-t^2}{1+t^2}\qquad\tan\theta=\frac{2t}{1-t^2}$$</div>
+<p><strong>Where do they come from?</strong> The double angle formula gives \(\tan\theta=\dfrac{2t}{1-t^2}\). Draw a right-angled triangle with opposite side \(2t\) and adjacent side \(1-t^2\). By Pythagoras, the hypotenuse is \(1+t^2\).</p>
+<div class="example"><strong>Worked example: prove an identity</strong><br>Show that \(\dfrac{1-\cos\theta}{\sin\theta}=\tan\dfrac\theta2\).<br>\(1-\cos\theta=\dfrac{(1+t^2)-(1-t^2)}{1+t^2}=\dfrac{2t^2}{1+t^2}\)<br>Divide by \(\sin\theta=\dfrac{2t}{1+t^2}\) to get \(\dfrac{2t^2}{2t}=t=\tan\dfrac\theta2\).</div>
+<div class="example"><strong>Worked example: solve an equation</strong><br>Solve \(\sin\theta+7\cos\theta=5\) for \(0\le\theta&lt;360°\).<br>\(\dfrac{2t+7(1-t^2)}{1+t^2}=5\), so \(2t+7-7t^2=5+5t^2\) and \(12t^2-2t-2=0\).<br>\(6t^2-t-1=0\) gives \((2t-1)(3t+1)=0\), so \(t=\tfrac12\) or \(t=-\tfrac13\).<br>\(\dfrac\theta2=26.57°\) or \(180°-18.43°=161.57°\), so \(\theta=53.1°\) or \(323.1°\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> \(\tan\dfrac\theta2\) is not defined at \(\theta=180°\). When the \(t^2\) terms cancel, check \(\theta=180°\) in the original equation. It may be a solution that you would lose.</div>
+
+<h2>2. The Weierstrass substitution</h2>
+<p>Use \(t=\tan\dfrac x2\) to integrate a fraction that contains \(\sin x\) or \(\cos x\).</p>
+<div class="equation">$$\frac{dt}{dx}=\tfrac12\sec^2\frac x2=\tfrac12(1+t^2)\qquad\text{so}\qquad dx=\frac2{1+t^2}\,dt$$</div>
+<div class="example"><strong>Worked example: a definite integral</strong><br>\(\displaystyle\int_0^{\pi/2}\frac1{5+4\cos x}\,dx\)<br>The limits become \(t=0\) and \(t=\tan\dfrac\pi4=1\).<br>\(5+4\cos x=\dfrac{5(1+t^2)+4(1-t^2)}{1+t^2}=\dfrac{9+t^2}{1+t^2}\)<br>The integral is \(\displaystyle\int_0^1\frac2{9+t^2}\,dt=\left[\tfrac23\arctan\tfrac t3\right]_0^1=\tfrac23\arctan\tfrac13\).</div>
+<p>After the substitution, the integral is usually an arctan, a logarithm (use partial fractions) or a simple power.</p>
+
+<h2>3. Taylor series</h2>
+<div class="equation">$$f(x)=f(a)+(x-a)f'(a)+\frac{(x-a)^2}{2!}f''(a)+\dots+\frac{(x-a)^r}{r!}f^{(r)}(a)+\dots$$</div>
+<p>If \(a=0\), this is the Maclaurin series. Another useful form is \(f(a+h)=f(a)+hf'(a)+\dfrac{h^2}{2!}f''(a)+\dots\)</p>
+<p><strong>Why use \(a\ne0\)?</strong> Some functions, such as \(\ln x\), have no value at 0. A series about a point close to your \(x\) also needs fewer terms.</p>
+<div class="example"><strong>Worked example: a series about \(\tfrac\pi4\)</strong><br>Find the series for \(\tan x\) in powers of \(\left(x-\tfrac\pi4\right)\), up to the squared term.<br>\(f(x)=\tan x\), \(f'(x)=\sec^2x\), \(f''(x)=2\sec^2x\tan x\).<br>At \(x=\tfrac\pi4\) these are 1, 2 and 4.<br>\(\tan x=1+2\left(x-\tfrac\pi4\right)+2\left(x-\tfrac\pi4\right)^2+\dots\)</div>
+<div class="example"><strong>Worked example: use it</strong><br>\(47°\) is \(2°=\dfrac\pi{90}\) more than \(45°\).<br>\(\tan47°\approx1+2\left(\dfrac\pi{90}\right)+2\left(\dfrac\pi{90}\right)^2=1.0723\). The true value is \(1.0724\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Always change degrees to <strong>radians</strong> before you use a series.</div>
+
+<h2>4. Limits from series</h2>
+<p>If a fraction becomes \(\tfrac00\), write the top and the bottom as series. Then divide by the lowest power of \(x\).</p>
+<div class="example"><strong>Worked example: a limit</strong><br>\(\displaystyle\lim_{x\to0}\frac{e^{2x}-1-2x}{1-\cos x}\)<br>Top: \(\left(1+2x+2x^2+\tfrac43x^3+\dots\right)-1-2x=2x^2+\tfrac43x^3+\dots\)<br>Bottom: \(\tfrac12x^2-\tfrac1{24}x^4+\dots\)<br>Divide both by \(x^2\): \(\dfrac{2+\tfrac43x+\dots}{\tfrac12-\tfrac1{24}x^2+\dots}\to4\) as \(x\to0\).</div>
+
+<h2>5. L'Hôpital's rule</h2>
+<p>If \(\dfrac{f(x)}{g(x)}\) becomes \(\dfrac00\) or \(\dfrac{\pm\infty}{\pm\infty}\) as \(x\to a\), then:</p>
+<div class="equation">$$\lim_{x\to a}\frac{f(x)}{g(x)}=\lim_{x\to a}\frac{f'(x)}{g'(x)}$$</div>
+<p>Differentiate the top and the bottom <strong>separately</strong>. This is not the quotient rule. If you still get \(\tfrac00\), use the rule again.</p>
+<div class="example"><strong>Worked example: use it twice</strong><br>\(\displaystyle\lim_{x\to1}\frac{x^2-1-2\ln x}{(x-1)^2}\) is of the form \(\tfrac00\).<br>First derivative: \(\dfrac{2x-\tfrac2x}{2(x-1)}\), which is still \(\tfrac00\).<br>Again: \(\dfrac{2+\tfrac2{x^2}}2\to\dfrac42=2\).</div>
+<div class="example"><strong>Worked example: change the form first</strong><br>\(\displaystyle\lim_{x\to0^+}x\ln x\) is of the form \(0\times(-\infty)\). Write it as \(\dfrac{\ln x}{1/x}\), which is of the form \(\dfrac{-\infty}\infty\).<br>Then the limit is \(\displaystyle\lim_{x\to0^+}\frac{1/x}{-1/x^2}=\lim_{x\to0^+}(-x)=0\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> State the form (\(\tfrac00\) or \(\tfrac\infty\infty\)) before each use. If the limit is not of one of these forms, the rule gives a wrong answer.</div>
+
+<h2>6. Leibnitz's theorem</h2>
+<p>This is the product rule for the \(n\)th derivative. If \(y=uv\):</p>
+<div class="equation">$$\frac{d^ny}{dx^n}=\sum_{k=0}^n\binom nk\frac{d^ku}{dx^k}\,\frac{d^{n-k}v}{dx^{n-k}}$$</div>
+<p>The numbers are the same as in the binomial expansion. Choose \(u\) to be the <strong>polynomial</strong>, because its derivatives soon become 0.</p>
+<div class="example"><strong>Worked example: a fifth derivative</strong><br>\(y=x^2e^{3x}\). Let \(u=x^2\) and \(v=e^{3x}\). Then \(u'=2x\), \(u''=2\) and \(u'''=0\).<br>\(\dfrac{d^5y}{dx^5}=x^2(3^5e^{3x})+5(2x)(3^4e^{3x})+10(2)(3^3e^{3x})\)<br>\(=e^{3x}(243x^2+810x+540)=27e^{3x}(9x^2+30x+20)\)</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Forgetting \(dx=\dfrac2{1+t^2}\,dt\)</td><td>Change \(dx\), the function <strong>and</strong> the limits</td></tr>
+  <tr><td>Leaving out \(\theta=180°\)</td><td>Check it in the original equation</td></tr>
+  <tr><td>Using powers of \(x\) in a Taylor series about \(a\)</td><td>Use powers of \((x-a)\)</td></tr>
+  <tr><td>Using the quotient rule in L'Hôpital's rule</td><td>Differentiate the top and bottom separately</td></tr>
+  <tr><td>Using L'Hôpital's rule on \(\dfrac{x+1}{x+2}\) as \(x\to0\)</td><td>It is not \(\tfrac00\). The limit is \(\tfrac12\)</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>\(t=\tfrac12\). Find \(\sin\theta\) and \(\cos\theta\).</li>
+  <li>Find the first three terms of the series for \(\ln x\) in powers of \((x-2)\).</li>
+  <li>Find \(\displaystyle\lim_{x\to0}\frac{x-\sin x}{x^3}\).</li>
+  <li>Find \(\dfrac{d^4}{dx^4}(x\ln x)\).</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(\tfrac45\) and \(\tfrac35\). (2) \(\ln2+\tfrac12(x-2)-\tfrac18(x-2)^2\). (3) \(\tfrac16\). (4) \(\dfrac2{x^3}\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>
