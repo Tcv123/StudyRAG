@@ -1,0 +1,40 @@
+# Tyrone's rebellion, 1594-1603
+## green
+@history-ocr-alevel/Y306.7.green 1,2,4-13,16,19
+At which battle of 1595 did O'Neill beat an English force led by Henry Bagenal? | Clontibret | Kinsale | Curlew Pass | Dunboy
+At which battle of August 1599 was Sir Conyers Clifford killed? | Curlew Pass | Yellow Ford | Clontibret | Moyry Pass
+Which castle in County Cork was besieged and taken by the English in June 1602? | Dunboy | Enniskillen | Dublin | Dungannon
+Which lord of Munster played a double game and was arrested in 1601? | Florence MacCarthy | Hugh Roe O'Donnell | Hugh Maguire | Turlough O'Neill
+Who commanded the Spanish force at Kinsale? | Don Juan del Aguila | The Duke of Parma | The Duke of Medina Sidonia | The Duke of Alba
+Who had the English kidnapped as a boy, and who escaped from Dublin Castle in the 1590s? | Hugh Roe O'Donnell | Hugh O'Neill | Florence MacCarthy | Shane O'Neill
+## amber
+@history-ocr-alevel/Y306.7.amber 1-6,8-15,17
+What happened to the Munster Plantation in October 1598? | It collapsed within days as settlers were killed or fled | It was given to Spanish settlers by the rebels | It doubled in size as English settlers arrived from Ulster | It was closed by Elizabeth in order to save money
+How did Henry Bagenal add to the tension with O'Neill? | He was the queen's marshal and his sister had married O'Neill against his will | He was O'Neill's cousin and claimed that he was the true lord of Ulster | He had led the Spanish landing and quarrelled with O'Neill over money | He was the Archbishop of Dublin and refused to let O'Neill attend Mass
+Why was the defeat at Curlew Pass a blow to Essex? | It ended the plan to attack Ulster from the west as well as the south | It led to the loss of Dublin and the capture of his army's treasure | It allowed the Spanish to land in Connacht with 10,000 men | It brought Scotland into the war on the side of the rebels
+Why did the siege of Dunboy matter? | It ended the last strong resistance in the south-west and hopes of Spain | It was the only battle that O'Neill won after the defeat at Kinsale | It gave the Spanish a new port through which they could send troops | It was where O'Neill finally surrendered to Lord Mountjoy
+How much did the war cost the English government? | About two million pounds, far more than its yearly income | About ten thousand pounds, paid for by Irish landlords | About fifty thousand pounds, less than a normal year of peace | Nothing in the end, as Spain paid the costs under the treaty
+## red
+@history-ocr-alevel/Y306.7.red 1-10
+## w-green
+O4 | reasons for Hugh O'Neill's rebellion. | Growing English power in Ulster; Rivalry with Bagenal; Defence of Gaelic custom and the Catholic faith; Personal ambition
+O4 | English defeats in the war. | Clontibret 1595; Yellow Ford 1598; Curlew Pass 1599; Failure of Essex's campaign
+O4 | reasons why Kinsale was a disaster for the Irish. | Lost in open battle; Spanish gave up; O'Donnell left for Spain; Allies made peace
+O6 | methods used by Mountjoy. | Fought in winter; Burned crops; Built forts; Landed at Derry; Used divisions between chiefs; Closed Ulster in from several sides
+## w-amber
+@history-ocr-alevel/Y306.7.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y306.7.w-red 2
+V20 | O'Neill's aims and the problems faced by the English in Ireland. ~ From a letter by O'Neill to the King of Spain, September 1595. "Our only hope of restoring the Catholic religion rests on your assistance. Now or never must our Church be aided. If we had two or three thousand soldiers with money and arms, we could hope to restore the faith to these lands." | Aims: Catholic cause, foreign troops; Problems for the English: rebels in touch with Spain, need for arms shows Irish limits too; Origin: private appeal by the leader; Limits: stresses religion to please Philip II, while he told Elizabeth that he was loyal; Knowledge: Clontibret, truces, Armada of 1596; Judgement on both parts
+## practice
+O4 | parts played by the Earl of Essex in Ireland. | Brought over 17,000 men; Marched in the south, not Ulster; Agreed a truce with O'Neill; Left without permission
+O4 | parts played by Florence MacCarthy. | Powerful in Munster; Claimed to be loyal to both sides; Failed to lead a rising there; Sent to the Tower
+O4 | reasons why Spanish help came too late. | War on other fronts; Storms broke up fleets in 1596 and 1597; Few troops in 1601; Landed far from Ulster
+O4 | terms of the Treaty of Mellifont. | O'Neill pardoned; Kept most of his land; Gave up the title of The O'Neill; Accepted English law
+O6 | reasons for the length of the war. | Land of Ulster; O'Neill's trained army; English corruption and disease; Truces; Changes of commander; Money
+O6 | important battles or sieges of the war. | Clontibret; Yellow Ford; Curlew Pass; Moyry Pass; Kinsale; Dunboy
+O6 | effects of the war on England. | High taxes; Sale of Crown land; Fall of Essex; Troops pressed from the counties; Debts left to James I
+@history-ocr-alevel/Y306.7.practice 7-10
+@history-ocr-alevel/Y306.7.practice 12-17,19
+V20 | the state of the English army in Ireland and the reasons for its defeats. ~ From a report by an English captain to the Privy Council after the Yellow Ford, August 1598. "The men were raw, many of them newly come and never trained. Our regiments marched too far apart. When the Marshal was shot in the head the van broke, and then a barrel of powder took fire among us." | Army: untrained, poor order; Defeats: spacing, death of Bagenal, explosion; Origin: officer who was there, official report soon after; Limits: may excuse himself and say little of O'Neill's skill; Knowledge: about 800 to 1,500 or more killed, supplies sold by captains; Judgement on both parts
+V20 | the methods used by Mountjoy and their effects on the people of Ulster. ~ From the account of Mountjoy's secretary, Fynes Moryson, printed in 1617. "No spectacle was more frequent in the ditches of towns than to see multitudes of these poor people dead, with their mouths all coloured green by eating nettles and docks." | Methods: famine through destroyed crops; Effects: mass death; Origin: insider on the winning side, eyewitness, with no reason to invent horror; Limits: published later, may see it as deserved; Knowledge: winter war, up to 60,000 or more deaths; Judgement on both parts

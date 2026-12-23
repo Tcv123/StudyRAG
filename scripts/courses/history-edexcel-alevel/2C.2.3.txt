@@ -1,0 +1,20 @@
+# The Provisional Government and its opponents, February-October 1917
+## green
+@history-ocr-alevel/Y318.6.green 1-20
+## amber
+@history-ocr-alevel/Y318.6.amber 1-8,10-19
+@history-aqa-alevel/2N.1.amber 13,14
+## red
+@history-ocr-alevel/Y318.6.red 1-9
+@history-aqa-alevel/2N.1.red 7
+## w-green
+@history-ocr-alevel/Y318.6.w-green 1-4
+## w-amber
+@history-ocr-alevel/Y318.6.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y318.6.w-red 2
+@history-aqa-alevel/2N.1.w-red 2
+## practice
+@history-aqa-alevel/2N.1.practice 2,4-7
+@history-ocr-alevel/Y318.6.practice 4-12,15-19
+@history-aqa-alevel/2N.1.practice 19

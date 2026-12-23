@@ -48,7 +48,9 @@ function read(file) {
     if (line.startsWith('## ')) { section = line.slice(3).trim(); out[section] = []; return; }
     const ref = line.match(/^@(\S+)\.([a-z-]+) ([\d,-]+)$/);
     if (ref) {
-      const rows = read(locate(ref[1], '', 'txt'))[ref[2]];
+      // A bare topic id means the course that this file belongs to, not the one being built.
+      const from = ref[1].includes('/') ? ref[1] : `${path.relative(ALL, file).split(path.sep)[0]}/${ref[1]}`;
+      const rows = read(locate(from, '', 'txt'))[ref[2]];
       nums(ref[3]).forEach(k => {
         if (!rows[k - 1]) throw new Error(`${at}: no row ${k}`);
         const c = rows[k - 1].map(fix); c.at = `${at} (${rows[k - 1].at})`;

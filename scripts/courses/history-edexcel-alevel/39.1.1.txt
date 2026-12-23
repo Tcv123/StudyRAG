@@ -1,0 +1,86 @@
+# The changing geography of civil rights issues, 1850-2009
+## green
+@history-ocr-alevel/Y319.1.green 4
+@history-ocr-alevel/Y319.7.green 4,5
+In which year did the 13th Amendment free the last enslaved people in the USA? | 1865 | 1850 | 1877 | 1909
+In which region did about nine in ten Black Americans live in 1900? | The South | The North East | The Midwest | The West
+What does "segregation" mean? | Keeping races apart by law or custom | Moving from one region to another | Giving each race equal space in schools | Counting people by race in a survey
+In which city is Harlem? | New York | Chicago | Detroit | Los Angeles
+From about which year did Harlem begin to become a Black district? | 1905 | 1865 | 1941 | 1968
+In which city did a riot break out in July 1919 after a Black boy drowned? | Chicago | Atlanta | Newark | New Orleans
+In which Oklahoma city was the Black district of Greenwood destroyed in 1921? | Tulsa | Norman | Stillwater | Lawton
+In which New Jersey city was there a deadly riot in July 1967? | Newark | Trenton | Camden | Atlantic City
+When was the Second Great Migration? | About 1940 to 1970 | About 1865 to 1877 | About 1900 to 1910 | About 1980 to 2009
+Which builder's huge suburban estates did not accept Black families? | William Levitt | Henry Ford | Robert Moses | Andrew Carnegie
+What was "white flight"? | White families leaving cities for the suburbs | White workers moving south to find factory jobs | White soldiers returning home from Europe | White farmers leaving the dry Plains in the 1930s
+What is a ghetto? | A poor city district where one group is made to live | A new estate of houses built outside a city | A farm that is rented for part of the crop | A school that is open to children of all races
+Which Northern industrial city drew Black workers to its car factories? | Detroit | Boston | Washington | Richmond
+What was the "Black Belt" of the old South? | An area of rich soil with many Black farm workers | A line of Black towns along the Canadian border | A group of Black churches in the northern cities | A chain of army camps for Black soldiers
+Which newspaper from Chicago told Black southerners to come north? | The Chicago Defender | The Chicago Tribune | The Liberator | The New York Times
+What was "redlining"? | Refusing loans to people in mostly Black areas | Drawing new state borders after the Civil War | Marking Black voters' names on a list | Painting lines on buses to separate the races
+Which state, with its capital at Atlanta, drew many Black families back to the South after 1970? | Georgia | Maine | Oregon | Vermont
+## amber
+@history-ocr-alevel/Y319.1.amber 14
+@history-ocr-alevel/Y319.5.amber 9
+@history-ocr-alevel/Y319.7.amber 8,9
+Why did movement out of the South stay slow between 1865 and 1910? | Debt, lack of money and few northern jobs open to Black workers | A federal law made it illegal for freed people to cross state borders | Southern wages were higher than those paid in the North | Railways did not link the South with the North until 1910
+What pushed Black southerners to leave after 1910? | Lynching, Jim Crow laws and damage to cotton by the boll weevil | A new tax on Black farmers that was passed by Congress | The closing of all Black churches in the southern states | The end of sharecropping under a Supreme Court ruling
+What pulled Black southerners to the North during the First World War? | Factories needed workers as immigration from Europe fell | The government gave each family a free house in Chicago | Northern states had banned racism of every kind by law | The army trained all Black recruits in northern cities
+How large was the First Great Migration? | About 1.5 million people left the South | About 50,000 people left the South | About 15 million people left the South | About 300 people left the South
+How large was the Second Great Migration? | About 5 million people left the South | About 500,000 people left the South | About 25 million people left the South | About 50,000 people left the South
+Where did many people go in the Second Great Migration who had not gone before? | California and other western states | Alaska and northern Canada | Florida and the Gulf coast | The small towns of New England
+How did Harlem become mainly Black? | Too many houses had been built, and owners let them to Black tenants | The city passed a law that made all Black people live there | Black soldiers were given homes there after the First World War | It had been a free Black town since before the Civil War
+What caused the Chicago riot of 1919 to spread? | Competition for jobs and housing had already raised tension | The mayor had ordered Black families to leave the city | A strike by Black police officers had left the streets empty | A new law had opened all of the city's beaches to everyone
+What happened at Tulsa in 1921? | A white mob burned a rich Black district and killed many people | Black workers took over the oil fields and held them for a week | The Klan was driven out of the city by the National Guard | A flood destroyed the homes of ten thousand Black families
+How were Northern cities segregated without Jim Crow laws? | By agreements between owners, lenders' rules and violence | By a ruling of the Supreme Court in each northern state | By passes that Black people had to show to the police | By army posts built between Black and white districts
+What did the Supreme Court rule about housing in Shelley v. Kraemer (1948)? | Courts could not enforce agreements that kept Black buyers out | Black families could be banned from any suburb by a vote | Builders had to sell half of their houses to Black buyers | Cities had to pull down all of their poorest housing
+Why did the suburbs widen the gap between Black and white families? | White families gained cheap loans, new homes, better schools and jobs | Black families were made to pay for the building of the suburbs | White families paid no taxes at all once they had left the city | Black families were moved there and lost contact with the city
+Why did Northern cities decline after 1950? | Jobs and taxpayers left, and those who stayed had fewer services | Black mayors had closed the factories in order to build homes | The government moved millions of people back to the countryside | A series of earthquakes destroyed the main industrial areas
+What happened to southern schools between 1968 and the early 1970s? | They changed from the most segregated to the least segregated in the USA | They were closed, and children were taught at home for several years | They became more segregated than they had been before Brown | They were taken over by the army and run from Washington
+Why did Black Americans move back to the South after 1970? | Jobs, lower living costs, family ties and the end of Jim Crow | A law that gave them the land promised in 1865 | A ban on Black workers in northern factories | A shortage of housing in every northern state
+Which statement about segregation in 2009 is best supported? | It was illegal, but many cities and schools were still divided in practice | It was still legal in the South, though it was no longer common there | It had vanished from every part of the USA by the year 2009 | It had been brought back by law in most of the northern states
+## red
+Which best sums up the change in where Black Americans lived? | From a rural southern people to a mainly urban one spread across the USA | From an urban northern people to a mainly rural one in the South | From an even spread across all states to one region in the West | No real change, as nine in ten still lived in the South in 2009
+Why did leaving the South not end discrimination? | Housing, jobs and policing in the North were unequal in practice | Northern states had harsher Jim Crow laws than those of the South | The NAACP had asked for separate schools in the northern cities | Black migrants were not allowed to vote in any northern state
+Which best explains why civil rights became a national issue after 1940? | Millions of Black voters now lived in northern and western cities | The South had by then ended all of its segregation laws | Most Black Americans had moved to Washington to work | The Supreme Court had ordered each state to take a share
+Which comparison of 1919 and 1967 is best supported? | In 1919 whites attacked Black areas; in 1967 Black residents rose against police and poverty | In both years Black soldiers led planned attacks on army bases in the North | In 1919 the cause was school buses; in 1967 it was the lack of the vote | In both years the violence took place only in the states of the Deep South
+Which was the more important turning point in Black settlement? | The Second Great Migration, as it was larger and created urban majorities | The slow drift north after 1865, as half the Black population left | The Exodusters' move to Kansas, as it emptied the southern states | The return to the South after 1970, as the North lost its Black districts
+How did migration and segregation affect each other? | Each wave of migrants met new barriers that built and enlarged ghettos | Migration ended segregation, because newcomers could live anywhere | Segregation stopped migration, because no one would rent to migrants | They had no effect on each other, as they took place in different regions
+How should the role of government in segregation be judged? | It both created divided suburbs through its loans and later banned discrimination | It played no part, because housing was left wholly to private firms | It fought segregation from 1865 onwards without any break or doubt | It supported segregation until 2009 and never passed a housing law
+Why is the return to the South after 1970 significant? | It suggests that the region most hostile to Black people had changed | It shows that Black Americans had given up their civil rights | It proves that there was no longer any racism in the southern states | It meant that cotton farming had become a rich trade once again
+Which evidence would best show how far Northern housing was segregated in 1960? | Maps from the census showing the race of residents by district | A speech by a builder about the quality of his new houses | The number of people who took part in the March on Washington | A film showing life in a small southern town in the 1930s
+Which judgement about the pace of change is best supported? | Settlement changed fastest between 1910 and 1970, when two migrations took place | Settlement changed fastest between 1865 and 1900, when freed people went north | Settlement changed at the same speed in each decade from 1850 to 2009 | Settlement changed only after the election of a Black President in 2008
+## w-green
+O4 | reasons why Black Americans left the South between 1910 and 1930. | War jobs in the North; Lynching and Jim Crow; Boll weevil and low farm pay; Letters and newspapers such as the Chicago Defender
+O4 | ways in which Northern housing was segregated. | Agreements not to sell to Black buyers; Banks' redlining; Violence; Estates such as Levittown closed to Black families
+O4 | features of life in Harlem in the 1920s. | Overcrowded, high rents; Music and literature; Churches and politics; Garvey's movement
+O6 | cities that were affected by racial violence between 1919 and 1967. | Chicago 1919; Tulsa 1921; Detroit 1943; Watts 1965; Newark 1967; Detroit 1967
+## w-amber
+P10 | Explain why the First Great Migration took place. | Push: lynching, Jim Crow, boll weevil; Pull: wages, war; Railways and newspapers; Family links
+P10 | Explain why ghettos grew in Northern cities. | Numbers; Housing rules; Low pay; White flight; Decline of services
+P10 | Explain why white families moved to the suburbs after 1945. | Cheap loans; Cars and roads; New homes; Fear and prejudice; Schools
+P10 | Explain why many Black Americans moved back to the South after 1970. | Jobs in the Sun Belt; Northern decline; End of Jim Crow; Family; Black political power in cities such as Atlanta
+## w-red
+E25 | The Second Great Migration changed the lives of Black Americans more than any other movement of population in the years 1850 to 2009. | For: 5 million, cities, West, votes; Against: freedom in 1865, First Migration, return; Judgement
+E25 | Segregation in the North was as damaging to Black Americans as segregation in the South in the years 1865 to 2009. | For: ghettos, schools, riots; Against: law, vote, lynching in the South; Change after 1965; Judgement
+## practice
+O4 | effects of the Great Migration on Northern cities. | Growth of Black districts; Competition for homes and jobs; Black voters; New culture
+O4 | causes of the Chicago riot of 1919. | Death of a boy at a beach; Housing shortage; Jobs after the war; Gangs
+O4 | results of the riots of 1965 to 1967. | Deaths and damage; Kerner Report; White backlash; More businesses left
+O4 | reasons why few Black Americans left the South before 1910. | Debt; Lack of education; Northern jobs taken by immigrants; Family and land
+O6 | stages in the movement of Black Americans, 1865 to 2009. | Freedom; Drift north; Exodusters; First Great Migration; Second Great Migration; Return south
+O6 | groups or bodies that helped to create segregated housing. | Estate agents; Banks; Builders such as Levitt; Federal loan agency; City councils; White residents
+O6 | signs of change in the South after 1970. | Mixed schools; Black mayors; New industry; Return migration; Black voters; Fewer signs of legal segregation
+P10 | Explain why the Tulsa violence of 1921 was so destructive. | False accusation; Envy of Black wealth; Mob with police help; No protection; Little compensation
+P10 | Explain why Levittown was important in the history of segregation. | Scale; Contracts for whites only; Federal loans; Model for others; Protest in 1957
+P10 | Explain why there were riots in Watts in 1965. | Police; Unemployment; Housing; Laws of little use there; Arrest as trigger
+P10 | Explain why the South desegregated faster than the North in the 1970s. | Laws aimed at the South; Courts; Counties with mixed suburbs; Northern white flight; Busing disputes
+E25 | Economic motives explain the movement of Black Americans in the years 1865 to 2009. | For: war jobs, wages, Sun Belt; Against: violence, rights, family; Judgement
+E25 | The federal government was mainly responsible for segregated housing in the USA. | For: loans, roads, late laws; Against: owners, banks, violence, states; Judgement
+E25 | The years 1910 to 1930 were the key turning point in the geography of civil rights. | For: first mass move, Harlem, Chicago; Against: 1865, 1940 to 1970; Judgement
+E25 | Moving north brought more gains than losses to Black Americans. | For: vote, wages, culture; Against: ghettos, riots, decline; Judgement
+E25 | Racial violence was caused by the movement of population. | For: 1919, 1943; Against: Tulsa's wealth, 1960s police and poverty, southern lynching; Judgement
+E25 | White flight did more than any law to keep Black and white Americans apart. | For: suburbs, schools; Against: Jim Crow, loans, contracts; Judgement
+E25 | By 2009 the South had changed more than the North. | For: law, schools, return, politics; Against: poverty, earlier northern change; Judgement
+E25 | The pattern of Black settlement changed little before 1910. | For: nine in ten in the South; Against: freedom, towns, Exodusters, Harlem; Judgement
+E25 | Housing was a more serious problem than schooling for Black Americans in the years 1900 to 2009. | Housing: ghettos, wealth; Schools: Brown, busing; Links between them; Judgement

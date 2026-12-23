@@ -1,0 +1,69 @@
+# Agrarian discontent: Kett's Rebellion 1549
+## green
+@history-ocr-alevel/EQ.3.green 5-8,12-14,18,20
+@history-ocr-alevel/Y306.1.green 13
+What was common land? | Land where villagers had rights to graze animals and gather wood | Land that belonged to the king and was used only for hunting | Land that had been bought by the city of Norwich | Land that was rented by the year to foreign merchants
+In which town did the crowd start pulling down fences in July 1549? | Wymondham | Great Yarmouth | King's Lynn | Exeter
+Who led the government from 1547 to 1549 for the young Edward VI? | The Duke of Somerset | The Duke of Norfolk | The Earl of Essex | Thomas Cromwell
+Which marquess led the first royal force that failed to hold Norwich? | Northampton | Exeter | Winchester | Dorset
+What was the name of the final battle in August 1549? | Dussindale | Stoke | Blackheath | Sampford Courtenay
+Which landowner and lawyer was a rival of Kett and an early target? | John Flowerdew | John Hales | William Paget | Robert Dudley
+Who was the reformer closely linked with the enclosure commission of 1548? | John Hales | Hugh Latimer | Thomas More | John Flowerdew
+What was a bondman? | A person who was not legally free | A soldier who served for pay | A man who had lent money to the king | A farmer who owned his own land
+How many demands did Kett's rebels send to the government? | 29 | 7 | 95 | 24
+What was foldcourse? | A Norfolk landlord's right to graze sheep on others' land | A tax on each sheep that was sold at market | A fence built to keep deer inside a park | A court that settled quarrels over rents
+## amber
+@history-ocr-alevel/EQ.3.amber 1,3,7-12
+@history-ocr-alevel/Y306.1.amber 6
+Why did population growth make rural problems worse? | More people wanted land and work, so rents rose and wages lagged | Fewer people wanted land, so landlords turned fields into parks | More people moved abroad, so villages were left empty | Fewer people ate bread, so grain prices fell
+Why did sheep farming cause anger in Norfolk? | Landlords overstocked commons and pushed out smaller farmers | Sheep were owned by the king and could not be touched | Wool prices had fallen, so many shepherds had no work | Sheep brought disease to the people of Norwich
+Why did Somerset's policy encourage unrest without meaning to? | His commission seemed to say that illegal enclosures could be attacked | His army had pulled down fences in Norfolk itself in the spring | His law gave every villager the right to own land and vote | His tax on sheep was paid by the poorest villagers alone
+What was the subsidy on sheep of 1549 meant to do? | Discourage large flocks and raise money for war | Help poor farmers to buy sheep of their own | Pay for the new Prayer Book in every parish | Reward landlords who enclosed their land
+Why did Kett become the leader of the rising? | He agreed to remove his own fences and took up the crowd's cause | He was chosen by Somerset to calm the people of Wymondham | He was the richest noble in Norfolk and had his own army | He had led the Western rebels and fled to the east
+How did Kett govern from Mousehold Heath? | He held courts under an oak, with men chosen from each hundred | He took the title of king and appointed bishops and earls | He left all decisions to the mayor and priests of Norwich | He ruled by terror and hanged the captured gentlemen
+Why did the pardon offered in July 1549 fail? | Kett said that they had done nothing wrong and needed no pardon | The herald was killed before he could read out the terms | The rebels thought that it was a letter from the Pope | It was offered only to the gentry who had been captured
+What did the rebels' demand about bondmen say? | "All bond men may be made free" | "All bond men must leave the county" | "All bond men should pay double rent" | "All bond men must serve in the army"
+What do the demands suggest about the rebels' religion? | They accepted the Protestant changes and wanted better priests | They wanted the Pope and the monasteries to be restored | They wished to end all churches and share out their land | They cared only for land and did not mention priests
+Why was the loss of Norwich so alarming to the government? | It was the second city of the kingdom | It was the seat of the royal treasury | It was the home of the young king | It was the only port open to France
+How was Warwick able to win at Dussindale? | He had about 12,000 men, with foreign soldiers and cavalry | He had the support of the Western rebels, who had changed sides | He promised the rebels land, and most of them went home | He waited until winter, when the rebels had no food left
+## red
+@history-ocr-alevel/EQ.3.red 3,5,10
+How serious a threat was Kett's Rebellion to the king? | It did not aim to remove him, but it showed that a county could be lost | It aimed to put Kett on the throne and came close to success | It was a small protest that was over within a few days | It threatened London, which was taken by the rebels in August
+Which best explains why Kett's Rebellion lasted for so long? | Troops were busy elsewhere, and the local gentry could not act | The rebels had strong castles and a supply of guns from France | The government wanted the rebellion to go on for its own reasons | The rebels moved from place to place and could not be found
+Was Kett's Rebellion an attack on the whole social order? | No: it asked for fair government by good lords and officials | Yes: it demanded the end of all private property and rank | Yes: it called for the death of all gentlemen and priests | No: it was led by nobles who wanted more power for themselves
+Who gained most from the defeat of Kett? | Warwick, who used his success to help to overthrow Somerset | Somerset, whose rule was made secure until 1553 | Hales, who was asked to lead a second commission | Northampton, who became Lord Protector in 1550
+How far was Somerset to blame for the rising? | He raised hopes and acted slowly, but the grievances were older | He planned it himself in order to weaken the local gentry | He had nothing to do with it, as he was in prison at the time | He caused it by ending all enclosure in England by force
+How severe was the repression after Kett's Rebellion? | Up to 3,000 died in battle, but executions were probably about 50 | All of the people who had joined the camp were put to death | No one was punished except for Robert Kett and his brother | Thousands were sent to prison and lost all of their land
+The account by Nicholas Sotherton calls the rebels "wicked and wild". Why must it be used with care? | He came from a leading Norwich family and wrote for the winning side | He was a close friend of Kett and wished to clear his name | He lived a hundred years later and copied his story from a play | He was a French spy who had never been to the city of Norwich
+## w-green
+O4 | economic grievances of Kett's rebels. | Enclosure; Overstocked commons; High rents; Rising prices
+O4 | features of the camp on Mousehold Heath. | About 16,000 people; Council and courts; Sermons by Protestant preachers; Food taken from gentry with warrants
+O4 | mistakes made by Somerset in 1549. | Raised hopes over enclosure; Offered pardons too freely; Slow to send troops; Ignored advice from Paget
+O6 | events in Kett's Rebellion. | Fences pulled down at Wymondham; Camp at Mousehold; Norwich taken; Northampton defeated; Dussindale; Kett hanged
+## w-amber
+@history-ocr-alevel/EQ.3.w-amber 1,2
+@history-ocr-alevel/EQ.3.practice 9
+P10 | Explain why enclosure caused such anger in the 1540s. | Loss of commons; Sheep; Fewer jobs; Rising population; Preachers and commissions blamed greedy landlords
+## w-red
+@history-ocr-alevel/EQ.3.w-red 2
+V20 | the aims of Kett's rebels and their attitude to authority. ~ From the list of demands sent to the government from Mousehold Heath, July 1549. "We pray your grace that no lord of no manor shall common upon the commons. We pray that all bond men may be made free, for God made all free with his precious blood shedding. We pray that priests be resident among their parishioners." | Aims: commons, freedom, better clergy; Authority: polite form, trust in the king and Somerset, blame on lords; Origin: rebels' own document, signed by Kett and others; Limits: written to win favour, views of the leaders; Knowledge: 29 articles, Oak of Reformation; Judgement on both parts
+## practice
+O4 | causes of rural hardship in the 1540s. | Population growth; Debased coins and inflation; Bad relations with landlords; Heavy taxes for war
+O4 | actions of the Earl of Warwick against the rebels. | Took Norwich street by street; Hanged captured rebels; Cut off supplies; Won at Dussindale
+O4 | purposes of Somerset's enclosure commission. | Find illegal enclosures; Protect farming villages; Improve food supply; Show care for the poor
+O4 | reasons why the Norfolk gentry did not stop the rising. | Taken by surprise; Some captured; Duke of Norfolk in the Tower; No strong noble left
+O6 | targets of Kett's demands. | Landlords; Rents; Priests; Officials; Dovecotes and rabbits; Bondage
+O6 | results of Kett's Rebellion. | Kett hanged in December; Fall of Somerset; Rise of Warwick; New act on unlawful assemblies; Some limits on enclosure kept; Fear of popular revolt
+O6 | other places where there was unrest in 1549. | Devon and Cornwall; Oxfordshire; Suffolk; Kent; Hertfordshire
+P10 | Explain why Kett's rebels captured Norwich so easily. | Poor of the city helped them; Weak walls; Few troops; Mayor tried to make terms
+P10 | Explain why Somerset was blamed for the rebellion. | Policies; Proclamations; Slow; Warned by Paget; Warwick's ambition
+@history-ocr-alevel/EQ.3.practice 8,20
+E25 | Enclosure was the main cause of Kett's Rebellion. | For: Wymondham, commons, demands; Against: rents, inflation, officials, religion, Somerset; Judgement
+E25 | Kett's Rebellion was well led. | For: order, courts, demands, taking Norwich; Against: refused pardon, stayed put, left the high ground; Judgement
+E25 | The Earl of Warwick did more than anyone else to end the threat from Kett. | For: army, Dussindale; Against: earlier mistakes by Northampton, Kett's own choices; Judgement
+E25 | Kett's Rebellion achieved nothing. | For: demands refused, deaths; Against: fall of Somerset, fear among gentry, later laws; Judgement
+E25 | The rebels of 1549 in Norfolk were loyal subjects. | For: prayers to the king, respect for law; Against: fought royal troops, prisoners, refused pardon; Judgement
+@history-ocr-alevel/EQ.3.practice 12
+E25 | Somerset's weakness turned a local protest into a serious rebellion. | For: commission, pardons, delay; Against: war with Scotland, West, gentry; Judgement
+V20 | the discipline of the rebels and the fears of the gentry in 1549. ~ From an account by a member of a leading Norwich family, written in about 1550. "Every man that they took they brought to the Tree, as to a court, and the cry was, a good man, or, hang him. Yet none was put to death there. We looked each night for the city to be burned." | Discipline: form of trial, no deaths; Fears: crowd's cries, fire; Origin: eyewitness, soon after, hostile class; Limits: wants to show danger, and yet admits restraint, which adds weight; Knowledge: Oak, prisoners in Surrey Place; Judgement on both parts
+V20 | the policy of Somerset and the views of his critics. ~ From a letter by William Paget to Somerset, July 1549. "I told your Grace the truth and was not believed. The king's subjects are out of all discipline, out of obedience, caring neither for Protector nor King. And what is the cause? Your own softness, your wish to be good to the poor." | Policy: gentle, hopes of the poor; Critics: want firmness, blame him; Origin: close adviser, private, frank; Limits: wants to show that he was right, view of the elite; Knowledge: commissions, pardons, fall in October; Judgement on both parts

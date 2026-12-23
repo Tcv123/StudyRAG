@@ -1,0 +1,75 @@
+# Changes in governance at the centre, 1485-1603
+## green
+@history-ocr-alevel/Y306.4.green 2,6,12
+@history-ocr-alevel/Y107.2.green 1,7-10,19
+@history-aqa-alevel/1C.1.green 9
+What was the Privy Chamber? | The monarch's private rooms and the men who served there | The law court that dealt with treason and riot | The meeting place of the House of Lords | The office that collected taxes from the Church
+Which minister reformed royal government in the 1530s? | Thomas Cromwell | Thomas Wolsey | William Cecil | Edmund Dudley
+Which post did Thomas Cromwell and William Cecil both make powerful? | Principal Secretary | Lord Lieutenant | Archbishop of Canterbury | Captain of the Guard
+In which year was the Privy Council formally organised with its own clerk and minute book? | 1540 | 1485 | 1509 | 1572
+Which act of 1534 made Henry VIII head of the Church of England? | The Act of Supremacy | The Act of Uniformity | The Act of Attainder | The Act of Union
+What title did Elizabeth take in the Church under the act of 1559? | Supreme Governor | Supreme Head | Defender of Parliament | Lord Protector
+What does "sovereignty of statute" mean? | A law made by king, Lords and Commons is the highest law | A law made by the king alone cannot be changed | A law made by the Church is above the king's law | A law made by the judges is above Parliament
+What was parliamentary privilege? | The right of MPs to certain freedoms, such as freedom from arrest | The right of the Lords to pay no tax to the Crown | The right of the monarch to choose every member of the Commons | The right of any freeholder to speak in the House
+Who was the Groom of the Stool? | The king's closest personal servant | The head of the royal stables | The judge in charge of the Star Chamber | The clerk who wrote down debates
+Which groups met together to make a statute? | Monarch, Lords and Commons | Monarch, bishops and judges | Privy Council, JPs and Lords | Commons, sheriffs and mayors
+## amber
+@history-ocr-alevel/Y306.4.amber 8
+@history-ocr-alevel/Y107.2.amber 3,6,11,18,20
+How was the council of Henry VII different from the Privy Council of 1540? | It was large and loose, with over 200 councillors named in the reign | It was small and fixed, with a clerk and a daily record of business | It was elected by the House of Commons at the start of each year | It was made up only of members of the king's own family
+Why did the household matter so much in early Tudor government? | Power and royal favour were close to the person of the monarch | It was the only place where taxes could be agreed and collected | Its members were chosen by Parliament to watch over the king | It was a separate body that did not know the king's business
+How did Henry VIII's Privy Chamber become political? | His friends who served there could gain favour and influence him | It took over the work of the law courts in each county | It was given the power to pass laws when Parliament was closed | It chose the ministers and could dismiss them by a vote
+Why did the Privy Chamber matter less under Mary and Elizabeth? | It was staffed by women, who did not hold political office | It was closed down to save money for the war with Spain | It was moved from London to the North of England | It was given to the bishops as part of the Church settlement
+How did the post of Secretary change in the period? | From a private clerk to the centre of government business | From the head of government to a private clerk | From a post held by nobles to one held by foreign lawyers | From a post in the Church to one in the army
+What did the Reformation do to the role of Parliament? | It was used to change religion, so statute reached into every area | It lost the right to agree taxes and met far less often | It was replaced by the meeting of bishops, called Convocation | It gained the right to choose the next monarch without the Crown
+How did the Act in Restraint of Appeals of 1533 describe England? | As an empire ruled by one supreme head and king | As a kingdom under the protection of the Pope | As a union of England, Scotland and Ireland | As a state ruled by Parliament in the king's name
+What did the Elizabethan settlement of 1559 show about Parliament? | Religion could now be settled only by statute, and the Lords resisted | The bishops were able to block every change that the queen wanted | The Commons could change religion without the queen's agreement | The queen could make religious law without calling Parliament
+What was the lord lieutenant's main duty? | To raise and train the county militia | To collect customs at the main ports | To preside over the Star Chamber | To choose the Speaker of the House
+When did lords lieutenant become a lasting feature in most counties? | After 1585, during the war with Spain | After 1485, as a reward for Bosworth | After 1509, for Henry VIII's coronation | After 1536, to close the monasteries
+Why was the case of Ferrers (1543) important? | It supported the freedom of MPs from arrest over private debts | It gave MPs the right to discuss any subject they wished | It proved that the king could imprison any MP without reason | It allowed the Lords to choose new members of the Commons
+What did Peter Wentworth demand in the Commons in 1576? | Freedom to speak on all matters, including religion and the succession | An end to all taxes that had not been agreed by the nobles | A yearly Parliament that the queen could not dissolve | The right for Parliament to choose the Privy Council
+What was the dispute over monopolies in 1601 a sign of? | MPs were ready to press grievances, and the queen had to respond | MPs had taken control of trade and could fix all prices | The Lords had refused to allow the Commons to discuss money | The queen had given up the right to call or dissolve Parliament
+What did historian Geoffrey Elton claim about the 1530s? | Cromwell carried out a "revolution in government" | Henry VII had already created a modern state | Parliament took power away from the Crown | The nobles ruled England through the Star Chamber
+## red
+@history-ocr-alevel/Y107.2.red 1,2,4
+Which argument best challenges Elton's "Tudor revolution in government"? | Many changes built on older practice, and the household kept its importance | The Privy Council was not set up until the reign of James I | Cromwell had no part in any of the laws passed in the 1530s | Parliament did not meet at all between 1529 and 1547
+Which best sums up change in central government between 1485 and 1603? | A shift from household and favourites towards council and secretary | A shift from council and secretary towards the royal household | A shift of all real power from the monarch to the House of Commons | No real change, as every ruler used the methods of Edward IV
+How far did the Reformation strengthen the Crown? | It gave wealth and control of the Church, but tied change to Parliament | It gave the monarch complete power and ended the need for statute | It weakened the Crown, because all Church land went to the nobles | It made no difference, because the Pope had never had any real power
+Why is 1540 a useful but limited turning point? | The Privy Council gained a fixed form, but it had been growing before that | The Privy Council was abolished, but it was brought back in 1558 | The Council took over from Parliament, but only for one year | The Council was moved to York, but it still met in London
+Which best explains why Parliament met more often after 1529 than before? | The Crown needed statutes for religion and taxes for war | The Commons had won the right to meet each year | The nobles would not allow the king to govern alone | The Pope had asked for its advice on Church reform
+How should conflict between Elizabeth and her Parliaments be judged? | Some disputes were sharp, but cooperation was the normal pattern | Conflict was constant, and most sessions ended in open revolt | There was no conflict, as MPs never raised any difficult subject | Conflict was caused only by foreign policy and the Spanish war
+Which was the clearest sign that the Crown was still supreme in 1603? | The monarch called, closed and could veto Parliament | The monarch could not raise tax without consent | MPs claimed freedom of speech in debates | The Privy Council met almost every day
+## w-green
+O4 | changes in the Privy Council during the period. | Smaller and fixed by 1540; Own clerk and records; Met almost daily under Elizabeth; Oversaw counties, religion and defence
+O4 | ways in which the Reformation changed the relationship between Crown and Church. | Pope's power ended; King became Supreme Head in 1534; Monastic land came to the Crown; Beliefs settled by statute
+O4 | powers that the monarch held over Parliament. | Called and dissolved it; Could refuse bills; Chose peers and influenced elections; Chose the Speaker in practice
+O6 | people who held the post of Secretary or used it to gain power. | Thomas Cromwell, from 1534; William Cecil, from 1558; Francis Walsingham, from 1573; Robert Cecil, from 1596
+## w-amber
+P10 | Explain why the Privy Council became more important in the period. | Growing business of government; Need after Wolsey for shared advice; Pilgrimage of Grace in 1536; Child king and queens; Cecil's skill
+P10 | Explain why the role of Parliament grew after 1529. | Break with Rome; Statute law; Taxes for war; Religious settlements; Poor laws
+P10 | Explain why the royal household was politically important under Henry VII and Henry VIII. | Access to the king; Patronage; Privy Chamber friends; Court faction
+P10 | Explain why MPs' privileges became a matter of dispute under Elizabeth. | Religion; Succession and marriage; Wentworth; Queen's view of the prerogative; Monopolies
+## w-red
+E25 | The Privy Council was the most important change in Tudor central government in the years 1485 to 1603. | For: 1540, daily work, counties; Against: Secretary, Parliament, Supremacy; Continuity of personal monarchy; Judgement
+E25 | The relationship between Crown and Parliament changed little in the years 1485 to 1603. | For: called at will, taxes, cooperation; Against: Reformation statutes, privilege, monopolies; Judgement
+## practice
+O4 | uses of Parliament under Henry VII. | Confirm his title; Pass attainders; Agree taxes; Laws on order and trade
+O4 | effects of the Act of Supremacy of 1534. | King head of the Church; Oath and treason law; End of papal taxes; Way opened to close monasteries
+O4 | reasons why Elizabeth called Parliament. | Taxes; Religious settlement; Laws against Catholics; Poor laws
+O4 | duties of lords lieutenant. | Muster and train the militia; Keep order; Report to the Council; Collect forced loans at times
+O6 | subjects on which Elizabeth clashed with some MPs. | Marriage; Succession; Religion; Freedom of speech; Monopolies
+O6 | parts of central government in 1603. | Monarch; Privy Council; Secretary; Exchequer; Star Chamber; Parliament
+O6 | ways in which Thomas Cromwell changed government. | Reformation statutes; New money courts; Wales Acts; Smaller council; Use of the Secretary's post
+P10 | Explain why Henry VII relied on his council and chamber. | Uncertain throne; Trusted servants; Money kept in the Chamber; Lawyers such as Bray
+P10 | Explain why the Acts of Supremacy were so important. | Ended outside power; Crown in control of belief; Passed by Parliament; Brought opposition and rebellion
+P10 | Explain why William Cecil was so influential. | Trust of the queen; Secretary then Treasurer; Management of Parliament; Hard work and long service
+P10 | Explain why the Star Chamber was useful to Tudor rulers. | Quick justice; Dealt with powerful men and riot; Made up of councillors; Showed royal concern for order
+E25 | Thomas Cromwell did more than any other person to change Tudor government. | For: statutes, council, Wales; Against: Henry VII, Wolsey, Cecil; Judgement across the period
+E25 | Royal power was stronger in 1603 than it had been in 1485. | For: Church, council, no rivals; Against: money, Parliament, dependence on gentry; Judgement
+E25 | The Reformation was the main cause of change in Tudor government. | For: supremacy, statute, land; Against: war, personality, 1485 to 1529 change, poverty; Judgement
+E25 | Government by the household gave way to government by council in the years 1485 to 1603. | For: 1540, women rulers, Cecil; Against: favourites such as Leicester and Essex; Judgement
+E25 | Tudor monarchs controlled Parliament with ease in the years 1485 to 1603. | For: called when needed, management; Against: 1523 tax, 1532, 1559 Lords, 1601; Judgement
+E25 | The post of Secretary became the key position in Tudor government. | For: Cromwell, Cecils, Walsingham; Against: depended on the man, gaps between; Treasurer and council; Judgement
+E25 | The personality of the monarch mattered more than institutions in Tudor central government. | For: Henry VII's checks on accounts, Henry VIII, Elizabeth; Against: worked under a child king; Judgement
+E25 | Members of Parliament gained real power in the years 1485 to 1603. | For: statute, privilege, monopolies; Against: prerogative, short sessions; Judgement
+E25 | Faction at court was a constant feature of Tudor government. | For: Boleyns, 1540, 1549, Essex; Against: Henry VII, middle years of Elizabeth; Judgement

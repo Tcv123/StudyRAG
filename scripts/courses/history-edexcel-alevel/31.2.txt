@@ -1,0 +1,72 @@
+# Gaining the cooperation of the localities, 1485-1603
+## green
+@history-ocr-alevel/Y306.4.green 3-5,7,11,13,19,20
+@history-ocr-alevel/Y306.3.green 5
+In which year was the Council of the North re-established after the Pilgrimage of Grace? | 1537 | 1485 | 1549 | 1601
+What did the Laws in Wales Acts of 1535 and 1542 do? | Brought Wales under English law and gave it MPs | Made Wales a separate kingdom with its own laws | Moved the Council of Wales to London | Gave the marcher lords more power over their lands
+Which act of 1563 set rules for wages and training? | The Statute of Artificers | The Statute of Uses | The Act of Supremacy | The Treason Act
+Which act of 1598 set up overseers of the poor in each parish? | The Act for the Relief of the Poor | The Vagrancy Act | The Statute of Artificers | The Act of Uniformity
+What was the Tudor subsidy, developed from 1513? | A tax based on what each person was really worth | A gift of money from the king to the poor | A payment by the Pope to the English Crown | A fixed sum that was the same for every village
+What was a yeoman? | A farmer with a good-sized holding, below the gentry | A noble with a seat in the House of Lords | A landless worker paid by the day | A royal servant in the Privy Chamber
+What was a borough? | A town with rights of its own, often with MPs | A group of villages owned by one lord | A royal court that met in the North | A church district led by a bishop
+Where did the Council of the North usually meet? | York | Ludlow | Durham | Lincoln
+What is literacy? | The ability to read and write | The right to vote for an MP | The duty to serve on a jury | The skill of making cloth
+Which house did Elizabeth visit in 1575 in the most famous of her progresses? | Kenilworth Castle | Hampton Court | Hatfield House | Fotheringhay Castle
+Who were the Home Counties? | The counties around London | The counties on the Welsh border | The counties north of the Trent | The counties of the South West
+## amber
+@history-ocr-alevel/Y306.4.amber 1,2,5,6,11,14,20
+@history-ocr-alevel/Y306.3.amber 10
+How did the House of Commons grow during the period? | From under 300 members in 1485 to over 460 by 1603 | From over 460 members in 1485 to under 300 by 1603 | It stayed at about 300, as no new seats were allowed | It doubled in 1536 when all monks were given seats
+Why did the Crown create so many new parliamentary boroughs? | Local gentry and courtiers wanted seats, and it pleased them | Towns had to be punished for their part in rebellion | The Commons had asked for more poor men to be members | London had refused to send any MPs of its own
+How did the subsidy differ from the older fifteenths and tenths? | It was based on a new assessment of people's wealth | It was paid only by the clergy and the monasteries | It was a fixed sum that had not changed since 1334 | It was collected only in the county of Kent
+Why did the value of the subsidy fall under Elizabeth? | Local gentry assessed themselves and their friends too low | The queen gave up her right to collect taxes in wartime | Parliament refused to agree any subsidy after 1563 | The population fell, so fewer people were able to pay
+What did JPs have to do under the Statute of Artificers? | Set wage rates each year for their area | Choose which young men should join the army | Collect rents from all royal lands in the county | Decide which books could be printed
+How did JPs increase in number? | From around 25 to around 50 or more in many counties | From around 50 to around 10 in most counties | From one in each county to one in each village | They did not, because the number was fixed by law
+How did the growth of literacy among yeomen affect local government? | They could serve as constables, churchwardens and jurors | They left farming and became members of the House of Lords | They refused to serve, because they now had better-paid work | They were banned from office because the gentry feared them
+What was the main purpose of granting land and titles to local men? | To tie them to the Crown through reward and hope of more | To raise money to pay for a standing army | To replace the older families with foreign nobles | To force them to live at court for the whole year
+Why did progresses cost the host so much? | The whole court had to be fed and entertained for days | The host had to pay a tax equal to a year of income | The host had to give up the house to the Crown for ever | The queen expected a new palace to be built for her
+What was a limit of Elizabeth's progresses? | She never went to the North or the far South West | She travelled only at night to avoid being seen | She refused to meet anyone below the rank of earl | She stopped them all after the first year of her reign
+How did monastic land help the Crown to win over local elites? | Its sale gave gentry and nobles a stake in the new order | It was given free to every JP who took the oath | It was rented to the poor so that landlords lost power | It was kept by the king to pay for new regional councils
+Why did rivalry in the counties help the Crown? | Families looked to the court to settle disputes and give posts | Families fought each other and left the land to the Crown | Families moved to London and gave up their local power | Families refused office, so the Crown could choose foreigners
+## red
+@history-ocr-alevel/Y306.4.red 1,3,7,8
+Which best describes the relationship between Crown and localities by 1603? | A partnership in which local men ruled in the monarch's name | A dictatorship in which paid officials gave orders to each village | A loose union in which each county made its own laws | A constant struggle in which the gentry fought the Crown
+What was the main weakness of relying on unpaid JPs? | They could ignore or soften laws that harmed their own interests | They cost the Crown more than an army would have done | They were chosen by the people and could not be dismissed | They knew nothing about the counties in which they served
+How far did the 1530s change relations with the regions? | A great deal, as Wales, the North and Church land were all reorganised | Not at all, because the changes had been made by Henry VII | Only slightly, as the changes affected London and nowhere else | Completely, since every county was given its own regional council
+Why did patronage become less effective in the 1590s? | There were fewer rewards, and one group at court controlled them | The Crown had stopped giving land and offices to anyone | Local gentry no longer cared about royal favour | Parliament had passed a law that made it illegal
+Which evidence best supports the view that the gentry gained most from Tudor rule? | They filled the bench, the Commons and much former Church land | They paid more tax than any other group of people | They were kept out of the Privy Council by the great nobles | They led every rebellion against the Tudor monarchs
+Which act best shows the growing reach of the state into the parish? | The poor law of 1598, with compulsory rates and overseers | The act of 1485 that confirmed Henry VII's title | The Treaty of Medina del Campo of 1489 | The act of 1534 that ended payments to Rome
+## w-green
+O4 | jobs done by justices of the peace. | Tried minor crimes at quarter sessions; Set wages; Ran the poor law; Checked alehouses, roads and recusants
+O4 | effects of the Laws in Wales Acts. | English law and shires; Welsh MPs; JPs as in England; Power of the marcher lords ended
+O4 | ways in which the Crown rewarded local gentry. | Land; Office such as JP; Knighthoods and titles; Places at court
+O6 | changes in the role of JPs in the period. | More JPs; Poor relief; Wages under the 1563 act; Religious laws; Less power for sheriffs
+## w-amber
+P10 | Explain why the Crown re-established the Council of the North in 1537. | Pilgrimage of Grace; Distance; Border with Scotland; Power of the Percies; Justice for ordinary people
+P10 | Explain why the gentry wanted to be JPs and MPs. | Status; Influence in the county; Chance to meet the court; Protect their own interests
+P10 | Explain why patronage was important to Tudor rulers. | No paid local officials; Loyalty; Control of nobles; Cheap; But could cause faction
+P10 | Explain why the Poor Laws gave more work to local officials. | Population and prices; Vagrancy; Overseers and rates; JPs supervise; Fear of disorder
+## w-red
+E25 | Justices of the peace were the main reason for the success of Tudor local government in the years 1485 to 1603. | For: number, duties, loyalty; Against: councils, nobles, Church, patronage; Judgement
+E25 | Patronage did more than law to win the cooperation of the localities. | Patronage: land, office, court; Law: Wales, subsidy, poor laws; Change over time; Judgement
+## practice
+O4 | reasons why Wales was difficult to govern before 1536. | Many separate lordships; Different laws; Criminals crossed borders; Powerful marcher lords
+O4 | purposes of royal progresses. | To be seen; To honour hosts; To hear complaints; To save money at court
+O4 | effects of increased borough representation. | More seats for gentry; Closer links with the court; Larger Commons; More local business in Parliament
+O4 | results of growing literacy among yeomen. | Held parish office; Read the Bible and pamphlets; Sons sent to grammar school; Closer to the gentry
+O6 | officials who kept order in the counties. | Lord lieutenant; Sheriff; JP; Constable; Churchwarden; Overseer of the poor
+O6 | acts that increased the work of local government. | Subsidy of 1513; Statute of Artificers 1563; Vagrancy Act 1572; Poor Law 1598; Uniformity 1559
+O6 | ways in which the Crown controlled the North. | Council of the North; Wardens of the border; Loyal southern nobles such as Hunsdon; Royal castles; Break-up of Percy power
+P10 | Explain why the Tudors did not use paid officials in the counties. | Cost; Tradition; Gentry wanted the role; Local knowledge; It worked well enough
+P10 | Explain why the subsidy of 1513 was an important change. | Flexible; Based on real wealth; Raised far more; Later went out of date
+P10 | Explain why the power of the great nobles in the regions declined. | Attainders; Councils; Fewer private armies; Percies and Dacres broken by 1570; Rise of the gentry
+P10 | Explain why the Crown needed the goodwill of the gentry. | Collected taxes; Enforced religion; Raised troops; Kept order; No standing army
+E25 | Regional councils were more important than JPs in controlling the localities in the years 1485 to 1603. | Councils: North, Wales; JPs: every county, daily work; Judgement
+E25 | The localities were brought under firm royal control in the years 1485 to 1603. | For: Wales, North, poor law; Against: risings, evasion of tax, Ireland and borders; Judgement
+E25 | The most important change in local government came in the 1530s. | For: Wales, North, parish registers 1538, land; Against: 1563, 1585, 1598; Judgement
+E25 | Royal progresses were of little value to the Tudor monarchs. | For: South only, cost; Against: loyalty, image, contact; Judgement
+E25 | The gentry benefited more than the Crown from the changes in local government. | Gentry: status, seats, land; Crown: cheap rule, order; Mutual; Judgement
+E25 | The growth in the work of JPs was mainly a response to poverty. | For: 1563, 1572, 1598; Against: religion, defence, crime; Judgement
+E25 | Growing literacy did little to change relations between the Crown and its subjects. | For: elite still ruled; Against: yeomen in office, print, propaganda, Bible; Judgement
+E25 | The nobility lost its importance in the localities in the years 1485 to 1603. | For: Percies, councils, gentry; Against: lords lieutenant were nobles; Judgement
+E25 | Fear of disorder explains most changes in Tudor local government. | For: 1537, poor laws, lieutenants; Against: money, religion, service to gentry; Judgement

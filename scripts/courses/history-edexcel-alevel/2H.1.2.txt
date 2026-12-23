@@ -1,0 +1,58 @@
+# Depression and New Deal, 1929-38
+## green
+@history-aqa-alevel/1K.3.green 10-15,18
+@history-eduqas-gcse/2A.1.green 7,9-12
+@history-ocr-alevel/Y319.6.green 5,7,14,16
+What did the Smoot-Hawley Tariff of 1930 do? | Raised taxes on imported goods | Gave loans to foreign governments | Cut taxes on American farmers | Paid pensions to old people
+Who were the Bonus Army? | Ex-soldiers who marched to Washington to ask for early payment | Farmers who marched to Chicago to ask for higher prices | Bank workers who lost their jobs in the crash of 1929 | Young men who planted trees for the New Deal
+Which Louisiana senator promised to "Share Our Wealth"? | Huey Long | Joseph McCarthy | Robert Wagner | Al Smith
+What was the Reconstruction Finance Corporation of 1932? | A body that lent money to banks and large firms in trouble | A body that built dams in the valley of the Tennessee River | A body that paid farmers to grow less food | A body that checked the honesty of the stock market
+## amber
+@history-aqa-alevel/1K.3.amber 10-16
+@history-eduqas-gcse/2A.1.amber 2,4,6,7,9,11
+How did the Smoot-Hawley Tariff make things worse? | Other countries raised their own tariffs and world trade shrank | It let cheap foreign goods flood in and closed American factories | It cut the money that the government had to spend on the army | It forced farmers to sell their crops only in Europe
+What did the Emergency Relief and Construction Act of 1932 show? | Hoover had begun to accept federal money for relief, but late | Hoover had given up on private business and turned to socialism | Hoover had cut all aid to the states to balance the budget | Hoover had handed control of relief to the army
+What did the Glass-Steagall Act of 1933 do? | Separated ordinary banks from investment banks and insured savings | Closed all banks for good and set up one state bank | Gave banks the right to use savings to buy shares | Moved the gold reserves of the USA to London
+What did the NRA try to do? | Set fair codes for prices, wages and hours in each industry | Help the states to buy new weapons for their police | Lend money to families who could not pay for their homes | Bring electricity to farms in the poorest states
+Why did the Second New Deal of 1935 lean more to the left? | Roosevelt faced pressure from Huey Long, unions and the coming election | Roosevelt had joined the Socialist Party and followed its programme | Roosevelt had to obey a Supreme Court that wanted more reform | Roosevelt wanted to win back the support of bankers and big business
+What did the Revenue Act of 1935 do? | Raised taxes on the very rich and on large companies | Ended income tax for all workers and farmers | Put a new tax on imported food and clothes | Paid back money that people had lost in the crash
+Why did unemployment rise again in 1937 to 1938? | Roosevelt cut spending too soon and businesses lost confidence | The Supreme Court ended every part of the New Deal in 1937 | A new wave of immigrants took jobs in the northern cities | The war in Europe had cut off American trade
+## red
+@history-aqa-alevel/1K.3.red 2-4,10
+@history-eduqas-gcse/2A.1.red 1,2,5
+Which evidence best supports the view that the First New Deal saved capitalism? | Banks reopened within days and savers brought their money back | The WPA paid artists and writers to work for the state | Huey Long said that it did not go far enough | Many sharecroppers were forced to leave the land
+How did the Second New Deal differ from the First? | It gave more weight to lasting reform and to workers' rights | It gave more weight to helping banks and to cutting wages | It gave up federal action and handed relief back to charities | It ended public works and paid only for the armed forces
+Why did opposition from the Supreme Court matter less after 1937? | It began to accept New Deal laws and older judges retired | It was abolished when Congress passed the court-packing plan | It agreed to judge only cases brought by the President | It was moved from Washington and lost most of its powers
+## w-green
+O4 | effects of the Depression on ordinary people. | A quarter of workers unemployed; Homelessness and Hoovervilles; Families split; Farmers lost their land
+O4 | actions taken by Hoover. | Smoot-Hawley Tariff; Reconstruction Finance Corporation; Public works such as the Hoover Dam; Emergency Relief Act
+O4 | agencies of the First New Deal. | CCC for young men; AAA for farmers; NRA for industry; TVA for the Tennessee Valley
+O6 | groups that opposed the New Deal. | Business leaders; Republicans; Supreme Court; Huey Long and others on the left; Some southern Democrats
+## w-amber
+@history-aqa-alevel/1K.3.w-amber 2,4
+@history-aqa-alevel/1K.3.practice 9
+@history-ocr-alevel/Y319.6.w-amber 2
+## w-red
+@history-aqa-alevel/1K.3.practice 14
+S20 | Hoover's response to the Depression. ~ From a speech by Hoover, October 1932. "We might have done nothing. That would have been utter ruin. Instead we met the situation with the most gigantic programme of defence ever known." ~ From a letter by an unemployed miner to the White House, 1931. "Why does it cost so much to help the banks and nothing to help us? Seven people sleep in our car. My boys ask me what they did wrong." | Source 1: election speech, defends his record; true that he did more than earlier presidents; Source 2: private and personal; shows anger at help for banks; one family; Together: action, but not where people felt it; Knowledge: RFC, Bonus Army, relief money late in 1932; Judgement on the enquiry
+## practice
+O4 | causes of the spread of the Depression after 1929. | Bank failures; Fall in demand; Firms cut jobs; Fall in world trade
+O4 | terms of the Wagner Act. | Right to join a union; Right to bargain; National Labor Relations Board; Ban on unfair practices by employers
+O4 | terms of the Social Security Act. | Old-age pensions; Unemployment insurance; Help for disabled people and children; Paid for by workers and employers
+O4 | reforms of the financial system in 1933 and 1934. | Bank holiday; Emergency Banking Act; Insurance for savings; Securities and Exchange Commission
+O6 | reasons why Roosevelt won the election of 1932. | Hoover blamed; Bonus Army; Promise of a New Deal; Optimism; Wide support from workers, farmers and the South
+O6 | ways in which the New Deal helped farmers. | AAA payments; Loans to save farms; Soil conservation; Electricity for rural areas; Help for some to resettle
+O6 | effects of the Depression on minorities. | Black workers fired first; About 400,000 people of Mexican origin left or were deported; Lynchings rose; Women blamed for taking jobs
+P10 | Explain why gangsters became famous in the early 1930s. | End of Prohibition profits; Bank robberies; Anger at banks; Newspapers and films; Weak local police
+P10 | Explain why the First New Deal acted so quickly in 1933. | Bank crisis; Unemployment at its peak; Large Democrat majority; Fear of unrest; Roosevelt's advisers
+P10 | Explain why Huey Long was a threat to Roosevelt. | Share Our Wealth clubs with millions of members; Popular radio speaker; Could split the vote in 1936; Shot in 1935
+@history-ocr-alevel/Y319.6.practice 20
+@history-aqa-alevel/1K.3.practice 13
+E25 | Hoover did nothing to deal with the Depression. | For: rugged individualism, late relief, Bonus Army; Against: RFC, tariff, dams, 1932 act; Judgement
+E25 | The Second New Deal achieved more than the First. | Second: Wagner, Social Security, WPA; First: banks, CCC, AAA; Limits of both; Judgement
+E25 | Opposition did little to limit the New Deal. | For: 1936 landslide, Court gave way; Against: NRA and AAA struck down, Congress after 1937; Judgement
+E25 | The New Deal helped business more than it helped workers. | Business: banks saved, codes; Workers: Wagner, Social Security, jobs; Judgement
+E25 | The weakness of the banks was the main reason why the Depression spread in the years 1929 to 1932. | For: over 5,000 failures; Against: demand, tariff, farming, world trade; Judgement
+E25 | Roosevelt's personality was the key to the success of the New Deal. | For: fireside chats, confidence; Against: laws, advisers, Congress, pressure from below; Judgement
+S20 | opposition to the New Deal. ~ From a radio speech by a senator from the South, 1935. "They have five thousand suits of clothes and we go barefoot. God called us all to the feast, and one man in a hundred has eaten the lot. Mr Roosevelt's crumbs will not feed you." ~ From a speech by the head of a chemical company to the Liberty League, 1936. "Bit by bit our freedom is being bought with our own money. If Washington may set my wages today, it may set your wages tomorrow." | Source 1: attack from the left, aimed at a mass audience; Source 2: attack from the right by a man with much to lose; Together: opposition from both sides for opposite reasons; Knowledge: Share Our Wealth, NRA struck down, 1936 result; Judgement on the enquiry
+S20 | the effects of the New Deal on ordinary Americans. ~ From a letter by a CCC worker to his mother, 1934. "I have put on twelve pounds. We plant trees all day, and twenty-five dollars will come to you each month. Tell Pa to hold on to the house." ~ From an interview with a former sharecropper in Arkansas, 1936. "The government man paid the boss to plough up the cotton. The boss kept the paper and told us that he did not need us now." | Source 1: private, shows gains for one family; Source 2: shows harm to the poorest; campaign group may have chosen it; Together: help was real but uneven; Knowledge: CCC, AAA, Southern Tenant Farmers' Union; Judgement on the enquiry

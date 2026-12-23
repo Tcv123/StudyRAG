@@ -1,0 +1,39 @@
+# Challenging religious changes, 1533-37
+## green
+@history-ocr-alevel/Y306.5.green 1-12,14-17
+Which act of 1533 stopped legal cases from being sent to Rome? | The Act in Restraint of Appeals | The Act of Six Articles | The Statute of Uses | The Act of Union
+What was the Valor Ecclesiasticus of 1535? | A survey of the wealth of the Church | A book of prayers in English | A list of rebels in the North | A new oath for all priests
+Who was the Archbishop of Canterbury who ended Henry's first marriage in 1533? | Thomas Cranmer | Thomas More | John Fisher | Stephen Gardiner
+Which former Lord Chancellor was executed in 1535 for refusing the oath? | Thomas More | Thomas Wolsey | Thomas Cromwell | Thomas Howard
+## amber
+@history-ocr-alevel/Y306.5.amber 2-15,17,19
+What did the act of 1536 on the monasteries do? | It closed houses worth less than 200 pounds a year | It closed every monastery in England and Wales at once | It gave all monks a pension and let them stay | It moved the monasteries of the South to the North
+What did Cromwell's visitors look for in the monasteries in 1535 and 1536? | Evidence of wealth, bad behaviour and false relics | Weapons that could be used in a rebellion | Books that supported the ideas of Martin Luther | Young men who could serve in the king's army
+Who was the "Nun of Kent", executed in 1534? | Elizabeth Barton, who spoke against the king's new marriage | Anne Askew, who denied the presence of Christ in the bread | Margaret Pole, who was the mother of a cardinal in exile | Margaret Cheyne, who joined Bigod's rising in Yorkshire
+What did Norfolk do under martial law in early 1537? | He hanged about 70 men in the villages around Carlisle | He gave land to those who had left the rebels early | He burned the city of York and closed its churches | He held a free election for a new northern parliament
+## red
+@history-ocr-alevel/Y306.5.red 1-8
+Which best explains why the break with Rome itself caused less rebellion than the changes of 1536? | People felt the loss of abbeys and holy days more than the loss of papal power | People had not been told about the break with Rome until 1536 | The Pope had ordered English people to accept the king's title | The laws of 1534 had been cancelled by the time of the rising
+How far was the repression of 1537 severe for its time? | About 180 executions was harsh, but small beside the numbers involved | It was the mildest response of the century, with no executions at all | It killed most of the people who had marched to Doncaster | It was carried out by Parliament against the wishes of the king
+## w-green
+O4 | religious changes made between 1533 and 1536. | Appeals to Rome ended; Act of Supremacy; Smaller monasteries closed; Fewer holy days and the Ten Articles
+O4 | leaders of the risings of 1536 and 1537. | Robert Aske; Lord Darcy; Sir Francis Bigod; Captain Cobbler in Lincolnshire
+O4 | demands made in the Pontefract Articles. | Restore the abbeys; Remove Cromwell and heretic bishops; Mary made legitimate; A parliament in the North
+O6 | methods used by the government against the Pilgrims. | Truce and talks; Promises of pardon; Letters and printed replies; Loyal nobles' armies; Martial law; Executions
+## w-amber
+@history-ocr-alevel/Y306.5.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y306.5.w-red 2
+V20 | the motives of the Pilgrims and the way in which the rising was organised. ~ From the examination of Robert Aske in the Tower, April 1537. "The abbeys in the north gave great alms to poor men and served God. By their closing the service of God is much lessened. I and all others in those parts grudged against the statute for this cause. We called it a pilgrimage, and gave every man his oath." | Motives: abbeys, alms, worship; Organisation: oath, name, shared purpose; Origin: chief leader, detailed; but a prisoner facing death, who might stress conscience rather than treason; Limits: silent on tax and lakes; Knowledge: Pontefract Articles, captains, 30,000 men; Judgement on both parts
+## practice
+O4 | reasons why rumours spread in 1536. | Closing of abbeys; New taxes; Commissioners in Lincolnshire; Fear for parish silver
+O4 | parts played by the Duke of Norfolk. | Led the royal army; Agreed the truce; Made promises at Doncaster; Ran the repression in 1537
+O4 | results of Bigod's rising. | Attack on Hull failed; Henry broke his promises; Leaders arrested; Martial law
+O4 | reasons why the monasteries mattered to local people. | Alms; Work; Lodging for travellers; Prayers for the dead
+O6 | events of the Pilgrimage of Grace in order. | Louth 1 October; York 16 October; Pontefract Castle falls; Truce 27 October; Agreement 6 December
+O6 | social groups who took part in the risings. | Commons; Gentry; Lawyers; Monks and priests; A few lords
+O6 | consequences of the risings for the North. | Executions; Council of the North; Percy lands to the Crown; Larger abbeys pressed to close; No further rising until 1569
+@history-ocr-alevel/Y306.5.practice 7-11
+@history-ocr-alevel/Y306.5.practice 13-16,18,19
+V20 | the seriousness of the rising and Henry VIII's attitude to the rebels. ~ From a letter by Henry VIII to the Duke of Norfolk, February 1537. "Before you close up our banner again you shall cause such dreadful execution to be done upon a good number of the inhabitants of every town, village and hamlet that have offended, as they may be a fearful spectacle to all others hereafter." | Seriousness: harsh orders show fear and the wide spread; Attitude: anger, wish to terrify, no mercy in spite of the pardon; Origin: the king's own private order to his commander; Limits: after the danger was over; what was done may differ; Knowledge: about 180 executions, Carlisle; Judgement on both parts
+V20 | religious feeling in the North and the role of the clergy in 1536. ~ From a report by one of Cromwell's agents in Yorkshire, 1536. "The priests here read the king's title in a low voice, so that none may hear it. The people keep the old holy days as before, and ask openly whether their church will be the next to be pulled down." | Feeling: attached to old ways, fear of loss; Clergy: quiet resistance; Origin: agent on the spot, wants to show his zeal and warn; Limits: may exaggerate disloyalty, one area; Knowledge: injunctions of 1536, Louth vicar; Judgement on both parts

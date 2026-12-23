@@ -1,0 +1,36 @@
+/* Timelines for the Edexcel topics that do not share one with the AQA and OCR courses. */
+const { chain } = require('../sociology-aqa-alevel/diagrams.js');
+const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
+const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
+module.exports = Object.fromEntries([
+  line('2C21', 'Nicholas II to 1905', [['1894', 'Nicholas', 'becomes Tsar'], ['1902–03', 'Unrest;', 'party split'], ['Jan 1905', 'Bloody Sunday'], ['Oct 1905', 'Manifesto'], ['Dec 1905', 'Moscow rising', 'crushed']]),
+  line('2C22', 'the end of Romanov rule', [['1906', 'Fundamental', 'Laws'], ['1907', 'New voting', 'law'], ['1911–12', 'Stolypin shot;', 'Lena'], ['1914', 'War'], ['Feb 1917', 'Revolution']]),
+  line('2E11', 'establishing communist rule', [['1949', 'People’s', 'Republic'], ['1950–53', 'Korean War'], ['1951–52', 'The “antis”'], ['1954', 'Constitution'], ['1956–57', 'Hundred', 'Flowers']]),
+  line('2E12', 'agriculture and industry', [['1950', 'Agrarian', 'Reform Law'], ['1953', 'First plan'], ['1958', 'Great Leap,', 'communes'], ['1959', 'Lushan'], ['1962', 'Recovery']]),
+  line('2E13', 'the Cultural Revolution', [['1966', 'Red Guards'], ['1967–68', 'PLA restores', 'order'], ['1971', 'Lin Biao', 'dies'], ['1973', 'Deng returns'], ['1976', 'Mao dies']]),
+  line('2E14', 'social and cultural change', [['1950', 'Marriage Law'], ['1956', 'Pinyin'], ['1959', 'Tibet rising'], ['1965–68', 'Barefoot', 'doctors'], ['1966', 'Four olds']]),
+  line('2G11', 'Liberal Italy', [['1911', 'Libya'], ['1912', 'Wider vote'], ['1914', 'Red Week;', 'neutrality'], ['1915', 'Joins the war'], ['1917–18', 'Caporetto to', 'victory']]),
+  line('2G12', 'the rise of Mussolini', [['1919', 'Fascist group', 'founded'], ['1920', 'Factories', 'occupied'], ['1922', 'March on', 'Rome'], ['1924', 'Matteotti', 'murder'], ['1925–26', 'Dictatorship']]),
+  line('2G13', 'the fascist state', [['1925', 'Battle for', 'Grain'], ['1927', 'Battle for', 'Births'], ['1929', 'Lateran Pacts'], ['1933', 'IRI'], ['1938', 'Race laws']]),
+  line('2G14', 'the fall of fascism', [['1935', 'Abyssinia'], ['1936', 'Axis; Spain'], ['1940', 'Joins the war'], ['July 1943', 'Mussolini', 'dismissed'], ['1946', 'Republic']]),
+  line('2H11', 'boom and crash', [['1920', 'Prohibition', 'begins'], ['1924', 'Quota law'], ['1925', 'Harlem', 'Renaissance'], ['1927', 'The talkies'], ['Oct 1929', 'Crash']]),
+  line('2H12', 'Depression and New Deal', [['1930', 'Tariff'], ['1932', 'Bonus Army'], ['1933', 'Hundred Days'], ['1935', 'Second New', 'Deal'], ['1937–38', 'New slump']]),
+  line('2H13', 'the USA to 1945', [['1934', 'Indian Act'], ['1935', 'WPA'], ['1941', 'FEPC;', 'Pearl Harbor'], ['1943', 'Detroit riot'], ['1944', 'GI Bill']]),
+  line('2H14', 'the transformation of the USA', [['1947', 'Levittown;', 'Robinson'], ['1948', 'Army', 'integrated'], ['1950', 'McCarthy'], ['1953', 'Rosenbergs'], ['1954', 'Brown case']]),
+  line('2H21', 'affluence and conformity', [['1955–56', 'Montgomery'], ['1956', 'Highways;', 'Elvis'], ['1957', 'Little Rock'], ['1961', 'New Frontier'], ['1963', 'Birmingham,', 'Washington']]),
+  line('2H22', 'protest and reaction', [['1964–65', 'Civil rights', 'laws'], ['1966', 'Black Power'], ['1968', 'King killed'], ['1969', 'Stonewall'], ['1970', 'Kent State']]),
+  line('2H23', 'the USA 1973 to 1980', [['1973', 'Roe v Wade;', 'oil crisis'], ['1974', 'Nixon resigns'], ['1976', 'Carter wins'], ['1979', 'Iran hostages'], ['1980', 'Reagan wins']]),
+  line('2H24', 'Republican dominance', [['1981', 'Tax cuts'], ['1984', 'Landslide'], ['1987', 'Black Monday'], ['1990', 'Bush raises', 'taxes'], ['1992', 'Los Angeles', 'riot']]),
+  line('311', 'governing at the centre', [['1534','Act of','Supremacy'],['1540','Privy Council','organised'],['1559','Elizabethan','settlement'],['1585','Lords','lieutenant'],['1601','Monopolies','dispute']]),
+  line('312', 'Crown and localities', [['1513','New subsidy'],['1535–42','Laws in','Wales Acts'],['1537','Council of','the North'],['1563','Statute of','Artificers'],['1598','Poor Law']]),
+  line('313', 'challenges to Henry VII', [['1485','Bosworth'],['1487','Simnel;','Stoke'],['1491','Warbeck','appears'],['1497','Cornwall','and Exeter'],['1499','Warbeck','executed']]),
+  line('315', 'the rising in Norfolk, 1549', [['9 July','Fences pulled','down'],['12 July','Mousehold','camp'],['1 August','Northampton','beaten'],['27 August','Dussindale'],['December','Kett hanged']]),
+  line('316', 'the northern earls', [['1568','Mary arrives'],['Oct 1569','Norfolk in','the Tower'],['Nov 1569','Mass at','Durham'],['Feb 1570','Papal bull'],['1572','Norfolk','executed']]),
+  line('3911', 'where people lived', [['1865','Freedom'],['1910–30','First Great','Migration'],['1940–70','Second Great','Migration'],['1965–67','Watts and','Newark'],['After 1970','Return','south']]),
+  line('3912', 'fiction and film', [['1852','Uncle Tom’s','Cabin'],['1915','Birth of','a Nation'],['1960','To Kill a','Mockingbird'],['1977','Roots'],['2002–08','The Wire']]),
+  line('3913', 'the years of Reconstruction', [['1865','13th','Amendment'],['1867','Military','rule'],['1870','15th','Amendment'],['1875','Civil Rights','Act'],['1877','Compromise']]),
+  line('3914', 'the spread of Jim Crow', [['1883','Civil Rights','Cases'],['1887','Florida rail','law'],['1890','Mississippi','voting'],['1896','Plessy'],['1899','Cumming']]),
+  line('3915', 'the New Deal and race', [['1933','AAA, CCC,','NRA'],['1935','Anti-lynching','bill blocked'],['1936','Black voters','back FDR'],['1939','Marian','Anderson'],['1941','Order 8802']]),
+  line('3916', 'the movement', [['1954','Brown'],['1955–56','Montgomery'],['1963','Birmingham;','Washington'],['1964–65','Civil rights','laws'],['1968','King killed']]),
+  line('3917', 'the road to the White House', [['2004','Convention','speech'],['Jan 2008','Iowa'],['June 2008','Nomination','won'],['Nov 2008','Elected'],['Jan 2009','Inauguration']]),
+]);

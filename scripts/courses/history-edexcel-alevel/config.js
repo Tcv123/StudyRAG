@@ -1,0 +1,108 @@
+/* Edexcel A-level History (9HI0). Ids are Pearson's option codes plus a part:
+   1X.1 to .4 are the breadth themes and 1X.5 the historical interpretations;
+   2X.n.1 to .4 are the key topics; Paper 3 options have .1 and .2 for the two
+   breadth themes and .3 to .7 for the five aspects in depth.
+   Extracts and sources were written for this site, and the level descriptors are
+   in our own words. Many rows come from the AQA and OCR A-level courses and are
+   turned into Edexcel's question styles here.
+     O4 O6  rest of "Outline two/three ..."  (recall checks)
+     P10    full "Explain why ..." question  (paragraph practice)
+     E25    a statement                      "... How far do you agree?" (20)
+     I20    view ~ 1 ~ 2                     Paper 1 Section C, two extracts
+     S20    enquiry ~ 1 ~ 2                  Paper 2 Section A, two sources
+     V20    enquiry ~ 1                      Paper 3 Section A, one source
+     V30    AQA row (three sources): the first two are used on Paper 2, the first on Paper 3 */
+const make = (tops, note) => tops.map((t, i) => `Level ${5 - i} (${['17 to 20', '13 to 16', '8 to 12', '4 to 7', '1 to 3'][i]}${i ? '' : ' marks'}): ${t}`).join('\n') + `\n${note}`;
+const levels = {
+  P10: 'Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions.',
+  E20: make([
+    'keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.',
+    'explores the main issues with good evidence and covers the whole question. The judgement is supported.',
+    'explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.',
+    'some points about the question, with limited evidence and a judgement that is only stated.',
+    'a few general or simple points.'], 'All 20 marks are for AO1.'),
+  B20: make([
+    'keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.',
+    'covers most of the period and explores the main issues with good evidence. The judgement is supported.',
+    'explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.',
+    'some points about the question, with narrow coverage and a judgement that is only stated.',
+    'a few general or simple points.'], 'All 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period.'),
+  I20: make([
+    'explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.',
+    'explains both views and compares them, using good knowledge. The judgement on the view is supported.',
+    'explains the key points of both extracts and links them to some knowledge. The judgement has limited support.',
+    'picks out points from the extracts and adds knowledge that is not well linked.',
+    'copies or rewords parts of the extracts.'], 'All 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question.'),
+  S20: make([
+    'draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.',
+    'makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.',
+    'makes some deductions, adds context, and judges the usefulness of the sources with some reasons.',
+    'picks out information and makes simple comments on where the sources come from.',
+    'copies or rewords the sources.'], 'All 20 marks are for AO2. Use the two sources together for the enquiry in the question.'),
+  V20: make([
+    'draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.',
+    'makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.',
+    'makes some deductions about both parts, adds context and gives some reasons for its value.',
+    'picks out information and makes simple comments on where the source comes from.',
+    'copies or rewords the source.'], 'All 20 marks are for AO2. Cover both parts of the enquiry in the question.'),
+};
+const zone = id => (/^1/.test(id) ? (/\.5$/.test(id) ? 'interpret' : 'breadth') : /^2/.test(id) ? 'paper2' : /\.[12]$/.test(id) ? 'breadth' : 'paper3');
+const words = t => t.replace(/\.$/, '');
+const two = (first, a, b, pts) => ['20', 'How far could the historian use the sources?', `Source 1: ${a}\nSource 2: ${b}\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate ${words(first)}? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.`, `${pts} @@ S20`];
+const one = (first, a, pts) => ['20', 'Assess the value of the source', `Source 1: ${a}\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing ${words(first)}. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.`, `${pts} @@ V20`];
+/* AQA points run "A: ...; ...; B: ...; C: ...; Knowledge: ...; Judge each". */
+function trim(points, keep, id) {
+  let on = 'x'; const out = [];
+  for (const p of points.split('; ')) {
+    const m = p.match(/^([ABC]): (.*)$/s);
+    if (m) on = m[1]; else if (/^(Knowledge|Judge|Context)/.test(p)) on = 'x';
+    if (on === 'x') out.push(p.replace(/Judge(ment)?( on the value of)? (each|all|the value of each).*/, 'Judgement on the enquiry'));
+    else if (keep.includes(on)) out.push(m ? `Source ${keep.indexOf(on) + 1}: ${m[2]}` : p);
+  }
+  if (!out.some(p => p.startsWith('Source'))) throw new Error(`${id}: V30 points have no A and B`);
+  return out.join('; ');
+}
+function practice(c, id) {
+  if (c.length !== 3) return c;
+  const [code, text, points] = c;
+  const z = zone(id);
+  if (/^O[46]$/.test(code)) return [code[1], 'Outline', `Outline ${code === 'O6' ? 'three' : 'two'} ${text}`, `${points}; Total ${code[1]}; This is a recall check: the real papers set 20 mark questions`];
+  if (code === 'P10') return ['10', 'Explain', text, `${points} @@ P10`];
+  if (code === 'E25') return ['20', 'How far do you agree?', `"${text}" How far do you agree with this statement?`, `${points} @@ ${z === 'breadth' ? 'B20' : 'E20'}`];
+  const [first, ...parts] = text.split(' ~ ');
+  if (code === 'V30' && parts.length === 3) {
+    if (z === 'paper2') return two(first, parts[0], parts[1], trim(points, 'AB', id));
+    if (z === 'paper3') return one(first, parts[0], trim(points, 'A', id));
+  }
+  if (code === 'S20' && z === 'paper2' && parts.length === 2) return two(first, ...parts, points);
+  if (code === 'V20' && z === 'paper3' && parts.length === 1) return one(first, parts[0], points);
+  if (code === 'I20' && z === 'interpret' && parts.length === 2) return ['20', 'How convincing is this view?', `Extract 1: ${parts[0]}\nExtract 2: ${parts[1]}\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that ${words(first)}? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.`, `${points} @@ I20`];
+  throw new Error(`${id}: ${code} does not belong here`);
+}
+function written(c, id) {
+  if (c.length !== 3) return c;
+  const [marks, , q, ms] = practice(c, id);
+  return [marks, q, c[0] === 'V30' ? ms.split(' @@ ')[0] : c[2], ms.split(' @@ ')[1] || `1 mark for identifying each one and 1 more for exact detail. Total ${marks}. This is a recall check: the real papers set 20 mark questions.`];
+}
+/* Shared notes carry other boards' exam tips: leave those out. Each page has its own Edexcel tip. */
+const fix = s => s.split('\n').filter(l => !(/^! /.test(l) && /AQA|OCR|H505|7042|25 mark|30 mark/.test(l))).join('\n');
+const list = (code, name, parts) => Object.fromEntries(parts.map((p, i) => [`${code}.${i + 1}`, `${name}: ${p}`]));
+module.exports = {
+  practice, written, levels, fix, practiceCount: 20,
+  subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
+  colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
+  topics: {
+    ...list('1C', 'Britain 1625–1701', ['Political Stability', 'Religion', 'Society and Ideas', 'Economy, Trade and Empire', 'How Revolutionary was 1688–89?']),
+    ...list('1E', 'Russia 1917–91', ['Communist Government', 'Industry and Agriculture', 'Control of the People', 'Social Developments', 'Why did the USSR Fall?']),
+    ...list('1G', 'Germany 1918–89', ['Government', 'Opposition, Control and Consent', 'Economy', 'Life in Germany', 'Hitler and the Second World War']),
+    ...list('1H', 'Britain 1918–97', ['Politics and Economy', 'The Welfare State', 'Society in Transition', 'Quality of Life', 'The Impact of Thatcher']),
+    ...list('2C.2', 'Russia in Revolution', ['The Rule of Nicholas II, 1894–1905', 'The End of Romanov Rule, 1906–17', 'The Provisional Government, 1917', 'Defending the Revolution, 1917–24']),
+    ...list('2E.1', 'Mao’s China', ['Establishing Communist Rule', 'Agriculture and Industry, 1949–65', 'The Cultural Revolution, 1966–76', 'Social and Cultural Changes']),
+    ...list('2G.1', 'Fascism in Italy', ['The Liberal State, c1911–18', 'The Rise of Mussolini, 1919–26', 'The Fascist State, 1925–40', 'The Fall of Fascism, c1935–46']),
+    ...list('2H.1', 'USA c1920–55', ['Boom and Crash, 1920–29', 'Depression and New Deal, 1929–38', 'New Deal and War, to 1945', 'Transformation, 1945–55']),
+    ...list('2H.2', 'USA 1955–92', ['Affluence and Conformity, 1955–63', 'Protest and Reaction, 1963–72', 'Social and Political Change, 1973–80', 'Republican Dominance, 1981–92']),
+    ...list('31', 'Tudor Rebellion', ['Governance at the Centre', 'Crown and Localities', 'Challenging the Succession, 1485–99', 'Challenging Religious Changes, 1533–37', 'Kett’s Rebellion, 1549', 'The Northern Earls, 1569–70', 'Tyrone’s Rebellion, 1594–1603']),
+    ...list('39.1', 'Civil Rights USA', ['The Geography of Civil Rights', 'Fiction and Film', '‘Free at Last’, 1865–77', 'The Triumph of Jim Crow, 1883–c1900', 'The New Deal and Race, 1933–41', '‘I Have a Dream’, 1954–68', 'Obama’s Campaign, 2004–09']),
+  },
+  diagrams: { ...require('../history-aqa-alevel/diagrams.js'), ...require('../history-ocr-alevel/diagrams.js'), ...require('./diagrams.js') },
+};

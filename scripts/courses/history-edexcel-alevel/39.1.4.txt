@@ -1,0 +1,81 @@
+# The triumph of 'Jim Crow', 1883-c1900
+## green
+@history-ocr-alevel/Y319.5.green 11,12
+@history-ocr-alevel/Y319.1.green 12-14
+What were "Jim Crow" laws? | Laws that kept Black and white people apart | Laws that gave land to freed people | Laws that protected Black voters | Laws that ended sharecropping
+Where did the name "Jim Crow" come from? | A white actor's stage act that mocked Black people | A Black senator from the state of Mississippi | A bird found on the flag of South Carolina | A judge who opposed the Civil Rights Act
+Which state passed a railway segregation law in 1887 that others copied? | Florida | Ohio | New York | Kansas
+In which year did Louisiana bring in its "Grandfather clause"? | 1898 | 1865 | 1875 | 1909
+What was a poll tax? | A payment that people had to make before voting | A tax on people who bought land at auction | A fine for sitting in the wrong railway car | A charge for sending children to school
+What was a literacy test for voters? | A test of reading or understanding, used unfairly | A test that each child took on leaving school | A test for teachers in Black public schools | A test that sorted soldiers into different units
+What did a "Grandfather clause" do? | Let men vote if their grandfather could before 1867 | Gave a vote to any man over the age of sixty | Gave land to the grandchildren of slaves | Stopped the sons of Confederate soldiers from voting
+Who was the man at the centre of the case of 1896 on separate railway cars? | Homer Plessy | Dred Scott | Henry Williams | Joseph Cumming
+Which judge was the only one to disagree in Plessy v. Ferguson? | John Marshall Harlan | Earl Warren | Roger Taney | Oliver Wendell Holmes
+Which case of 1898 accepted Mississippi's rules on voting? | Williams v. Mississippi | Brown v. Board of Education | Shelley v. Kraemer | Smith v. Allwright
+Which case of 1899 allowed a county to have a high school for whites only? | Cumming v. Board of Education | Plessy v. Ferguson | Brown v. Board of Education | Bakke v. California
+From which state did the Cumming case come? | Georgia | Louisiana | Texas | Virginia
+What does "disenfranchise" mean? | To take away someone's right to vote | To take away someone's land | To take away someone's freedom to travel | To take away someone's job
+Which phrase sums up the Court's ruling in Plessy? | "Separate but equal" | "With all deliberate speed" | "Forty acres and a mule" | "One man, one vote"
+Which farmers' party of the 1890s briefly joined poor Black and white voters? | The Populists | The Radicals | The Progressives | The Whigs
+## amber
+@history-ocr-alevel/Y319.5.amber 7,8,19
+@history-ocr-alevel/Y319.1.amber 12,13
+What did the Supreme Court argue in the Civil Rights Cases of 1883? | The 14th Amendment limited states, not private people or firms | The 14th Amendment applied to white citizens and no one else | The 14th Amendment had never been accepted by the states | The 14th Amendment gave Congress control over all businesses
+Why did railways become the first place for many Jim Crow laws? | Strangers of both races sat close together, and white passengers objected | Railway companies had asked for the laws in order to save money | Trains were run by the federal government, which wanted segregation | Black passengers travelled free, and this annoyed other people
+Why did some railway companies dislike segregation laws? | Running extra cars cost them money | They were owned by Black businessmen | They feared strikes by white drivers | They would lose their army contracts
+Why was the Mississippi constitution of 1890 so important? | It showed how to stop Black voting without naming race | It gave the vote to women for the first time in the South | It ended lynching by making it a federal crime | It gave Black voters half of the seats in the state
+How effective was disenfranchisement in Louisiana? | Black voters fell from about 130,000 in 1896 to about 5,000 in 1900 | Black voters rose from about 5,000 in 1896 to about 130,000 in 1900 | Black voters fell from about 130,000 to about 120,000 in four years | There was no change, as the courts would not allow the new law
+How did poll taxes affect poor white voters? | Many of them lost the vote as well | They were always excused by the federal government | They paid half the rate that Black voters paid | They gained a second vote if they paid on time
+Why was Homer Plessy chosen for the test case? | He looked white but counted as Black in law, which showed how absurd the law was | He was a famous politician, which meant that the newspapers would report the case | He had already won a case against segregated trains in the state of Florida | He was the owner of the railway company and wanted to change its policy
+What did the Court claim in Plessy about segregation and inferiority? | It did not mark Black people as inferior unless they chose to see it that way | It proved that Black people were inferior and should not be citizens | It was wrong in principle, but the Court had no power to stop it | It would end by itself once both races had equal schools and jobs
+What did Justice Harlan argue in 1896? | "Our Constitution is color-blind" | "Separate but equal is fair to all" | "The states may do as they please" | "Custom is stronger than any law"
+Why did the Court reject the claim in Williams v. Mississippi? | The voting rules did not mention race, so it said that they were legal | The rules had been approved by a vote of all Black citizens | The rules had been cancelled before the case was heard | The case should have been brought by a white voter
+Why did the Cumming case show that "separate but equal" was false? | The Court allowed a county to fund a white high school but close the Black one | The Court ordered a county to build a better high school for Black pupils | The Court ruled that Black and white pupils must be taught together | The Court closed all high schools until equal money could be found
+How were Black and white schools in the South unequal by 1900? | White pupils had far more money spent on them, and longer terms | Black pupils had newer buildings, but fewer teachers | White pupils had to pay fees, while Black pupils did not | Black pupils stayed at school for more years on average
+Why did white politicians turn to Jim Crow in the 1890s? | It united poor and rich whites after the Populist challenge | It won them the votes of the growing Black middle class | It was ordered by the President as part of a peace deal | It brought in large sums of money from northern taxes
+How did Black southerners resist Jim Crow in this period? | Streetcar boycotts, court cases, newspapers and churches | An armed rising that took control of three southern states | A national strike that closed the northern steel industry | A new party that won the governor's post in Louisiana
+What did Booker T. Washington say in his Atlanta speech of 1895? | Black people should first seek jobs and training, not social equality | Black people should leave the South and set up a state in Africa | Black people should use the courts to end segregation at once | Black people should arm themselves against the lynch mobs
+## red
+@history-ocr-alevel/Y319.5.red 3,6
+Which was the most important ruling for the growth of segregation? | Plessy, as it gave national approval to separate treatment in public life | Cumming, as it dealt with a high school in one county in Georgia | Brown, as it set out the rule of "separate but equal" for the first time | Shelley, as it allowed owners to refuse to sell houses to Black buyers
+How far did Jim Crow laws create segregation? | They made fixed and complete what had been custom in many places | They created it from nothing, as the races had mixed freely before 1883 | They ended it in schools and trains but not in churches or homes | They had no effect, because they were never used by the police
+Why did the federal government not stop disenfranchisement? | Republicans had lost interest, and Congress and courts left it to the states | Presidents had asked southern states to remove Black voters from the lists | The Constitution said nothing at all about race and voting before 1900 | The army was busy with a long war against Mexico and Canada
+Which best explains the link between lost votes and other losses? | Without votes Black people could not remove sheriffs, judges or school boards | Without votes Black people had to pay a higher rate of income tax | Without votes Black people were no longer American citizens by law | Without votes Black people could not own a house or a farm in any state
+Historian C. Vann Woodward argued that strict Jim Crow was not inevitable. On what did he base this? | Race relations varied in the 1870s and 1880s before the laws came in | There had never been any racism in the southern states before 1890 | The laws were passed by northern politicians against southern wishes | Black southerners had asked for separate cars and schools in 1865
+Which had most effect on ordinary Black southerners by 1900? | The whole system together: laws, lost votes, debt and the threat of lynching | The Civil Rights Cases alone, since few people ever travelled by train | The Populist Party alone, as it took over most state governments | The boycotts, which had ended segregation on most of the streetcars
+Why is a court judgment useful but limited as evidence of Jim Crow? | It shows the legal reasoning, but not how people lived with the results | It shows how people lived, but not what the law was at the time | It was written by Black lawyers, so it gives only one side of the story | It was kept secret, so it cannot tell us about public opinion
+Which judgement about 1883 to 1900 is best supported? | White supremacy was rebuilt by law, with the approval of the highest court | Black southerners gained in politics what they had lost in the economy | The North forced segregation on a South that had wanted equal rights | Little changed, as Black men had never voted in the South before 1900
+## w-green
+O4 | methods used to stop Black men from voting. | Poll tax; Literacy test; Grandfather clause; Violence and threats
+O4 | places that were segregated by law or custom by 1900. | Trains; Schools; Theatres; Hotels; Hospitals
+O4 | Supreme Court rulings that harmed Black rights between 1883 and 1899. | Civil Rights Cases 1883; Plessy 1896; Williams 1898; Cumming 1899
+O6 | effects of Jim Crow on Black southerners. | Poorer schools; Lost votes; Humiliation; No Black jurors; Worse services; Growth of Black churches and businesses
+## w-amber
+@history-ocr-alevel/Y319.5.w-amber 4
+@history-ocr-alevel/Y319.5.practice 10
+P10 | Explain why the Plessy case was so important. | Separate but equal; National court; Harlan's dissent; Used in schools; Lasted until 1954
+P10 | Explain why lynching was common in the 1890s. | Control; Economic rivalry; No punishment; False stories; Newspapers; Loss of votes
+## w-red
+E25 | The Supreme Court was mainly responsible for the triumph of Jim Crow in the years 1883 to 1900. | For: 1883, 1896, 1898, 1899; Against: states, violence, federal neglect, Populist scare; Judgement
+V20 | the reasoning behind segregation and the objections to it in 1896. ~ From the judgment of the one judge who disagreed in Plessy v. Ferguson, May 1896. "Everyone knows that the law had its origin in the purpose not so much to exclude white persons from cars occupied by blacks as to exclude colored people from cars assigned to white persons. The thin disguise of equal accommodation will not mislead anyone." | Reasoning: law pretended to be equal; Objections: real aim was to exclude, false equality; Origin: a senior judge in public, from Kentucky, once a slave owner; careful legal argument; Limits: the view of one against seven, gives the other side only through its critic; Knowledge: Louisiana act of 1890, 14th Amendment; Judgement on both parts
+## practice
+O4 | features of the Mississippi constitution of 1890. | Poll tax; Literacy or understanding test; Residence rule; Aimed at Black voters without saying so
+O4 | reasons why whites in the South supported segregation. | Belief in white superiority; Fear of competition; Politics; Habit from slavery
+O4 | ways in which Black Americans responded to Jim Crow. | Booker T. Washington's self-help; Ida B. Wells's campaign; Court cases; Migration
+O4 | results of the Civil Rights Cases of 1883. | Act of 1875 struck down; Private firms free to discriminate; States encouraged; Later cases built on it
+O6 | dates in the spread of Jim Crow. | 1883 Civil Rights Cases; 1887 Florida; 1890 Mississippi; 1896 Plessy; 1898 Louisiana and Williams; 1899 Cumming
+O6 | groups that helped Jim Crow to spread. | State politicians; Supreme Court; Lynch mobs; Newspapers; Northern Republicans who looked away; Employers
+O6 | leaders or groups who opposed racial injustice in these years. | Ida B. Wells; Homer Plessy and the Citizens' Committee; Justice Harlan; T. Thomas Fortune; Black churches; Some Populists
+P10 | Explain why Louisiana brought in the Grandfather clause. | Keep poor white voters; Remove Black voters; Populist scare; Avoid the 15th Amendment
+P10 | Explain why the Populists were a threat to southern Democrats. | United poor farmers; Black votes; Attack on elites; Close elections; Answer was racism
+P10 | Explain why Black schools were poor in the South. | Little tax money; White boards; Cumming; Need for child labour; Yet literacy rose
+P10 | Explain why the North did little about Jim Crow. | Shared prejudice; Business links; End of Reconstruction; Empire in 1898; Court rulings
+E25 | The loss of the vote was the most serious result of Jim Crow. | For: no power over schools, courts; Against: lynching, segregation, debt; Judgement
+E25 | Jim Crow was mainly the work of poor whites. | For: mobs, competition; Against: planters, politicians, judges; Judgement
+@history-ocr-alevel/Y319.5.practice 13
+E25 | Plessy v. Ferguson only confirmed what already existed. | For: state laws since 1887, custom; Against: approval, spread to all areas; Judgement
+E25 | Black southerners could do little to resist Jim Crow. | For: violence, courts, no vote; Against: boycotts, Wells, schools, churches; Judgement
+E25 | Political motives explain the spread of segregation in the years 1883 to 1900. | For: Populists, Democrats; Against: racism, economy, courts; Judgement
+E25 | The position of Black southerners in 1900 was no better than under slavery. | For: debt, violence, no vote; Against: family, land for some, literacy, churches; Judgement
+V20 | the extent of lynching in the South and the reasons given for it. ~ From a pamphlet by a Black woman journalist, printed in New York in 1892. "Eight negroes lynched since last issue. Nobody in this section believes the old threadbare lie that Negro men assault white women. When three of my friends were killed in Memphis, their crime was that they ran a grocery that took trade from a white man." | Extent: frequent, across several states; Reasons: the usual excuse is false, business rivalry; Origin: Ida B. Wells, who knew the victims and collected facts; Limits: written to campaign, driven from Memphis; but her figures came from white newspapers; Knowledge: over 100 a year in the 1890s; Judgement on both parts
+V20 | the aims of those who changed the voting laws and the methods that they used. ~ From a speech by the president of the Louisiana constitutional convention, 1898. "Doesn't it let the white man vote, and doesn't it stop the negro from voting, and isn't that what we came here for? We could not put it in plain words, because of the Constitution of the United States." | Aims: white vote kept, Black vote ended; Methods: hidden wording; Origin: leader of the convention, speaking to friends, so open; Limits: boastful, one state, nothing on poor whites' doubts; Knowledge: Grandfather clause, Williams case, fall in numbers; Judgement on both parts

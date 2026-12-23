@@ -1,0 +1,73 @@
+# Challenging the succession, 1485-99
+## green
+@history-aqa-alevel/1C.1.green 1-9
+@history-ocr-alevel/Y306.2.green 12,13
+@history-ocr-alevel/Y306.3.green 17
+Which Yorkist lord was named as Richard III's heir and led the rising of 1487? | John de la Pole, Earl of Lincoln | Thomas Howard, Earl of Surrey | Jasper Tudor, Duke of Bedford | William Stanley
+In which city was Lambert Simnel crowned "Edward VI" in May 1487? | Dublin | York | Bruges | Oxford
+Who was the head of the Irish nobility that backed Simnel? | The Earl of Kildare | The Earl of Desmond | The Earl of Tyrone | Hugh Roe O'Donnell
+Who was Margaret of Burgundy? | The sister of Edward IV and Richard III | The mother of Henry VII | The wife of Perkin Warbeck | The daughter of James IV
+In which year did the rising of Lord Lovell and the Staffords take place? | 1486 | 1489 | 1495 | 1499
+Which trusted noble was executed in 1495 for links with Warbeck? | Sir William Stanley | Jasper Tudor | The Earl of Oxford | Reginald Bray
+Which foreign town did Warbeck claim to come from in his later confession? | Tournai | Paris | Antwerp | Lisbon
+In which year were Warbeck and the Earl of Warwick executed? | 1499 | 1487 | 1492 | 1506
+## amber
+@history-aqa-alevel/1C.1.amber 1-6
+How did Henry deal with the real Earl of Warwick in 1485? | He put him in the Tower | He sent him to live in Burgundy | He made him heir to the throne | He had him executed at once
+Why did Henry hold his coronation before Parliament met? | To show that his right did not depend on Parliament | To avoid paying for a large public ceremony | To stop Elizabeth of York from being crowned | To let the Pope attend before returning to Rome
+Why did the rising of 1486 fail so easily? | Few men joined, and Henry's show of force on his progress worked | The leaders were captured on the way from Ireland by the navy | The army of Burgundy arrived late and then changed sides | The rebels ran out of money after a siege of London
+Why was Ireland a good base for the pretenders? | Its lords had favoured the House of York and royal control was weak | It had a large Spanish army that wanted to invade England | It was ruled directly by Margaret of Burgundy's family | It was the birthplace of both Simnel and Warbeck
+How strong was the army that fought for Simnel at Stoke? | About 8,000 men, with 2,000 German soldiers paid by Burgundy | About 30,000 men, most of them from the city of London | About 500 men, all of them servants of Lord Lovell | About 20,000 men sent by the kings of France and Scotland
+Why was the battle of Stoke more dangerous than it may seem? | Henry could have lost his crown as Richard had, and some nobles held back | Henry was wounded, and the army had to be led by his mother | Henry's army was smaller than Simnel's and had no archers | Henry had already lost London to the rebels before the battle
+How did Henry respond to those who had backed Simnel? | Attainders for some lords, but pardon for Kildare | Execution of every man who had fought at Stoke | A free pardon for all, with no loss of land | Exile to Burgundy for all of the Irish lords
+Why did France support Warbeck in 1491 to 1492? | To put pressure on Henry, who was helping Brittany | To help Spain to gain control of the Channel ports | To take revenge for the defeat of Simnel at Stoke | To win back Calais by placing a Frenchman on the throne
+How did Henry end French support for Warbeck? | The Treaty of Etaples in 1492 | The Treaty of Medina del Campo in 1489 | The battle of Blackheath in 1497 | The marriage of his son Arthur in 1501
+How did James IV of Scotland help Warbeck? | He gave him a noble wife and raided northern England in 1496 | He paid for a fleet that landed in Kent in 1495 | He sent an army to fight for him at Stoke | He gave him the title of Prince of Wales
+What happened when Warbeck's men landed at Deal in 1495? | Local men killed or captured them, and Warbeck sailed away | They marched to London and were beaten at Blackheath | They were welcomed and held the port for several months | They joined the Cornish rebels and besieged Exeter
+How did the Cornish rising of 1497 affect the threat from Warbeck? | He landed in Cornwall in September, hoping to use the anger there | He led the Cornish army to Blackheath and was captured there | He sent money to the king to help to defeat the rebels | He gave up his claim because the rebels would not follow him
+Why did Warbeck's attack on Exeter fail? | The city held out, and his poorly armed followers melted away | The Scots arrived and joined the king's side against him | His German soldiers refused to fight without pay | The people of Cornwall had refused to let him land
+Why were Warbeck and Warwick executed in 1499? | Spain wanted a safe throne before Catherine married Arthur | Parliament had voted that all prisoners in the Tower must die | They had been caught with a French army at Calais | Margaret of Burgundy had asked for them to be sent home
+## red
+@history-aqa-alevel/1C.1.red 1,8
+@history-ocr-alevel/Y306.2.red 10
+Which best explains why Simnel failed? | English people did not rise for him, and Henry met the threat quickly | Burgundy refused to send any men or money at the last minute | The Irish lords changed sides on the morning of the battle | The Earl of Lincoln was captured before the invasion began
+Which threat came closest to ending Henry's reign? | Simnel, as his backers fought a full battle with the king | The Yorkshire rising, as it was led by the Percy family | Warbeck's landing at Deal, as he took the port with ease | Lovell's rising, as the rebels captured the king at York
+Why did Warbeck trouble Henry for so long? | Foreign rulers found him useful and Henry could not reach him | He had the support of most of the English nobility throughout | He won several battles in the south of England in the 1490s | He was hidden by the monks of the North until 1499
+What does the case of Sir William Stanley suggest? | Even men at the heart of the household might doubt the dynasty | The pretenders had no support from anyone in England | Henry had always distrusted those who fought at Bosworth | Nobles were free to support a pretender without punishment
+How far had Henry secured the succession by 1499? | The main rivals were gone, but it rested on two young sons | Completely, as no Yorkist claimants were left alive anywhere | Not at all, as Warbeck was still free and backed by France | Fully, as Parliament had named Margaret Tudor as heir
+Which was the more important reason for Henry's survival, diplomacy or force? | Diplomacy cut off foreign help, while force was needed at Stoke | Only force, as Henry made no treaties before the year 1500 | Only diplomacy, as Henry never had to fight after Bosworth | Neither, as the pretenders simply gave up their claims
+Warbeck's confession of 1497 says that he was a boatman's son from Tournai. Why should it be used with care? | He was a prisoner, and the king wanted that story to be believed | It was written in English by a man who could speak only French | It was made after his death by the Duchess of Burgundy | It was kept secret by the king until the reign of Elizabeth
+## w-green
+O4 | steps that Henry took to secure the throne in 1485 to 1487. | Dated his reign from 21 August; Crowned before Parliament met; Married Elizabeth of York; Put Warwick in the Tower
+O4 | foreign supporters of Perkin Warbeck. | Margaret of Burgundy; Charles VIII of France; Maximilian; James IV of Scotland
+O4 | reasons for the failure of the Simnel rising. | Little English support; Real Warwick shown in London; Victory at Stoke; Death of Lincoln
+O6 | stages of Warbeck's career. | Appeared in Ireland in 1491; France and Burgundy; Deal in 1495; Scotland in 1496; Cornwall in 1497; Executed in 1499
+## w-amber
+@history-aqa-alevel/1C.1.w-amber 1
+@history-aqa-alevel/1C.1.practice 8
+P10 | Explain why Lambert Simnel was able to raise an army. | Yorkist lords; Money from Burgundy; Irish support; Uncertainty about the princes and Warwick
+P10 | Explain why Perkin Warbeck failed to win the throne. | Little support in England; Treaties cut off help; Spies and Stanley's death; Poor soldier; Exeter
+## w-red
+@history-aqa-alevel/1C.1.practice 13
+V20 | the threat posed by Lambert Simnel and the response of Henry VII to it. ~ From a letter by Henry VII to the Pope, July 1487. "Some prelates of Ireland have given help to the rebels, and to a certain spurious lad whom they pretended to be the son of the late Duke of Clarence. They crowned him. We beg that your Holiness will punish them with the censures of the Church." | Threat: Irish bishops and lords, a crowning, wide support; Response: uses the Pope, wants punishment after victory; Origin: the king himself, to win support, weeks after Stoke, calls the boy false; Limits: silent on English plotters and Burgundy; Knowledge: Dublin, Lincoln, Kildare pardoned; Judgement on both parts
+## practice
+O4 | reasons why Yorkists were still a danger after Bosworth. | Warwick and Lincoln alive; Support in the North; Margaret of Burgundy; Uncertain fate of the princes
+O4 | ways in which Henry used Parliament to strengthen his claim. | Declared his title; Attainders against Richard's men; Act of 1495 to protect those who served the king in fact
+O4 | terms of treaties that helped Henry against pretenders. | Etaples 1492 with France; Magnus Intercursus 1496 with Burgundy; Truce of Ayton 1497 with Scotland
+O4 | parts played by Ireland in the challenges to Henry. | Simnel crowned in Dublin; Kildare's support; Warbeck first appeared at Cork; Poynings sent in 1494
+O6 | people who opposed Henry VII between 1485 and 1499. | Lovell; Lincoln; Margaret of Burgundy; Kildare; Stanley; Warbeck
+O6 | features of the battle of Stoke. | June 1487; Lincoln killed; German soldiers under Schwartz; Earl of Oxford led the royal army; Simnel captured; About three hours long
+O6 | methods used by Henry against plotters. | Spies; Attainder; Bonds; Pardons; Trade embargo; Execution
+P10 | Explain why Margaret of Burgundy supported the pretenders. | Yorkist family; Loss of lands and trade rights; Wish for a friendly king; Burgundian rivalry with France
+P10 | Explain why the marriage to Elizabeth of York was important. | United claims; Won moderate Yorkists; Heir in 1486; But not the source of his title
+P10 | Explain why James IV gave up Warbeck. | Failed raid; Cost; Offer of a marriage and peace; Little support in England
+P10 | Explain why Henry treated Simnel and Warbeck differently. | Simnel a child and a tool; Warbeck an adult who tried to escape; Spanish marriage; Length of threat
+E25 | Perkin Warbeck was a greater threat to Henry VII than Lambert Simnel. | Warbeck: eight years, foreign rulers, Stanley; Simnel: battle, nobles; Judgement
+@history-aqa-alevel/1C.1.practice 18
+E25 | Henry VII's own actions were the main reason why he kept his throne in the years 1485 to 1499. | For: marriage, treaties, spies; Against: weak rivals, luck, tired nobility; Judgement
+E25 | The Yorkists in England were less dangerous than their friends abroad. | Abroad: Burgundy, France, Scotland, Ireland; England: Lincoln, Stanley, Lovell; Links; Judgement
+E25 | The battle of Stoke, and not Bosworth, was the real end of the Wars of the Roses. | For: last battle, Lincoln dead; Against: Warbeck, 1499, de la Pole later; Judgement
+E25 | Henry VII was no safer in 1499 than he had been in 1486. | For: two young sons, de la Pole, distrust; Against: rivals dead, treaties, heir, crown lands; Judgement
+E25 | Ireland was the weakest point in Henry VII's kingdom. | For: 1487, 1491; Against: North, Cornwall, household; Poynings; Judgement
+V20 | the character of Perkin Warbeck's support and the reasons for his failure. ~ From a report by a Milanese ambassador in London, September 1497. "The young man has landed in Cornwall and eight thousand peasants follow him, badly armed and without a lord among them. The king is well informed of everything. Everyone here is of the opinion that the thing is as good as over." | Support: peasants, no nobles, numbers; Failure: poor arms, king's information, no lords; Origin: foreign observer, no reason to flatter in private, close in time, but in London and relying on talk; Knowledge: Exeter, Taunton, sanctuary at Beaulieu; Judgement on both parts
+V20 | Henry VII's methods of control and the attitudes of his nobles. ~ From a chronicle written by a scholar at Henry's court, about 1513. "He began to treat his people with more harshness than before, so that they would remain in fear. For he knew that he had been betrayed by those whom he had raised up, and he trusted few of them after Sir William's death." | Control: fear, less trust, after 1495; Nobles: some raised up and disloyal; Origin: court writer, some access, written later under Henry VIII; Limits: general, opinion; Knowledge: Stanley, bonds, Council Learned; Judgement on both parts

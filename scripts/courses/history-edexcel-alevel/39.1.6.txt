@@ -1,0 +1,60 @@
+# 'I have a dream', 1954-68
+## green
+@history-ocr-alevel/Y319.1.green 5-7,9,10
+@history-ocr-alevel/Y319.7.green 1-3,6,14
+@history-aqa-alevel/2Q.2.green 7,8,19
+What does SCLC stand for? | Southern Christian Leadership Conference | Student Council for Legal Change | Southern Committee for Law and Courts | Society of Christian Leaders in Chicago
+What does SNCC stand for? | Student Nonviolent Coordinating Committee | Southern National Civil Council | Student National Church Committee | Southern Network of Christian Colleges
+Which group organised the Freedom Rides of 1961? | CORE | The NAACP | The SCLC | The Nation of Islam
+In which North Carolina town did the lunch counter sit-ins of 1960 begin? | Greensboro | Selma | Montgomery | Little Rock
+Where did King give his "I have a dream" speech? | At the Lincoln Memorial in Washington | On a bridge at Selma in Alabama | In a church in Birmingham | At the city hall in Chicago
+Which President signed the Civil Rights Acts of 1964 and 1968? | Lyndon Johnson | John F. Kennedy | Dwight Eisenhower | Richard Nixon
+In which city was Martin Luther King shot dead? | Memphis | Atlanta | Washington | Chicago
+## amber
+@history-ocr-alevel/Y319.1.amber 7-10
+@history-ocr-alevel/Y319.7.amber 1-3,6,7,10
+@history-aqa-alevel/2Q.2.amber 17,20
+@history-aqa-alevel/2Q.3.amber 14,16,17
+@history-aqa-alevel/2Q.4.amber 9
+What methods did the SCLC use? | Peaceful protest led by churches, planned to win national attention | Armed patrols that followed the police in the northern cities | Secret talks with southern governors to delay desegregation | Court cases alone, with no marches or boycotts
+Why was King's speech of April 1967 on Vietnam controversial? | It attacked a war led by Johnson, who had passed the civil rights laws | It called on Black Americans to fight in larger numbers | It was the first time that he had supported the use of violence | It asked for the war to be spread to Cambodia and Laos
+What did Johnson do to get the 1964 Act through Congress? | He used Kennedy's memory and his own skill to beat a long filibuster | He ordered the army to stop senators from entering the building | He promised to end the Voting Rights Act if the bill were passed | He left it to Martin Luther King to speak to the senators
+What happened after King's murder in April 1968? | Riots in more than 100 cities, and a new act on housing | A peaceful day of silence and no new laws for ten years | The immediate end of the Black Panther Party | The arrest of the leaders of SNCC and the SCLC for the crime
+## red
+@history-ocr-alevel/Y319.1.red 5
+@history-ocr-alevel/Y319.7.red 3-5
+@history-aqa-alevel/2Q.3.red 3,7
+@history-aqa-alevel/2Q.4.red 3
+Which best explains the success of the movement between 1955 and 1965? | Peaceful protest met violent resistance on television, and presidents had to act | Black voters in the South had enough votes to choose the President by themselves | Southern governors came to accept the need for change and led the reforms | The movement used force to take control of cities across the southern states
+How important was the Supreme Court in the years 1954 to 1968? | It opened the way by ruling against segregation, but it could not enforce change alone | It did little, since Brown was the only case about race that it heard in those years | It opposed the movement and struck down both of the major Civil Rights Acts | It did everything, as protests began only after segregation had already ended
+King's letter from Birmingham jail says that "wait" has "almost always meant never". What was his purpose? | To answer moderate white clergy who had told him to be patient | To persuade SNCC to call off its marches until after the election | To thank President Kennedy for his quick support for a new law | To explain why he had decided to give up non-violence
+## w-green
+O4 | methods used by civil rights groups between 1955 and 1965. | Boycotts; Sit-ins; Freedom Rides; Marches; Voter registration; Court cases
+O4 | laws passed between 1964 and 1968 that extended civil rights. | Civil Rights Act 1964; Voting Rights Act 1965; Civil Rights Act 1968 on housing; what each one banned
+O4 | reasons why the movement divided after 1965. | Slow change; Black Power; White members told to leave; Vietnam
+O6 | events in the civil rights movement, 1954 to 1965. | Brown 1954; Montgomery 1955 to 1956; Little Rock 1957; Sit-ins 1960; Freedom Rides 1961; Birmingham and Washington 1963; Selma 1965
+## w-amber
+@history-ocr-alevel/Y319.1.w-amber 3
+@history-ocr-alevel/Y319.7.w-amber 1-3
+## w-red
+E25 | Martin Luther King was the main reason for the progress made in civil rights in the years 1954 to 1968. | For: Montgomery, Birmingham, Washington, Selma; Against: Court, presidents, students, local people; Judgement
+V20 | the aims of the student protesters and the reaction of white southerners to them. ~ From an account by a Black student who took part in the Nashville sit-ins, written in 1960. "We sat, and asked to be served, and we opened our school books. They put out cigarettes on our backs. When the police came at last they arrested us and not them. As each row was led away, another row sat down." | Aims: equal service, dignity, fill the jails; Reaction: violence, police on the side of the attackers; Origin: took part, close in time; Limits: one city, writes to win support; does not mention shop owners' fears or whites who sympathised; Knowledge: Greensboro, SNCC, workshops on non-violence; Judgement on both parts
+## practice
+O4 | results of the Montgomery Bus Boycott. | Court ended bus segregation; King famous; SCLC set up in 1957; Model of mass protest
+O4 | reasons why Birmingham was chosen in 1963. | Very segregated; Bull Connor; Strong local church group; Media
+O4 | effects of the Voting Rights Act of 1965. | Literacy tests ended; Federal officials; Black registration soared; More Black officials
+O4 | beliefs of Malcolm X before 1964. | Black pride; Separation; Self-defence; Criticism of King
+O6 | organisations in the struggle for civil rights. | NAACP; SCLC; SNCC; CORE; Nation of Islam; Black Panthers
+O6 | forms of white resistance. | Citizens' Councils; Klan; Governors such as Faubus and Wallace; Police violence; Southern Manifesto; Closing schools
+O6 | reasons why President Johnson supported civil rights. | Belief; Teacher of poor Mexican Americans; Kennedy's memory; Protest; Votes; Cold War image
+P10 | Explain why the Brown decision did not end segregated schools quickly. | Vague timing; Massive resistance; Eisenhower's doubts; Tokenism; No money penalty until 1964
+P10 | Explain why the Selma campaign of 1965 was important. | Voting; Bloody Sunday; Television; Johnson's speech; Act
+@history-ocr-alevel/Y319.7.practice 3,8
+E25 | Presidents did more than protesters to bring about civil rights laws in the years 1954 to 1968. | Presidents: Johnson, Kennedy; Protesters: Birmingham, Selma; Links; Judgement
+@history-ocr-alevel/Y319.7.practice 12,17
+E25 | The Supreme Court did more than Congress to advance civil rights in the years 1954 to 1968. | Court: Brown, buses; Congress: 1964, 1965, 1968; Enforcement; Judgement
+E25 | The civil rights movement had achieved its aims by 1968. | For: law, vote; Against: poverty, housing, North, divisions; Judgement
+E25 | Divisions within the movement did more damage than white opposition after 1965. | For: SNCC, CORE, Vietnam; Against: backlash, FBI, Congress; Judgement
+E25 | Non-violence was the key to the success of the civil rights movement. | For: television, sympathy; Against: courts, threat of disorder, Johnson; Judgement
+V20 | the ideas of Black Power and the reasons for its appeal. ~ From a speech by a leader of SNCC to students in California, October 1966. "We have been saying freedom for six years and we have got nothing. What we are going to start saying now is Black Power. We must stop being ashamed of being Black. And we must have our own people run our own organisations." | Ideas: pride, own control, break with old slogans; Appeal: anger at slow change; Origin: leader, live speech to the young, meant to rouse; Limits: ignores 1964 and 1965 laws, his own group; Knowledge: Meredith March, whites leave SNCC; Judgement on both parts
+V20 | President Johnson's reasons for supporting voting rights and the pressure on him to act. ~ From a speech by President Johnson to Congress, March 1965. "At times history and fate meet at a single time in a single place. So it was last week in Selma, Alabama. Their cause must be our cause too. And we shall overcome." | Reasons: moral duty, national honour; Pressure: Selma, public anger; Origin: President, television audience of 70 million, meant to push Congress; Limits: hides political calculation and earlier delay; Knowledge: Bloody Sunday, act passed in August; Judgement on both parts

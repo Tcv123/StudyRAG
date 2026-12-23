@@ -1,0 +1,57 @@
+# The transformation of the USA, 1945-55
+## green
+@history-aqa-alevel/2Q.1.green 1-9,15-17,19,20
+@history-aqa-alevel/2Q.2.green 1,9
+Which baseball player broke the colour bar in the major leagues in 1947? | Jackie Robinson | Babe Ruth | Joe DiMaggio | Willie Mays
+What was "I Love Lucy"? | A popular television comedy of the 1950s | A song by Elvis Presley | A play that attacked McCarthyism | A film about life in Levittown
+Which record is often called the first big rock'n'roll hit (1955)? | Rock Around the Clock | White Christmas | Strange Fruit | Blowin' in the Wind
+What did "duck and cover" teach children to do? | Protect themselves in a nuclear attack | Cross busy roads near the suburbs | Avoid catching polio in public pools | Hide from communist spies at school
+## amber
+@history-aqa-alevel/2Q.1.amber 1,2,7-10,13-16,20
+How did the government help people to buy homes? | It backed mortgages for ex-soldiers and others with low payments | It gave every family a free plot of land in the suburbs | It took over building firms and sold houses at a loss | It banned banks from charging any interest on loans
+Who was kept out of Levittown? | Black families, through rules in the contracts | Families with more than one young child | Men who had fought in the Second World War | People who worked in offices in the city
+What did Levitt do that made his houses cheap? | He used mass production methods, with parts and tasks made the same | He used materials left over from army camps and unpaid labour | He built tall blocks of flats on land in the centre of cities | He sold them without any kitchens, roofs or gardens
+How did car ownership change between 1945 and 1955? | It about doubled, from around 26 to 52 million cars | It fell by half, as petrol was still rationed until 1955 | It stayed level, because few new roads were built | It grew only among people who lived in large cities
+How did television show women in the early 1950s? | Mostly as cheerful wives and mothers in the home | Mostly as lawyers, doctors and political leaders | Mostly as factory workers fighting for equal pay | Mostly as spies and enemies of the state
+How did television show Black Americans at this time? | Rarely, and mostly in servant or comic roles | Often, and mostly as doctors or as teachers | As equal partners in most family comedies | Only in news reports about Africa
+How did Hollywood react to HUAC? | Studios used a blacklist and made anti-communist films | Studios moved to Europe to avoid questions | Studios refused to dismiss anyone who was named | Studios closed down until the hearings had ended
+What was the Highway Act of 1944 a sign of? | Growing federal plans for a national road network | An end to the building of toll roads in the states | A decision to spend on railways rather than roads | A plan to move the army by road in the war
+Why did a separate teenage culture begin to appear by 1955? | Young people had more money, free time and their own music | Young people had to leave school and start work at 14 | The government set up youth clubs in every suburb | Parents wanted children to live apart from the family
+## red
+@history-aqa-alevel/2Q.1.red 2,3,5,7,8
+How far had the status of Black Americans changed by 1955? | Law and sport had moved forward, but daily life in the South had hardly changed | Segregation had ended in all public places in every part of the country | Nothing had changed, as the courts had supported segregation each time | The North had passed laws that made segregation compulsory in schools
+Why was the Rosenberg case so divisive? | Some saw proof of a spy threat and others saw victims of panic | They had been elected to Congress as open communists | They had been tried in secret by Senator McCarthy himself | They had passed secrets to Nazi Germany during the war
+Which evidence best shows that suburban life was not open to all? | In 1953 Levittown, New York had about 70,000 people and no Black residents | By 1955 about two thirds of American homes had a television set | The GI Bill helped over seven million men to study or train | Car production reached nearly eight million in the year 1955
+How did the Cold War shape popular culture? | It rewarded films and shows that praised American life and avoided criticism | It ended all entertainment except news about the Soviet Union | It led most studios to make films that attacked the government | It had no effect, as artists were free from political pressure
+Which best describes the NAACP's method in the years to 1954? | Winning cases step by step in the federal courts | Leading riots in the cities of the North | Asking Black Americans to leave the USA | Standing for election as a new party
+## w-green
+O4 | causes of economic growth after 1945. | Savings from the war; Government spending; Baby boom; Little competition from damaged countries
+O4 | features of Levittown. | Mass-produced houses; Low prices and easy mortgages; Lawns and similar design; White residents only
+O4 | effects of anti-communism on American life. | Loyalty checks; Blacklists; People afraid to speak; Teachers and officials lost jobs
+O6 | signs of change in the status of Black Americans by 1955. | Armed forces desegregated; Jackie Robinson; Brown case; Growth of the NAACP; More Black voters in the North
+## w-amber
+@history-aqa-alevel/2Q.1.w-amber 3,4
+@history-aqa-alevel/2Q.1.practice 10
+P10 | Explain why the suburbs grew so quickly after 1945. | Housing shortage; Mortgages for veterans; Cars and roads; Cheap building methods; Baby boom
+## w-red
+@history-aqa-alevel/2Q.1.practice 12
+@history-aqa-alevel/2Q.1.w-red 2
+## practice
+O4 | parts played by HUAC. | Questioned Hollywood writers; Took up the Hiss case; Spread fear of communists in public life
+O4 | stages in the Brown case. | NAACP brought several cases together; Marshall argued that separate could not be equal; Ruling in May 1954; "All deliberate speed" in 1955
+O4 | new consumer goods of the early 1950s. | Televisions; Washing machines; Refrigerators; Cars
+O4 | reasons why television spread so quickly. | Prices fell; More stations; Popular shows; Paid for by advertising
+O6 | changes in employment between 1945 and 1955. | More office and service jobs; Fewer farm workers; Growth of large companies; More married women at work; Jobs in the defence industry
+O6 | fears of Americans in the early nuclear age. | Soviet bomb in 1949; Spies; Hydrogen bomb; War in Korea; Need for shelters
+O6 | ways in which minorities were still unequal in 1955. | Segregation in the South; Voting tests; Housing rules in the North; Lower pay; Few seats in Congress
+@history-aqa-alevel/2Q.1.practice 8
+P10 | Explain why the Rosenbergs were executed in 1953. | Atomic secrets; Korean War; Fear after 1949; Judge's view that they had caused deaths; Refused to confess
+P10 | Explain why Jackie Robinson's career mattered. | First Black player in the modern major leagues; Huge audience; Calm under abuse; Example for other sports; But hotels still segregated
+P10 | Explain why the NAACP grew in influence. | War service; Members in the hundreds of thousands; Legal victories such as Sweatt; Support from Truman's report
+@history-aqa-alevel/2Q.1.practice 13-15
+E25 | The growth of the suburbs was the most important change in American life in the years 1945 to 1955. | For: homes, cars, consumer goods, family; Against: Cold War, television, civil rights; Judgement
+E25 | Anti-communism had a deeper effect on culture than on politics. | Culture: Hollywood, television, schools; Politics: loyalty checks, 1950 and 1952 elections; Judgement
+E25 | Television did more to unite than to divide Americans in the years 1945 to 1955. | For: shared shows, news, adverts; Against: stereotypes, left out groups; Judgement
+E25 | The position of minorities changed little in the years 1945 to 1955. | For: South, housing, termination of tribes; Against: army, sport, Brown; Judgement
+S20 | life in the new suburbs. ~ From an advertisement for a housing development, 1950. "All yours for 58 dollars a month! A kitchen that sings, trees at the door, and neighbours just like you." ~ From a letter by a Black veteran to a newspaper in New York, 1949. "I have the same discharge papers as the man in front of me. He came out with a key. The agent told me that it was nothing personal. It was the policy." | Source 1: made to sell; shows price and dream; "neighbours just like you" is telling; Source 2: personal experience, public complaint; fits known rules; Together: affluence for some; Knowledge: Levitt's contracts, GI Bill, 1948 court ruling on such rules; Judgement on the enquiry
+@history-aqa-alevel/2Q.1.practice 20
