@@ -45,7 +45,7 @@ const noWhy = t => t.replace(/^why /, '');
 const like = {
   W12: why, W10: (t, id) => (/^why /.test(t) ? why(noWhy(t), id) : null), E10: (t, id) => (/^why /.test(t) ? why(noWhy(t), id) : null), E8: (t, id) => (/^why /.test(t) ? why(noWhy(t), id) : null),
   J16: depth, J18: depth, J24: depth, E16: depth, H18: depth, F25: depth, H8: (t, id) => (kind(id) === 'british' ? ['V16', t] : depth(t, id)), H16: depth, J20: depth,
-  G8: (t, id) => (kind(id) === 'british' ? ['G12', `Explain the significance of ${stop(t)}.`] : null), I8: (t, id) => (kind(id) === 'british' ? ['G12', `Explain the significance of ${stop(t)}.`] : null),
+  G8: (t, id) => (kind(id) === 'british' ? ['G12', `Explain the significance of ${stop(t)}.`] : null), I8: (t, id) => (kind(id) === 'british' ? ['G12', `Explain the significance of ${stop(t)}.`] : kind(id) === 'period' && t.includes(' for ') ? ['Y8', t.replace(' for ', ' was important for ')] : null),
   S9: (t, id) => (/period|theme/.test(kind(id)) ? ['D5', t] : null),
   P4: (t, id) => (kind(id) === 'world' ? ['T5', t] : null),
   U8: (t, id) => (kind(id) === 'world' && t.split(' ~ ').length === 3 ? ['M11', t] : null), S10: (t, id) => (kind(id) === 'world' ? ['M11', t] : null),

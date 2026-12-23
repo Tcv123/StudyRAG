@@ -1,0 +1,57 @@
+# Depression to affluence
+## green
+@history-aqa-gcse/1AD.2.green 1-7,9-13,17-20
+@history-aqa-gcse/1AD.3.green 1,5
+Where did many Americans move to in the 1950s? | New houses in the suburbs | Farms in the Dust Bowl | Camps outside the cities | Flats in central New York
+What was a shopping mall? | Many shops under one roof with a car park | A street market held once in every month | A shop that was open only to the very rich | A book for ordering goods by the post
+## amber
+@history-aqa-gcse/1AD.2.amber 1-4,6-9,11-13,17,18
+@history-aqa-gcse/1AD.3.amber 1-3
+How did the Republican government first respond to the crash? | It said that the economy would soon recover by itself | It gave a pension to every person without a job | It took over all of the factories and the farms | It paid every farmer to move to a new home
+How did the GI Bill of 1944 help affluence after the war? | It helped former soldiers to study and buy homes | It gave each soldier a job in a car factory | It cut the price of food for all large families | It made all foreign cars and radios cheaper
+Why did suburbs grow in the 1950s? | Cheap homes, cars and new roads made it easy to move out | The cities had been badly damaged by bombs in the war | The government had banned people from living in cities | Factories would only take workers who lived in the suburbs
+What is meant by "poverty amidst plenty"? | Many people were poor in a very rich country | Rich people had lost their money in the crash | Food was plentiful, but nobody could buy cars | Farms made more money than the big cities did
+## red
+@history-aqa-gcse/1AD.2.red 1-6
+@history-aqa-gcse/1AD.3.red 1
+Which statement best compares the 1920s boom with the affluence of the 1950s? | Both left many people poor, but the 1950s boom was shared more widely | Both ended in a crash and ten years of very high unemployment | Neither had much to do with cars, credit or goods for the home | Neither left anyone in poverty, as wages rose for all workers
+What was the main reason for American affluence after 1945? | War had built up industry and savings while rivals were damaged | The New Deal had given every family enough money to buy a house | The USA had taken over the factories of Germany and of Japan | The government had banned the sale of goods from other countries
+What does Michael Harrington's book of 1962, The Other America, suggest? | Millions of poor people had been left out of the affluent society | Most Americans were unhappy because they owned too many goods | Life was better in other countries on the American continent | All poverty in the USA had been ended by the wealth of the 1950s
+## w-green
+D5 | the effects of the Wall Street Crash on American businesses | Banks failed, over 5,000 by 1932; Loans could not be paid back; Factories closed as people stopped buying; Workers lost their jobs or had pay cuts; World trade fell; Shareholders lost their savings
+D5 | life in a Hooverville | Shanty towns on the edge of cities; Huts of wood, metal and cardboard; No clean water or toilets; People queued for free bread and soup; Named after President Hoover as an insult; Homeless families and men looking for work
+O9 | ending the Depression in the USA ~ the New Deal ~ the Second World War ~ the election of Roosevelt | The war was most significant: it needed huge amounts of goods, and unemployment fell to almost nothing; The New Deal comes next: it gave relief and work, but six million or more were still out of work in 1941; The election mattered as it led to the New Deal and gave people hope; By itself it did not create jobs; Link: without Roosevelt there would have been no New Deal and less preparation for war
+O9 | affluence in the USA after 1945 ~ cars ~ television ~ the suburbs | Cars were most significant, as they made jobs and let people live and shop away from the centre; Suburbs next, as new homes had to be filled with goods; Television spread adverts and shared tastes; By 1960 about 90 per cent of homes had one; Link: the three depended on each other
+## w-amber
+@history-ocr-a-gcse/06.2.practice 8
+@history-ocr-a-gcse/06.3.w-green 3
+X6 | How far did the lives of American workers change in the years 1933 to 1945? | Change: jobs from the CCC, the PWA and the WPA; Wagner Act protected unions; Social Security in 1935; Full employment in the war and higher pay; Little change: many had no job until 1941; Farm workers and servants were left out of Social Security; Overall: a great change, but mostly after 1941
+X6 | How far did the American economy change in the years 1929 to 1960? | Change: from boom to slump by 1932, then war production, then affluence; From 25 per cent unemployment to about 5 per cent; New industries such as electronics; Same: some groups stayed poor; Big business still led; Cars and homes were still at the centre; Overall: very great change in wealth, but not for all
+## w-red
+Q12 | How important was the New Deal in ending the Depression in the years 1933 to 1941? | Important: saved the banks; Jobs through the CCC, PWA and WPA; Farm prices rose; Hope; Limits: unemployment still at 14 per cent or more in 1940; A new slump in 1937; Black Americans gained less; Other factors: Lend Lease and the war created millions of jobs; Judgement: important for relief and confidence, but war orders ended the Depression
+Q12 | How important was consumerism in American life in the years 1945 to 1960? | Important: cars, fridges and televisions; Jobs; Advertising and credit cards; Suburbs and malls; Changed family life and leisure; Limits: the poor could not join in; Fear of communism, religion and the struggle for civil rights shaped life too; Judgement: it was at the centre of life for the white middle class, but not for everyone
+## practice
+D5 | the actions of President Hoover to deal with the Depression | Said that prosperity was "just around the corner"; Cut taxes; Asked firms not to cut wages; Hoover Dam; Tariff of 1930; Reconstruction Finance Corporation lent money to banks in 1932; Would not give direct help to the poor
+D5 | the alphabet agencies | Set up from 1933; CCC gave young men outdoor work; AAA helped farmers; TVA built dams; PWA built schools and roads; FERA gave money for soup kitchens and blankets
+D5 | the effects of the Second World War on the American economy | Factories made tanks, planes and ships; Unemployment almost ended; About 17 million new jobs; Women and Black Americans took on new work; Farmers did well; Government spending rose a great deal
+D5 | life in the American suburbs in the 1950s | New estates such as Levittown; Low-cost houses with a garden; Cars and highways; Shopping malls; Televisions and labour-saving machines; Mostly white, as Black families were often kept out; Many women were housewives
+X6 | How far did the lives of American farmers change in the years 1929 to 1945? | Change: prices fell even more after 1929; Dust Bowl forced many to leave; AAA raised prices; War brought good profits; Same: farm workers and sharecroppers stayed poor; Some still had no electricity; Overall: farm owners went from ruin to profit, but workers gained less
+X6 | How far did the role of the US government change in the years 1929 to 1945? | Change: from laissez-faire to action; Banks controlled; Pensions; Government as employer; Control of industry in the war; Same: private business still owned firms; States kept many powers; The Supreme Court limited some laws; Overall: a very great change
+X6 | How far did poverty change in the USA in the years 1933 to 1960? | Change: millions lifted out by jobs and affluence; Pensions; Same: about a quarter of people were still poor in 1960; Black Americans, old people and farm workers; Overall: far less poverty, but it did not go away
+O9 | the severity of the Depression ~ bank failures ~ drought ~ unemployment | Unemployment most, as people without pay could not buy goods, so more jobs were lost; Bank failures wiped out savings and stopped loans; Drought hurt the Midwest above all; Link: each made the others worse, as farmers could not repay banks
+O9 | the New Deal ~ the Emergency Banking Act ~ the Tennessee Valley Authority ~ the Social Security Act | Social Security was most significant in the long term, as it still exists; The banking act was most urgent, as it brought back trust within days; The TVA changed one poor area with power and jobs; Link: relief, recovery and reform
+O9 | opposition to the New Deal ~ Huey Long ~ the Supreme Court ~ business leaders | The Supreme Court had real power and ended the NRA and the AAA; Huey Long had millions of followers, but was killed in 1935; Business leaders gave money to the Liberty League but lost the 1936 election badly; Link: they opposed it for opposite reasons
+@history-ocr-a-gcse/06.2.w-green 3
+@history-ocr-a-gcse/06.2.w-amber 1
+@history-ocr-a-gcse/06.2.practice 9,11,12
+Y8 | the American economy boomed after 1945 | Industry had grown in the war and had not been bombed; People had savings to spend; GI Bill; Baby boom; Hire purchase and credit cards; Government spending on arms and roads; New goods such as televisions
+Q12 | How important was the Second World War in creating American affluence? | Important: ended unemployment; Built up industry; People saved money; Weakened rivals; Other factors: the New Deal; Credit; Baby boom; Cold War arms spending; New goods; Judgement: the war gave the USA the lead, and consumers then kept growth going
+Q12 | How important was President Roosevelt to the American people in the years 1933 to 1945? | Important: fireside chats; New Deal; Led the country in war; Won four elections; Limits: did not end unemployment before the war; Did little for civil rights; Congress and industry did much of the work; Judgement: very important in giving hope and in changing the role of government
+Q12 | How important was the Wall Street Crash in causing the Depression? | Important: wiped out savings; Banks failed; Confidence collapsed; Other factors: overproduction; Poor farmers; Unequal wealth; Tariffs; Weak banks; Judgement: it set off the Depression, but deeper problems made it so long
+Q12 | How important were cars in changing American life in the years 1945 to 1960? | Important: suburbs; Highways Act of 1956; Malls, motels and drive-ins; Jobs; Freedom for teenagers; Other factors: television; Higher wages; Baby boom; Judgement: the car changed where people lived and shopped more than anything else did
+## cards
+What did the Wall Street Crash lead to? ~~ Bank failures, closed factories, and about a quarter of workers without a job by 1933.
+What were the aims of the New Deal? ~~ Relief for the poor, recovery of the economy, and reform to stop it from happening again.
+What ended the Depression? ~~ War orders. Unemployment almost disappeared after 1941.
+Give five signs of affluence in the 1950s. ~~ Cars, televisions, suburbs, shopping malls and credit cards.
+Who missed out on affluence? ~~ Many Black Americans, old people, farm workers and Native Americans.
