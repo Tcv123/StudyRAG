@@ -1,0 +1,45 @@
+# The superpower, 1945-75
+## green
+@history-aqa-alevel/2Q.1.green 3,4,5,7
+@history-aqa-alevel/2Q.2.green 4,12,14
+@history-edexcel-gcse/33.1.green 2,16
+@history-aqa-alevel/2Q.3.green 10,15
+@history-edexcel-gcse/33.2.green 6,20
+@history-aqa-alevel/2Q.4.green 1,3,5
+@history-aqa-alevel/2Q.5.green 3,6,12,14
+## amber
+@history-aqa-alevel/2Q.1.amber 1,5,8,9,15
+@history-aqa-alevel/2Q.2.amber 1,6,15,16,17
+@history-aqa-alevel/2Q.3.amber 4,8,15
+@history-aqa-alevel/2Q.4.amber 1,5,7,14
+@history-aqa-alevel/2Q.5.amber 2,11,19
+## red
+@history-aqa-alevel/2Q.1.red 5,9
+@history-aqa-alevel/2Q.2.red 1,3
+@history-aqa-alevel/2Q.3.red 1
+@history-aqa-alevel/2Q.4.red 1,3
+@history-aqa-alevel/2Q.5.red 2,7
+Which best compares the civil rights gains of the 1860s and the 1960s? | Both changed the law, but in the 1960s the federal government enforced it for longer | Both changed attitudes at once, so no further laws were needed in the South | The 1860s brought equal treatment in practice, while the 1960s changed only the law | The 1860s laws were passed by the states, while the 1960s laws came from the army
+## w-green
+@history-aqa-alevel/2Q.1.w-green 1
+@history-aqa-alevel/2Q.4.w-green 1,2
+@history-aqa-alevel/2Q.2.w-green 4
+## w-amber
+@history-aqa-alevel/2Q.1.w-amber 2
+@history-aqa-alevel/2Q.2.w-amber 2
+@history-aqa-alevel/2Q.4.w-amber 1,2
+## w-red
+E25 | The position of Black Americans was transformed in the years 1865 to 1975. | For: end of slavery, amendments, Acts of 1964 and 1965, middle class; Against: Jim Crow for most of the period, poverty, cities, violence; Judgement: law was transformed, economic position much less
+X30 | the reasons for progress in civil rights in the years 1945 to 1968. ~ The laws of the 1960s were won on the streets. Presidents followed where children had marched. ~ The Supreme Court began it. Once Brown had removed the legal ground under segregation, the rest was a matter of time. ~ Nothing would have moved without Lyndon Johnson. Marches make headlines, but only votes in the Senate make laws. | A: Birmingham and Selma support it; needed votes; B: Brown and bus rulings support it; little change before 1964; C: 1964 and 1965 votes support it; he acted under pressure; Judge each
+## practice
+@history-aqa-alevel/2Q.1.practice 3,6,15
+@history-aqa-alevel/2Q.2.practice 4,12,15
+@history-aqa-alevel/2Q.3.practice 5,14
+@history-aqa-alevel/2Q.4.practice 5,8,12
+@history-aqa-alevel/2Q.5.practice 2,5,12
+O4 | features of US superpower status after 1945. | Nuclear weapons; Largest economy; Alliances such as NATO; Bases around the world
+O6 | presidents between 1945 and 1975 and one policy of each. | Truman: containment; Eisenhower: highways; Kennedy: New Frontier; Johnson: Great Society; Nixon: détente; Ford: pardon of Nixon
+E25 | Foreign policy did more harm than good to American society in the years 1945 to 1975. | Harm: Red Scare, Vietnam, cost; Good: jobs, unity, technology; Judgement
+E25 | The power of the presidency grew steadily in the years 1890 to 1975. | For: Roosevelt, Wilson, New Deal, Cold War; Against: 1920s, Congress after Watergate; Judgement
+X30 | the USA in the 1950s. ~ Never had so many lived so well. A family with a house, a car and a television had more comfort than a king of the last century. ~ The fifties were a pressure cooker. Women, the young and Black Americans were all told to keep quiet, and none of them would for long. ~ The decade was built on fear. The bomb paid the wages, and the search for communists kept everybody in line. | A: home ownership and wages support it; poverty of a fifth; B: Montgomery and later movements support it; hindsight; C: defence spending and McCarthy support it; overstates daily fear; Judge each
+X30 | the Vietnam War and American society. ~ Vietnam broke the nation's heart. It turned children against parents and voters against leaders. ~ Vietnam only showed up cracks that were already there. Race, class and the gap between generations had divided Americans long before the first troops landed. ~ The war's worst victim was reform. The money that might have rebuilt the cities was dropped on the jungle. | A: protest and credibility gap support it; many supported the war for long; B: riots and civil rights support it; war made them worse; C: Great Society cuts support it; backlash also limited reform; Judge each
