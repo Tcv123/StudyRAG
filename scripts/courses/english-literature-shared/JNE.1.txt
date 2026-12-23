@@ -70,7 +70,7 @@ Q | the moment when Hardy dries his sock over a candle ~ humour in the trenches 
 Q | the moment when Osborne reads from Alice in Wonderland ~ escape | Child's book; Nonsense; Trotter does not understand; War is madder; Gentle mind
 Q | the moment when Trotter draws circles for the hours ~ waiting | 144 circles; Blacks them out; Time is slow; Childlike; Hides fear
 Q | the moment when Stanhope talks about the worm ~ his troubled mind | Strange idea; Which way is up; Dark; Too much thinking; Osborne changes subject
-Q | the moment when the Colonel talks about the raid ~ leaders and soldiers | "Must be done"; Dinner time matters; Polite; Stanhope's short answers; Men are numbers
+Q | the moment when the Colonel talks about the raid ~ leaders and soldiers | Will not change it; Dinner time matters; Polite; Stanhope's short answers; Men are numbers
 Q | the moment when the young German is brought in ~ the enemy as human | Boy; Crying; Letters and fruit; Colonel gives them back; Same age as Raleigh
 Q | the moment when Raleigh says that he could not sit and eat ~ grief | Osborne lies out there; Innocent; Stanhope explodes; Two kinds of grief
 Q | the moment when the candle is the last light ~ death | Dawn; Noise outside; Raleigh cold; Candle dies; Dark dugout
@@ -78,7 +78,7 @@ E | Act One, where Raleigh arrives and talks to Osborne ~ Raleigh as innocent | 
 E | Act Two, where Trotter and Osborne talk of gardens ~ memories of home | Hollyhocks; Ordinary words; Pepper; Peace; Contrast of shells; Osborne's wife; What they fight for
 E | Act Two, where Hibbert asks to go sick ~ fear and duty | Neuralgia; Doctor warned; Tears; Gun; Honest talk; Dinner photos; Last morning delays; Cowardice was a crime
 E | Act Three, the dinner ~ false happiness | Champagne; Chicken; Jokes on women; Empty place; Hibbert drunk; Stanhope turns; Raleigh; Audience uneasy
-E | Act Two, where Stanhope and Osborne speak about Raleigh ~ Osborne as a friend | Calm; "Of course he'll understand" idea; Letter; Bed; Raid; Loss; "The one man I could trust" idea; Friendship in war
+E | Act Two, where Stanhope and Osborne speak about Raleigh ~ Osborne as a friend | Calm; Says Raleigh will understand; Letter; Bed; Raid; Loss; The friend he could trust; Friendship in war
 E | Act Three, the morning of the attack ~ duty | Orders; Soup; Hibbert hides; Trotter cheerful; Stanhope pale; Goes up steps; No hope; March 1918
 S | Osborne as an important character | Teacher; Uncle; Calm; Alice; Raid; Ring; Loss; Best of England
 S | Raleigh and what he learns | School; Hero; Raid; Silence; Quarrel; Death; Youth lost
