@@ -41,8 +41,10 @@ function ask(code, text) {
   }
 }
 const short = { Q3: '1 mark for each correct answer. Total 3.', I3: '1 mark for a way, 1 mark for a detail from the interpretation, and 1 mark for explaining how it gives this impression. Total 3.' };
+/* IF makes an I3 and an F5 on one interpretation, as the real paper does:
+   "IF | Interpretation A ~ the impression ~ topic for F5 | I3 points || F5 points". */
 /* An Edexcel SET (difference, reason, judgement on one pair) becomes one D12. */
-const expand = c => (c[0] === 'SET' ? [['D12', c[1], c[2].split(' || ').slice(0, 2).join('; ')]] : [c]);
+const expand = c => (c[0] === 'IF' ? (([a, b, t], [x, y]) => [['I3', `${a} ~ ${b}`, x], ['F5', `${a} ~ ${t}`, y]])(c[1].split(' ~ '), c[2].split(' || ')) : c[0] === 'SET' ? [['D12', c[1], c[2].split(' || ').slice(0, 2).join('; ')]] : [c]);
 function row(c, id) {
   let [code, text, points] = c;
   if (c.length !== 3) return null;
