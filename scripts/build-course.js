@@ -13,6 +13,8 @@
  *   @history-aqa-gcse/1AB.1.red 2     reuse rows from another course
  *   a course's config can add its own short forms (cfg.practice, cfg.written)
  *   and turn one practice row into several (cfg.expand)
+ *   cfg.source and cfg.noteSource can supply a topic's rows and notes from elsewhere;
+ *   a row's `audio` is a recording that plays with the question.
  *   cfg.from takes every topic file from another course's folder; cfg.notes and
  *   cfg.paper then give the board's own exam guidance and paper line.
  * "\n" in a question starts a new line. The correct option is written first
@@ -66,13 +68,14 @@ function read(file) {
 }
 const need = (c, n) => { if (c.length !== n) throw new Error(`${c.at}: ${c.length} cells, expected ${n}\n${c.join(' | ')}`); };
 
+const cardCount = cfg.cardCount || 30;
 const mcq = {}, written = {}, practice = {};
 const course = `${cfg.board} ${cfg.levelName} ${cfg.subject} (${cfg.code})`;
 let deck = `deck: ${cfg.subject}|${cfg.boardKey || cfg.board}|${cfg.level}\n# ${course}.\n# Made by scripts/build-course.js from scripts/courses/${slug}/.\n`;
 Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
   const file = path.join(home, `${id}.txt`);
-  if (!fs.existsSync(file)) { console.log(`${id}: no source yet`); process.exitCode = 1; return; }
-  const src = read(file);
+  if (!cfg.source && !fs.existsSync(file)) { console.log(`${id}: no source yet`); process.exitCode = 1; return; }
+  const src = cfg.source ? cfg.source(id, read) : read(file);
   mcq[id] = { name };
   written[id] = {};
   const seen = new Set();
@@ -88,7 +91,7 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
       const answer = (i * 3 + topicIndex) % 4;
       const options = wrong.slice();
       options.splice(answer, 0, right);
-      return { q, options, answer };
+      return { q, options, answer, ...(c.audio && { audio: c.audio }) };
     });
     if (longest / src[tier].length > 0.4) console.log(`  ${id} ${tier}: correct answer is clearly longest in ${longest} of ${src[tier].length}`);
     written[id][tier] = src[`w-${tier}`].map(c => {
@@ -103,23 +106,24 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
   practice[id] = { name, questions: src.practice.flatMap(c => (cfg.expand ? cfg.expand(c).map(r => Object.assign(r, { at: c.at })) : [c])).map(c => {
     if (cfg.practice) { const at = c.at; c = cfg.practice(c, id); c.at = at; }
     need(c, 4);
+    const { audio } = c;
     const [marks, command, q, ms] = c;
     once([q]);
     const [points, level] = ms.split(' @@ ');
     if (level && !cfg.levels[level]) throw new Error(`${c.at}: no level "${level}"`);
-    return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${cfg.levels[level]}` : '') };
+    return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${cfg.levels[level]}` : ''), ...(audio && { audio }) };
   }) };
   const own = (src.cards || []).map(c => { need(c, 2); return c; });
   const rows = src.green.concat(src.amber).filter(c => !/of these|which one/i.test(c[0]));
   const opens = re => rows.filter(c => re.test(c[0])).map(c => [c[0], `${c[1]}.`]);
   const fill = opens(/^(What|Who|Which|Why|How|When|Where)/).concat(opens(/^In .*?, (what|who|which|why|how|when|where)/));
   const fronts = new Set();
-  const cards = own.concat(fill).filter(c => { const k = c[0].toLowerCase(); return !fronts.has(k) && fronts.add(k); }).slice(0, 30);
+  const cards = own.concat(fill).filter(c => { const k = c[0].toLowerCase(); return !fronts.has(k) && fronts.add(k); }).slice(0, cardCount);
   deck += `\n## ${id}\n${cards.map(c => c.join(' ~~ ')).join('\n')}\n`;
   const n = o => TIERS.map(t => o[t].length).join('/');
   const asks = practice[id].questions.length, least = cfg.practiceCount || 40;
   const got = `${n(mcq[id])} ${n(written[id])} ${asks} ${cards.length}`;
-  const ok = got === `20/20/10 4/4/2 ${asks} 30` && asks >= least;
+  const ok = got === `20/20/10 4/4/2 ${asks} ${cards.length}` && cards.length >= 30 && asks >= least;
   if (!ok) process.exitCode = 1;
   console.log(`${id} ${name}: ${got}${ok ? '' : `   <-- expected 20/20/10 4/4/2 ${least}+ 30`}`);
 });
@@ -161,8 +165,8 @@ function expand(md, name) {
 }
 for (const [id, name] of Object.entries(cfg.topics)) {
   const file = path.join(home, 'notes', `${id}.md`);
-  if (!fs.existsSync(file)) { console.log(`${id}: no notes yet`); process.exitCode = 1; continue; }
-  const [paper, ...rest] = fs.readFileSync(file, 'utf8').split('\n');
+  if (!cfg.noteSource && !fs.existsSync(file)) { console.log(`${id}: no notes yet`); process.exitCode = 1; continue; }
+  const [paper, ...rest] = (cfg.noteSource ? cfg.noteSource(id) : fs.readFileSync(file, 'utf8')).split('\n');
   const text = expand(cfg.notes ? cfg.notes(rest.join('\n'), id) : rest.join('\n'), id);
   const others = ['AQA', 'Edexcel', 'OCR', 'Eduqas'].filter(b => !cfg.board.includes(b));
   const stray = text.split('\n').filter(l => others.some(b => l.includes(b)));
@@ -175,3 +179,4 @@ for (const [id, name] of Object.entries(cfg.topics)) {
   const words = text.split(/\s+/).length;
   console.log(`${out}  ${words} words${words < 1100 ? '   <-- short' : ''}`);
 }
+if (cfg.done) cfg.done();

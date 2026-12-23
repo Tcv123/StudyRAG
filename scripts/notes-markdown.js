@@ -3,7 +3,7 @@
  *
  * `> ` is a definition box, `! ` an exam tip, `= ` a model answer paragraph,
  * `| a | b |` a table (first row is the heading), `{{name}}` a diagram and
- * `@id` a reading passage.
+ * `@id` a reading passage. `@audio file label` is a recording.
  */
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const inline = s => esc(s)
@@ -25,6 +25,7 @@ module.exports = (diagrams = {}, passage = null) => function render(md, name) {
     else if (line.startsWith('> ')) { out.push(`<div class="definition">\n    ${inline(line.slice(2))}\n</div>`); i++; }
     else if (line.startsWith('= ')) out.push(`<div class="answer">\n${take(/^= /).map(t => `    <p>${inline(t)}</p>`).join('\n')}\n</div>`);
     else if (passage && /^@\S+$/.test(line)) { out.push(passage(line.slice(1), inline)); i++; }
+    else if (line.startsWith('@audio ')) { const [, src, label] = line.match(/^@audio (\S+) (.*)$/); out.push(`<p class="listen"><span>${inline(label)}</span> <audio controls preload="none" src="../${src}"></audio></p>`); i++; }
     else if (line.startsWith('! ')) { out.push(`<div class="exam-tip">${inline(line.slice(2))}</div>`); i++; }
     else if (line.startsWith('- ')) out.push(items('ul', take(/^- /)));
     else if (/^\d+\. /.test(line)) out.push(items('ol', take(/^\d+\. /)));
