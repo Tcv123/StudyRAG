@@ -21,11 +21,11 @@ What does “letztes Jahr” mean? | last year | next year | this year | every y
 Which verb uses sein in the perfect tense? | fahren | spielen | kaufen | lesen
 What does “vor zwei Jahren” mean? | two years ago | for two years | in two years | every two years
 ## amber
-Choose the right words: Ich ___ ins Kino gegangen. | bin | habe | war | werde
-Choose the right words: Wir ___ einen Film gesehen. | haben | sind | hatten | werden
+Choose the right words: Ich ___ ins Kino gegangen. | bin | habe | ist | werde
+Choose the right words: Wir ___ einen Film gesehen. | haben | sind | habt | werden
 Choose the right words: Meine Schwester ___ nach Rom geflogen. | ist | hat | sind | wird
 Choose the right words: Ihr ___ zu viel gegessen. | habt | seid | haben | hat
-Choose the right words: Sie (they) ___ zu Hause geblieben. | sind | haben | ist | waren
+Choose the right words: Sie (they) ___ zu Hause geblieben. | sind | haben | ist | hatten
 Choose the right form: Ich habe meine Oma ___. (besuchen) | besucht | gebesucht | besuchen | gebesuchen
 Choose the right form: Er hat mich ___. (anrufen) | angerufen | geanrufen | angeruft | anrufen
 Choose the right form: Wir haben lange ___. (telefonieren) | telefoniert | getelefoniert | telefonieren | telefonierte

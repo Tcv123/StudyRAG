@@ -762,5 +762,33 @@
  "f1ab53bb8e12": {
   "kind": "text",
   "text": "ich bin gegangen, ich bin gefahren, ich bin geblieben"
+ },
+ "3f7a091b480b": {
+  "kind": "dictation",
+  "text": "Ich werde ein Rad kaufen. / Wir werden Berlin besuchen. / Sie wird zu spät kommen. / Ich möchte einen Kaffee."
+ },
+ "d56cb62c3827": {
+  "kind": "dictation",
+  "text": "Wenn ich genug Geld habe, werde ich ein Auto kaufen. / Wenn ich reich wäre, würde ich meiner Familie helfen. / Wenn ich älter bin, werde ich in Österreich wohnen. / Es wäre besser zu warten."
+ },
+ "2a7c3c98d845": {
+  "kind": "dictation",
+  "text": "Wo wohnst du? / Ich mag keinen Fisch. / Wann beginnt der Film? / Er macht nie seine Hausaufgaben."
+ },
+ "810554920a6e": {
+  "kind": "dictation",
+  "text": "Ich habe nur zehn Euro. / Ich weiß nicht, wo er ist. / Was hast du gestern gemacht? / Der Film, den ich gesehen habe, war lustig."
+ },
+ "b004c4169a68": {
+  "kind": "text",
+  "text": "Nächstes Jahr werde ich nach Wien fahren."
+ },
+ "8a2a6ed55a74": {
+  "kind": "text",
+  "text": "Ich würde viel reisen. Das wäre toll! Ich hätte einen Hund."
+ },
+ "f7438c47d145": {
+  "kind": "text",
+  "text": "Du spielst Tennis. Spielst du Tennis?"
  }
 }

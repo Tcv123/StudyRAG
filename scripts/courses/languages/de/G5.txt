@@ -1,0 +1,177 @@
+# Questions, negatives and pronouns
+## green
+What does “wo” mean? | where | who | when | how
+What does “wer” mean? | who | where | when | why
+What does “wann” mean? | when | who | where | what
+What does “warum” mean? | why | when | how | which
+What does “wie viele” mean? | how many | how often | how long | how old
+What does “was” mean in a question? | what | was | where | who
+What does “woher” mean? | where from | where to | what for | how long
+What does “wohin” mean? | where to | where from | who with | when
+What does “nie” mean? | never | not | nothing | nobody
+What does “nichts” mean? | nothing | never | nobody | not yet
+What does “niemand” mean? | nobody | nothing | never | somebody
+What does “nicht mehr” mean? | no longer | not many | not yet | nothing
+How do you say “I do not smoke”? | Ich rauche nicht. | Ich nicht rauche. | Ich rauche kein. | Ich nichts rauche.
+How do you say “I have no time”? | Ich habe keine Zeit. | Ich habe nicht Zeit. | Ich habe kein Zeit. | Ich habe nie Zeit.
+What does “mit mir” mean? | with me | without me | for me | with him
+Which word means “him” in “I see him”? | ihn | er | ihm | sein
+Which word means “me” in “for me”? | mich | mir | ich | mein
+What does “ich auch” mean? | me too | not me | me neither | after me
+What does “welcher” mean? | which | who | where | whose
+What does “um wie viel Uhr” mean? | at what time | for how long | how often | which day
+## amber
+Choose the right question for “Do you play tennis?” | Spielst du Tennis? | Tust du spielen Tennis? | Du spielst Tennis was? | Tennis du spielst?
+Choose the right question for “Where do you live?” | Wo wohnst du? | Wo du wohnst? | Wer wohnst du? | Wohin wohnst du?
+Choose the right word: ___ Farbe magst du? | Welche | Welcher | Welches | Wer
+Choose the right word: ___ Buch liest du? | Welches | Welche | Welcher | Wie
+Choose the right word: ___ kommst du? Aus England? | Woher | Wohin | Wo | Wer
+Choose the right sentence for “I never drink coffee”. | Ich trinke nie Kaffee. | Ich nie trinke Kaffee. | Ich trinke Kaffee nichts. | Ich trinke nicht nie Kaffee.
+Choose the right sentence for “He does not eat anything”. | Er isst nichts. | Er isst nicht. | Er nichts isst. | Er isst niemand.
+Choose the right sentence for “I do not have a car”. | Ich habe kein Auto. | Ich habe nicht ein Auto. | Ich habe keinen Auto. | Ich nicht habe Auto.
+Choose the right sentence for “She no longer plays”. | Sie spielt nicht mehr. | Sie mehr nicht spielt. | Sie spielt kein mehr. | Sie nicht mehr spielt.
+Choose the right word: Kennst du Paul? Ja, ich kenne ___. | ihn | ihm | er | ihr
+Choose the right word: Wo ist meine Tasche? Ich finde ___ nicht. | sie | ihr | es | ihn
+Choose the right word: Das Buch ist gut. Ich lese ___ gern. | es | ihn | ihm | sie
+Choose the right word: Ich helfe ___. (him) | ihm | ihn | er | sein
+Choose the right word: Kannst du ___ helfen? (me) | mir | mich | ich | mein
+Choose the right word: Das Geschenk ist für ___. (you, du) | dich | dir | du | dein
+Choose the right word: Ich spreche mit ___. (her) | ihr | sie | ihre | ihn
+Choose the right word: Der Mann, ___ hier arbeitet, ist nett. | der | den | dem | das
+Choose the right word: Die Frau, ___ dort steht, ist meine Lehrerin. | die | der | das | den
+Choose the right word: Das ist das Dorf, ___ ich wohne. | wo | was | wer | wann
+Choose the right word: Ich weiß nicht, ___ er kommt. (if) | ob | dass | als | weil
+## red
+Which is correct for “I gave it to him” (das Buch)? | Ich habe es ihm gegeben. | Ich habe ihm es gegeben. | Ich habe es ihn gegeben. | Ich habe er es gegeben.
+Which is correct for “Do you know where he lives?” | Weißt du, wo er wohnt? | Weißt du, wo wohnt er? | Kennst du, wo er wohnt? | Weißt du, wer er wohnt?
+Which is correct for “He eats neither meat nor fish”? | Er isst weder Fleisch noch Fisch. | Er isst weder Fleisch oder Fisch. | Er isst nicht Fleisch noch weder Fisch. | Er weder isst Fleisch und Fisch.
+Which is correct for “the film that I saw”? | der Film, den ich gesehen habe | der Film, der ich gesehen habe | der Film, den ich habe gesehen | der Film, dass ich gesehen habe
+Which is correct for “the friend with whom I live” (a boy)? | der Freund, mit dem ich wohne | der Freund, mit den ich wohne | der Freund, mit der ich wohne | der Freund, wer ich mit wohne
+Which is correct for “Nobody helped me”? | Niemand hat mir geholfen. | Niemand hat mich geholfen. | Niemand mir hat geholfen. | Nichts hat mir geholfen.
+Which is correct for “What do you like doing best?” | Was machst du am liebsten? | Was du machst am liebsten? | Was machst du am besten gern? | Was magst du am liebsten machst?
+Which is correct for “My leg hurts”? | Mein Bein tut mir weh. | Mein Bein tut mich weh. | Ich tue mein Bein weh. | Mein Bein ist mir wehtun.
+Which is correct for “I am not interested in it”? | Ich interessiere mich nicht dafür. | Ich interessiere nicht dafür. | Ich interessiere mich nicht für es dafür. | Ich bin nicht interessant dafür.
+Which is correct for “There is nobody there”? | Es ist niemand da. | Es ist nichts da niemand. | Es gibt nicht niemand da. | Es niemand ist da.
+## rules
+How do you ask a yes or no question in German? | Put the verb first: Spielst du Tennis?
+How do you ask a question with a question word? | Question word, verb, subject: Wo wohnst du?
+Name six question words. | wer (who), was (what), wo (where), wann (when), warum (why), wie (how)
+What is the difference between wo, wohin and woher? | wo = where, wohin = where to, woher = where from
+How does welcher change? | Like der, die, das: welcher Film, welche Farbe, welches Buch
+When do you use nicht and when do you use kein? | kein with a noun (kein Geld); nicht for everything else (Ich schlafe nicht)
+Where does nicht usually go? | After the verb and the object, but before a place, an adjective or a second verb: Ich gehe nicht ins Kino.
+What do nie, nichts and niemand mean? | never, nothing, nobody
+How do you say “no longer” and “not yet”? | nicht mehr and noch nicht
+How do you say “neither … nor”? | weder … noch
+What are the accusative pronouns? | mich, dich, ihn / sie / es, uns, euch, sie / Sie
+What are the dative pronouns? | mir, dir, ihm / ihr / ihm, uns, euch, ihnen / Ihnen
+When do you use dative pronouns? | “to” or “for” someone, after mit, bei, von, zu, and with helfen and gefallen
+Name four phrases with mir. | Es geht mir gut. Mir ist kalt. Das gefällt mir. Mein Kopf tut mir weh.
+What are the three words for “you”? | du (one friend), ihr (friends), Sie (formal, one or more)
+What does man mean? | “one”, “you” or “people”: Man kann hier schwimmen.
+How do you say “who” or “that” in the middle of a sentence? | der, die, das (matching the noun), with the verb at the end: der Mann, der hier wohnt
+What does den mean in “der Film, den ich mag”? | that or which: it is accusative because it is the object
+What does ob mean? | if or whether: Ich weiß nicht, ob er kommt.
+Where does the verb go in an indirect question? | At the end: Ich weiß nicht, wo er wohnt.
+## tr
+Where do you live? | Wo wohnst du?
+I do not like fish. | Ich mag keinen Fisch.
+What time does the film start? | Wann beginnt der Film?
+He never does his homework. | Er macht nie seine Hausaufgaben.
+Who is your best friend? | Wer ist dein bester Freund?
+Do you want to come with me? | Willst du mit mir kommen?
+Why are you sad? | Warum bist du traurig?
+I do not understand anything. | Ich verstehe nichts.
+How much does it cost? | Wie viel kostet das?
+I love her. | Ich liebe sie.
+We see them every day. | Wir sehen sie jeden Tag.
+She sends me messages. | Sie schickt mir Nachrichten.
+I am helping him. | Ich helfe ihm.
+Nobody knows the answer. | Niemand weiß die Antwort.
+They no longer live here. | Sie wohnen nicht mehr hier.
+How are you? | Wie geht es dir?
+How many books do you have? | Wie viele Bücher hast du?
+I do not have any money. | Ich habe kein Geld.
+You can swim here. | Man kann hier schwimmen.
+I have a friend who lives in Berlin. | Ich habe einen Freund, der in Berlin wohnt.
+Which subject do you like? | Welches Fach magst du?
+She is waiting for us. | Sie wartet auf uns.
+I did not see him. | Ich habe ihn nicht gesehen.
+We are going to visit them. | Wir werden sie besuchen.
+I only have ten euros. | Ich habe nur zehn Euro.
+I do not know where he is. | Ich weiß nicht, wo er ist.
+What did you do yesterday? | Was hast du gestern gemacht?
+The film that I saw was funny. | Der Film, den ich gesehen habe, war lustig.
+## forms
+___ heißt du? (how / what) | Wie
+___ viele Fächer hast du? (how) | Wie
+___ hast du Geburtstag? (when) | Wann
+___ spricht? (who) | Wer
+___ fährst du in den Ferien? (where to) | Wohin
+Ich esse ___ Fleisch. (no) | kein
+Er raucht ___ mehr. (not) | nicht
+Sie kommt ___ zu spät. (never) | nie
+Es gibt ___ im Kühlschrank. (nothing) | nichts
+Ich kenne hier ___. (nobody) | niemanden
+Siehst du den Hund? Ich liebe ___. (it) | ihn
+Wo sind meine Schlüssel? Ich suche ___. (them) | sie
+Meine Tante? Ich sehe ___ oft. (her) | sie
+Das Hemd ist schön. Ich kaufe ___. (it) | es
+Er sieht ___ an. (us) | uns
+Ich schreibe ___ eine E-Mail. (to him) | ihm
+Ich danke ___. (them) | ihnen
+Sie gibt ___ ein Geschenk. (to me) | mir
+Ich schicke ___ eine Nachricht. (to you, du) | dir
+Kann ich ___ helfen? (you, formal) | Ihnen
+Das ist für ___. (me) | mich
+Kommst du mit ___? (them) | ihnen
+Ich spiele mit ___. (her) | ihr
+Wir gehen ohne ___. (you, du) | dich
+___ Film magst du? (which, der Film: object) | Welchen
+Das Mädchen, ___ lacht, ist meine Schwester. (who) | das
+Die Stadt, ___ ich mag, ist Wien. (that) | die
+Der Hund, ___ dort liegt, heißt Max. (that) | der
+Das Café, ___ ich arbeite, ist klein. (where) | wo
+Weißt du, ___ sie kommt? (whether) | ob
+## fix
+Ich nicht mag Kaffee. | Ich mag keinen Kaffee.
+Wo du wohnst? | Wo wohnst du?
+Ich habe nicht Geld. | Ich habe kein Geld.
+Wer ist mein Buch? (where) | Wo ist mein Buch?
+Kommst du mit mich? | Kommst du mit mir?
+Ich helfe dich. | Ich helfe dir.
+Das ist für mir. | Das ist für mich.
+Er hat nie nichts gesagt. (said nothing) | Er hat nichts gesagt.
+Ich sehe er. | Ich sehe ihn.
+Der Mann, der wohnt hier, ist alt. | Der Mann, der hier wohnt, ist alt.
+Ich weiß nicht, wo ist er. | Ich weiß nicht, wo er ist.
+Welche Buch liest du? | Welches Buch liest du?
+Ich habe gesehen ihn nicht. | Ich habe ihn nicht gesehen.
+Wie geht es du? | Wie geht es dir?
+Wo gehst du? (where to) | Wohin gehst du?
+## change
+= Make each sentence negative with the word in brackets.
+Ich esse Fleisch. (kein) | Ich esse kein Fleisch.
+Er wohnt in London. (nicht mehr) | Er wohnt nicht mehr in London.
+Ich bin fertig. (nicht) | Ich bin nicht fertig.
+Sie sieht etwas. (nichts) | Sie sieht nichts.
+Du kommst pünktlich. (nie) | Du kommst nie pünktlich.
+= Replace the words in brackets with a pronoun.
+Ich sehe (den Film). | Ich sehe ihn.
+Wir kaufen (die Karten). | Wir kaufen sie.
+Er hilft (seinem Vater). | Er hilft ihm.
+Ich spreche mit (meiner Oma). | Ich spreche mit ihr.
+Sie hat (das Brot) gegessen. | Sie hat es gegessen.
+## explain
+Explain how to ask questions in German. | for a yes or no question, put the verb first | with a question word, put the question word first and the verb second | the subject goes after the verb | there is no extra word for “do”
+Explain when to use kein and when to use nicht. | kein means no or not a | kein goes with a noun and changes like ein (keine Zeit) | nicht means not | nicht is used with verbs, adjectives and places (ich gehe nicht nach Hause)
+Explain the difference between mich and mir. | both mean me | mich is accusative and is used for the direct object | mich is also used after für and ohne | mir is dative and is used after mit and with helfen
+Explain how relative clauses work, as in “der Mann, der hier wohnt”. | der, die or das can mean who, which or that | the word matches the gender of the noun | there is a comma before it | the verb goes to the end
+## long
+My brother has a friend who never listens. I explained the problem to him yesterday, but he did not understand anything. Now nobody wants to work with him. What would you do? Personally, I think that you should talk to his parents, because they know him better than us. | Mein Bruder hat einen Freund, der nie zuhört. Ich habe ihm gestern das Problem erklärt, aber er hat nichts verstanden. Jetzt will niemand mit ihm arbeiten. Was würdest du machen? Ich persönlich denke, dass du mit seinen Eltern sprechen solltest, weil sie ihn besser kennen als wir.
+The restaurant where I work is not far from my house. The woman who opened it two years ago only has four employees. I like her because she is always fair. The customers are friendly, but some of them never say thank you! | Das Restaurant, wo ich arbeite, ist nicht weit von meinem Haus. Die Frau, die es vor zwei Jahren eröffnet hat, hat nur vier Mitarbeiter. Ich mag sie, weil sie immer fair ist. Die Kunden sind freundlich, aber manche sagen nie danke!
+## in
+Kennst du meine Cousine Lina? Ich sehe sie jedes Wochenende. Sie isst nie Fleisch. Ich habe ihr ein Buch über das Kochen gegeben. | Do you know my cousin Lina? I see her every weekend. She never eats meat. I gave her a book about cooking.
+Ich höre nichts mehr von Markus, dem Freund, von dem ich dir erzählt habe. Ich habe ihm zweimal geschrieben, aber er hat mir nicht geantwortet. Niemand weiß, wo er jetzt wohnt. Wenn du ihn siehst, sag ihm, dass ich an ihn denke. | I no longer hear anything from Markus, the friend whom I told you about. I have written to him twice, but he has not answered me. Nobody knows where he lives now. If you see him, tell him that I am thinking of him.
+## write
+Write six questions that you could ask a German student about school and free time. Use a different question word each time. | Was ist dein Lieblingsfach? Wann beginnt der Unterricht? Wo isst du zu Mittag? Wer ist dein bester Lehrer? Warum lernst du Englisch? Wie oft machst du Sport?
