@@ -94,6 +94,7 @@
     'Sociology_AQA|alevel': 'diagnostics/sociology-aqa-alevel-diagnostic.html',
     'Sociology_OCR|alevel': 'diagnostics/sociology-ocr-alevel-diagnostic.html',
     'History_Eduqas|gcse': 'diagnostics/history-eduqas-gcse-diagnostic.html',
+    'Sociology_Eduqas|alevel': 'diagnostics/sociology-eduqas-alevel-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

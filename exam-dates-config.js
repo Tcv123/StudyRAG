@@ -119,6 +119,12 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Studies in Depth', date: '2027-05-20', time: 'AM', duration: '2h' },
     { paper: 'Component 2 — Studies in Breadth', date: '2027-05-28', time: 'AM', duration: '2h' },
   ],
+  // Eduqas A200, from Eduqas's final summer 2027 timetable.
+  'Sociology_Eduqas|alevel': [
+    { paper: 'Component 1 — Socialisation and Culture', date: '2027-05-14', time: 'PM', duration: '2h 30m' },
+    { paper: 'Component 2 — Methods of Sociological Enquiry', date: '2027-05-21', time: 'AM', duration: '1h 45m' },
+    { paper: 'Component 3 — Power and Stratification', date: '2027-06-10', time: 'AM', duration: '2h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
