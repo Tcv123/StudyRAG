@@ -1,7 +1,7 @@
 # DNA: plot and characters
 ## green
 Who does the group believe that they have killed? | Adam | Danny | Brian | Mark
-Who bring the news and gossip in the street scenes? | Mark and Jan | Leah and Phil | Cathy and Brian | Lou and Danny
+Which pair bring the news and gossip in the street scenes? | Mark and Jan | Leah and Phil | Cathy and Brian | Lou and Danny
 Who talks and talks to Phil? | Leah | Cathy | Jan | Lou
 What does Phil do while Leah talks? | He eats | He reads | He sleeps | He sings
 Who makes the plan to cover up the death? | Phil | John Tate | Leah | Danny
