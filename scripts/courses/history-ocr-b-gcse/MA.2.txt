@@ -1,0 +1,53 @@
+# The making of America, 1861–1877
+## green
+@history-aqa-gcse/1AA.2.green 3,4,6,13,14,17,20
+@history-aqa-gcse/1AA.3.green 1,2,5,6,7
+@history-edexcel-gcse/P3.2.green 7,9,12,14,15,18
+@history-edexcel-gcse/P3.3.green 2,3
+## amber
+@history-aqa-gcse/1AA.2.amber 15,16,17,19
+@history-aqa-gcse/1AA.3.amber 1,4-8,11
+@history-edexcel-gcse/P3.2.amber 1,5,13,14,16,18
+@history-edexcel-gcse/P3.3.amber 2,3,4
+## red
+@history-aqa-gcse/1AA.2.red 1,7,10
+@history-aqa-gcse/1AA.3.red 1,4
+@history-edexcel-gcse/P3.2.red 3,5,7,8,9
+## w-green
+S9 | the changes for African Americans in the years 1861 to 1877. | About 180,000 fought for the Union; Emancipation Proclamation in 1863; 13th, 14th and 15th Amendments; Schools and churches; Black men voted and won office; Black Codes, sharecropping and Ku Klux Klan violence; Troops left in 1877
+@history-edexcel-gcse/P3.2.w-amber 1
+W10 | why the Civil War broke out in 1861. | Slavery in new states; Different economies; Abolitionists and John Brown; Lincoln's election in 1860; Southern states left the Union; Fort Sumter
+W10 | why the First Transcontinental Railroad was important. | Cut the journey from months to about a week; Brought homesteaders; Carried cattle and goods; Joined east and west; Harmed the buffalo and Plains peoples; New towns
+## w-amber
+W10 | why the North won the Civil War. | More people; More factories and railways; Navy blocked southern ports; Lincoln's leadership; Generals Grant and Sherman; Black soldiers; The South ran out of men and supplies
+W10 | why there was so much conflict on the Plains in the years 1861 to 1877. | Broken treaties; Hunger among the Dakota in 1862; Sand Creek in 1864; Bozeman Trail; Gold in the Black Hills in 1874; Railways and settlers; Different ideas about land
+H18 | Reconstruction was a failure. | Agree: Black Codes; Ku Klux Klan; Sharecropping; Ended in 1877; Disagree: slavery ended; Amendments gave rights; Schools; Around 2,000 Black men held office; Judgement: it failed to protect rights at the time, but the amendments mattered greatly for the future
+H18 | Railways did more than anything else to change the Plains in the years 1861 to 1877. | Agree: settlers, cattle trade and towns; Split buffalo herds; Disagree: the Homestead Act; The army; The Civil War; Gold; Judgement: railways made almost every other change faster, so they were the most important
+## w-red
+H18 | The Civil War was the most important turning point in American history in the years 1789 to 1900. | Agree: ended slavery; Kept the country together; Laws to open the West; Growth of industry; Disagree: African Americans were still not equal; Expansion had begun earlier; Mass migration changed cities; Judgement: it settled whether the USA would be one nation without slavery, so it was the main turning point
+H18 | The Plains peoples were never likely to win their wars against the USA in the years 1861 to 1877. | Agree: far fewer people; Buffalo destroyed; Railways and modern guns; Disagree: Red Cloud won in 1868; Little Bighorn in 1876; They knew the land; Judgement: they won battles, but the numbers of settlers and soldiers made lasting victory very unlikely
+## practice
+Q3 | (a) In which year did the American Civil War start? (b) Who was president of the USA during the war? (c) What did the 13th Amendment do? | 1861; Abraham Lincoln; Ended slavery
+Q3 | (a) Name one leader of the Lakota Sioux. (b) What was a cow town? (c) What did the Homestead Act offer? | Red Cloud, Sitting Bull or Crazy Horse; A town where cattle were sold and put on trains, such as Abilene; 160 acres of land
+Q3 | (a) What happened at Sand Creek? (b) In which year was the first transcontinental railroad finished? (c) Name one problem for homesteaders. | Soldiers killed Cheyenne men, women and children; 1869; Lack of water or wood, locusts, weather or loneliness
+@history-edexcel-gcse/P3.2.practice 6,7,8
+@history-edexcel-gcse/P3.2.w-amber 2
+@history-edexcel-gcse/P3.3.w-amber 1
+W10 | why life was hard for homesteaders on the Plains. | Little wood, so they built sod houses; Little water; Hard soil; Extreme weather; Locusts; Loneliness; Quarrels with ranchers
+W10 | why the cattle industry grew after the Civil War. | Texas had millions of cattle; Demand for beef in the North; Railways; Cow towns such as Abilene; Grass was free on the open range; Army and reservations bought beef
+W10 | why Little Crow's War began in 1862. | Dakota had lost their land; Payments were late; Crops had failed; Traders refused food on credit; Anger at broken promises; Soldiers were away at the Civil War
+W10 | why Red Cloud was successful in 1868. | He kept several bands together through the winter; Fetterman's men were ambushed; Forts were surrounded; The army was short of men; The government wanted peace for the railway
+W10 | why Reconstruction ended in 1877. | Northern voters lost interest; Economic problems from 1873; Violence in the South; The deal after the 1876 election; Troops were taken away; Democrats took back power
+W10 | why many freed people became sharecroppers. | They had no land or money; Promises of land were not kept; Landowners needed workers; Families wanted to work for themselves; Debt then kept them on the same farms
+H18 | Slavery was the main cause of the American Civil War. | Agree: argument over new states; Abolitionists; South feared Lincoln; Disagree: states' rights; Different economies; Failure of leaders; Judgement: other causes were real, but nearly all of them were connected with slavery
+H18 | The Battle of the Little Bighorn was a disaster for the Lakota Sioux. | Agree: the public wanted revenge; More soldiers came; They lost the Black Hills in 1877; Disagree: it was a great victory; They were already losing land; Judgement: it was a victory that led quickly to defeat
+H18 | Life for African Americans improved greatly in the years 1861 to 1877. | Agree: freedom; Marriage in law; Schools; Vote; Disagree: violence; Poverty; Black Codes; Judgement: freedom was a huge change, but the hope of equality was mostly lost by 1877
+H18 | Homesteaders did more than cattle ranchers to change the Plains. | Agree: ploughed land; Built towns, schools and churches; Families came to stay; Disagree: ranchers came first; Millions of cattle; Cow towns; Judgement: ranching was quick but short-lived, while homesteaders changed the land for good
+H18 | The US government was to blame for conflict on the Plains in the years 1861 to 1877. | Agree: broke treaties; Slow payments; Sent the army into the Black Hills; Disagree: settlers and miners ignored the law; Chivington acted harshly; Some warriors attacked settlers; Judgement: others lit the fires, but the government did not keep its promises
+H18 | The years 1861 to 1877 brought more hope than suffering to the USA. | Agree: end of slavery; New farms; Railways; Disagree: about 700,000 died in the war; Violence in the South; Loss of land for Plains peoples; Judgement: it depended on who you were; For freed people there was both great hope and great fear
+## cards
+Give three reasons why the North won the Civil War. ~~ More people, more industry and railways, and control of the sea.
+What did the three Amendments do? ~~ 13th: ended slavery. 14th: citizenship. 15th: the vote for Black men.
+How did the West grow after 1862? ~~ Homestead Act, railways, cattle ranches and cow towns.
+List the wars on the Plains, 1862–77. ~~ Little Crow's War 1862, Sand Creek 1864, Red Cloud's War 1866–68, Great Sioux War 1876–77.
+Why did Reconstruction end? ~~ The North lost interest, violence grew, and troops left the South after a deal in 1877.
