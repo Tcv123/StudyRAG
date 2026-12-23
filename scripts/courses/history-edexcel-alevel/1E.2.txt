@@ -1,0 +1,61 @@
+# Industrial and agricultural change, 1917-85
+## green
+@history-aqa-alevel/2N.2.green 7,9,10,13
+@history-aqa-alevel/2N.4.green 1-7,8,15
+@history-aqa-alevel/1H.4.green 9,14,15
+What was War Communism? | Strict state control of the economy in the Civil War | A plan to spread communism to the rest of Europe | The use of the army to run every school and hospital | A system of free trade between towns and villages
+Who tried in 1965 to give factory managers more freedom and to measure profit? | Alexei Kosygin | Yuri Andropov | Georgy Malenkov | Trofim Lysenko
+Which export brought the USSR large sums of money in the 1970s? | Oil | Grain | Cars | Cotton shirts
+What did the USSR have to buy abroad from the 1970s? | Grain | Oil | Coal | Tanks
+## amber
+@history-aqa-alevel/2N.2.amber 9,10,14
+@history-aqa-alevel/2N.4.amber 1,9,10,11,12
+@history-aqa-alevel/1H.4.amber 5,6,14
+@history-aqa-alevel/2N.4.amber 6
+What did the first decrees of 1917 to 1918 do to the economy? | Gave land to peasants, let workers control factories and took over the banks | Gave factories back to their owners and sold land to foreign companies | Set up collective farms in all villages and closed every bank in the country | Fixed production targets for each industry for a period of five years
+Why did Khrushchev set up regional economic councils in 1957? | To move decisions closer to the factories and weaken Moscow's ministries | To give control of industry to the army during the war with Hungary | To let foreign companies invest in the richest parts of the country | To return the economy to the methods of the first Five-Year Plan
+What was the aim of the Seven-Year Plan of 1959? | More consumer goods, chemicals and housing | More private farms and fewer tractors | An end to all spending on space and arms | The closing of old mines and steelworks
+What limited Kosygin's reforms after 1965? | Officials resisted them, and unrest in 1968 made leaders fear change | Workers refused higher wages, and strikes closed most of the factories | The army took over his ministry and ended all of the new factories | They worked so well that there was no need to continue with them
+How did military spending affect the Soviet economy by the 1980s? | It used up perhaps 15 per cent or more of output and the best engineers | It created most of the consumer goods that people wanted to buy | It was so small that the army could not control Eastern Europe | It fell each year, which left more money for farms and housing
+Why did farming stay weak under Brezhnev in spite of heavy spending? | Poor roads, waste and few rewards for collective farm workers | Too little land and too few workers in the villages | A ban on the use of tractors and chemical fertiliser | The return of all farms to private owners after 1965
+What part did private plots play in the 1970s? | They were about 3 per cent of the land but gave about a quarter of farm output | They were about half of the land but gave almost no food to the towns | They had been banned since 1930 and gave no food of any kind | They were owned by foreign companies and grew only cotton
+What happened to economic growth between the 1950s and the early 1980s? | It slowed from about 6 per cent a year to 2 per cent or less | It rose from about 2 per cent a year to more than 10 per cent | It stayed at about 6 per cent a year in each of the three decades | It fell at once in 1953 and never recovered under Khrushchev
+## red
+@history-aqa-alevel/2N.2.red 3,10
+@history-aqa-alevel/2N.4.red 1-4
+@history-aqa-alevel/1H.4.red 7
+Which best explains the slowdown after 1964? | The planned system was good at building heavy industry but poor at using new ideas | The country had run out of coal, oil, iron and people by the middle of the 1960s | The leaders had given up planning and left everything to the free market | Workers had gone on strike in every large city for most of the 1970s
+How did oil affect the need for reform in the 1970s? | High oil prices hid problems and let leaders put off change | High oil prices forced leaders to bring in a market economy | Low oil prices ruined the economy as early as the year 1970 | Oil had no effect, as it was sold only inside the USSR
+Which was a constant feature of economic policy from 1928 to 1985? | Heavy industry and defence came before consumers and farming | Consumers and farming came before heavy industry and defence | Private trade was supported by the state in towns and villages | Targets were set by the workers in each separate factory
+## w-green
+O4 | features of War Communism. | Grain taken by force; Industry nationalised; Private trade banned; Strict discipline
+O4 | results of the first three Five-Year Plans. | Heavy industry grew; New cities; Few consumer goods; Ready for war by 1941
+O4 | farming policies under Khrushchev. | Virgin Lands; Maize; Higher prices to farms; Tractor stations ended in 1958
+O6 | economic problems of the Brezhnev years. | Slow growth; Grain imports; Arms spending; Poor quality; Black market; Waste
+## w-amber
+@history-aqa-alevel/1H.3.w-amber 2,3
+@history-ocr-alevel/Y318.2.practice 7
+@history-aqa-alevel/1H.4.practice 14
+## w-red
+E25 | Collectivisation was the greatest failure of communist economic policy in the years 1917 to 1985. | For: famine, output, long weakness; Against: control of grain, Virgin Lands, stagnation, consumer goods; Judgement
+E25 | The Five-Year Plans achieved their aims in the years 1928 to 1941. | For: steel, coal, arms, cities; Against: quality, consumer goods, farming, false figures; Judgement
+## practice
+O4 | reasons why Lenin introduced the NEP. | Famine; Kronstadt; Peasant risings; Collapse of industry
+O4 | effects of collectivisation on the countryside. | Famine; Kulaks removed; Animals killed; State control
+O4 | ways in which industry recovered after 1945. | Fourth plan; Reparations; Prison labour; Heavy industry first
+O4 | reasons for economic decline by 1985. | Arms spending; Old factories; Poor farming; Falling oil price from the early 1980s
+O6 | economic policies followed between 1917 and 1941. | Land decree; War Communism; NEP; Collectivisation; Five-Year Plans; Stakhanovism
+O6 | industrial projects of the 1930s. | Magnitogorsk; Dnieper Dam; Moscow Metro; Turksib railway; White Sea Canal; Gorky car works
+O6 | reasons why Soviet farming was weak. | Low pay; Collective system; Climate; Poor roads; Lack of investment; Lysenko's false science
+P10 | Explain why War Communism was introduced. | Civil War; Food for army; Ideology; Collapse of trade
+P10 | Explain why the Five-Year Plans put heavy industry first. | Defence; Ideology; Catch up; Base for growth
+P10 | Explain why the Soviet economy grew more slowly after 1964. | Planning; Labour shortage; Arms; Technology gap; Drink and absence
+P10 | Explain why Kosygin's reforms had little effect. | Officials; Prices not free; Prague 1968; Brezhnev's doubts
+@history-aqa-alevel/1H.3.practice 5,12
+@history-aqa-alevel/1H.4.practice 15
+@history-ocr-alevel/Y318.2.practice 9
+E25 | The NEP was the most successful economic policy of the years 1917 to 1941. | For: recovery, food; Against: scissors crisis, slow industry, plans; Judgement
+E25 | Khrushchev's economic reforms did more good than harm. | For: housing, goods, early harvests; Against: maize, dust, councils; Judgement
+E25 | Agriculture was always sacrificed to industry in the years 1917 to 1985. | For: 1918, 1929 to 1933, prices; Against: NEP, Virgin Lands, Brezhnev's spending; Judgement
+E25 | Stagnation under Brezhnev was the result of decisions made by Stalin. | For: command system, collective farms; Against: arms race, fear of reform, oil; Judgement
+E25 | Ideology shaped Soviet economic policy more than practical needs did. | For: trade ban, 1928; Against: NEP, war, oil; Judgement

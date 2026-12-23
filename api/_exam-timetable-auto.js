@@ -181,6 +181,7 @@ const SPECS = [
   edexcel('Psychology',          'Edexcel',   'alevel', [['Paper 1 — Foundations in Psychology', '9PS0/01'], ['Paper 2 — Applications of Psychology', '9PS0/02'], ['Paper 3 — Psychological Skills', '9PS0/03']]),
   edexcel('Politics',            'Edexcel',   'alevel', [['Paper 1 — UK Politics and Core Political Ideas', '9PL0/01'], ['Paper 2 — UK Government and Non-core Political Ideas', '9PL0/02'],
                                                          ['Paper 3 — Comparative Politics (3A USA or 3B Global)', '9PL0/3A', '9PL0/3B']]),
+  edexcel('History',             'Edexcel',   'alevel', [['Paper 1 — Breadth Study with Interpretations', '9HI0/1A-1H'], ['Paper 2 — Depth Study', '9HI0/2A-2H'], ['Paper 3 — Themes in Breadth with Aspects in Depth', '9HI0/30-39']]),
   edexcel('Business Studies',    'Edexcel',   'alevel', [['Paper 1 — Marketing, People & Global Businesses', '9BS0/01'], ['Paper 2 — Business Activities, Decisions & Strategy', '9BS0/02'], ['Paper 3 — Investigating Business', '9BS0/03']]),
 
   /* ── Edexcel GCSE / International GCSE ──

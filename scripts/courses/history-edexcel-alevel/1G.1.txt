@@ -1,0 +1,63 @@
+# Political and governmental change in Germany, 1918-89
+## green
+@history-aqa-alevel/2O.1.green 1,8,11,12
+@history-aqa-alevel/2O.3.green 3,9,10
+@history-aqa-alevel/2O.4.green 3,5,16
+@history-aqa-alevel/1L.4.green 1,2,3,6,11,15,19
+Which Chancellor led West Germany from 1974 to 1982? | Helmut Schmidt | Helmut Kohl | Ludwig Erhard | Kurt Kiesinger
+Which meeting of West German politicians wrote the Basic Law in 1948 to 1949? | The Parliamentary Council | The Reichstag | The Allied Control Council | The Frankfurt Congress
+What is the lower house of the West German parliament called? | The Bundestag | The Bundesrat | The Reichstag | The Landtag
+## amber
+@history-aqa-alevel/2O.1.amber 1,3,6
+@history-aqa-alevel/2O.3.amber 2,3,17
+@history-aqa-alevel/2O.4.amber 1,2,8,9
+@history-aqa-alevel/2O.6.red 6
+@history-aqa-alevel/1L.4.amber 1,4
+What was the weakness of coalition government in the Weimar Republic? | There were 20 governments in 14 years, and few lasted long enough to plan | The same coalition stayed in office for all 14 years without an election | The law did not allow more than one party to take part in any government | Coalitions were chosen by the army, which could close them at any time
+What was the "constructive vote of no confidence" in the Basic Law? | A Chancellor can be removed only if a new one is chosen at the same time | A Chancellor can be removed at any time by order of the President | A Chancellor must ask the Allies for permission before he resigns | A Chancellor must win a vote of all citizens every two years
+How was the President's power limited in the FRG? | The post became mostly a matter of ceremony | The post was given to the leader of the army | The post was shared by four people at a time | The post was held by the Chancellor as well
+Why was Erhard less successful as Chancellor than as Economics Minister? | He was a poor party manager, and a short recession hurt him in 1966 | He wished to leave NATO and lost the support of the United States | He had to deal with a long war in Eastern Europe and high inflation | He refused to work with any other party and banned the SPD
+What was the Grand Coalition of 1966 to 1969? | A government of the CDU/CSU and the SPD | A government of the SPD and the Communists | A government of the FDP and the Greens | A government of East and West Germany
+How did Schmidt lose power in 1982? | The FDP changed sides and backed Helmut Kohl | The army refused to follow his orders | He was defeated in a vote by all citizens | He resigned after a spy was found in his office
+Why did Brandt resign in 1974? | A close aide was found to be an East German spy | He had lost the general election to Helmut Kohl | He opposed West German membership of the EEC | He had been injured by the Red Army Faction
+## red
+@history-aqa-alevel/2O.1.red 1,8
+@history-aqa-alevel/2O.3.red 2
+@history-aqa-alevel/2O.4.red 1,4
+@history-aqa-alevel/1L.4.red 1
+Which best compares the Weimar constitution and the Basic Law? | Both were democratic, but the Basic Law made it harder to destroy democracy by legal means | Both gave the President power to rule by decree whenever parliament could not agree | The Weimar constitution was undemocratic, while the Basic Law was the first to allow elections | The Basic Law copied the constitution of 1919 in full and changed only the name of the state
+Why did the FRG have more stable governments than the Weimar Republic? | There were fewer parties in parliament, more agreement and steady growth | There were more parties in parliament, and each had an equal share of power | The Allies chose each government and stopped people from opposing it | Elections were held only once every ten years, so leaders stayed in office
+Which statement about Nazi government in wartime is best supported? | Rival leaders such as Himmler, Bormann and Speer competed as Hitler withdrew | Hitler met his full cabinet each week and shared all of his decisions with it | The Reichstag took back control of the war and of the economy after 1942 | Power moved from the party to the elected local councils in each region
+How important was Adenauer to the success of the new state? | Very, as he gave strong and steady leadership, though growth and the Cold War helped | Not at all, because all decisions in the FRG were made by the Allied powers until 1963 | He was the only cause, as West Germany had no other advantage in the year 1949 | He held it back, as he wished to restore the monarchy and the old constitution
+## w-green
+O4 | features of the Weimar constitution. | President with Article 48; Reichstag; Proportional representation; Votes for all over 20
+O4 | steps by which Hitler gained full power in 1933 to 1934. | Reichstag Fire Decree; Enabling Act; Ban on parties; Hindenburg's death
+O4 | features of the Basic Law of 1949. | 5 per cent rule; Constructive vote; Weak President; Constitutional Court; Basic rights
+O6 | Chancellors of West Germany from 1949 to 1989. | Adenauer; Erhard; Kiesinger; Brandt; Schmidt; Kohl
+## w-amber
+@history-aqa-alevel/1L.2.practice 5
+@history-aqa-alevel/1L.3.w-amber 2,3
+@history-aqa-alevel/1L.4.practice 9
+## w-red
+E25 | The constitution was the main weakness of the Weimar Republic in the years 1919 to 1933. | For: Article 48, many parties; Against: elites, economy, treaty, Nazis; Judgement
+E25 | Strong leadership was the main reason for political stability in West Germany in the years 1949 to 1989. | For: Adenauer, Brandt, Schmidt; Against: Basic Law, economy, Cold War, parties; Judgement
+## practice
+O4 | threats to the Weimar Republic between 1919 and 1923. | Spartacists; Kapp Putsch; Munich Putsch; Ruhr
+O4 | reasons why parliamentary government broke down after 1930. | Grand Coalition fell; Article 48; Extremist votes; Hindenburg's advisers
+O4 | features of Nazi central government. | Führer principle; Rival offices; Cabinet stopped meeting; Special agencies such as the Four Year Plan
+O4 | steps in the creation of the FRG between 1947 and 1949. | Bizonia; New currency; Parliamentary Council; Basic Law; First election
+O6 | crises that ended or shook governments between 1918 and 1933. | 1918 revolution; Kapp; 1923; 1930; Papen's coup in Prussia; January 1933
+O6 | achievements of Adenauer as Chancellor. | Sovereignty; NATO; EEC; Growth; Links with France; Return of prisoners from the USSR
+O6 | problems faced by the governments of 1966 to 1989. | Recession; Student protest; Oil crises; Terrorism; Spy scandal; Missiles
+@history-aqa-alevel/1L.3.practice 2
+@history-aqa-alevel/1L.4.practice 10
+P10 | Explain why Brandt became Chancellor in 1969. | SPD reform; Grand Coalition experience; FDP support; Wish for change
+P10 | Explain why the FDP was so influential in West Germany. | Needed for majorities; 1969 and 1982; Foreign ministers; Liberal centre
+@history-aqa-alevel/1L.2.practice 7
+@history-aqa-alevel/1L.3.practice 4,7
+@history-aqa-alevel/1L.4.practice 13
+E25 | Hitler came to power legally. | For: appointed, elections, Enabling Act; Against: SA violence, decree, deals; Judgement
+E25 | The Nazi state was efficiently run in the years 1933 to 1945. | For: goals reached, terror; Against: rivalry, chaos, waste in war; Judgement
+E25 | Adenauer was the most successful German leader of the years 1918 to 1989. | For: democracy, West, growth; Against: Stresemann, Brandt, Kohl; faults; Judgement
+E25 | The FRG learned the lessons of Weimar in the years 1949 to 1989. | For: Basic Law, 5 per cent, courts; Against: luck, economy, ex-Nazis; Judgement
+E25 | The President was a greater danger to Weimar democracy than the extremists. | For: Hindenburg, Article 48; Against: Ebert's use, Nazis, KPD; Judgement

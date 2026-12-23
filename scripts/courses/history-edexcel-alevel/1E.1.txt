@@ -1,0 +1,62 @@
+# Communist government in the USSR, 1917-85
+## green
+@history-aqa-alevel/2N.2.green 1,2,11,12,19
+@history-aqa-alevel/2N.3.green 1,2,6
+@history-aqa-alevel/2N.5.green 3,4,11
+@history-aqa-alevel/1H.4.green 11,12,18,19
+@history-ocr-alevel/Y318.1.green 15,18
+Who led the USSR from 1982 to 1984, after running the KGB? | Yuri Andropov | Konstantin Chernenko | Alexei Kosygin | Mikhail Suslov
+Which old and sick leader ruled the USSR from 1984 to March 1985? | Konstantin Chernenko | Yuri Andropov | Nikita Khrushchev | Georgy Malenkov
+What does "stagnation" mean when it describes the Brezhnev years? | A lack of growth or change | A time of sudden reform | A return to mass terror | A period of civil war
+## amber
+@history-aqa-alevel/2N.2.amber 1,17,18
+@history-aqa-alevel/2N.3.amber 3,14
+@history-aqa-alevel/2N.5.amber 3,12
+@history-aqa-alevel/1H.4.amber 9,10,11,13,19,20
+@history-ocr-alevel/Y318.1.amber 10
+What was "stability of cadres" under Brezhnev? | Officials could keep their posts for life if they were loyal | Officials had to change their jobs every three years | Officials were chosen each year by a vote of the workers | Officials were tested each year on Marxist ideas
+What was a result of "stability of cadres"? | An ageing leadership and more corruption | A young leadership full of new ideas | A wave of show trials of party leaders | A great cut in the number of officials
+How was the leadership shared after Khrushchev fell in 1964? | Brezhnev led the party and Kosygin led the government | Brezhnev led the army and Beria led the police | Kosygin led the party and Andropov led the army | Khrushchev kept the government and Malenkov the party
+What did the Constitution of 1977 say about the Communist Party? | It was the "leading and guiding force" of society | It could be voted out at the next free election | It had to share its power with the trade unions | It would be closed when communism was reached
+What did Andropov try to do in 1982 to 1984? | Fight corruption, drunkenness and poor discipline at work | Bring in free elections and allow other parties to form | Return all collective farms to private owners | End the war in Afghanistan and leave Eastern Europe
+What was the average age of the Politburo by the early 1980s? | About 70 | About 40 | About 50 | About 30
+## red
+@history-aqa-alevel/2N.2.red 9
+@history-aqa-alevel/2N.3.red 1
+@history-aqa-alevel/2N.5.red 4,8
+@history-aqa-alevel/1H.4.red 5,8
+Which best compares power under Stalin and under Brezhnev? | Stalin ruled over the party through fear; Brezhnev ruled with its consent | Stalin shared power with the Politburo; Brezhnev ruled wholly alone | Both of them faced free elections for the post of leader of the party | Brezhnev used mass terror more often than Stalin had used it
+Which best explains why the one-party state lasted so long? | It joined control of jobs and news with force and some real benefits | It allowed people to choose another party when they were unhappy | It never changed its leaders or any of its policies after 1917 | It was supported throughout by the armies of foreign powers
+What was the long-term weakness of the system that Lenin set up? | Power at the top could not be checked or passed on in a regular way | The soviets had so much power that no leader could govern the country | The party was too small to fill the posts in local government | The army was able to choose each new leader by a vote of officers
+How far did government change between 1953 and 1985? | Mass terror ended, but the party kept its monopoly of power | The party lost its monopoly, but the use of mass terror returned | Everything changed, as the republics became independent states | Nothing changed, as millions were still sent to the Gulag each year
+## w-green
+O4 | steps that turned Soviet Russia into a one-party state by 1924. | Constituent Assembly closed; Other parties banned; Cheka; Ban on factions
+O4 | ways in which Stalin increased his own power. | Control of posts; Defeat of rivals; Purges; Cult of personality
+O4 | features of Brezhnev's rule. | Stability of cadres; Collective leadership at first; Ageing Politburo; Corruption
+O6 | leaders of the USSR from 1917 to 1985. | Lenin; Stalin; Khrushchev; Brezhnev; Andropov; Chernenko
+## w-amber
+@history-ocr-alevel/Y318.1.w-amber 2
+@history-ocr-alevel/Y318.1.practice 8
+@history-aqa-alevel/1H.4.w-amber 3,4
+## w-red
+E25 | The Communist Party, and not its leaders, held real power in the USSR in the years 1917 to 1953. | Party: Lenin, 1920s; Leaders: Stalin, purges, cult; Change over time; Judgement
+E25 | Khrushchev's reforms of government failed in the years 1953 to 1964. | For: split of party, 1964, anger of officials; Against: end of terror, peaceful removal; Judgement
+## practice
+O4 | reasons why Lenin banned factions in 1921. | Kronstadt; Workers' Opposition; NEP disputes; Unity
+O4 | effects of the purges on the Communist Party. | Old Bolsheviks killed; Fear; Young loyal members; No debate
+O4 | parts of Khrushchev's de-Stalinisation of government. | Secret Speech; Beria removed; Gulag cut; Party meetings regular again
+O4 | reasons why the leadership was weak between 1982 and 1985. | Old and sick; Short rule; Fear of change; Afghanistan and economy
+O6 | bodies in the Soviet system of government. | Politburo; Central Committee; Party Congress; Sovnarkom, later Council of Ministers; Soviets; Secretariat
+O6 | rivals whom Stalin defeated or removed. | Trotsky; Zinoviev; Kamenev; Bukharin; Rykov; Kirov as a possible rival
+O6 | differences between Stalin and Khrushchev as rulers. | Terror; Party meetings; Travel; Style; Cult; Decentralising
+P10 | Explain why the Party Congress of 1921 was important. | Ban on factions; NEP; Kronstadt; Later use by Stalin
+P10 | Explain why Brezhnev was popular with party officials. | Jobs safe; Privileges; No sudden reform; Order after Khrushchev
+P10 | Explain why power became so centralised after 1917. | Civil War; Ideology; Low trust in local soviets; Party discipline
+P10 | Explain why Andropov achieved little. | Ill health; Fifteen months; Old colleagues; Deep problems
+@history-aqa-alevel/1H.3.practice 6,17,18
+@history-aqa-alevel/1H.4.practice 6
+E25 | Stalin's government was a complete break from Lenin's. | For: terror on the party, cult; Against: one party, Cheka, factions; Judgement
+E25 | The USSR was better governed under Brezhnev than under Khrushchev. | For: stable, predictable; Against: corruption, age, no reform; Judgement
+E25 | Fear was the main support of communist government in the years 1917 to 1985. | For: Cheka, purges, KGB; Against: benefits, propaganda, war victory, party jobs; Judgement
+E25 | The years 1928 to 1941 were the most important turning point in communist government. | For: Stalin's dictatorship; Against: 1917 to 1921, 1953 to 1956; Judgement
+E25 | The Soviet system of government had become unworkable by 1985. | For: age, corruption, no feedback; Against: order kept, superpower; Judgement

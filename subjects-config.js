@@ -67,8 +67,8 @@
   // "Edexcel IGCSE" is the International GCSE Biology (4BI1) spec — GCSE-level only.
   const gcseOnlyBoards = {
     'Biology': ['Edexcel IGCSE'],
-    // At A-level only AQA and OCR are built so far; Eduqas has no A-level History.
-    'History': ['Edexcel', 'OCR A', 'OCR B', 'Eduqas'],
+    // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
+    'History': ['OCR A', 'OCR B', 'Eduqas'],
   };
 
   // Boards that are A-Level-only for a given subject (hidden at GCSE).

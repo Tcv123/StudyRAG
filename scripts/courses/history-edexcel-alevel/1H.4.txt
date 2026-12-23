@@ -1,0 +1,84 @@
+# The changing quality of life, 1918-79
+## green
+@history-aqa-alevel/2S.1.green 3,10,18
+@history-aqa-alevel/2S.2.green 15
+@history-aqa-alevel/2S.3.green 17
+Which organisation began radio broadcasts in Britain in 1922? | The BBC | ITV | Radio Caroline | Reuters
+Who was the first head of the BBC? | John Reith | Billy Butlin | J. Arthur Rank | Allen Lane
+What was the first British film with sound to be a great success, directed by Alfred Hitchcock in 1929? | Blackmail | The 39 Steps | Brief Encounter | Psycho
+Who opened a holiday camp at Skegness in 1936? | Billy Butlin | Fred Pontin | Thomas Cook | Freddie Laker
+Which act of 1938 encouraged paid holidays? | The Holidays with Pay Act | The Bank Holidays Act | The Leisure and Rest Act | The Factory Act
+Which event of 1953 led many people to buy or rent a television? | The coronation of Elizabeth II | The first moon landing | The World Cup final | The Festival of Britain
+In which year did England win the football World Cup? | 1966 | 1953 | 1970 | 1948
+Which pirate radio station broadcast from a ship from 1964? | Radio Caroline | Radio Luxembourg | Radio 1 | Capital Radio
+Which stadium held its first FA Cup Final in 1923? | Wembley | Old Trafford | Hampden Park | Highbury
+What was the first long stretch of motorway, opened in 1959? | The M1 | The M4 | The M6 | The M25
+Which small car was launched in 1959? | The Mini | The Ford Model T | The Morris Oxford | The Austin Seven
+What was "austerity" after 1945? | A time of shortages, rationing and high taxes | A fashion for bright clothes and loud music | A law that closed cinemas and theatres | A plan to build motorways in each region
+What did hire purchase allow people to do? | Buy goods and pay for them bit by bit | Rent a house from the council for life | Borrow books free from a public library | Share a car with other local families
+Which company sold sixpenny paperbacks from 1935? | Penguin | Faber | Oxford | Collins
+Which group of teenagers fought with rockers at seaside towns in 1964? | Mods | Teddy boys | Punks | Hippies
+## amber
+@history-aqa-alevel/2S.1.amber 7,17
+Why did living standards rise for most people in work in the 1930s? | Prices fell faster than wages | Wages were doubled by a new law | Taxes were ended for all workers | Food was rationed at low prices
+What did George Orwell describe in "The Road to Wigan Pier"? | Poor housing and unemployment in the North of England | The rich holiday resorts of the south coast in the 1920s | The lives of soldiers who fought in the First World War | The building of new council estates in Scotland
+Why did cinema become so popular between the wars? | It was cheap, warm and exciting, and there was one in each town | It was free, as the government paid for all of the films shown | It was the only entertainment that the law allowed on weekdays | It was used by schools, so all children had to go each day
+What did John Reith believe that radio should do? | Inform, educate and entertain | Make a profit for the government | Play popular music all day | Support the party in power
+How did the BBC change its music policy in 1967? | It started Radio 1 after pirate stations were banned | It stopped playing all pop music on moral grounds | It handed all of its music stations to private firms | It played only classical music on each of its stations
+How did rationing affect diet in the Second World War? | Many poor people ate better than they had before the war | Most people starved, as almost no food reached the shops | Rich people alone had enough meat, milk and vegetables | No one noticed, since it covered only petrol and clothes
+Why did rationing last so long after 1945? | Britain was short of dollars and had to export as much as it could | Farmers had refused to grow any food until prices were raised | The government wished to punish shops that had broken the law | Germany still controlled the sea routes to Canada and the USA
+What effect did television have on cinema? | Cinema audiences fell sharply from the late 1950s | Cinema audiences rose, as films were shown on television | Cinemas were bought by the BBC and used as studios | Cinemas were closed by law on the evenings of big programmes
+Why did package holidays grow in the 1960s and 1970s? | Jet planes, rising wages and longer paid holidays made them affordable | The government paid half of the cost for all families with children | British seaside towns had been closed because of pollution | A law made employers send all workers abroad each summer
+What was the effect of the Beeching Report of 1963? | Many railway lines and stations were closed | Many new high-speed railway lines were built | Many canals were reopened to carry coal | Many airports were built in small towns
+How did wider car ownership change daily life? | People could live further from work and take more trips | People moved back to city centres and gave up holidays | People no longer needed roads or places to park | People spent less money and stayed at home more often
+What change came to professional football in 1961? | The maximum wage for players was ended | The first professional clubs were set up | Women were allowed to play for the big clubs | The World Cup was held in England
+Why did the FA ban women's football from its grounds in 1921? | It said the game was "unsuitable" for women, though crowds had been large | It said that no women wanted to play, since matches had drawn no crowds | It was told by the government to save the grounds for the army | It wanted women to play only in Scotland and Wales
+Which new goods were found in most homes by the late 1970s? | Televisions, fridges and washing machines | Computers, mobile phones and microwaves | Dishwashers, videos and tumble dryers | Coal fires, wash tubs and gas lamps
+Who gained least from the consumer society? | Old people, the low paid and large families | Teenagers with full-time jobs in the cities | Skilled workers in the car industry | Married couples who both had jobs
+What did critics of the consumer society say? | It made people care too much about things and too little about others | It made people so poor that they could not afford food or clothing | It stopped people from borrowing and forced them to save all their wages | It reduced choice, because all shops had to sell the same products
+Why did attendance at sports matches fall after 1950? | People had other things to do, including watching sport on television | People were made to pay a new tax each time that they went to a match | People had stopped playing sport and were no longer interested in it | People were not allowed to travel to matches in other towns
+How did young people's spending affect culture? | Firms made music, clothes and magazines for them | Firms stopped making goods for adults and children | The government took over the making of records | Older people began to follow the same fashions at once
+## red
+@history-aqa-alevel/2S.1.red 1
+@history-aqa-alevel/2S.2.red 1,10
+@history-aqa-alevel/2S.3.red 3
+How far did the 1930s deserve to be called the "hungry thirties"? | They were for the long-term unemployed, but most people in work were better off | They were for everyone, because wages fell faster than prices in all regions | They were not, because unemployment was below 1 per cent in each year | They were only for the rich, who lost their servants, land and savings
+Which best explains the growth of leisure between 1918 and 1979? | Shorter hours and higher real wages, helped by new technology | Longer working hours and lower wages, which made people stay at home | Laws that made people take part in sport and visit the seaside | A fall in the number of people who had jobs in each decade
+Did mass culture make Britain more united? | Shared films, radio and television did, but age, class and region still divided taste | It did completely, as all people watched and enjoyed exactly the same programmes | It did not at all, as working people could not afford the cinema or a radio | It did only in wartime, as cinema and radio were closed after the year 1945
+Which was the greater change to daily life, radio or television? | Radio first brought the world into the home; television then took over the evening | Radio, because few homes had a television before the end of the 1970s | Television, because radio had been heard only by the army before 1953 | Neither, because few people listened or watched more than once a month
+How was austerity Britain different from the Britain of 1959? | Shortage and shared sacrifice had given way to choice and private spending | Plenty and private spending had given way to shortage and long queues | Peace and full employment had given way to war and mass unemployment | High wages and low taxes had given way to strict limits on what people earned
+Mass-Observation asked volunteers to keep diaries from 1937. Why must historians use them with care? | The writers chose to take part and were not typical of everyone | The writers were paid to support whatever the government had done | The diaries were all written many years after the events they describe | The diaries were kept only by members of the government and the army
+## w-green
+O4 | popular leisure activities between the wars. | Cinema; Dance halls; Radio; Football; Seaside
+O4 | effects of the Second World War on daily life. | Rationing; Blackout; Bombing; Evacuation; Longer hours
+O4 | features of youth culture in the years 1955 to 1979. | Pop music; Fashion; Mods and rockers; Hippies; Punk
+O6 | signs of a consumer society by the 1970s. | Cars; TV; Fridges; Supermarkets; Credit; Holidays abroad; Advertising
+## w-amber
+@history-aqa-alevel/2S.1.practice 11
+P10 | Explain why living standards differed so much between regions in the 1930s. | Old industries; New industries; Housing; Unemployment
+P10 | Explain why the seaside holiday reached its peak in the years 1945 to 1960. | Paid holidays; Trains and coaches; Holiday camps; Few went abroad
+P10 | Explain why the car changed Britain after 1951. | Affordable; Motorways; Suburbs; Railways cut; Shopping
+## w-red
+E25 | The quality of life improved for most British people in the years 1918 to 1979. | For: wages, health, leisure; Against: slump, war, inequality; Judgement
+E25 | Television changed British culture more than any other development in the years 1918 to 1979. | For: audience, politics; Against: cinema, radio, cars, music; Judgement
+## practice
+O4 | reasons why real wages rose in the 1930s. | Falling prices; Cheap food imports; Smaller families; New industries
+O4 | examples of austerity between 1945 and 1951. | Bread rationing; Fuel cuts; Clothes coupons; High taxes
+O4 | ways in which mass tourism changed after 1950. | Package tours; Jets; Spain; Decline of British resorts
+O4 | ways in which sport became a business. | Sponsorship; Television; Higher wages; Transfers
+O6 | developments in radio and television between 1918 and 1979. | BBC 1922; TV 1936; Coronation; ITV 1955; BBC2 1964; Colour 1967; Radio 1
+O6 | changes in travel between 1918 and 1979. | Buses; Cars; Motorways; Beeching; Jets; Concorde; Driving test
+O6 | groups who were left out of growing prosperity. | Unemployed in the North; Old people; Low paid; Large families; Some immigrants; Disabled people
+P10 | Explain why the government took an interest in cinema and radio. | Morale; Propaganda; Censorship; Quotas for British films
+P10 | Explain why young people developed their own culture from the 1950s. | Wages; Records; American influence; Education; Less deference
+P10 | Explain why football crowds were so large in the late 1940s. | End of war; Few other goods; Local pride; Cheap tickets
+P10 | Explain why some people worried about the influence of America. | Films; Music; Slang; Consumer goods; Loss of British culture
+@history-aqa-alevel/2S.2.practice 14
+E25 | The years 1918 to 1939 were a time of hardship for most people in Britain. | For: slump, North; Against: falling prices, houses, leisure; Judgement
+E25 | The consumer society was the greatest social change of the years 1951 to 1979. | For: goods, credit; Against: women, immigration, education; Judgement
+E25 | Technology was the main reason for changes in leisure in the years 1918 to 1979. | For: film, TV, jets; Against: wages, hours, laws; Judgement
+E25 | British culture was dominated by America in the years 1918 to 1979. | For: Hollywood, rock; Against: BBC, Beatles, football; Judgement
+E25 | Mass leisure brought the social classes closer together in the years 1918 to 1979. | For: cinema, TV; Against: different seats, sports, holidays; Judgement
+E25 | The Second World War did more harm than good to living standards in Britain. | For: austerity, homes lost; Against: diet, jobs, welfare; Judgement
+E25 | Affluence was a myth for many people in the years 1951 to 1979. | For: poverty research, regions; Against: wages, homes, goods; Judgement
+E25 | Young people led cultural change in Britain in the years 1918 to 1979. | For: 1960s, punk; Against: flappers few, business, BBC; Judgement

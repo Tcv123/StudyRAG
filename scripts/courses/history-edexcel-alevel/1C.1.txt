@@ -1,0 +1,47 @@
+# The quest for political stability, 1625-88
+## green
+@history-aqa-alevel/1D.1.green 12,14-17,20
+@history-aqa-alevel/1D.2.green 1,4,5,18,19,20
+@history-aqa-alevel/1D.3.green 1,3,4,8,15,17
+@history-aqa-alevel/1D.4.green 3,9
+## amber
+@history-aqa-alevel/1D.1.amber 13-15
+@history-aqa-alevel/1D.2.amber 1,7,11,13,18
+@history-aqa-alevel/1D.3.amber 5,7,9,11,14,17,20
+@history-aqa-alevel/1D.4.amber 3,5,6,8,9
+## red
+@history-aqa-alevel/1D.1.red 1,5
+@history-aqa-alevel/1D.2.red 2,9
+@history-aqa-alevel/1D.3.red 2,3,5
+@history-aqa-alevel/1D.4.red 5
+Which feature of government was common to Charles I, Cromwell and Charles II? | Each closed Parliaments that would not do as he wished | Each ruled with a written constitution agreed by the army | Each gave the vote to all men who owned a house | Each depended on money from the King of France
+Which best explains why Charles II was stronger in 1685 than in 1679? | Money from trade and France let him rule without a hostile Parliament | Parliament had agreed to give him a standing army for the rest of his life | The Whigs had won three elections and then asked him to rule alone | He had given up the right to choose his own ministers and judges
+## w-green
+O4 | reasons why Charles I quarrelled with his first Parliaments, 1625 to 1629. | Buckingham; War; Forced Loan; Arminians; Tonnage and poundage
+O4 | ways in which Charles I raised money during the Personal Rule. | Ship Money; Knighthood fines; Forest fines; Monopolies
+O4 | governments that ruled England between 1649 and 1660. | Rump and Commonwealth; Barebones; Protectorate of Oliver, then Richard; Rump again in 1659
+O6 | actions by which James II lost support between 1685 and 1688. | Catholic officers; Declarations of Indulgence; Magdalen College; Seven Bishops; Large army; Plan to pack Parliament
+## w-amber
+@history-aqa-alevel/1D.1.w-amber 4
+@history-aqa-alevel/1D.2.w-amber 1
+@history-aqa-alevel/1D.3.w-amber 1,2
+## w-red
+E25 | The main reason for political instability in the years 1625 to 1649 was the character of Charles I. | For: Forced Loan, Personal Rule, Engagement; Against: finance, religion, three kingdoms, Pym; Judgement
+E25 | Republican rule failed because it depended on the army in the years 1649 to 1660. | For: closed Parliaments, Major-Generals, cost; Against: no agreement, religion, Cromwell's death, royalist feeling; Judgement
+## practice
+O4 | terms of the Petition of Right of 1628. | No tax without consent; No prison without cause; No soldiers in homes; No martial law in peacetime
+O4 | reasons why talks with Charles I failed between 1646 and 1648. | King's double dealing; Army and Parliament divided; Religion; Engagement with the Scots
+O4 | features of the Instrument of Government of 1653. | Lord Protector; Council of State; Parliament every three years; Religious freedom for most Protestants
+O4 | powers that Charles II kept in 1660. | Chose ministers; Foreign policy; Called and closed Parliament; Controlled the militia
+O6 | clashes between Charles II and Parliament from 1665 to 1681. | Dutch war money; Indulgence 1672; Test Act; Danby impeached; Popish Plot; Exclusion
+O6 | turning points between 1625 and 1660. | 1629; 1640; 1642; 1649; 1653; 1660
+O6 | actions of the Long Parliament in 1640 to 1642. | Strafford executed; Triennial Act; Star Chamber ended; Ship Money illegal; Grand Remonstrance; Militia Ordinance
+@history-aqa-alevel/1D.2.practice 11
+@history-aqa-alevel/1D.3.practice 11
+@history-aqa-alevel/1D.4.w-amber 1,2
+@history-aqa-alevel/1D.2.practice 12
+@history-aqa-alevel/1D.3.practice 12,13,16
+@history-aqa-alevel/1D.4.practice 12,14
+E25 | Finance was the main cause of conflict between king and Parliament in the years 1625 to 1688. | For: Forced Loan, Ship Money, 1670s supply; Against: religion, foreign policy, trust; Judgement
+E25 | Parliament was stronger in 1688 than it had been in 1625. | For: 1641 laws, taxes, 1660; Against: 1681 to 1688, packed towns, dissolved at will; Judgement
+E25 | The Restoration of 1660 brought political stability to Britain in the years to 1688. | For: no civil war, old forms; Against: 1667, Exclusion, 1685, 1688; Judgement

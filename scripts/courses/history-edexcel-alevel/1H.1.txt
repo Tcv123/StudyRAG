@@ -1,0 +1,68 @@
+# Political and economic change in Britain, 1918-79
+## green
+@history-aqa-alevel/2S.1.green 1,6,7
+@history-aqa-alevel/2S.2.green 5,6
+@history-aqa-alevel/2S.3.green 1,4,5,12,13
+Who became Britain's first Labour Prime Minister in 1924? | Ramsay MacDonald | Clement Attlee | Keir Hardie | Arthur Henderson
+Which Prime Minister led the wartime coalition from May 1940? | Winston Churchill | Neville Chamberlain | Clement Attlee | Anthony Eden
+Who became Prime Minister after the election of July 1945? | Clement Attlee | Winston Churchill | Ernest Bevin | Harold Macmillan
+What was the National Government, formed in 1931? | A coalition set up to deal with the financial crisis | A government of the Labour Party and the trade unions | A government chosen by the King without any election | A coalition formed to fight the war against Germany
+When did the General Strike take place? | May 1926 | March 1921 | August 1931 | February 1947
+What was the Jarrow March of 1936? | A walk to London by unemployed men to ask for work | A parade by the British Union of Fascists in London | A strike march by coal miners from South Wales | A protest by women who wanted the same pay as men
+Which industry was the first large one that Labour nationalised, on 1 January 1947? | Coal | Steel | Railways | Electricity
+What does "nationalisation" mean? | The government taking an industry into public ownership | The government selling a public industry to private buyers | An industry moving all of its factories to other countries | Workers in an industry all joining a single trade union
+What is a "managed economy"? | One in which the government tries to steer growth and jobs | One in which trade unions choose the price of all goods | One in which all shops and factories are owned by the King | One in which the government takes no part at all
+Which economist argued that governments should spend more in a slump? | John Maynard Keynes | Adam Smith | Milton Friedman | Friedrich Hayek
+## amber
+@history-aqa-alevel/2S.1.amber 2,8
+@history-aqa-alevel/2S.2.amber 5,7
+@history-aqa-alevel/2S.3.amber 1,3,6,14
+Why did the Liberal Party decline after 1918? | It was split between Asquith and Lloyd George, and Labour won over workers | It had been banned from fighting elections after it opposed the war in 1914 | It joined with the Communist Party, which frightened its richer supporters | It refused to let women vote and lost their support in each of the elections
+Why did the Conservatives do so well between the wars? | They were united, well funded and trusted by the middle class and many workers | They promised to nationalise the mines and to double the pay of all workers | They were the only party allowed to use the radio during the election campaigns | They had led Britain throughout the First World War without any help
+Why did the Labour government fall in August 1931? | The Cabinet split over cutting unemployment benefit | The party had lost a general election to the Liberals | The King had asked for a new government of generals | The trade unions had called for a general strike
+Why did the General Strike fail after nine days? | The government was prepared, and the TUC feared losing control | The miners had gone back to work before the strike began | The army had arrested all of the leaders of the TUC | The mine owners had agreed to all of the miners' demands
+Why did Labour win the election of 1945? | People wanted social reform and blamed the Conservatives for the 1930s | People were unhappy with the way in which Churchill had led the war | People wanted to end rationing at once and to cut all taxes by half | People feared that the Conservatives would make peace with Germany
+What helped Britain to recover from the Depression after 1932? | Low interest rates, house building and new industries in the South | High interest rates, large pay rises and a return to the gold standard | A large programme of public works like the New Deal in the USA | The opening of new coal mines and shipyards in the North East
+Why did the old staple industries decline between the wars? | They faced foreign rivals and had old methods and falling demand | They had been moved to the colonies by order of the government | They had run out of coal, wool and iron to use as raw materials | They had lost all of their workers to the armed forces since 1918
+How did the Second World War change the role of government? | It directed workers, industry and food supplies as never before | It gave up its control of industry and left the war to private firms | It handed its powers to local councils until the war was over | It passed control of the economy to the government of the USA
+What did the Employment Policy White Paper of 1944 promise? | A "high and stable level of employment" after the war | A job for life in the civil service for each soldier | An end to all trade unions once the war had been won | A return to the free market with no state control
+How did Marshall Aid help the Labour government after 1948? | It paid for imports and eased the shortage of dollars | It paid for the whole of the National Health Service | It allowed the government to end rationing immediately | It bought the coal mines from their private owners
+Why did unofficial strikes worry governments in the 1960s? | They were called at short notice by shop stewards and hurt exports | They were organised by employers who wanted to close their factories | They were always led by the TUC and stopped the whole country | They were legal only in public services such as schools and hospitals
+What was "tripartism" in British industrial policy? | Talks between government, employers and trade unions | An agreement between England, Scotland and Wales | A plan to divide each industry into three companies | A coalition of the three largest political parties
+## red
+@history-aqa-alevel/2S.1.red 3
+@history-aqa-alevel/2S.3.red 1,2,5
+Which best explains the changes in party politics between 1918 and 1931? | A wider vote and class loyalty made Labour the main rival to the Conservatives | The Liberals grew until they had replaced Labour as the party of the workers | Voters turned to extreme parties, which won most of the seats in the Commons | Party politics had ended, because all governments were coalitions until 1931
+How far was Britain "two nations" in the 1930s? | Old industrial areas suffered greatly, while the South and Midlands often did well | All regions suffered in the same way, because unemployment was equal everywhere | The South suffered most, because the new industries there collapsed after 1931 | Few people suffered anywhere, as the government paid high benefits to all
+Which best compares the governments of 1931 and 1945 in dealing with the economy? | The first relied on cuts and cheap money; the second on planning and public ownership | Both relied on planning and public ownership of industry to bring back full employment | The first nationalised most of industry; the second sold it back to private owners | Both refused to take any part in the economy and left recovery to private business
+How strong was the challenge to consensus before 1979? | It grew in the 1970s as inflation and strikes made people doubt the old methods | It was strongest in 1951, when the Conservatives ended the whole welfare state | It never existed, since all politicians agreed on every point until Thatcher fell | It came only from the far left, which won power in the general election of 1974
+Which is the best explanation of Britain's relative decline after 1951? | Rivals invested more and grew faster, while Britain clung to old habits and costs | British output fell in each year from 1951 to 1979 as its factories were closed down | Britain had more natural resources than its rivals, so it had no reason to work | The Second World War had destroyed more in Britain than in Germany or Japan
+How significant was the General Strike in the history of industrial relations? | It weakened the unions for years, but union leaders also learned to prefer talks | It won the miners higher pay and led to a series of successful general strikes | It led at once to a revolution, which was put down only after many months | It made all strikes illegal in Britain until the Labour government of 1964
+## w-green
+O4 | problems faced by the British economy between 1918 and 1939. | Falling exports; Unemployment; Old industries; High pound after 1925; World slump
+O4 | industries nationalised by Labour between 1945 and 1951. | Coal; Railways; Electricity; Gas; Steel; Bank of England
+O4 | features of the post-war consensus. | Welfare state; Full employment; Mixed economy; Talks with unions
+O6 | Prime Ministers of Britain between 1918 and 1979. | Lloyd George; Baldwin; MacDonald; Chamberlain; Churchill; Attlee; Macmillan; Wilson; Heath; Callaghan
+## w-amber
+@history-ocr-alevel/Y113.5.w-amber 2,3
+P10 | Explain why the Labour Party grew so quickly after 1918. | Vote of 1918; Unions; Liberal split; New constitution; MacDonald
+P10 | Explain why a National Government was formed in 1931. | Slump; Gold; Benefit cuts; Cabinet split; The King's advice
+## w-red
+E25 | The Second World War was the main turning point in British politics in the years 1918 to 1979. | For: 1945, consensus, state control; Against: 1918, 1931, 1970s; Judgement
+E25 | British governments failed to deal with the country's economic problems in the years 1918 to 1979. | For: slump, stop-go, IMF; Against: 1930s recovery, full employment; Judgement
+## practice
+O4 | causes of the General Strike. | Coal owners cut pay; Longer hours; Subsidy ended; TUC promise of support
+O4 | new industries that grew between the wars. | Cars; Chemicals; Electrical goods; Artificial silk
+O4 | ways in which government controlled the economy during the Second World War. | Rationing; Direction of labour; Controls on materials; High taxes
+O4 | signs that industrial relations broke down in the 1970s. | Miners' strikes; Three-Day Week; Industrial Relations Act; Winter of Discontent
+O6 | general elections that changed the party in power between 1918 and 1979. | 1923-24; 1924; 1929; 1945; 1951; 1964; 1970; 1974; 1979
+O6 | ways in which governments tried to improve the economy between 1951 and 1979. | Stop-go; NEDC; National Plan; Devaluation; Incomes policy; EEC; IMF loan
+O6 | reasons for the decline of the Liberal Party. | Split; Labour's rise; Voting system; Money; Class voting; Lloyd George's reputation
+@history-ocr-alevel/Y113.5.practice 8,10
+P10 | Explain why unemployment stayed so high in the North between the wars. | Coal; Ships; Cotton; Exports; Little new industry
+P10 | Explain why Labour had so many difficulties in the years 1947 to 1951. | Fuel crisis; Dollars; Austerity; Korea; Split over charges
+@history-aqa-alevel/2S.3.practice 13
+@history-ocr-alevel/Y113.4.practice 10,16,18
+@history-ocr-alevel/Y113.5.practice 5,11,19
+E25 | The National Government dealt well with the Depression in the years 1931 to 1939. | For: cheap money, houses; Against: North, means test, world recovery; Judgement
+E25 | The Labour governments of 1945 to 1951 transformed Britain. | For: NHS, nationalisation, jobs; Against: war had begun it, class stayed; Judgement

@@ -2,7 +2,7 @@
 ## green
 @history-aqa-alevel/2Q.2.green 2,3,5-8,12,18
 @history-aqa-alevel/2Q.3.green 1-7,10,12,14
-What was a "beatnik"? | A young person who rejected ordinary middle-class life | A worker who built the new highways | A fan of the space programme | A salesman who lived in the suburbs
+What was a "beatnik"? | A young person who rejected ordinary middle-class life | A worker who helped to build the new highways | A fan of the space programme | A salesman who lived in the suburbs
 What were White Citizens' Councils? | Groups that resisted desegregation by pressure and threats | Groups that helped Black voters to register | Groups that planned the new suburbs | Groups that ran schools for the poor
 ## amber
 @history-aqa-alevel/2Q.2.amber 6-9,16,20

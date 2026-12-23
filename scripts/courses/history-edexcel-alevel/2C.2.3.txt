@@ -15,6 +15,7 @@
 @history-ocr-alevel/Y318.6.w-red 2
 @history-aqa-alevel/2N.1.w-red 2
 ## practice
-@history-aqa-alevel/2N.1.practice 2,4-7
+@history-aqa-alevel/2N.1.practice 2,5-7
+O4 | problems that the Provisional Government inherited in 1917. | War; Food shortages; Land hunger; Rival power of the Petrograd Soviet
 @history-ocr-alevel/Y318.6.practice 4-12,15-19
 @history-aqa-alevel/2N.1.practice 19

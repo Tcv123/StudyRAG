@@ -1,0 +1,71 @@
+# Control of the people, 1917-85
+## green
+@history-aqa-alevel/2N.5.green 1,2,5,7,8,10,12,13,18
+@history-aqa-alevel/2N.2.green 18
+@history-aqa-alevel/1H.4.green 17,20
+Which organisation replaced earlier secret police bodies in 1954? | The KGB | The Cheka | The NKVD | The OGPU
+What was Agitprop? | The party department for agitation and propaganda | The army unit that guarded the Kremlin | The state bank that paid for new films | The office that printed ration cards
+What was Proletkult? | A movement to create a new culture made by workers | A law that closed theatres and opera houses | A school that trained officers for the secret police | A newspaper that was read by peasant farmers
+What was the League of the Militant Godless? | A group that campaigned against religion | A group of priests who opposed Stalin | A youth club for the children of officials | A band of partisans in the Civil War
+Which film maker directed "Battleship Potemkin" in 1925? | Sergei Eisenstein | Vladimir Mayakovsky | Dmitri Shostakovich | Kazimir Malevich
+Who was the scientist and human rights campaigner sent into exile in Gorky in 1980? | Andrei Sakharov | Trofim Lysenko | Boris Pasternak | Yuri Gagarin
+Which novel by Boris Pasternak was banned in the USSR and published in Italy in 1957? | Doctor Zhivago | War and Peace | Cancer Ward | Quiet Flows the Don
+What was "samizdat"? | Banned writing copied by hand or typewriter and passed on | State prizes given to the best new books of the year | A party newspaper for factory workers in small towns | A type of poster used in the collective farms
+## amber
+@history-aqa-alevel/2N.5.amber 2,3,5,13,14
+@history-aqa-alevel/2N.5.amber 4
+@history-aqa-alevel/2N.6.amber 5,6
+@history-aqa-alevel/1H.4.amber 17
+What did the Decree on the Press of 1917 do? | Allowed the new government to close hostile newspapers | Gave all parties the right to print what they liked | Set up free lessons to teach peasants how to read | Made each village print a newspaper of its own
+How did Lenin's government treat the Orthodox Church? | It took its land and schools, and later its treasures | It gave it more land in return for its support in the war | It made it the only legal religion in the country | It paid its priests to spread the ideas of the party
+Why did artists enjoy some freedom in the 1920s? | The party had not yet settled on one style, and many artists backed the revolution | The party had no interest in art and believed that people should not see paintings | The constitution of 1918 had given artists complete protection from all censorship | Most artists were living abroad and sent their work home through foreign embassies
+How did Yagoda, Yezhov and Beria differ as heads of the NKVD? | Yagoda built up the camps, Yezhov ran the mass terror, and Beria made it more orderly | Yagoda closed the camps, Yezhov freed the prisoners, and Beria ended all arrests | Yagoda led the army, Yezhov led the navy, and Beria led the peace talks with Germany | Yagoda purged Yezhov, Yezhov purged Beria, and Beria was the only one to survive
+What happened in the end to Yagoda, Yezhov and Beria? | All three were arrested and shot | All three retired with large pensions | All three escaped to the West | All three were killed in the war
+How did Andropov deal with dissidents as head of the KGB from 1967? | Warnings, loss of jobs, exile and false diagnosis of mental illness | Mass shootings in public after short trials in every large city | Free debate on television and seats for critics in the Politburo | He ignored them, because no one in the West knew that they existed
+What were the Helsinki Accords of 1975, and how did dissidents use them? | The USSR promised to respect human rights, so groups were formed to check that it did | The USSR promised to leave Eastern Europe, so groups planned armed risings there | The USSR promised to end the arms race, so groups worked as weapons inspectors | The USSR promised to allow private farms, so groups bought land in Ukraine
+How did television change propaganda under Brezhnev? | Over 90 per cent of people could be reached at home with one approved message | It ended propaganda, because the channels were owned by private companies | It showed mostly Western news, which turned people against the government | It was used only in schools, because few families could buy a set
+Why did Brezhnev's cult of personality win less respect than Stalin's? | He was given so many medals and prizes that people made jokes about it | He was hardly ever seen, and few people knew the name of their leader | He refused all praise and banned his own picture from public places | He was so young that older people would not take him seriously
+How did Khrushchev's Thaw treat writers? | Some criticism of Stalin was allowed, but there were still firm limits | All censorship was ended, and foreign books were sold in every shop | All writers were sent to the Virgin Lands to work on the farms | Only books that praised Stalin could be printed after 1956
+What was "nonconformist" art? | Art that did not follow the official style, often shown in private flats | Art that followed the official style and was shown in the Kremlin | Art that was made by soldiers to celebrate the victory of 1945 | Art that the state bought from Western Europe for its museums
+## red
+@history-aqa-alevel/2N.5.red 1,2,3,7
+@history-aqa-alevel/1H.4.red 6
+Which best compares terror in the 1930s with repression in the 1970s? | In the 1930s anyone might be a victim; in the 1970s it was aimed at known critics | In the 1930s only criminals were arrested; in the 1970s arrests were made at random | In both periods hundreds of thousands were shot by order of the Politburo each year | In both periods the secret police had to ask the courts for permission to act
+How successful was the attack on religion? | It broke the power of the Church, but private belief went on | It ended all religious belief within ten years of the revolution | It failed completely, as more people went to church in 1985 than in 1917 | It was never tried, as Lenin and Stalin were both religious men
+Which best explains why culture was controlled so closely? | Leaders believed that art shaped how people thought and behaved | Leaders wished to sell paintings to raise money for the army | Leaders thought that art had no effect on people's opinions | Leaders had all been writers or painters before the revolution
+What does the wide use of samizdat suggest about control by the 1970s? | It was strong enough to limit dissent but not to end independent thought | It had broken down completely, as banned books were sold in the shops | It had become stronger than it had been under Stalin in 1937 and 1938 | It was no longer needed, because no one disagreed with the government
+Which statement about propaganda is best supported? | It worked best when it matched people's own hopes, as in the war or the space race | It worked at all times, as every citizen believed all that the party told them | It never worked, as no one in the USSR ever trusted the government | It was used only by Stalin and was ended by the leaders who followed him
+## w-green
+O4 | methods used to control the media. | Censorship; Party newspapers; Radio; Television from the 1950s
+O4 | ways in which religion was attacked. | Church land taken; Churches closed; Priests arrested; Atheist campaigns
+O4 | methods used against dissidents under Brezhnev. | Loss of work; Psychiatric hospitals; Exile; Trials, such as Sinyavsky and Daniel in 1966
+O6 | leaders of the secret police between 1917 and 1982. | Dzerzhinsky; Yagoda; Yezhov; Beria; Andropov; what each one did
+## w-amber
+@history-ocr-alevel/Y318.1.w-amber 3
+@history-ocr-alevel/Y318.1.practice 7
+@history-aqa-alevel/1H.3.w-amber 4
+P10 | Explain why the state wanted to control the arts. | Ideology; Education; Loyalty; Image abroad; Fear of criticism
+## w-red
+E25 | The secret police was more important than propaganda in controlling the Soviet people in the years 1917 to 1985. | Police: Cheka, NKVD, KGB; Propaganda: cult, press, war; Other: benefits; Judgement
+E25 | The arts were completely controlled by the state in the years 1917 to 1985. | For: Socialist Realism, unions, bans; Against: 1920s, Thaw, samizdat, nonconformists; Judgement
+## practice
+O4 | features of the cult of Stalin. | Statues and pictures; Rewritten history; Praise in songs; Shown as Lenin's heir
+O4 | features of Socialist Realism. | Easy to understand; Happy workers; Heroic; Praised the leader and the future
+O4 | examples of the cultural Thaw. | Ivan Denisovich 1962; Foreign visitors; New poems; Limits, such as Pasternak
+O4 | tasks of the Cheka. | Arrest enemies; Red Terror; Guard railways; Take grain; Run first camps
+O6 | forms of propaganda. | Posters; Newspapers; Film; Radio; Festivals; Statues; Television
+O6 | artists or writers who faced the power of the state. | Akhmatova; Shostakovich; Pasternak; Solzhenitsyn; Eisenstein; Brodsky
+O6 | reasons why people obeyed the state. | Fear; Belief; Jobs; Habit; Pride in 1945; Lack of other news
+@history-aqa-alevel/1H.3.practice 16
+P10 | Explain why the trial of Sinyavsky and Daniel in 1966 was important. | First writers tried for their books; End of the Thaw; Protest letters; Start of the dissident movement
+P10 | Explain why the attack on the Church varied over time. | 1918; NEP; 1930s; War truce; Khrushchev; Brezhnev's calmer line
+P10 | Explain why dissidents worried the Soviet leaders. | Western press; Helsinki; Respected people; Fear of spread
+P10 | Explain why avant-garde art lost favour by the 1930s. | Hard to understand; Stalin's taste; Need for clear message; Cultural Revolution
+@history-aqa-alevel/1H.3.practice 14
+E25 | Terror was used for political reasons and not for economic ones in the years 1928 to 1953. | Political: rivals, army; Economic: kulaks, wreckers, labour; Judgement
+E25 | The Soviet people had no freedom of thought in the years 1917 to 1985. | For: censorship, terror; Against: 1920s, Thaw, kitchens, samizdat; Judgement
+E25 | Cults of personality were vital to the survival of the Soviet regime. | For: Lenin, Stalin; Against: Khrushchev, police, benefits; Judgement
+E25 | The attack on religion was the least successful policy of the Soviet state. | For: belief, 1937 census; Against: closed churches, farming; Judgement
+E25 | Khrushchev did more than Brezhnev to loosen control over the people. | For: camps, Thaw; Against: churches, Hungary; Brezhnev's trials; Judgement
+E25 | Yezhov was more important than Beria in the history of the secret police. | Yezhov: 1937 to 1938; Beria: order, war, deportations, long service; Judgement
+E25 | Propaganda was at its most effective during the Second World War. | For: patriotism, Church; Against: 1930s cult, space race, television; Judgement
