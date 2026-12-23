@@ -84,6 +84,8 @@ D4 | features of life at the court of Charles II. | There were plays, music, dan
 D4 | results of the Rye House Plot. | Leading Whigs were executed or left the country; Sympathy for the king grew
 D4 | effects of the Civil War on England in 1660. | People were afraid of another war; The army was large and had not been paid
 D4 | actions taken against those who had killed Charles I. | About a dozen people were executed; The bodies of Cromwell and others were dug up and hanged
+D4 | reasons why Clarendon lost power in 1667. | He was blamed for the Dutch raid on the Medway; The king was tired of his criticism, and he had many enemies in Parliament
+D4 | terms of the secret Treaty of Dover. | Louis XIV would give Charles money; Charles would help France against the Dutch and say in time that he was a Catholic
 ## cards
 Put these in order: Test Act, Restoration, Popish Plot, fall of Clarendon. ~~ Restoration (1660), Clarendon (1667), Test Act (1673), Popish Plot (1678).
 What does "Restoration" mean? ~~ Bringing back something that was lost. Here it means the return of the monarchy.

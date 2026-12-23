@@ -82,6 +82,10 @@ D4 | reasons why the plague was so hard to stop. | Nobody knew that fleas and ra
 D4 | features of Restoration comedy. | Plays made fun of love, marriage and rich people; Actresses played the women's parts
 D4 | achievements of members of the Royal Society. | Robert Hooke published drawings of tiny things seen through a microscope; Isaac Newton explained gravity
 D4 | features of fashion and life for rich people in London. | Men wore long wigs, following the style of the French court; They went to theatres, parks and coffee houses
+D4 | mistakes made at the start of the Great Fire. | The Lord Mayor did not think that it was serious; He did not order houses to be pulled down in time
+D4 | rules for new buildings after the Great Fire. | Houses had to be built of brick or stone; Main streets had to be wider
+D4 | ways in which Charles II supported culture and science. | He gave licences to two theatre companies; He gave the Royal Society a charter
+D4 | ideas about the causes of the plague in 1665. | Many believed that it was a punishment from God; Others thought that bad air, or miasma, caused it
 ## cards
 Put these in order: Royal Society charter, Great Fire, Great Plague, St Paul's finished. ~~ Charter (1662), Plague (1665), Fire (1666), St Paul's (1710).
 How many churches were destroyed in the fire, and how many did Wren build? ~~ 87 were destroyed. Wren built 51.
