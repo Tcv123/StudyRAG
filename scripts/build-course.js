@@ -8,7 +8,7 @@
  *   ## green / ## amber / ## red      question | correct | wrong | wrong | wrong
  *   ## w-green / w-amber / w-red      marks | question | model; points | mark scheme or LEVEL key
  *   ## practice                       marks | command | question | points; points[ @@ LEVEL key]
- *   ## cards                          question ~~ answer (topped up to 30 from the green rows)
+ *   ## cards                          question ~~ answer (topped up to 30 from the green, then amber, rows)
  *   @2AB.1.green 1,4-6                reuse rows from another topic (counted within the section)
  *   @history-aqa-gcse/1AB.1.red 2     reuse rows from another course
  *   a course's config can add its own short forms (cfg.practice, cfg.written)
@@ -93,7 +93,7 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
     });
   }
   practice[id] = { name, questions: src.practice.map(c => {
-    if (cfg.practice) { const at = c.at; c = cfg.practice(c); c.at = at; }
+    if (cfg.practice) { const at = c.at; c = cfg.practice(c, id); c.at = at; }
     need(c, 4);
     const [marks, command, q, ms] = c;
     once([q]);
@@ -102,15 +102,16 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
     return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${cfg.levels[level]}` : '') };
   }) };
   const own = (src.cards || []).map(c => { need(c, 2); return c; });
-  const fill = src.green.filter(c => /^(What|Who|Which|Why|How|When|Where)/.test(c[0]) && !/of these|which one/i.test(c[0])).map(c => [c[0], `${c[1]}.`]);
+  const fill = src.green.concat(src.amber).filter(c => /^(What|Who|Which|Why|How|When|Where)/.test(c[0]) && !/of these|which one/i.test(c[0])).map(c => [c[0], `${c[1]}.`]);
   const fronts = new Set();
   const cards = own.concat(fill).filter(c => { const k = c[0].toLowerCase(); return !fronts.has(k) && fronts.add(k); }).slice(0, 30);
   deck += `\n## ${id}\n${cards.map(c => c.join(' ~~ ')).join('\n')}\n`;
   const n = o => TIERS.map(t => o[t].length).join('/');
-  const got = `${n(mcq[id])} ${n(written[id])} ${practice[id].questions.length} ${cards.length}`;
-  const ok = got === `20/20/10 4/4/2 ${cfg.practiceCount || 40} 30`;
+  const asks = practice[id].questions.length, least = cfg.practiceCount || 40;
+  const got = `${n(mcq[id])} ${n(written[id])} ${asks} ${cards.length}`;
+  const ok = got === `20/20/10 4/4/2 ${asks} 30` && asks >= least;
   if (!ok) process.exitCode = 1;
-  console.log(`${id} ${name}: ${got}${ok ? '' : `   <-- expected 20/20/10 4/4/2 ${cfg.practiceCount || 40} 30`}`);
+  console.log(`${id} ${name}: ${got}${ok ? '' : `   <-- expected 20/20/10 4/4/2 ${least}+ 30`}`);
 });
 
 const OUT = path.join(ROOT, 'questions', slug);

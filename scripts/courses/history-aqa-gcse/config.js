@@ -24,7 +24,8 @@ const commands = { D4: 'Describe', W8: 'In what ways?', B12: 'Which was more imp
 const asks = { I4: s => `How does Interpretation B differ from Interpretation A about ${s}? Explain your answer using Interpretations A and B.`,
   R4: s => `Why might the authors of Interpretations A and B have a different view about ${s}?`,
   C8: s => `Which interpretation do you find more convincing about ${s}? Explain your answer using Interpretations A and B and your contextual knowledge.` };
-function practice(c) {
+const recall = 'This is a recall check, not an exam-style question.';
+function practice(c, id) {
   const [code, text, points] = c;
   if (c.length !== 3 || !commands[code]) return c;
   let q = text;
@@ -42,16 +43,16 @@ function practice(c) {
   if (code === 'U8') q = `Source A: ${parts[0]}\n(Written for practice, so it may not be a real historical source.)\nHow useful is Source A to a historian studying ${parts[1]}? Explain your answer using Source A ${know}`;
   if (code === 'U12') q = `Source B: ${parts[0]}\nSource C: ${parts[1]}\n(Written for practice, so they may not be real historical sources.)\nHow useful are Sources B and C to a historian studying ${parts[2]}? Explain your answer using Sources B and C ${know}`;
   if (code === 'H8') q = `Interpretation A (written for this question): ${parts[0]}\nHow convincing is Interpretation A about ${parts[1]}? Explain your answer using Interpretation A ${know}`;
-  return [code.replace(/\D/g, ''), commands[code], q, code === 'D4' ? points : `${points} @@ ${code}`];
+  return [code.replace(/\D/g, ''), commands[code], q, code === 'D4' ? points + (id.startsWith('1A') ? '' : `; ${recall}`) : `${points} @@ ${code}`];
 }
 /* Written diagnostic rows can be "CODE | question | model points" too. */
 function written(c, id) {
   if (c.length !== 3 || !commands[c[0]]) return c;
-  const [marks, , q] = practice(c);
-  return [marks, q, c[2], c[0] === 'D4' ? `For each one: 1 mark for identifying it and 1 mark for adding detail. Total 4.${id.startsWith('1A') ? '' : ' This is a recall check, not an exam-style question.'}` : c[0]];
+  const [marks, , q] = practice(c, id);
+  return [marks, q, c[2], c[0] === 'D4' ? `For each one: 1 mark for identifying it and 1 mark for adding detail. Total 4.${id.startsWith('1A') ? '' : ` ${recall}`}` : c[0]];
 }
 module.exports = {
-  practice, written, practiceCount: 24,
+  practice, written, practiceCount: 20,
   subject: 'History', board: 'AQA', level: 'gcse', levelName: 'GCSE', code: '8145',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {

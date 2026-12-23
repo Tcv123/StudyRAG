@@ -98,7 +98,7 @@ The plague died down in the winter. The Great Fire of 1666 did not end it, altho
 In the 1530s Henry VIII closed the monasteries, and many hospitals went with them. Some were saved by towns, such as St Bartholomew's in London. In the 1700s there was a great growth.
 
 - Rich people gave money. **Thomas Guy** paid for Guy's Hospital in 1724.
-- Eleven new hospitals were founded in London and many more elsewhere.
+- Five new general hospitals were founded in London, and many more elsewhere.
 - They now had doctors and trained students on the wards.
 - Some were for special groups, such as the Foundling Hospital for children.
 - Treatment was often free, but infection was still a serious danger.
