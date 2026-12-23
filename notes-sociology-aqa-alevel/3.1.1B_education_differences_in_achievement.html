@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1.1B — Education: Differences in Achievement</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1.1B Education: Differences in Achievement</h1>
+<p class="spec-ref">AQA A-level Sociology (7192) &mdash; Paper 1, Education with Theory and Methods (spec section 3.1.1, second bullet)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to explain why results differ by <strong>social class</strong>, <strong>gender</strong> and <strong>ethnicity</strong>. This page is mostly about <strong>external</strong> factors: those outside school, such as home, income and culture. Factors inside school are in 3.1.1C. The two work together, so use both in essays.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Four groups of reasons for differences in achievement" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_ach" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Material</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Income, housing,</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">diet, costs</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Cultural</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Language, values,</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">parents’ education</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Cultural capital</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Tastes and knowledge</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">schools reward</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Inside school</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Labels, sets,</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">subcultures</text>
+</svg></div>
+
+<h2>1. The patterns</h2>
+
+<ul>
+    <li><strong>Class:</strong> pupils on <strong>free school meals</strong> (FSM) get lower average results than others at every stage. The gap is already there at age five.</li>
+    <li><strong>Gender:</strong> girls do better than boys on average in most GCSE subjects and are more likely to go to university. The gap is widest in English.</li>
+    <li><strong>Ethnicity:</strong> Chinese and Indian pupils do best on average. Black Caribbean, Gypsy Roma and Traveller pupils are below average. White British pupils are near the average overall, but white pupils on FSM have some of the lowest results.</li>
+</ul>
+
+<div class="exam-tip">FSM measures low income, not class as a whole. Many pupils from working-class homes are not on FSM. Point this out when you use the figures.</div>
+
+<h2>2. Class: cultural explanations</h2>
+
+<div class="definition">
+    <strong>Cultural deprivation</strong> theory says that some working-class homes fail to give children the language, attitudes and knowledge that they need for school.
+</div>
+
+<h3>Language</h3>
+
+<p><strong>Basil Bernstein</strong> (1975) described two speech codes.</p>
+
+<table>
+    <tr><th>Restricted code</th><th>Elaborated code</th></tr>
+    <tr><td>Short, simple, often unfinished sentences</td><td>Complex, full sentences</td></tr>
+    <tr><td>Limited vocabulary</td><td>Wide vocabulary</td></tr>
+    <tr><td>Depends on context: the listener has to know the background</td><td>Free of context: anyone can follow it</td></tr>
+    <tr><td>More typical of the working class</td><td>More typical of the middle class</td></tr>
+</table>
+
+<p>Teachers, textbooks and exams use the elaborated code. Middle-class pupils already know it. Bernstein did not only blame the home: he said that schools fail to teach the code to those who need it.</p>
+
+<h3>Parents' education</h3>
+
+<ul>
+    <li><strong>Douglas</strong> (1964) found that working-class parents gave their children less encouragement and visited the school less often.</li>
+    <li><strong>Feinstein</strong> (2008) argued that parents' <strong>own education</strong> matters most, whatever their class or income. Better-educated parents read more to their children and know how to help.</li>
+</ul>
+
+<h3>Working-class subculture</h3>
+
+<p><strong>Sugarman</strong> (1970) named four values that hold pupils back.</p>
+
+<ul>
+    <li><strong>Fatalism:</strong> "whatever will be, will be".</li>
+    <li><strong>Collectivism:</strong> the group matters more than individual success.</li>
+    <li><strong>Immediate gratification:</strong> pleasure now and not later.</li>
+    <li><strong>Present-time orientation:</strong> living for today, with no long-term plans.</li>
+</ul>
+
+<p>Middle-class jobs are secure careers, which encourages planning ahead and <strong>deferred gratification</strong>.</p>
+
+<h3>Compensatory education</h3>
+
+<p>Governments have tried to make up for deprivation with extra help. <strong>Operation Head Start</strong> (USA, 1960s), <strong>Educational Priority Areas</strong> (UK, 1960s) and <strong>Sure Start</strong> (UK, from 1999) are examples.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Keddie</strong> (1973) calls cultural deprivation a <strong>myth</strong> that blames the victim. Working-class culture is different, not deficient.</li>
+    <li><strong>Troyna and Williams</strong> say that the school's <strong>attitude</strong> to working-class speech is the problem, not the speech.</li>
+    <li><strong>Blackstone and Mortimore</strong> say that parents may miss meetings because of long hours at work or because school puts them off, not because they do not care.</li>
+</ul>
+
+<h2>3. Class: material explanations</h2>
+
+<div class="definition">
+    <strong>Material deprivation</strong> means poverty and a lack of things such as good housing and income.
+</div>
+
+<ul>
+    <li><strong>Housing.</strong> Overcrowding means less space for homework and less sleep. Cold or damp homes cause illness. Families in temporary housing may move often.</li>
+    <li><strong>Diet and health.</strong> <strong>Howard</strong> (2001) noted that young people from poorer homes have lower intakes of energy, vitamins and minerals. This can weaken health and lead to absence.</li>
+    <li><strong>Costs.</strong> <strong>Bull</strong> (1980) wrote of the "costs of free schooling": uniform, trips, equipment. Fear of stigma stops some families from claiming free school meals, as <strong>Flaherty</strong> noted.</li>
+    <li><strong>Fear of debt.</strong> <strong>Callender and Jackson</strong> (2005) surveyed nearly 2,000 students. The most debt-averse were over five times less likely to apply to university, and they were most often working class.</li>
+</ul>
+
+<p><em>Limit:</em> some poor pupils do well, so money can't be the whole answer. <strong>Mortimore and Whitty</strong> still say that tackling poverty would have more effect than anything schools do.</p>
+
+<h2>4. Class: cultural capital</h2>
+
+<p><strong>Pierre Bourdieu</strong> (1984) joins the two sides. He describes three kinds of <strong>capital</strong> that middle-class families have more of.</p>
+
+<ul>
+    <li><strong>Cultural capital:</strong> the knowledge, attitudes, tastes and language of the middle class. Schools value this culture and devalue others.</li>
+    <li><strong>Economic capital:</strong> money, which pays for tutors, trips or a house near a good school.</li>
+    <li><strong>Educational capital:</strong> qualifications.</li>
+</ul>
+
+<p>Each can be turned into another. <strong>Leech and Campos</strong> (2003) found that houses near popular schools in Coventry cost 15% to 19% more. This is <strong>selection by mortgage</strong>.</p>
+
+<p><strong>Alice Sullivan</strong> (2001) gave questionnaires to 465 pupils in four schools. Those who read complex fiction and watched serious documentaries had wider vocabularies and more cultural knowledge, and did better at GCSE. But middle-class pupils still did better than working-class pupils with the <strong>same</strong> cultural capital, so it is only part of the answer.</p>
+
+<h2>5. Gender: external explanations</h2>
+
+<h3>Why have girls improved?</h3>
+
+<ul>
+    <li><strong>Feminism.</strong> It has raised girls' expectations. <strong>McRobbie</strong> (1994) compared magazines from the 1970s, which stressed marriage, with those of the 1990s, which showed independent women.</li>
+    <li><strong>The family.</strong> More divorce and more lone mothers show girls that they may need to earn their own living.</li>
+    <li><strong>Work.</strong> The <strong>Equal Pay Act</strong> (1970) and <strong>Sex Discrimination Act</strong> (1975), now part of the Equality Act 2010, opened careers to women. Service jobs have grown.</li>
+    <li><strong>Ambitions.</strong> <strong>Sue Sharpe</strong> interviewed girls in the 1970s and again in the 1990s. At first, they ranked "love, marriage, husbands, children" highest. By the 1990s, it was careers and independence.</li>
+</ul>
+
+<h3>Why have boys fallen behind?</h3>
+
+<ul>
+    <li><strong>Literacy.</strong> Parents read less to sons, and boys spend less time reading. This affects most subjects.</li>
+    <li><strong>Loss of male jobs.</strong> <strong>Mitsos and Browne</strong> (1998) link the decline of heavy industry to an identity crisis among boys. <em>Limit:</em> most of those jobs needed few qualifications.</li>
+</ul>
+
+<h3>Class still matters</h3>
+
+<p>Middle-class boys do better than working-class girls in many comparisons. Some working-class girls have <strong>limited aspirations</strong> because of the jobs that they see around them. <strong>Biggart</strong> (2002) found that they were more likely to face a weak position in the job market and to see motherhood as the best choice open to them.</p>
+
+<h3>Subject choice</h3>
+
+<p>Girls are more likely to take English, languages and sociology. Boys are more likely to take physics and computing. <strong>External</strong> reasons include early socialisation: <strong>Byrne</strong> showed that teachers and parents reward different behaviour in boys and girls. <strong>Browne and Ross</strong> say that children's beliefs about "gender domains" form early.</p>
+
+<h2>6. Ethnicity: external explanations</h2>
+
+<h3>Cultural factors</h3>
+
+<ul>
+    <li><strong>Language.</strong> Some have said that pupils who do not speak English at home are held back. But Indian pupils do very well, and any gap for those with English as an additional language is usually small by age 16.</li>
+    <li><strong>Family support.</strong> <strong>Lupton</strong> (2004) argues that adult authority in Asian families is similar to that in schools. Respect for adults and high expectations support achievement.</li>
+    <li><strong>Family structure.</strong> Some writers, such as <strong>Murray</strong>, have blamed the absence of fathers for the results of Black Caribbean boys. <strong>Sewell</strong> points instead to peer groups and a media-led "bad boy" image.</li>
+    <li><strong>White working-class families.</strong> <strong>McCulloch</strong> (2014) surveyed 16,000 pupils and found that ethnic minority pupils were more likely than white British pupils to aim for university.</li>
+</ul>
+
+<h3>Material factors</h3>
+
+<p><strong>Palmer</strong> (2012) reported that almost half of ethnic minority children lived in low-income homes, against a quarter of white children. Reasons include unemployment, low pay, and discrimination in work and housing.</p>
+
+<p><em>Limit:</em> Chinese and Indian pupils on FSM still do well, so poverty does not explain everything.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Driver</strong> (1977) said that cultural deprivation theory ignores positive features. Black Caribbean families, for example, give girls strong role models of independent women.</li>
+    <li><strong>Keddie</strong> says that pupils fail because schools are <strong>ethnocentric</strong>: they are built around one culture. See 3.1.1C.</li>
+</ul>
+
+<h2>7. Putting it together</h2>
+
+<table>
+    <tr><th>Explanation</th><th>Blames</th><th>Main criticism</th></tr>
+    <tr><td>Cultural deprivation</td><td>The home's values and language</td><td>Blames the victim</td></tr>
+    <tr><td>Material deprivation</td><td>Poverty</td><td>Some poor pupils succeed</td></tr>
+    <tr><td>Cultural capital</td><td>A school system that rewards one culture</td><td>Hard to measure, and does not explain everything</td></tr>
+    <tr><td>Internal factors</td><td>Labelling, sets, subcultures</td><td>Ignores where the inequality starts</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>Outline two material factors that may affect working-class achievement. (4 marks)</em></p>
+
+<div class="answer">
+    <p>One factor is housing. A crowded home leaves no quiet place to do homework or revise.</p>
+    <p>Another is the cost of equipment. A pupil without a computer or internet access at home may fall behind with work set online.</p>
+</div>
+
+<div class="exam-tip">For "ethnic differences", do not treat "ethnic minority pupils" as one group. Name the group that your evidence is about.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between the two speech codes?</li>
+    <li>Can you explain cultural capital, and say how it differs from cultural deprivation?</li>
+    <li>Can you give three material factors, each with a piece of evidence?</li>
+    <li>Can you give three external reasons why girls have improved?</li>
+    <li>Can you say why poverty alone does not explain ethnic differences?</li>
+</ul>
+
+</div>
+</body>
+</html>

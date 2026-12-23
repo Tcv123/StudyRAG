@@ -1,0 +1,131 @@
+deck: Sociology|AQA|alevel
+# AQA A-level Sociology (7192).
+# Made by scripts/build-course.js from scripts/courses/sociology-aqa-alevel/.
+
+## 3.1.1A
+Which theory sees education as good for society as a whole? ~~ Functionalism.
+What does "social solidarity" mean? ~~ A feeling of belonging to one society.
+Who said that school acts as "society in miniature"? ~~ Émile Durkheim.
+What are "specialist skills" in Durkheim's theory? ~~ Skills needed for a particular job.
+Who called school the "focal socialising agency"? ~~ Talcott Parsons.
+What is a "meritocracy"? ~~ A society where rewards depend on ability and effort.
+What are "universalistic standards"? ~~ Rules that apply to everyone in the same way.
+What is "role allocation"? ~~ Sorting people into jobs that suit their talents.
+Which two sociologists wrote about role allocation in 1945? ~~ Davis and Moore.
+Which approach wants schools to compete in a market? ~~ The New Right.
+Which two writers argued for an education market in the USA? ~~ Chubb and Moe.
+What is a "voucher" in Chubb and Moe's plan? ~~ Money for each family to spend on a school place.
+What did Althusser call education? ~~ An ideological state apparatus.
+What is the "correspondence principle"? ~~ School mirrors the world of work.
+Who developed the correspondence principle? ~~ Bowles and Gintis.
+What is the "hidden curriculum"? ~~ Lessons learned without being openly taught.
+What did Willis call the group of boys that he studied? ~~ The lads.
+What was the title of Willis's 1977 study? ~~ Learning to Labour.
+What is an "ideology" in Marxist theory? ~~ Ideas that hide or justify inequality.
+What do feminists say that education reproduces? ~~ Patriarchy.
+Why did Davis and Moore think that unequal rewards are needed? ~~ To make talented people compete for important jobs.
+What did Bowles and Gintis find when they studied 237 New York high school students? ~~ Obedient students were given higher grades.
+What do Bowles and Gintis mean by "the myth of meritocracy"? ~~ The false idea that success comes only from merit.
+How do Willis's findings differ from Bowles and Gintis's? ~~ The lads saw through school and resisted it.
+Why did the lads' behaviour end up helping capitalism? ~~ It led them into unskilled manual jobs.
+Which view do functionalists and the New Right share? ~~ Some people are naturally more talented than others.
+What did Chubb and Moe say was wrong with state education? ~~ It does not have to answer to its consumers.
+What two roles do the New Right keep for the state? ~~ Setting a framework and passing on a shared culture.
+What does "one size fits all" mean as a New Right criticism? ~~ The state gives the same service whatever local people need.
+How do vocational courses serve capitalism, according to Phil Cohen? ~~ They teach attitudes for low-paid work, not real skills.
+
+## 3.1.1B
+What is "material deprivation"? ~~ Lacking money and things that money can buy.
+What is "cultural deprivation"? ~~ Lacking the attitudes and skills needed for school.
+Which benefit is often used to measure poverty among pupils? ~~ Free school meals.
+Who described the restricted and elaborated speech codes? ~~ Basil Bernstein.
+Which speech code is used in textbooks and exams? ~~ The elaborated code.
+What is a "restricted code"? ~~ Short, often unfinished speech that depends on context.
+Who developed the idea of cultural capital? ~~ Pierre Bourdieu.
+What is "cultural capital"? ~~ Knowledge, tastes and language valued by the middle class.
+What does "deferred gratification" mean? ~~ Giving up something now to gain more later.
+What does "fatalism" mean? ~~ Believing that you can't change your future.
+Which programme for preschool children began in the USA in the 1960s? ~~ Operation Head Start.
+Which gender does better on average at GCSE in England? ~~ Girls.
+Which ethnic group has the highest average GCSE results in England? ~~ Chinese.
+What is an "external factor" in achievement? ~~ One outside school, such as home background.
+What does GIST stand for? ~~ Girls into Science and Technology.
+Whose interviews with girls in the 1970s and 1990s showed changing ambitions? ~~ Sue Sharpe.
+Which kind of job has declined and may have harmed boys' motivation? ~~ Heavy industry.
+What does "ethnocentric" mean? ~~ Judging others from the viewpoint of one culture.
+What are A-level subjects such as physics often called by researchers on gender? ~~ Boys' subjects.
+How might overcrowded housing affect achievement? ~~ There is no quiet space for homework.
+What did Howard find about young people from poorer homes? ~~ They had lower intakes of energy, vitamins and minerals.
+What do the "hidden costs" of free schooling include? ~~ Uniform, trips and equipment.
+Which four working-class values did Sugarman link with underachievement? ~~ Fatalism, collectivism, immediate gratification, present-time orientation.
+What did Douglas say was the most important factor in achievement? ~~ Parents' interest in education.
+What did Feinstein show about parents and achievement? ~~ Parents' own education matters, whatever their income.
+What did Keddie mean by calling cultural deprivation a "myth"? ~~ Working-class culture is different, not lacking.
+Which criticism of Douglas did Blackstone and Mortimore make? ~~ Working-class parents may miss meetings because of work.
+How did Bourdieu say that cultural capital can be used? ~~ It can be converted into educational and economic capital.
+What did Sullivan find in her survey of 465 pupils in four schools? ~~ Those who read complex fiction had more cultural knowledge.
+What did Callender and Jackson find about university and debt? ~~ Debt-averse students were much less likely to apply.
+
+## 3.1.1C
+What is "labelling"? ~~ Attaching a meaning or definition to a person.
+What is a "self-fulfilling prophecy"? ~~ A prediction that comes true because it was made.
+What did Becker's teachers use as a picture of the ideal pupil? ~~ The middle-class pupil.
+Which study told teachers that some pupils would "spurt"? ~~ Rosenthal and Jacobson.
+What is "streaming"? ~~ Putting pupils in one ability group for all subjects.
+What is a "pupil subculture"? ~~ A group of pupils who share values and behaviour.
+What did Lacey call the process of ranking pupils? ~~ Differentiation.
+What did Lacey call the move towards two opposite "poles"? ~~ Polarisation.
+What is an "anti-school subculture"? ~~ Pupils who gain status by breaking school rules.
+What do teachers do in "educational triage"? ~~ Focus on pupils who could just reach a key grade.
+Which two sociologists wrote about educational triage and the "A-to-C economy"? ~~ Gillborn and Youdell.
+What is meant by "habitus"? ~~ A class's shared ways of thinking, being and acting.
+Which writer studied working-class pupils' "Nike identities"? ~~ Louise Archer.
+What is an "ethnocentric curriculum"? ~~ One that reflects the culture of one ethnic group.
+What is "institutional racism"? ~~ Discrimination built into the way an organisation works.
+What is the "male gaze"? ~~ Men looking at girls as sexual objects.
+What is a "double standard" in relation to gender? ~~ Judging boys and girls differently for the same behaviour.
+Which type of school tends to weaken gender stereotypes in subject choice? ~~ Single-sex schools.
+What did Woods call pupils' different reactions to streaming? ~~ Modes of adaptation.
+Who wrote about how schools made Black Caribbean children feel inferior in Britain in 1971? ~~ Bernard Coard.
+What did Rosenthal and Jacobson find a year after giving the test? ~~ Nearly half of the "spurters" had made significant progress.
+Why were Rosenthal and Jacobson's "spurters" important to the study's design? ~~ They had been chosen at random, not by ability.
+What did Rist find in an American kindergarten? ~~ The teacher seated children by appearance and home background.
+How did Dunne and Gazeley say that secondary teachers explained underachievement by working-class pupils? ~~ As normal, so they felt there was little to be done.
+What did Lacey find about boys in the top stream of Hightown Grammar? ~~ They tended to join a pro-school subculture.
+What did Ball find when Beachside school abolished banding? ~~ Polarisation fell, but labelling by teachers continued.
+What did Furlong show about pupils' responses? ~~ They can act differently with different teachers and lessons.
+Why did the pupils in Archer's study wear branded clothes? ~~ To gain status and self-worth that school denied them.
+What did Archer call the effect of school rejecting working-class tastes? ~~ Symbolic violence.
+What did Gillborn and Youdell find about teachers and Black pupils? ~~ They were quicker to discipline them for the same behaviour.
+
+## 3.1.1D
+Which Act brought in the tripartite system? ~~ The 1944 Education Act.
+Which exam decided a child's school in the tripartite system? ~~ The 11-plus.
+Which type of school was meant for pupils with academic ability? ~~ Grammar school.
+What is a comprehensive school? ~~ One that takes all local pupils, whatever their ability.
+What is "marketisation"? ~~ Bringing competition and choice into education.
+Which Act of 1988 brought in many market policies? ~~ The Education Reform Act.
+What do league tables show? ~~ How schools compare in exam results.
+What is "parentocracy"? ~~ A system ruled by parents' wealth and wishes.
+What is formula funding? ~~ Giving schools the same amount for each pupil.
+What is "cream-skimming"? ~~ Good schools choosing the pupils who are easiest to teach.
+What is "silt-shifting"? ~~ Good schools avoiding pupils who may get poor results.
+What is the Pupil Premium? ~~ Extra money for schools with disadvantaged pupils.
+What is an academy? ~~ A state-funded school outside local authority control.
+Who can set up a free school? ~~ Parents, teachers, faith groups or businesses.
+What is the "privatisation" of education? ~~ Moving services from the state to private companies.
+What was the EMA? ~~ Payments to encourage poorer students to stay on after 16.
+What does "globalisation" mean? ~~ The growing links between societies across the world.
+What is PISA? ~~ An international comparison of 15-year-olds' skills.
+Which body inspects schools in England? ~~ Ofsted.
+What did the Sex Discrimination Act of 1975 do for education? ~~ Made it illegal to treat pupils unfairly because of their sex.
+How did the tripartite system reproduce class inequality? ~~ It sent most working-class pupils to secondary moderns.
+How did the tripartite system legitimise inequality? ~~ It said that ability was inborn and could be tested early.
+How did the tripartite system treat girls unfairly? ~~ They often needed higher marks than boys to pass the 11-plus.
+What limited the effect of comprehensive schools on inequality? ~~ Streaming, labelling and catchment areas remained.
+Which three types of parent did Gewirtz find? ~~ Privileged-skilled, disconnected-local and semi-skilled choosers.
+Why were "disconnected-local" choosers at a disadvantage? ~~ They had little knowledge of the system and high travel costs.
+What did Gewirtz say about "semi-skilled choosers"? ~~ They were ambitious but lacked the right cultural capital.
+How does formula funding increase inequality between schools? ~~ Popular schools gain pupils and money, while others lose both.
+What did New Labour mean by "personalised learning" and Education Action Zones? ~~ Help aimed at pupils and areas in need.
+What is the "New Labour paradox", according to Benn? ~~ It tackled inequality but kept marketisation.
