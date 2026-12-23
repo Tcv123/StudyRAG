@@ -74,7 +74,7 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
   mcq[id] = { name };
   written[id] = {};
   const seen = new Set();
-  const once = c => { const k = c.find(x => x.length > 14).toLowerCase(); if (seen.has(k)) { console.log(`  ${c.at}: REPEATED ${k.slice(0, 80)}`); process.exitCode = 1; } seen.add(k); };
+  const once = c => { const k = (c.find(x => x.length > 14) || c[0]).toLowerCase(); if (seen.has(k)) { console.log(`  ${c.at}: REPEATED ${k.slice(0, 80)}`); process.exitCode = 1; } seen.add(k); };
   for (const tier of TIERS) {
     let longest = 0;
     mcq[id][tier] = src[tier].map((c, i) => {
