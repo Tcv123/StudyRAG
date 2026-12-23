@@ -18,7 +18,6 @@ const env = (name) => (process.env[name] || '').trim();
 
 const PRICE_IDS = {
   monthly:   env('STRIPE_PRICE_ID_MONTHLY'),
-  biannual:  env('STRIPE_PRICE_ID_BIANNUAL'),
   annual:    env('STRIPE_PRICE_ID_ANNUAL'),
 };
 
@@ -28,6 +27,20 @@ const PRICE_IDS = {
  * so keep it in step with pricing.html, pricing-app.html, settings.html and
  * terms.html. */
 const EXAM_PLAN_PENCE = 2499;
+
+/* The 6-month plan is a normal renewing subscription, but its price is also set
+ * here: £44.99, so that it costs less than two exam plans (£49.98). Stripe keeps
+ * existing subscribers on the price they bought at. Same pages to keep in step. */
+const BIANNUAL_LINE_ITEM = {
+  quantity: 1,
+  price_data: {
+    currency: 'gbp',
+    unit_amount: 4499,
+    tax_behavior: 'inclusive',
+    recurring: { interval: 'month', interval_count: 6 },
+    product_data: { name: 'RAG Pro: 6 months' },
+  },
+};
 
 const TAX_ENABLED = process.env.STRIPE_TAX_ENABLED === 'true';
 
@@ -48,11 +61,12 @@ module.exports = async function handler(req, res) {
 
     const { plan } = req.body || {};
     const isExamPlan = plan === 'exam';
+    const isBiannual = plan === 'biannual';
     // Own keys only: a plan of "toString" or "constructor" used to find the
     // Object prototype's function here and fail inside Stripe with a 500.
     const knownPlan = typeof plan === 'string' && Object.prototype.hasOwnProperty.call(PRICE_IDS, plan);
     const priceId = knownPlan ? PRICE_IDS[plan] : undefined;
-    if (!isExamPlan && !priceId) {
+    if (!isExamPlan && !isBiannual && !priceId) {
       // Either the caller sent a plan we do not sell, or its price id is not
       // configured on this deployment. They look identical from the client.
       if (!knownPlan) return res.status(400).json({ error: 'invalid_plan' });
@@ -215,7 +229,7 @@ module.exports = async function handler(req, res) {
         payment_intent_data: { metadata: { supabase_user_id: user.id, plan } },
       } : {
         mode: 'subscription',
-        line_items: [{ price: priceId, quantity: 1 }],
+        line_items: [isBiannual ? BIANNUAL_LINE_ITEM : { price: priceId, quantity: 1 }],
         subscription_data: {
           metadata: { supabase_user_id: user.id, plan },
           ...(trialEnd ? { trial_end: trialEnd } : {}),

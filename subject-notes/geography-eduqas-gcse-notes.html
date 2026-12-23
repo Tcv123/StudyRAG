@@ -275,6 +275,7 @@
         <div class="viewer-sub" id="viewerSub">Eduqas GCSE Geography B</div>
       </div>
       <div class="viewer-actions">
+        <a class="viewer-btn" id="downloadBtn" href="#" download>⬇ Download PDF</a>
         <a class="viewer-btn primary" id="diagLink" href="#">Run Diagnostic &rarr;</a>
       </div>
     </div>
@@ -318,6 +319,7 @@ function openTopic(btn, id, name, url) {
   document.getElementById('diagLink').style.display = id.startsWith('4.') ? 'none' : '';
   const frame = document.getElementById('noteFrame');
   frame.src = url;
+  document.getElementById('downloadBtn').href = url.replace(/\.html$/, '.pdf');
   frame.style.display = 'block';
 }
 

@@ -16,5 +16,6 @@ SUPABASE_URL = "https://tfpnagnjnzmlgbnqeiwr.supabase.co"
 # key in the dashboard. The old sandbox ids were price_1ULNSG..., 1ULNTy...
 # and 1ULNUN..., if a test deploy ever needs them back.
 STRIPE_PRICE_ID_MONTHLY = "price_1UTfQMGz8hIl88D9h5wJSzMS"   # £9.99 / month
-STRIPE_PRICE_ID_BIANNUAL = "price_1UTfQyGz8hIl88D9MZqalX2A"  # £56.00 / 6 months
+# The 6-month price (£44.99) is set in api/create-checkout-session.js. Anyone who
+# bought at £56.00 stays on price_1UTfQyGz8hIl88D9MZqalX2A.
 STRIPE_PRICE_ID_ANNUAL = "price_1UTfQlGz8hIl88D9PdmMXeAf"    # £100.00 / year

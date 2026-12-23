@@ -302,6 +302,7 @@
         <div class="viewer-sub" id="viewerSub">AQA GCSE Geography (8035)</div>
       </div>
       <div class="viewer-actions">
+        <a class="viewer-btn" id="downloadBtn" href="#" download>⬇ Download PDF</a>
         <a class="viewer-btn primary" id="diagLink" href="#">Run Diagnostic &rarr;</a>
       </div>
     </div>
@@ -344,6 +345,7 @@ function openTopic(btn, id, name, url) {
   document.getElementById('diagLink').href = `../diagnostics/geography-aqa-gcse-diagnostic.html?topic=${id}`;
   const frame = document.getElementById('noteFrame');
   frame.src = url;
+  document.getElementById('downloadBtn').href = url.replace(/\.html$/, '.pdf');
   frame.style.display = 'block';
 }
 

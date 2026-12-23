@@ -773,11 +773,13 @@ function renderPlanCard(profile) {
   // Pro user — show the active plan, hide the upgrade prompt.
   // pro_biannual arrives from the six-month price on pricing-app.html; before
   // 2026-09-15 it fell through to the monthly branch and a customer paying
-  // £56.00 every six months was told they were on £9.99/month.
+  // £56.00 every six months was told they were on £9.99/month. No amount for
+  // that plan: it was £56.00 until 2026-12-23 and £44.99 since, and the profile
+  // does not say which one this customer pays.
   const PLANS = {
     pro_exam:     { label: 'RAG Pro (3-month exam plan)', price: '£24.99, one payment' },
     pro_annual:   { label: 'RAG Pro (Annual)',   price: '£100.00/year (£8.33/mo)'  },
-    pro_biannual: { label: 'RAG Pro (6 months)', price: '£56.00/6 months (£9.33/mo)' },
+    pro_biannual: { label: 'RAG Pro (6 months)', price: 'Renews every 6 months at the price you signed up for' },
     pro_monthly:  { label: 'RAG Pro (Monthly)',  price: '£9.99/month'                },
   };
   const plan      = PLANS[tier] || PLANS.pro_monthly;
