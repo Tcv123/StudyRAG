@@ -85,6 +85,7 @@ E16 | The war at sea was more important than the war on land. | Sea: the blockad
 E16 | Haig deserves his reputation as the "Butcher of the Somme". | Deserves: he used the same methods for months and was too hopeful; Losses were over 400,000; Does not: all generals faced the same problem; He had to help the French; He accepted tanks and new methods; He led the army to victory in 1918; Judgement: he made serious mistakes in 1916 and 1917, but the name is too simple
 D4 | features of the trench system. | Trenches were dug in zigzag lines so that a blast could not travel far; Support and reserve trenches lay behind the front line
 D4 | results of the Battle of the Marne. | The Germans were pushed back from Paris; Both sides began to dig trenches, so the Schlieffen Plan had failed
+D4 | ways in which Britain dealt with U-boats. | Merchant ships sailed in convoys that were guarded by warships; Mines and depth charges were used to destroy submarines
 ## cards
 Put these in order: Somme, Marne, Passchendaele, Gallipoli, Verdun. ~~ Marne (1914), Gallipoli (1915), Verdun (from February 1916), Somme (from July 1916), Passchendaele (1917).
 Give the aims, cost and result of the Somme. ~~ Aims: break through and help Verdun. Cost: over a million losses. Result: about six miles gained.

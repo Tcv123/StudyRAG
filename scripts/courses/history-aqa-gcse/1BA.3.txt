@@ -85,6 +85,7 @@ E16 | The war ended mainly because of events inside Germany. | Inside: hunger, s
 E16 | The Russian Revolution was a great help to Germany. | Help: it ended the war in the east, brought land and grain, and freed about 50 divisions; Limits: up to a million men stayed to control the area; The grain was less than expected; Communist ideas spread to German workers; It pushed the Allies closer and gave Ludendorff false hope; Judgement: it gave Germany one last chance to win in 1918, but the chance was lost by the summer
 D4 | reasons why the Spring Offensive slowed down. | Food and ammunition could not be moved fast enough over the broken ground; Many of the best stormtroopers had been killed
 D4 | ways in which the USA helped the Allies. | It lent them large amounts of money; It sent about two million soldiers to France by the end of the war
+D4 | features of the Allied attack at Amiens in August 1918. | More than 400 tanks were used together with aircraft and artillery; It was a surprise, and thousands of German soldiers surrendered
 ## cards
 Give five reasons for Germany's defeat. ~~ Blockade, US entry, failure of the Spring Offensive, better Allied tactics and the loss of its allies.
 Put these in order: Amiens, Brest-Litovsk, US entry, armistice. ~~ US entry (April 1917), Brest-Litovsk (March 1918), Amiens (August 1918), armistice (November 1918).

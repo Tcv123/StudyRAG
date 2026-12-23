@@ -85,6 +85,7 @@ E16 | Rivalry over colonies was the main cause of tension before 1914. | Colonie
 E16 | The murder of Franz Ferdinand made war certain. | Yes: it gave Austria-Hungary a reason to attack Serbia and led to the blank cheque; No: there had been murders and crises before without a great war; Leaders had a month in which to stop it; Serbia accepted most demands; Long-term causes made it dangerous; Judgement: it made war likely because of tensions that were already there, but choices made in July made it certain
 D4 | features of the Schlieffen Plan. | The German army would go through Belgium to attack France quickly; It would then use the railways to move troops east to fight Russia
 D4 | reasons why France and Germany were enemies before 1914. | France had lost Alsace-Lorraine to Germany in 1871 and wanted it back; They quarrelled over control of Morocco
+D4 | actions taken by Germany in the July Crisis of 1914. | It promised to support Austria-Hungary in the blank cheque; It declared war on Russia and France and sent its army into Belgium
 ## cards
 What does MAIN stand for in the causes of the war? ~~ Militarism, Alliances, Imperialism and Nationalism.
 Give the order of the July Crisis. ~~ Murder (28 June), blank cheque (5 July), ultimatum (23 July), Austria attacks Serbia (28 July), Russia mobilises (30 July).
