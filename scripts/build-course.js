@@ -106,12 +106,12 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
   practice[id] = { name, questions: src.practice.flatMap(c => (cfg.expand ? cfg.expand(c).map(r => Object.assign(r, { at: c.at })) : [c])).map(c => {
     if (cfg.practice) { const at = c.at; c = cfg.practice(c, id); c.at = at; }
     need(c, 4);
-    const { audio } = c;
+    const { audio, modelAudio } = c;
     const [marks, command, q, ms] = c;
     once([q]);
     const [points, level] = ms.split(' @@ ');
     if (level && !cfg.levels[level]) throw new Error(`${c.at}: no level "${level}"`);
-    return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${cfg.levels[level]}` : ''), ...(audio && { audio }) };
+    return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${cfg.levels[level]}` : ''), ...(audio && { audio }), ...(modelAudio && { modelAudio }) };
   }) };
   const own = (src.cards || []).map(c => { need(c, 2); return c; });
   const rows = src.green.concat(src.amber).filter(c => !/of these|which one/i.test(c[0]));

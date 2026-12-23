@@ -1,0 +1,393 @@
+# Speaking
+## green
+How long is the preparation time before the speaking test? | About 15 minutes | About 5 minutes | About 30 minutes | About one hour
+Can you take notes into the speaking test? | Yes, notes from the preparation time | No, notes are never allowed | Yes, any notes made at home | Only a printed vocabulary list
+How many tasks are there in the role play? | Five | Two | Eight | Ten
+In the role play, what must you do at least once? | Ask a question | Tell a joke | Read a text | Use every tense
+How much of the whole GCSE is the speaking test worth? | 25% | 10% | 40% | 50%
+Who asks the questions in the speaking test? | A teacher | A computer | Another student | A recorded voice
+What should a role play answer be like? | Short, clear and with a verb | As long and detailed as possible | One single word with no verb | Written out in English first
+What should you do if you do not understand a question? | Ask in {NAME} for it to be repeated | Answer in English and move on | Stay silent until the next one | Leave the room and ask for help
+## green-fr
+[[say: Pouvez-vous répéter, s'il vous plaît ?]] What is the speaker asking? | Can you repeat, please? | Can you help me, please? | Can you wait, please? | Can you pay, please?
+[[say: Sur la première photo, il y a une famille.]] What does “sur la première photo” mean? | in the first photo | in the best photo | in the last photo | on the first floor
+[[say: Au fond, on voit des montagnes.]] What does “au fond” mean? | in the background | in front of us | on the left side | at the beginning
+[[say: Je pense qu'ils sont contents.]] What does the speaker think? | They are happy | They are tired | They are hungry | They are late
+[[say: À mon avis, c'est important.]] What does “à mon avis” mean? | in my opinion | on my way | in my town | for my family
+What does “parce que” help you to do? | Give a reason | Ask the time | Say goodbye | Count people
+Which question asks about price? | C'est combien ? | C'est où ? | C'est quand ? | C'est qui ?
+Which is the polite word for “you” with an adult? | vous | tu | toi | ton
+What does “à gauche” mean? | on the left | on the right | in the middle | straight on
+What does “je voudrais” mean? | I would like | I liked it | I would go | I can see
+What does “par exemple” mean? | for example | perhaps | for sure | by accident
+What does “en général” mean? | in general | in the army | in a hurry | in the end
+## green-es
+[[say: ¿Puede repetir, por favor?]] What is the speaker asking? | Can you repeat, please? | Can you help me, please? | Can you wait, please? | Can you pay, please?
+[[say: En la primera foto hay una familia.]] What does “en la primera foto” mean? | in the first photo | in the best photo | in the last photo | on the first floor
+[[say: Al fondo se ven montañas.]] What does “al fondo” mean? | in the background | in front of us | on the left side | at the beginning
+[[say: Creo que están contentos.]] What does the speaker think? | They are happy | They are tired | They are hungry | They are late
+[[say: En mi opinión, es importante.]] What does “en mi opinión” mean? | in my opinion | on my way | in my town | for my family
+What does “porque” help you to do? | Give a reason | Ask the time | Say goodbye | Count people
+Which question asks about price? | ¿Cuánto cuesta? | ¿Dónde está? | ¿Cuándo es? | ¿Quién es?
+Which is the polite word for “you” with an adult? | usted | tú | ti | tu
+What does “a la izquierda” mean? | on the left | on the right | in the middle | straight on
+What does “quisiera” mean? | I would like | I liked it | I would go | I can see
+What does “por ejemplo” mean? | for example | perhaps | for sure | by accident
+What does “en general” mean? | in general | in the army | in a hurry | in the end
+## green-de
+[[say: Können Sie das bitte wiederholen?]] What is the speaker asking? | Can you repeat, please? | Can you help me, please? | Can you wait, please? | Can you pay, please?
+[[say: Auf dem ersten Foto gibt es eine Familie.]] What does “auf dem ersten Foto” mean? | in the first photo | in the best photo | in the last photo | on the first floor
+[[say: Im Hintergrund sieht man Berge.]] What does “im Hintergrund” mean? | in the background | in front of us | on the left side | at the beginning
+[[say: Ich denke, sie sind glücklich.]] What does the speaker think? | They are happy | They are tired | They are hungry | They are late
+[[say: Meiner Meinung nach ist das wichtig.]] What does “meiner Meinung nach” mean? | in my opinion | on my way | in my town | for my family
+What does “weil” help you to do? | Give a reason | Ask the time | Say goodbye | Count people
+Which question asks about price? | Was kostet das? | Wo ist das? | Wann ist das? | Wer ist das?
+Which is the polite word for “you” with an adult? | Sie | du | dich | ihr
+What does “auf der linken Seite” mean? | on the left | on the right | in the middle | straight on
+What does “ich möchte” mean? | I would like | I liked it | I would go | I can see
+What does “zum Beispiel” mean? | for example | perhaps | for sure | by accident
+What does “im Allgemeinen” mean? | in general | in the army | in a hurry | in the end
+## amber
+In the role play card you see “Say one thing about your school”. What is enough? | One clear sentence with a verb | A list of all your school subjects | A paragraph with three tenses | One word, such as “school”
+What does the teacher do after you read the text aloud? | Asks questions linked to the text | Reads the same text back to you | Asks you to translate all of it | Gives you a mark on the spot
+You are not allowed to do one thing with the reading aloud text in the silent preparation time. What is it? | Read it aloud | Look at it | Make notes on it | Think about it
+What is the best way to make a conversation answer longer? | Add a reason and an example | Say the same thing again | Speak more slowly than usual | Add a sentence in English
+You make a mistake while you are speaking. What should you do? | Correct it quickly and carry on | Start the whole test again | Apologise in English | Stop and wait for the teacher
+Which answer about a photo is the best use of time? | Who is there, where they are, what they do | Only the colours of all the clothes | A long story about your holiday | The names of the people in English
+Why is it useful to talk about the past and the future in the conversation? | It shows a range of language | It makes the test much shorter | It stops the teacher asking more | It is easier than the present
+What does the “unprepared” part of the test mean? | You have not seen the questions before | You do not have to answer in full | You may answer some of it in English | You can use a dictionary for help
+## amber-fr
+Which question is right for “ask about opening times”? | À quelle heure ouvre le musée ? | Quelle heure est-il au musée ? | Le musée est ouvert hier ? | Où est ouvert le musée ?
+Which question is right for “ask if there is a discount”? | Est-ce qu'il y a une réduction ? | Est-ce que j'ai une réduction hier ? | Pourquoi il y a une réduction ? | Où est-ce que la réduction va ?
+Which answer best fits “Dites où vous voulez aller.”? | Je voudrais aller à la plage. | Je suis allé à la plage hier. | La plage est très belle. | Oui, j'aime beaucoup la plage.
+Which answer best fits “Qu'est-ce que tu as fait hier ?” | J'ai regardé un film. | Je regarde un film. | Je vais regarder un film. | Je regarderai un film.
+Which answer best fits “Qu'est-ce que tu vas faire ce week-end ?” | Je vais jouer au basket. | J'ai joué au basket. | Je jouais au basket. | Je joue au basket hier.
+Which sentence adds a reason? | J'aime le sport car c'est amusant. | J'aime le sport et la musique. | J'aime le sport le samedi matin. | J'aime le sport avec mes amis.
+Choose the right sentence for “There are three people in the photo”. | Il y a trois personnes sur la photo. | Il est trois personnes sur la photo. | Ils ont trois personnes la photo. | C'est trois personnes sur la photo.
+Choose the right sentence for “They are eating”. | Ils mangent. | Ils sont mangent. | Ils sont manger. | Ils manger.
+In which word is the last letter silent? | grand | avec | sac | chef
+Which word has the same final sound as “beau”? | gâteau | bleu | peur | bon
+Which two words are joined by a liaison sound? | les amis | les chats | les filles | les livres
+Which word starts with the same sound as the English word “shop”? | chien | quand | jeu | cinq
+## amber-es
+Which question is right for “ask about opening times”? | ¿A qué hora abre el museo? | ¿Qué hora es en el museo? | ¿El museo abrió mañana? | ¿Dónde abre la hora?
+Which question is right for “ask if there is a discount”? | ¿Hay algún descuento? | ¿Tengo un descuento ayer? | ¿Por qué hay descuento? | ¿Dónde va el descuento?
+Which answer best fits “Diga adónde quiere ir.”? | Me gustaría ir a la playa. | Fui a la playa ayer. | La playa es muy bonita. | Sí, me gusta mucho la playa.
+Which answer best fits “¿Qué hiciste ayer?” | Vi una película. | Veo una película. | Voy a ver una película. | Veré una película.
+Which answer best fits “¿Qué vas a hacer este fin de semana?” | Voy a jugar al baloncesto. | Jugué al baloncesto. | Jugaba al baloncesto. | Juego al baloncesto ayer.
+Which sentence adds a reason? | Me gusta el deporte porque es divertido. | Me gusta el deporte y también la música. | Me gusta el deporte los sábados por la mañana. | Me gusta el deporte con mis amigos.
+Choose the right sentence for “There are three people in the photo”. | Hay tres personas en la foto. | Están tres personas en la foto hay. | Son tres personas la foto. | Tienen tres personas en la foto.
+Choose the right sentence for “They are eating”. | Están comiendo. | Están comer. | Son comiendo. | Están comido.
+Which letter is silent in “hermano”? | h | r | n | o
+Which word starts with the same sound as “jugar”? | gente | gato | llave | yo
+Which word starts with the same sound as “vaca”? | barco | fama | casa | paso
+In which word is the last part said most strongly? | café | casa | libro | mesa
+## amber-de
+Which question is right for “ask about opening times”? | Wann öffnet das Museum? | Wie spät ist es im Museum? | Wo öffnet das Museum gestern? | Wer hat das Museum auf?
+Which question is right for “ask if there is a discount”? | Gibt es einen Rabatt? | Habe ich gestern Rabatt? | Warum gibt es Rabatt? | Wohin geht der Rabatt?
+Which answer best fits “Sagen Sie, wohin Sie fahren wollen.”? | Ich möchte zum Strand fahren. | Ich bin gestern zum Strand gefahren. | Der Strand ist sehr schön. | Ja, ich mag den Strand sehr.
+Which answer best fits “Was hast du gestern gemacht?” | Ich habe einen Film gesehen. | Ich sehe einen Film. | Ich werde einen Film sehen. | Ich möchte einen Film sehen.
+Which answer best fits “Was wirst du am Wochenende machen?” | Ich werde Basketball spielen. | Ich habe Basketball gespielt. | Ich spielte früher Basketball. | Ich spiele gestern Basketball.
+Which sentence adds a reason? | Ich mag Sport, weil er Spaß macht. | Ich mag Sport und auch Musik. | Ich mag Sport am Samstagmorgen. | Ich mag Sport mit meinen Freunden.
+Choose the right sentence for “There are three people in the photo”. | Es gibt drei Personen auf dem Foto. | Es ist drei Personen auf dem Foto. | Sie haben drei Personen das Foto. | Drei Personen gibt auf dem Foto.
+Choose the right sentence for “They are eating”. | Sie essen. | Sie sind essen. | Sie sind gegessen. | Sie isst.
+Which word starts with the same sound as the English word “van”? | Wasser | Vater | Zeit | Jahr
+Which word has the same vowel sound as “mein”? | zwei | vier | sieben | neu
+Which word starts with the same sound as “Schule”? | Stadt | See | Zug | Chor
+Which word ends with a “t” sound? | Hund | Mann | Buch | Film
+## red
+Which plan is best for a photo or picture task? | People, place, actions, then an opinion | One long sentence about the weather | A list of nouns without any verbs | A translation of the title of the photo
+Why can a very long role play answer lose marks? | Extra mistakes can make the message unclear | Long answers are always marked as wrong | The teacher must stop you after ten words | You are only allowed to use single words
+## red-fr
+Which reply gives the most developed answer to “Aimes-tu ton école ?” | Oui, car les profs sont gentils, mais je voudrais moins de devoirs. | Oui, j'aime beaucoup mon école parce que j'aime beaucoup mon école. | Oui, mon école est une école et elle est dans ma ville, voilà. | Oui, beaucoup, beaucoup, beaucoup, et mes amis aussi, beaucoup.
+Which reply corrects itself naturally? | Je suis allé, pardon, nous sommes allés au parc. | Je suis allé, sorry, I mean we, au parc. | Je suis allé, non, stop, encore une fois. | Je suis allé, je ne sais pas, au parc.
+Which question is correct for “Ask your friend about their future plans”? | Qu'est-ce que tu vas faire plus tard ? | Qu'est-ce que tu as fait plus tard ? | Qu'est-ce que tu faisais plus tard ? | Qu'est-ce que tu fais hier plus tard ?
+Which sentence is best to guess what someone in a photo feels? | Elle a l'air triste. | Elle a triste. | Elle regarde l'air. | Elle fait triste.
+In “ils ont”, what sound joins the two words? | z | t | n | s
+In which pair do both words end with the same sound? | parlé and parler | parle and parlé | petit and petite | grand and grande
+Which phrase gives you time to think? | C'est une bonne question. | C'est la bonne réponse. | C'est une bonne journée. | C'est bon marché.
+Which sentence compares the two photos? | Contrairement à la première photo, ici il fait beau. | Sur la première photo, il y a un garçon et un chien. | Sur la deuxième photo, il y a une fille et un chat. | La photo est très belle et je l'aime beaucoup.
+## red-es
+Which reply gives the most developed answer to “¿Te gusta tu instituto?” | Sí, porque los profesores son simpáticos, pero quisiera menos deberes. | Sí, me gusta mucho mi instituto porque me gusta mucho mi instituto. | Sí, mi instituto es un instituto y está en mi ciudad, ya está. | Sí, mucho, mucho, mucho, y a mis amigos también, mucho.
+Which reply corrects itself naturally? | Fui, perdón, fuimos al parque. | Fui, sorry, I mean we, al parque. | Fui, no, stop, otra vez. | Fui, no sé, al parque.
+Which question is correct for “Ask your friend about their future plans”? | ¿Qué vas a hacer en el futuro? | ¿Qué hiciste en el futuro? | ¿Qué hacías en el futuro? | ¿Qué haces ayer en el futuro?
+Which sentence is best to guess what someone in a photo feels? | Parece triste. | Tiene triste. | Mira triste ella. | Es parecer triste.
+Where is the strong part of the word “hablan”? | hab | lan | both parts | neither part
+Which word has the same first sound as “cinco” in Spain? | zapato | casa | queso | sopa
+Which phrase gives you time to think? | Es una buena pregunta. | Es la respuesta correcta. | Es un buen día. | Es muy barato.
+Which sentence compares the two photos? | A diferencia de la primera foto, aquí hace buen tiempo. | En la primera foto hay un chico y un perro. | En la segunda foto hay una chica y un gato. | La foto es muy bonita y me gusta mucho.
+## red-de
+Which reply gives the most developed answer to “Magst du deine Schule?” | Ja, weil die Lehrer nett sind, aber ich möchte weniger Hausaufgaben. | Ja, ich mag meine Schule sehr, weil ich meine Schule sehr mag. | Ja, meine Schule ist eine Schule und sie ist in meiner Stadt. | Ja, sehr, sehr, sehr, und meine Freunde auch, sehr.
+Which reply corrects itself naturally? | Ich bin, Entschuldigung, wir sind in den Park gegangen. | Ich bin, sorry, I mean we, in den Park gegangen. | Ich bin, nein, stopp, noch einmal, Park. | Ich bin, keine Ahnung, in den Park gegangen.
+Which question is correct for “Ask your friend about their future plans”? | Was wirst du später machen? | Was hast du später gemacht? | Was machtest du später? | Was machst du gestern später?
+Which sentence is best to guess what someone in a photo feels? | Sie sieht traurig aus. | Sie sieht traurig. | Sie hat traurig aus. | Sie macht traurig aus.
+How does the “g” sound at the end of “Tag”? | Like k | Like g | Like f | Silent
+Which pair shows two different vowel sounds? | schon and schön | Vater and Fahrer | mein and dein | vier and Bier
+Which phrase gives you time to think? | Das ist eine gute Frage. | Das ist die richtige Antwort. | Das ist ein guter Tag. | Das ist sehr billig.
+Which sentence compares the two photos? | Anders als auf dem ersten Foto ist das Wetter hier schön. | Auf dem ersten Foto gibt es einen Jungen und einen Hund. | Auf dem zweiten Foto gibt es ein Mädchen und eine Katze. | Das Foto ist sehr schön und ich mag es sehr.
+## rules
+What are the parts of the speaking test? | {Role play, reading aloud with four questions, and photo card with conversation||Read aloud with two questions, role play, and picture task with questions and conversation}
+How long is the speaking test? | 7 to 9 minutes at Foundation, 10 to 12 minutes at Higher
+How should you use the preparation time? | Role play answers first, then notes for the photos, then the sounds in the reading text.
+What makes a good role play answer? | One clear sentence with a verb that does exactly what the task says.
+How many questions do you ask in the role play? | {One, at both tiers||One at Foundation and two at Higher}
+What order works well for describing a photo? | Who, where, what they are doing, what they look like, your opinion
+What is the PEEL idea for conversation answers? | Make a point, explain it with a reason, give an example, then link to a past or future plan.
+What should you do before you read aloud? | Find the hard words, the silent letters and the places to pause.
+How can you practise speaking alone? | Record yourself on your phone, listen back, and compare with a model answer.
+Which three time frames should a Higher conversation include? | Past, present and future
+What should you do if your mind goes blank? | Use a thinking phrase, then say something simple that you do know.
+What does the teacher do if you do not understand? | They can repeat the question if you ask in {NAME}, but they cannot translate it.
+## rules-fr
+Say “Can you repeat, please?” in French. | Pouvez-vous répéter, s'il vous plaît ?
+Say “In the photo there is …” in French. | Sur la photo, il y a …
+Say “In the foreground” and “in the background” in French. | Au premier plan; à l'arrière-plan (or au fond)
+Say “They look happy” in French. | Ils ont l'air contents.
+Say “Personally, I think that …” in French. | Personnellement, je pense que …
+Say “It depends” in French. | Ça dépend.
+Say “That is a good question” in French. | C'est une bonne question.
+Say “On the other hand” in French. | Par contre
+## rules-es
+Say “Can you repeat, please?” in Spanish. | ¿Puede repetir, por favor?
+Say “In the photo there is …” in Spanish. | En la foto hay …
+Say “In the foreground” and “in the background” in Spanish. | En primer plano; al fondo
+Say “They look happy” in Spanish. | Parecen contentos.
+Say “Personally, I think that …” in Spanish. | Personalmente, creo que …
+Say “It depends” in Spanish. | Depende.
+Say “That is a good question” in Spanish. | Es una buena pregunta.
+Say “On the other hand” in Spanish. | Por otro lado
+## rules-de
+Say “Can you repeat, please?” in German. | Können Sie das bitte wiederholen?
+Say “In the photo there is …” in German. | Auf dem Foto gibt es …
+Say “In the foreground” and “in the background” in German. | Im Vordergrund; im Hintergrund
+Say “They look happy” in German. | Sie sehen glücklich aus.
+Say “Personally, I think that …” in German. | Ich persönlich denke, dass …
+Say “It depends” in German. | Es kommt darauf an.
+Say “That is a good question” in German. | Das ist eine gute Frage.
+Say “On the other hand” in German. | Andererseits
+## tr
+In the photo I can see two girls. | Sur la photo, je vois deux filles. | En la foto veo a dos chicas. | Auf dem Foto sehe ich zwei Mädchen.
+They are in a park. | Elles sont dans un parc. | Están en un parque. | Sie sind in einem Park.
+On the left there is a man. | À gauche, il y a un homme. | A la izquierda hay un hombre. | Links gibt es einen Mann.
+On the right there is a table. | À droite, il y a une table. | A la derecha hay una mesa. | Rechts gibt es einen Tisch.
+The woman is wearing a black coat. | La femme porte un manteau noir. | La mujer lleva un abrigo negro. | Die Frau trägt einen schwarzen Mantel.
+He is talking on the phone. | Il parle au téléphone. | Está hablando por teléfono. | Er spricht am Telefon.
+The weather is good. | Il fait beau. | Hace buen tiempo. | Das Wetter ist schön.
+I think they are friends. | Je pense que ce sont des amis. | Creo que son amigos. | Ich denke, sie sind Freunde.
+It is perhaps summer. | C'est peut-être l'été. | Quizás es verano. | Es ist vielleicht Sommer.
+What time does it start? | Ça commence à quelle heure ? | ¿A qué hora empieza? | Wann beginnt es?
+How much does it cost? | Ça coûte combien ? | ¿Cuánto cuesta? | Was kostet das?
+Is there a café near here? | Il y a un café près d'ici ? | ¿Hay una cafetería cerca de aquí? | Gibt es hier in der Nähe ein Café?
+What do you do at the weekend? | Qu'est-ce que tu fais le week-end ? | ¿Qué haces los fines de semana? | Was machst du am Wochenende?
+Do you like sport? | Tu aimes le sport ? | ¿Te gusta el deporte? | Magst du Sport?
+I would like two tickets. | Je voudrais deux billets. | Quisiera dos entradas. | Ich möchte zwei Karten.
+I am looking for the station. | Je cherche la gare. | Busco la estación. | Ich suche den Bahnhof.
+I have been here for two days. | Je suis ici depuis deux jours. | Estoy aquí desde hace dos días. | Ich bin seit zwei Tagen hier.
+I have a problem with my room. | J'ai un problème avec ma chambre. | Tengo un problema con mi habitación. | Ich habe ein Problem mit meinem Zimmer.
+I agree with you. | Je suis d'accord avec toi. | Estoy de acuerdo contigo. | Ich stimme dir zu.
+I do not know, but I think so. | Je ne sais pas, mais je pense que oui. | No lo sé, pero creo que sí. | Ich weiß es nicht, aber ich glaube schon.
+I like it because it is relaxing. | J'aime ça parce que c'est relaxant. | Me gusta porque es relajante. | Ich mag das, weil es entspannend ist.
+For example, last week I went swimming. | Par exemple, la semaine dernière, j'ai fait de la natation. | Por ejemplo, la semana pasada hice natación. | Zum Beispiel bin ich letzte Woche schwimmen gegangen.
+When I was younger, I played with my brother. | Quand j'étais plus jeune, je jouais avec mon frère. | Cuando era más joven, jugaba con mi hermano. | Als ich jünger war, habe ich mit meinem Bruder gespielt.
+In the future I would like to live abroad. | À l'avenir, je voudrais habiter à l'étranger. | En el futuro me gustaría vivir en el extranjero. | In der Zukunft möchte ich im Ausland leben.
+It is better than before. | C'est mieux qu'avant. | Es mejor que antes. | Es ist besser als früher.
+The advantage is that it is free. | L'avantage, c'est que c'est gratuit. | La ventaja es que es gratis. | Der Vorteil ist, dass es kostenlos ist.
+The problem is that it is dangerous. | Le problème, c'est que c'est dangereux. | El problema es que es peligroso. | Das Problem ist, dass es gefährlich ist.
+What do you think of it? | Qu'est-ce que tu en penses ? | ¿Qué piensas? | Was denkst du darüber?
+## w-green
+> plain | 3 | Describe
+en Describe three things that you should do in the preparation time for the speaking test.
+* a | write a short sentence with a verb for each role play task
+* a | note who, where, what and an opinion for the photos
+* a | look for hard words and silent letters in the reading aloud text
+> plain | 4 | Give
+en Give four things that you can say about any photo.
+* a | who the people are and how many there are
+* a | where they are
+* a | what they are doing or wearing
+* a | your opinion of the photo or how they feel
+> write | 5 | Answer | SP
+en Speaking question: do you prefer to go out with friends or stay at home? Write what you would say in {NAME}. Use two or three sentences and give a reason.
+fr Je préfère sortir avec mes amis parce que c'est plus amusant. Par exemple, le samedi, nous allons au cinéma ou au parc. Quand il pleut, j'aime aussi rester à la maison.
+es Prefiero salir con mis amigos porque es más divertido. Por ejemplo, los sábados vamos al cine o al parque. Cuando llueve, también me gusta quedarme en casa.
+de Ich gehe lieber mit meinen Freunden aus, weil es mehr Spaß macht. Am Samstag gehen wir zum Beispiel ins Kino oder in den Park. Wenn es regnet, bleibe ich auch gern zu Hause.
+> write | 5 | Answer | SP
+en Speaking question: what is a typical school day like for you? Write what you would say in {NAME}. Use two or three sentences.
+fr Je vais au collège en bus et les cours commencent à neuf heures. À midi, je mange à la cantine avec mes amis. L'après-midi, j'ai souvent maths, ce que je trouve difficile.
+es Voy al instituto en autobús y las clases empiezan a las nueve. Al mediodía como en el comedor con mis amigos. Por la tarde muchas veces tengo matemáticas, que me parecen difíciles.
+de Ich fahre mit dem Bus zur Schule und der Unterricht beginnt um neun Uhr. Mittags esse ich mit meinen Freunden in der Kantine. Am Nachmittag habe ich oft Mathe, und das finde ich schwierig.
+## w-amber
+> write | 5 | Answer | SP
+en Speaking question: what did you do last weekend? Write what you would say in {NAME}. Use past tenses and give an opinion.
+fr Samedi, je suis allé en ville avec ma sœur et nous avons acheté des vêtements. Dimanche, j'ai fait mes devoirs. C'était un bon week-end, mais trop court !
+es El sábado fui al centro con mi hermana y compramos ropa. El domingo hice mis deberes. Fue un buen fin de semana, ¡pero demasiado corto!
+de Am Samstag bin ich mit meiner Schwester in die Stadt gefahren und wir haben Kleidung gekauft. Am Sonntag habe ich meine Hausaufgaben gemacht. Es war ein gutes Wochenende, aber zu kurz!
+> write | 5 | Answer | SP
+en Speaking question: what would you like to change in your town? Write what you would say in {NAME}. Give a reason.
+fr Je voudrais avoir plus de pistes cyclables, parce qu'il y a trop de voitures. À mon avis, le bus devrait être gratuit pour les jeunes. Comme ça, l'air serait plus propre.
+es Me gustaría tener más carriles bici, porque hay demasiados coches. En mi opinión, el autobús debería ser gratis para los jóvenes. Así el aire estaría más limpio.
+de Ich hätte gern mehr Radwege, weil es zu viele Autos gibt. Meiner Meinung nach sollte der Bus für junge Leute kostenlos sein. Dann wäre die Luft sauberer.
+> say | 10 | Role play | RP
+en Role play: you are at a tourist office in a {NAME}-speaking country. Write what you would say in {NAME}. Use a verb each time.
+- Say what you want to visit.
+- Say when you want to go.
+- Give one detail about your group.
+- Say how you want to travel.
+- Ask a question about the price.
+fr Je voudrais visiter le château. / Je voudrais y aller demain matin. / Nous sommes quatre personnes. / Nous voulons prendre le bus. / Combien coûte l'entrée ?
+es Quisiera visitar el castillo. / Quiero ir mañana por la mañana. / Somos cuatro personas. / Queremos coger el autobús. / ¿Cuánto cuesta la entrada?
+de Ich möchte das Schloss besuchen. / Ich möchte morgen früh gehen. / Wir sind vier Personen. / Wir wollen mit dem Bus fahren. / Was kostet der Eintritt?
+> plain | 4 | Explain
+en Explain how to turn a short speaking answer such as “I like music” into a high-mark answer.
+* a | add a reason with “because”
+* a | give an example or a detail, such as what, when or who with
+* a | use another tense, such as something you did or will do
+* a | add a different point of view or a comparison
+## w-red
+> write | 10 | Answer | SP
+en Speaking question: do you think that mobile phones should be banned in schools? Write what you would say in {NAME}. Give reasons for and against, and use at least two tenses.
+fr À mon avis, on devrait interdire les portables en classe, parce que les élèves ne se concentrent pas. L'année dernière, un ami a reçu de mauvaises notes à cause de son téléphone. Par contre, un portable peut être utile pour chercher des informations. Je pense donc qu'on pourrait l'utiliser seulement quand le professeur est d'accord. Si j'étais directeur, je choisirais cette règle.
+es En mi opinión, se deberían prohibir los móviles en clase, porque los alumnos no se concentran. El año pasado un amigo sacó malas notas por culpa de su teléfono. Por otro lado, un móvil puede ser útil para buscar información. Creo que se podría usar solo cuando el profesor esté de acuerdo. Si yo fuera director, elegiría esa regla.
+de Meiner Meinung nach sollte man Handys im Unterricht verbieten, weil die Schüler sich nicht konzentrieren. Letztes Jahr hat ein Freund wegen seines Handys schlechte Noten bekommen. Andererseits kann ein Handy nützlich sein, wenn man Informationen sucht. Ich denke, man könnte es nur benutzen, wenn der Lehrer zustimmt. Wenn ich Direktor wäre, würde ich diese Regel wählen.
+> write | 10 | Describe | PC
+en Imagine two photos. In the first, a family is having a picnic in the countryside. In the second, young people are waiting for a train in a big city. Write what you would say in {NAME} about both photos.
+fr Sur la première photo, il y a une famille à la campagne. Ils font un pique-nique sous un arbre et il fait beau. Le père donne du pain à sa fille, qui porte un chapeau blanc. Je pense qu'ils sont en vacances, car ils ont l'air contents. Sur la deuxième photo, quatre jeunes attendent le train dans une grande gare. Un garçon regarde son portable et une fille porte un sac à dos. Contrairement à la première photo, il y a beaucoup de monde et tout le monde a l'air fatigué.
+es En la primera foto hay una familia en el campo. Están haciendo un picnic debajo de un árbol y hace buen tiempo. El padre le da pan a su hija, que lleva un sombrero blanco. Creo que están de vacaciones, porque parecen contentos. En la segunda foto, cuatro jóvenes esperan el tren en una estación grande. Un chico mira su móvil y una chica lleva una mochila. A diferencia de la primera foto, hay mucha gente y todos parecen cansados.
+de Auf dem ersten Foto gibt es eine Familie auf dem Land. Sie machen ein Picknick unter einem Baum und das Wetter ist schön. Der Vater gibt seiner Tochter Brot, und sie trägt einen weißen Hut. Ich denke, sie haben Urlaub, denn sie sehen glücklich aus. Auf dem zweiten Foto warten vier junge Leute in einem großen Bahnhof auf den Zug. Ein Junge schaut auf sein Handy und ein Mädchen trägt einen Rucksack. Anders als auf dem ersten Foto gibt es viele Menschen und alle sehen müde aus.
+## practice
+> aloud | {5||8} | Read aloud
+en (Foundation)
+fr Mon meilleur ami s'appelle Louis. Il a quinze ans et il habite près de chez moi. Nous allons au collège ensemble. Le week-end, nous jouons au tennis. Il est toujours drôle.
+es Mi mejor amigo se llama Luis. Tiene quince años y vive cerca de mi casa. Vamos juntos al instituto. Los fines de semana jugamos al tenis. Siempre es divertido.
+de Mein bester Freund heißt Lukas. Er ist fünfzehn Jahre alt und wohnt in meiner Nähe. Wir gehen zusammen zur Schule. Am Wochenende spielen wir Tennis. Er ist immer lustig.
+> aloud | {5||8} | Read aloud
+en (Foundation)
+fr J'habite dans une petite ville. Il y a un parc, une piscine et deux cinémas. J'aime bien ma rue parce qu'elle est calme. Le samedi, je vais au marché avec ma mère.
+es Vivo en una ciudad pequeña. Hay un parque, una piscina y dos cines. Me gusta mi calle porque es tranquila. Los sábados voy al mercado con mi madre.
+de Ich wohne in einer kleinen Stadt. Es gibt einen Park, ein Schwimmbad und zwei Kinos. Ich mag meine Straße, weil sie ruhig ist. Am Samstag gehe ich mit meiner Mutter zum Markt.
+> aloud | {5||8} | Read aloud
+en (Foundation)
+fr Le matin, je bois un jus d'orange et je mange du pain. À midi, je prends souvent une salade. Je ne mange pas de viande. Le soir, mon père fait la cuisine et c'est délicieux.
+es Por la mañana bebo un zumo de naranja y como pan. Al mediodía muchas veces tomo una ensalada. No como carne. Por la noche mi padre cocina y está delicioso.
+de Am Morgen trinke ich Orangensaft und esse Brot. Mittags esse ich oft einen Salat. Ich esse kein Fleisch. Am Abend kocht mein Vater und es schmeckt sehr gut.
+> aloud | {5||8} | Read aloud
+en (Higher)
+fr Aujourd'hui, beaucoup de jeunes s'intéressent à l'environnement. Dans mon collège, nous avons créé un petit jardin où nous cultivons des légumes. Avant, on jetait trop de nourriture à la cantine, mais maintenant on essaie de tout manger. Je crois que chaque geste compte, même les plus simples.
+es Hoy muchos jóvenes se interesan por el medio ambiente. En mi instituto hemos creado un pequeño jardín donde cultivamos verduras. Antes se tiraba demasiada comida en el comedor, pero ahora intentamos comerlo todo. Creo que cada acción cuenta, incluso las más sencillas.
+de Heute interessieren sich viele junge Leute für die Umwelt. In meiner Schule haben wir einen kleinen Garten, wo wir Gemüse pflanzen. Früher hat man in der Kantine zu viel Essen weggeworfen, aber jetzt versuchen wir, alles zu essen. Ich glaube, dass jede kleine Sache zählt, auch wenn sie einfach ist.
+> aloud | {5||8} | Read aloud
+en (Higher)
+fr L'été dernier, ma sœur aînée a travaillé dans un hôtel au bord de la mer. Elle devait se lever très tôt, mais elle a rencontré des gens de plusieurs pays. Grâce à ce travail, elle parle mieux anglais. Moi, je voudrais faire la même chose quand j'aurai dix-huit ans.
+es El verano pasado mi hermana mayor trabajó en un hotel cerca del mar. Tenía que levantarse muy temprano, pero conoció a gente de varios países. Gracias a ese trabajo habla mejor inglés. A mí me gustaría hacer lo mismo cuando tenga dieciocho años.
+de Letzten Sommer hat meine ältere Schwester in einem Hotel am Meer gearbeitet. Sie musste sehr früh aufstehen, aber sie hat Leute aus vielen Ländern getroffen. Durch diese Arbeit spricht sie besser Englisch. Ich möchte das Gleiche machen, wenn ich achtzehn bin.
+> say | 10 | Role play | RP
+en Speaking: role play. You are talking to a new friend in a {NAME}-speaking country. Say your answers aloud, then write them in {NAME}. (Foundation)
+- Say where you live.
+- Say one thing about your family.
+- Say what you do at the weekend.
+- Give one opinion about your town.
+- Ask your friend a question about their hobbies.
+fr J'habite en Angleterre. / J'ai deux frères. / Je joue au foot. / Ma ville est belle. / Tu aimes la musique ?
+es Vivo en Inglaterra. / Tengo dos hermanos. / Juego al fútbol. / Mi ciudad es bonita. / ¿Te gusta la música?
+de Ich wohne in England. / Ich habe zwei Brüder. / Ich spiele Fußball. / Meine Stadt ist schön. / Magst du Musik?
+> say | 10 | Role play | RP
+en Speaking: role play. You are in a café. Say your answers aloud, then write them in {NAME}. (Foundation)
+- Say what you want to eat.
+- Say what you want to drink.
+- Say how many people there are.
+- Say where you want to sit.
+- Ask a question about the toilets.
+fr Je voudrais une salade. / Je voudrais de l'eau. / Nous sommes trois. / Je préfère la table dehors. / Où sont les toilettes ?
+es Quisiera una ensalada. / Quisiera agua. / Somos tres. / Prefiero la mesa de fuera. / ¿Dónde están los servicios?
+de Ich möchte einen Salat. / Ich möchte Wasser. / Wir sind drei Personen. / Ich möchte draußen sitzen. / Wo sind die Toiletten?
+> say | 10 | Role play | RP
+en Speaking: role play. You are talking to a friend about school. Say your answers aloud, then write them in {NAME}. (Foundation)
+- Say your favourite subject.
+- Give a reason.
+- Say when school starts.
+- Say one thing about your uniform.
+- Ask your friend a question about school.
+fr Ma matière préférée est l'histoire. / Le prof est drôle. / L'école commence à neuf heures. / Je porte une veste bleue. / Tu aimes ton école ?
+es Mi asignatura favorita es la historia. / El profesor es divertido. / Las clases empiezan a las nueve. / Llevo una chaqueta azul. / ¿Te gusta tu instituto?
+de Mein Lieblingsfach ist Geschichte. / Der Lehrer ist lustig. / Die Schule beginnt um neun Uhr. / Ich trage eine blaue Jacke. / Magst du deine Schule?
+> say | 10 | Role play | RP
+en Speaking: role play. You are in a hotel. Say your answers aloud, then write them in {NAME}. (Higher)
+- Say that you booked a room.
+- Say how long you are staying.
+- Describe a problem with the room.
+- Say what you want.
+- Ask a question about breakfast.
+fr J'ai réservé une chambre. / Je reste trois nuits. / La douche ne marche pas. / Je voudrais une autre chambre. / À quelle heure est le petit-déjeuner ?
+es He reservado una habitación. / Me quedo tres noches. / La ducha no funciona. / Quisiera otra habitación. / ¿A qué hora es el desayuno?
+de Ich habe ein Zimmer reserviert. / Ich bleibe drei Nächte. / Die Dusche funktioniert nicht. / Ich möchte ein anderes Zimmer. / Wann gibt es Frühstück?
+> say | 10 | Role play | RP
+en Speaking: role play. You are talking to a friend about the environment. Say your answers aloud, then write them in {NAME}. (Higher)
+- Say what you do for the environment.
+- Say one problem in your area.
+- Say what you did recently to help.
+- Give one opinion about cars in cities.
+- Ask your friend what they are going to do in future.
+fr Je recycle le papier. / Il y a trop de déchets dans la rue. / J'ai ramassé des bouteilles au parc. / Il y a trop de voitures en ville. / Qu'est-ce que tu vas faire à l'avenir ?
+es Reciclo el papel. / Hay demasiada basura en la calle. / Recogí botellas en el parque. / Hay demasiados coches en la ciudad. / ¿Qué vas a hacer en el futuro?
+de Ich recycle Papier. / Es gibt zu viel Müll auf der Straße. / Ich habe im Park Flaschen gesammelt. / Es gibt zu viele Autos in der Stadt. / Was wirst du in der Zukunft machen?
+> say | 10 | Role play | RP
+en Speaking: role play. You are at a sports centre. Say your answers aloud, then write them in {NAME}. (Higher)
+- Say which activity you want to do.
+- Say how often you do sport.
+- Say what you did last week.
+- Say why sport is important.
+- Ask a question about the price for students.
+fr Je voudrais faire de la natation. / Je fais du sport deux fois par semaine. / La semaine dernière, j'ai joué au tennis. / C'est bon pour la santé. / C'est combien pour les étudiants ?
+es Me gustaría hacer natación. / Hago deporte dos veces a la semana. / La semana pasada jugué al tenis. / Es bueno para la salud. / ¿Cuánto cuesta para los estudiantes?
+de Ich möchte schwimmen gehen. / Ich mache zweimal pro Woche Sport. / Letzte Woche habe ich Tennis gespielt. / Es ist gut für die Gesundheit. / Was kostet es für Schüler?
+> write | {5||8} | {Photo card||Picture task} | PC
+en Speaking: imagine {these two photos||this picture}. {In the first, a girl is reading in a library. In the second, two boys are playing football in the rain.||Two boys are playing football in the rain, and people are watching.} Say what you can see, then write it in {NAME}.
+fr {Sur la première photo, une fille lit un livre dans une bibliothèque. Elle est assise et porte des lunettes. Je pense qu'elle étudie pour un examen. Sur la deuxième photo, deux garçons jouent au foot sous la pluie. Ils sont sales, mais ils ont l'air heureux.||Sur la photo, il y a deux garçons qui jouent au foot. Il pleut et ils sont sales, mais ils ont l'air heureux. Au fond, des gens regardent le match. Le garçon à gauche porte un short rouge. Je pense que c'est l'hiver.}
+es {En la primera foto, una chica lee un libro en una biblioteca. Está sentada y lleva gafas. Creo que estudia para un examen. En la segunda foto, dos chicos juegan al fútbol bajo la lluvia. Están sucios, pero parecen felices.||En la foto hay dos chicos que juegan al fútbol. Llueve y están sucios, pero parecen felices. Al fondo, unas personas miran el partido. El chico de la izquierda lleva pantalones cortos rojos. Creo que es invierno.}
+de {Auf dem ersten Foto liest ein Mädchen ein Buch in einer Bibliothek. Sie sitzt und trägt eine Brille. Ich denke, sie lernt für eine Prüfung. Auf dem zweiten Foto spielen zwei Jungen im Regen Fußball. Sie sind schmutzig, aber sie sehen glücklich aus.||Auf dem Foto spielen zwei Jungen Fußball. Es regnet und sie sind schmutzig, aber sie sehen glücklich aus. Im Hintergrund sehen Leute das Spiel. Der Junge links trägt eine rote Hose. Ich denke, es ist Winter.}
+> write | {5||8} | {Photo card||Picture task} | PC
+en Speaking: imagine {these two photos||this picture}. {In the first, a family is cooking together. In the second, friends are eating pizza in a park.||A family is cooking together in a kitchen.} Say what you can see, then write it in {NAME}.
+fr {Sur la première photo, une famille fait la cuisine ensemble. La mère coupe des légumes et le fils prépare une salade. Sur la deuxième photo, des amis mangent une pizza dans un parc. Il fait beau et ils rient. Je préfère la deuxième photo, car j'aime manger dehors.||Sur la photo, il y a une famille dans une cuisine. La mère coupe des légumes et le fils prépare une salade. À droite, une petite fille boit du lait. Ils parlent et ils ont l'air contents. À mon avis, c'est important de cuisiner ensemble.}
+es {En la primera foto, una familia cocina en casa. La madre corta verduras y el hijo prepara una ensalada. En la segunda foto, unos amigos comen pizza en un parque. Hace buen tiempo y se ríen. Prefiero la segunda foto, porque me gusta comer fuera.||En la foto hay una familia en una cocina. La madre corta verduras y el hijo prepara una ensalada. A la derecha, una niña bebe leche. Hablan y parecen contentos. En mi opinión, es importante cocinar juntos.}
+de {Auf dem ersten Foto kocht eine Familie zusammen. Die Mutter schneidet Gemüse und der Sohn macht einen Salat. Auf dem zweiten Foto essen Freunde Pizza in einem Park. Das Wetter ist schön und sie lachen. Ich mag das zweite Foto lieber, weil ich gern draußen esse.||Auf dem Foto gibt es eine Familie in einer Küche. Die Mutter schneidet Gemüse und der Sohn macht einen Salat. Rechts trinkt ein kleines Mädchen Milch. Sie sprechen und sehen glücklich aus. Meiner Meinung nach ist es wichtig, zusammen zu kochen.}
+> write | {5||8} | {Photo card||Picture task} | PC
+en Speaking: imagine {these two photos||this picture}. {In the first, a singer is on a stage. In the second, a girl is making a video in her bedroom.||A singer is on a stage in front of a lot of people.} Say what you can see, then write it in {NAME}.
+fr {Sur la première photo, un chanteur est sur scène devant beaucoup de gens. Il porte une chemise blanche et il chante bien, je pense. Sur la deuxième photo, une fille fait une vidéo dans sa chambre. Elle sourit et parle à son portable. Elle veut peut-être devenir célèbre.||Sur la photo, un chanteur est sur scène devant beaucoup de gens. Il porte une chemise blanche et il joue de la guitare. Les gens dansent et prennent des photos. C'est le soir. Je pense que le concert est génial.}
+es {En la primera foto, un cantante está en el escenario delante de mucha gente. Lleva una camisa blanca y creo que canta bien. En la segunda foto, una chica hace un vídeo en su dormitorio. Sonríe y habla a su móvil. Quizás quiere ser famosa.||En la foto, un cantante está en el escenario delante de mucha gente. Lleva una camisa blanca y toca la guitarra. La gente baila y saca fotos. Es de noche. Creo que el concierto es genial.}
+de {Auf dem ersten Foto steht ein Sänger auf der Bühne vor vielen Leuten. Er trägt ein weißes Hemd und ich denke, er singt gut. Auf dem zweiten Foto macht ein Mädchen in ihrem Zimmer ein Video. Sie lacht und spricht mit ihrem Handy. Vielleicht will sie berühmt werden.||Auf dem Foto steht ein Sänger auf der Bühne vor vielen Leuten. Er trägt ein weißes Hemd und spielt Gitarre. Die Leute tanzen und machen Fotos. Es ist Abend. Ich denke, das Konzert ist toll.}
+> write | 5 | Answer | SP
+en Speaking question: what do you do to stay healthy? Say your answer aloud, then write it in {NAME}.
+fr Je fais du sport trois fois par semaine et je mange beaucoup de fruits. Avant, je buvais trop de coca, mais j'ai arrêté. J'essaie aussi de dormir huit heures.
+es Hago deporte tres veces a la semana y como mucha fruta. Antes bebía demasiados refrescos, pero lo dejé. También intento dormir ocho horas.
+de Ich mache dreimal pro Woche Sport und esse viel Obst. Früher habe ich zu viel Cola getrunken, aber jetzt nicht mehr. Ich versuche auch, acht Stunden zu schlafen.
+> write | 5 | Answer | SP
+en Speaking question: how do you celebrate your birthday? Say your answer aloud, then write it in {NAME}.
+fr D'habitude, je mange un gâteau avec ma famille. L'année dernière, je suis allé au bowling avec mes copains et c'était super. Cette année, je vais faire une petite fête.
+es Normalmente como una tarta con mi familia. El año pasado fui a la bolera con mis amigos y fue genial. Este año voy a hacer una fiesta pequeña.
+de Normalerweise esse ich mit meiner Familie Kuchen. Letztes Jahr bin ich mit meinen Freunden bowlen gegangen und es war super. Dieses Jahr werde ich eine kleine Party machen.
+> write | 5 | Answer | SP
+en Speaking question: what are the good and bad sides of social media? Say your answer aloud, then write it in {NAME}.
+fr L'avantage, c'est qu'on peut rester en contact avec ses amis. Par contre, certaines personnes sont méchantes en ligne. Personnellement, je passe une heure par jour sur les réseaux sociaux, et c'est assez.
+es La ventaja es que puedes estar en contacto con tus amigos. Por otro lado, algunas personas son crueles en línea. Personalmente, paso una hora al día en las redes sociales, y es suficiente.
+de Der Vorteil ist, dass man mit Freunden in Kontakt bleiben kann. Andererseits sind manche Leute online gemein. Ich persönlich bin eine Stunde am Tag in den sozialen Medien, und das ist genug.
+> write | 5 | Answer | SP
+en Speaking question: what would your ideal holiday be? Say your answer aloud, then write it in {NAME}.
+fr Mes vacances idéales seraient au bord de la mer avec mes amis. On nagerait tous les jours et on mangerait des glaces. J'aimerais aussi visiter une ville historique, car j'adore les vieux bâtiments.
+es Mis vacaciones ideales serían en la costa con mis amigos. Nadaríamos todos los días y comeríamos helados. También me gustaría visitar una ciudad histórica, porque me encantan los edificios antiguos.
+de Mein idealer Urlaub wäre am Meer mit meinen Freunden. Wir würden jeden Tag schwimmen und Eis essen. Ich würde auch gern eine historische Stadt besuchen, weil ich alte Gebäude liebe.
+> listen | 4 | Listen
+fr Tu fais du sport ? Quel est ton sport préféré ? Où est-ce que tu joues ? Qu'est-ce que tu as fait hier soir ?
+es ¿Haces deporte? ¿Cuál es tu deporte favorito? ¿Dónde juegas? ¿Qué hiciste anoche?
+de Machst du Sport? Was ist dein Lieblingssport? Wo spielst du? Was hast du gestern Abend gemacht?
+* You hear four speaking questions. What does the first one ask? | if you do sport
+* What does the second one ask? | what your favourite sport is
+* What does the third one ask? | where you play
+* What does the last one ask? | what you did yesterday evening
+> listen | 4 | Listen
+fr Quelle est ta matière préférée ? Pourquoi ? Que penses-tu de l'uniforme ? Que veux-tu faire l'année prochaine ?
+es ¿Cuál es tu asignatura favorita? ¿Por qué? ¿Qué piensas del uniforme? ¿Qué quieres hacer el año que viene?
+de Was ist dein Lieblingsfach? Warum? Wie findest du die Uniform? Was willst du nächstes Jahr machen?
+* You hear four speaking questions about school. What does the first one ask? | your favourite subject
+* What does the second one ask? | why, or the reason
+* What does the third one ask? | what you think of the uniform
+* What does the last one ask? | what you want to do next year

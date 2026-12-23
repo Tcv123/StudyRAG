@@ -1,0 +1,411 @@
+# Reading and translation
+## green
+What should you do first with a reading question? | Read the question and underline key words | Translate the whole text into English | Look up every new word in a dictionary | Copy the first sentence of the text
+What is a cognate? | A word that looks like an English word | A verb that breaks all the rules | A word with two different meanings | A sentence without a verb
+What is a false friend? | A word that looks English but means something else | A word that has the same meaning in English | A person in the reading text who tells lies | A question that has no correct answer
+How much of the whole GCSE is the reading paper worth? | 25% | 10% | 40% | 50%
+Which direction is the translation in the reading paper? | From {NAME} into English | From English into {NAME} | Both directions, half and half | You can choose either way
+What do you do when a word in the translation is new to you? | Make a sensible guess from the rest | Leave a gap in your English sentence | Write the {NAME} word in your answer | Cross out the whole sentence
+What makes a good translation? | Natural English that keeps every detail | A short summary of the main ideas | One English word for each foreign word | The same word order as the original
+Why should you check small words such as “very” and “often” in a translation? | Missing them loses marks | They are always wrong | They change the tense | They are never translated
+## green-fr
+What does the false friend “la journée” mean? | the day | the journey | the diary | the traveller
+What does the false friend “rester” mean? | to stay | to rest | to restart | to arrest
+What does the false friend “la librairie” mean? | the bookshop | the library | the freedom | the text book
+What does the false friend “sympathique” mean? | nice, friendly | sorry for someone | very sad | unwell
+What does the false friend “passer un examen” mean? | to take an exam | to pass an exam | to mark an exam | to miss an exam
+What does “malheureusement” mean? | unfortunately | luckily | immediately | usually
+What does “cependant” mean? | however | therefore | because | during
+What does “sauf” mean? | except | safe | sauce | almost
+What does the ending “-ait” often tell you about a verb? | It describes the past | It is about tomorrow | It is an order | It is a question
+What does “j'irai” mean? | I will go | I went | I used to go | I would like
+What does “on y va” mean? | let's go, we go there | he sees it | we live there | they have gone
+What does “plusieurs” mean? | several | the most | no longer | more often
+## green-es
+What does the false friend “largo” mean? | long | large | wide | late
+What does the false friend “asistir” mean? | to attend | to assist | to insist | to sit down
+What does the false friend “la librería” mean? | the bookshop | the library | the freedom | the text book
+What does the false friend “simpático” mean? | nice, friendly | sorry for someone | very sad | unwell
+What does the false friend “el éxito” mean? | success | the exit | the exam | excitement
+What does “desafortunadamente” mean? | unfortunately | luckily | immediately | usually
+What does “sin embargo” mean? | however | therefore | because | during
+What does “salvo” mean? | except | safe | saved | almost
+What does the ending “-aba” often tell you about a verb? | It describes the past | It is about tomorrow | It is an order | It is a question
+What does “iré” mean? | I will go | I went | I used to go | I would like
+What does “vamos” mean? | we go, let's go | we saw | we live | they have gone
+What does “varios” mean? | several | the most | no longer | more often
+## green-de
+What does the false friend “bekommen” mean? | to get, to receive | to become | to come back | to welcome
+What does the false friend “also” mean? | so, therefore | also, too | although | all of it
+What does the false friend “das Gymnasium” mean? | a type of secondary school | the gym or sports hall | the exercise class | the swimming pool
+What does the false friend “der Chef” mean? | the boss | the cook | the waiter | the chief of police
+What does the false friend “bald” mean? | soon | without hair | brave | almost
+What does “leider” mean? | unfortunately | luckily | immediately | usually
+What does “jedoch” mean? | however | therefore | because | during
+What does “außer” mean? | except | outside | extra | almost
+What does the word “wurde” often tell you? | Something was done or became | Something will be done soon | Something would be good | Something must be done
+What does “ich werde gehen” mean? | I will go | I went | I used to go | I would like
+What does “man kann” mean? | you can, people can | the man can | nobody can | a man could
+What does “mehrere” mean? | several | the most | no longer | more often
+## amber
+A text says that Tom “hardly ever” eats meat. Which statement is true? | He eats meat very rarely | He eats meat every day | He has never eaten meat | He eats meat quite often
+A question asks “Why does she want to leave?” and has 2 marks. What do you need? | Two separate reasons | One reason written twice | One reason and its translation | A sentence with two verbs
+You read “She did not only win, she also broke the record.” What did she do? | Won and broke the record | Won but missed the record | Broke the record but lost | Neither won nor broke it
+The answer is not directly in the text. What does the question want you to do? | Work it out from clues in the text | Use your own opinion of the topic | Write that the text does not say | Copy the longest sentence you can find
+In which order do the questions usually follow the text? | The same order as the text | The opposite order | From easy to hard words | In no special order
+Which is the best English for a sentence that says word for word “I have hunger”? | I am hungry | I have hunger | I had hunger | I have a hunger
+What should you do after you finish a translation? | Read only your English and check it makes sense | Count that there is one word for each word | Change some of the words to longer ones | Translate your English back into {NAME}
+In a true or false question, which words need extra care? | All, never, only and always | Dog, cat, horse and bird | Monday, Tuesday and Friday | Big, small, new and old
+## amber-fr
+Which is the best English for “Il vient d'arriver.”? | He has just arrived. | He comes to arrive. | He is going to arrive. | He arrives often.
+Which is the best English for “J'ai besoin de dormir.”? | I need to sleep. | I have slept well. | I want to sleep. | I am asleep now.
+Which is the best English for “Elle habite ici depuis deux ans.”? | She has lived here for two years. | She lived here two years ago. | She will live here for two years. | She is living here with two people.
+Which is the best English for “Nous ne mangeons que des légumes.”? | We only eat vegetables. | We never eat vegetables. | We do not eat vegetables. | We always eat vegetables.
+Which is the best English for “Il fait plus froid qu'hier.”? | It is colder than yesterday. | It was colder yesterday. | It is as cold as yesterday. | It is no longer cold today.
+Which is the best English for “Je l'ai vue hier.”? | I saw her yesterday. | I saw it was yesterday. | I will see her soon. | She saw me yesterday.
+Passage:~Marc adore son travail, même s'il gagne peu d'argent.~~What do we learn about Marc? | He loves his job although it is badly paid | He hates his job because it is badly paid | He loves his job because it is well paid | He wants a new job that is well paid
+Passage:~On ne peut pas entrer sans billet, sauf si on a moins de cinq ans.~~Who can go in without a ticket? | A child of four | A child of six | A child of ten | Any student
+Passage:~Je voulais prendre le bus, mais comme il faisait beau, j'ai marché.~~How did the speaker travel? | On foot | By bus | By bike | By car
+Passage:~Sophie trouve les réseaux sociaux utiles pour son travail, mais elle les évite le week-end.~~When does Sophie not use social media? | At the weekend | At work | In the evening | On holiday
+Passage:~Le repas était délicieux ; dommage que le service ait été si lent.~~What was the problem? | The slow service | The bad food | The high price | The loud music
+Passage:~Mon frère a dix-neuf ans. Il a trois ans de plus que moi.~~How old is the speaker? | 16 | 22 | 19 | 13
+## amber-es
+Which is the best English for “Acaba de llegar.”? | He has just arrived. | He finishes arriving. | He is going to arrive. | He arrives often.
+Which is the best English for “Tengo que dormir.”? | I have to sleep. | I have slept well. | I have a bedroom. | I am asleep now.
+Which is the best English for “Vive aquí desde hace dos años.”? | She has lived here for two years. | She lived here two years ago. | She will live here for two years. | She is living here with two people.
+Which is the best English for “Solo comemos verduras.”? | We only eat vegetables. | We never eat vegetables. | We eat vegetables alone. | We always eat vegetables.
+Which is the best English for “Hace más frío que ayer.”? | It is colder than yesterday. | It was colder yesterday. | It is as cold as yesterday. | It is no longer cold today.
+Which is the best English for “La vi ayer.”? | I saw her yesterday. | It was yesterday. | I will see her soon. | She saw me yesterday.
+Passage:~A Marcos le encanta su trabajo, aunque gana poco dinero.~~What do we learn about Marcos? | He loves his job although it is badly paid | He hates his job because it is badly paid | He loves his job because it is well paid | He wants a new job that is well paid
+Passage:~No se puede entrar sin entrada, excepto los menores de cinco años.~~Who can go in without a ticket? | A child of four | A child of six | A child of ten | Any student
+Passage:~Quería coger el autobús, pero como hacía buen tiempo, fui a pie.~~How did the speaker travel? | On foot | By bus | By bike | By car
+Passage:~A Sofía las redes sociales le parecen útiles para su trabajo, pero las evita los fines de semana.~~When does Sofía not use social media? | At the weekend | At work | In the evening | On holiday
+Passage:~La comida estaba deliciosa; qué pena que el servicio fuera tan lento.~~What was the problem? | The slow service | The bad food | The high price | The loud music
+Passage:~Mi hermano tiene diecinueve años. Tiene tres años más que yo.~~How old is the speaker? | 16 | 22 | 19 | 13
+## amber-de
+Which is the best English for “Er ist gerade angekommen.”? | He has just arrived. | He is arriving straight. | He is going to arrive. | He arrives often.
+Which is the best English for “Ich brauche Schlaf.”? | I need sleep. | I have slept well. | I broke my sleep. | I am asleep now.
+Which is the best English for “Sie wohnt seit zwei Jahren hier.”? | She has lived here for two years. | She lived here two years ago. | She will live here for two years. | She is living here with two people.
+Which is the best English for “Wir essen nur Gemüse.”? | We only eat vegetables. | We never eat vegetables. | We do not eat vegetables. | We always eat vegetables.
+Which is the best English for “Es ist kälter als gestern.”? | It is colder than yesterday. | It was colder yesterday. | It is as cold as yesterday. | It is no longer cold today.
+Which is the best English for “Ich habe sie gestern gesehen.”? | I saw her yesterday. | I saw it was yesterday. | I will see her soon. | She saw me yesterday.
+Passage:~Markus liebt seine Arbeit, obwohl er wenig Geld verdient.~~What do we learn about Markus? | He loves his job although it is badly paid | He hates his job because it is badly paid | He loves his job because it is well paid | He wants a new job that is well paid
+Passage:~Man darf nicht ohne Karte hinein, außer wenn man jünger als fünf ist.~~Who can go in without a ticket? | A child of four | A child of six | A child of ten | Any student
+Passage:~Ich wollte mit dem Bus fahren, aber weil das Wetter schön war, bin ich zu Fuß gegangen.~~How did the speaker travel? | On foot | By bus | By bike | By car
+Passage:~Sophie findet soziale Medien nützlich für ihre Arbeit, aber am Wochenende benutzt sie sie nicht.~~When does Sophie not use social media? | At the weekend | At work | In the evening | On holiday
+Passage:~Das Essen war sehr gut. Schade, dass die Bedienung so langsam war.~~What was the problem? | The slow service | The bad food | The high price | The loud music
+Passage:~Mein Bruder ist neunzehn. Er ist drei Jahre älter als ich.~~How old is the speaker? | 16 | 22 | 19 | 13
+## red
+A text gives one person's view and then another's. The question asks who thinks X. What is the safest method? | Find X in the text, then check whose name goes with it | Choose the person who has said the most in total | Choose the person whose name you see first | Find the word X in the question and copy it
+Why can translating word for word give a wrong answer? | Set phrases and word order differ between languages | {NAME} has no small words such as “the” and “a” | English sentences must always be shorter | The mark scheme only accepts long sentences
+## red-fr
+Which is the best English for “Si j'avais su, je serais resté chez moi.”? | If I had known, I would have stayed at home. | If I knew, I will stay at my house. | If I have known, I was resting at home. | If I knew it, I would stay at home tomorrow.
+Which is the best English for “Il faut que tu viennes.”? | You must come. | You are coming late. | You have already come. | He is coming with you.
+Which is the best English for “Elle me manque.”? | I miss her. | She misses me. | She needs me. | I met her.
+Which is the best English for “Malgré la pluie, nous nous sommes bien amusés.”? | In spite of the rain, we had a good time. | Because of the rain, we had a bad time. | After the rain, we went to have some fun. | Before the rain, we were having a good time.
+Which is the best English for “le livre dont je t'ai parlé”? | the book that I told you about | the book that you told me about | the book where I spoke to you | the book that I read to you
+Passage:~Sans être contre les voitures, Yann pense qu'on pourrait s'en passer en ville.~~What does Yann think? | Cities could manage without cars | Cars should be banned everywhere | Cities need more roads for cars | Cars are the best way to travel
+Passage:~Ce n'est pas que je n'aime pas les fêtes, c'est qu'elles finissent trop tard.~~What does the speaker dislike about parties? | The time they end | The people there | The loud music | The high cost
+Passage:~À peine arrivée, Lola a déjà voulu repartir.~~What do we learn about Lola? | She wanted to leave straight after arriving | She arrived late and stayed for a long time | She never arrived because she was tired | She did not want to leave after the visit
+## red-es
+Which is the best English for “Si lo hubiera sabido, me habría quedado en casa.”? | If I had known, I would have stayed at home. | If I knew, I will stay at my house. | If I have known, I was resting at home. | If I knew it, I would stay at home tomorrow.
+Which is the best English for “Quiero que vengas.”? | I want you to come. | I want to come with you. | You wanted to come. | I am coming if you want.
+Which is the best English for “La echo de menos.”? | I miss her. | She misses me. | I throw it away. | I have less of it.
+Which is the best English for “A pesar de la lluvia, lo pasamos bien.”? | In spite of the rain, we had a good time. | Because of the rain, we had a bad time. | After the rain, we went to have some fun. | Before the rain, we were having a good time.
+Which is the best English for “el libro del que te hablé”? | the book that I told you about | the book that you told me about | the book where I spoke to you | the book that I read to you
+Passage:~Yago no está en contra de los coches, pero piensa que en la ciudad se podría vivir sin ellos.~~What does Yago think? | Cities could manage without cars | Cars should be banned everywhere | Cities need more roads for cars | Cars are the best way to travel
+Passage:~No es que no me gusten las fiestas, es que terminan demasiado tarde.~~What does the speaker dislike about parties? | The time they end | The people there | The loud music | The high cost
+Passage:~Nada más llegar, Lola ya quería irse.~~What do we learn about Lola? | She wanted to leave straight after arriving | She arrived late and stayed for a long time | She never arrived because she was tired | She did not want to leave after the visit
+## red-de
+Which is the best English for “Wenn ich das gewusst hätte, wäre ich zu Hause geblieben.”? | If I had known, I would have stayed at home. | If I knew, I will stay at my house. | If I have known, I was resting at home. | If I knew it, I would stay at home tomorrow.
+Which is the best English for “Du brauchst nicht zu kommen.”? | You do not need to come. | You must not come here. | You did not come. | You cannot come to us.
+Which is the best English for “Sie fehlt mir.”? | I miss her. | She misses me. | She fails me. | I met her.
+Which is the best English for “Trotz des Regens hatten wir viel Spaß.”? | In spite of the rain, we had a good time. | Because of the rain, we had a bad time. | After the rain, we went to have some fun. | Before the rain, we were having a good time.
+Which is the best English for “das Buch, von dem ich dir erzählt habe”? | the book that I told you about | the book that you told me about | the book where I spoke to you | the book that I read to you
+Passage:~Jan ist nicht gegen Autos, aber er denkt, dass man in der Stadt ohne sie leben könnte.~~What does Jan think? | Cities could manage without cars | Cars should be banned everywhere | Cities need more roads for cars | Cars are the best way to travel
+Passage:~Ich habe nichts gegen Partys, aber sie enden mir zu spät.~~What does the speaker dislike about parties? | The time they end | The people there | The loud music | The high cost
+Passage:~Kaum war Lola da, wollte sie schon wieder gehen.~~What do we learn about Lola? | She wanted to leave straight after arriving | She arrived late and stayed for a long time | She never arrived because she was tired | She did not want to leave after the visit
+## rules
+What are the two sections of the reading paper? | Questions in English on {NAME} texts (40 marks) and a translation into English (10 marks)
+How long is the reading paper? | 45 minutes at Foundation, 1 hour at Higher
+What should you do before you read a text? | Read the title and the questions, so that you know what to look for.
+What does “work out from context” mean? | Use the words around a new word to guess its meaning.
+Why should you answer in full detail? | “His old blue car” may need both details to get the mark.
+Can you give two answers to be safe? | No. If one is wrong, you can lose the mark.
+Name five ways to work out a new word. | Like English, part of a word you know, the topic, the sentence, and the type of word (noun, verb, adjective)
+What do you check in each sentence of a translation? | Who, tense, what, and all the small words
+How should a translation sound? | Like normal English, not like a word-by-word copy.
+What should you do with a set phrase? | Learn its meaning as a whole. Do not translate each word.
+How long should you spend on the translation? | About 10 to 15 minutes, with time to read it again
+What should you never leave in the reading paper? | A blank. A sensible guess can get a mark.
+## rules-fr
+What does “venir de” + infinitive mean in French? | to have just done: je viens de manger (I have just eaten)
+What does “ne … que” mean? | only: je n'ai que dix euros
+What does “depuis” + present tense mean? | has been doing for or since
+What do “avoir besoin de” and “avoir envie de” mean? | to need, and to want or feel like
+What does “y” often mean? | there: j'y vais (I am going there)
+What does “en” often mean as a pronoun? | some, of it, of them: j'en ai deux (I have two of them)
+What does “il s'agit de” mean? | it is about
+What do “quand même” and “tout de suite” mean? | all the same, and straight away
+## rules-es
+What does “acabar de” + infinitive mean in Spanish? | to have just done: acabo de comer (I have just eaten)
+What does “soler” + infinitive mean? | usually: suelo leer (I usually read)
+What does “desde hace” + present tense mean? | has been doing for
+What do “tener que” and “tener ganas de” mean? | to have to, and to feel like
+What does “lo que” mean? | what, the thing that: lo que me gusta (what I like)
+What does “volver a” + infinitive mean? | to do again: volví a leerlo (I read it again)
+What does “se trata de” mean? | it is about
+What do “en seguida” and “de repente” mean? | straight away, and suddenly
+## rules-de
+How do you read a very long German noun? | Start at the end: the last part is the main thing. Schultasche = bag for school.
+What does “seit” + present tense mean? | has been doing for or since
+Where might the rest of a German verb be? | At the end of the sentence, so read to the full stop first.
+What does “um … zu” + infinitive mean? | in order to
+What does “erst” mean with a time? | not until, only: erst um zehn (not until ten)
+What does “es geht um” mean? | it is about
+What do “doch” and “schon” often mean? | but yes or after all, and already
+What do “trotzdem” and “deshalb” mean? | nevertheless, and for this reason
+## tr
+unfortunately | malheureusement | desafortunadamente | leider
+luckily | heureusement | por suerte | zum Glück
+however | cependant | sin embargo | jedoch
+therefore, so | donc | por lo tanto | deshalb
+although | bien que | aunque | obwohl
+thanks to | grâce à | gracias a | dank
+because of | à cause de | a causa de | wegen
+in spite of | malgré | a pesar de | trotz
+according to | selon | según | laut
+instead of | au lieu de | en vez de | statt
+almost | presque | casi | fast
+especially | surtout | sobre todo | besonders
+already | déjà | ya | schon
+still | encore, toujours | todavía | noch
+suddenly | soudain | de repente | plötzlich
+at the same time | en même temps | al mismo tiempo | gleichzeitig
+at least | au moins | al menos | mindestens
+too much, too many | trop de | demasiado | zu viel, zu viele
+enough | assez de | bastante, suficiente | genug
+each, every | chaque | cada | jeder
+the same | le même | el mismo | der gleiche
+both | tous les deux | los dos | beide
+nowadays | de nos jours | hoy en día | heutzutage
+half | la moitié | la mitad | die Hälfte
+most people | la plupart des gens | la mayoría de la gente | die meisten Leute
+everyone | tout le monde | todo el mundo | alle
+everywhere | partout | en todas partes | überall
+to succeed in | réussir à | lograr | es schaffen
+## w-green
+> in | 4 | Translate
+en I usually get up early. My brother stays in bed until ten o'clock at the weekend.
+fr D'habitude, je me lève tôt. Mon frère reste au lit jusqu'à dix heures le week-end.
+es Normalmente me levanto temprano. Mi hermano se queda en la cama hasta las diez los fines de semana.
+de Normalerweise stehe ich früh auf. Am Wochenende bleibt mein Bruder bis zehn Uhr im Bett.
+> read | 4 | Read
+fr Ma tante a une ferme avec vingt vaches et un vieux cheval. En été, je l'aide tous les matins. C'est dur, mais j'aime être dehors.
+es Mi tía tiene una granja con veinte vacas y un caballo viejo. En verano la ayudo todas las mañanas. Es duro, pero me gusta estar al aire libre.
+de Meine Tante hat einen Bauernhof mit zwanzig Kühen und einem alten Pferd. Im Sommer helfe ich ihr jeden Morgen. Es ist schwer, aber ich bin gern draußen.
+* How many cows does the aunt have? | twenty
+* What other animal does she have? | an old horse
+* When does the writer help? | every morning in summer
+* What does the writer like about it? | being outside
+> plain | 3 | Describe
+en Describe three ways to work out the meaning of a word that you do not know.
+* a | see if it looks like an English word or a {NAME} word that you know
+* a | use the rest of the sentence and the topic
+* a | decide if it is a noun, a verb or an adjective
+> plain | 2 | Explain
+en Explain why you should read your translation again without looking at the {NAME} text.
+* a | to check that it sounds like normal English
+* a | to notice missing words or sentences that make no sense
+## w-amber
+> in | 6 | Translate
+en I have been learning the guitar for three years. At first it was difficult, but now I play in a band. Next month we are going to give a concert at school.
+fr J'apprends la guitare depuis trois ans. Au début, c'était difficile, mais maintenant je joue dans un groupe. Le mois prochain, nous allons donner un concert à l'école.
+es Aprendo a tocar la guitarra desde hace tres años. Al principio era difícil, pero ahora toco en un grupo. El mes que viene vamos a dar un concierto en el instituto.
+de Ich lerne seit drei Jahren Gitarre. Am Anfang war es schwierig, aber jetzt spiele ich in einer Band. Nächsten Monat werden wir in der Schule ein Konzert geben.
+> read | 4 | Read
+fr Dans notre village, l'école a fermé parce qu'il n'y avait plus assez d'enfants. Maintenant, les élèves prennent le bus pendant quarante minutes. Certains parents ont décidé de déménager. Le maire veut utiliser l'ancien bâtiment comme centre pour les jeunes.
+es En nuestro pueblo la escuela cerró porque ya no había suficientes niños. Ahora los alumnos viajan cuarenta minutos en autobús. Algunos padres han decidido mudarse. El alcalde quiere usar el edificio antiguo como centro para jóvenes.
+de In unserem Dorf hat die Schule geschlossen, weil es nicht mehr genug Kinder gab. Jetzt fahren die Schüler vierzig Minuten mit dem Bus. Manche Eltern wollen umziehen. Der Bürgermeister möchte aus dem alten Gebäude ein Zentrum für junge Leute machen.
+* Why did the school close? | there were not enough children
+* How long is the bus journey? | forty minutes
+* What have some parents decided to do? | move house
+* What does the mayor want to do with the building? | use it as a youth centre
+> plain | 4 | Explain
+en Explain how to check a translation into English. Give four different checks.
+* a | is every sentence there, with every small word
+* a | is the person right, such as I, he or they
+* a | is the tense right: past, present or future
+* a | does it sound like natural English
+> in | 6 | Translate
+en My parents think that I spend too much time in front of a screen. I do not agree, because I only use my computer to do my homework. However, I could go out more often.
+fr Mes parents pensent que je passe trop de temps devant un écran. Je ne suis pas d'accord, parce que j'utilise mon ordinateur seulement pour faire mes devoirs. Cependant, je pourrais sortir plus souvent.
+es Mis padres piensan que paso demasiado tiempo delante de una pantalla. No estoy de acuerdo, porque solo uso el ordenador para hacer los deberes. Sin embargo, podría salir más a menudo.
+de Meine Eltern denken, dass ich zu viel Zeit vor einem Bildschirm verbringe. Ich bin nicht dieser Meinung, weil ich meinen Computer nur für die Hausaufgaben benutze. Ich könnte jedoch öfter ausgehen.
+## w-red
+> in | 10 | Translate
+en When my grandmother was young, there was no television in the village. People used to meet in the square in the evening and talk. She says that life was simpler but not easier. Nowadays everyone has a phone, and yet some people feel alone. If I could go back in time, I would like to see that village.
+fr Quand ma grand-mère était jeune, il n'y avait pas de télévision au village. Les gens se retrouvaient sur la place le soir et parlaient. Elle dit que la vie était plus simple, mais pas plus facile. De nos jours, tout le monde a un téléphone, et pourtant certaines personnes se sentent seules. Si je pouvais remonter le temps, j'aimerais voir ce village.
+es Cuando mi abuela era joven, no había televisión en el pueblo. La gente se reunía en la plaza por la noche y hablaba. Dice que la vida era más sencilla, pero no más fácil. Hoy en día todo el mundo tiene un teléfono, y aun así algunas personas se sienten solas. Si pudiera volver atrás en el tiempo, me gustaría ver ese pueblo.
+de Als meine Großmutter jung war, gab es im Dorf keinen Fernseher. Abends trafen sich die Leute auf dem Platz und redeten. Sie sagt, dass das Leben einfacher war, aber nicht leichter. Heutzutage haben alle ein Handy, und trotzdem fühlen sich manche Leute allein. Wenn ich in der Zeit zurückgehen könnte, würde ich dieses Dorf gern sehen.
+> read | 6 | Read
+fr Clara, dix-sept ans, a refusé un contrat avec une grande équipe de foot. « Tout le monde pensait que j'étais folle », dit-elle. Pourtant, elle voulait d'abord finir ses études. Son entraîneur l'a comprise, mais son père a eu besoin de plusieurs semaines pour l'accepter. Aujourd'hui, elle joue dans un petit club et prépare ses examens. L'équipe lui a promis de l'attendre.
+es Clara, de diecisiete años, rechazó un contrato con un gran equipo de fútbol. «Todos pensaban que estaba loca», dice. Sin embargo, quería terminar primero sus estudios. Su entrenador la entendió, pero su padre necesitó varias semanas para aceptarlo. Hoy juega en un club pequeño y prepara sus exámenes. El equipo le ha prometido que la esperará.
+de Clara, siebzehn Jahre alt, hat Nein zu einem Vertrag mit einem großen Fußballteam gesagt. „Alle dachten, ich bin verrückt“, sagt sie. Aber sie wollte zuerst die Schule beenden. Ihr Trainer hat sie verstanden, aber ihr Vater brauchte mehrere Wochen, um es zu akzeptieren. Heute spielt sie in einem kleinen Verein und lernt für ihre Prüfungen. Das Team hat gesagt, dass es auf sie warten wird.
+* What did Clara refuse? | a contract with a big football team
+* What did everyone think of her? | that she was mad or crazy
+* Why did she refuse? | she wanted to finish her studies first
+* Who found it hard to accept? | her father
+* What two things does she do now? | plays for a small club and prepares for exams
+* What has the team promised? | to wait for her
+## practice
+> read | 4 | Read
+en Read the message and answer in English. (Foundation)
+fr Salut Emma ! Je suis en vacances à Nice. Il fait très chaud et l'hôtel est près de la plage. Hier, j'ai mangé une glace énorme ! Demain, on va faire du bateau. À bientôt, Zoé
+es ¡Hola, Emma! Estoy de vacaciones en Málaga. Hace mucho calor y el hotel está cerca de la playa. ¡Ayer comí un helado enorme! Mañana vamos a ir en barco. Hasta pronto, Zoe
+de Hallo Emma! Ich bin im Urlaub auf Rügen. Es ist sehr heiß und das Hotel ist in der Nähe vom Strand. Gestern habe ich ein großes Eis gegessen! Morgen fahren wir mit dem Boot. Bis bald, Zoe
+* What is the weather like? | very hot
+* Where is the hotel? | near the beach
+* What did Zoé do yesterday? | ate a huge ice cream
+* What is the plan for tomorrow? | a boat trip
+> read | 4 | Read
+en Read the notice and answer in English. (Foundation)
+fr Médiathèque de la ville. Ouverte du mardi au samedi. On peut lire, écouter de la musique et utiliser les ordinateurs gratuitement. Il est interdit de manger. Les enfants de moins de dix ans doivent venir avec un adulte.
+es Biblioteca de la ciudad. Abierta de martes a sábado. Se puede leer, escuchar música y usar los ordenadores gratis. Está prohibido comer. Los niños menores de diez años deben venir con un adulto.
+de Stadtbibliothek. Offen von Dienstag bis Samstag. Hier kann man lesen, Musik hören und kostenlos die Computer benutzen. Man darf nicht essen. Kinder unter zehn Jahren müssen mit einem Erwachsenen kommen.
+* On which two days is the library closed? | Sunday and Monday
+* What does it cost to use the computers? | nothing, it is free
+* What is not allowed? | eating
+* Who must come with an adult? | children under ten
+> read | 5 | Read
+en Read the text and answer in English. (Foundation)
+fr Je m'appelle Nadia et je suis végétarienne depuis deux ans. Au début, ma mère n'était pas contente, mais maintenant elle aime mes recettes. Mon plat préféré est le riz aux légumes. À la cantine, il n'y a pas beaucoup de choix, alors j'apporte mon repas.
+es Me llamo Nadia y soy vegetariana desde hace dos años. Al principio mi madre no estaba contenta, pero ahora le gustan mis recetas. Mi plato favorito es el arroz con verduras. En el comedor no hay mucho para elegir, así que traigo mi comida.
+de Ich heiße Nadia und bin seit zwei Jahren Vegetarierin. Am Anfang war meine Mutter nicht froh, aber jetzt mag sie meine Rezepte. Mein Lieblingsessen ist Reis mit Gemüse. In der Kantine gibt es nicht viel Auswahl, also bringe ich mein Essen mit.
+* How long has Nadia been a vegetarian? | two years
+* How did her mother feel at first? | not happy
+* What does her mother like now? | Nadia's recipes
+* What is Nadia's favourite dish? | rice with vegetables
+* Why does she bring her own lunch? | there is not much choice at the canteen
+> read | 5 | Read
+en Read the text and answer in English. (Foundation)
+fr Mon collège a une nouvelle règle : les portables restent dans le sac toute la journée. Je pense que c'est une bonne idée, parce qu'on parle plus pendant la récréation. Ma copine Inès n'est pas d'accord. Elle voudrait appeler sa mère à midi. Le directeur dit que les notes sont meilleures.
+es Mi instituto tiene una regla nueva: los móviles se quedan en la mochila todo el día. Creo que es una buena idea, porque hablamos más durante el recreo. Mi amiga Inés no está de acuerdo. Le gustaría llamar a su madre al mediodía. El director dice que las notas son mejores.
+de Meine Schule hat eine neue Regel: Die Handys bleiben den ganzen Tag in der Tasche. Ich finde das gut, weil wir in der Pause mehr sprechen. Meine Freundin Ines ist nicht dieser Meinung. Sie möchte mittags ihre Mutter anrufen. Der Direktor sagt, dass die Noten besser sind.
+* What is the new rule? | phones stay in bags all day
+* Why does the writer like it? | people talk more at break
+* Who does not agree? | Inès
+* What would she like to do? | call her mother at midday
+* What does the head teacher say? | marks are better
+> read | 6 | Read
+en Read the text and answer in English. (Higher)
+fr Il y a cinq ans, Paul a quitté son bureau à Paris pour ouvrir une boulangerie à la campagne. Il se lève à trois heures du matin, mais il ne regrette rien. « Avant, je gagnais plus, mais je ne voyais jamais mes enfants », explique-t-il. Le plus dur a été de trouver du personnel. L'année prochaine, il espère vendre son pain au marché.
+es Hace cinco años, Pablo dejó su oficina en Madrid para abrir una panadería en el campo. Se levanta a las tres de la mañana, pero no se arrepiente de nada. «Antes ganaba más, pero nunca veía a mis hijos», explica. Lo más duro fue encontrar empleados. El año que viene espera vender su pan en el mercado.
+de Vor fünf Jahren hat Paul sein Büro in Berlin verlassen, um auf dem Land eine Bäckerei zu öffnen. Er steht um drei Uhr morgens auf, aber er findet es nicht schlimm. „Früher habe ich mehr verdient, aber ich habe meine Kinder nie gesehen“, sagt er. Am schwersten war es, Mitarbeiter zu finden. Nächstes Jahr hofft er, sein Brot auf dem Markt zu verkaufen.
+* When did Paul change his job? | five years ago
+* What did he open? | a bakery
+* What time does he get up? | three in the morning
+* What was the problem with his old job? | he never saw his children
+* What was the hardest thing? | finding staff
+* What does he hope to do next year? | sell his bread at the market
+> read | 6 | Read
+en Read the text and answer in English. (Higher)
+fr Selon une étude récente, un jeune sur trois ne prend pas de petit-déjeuner. La raison principale est le manque de temps. Certains pensent aussi, à tort, que cela aide à perdre du poids. Dans une école du nord, on offre maintenant du pain et des fruits avant les cours. Depuis, les élèves arrivent plus tôt et se concentrent mieux.
+es Según un estudio reciente, uno de cada tres jóvenes no desayuna. La razón principal es la falta de tiempo. Algunos también creen, y no es verdad, que así van a perder peso. En un instituto del norte ahora ofrecen pan y fruta antes de las clases. Desde entonces los alumnos llegan más temprano y se concentran mejor.
+de Laut einer neuen Studie frühstückt einer von drei jungen Leuten nicht. Der wichtigste Grund ist, dass sie keine Zeit haben. Manche glauben auch, dass man so dünner wird, aber das stimmt nicht. In einer Schule im Norden gibt es jetzt vor dem Unterricht Brot und Obst. Seitdem kommen die Schüler früher und können sich besser konzentrieren.
+* What fraction of young people do not eat breakfast? | one in three
+* What is the main reason? | lack of time
+* What do some people wrongly believe? | that it helps you lose weight
+* What does one school offer? | bread and fruit before lessons
+* Give one good result. | pupils arrive earlier or concentrate better
+* Where is the school? | in the north
+> read | 6 | Read
+en Read the text and answer in English. (Higher)
+fr Avant de devenir célèbre, l'actrice Maya Renard a travaillé dans un supermarché. « Je n'ai jamais oublié les clients », dit-elle. Aujourd'hui, elle refuse de parler de sa vie privée et n'utilise plus les réseaux sociaux. Elle préfère écrire des lettres. Dans son nouveau film, elle joue une institutrice qui perd la mémoire.
+es Antes de ser famosa, la actriz Maya Romero trabajó en un supermercado. «Nunca he olvidado a los clientes», dice. Hoy no quiere hablar de su vida privada y ya no usa las redes sociales. Prefiere escribir cartas. En su nueva película hace el papel de una maestra que pierde la memoria.
+de Bevor sie berühmt wurde, hat die Schauspielerin Maya Roth in einem Supermarkt gearbeitet. „Ich habe die Kunden nie vergessen“, sagt sie. Heute will sie nicht über ihr Privatleben sprechen und benutzt keine sozialen Medien mehr. Sie schreibt lieber Briefe. In ihrem neuen Film spielt sie eine Lehrerin, die alles vergisst.
+* Where did Maya work before she was famous? | in a supermarket
+* What does she refuse to talk about? | her private life
+* What has she stopped using? | social media
+* What does she prefer to do? | write letters
+* What job does her character have? | teacher
+* What happens to her character? | she loses her memory
+> read | 6 | Read
+en Read the text and answer in English. (Higher)
+fr Notre ville a décidé de fermer le centre aux voitures un dimanche par mois. La première fois, il y avait des musiciens et des jeux pour enfants. Les cafés étaient ravis, mais un chauffeur de taxi a perdu une journée de travail. Je pensais que personne ne viendrait, pourtant les rues étaient pleines. Si cela continue, je vendrai peut-être ma voiture.
+es Nuestra ciudad ha decidido cerrar el centro a los coches un domingo al mes. La primera vez había músicos y juegos para niños. Los cafés estaban encantados, pero un taxista perdió un día de trabajo. Yo pensaba que no vendría nadie, pero las calles estaban llenas. Si esto continúa, quizás venda mi coche.
+de Unsere Stadt hat entschieden, dass an einem Sonntag im Monat keine Autos in die Stadtmitte dürfen. Beim ersten Mal gab es Musiker und Spiele für Kinder. Die Cafés waren sehr froh, aber ein Taxifahrer konnte an diesem Tag nicht arbeiten. Ich dachte, dass niemand kommen würde, aber die Straßen waren voll. Wenn das so weitergeht, werde ich vielleicht mein Auto verkaufen.
+* How often is the centre closed to cars? | one Sunday a month
+* Name one thing that was there the first time. | musicians or children's games
+* Who was very pleased? | the cafés
+* Who had a problem, and why? | a taxi driver, who lost a day's work
+* What surprised the writer? | the streets were full
+* What might the writer do? | sell their car
+> read | 6 | Read
+en Read the text and answer in English. (Higher)
+fr Beaucoup d'élèves rêvent de voyager après le bac, mais Tom, lui, est parti seul au Canada pour planter des arbres. Le travail était si fatigant qu'il s'endormait avant neuf heures. Il n'avait pas de réseau, donc il lisait beaucoup. Ce qui l'a le plus surpris, c'est le silence. Il conseille cette expérience à tous ceux qui ne savent pas encore quoi étudier.
+es Muchos alumnos sueñan con viajar después del instituto, pero Tomás se fue solo a Canadá para plantar árboles. El trabajo era tan cansado que se dormía antes de las nueve. No tenía internet, así que leía mucho. Lo que más le sorprendió fue el silencio. Recomienda esta experiencia a todos los que todavía no saben qué estudiar.
+de Viele Schüler möchten nach dem Abitur reisen, aber Tom ist allein nach Kanada gegangen, um Bäume zu pflanzen. Die Arbeit war so anstrengend, dass er vor neun Uhr eingeschlafen ist. Er hatte kein Internet, also hat er viel gelesen. Am meisten hat ihn überrascht, wie ruhig es dort war. Er empfiehlt das allen, die noch nicht wissen, was sie studieren wollen.
+* What did Tom do in Canada? | planted trees
+* Who did he go with? | nobody, he went alone
+* What shows that the work was tiring? | he fell asleep before nine
+* Why did he read a lot? | he had no internet or signal
+* What surprised him most? | the silence or quiet
+* Who does he recommend this to? | people who do not know what to study
+> in | 10 | Translate into English
+en My sister is called Anna. She likes to read in the garden. In the evening she cooks with my father. Yesterday she bought a red dress. She would like to live in a big city.
+fr Ma sœur s'appelle Anna. Elle aime lire dans le jardin. Le soir, elle fait la cuisine avec mon père. Hier, elle a acheté une robe rouge. Elle voudrait habiter dans une grande ville.
+es Mi hermana se llama Ana. Le gusta leer en el jardín. Por la noche cocina con mi padre. Ayer compró un vestido rojo. Le gustaría vivir en una ciudad grande.
+de Meine Schwester heißt Anna. Sie liest gern im Garten. Am Abend kocht sie mit meinem Vater. Gestern hat sie ein rotes Kleid gekauft. Sie möchte in einer großen Stadt wohnen.
+> in | 10 | Translate into English
+en I go to school on foot. My friends are nice, but some teachers are strict. At midday we eat outside when it is sunny. Last week we visited a castle. Tomorrow I am going to play tennis.
+fr Je vais à l'école à pied. Mes amis sont sympas, mais certains profs sont sévères. À midi, nous mangeons dehors quand il y a du soleil. La semaine dernière, nous avons visité un château. Demain, je vais jouer au tennis.
+es Voy al instituto a pie. Mis amigos son simpáticos, pero algunos profesores son estrictos. Al mediodía comemos fuera cuando hace sol. La semana pasada visitamos un castillo. Mañana voy a jugar al tenis.
+de Ich gehe zu Fuß zur Schule. Meine Freunde sind nett, aber manche Lehrer sind streng. Mittags essen wir draußen, wenn die Sonne scheint. Letzte Woche haben wir ein Schloss besucht. Morgen werde ich Tennis spielen.
+> in | 10 | Translate into English
+en Many tourists come here every summer. They spend money in our shops, but they also leave a lot of rubbish on the beach. Last year I helped to clean it with my class. In my opinion, visitors should respect nature more. If everyone took their rubbish home, the sea would be cleaner.
+fr Beaucoup de touristes viennent ici chaque été. Ils dépensent de l'argent dans nos magasins, mais ils laissent aussi beaucoup de déchets sur la plage. L'année dernière, j'ai aidé à la nettoyer avec ma classe. À mon avis, les visiteurs devraient respecter davantage la nature. Si tout le monde rapportait ses déchets à la maison, la mer serait plus propre.
+es Muchos turistas vienen aquí cada verano. Gastan dinero en nuestras tiendas, pero también dejan mucha basura en la playa. El año pasado ayudé a limpiarla con mi clase. En mi opinión, los visitantes deberían respetar más la naturaleza. Si todos se llevaran la basura a casa, el mar estaría más limpio.
+de Viele Touristen kommen jeden Sommer hierher. Sie geben Geld in unseren Geschäften aus, aber sie lassen auch viel Müll am Strand. Letztes Jahr habe ich mit meiner Klasse geholfen, ihn sauber zu machen. Meiner Meinung nach sollten die Besucher die Natur mehr respektieren. Wenn alle ihren Müll mit nach Hause nehmen würden, wäre das Meer sauberer.
+> in | 10 | Translate into English
+en I have just finished a book about a woman who crossed the ocean alone. She was afraid at first, but she never gave up. While she was travelling, she wrote to her daughter every day. I found the end very sad. I am going to lend it to my best friend, because she loves true stories.
+fr Je viens de finir un livre sur une femme qui a traversé l'océan seule. Elle avait peur au début, mais elle n'a jamais abandonné. Pendant qu'elle voyageait, elle écrivait à sa fille tous les jours. J'ai trouvé la fin très triste. Je vais le prêter à ma meilleure amie, car elle adore les histoires vraies.
+es Acabo de terminar un libro sobre una mujer que cruzó el océano sola. Al principio tenía miedo, pero nunca se rindió. Mientras viajaba, escribía a su hija todos los días. El final me pareció muy triste. Voy a dejárselo a mi mejor amiga, porque le encantan las historias reales.
+de Ich habe gerade ein Buch über eine Frau beendet, die allein über das Meer gefahren ist. Am Anfang hatte sie Angst, aber sie hat nie aufgegeben. Während sie reiste, schrieb sie jeden Tag an ihre Tochter. Das Ende fand ich sehr traurig. Ich werde es meiner besten Freundin geben, weil sie wahre Geschichten liebt.
+> in | 10 | Translate into English
+en Work experience is useful, even if it is not paid. I spent two weeks in a garage, where I learned to repair a car. My boss was strict but fair. What I liked best was talking to the customers. Without this experience, I would not know what I want to do later.
+fr Un stage est utile, même s'il n'est pas payé. J'ai passé deux semaines dans un garage, où j'ai appris à réparer une voiture. Mon patron était sévère mais juste. Ce que j'ai préféré, c'était parler avec les clients. Sans cette expérience, je ne saurais pas ce que je veux faire plus tard.
+es Las prácticas son útiles, aunque no estén pagadas. Pasé dos semanas en un garaje, donde aprendí a reparar un coche. Mi jefe era estricto pero justo. Lo que más me gustó fue hablar con los clientes. Sin esta experiencia, no sabría lo que quiero hacer más tarde.
+de Ein Praktikum ist nützlich, auch wenn man kein Geld bekommt. Ich war zwei Wochen in einer Werkstatt, wo ich gelernt habe, ein Auto zu reparieren. Mein Chef war streng, aber fair. Am besten hat mir gefallen, mit den Kunden zu sprechen. Ohne diese Erfahrung wüsste ich nicht, was ich später machen will.
+> out | 10 | Translate
+en I live in a small village. My house has three bedrooms. I never watch television. On Saturday I go to the market. Yesterday I ate fish.
+fr J'habite dans un petit village. Ma maison a trois chambres. Je ne regarde jamais la télévision. Le samedi, je vais au marché. Hier, j'ai mangé du poisson.
+es Vivo en un pueblo pequeño. Mi casa tiene tres dormitorios. Nunca veo la televisión. Los sábados voy al mercado. Ayer comí pescado.
+de Ich wohne in einem kleinen Dorf. Mein Haus hat drei Schlafzimmer. Ich sehe nie fern. Am Samstag gehe ich zum Markt. Gestern habe ich Fisch gegessen.
+> out | 10 | Translate
+en My best friend is tall and funny. We like listening to music. After school we do our homework together. Last weekend we went to a concert. Next year we are going to travel to Scotland.
+fr Mon meilleur ami est grand et drôle. Nous aimons écouter de la musique. Après l'école, nous faisons nos devoirs ensemble. Le week-end dernier, nous sommes allés à un concert. L'année prochaine, nous allons voyager en Écosse.
+es Mi mejor amigo es alto y divertido. Nos gusta escuchar música. Después de clase hacemos los deberes juntos. El fin de semana pasado fuimos a un concierto. El año que viene vamos a viajar a Escocia.
+de Mein bester Freund ist groß und lustig. Wir hören gern Musik. Nach der Schule machen wir zusammen unsere Hausaufgaben. Letztes Wochenende sind wir zu einem Konzert gegangen. Nächstes Jahr werden wir nach Schottland fahren.
+> out | 10 | Translate
+en I used to play basketball, but now I prefer running. It is good for my health and I can do it alone. Last month I ran ten kilometres for the first time. If I train more, I will take part in a race in May.
+fr Avant, je jouais au basket, mais maintenant je préfère courir. C'est bon pour ma santé et je peux le faire seul. Le mois dernier, j'ai couru dix kilomètres pour la première fois. Si je m'entraîne plus, je participerai à une course en mai.
+es Antes jugaba al baloncesto, pero ahora prefiero correr. Es bueno para mi salud y puedo hacerlo solo. El mes pasado corrí diez kilómetros por primera vez. Si entreno más, participaré en una carrera en mayo.
+de Früher habe ich Basketball gespielt, aber jetzt laufe ich lieber. Es ist gut für meine Gesundheit und ich kann es allein machen. Letzten Monat bin ich zum ersten Mal zehn Kilometer gelaufen. Wenn ich mehr trainiere, werde ich im Mai an einem Rennen teilnehmen.
+> out | 10 | Translate
+en My town has changed a lot. When I was a child, there was a cinema near the river, but it has closed. Young people say that there is nothing to do in the evening. I think that we should build a sports centre, because it would help everyone.
+fr Ma ville a beaucoup changé. Quand j'étais enfant, il y avait un cinéma près de la rivière, mais il a fermé. Les jeunes disent qu'il n'y a rien à faire le soir. Je pense qu'on devrait construire un centre sportif, parce que cela aiderait tout le monde.
+es Mi ciudad ha cambiado mucho. Cuando era niño, había un cine cerca del río, pero ha cerrado. Los jóvenes dicen que no hay nada que hacer por la noche. Creo que deberíamos construir un polideportivo, porque ayudaría a todos.
+de Meine Stadt hat sich sehr verändert. Als ich ein Kind war, gab es ein Kino in der Nähe vom Fluss, aber es hat geschlossen. Junge Leute sagen, dass man abends nichts machen kann. Ich denke, dass wir ein Sportzentrum bauen sollten, weil es allen helfen würde.
+> plain | 5 | Match
+en Match each English sentence to the skill that it needs in a translation: (a) “I have just eaten.” (b) “I have lived here for six years.” (c) “I used to be shy.” (d) “There is nobody here.” (e) “I am hungry.” Skills: 1 negative, 2 set phrase with “to have” or a special structure for hunger, 3 imperfect or a word for “in the past”, 4 “just” phrase, 5 present tense with “for” or “since”.
+* a | (a) 4
+* a | (b) 5
+* a | (c) 3
+* a | (d) 1
+* a | (e) 2
+> out | 10 | Translate
+en Write these questions: What is your name? Where do you live? What did you do last weekend? Which subject do you prefer? What would you like to do later?
+fr Comment tu t'appelles ? Où habites-tu ? Qu'est-ce que tu as fait le week-end dernier ? Quelle matière préfères-tu ? Qu'est-ce que tu voudrais faire plus tard ?
+es ¿Cómo te llamas? ¿Dónde vives? ¿Qué hiciste el fin de semana pasado? ¿Qué asignatura prefieres? ¿Qué te gustaría hacer en el futuro?
+de Wie heißt du? Wo wohnst du? Was hast du letztes Wochenende gemacht? Welches Fach magst du lieber? Was möchtest du später machen?

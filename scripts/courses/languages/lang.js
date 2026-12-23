@@ -131,7 +131,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
     ];
 
     const P = [];
-    const add = (marks, command, q, ms, audio) => { const c = [String(marks), command, q, ms]; if (audio) c.audio = audio; c.at = `${key} ${command}`; P.push(c); };
+    const add = (marks, command, q, ms, audio, model) => { const c = [String(marks), command, q, ms]; if (audio) c.audio = audio; if (model) c.modelAudio = model; c.at = `${key} ${command}`; P.push(c); };
     const answers = o => o.map((c, i) => `${i + 1}. ${c[1]} (1)`).join('\n');
     const asks = o => o.map((c, i) => `${i + 1}. ${c[0]}`).join('\n');
     const model = (name, note) => `Model answer: ${ofLang(T[name], name)}${note ? `\n${note}` : ''}`;
@@ -145,11 +145,11 @@ module.exports = function language({ lang, board, code, topics, colours }) {
     ['role1', 'role2'].forEach((k, i) => {
       const t = ofLang(T[k], k), n = parts(t);
       if (n.length !== T[k].rows.filter(r => r.startsWith('- ')).length) throw new Error(`${key} ${k}: ${n.length} answers`);
-      add(10, 'Role play', `Speaking: role play. ${english(T[k])}\nSay your answers aloud, then write them in ${NAME}. (${i ? 'Higher' : 'Foundation'})\n${bullets(T[k])}`, `${n.map((x, j) => `${j + 1}. ${x}`).join('\n')} @@ RP`);
+      add(10, 'Role play', `Speaking: role play. ${english(T[k])}\nSay your answers aloud, then write them in ${NAME}. (${i ? 'Higher' : 'Foundation'})\n${bullets(T[k])}`, `${n.map((x, j) => `${j + 1}. ${x}`).join('\n')} @@ RP`, '', say(n.join(' / '), 'words'));
     });
     const al = ofLang(T.aloud, 'aloud');
     add(AQA ? 5 : 8, 'Read aloud', `Passage:\n${al}\n\nSpeaking: read this text aloud first. Then play the recording and compare. Write down any words that you said differently.`, `Check the ends of words, the vowels and any letters that are silent. Practise each hard word three times. @@ RA`, say(al));
-    add(AQA ? 5 : 8, AQA ? 'Photo card' : 'Picture task', `Speaking: imagine ${AQA ? 'these two photos' : 'these pictures'}. ${english(T.card)}\nSay what you can see, then write it in ${NAME}. Aim for at least five sentences.`, `${model('card', `Note: ${AQA ? 'in the exam the photos are worth 5 marks and the conversation that follows is worth 20 marks.' : 'in the exam you describe one picture (8 marks), answer two questions (4 marks) and then have a conversation (16 marks).'}`)} @@ PC`);
+    add(AQA ? 5 : 8, AQA ? 'Photo card' : 'Picture task', `Speaking: imagine ${AQA ? 'these two photos' : 'these pictures'}. ${english(T.card)}\nSay what you can see, then write it in ${NAME}. Aim for at least five sentences.`, `${model('card', `Note: ${AQA ? 'in the exam the photos are worth 5 marks and the conversation that follows is worth 20 marks.' : 'in the exam you describe one picture (8 marks), answer two questions (4 marks) and then have a conversation (16 marks).'}`)} @@ PC`, '', say(ofLang(T.card, 'card')));
     add(M.w50[0], 'Write', task('w50', M.w50), `${model('w50')} @@ W50`);
     add(M.w90[0], 'Write', task('w90', M.w90), `${model('w90')} @@ W90`);
     add(M.w150[0], 'Write', task('w150', M.w150), `${model('w150')} @@ W150`);
@@ -185,7 +185,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
   const inTwo = tr => [0, 2, 4, 6].map(k => [4, `Translate these sentences into ${NAME}.\na) ${tr[k][0]}\nb) ${tr[k + 1][0]}`,
     `a) ${tr[k][1]}; b) ${tr[k + 1][1]}`, '2 marks for each sentence: 1 for the meaning and 1 for correct words and grammar.']);
   const dictation = (rows, tier, n) => [String(M.dict[tier === 'Higher' ? 1 : 0]), 'Dictation', `Listen to the recording and write down the ${rows.length} sentences that you hear in ${NAME}. Each sentence is read twice. (${n ? `Dictation ${n}, ` : ''}${tier})`, `${numbered(rows)} @@ DI`, say(rows.join(' / '), 'dictation')];
-  const withAudio = c => { const out = c.slice(0, 4); if (c[4]) out.audio = c[4]; return out; };
+  const withAudio = c => { const out = c.slice(0, 4); if (c[4]) out.audio = c[4]; if (c[5]) out.modelAudio = c[5]; return out; };
 
   function grammar(key) {
     const G = parse(path.join(__dirname, lang, `${key}.txt`));
@@ -216,9 +216,12 @@ module.exports = function language({ lang, board, code, topics, colours }) {
   function exam(key) {
     const E = parse(path.join(__dirname, 'exam', `${key}.txt`));
     const both = name => [...(E[name] ? cells(E[name]) : []), ...(E[`${name}-${lang}`] ? cells(E[`${name}-${lang}`]) : [])].map(c => { const o = c.map(boardText); o.at = c.at; return o; });
+    // In a multiple-choice row, ~ is a new line, so a short passage can go above the question.
+    const ready = c => { c[0] = c[0].replace(/~/g, '\n'); return voiced(c); };
     need(E.tr, `${key} tr`, 28);
     const tr = cells(E.tr, 4).map(c => [c[0], c[col]]);
     const blocks = name => {
+      const spoken = b => (name === 'practice' && /^(RP|PC|SP)$/.test(b.level) ? say(b.text, b.kind === 'say' ? 'words' : 'text') : '');
       const out = [];
       (E[name] ? E[name].rows : []).map(boardText).forEach(r => {
         if (r.startsWith('> ')) { const [kind, marks, command, level] = r.slice(2).split(' | '); out.push({ kind, marks, command, level, en: '', text: '', bullets: [], open: [] }); return; }
@@ -239,8 +242,8 @@ module.exports = function language({ lang, board, code, topics, colours }) {
         if (b.kind === 'in') return [b.marks, b.command, `Passage:\n${b.text}\n\nTranslate the text into English.`, `Model answer: ${b.en} @@ TR`];
         if (b.kind === 'out') return [b.marks, b.command, `Translate into ${NAME}.\n${b.en}`, `Model answer: ${b.text} @@ TW`];
         if (b.kind === 'aloud') return [b.marks, b.command, `Passage:\n${b.text}\n\nSpeaking: read this text aloud first. Then play the recording and compare. ${b.en}`, `Check the ends of words, the vowels and any letters that are silent. Practise each hard word three times. @@ RA`, say(b.text)];
-        if (b.kind === 'say') return [b.marks, b.command, `${b.en}${list}`, `${numbered(parts(b.text))}${level}`];
-        if (b.kind === 'write') return [b.marks, b.command, `${b.en}${list}`, `Model answer: ${b.text}${level}`];
+        if (b.kind === 'say') return [b.marks, b.command, `${b.en}${list}`, `${numbered(parts(b.text))}${level}`, '', spoken(b)];
+        if (b.kind === 'write') return [b.marks, b.command, `${b.en}${list}`, `Model answer: ${b.text}${level}`, '', spoken(b)];
         if (b.kind === 'plain') return [b.marks, b.command, `${b.en}${list}`, ans];
         throw new Error(`${key}: unknown kind ${b.kind}`);
       });
@@ -253,7 +256,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
       return [Number(c[0]), c[2], lv && lines.length === 1 ? body : lines.join('; '), lv || '1 mark for each correct point.'];
     });
     const practice = [...blocks('practice'), ...(E.dictations ? chunk(tr.slice(0, 4 * Number(E.dictations.rows[0])), 4).map((x, i) => dictation(x.map(c => c[1]), i % 2 ? 'Higher' : 'Foundation', i + 1)) : [])];
-    return { green: both('green').map(voiced), amber: both('amber').map(voiced), red: both('red').map(voiced), 'w-green': written('w-green'), 'w-amber': written('w-amber'), 'w-red': written('w-red'), practice: practice.map(withAudio), cards: [...both('rules'), ...tr.map(c => [`Say in ${NAME}: ${c[0]}`, c[1]])] };
+    return { green: both('green').map(ready), amber: both('amber').map(ready), red: both('red').map(ready), 'w-green': written('w-green'), 'w-amber': written('w-amber'), 'w-red': written('w-red'), practice: practice.map(withAudio), cards: [...both('rules'), ...tr.map(c => [`Say in ${NAME}: ${c[0]}`, c[1]])] };
   }
 
   function plainNotes(key) {
