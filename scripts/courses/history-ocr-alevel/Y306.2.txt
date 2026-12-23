@@ -1,0 +1,85 @@
+# Y306.2: frequency and nature of disturbances
+## green
+@EQ.3.green 5,6,9,14
+@history-aqa-alevel/1C.1.green 7
+In which year were there two large rebellions at the same time in England? | 1549 | 1536 | 1569 | 1601
+Roughly how many men joined the Pilgrimage of Grace at its height? | 30,000 to 40,000 | 3,000 to 4,000 | 300 to 400 | 300,000 to 400,000
+Where was the Cornish army of 1497 defeated? | Blackheath, near London | Stoke, near Newark | Exeter, in Devon | Pontefract, in Yorkshire
+Who was the Cornish blacksmith who led men to London in 1497? | Michael Joseph, known as An Gof | Humphrey Arundell, known as Gentle | Robert Kett, known as the Tanner | John Egremont, known as Sir John
+Which lawyer was a leader of the Cornish rebels in 1497? | Thomas Flamank | Robert Aske | Richard Rich | Henry Brandon
+About how many men did Essex lead into London in 1601? | About 300 | About 3,000 | About 15,000 | About 40,000
+Which foreign ruler's money and soldiers backed Lambert Simnel? | Margaret of Burgundy | Isabella of Castile | James IV of Scotland | Philip II of Spain
+Which Scottish king gave Perkin Warbeck shelter and a noble wife? | James IV | James V | James VI | Robert II
+What did the Pilgrims of 1536 carry on their banner? | The Five Wounds of Christ | The white rose of York | The royal arms of Spain | The oak tree of Norfolk
+Which castle surrendered to the Pilgrims in October 1536? | Pontefract | Kenilworth | Dover | Windsor
+In which cathedral did the northern earls hear Mass in November 1569? | Durham | Canterbury | Norwich | Exeter
+Which country sent troops to Kinsale in Ireland in 1601? | Spain | France | Scotland | Denmark
+What was a "commons" rising? | One led and joined mainly by ordinary people | One planned by members of the House of Commons | One about fishing rights on shared rivers | One that broke out in several countries
+Which gate of London stayed shut against Wyatt in 1554? | Ludgate | Aldgate | Bishopsgate | Newgate
+Which noble led the resistance to the Lincolnshire rebels for the king in 1536? | The Duke of Suffolk | The Earl of Essex | The Earl of Tyrone | The Duke of Somerset
+## amber
+When were rebellions in England most frequent? | From 1485 to 1497 and again from 1536 to 1554 | From 1500 to 1520 and again from 1575 to 1590 | From 1555 to 1568 and again from 1570 to 1580 | From 1509 to 1524 and again from 1585 to 1595
+What happened to the number of English rebellions after 1569? | It fell sharply, with only small risings in 1596 and 1601 | It rose sharply, with a major rising in almost every year | It stayed the same, with one large rising in each decade | It fell to nothing, with no attempt of any kind until 1603
+How did Ireland differ from England in the later sixteenth century? | Rebellion there grew longer, larger and more dangerous | Rebellion there stopped once Henry VIII became its king | Rebellion there was led only by poor farmers and priests | Rebellion there was always over within two or three weeks
+Which rebellions reached or came close to London? | The Cornish in 1497 and Wyatt in 1554 | Kett in 1549 and the Pilgrims in 1536 | The Yorkshire rebels and the northern earls | The Western rebels and the Oxfordshire men
+What was unusual about the discipline of Kett's camp? | It had its own council, courts and order | It had walls, cannons and foreign officers | It had a printed newspaper and a parliament | It had been approved in writing by the king
+Why were most rebel armies slow to attack royal forces? | Many leaders hoped to bargain and still felt loyal to the ruler | Many leaders were waiting for the Pope to arrive with an army | Many leaders had promised the king that they would never fight | Many leaders believed that battles were always won by defenders
+What weapons did most ordinary rebels have? | Bows, bills and farm tools, with few horses or guns | Modern muskets and heavy guns bought from abroad | Swords and full armour lent by the royal armouries | None at all, as the law had banned every weapon
+Why did noble leadership matter to a rebellion? | It brought followers, money, weapons and respect | It brought a promise that no one could be punished | It brought the right to call a meeting of Parliament | It brought control of the courts and the coinage
+Why did the size of rebellions not always show how dangerous they were? | A small plot with a claimant could aim at the throne itself | A small plot always had more soldiers than it first claimed | A large rising always broke up before it met any royal army | A large rising always had the support of the ruler's council
+How did foreign support affect dynastic risings? | It gave pretenders troops, money and safe places to stay | It made pretenders popular with English landowners | It forced the Tudors to give pretenders their own lands | It let pretenders win every battle that they had to fight
+What part did women play in Tudor disorder? | Some spread rumours, protected churches or urged men on | They were banned by law from leaving home during a rising | They led most of the large armies that marched on London | They took no part at all in any of the events of the time
+How long did most English rebellions last? | A few weeks at most | About two or three years | About ten years or more | Less than an hour each
+How did the northern earls' forces behave when the royal army approached in 1569? | They retreated north, and the leaders fled to Scotland | They attacked at once and won a battle outside York | They marched to London and camped near the Tower | They stayed in Durham and died in a very long siege
+What was the usual course of a popular rising? | Local protest, a muster, a list of demands, then pardon or defeat | A battle, a siege of London, a new king, then a new Parliament | A secret plot, a murder, an invasion, then a long civil war | A petition to the Pope, a crusade, a truce, then a new tax
+How did rebels gather men quickly? | They rang church bells, swore oaths and used local musters | They printed posters and paid high wages from royal funds | They sent letters to every house by using the royal post | They held elections in each county to choose the soldiers
+How violent were most popular rebels? | Killings were few, and property was often protected by orders | Killings were common, and most towns on the way were burned | Killings were ordered daily, and all of the gentry were hunted | Killings were impossible, as rebels never carried any weapons
+Why were rebellions often regional? | Loyalties, news and grievances were local, and travel was slow | Royal law allowed only one county at a time to make a protest | Each region had its own king, army and Parliament until 1603 | The ruler paid each region to stay away from all of the others
+How did Wyatt's rising differ from the one that took place in the South West in 1549? | It was planned by gentry as a political strike near the capital | It was started by villagers who refused to hear a new service | It was led by priests who wanted the Latin Mass to be restored | It was fought by Cornish miners who objected to a war tax
+What does the failure of the 1596 Oxfordshire rising show? | Hungry people did not always follow a call to violence | Hungry people had been given all that they had asked for | The gentry had led the poor in a march on the capital | The government did not care about disorder in villages
+Why were there few risings between 1500 and 1535? | Few rivals were left, and the great changes in religion had not begun | Few people were alive, and most of the villages had been abandoned | Taxes had been ended, and all of the nobles had been sent abroad | Parliament met daily, and each complaint was dealt with at once
+## red
+Which statement best describes the pattern of rebellion in England over the period? | Uneven peaks, followed by a clear decline after 1569 | A steady rise that reached its highest point in 1603 | A steady fall from 1485 with no peaks along the way | A flat line, with the same number in every decade
+Which was the largest threat in terms of numbers? | The Pilgrimage of Grace, which outnumbered the king's forces | Wyatt's rebellion, which outnumbered all of London | Simnel's rising, which outnumbered the Pilgrims by far | Essex's revolt, which outnumbered the royal guard
+Which is the best argument that nature mattered more than size? | Stoke in 1487 involved fewer men than 1536 but could have ended a dynasty | Stoke in 1487 involved more men than 1536 but aimed only at lower rents | Kett's camp of 1549 involved more men than 1536 and killed the king | The 1601 revolt involved more men than 1536 and ended Tudor rule
+How far did rebel leadership change over the century? | Great nobles led fewer risings, and by 1601 they could not raise the country | Great nobles led more risings, and by 1601 they controlled most counties | Peasants led all of the risings after 1550, and nobles always opposed them | Priests led all of the risings after 1550, and nobles had left the country
+Why did mass risings decline after 1549? | The gentry and yeomen who had once led them now had more to lose | The Crown had raised a large permanent army in each of the counties | The poor had become rich, and there were no more complaints about rent | The Church had banned meetings, and nobody dared to go outdoors
+What is the best evidence that most rebels accepted the social order? | They took oaths of loyalty and asked the ruler to put things right | They demanded that nobles and kings should be abolished for ever | They killed every landowner whom they were able to capture alive | They refused to talk to anyone who had been sent by the monarch
+Which comparison of the North in 1536 and 1569 is best supported? | In 1536 many classes joined, but in 1569 mostly the earls' own tenants did | In 1536 only monks joined, but in 1569 the whole of England took part | In both years the rebels numbered about 40,000 and won several battles | In both years the rebels had strong help from a landing by the Spanish
+Why was Tyrone's rebellion different in nature from any English one? | It was a long war with trained troops and a foreign ally | It was a short protest with no weapons and a clear leader | It was a court plot with a few nobles inside one palace | It was a tax riot with no aims beyond a single county
+What does the behaviour of rebels at Doncaster in 1536 suggest? | They trusted the king's word and wanted talks more than battle | They wanted a battle but could not find where the king's army was | They had already decided to put Robert Aske on the throne instead | They had run out of men and were forced to surrender with no terms
+Which judgement about foreign help is best supported? | It mattered most under Henry VII and in Ireland after 1595 | It mattered most in the risings of 1536 and 1549 in England | It was decisive in nearly every Tudor rebellion in England | It was never offered to any rebel at any time in the period
+## w-green
+O4 | rebellions with noble leaders. | Lincoln with Simnel, 1487; Pilgrimage in part, 1536; Northern earls, 1569; Essex, 1601
+O4 | rebellions led by gentry, yeomen or commons. | Cornwall, 1497; Kett, 1549; Western, 1549; Oxfordshire, 1596
+O4 | rebellions with foreign support. | Simnel: Burgundy; Warbeck: Burgundy, France, Scotland; Tyrone: Spain
+O6 | features of a typical popular rebellion. | Region; Oaths; Bells and musters; List of demands; Claims of loyalty; Camp or march; Pardon
+## w-amber
+P10 | Explain why the number of rebellions fell after 1569. | Gentry loyal; Religion settled; Poor laws; Lieutenants; Fear after punishment; Courts used
+P10 | Explain why most rebellions were regional. | Travel; Local loyalties; Different grievances; Few leaders with national power
+P10 | Explain why rebels often claimed to be loyal. | Belief in monarchy; Treason laws; Hope of pardon; Winning wider support
+P10 | Explain why some small risings were very dangerous. | Claimants; Closeness to London; Foreign help; Weak guard; Support at court
+## w-red
+E25 | The nature of rebellion changed very little in the years 1485 to 1603. | Same: regional, loyal, petitions; Changed: dynastic to religious, noble role, decline, Irish war; Judgement
+E25 | Rebellions with noble support were always more dangerous than popular ones. | For: 1487, 1536 with Darcy, 1553; Against: 1569 and 1601 weak, 1497 and 1549 strong; Judgement
+## practice
+O4 | rebellions that came near to London or entered it. | Cornish, Blackheath, 1497; Wyatt, 1554; Essex, 1601; Jane Grey plot, 1553
+O4 | reasons why rebels lacked military strength. | Few guns or cavalry; Little money; Harvest time; No training
+O4 | ways in which rebels showed religious feeling. | Banner of the Five Wounds; Oaths; Latin Mass at Durham; Carrying the sacrament in 1549
+O6 | leaders of rebellions and their social rank. | Lincoln: earl; An Gof: blacksmith; Aske: lawyer; Kett: yeoman; Wyatt: gentleman; Northumberland: earl; O'Neill: earl and chief
+P10 | Explain why oaths were useful to rebel leaders. | Unity; Loyalty to king and God; Fear; Order
+P10 | Explain why the rebels of 1497 were able to march so far. | Loyal feeling; Gentry did not stop them; Troops in the North; Good order
+P10 | Explain why the northern earls attracted few followers. | Winter; No clear plan; Loyal gentry; Money short; Mary moved south
+P10 | Explain why rebels wrote down lists of demands. | Bargaining; Unity; Proof of loyalty; Many groups to satisfy
+E25 | The size of a rebellion was the best measure of the danger that it posed. | For: 1536, 1549; Against: Simnel, Jane Grey, Wyatt; Judgement
+E25 | Rebellion in Tudor England was mostly peaceful protest. | For: petitions, order, 1525, Doncaster; Against: Stoke, Blackheath, Exeter, Dussindale; Judgement
+E25 | Tudor rebellions were a serious threat only in the years before 1500. | For: rivals, foreign help; Against: 1536, 1553, 1554, Ireland; Judgement
+E25 | Leadership was the main weakness of Tudor rebellions. | For: Wyatt's delay, 1569, Essex; Against: Aske, Kett skilful; other weaknesses: weapons, loyalty; Judgement
+E25 | Foreign support made little difference to Tudor rebellions. | For: rarely enough, withdrawn; Against: Simnel's troops, Kinsale; Judgement
+E25 | The North was the most rebellious region of the Tudor kingdom. | For: 1489, 1536, 1569; Against: Cornwall, 1497 and 1549, Ireland; Judgement
+E25 | Rebellion in Ireland was always more serious than rebellion in England. | For: length, cost, Spain; Against: distant, 1536, 1553; change after 1590; Judgement
+E25 | The middle years of the century, from 1536 to 1554, saw the most dangerous rebellions. | For: size, number, near London; Against: 1487, Tyrone; Judgement
+E25 | Ordinary people joined rebellions because their leaders told them to. | For: tenants, oaths, 1569; Against: own demands, Kett, 1525, 1497; Judgement
+E25 | Elizabethan rebellions were weaker than those faced by earlier Tudors. | For: 1569, 1596, 1601; Against: Ireland, Mary Stuart's claim; Judgement
+E25 | Rebels failed because they did not really want to succeed. | For: loyalty, talks at Doncaster, camps; Against: Simnel, Warbeck, Wyatt, Tyrone; Judgement
+E25 | Geography decided how far a rebellion could go. | For: distance, Exeter, Kent near London, Ulster; Against: leadership, royal response; Judgement

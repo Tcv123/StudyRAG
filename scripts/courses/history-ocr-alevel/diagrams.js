@@ -25,4 +25,11 @@ module.exports = Object.fromEntries([
   line('Y1135', 'Britain, 1964 to 1979', [['1964', 'Wilson'], ['1967', 'Devaluation'], ['1970', 'Heath'], ['1974', 'Three-day', 'week; Wilson'], ['1976', 'IMF loan'], ['1979', 'Labour loses']]),
   line('Y1136', 'Britain, 1979 to 1997', [['1979', 'Thatcher'], ['1984–85', 'Miners’', 'strike'], ['1990', 'Poll tax;', 'Major'], ['1992', 'Black', 'Wednesday'], ['1997', 'Blair']]),
   line('Y1137', 'Britain and the world', [['1956', 'Suez'], ['1960', 'Wind of', 'change'], ['1973', 'EEC'], ['1982', 'Falklands'], ['1991', 'Gulf War'], ['1997', 'Hong Kong']]),
+  line('Y3061', 'How the main causes changed', [['1487–99', 'Dynastic'], ['1489–1525', 'Tax'], ['1536–49', 'Religion', 'and land'], ['1553–54', 'Succession'], ['1569–1601', 'Faction']]),
+  line('Y3062', 'Peaks of rebellion', [['1487', 'Simnel'], ['1497', 'Cornwall'], ['1536', 'Pilgrimage'], ['1549', 'West and', 'Norfolk'], ['1569', 'Northern', 'earls'], ['1594–1603', 'Tyrone']]),
+  line('Y3063', 'What rebellion changed', [['1525', 'Tax dropped'], ['1537', 'Council of', 'the North'], ['1549', 'Somerset', 'falls'], ['1572', 'North under', 'Huntingdon'], ['1603', 'Ulster under', 'control']]),
+  line('Y3064', 'Steps towards stability', [['1487', 'Law on', 'riots'], ['1536', 'Wales', 'reformed'], ['1549', 'Lords', 'lieutenant'], ['1559', 'Church', 'settled'], ['1601', 'Poor Law']]),
+  line('Y3065', 'The Pilgrimage of Grace', [['1 Oct 1536', 'Louth'], ['16 Oct', 'York'], ['27 Oct', 'Doncaster', 'truce'], ['6 Dec', 'Pardon'], ['Jan 1537', 'Bigod’s', 'rising']]),
+  line('Y3066', 'The Western Rebellion', [['Apr 1548', 'Helston'], ['10 June 1549', 'Sampford', 'Courtenay'], ['2 July', 'Siege of', 'Exeter'], ['Early Aug', 'Clyst', 'St Mary'], ['17 Aug', 'Final', 'defeat']]),
+  line('Y3067', 'Tyrone’s rebellion', [['1595', 'Clontibret'], ['1598', 'Yellow Ford'], ['1599', 'Essex’s', 'truce'], ['1601', 'Kinsale'], ['1603', 'Mellifont']]),
 ]);
