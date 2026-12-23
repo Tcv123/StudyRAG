@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel FR.2 — Frankenstein: Themes, Context and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>FR.2 Frankenstein: Themes, Context and Language</h1>
+<p class="spec-ref">Edexcel GCSE English Literature (1ET0) &mdash; Paper 2, Section A: the 19th-century novel</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page is about the <strong>ideas</strong> in the novel, the <strong>time</strong> when it was written, and how Mary Shelley writes.</p>
+
+<h2>1. Context</h2>
+
+<p>Mary Shelley began the story in <strong>1816</strong>, when she was eighteen. She was staying near Lake Geneva with her future husband, Percy Shelley, and Lord Byron. Byron suggested that they each write a <strong>ghost story</strong>. The novel came out in <strong>1818</strong>.</p>
+
+<table>
+    <tr><th>Fact</th><th>How does it help?</th></tr>
+    <tr><td><strong>Galvanism</strong></td><td>Scientists had made dead muscles move with <strong>electricity</strong></td></tr>
+    <tr><td><strong>Romanticism</strong></td><td>Writers loved wild <strong>nature</strong> and strong feelings</td></tr>
+    <tr><td><strong>Her life</strong></td><td>Her mother died after her birth, and she had lost a <strong>baby</strong></td></tr>
+    <tr><td><strong>Prometheus</strong></td><td>In Greek myth he stole <strong>fire</strong> from the gods and was punished</td></tr>
+    <tr><td><strong>Paradise Lost</strong></td><td>A poem by Milton about God, <strong>Adam</strong> and Satan. The creature reads it</td></tr>
+</table>
+
+<h2>2. Ambition and science</h2>
+
+<p>Victor wants to be thanked like a <strong>god</strong>: "A new species would bless me as its creator". He never asks what could go <strong>wrong</strong>.</p>
+
+<div class="exam-tip">Shelley does not say that all science is bad. She says that we must take <strong>responsibility</strong> for what we make.</div>
+
+<h2>3. Nature and nurture</h2>
+
+<p>Is the creature born evil? He says: "I am malicious because I am miserable." He begins with <strong>wonder</strong>. People teach him to hate.</p>
+
+<h2>4. Loneliness</h2>
+
+<p>Walton wants a friend. Victor cuts himself off. The creature has <strong>no one</strong>. All three show that people need others.</p>
+
+<h2>5. Prejudice</h2>
+
+<p>People judge the creature by his <strong>face</strong>. Only a blind man listens to him.</p>
+
+<h2>6. Nature</h2>
+
+<div class="answer">
+    <p><strong>The Alps</strong> comfort Victor and make him feel small.</p>
+    <p><strong>Lightning</strong> destroys a tree and shows him the power of electricity.</p>
+    <p><strong>The Arctic</strong> is empty and cold, like his life at the end.</p>
+</div>
+
+<h2>7. How Shelley writes</h2>
+
+<table>
+    <tr><th>Method</th><th>Effect</th></tr>
+    <tr><td><strong>Three narrators</strong></td><td>We must decide whom to <strong>believe</strong></td></tr>
+    <tr><td><strong>Gothic</strong> details</td><td>"It was on a dreary night of November"</td></tr>
+    <tr><td><strong>Doubles</strong></td><td>Victor and the creature become alike</td></tr>
+    <tr><td><strong>Fire and light</strong></td><td>Knowledge can <strong>warm</strong> and also burn</td></tr>
+    <tr><td><strong>Foreshadowing</strong></td><td>Victor dreams that Elizabeth is dead</td></tr>
+</table>
+
+<h2>8. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does Shelley present the dangers of ambition?</em></p>
+
+<div class="answer">
+    <p>Point: "Victor thinks only of glory."</p>
+    <p>Quotation: "He believes that 'A new species would bless me as its creator'."</p>
+    <p>Method: "'Bless' is a religious word, so he is putting himself in the place of God."</p>
+    <p>Whole text: "In fact his creature curses him, and all the people he loves die."</p>
+    <p>Context: "New experiments with electricity made readers ask how far science should go."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the title "The Modern Prometheus"?</li>
+    <li>Can you explain three facts about Shelley's life?</li>
+    <li>Can you explain nature and nurture?</li>
+    <li>Can you explain why there are three narrators?</li>
+    <li>Can you say what fire stands for?</li>
+</ul>
+
+</div>
+</body>
+</html>

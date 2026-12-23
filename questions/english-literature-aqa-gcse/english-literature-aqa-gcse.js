@@ -3633,9 +3633,9 @@ const ENGLISH_LITERATURE_AQA_GCSE_QUESTIONS = {
    {
     "q": "What is anti-Semitism?",
     "options": [
-     "Fear of the sea",
+     "Fear of people who are poor",
      "Hatred of Jewish people",
-     "Love of money",
+     "Dislike of lawyers and judges",
      "Dislike of the law"
     ],
     "answer": 1

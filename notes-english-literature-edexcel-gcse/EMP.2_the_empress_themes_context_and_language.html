@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel EMP.2 — The Empress: Themes, Context and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>EMP.2 The Empress: Themes, Context and Language</h1>
+<p class="spec-ref">Edexcel GCSE English Literature (1ET0) &mdash; Paper 1, Section B: post-1914 British play or novel</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page is about the <strong>ideas</strong> in The Empress, its <strong>context</strong> and Gupta's <strong>methods</strong>.</p>
+
+<h2>1. Context</h2>
+
+<table>
+    <tr><th>Fact</th><th>How does it help?</th></tr>
+    <tr><td><strong>Tanika Gupta</strong></td><td>A British writer whose family is from Bengal. The Royal Shakespeare Company first staged the play in <strong>2013</strong></td></tr>
+    <tr><td><strong>The British Empire</strong></td><td>Britain ruled India. Victoria became <strong>Empress of India</strong> in 1876</td></tr>
+    <tr><td><strong>Ayahs</strong></td><td>Families brought them to care for children on the voyage. Some were then left in London. There really was an <strong>Ayahs' Home</strong></td></tr>
+    <tr><td><strong>Lascars</strong></td><td>Asian sailors on British ships. They were paid less and lived in bad conditions</td></tr>
+    <tr><td><strong>Abdul Karim</strong></td><td>A real person. The royal family tried to destroy the record of his friendship with the Queen</td></tr>
+    <tr><td><strong>Dadabhai Naoroji</strong></td><td>He was elected in 1892. He argued that Britain took India's wealth</td></tr>
+</table>
+
+<h2>2. Themes</h2>
+
+<ul>
+    <li><strong>Power</strong>: who has it, and how do they use it?</li>
+    <li><strong>Race and prejudice</strong>: people are judged by their colour, both at the docks and in the palace.</li>
+    <li><strong>Migration and home</strong>: people hope for a better life and must build a new one.</li>
+    <li><strong>Education</strong>: words give people a <strong>voice</strong>.</li>
+    <li><strong>Love and friendship</strong>: these cross lines of race and class.</li>
+    <li><strong>Hidden history</strong>: Gupta tells the stories of people who were left out.</li>
+</ul>
+
+<h2>3. Methods</h2>
+
+<table>
+    <tr><th>Method</th><th>What does it do?</th></tr>
+    <tr><td><strong>Two plots</strong></td><td>We compare Rani's life with Abdul's</td></tr>
+    <tr><td><strong>Split scenes</strong></td><td>Two places are on stage at once, so the gap between rich and poor is clear</td></tr>
+    <tr><td><strong>Songs and dance</strong></td><td>They bring different cultures to life and share feelings</td></tr>
+    <tr><td><strong>Real and invented people</strong></td><td>Public history and private lives meet</td></tr>
+    <tr><td><strong>Time jumps</strong></td><td>We see how people change over fourteen years</td></tr>
+</table>
+
+<h2>4. Symbols</h2>
+
+<ul>
+    <li><strong>The sea</strong>: hope, distance and danger.</li>
+    <li><strong>Letters and writing</strong>: love, knowledge and memory. Burning them is an act of <strong>power</strong>.</li>
+    <li><strong>The title</strong>: Victoria is the Empress, but the name <strong>Rani</strong> means "queen".</li>
+</ul>
+
+<div class="exam-tip">Do not say that everyone British is bad and everyone Indian is good. The play is more careful than that.</div>
+
+<h2>5. Find it</h2>
+
+<ul>
+    <li>A stage direction that shows two places at once.</li>
+    <li>An insult about race, and the answer to it.</li>
+    <li>A song, and what it adds.</li>
+    <li>The order about Abdul's papers.</li>
+</ul>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does Gupta explore ideas about power?</em></p>
+
+<div class="answer">
+    <p>Point: "Gupta shows that kindness from powerful people can disappear."</p>
+    <p>Detail: "Abdul is honoured by the Queen but thrown out when she dies."</p>
+    <p>Method: "The change is very quick, so the audience is shocked."</p>
+    <p>Link: "Rani also loses her place when Lord Oakham no longer wants her."</p>
+    <p>Context: "In the empire a few people controlled the lives of millions."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why Gupta wrote about ayahs?</li>
+    <li>Can you explain the title?</li>
+    <li>Can you explain three staging methods?</li>
+    <li>Can you compare the palace with the docks?</li>
+    <li>Can you explain why the play still matters?</li>
+</ul>
+
+</div>
+</body>
+</html>

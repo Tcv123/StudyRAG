@@ -49844,6 +49844,30 @@ window.SUBJECTS = [
   {
     name: 'English Literature', icon: '📖',
     boards: [
+      // ── Edexcel GCSE English Literature 1ET0. Print-only: links to Pearson's own files, no transcribed questions.
+      { board: 'Edexcel', specCode: '1ET0', level: 'gcse',
+        officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-gcses/english-literature-2015.html',
+        papers: [
+          { id: 'englit-edexcel-1et0-2025-p1', year: 'June 2025', paperName: 'Paper 1 — Shakespeare and Post-1914 Literature', paperCode: '1ET0/01', totalMarks: 80, durationMins: 105, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-01-que-20250513.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-01-rms-20250821.pdf' },
+          { id: 'englit-edexcel-1et0-2025-p2', year: 'June 2025', paperName: 'Paper 2 — 19th-century Novel and Poetry since 1789', paperCode: '1ET0/02', totalMarks: 80, durationMins: 135, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-02-que-20250521.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-02-rms-20250821.pdf' },
+          { id: 'englit-edexcel-1et0-2024-p1', year: 'June 2024', paperName: 'Paper 1 — Shakespeare and Post-1914 Literature', paperCode: '1ET0/01', totalMarks: 80, durationMins: 105, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-01-que-20240514.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-01-rms-20240822.pdf' },
+          { id: 'englit-edexcel-1et0-2024-p2', year: 'June 2024', paperName: 'Paper 2 — 19th-century Novel and Poetry since 1789', paperCode: '1ET0/02', totalMarks: 80, durationMins: 135, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-02-que-20240521.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-02-rms-20240822.pdf' },
+          { id: 'englit-edexcel-1et0-2023-p1', year: 'June 2023', paperName: 'Paper 1 — Shakespeare and Post-1914 Literature', paperCode: '1ET0/01', totalMarks: 80, durationMins: 105, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-01-que-20230518.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-01-rms-20230824.pdf' },
+          { id: 'englit-edexcel-1et0-2023-p2', year: 'June 2023', paperName: 'Paper 2 — 19th-century Novel and Poetry since 1789', paperCode: '1ET0/02', totalMarks: 80, durationMins: 135, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-02-que-20230525.pdf',
+            msUrl: 'https://qualifications.pearson.com/content/dam/pdf/GCSE/English-Literature/2015/Exam-materials/1et0-02-rms-20230824.pdf' },
+        ],
+      },
       // ── AQA GCSE English Literature 8702. Print-only: links to AQA's own files, no transcribed questions.
       // June 2022 is left out because its papers were arranged differently that year.
       { board: 'AQA', specCode: '8702', level: 'gcse',

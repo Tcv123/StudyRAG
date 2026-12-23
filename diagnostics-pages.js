@@ -97,6 +97,7 @@
     'Sociology_Eduqas|alevel': 'diagnostics/sociology-eduqas-alevel-diagnostic.html',
     'History_AQA|alevel': 'diagnostics/history-aqa-alevel-diagnostic.html',
     'English Literature_AQA|gcse': 'diagnostics/english-literature-aqa-gcse-diagnostic.html',
+    'English Literature_Edexcel|gcse': 'diagnostics/english-literature-edexcel-gcse-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',
