@@ -1,0 +1,35 @@
+# Health and medicine, c1700–c1900
+## green
+@history-edexcel-gcse/11.3.green 1-20
+## amber
+@history-edexcel-gcse/11.3.amber 1-20
+## red
+@history-edexcel-gcse/11.3.red 1-10
+## w-green
+Z4 | A picture of 1720 shows a doctor who scratches pus from smallpox into an arm. ~ A picture of 1796 shows Jenner who gives cowpox to a boy. ~ A photograph of 1962 shows children who take a sugar lump against polio. ~ ways of preventing disease | Similarity: all try to stop people from catching a disease; Difference: A gives the real disease, but B uses a milder one; Difference: C is given by mouth to large numbers of children
+Z4 | A picture of 1500 shows a midwife who helps a mother at home. ~ A photograph of 1870 shows Nightingale with a group of nurses. ~ A photograph of 2005 shows a male nurse with a computer. ~ nursing and care | Similarity: B and C both show trained nurses; Difference: A learned from experience and not in a school; Difference: C uses technology and is a man
+@history-ocr-b-gcse/PH.3.w-green 1,2
+## w-amber
+B6 | From a cartoon of 1802: cows grow out of the arms and faces of people who have been vaccinated. ~ From a report by a doctor, 1801: "Of 6,000 persons given the cowpox, not one has since caught the smallpox." ~ reactions to vaccination | Source D makes fun of the vaccine; It exaggerates, but shows real fears; Source E uses numbers; The doctor may support Jenner; Judgement: E is more reliable on whether it worked, and D on public fear
+B6 | From a report by Edwin Chadwick, 1842: "Labourers in Liverpool die at an average age of 15, but in the country at 38." ~ From a letter by a slum landlord, 1842: "My tenants are quite healthy, and only their own habits make them ill." ~ health in industrial towns | Source D is based on doctors' evidence from all over the country; Averages include many babies who died; Source E is by a man who would have to pay for change; Judgement: D is far more reliable
+@history-edexcel-gcse/11.3.w-amber 1,2
+## w-red
+C16 | public health has changed from c500 to the present day | Medieval: monasteries were clean, but towns were dirty; Rules on waste; Early modern: little change; Plague orders; Industrial: cholera; Chadwick; Snow; Acts of 1848 and 1875; Bazalgette's sewers; Modern: council housing; Clean Air Act of 1956; Smoking ban in 2007; Fitness campaigns; Continuity: governments often act only after a crisis; Judgement: 1875 was the turning point, as councils had to act
+C16 | methods of treating disease have changed from c500 to the present day | Medieval: bloodletting, herbs and prayer; Early modern: same, with some new herbs from America; Quacks; Industrial: patent medicines; First drugs from chemists; Germ theory; Modern: magic bullets; Penicillin; Chemotherapy; Transplants; Alternative medicine; Continuity: herbs and home cures; Judgement: treatment changed more in the last century than in the 1,400 years before
+## practice
+Z4 | A picture of 1348 shows a town with pigs and waste in the street. ~ A picture of 1849 shows a crowded court with one tap. ~ A photograph of 2012 shows a gym with a sign: "Get fit for free". ~ health in towns | Similarity: A and B both show dirty places to live; Difference: C tries to change habits and not waste; Difference: C is run by the council to help health
+Z4 | A picture of 1846 shows a patient who breathes in ether. ~ A picture of 1650 shows a man who drinks brandy before an operation. ~ A photograph of 1980 shows a surgical team with monitors. ~ pain in surgery | Similarity: A and C both put the patient to sleep; Difference: B only dulls the pain; Difference: C has machines to keep the patient safe
+Z4 | A picture of 1730 shows the opening of Guy's Hospital. ~ A picture of 1200 shows a monk with a sick traveller. ~ A photograph of 1911 shows a poster on National Insurance. ~ who paid for health care | Similarity: A and B both depend on charity; Difference: in C workers, employers and the state all pay; Difference: B is part of the Church
+Z4 | A picture of 1861 shows Pasteur with a glass flask. ~ A picture of 1300 shows a chart that links the stars to parts of the body. ~ A photograph of 1953 shows two scientists with a model of DNA. ~ explaining disease | Similarity: A and C both use experiments; Difference: B relies on belief in the stars; Difference: C explains illness that is passed down in families
+B6 | From the notes of John Snow, 1854: "In the houses near the pump there were 73 deaths, and most had drunk its water." ~ From an article by a sanitary officer, 1854: "Everyone knows that cholera is caused by foul smells." ~ the cause of cholera | Source D is based on a careful study of a street; Source E is a common belief with no evidence; Snow could not yet explain why; Judgement: D is more reliable
+B6 | From a letter by a soldier in the Crimea, 1855: "What a comfort it was to see her pass. We kissed her shadow." ~ From the army's figures: "Death rate at Scutari in February 1855: 42 per cent. In June: 2 per cent." ~ the work of Florence Nightingale | Source D shows love and thanks; It gives no facts on health; Source E has numbers; Other changes, such as new drains, also helped; Judgement: E is more reliable on results, and D on morale
+B6 | From an advert of 1880: "Beecham's Pills cure all disorders, from headaches to bad blood." ~ From a test by the British Medical Association, 1909: "The pills hold aloe, ginger and soap." ~ patent medicines | Source D is to sell; Source E is a scientific test; Doctors may have wanted to harm a rival, but the test can be checked; Judgement: E is more reliable
+B6 | From a speech by an MP, 1848: "We prefer to take our chance of cholera than be bullied into health." ~ From a report by a town's new Medical Officer, 1849: "Two in three houses have no drain." ~ opposition to public health reform | Source D is reliable on the opinions of those against reform; Source E is a report based on visits; Judgement: E is more reliable on conditions, and D on attitudes
+@history-ocr-b-gcse/PH.3.practice 4,5
+D5 | the work of Joseph Lister | Professor of surgery in Glasgow; Read about Pasteur's germs; Used carbolic acid from 1865; Death rate after amputations fell from 46 to 15 per cent; Some surgeons disliked it as it hurt the skin; Led to aseptic surgery
+D5 | the work of James Simpson | Professor in Edinburgh; Found the effects of chloroform in 1847; Used it in childbirth; Some objected on religious grounds; Queen Victoria used it in 1853; A girl, Hannah Greener, died from too much
+@history-edexcel-gcse/11.3.practice 8,9,11,13,14
+@history-ocr-b-gcse/PH.3.practice 13,14
+C16 | government action on health has changed from c500 to the present day | Medieval: kings gave few orders; Towns made rules; Early modern: plague orders; Gin Act; Industrial: laissez-faire at first; Vaccination made compulsory in 1853; Public Health Acts; Modern: school meals in 1906; National Insurance in 1911; NHS in 1948; Seat belts and smoking ban; Continuity: arguments about cost and freedom; Judgement: the greatest change was in the years 1848 to 1948
+## cards
+@history-edexcel-gcse/11.3.cards 1-5

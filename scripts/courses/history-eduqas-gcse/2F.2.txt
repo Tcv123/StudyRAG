@@ -1,0 +1,35 @@
+# Health and medicine, c1500–c1700
+## green
+@history-edexcel-gcse/11.2.green 1-20
+## amber
+@history-edexcel-gcse/11.2.amber 1-20
+## red
+@history-edexcel-gcse/11.2.red 1-10
+## w-green
+Z4 | A picture of 1493 shows a teacher who reads aloud while a helper cuts a body. ~ A picture of 1543 shows Vesalius who cuts a body himself in front of students. ~ A photograph of 1990 shows students with a plastic model of the heart. ~ teaching about the body | Similarity: A and B both use a real body; Difference: in B the teacher does the work himself; Difference: C uses a model
+Z4 | A picture of 1545 shows a surgeon who ties an artery with thread. ~ A picture of 1350 shows a surgeon who burns a wound with hot iron. ~ A photograph of 1944 shows a soldier who is given penicillin. ~ treating wounds | Similarity: A and B both try to stop bleeding; Difference: C fights infection with a drug; Difference: A causes less pain than B
+@history-ocr-b-gcse/PH.2.w-green 1,2
+## w-amber
+B6 | From the diary of Samuel Pepys, June 1665: "I did see two or three houses marked with a red cross upon the doors, which was a sad sight." ~ From a novel by Daniel Defoe about the plague, printed in 1722: "The cries of women at windows would break the heart." ~ the Great Plague in London | Source D is a private diary by an eyewitness; Source E is a story, though Defoe read records; He was about five in 1665; Judgement: D is more reliable
+B6 | From an advert by a quack doctor, 1690: "My pill cures gout, plague, love-sickness and the bite of a mad dog." ~ From the notebook of Thomas Sydenham, about 1670: "I sat by the patient and wrote down each change in the fever." ~ medical treatment in the seventeenth century | Source D wants to sell and makes false claims; Source E is by a doctor who watched with care; It was not written to sell; Judgement: E is far more reliable
+@history-edexcel-gcse/11.2.w-amber 1,2
+## w-red
+C16 | knowledge of the human body has changed from c500 to the present day | Medieval: Galen; Few dissections; Church control; Early modern: Vesalius in 1543; Harvey and the blood in 1628; Printing; Industrial: germ theory; Koch; X-rays in 1895; Modern: DNA in 1953; Scans; Human Genome Project; Continuity: some old beliefs lasted for centuries; Judgement: the Renaissance began real knowledge, but it helped patients only much later
+C16 | surgery has changed from c500 to the present day | Medieval: barber surgeons; Wine on wounds; No pain relief except herbs; Early modern: Paré and ligatures; Industrial: ether and chloroform; Lister's carbolic acid in 1867; Modern: blood transfusions; Barnard's heart transplant in 1967; Keyhole and robot surgery; Continuity: war always helped surgeons to learn; Judgement: solving pain and infection in the nineteenth century made modern surgery possible
+## practice
+Z4 | A picture of 1600 shows a doctor with a long beak full of herbs. ~ A drawing of 1854 shows a skeleton that pumps water. ~ A poster of 1987 says "AIDS: don't die of ignorance". ~ ideas about how disease spreads | Similarity: B and C both warn the public; Difference: A shows belief in bad air; Difference: C knows that a virus is the cause
+Z4 | A picture of 1530 shows monks who feed the sick. ~ A picture of 1750 shows a large hospital paid for by a rich merchant. ~ A photograph of 1948 shows a nurse with the first NHS patient. ~ hospitals | Similarity: A and B both depend on gifts and not on the state; Difference: C is paid for by taxes; Difference: A is run by the Church
+Z4 | A picture of 1660 shows a line of people who wait for the king to touch them. ~ A picture of 1400 shows pilgrims at a shrine. ~ A photograph of 2000 shows a person having acupuncture. ~ cures that are not based on modern science | Similarity: A and B both rely on faith; Difference: C is a treatment from China; Difference: in A power comes from the king and not from a saint
+Z4 | A woodcut of 1580 shows waste thrown from a window. ~ A photograph of 1890 shows workers who are building a brick sewer. ~ A photograph of 1970 shows a bin lorry. ~ public health | Similarity: B and C both show organised services; Difference: in A people deal with waste themselves; Difference: B is underground, but C collects from homes
+B6 | From a book by Paré, 1575: "I had no more oil, so I used egg yolks, oil of roses and turpentine. The men slept well." ~ From a book by a surgeon who disagreed with Paré, 1580: "To leave out the burning iron is murder." ~ treatment of wounds | Source D is based on what Paré saw; He was proud of it, but others got the same result; Source E is an angry opinion that defends old ways; Judgement: D is more reliable
+B6 | From the Bills of Mortality, London, one week in September 1665: "Plague: 7,165." ~ From a letter by a minister, 1665: "The bearers cheat, and call it fever, so as not to have the house shut up." ~ deaths in the Great Plague | Source D is an official count; It was made by untrained searchers; Source E shows why it may be too low; It is one man's opinion; Judgement: D is useful, but E shows that it cannot be fully trusted
+B6 | From a letter by William Harvey's friend, about 1640: "He lost many patients after his book came out, for people thought that he was crack-brained." ~ From a statue put up to Harvey in 1881: "Discoverer of the circulation of the blood." ~ reactions to Harvey | Source D tells us how people felt at the time; It is by someone who knew him; Source E shows how he was seen later; Judgement: D is more reliable on the reaction in his lifetime
+B6 | From a book of home cures by a lady, 1650: "For a cough: honey, vinegar and onions." ~ From a list of the books that a physician owned, 1650: twelve by Galen. ~ health care in the 1600s | Source D shows what families really used; It does not prove that it worked; Source E shows that old ideas lived on; Owning a book does not mean that he followed it; Judgement: D is more reliable on daily care
+@history-ocr-b-gcse/PH.2.practice 4,6
+D5 | the work of Vesalius | Professor at Padua; Cut up human bodies himself; Proved that Galen was wrong about, for example, the jaw; Book of 1543 with exact drawings; Told students to look for themselves; It was copied across Europe
+D5 | the work of William Harvey | Doctor to Charles I; Showed that the heart is a pump; Blood goes round the body; Measured blood and tested on animals; Book of 1628; Some doctors laughed at him; It did not change treatment at the time
+@history-edexcel-gcse/11.2.practice 8-13
+@history-edexcel-gcse/11.2.w-amber 4
+C16 | the role of individuals has helped medical progress from c500 to the present day | Medieval: few, as doctors followed Galen; Islamic doctors such as Ibn Sina; Early modern: Vesalius, Paré and Harvey; Industrial: Jenner, Pasteur, Koch, Lister, Simpson and Snow; Modern: Marie Curie, Fleming, Florey, Chain and Barnard; Continuity: they needed money, technology and luck; Judgement: individuals mattered most from 1500 to 1900, and now large teams lead
+## cards
+@history-edexcel-gcse/11.2.cards 1-5

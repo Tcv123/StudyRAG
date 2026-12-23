@@ -1,0 +1,34 @@
+# Health and medicine, c1900 to the present day
+## green
+@history-edexcel-gcse/11.4.green 1-20
+## amber
+@history-edexcel-gcse/11.4.amber 1-20
+## red
+@history-edexcel-gcse/11.4.red 1-10
+## w-green
+Z4 | A picture of 1380 shows an apothecary who mixes herbs. ~ A photograph of 1943 shows women who make penicillin in a factory. ~ A photograph of 2015 shows shelves of vitamins in a health shop. ~ medicines | Similarity: A and C both use natural products; Difference: B is made on a very large scale; Difference: B was tested by scientists
+Z4 | A picture of 1667 shows blood passed from a sheep to a man. ~ A photograph of 1917 shows a soldier who is given stored blood. ~ A photograph of 1967 shows Christiaan Barnard with a heart patient. ~ new ideas in medicine | Similarity: A and B both show blood transfusion; Difference: A uses animal blood and was very dangerous; Difference: C replaces a whole organ
+@history-ocr-b-gcse/PH.4.w-green 1,2
+## w-amber
+B6 | From a newspaper, August 1942: "Miracle drug saves dying man! London professor leads the way." ~ From a letter by Howard Florey, 1942: "Fleming has been doing his best to see that the whole subject is presented as his own." ~ the discovery of penicillin | Source D wanted an exciting story and leaves out the Oxford team; Source E is by one of the team; He was angry, but he knew the facts; Judgement: E is more reliable on who did the work, though it is one-sided
+B6 | From a cigarette advert of 1950: "More doctors smoke this brand than any other." ~ From a study by Doll and Hill, 1950: "Of 649 men with lung cancer, only two were not smokers." ~ smoking and health | Source D wants to sell cigarettes; Source E is a scientific study with figures; It was checked by others; Judgement: E is much more reliable
+@history-edexcel-gcse/11.4.w-amber 1,3
+## w-red
+C16 | the impact of war on medicine has changed from c500 to the present day | Medieval: surgeons learned on soldiers; Wine and honey; Early modern: Paré and gunshot wounds; Industrial: Crimean War and Nightingale; Modern: blood banks and X-rays in 1914 to 1918; Plastic surgery by Gillies and McIndoe; Penicillin in 1944; NHS followed 1945; Continuity: war brings wounds and disease; Judgement: war mattered most in the twentieth century, when governments paid for research
+C16 | the use of technology in medicine has changed from c500 to the present day | Medieval: simple tools; Urine charts; Early modern: printing press; First microscopes; Industrial: better microscopes; Stethoscope in 1816; Thermometer; X-rays in 1895; Modern: scans; Dialysis; Pacemakers; Keyhole surgery; Gene tests; Continuity: skill of the doctor is still needed; Judgement: technology became vital only after about 1850
+## practice
+Z4 | A photograph of 1906 shows children who eat a free school meal. ~ A picture of 1601 shows a poor man at a church door who is given bread. ~ A photograph of 2004 shows a television chef in a school kitchen. ~ help with food | Similarity: A and C both try to improve school food; Difference: B is charity from the parish; Difference: C is about eating well, but A is about having enough
+Z4 | A photograph of 1952 shows a London bus in thick smog. ~ A drawing of 1858 shows a skeleton that rows on the Thames. ~ A photograph of 2010 shows a street with a "low emission zone" sign. ~ pollution | Similarity: A and B both show a danger to health; Difference: B is dirty water, but A is dirty air; Difference: C shows action to solve the problem
+Z4 | A photograph of 1935 shows a slum that is being pulled down. ~ A picture of 1400 shows small houses with thatched roofs. ~ A photograph of 1955 shows a new town with gardens. ~ housing and health | Similarity: A and C both show attempts to improve homes; Difference: B has no water or drains; Difference: C is planned by the government
+Z4 | A photograph of 1903 shows Marie Curie in a laboratory. ~ A picture of 1628 shows Harvey with a dead deer. ~ A photograph of 2020 shows a large team that works on a vaccine. ~ medical research | Similarity: all use experiments; Difference: C is a big team; Difference: A shows a woman, which was not possible in 1628
+B6 | From a speech by Aneurin Bevan, July 1948: "We now have the moral leadership of the world." ~ From a survey of patients, 1949: "Nine in ten have signed on with a doctor. Waits for glasses are up to six months." ~ the early NHS | Source D is by the minister who made it; He was proud and wanted support; Source E is based on many people; It shows good and bad points; Judgement: E is more reliable
+B6 | From an email in 2010 that says that vaccines cause illness, with no name on it. ~ From a report by the World Health Organization, 1980: "Smallpox has been wiped out from the earth." ~ vaccination | Source D has no author or evidence; Source E is by a world body with records from each country; Judgement: E is far more reliable
+B6 | From a poster of 1918: "Gargle with salt water, and you will not catch the influenza." ~ From a doctor's diary, November 1918: "Eleven died today. I can do nothing but keep them warm." ~ Spanish flu | Source D is advice from the time, and it was wrong; It shows what people were told; Source E is private and by an eyewitness; Judgement: E is more reliable on the effects
+B6 | From a government leaflet on five fruits and vegetables a day, 2003. ~ From a survey of what people ate, 2003: "Average: fewer than three portions a day." ~ healthy eating | Source D shows what the government wanted; Source E shows what people did; People may not tell the truth about food; Judgement: E is more reliable on habits
+@history-ocr-b-gcse/PH.4.practice 4,5
+D5 | the introduction of the National Health Service | Beveridge Report of 1942; Act of 1946; Began on 5 July 1948; Aneurin Bevan; Free doctors, hospitals, dentists and glasses; Paid for by taxes; Doctors opposed it at first; Very high demand
+D5 | the development of cancer treatment | Marie Curie and radium; Radiotherapy; Chemotherapy from the 1940s; Better surgery; Screening for breast and cervical cancer; Drugs that attack one type of cell; Campaigns against smoking
+@history-edexcel-gcse/11.4.practice 8-14
+C16 | the treatment of the poor when they are sick has changed from c500 to the present day | Medieval: monks and family; Early modern: Poor Law; Wise women; Industrial: workhouse infirmaries; Charity hospitals; Friendly societies; Modern: National Insurance in 1911; NHS in 1948; Free prescriptions for some; Continuity: poorer people still have worse health; Judgement: the greatest change was in 1948, when care no longer depended on money
+## cards
+@history-edexcel-gcse/11.4.cards 1-5

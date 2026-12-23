@@ -1,0 +1,34 @@
+# Health and medicine, c500–c1500
+## green
+@history-edexcel-gcse/11.1.green 1-20
+## amber
+@history-edexcel-gcse/11.1.amber 1-20
+## red
+@history-edexcel-gcse/11.1.red 1-10
+## w-green
+Z4 | A picture of 1300 shows a man bleeding from the arm into a bowl. ~ A picture of 1870 shows a surgeon who sprays carbolic acid in an operation. ~ A photograph of 2010 shows a surgeon who uses a robot arm. ~ treatments | Similarity: B and C both show surgery by trained doctors; Difference: A is based on the idea of the four humours; Difference: C uses computers
+Z4 | A picture of 1349 shows people who whip themselves in the street. ~ A picture of 1665 shows a red cross on a door. ~ A photograph of 2020 shows people in masks who stand two metres apart. ~ ways of dealing with epidemics | Similarity: B and C both keep sick people away from others; Difference: A is based on religion; Difference: C is based on knowledge of viruses
+@history-ocr-b-gcse/PH.1.w-green 1,2
+## w-amber
+B6 | From a chronicle by a monk, 1349: "So many died that the living could hardly bury the dead. Nine in ten were taken." ~ From a study by a modern historian based on church and manor records: "Between a third and a half of the people died." ~ the effects of the Black Death | Source D is by an eyewitness; He exaggerates the number; He shows the shock; Source E uses many records; It gives a careful estimate; Judgement: E is more reliable on numbers, and D on feelings
+B6 | From a medical book of 1380: "To cure a fever, let blood when the moon is in the right sign." ~ From the accounts of a rich household, 1390: "To the leech for letting blood, sixpence. To the priest for prayers, one shilling." ~ medieval treatments | Source D shows what doctors were taught; It does not prove that it was done; Source E is a private record of what was paid for; It covers a rich family only; Judgement: E is more reliable on what people really did
+@history-edexcel-gcse/11.1.w-amber 1,4
+## w-red
+C16 | ideas about the causes of disease have changed from c500 to the present day | Medieval: God's punishment; Four humours; Bad air; Stars; Early modern: same ideas; Sydenham; Industrial: miasma, then germ theory in 1861; Koch; Modern: viruses, genes and DNA; Lifestyle; Continuity: some people still see illness as fate or punishment; Judgement: germ theory was the greatest turning point
+C16 | the care of patients has changed from c500 to the present day | Medieval: monasteries and women at home; Hospitals for rest and prayer; Early modern: monasteries closed; St Bartholomew's and St Thomas's; Pest houses; Industrial: endowed hospitals such as Guy's; Nightingale and trained nurses; Modern: Liberal reforms; NHS in 1948; Specialist wards; Hospices; Continuity: families still give much of the care; Judgement: a move from care to cure, and from charity to the state
+## practice
+Z4 | A plan of a monastery of 1200 shows pipes for clean water. ~ A drawing of 1850 shows a pump beside an open drain. ~ A photograph of 1960 shows a new council flat with a bathroom. ~ living conditions and health | Similarity: A and C both have clean water; Difference: B shows dirty water that would cause cholera; Difference: A was for monks only, but C was for ordinary families
+Z4 | A picture of 1400 shows a doctor who looks at a flask of urine. ~ A picture of 1880 shows a scientist with a microscope. ~ A photograph of 2015 shows a patient in a scanner. ~ finding out what is wrong with a patient | Similarity: B and C both use technology; Difference: A is based on the humours; Difference: C sees inside the body without cutting
+Z4 | A picture of 1250 shows nuns who care for the sick in one large hall. ~ A photograph of 1900 shows nurses in uniform in a tidy ward. ~ A photograph of 1950 shows a family with a free prescription. ~ care for the sick | Similarity: A and B both show women as nurses; Difference: A is run by the Church; Difference: C shows care that is free from the state
+Z4 | A picture of 1150 shows a barber with a knife and a bowl. ~ A picture of 1790 shows a man who is held down as his leg is cut off. ~ A picture of 1850 shows a patient asleep with a cloth over the face. ~ surgery | Similarity: A and B both work without anaesthetic; Difference: C uses chloroform or ether; Difference: C shows no pain
+B6 | From a letter by King Edward III to the mayor of London, 1349: "The streets are foul with human waste, and the air is poisoned." ~ From a rule book for London, 1345: "Whoever throws filth in the street shall pay two shillings." ~ conditions in medieval towns | Source D is by the king, who wanted action; It may be harsh; It shows belief in bad air; Source E shows that there were rules; It does not prove that people obeyed; Judgement: D is more reliable on real conditions, as the rule was clearly not working
+B6 | From a story of a miracle at the tomb of a saint, 1180: "The blind man saw, and wept for joy." ~ From the records of a town hospital, 1390: "Twelve beds. The sick must hear Mass each day. No one with a fever may come in." ~ medieval health care | Source D was written to attract pilgrims; Source E is a set of rules; It shows care and prayer, but not cure; Judgement: E is more reliable
+B6 | From a book by Galen, copied in 1300: "The body is ruled by four humours." ~ From notes by an Islamic doctor, about 1240: "I have cut many bodies, and Galen is wrong about the heart." ~ medieval medical knowledge | Source D shows what was taught; It is reliable for belief, not for facts; Source E is by a doctor with experience; It was hardly known in Europe; Judgement: E is more reliable on the body, and D on what most doctors believed
+B6 | From the diary of a monk, 1348: "This plague is sent by God for our sins." ~ From a report by doctors in Paris, 1348: "Three planets met, and this spoiled the air." ~ beliefs about the cause of the Black Death | Both were written at the time; Both are wrong about the cause; D shows belief of the Church; E shows belief of educated doctors; Judgement: each is reliable for beliefs, and neither is for the real cause
+@history-ocr-b-gcse/PH.1.practice 4-6
+D5 | the work of barber surgeons | Not trained at a university; Learned by doing; Pulled teeth; Let blood; Set bones and cut off limbs; Used simple tools; Many patients died of pain, bleeding and infection; Cheaper than a physician
+@history-edexcel-gcse/11.1.practice 8,9,11-13
+@history-ocr-b-gcse/PH.1.practice 10,13
+C16 | attempts to prevent illness and disease have changed from c500 to the present day | Medieval: prayer; Clean air and herbs; Bathing for the rich; Early modern: shut up houses; Quarantine; Industrial: Jenner's vaccine in 1796; Public Health Act of 1875; Clean water; Modern: mass vaccination; Screening; Campaigns on smoking; Continuity: isolation in plague and in 2020; Judgement: prevention only worked well once causes were known
+## cards
+@history-edexcel-gcse/11.1.cards 1-5
