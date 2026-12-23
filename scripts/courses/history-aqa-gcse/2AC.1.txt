@@ -84,6 +84,8 @@ D4 | causes of Viking migration to England. | Good farmland was hard to find in 
 D4 | reasons why Alfred is called "the Great". | He stopped the Vikings from conquering Wessex; He supported learning and had books translated into English
 D4 | reasons why John lost his lands in France. | He quarrelled with important nobles there, who then supported Philip II; He did not have enough money or loyal soldiers to defend Normandy
 D4 | English victories in the Hundred Years' War. | Crécy in 1346, where archers defeated French knights; Agincourt in 1415, where Henry V beat a larger army
+D4 | features of Viking life in York. | Craftsmen made goods such as combs, shoes and jewellery; Traders brought silk and silver from as far away as Asia
+D4 | reasons why William of Normandy claimed the English throne. | He said that Edward the Confessor had promised it to him; He was related to Edward through Emma of Normandy
 ## cards
 Put these in order: Hastings, Edington, loss of Normandy, Cnut becomes king. ~~ Edington (878), Cnut (1016), Hastings (1066), Normandy (1204).
 Give three Viking place-name endings. ~~ -by, -thorpe and -toft.
