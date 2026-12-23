@@ -1,0 +1,41 @@
+# Britain and the First World War
+## green
+@history-ocr-b-gcse/BW.3.green 1,2,3,6-8,10,11,13,18
+@history-aqa-gcse/1BA.2.green 3-7,9,10,11,13,14
+## amber
+@history-ocr-b-gcse/BW.3.amber 1,5-8,12,14,15,17-19
+@history-aqa-gcse/1BA.2.amber 2-6,9-12
+## red
+@history-ocr-b-gcse/BW.3.red 1,2,4,6,7,10
+@history-aqa-gcse/1BA.2.red 1-3,9
+## w-green
+L4 | A soldier's letter, 1916: "The rats are as big as cats, and we have not been dry for a week." ~ A diary: "Stand-to at dawn, then breakfast, then sleep if you can. Mostly we wait." ~ life in the trenches | Trenches were wet and had rats; There was a daily routine; Men were on guard at dawn; Much of the time was boring; They were tired
+L4 | A poster of 1915: "Women of Britain say GO!" ~ A woman's letter, 1915: "I gave him the feather. Now that he is dead I would give my life to take it back." ~ pressure on men to join up | The government used women to put pressure on men; White feathers shamed men; It worked; Some felt guilt later
+G12 | Why was the Battle of the Somme significant for Britain? | 1 July 1916, with over 57,000 British casualties in one day; Pals' battalions were destroyed; It lasted until November; About six miles gained; First tanks; It took pressure off Verdun and weakened Germany; Judgement: it changed how people in Britain saw the war
+G12 | Why was DORA significant on the Home Front? | August 1914; Control of land, factories and railways; Censorship; Pub hours cut and beer made weaker; British Summer Time in 1916; It showed how far a state could go in total war; Judgement: it touched the daily life of nearly everyone
+## w-amber
+R8 | An official film of 1916: smiling soldiers wave as they march to the Somme, and a voice card says "Happy and ready". ~ what soldiers felt before the Battle of the Somme | Strength: many were confident after a week of shelling; Friends were together; Limitation: an official film was made to raise spirits; Men behave differently for a camera; Letters show fear; It does not show the losses that followed; Judgement: only partly accurate
+K10 | fighting on the Western Front ~ Machine guns ~ Trenches ~ Artillery ~ Tanks | Machine guns and trenches: men dug in to escape the bullets, and attackers were cut down as they crossed no man's land; Artillery and trenches: shells were meant to destroy them but made mud; Tanks and trenches: they were built to cross them and to crush wire
+K10 | the war at home ~ Conscription ~ Women's work ~ Propaganda ~ Rationing | Conscription and women: when men were called up, women filled their jobs; Propaganda and women: posters asked them to work in munitions and on farms; Rationing and propaganda: people were first asked to eat less, but shortages led to rationing in 1918
+@history-ocr-b-gcse/BW.3.w-amber 3
+## w-red
+@history-ocr-b-gcse/BW.3.w-red 1
+V16 | "Haig was a butcher who threw away the lives of his men." (A writer whose grandfather died at Passchendaele) ~ British leadership on the Western Front | Agree: 57,000 casualties on 1 July; He went on with attacks for months; Passchendaele in the mud; Disagree: no one had an easy answer to trenches; He tried tanks and new tactics; He led the victories of 1918; France needed help; Why views differ: the writer has a family reason to be angry, while military historians look at results; Judgement: he made costly mistakes, but "butcher" is too simple
+## practice
+@history-ocr-b-gcse/BW.3.practice 9-14
+@history-aqa-gcse/1BA.2.practice 14,17
+L4 | A munitions worker, 1917: "Our hair and faces are yellow, but the pay is three times what I got in service." ~ A factory manager: "The women do the work as well as the men, and at half the cost." ~ women's work in the war | It was dangerous to health; Pay was better than before; Women proved their skill; They were still paid less than men
+L4 | A soldier's poem, 1917: "They tell you it is sweet to die. They were not there." ~ A miner's letter: "I will strike if I must. The owners are getting fat from this war." ~ growing disillusionment | Some soldiers were bitter; They felt that people at home did not know the truth; Workers thought that others were making a profit; Unity was weaker by 1917
+L4 | A tribunal record, 1916: "Applicant says that killing is against God's law. Refused." ~ A postcard sent to a man at home: "Are you a coward?" ~ attitudes to conscientious objectors | Religious reasons were given; Tribunals were often strict; People sent insults; They were seen as cowards
+R8 | A newspaper headline, 2 July 1916: "Great British attack. Good progress. Losses light." ~ the first day of the Somme | Strength: some ground was taken in the south; Limitation: over 57,000 casualties; News was censored under DORA; Papers wanted to keep up spirits; Judgement: badly wrong on losses
+R8 | A recruiting sergeant's report, September 1914: "They come cheering in their hundreds, all for king and country." ~ why men joined up in 1914 | Strength: about 750,000 joined by the end of September; Patriotism was strong; Limitation: some joined for pay, friends or adventure; Pressure from others; He was proud of his work; Judgement: part of the truth
+R8 | A history book says that women gained the vote in 1918 only as a reward for war work. ~ the reasons for the Act of 1918 | Strength: politicians praised women's work; Limitation: most war workers were under 30 and did not get the vote; The campaign before 1914 mattered; Men's voting rules had to be changed; Judgement: too simple
+G12 | Why was propaganda significant in Britain in the First World War? | Posters helped to recruit; Stories about Belgium built hatred; War bonds; Asked people to save food; Newspapers censored; It lost some power as losses grew
+G12 | Why was conscription significant? | January 1916 for single men aged 18 to 41; Married men from May; Volunteers were too few; New power of the state; Tribunals and about 16,000 conscientious objectors; It opened jobs to women
+G12 | Why was new technology significant on the Western Front? | Machine guns and artillery caused most deaths; Gas from 1915; Tanks from 1916; Aircraft for spying and later fighting; At first it helped defence and led to stalemate; By 1918 it was used together to break through
+K10 | soldiers on the Western Front ~ Trench foot ~ Shell shock ~ Letters home ~ Censorship | Letters and censorship: officers read them, so men hid the worst; Shell shock and censorship: it was little talked about at home; Trench foot and letters: men asked their families for dry socks
+V16 | Everyone in Britain hated the war by 1918. | Agree: huge losses; Strikes; Food queues; Bitter poems; Disagree: most still wanted to win; Joy on 11 November; Pride in service; Why views differ: famous poems have shaped how we see it; Judgement: people were tired and sad, but most still backed the war
+V16 | The war changed the role of the government more than anything else in Britain. | Agree: DORA; Conscription; Rationing; Control of mines and railways; Disagree: women's work and votes; Loss of three quarters of a million men; Change in attitudes to class; Why views differ: some study laws and others study families; Judgement: state power grew most in the war itself, but some social changes lasted longer
+## cards
+@history-ocr-b-gcse/BW.3.cards 1-4
+What was trench life like? ~~ Mud, rats, lice, trench foot, boredom, shelling, and a few days at the front followed by rest behind the lines.

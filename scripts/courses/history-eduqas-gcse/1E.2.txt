@@ -1,0 +1,53 @@
+# The First Crusade and the crusader states
+## green
+@history-ocr-b-gcse/FC.2.green 1,2,5,8,10,13,16
+@history-ocr-b-gcse/FC.3.green 1,2,5,6,8-11,13
+What was the name for the lands that the crusaders ruled? | Outremer | Aquitaine | Asia Minor | Anatolia
+Which was the first crusader state to be set up? | Edessa | Tripoli | Jerusalem | Antioch
+Which crusader state was the last to be set up, in 1109? | Tripoli | Edessa | Antioch | Jerusalem
+Which Italian city sent ships to trade with the crusader states? | Venice | Florence | Milan | Turin
+## amber
+@history-ocr-b-gcse/FC.2.amber 1,4,9,10,16-20
+@history-ocr-b-gcse/FC.3.amber 1,2,9,12,15,16
+Why did Italian merchants help the crusader states? | They were given their own streets and paid less tax | They had been ordered to do so by the caliph | They wanted to move the pope from Rome to Acre | They hoped to stop all trade with the East
+How were most Muslims in the crusader states treated after the first years? | They could farm and pray, but had to pay an extra tax | They were made to leave for Egypt within one month | They had the same rights as all of the Frankish lords | They were all made to become Christians by force
+Why did the crusader states build so many castles? | They had few soldiers to defend a long border | They had too much stone and needed to use it up | They wanted homes for all the pilgrims from Europe | They had been told to do so by Muslim rulers
+How did some Franks change after years in the East? | They wore local clothes and ate local food | They gave up Christianity and left the army | They stopped speaking to any people from Europe | They refused to live in towns or castles
+Why did ports such as Acre matter so much? | People, supplies and money came through them | They were the only places with any fresh water | They held the tombs of all of the crusader kings | They were safe, as no enemy had any ships
+## red
+@history-ocr-b-gcse/FC.2.red 1,3,10
+@history-ocr-b-gcse/FC.3.red 1-3,8
+What was the greatest weakness of the crusader states? | A shortage of settlers and soldiers | A lack of castles on their borders | A ban on trade with cities in Italy | A law that stopped pilgrims from coming
+How far were the crusader states united? | Not very, as rulers often quarrelled and acted for themselves | Fully, as they had one king, one army and one set of laws | Not at all, as they were at war with each other every year | Fully, as the pope chose each ruler and told them what to do
+How should we describe relations between Franks and Muslims by 1140? | Often tense, but with trade, truces and even alliances | Always at war, with no contact except for battles | Always friendly, with shared churches and one ruler | Unknown, as no one wrote anything about the period
+## w-green
+T5 | From an account by a crusader, 1098: "We starved. A small loaf cost a gold coin, and we boiled the leaves of trees." ~ the siege of Antioch | Lasted from October 1097 to June 1098; Food ran out; Many deserted; Horses died; Firouz let Bohemond's men in; They were then trapped by Kerbogha; They won on 28 June
+T5 | A letter by crusade leaders, 1099: "God gave us the city. In Solomon's porch our men rode in blood." ~ the capture of Jerusalem | 15 July 1099; Siege of about five weeks; Siege towers built with wood from ships; Godfrey's men were first over the wall; A massacre of Muslims and Jews; The amount of blood is exaggerated; Godfrey was chosen as ruler
+P8 | A letter from Godfrey and other leaders to the pope, September 1099: "The kingdom is great and the harvest rich. Let all who took the vow and stayed at home now come." | Purpose: to bring more men to the East; Praises the land to attract settlers; Puts pressure on those who had broken their vow; Most crusaders had gone home; Only a few hundred knights were left
+P8 | An oath written for the crusade leaders at Constantinople, 1097: "I swear to give back every city that once belonged to the emperor." | Purpose: to make sure that Alexios got his lands back; He did not trust the crusaders, above all Bohemond; He gave gifts and food in return; Nicaea was handed over; The promise was broken at Antioch
+## w-amber
+N10 | the First Crusade succeeded because its enemies were divided ~ "Had the Muslims of Syria and Egypt joined together, no crusader would have seen Jerusalem." (a historian of the Middle East) ~ "Belief carried them on. Starving men beat an army that was far larger." (a writer on faith and war) | Interpretation 1 supports it; Seljuks and Fatimids were rivals; Kerbogha's allies left him; Interpretation 2 stresses faith; The Holy Lance; Why they differ: one uses Muslim sources and the other Christian accounts; Judgement: division was the key condition, but faith and leaders used the chance
+M11 | From the Gesta Francorum, by a crusader in Bohemond's army, about 1100: "Our lord Bohemond, wise and brave, won the city." ~ From a letter by Stephen of Blois to his wife, March 1098: "Many of ours have died of hunger, and the city is strong beyond belief." ~ the siege of Antioch | Source C is by an eyewitness; It praises his own lord; Source D was written during the siege; It is private and shows hardship; Stephen later left; It ends before the city fell; Judgement: D is more honest on conditions, and C tells how it ended
+M11 | From the memoirs of Usama ibn Munqidh, a Syrian noble, written about 1180: "The Templars were my friends, and gave me a place to pray." ~ From a chronicle by Fulcher of Chartres, about 1127: "We who were from the West have now become people of the East." ~ life in the crusader states | Source C shows friendly contact; He liked to tell good stories, and wrote in old age; Source D shows that settlers changed; Fulcher lived in Jerusalem for years; He may have wanted to attract settlers; Judgement: both are useful, and together they show two sides
+@history-ocr-b-gcse/FC.2.w-amber 4
+## w-red
+@history-ocr-b-gcse/FC.3.w-red 2
+V16 | The crusader states were always likely to fail. | Agree: few settlers; Long borders; Rulers quarrelled; Relied on help from Europe; Disagree: they lasted nearly two hundred years; Castles; Italian ships; Divided enemies; Trade made them rich; Why views differ: we know that they fell in the end, but people in 1120 did not; Judgement: they were weak in numbers but not doomed from the start
+## practice
+@history-ocr-b-gcse/FC.2.practice 14,15
+@history-ocr-b-gcse/FC.3.practice 16,17,20
+@history-ocr-b-gcse/FC.3.w-amber 3
+T5 | From a history by a priest, about 1101: "The Turks howled like wolves and shot arrows like rain." ~ the Battle of Dorylaeum | 1 July 1097; Turkish horse archers; The first group was surrounded; Knights made a wall around the camp; The second group came to help; Kilij Arslan fled with the loss of his treasure
+T5 | A plan of a castle on a hill, with two rings of walls and a store for a year's food. ~ how the crusader states were defended | Stone castles; Built on hills or near borders; Stores for long sieges; Small numbers of soldiers; Later held by the Military Orders; Ports defended by Italian ships
+T5 | A trader's list, Acre, about 1130: "Sugar, silk, pepper, glass. One tenth paid to the king." ~ trade in the crusader states | Goods from the East; Ports such as Acre and Tyre; Italian merchants; Taxes helped the rulers; Muslims and Christians traded; Went on even in times of war
+P8 | A sermon at Antioch, June 1098: "The Lance that pierced our Lord is found! Fast for three days and then fight." | Purpose: to give hope to starving men; Uses a relic to show that God was with them; Kerbogha's army was outside; Leaders needed the men to fight; Not all believed that it was real
+P8 | A poem by al-Abiwardi, 1099: "How can the eye sleep, when your brothers in Syria have only the backs of horses for a bed?" | Purpose: to make Muslims feel shame and act; Written after the fall of Jerusalem; Aimed at rulers in Baghdad; Refugees had asked for help; Little was done at first
+P8 | A coin of about 1120 shows a king of Jerusalem and the Holy Sepulchre. | Purpose: to show the king's right to rule; Links him with the holiest Christian place; People would see it every day; The kingdom was new and needed to look strong
+N10 | relations between Franks and Muslims were always hostile ~ "It was a land of truces, trade and shared wells." (a social historian) ~ "The memory of 1099 poisoned everything." (a writer on modern conflict) | Interpretation 1 does not support it; Trade and alliances; Interpretation 2 does; Massacre; Jihad; Why they differ: one studies daily life, and the other looks for causes of later conflict; Judgement: hostility was real but not constant
+N10 | Alexios betrayed the crusaders ~ "At the hour of need the emperor turned his army round." (based on a French chronicle) ~ "He was told that all were dead. What sane ruler would have marched on?" (a historian of Byzantium) | Interpretation 1 supports it; He turned back in June 1098; Interpretation 2 does not; Stephen of Blois had told him that it was hopeless; Why they differ: each uses sources from one side; Judgement: he was careful and not a traitor, but crusaders felt betrayed
+M11 | From a letter by Jews in Ascalon, 1100: "We raised money to buy back books and people from the Franks." ~ From a chronicle by a crusader priest: "None were left alive." ~ what happened to people in Jerusalem in 1099 | Source C shows that some lived and were held for money; It was written close to events, for a practical reason; Source D shows the scale of killing but exaggerates; Written to show God's victory; Judgement: C is more reliable and so more useful
+M11 | From Ibn al-Qalanisi, a writer in Damascus, about 1150: "The Franks seized town after town, for the princes were at odds." ~ From a modern map showing the crusader states in 1109. ~ the growth of the crusader states | Source C gives a Muslim view and a reason; He used older records; Source D shows size and position clearly; It gives no reasons; Judgement: C explains why, and D shows where
+## cards
+@history-ocr-b-gcse/FC.2.cards 1-2
+@history-ocr-b-gcse/FC.3.cards 1-2
+Name the four crusader states in the order in which they were set up. ~~ Edessa (1098), Antioch (1098), Jerusalem (1099) and Tripoli (1109).

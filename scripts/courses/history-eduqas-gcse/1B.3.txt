@@ -1,0 +1,38 @@
+# The Catholic threat and the Armada
+## green
+@history-aqa-gcse/2BC.3.green 4-8,10-20
+@history-aqa-gcse/2BC.4.green 2,3,8,14
+## amber
+@history-aqa-gcse/2BC.3.amber 1-8,11-20
+@history-aqa-gcse/2BC.4.amber 1,5
+## red
+@history-aqa-gcse/2BC.3.red 1-9
+@history-aqa-gcse/2BC.4.red 1
+## w-green
+@history-aqa-gcse/2BC.3.practice 5,6
+L4 | A letter from an earl, 1569: "We rise to restore the old religion and remove the wicked men around the queen." ~ A report from Durham: "They tore the English Bible and heard Mass in the cathedral." ~ the Rebellion of the Northern Earls | Religion was a main reason; They blamed advisers and not the queen; They were strongly Catholic; They acted in public
+L4 | A Spanish sailor, 1588: "Fire came towards us on the wind, and every ship cut its rope and ran." ~ An English captain: "Their force is wonderfully great and strong, and yet we pluck their feathers little by little." ~ the fight against the Armada | Fireships caused panic; The Spanish lost their order; The English respected the size of the fleet; They wore it down slowly
+## w-amber
+R8 | An English pamphlet of 1588: "God blew, and they were scattered. The Lord has shown that ours is the true faith." ~ the defeat of the Armada | Strength: storms sank many ships on the way home; People at the time did see it as God's work; Limitation: printed to praise the Protestant cause; It leaves out fireships and Gravelines; It leaves out Spanish problems with supplies and Parma; Judgement: only part of the story
+K10 | the Catholic threat ~ Mary, Queen of Scots ~ The papal bull of 1570 ~ Jesuits ~ Francis Walsingham | Mary and the bull: Catholics were told that Elizabeth was not queen, so Mary became a rival; Walsingham and Mary: he read her letters in the Babington Plot; Bull and Jesuits: priests came to keep the faith alive after it, and were treated as traitors
+K10 | the Spanish Armada ~ Philip II ~ The Duke of Parma ~ Fireships ~ The weather | Philip and Parma: his plan needed the fleet to meet Parma's army; Parma and fireships: the fleet waited at Calais for news of him, and so was open to attack; Fireships and weather: once scattered, ships were blown into the North Sea and had to sail round Scotland
+G12 | Why was Mary, Queen of Scots significant in the Catholic threat to Elizabeth? | Catholic with a claim to the throne; In England from 1568; Focus of rebellion in 1569; Ridolfi, Throckmorton and Babington plots; Held for 19 years; Her execution in 1587 helped to bring the Armada; Judgement: she was the centre of nearly every plot, so she mattered more than any other Catholic
+## w-red
+@history-aqa-gcse/2BC.3.w-red 2
+@history-aqa-gcse/2BC.3.practice 1
+## practice
+@history-aqa-gcse/2BC.3.practice 2,3,7-10,19
+@history-aqa-gcse/2BC.4.practice 12,13
+L4 | A law of 1581: "Whoever does not attend church shall pay twenty pounds a month." ~ A Catholic lady's letter: "We hid the priest behind the chimney for four days while they broke the walls." ~ the treatment of Catholics | Fines were very high; Homes were searched; Priests had to hide; Some families took great risks for their faith
+L4 | Walsingham to a friend: "I will have the letters opened, copied and closed again, and no one shall know." ~ A letter by Babington: "Six noble gentlemen will do the deed." ~ the Babington Plot | Letters were read in secret; The plan was to kill the queen; Walsingham knew about it and waited; He wanted proof
+L4 | A poster of 1588: "Every man who can bear arms, come to the beacon when it burns." ~ A soldier's diary: "The queen rode among us and the camp roared." ~ preparations against the Armada | Beacons were used as a signal; Ordinary men were called up; The queen came in person; Morale was high
+R8 | Philip II, letter to the pope, 1587: "I do this only for God and for the souls of the English." ~ the reasons why the Armada was sent | Strength: religion mattered to him, and the pope promised money; Limitation: he wanted the pope's support; He leaves out Drake's raids and the Netherlands; Mary's death had just happened; Judgement: partly true
+R8 | A Catholic book printed in Rome, 1582: "Father Campion spoke only of religion, and died for his faith." ~ the threat from Jesuits | Strength: he said that he had come to preach; No proof of a plot; Limitation: written to make him a martyr; The government saw loyalty to the pope as treason; Some priests did support invasion; Judgement: fair on Campion, but it does not describe all Catholics
+R8 | A film shows Elizabeth in full armour leading ships against the Armada. ~ Elizabeth's part in the defeat of the Armada | Strength: she did visit the troops at Tilbury; Limitation: she never went to sea; Howard and Drake led the fleet; The film is made to entertain; The speech came after the main battle; Judgement: not accurate
+K10 | conflict with Spain ~ The Netherlands ~ Francis Drake ~ Religion ~ The execution of Mary | Netherlands and religion: Elizabeth helped Protestant rebels there against Catholic Spain; Drake and Netherlands: both hurt Spain's wealth and power; Mary and religion: her death ended hopes of a Catholic queen by peaceful means
+K10 | plots against Elizabeth ~ The Ridolfi Plot ~ The Throckmorton Plot ~ The Babington Plot ~ Spies | Ridolfi and Throckmorton: both counted on foreign troops; Throckmorton and spies: after it Walsingham built up his network; Spies and Babington: they gave him the proof he needed
+V16 | Catholics were never a serious danger to Elizabeth. | Agree: most were loyal; Plots were found out; The rebellion of 1569 collapsed; In 1588 they did not rise; Disagree: pope's bull; Spain's power; Mary as a rival; One success would have been enough; Why views differ: we know that the plots failed, but Elizabeth did not; Judgement: the danger was real, though smaller than the government said
+V16 | The Armada failed because the Spanish plan was bad. | Agree: no deep port for Parma; Poor messages; Medina Sidonia had no experience at sea; Disagree: fireships; English guns; Weather; Dutch ships; Why views differ: Spanish writers blamed the plan or the storm, while English ones praised their sailors; Judgement: the plan made failure likely, and the English took their chance
+V16 | The Armada was the greatest threat that Elizabeth ever faced. | Agree: 130 ships and 19,000 soldiers; A large army with Parma; England had no real standing army; Disagree: plots could have killed her at any time; Rebellion of 1569; It was beaten in days; Why views differ: some judge by size and others by how close it came; Judgement: if it had landed, nothing would have been more dangerous
+## cards
+@history-aqa-gcse/2BC.3.cards 2-7
