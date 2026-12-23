@@ -1,0 +1,60 @@
+# Twelfth Night: plot, characters and structure
+## green
+@english-literature-shared/TN.1.green 7,12,19,20
+@english-literature-shared/TN.1.amber 1-12,14-16,19
+## amber
+@english-literature-shared/TN.1.amber 13,17,18,20
+@english-literature-shared/TN.1.red 1-8
+How does the opening speech prepare us for Orsino? | He asks for music, then stops it, so his feelings look like changing appetites | He asks for his sword, then drops it, so his courage looks like empty boasting | He asks for a priest, then hides, so his faith looks like a cover for his fears | He asks for a letter, then burns it, so his patience looks like hidden anger
+What is the effect of bringing Sebastian on stage in Act 2? | We know that the twins are both alive, so we enjoy the muddle without real fear | We think that Viola has drowned, so we feel the muddle as a sign of a tragedy | We learn that Antonio has lied, so we expect him to be punished by the Duke | We see that Olivia has a brother, so we understand why she has been in mourning
+How does Viola's "Fortune forbid my outside have not charmed her" speech work? | She reasons aloud, sees the love triangle and leaves it for time to untangle | She reasons aloud, blames Olivia's servants and plans to leave Illyria that night | She speaks to Malvolio, returns the ring and asks him to keep her secret safe | She speaks to Orsino, admits her disguise and begs him to forgive the trick
+What is Malvolio doing just before he finds the letter? | Imagining himself in a velvet gown giving orders to Sir Toby | Imagining himself on a ship giving orders to the sailors | Practising a love song that he has written for Maria | Practising a sword fight that he hopes to win against Andrew
+Why is the duel in Act 3 Scene 4 funny and serious at once? | Two terrified people are forced to fight, and then Antonio risks his life by stepping in | Two trained soldiers refuse to fight, and then Olivia offers a prize to the winner | Two old enemies become friends, and then Feste is arrested for having caused the trouble | Two servants fight over money, and then Malvolio arrives and is hurt while he is asleep
+How does Orsino threaten Cesario in the last act? | He says that he will kill the boy he loves to hurt Olivia | He says that he will send the boy back to sea in a small boat | He says that he will lock the boy up with Malvolio | He says that he will make the boy marry Maria
+What practical fact keeps Viola from putting on her women's clothes at the end? | The captain who has them is in prison because of Malvolio | The captain who has them has sailed away with Antonio | Olivia has given them to Maria as a wedding present | Feste has sold them to pay for his songs and wine
+How does the ending treat Antonio and Sir Andrew? | They are left out of the pairs and given no clear future | They are paired with two of Olivia's waiting women | They are sent away together to find work as sailors | They are thanked by the Duke and given large rewards
+## red
+What is the most useful way to describe the play's double plot? | A plot of love and a plot of revenge, which both turn on people who believe what they wish | A plot of war and a plot of trade, which both turn on people who refuse to tell their names | A plot of love and a plot of murder, which are kept apart until the last speech is over | A plot of magic and a plot of money, which both turn on a duke who has lost his city
+How does Olivia's language show her change in Act 1 Scene 5? | She moves from mocking prose to eager verse as she grows interested in Cesario | She moves from solemn verse to rude prose as she grows impatient with Cesario | She moves from English to Latin as she tries to hide her feelings from her maid | She moves from speech to song as she tries to make Cesario forget his message
+How far is Viola in control of events? | She begins the disguise, but then waits on time and nearly pays with her life | She plans each step of the disguise, and even arranges for Sebastian to appear | She has no part in the disguise, which is forced on her by Olivia's servants | She drops the disguise in the third act, and then directs the others openly
+What makes Sir Toby more than a jolly drunkard? | He exploits Andrew, grows weary of the Malvolio trick and ends with contempt for his friend | He protects Andrew, begs Malvolio for pardon and ends by giving his money back to Olivia | He hates all noise, reports Maria to her mistress and ends as the new steward of the house | He loves Olivia, writes her poems in secret and ends by fighting Orsino for her hand
+How does the dark room scene change our position as an audience? | We have laughed with the plotters, and must now decide how far we share their cruelty | We have pitied Malvolio, and now learn that he has been pretending the whole time | We have known nothing of the plot, and now find out that Feste is a real priest | We have trusted Olivia, and now see that she had ordered the punishment herself
+What does Feste's proof that Olivia is a fool achieve? | It shows that her long mourning is unreasonable, and that wit can speak truth to rank | It shows that her love for Cesario is unreasonable, and that servants should be silent | It shows that her steward is loyal to her, and that jokes have no place in her house | It shows that her brother is still alive, and that she should send a ship to find him
+Why might the recognition scene be so slow? | It lets wonder build, as each twin tests the other with facts about their father | It lets anger build, as each twin blames the other for having caused the shipwreck | It lets Olivia escape, since she is ashamed of having married the wrong brother | It lets Malvolio speak, since he alone knows the truth about both of the twins
+What does Orsino's final speech suggest about his love for Viola? | He still calls her "Cesario", so his desire is tied to the boy he has known | He still calls her "Olivia", so his desire is tied to the lady he has lost | He no longer speaks to her, so his desire has ended with the disguise | He asks her to leave Illyria, so his desire is less than his sense of duty
+How does Malvolio's exit line affect the comic ending? | It breaks the harmony with a threat, and nobody is sure that he can be "entreated" to peace | It completes the harmony with a joke, and everyone agrees that he has been a good sport | It starts a new plot in which he becomes the Duke, and everyone else must beg for mercy | It explains the letter to Olivia, and everyone learns that Orsino had written it himself
+Which view of Olivia is best supported? | A capable ruler of her household, whose firm self-control is overturned by sudden desire | A helpless girl without a household, whose every choice is made for her by her uncle | A cold woman with no feelings, whose marriage at the end is purely for land and money | A cruel mistress, whose one pleasure in the play is to see her servants punished
+## w-green
+Q | "If music be the food of love, play on; Give me excess of it" (Orsino, Act 1 Scene 1) ~ Orsino's love | Food image; "Excess"; Command; Opening line; Love of love
+Q | "Make me a willow cabin at your gate, And call upon my soul within the house" (Viola, Act 1 Scene 5) ~ devotion | Willow is sad love; Active verbs; Olivia is her "soul"; Personal
+Q | "I was adored once too." (Sir Andrew, Act 2 Scene 3) ~ sadness in comedy | Short; Past tense; "Too"; Sudden pity
+Q | "I'll be revenged on the whole pack of you." (Malvolio, Act 5 Scene 1) ~ Malvolio's anger | "Pack" of dogs; Prose; Future threat; Breaks harmony
+## w-amber
+E | Act 1 Scene 5, where Viola first speaks with Olivia :: "'Tis beauty truly blent, whose red and white Nature's own sweet and cunning hand laid on" ~ love and disguise | Veil; Prepared speech; Prose to verse; Praise of a rival; Willow cabin; Olivia's questions; Dramatic irony; Ring next
+E | Act 2 Scene 5, where Malvolio reads the letter :: "Some are born great, some achieve greatness, and some have greatness thrust upon 'em" ~ self-deception | Fantasy first; Watchers; M.O.A.I.; "Crush this a little"; Class; Staging; Ambition; Sympathy later
+W | Malvolio is more sinned against than sinning ~ Malvolio | Pride; Kill-joy; Dreams; Trick; Dark room; "Notoriously abused"; Puritan; Judgement
+W | Viola is the only character who loves unselfishly ~ Viola | Embassy; Patience; Willow; Antonio; Orsino; Disguise harms Olivia; Judgement
+## w-red
+W | The ending of Twelfth Night leaves too many people out in the cold ~ the ending | Couples; Twins; Malvolio; Antonio; Andrew; Feste's song; Comic form; Judgement
+X | deception and self-deception | Disguise; Letter; Lovers; Fools; Truth told; Other text; Judgement
+## practice
+Q | "O time, thou must untangle this, not I; It is too hard a knot for me t'untie!" (Viola, Act 2 Scene 2) ~ fate and time | Personification; Knot; Couplet; Patience
+Q | "Dost thou think, because thou art virtuous, there shall be no more cakes and ale?" (Sir Toby, Act 2 Scene 3) ~ pleasure against order | Question; "Thou"; Feast food; Class pride
+Q | "Even so quickly may one catch the plague?" (Olivia, Act 1 Scene 5) ~ sudden love | Disease; Question; Shock; Alone
+Q | "You are now sailed into the north of my lady's opinion" (Fabian, Act 3 Scene 2) ~ pushing Andrew on | Travel image; Cold; Mock serious; Manipulation
+Q | "One face, one voice, one habit, and two persons" (Orsino, Act 5 Scene 1) ~ the twins | List; "One" repeated; "Two"; Wonder
+Q | "I am not that I play" (Viola, Act 1 Scene 5) ~ disguise | Acting word; Riddle; Audience knows; Boy actor
+E | Act 1 Scene 2, where Viola lands in Illyria ~ loss and new beginnings | "What country, friends, is this?"; Elysium; Captain; Plan; Verse calm
+E | Act 2 Scene 3, the late-night drinking ~ misrule | Songs; Noise; Malvolio's nightshirt; "Cakes and ale"; Maria's plan; Melancholy
+E | Act 2 Scene 4, where Orsino and Cesario speak of love ~ men's and women's love | "Come away, death"; "She never told her love"; Monument; Irony; Orsino contradicts himself
+E | Act 4 Scene 2, where Feste visits Malvolio ~ cruelty and comedy | Sir Topas; Darkness; "I am not mad"; Pythagoras; Ink and paper
+W | Feste is the wisest person in Illyria ~ Feste | Proof; Songs; Both houses; Money; Cruelty; Judgement
+W | Orsino and Olivia deserve each other ~ self-love | Excess; Mourning; Pose; Change; Quick matches; Judgement
+W | Sir Toby is the real villain of the play ~ Sir Toby | Andrew's money; Duel; Malvolio; Fun; Marriage; Judgement
+W | Antonio's love is the truest in the play ~ Antonio | Risk; Purse; Betrayal; Silence; Viola; Judgement
+W | The sub-plot takes over the play ~ structure | Letter; Stage history; Balance; Links; Viola; Judgement
+W | Disguise frees Viola and traps her ~ disguise | Access; "Wickedness"; Love; Duel; Clothes at end; Judgement
+X | master and servant | Loyalty; Ambition; Wit; Punishment; Other text
+X | unrequited love | Pain; Pose; Speech; Outcome; Other text
+X | fools and folly | Professional fool; Foolish rich; Truth; Laughter; Other text
+X | siblings and separation | Loss; Search; Likeness; Reunion; Other text

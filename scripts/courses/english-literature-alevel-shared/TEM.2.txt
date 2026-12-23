@@ -1,0 +1,62 @@
+# The Tempest: themes, context and critics
+## green
+@english-literature-shared/TEM.2.green 8,15,20
+@english-literature-shared/TEM.2.amber 1-9,11-18
+## amber
+@english-literature-shared/TEM.2.red 1-9
+Which essay by Montaigne lies behind Gonzalo's ideal commonwealth? | "Of the Cannibals" | "Of the Kings" | "Of the Oceans" | "Of the Magicians"
+What did the reports of the Sea Venture give to Shakespeare? | A true story of a ship lost near Bermuda in 1609, whose people survived | A true story of a duke who lost Milan in 1609 and lived on an island | A true story of a slave who led a revolt in Virginia and became a king | A true story of a magician who served James I and burned his own books
+Why might James I have been a tricky audience for a play about magic? | He had written a book against witchcraft | He had made magic the law of the land | He had lost his crown because of a spell | He had asked Shakespeare to teach him spells
+How does Prospero's magic differ from that of Sycorax? | He claims to use learned art for good ends, while hers is called earthy and cruel | He claims to have been given it by the King, while hers is called a gift of nature | He uses it only for weather, while she uses it only to make people fall in love | He refuses to use it at all, while she is still using it when the play begins
+Whose words does Prospero's "Ye elves of hills" speech closely follow? | Medea's, in Ovid's Metamorphoses | Dido's, in Virgil's Aeneid | Helen's, in Homer's Iliad | Eve's, in Milton's Paradise Lost
+What did the masque usually do at the Jacobean court? | It praised royal power through goddesses, dance and costly effects | It attacked royal power through clowns, riots and cheap costumes | It taught the poor to read through hymns, sermons and plain speech | It raised money for sailors through races, contests and public games
+Which kind of late Shakespeare play is The Tempest grouped with? | Romances such as The Winter's Tale and Pericles | Histories such as Richard II and Henry V | Roman plays such as Julius Caesar and Coriolanus | Farces such as The Comedy of Errors and The Merry Wives
+What does Paul Brown's phrase about Caliban, that he shows colonialism's need for an "other", suggest? | Rulers define themselves as civilised by calling someone else savage | Rulers become kinder when they meet a person who is unlike themselves | Rulers leave their colonies when they can no longer find any servants | Rulers learn a new language so that they can share power with others
+What did Aimé Césaire do in A Tempest (1969)? | He rewrote the play with Caliban as a black slave who demands his freedom | He rewrote the play with Miranda as a queen who drives out her own father | He rewrote the play as a silent film in which Ariel is the only character | He rewrote the play as a court masque in which all of the enemies dance
+Why is the word "brave" in Miranda's "brave new world" worth a comment? | It meant fine or splendid, and she says it of men who include traitors | It meant fearless, and she says it of sailors who have saved her life | It meant foolish, and she says it of courtiers who are drunk on wine | It meant ancient, and she says it of a city which she can remember
+How does the setting create meaning? | Characters see different islands, lush or barren, according to what they are like | Characters all see the same island, and agree in detail about its plants and birds | Characters see an island that changes with the seasons as sixteen years go by | Characters never describe the island, so the audience knows nothing about it
+## red
+How does the play complicate a simple colonial reading? | The island lies between Italy and Africa, and Prospero is an exile who wants to go home | The island lies in the Americas, and Prospero is a governor who was sent by the King | The island lies near England, and Prospero is a farmer who has bought the land fairly | The island lies near Milan, and Prospero is a soldier who has been told to defend it
+What is the strongest reason for a post-colonial reading in spite of the setting? | Caliban's history of welcome, teaching, lost land and slavery follows a colonial pattern | Caliban's history of travel, trade, wealth and marriage follows a colonial pattern | Caliban's name was that of a real chief who had visited London while the play was written | Caliban's speeches were copied from the diary of a sailor who had been left in Virginia
+What do feminist critics note about Sycorax and Miranda's mother? | Women are mostly absent, known only through what Prospero chooses to say about them | Women are present throughout, and they correct what Prospero has said about the past | Women are praised at length, since both mothers return to life in the last scene | Women are in control, since both of them had ruled the island before Prospero came
+Why should we be careful with the idea of the play as Shakespeare's farewell? | It is attractive but unproven, and he went on to work on other plays afterwards | It is proven by his letters, but he asked his friends to keep it a secret for years | It is impossible, since the play was the first one that he had written for the stage | It is known to be a joke, since the epilogue was written by another author much later
+How does the revels speech link theatre and life? | The word "globe" can mean the world, or a theatre whose shows vanish like our lives | The word "globe" can mean a book, or a lamp whose light helps us to read at night | The word "revels" can mean wars, or battles whose endings are decided by the gods | The word "stuff" can mean cloth, or costumes whose colours are saved for the next play
+How is language itself a tool of power in the play? | Prospero names, narrates and commands, but Caliban turns the gift into a curse | Prospero refuses to speak, but Caliban writes a book that tells the true story | Prospero speaks only in prose, but Caliban teaches him to use the verse of kings | Prospero speaks in riddles, but Caliban explains them to the lords on the shore
+What does the genre of tragicomedy allow? | Usurpation and near-murder can be faced, but turned by art towards forgiveness | Usurpation and murder can be shown, but ended by war and by a royal funeral | Marriage and laughter can be shown, but ended by the death of the two lovers | Politics and power can be avoided, so that the play is only a tale for children
+How might the masque be read as more than decoration? | It shows chaste, fruitful order as an ideal, but it is a fragile illusion that breaks | It shows wild, sinful desire as an ideal, but it is stopped by Miranda's objections | It shows the true history of Milan, but it is stopped by Alonso when he feels ashamed | It shows the lovers' future deaths, but it is ended by Ferdinand's brave intervention
+Which reading of "this thing of darkness I Acknowledge mine" is the most developed? | It may be ownership, kinship or confession, and its line break makes us wait on "I" | It may only be a legal statement, because property had to be claimed before a witness | It may only be a joke for the lords, because Caliban is wearing a stolen royal robe | It may only be about night-time, because the action has gone on until it is dark
+How has the performance of Caliban changed over time? | From comic monster, to missing link after Darwin, to colonised man in the twentieth century | From noble prince, to comic servant after Darwin, to invisible spirit in the twentieth century | From colonised man, to comic monster after the war, to romantic hero in the present century | From talking animal, to English sailor after the war, to Italian duke in the present century
+## w-green
+Q | "We are such stuff As dreams are made on, and our little life Is rounded with a sleep." (Prospero, Act 4 Scene 1) ~ life and illusion | "Stuff"; Dream; "Little"; "Rounded"; Calm rhythm
+Q | "the isle is full of noises, Sounds and sweet airs, that give delight and hurt not" (Caliban, Act 3 Scene 2) ~ the island | Senses; Sibilance; Gentle; Verse; From a "monster"
+Q | "this rough magic I here abjure" (Prospero, Act 5 Scene 1) ~ giving up power | "Rough"; Formal verb; Present tense; Follows a boast
+Q | "this thing of darkness I Acknowledge mine." (Prospero, Act 5 Scene 1) ~ responsibility | "Thing"; Line break; "Mine"; Many meanings
+## w-amber
+W | The Tempest is a play about colonialism ~ power and possession | Claim; Language; Labour; Bermuda; Montaigne; Setting; Exile; Judgement
+W | The Tempest is a play about the theatre ~ art and illusion | Storm; Masque; Banquet; Globe; Staff; Epilogue; Other themes; Judgement
+E | Act 2 Scene 1, where Gonzalo imagines his commonwealth :: "I would with such perfection govern, sir, To excel the golden age." ~ ideal worlds | Montaigne; List of "no"; Mocked; "No sovereignty"; Contradiction; Real plot follows; New World; Tone
+E | Act 4 Scene 1, where the masque ends :: "Our revels now are ended. These our actors, As I foretold you, were all spirits and Are melted into air" ~ illusion | Court masque; "Melted"; Globe; Towers and palaces; Dreams; Anger before; Calm; Metatheatre
+## w-red
+W | The play values forgiveness, but shows how much power it takes to forgive ~ forgiveness and power | Enemies trapped; Ariel; "Rarer action"; Conditions; Antonio; Caliban; Epilogue; Judgement
+X | the supernatural | Magic; Spirits; Belief; Control; Fear; Limits; Other text; Judgement
+## practice
+Q | "Full fathom five thy father lies; Of his bones are coral made" (Ariel, Act 1 Scene 2) ~ change | Alliteration; Song; Death made beautiful; False news
+Q | "The rarer action is In virtue than in vengeance" (Prospero, Act 5 Scene 1) ~ mercy | Balance; Alliteration; "Rarer"; General truth; Decision
+Q | "my library Was dukedom large enough" (Prospero, Act 1 Scene 2) ~ learning and rule | Metaphor; Contentment; Blindness; Cause of the fall
+Q | "I'll drown my book" (Prospero, Act 5 Scene 1) ~ the end of magic | Short; Sea image; Action promised; Faustus
+Q | "A devil, a born devil, on whose nature Nurture can never stick" (Prospero, Act 4 Scene 1) ~ nature and nurture | Repetition; Contrast; Failure as a teacher; Bias
+Q | "Awake, dear heart, awake! thou hast slept well; Awake!" (Prospero, Act 1 Scene 2) ~ love and control | Repetition; Tender; He made her sleep
+E | Act 1 Scene 2, where Prospero reminds Ariel of Sycorax ~ gratitude and power | Pine tree; Monthly reminder; Threat; "My liberty"; Two rulers alike?
+E | Act 3 Scene 2, where Caliban describes the island ~ beauty and dream | Music; Sleep; "I cried to dream again"; Verse; Context of the plot
+E | Act 3 Scene 3, where Ariel appears as a harpy ~ guilt | Virgil; Banquet; "Three men of sin"; Sea named; Alonso's grief
+E | Act 5 Scene 1, where Prospero gives up magic ~ farewell to art | Ovid; Powers listed; Graves opened; "Rough"; Music; Staff
+W | Freedom is the play's deepest theme ~ freedom | Ariel; Caliban; Ferdinand; Prospero; Epilogue; Limits; Judgement
+W | A modern audience cannot forgive Prospero for Caliban ~ changing responses | Slavery; Miranda; Césaire; Early views; Text; Judgement
+W | Nature is more powerful than nurture in the play ~ nature and nurture | Caliban; Antonio; Miranda; Teaching; Irony; Judgement
+W | The absence of women is the most important thing about the play ~ women | Miranda; Sycorax; Mother; Claribel; Goddesses; Judgement
+W | The play is hopeful about the young but not about the old ~ generations | Lovers; Fathers; Antonio; Chess; "New to thee"; Judgement
+W | Music does the work of magic in the play ~ music and sound | Songs; Healing; Caliban; Masque; Storm; Judgement
+X | illusion and reality | Tricks; Dreams; Theatre; Truth; Other text
+X | justice and mercy | Crime; Judge; Choice; Result; Other text
+X | the natural world | Storm; Island; Human control; Symbol; Other text
+X | knowledge and its dangers | Books; Power; Duty; Renounced; Other text

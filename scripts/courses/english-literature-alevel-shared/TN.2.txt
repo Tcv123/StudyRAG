@@ -1,0 +1,60 @@
+# Twelfth Night: themes, context and critics
+## green
+@english-literature-shared/TN.2.green 1,12,14,18
+@english-literature-shared/TN.2.amber 1-6,8-14,16,18,19
+## amber
+@english-literature-shared/TN.2.amber 7,17,20
+@english-literature-shared/TN.2.red 1-9
+Which law student saw the play in 1602 and wrote about it in his diary? | John Manningham | Samuel Pepys | Philip Henslowe | John Donne
+What did that early spectator pick out for special praise? | The trick on the steward with the false letter | The fight between the Duke and the sea captain | The song that Viola sings to Orsino at night | The storm that wrecks the ship at the start
+What were sumptuary laws? | Rules about which ranks could wear which clothes | Rules about which plays could be shown at court | Rules about how long a widow should mourn | Rules about how much wine an inn could sell
+Why do the "yellow stockings" and "cross-gartered" legs matter for class? | A steward dresses as a fashionable lover, reaching above his place | A steward dresses as a poor sailor, sinking below his place | A knight dresses as a steward, giving up his place in the house | A duke dresses as a servant, testing the loyalty of his people
+Which short prose tale is a main source of the love plot? | Barnaby Riche's "Apolonius and Silla" | Thomas Nashe's "The Unfortunate Traveller" | Robert Greene's "Pandosto" | Thomas Lodge's "Rosalynde"
+What is meant by a "festive" comedy, in C. L. Barber's phrase? | Holiday release from everyday rules leads to a clearer view of them | Holiday release from everyday rules leads to their complete removal | Strict everyday rules lead to a sad ending and the loss of friends | Strict everyday rules lead to a play that has no jokes or songs
+How did many people of the time explain a woman's body, as Stephen Greenblatt discusses? | As a cooler, less developed version of the male body | As a warmer, more developed version of the male body | As something so different that no doctor ever wrote about it | As something exactly the same in every way as the male body
+What was love melancholy thought to be? | A real illness caused by an imbalance of the body's fluids | A pretend illness invented by actors to earn more money | A religious state in which a person hears the voice of God | A legal excuse with which a person could break a marriage
+## red
+How might queer theory approach the play? | It asks what we make of desire that keeps crossing between "Cesario" and those who love him | It asks what we make of money that keeps passing between Sir Andrew and those who use him | It argues that all of the characters know the truth from the start, but keep it a secret | It argues that the play was written for private reading and was never meant to be acted
+What does carnival theory (Bakhtin) help us to see? | The household is turned upside down for a time, and the kill-joy becomes the victim | The household is burned down for good, and the kill-joy becomes the new ruler | The household is moved to the city, and the servants become priests and lawyers | The household is never disturbed, and the servants only dream about their revenge
+Why is it too simple to say that Malvolio "is" a Puritan? | Maria says that he is only sometimes "a kind of puritan" and mainly a time-server | Maria says that he goes to church each day and gives his wages to poor families | Olivia says that he has been a Catholic priest and has only lately changed his faith | Feste says that he is his own brother and has always loved wine, songs and dancing
+What does the play suggest about language and trust? | Words are "very rascals", as Feste says, and can be turned inside out like a glove | Words are "very saints", as Feste says, and can never be used to deceive anyone | Words are "very weapons", as Toby says, and can kill a man faster than a sword | Words are "very jewels", as Orsino says, and can be bought by the highest bidder
+How does the play use the link between love and appetite? | Orsino claims that men's love is deeper, then compares it to the sea, which swallows all | Olivia claims that love is only hunger, then refuses to eat until Cesario will marry her | Viola claims that love is a sweet wine, then drinks with Sir Toby to forget the Duke | Antonio claims that love is a kind of poison, then warns Sebastian never to eat again
+Why do some critics see Twelfth Night as a farewell to festive comedy? | Its laughter is shadowed by ageing, cruelty and rain, and darker plays soon followed it | Its laughter is louder than in any other play, and he wrote only farces after this one | Its ending has no marriages at all, and theatres were closed on the night after it opened | Its characters all die in the epilogue, and he wrote only histories after this one
+How should context about cross-dressing be used in an argument? | To show why a boy playing Viola playing Cesario could both amuse and trouble an audience | To show that women were free to dress as men and often did so when they went to work | To show that the play was banned by the Church and never seen again until modern times | To show that the audience believed that the actor playing Viola was really a woman
+What is the significance of Viola's "Patience on a monument"? | A woman's hidden love is made into a statue, while the speaker is in truth breaking her silence | A woman's hidden love is made into a battle, while the speaker is in truth planning a war | A man's open love is made into a statue, while the speaker is in truth laughing at his grief | A man's open love is made into a garden, while the speaker is in truth describing her home
+Which argument about social mobility in the play is the most complete? | Maria and Sebastian marry upwards and are accepted, so Malvolio's fault is less his hope than how he shows it | Nobody marries upwards, so Malvolio is punished for being the only person who has ever hoped to change his rank | Everybody marries upwards, so Malvolio is punished for refusing a rich match that Olivia herself had arranged | Only Sir Andrew marries upwards, so Malvolio is punished for having told the truth about the knight's debts
+How does the final song shape our view of the whole play? | Its refrain of daily rain sets a harsh ordinary world beside the holiday that has just ended | Its refrain of daily sun sets a bright ordinary world beside the sadness that has just ended | Its story of a rich wedding tells us what will happen to each couple in the years to come | Its story of a lost ship tells us that Viola has dreamed all of the events in Illyria
+## w-green
+Q | "Disguise, I see, thou art a wickedness" (Viola, Act 2 Scene 2) ~ disguise | Personification; "Wickedness"; Guilt; Regret; Speaks alone
+Q | "She sat like Patience on a monument, Smiling at grief." (Viola, Act 2 Scene 4) ~ hidden love | Simile; Statue; Paradox; Tells her own story
+Q | "Youth's a stuff will not endure." (Feste, Act 2 Scene 3) ~ time | Metaphor; Plain words; Drinking scene; Carpe diem
+Q | "For the rain it raineth every day." (Feste, Act 5 Scene 1) ~ life after the holiday | Refrain; Repetition; Weather; Ordinary life
+## w-amber
+W | Twelfth Night shows that gender is a performance ~ gender | Boy actor; Cesario; Clothes; Andrew; Olivia's power; Orsino's words; Ending; Judgement
+W | Beneath the laughter the play is sad ~ comedy and melancholy | Deaths; Songs; Andrew; Antonio; Malvolio; Joy; Title; Judgement
+E | Act 3 Scene 1, where Olivia declares her love :: "I am not what I am." ~ desire and identity | Riddling half-lines; Class; Irony; Iago's words; Olivia's courage; Verse; Boy actor; Pity
+E | Act 5 Scene 1, where the twins meet :: "Do I stand there? I never had a brother" ~ identity and wonder | Mirror; Questions; Spirit; Father's mole; Slow; Emotion; Orsino's response; Comic resolution
+## w-red
+W | The play laughs at disorder, but it finally comes down on the side of order ~ misrule | Feast; Barber; Toby; Malvolio; Marriages; Rank; Song; Judgement
+X | gender and power | Ruling women; Disguise; Marriage; Speech; Law; Other text; Judgement
+## practice
+Q | "O, what a deal of scorn looks beautiful In the contempt and anger of his lip!" (Olivia, Act 3 Scene 1) ~ irrational love | Oxymoron; Exclamation; Aside; Reversal
+Q | "Love sought is good, but given unsought better." (Olivia, Act 3 Scene 1) ~ giving love | Balance; Proverb; Comparative; Brave
+Q | "This fellow is wise enough to play the fool" (Viola, Act 3 Scene 1) ~ wisdom and folly | Paradox; Skill; Observation; Two disguises
+Q | "Many a good hanging prevents a bad marriage" (Feste, Act 1 Scene 5) ~ dark humour | Balance; Proverb style; Death joke; Licence
+Q | "I say there is no darkness but ignorance" (Feste, Act 4 Scene 2) ~ madness and knowledge | Metaphor; False priest; Irony; Cruel truth
+Q | "Alas, our frailty is the cause, not we" (Viola, Act 2 Scene 2) ~ women and love | Sympathy; Stereotype; Boy actor; "Our"
+E | Act 1 Scene 1, where Orsino speaks of love ~ excess | Music; Food; Hunt; Sea; Actaeon; Absent lady
+E | Act 1 Scene 5, where Feste proves Olivia a fool ~ licence and truth | Catechism; Logic; Malvolio's scorn; "Sick of self-love"; Rank
+E | Act 3 Scene 4, where Malvolio appears in yellow stockings ~ class and madness | Smiles; Quotes letter; Olivia's shock; Mock care; "Midsummer madness"
+E | The end of Act 5, from Malvolio's letter to the song ~ justice and mercy | Injustice named; Maria's marriage; "Whirligig of time"; Exit; Orsino; Rain
+W | Class is a stronger barrier than gender in the play ~ class | Steward; Maria; Clothes; "Count Malvolio"; Viola's birth; Judgement
+W | Love in Illyria is a kind of madness ~ love and madness | Plague; Sebastian; Orsino; Malvolio; Reason; Judgement
+W | Same-sex desire is at the heart of the play ~ desire | Antonio; Orsino and Cesario; Olivia; Context; Marriages; Judgement
+W | Malvolio's treatment makes the play impossible to enjoy today ~ modern responses | Bullying; Mental illness; Manningham; Pride; Tone; Judgement
+W | The songs hold the key to the play ~ music | Opening; "O mistress mine"; "Come away, death"; Final song; Feste; Judgement
+W | Illyria is a place of escape that cannot last ~ setting | Sea; Feast; Name; Law; Return of time; Judgement
+X | melancholy | Causes; Pose or pain; Music; Cure; Other text
+X | social ambition | Hope; Clothes; Punishment; Marriage; Other text
+X | time | Youth; Waiting; Seven years; Revenge; Other text
+X | appearance and reality | Clothes; Letters; Eyes; Truth; Other text

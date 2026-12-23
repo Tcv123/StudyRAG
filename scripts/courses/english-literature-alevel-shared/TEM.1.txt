@@ -1,0 +1,61 @@
+# The Tempest: plot, characters and structure
+## green
+@english-literature-shared/TEM.1.green 10,12,17,18
+@english-literature-shared/TEM.1.amber 1-13,15,18,20
+## amber
+@english-literature-shared/TEM.1.amber 14,16
+@english-literature-shared/TEM.1.red 1-8,10
+How does the opening scene challenge ideas of rank? | The sailors give orders to nobles, because waves do not care for a king's name | The nobles save the ship, because sailors have run away from their duties | The King steers the vessel, because he has been trained to work at sea | The passengers vote for a captain, because the old one has been drowned
+What is the dramatic problem with Act 1 Scene 2, and how is it managed? | It is a long story of the past, broken by Miranda's feelings and Prospero's demands for attention | It is a long fight on the shore, broken by songs from Ariel and by Prospero's appeals for calm | It is a silent dream, broken by the sounds of the storm and by Caliban's noisy laughter off stage | It is a trial of Antonio, broken by the arrival of the King and by Miranda's angry questions
+What is unusual about the play's use of time and place? | It keeps to one island and a few hours, so the past must be told and not shown | It covers sixteen years and two kingdoms, so a chorus must explain the changes | It moves between Milan and Naples, so the island is seen only in the last act | It has no clear order of events, so the audience must guess what comes first
+How does Prospero treat Ariel when the spirit asks for freedom? | He threatens to peg him in an oak for twelve more winters | He thanks him warmly and sets him free that same day | He weeps and says that he cannot live without him | He sends him to live with Caliban as a punishment
+What does Antonio's persuasion of Sebastian show? | He sees no difference between a sleeping man and a dead one if power can be gained | He believes that the King is already dead and wants to comfort his grieving brother | He feels guilty about Milan and hopes that Sebastian will stop him from doing more | He knows that Ariel is listening and wants to prove that he has changed his ways
+Why is the log-carrying important for the pattern of the play? | Ferdinand does willingly for love what Caliban is forced to do in anger | Ferdinand refuses the work, while Caliban offers to do it out of respect | Ferdinand and Caliban work side by side and become friends for life | Ferdinand uses the logs to build a boat, and Caliban destroys it
+How does the scene of the vanishing banquet work on stage? | Food is offered and snatched away, so that hunger becomes a lesson in guilt | Food is served to all, so that old enemies can sit down as friends again | Food is stolen by Caliban, so that the lords begin to hunt him for revenge | Food is refused by Alonso, so that his men may eat after their long walk
+What is the effect of showing the lovers playing chess? | A happy picture has a hint of royal strategy, as she teases him with playing false | A sad picture shows two prisoners who have been kept apart from their fathers | A comic picture shows that Ferdinand is too foolish to understand the rules | A violent picture shows that they have already begun to fight over the throne
+What does Prospero say his thoughts will turn to when he is back in Milan? | Every third thought will be his grave | Every spare hour will be for his books | Every enemy will be put in his prisons | Every summer he will return to the island
+## red
+How does Prospero's narrative of the past invite doubt? | He blames Antonio, yet admits that he himself gave up the work of ruling | He blames Miranda, yet admits that she was only three years old at the time | He blames Gonzalo, yet admits that the old man gave them food and water | He blames Ariel, yet admits that the spirit was locked in a tree back then
+What is the best account of the play's conflict? | The outcome is never in much doubt, so the real struggle is inside Prospero himself | The outcome is always in doubt, so the real struggle is between two equal armies | The outcome is known to Caliban, so the real struggle is to hide it from the King | The outcome is told by a chorus, so the real struggle is to understand the magic
+Why is Caliban's "be not afeard" speech placed where it is? | Its tenderness interrupts a murder plot, so we cannot see him as only a brute | Its anger follows the masque, so we cannot forgive him for his attack on Miranda | Its humour opens the play, so we cannot take his later complaints seriously | Its wisdom ends the play, so we cannot remember that he was ever a servant
+What does Prospero's sudden anger during the masque reveal? | His control over his own art and temper is less complete than it seems | His hatred of music is stronger than his love for his only daughter | His trust in Ariel is broken when the spirits refuse to go on dancing | His plan to marry Miranda to Ferdinand has been a trick from the start
+How far does Miranda act freely? | She chooses Ferdinand against orders, but her father has arranged for her to do so | She refuses Ferdinand at first, but her father forces her to accept him at the end | She plans the storm herself, but her father takes the credit for all that follows | She leaves the island alone, but her father sends Ariel to bring her back again
+What is the significance of Ariel's "were I human"? | A spirit without a heart teaches a human being what pity should be | A spirit without a voice learns to speak by copying a human being | A spirit without a home asks a human being to share his kingdom | A spirit without a name begs a human being to give him a new one
+How should we read Prospero's forgiveness of Antonio? | It is stated in harsh words and answered by silence, so it is more act than feeling | It is stated in gentle words and answered by tears, so it is more feeling than act | It is refused at first and then granted by the King, so it is a matter of state law | It is given in secret and then denied in public, so nobody else learns the truth
+How does the sub-plot of Stephano and Trinculo work as parody? | It repeats usurpation and colonial greed in a drunken form, with a bottle for a book | It repeats the love story in a drunken form, with Trinculo in the part of Miranda | It repeats the shipwreck in a drunken form, with a barrel in the place of the ship | It repeats the epilogue in a drunken form, with Caliban asking for our applause
+Which judgement on the ending is most precise? | Political order is restored, but Antonio, Caliban and Prospero's own sadness leave loose ends | Political order is destroyed, but Antonio, Caliban and Prospero agree to live there as friends | Political order is ignored, but all of the characters choose to stay and build a new city | Political order is restored, and each character says aloud that he has been fully changed
+What does the epilogue do to the relation between actor and character? | It blurs them: a man without magic, or an actor without a part, needs our applause | It separates them: an actor in his own clothes explains the moral of the story to us | It ignores them: a new speaker, who has not been seen before, gives the final news | It reverses them: the audience is invited on to the stage to act the last scene
+## w-green
+Q | "What cares these roarers for the name of king?" (Boatswain, Act 1 Scene 1) ~ power and nature | Question; "Roarers"; Rank useless; Prose; Theme from the first minute
+Q | "This island's mine, by Sycorax my mother, Which thou takest from me." (Caliban, Act 1 Scene 2) ~ Caliban's claim | "Mine"; Inheritance; Direct charge; Verse; Compare Antonio's crime
+Q | "O brave new world, That has such people in't!" (Miranda, Act 5 Scene 1) ~ innocence | Exclamation; "Brave" means splendid; Irony; "'Tis new to thee"
+Q | "Hell is empty And all the devils are here." (Ferdinand, reported by Ariel, Act 1 Scene 2) ~ the storm | Hyperbole; Religious; Human evil; Told with delight
+## w-amber
+E | Act 1 Scene 2, where Prospero and Caliban quarrel :: "You taught me language; and my profit on't Is, I know how to curse." ~ master and slave | Insults; History; Language; Attack on Miranda; "He does make our fire"; Balance of sympathy; Pain; Post-colonial
+E | Act 5 Scene 1, where Ariel speaks of the prisoners :: "Your charm so strongly works 'em That if you now beheld them, your affections Would become tender." ~ mercy | Spirit teaches man; Gonzalo's tears; "Were I human"; Short lines; Reason against fury; Turning point; Change or plan?
+W | Prospero is a tyrant ~ Prospero | Ariel; Caliban; Ferdinand; Usurped; Father; Mercy; Breaks staff; Judgement
+W | Caliban has the best claim to our sympathy ~ Caliban | Island; Language; Beauty of speech; Attack; Folly; "Seek for grace"; Stage history; Judgement
+## w-red
+W | The ending of The Tempest promises more than it gives ~ resolution | Marriage; Dukedom; Antonio's silence; Caliban; Ariel; Epilogue; Tragicomedy; Judgement
+X | power and control | Magic; Rank; Servants; Usurpers; Giving it up; Other text; Judgement
+## practice
+Q | "I have done nothing but in care of thee, Of thee, my dear one, thee, my daughter" (Prospero, Act 1 Scene 2) ~ fatherhood | Repetition; Claim; Tender; Excuse?
+Q | "Thou liest, malignant thing!" (Prospero to Ariel, Act 1 Scene 2) ~ anger | Insult; "Thing"; Sudden; Fear of losing control
+Q | "I am your wife, if you will marry me; If not, I'll die your maid" (Miranda, Act 3 Scene 1) ~ love | Direct; Reversal; Balance; Service
+Q | "What's past is prologue" (Antonio, Act 2 Scene 1) ~ ambition | Theatre image; Fate as excuse; Persuasion; Metatheatre
+Q | "At this hour Lie at my mercy all mine enemies" (Prospero, Act 4 Scene 1) ~ power | Word order; "Mercy"; Suspense; Triumph
+Q | "Now my charms are all o'erthrown, And what strength I have's mine own, Which is most faint" (Prospero, Epilogue) ~ loss of power | Couplets; Short lines; "Faint"; Actor or duke
+E | Act 1 Scene 1, the storm at sea ~ order overturned | Noise; Prose; Boatswain; Gonzalo's humour; Antonio's insults; Start in the middle
+E | Act 2 Scene 1, where Antonio tempts Sebastian ~ evil | Sleep; Hints; Images of crown; No conscience; Ariel; Echo of Milan
+E | Act 3 Scene 1, where Ferdinand carries logs ~ service and love | Willing labour; "Admired Miranda"; Proposal; Watching father; Contrast with Caliban
+E | Act 5 Scene 1, where Prospero faces his brother ~ forgiveness | "Unnatural though thou art"; "I do forgive"; Silence; Sebastian; Secret kept
+W | Ariel and Caliban are two sides of Prospero ~ character doubles | Air and earth; Service; Freedom; "Mine"; Independent life; Judgement
+W | Miranda is only a piece in her father's game ~ Miranda | Sleep; Marriage; Chess; Name told; Voice; Judgement
+W | Antonio is the play's real failure ~ evil and forgiveness | Milan; Plot; Silence; Prospero's words; Limits of art; Judgement
+W | The comic scenes are as important as the serious ones ~ sub-plot | Parody; Wine; Clothes; Caliban; Rhythm; Judgement
+W | The play has almost no plot ~ dramatic structure | Unities; Control; Inner change; Spectacle; Suspense; Judgement
+W | Gonzalo is a wise fool ~ Gonzalo | Books; Commonwealth; Mocked; Tears; Final speech; Judgement
+X | revenge and forgiveness | Wrongs; Power; Choice; Speech; Doubt; Other text
+X | parents and children | Care; Control; Marriage; Loss; Other text
+X | outsiders | Caliban; Place; Speech; Treatment; Other text
+X | endings | Order; Marriage; Silence; Tone; Other text
