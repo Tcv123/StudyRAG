@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 33.1 — USA: Civil Rights, 1954–60</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>33.1 USA: Civil Rights, 1954–60</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 3, option 33, key topic 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1954 Black Americans in the South lived under laws that kept them apart from white people. This key topic covers how the civil rights movement began to challenge this, and who tried to stop it.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>May 1954</td><td>Brown v Topeka</td></tr>
+    <tr><td>August 1955</td><td>Murder of Emmett Till</td></tr>
+    <tr><td>December 1955</td><td>Montgomery Bus Boycott begins</td></tr>
+    <tr><td>November 1956</td><td>Supreme Court rules against bus segregation</td></tr>
+    <tr><td>January 1957</td><td>SCLC set up</td></tr>
+    <tr><td>September 1957</td><td>Little Rock crisis. Civil Rights Act</td></tr>
+</table>
+
+<h2>1. The position of Black Americans in the early 1950s</h2>
+
+<h3>Segregation and discrimination</h3>
+
+<div class="definition">
+    <strong>Segregation</strong> means keeping people apart because of their race. <strong>Discrimination</strong> means treating people unfairly.
+</div>
+
+<ul>
+    <li>In the <strong>South</strong>, "<strong>Jim Crow</strong>" laws kept schools, buses, cafes and cinemas separate. In 1896 the Supreme Court had said that this was legal if facilities were "<strong>separate but equal</strong>". They were not equal.</li>
+    <li>In the <strong>North</strong> there were few such laws, but Black people were often kept in poor areas and badly paid jobs.</li>
+</ul>
+
+<h3>Voting rights</h3>
+
+<p>In the South most Black people could not vote. White officials used <strong>literacy tests</strong>, <strong>poll taxes</strong> and threats.</p>
+
+<h3>Civil rights organisations</h3>
+
+<table>
+    <tr><th>Group</th><th>Method</th></tr>
+    <tr><td><strong>NAACP</strong> (1909)</td><td>Took cases to <strong>court</strong></td></tr>
+    <tr><td><strong>CORE</strong> (1942)</td><td>Peaceful direct action, such as sit-ins</td></tr>
+    <tr><td><strong>Churches</strong></td><td>Gave leaders, money and places to meet</td></tr>
+</table>
+
+<h2>2. Progress in education</h2>
+
+<h3>Brown v Topeka, 1954</h3>
+
+<p>Linda Brown had to go to a school far from home, because the nearest one was for white children. The <strong>NAACP</strong> and its lawyer <strong>Thurgood Marshall</strong> took five cases to the Supreme Court. It said that separate schools could <strong>never be equal</strong>.</p>
+
+<table>
+    <tr><th>Importance</th><th>Limits</th></tr>
+    <tr><td>It ended "separate but equal" in schools</td><td>No date was set. In 1955 the Court said "with all deliberate speed"</td></tr>
+    <tr><td>It encouraged more protest</td><td>White opposition grew</td></tr>
+</table>
+
+<h3>Little Rock, 1957</h3>
+
+<div class="answer">
+    <p>Nine Black students were chosen to go to <strong>Central High School</strong> in Arkansas.</p>
+    <p>Governor <strong>Faubus</strong> used soldiers to keep them out.</p>
+    <p>A mob threatened them. One student, Elizabeth Eckford, faced it alone.</p>
+    <p>President <strong>Eisenhower</strong> sent over <strong>1,000 troops</strong> to protect them.</p>
+    <p>Faubus closed all the city's high schools for the next year.</p>
+</div>
+
+<h2>3. The Montgomery Bus Boycott, 1955–56</h2>
+
+<ul>
+    <li><strong>Rosa Parks</strong>, a member of the NAACP, was arrested on 1 December 1955 for refusing to give up her seat.</li>
+    <li>The <strong>Women's Political Council</strong>, led by Jo Ann Robinson, called for a boycott.</li>
+    <li>The Montgomery Improvement Association chose <strong>Martin Luther King</strong> as its leader.</li>
+    <li>It lasted <strong>381 days</strong>. People walked or shared cars.</li>
+    <li>King's house was bombed. He asked people to stay peaceful.</li>
+</ul>
+
+<p><strong>Why did it succeed?</strong> Most passengers were Black, so the company lost money. People stayed united. The Supreme Court ruled that bus segregation was illegal.</p>
+
+<p><strong>Why was it important?</strong> It showed that non-violent mass protest worked. It made King famous. In 1957 he helped to set up the <strong>SCLC</strong>.</p>
+
+<p><strong>The Civil Rights Act of 1957</strong> aimed to protect the right to vote. It was weak, because cases were heard by all-white juries, but it was the first such law for over 80 years.</p>
+
+<h2>4. Opposition to the civil rights movement</h2>
+
+<ul>
+    <li><strong>The Ku Klux Klan</strong> used bombs, beatings and murder.</li>
+    <li><strong>Emmett Till</strong>, aged 14, was murdered in Mississippi in 1955. His mother had an <strong>open coffin</strong>. An all-white jury found his killers not guilty.</li>
+    <li><strong>White Citizens' Councils</strong> used money and jobs to punish those who protested.</li>
+    <li><strong>Dixiecrats</strong> in Congress weakened new laws.</li>
+</ul>
+
+<div class="exam-tip">Opposition sometimes helped the movement. Pictures of Emmett Till and of Little Rock shocked people all over the USA.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Suggest one reason why Interpretations 1 and 2 give different views about the Montgomery Bus Boycott. (4 marks)</em> Interpretation 1: "It was won in the streets by thousands of tired feet." Interpretation 2: "It was won in the courtroom."</p>
+
+<div class="answer">
+    <p>Give a reason: "They may give weight to different factors."</p>
+    <p>Use the first: "Interpretation 1 looks at the ordinary people who walked for a year."</p>
+    <p>Use the second: "Interpretation 2 looks at the Supreme Court, which ruled in November 1956."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe segregation in the South and discrimination in the North?</li>
+    <li>Can you explain what the Brown case changed and what it did not?</li>
+    <li>Can you tell the story of Little Rock in order?</li>
+    <li>Can you give five reasons why the bus boycott succeeded?</li>
+    <li>Can you name four kinds of opposition?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 12.5 — London and the Second World War</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>12.5 London and the Second World War</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 1, option 12, historic environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at <strong>London</strong> in the Second World War. It asks how the city prepared, how it was attacked, how people coped and how we know.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>August 1939</td><td>Cabinet War Rooms open</td></tr>
+    <tr><td>1 September 1939</td><td>Evacuation and blackout begin</td></tr>
+    <tr><td>7 September 1940</td><td>Black Saturday: the Blitz begins</td></tr>
+    <tr><td>10–11 May 1941</td><td>Last major raid of the Blitz</td></tr>
+    <tr><td>March 1943</td><td>Bethnal Green disaster</td></tr>
+    <tr><td>June 1944</td><td>First V1 flying bombs</td></tr>
+    <tr><td>September 1944</td><td>First V2 rockets</td></tr>
+    <tr><td>25 November 1944</td><td>V2 hits Woolworths in Deptford</td></tr>
+</table>
+
+<h2>1. The context of London</h2>
+
+<p>London was a target because it had:</p>
+
+<ul>
+    <li>the <strong>government</strong> in Whitehall</li>
+    <li>the largest <strong>port</strong> in the country</li>
+    <li><strong>factories</strong>, railways and power stations</li>
+    <li>about eight million <strong>people</strong></li>
+</ul>
+
+<h3>Preparations for war</h3>
+
+<ul>
+    <li><strong>Gas masks</strong> were given to everyone.</li>
+    <li>Hundreds of thousands of children were <strong>evacuated</strong> in September 1939. Many came back during the "Phoney War".</li>
+    <li><strong>ARP wardens</strong> checked the <strong>blackout</strong>.</li>
+    <li><strong>Barrage balloons</strong>, searchlights and anti-aircraft guns were set up.</li>
+    <li>Sandbags protected important buildings.</li>
+</ul>
+
+<h2>2. The nature of attacks</h2>
+
+<h3>The Blitz, September 1940 to May 1941</h3>
+
+<p>On <strong>Black Saturday</strong> hundreds of bombers attacked the <strong>docks</strong> and the <strong>East End</strong>. Fires lit the way for a second wave at night. Over 400 people were killed. London was then bombed on 57 nights in a row. Bombs included <strong>high explosive</strong> and <strong>incendiaries</strong>, which started fires.</p>
+
+<h3>V-weapons, 1944–45</h3>
+
+<table>
+    <tr><th></th><th>V1</th><th>V2</th></tr>
+    <tr><td>What was it?</td><td>A pilotless flying bomb</td><td>A rocket</td></tr>
+    <tr><td>Warning</td><td>A loud engine that cut out</td><td>None: it was faster than sound</td></tr>
+    <tr><td>Defence</td><td>Guns, fighters and balloons</td><td>None</td></tr>
+    <tr><td>Example</td><td>Thousands of homes destroyed in summer 1944</td><td>Deptford Woolworths: 168 killed</td></tr>
+</table>
+
+<p>British double agents told the Germans that V1s were flying too far. The Germans then aimed them short, so that many fell in south-east London.</p>
+
+<h2>3. The impact of war on life in London</h2>
+
+<h3>Shelters</h3>
+
+<ul>
+    <li><strong>Anderson:</strong> steel, buried in the garden. No use to families without one.</li>
+    <li><strong>Public street shelters:</strong> brick and concrete. Many people did not trust them.</li>
+    <li><strong>Underground stations:</strong> closed to shelterers at first. People bought tickets and stayed. Up to 177,000 people slept there on some nights.</li>
+    <li><strong>Morrison</strong> (1941): a steel cage indoors.</li>
+</ul>
+
+<p><strong>Bethnal Green, March 1943.</strong> People fell on the dark stairs as they went into the station. 173 died, although no bomb had hit it.</p>
+
+<h3>Work, food and leisure</h3>
+
+<ul>
+    <li><strong>Dig for Victory:</strong> parks, gardens and even the moat of the Tower of London were used to grow vegetables.</li>
+    <li>Women worked in factories, on buses and in Civil Defence.</li>
+    <li><strong>Theatres and cinemas</strong> closed for a short time in 1939 and then opened again.</li>
+</ul>
+
+<h3>Government and morale</h3>
+
+<ul>
+    <li>Ministers met in the <strong>Cabinet War Rooms</strong> under Whitehall.</li>
+    <li><strong>Censorship</strong> stopped newspapers from printing details of damage. The V2 was kept secret for two months.</li>
+    <li>The <strong>king and queen</strong> stayed in London. Buckingham Palace was hit.</li>
+    <li>Not everyone was cheerful. There was looting, and people in the East End were angry about bad shelters.</li>
+</ul>
+
+<div class="exam-tip">Question the "Blitz spirit". Much of the evidence for it was made or checked by the government.</div>
+
+<h2>4. Using sources</h2>
+
+<table>
+    <tr><th>Type</th><th>Good for</th><th>Take care</th></tr>
+    <tr><td>Bomb census maps, council records</td><td>Where bombs fell, damage</td><td>No feelings</td></tr>
+    <tr><td>Mass Observation reports and diaries</td><td>What ordinary people said and did</td><td>A small sample</td></tr>
+    <tr><td>Newspapers and films</td><td>The message the public was given</td><td>Censored</td></tr>
+    <tr><td>Posters</td><td>Government aims</td><td>Do not show if people obeyed</td></tr>
+    <tr><td>Later interviews</td><td>Personal experience</td><td>Memory changes</td></tr>
+</table>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How useful are Sources B and C for an enquiry into sheltering in the Underground? (8 marks)</em> Source B is an inspector's report about dirty toilets. Source C is an interview with a woman who liked the singing.</p>
+
+<div class="answer">
+    <p>Content: "Source B shows overcrowding and poor hygiene. Source C shows why people still went."</p>
+    <p>Provenance: "The inspector's job was to find problems. The woman may have wanted to sound brave."</p>
+    <p>Knowledge: "Up to 177,000 people used stations on some nights, so B's crowds were typical."</p>
+    <p>Judge: "Together they are very useful, because one shows conditions and the other shows feelings."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four reasons why London was a target?</li>
+    <li>Can you compare the Blitz with the V-weapon attacks?</li>
+    <li>Can you describe four kinds of shelter and a problem with each?</li>
+    <li>Can you explain how morale was kept up, and what challenges that picture?</li>
+    <li>Can you choose a good source for damage and one for feelings?</li>
+</ul>
+
+</div>
+</body>
+</html>

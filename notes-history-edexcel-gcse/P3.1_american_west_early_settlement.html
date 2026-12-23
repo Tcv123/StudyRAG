@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel P3.1 — American West: Early Settlement</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P3.1 American West: Early Settlement</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option P3, key topic 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>This key topic covers the West from about 1835 to 1862. It looks at the Indigenous peoples who lived on the Plains, the settlers who crossed or moved onto their land, and the tension that followed.</p>
+
+<div class="definition">
+    The specification says <strong>Indigenous peoples</strong>. Older books and past papers often say "Plains Indians". They mean the same people.
+</div>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1830</td><td>Indian Removal Act</td></tr>
+    <tr><td>1836</td><td>First families use the Oregon Trail</td></tr>
+    <tr><td>1843</td><td>The Great Emigration: about 900 people go to Oregon</td></tr>
+    <tr><td>1846–1847</td><td>Donner Party. Mormon migration</td></tr>
+    <tr><td>1848–1849</td><td>Gold is found in California. The Gold Rush</td></tr>
+    <tr><td>1851</td><td>Indian Appropriations Act. First Fort Laramie Treaty</td></tr>
+</table>
+
+<h2>1. The Indigenous peoples of the Plains</h2>
+
+<h3>Tribes, bands and chiefs</h3>
+
+<ul>
+    <li>A <strong>tribe</strong>, such as the Lakota Sioux or the Cheyenne, was made up of <strong>bands</strong>. A band travelled and hunted together.</li>
+    <li><strong>Chiefs</strong> were chosen for wisdom or courage. They led by advice, not by giving orders.</li>
+    <li><strong>Councils</strong> talked until everyone agreed.</li>
+    <li><strong>Warrior brotherhoods</strong> trained young men to fight.</li>
+    <li>Women prepared food and hides, raised children and owned the tipi.</li>
+</ul>
+
+<p>US officials often did not understand this. They thought that one chief could sign a treaty for everyone.</p>
+
+<h3>The Indigenous peoples of the Plains' way of life</h3>
+
+<p>Nations such as the <strong>Lakota (Sioux)</strong>, <strong>Cheyenne</strong> and <strong>Arapaho</strong> were <strong>nomads</strong>, who followed the buffalo.</p>
+
+<table>
+    <tr><th>Part of life</th><th>Detail</th></tr>
+    <tr><td><strong>Buffalo</strong></td><td>Food, clothes, tipis, tools and fuel. Almost nothing was wasted</td></tr>
+    <tr><td><strong>Horses</strong></td><td>For hunting, travel and war. A sign of wealth</td></tr>
+    <tr><td><strong>Homes</strong></td><td><strong>Tipis</strong>, which were easy to move. Goods were pulled on a <strong>travois</strong></td></tr>
+    <tr><td><strong>Beliefs</strong></td><td>The Great Spirit, spirits in all things, visions, and dances. Land could not be owned</td></tr>
+    <tr><td><strong>Leadership</strong></td><td>Chiefs were respected, not obeyed like kings. Councils discussed matters</td></tr>
+    <tr><td><strong>War</strong></td><td>Short raids for horses or honour. <strong>Counting coup</strong> meant touching an enemy and escaping</td></tr>
+    <tr><td><strong>Family</strong></td><td>Everyone in the band cared for children. Men could have several wives</td></tr>
+</table>
+
+<p>White Americans often saw this as "savage". They thought that land should be farmed and owned.</p>
+
+<h2>2. Migration and early settlement</h2>
+
+<h3>Pioneer farmers</h3>
+
+<table>
+    <tr><th>Push (reasons to leave)</th><th>Pull (reasons to go)</th></tr>
+    <tr><td>Banks failed in 1837, and many lost jobs or savings</td><td>Good farmland in <strong>Oregon</strong> and California</td></tr>
+    <tr><td>Farm prices were low</td><td>The chance to own land</td></tr>
+    <tr><td>Land in the Mississippi valley was crowded</td><td>Reports by explorers such as Frémont</td></tr>
+    <tr><td>Disease in damp areas</td><td>Manifest Destiny and adventure</td></tr>
+</table>
+
+<h3>The journey west</h3>
+
+<p>The <strong>Oregon Trail</strong> was about 2,000 miles long. Families travelled in <strong>wagon trains</strong> and had to leave in April or May to cross the mountains before the snow.</p>
+
+<p><strong>Dangers:</strong> cholera and other diseases, flooded rivers, accidents, lack of water, and snow. Attacks by Indigenous peoples of the Plains were rare. Many helped the travellers or traded with them.</p>
+
+<p>In 1846 the <strong>Donner Party</strong> took a short cut that made them late. They were trapped by snow in the Sierra Nevada. About half of the 87 people died, and some of those left ate the dead.</p>
+
+<h3>Brigham Young and the Mormons</h3>
+
+<p><strong>Joseph Smith</strong> started the Mormon church in 1830. Mormons were driven out of Ohio, Missouri and Illinois because:</p>
+
+<ul>
+    <li>people disliked their beliefs, above all <strong>polygamy</strong> (having more than one wife)</li>
+    <li>they voted together and grew rich</li>
+    <li>they were against slavery in some areas where it was accepted</li>
+</ul>
+
+<p>A mob murdered Smith in 1844. <strong>Brigham Young</strong> became leader and decided to move to the <strong>Great Salt Lake</strong>, which was then outside the USA.</p>
+
+<table>
+    <tr><th>Problem</th><th>Young's solution</th></tr>
+    <tr><td>A long journey for about 15,000 people</td><td>Groups with leaders, and rest camps on the way</td></tr>
+    <tr><td>A desert with little water</td><td>Channels were dug from the mountains, and water was shared</td></tr>
+    <tr><td>Land quarrels</td><td>The church shared out land</td></tr>
+    <tr><td>Few workers</td><td>A fund helped more Mormons to come</td></tr>
+</table>
+
+<p>By 1870 there were over 85,000 people in Utah. But there was tension with the US government, because Young wanted to rule his own state.</p>
+
+<h3>Miners</h3>
+
+<p>Gold was found in California in January 1848. In 1849 about 90,000 people arrived, called "<strong>forty-niners</strong>".</p>
+
+<ul>
+    <li>Most found little. Shopkeepers often did better.</li>
+    <li>San Francisco grew from a village into a city.</li>
+    <li>Camps had little law, so miners set up their own harsh courts.</li>
+    <li>Chinese, Mexican and Black miners faced racism.</li>
+    <li>Native Americans in California were killed or died of disease. Their number fell from about 150,000 to 30,000 by 1870.</li>
+    <li>California became a state in 1850.</li>
+</ul>
+
+<div class="exam-tip">Sort reasons into push and pull. Then ask which group each one fits: farmers, Mormons or miners.</div>
+
+<h2>3. Conflict and tension</h2>
+
+<h3>Reasons for tension</h3>
+
+<ul>
+    <li>Wagon trains frightened the buffalo and used up grass.</li>
+    <li>Settlers brought diseases such as cholera.</li>
+    <li>Tribes were pushed into each other's hunting grounds and fought.</li>
+    <li>The two sides had different ideas. Settlers wanted to own land. Indigenous peoples believed that nobody could.</li>
+</ul>
+
+<h3>Government policy</h3>
+
+<table>
+    <tr><th>Step</th><th>What it did</th></tr>
+    <tr><td><strong>Indian Removal Act</strong>, 1830</td><td>Moved eastern tribes west of the Mississippi</td></tr>
+    <tr><td><strong>Permanent Indian Frontier</strong></td><td>Land beyond the line was promised to them for ever</td></tr>
+    <tr><td><strong>Indian Appropriations Act</strong>, 1851</td><td>Paid for tribes to move onto <strong>reservations</strong></td></tr>
+    <tr><td><strong>First Fort Laramie Treaty</strong>, 1851</td><td>Gave each Plains tribe its own area</td></tr>
+</table>
+
+<p><strong>The Fort Laramie Treaty.</strong> Tribes promised to stop fighting each other, to stay in their areas and to let travellers pass. In return, the government promised protection and $50,000 a year. Neither side kept to it for long. Settlers left the trails, and many bands had never agreed.</p>
+
+<h3>Lawlessness</h3>
+
+<p>Mining towns such as San Francisco grew in months. There was theft, gambling, murder and <strong>claim jumping</strong>, and people of other races were attacked. There were few sheriffs or judges. So settlers formed <strong>vigilance committees</strong>, which caught and punished people themselves. This was quick but often unjust.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain one consequence of the discovery of gold in California. (4 marks)</em></p>
+
+<div class="answer">
+    <p>State the consequence. "One consequence was that law and order broke down in new towns."</p>
+    <p>Explain with exact detail. "About 80,000 people arrived in 1849 alone, so there were not enough sheriffs or courts. Miners set up vigilance committees to deal with crimes such as claim jumping."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain how the buffalo and the horse shaped life on the Plains?</li>
+    <li>Can you give reasons why farmers, Mormons and miners went west?</li>
+    <li>Can you explain why the Mormons succeeded at Salt Lake?</li>
+    <li>Can you describe how government policy changed from 1830 to 1851?</li>
+    <li>Can you explain why early settlements were lawless?</li>
+</ul>
+
+</div>
+</body>
+</html>

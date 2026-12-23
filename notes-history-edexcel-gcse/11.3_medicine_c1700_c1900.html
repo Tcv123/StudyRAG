@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 11.3 — Medicine: c1700–c1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>11.3 Medicine: c1700–c1900</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 1, option 11, part 3</p>
+
+<h2>What this topic covers</h2>
+
+<p>These two centuries saw the greatest change so far. In 1700 no one knew what caused disease. By 1900 scientists could name the germs. Learn the science, and then its effects on hospitals, surgery and public health.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1796</td><td>Jenner tests vaccination</td></tr>
+    <tr><td>1831</td><td>Cholera reaches Britain</td></tr>
+    <tr><td>1847</td><td>Simpson uses chloroform</td></tr>
+    <tr><td>1854</td><td>Snow and the Broad Street pump</td></tr>
+    <tr><td>1860</td><td>Nightingale opens a school for nurses</td></tr>
+    <tr><td>1861</td><td>Pasteur publishes germ theory</td></tr>
+    <tr><td>1865</td><td>Lister uses carbolic acid in surgery</td></tr>
+    <tr><td>1875</td><td>Public Health Act</td></tr>
+    <tr><td>1882</td><td>Koch finds the germ that causes TB</td></tr>
+</table>
+
+<h2>1. Ideas about the cause of disease</h2>
+
+<h3>Before Pasteur</h3>
+
+<p>Scientists had seen microbes since the 1600s. Most believed in <strong>spontaneous generation</strong>: rotting material <em>created</em> germs. Many doctors still blamed <strong>miasma</strong>, or bad air.</p>
+
+<h3>Pasteur's discovery, 1861</h3>
+
+<p><strong>Louis Pasteur</strong> was a French chemist. A company asked him why its alcohol was going sour, and he found microbes in it.</p>
+
+<ol>
+    <li>He boiled liquid in a flask with a long, bent neck, like a swan's.</li>
+    <li>Dust and germs were caught in the bend, so the liquid stayed fresh.</li>
+    <li>When he broke the neck, germs got in and the liquid went bad.</li>
+</ol>
+
+<div class="definition">
+    <strong>Germ theory:</strong> microbes in the air cause decay, and can also cause disease. They are not made by decay.
+</div>
+
+<p><strong>Impact in Britain.</strong> Some doctors did not believe that something so small could kill a person. Lister used the idea in surgery from 1865. By the 1880s, after Koch's work, most doctors accepted it.</p>
+
+<h3>Koch and the microbe hunters</h3>
+
+<p><strong>Robert Koch</strong> was a German doctor. He proved that one kind of microbe causes one disease.</p>
+
+<ul>
+    <li>He found the germs for <strong>anthrax (1876)</strong>, <strong>tuberculosis (1882)</strong> and <strong>cholera (1883)</strong>.</li>
+    <li>He grew bacteria on jelly, stained them with dyes and photographed them.</li>
+    <li>Others used his methods to find the germs for typhoid, diphtheria, tetanus and plague.</li>
+</ul>
+
+<p>France had lost a war to Germany in 1871. Both governments paid for research, because each wanted its own scientists to win.</p>
+
+<h2>2. Approaches to treatment</h2>
+
+<h3>Nightingale and hospital care</h3>
+
+<p><strong>Florence Nightingale</strong> went to the army hospital at <strong>Scutari</strong> in the Crimean War in 1854. She and her nurses cleaned the wards and gave better food and care. The death rate fell from about 40% to 2%.</p>
+
+<ul>
+    <li>Her book <em>Notes on Nursing</em> (1859) set standards.</li>
+    <li>Her <strong>training school</strong> opened in London in 1860. Nursing became a respected job.</li>
+    <li>She wanted <strong>pavilion</strong> hospitals, with separate wards, wide windows and fresh air.</li>
+</ul>
+
+<p>She believed in <strong>miasma</strong>, but cleaning out dirt also removed germs.</p>
+
+<h3>Pain: anaesthetics</h3>
+
+<table>
+    <tr><th>Date</th><th>Who</th><th>What</th></tr>
+    <tr><td>1799</td><td>Humphry Davy</td><td>Noticed that nitrous oxide ("laughing gas") reduced pain</td></tr>
+    <tr><td>1846</td><td>William Morton</td><td>Showed the use of ether in the USA</td></tr>
+    <tr><td>1847</td><td>James Simpson</td><td>Found that chloroform worked and used it in childbirth</td></tr>
+</table>
+
+<p><strong>Opposition</strong></p>
+
+<ul>
+    <li>Some said that God meant childbirth to hurt.</li>
+    <li>The dose was hard to judge. <strong>Hannah Greener</strong>, aged 15, died in 1848.</li>
+    <li>Longer operations led to more infection and blood loss. This was the "black period" of surgery.</li>
+</ul>
+
+<p>In 1853 <strong>Queen Victoria</strong> used chloroform when she had a baby. After that it was widely accepted.</p>
+
+<h3>Infection: antiseptics</h3>
+
+<p>Surgeons wore old, blood-stained coats and did not wash their hands. <strong>Joseph Lister</strong> read about Pasteur's work and thought that germs caused wounds to rot. He knew that <strong>carbolic acid</strong> was used on sewage.</p>
+
+<ul>
+    <li>From 1865 he used it on wounds, bandages, tools and hands, and later as a spray.</li>
+    <li>Deaths after his amputations fell from about <strong>46% to 15%</strong>.</li>
+</ul>
+
+<p><strong>Opposition:</strong> carbolic cracked the skin, smelled bad and slowed the work. Many surgeons did not yet believe in germs. Lister also kept changing his method, so people thought that it did not work.</p>
+
+<p><strong>Opposition.</strong> Some said that pain in childbirth was God's will. Many surgeons disliked carbolic acid, as it hurt their skin and slowed them down.</p>
+
+<h2>3. Approaches to prevention</h2>
+
+<h3>Jenner and vaccination</h3>
+
+<p><strong>Edward Jenner</strong> was a country doctor in Gloucestershire. He had heard that milkmaids who caught <strong>cowpox</strong> did not catch smallpox.</p>
+
+<ol>
+    <li>In May 1796 he took matter from a cowpox sore on the hand of Sarah Nelmes.</li>
+    <li>He put it into cuts on the arm of James Phipps, aged eight.</li>
+    <li>Six weeks later he gave James smallpox. The boy did not fall ill.</li>
+    <li>He tested more people and published his results in 1798.</li>
+</ol>
+
+<table>
+    <tr><th>Opposition</th><th>Support</th></tr>
+    <tr><td>He could not explain why it worked</td><td>The royal family was vaccinated</td></tr>
+    <tr><td>Inoculators would lose money</td><td>Parliament gave him £10,000 in 1802 and £20,000 in 1807</td></tr>
+    <tr><td>Some thought that using animals was wrong</td><td>Napoleon had his army vaccinated</td></tr>
+    <tr><td>Careless doctors mixed cowpox and smallpox</td><td>Vaccination was free in 1840 and compulsory in 1853</td></tr>
+</table>
+
+<p><strong>Significance:</strong> deaths from smallpox fell sharply. Nobody knew why it worked, so doctors could not copy the idea for other diseases until Pasteur, 80 years later. In 1980 smallpox was declared ended.</p>
+
+<h3>The Public Health Act, 1875</h3>
+
+<p>Earlier governments followed <strong>laissez-faire</strong>: they left things alone. The 1848 Act let councils act but did not make most of them do so. The <strong>1875 Act</strong> was <strong>compulsory</strong>. Councils had to provide clean water, remove sewage and appoint a health officer.</p>
+
+<p><strong>What changed?</strong> Snow's evidence, the Great Stink of 1858, germ theory, and the vote for many working men in 1867.</p>
+
+<h2>4. Case study: cholera in London, 1854</h2>
+
+<p><strong>Cholera</strong> caused terrible sickness and often killed within a day. People blamed miasma.</p>
+
+<p><strong>John Snow</strong> had a different idea: it was in the water. In August 1854 about 500 people died near <strong>Broad Street</strong> in Soho. Snow marked the deaths on a map. They were grouped around one pump. He had the <strong>handle removed</strong>, and the deaths fell. A cesspit was found less than a metre from the well.</p>
+
+<p><strong>Effect.</strong> Snow had strong evidence, but he could not show what in the water caused disease. The government did not accept his view at once.</p>
+
+<div class="exam-tip">Jenner and Snow share a weakness. Both were right, but neither could explain why. Germ theory gave the explanation.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"Germ theory was the most important breakthrough in medicine in the years c1700–c1900." How far do you agree? (16 marks, plus 4 for spelling and grammar)</em></p>
+
+<div class="answer">
+    <p>Agree: "It explained infection, so Lister could use carbolic acid to kill germs in wounds."</p>
+    <p>Agree: "Koch used it to identify the bacteria that caused TB and cholera."</p>
+    <p>Disagree: "Jenner had already found a way to prevent smallpox 65 years earlier."</p>
+    <p>Judge by <strong>how far the effects spread</strong>: "Vaccination dealt with one disease. Germ theory changed surgery, hospitals, vaccines and public health."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what Pasteur and Koch each proved?</li>
+    <li>Can you describe the changes made by Nightingale?</li>
+    <li>Can you explain how surgery dealt with pain and infection?</li>
+    <li>Can you tell the stories of Jenner and Snow with dates?</li>
+    <li>Can you explain why the 1875 Act was a turning point?</li>
+</ul>
+
+</div>
+</body>
+</html>

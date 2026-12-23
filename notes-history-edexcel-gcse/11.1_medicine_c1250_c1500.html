@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 11.1 — Medicine: c1250–c1500</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>11.1 Medicine: c1250–c1500</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 1, option 11, part 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>In this period people had two kinds of idea about illness: <strong>supernatural</strong> and <strong>rational</strong> (natural). Learn what each idea was, how it led to treatments, and why so little changed in 250 years.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>c1250</td><td>Galen's books are the main textbooks at universities</td></tr>
+    <tr><td>1348</td><td>The Black Death reaches England</td></tr>
+    <tr><td>1349</td><td>It has spread over most of the country</td></tr>
+    <tr><td>c1440</td><td>Printing press developed in Europe</td></tr>
+    <tr><td>c1500</td><td>About 1,100 hospitals in England, most run by the Church</td></tr>
+</table>
+
+<h2>1. Ideas about the cause of disease and illness</h2>
+
+<h3>Natural ideas about illness</h3>
+
+<p><strong>Hippocrates</strong> was a Greek doctor who lived around 400 BC. He said that illness had natural causes. Doctors should observe the patient and write down the symptoms.</p>
+
+<p><strong>Galen</strong> worked in Rome about 600 years later. He built on these ideas and learned about the body by dissecting animals. Some of what he taught was wrong for that reason. For example, he said that the human jaw was made of two bones.</p>
+
+<div class="definition">
+    The <strong>theory of the four humours</strong> said that the body contains blood, phlegm, yellow bile and black bile. If they are out of balance, you become ill.
+</div>
+
+<table>
+    <tr><th>Humour</th><th>Season</th><th>Quality</th></tr>
+    <tr><td>Blood</td><td>Spring</td><td>Hot and wet</td></tr>
+    <tr><td>Yellow bile</td><td>Summer</td><td>Hot and dry</td></tr>
+    <tr><td>Black bile</td><td>Autumn</td><td>Cold and dry</td></tr>
+    <tr><td>Phlegm</td><td>Winter</td><td>Cold and wet</td></tr>
+</table>
+
+<p><strong>Treatments</strong> tried to restore the balance:</p>
+
+<ul>
+    <li><strong>Bloodletting</strong> by cutting a vein or using leeches</li>
+    <li><strong>Purging</strong> to make the patient vomit or empty the bowels</li>
+    <li><strong>Opposites</strong>, Galen's idea. Someone with a cold might be given hot pepper</li>
+    <li>Rest, diet and herbs. Some of these worked, such as honey on wounds.</li>
+</ul>
+
+<h3>Supernatural ideas about illness</h3>
+
+<ul>
+    <li><strong>God</strong> sent illness as a punishment or a test. The answer was prayer, fasting or a pilgrimage.</li>
+    <li><strong>The planets</strong> affected the body. Doctors checked star charts before they treated a patient.</li>
+    <li><strong>Evil spirits or witches</strong> could cause madness. Charms might keep them away.</li>
+</ul>
+
+<p>Most people believed in natural and supernatural causes at the same time.</p>
+
+<h3>Why did ideas not change?</h3>
+
+<ul>
+    <li><strong>The Church</strong> controlled education and supported Galen.</li>
+    <li><strong>Attitudes.</strong> People respected old books and did not expect to test them.</li>
+    <li><strong>Lack of knowledge.</strong> Dissection was rare, and nobody could see germs.</li>
+    <li><strong>The four humours</strong> seemed to fit what people saw, such as a runny nose with a cold.</li>
+</ul>
+
+<h2>2. Approaches to prevention and treatment</h2>
+
+<h3>How idea led to treatment</h3>
+
+<table>
+    <tr><th>Idea about cause</th><th>Treatment or prevention</th></tr>
+    <tr><td>Punishment from God</td><td>Prayer, confession, pilgrimage, fasting</td></tr>
+    <tr><td>Stars and planets</td><td>Zodiac charts to choose the time for treatment</td></tr>
+    <tr><td>Four humours out of balance</td><td>Bleeding, purging, special food</td></tr>
+    <tr><td>Miasma</td><td>Sweet herbs, clean streets, fresh air</td></tr>
+</table>
+
+<p><strong>Remedies.</strong> Herbs were taken in drinks or rubbed on. <strong>Theriaca</strong> was a mixture with up to 70 ingredients. A warm bath was used to relax the body.</p>
+
+<p><strong>Prevention.</strong> The rich followed a <em>regimen sanitatis</em>: advice on air, food, sleep, exercise and calm.</p>
+
+<h3>Who treated the sick?</h3>
+
+<table>
+    <tr><th>Healer</th><th>Training</th><th>Work</th></tr>
+    <tr><td>Physician</td><td>About seven years at university, reading Galen</td><td>Checked urine and the stars and gave advice. Very expensive. Few in number</td></tr>
+    <tr><td>Barber-surgeon</td><td>Learned as an apprentice</td><td>Let blood, pulled teeth and did small operations</td></tr>
+    <tr><td>Apothecary</td><td>Learned as an apprentice</td><td>Mixed and sold medicines</td></tr>
+    <tr><td>Wise woman</td><td>Experience passed down</td><td>Herbs, charms and childbirth. Most people used these</td></tr>
+</table>
+
+<h3>Hospitals</h3>
+
+<p>Most hospitals were run by the <strong>Church</strong>. They gave rest, warmth, food and prayer. Many would not take people with infectious diseases. They were places of <strong>care</strong>, not of <strong>cure</strong>. Most sick people were looked after at home by women.</p>
+
+<h2>3. Case study: the Black Death, 1348–49</h2>
+
+<h3>The Black Death</h3>
+
+<p>The plague reached England in summer <strong>1348</strong>. It killed at least a third of the people within about two years.</p>
+
+<p><strong>What was it really?</strong> It was caused by bacteria carried by fleas on rats. The bubonic form gave people painful swellings called <strong>buboes</strong>. The pneumonic form attacked the lungs and spread by breath.</p>
+
+<table>
+    <tr><th>What people thought caused it</th><th>What they did about it</th></tr>
+    <tr><td>God's punishment</td><td>Prayed, fasted, whipped themselves (flagellants)</td></tr>
+    <tr><td>Miasma, or bad air</td><td>Carried herbs, burned scented wood, cleaned streets</td></tr>
+    <tr><td>Humours out of balance</td><td>Bled the sick or cut open the buboes</td></tr>
+    <tr><td>The planets</td><td>Consulted the stars</td></tr>
+    <tr><td>Strangers</td><td>Kept travellers out. In parts of Europe, Jews were blamed and murdered</td></tr>
+</table>
+
+<p>Keeping travellers away was the most useful step, though nobody knew why it helped.</p>
+
+<p><strong>Effects</strong></p>
+
+<ul>
+    <li><strong>Short term:</strong> villages were deserted, fields were not farmed and food became scarce.</li>
+    <li><strong>Long term:</strong> there were fewer workers, so they could ask for higher wages. This helped to weaken the feudal system.</li>
+    <li><strong>Medicine:</strong> ideas about causes hardly changed.</li>
+</ul>
+
+<div class="exam-tip">In the exam, link each action to the belief behind it. "People carried herbs <strong>because</strong> they thought that bad air caused the plague."</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why there was little change in ideas about the causes of disease in the years c1250–c1500. (12 marks)</em></p>
+
+<div class="answer">
+    <p>The Church. "It ran the universities and taught that God sent disease, so people did not look for other causes."</p>
+    <p>Galen. "His theory seemed complete, and doctors who found something different blamed the body, not the book."</p>
+    <p>Lack of technology. "Without microscopes no one could see germs, so there was nothing to put in place of the humours."</p>
+    <p>Link the reasons. The Church made Galen's ideas stronger, because it chose what was taught.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the four humours and the theory of opposites?</li>
+    <li>Can you give two supernatural and two rational ideas about cause?</li>
+    <li>Can you match each treatment to the idea behind it?</li>
+    <li>Can you compare a physician, an apothecary and a barber-surgeon?</li>
+    <li>Can you explain why responses to the Black Death failed?</li>
+</ul>
+
+</div>
+</body>
+</html>

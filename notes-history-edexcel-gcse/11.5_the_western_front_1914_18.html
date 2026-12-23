@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 11.5 — The Western Front, 1914–18</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>11.5 The Western Front, 1914–18</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 1, option 11, historic environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at one place in depth: the British part of the <strong>Western Front</strong> in France and Belgium. You study the wounds and illnesses, how men were treated, and how historians use sources about them.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1914</td><td>First Battle of Ypres. Trenches are dug</td></tr>
+    <tr><td>April 1915</td><td>First large gas attack, at Ypres</td></tr>
+    <tr><td>1 July 1916</td><td>Battle of the Somme begins</td></tr>
+    <tr><td>April 1917</td><td>Battle of Arras</td></tr>
+    <tr><td>July–November 1917</td><td>Third Battle of Ypres (Passchendaele)</td></tr>
+    <tr><td>November 1917</td><td>Battle of Cambrai. A blood store is used</td></tr>
+</table>
+
+<h2>1. The setting: the Western Front</h2>
+
+<h3>Key places</h3>
+
+<table>
+    <tr><th>Place</th><th>What to know</th></tr>
+    <tr><td><strong>Ypres salient</strong></td><td>A bulge in the line with Germans on three sides and on higher ground. Very wet. <strong>Hill 60</strong> was a man-made hill, blown up with mines in 1915</td></tr>
+    <tr><td><strong>The Somme</strong></td><td>About 57,000 British casualties on the first day</td></tr>
+    <tr><td><strong>Arras</strong></td><td>Tunnels in the chalk held an underground hospital with about 700 beds</td></tr>
+    <tr><td><strong>Cambrai</strong></td><td>First large use of tanks. Blood was stored before the battle</td></tr>
+</table>
+
+<h3>Terrain and transport</h3>
+
+<p>Shells had destroyed the roads and drains. Mud, shell holes and wire made it hard to move wounded men. Horse-drawn wagons shook them badly. <strong>Motor ambulances</strong> came from late 1914, paid for partly by gifts from the public. <strong>Trains</strong> and barges took men to the coast.</p>
+
+<h2>2. Conditions requiring treatment</h2>
+
+<table>
+    <tr><th>Problem</th><th>Cause</th><th>What was done</th></tr>
+    <tr><td><strong>Trench foot</strong></td><td>Cold and wet</td><td>Dry socks, whale oil, changing boots</td></tr>
+    <tr><td><strong>Trench fever</strong></td><td>Lice</td><td>Bathing, clean clothes, delousing</td></tr>
+    <tr><td><strong>Shell shock</strong></td><td>Stress of battle</td><td>Rest. Some men were punished as cowards</td></tr>
+    <tr><td><strong>Gas</strong></td><td>Chlorine, phosgene, mustard</td><td>Masks, oxygen, washing the skin</td></tr>
+    <tr><td><strong>Wounds</strong></td><td>Shells and shrapnel (over half), bullets</td><td>Surgery, treatment for infection</td></tr>
+</table>
+
+<p><strong>Why was infection so common?</strong> Shells pushed soil and cloth deep into wounds. The soil was farmland and held bacteria that caused <strong>tetanus</strong> and <strong>gas gangrene</strong>.</p>
+
+<h2>3. The work of the RAMC</h2>
+
+<p>The <strong>Royal Army Medical Corps</strong> ran medical care. Nurses worked with it in hospitals and at clearing stations.</p>
+
+<h3>The chain of evacuation</h3>
+
+<div class="answer">
+    <p><strong>Stretcher bearers</strong> carry the wounded from the battlefield.</p>
+    <p><strong>Regimental Aid Post</strong>: first aid close to the front line.</p>
+    <p><strong>Dressing Station</strong>: basic treatment about a mile behind the line.</p>
+    <p><strong>Casualty Clearing Station</strong>: sorting (triage) and urgent operations, a few miles back.</p>
+    <p><strong>Base Hospital</strong>: longer treatment near the ports, or a ship to Britain.</p>
+</div>
+
+<div class="definition">
+    <strong>Triage</strong> meant sorting men into three groups: those who could wait, those who needed help at once, and those who could not be saved.
+</div>
+
+<h2>4. Medicine and surgery on the Western Front</h2>
+
+<p><strong>Infection.</strong> Clean, aseptic surgery was not possible near the front. Surgeons cut away infected flesh (<strong>debridement</strong>), washed wounds through tubes with a salt solution (<strong>Carrel–Dakin method</strong>) or <strong>amputated</strong>.</p>
+
+<p><strong>The Thomas splint</strong> kept a broken leg still. Deaths from broken thigh bones fell from about 80% to 20%.</p>
+
+<p><strong>X-rays</strong> had been discovered in 1895. Mobile units found bullets and shrapnel. They could not show cloth, and the tubes overheated.</p>
+
+<p><strong>Blood transfusion.</strong> Early in the war blood had to go straight from one man to another. In 1915–16 doctors found that <strong>sodium citrate</strong> and cooling let blood be stored. <strong>Oswald Robertson</strong> set up a blood store at <strong>Cambrai</strong> in 1917.</p>
+
+<p><strong>Brain surgery.</strong> <strong>Harvey Cushing</strong> used magnets to take out metal and used local anaesthetic.</p>
+
+<p><strong>Plastic surgery.</strong> <strong>Harold Gillies</strong> rebuilt faces with skin grafts, from 1917 at Sidcup in Kent.</p>
+
+<div class="exam-tip">Most of these ideas were known before 1914. The war gave doctors a reason, and thousands of patients, to improve them quickly.</div>
+
+<h2>5. Using sources</h2>
+
+<h3>Types of source</h3>
+
+<table>
+    <tr><th>Type</th><th>Good for</th><th>Take care</th></tr>
+    <tr><td>Army records and statistics</td><td>Numbers and patterns</td><td>They do not show feelings</td></tr>
+    <tr><td>Diaries, letters, memoirs</td><td>Personal experience</td><td>One view. Letters were checked by officers</td></tr>
+    <tr><td>Medical articles</td><td>New methods</td><td>May describe the best cases</td></tr>
+    <tr><td>Photographs</td><td>Conditions and equipment</td><td>May have been staged</td></tr>
+    <tr><td>Newspapers</td><td>What people at home were told</td><td>Censored, and meant to keep spirits up</td></tr>
+</table>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Source A, from a wounded soldier's letter: "The orderly said that the X-ray machine had to rest before the next man." How could you follow up Source A to find out more about X-rays on the Western Front? (4 marks)</em></p>
+
+<div class="answer">
+    <p>Detail: "The machine had to rest."</p>
+    <p>Question: "How many men could one X-ray unit examine in a day?"</p>
+    <p>Type of source: "The record book of a mobile X-ray unit."</p>
+    <p>How it helps: "It would list patients and times, so I could see how long the breaks were."</p>
+</div>
+
+<p><strong>For the 8-mark question</strong> judge each source by its <strong>content</strong>, its <strong>provenance</strong> (who, when, why) and your own <strong>knowledge</strong>. Say what it is useful <em>for</em>.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say why Ypres, the Somme, Arras and Cambrai matter?</li>
+    <li>Can you list the stages of evacuation in order?</li>
+    <li>Can you explain why wounds became infected and how surgeons dealt with it?</li>
+    <li>Can you describe the changes in X-rays, blood, brain and plastic surgery?</li>
+    <li>Can you name a good source for numbers and a good source for feelings?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 13.3 — Migrants: c1700–c1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>13.3 Migrants: c1700–c1900</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 1, option 13, part 3</p>
+
+<h2>What this topic covers</h2>
+
+<p>Britain became the first industrial country and had a huge empire. Factories, railways and docks needed workers, and travel became cheaper. The largest groups were <strong>Irish</strong> people and, after 1881, <strong>Jews</strong> from eastern Europe.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1772</td><td>Somerset case</td></tr>
+    <tr><td>1780</td><td>Gordon Riots against Catholics</td></tr>
+    <tr><td>1807</td><td>British slave trade ended</td></tr>
+    <tr><td>1829</td><td>Catholics can become MPs</td></tr>
+    <tr><td>1833</td><td>Law to end slavery in most of the empire</td></tr>
+    <tr><td>1845–1849</td><td>Irish potato famine</td></tr>
+    <tr><td>1858</td><td>First Jewish MP takes his seat</td></tr>
+    <tr><td>1881</td><td>Pogroms begin in Russia</td></tr>
+    <tr><td>1892</td><td>Dadabhai Naoroji elected as an MP</td></tr>
+</table>
+
+<h2>1. Why did people come?</h2>
+
+<table>
+    <tr><th>Push factors</th><th>Pull factors</th></tr>
+    <tr><td><strong>Famine</strong> in Ireland. About a million died</td><td>Work building canals, railways and docks</td></tr>
+    <tr><td><strong>Pogroms</strong> and harsh laws against Jews in Russia</td><td>Few limits on who could enter</td></tr>
+    <tr><td>Poverty in Italy and Germany</td><td>Growing towns with money to spend</td></tr>
+    <tr><td><strong>Slavery</strong>: some Africans had no choice</td><td>A cheap journey by steamship</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>push factor</strong> makes people leave a place. A <strong>pull factor</strong> draws them to a new one.
+</div>
+
+<h2>2. The experience of migrants</h2>
+
+<h3>Irish migrants</h3>
+
+<p>Many arrived poor and sick. They took hard jobs that others did not want. <strong>Navvies</strong> dug canals and laid railways. They were mostly <strong>Catholic</strong>, and many British people distrusted them. They were blamed for low wages, disease and crime. Attacks by the Fenians in 1867, who wanted Irish independence, made things worse.</p>
+
+<h3>Jewish migrants</h3>
+
+<p>There was already a small Jewish community. After 1881 about 120,000 Jews came from the Russian Empire. Many made clothes in small, crowded workshops for long hours. This was called <strong>sweated labour</strong>. Jewish charities, schools and synagogues helped them.</p>
+
+<h3>People from Africa and Asia</h3>
+
+<ul>
+    <li>In the 1700s there were perhaps 10,000 Black people in London. Many were <strong>servants</strong>. Some were still treated as property.</li>
+    <li>The <strong>Somerset case</strong> (1772) said that an enslaved man could not be taken out of England by force.</li>
+    <li><strong>Olaudah Equiano</strong> published his life story in 1789 and spoke against slavery.</li>
+    <li><strong>Lascars</strong> (Asian sailors), <strong>ayahs</strong> (nannies) and Chinese sailors settled near the docks.</li>
+</ul>
+
+<h3>Germans and Italians</h3>
+
+<p>Germans worked as bakers, butchers and sugar makers, and some set up large firms. Italians sold <strong>ice cream</strong>, made plaster figures and played music in the streets.</p>
+
+<h2>3. The impact of migrants</h2>
+
+<ul>
+    <li><strong>Transport and industry.</strong> Irish labour built much of the railway network.</li>
+    <li><strong>Trade.</strong> Jewish tailors made cheap, ready-made clothes.</li>
+    <li><strong>Politics.</strong> Black writers helped to end the slave trade. William Cuffay, whose father had been enslaved, was a Chartist leader.</li>
+    <li><strong>Religion.</strong> The Catholic Church grew strong again. New synagogues opened.</li>
+    <li><strong>Culture.</strong> New food, music and newspapers.</li>
+</ul>
+
+<h2>4. Case study 1: Irish migrants in Liverpool</h2>
+
+<ul>
+    <li>Liverpool was the nearest large port, and the fare was a few pence.</li>
+    <li>In <strong>1847</strong> about 300,000 people landed. Many went on to America or other towns.</li>
+    <li>By 1851 over a fifth of the city's people had been born in Ireland.</li>
+    <li>They lived in cellars and courts near the docks. <strong>Typhus</strong> spread and was called "Irish fever".</li>
+    <li>They faced signs and adverts saying that no Irish people should apply.</li>
+    <li>They set up Catholic churches, schools and clubs. In 1885 an Irish nationalist became an MP for the city.</li>
+</ul>
+
+<h2>5. Case study 2: Jewish migrants in the East End of London</h2>
+
+<ul>
+    <li>They settled around Whitechapel and Spitalfields, where Huguenots had lived before them.</li>
+    <li><strong>Work:</strong> tailoring, shoes and furniture.</li>
+    <li><strong>Community:</strong> synagogues, kosher shops, Yiddish theatre, the <strong>Jews' Free School</strong> and a soup kitchen.</li>
+    <li><strong>Hostility:</strong> they were blamed for low pay and high rents. By 1900 some people wanted a law to limit migration.</li>
+</ul>
+
+<div class="exam-tip">Spitalfields shows change over time. A chapel in Brick Lane was built by Huguenots, became a synagogue and is now a mosque.</div>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why large numbers of Irish people moved to Britain in the nineteenth century. (12 marks)</em></p>
+
+<div class="answer">
+    <p>Push: "The potato crop failed from 1845, so families starved or were thrown out by landlords."</p>
+    <p>Pull: "Railways and docks needed workers, and pay was higher than in Ireland."</p>
+    <p>Ease: "The crossing to Liverpool cost a few pence, and there were no limits on entry."</p>
+    <p>Show the link: famine made them leave, but work and cheap travel explain why they came to Britain.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give push and pull factors for Irish and Jewish migrants?</li>
+    <li>Can you describe the lives of Black people in the 1700s?</li>
+    <li>Can you explain why migrants faced hostility?</li>
+    <li>Can you compare Liverpool with the East End?</li>
+    <li>Can you give five effects that migrants had on Britain?</li>
+</ul>
+
+</div>
+</body>
+</html>

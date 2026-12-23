@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel B2.3 — Richard I and John: King John’s Downfall</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>B2.3 Richard I and John: King John’s Downfall</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option B2, part 3</p>
+
+<h2>What this topic covers</h2>
+
+<p>After 1204 John's problems grew. He quarrelled with the Pope, pushed his barons too far and failed to win back Normandy. The result was Magna Carta and then civil war.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1207</td><td>The Pope makes Stephen Langton archbishop</td></tr>
+    <tr><td>1208</td><td>Interdict begins</td></tr>
+    <tr><td>1209</td><td>John is excommunicated</td></tr>
+    <tr><td>1212</td><td>Plot to kill John</td></tr>
+    <tr><td>1213</td><td>John makes peace with the Pope</td></tr>
+    <tr><td>July 1214</td><td>Defeat at Bouvines</td></tr>
+    <tr><td>June 1215</td><td>Magna Carta</td></tr>
+    <tr><td>May 1216</td><td>Prince Louis lands in England</td></tr>
+    <tr><td>October 1216</td><td>John dies. Henry III becomes king</td></tr>
+</table>
+
+<h2>1. The dispute with the Papacy</h2>
+
+<p>When the Archbishop of Canterbury died in 1205, John wanted <strong>John de Gray</strong>. Pope <strong>Innocent III</strong> chose <strong>Stephen Langton</strong>. John would not let Langton into England.</p>
+
+<div class="answer">
+    <p><strong>Interdict, 1208.</strong> Most church services stopped. People could not be buried in church ground.</p>
+    <p><strong>Excommunication, 1209.</strong> John was cut off from the Church.</p>
+    <p><strong>John took Church land and income</strong>, perhaps £100,000.</p>
+    <p><strong>1213.</strong> Philip II was ready to invade with the Pope's support. John gave in. He accepted Langton and agreed to hold England as a <strong>vassal</strong> of the Pope.</p>
+</div>
+
+<p><strong>Result.</strong> John now had a powerful friend in Rome. But Langton later helped the barons to write down their demands.</p>
+
+<h2>2. Worsening relations with the barons</h2>
+
+<table>
+    <tr><th>Complaint</th><th>Example</th></tr>
+    <tr><td><strong>Money</strong></td><td>Scutage 11 times. Huge reliefs and fines</td></tr>
+    <tr><td><strong>Unfair treatment</strong></td><td>Barons were kept in debt and had to hand over sons as hostages</td></tr>
+    <tr><td><strong>Cruelty</strong></td><td>The wife and son of William de Braose were starved to death</td></tr>
+    <tr><td><strong>Failure</strong></td><td>Normandy lost in 1204. Defeat in 1214</td></tr>
+    <tr><td><strong>Advice</strong></td><td>John trusted foreign officials more than his own barons</td></tr>
+</table>
+
+<p><strong>The plot of 1212.</strong> Robert <strong>FitzWalter</strong> and Eustace <strong>de Vesci</strong> were accused of a plan to murder John. They fled.</p>
+
+<p><strong>The campaign of 1214.</strong> Many northern barons refused to go or pay. John's allies were crushed at <strong>Bouvines</strong>. He came home with nothing.</p>
+
+<p><strong>Rebellion, 1215.</strong> Barons gave up their loyalty to John. In May they entered <strong>London</strong>.</p>
+
+<h2>3. Magna Carta</h2>
+
+<p>John met the barons at <strong>Runnymede</strong> in June 1215.</p>
+
+<ul>
+    <li>The <strong>Church</strong> was to be free.</li>
+    <li><strong>Relief</strong> was fixed at £100 for a baron.</li>
+    <li><strong>Scutage</strong> needed the agreement of the kingdom.</li>
+    <li>No <strong>free man</strong> could be imprisoned without a lawful judgement.</li>
+    <li><strong>25 barons</strong> could take the king's castles if he broke the agreement.</li>
+</ul>
+
+<p><strong>Why did it fail?</strong> The council of 25 took away too much power. The barons would not leave London. John asked the Pope to cancel it, and he did so in August.</p>
+
+<div class="exam-tip">Magna Carta failed as a peace treaty but lasted as an idea. That contrast makes a strong conclusion.</div>
+
+<h2>4. The First Barons' War, 1215–1216</h2>
+
+<div class="answer">
+    <p>Rebels took <strong>Rochester Castle</strong>. John besieged it for about seven weeks. His men dug under a tower and used the fat of 40 pigs to burn the props.</p>
+    <p>John attacked rebel lands in the north.</p>
+    <p>The rebels offered the crown to <strong>Prince Louis</strong> of France. He landed in Kent in May 1216 and entered London.</p>
+    <p>Louis could not take <strong>Dover Castle</strong>.</p>
+    <p>In October part of John's baggage and treasure was lost in the <strong>Wash</strong>. He died of illness on the night of 18–19 October.</p>
+</div>
+
+<h2>5. England in 1216</h2>
+
+<p>Louis held London and much of the south-east. The new king, <strong>Henry III</strong>, was only nine.</p>
+
+<ul>
+    <li><strong>William Marshal</strong>, a loyal and respected knight, became <strong>Protector</strong>.</li>
+    <li>He <strong>reissued Magna Carta</strong> without its harshest points.</li>
+    <li>The Pope supported Henry.</li>
+    <li>Barons had hated John, not his son, so many changed sides.</li>
+</ul>
+
+<p>Louis was beaten in 1217 and went home.</p>
+
+<h2>6. How bad a king was John?</h2>
+
+<table>
+    <tr><th>Against him</th><th>For him</th></tr>
+    <tr><td>Lost Normandy</td><td>Inherited debts and a strong enemy</td></tr>
+    <tr><td>Taxed and fined unfairly</td><td>Prices were rising quickly</td></tr>
+    <tr><td>Cruel and suspicious</td><td>Worked hard and took an interest in justice</td></tr>
+    <tr><td>Ended in civil war</td><td>Strong in Ireland, Scotland and Wales by 1211</td></tr>
+</table>
+
+<p>Many accounts of John were written by monks who were angry about the Interdict.</p>
+
+<h2>7. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"The main reason for the barons' rebellion in 1215 was John's demand for money." How far do you agree? (16 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "He asked for scutage 11 times and used fines to control barons."</p>
+    <p>Disagree: "He was also cruel, as the fate of the de Braose family shows."</p>
+    <p>Disagree: "Defeat in 1204 and 1214 made his demands seem a waste."</p>
+    <p>Judge: "Money was the most common complaint, but it caused a revolt because barons no longer trusted the king who asked for it."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put the quarrel with the Pope in order?</li>
+    <li>Can you give five complaints of the barons with examples?</li>
+    <li>Can you name five points of Magna Carta?</li>
+    <li>Can you explain why it failed in 1215?</li>
+    <li>Can you explain how the crown survived in 1216?</li>
+</ul>
+
+</div>
+</body>
+</html>

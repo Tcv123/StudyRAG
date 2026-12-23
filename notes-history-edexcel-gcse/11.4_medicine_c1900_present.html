@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 11.4 — Medicine: c1900–present</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>11.4 Medicine: c1900–present</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 1, option 11, part 4</p>
+
+<h2>What this topic covers</h2>
+
+<p>In this period doctors learned that <strong>genes</strong> and <strong>lifestyle</strong> cause illness as well as germs. New drugs could kill infection inside the body. The government took charge of health care for everyone.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1909</td><td>Salvarsan 606, the first magic bullet</td></tr>
+    <tr><td>1928</td><td>Fleming notices penicillin</td></tr>
+    <tr><td>1932</td><td>Domagk discovers Prontosil</td></tr>
+    <tr><td>1941</td><td>Penicillin tested on a patient</td></tr>
+    <tr><td>1948</td><td>The NHS begins</td></tr>
+    <tr><td>1950</td><td>Smoking linked to lung cancer</td></tr>
+    <tr><td>1953</td><td>Watson and Crick describe DNA</td></tr>
+    <tr><td>1990–2003</td><td>Human Genome Project</td></tr>
+    <tr><td>2007</td><td>Smoking banned in enclosed public places in England</td></tr>
+</table>
+
+<h2>1. Ideas about the cause of disease</h2>
+
+<h3>Genes</h3>
+
+<div class="definition">
+    <strong>DNA</strong> carries the instructions that make each person. A <strong>gene</strong> is one part of it.
+</div>
+
+<ul>
+    <li>In <strong>1953</strong> James <strong>Watson</strong> and Francis <strong>Crick</strong> described the shape of DNA, the double helix. They used X-ray images made by <strong>Rosalind Franklin</strong> and Maurice Wilkins.</li>
+    <li>The <strong>Human Genome Project</strong> (1990–2003) mapped all the genes in the human body.</li>
+    <li>Doctors can now look for genes that cause illness. For example, women with a faulty BRCA gene have a higher risk of breast cancer.</li>
+</ul>
+
+<p><strong>Limit.</strong> It is easier to find a faulty gene than to change it.</p>
+
+<h3>Lifestyle</h3>
+
+<table>
+    <tr><th>Habit</th><th>Linked to</th></tr>
+    <tr><td>Smoking</td><td>Lung cancer, heart disease</td></tr>
+    <tr><td>Too much sugar and fat</td><td>Diabetes, heart disease</td></tr>
+    <tr><td>Alcohol</td><td>Liver disease</td></tr>
+    <tr><td>Too much sun</td><td>Skin cancer</td></tr>
+</table>
+
+<h3>Better diagnosis</h3>
+
+<p>Doctors no longer have to guess from the outside. They use <strong>blood tests</strong> (from the 1930s), <strong>X-rays</strong>, <strong>CT and MRI scans</strong>, <strong>ultrasound</strong> and <strong>endoscopes</strong> with tiny cameras.</p>
+
+<h2>2. Approaches to treatment</h2>
+
+<h3>Magic bullets</h3>
+
+<p>A <strong>magic bullet</strong> is a chemical that kills one germ and leaves the body unharmed. Paul <strong>Ehrlich</strong> and Sahachiro Hata found <strong>Salvarsan 606</strong> for syphilis in 1909. Gerhard <strong>Domagk</strong> found <strong>Prontosil</strong> in 1932. It treated blood poisoning.</p>
+
+<h3>Antibiotics</h3>
+
+<p>An <strong>antibiotic</strong> is made from living things and kills bacteria. Penicillin was the first. Since the 1960s some bacteria have become <strong>resistant</strong>.</p>
+
+<h3>The National Health Service</h3>
+
+<p>The <strong>NHS</strong> began on <strong>5 July 1948</strong>. Care was free when people needed it and was paid for by taxes.</p>
+
+<ul>
+    <li><strong>Good effects:</strong> everyone could see a doctor. Women and children gained the most.</li>
+    <li><strong>Problems:</strong> high costs, old hospital buildings and waiting lists.</li>
+</ul>
+
+<h3>Surgery since 1945</h3>
+
+<ul>
+    <li><strong>Transplants.</strong> The first kidney transplant was in 1954. <strong>Christiaan Barnard</strong> transplanted a heart in 1967. The body often rejected the new organ, but better drugs have helped since the 1980s.</li>
+    <li><strong>Keyhole surgery.</strong> Tiny cameras and tools need only a small cut. Patients heal faster.</li>
+    <li><strong>Lasers</strong> are used for eyes and to destroy tumours.</li>
+    <li><strong>Radiation therapy</strong> and chemotherapy treat cancer.</li>
+    <li><strong>Scanners</strong>, such as CT and MRI, let doctors see inside the body without surgery.</li>
+</ul>
+
+<h2>3. Approaches to prevention</h2>
+
+<ul>
+    <li><strong>Vaccination.</strong> National campaigns against diphtheria (from 1940), polio (1956) and later measles.</li>
+    <li><strong>Laws.</strong> For example, the Clean Air Act of 1956.</li>
+    <li><strong>Campaigns</strong> about smoking, drinking, diet and exercise.</li>
+</ul>
+
+<h2>4. Case study 1: penicillin</h2>
+
+<h3>The story of penicillin</h3>
+
+<ol>
+    <li><strong>Discovery.</strong> In 1928 <strong>Alexander Fleming</strong> came back from holiday and found mould on a dish of bacteria. The germs around it had died. The mould was penicillium. He wrote about it, but could not make enough and nobody would pay for more research.</li>
+    <li><strong>Development.</strong> In 1939 <strong>Howard Florey</strong> and <strong>Ernst Chain</strong>, at Oxford, read his work. They made a small amount and tested it on mice. In 1941 they treated <strong>Albert Alexander</strong>, a policeman with a serious infection. He began to recover, but the penicillin ran out and he died.</li>
+    <li><strong>Mass production.</strong> When the USA joined the war, its government paid drug firms to make penicillin. By D-Day in June 1944 there was enough for all the Allied wounded.</li>
+</ol>
+
+<table>
+    <tr><th>Factor</th><th>Its part in the story</th></tr>
+    <tr><td>Chance</td><td>The mould landed on the dish</td></tr>
+    <tr><td>Individuals</td><td>Fleming noticed it. Florey and Chain developed it</td></tr>
+    <tr><td>War</td><td>Soldiers needed it, so work was speeded up</td></tr>
+    <tr><td>Government</td><td>American money paid for factories</td></tr>
+    <tr><td>Science and technology</td><td>Drying methods and huge tanks made production possible</td></tr>
+</table>
+
+<div class="exam-tip">Fleming alone did not "invent" penicillin as a drug. Show how the factors worked together.</div>
+
+<h2>5. Case study 2: the fight against lung cancer</h2>
+
+<table>
+    <tr><th>Part</th><th>What to know</th></tr>
+    <tr><td><strong>Cause</strong></td><td>About 85% of cases are linked to smoking. The proof came in 1950</td></tr>
+    <tr><td><strong>Diagnosis</strong></td><td>CT scan, then a sample taken with a bronchoscope</td></tr>
+    <tr><td><strong>Treatment</strong></td><td>Surgery, transplant, radiotherapy, chemotherapy, and new drugs matched with genes</td></tr>
+    <tr><td><strong>Prevention</strong></td><td>TV adverts banned in 1965, higher tax, age limit raised to 18, ban in public places in 2007, plain packets</td></tr>
+</table>
+
+<div class="exam-tip">Why was government slow? Tax on tobacco brought in a great deal of money, and people disliked being told how to live.</div>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why penicillin came to be used to treat large numbers of people. (12 marks)</em></p>
+
+<div class="answer">
+    <p>An individual: "Fleming noticed in 1928 that mould killed bacteria and wrote about it."</p>
+    <p>A team: "Florey and Chain made it pure and showed in 1941 that it worked on a person."</p>
+    <p>War and government: "The US government paid companies to make it, so by 1944 there was enough for wounded soldiers."</p>
+    <p>Show that each step depended on the one before.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain how genes and lifestyle cause disease?</li>
+    <li>Can you tell a magic bullet from an antibiotic?</li>
+    <li>Can you describe what changed when the NHS began?</li>
+    <li>Can you tell the story of penicillin in three steps?</li>
+    <li>Can you give the causes, treatment and prevention of lung cancer?</li>
+</ul>
+
+</div>
+</body>
+</html>

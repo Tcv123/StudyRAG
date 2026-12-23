@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel P1.2 — Spain: The Conquistadors, 1513–c1528</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P1.2 Spain: The Conquistadors, 1513–c1528</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option P1, part 2</p>
+
+<h2>What this topic covers</h2>
+
+<p>From 1513 Spanish soldiers called <strong>conquistadors</strong> moved from the islands to the mainland. The most important was <strong>Hernán Cortés</strong>, who conquered the Aztec empire with a few hundred men and many native allies.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1511</td><td>Velázquez conquers Cuba</td></tr>
+    <tr><td>1513</td><td>Balboa sees the Pacific</td></tr>
+    <tr><td>1519</td><td>Panama founded. Magellan sets sail. Cortés lands in Mexico</td></tr>
+    <tr><td>June 1520</td><td>Night of Sorrows</td></tr>
+    <tr><td>August 1521</td><td>Tenochtitlan falls</td></tr>
+    <tr><td>1522</td><td>The Victoria completes the first voyage round the world</td></tr>
+    <tr><td>1523–1528</td><td>Cortés governs New Spain, then loses his power</td></tr>
+</table>
+
+<h2>1. Conquistadors</h2>
+
+<ul>
+    <li><strong>Vasco Núñez de Balboa</strong> crossed Panama in 1513 and claimed the Pacific for Spain. His rival <strong>Pedrarias</strong> had him executed in 1519.</li>
+    <li><strong>Diego Velázquez</strong> conquered <strong>Cuba</strong>. It became a base for reaching the mainland.</li>
+    <li><strong>Ferdinand Magellan</strong> left Spain in 1519 with five ships and about 270 men. He found a way round South America. He was killed in the <strong>Philippines</strong> in 1521. Only the <strong>Victoria</strong> and 18 of its men returned in 1522.</li>
+</ul>
+
+<p><strong>Why did Magellan's voyage matter?</strong> It proved that the world could be sailed round. It gave Spain a claim to the Philippines.</p>
+
+<h2>2. Cortés and the conquest of Mexico</h2>
+
+<h3>The Aztec empire</h3>
+
+<p>The Aztecs ruled several million people from <strong>Tenochtitlan</strong>, a great city on a lake. Conquered peoples had to pay <strong>tribute</strong> and give people for <strong>sacrifice</strong>. Many of them hated Aztec rule.</p>
+
+<h3>The story of the conquest</h3>
+
+<div class="answer">
+    <p><strong>February 1519.</strong> Velázquez tries to stop Cortés, but he sails with about 500 men and 16 horses.</p>
+    <p><strong>On the coast.</strong> He gains <strong>Malinche</strong>, who can translate. He founds Veracruz and sinks his ships.</p>
+    <p><strong>September.</strong> He fights the <strong>Tlaxcalans</strong>. They then join him against the Aztecs.</p>
+    <p><strong>November.</strong> <strong>Montezuma</strong> lets him into the city. Cortés takes him prisoner.</p>
+    <p><strong>Spring 1520.</strong> Cortés leaves to fight <strong>Narváez</strong>, whom Velázquez has sent to arrest him. <strong>Alvarado</strong> kills many Aztecs at a festival.</p>
+    <p><strong>30 June 1520, Night of Sorrows.</strong> Montezuma has been killed, and the Spanish flee. Hundreds die.</p>
+    <p><strong>Late 1520.</strong> <strong>Smallpox</strong> spreads in the city.</p>
+    <p><strong>May to August 1521.</strong> Cortés returns with 13 ships for the lake and tens of thousands of allies. He cuts off food and water. The city falls on 13 August.</p>
+</div>
+
+<h3>Why did Cortés win?</h3>
+
+<table>
+    <tr><th>Reason</th><th>Detail</th></tr>
+    <tr><td><strong>Allies</strong></td><td>Tlaxcalans gave men, food and shelter</td></tr>
+    <tr><td><strong>Disease</strong></td><td>Smallpox killed the emperor Cuitláhuac and many warriors</td></tr>
+    <tr><td><strong>Weapons</strong></td><td>Steel swords, guns, crossbows and horses</td></tr>
+    <tr><td><strong>Leadership</strong></td><td>Cortés was bold and used divisions among his enemies</td></tr>
+    <tr><td><strong>Aztec mistakes</strong></td><td>Montezuma let the Spanish in</td></tr>
+</table>
+
+<div class="exam-tip">The Spanish won with native help. A few hundred men with good weapons had already been thrown out in 1520.</div>
+
+<h2>3. Impact of the Spanish on the Aztec and Tlaxcalan peoples</h2>
+
+<ul>
+    <li><strong>Aztecs</strong> lost their city, rulers and religion. Millions of people in Mexico died of disease in the decades after the conquest.</li>
+    <li><strong>Tlaxcalans</strong> kept some rights, because they had been allies, but they too suffered from disease.</li>
+    <li><strong>Settlers</strong> were given native workers under the <strong>encomienda</strong>.</li>
+    <li><strong>Friars</strong> arrived in 1524. They destroyed temples, built churches and baptised thousands.</li>
+</ul>
+
+<h3>Cortés as governor</h3>
+
+<p>King Charles made Cortés governor of <strong>New Spain</strong> in 1522. He built <strong>Mexico City</strong> on the ruins. In 1524 he left for Honduras, and his enemies took control. The crown feared that he was too powerful. Royal officials replaced him in 1526. In 1528 he went to Spain. He received land and a title but not the power to govern.</p>
+
+<h3>Panama</h3>
+
+<p><strong>Panama</strong> was founded in 1519 by Pedrarias. It was the first Spanish town on the Pacific coast. Voyages to <strong>Peru</strong> later began there.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write a narrative account analysing the key events of the conquest of Mexico in the years 1519–21. (8 marks)</em> You may use: the Tlaxcalans; the Night of Sorrows.</p>
+
+<div class="answer">
+    <p>Event 1: "Cortés landed and beat the Tlaxcalans, who joined him because they hated the Aztecs."</p>
+    <p>Link: "<strong>With their help</strong> he was able to enter Tenochtitlan and take Montezuma prisoner."</p>
+    <p>Event 2: "While he was away, Alvarado's killings <strong>led to</strong> an uprising and the Night of Sorrows."</p>
+    <p>Event 3: "Smallpox weakened the city, <strong>so that</strong> Cortés could return and take it in August 1521."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what Balboa, Velázquez and Magellan did?</li>
+    <li>Can you tell the story of the conquest in eight steps?</li>
+    <li>Can you give five reasons why Cortés won?</li>
+    <li>Can you describe the effects on the Aztecs and the Tlaxcalans?</li>
+    <li>Can you explain why Cortés lost his power?</li>
+</ul>
+
+</div>
+</body>
+</html>

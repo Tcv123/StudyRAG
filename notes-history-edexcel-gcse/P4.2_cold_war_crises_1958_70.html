@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel P4.2 — Cold War: Crises, 1958–70</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P4.2 Cold War: Crises, 1958–70</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option P4, key topic 2</p>
+
+<h2>What this topic covers</h2>
+
+<p>Three crises shook the world between 1958 and 1970: Berlin, Cuba and Czechoslovakia. For each one, learn the <strong>causes</strong>, the <strong>events</strong> and the <strong>consequences</strong>. That is how the exam questions are set.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>November 1958</td><td>Khrushchev's Berlin Ultimatum</td></tr>
+    <tr><td>1959</td><td>Cuban Revolution. Talks at Geneva and Camp David</td></tr>
+    <tr><td>May 1960</td><td>U2 plane shot down. The Paris summit fails</td></tr>
+    <tr><td>April 1961</td><td>Bay of Pigs</td></tr>
+    <tr><td>August 1961</td><td>The Berlin Wall is built</td></tr>
+    <tr><td>October 1962</td><td>Cuban Missile Crisis</td></tr>
+    <tr><td>1963</td><td>Hotline. Limited Test Ban Treaty. Kennedy visits Berlin</td></tr>
+    <tr><td>August 1968</td><td>Warsaw Pact troops invade Czechoslovakia</td></tr>
+</table>
+
+<h2>1. Berlin, 1958–63</h2>
+
+<h3>The refugee crisis</h3>
+
+<p>West Berlin was a rich, free city inside communist East Germany. By 1961 about <strong>three million</strong> East Germans had left through it. Many were skilled, such as doctors and engineers. This "brain drain" hurt the East German economy and made communism look like a failure.</p>
+
+<h3>The Berlin Ultimatum and the summits</h3>
+
+<p>In November 1958 Khrushchev told the West to take its troops out of Berlin within <strong>six months</strong>. The West refused. A series of meetings followed.</p>
+
+<table>
+    <tr><th>Meeting</th><th>What happened</th></tr>
+    <tr><td><strong>Geneva</strong>, May 1959</td><td>No agreement, but the talking had begun</td></tr>
+    <tr><td><strong>Camp David</strong>, September 1959</td><td>Khrushchev visited Eisenhower and dropped the deadline</td></tr>
+    <tr><td><strong>Paris</strong>, May 1960</td><td>Khrushchev walked out over the U2 spy plane</td></tr>
+    <tr><td><strong>Vienna</strong>, June 1961</td><td>He thought that the new president, Kennedy, was weak and repeated his demand. Kennedy refused</td></tr>
+</table>
+
+<h2>2. The Berlin Wall</h2>
+
+<h3>Why was it built?</h3>
+
+<p>Berlin was the one place where people could walk from East to West. By 1961 about <strong>three million</strong> East Germans had left. Many were young and skilled, such as doctors, teachers and engineers. This hurt the economy and made communism look like a failure.</p>
+
+<p>In June 1961 Khrushchev met the new president, <strong>John F. Kennedy</strong>, in Vienna. He thought that Kennedy was young and weak, and he told him to take his troops out of Berlin within six months. Kennedy refused.</p>
+
+<p>In the early hours of <strong>13 August 1961</strong> soldiers put up barbed wire across the city. A concrete wall followed, with watchtowers and guards who had orders to shoot.</p>
+
+<h3>How did Kennedy respond?</h3>
+
+<p>He protested and sent more soldiers to West Berlin, but he did not try to pull the wall down. The East had not cut off West Berlin. He said in private that a wall was "a hell of a lot better than a war".</p>
+
+<p>In October US and Soviet tanks faced each other at <strong>Checkpoint Charlie</strong> for about 16 hours. Then both sides moved back, one tank at a time.</p>
+
+<h3>Results</h3>
+
+<table>
+    <tr><th>For the East</th><th>For the West</th></tr>
+    <tr><td>Stopped people from leaving</td><td>A propaganda victory: communism had to lock people in</td></tr>
+    <tr><td>The economy became more stable</td><td>Kennedy was cheered in Berlin in 1963 when he said "Ich bin ein Berliner"</td></tr>
+    <tr><td>East German control was secure</td><td>But the West had to accept that it could not help the East</td></tr>
+</table>
+
+<p>More than 100 people were killed as they tried to cross.</p>
+
+<h2>3. Cuba, 1959–62</h2>
+
+<h3>Background</h3>
+
+<p>Cuba is only 90 miles from Florida. American companies owned much of its land and business. In 1959 <strong>Fidel Castro</strong> overthrew the dictator Batista and took over American property. The USA stopped trading with Cuba. Castro turned to the USSR, which bought his sugar.</p>
+
+<h3>The Bay of Pigs, April 1961</h3>
+
+<p>Kennedy let the CIA land about 1,400 Cuban exiles to start a revolt. No revolt came. They were captured within three days.</p>
+
+<ul>
+    <li>Kennedy looked weak.</li>
+    <li>Castro became more popular and asked the USSR for protection.</li>
+</ul>
+
+<h3>The missile crisis, October 1962</h3>
+
+<div class="definition">
+    <strong>Why did Khrushchev put missiles in Cuba?</strong> To defend it from invasion, to balance the US missiles in <strong>Turkey</strong>, and to look strong.
+</div>
+
+<div class="answer">
+    <p>14 October: A U2 spy plane photographs missile sites.</p>
+    <p>22 October: Kennedy announces a naval <strong>blockade</strong>, which he calls a "quarantine".</p>
+    <p>24 October: Soviet ships stop before they reach it.</p>
+    <p>26 October: Khrushchev writes that he will remove the missiles if the USA promises not to invade.</p>
+    <p>27 October: A second letter asks for US missiles to leave Turkey. A U2 is shot down over Cuba.</p>
+    <p>Kennedy accepts the first letter in public. His brother agrees in secret about Turkey.</p>
+    <p>28 October: Khrushchev agrees. The crisis is over.</p>
+</div>
+
+<h3>Who won?</h3>
+
+<table>
+    <tr><th>Kennedy</th><th>Khrushchev</th><th>Castro</th></tr>
+    <tr><td>Missiles left Cuba</td><td>Cuba was safe from invasion</td><td>Stayed in power</td></tr>
+    <tr><td>Looked calm and strong</td><td>US missiles left Turkey, but he could not tell people</td><td>Was angry that nobody had asked him</td></tr>
+    <tr><td>Promised not to invade</td><td>Seemed to back down, and lost power in 1964</td><td></td></tr>
+</table>
+
+<h3>The consequences: new agreements</h3>
+
+<table>
+    <tr><th>Agreement</th><th>What it did</th></tr>
+    <tr><td><strong>Hotline</strong>, 1963</td><td>A direct link between Washington and Moscow</td></tr>
+    <tr><td><strong>Limited Test Ban Treaty</strong>, 1963</td><td>No nuclear tests in the air, in space or under water</td></tr>
+    <tr><td><strong>Outer Space Treaty</strong>, 1967</td><td>No nuclear weapons in space</td></tr>
+    <tr><td><strong>Nuclear Non-Proliferation Treaty</strong>, 1968</td><td>Stop nuclear weapons from spreading to more countries</td></tr>
+</table>
+
+<div class="exam-tip">These treaties are often forgotten. They are the best evidence that a dangerous crisis led to better relations.</div>
+
+<h2>4. Czechoslovakia, 1968</h2>
+
+<h3>The Prague Spring</h3>
+
+<p>People in Czechoslovakia were tired of low living standards and strict control. In January 1968 <strong>Alexander Dubcek</strong> became leader. He was a loyal communist, but he wanted "<strong>socialism with a human face</strong>":</p>
+
+<ul>
+    <li>less censorship</li>
+    <li>more freedom to travel and to criticise</li>
+    <li>less state control of industry</li>
+    <li>trade with the West</li>
+</ul>
+
+<p>He promised to stay in the <strong>Warsaw Pact</strong>, because he remembered what had happened to Hungary.</p>
+
+<h3>The invasion</h3>
+
+<p>The Soviet leader, <strong>Leonid Brezhnev</strong>, feared that these ideas would spread. The leaders of East Germany and Poland urged him to act.</p>
+
+<p>On 20 August 1968 about 500,000 troops from the USSR and other Warsaw Pact countries invaded. Czechs were told not to fight. They blocked roads, argued with soldiers and took down street signs. Around 100 people were killed. In January 1969 a student, <strong>Jan Palach</strong>, set himself on fire in protest.</p>
+
+<p>Dubcek was taken to Moscow and forced to end the reforms. In 1969 he was removed.</p>
+
+<h3>Results</h3>
+
+<ul>
+    <li><strong>Brezhnev Doctrine:</strong> the USSR would act if communism was in danger in any satellite.</li>
+    <li>The West protested but did nothing more.</li>
+    <li>China and Yugoslavia criticised the USSR.</li>
+    <li>No other satellite tried major reform for more than ten years.</li>
+</ul>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain one consequence of the building of the Berlin Wall. (4 marks)</em></p>
+
+<div class="answer">
+    <p>State the consequence. "One consequence was that people could no longer escape to the West."</p>
+    <p>Explain it with exact detail. "Before August 1961 about three million East Germans had left, but the wall stopped this. It helped the East German economy, as skilled workers had to stay."</p>
+</div>
+
+<div class="exam-tip">One consequence, explained well, gains all four marks. Do not add a second one.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why refugees led to the Berlin Ultimatum?</li>
+    <li>Can you give two consequences of the Berlin Wall?</li>
+    <li>Can you tell the story of the thirteen days in October 1962?</li>
+    <li>Can you name four agreements made between 1963 and 1968?</li>
+    <li>Can you compare Hungary in 1956 with Czechoslovakia in 1968?</li>
+</ul>
+
+</div>
+</body>
+</html>

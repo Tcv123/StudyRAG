@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 11.2 — Medicine: c1500–c1700</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>11.2 Medicine: c1500–c1700</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 1, option 11, part 2</p>
+
+<h2>What this topic covers</h2>
+
+<p>The word <strong>Renaissance</strong> means "rebirth". Scholars began to question old ideas and to test them. This topic shows that <strong>knowledge</strong> of the body improved greatly but that <strong>treatment</strong> hardly changed.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1536</td><td>Dissolution of the monasteries begins, and many hospitals close</td></tr>
+    <tr><td>1543</td><td>Vesalius publishes <em>The Fabric of the Human Body</em></td></tr>
+    <tr><td>1628</td><td>Harvey publishes his work on the circulation of the blood</td></tr>
+    <tr><td>1660</td><td>Royal Society founded</td></tr>
+    <tr><td>1665</td><td>Great Plague in London</td></tr>
+    <tr><td>1676</td><td>Sydenham publishes <em>Observationes Medicae</em></td></tr>
+</table>
+
+<h2>1. Ideas about the cause of disease and illness</h2>
+
+<h3>Change and continuity</h3>
+
+<table>
+    <tr><th>Change</th><th>Continuity</th></tr>
+    <tr><td>Fewer educated people blamed God or the stars</td><td>Most people still believed in <strong>miasma</strong></td></tr>
+    <tr><td>Doctors slowly stopped believing in the humours</td><td>Patients still expected to be bled</td></tr>
+    <tr><td>Animalcules (tiny living things) were seen with microscopes in the 1670s</td><td>No one linked them with disease</td></tr>
+</table>
+
+<h3>Thomas Sydenham</h3>
+
+<p><strong>Sydenham</strong> was a doctor in London in the 1660s and 1670s. He told doctors to <strong>observe</strong> patients and write down symptoms. He thought that diseases could be sorted into types, like plants. A doctor should treat the disease and not the patient's humours. He showed that measles and scarlet fever were different illnesses.</p>
+
+<h3>The printing press and the Royal Society</h3>
+
+<ul>
+    <li><strong>Printing</strong> let new ideas spread fast and in exact copies. The Church could no longer control what people read.</li>
+    <li><strong>The Royal Society</strong> (1660) met to discuss science and do experiments. Its journal, <em>Philosophical Transactions</em>, came out from 1665. King Charles II gave it his support, so its work was respected.</li>
+</ul>
+
+<h2>2. Knowledge of the body</h2>
+
+<h3>Vesalius and anatomy</h3>
+
+<p>Andreas Vesalius was a professor in Padua, Italy. He dissected human bodies himself and did not leave it to an assistant.</p>
+
+<ul>
+    <li>He proved that Galen had made more than 200 mistakes. For example, the human jaw is one bone, not two.</li>
+    <li>His book had superb drawings and was copied all over Europe.</li>
+    <li>He told doctors to look for themselves.</li>
+</ul>
+
+<p><strong>Limits:</strong> he did not cure anyone. Some doctors were so loyal to Galen that they said the human body must have changed since his time. Vesalius lost his job.</p>
+
+<h3>Harvey and physiology</h3>
+
+<p>William Harvey was doctor to James I and Charles I. In <strong>1628</strong> he published his proof that blood <strong>circulates</strong>.</p>
+
+<ul>
+    <li>He cut open live cold-blooded animals, whose hearts beat slowly enough to watch.</li>
+    <li>He measured how much blood the heart pumped. It was far too much for the liver to make afresh, as Galen had said.</li>
+    <li>He showed that blood in the veins flows only one way.</li>
+    <li>The new water pumps of his time may have given him the idea.</li>
+</ul>
+
+<p><strong>Limits:</strong> his work did not help anyone to get better. Doctors went on bleeding patients. Harvey could not see how blood passed from arteries to veins, because he had no strong microscope. He said that he lost patients because of his ideas.</p>
+
+<h3>Opposition to change</h3>
+
+<p>Doctors had spent years learning Galen's work. New ideas threatened their pride and their income. Discoveries about the body also did not bring cures, so patients saw no reason to change.</p>
+
+<h2>3. Approaches to prevention and treatment</h2>
+
+<h3>What was new?</h3>
+
+<ul>
+    <li><strong>Chemical cures</strong> (iatrochemistry), such as antimony and mercury. Many were poisonous.</li>
+    <li><strong>New ingredients</strong> from other lands, such as cinchona bark for fever.</li>
+    <li><strong>Transference</strong>: the belief that an illness could be passed to an object, such as an onion or a chicken.</li>
+</ul>
+
+<h3>What stayed the same?</h3>
+
+<p>People went on using herbs, bleeding, purging and prayer. Women still gave most of the care. Apothecaries and surgeons were better organised, but physicians were still costly.</p>
+
+<h3>Hospitals</h3>
+
+<p>Most hospitals closed when Henry VIII shut the monasteries. A few, such as <strong>St Bartholomew's</strong> in London, were saved. Others were run by towns or charities. <strong>Pest houses</strong> took people with one infectious disease, such as plague.</p>
+
+<h2>4. Case study: the Great Plague, 1665</h2>
+
+<h3>The Great Plague, 1665</h3>
+
+<p>About 100,000 people died in London, close to a quarter of its people.</p>
+
+<p><strong>What people believed:</strong> God was angry, the planets were badly placed, or the air was poisoned.</p>
+
+<p><strong>What was done</strong></p>
+
+<ul>
+    <li>Houses with plague were shut up for forty days, marked with a red cross and guarded.</li>
+    <li>Women called <strong>searchers</strong> examined the dead. <strong>Bills of Mortality</strong> listed the causes each week.</li>
+    <li>Fires were lit to clean the air. Streets were swept.</li>
+    <li>Theatres were closed and large crowds were banned.</li>
+    <li>Cats and dogs were killed. This was a mistake, because they had killed rats.</li>
+</ul>
+
+<table>
+    <tr><th>Similar to 1348</th><th>Different from 1348</th></tr>
+    <tr><td>People blamed God and bad air</td><td>The government gave detailed orders</td></tr>
+    <tr><td>People carried herbs and wore charms</td><td>Quarantine was organised</td></tr>
+    <tr><td>Nobody knew about fleas and rats</td><td>Deaths were recorded, so patterns could be seen</td></tr>
+</table>
+
+<p>The plague died down in the winter. The Great Fire of 1666 did not end it, although people often say so.</p>
+
+<div class="exam-tip">A favourite question asks you to compare 1665 with 1348. <strong>Same:</strong> ideas about the cause and most treatments. <strong>Different:</strong> organised action by the authorities.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain one way in which the response to the Great Plague in 1665 was different from the response to the Black Death in 1348. (4 marks)</em></p>
+
+<div class="answer">
+    <p>State the difference: "In 1665 the authorities took much more organised action."</p>
+    <p>Detail for 1665: "Infected houses were shut up for weeks and watchmen guarded them."</p>
+    <p>Detail for 1348: "In the Black Death there was no national plan, and most people relied on prayer or ran away."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what Vesalius, Harvey and Sydenham each did?</li>
+    <li>Can you explain how printing and the Royal Society helped?</li>
+    <li>Can you explain why treatment changed so little?</li>
+    <li>Can you describe what happened to hospitals after 1536?</li>
+    <li>Can you compare 1348 with 1665?</li>
+</ul>
+
+</div>
+</body>
+</html>

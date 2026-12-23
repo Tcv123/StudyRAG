@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 30.1 — Russia: The Revolutions of 1917</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>30.1 Russia: The Revolutions of 1917</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 3, option 30, key topic 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1917 Russia had two revolutions. The first, in February, removed the Tsar. The second, in October, brought Lenin and the Bolsheviks to power.</p>
+
+<div class="definition">
+    Russia still used an old calendar that was <strong>13 days behind</strong> the rest of Europe. That is why the "February" Revolution took place in what we would call March. This page uses the old dates.
+</div>
+
+<table>
+    <tr><th>Date (old calendar)</th><th>Event</th></tr>
+    <tr><td>23–27 February 1917</td><td>February Revolution in Petrograd</td></tr>
+    <tr><td>2 March</td><td>Nicholas II abdicates</td></tr>
+    <tr><td>April</td><td>Lenin returns. April Theses</td></tr>
+    <tr><td>June</td><td>Failed attack on Austria-Hungary</td></tr>
+    <tr><td>July</td><td>July Days</td></tr>
+    <tr><td>August</td><td>Kornilov Revolt</td></tr>
+    <tr><td>24–26 October</td><td>The Bolsheviks seize power</td></tr>
+</table>
+
+<h2>1. Russia before the revolution</h2>
+
+<ul>
+    <li><strong>Society.</strong> About 80% of people were peasants, who had too little land. Factory workers lived in crowded, dirty rooms on low wages.</li>
+    <li><strong>Government.</strong> Tsar <strong>Nicholas II</strong> ruled as an <strong>autocrat</strong>, with total power. A parliament, the <strong>Duma</strong>, had been set up after a revolution in 1905, but he often ignored it.</li>
+    <li><strong>Opposition.</strong> The middle classes wanted a real parliament. The <strong>Social Revolutionaries</strong> wanted land for the peasants. The <strong>Mensheviks</strong> and <strong>Bolsheviks</strong> wanted a workers' revolution.</li>
+</ul>
+
+<h3>On the battlefield</h3>
+
+<p>Russia lost badly at <strong>Tannenberg</strong> in 1914. Many soldiers had no rifles or boots. By 1917 up to two million had been killed.</p>
+
+<p>In August 1915 the Tsar <strong>took command of the army</strong>. Now he was blamed for each defeat.</p>
+
+<h3>At home</h3>
+
+<ul>
+    <li>Prices rose about four times between 1914 and 1917.</li>
+    <li>Trains carried army supplies, so cities ran out of food and fuel.</li>
+    <li>The <strong>Tsarina Alexandra</strong> was left in charge. She was German by birth, and people did not trust her.</li>
+    <li>She relied on <strong>Rasputin</strong>, a holy man who seemed to help her son, who had haemophilia. He influenced the choice of ministers. Nobles murdered him in December 1916.</li>
+</ul>
+
+<div class="exam-tip">Unrest had many causes, but the war made each one worse. Use the war to link your paragraphs.</div>
+
+<h2>2. The February Revolution</h2>
+
+<div class="answer">
+    <p>23 February: Women march for bread on International Women's Day. Strikers from the Putilov steelworks join them.</p>
+    <p>25 February: About 200,000 workers are on strike. The Tsar orders troops to restore order.</p>
+    <p>27 February: Soldiers refuse to fire and join the crowds.</p>
+    <p>Members of the Duma form a <strong>Provisional Government</strong>. Workers and soldiers set up the <strong>Petrograd Soviet</strong>.</p>
+    <p>2 March: The generals tell the Tsar that he has lost the army. He <strong>abdicates</strong>, or gives up the throne.</p>
+</div>
+
+<p>It was hardly planned at all. Leaders such as Lenin were abroad.</p>
+
+<h2>3. The Provisional Government</h2>
+
+<p>The new government was made up of members of the Duma. It was meant to rule only until elections were held.</p>
+
+<h3>Dual Control</h3>
+
+<p>The <strong>Petrograd Soviet</strong>, a council of about 3,000 workers and soldiers, had the real support of the people. Its <strong>Order No. 1</strong> told soldiers to obey the government only if the Soviet agreed. So two bodies held power at once.</p>
+
+<h3>Why was it unpopular?</h3>
+
+<table>
+    <tr><th>Problem</th><th>What it did</th><th>Result</th></tr>
+    <tr><td><strong>War</strong></td><td>Carried on fighting</td><td>A failed attack in June 1917. Soldiers deserted</td></tr>
+    <tr><td><strong>Land</strong></td><td>Told peasants to wait</td><td>They began to take it for themselves</td></tr>
+    <tr><td><strong>Food</strong></td><td>Could not solve shortages</td><td>Prices rose and people were hungry</td></tr>
+    <tr><td><strong>Elections</strong></td><td>Delayed them</td><td>People lost trust</td></tr>
+    <tr><td><strong>Freedom</strong></td><td>Allowed all parties to speak</td><td>The Bolsheviks could spread their message</td></tr>
+</table>
+
+<h3>Kerensky and the Kornilov Revolt</h3>
+
+<p><strong>Alexander Kerensky</strong> was in both the government and the Soviet. He became prime minister in July.</p>
+
+<ol>
+    <li>In August General <strong>Kornilov</strong>, head of the army, sent troops towards Petrograd to crush the Soviet.</li>
+    <li>Kerensky asked the Soviet for help and gave weapons to the Bolshevik <strong>Red Guards</strong>.</li>
+    <li>Railway workers stopped Kornilov's trains, and his men gave up.</li>
+    <li>The Bolsheviks kept the weapons and looked like heroes. Kerensky looked weak.</li>
+</ol>
+
+<h2>4. The Bolshevik Revolution</h2>
+
+<h3>Lenin returns</h3>
+
+<p>Germany helped Lenin to travel home in April, hoping that he would take Russia out of the war. His <strong>April Theses</strong> said: end the war, give land to the peasants, and "all power to the soviets". The slogan was "<strong>Peace, land and bread</strong>".</p>
+
+<h3>The July Days</h3>
+
+<p>In July soldiers and workers rioted in Petrograd. The Bolsheviks were blamed. Loyal troops ended the riots, some leaders were arrested, and Lenin fled to Finland.</p>
+
+<h3>October 1917</h3>
+
+<ul>
+    <li>By September the Bolsheviks controlled the Petrograd and Moscow soviets. <strong>Trotsky</strong> was chairman in Petrograd.</li>
+    <li>On 10 October Lenin persuaded the party to seize power. Zinoviev and Kamenev voted against.</li>
+    <li>Trotsky planned the takeover through the <strong>Military Revolutionary Committee</strong>.</li>
+    <li>On 24–25 October Red Guards took bridges, stations and the telephone exchange. That night they took the <strong>Winter Palace</strong> and arrested the ministers. Kerensky had already left.</li>
+</ul>
+
+<h3>Why did they succeed?</h3>
+
+<ul>
+    <li>The government had failed over war, land and food.</li>
+    <li>The Bolsheviks had clear promises.</li>
+    <li>They were well organised, with their own armed force.</li>
+    <li>Lenin and Trotsky were strong leaders.</li>
+    <li>Few soldiers would fight for Kerensky.</li>
+</ul>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why the Bolsheviks were able to seize power in October 1917. (12 marks)</em></p>
+
+<div class="answer">
+    <p>Begin with a cause. "One reason was that the Provisional Government had lost support."</p>
+    <p>Add exact detail. "It carried on with the war, and its attack in June failed."</p>
+    <p>Link it to the question. "As a result few soldiers would defend it when the Red Guards moved."</p>
+    <p>Write two more paragraphs, for example on the Kornilov Revolt and on Lenin's leadership.</p>
+    <p>End by saying how the causes worked together.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three reasons for the fall of the Tsar?</li>
+    <li>Can you explain Dual Control?</li>
+    <li>Can you list four mistakes made by the Provisional Government?</li>
+    <li>Can you explain how the Kornilov Revolt helped the Bolsheviks?</li>
+    <li>Can you say what Lenin did and what Trotsky did in October 1917?</li>
+</ul>
+
+</div>
+</body>
+</html>

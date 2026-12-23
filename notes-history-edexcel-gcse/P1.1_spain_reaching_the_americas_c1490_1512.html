@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel P1.1 — Spain: Reaching the Americas, c1490–1512</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P1.1 Spain: Reaching the Americas, c1490–1512</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option P1, part 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1492 Spain paid for a voyage to find a new way to Asia. It found the Caribbean islands instead. This part covers why Spain backed Columbus, what happened on the first voyages and how Spain began to rule.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>January 1492</td><td>Granada falls</td></tr>
+    <tr><td>October 1492</td><td>Columbus reaches the Bahamas</td></tr>
+    <tr><td>1493</td><td>Second voyage with about 1,200 settlers</td></tr>
+    <tr><td>1494</td><td>Treaty of Tordesillas</td></tr>
+    <tr><td>1496</td><td>Santo Domingo founded</td></tr>
+    <tr><td>1500</td><td>Columbus is arrested</td></tr>
+    <tr><td>1512</td><td>Laws of Burgos</td></tr>
+</table>
+
+<h2>1. Spanish exploration</h2>
+
+<h3>Why did Spain want to explore?</h3>
+
+<ul>
+    <li><strong>Trade.</strong> Spices and silk from Asia were worth a fortune. <strong>Portugal</strong> controlled the route around Africa.</li>
+    <li><strong>Religion.</strong> Spain had fought for centuries to end Muslim rule. <strong>Granada</strong> fell in January 1492. This left a strong <strong>crusading spirit</strong>.</li>
+    <li><strong>Wealth and fame</strong> for the crown.</li>
+</ul>
+
+<h3>Why did it take so long to back Columbus?</h3>
+
+<p><strong>Christopher Columbus</strong> was a sailor from Genoa. He believed that Asia could be reached by sailing west. He thought that the distance was much shorter than it is. Portugal refused to help, and Spanish experts said that he was wrong. Queen <strong>Isabella</strong> agreed only when the war in Granada was over. He was promised the title of Admiral and a tenth of the profits.</p>
+
+<h2>2. Columbus reaches the Americas</h2>
+
+<div class="answer">
+    <p><strong>3 August 1492:</strong> the Santa María, Pinta and Niña leave Spain with about 90 men.</p>
+    <p><strong>September:</strong> they leave the Canary Islands. The crew become afraid. Columbus lies about how far they have gone.</p>
+    <p><strong>12 October:</strong> they land in the <strong>Bahamas</strong>.</p>
+    <p><strong>October to December:</strong> they visit Cuba and <strong>Hispaniola</strong>.</p>
+    <p><strong>25 December:</strong> the Santa María is wrecked. About 39 men stay at a fort called <strong>La Navidad</strong>.</p>
+    <p><strong>March 1493:</strong> Columbus returns to Spain with some gold and several <strong>Tainos</strong>.</p>
+</div>
+
+<p><strong>Relations with native people.</strong> The <strong>Tainos</strong> were farmers who welcomed the Spanish at first. The <strong>Caribs</strong>, on other islands, had a name for being warlike. When Columbus returned in 1493, La Navidad had been destroyed and all the men were dead. They had stolen gold and attacked women.</p>
+
+<div class="exam-tip">Columbus believed to the end of his life that he had reached islands near Asia. This is why the Spanish called the people "Indians".</div>
+
+<h3>The Treaty of Tordesillas, 1494</h3>
+
+<p>Spain and Portugal both claimed new lands. With the Pope's help they agreed on a line down the Atlantic. Lands to the <strong>west</strong> went to Spain and lands to the <strong>east</strong> went to Portugal. Brazil later turned out to be on Portugal's side.</p>
+
+<h2>3. Spanish claims in the "New World"</h2>
+
+<h3>Columbus as governor</h3>
+
+<ul>
+    <li>The first settlers wanted gold and found little. Many became ill.</li>
+    <li>Columbus made each adult Taino hand over gold. Those who resisted were killed or enslaved.</li>
+    <li><strong>Santo Domingo</strong> was founded in 1496.</li>
+    <li>Settlers rebelled in 1497. Columbus hanged some of them.</li>
+    <li>In <strong>1500</strong> the crown sent <strong>Bobadilla</strong>, who sent Columbus home in chains.</li>
+</ul>
+
+<h3>How did Spain rule after 1500?</h3>
+
+<table>
+    <tr><th>Policy</th><th>What it meant</th></tr>
+    <tr><td><strong>Royal governors</strong></td><td>Ovando arrived in 1502 with about 2,500 settlers</td></tr>
+    <tr><td><strong>Trade monopoly</strong></td><td>Only Spanish ships could trade. The House of Trade was set up in 1503</td></tr>
+    <tr><td><strong>The royal fifth</strong></td><td>The crown took a fifth of all gold</td></tr>
+    <tr><td><strong>Encomienda</strong></td><td>Settlers were given native people as workers. They were meant to protect and teach them</td></tr>
+    <tr><td><strong>Missionaries</strong></td><td>Friars came to spread Christianity</td></tr>
+</table>
+
+<h3>What happened to the native people?</h3>
+
+<p>Isabella said that they were her subjects and should not be slaves, unless they fought against Spain. In practice they were forced to work. <strong>European diseases</strong> did the most harm, because the people had no protection from them. <strong>Smallpox</strong> arrived in 1518. By then most Tainos had already died. Settlers brought in <strong>enslaved Africans</strong> to replace them.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain one consequence of the Treaty of Tordesillas (1494). (4 marks)</em></p>
+
+<div class="answer">
+    <p>State the consequence: "Spain was free to settle most of the Americas."</p>
+    <p>Explain with detail: "Lands to the west of a line in the Atlantic were given to Spain, so Portugal did not send settlers there."</p>
+    <p>Finish: "This let Spain build an empire without a war against another Catholic country."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three reasons why Spain supported Columbus?</li>
+    <li>Can you tell the story of the first voyage in order?</li>
+    <li>Can you explain what the Treaty of Tordesillas did?</li>
+    <li>Can you explain why Columbus failed as a governor?</li>
+    <li>Can you describe what happened to the Tainos and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

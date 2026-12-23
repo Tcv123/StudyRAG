@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel B3.2 — Henry VIII: Henry and Cromwell</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>B3.2 Henry VIII: Henry and Cromwell</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option B3, part 2</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Thomas Cromwell</strong> replaced Wolsey as Henry's chief minister. He gave the king the annulment, a new church and a stronger government. In 1540 he lost everything.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1531</td><td>Cromwell joins the king's council</td></tr>
+    <tr><td>1533</td><td>Henry marries Anne Boleyn. Elizabeth is born</td></tr>
+    <tr><td>May 1536</td><td>Anne is executed. Henry marries Jane Seymour</td></tr>
+    <tr><td>October 1537</td><td>Edward is born. Jane dies</td></tr>
+    <tr><td>January 1540</td><td>Henry marries Anne of Cleves</td></tr>
+    <tr><td>July 1540</td><td>Cromwell is executed</td></tr>
+</table>
+
+<h2>1. Cromwell's rise to power</h2>
+
+<p>Cromwell was the son of a <strong>blacksmith and brewer</strong> from Putney. He had been a soldier in Italy, a merchant and a lawyer. He then worked for Wolsey.</p>
+
+<p><strong>Why did Henry choose him?</strong></p>
+
+<div class="answer">
+    <p>He was <strong>loyal</strong>. He defended Wolsey when others left him.</p>
+    <p>He was a skilled <strong>lawyer</strong> and knew how to manage <strong>Parliament</strong>.</p>
+    <p>He had an answer to the <strong>annulment</strong> problem: end the Pope's power in England by law.</p>
+    <p>He worked hard and promised to make Henry rich.</p>
+</div>
+
+<h2>2. Cromwell and the king's marriages</h2>
+
+<h3>Anne Boleyn</h3>
+
+<ul>
+    <li>Anne was pregnant, so she and Henry married in secret in <strong>January 1533</strong>.</li>
+    <li><strong>Thomas Cranmer</strong>, the new archbishop, said in May that the first marriage was not legal.</li>
+    <li>In September Anne had a daughter, <strong>Elizabeth</strong>.</li>
+</ul>
+
+<p><strong>Why did she fall?</strong></p>
+
+<ul>
+    <li>She lost a baby boy in January 1536.</li>
+    <li>Henry had turned to <strong>Jane Seymour</strong>.</li>
+    <li>Anne had enemies, and she had quarrelled with Cromwell.</li>
+    <li>Cromwell gathered evidence of adultery with five men. One confessed, perhaps under torture.</li>
+</ul>
+
+<p>She was executed on <strong>19 May 1536</strong>.</p>
+
+<h3>Jane Seymour</h3>
+
+<p>Henry married Jane eleven days later. In October 1537 she had the son he wanted, <strong>Edward</strong>, but she died twelve days after the birth.</p>
+
+<h3>Anne of Cleves</h3>
+
+<p>By 1539 France and Spain were at peace and might attack. Cromwell planned a marriage to win <strong>German Protestant allies</strong>. Henry agreed after he saw a painting by <strong>Holbein</strong>. When he met Anne he was disappointed. They married in January 1540, and the marriage was <strong>annulled</strong> in July.</p>
+
+<h2>3. Government, finance and Parliament</h2>
+
+<table>
+    <tr><th>Area</th><th>Change</th></tr>
+    <tr><td><strong>Finance</strong></td><td>New departments for each kind of income, such as the <strong>Court of Augmentations</strong> (1536) for monastery land</td></tr>
+    <tr><td><strong>Privy Council</strong></td><td>About 20 men, including trained lawyers and officials</td></tr>
+    <tr><td><strong>Wales</strong></td><td>English law from 1536, new counties and seats in Parliament</td></tr>
+    <tr><td><strong>The north</strong></td><td>A stronger <strong>Council of the North</strong> after 1537</td></tr>
+    <tr><td><strong>Parliament</strong></td><td>Met often and passed laws on religion and the succession</td></tr>
+</table>
+
+<p><strong>How important was this?</strong> Some historians call it a "revolution in government", because it depended less on the king's own household. Others say that Cromwell mostly dealt with problems as they came up, and that everything still depended on the king.</p>
+
+<div class="exam-tip">Cromwell used Parliament because laws were harder to challenge. He did not want to limit Henry, but in the long run Parliament became more important.</div>
+
+<h2>4. The fall of Cromwell, 1540</h2>
+
+<div class="answer">
+    <p><strong>Anne of Cleves.</strong> Henry blamed Cromwell for the marriage.</p>
+    <p><strong>The Duke of Norfolk</strong> hated him and brought his niece, <strong>Catherine Howard</strong>, to court. Henry fell in love with her.</p>
+    <p><strong>Religion.</strong> Norfolk and Bishop <strong>Gardiner</strong> told Henry that Cromwell was a heretic who wanted more Protestant change than the king allowed.</p>
+    <p><strong>Foreign affairs.</strong> France and Spain had quarrelled again, so the German allies were not needed.</p>
+</div>
+
+<p>Cromwell was arrested at a council meeting in June. He was condemned by an <strong>Act of Attainder</strong>, which meant that there was no trial. He was executed on 28 July 1540, the same day that Henry married Catherine Howard.</p>
+
+<p>Henry later said that he had lost his most faithful servant.</p>
+
+<h2>5. Comparing Wolsey and Cromwell</h2>
+
+<table>
+    <tr><th></th><th>Wolsey</th><th>Cromwell</th></tr>
+    <tr><td>Background</td><td>Butcher's son, churchman</td><td>Blacksmith's son, lawyer</td></tr>
+    <tr><td>Method over the annulment</td><td>Asked the Pope</td><td>Used Parliament</td></tr>
+    <tr><td>Main strength</td><td>Foreign policy to 1520</td><td>Law, money and government</td></tr>
+    <tr><td>Fall</td><td>Failed to get the annulment</td><td>Arranged a failed marriage</td></tr>
+</table>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why Cromwell fell from power in 1540. (12 marks)</em></p>
+
+<div class="answer">
+    <p>The Cleves marriage: "Henry disliked Anne and was angry that he had been pushed into the marriage."</p>
+    <p>His enemies: "Norfolk used Catherine Howard to gain influence over the king."</p>
+    <p>Religion: "Henry feared heresy, so claims that Cromwell protected Protestants were very dangerous."</p>
+    <p>Link: "Like Wolsey, he had no protection once Henry stopped trusting him."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why Henry chose Cromwell?</li>
+    <li>Can you say what happened to Henry's first four wives and why?</li>
+    <li>Can you describe four reforms in government?</li>
+    <li>Can you explain the reasons for Cromwell's fall?</li>
+    <li>Can you compare Cromwell with Wolsey?</li>
+</ul>
+
+</div>
+</body>
+</html>

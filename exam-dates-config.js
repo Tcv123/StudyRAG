@@ -84,6 +84,12 @@ const EXAM_DATES = {
     { paper: 'Paper 1 — Understanding the Modern World', date: '2027-05-20', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Shaping the Nation', date: '2027-05-28', time: 'AM', duration: '2h' },
   ],
+  // Edexcel 1HI0, from Pearson's June 2027 GCSE final timetable.
+  'History_Edexcel|gcse': [
+    { paper: 'Paper 1 — Thematic Study and Historic Environment', date: '2027-05-20', time: 'AM', duration: '1h 20m' },
+    { paper: 'Paper 2 — Period Study and British Depth Study', date: '2027-05-28', time: 'AM', duration: '1h 50m' },
+    { paper: 'Paper 3 — Modern Depth Study', date: '2027-06-09', time: 'PM', duration: '1h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel P3.2 — American West: Development of the Plains</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P3.2 American West: Development of the Plains</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option P3, key topic 2</p>
+
+<h2>What this topic covers</h2>
+
+<p>Between 1862 and 1876 the Plains changed from land to cross into land to live on. Farmers, ranchers and railways arrived. For the Indigenous peoples this meant the loss of land, food and freedom.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1862</td><td>Homestead Act. Pacific Railroad Act. Little Crow's War</td></tr>
+    <tr><td>1864</td><td>Sand Creek Massacre</td></tr>
+    <tr><td>1866–1868</td><td>Red Cloud's War</td></tr>
+    <tr><td>1867</td><td>Abilene becomes the first cow town</td></tr>
+    <tr><td>1868</td><td>Second Fort Laramie Treaty</td></tr>
+    <tr><td>1869</td><td>The First Transcontinental Railroad is finished</td></tr>
+    <tr><td>1873</td><td>Timber Culture Act</td></tr>
+    <tr><td>1874</td><td>Barbed wire goes on sale</td></tr>
+</table>
+
+<h2>1. The development of settlement in the West</h2>
+
+<h3>Why 1862 mattered</h3>
+
+<p>When the southern states left the Union in 1861, they left Congress too. They had blocked plans for free land and for a railway in the north. Now both laws were passed.</p>
+
+<table>
+    <tr><th>Law</th><th>What it did</th></tr>
+    <tr><td><strong>Homestead Act</strong>, 1862</td><td>160 acres for a small fee, if the family farmed it for five years</td></tr>
+    <tr><td><strong>Pacific Railroad Act</strong>, 1862</td><td>Land and loans for the Union Pacific and Central Pacific companies</td></tr>
+    <tr><td><strong>Timber Culture Act</strong>, 1873</td><td>Another 160 acres if a quarter was planted with trees</td></tr>
+</table>
+
+<h3>The First Transcontinental Railroad</h3>
+
+<p>One company built west and the other built east. Thousands of <strong>Chinese workers</strong> cut through the mountains, with great loss of life. The lines met in <strong>May 1869</strong>. The railway:</p>
+
+<ul>
+    <li>carried settlers west and crops and cattle east</li>
+    <li>sold its own land cheaply, with posters in many European languages</li>
+    <li>created new towns along the line</li>
+    <li>crossed Indigenous land and brought buffalo hunters.</li>
+</ul>
+
+<h3>The homesteaders</h3>
+
+<p>The <strong>Homestead Act</strong> (1862) gave 160 acres to anyone who farmed it for five years. The <strong>railways</strong> also sold land cheaply and advertised in Europe.</p>
+
+<p>Who came? Former soldiers, families from the eastern states, Europeans who wanted land or freedom of religion, and <strong>Exodusters</strong>, Black Americans who left the South for Kansas in 1879.</p>
+
+<table>
+    <tr><th>Problem on the Plains</th><th>Solution</th></tr>
+    <tr><td>Few trees for houses</td><td><strong>Sod houses</strong> made from blocks of earth</td></tr>
+    <tr><td>Little fuel</td><td>Dried buffalo or cow dung</td></tr>
+    <tr><td>Lack of water</td><td><strong>Windmills</strong> to pump water. <strong>Dry farming</strong></td></tr>
+    <tr><td>Hard soil with tough roots</td><td>John Deere's steel plough</td></tr>
+    <tr><td>No wood for fences</td><td><strong>Barbed wire</strong> (1874)</td></tr>
+    <tr><td>Crops that failed</td><td><strong>Turkey Red</strong> wheat, brought from Russia</td></tr>
+    <tr><td>Farms that were too small</td><td>The Timber Culture Act (1873) gave extra land</td></tr>
+</table>
+
+<p>Some problems could not be solved. <strong>Grasshoppers</strong> ate whole crops in the mid-1870s. In the late 1880s drought and cold winters ruined many farms.</p>
+
+<h3>Law and order</h3>
+
+<p>Each <strong>territory</strong> had a governor, a marshal and three judges chosen by the federal government. Towns could choose a sheriff. But distances were huge, pay was low and some officers were corrupt. As more areas became states, courts improved.</p>
+
+<h2>2. Ranching and the cattle industry</h2>
+
+<h3>How it grew</h3>
+
+<div class="answer">
+    <p><strong>After the Civil War:</strong> Texas has about five million cattle. A cow worth $5 there sells for $40 in the North.</p>
+    <p><strong>1866:</strong> <strong>Charles Goodnight</strong> and Oliver Loving open a trail to feed the army and reservations at Fort Sumner.</p>
+    <p><strong>1867:</strong> <strong>Joseph McCoy</strong> builds pens at <strong>Abilene</strong> on the railway. Herds come up the Chisholm Trail.</p>
+    <p><strong>From the 1860s:</strong> <strong>John Iliff</strong> raises cattle on the Plains and sells beef to miners and railway builders. Others follow. This is the <strong>open range</strong>.</p>
+</div>
+
+<h3>Cowboys</h3>
+
+<table>
+    <tr><th>On the long drives</th><th>On the ranches</th></tr>
+    <tr><td>Months on the trail with 2,000 or more cattle</td><td>Settled work in one area</td></tr>
+    <tr><td>Danger from stampedes, rivers and thieves</td><td>Round-ups, branding and mending</td></tr>
+    <tr><td>Wild times in the cow towns</td><td>Bunkhouses with rules. Fewer jobs in winter</td></tr>
+</table>
+
+<h3>Ranchers against homesteaders</h3>
+
+<p>Both wanted the same land and water. Cattle trampled crops, and barbed wire blocked cattle from water. Some ranchers used the Homestead Act to claim the land around rivers, which kept farmers out.</p>
+
+<div class="exam-tip">This rivalry is the root of the range wars in key topic 3. Mention it if you are asked about causes.</div>
+
+<h2>3. Changes for the Indigenous peoples</h2>
+
+<h3>Reservations</h3>
+
+<div class="definition">
+    A <strong>reservation</strong> was an area of land where a tribe had to live, run by a government agent.
+</div>
+
+<p>People could not follow the buffalo, so they relied on food and money from the government. It often came late, or was stolen by corrupt agents.</p>
+
+<h3>The Indian Wars, 1862 to 1867</h3>
+
+<p><strong>Little Crow's War, 1862.</strong> The Dakota Sioux in Minnesota were starving. Their payments and food had not come. They attacked and killed several hundred settlers. The army defeated them, and 38 men were hanged on one day.</p>
+
+<p><strong>Sand Creek Massacre, 1864.</strong> After years of raids in Colorado, the Cheyenne chief <strong>Black Kettle</strong> made peace. He flew a US flag over his camp. Colonel <strong>Chivington</strong> attacked at dawn and killed over 130 people, mostly women and children. It caused more war, not less.</p>
+
+<p><strong>Red Cloud's War, 1866 to 1868.</strong> The army built forts on the <strong>Bozeman Trail</strong>, a route to gold in Montana that crossed Lakota hunting land. <strong>Red Cloud</strong> brought several nations together. In December 1866 about 80 soldiers were led into a trap and killed. This was <strong>Fetterman's Trap</strong>.</p>
+
+<p>In 1868 a second <strong>Fort Laramie Treaty</strong> closed the forts. The Lakota were given a large reservation, including the sacred <strong>Black Hills</strong>.</p>
+
+<div class="exam-tip">Red Cloud's War is one of the very few that the Indigenous peoples of the Plains <strong>won</strong>. Unity and good tactics made the difference.</div>
+
+<h3>Government policy after 1868</h3>
+
+<p><strong>President Grant's Peace Policy</strong> put new agents, often from churches, in charge of reservations. The aim was to turn Indigenous peoples into Christian farmers. It was meant to be kinder than war, but it still set out to end their way of life.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain the importance of the railroad for the settlement of the Plains. (8 marks)</em></p>
+
+<div class="answer">
+    <p>Give one way it mattered. "It brought homesteaders to land that had been hard to reach."</p>
+    <p>Support it. "Companies sold land along the line and advertised in Europe."</p>
+    <p>Explain the difference made. "As a result the Plains filled up far more quickly after 1869 than before."</p>
+    <p>Add a second point, such as cattle or the effect on Indigenous peoples.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the Homestead Act was passed in 1862?</li>
+    <li>Can you give four problems for homesteaders and how they were solved?</li>
+    <li>Can you explain the parts played by McCoy, Goodnight and Iliff?</li>
+    <li>Can you explain why ranchers and homesteaders clashed?</li>
+    <li>Can you tell the story of Red Cloud's War and say what it achieved?</li>
+</ul>
+
+</div>
+</body>
+</html>

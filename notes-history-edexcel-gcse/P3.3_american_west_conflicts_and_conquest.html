@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel P3.3 — American West: Conflicts and Conquest</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P3.3 American West: Conflicts and Conquest</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option P3, key topic 3</p>
+
+<h2>What this topic covers</h2>
+
+<p>By 1895 the West had been settled by farmers and ranchers, and the way of life of the Plains peoples had been destroyed. This key topic explains how farming and ranching changed, why lawlessness went on, and how the Indigenous peoples lost their land and freedom.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1874</td><td>Gold is found in the Black Hills</td></tr>
+    <tr><td>1876</td><td>Battle of the Little Bighorn</td></tr>
+    <tr><td>1879</td><td>Exoduster movement</td></tr>
+    <tr><td>1881</td><td>Billy the Kid is shot. Gunfight at the OK Corral</td></tr>
+    <tr><td>1886–1887</td><td>A terrible winter ends the open range</td></tr>
+    <tr><td>1887</td><td>Dawes Act</td></tr>
+    <tr><td>1890</td><td>Wounded Knee</td></tr>
+    <tr><td>1892</td><td>Johnson County War</td></tr>
+    <tr><td>1893</td><td>Oklahoma Land Rush</td></tr>
+</table>
+
+<h2>1. Changes in farming, ranching and settlement</h2>
+
+<h3>Farming</h3>
+
+<ul>
+    <li><strong>Dry farming</strong> became common. Farmers ploughed after rain so that the soil kept its water.</li>
+    <li><strong>Wind pumps</strong> improved and could bring water from deep underground.</li>
+    <li><strong>Machines</strong> such as reapers and seed drills let families farm more land.</li>
+    <li><strong>Barbed wire</strong> became cheaper and stronger.</li>
+</ul>
+
+<p>By the 1890s the Plains were one of the great wheat areas of the world.</p>
+
+<h3>Ranching: the end of the open range</h3>
+
+<div class="answer">
+    <p>High profits lead ranchers to buy too many cattle.</p>
+    <p>Early 1880s: grass is running out and beef prices fall.</p>
+    <p>Winter 1886–87: snow and extreme cold. Cattle cannot reach the grass. At least 15% die.</p>
+    <p>Many ranchers are ruined. The rest keep <strong>smaller herds in fenced fields</strong> with hay for winter.</p>
+</div>
+
+<p>For <strong>cowboys</strong> this meant fewer jobs and more routine work, such as mending fences.</p>
+
+<h3>Continued settlement</h3>
+
+<ul>
+    <li><strong>The Exodusters, 1879.</strong> After Reconstruction ended in 1877, Black Americans in the South faced violence and poverty. <strong>Benjamin "Pap" Singleton</strong> promoted Kansas. A rumour spread that land there was free for freed people, and about 40,000 left. Many found only poor land, but most did not go back.</li>
+    <li><strong>The Oklahoma Land Rush, 1893.</strong> Land that had been promised to Indigenous peoples was opened to settlers. More than 100,000 people raced to claim it in one day.</li>
+</ul>
+
+<h2>2. Conflict and tension: law and order</h2>
+
+<table>
+    <tr><th>Person or event</th><th>What happened</th><th>What it shows</th></tr>
+    <tr><td><strong>Billy the Kid</strong></td><td>An outlaw who took part in a range war in Lincoln County. Shot by Sheriff Pat Garrett in 1881</td><td>Outlaws could escape justice for years</td></tr>
+    <tr><td><strong>Wyatt Earp</strong> and the <strong>OK Corral</strong>, 1881</td><td>The Earp brothers and Doc Holliday killed three men in Tombstone</td><td>Some law officers used violence in private quarrels</td></tr>
+    <tr><td><strong>Johnson County War</strong>, 1892</td><td>Rich ranchers in Wyoming hired gunmen to kill small ranchers and homesteaders whom they called thieves</td><td>Powerful people could still avoid the law</td></tr>
+</table>
+
+<p>In Johnson County the gunmen killed <strong>Nate Champion</strong>, but local people surrounded them. The army stepped in, and none of the ranchers went to prison. Even so, they lost much of their power.</p>
+
+<div class="exam-tip">Use these stories as evidence. The question will be about lawlessness, not about how exciting the gunfight was.</div>
+
+<h2>3. Conflict with the Indigenous peoples</h2>
+
+<h3>The Battle of the Little Big Horn, 1876</h3>
+
+<p>In 1874 gold was found in the <strong>Black Hills</strong>, which had been promised to the Lakota in 1868. Miners rushed in. The Lakota refused to sell. The government told all bands to go to reservations by January 1876 or be attacked.</p>
+
+<p><strong>Sitting Bull</strong> and <strong>Crazy Horse</strong> gathered several thousand people. On 25 June <strong>George Custer</strong> found their camp. He did not wait for the rest of the army. He split his 600 men and attacked. He and over 200 men with him were killed.</p>
+
+<p>It was a great victory, but the country was shocked, and it wanted revenge. By 1877 most Lakota had been forced to surrender, and the Black Hills were taken.</p>
+
+<h3>Wounded Knee, 1890</h3>
+
+<p>In their despair many turned to the <strong>Ghost Dance</strong>. They believed that it would bring back the dead and the buffalo. Officials were afraid of a rising. <strong>Sitting Bull</strong> was killed when police came to arrest him.</p>
+
+<p>On 29 December 1890 soldiers stopped a band of Lakota at <strong>Wounded Knee</strong>. As they were taking away weapons, a shot was fired. The soldiers killed at least 250 men, women and children. This was the end of armed resistance.</p>
+
+<h2>4. The destruction of a way of life</h2>
+
+<h3>The destruction of the buffalo</h3>
+
+<p>In 1865 there were about 13 million buffalo. Hunters killed them for skins, for sport and to feed railway workers. By the mid-1880s only a few hundred were left. Without them the Indigenous peoples of the Plains could not live freely.</p>
+
+<h3>Life on the reservations</h3>
+
+<table>
+    <tr><th>Method</th><th>Effect</th></tr>
+    <tr><td><strong>Rations</strong></td><td>People had to obey the agent or go hungry</td></tr>
+    <tr><td><strong>Smaller reservations</strong></td><td>No room to hunt, and poor soil for farming</td></tr>
+    <tr><td><strong>Councils and courts</strong></td><td>Chiefs lost their power</td></tr>
+    <tr><td><strong>Boarding schools</strong></td><td>Children had their hair cut and could not use their own language</td></tr>
+    <tr><td><strong>A ban on ceremonies</strong></td><td>Beliefs could not be passed on openly</td></tr>
+</table>
+
+<h3>The Dawes Act, 1887</h3>
+
+<p>This law split reservations into plots for each family. The land left over was sold to white people. The aim was to end tribal life and turn people into American farmers. By 1900 they had lost about half of their remaining land.</p>
+
+<h3>The closing of the frontier</h3>
+
+<p>In 1890 the government said that there was no longer a frontier line. White settlers had moved into every part of the West. Manifest Destiny had been achieved, at a terrible price for Native Americans.</p>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write a narrative account analysing the Great Sioux War of 1876–77. (8 marks)</em></p>
+
+<div class="answer">
+    <p>Start with the cause. "The war began because gold was found in the Black Hills in 1874."</p>
+    <p>Show how that led on. "The Lakota would not sell, so the government ordered them onto the reservation."</p>
+    <p>Give the main event and its effect. "Custer's defeat in June 1876 shocked Americans, which led the army to send far more troops."</p>
+    <p>End with the result. "By 1877 the Lakota had lost the Black Hills."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three reasons why the open range ended?</li>
+    <li>Can you explain why the Exodusters went to Kansas and what they found?</li>
+    <li>Can you use three examples to show that the West was still lawless?</li>
+    <li>Can you explain why victory at the Little Bighorn led to defeat?</li>
+    <li>Can you list five ways in which the old way of life on the Plains was destroyed?</li>
+</ul>
+
+</div>
+</body>
+</html>

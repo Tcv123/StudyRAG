@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 32.3 — China: The Cultural Revolution</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>32.3 China: The Cultural Revolution</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 3, option 32, key topic 3</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1966 Mao told young people to attack his own party. The Cultural Revolution brought violence and chaos. This key topic covers why he did it, what the Red Guards did and what happened up to his death in 1976.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>May–August 1966</td><td>Cultural Revolution begins. Huge rallies in Beijing</td></tr>
+    <tr><td>1967</td><td>Fighting in many cities. The PLA is told to restore order</td></tr>
+    <tr><td>1968</td><td>Red Guards broken up. Youths sent to the countryside</td></tr>
+    <tr><td>1969</td><td>Liu Shaoqi dies. Lin Biao is named as Mao's heir</td></tr>
+    <tr><td>September 1971</td><td>Lin Biao dies</td></tr>
+    <tr><td>January 1976</td><td>Zhou Enlai dies</td></tr>
+    <tr><td>September 1976</td><td>Mao dies</td></tr>
+    <tr><td>October 1976</td><td>Gang of Four arrested</td></tr>
+</table>
+
+<h2>1. The Cultural Revolution: reasons</h2>
+
+<h3>Power</h3>
+
+<p>After the Great Leap Forward <strong>Liu Shaoqi</strong> and <strong>Deng Xiaoping</strong> ran the country. Mao felt pushed aside and wanted to remove them.</p>
+
+<h3>Ideas</h3>
+
+<ul>
+    <li>He disliked private plots, markets and bonuses. He called those who supported them "<strong>capitalist roaders</strong>".</li>
+    <li>He thought that officials had become a new ruling class.</li>
+    <li>He believed that the USSR had given up real communism and feared that China would do the same.</li>
+    <li>He wanted young people to live through a revolution.</li>
+</ul>
+
+<h3>Who helped him?</h3>
+
+<ul>
+    <li><strong>Lin Biao</strong>, head of the PLA, spread the <strong>Little Red Book</strong> of Mao's sayings.</li>
+    <li><strong>Jiang Qing</strong>, his wife, attacked old art and theatre.</li>
+</ul>
+
+<h2>2. The Red Guards</h2>
+
+<p><strong>Red Guards</strong> were school pupils and students. They worshipped Mao, and he told them "It is right to rebel". Between August and November 1966 about 11 million came to rallies in <strong>Tiananmen Square</strong>.</p>
+
+<p><strong>What did they do?</strong></p>
+
+<div class="answer">
+    <p>They attacked the "<strong>four olds</strong>": old ideas, culture, customs and habits.</p>
+    <p>They burned books and damaged temples, churches and mosques.</p>
+    <p>They beat and humiliated teachers, writers and officials at <strong>struggle sessions</strong>.</p>
+    <p>They removed party leaders. <strong>Liu</strong> died in prison in 1969. <strong>Deng</strong> was sent to work in a tractor factory.</p>
+    <p>By 1967 rival groups were fighting each other with weapons.</p>
+</div>
+
+<div class="exam-tip">Explain both why the Red Guards joined and why no one stopped them. The police and the army had been told not to act.</div>
+
+<h2>3. Effects of the Cultural Revolution</h2>
+
+<table>
+    <tr><th>Area</th><th>Effect</th></tr>
+    <tr><td><strong>Education</strong></td><td>Schools closed. Universities took almost no students until about 1970</td></tr>
+    <tr><td><strong>Industry</strong></td><td>Output fell by about 13 per cent in 1967</td></tr>
+    <tr><td><strong>Farming</strong></td><td>Less affected than industry</td></tr>
+    <tr><td><strong>Culture</strong></td><td>Only a few "revolutionary" operas were allowed</td></tr>
+    <tr><td><strong>People</strong></td><td>At least several hundred thousand deaths, perhaps over a million</td></tr>
+    <tr><td><strong>Trust</strong></td><td>Children accused parents, and friends accused friends</td></tr>
+</table>
+
+<h2>4. The end of the Cultural Revolution</h2>
+
+<h3>Restoring order, 1967–69</h3>
+
+<p>Mao used the <strong>PLA</strong> to end the fighting. Soldiers ran schools, factories and local government.</p>
+
+<p><strong>"Up to the mountains and down to the villages."</strong> From 1968 about 16 million young people were sent to live with peasants. This ended the violence in the cities. Many found the life hard, and some could not go home for ten years.</p>
+
+<h3>Lin Biao, 1969–71</h3>
+
+<p>In 1969 Lin was named as Mao's heir. Mao soon came to fear him. In September 1971 Lin tried to flee by plane and died in a crash in Mongolia. The government said that he had planned to kill Mao. Many people began to doubt everything they had been told.</p>
+
+<h3>The struggle for power, 1971–76</h3>
+
+<table>
+    <tr><th>Practical leaders</th><th>The Gang of Four</th></tr>
+    <tr><td><strong>Zhou Enlai</strong> and <strong>Deng Xiaoping</strong></td><td><strong>Jiang Qing</strong> and three men from Shanghai</td></tr>
+    <tr><td>Wanted to rebuild the economy and education</td><td>Wanted to keep the Cultural Revolution going</td></tr>
+</table>
+
+<ul>
+    <li><strong>January 1976:</strong> Zhou died. In April crowds in Tiananmen Square mourned him and protested. Deng was blamed and dismissed.</li>
+    <li><strong>September 1976:</strong> Mao died. <strong>Hua Guofeng</strong> took over.</li>
+    <li><strong>October 1976:</strong> Hua and the army arrested the <strong>Gang of Four</strong>. People celebrated.</li>
+</ul>
+
+<p>Deng returned in 1977 and became China's most powerful leader.</p>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>What is the main difference between these views? (4 marks)</em> Interpretation 1: "Mao acted to save the revolution from officials who had grown fat and lazy." Interpretation 2: "Mao acted to save himself. He had lost power and meant to get it back."</p>
+
+<div class="answer">
+    <p>Give the main difference: "The first says that Mao was defending communist ideas. The second says that he wanted power."</p>
+    <p>Quote from the first: "It mentions officials who had grown 'fat and lazy'."</p>
+    <p>Quote from the second: "It says that he 'meant to get it back'."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two reasons linked to power and two linked to ideas?</li>
+    <li>Can you explain why young people joined the Red Guards?</li>
+    <li>Can you describe the effects on education, industry and culture?</li>
+    <li>Can you explain why Mao sent young people to the countryside?</li>
+    <li>Can you explain what happened to Lin Biao, Zhou, Deng and the Gang of Four?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel B4.3 — Elizabeth: Society and Exploration</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>B4.3 Elizabeth: Society and Exploration</h1>
+<p class="spec-ref">Edexcel GCSE History (1HI0) &mdash; Paper 2, option B4, key topic 3</p>
+
+<h2>What this topic covers</h2>
+
+<p>This key topic looks at how people lived in the first 30 years of the reign: what they learned, how they spent free time and how the poor were treated. It then explains why the English began to explore the world and try to settle in Virginia.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1562</td><td>Hawkins's first voyage to buy and sell enslaved Africans</td></tr>
+    <tr><td>1563</td><td>Statute of Artificers</td></tr>
+    <tr><td>1572</td><td>Vagabonds Act</td></tr>
+    <tr><td>1576</td><td>Poor Relief Act. The Theatre opens in London</td></tr>
+    <tr><td>1577–1580</td><td>Drake sails around the world</td></tr>
+    <tr><td>1585</td><td>First colony at Roanoke</td></tr>
+    <tr><td>1587</td><td>Second colony at Roanoke</td></tr>
+</table>
+
+<h2>1. Education and leisure</h2>
+
+<h3>Education</h3>
+
+<p>Most children did not go to school. They learned what they needed for work from their family. Even so, more schools were set up, because:</p>
+
+<ul>
+    <li>Protestants wanted people to read the Bible</li>
+    <li>merchants needed workers who could read, write and count</li>
+    <li>printing made books cheaper.</li>
+</ul>
+
+<table>
+    <tr><th>Type</th><th>For whom?</th><th>What was taught?</th></tr>
+    <tr><td><strong>Tutors at home</strong></td><td>Children of nobles</td><td>Languages, music, dancing. Boys learned riding and fencing, and girls learned needlework</td></tr>
+    <tr><td><strong>Petty schools</strong></td><td>Young children, often in a teacher's house</td><td>Reading, writing and basic sums</td></tr>
+    <tr><td><strong>Grammar schools</strong></td><td>Boys of about 7 to 14 from the middle ranks. Some free places for the poor</td><td>Mostly Latin, learned by heart</td></tr>
+    <tr><td><strong>Apprenticeships</strong></td><td>Boys, for about seven years</td><td>A trade, such as baking</td></tr>
+</table>
+
+<div class="exam-tip">Education was meant to prepare you for your place in society, not to change it.</div>
+
+<h3>Leisure</h3>
+
+<table>
+    <tr><th>Rich</th><th>Poor</th><th>Watched by both</th></tr>
+    <tr><td>Hunting on horseback, hawking, fencing, real tennis, bowls</td><td>Football, wrestling, swimming</td><td>Bear-baiting and cock-fighting</td></tr>
+    <tr><td>Music and poetry at home</td><td>Songs and dancing in inns</td><td>The theatre</td></tr>
+</table>
+
+<p><strong>The theatre.</strong> At first actors played in inn yards. In 1576 James Burbage built <strong>The Theatre</strong> in London, and others followed. It cost a penny to stand in the yard. Richer people paid for a covered seat. Nobles paid for companies of actors, and women's parts were played by boys. Puritans thought that plays were sinful, and the city authorities feared crime and disease.</p>
+
+<h2>2. The problem of the poor</h2>
+
+<div class="definition">
+    People were "poor" if they spent about 80% of their income on bread, or had to ask for help. <strong>Vagabonds</strong> were homeless people who wandered in search of work.
+</div>
+
+<h3>Why did poverty grow?</h3>
+
+<ol>
+    <li><strong>Population.</strong> It rose by about a third in the reign. Towns, above all London, grew fast.</li>
+    <li><strong>Rising prices.</strong> Food cost far more, but there were plenty of workers, so wages stayed low.</li>
+    <li><strong>Sheep farming.</strong> Wool made more money than grain and needed fewer workers.</li>
+    <li><strong>Enclosure.</strong> Landowners fenced off fields and common land.</li>
+    <li><strong>No monasteries.</strong> They had closed in the 1530s, so an important source of help was gone.</li>
+    <li><strong>Cloth trade.</strong> When trade stopped, spinners and weavers lost their work.</li>
+</ol>
+
+<h3>Attitudes to the poor</h3>
+
+<table>
+    <tr><th>Group</th><th>Who they were</th><th>How people saw them</th></tr>
+    <tr><td>Helpless or deserving poor</td><td>Old, sick, orphans</td><td>They should be helped</td></tr>
+    <tr><td>Able-bodied poor</td><td>Wanted work but could not find it</td><td>They should be given work</td></tr>
+    <tr><td>Idle poor or vagabonds</td><td>Said to be able to work but unwilling</td><td>They should be punished</td></tr>
+</table>
+
+<p>People feared <strong>vagabonds</strong>. A writer called Thomas Harman described tricks that some were said to use. A "Counterfeit Crank" pretended to have fits by sucking soap.</p>
+
+<h3>Government action</h3>
+
+<table>
+    <tr><th>Law</th><th>What it did</th></tr>
+    <tr><td><strong>Statute of Artificers</strong>, 1563</td><td>People who would not pay the poor rate could be put in prison</td></tr>
+    <tr><td><strong>Vagabonds Act</strong>, 1572</td><td>Whipping and a hole burned through the ear. A third offence could mean death. A national poor rate was set up</td></tr>
+    <tr><td><strong>Poor Relief Act</strong>, 1576</td><td>Towns gave the able-bodied wool to spin. Those who refused went to a <strong>House of Correction</strong></td></tr>
+</table>
+
+<p>The Act of 1576 was important, because it accepted that some people wanted to work but could not find a job.</p>
+
+<h2>3. Exploration and voyages of discovery</h2>
+
+<h3>Why did exploration grow?</h3>
+
+<ul>
+    <li><strong>Trade.</strong> Quarrels with Spain hurt the cloth trade with Antwerp, so merchants needed new markets.</li>
+    <li><strong>Money.</strong> Spanish treasure and the <strong>trade in enslaved Africans</strong> offered huge profits. John Hawkins began English slave trading in 1562.</li>
+    <li><strong>Ships.</strong> <strong>Galleons</strong> were faster and steadier and could carry more supplies and guns.</li>
+    <li><strong>Navigation.</strong> The <strong>astrolabe</strong> and quadrant helped sailors to find their position. <strong>Mercator's map</strong> of 1569 let them plan a route in a straight line.</li>
+    <li><strong>Adventure.</strong> Printed accounts, some of them invented, made people want to go.</li>
+</ul>
+
+<div class="definition">
+    Hawkins took people from West Africa by force and sold them in the Caribbean. This trade grew for over two hundred years and caused terrible suffering.
+</div>
+
+<h3>Drake's voyage around the world, 1577–80</h3>
+
+<div class="answer">
+    <p><strong>Why he went:</strong> revenge on Spain after an attack on his ships in 1568, and the chance of profit.</p>
+    <p><strong>What happened:</strong> he left with five ships, raided the west coast of South America and crossed the Pacific.</p>
+    <p><strong>September 1580:</strong> he came home in the <em>Golden Hind</em> with treasure worth about £400,000.</p>
+</div>
+
+<p><strong>Why it mattered.</strong> It helped the queen's finances, made England proud of its sailors, gave useful knowledge of the oceans and made Philip II furious.</p>
+
+<h2>4. Raleigh and Virginia</h2>
+
+<p><strong>Walter Raleigh</strong> raised the money, chose the settlers and named the colony after the Virgin Queen. He did not go himself. <strong>Thomas Harriot</strong> learned some of the Algonquian language and wrote a report on the land and its people.</p>
+
+<table>
+    <tr><th></th><th>First colony, 1585</th><th>Second colony, 1587</th></tr>
+    <tr><td>Settlers</td><td>About 100 men, mostly soldiers</td><td>About 115 men, women and children</td></tr>
+    <tr><td>Leader</td><td>Ralph Lane</td><td>John White</td></tr>
+    <tr><td>What went wrong?</td><td>Arrived too late to plant, food ruined, fighting with local people</td><td>War with Spain delayed supplies</td></tr>
+    <tr><td>End</td><td>Drake took them home in 1586</td><td>They had vanished when White came back in 1590</td></tr>
+</table>
+
+<p><strong>Why did both fail?</strong></p>
+
+<ul>
+    <li>Supplies were poor, and England was too far away to send more quickly.</li>
+    <li>There were too few farmers and craftsmen.</li>
+    <li>Settlers demanded food from the <strong>Algonquian</strong> peoples and used violence. The settlers also brought diseases.</li>
+    <li>Their leaders quarrelled.</li>
+    <li>War with Spain meant that every ship was needed in 1588.</li>
+</ul>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"The main reason for English voyages was to make money." How far do you agree? (16 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: explain two points with evidence, such as Hawkins's profits and Drake's treasure.</p>
+    <p>Disagree: explain two others, such as rivalry with Spain and new technology.</p>
+    <p>Judge: "Money was the main reason for those who paid, but without rivalry with Spain the queen would not have given her support."</p>
+    <p>Make sure that at least one point is not in the list of hints in the question.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the education of a noble girl, a merchant's son and a labourer's child?</li>
+    <li>Can you give six causes of poverty?</li>
+    <li>Can you explain what was new about the 1576 Act?</li>
+    <li>Can you give four reasons why exploration grew?</li>
+    <li>Can you explain why the colonies in Virginia failed?</li>
+</ul>
+
+</div>
+</body>
+</html>
