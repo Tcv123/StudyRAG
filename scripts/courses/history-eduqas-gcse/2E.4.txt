@@ -1,0 +1,35 @@
+# Crime and punishment, c1900 to the present day
+## green
+@history-ocr-b-gcse/CP.4.green 1-20
+## amber
+@history-ocr-b-gcse/CP.4.amber 1-20
+## red
+@history-ocr-b-gcse/CP.4.red 1-10
+## w-green
+Z4 | A picture of 1300 shows a man who has lost a hand for theft. ~ A photograph of 1900 shows prisoners who are picking apart old rope. ~ A photograph of 2005 shows an offender who is clearing litter from a canal. ~ punishments | Similarity: B and C both make offenders work; Difference: A harms the body; Difference: C is in the community, but B is in prison
+Z4 | A drawing of 1650 shows a man who sells a horse that is not his. ~ A drawing of 1870 shows children who are picking a pocket. ~ A picture of 2020 shows a fake online shop. ~ theft and fraud | Similarity: A and C both trick a buyer; Difference: C uses the internet; Difference: B is done by children in a crowd
+@history-ocr-b-gcse/CP.4.w-green 1,2
+## w-amber
+B6 | From a leaflet by a campaign to bring back hanging, 1980: "Murder has doubled since the rope was put away." ~ From a table of figures by a university, 2010: "Murder rates rose in countries with the death penalty and in those without it." ~ the effects of ending the death penalty | Source D wants to persuade; It leaves out other causes; Source E compares many countries; Judgement: E is more reliable, as it uses more evidence and has no campaign to win
+B6 | From an official count of recorded crime, 1995. ~ From a survey of 2000 people who were asked: "Have you been a victim of crime this year?" ~ the level of crime in modern Britain | Source D counts only what the police write down; Many crimes are not reported; Source E finds unreported crimes; It relies on memory and on a sample; Judgement: E is probably closer to the true level, but both are needed
+@history-edexcel-gcse/10.4.w-amber 1,2
+## w-red
+C16 | technology has changed crime and policing from c500 to the present day | Medieval: horn, staff and lock; No detection; Early modern: printing spread warrants and pamphlets; Guns for robbers; Industrial: telegraph, photographs and railways helped the police; Modern: fingerprints from 1901; Cars; DNA in 1988; CCTV; Computers; Also car crime and cybercrime; Continuity: witnesses still matter; Judgement: slow change until 1800, and fast change since 1900
+C16 | the treatment of young offenders has changed from c500 to the present day | Medieval: treated like adults from about ten or twelve; Early modern: still hanged or whipped; Sent to houses of correction; Industrial: Parkhurst in 1838; Reformatory schools in 1854; Modern: borstals from 1902; Children's courts in 1908; Youth detention; Community orders; No borstals after 1982; Continuity: arguments over care or punishment; Judgement: the idea that children are different came after 1850
+## practice
+Z4 | A drawing of 1350 shows a town gate that is shut at night. ~ A photograph of 1910 shows a policeman with a whistle on a corner. ~ A photograph of 2010 shows cameras on a street pole. ~ ways of preventing crime | Similarity: B and C both watch the street; Difference: A keeps people out; Difference: C needs no officer to be there
+Z4 | A picture of 1605 shows men who plan to blow up Parliament. ~ A picture of 1867 shows a prison wall blown up by Irish rebels. ~ A photograph of 2005 shows a bombed bus in London. ~ terrorism | Similarity: all show the use of explosives for a cause; Difference: A failed before the powder was lit; Difference: C was aimed at ordinary people
+Z4 | A cartoon of 1829 shows a crowd that shouts at a policeman. ~ A photograph of 1955 shows a policeman who helps children to cross a road. ~ A photograph of 1981 shows police with shields in Brixton. ~ relations between the police and the public | Similarity: A and C both show conflict; Difference: B shows trust; Difference: in C the police have protective equipment
+Z4 | A photograph of 1920 shows boys in uniform who are marching in a borstal. ~ A picture of 1750 shows a boy of ten who is waiting to be hanged. ~ A photograph of 2000 shows a teenager who talks to a youth worker. ~ young offenders | Similarity: A and C both try to change the young person; Difference: B treats a child like an adult; Difference: A is strict and locked up, but C is not
+B6 | From the memories of a retired policeman, 1990: "In my day you could leave your door unlocked." ~ From police records of 1938: "Burglaries in this town: 212." ~ crime before the Second World War | Source D is a fond memory and may be too rosy; Source E is an official record from the time; It shows that burglary was common; Judgement: E is more reliable
+B6 | From a letter by Derek Bentley to his parents, January 1953: "I didn't kill anyone. I'm proud to have parents like you." ~ From the trial record, December 1952: "The jury took 75 minutes and asked for mercy." ~ the Bentley case | Source D is personal and was written with help before he was hanged; Source E is an official record; It proves that the jury had doubts; Judgement: E is more reliable on the trial, and D on his feelings
+B6 | From a government advert about knife crime, 2008. ~ From hospital figures for knife wounds, 2008. ~ knife crime | Source D wants to change behaviour, so it uses shock; Source E counts real cases; Some people may not go to a hospital; Judgement: E is more reliable on the scale of the problem
+B6 | From a film of 1960 about football fans. ~ From a report by a judge on football grounds, 1990: "Hooligans were few, but poor grounds put everyone at risk." ~ football hooliganism | Source D is made to entertain; Source E is based on evidence from witnesses; The judge was independent; Judgement: E is far more reliable
+@history-ocr-b-gcse/CP.4.practice 4-6
+D5 | new crimes linked to cars since c1900 | Speeding; Drink-driving, with the breath test from 1967; Joyriding; Theft of and from cars; No insurance; Parking; Phones at the wheel; Speed cameras from the 1990s
+@history-ocr-b-gcse/CP.4.practice 7-13
+C16 | the main aims of punishment have changed from c500 to the present day | Medieval: payment to the victim; Retribution; Deterrence; Early modern: deterrence with the Bloody Code; Removal by transportation; Industrial: reform as well as deterrence in prisons; Modern: rehabilitation; Community service; Protection of the public; Victims' views; Continuity: retribution and deterrence never went away; Judgement: reform was the great new idea after 1750
+## cards
+@history-edexcel-gcse/10.4.cards 1-3
+How has crime changed since 1900? ~~ New crimes such as speeding, drug-dealing and cybercrime. Many are old crimes in new forms.
+What alternatives to prison are there now? ~~ Probation (from 1907), community service (from the 1970s), electronic tags and fines.
