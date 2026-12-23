@@ -1765,6 +1765,1143 @@ const SOCIOLOGY_OCR_ALEVEL_PRACTICE = {
     "markScheme": "Source: self shown to others through data\nGoffman: impression management\nConsumer identity\nCase: phone as part of the self\nComparison and pressure\nBelonging to an online group\n\nLevel 4 (8 to 9 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (5 to 7): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 4): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 5, AO2 4. Use the source as well as your own knowledge."
    }
   ]
+ },
+ "CD.1": {
+  "name": "Crime: Definitions, Measurement and Patterns",
+  "questions": [
+   {
+    "q": "Outline two differences between crime and deviance.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Crime breaks a law (1), so it can lead to formal punishment such as prison (1)\nDeviance breaks a norm (1), so it may lead only to disapproval, for example for jumping a queue (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two problems with using police statistics to measure crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Not all crime is reported (1), so the figures miss the dark figure (1)\nPolice may choose not to record a crime (1), for example to meet targets (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why people may not see corporate crime as a real crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is complex and hard to understand (1), so the media rarely cover it (1)\nOffenders seem respectable (1), so they do not fit the image of a criminal (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three crimes that companies may commit.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Against consumers (1), such as selling unsafe goods (1)\nAgainst employees (1), such as breaking safety laws (1)\nAgainst the environment (1), such as illegal pollution (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Assess sociological explanations of the relationship between social class and crime.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Functionalism, strain, subculture\nLabelling\nMarxism: criminogenic capitalism and selective enforcement\nRealists\nCorporate crime: Sutherland, Tombs, Reiman\nExplanations: strain, differential association, labelling, capitalism\nVictim surveys show that the poor are often victims\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Outline two examples of secondary green crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "State violence against protest groups (1), such as the French attack on the ship Rainbow Warrior (1)\nIllegal dumping of toxic waste (1) by organised crime, often because legal disposal is costly (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which organised crime has become global.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Trafficking of people (1) from poor to rich countries (1)\nThe drugs trade (1), with crops grown in countries such as Colombia for buyers in the West (1)\nMoney laundering (1), as profits move through several countries' banks (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which companies may harm the environment.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Polluting rivers (1), which damages water supplies (1)\nClearing forests (1), which destroys habitats and adds to climate change (1)\nSending electronic waste abroad (1), where it poisons workers and soil (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Evaluate the usefulness of green criminology in understanding crime.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Traditional and green definitions\nWhite\nSouth's primary and secondary crimes\nBeck\nGlobal examples such as Bhopal\nMarxist: capitalism puts profit first, Snider on weak laws\nEnvironmental discrimination\nCriticism: too broad, value-laden\nStrength: takes in crimes of the powerful\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline three factors that affect a person's risk of being a victim.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Class (1), as the poorest face more crime (1)\nAge (1), as young people are at more risk of assault (1)\nEthnicity (1), as minority groups face hate crime (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Assess sociological explanations of victimisation.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Positivist: Hans von Hentig, Wolfgang\nCritical: Mawby and Walklate, Tombs and Whyte\nPatterns by class, age, ethnicity, gender\nRepeat victims\nFeminist: patriarchy, domestic abuse\nImpact and fear\nSecondary victimisation\nCriticism: victim blaming, ignoring choice\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Outline two groups that are more likely to be victims of crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The poor, because crime rates are highest in deprived areas\nYoung people, who are more at risk of assault and theft\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "In what ways can crime be measured?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Police-recorded crime\nVictim surveys such as the Crime Survey for England and Wales\nSelf-report studies\nStrengths and what each shows\nCourt and prison figures\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways does social class appear to be linked with crime?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Working-class people over-represented in prison\nStreet crime and deprived areas\nWhite-collar and corporate crime less visible, Sutherland\nVictims: poorest at highest risk\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways does age appear to be linked with crime?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Peak in late teens and early twenties, then falls\nReasons: peer groups, less control, visibility\nPolice focus on youth\nOlder people: fraud, white-collar\nVictims: young people for violence\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways is globalisation changing patterns of crime?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "New opportunities: trafficking, drugs, cybercrime\nHeld: spread of transnational crime\nGlocal networks, Hobbs and Dunningham\nMcMafia, Glenny\nGreen crime crosses borders\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that women commit less crime than men.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Statistics: most convicted are men\nSelf-report supports a gap\nControl, Heidensohn\nAgainst: chivalry, Pollak\nHidden crimes\nTrend: Steffensmeier and Schwartz on policing\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that victim surveys are the best way to measure crime.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Find unreported crime\nStable method\nLarge sample\nAgainst: memory, leaves out businesses, some groups and victimless crimes\nDomestic abuse\nLocal surveys by left realists\nUse with others\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that green crime should be studied by criminologists.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Traditional: only law-breaking\nGreen criminology: harm, White, South\nGlobal harm, victims\nAgainst: too broad, value-laden\nMarxist: powerful define crime\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that patterns of crime by ethnicity are the result of racism in the justice system.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Stop and search, sentencing, Macpherson, Phillips and Bowling\nHall\nAgainst: Lea and Young, real differences\nClass, age and place\nSelf-report\nVictims\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "CD.2": {
+  "name": "Crime: Explanations",
+  "questions": [
+   {
+    "q": "Outline two criticisms of strain theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It takes official statistics at face value (1), so it over-represents working-class crime (1)\nIt explains only crime for money (1), not vandalism or violence (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of right realism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It ignores wider causes such as poverty (1), which limit people's choices (1)\nIt focuses on petty street crime (1) and ignores corporate crime, which may cost more (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three bonds that keep people from committing crime, according to Hirschi.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Attachment (1) to parents and teachers, whose opinions matter (1)\nCommitment (1) to a job or education that could be lost (1)\nInvolvement (1) in activities that leave no time for crime (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three techniques that delinquents use to neutralise guilt, according to Matza.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Denial of responsibility (1), such as \"I was drunk\" (1)\nDenial of injury (1), such as \"they can afford it\" (1)\nCondemning the condemners (1), such as \"the police are worse\" (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which capitalism may cause crime, according to Marxists.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Poverty (1) means that crime may be the only way to survive (1)\nAdvertising (1) creates wants that people can't afford (1)\nCompetition (1) pushes firms to break laws to make a profit (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two effects that labelling may have on crime rates.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "It may increase them: exclusion pushes people into crime, as Young found with hippy drug users\nTriplett linked harsher labels for young offenders with more offending\nIt may reduce them: reintegrative shaming keeps offenders in the community\nBraithwaite found lower crime rates where this is used\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two reasons why sociologists disagree about the causes of working-class crime.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Statistics: functionalists and realists accept that working-class crime is higher, while labelling theorists say that this reflects policing\nStructure or choice: Marxists and strain theorists blame society, while right realists blame the person and family\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the usefulness of functionalist and strain theories in understanding crime and deviance.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Durkheim: inevitability and functions, but how much crime is right?\nMerton's five adaptations\nSubcultural strain: Cohen, Cloward and Ohlin\nRecent strain: Messner and Rosenfeld on the American Dream\nCriticism: working-class bias, value consensus, ignores the powerful\nLabelling and Marxist views\nMatza\nLeft realists build on it\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the usefulness of realist approaches to crime.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Right: biology, socialisation, rational choice\nControl and punishment\nLeft: relative deprivation, marginalisation, subculture\nYoung on late modernity and the exclusive society\nPolicing and equality\nInfluence on policy: New Labour's \"tough on the causes of crime\"\nCriticism: ignore corporate crime\nLeft realism can't explain why most deprived people do not offend\nInteractionist view of statistics\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that crime and deviance are caused by the structure of society.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Functionalism, strain and subcultures\nMarxism\nNeo-Marxism\nFeminism on patriarchy\nAgainst: labelling theory on interaction\nRight realism on choice and family\nPostmodernists: individualism and thrill, as Katz and Lyng say\nLeft realism mixes structure and culture\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate subcultural explanations of crime and deviance.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Cohen, Cloward and Ohlin, Miller\nMatza on drift\nNeo-Marxist: Birmingham CCCS and resistance through style\nLeft realists\nBourgois and Venkatesh on gangs and the illegal economy\nFeminist critique: girls ignored\nLabelling: gangs may be a police label\nPostmodern: Maffesoli's neo-tribes are looser\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline two ways in which patriarchal society controls women, according to Heidensohn.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "At home: housework and childcare leave little time for crime\nAt work: male managers and the threat of harassment keep women in line\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of the chivalry thesis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Self-report studies show that men do commit more serious offences (1), so the gap is not only due to leniency (1)\nWomen who break gender norms may be punished more harshly (1), as in cases of poor mothers (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of the liberation thesis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Women's crime began to rise before the women's movement of the 1960s (1), so it can't be the cause (1)\nMost female offenders are working class (1) and least affected by liberation (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three reasons why ethnic minority groups may be over-represented in prison.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Police stop them more often (1), so more are caught (1)\nSome courts may give harsher sentences (1), for example through stereotypes in reports (1)\nPoverty and exclusion (1) may lead some to offend (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two ways in which feminists have changed the study of crime.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "They made women visible: earlier theories were about men and called themselves general\nHeidensohn and Carlen explained both conformity and offending\nThey showed women as victims: work on domestic abuse and rape challenged the police and courts\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that ethnic differences in crime are a social construction.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Gilroy, Hall, moral panic\nLabelling: Phillips and Bowling, canteen culture\nSelf-report data\nMacpherson\nAgainst: Lea and Young, victim reports, most crime is intra-ethnic\nCritics of Gilroy: first-generation migrants were law-abiding\nFitzGerald\nConclusion: both real differences and construction\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that masculinity is the main cause of crime.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Hegemonic and subordinated masculinities\nWhite middle-class, white working-class and Black lower-class youth\nWinlow on bodily capital\nCriticism: description or explanation, not all men offend, over-worked concept\nAlternatives: strain, marginalisation, control, labelling\nFemale offenders\nCorporate crime as masculine too\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate explanations of gender differences in crime.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Statistics and the chivalry thesis: Pollak, Graham and Bowling\nAgainst: Farrington and Morris, Box, self-report studies\nHeidensohn on double standards\nExplanations of women's crime: Parsons' sex role theory, Heidensohn's control theory, Carlen, Adler\nMen: Messerschmidt, Winlow\nCriticism: circular, deterministic\nClass and ethnicity interact with gender\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate sociological explanations of ethnic differences in crime.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Statistics, victim surveys and self-report studies\nStages of the justice system: stop and search, arrest, courts, prison\nMacpherson and Lammy reviews\nLeft realism: Lea and Young\nNeo-Marxism: Gilroy's myth of Black criminality, Hall on the crisis of hegemony\nCriticism of each\nMore recent: neighbourhood factors (FitzGerald), getting caught (Sharp and Budd)\nEthnic minorities as victims of racism\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "CD.3": {
+  "name": "Crime: Reducing Crime",
+  "questions": [
+   {
+    "q": "Outline two types of displacement of crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Spatial (1): the offender goes to another place (1)\nTemporal (1): the offender waits for another time (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which people are under surveillance today.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "CCTV in streets and shops (1), which records movements (1)\nData from phones and online accounts (1), which shows contacts and interests (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which left realists would reduce crime.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Democratic policing (1), so that local people trust the police and give information (1)\nTackling inequality (1), such as through jobs with a decent wage (1)\nMulti-agency work (1), so that schools, councils and others work together (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which punishment may reduce crime.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Deterrence (1), as people fear the results (1)\nIncapacitation (1), as a prisoner can't burgle homes (1)\nRehabilitation (1), as skills and treatment give another path (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Evaluate the view that surveillance is an effective way of controlling crime.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Foucault\nPanopticon\nCCTV evidence: Gill and Loveday on burglars and robbers, displacement\nNorris: works in car parks\nSynopticon: Mathiesen\nActuarial justice\nLabelling: Norris and Armstrong\nFeminist: male gaze\nMarxists: the powerful are watched less\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Assess the view that the criminal justice system works in the interests of the powerful.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Marxist: selective enforcement, ideology\nHall\nFeminist and ethnic bias\nFunctionalist: serves all by keeping order\nRight realist: protects the weak from crime\nLeft realist: can be reformed\nSome prosecutions of the powerful\nGarland on politics and control\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that situational crime prevention is the best way to reduce crime.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Clarke: rational choice\nExamples: Felson\nDisplacement: evidence mixed\nCosts and gated communities\nSocial prevention: Perry\nZero tolerance\nWhite-collar crime\nLeft realists\nCultural criminology: thrill offenders are not rational\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline two ways in which right realists would reduce crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Zero tolerance (1), so that small offences do not lead to worse ones (1)\nLonger sentences (1), which put people off and keep offenders away (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two examples of social and community crime prevention.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pre-school programmes (1), which improve later behaviour and jobs (1)\nYouth projects (1), which give young people something to do and support (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two features of restorative justice.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The offender meets or writes to the victim (1), to see the harm done (1)\nThe offender makes amends (1), for example by repairing damage (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "In what ways would right-wing sociologists try to reduce crime?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Situational prevention: Clarke, target hardening\nEnvironmental: Wilson and Kelling, zero tolerance\nPunishment: prison, incapacitation\nFamily: Murray, two-parent family, cut dependency\nEach linked to a cause\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways may surveillance reduce crime?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "CCTV as deterrent and evidence\nFoucault, self-surveillance\nActuarial justice, risk\nTagging\nExamples, such as car parks and shops\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways may the media and technology help the police to reduce crime?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Appeals and sharing images\nDatabases, facial recognition\nOnline tracking\nPublic as witnesses\nLimits noted briefly, such as bias\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that right-wing solutions to crime are effective.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Zero tolerance, New York\nSituational\nPrison\nAgainst: displacement, Felson and Clarke\nReoffending\nCrime fell elsewhere\nIgnores causes and corporate crime\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that left-wing solutions to crime are effective.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Perry project\nLeft realism, community policing\nSure Start\nAgainst: slow, costly\nDoes not explain why most poor people do not offend\nSoft on crime, right realists\nMarxist: only reform\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that zero tolerance policing reduces crime.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Broken windows\nNew York homicide fall\nAgainst: more officers, better economy, crack decline\nFell in other cities\nTargets minorities, labelling\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that restorative justice is better than prison.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Braithwaite, reintegrative shaming\nVictims' voice\nLower reoffending in some studies\nAgainst: needs guilt admitted, unsuited to some crimes\nPublic demand for punishment\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that feminist ideas should shape policies on crime.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Domestic abuse laws, refuges, training for police\nSafe public space\nAgainst: radical feminists want deeper change\nGaps for minority women\nMen as victims\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that crime can be reduced only by tackling its social causes.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Left realist, Marxist, functionalist strain\nEvidence: Perry, inequality and crime rates\nAgainst: right realist, rational choice\nSituational success\nPrison incapacitates\nFamily\nCombination\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that crime prevention policies serve the interests of the powerful.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Marxist: focus on street crime\nFoucault: control\nSurveillance and minorities\nPrivatised prisons\nAgainst: poor are main victims, left realist\nFunctionalist: benefits all\nLaws on corporate crime exist\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that tougher policing and punishment are the best ways to reduce crime.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Right realism: Wilson, Murray\nDeterrence, incapacitation\nAgainst: prison numbers and reoffending\nGarland, mass incarceration\nLabelling\nTrust, military policing\nLeft alternatives\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "ED.1": {
+  "name": "Education: Role in Society",
+  "questions": [
+   {
+    "q": "Outline two features of the hidden curriculum.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Obeying teachers (1), which gets pupils used to authority at work (1)\nBeing on time (1), which employers expect of their workers (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which schools may create social solidarity.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Teaching national history (1), which gives pupils a shared heritage (1)\nAssemblies and school rituals (1), which make pupils feel part of a group larger than their family (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why the New Right support competition between schools.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Schools must raise standards (1) or they will lose pupils and funding (1)\nParents gain power as consumers (1), so schools have to respond to what families want (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of the correspondence principle.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It sees pupils as passive (1), although studies such as Willis's show that many resist (1)\nModern work often needs initiative and teamwork (1), so obedience is no longer what employers want most (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which the lads in Willis's study resisted school.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They broke rules by smoking and playing truant (1), to show that they did not accept the school's authority (1)\nThey mocked the \"ear'oles\" (1), because they saw conforming and working for grades as pointless (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three functions that education performs for individuals.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "It gives them qualifications (1), which help them to find a job (1)\nIt teaches secondary socialisation (1), so that they can take part in life beyond the family (1)\nIt lets them discover their talents (1), so that they can find a role that suits them (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three criticisms of the New Right view of education.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Choice mainly benefits middle-class parents (1), who have the knowledge and money to use it (1)\nLow standards may come from social inequality and poor funding (1), not from state control (1)\nIt is contradictory (1), as it supports choice and also a curriculum set by the state (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which education may reproduce class inequality.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Private schools give an advantage (1) through small classes and social networks (1)\nWorking-class pupils are more often put in lower sets (1), which limits the exams that they can take (1)\nSchool rewards middle-class culture (1), so others are seen as less able (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two reasons why some sociologists reject the claim that education is meritocratic.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Material and cultural inequality: pupils start with different resources, such as tutoring and cultural capital\nAchievement therefore reflects home background\nUnequal schools: private and high-ranking state schools give advantages that others can't buy\nBowles and Gintis say that meritocracy is a myth that makes inequality look fair\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which feminists have explained the role of education.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Gender socialisation: the hidden curriculum, textbooks and subject advice have taught traditional roles\nThis prepares girls for lower-paid work and care\nMale power: men have dominated senior posts and classroom space\nHeaton and Lawson describe schools as a source of gender-role learning\nMany feminists accept that girls now do better in exams but say that patriarchy continues in other ways\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Evaluate the usefulness of functionalist views in understanding the role of education.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Solidarity, specialist skills, bridge and role allocation\nSchools do teach shared rules and qualifications do matter for jobs\nTumin and Wrong as critics\nClass, gender and ethnic gaps challenge meritocracy\nMarxists say that shared values are really ruling-class ideology\nThe New Right accept the aims but not state control\nInteractionists say that it ignores what happens in classrooms\nConclusion that weighs how far a consensus exists\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Assess the view that education works best when it is run as a market.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Chubb and Moe: consumers, vouchers and evidence from private schools\nLinks with policies since 1988, such as league tables and formula funding\nSome rise in exam results since then\nGewirtz: skilled choosers and disconnected choosers\nBall: parentocracy is a myth\nSchools may choose pupils, not the other way round\nMarxists: private companies gain from education\nSocial democrats: the state can spread resources fairly\nConclusion on who gains\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the claim that education reproduces class inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Althusser, Bowles and Gintis, Willis\nBourdieu's cultural capital and links to the middle class\nPrivate education and access to top jobs\nFunctionalist reply: role allocation by merit\nSome social mobility has occurred\nNew Right: the problem is state control\nPostmodernists: class is less important than it was\nGender and ethnicity also matter\nConclusion about how far reproduction is complete\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "In what ways is education linked to the world of work?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Skills: Durkheim, vocational courses\nRole allocation: Davis and Moore\nCorrespondence: Bowles and Gintis\nHidden curriculum\nQualifications and credentials\nNew Right: serve employers' needs\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways does the hidden curriculum affect pupils?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Meaning\nObedience and time-keeping, Bowles and Gintis\nValues and merit, Parsons\nGender: Heaton and Lawson on books, staff roles\nEthnicity: whose culture is valued\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that the role of education is to produce an obedient workforce.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Bowles and Gintis\nAlthusser\nWillis\nAgainst: functionalist, shared values and merit\nNew Right, skills\nPostmodern, diversity\nLiberal: personal growth, Dewey, Illich critique\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess liberal and critical views of the role of education.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Dewey: develop the whole person\nIllich: de-schooling, schools teach obedience\nFreire\nAgainst: functionalist, New Right standards\nCost\nMarxist: reform is not enough\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess feminist views of the role of education.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Reproduces patriarchy\nHidden curriculum\nStaff hierarchy\nSubject choice\nLiberal: progress for girls\nRadical\nAgainst: girls' achievement\nBoys' underachievement\nClass and ethnicity\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that schools prepare pupils to accept inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Marxist: ideology, myth of meritocracy\nBourdieu\nWillis\nFeminist\nAgainst: functionalist\nNew Right\nWorking-class success\nSchools can be critical\nPostmodern\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that education gives everybody an equal chance to succeed.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Functionalist, meritocracy\nPolicies\nAgainst: class, ethnicity and gender evidence\nPrivate schools\nBowles and Gintis\nBourdieu\nNew Right: market needed\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "ED.2": {
+  "name": "Education: Differences in Achievement",
+  "questions": [
+   {
+    "q": "Outline two features of cultural capital.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Knowledge of literature and art (1), which helps pupils in many subjects (1)\nConfident use of formal language (1), which teachers see as a sign of ability (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of cultural deprivation theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It blames the victim (1), when working-class culture may be different and not deficient (1)\nIt ignores poverty (1), which limits what parents can provide whatever their attitudes (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two differences between the restricted and the elaborated speech code.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The restricted code uses short, simple sentences (1), while the elaborated code uses a wide vocabulary and complex grammar (1)\nThe restricted code depends on context (1), while the elaborated code spells out meaning for anyone (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which being in poverty may affect a pupil's progress.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Overcrowded housing (1) leaves nowhere to study (1)\nHaving no computer or internet at home (1) makes homework harder (1)\nBeing without the right uniform (1) can lead to bullying or absence (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two ways in which material deprivation may affect achievement.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Direct costs: families can't afford books, trips or a computer\nBull called these the costs of free schooling, and Flaherty noted that stigma stops some from claiming free school meals\nHome conditions: damp or crowded housing leads to illness, stress and lack of sleep\nTemporary housing may mean changing school often\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which the capital of middle-class families may help their children to succeed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cultural capital: tastes and language that match the school's own\nTeachers see these pupils as bright\nEconomic capital: money for tutors, private school or a house near a high-achieving school\nLeech and Campos found that houses near good schools cost far more\nBourdieu says that one form can be turned into another\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Evaluate the view that material deprivation is the main reason for working-class underachievement.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Housing, diet, health, hidden costs and debt\nEvidence: Howard, Callender and Jackson, FSM gap\nSome poor pupils succeed, so other factors matter\nCultural: Bernstein, Douglas, Feinstein, Sugarman\nBourdieu on capital\nKeddie's criticism\nInternal factors such as labelling\nMortimore and Whitty: tackling inequality outside school matters most\nConclusion on how material and cultural factors link\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate sociological explanations of ethnic differences in educational achievement.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Material: Palmer, poverty and overcrowding\nCultural: language, family support, Lupton, Sewell on Black boys\nCriticism: Keddie, Driver\nWhite working-class underachievement\nInternal: labelling, Gillborn and Youdell, Wright\nEthnocentric curriculum, Coard, Ball\nInstitutional racism and access to top sets\nGender and class interact with ethnicity\nConclusion about the interaction of factors\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the usefulness of the idea of cultural capital in explaining social class differences in achievement.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Definition and conversion of capital\nSullivan's survey of 465 pupils: some support, but class differences remained among pupils with the same cultural capital\nGewirtz: skilled choosers\nLinks with material factors\nCompared with cultural deprivation: it blames the school and not the home\nInternal factors: habitus and Archer's Nike identities\nPoverty may matter more\nConclusion on its value\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Assess the view that factors outside school explain gender differences in achievement.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Feminism: McRobbie's study of magazines\nFamily changes: more female breadwinners as role models\nWork: Equal Pay Act 1970 and Sex Discrimination Act 1975\nSharpe's interviews\nBoys: literacy and loss of male jobs\nInternal: GIST and WISE, coursework, fewer sexist materials, role models, league tables\nMitsos and Browne on coursework\nClass differences between girls\nRadical feminists: schools are still patriarchal\nConclusion that weighs both\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Outline two criticisms of labelling theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is deterministic (1), as it suggests that pupils have no choice but to fulfil the label (1)\nIt ignores power in wider society (1), so it does not explain why teachers label by class (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which schools may reinforce traditional gender identities.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Verbal abuse (1), such as name-calling that punishes girls for not behaving \"properly\" (1)\nTeachers' comments (1), such as telling boys off for \"behaving like girls\" (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two examples of institutional racism in education.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Selection for higher sets or gifted programmes (1) that leaves out Black pupils more often than others (1)\nA curriculum that ignores minority cultures (1), which marks them as less important (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two ways in which pupil subcultures may form in schools.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Through streaming: Lacey's differentiation and polarisation\nThose labelled as failures seek status elsewhere\nThrough shared identity outside school: Willis's lads brought shop-floor values with them\nGender and ethnicity also matter, as in Sewell's rebels\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which gender identity is shaped by experiences at school.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Male peer groups: Mac an Ghaill found that working-class \"macho lads\" mocked those who worked hard\nEpstein and Francis on \"gay\" as an insult\nThe male gaze and double standards: Lees found that boys boast about sexual experience, while girls are called names for it\nThis works as social control\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which marketisation may affect how pupils are treated in school.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Triage: schools ration time and money in favour of borderline pupils\nLower sets suffer\nSelection by image: schools want pupils who are easy to teach\nWorking-class and some Black pupils are seen as \"liability\" students\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the usefulness of labelling theory in explaining differences in achievement.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Becker, Rist, Rosenthal and Jacobson\nClass, gender and ethnicity examples\nLinks with streaming and subcultures\nFuller and Mac an Ghaill: labels can be rejected\nValidity problems of Rosenthal and Jacobson's experiment, and Marxist criticism\nExternal factors\nIt moves the blame from the home to the school\nConclusion on how useful it is\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that factors within schools explain gender differences in achievement.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Equal opportunities policies\nRole models\nCoursework, and its removal\nTeacher attention: Francis, Swann\nSelection and league tables\nBoys: feminisation of schooling, laddish subcultures, Epstein\nRead: most primary teachers, male and female, used a disciplinarian style\nExternal: feminism, family, work\nRadical feminist view of continuing patriarchy\nClass differences\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Assess sociological explanations of pupil subcultures.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Lacey and Hargreaves: streaming\nBall: effects of removing banding\nWillis: class culture from outside\nWoods and Furlong: a range of responses that change over time\nMac an Ghaill: links with class, sexuality and ethnicity\nSewell: rebels, conformists, retreatists and innovators\nArcher: Nike identities\nFeminists: early studies ignored girls\nConclusion about internal and external causes\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that processes within schools are the main cause of social class differences in achievement.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Labelling: Becker, Rist, Dunne and Gazeley\nSelf-fulfilling prophecy: Rosenthal and Jacobson\nStreaming and triage: Gillborn and Youdell\nSubcultures: Lacey, Hargreaves, Ball\nPupil responses: Woods and Furlong\nIdentity: Archer on habitus and symbolic violence\nCriticism: labelling theory is too deterministic, as Fuller shows\nMarxists: it ignores the wider structure\nExternal factors: material deprivation, cultural capital\nThe gap exists before school starts\nConclusion: the two sets of factors feed each other\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "In what ways is access to education unequal across the world?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fewer years of school in low-income countries\nGirls more likely to miss out where families are poor or conflict is present (UNESCO figures)\nCauses: fees, distance, child labour, war\nEffects: work, health, birth rates\nRole of aid and NGOs\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ]
+ },
+ "ED.3": {
+  "name": "Education: Policy",
+  "questions": [
+   {
+    "q": "Outline two features of the tripartite system.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The 11-plus exam (1), which sorted pupils by ability at age 11 (1)\nDifferent types of school (1), such as grammar schools for academic pupils and secondary moderns for practical ones (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons for introducing comprehensive schools.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "To end selection at 11 (1), which was seen as unfair to working-class pupils (1)\nTo mix social classes (1), in the hope of reducing division (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which schools may select pupils without openly saying so.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Using complex application forms (1), which put off parents with poor literacy (1)\nHaving an expensive uniform (1), which discourages low-income families (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of free schools.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They may take more able or better-off pupils (1), so other schools suffer (1)\nThey may open where there is no shortage of places (1), which wastes public money (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why the Pupil Premium may not close the achievement gap.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Money is not always spent on the pupils it is meant for (1), so they do not gain (1)\nIt does not remove poverty at home (1), which still affects learning (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two policies on ethnicity and education.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Assimilation (1), which aimed to help pupils to fit in by teaching English (1)\nMulticultural education (1), which aimed to value all cultures in the curriculum (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three ways in which schools try to attract pupils in a market.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Glossy brochures and open evenings (1) to show a good image (1)\nSpending on sports halls or computers (1) to look better than rivals (1)\nAdvertising exam results (1) to appeal to ambitious parents (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three reasons for the growth of private companies in education.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Governments want to save money (1), so they pay firms to run services (1)\nNew Right ideas (1) say that private firms are more efficient (1)\nEducation offers large profits (1), so global firms want to enter it (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three criticisms of league tables.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "They lead to teaching to the test (1), so learning is narrow (1)\nThey encourage triage (1), so weaker pupils are ignored (1)\nThey may reflect intake (1), not how good the teaching is (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two ways in which policies have tried to raise the achievement of disadvantaged pupils.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Early help: Sure Start and free childcare aimed to close the gap before school\nTargeted money: Pupil Premium and the EMA\nResults depend on how schools spend it, and other cuts weaken it\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two reasons why class inequality in education has continued despite changes in policy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Middle-class advantage: parents use capital to gain from any system, from the 11-plus to catchment areas\nInequality outside school: poverty and housing are not changed by school policy\nBernstein wrote that education can't make up for society\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Evaluate the view that comprehensive education has reduced social inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Aims in 1965: end selection and mix classes\nFunctionalist view: solidarity, although Ford found little mixing because of streaming\nMarxist view: it hides inequality and makes failure look like the pupil's fault\nClass gap narrowed slightly in some studies\nCatchment areas\nGrammar schools remain in some areas\nCompare with marketisation\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Assess the view that the privatisation of education mainly benefits business.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Building contracts, chains of academies, exams and software\nBall on the education services industry\nSenior officials moving to private firms\nGlobal firms\nCola-isation: Molnar, Beder\nHall on the long march of neoliberalism\nNew Right defence: efficiency and choice\nSome schools improved by sponsors\nState still sets the framework\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the impact of government policies on social class differences in achievement.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Tripartite system\nComprehensives\n1988 and marketisation\nNew Labour's mix\nCoalition and later governments: academies, free schools, cuts and the Pupil Premium\nMarxist, New Right and social democratic views\nMiddle-class capital\nExternal inequality\nConclusion comparing periods\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "In what ways have educational policies since 1988 increased competition between schools?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "1988 Act: league tables, open enrolment, formula funding, Ofsted\nSpecialist schools\nAcademies and free schools\nMarketing by schools\nEffect: schools chase pupils and results\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways did New Labour try to reduce inequality in education?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sure Start\nEducation Action Zones, Excellence in Cities\nEMA\nAimhigher\nCity Academies in deprived areas\nLinked to barriers of money and aspiration\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways has ideology shaped educational policy?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Social democratic: comprehensives, equality\nNeoliberal: market, choice\nNeoconservative: national curriculum, tradition\nNew Labour third way\nExamples since 1988\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that academies and free schools have raised standards.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Freedom, choice\nSome strong results\nAgainst: mixed evidence, Allen on Sweden\nSelection, exclusions\nLoss of local control\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess New Right views of educational policy.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Chubb and Moe\nChoice, league tables\nStandards\nAgainst: Gewirtz, Ball: middle-class gain\nMarxist\nFeminists\nContradiction with national curriculum\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that educational policies since 1988 have increased social inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Marketisation: Gewirtz, Bartlett, league tables\nTuition fees, EMA cut\nAgainst: Sure Start, Pupil Premium, girls' gains, university growth\nFactors outside policy\nTheories\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "RB.1": {
+  "name": "Religion: Definitions and Role",
+  "questions": [
+   {
+    "q": "Outline two features of civil religion in the USA.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "National symbols (1), such as the flag and the pledge of allegiance (1)\nBelief in \"the American way of life\" (1), which unites people of different faiths (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which religion may oppress women.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Places (1), as women may be seated apart or kept from some areas (1)\nReligious laws (1), such as rules on divorce or dress that favour men (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Assess the usefulness of Weber's ideas in understanding religion and social change.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Protestant ethic: calling, predestination, asceticism\nOther factors were needed\nComparison with Hinduism and Confucianism\nKautsky: capitalism came first\nTawney: technology\nCalvinists were shut out of politics\nTheodicies and types of organisation\nCompared with Marx\nConclusion\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate sociological explanations of sects and new religious movements.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Typologies: Troeltsch, Niebuhr, Wallis, Stark and Bainbridge\nGrowth: marginality, relative deprivation, social change\nDynamics: Niebuhr, Stark and Bainbridge's cycle, Wilson on conversionist and adventist\nCriticism of Wallis\nBarker\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate feminist views of the role of religion.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Patriarchy: organisations, places, texts, laws\nArmstrong: early religions had goddesses\nEl Saadawi\nDe Beauvoir\nWoodhead: religious feminism, hijab\nPentecostal gender paradox: Brusco\nCriticism: Muslim women's own accounts\nChanges: women bishops since 2014 law\nFunctionalist view\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline two differences between a church and a denomination.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "A church may claim to be the only true way (1), while a denomination accepts others (1)\nA church is often tied to the state (1), while a denomination is separate from it (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two features of a cult.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loosely organised (1), with few rules for members (1)\nFocus on the individual (1), such as personal success or healing (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which religion may bring about social change.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It gives leaders and a meeting place (1), such as Black churches in the USA (1)\nIt gives moral arguments (1), such as equality before God (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two Marxist criticisms of religion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It dulls the pain of exploitation (1), like a drug (1)\nIt makes inequality seem God-given (1), so people accept their place (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three functions of religion for individuals.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Meaning (1), as it explains suffering (1)\nComfort (1), as rituals help at a funeral (1)\nBelonging (1), as members share beliefs (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "In what ways do sects differ from other religious institutions?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Size and membership\nCommitment and rules\nLeader: charismatic\nView of world: rejecting\nClaim to truth\nCompare with church, denomination and cult\nExample: Jehovah's Witnesses or the People's Temple\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways may religion act as a force for change?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Weber, Calvinism\nCivil rights, King\nLiberation theology, Maduro\nIran 1979\nArguments and organisation\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways may religion support patriarchy?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Texts and rules\nExclusion from posts\nControl of dress and sexuality\nDe Beauvoir, El Saadawi, Armstrong\nAlso notes of change\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that religion is a negative force in society.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Marxist: opium\nFeminist: patriarchy\nConflict and terror\nAgainst: functionalist\nComfort\nCharity\nCivil rights\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that religion brings people together.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Durkheim, Parsons, Bellah\nMinority communities\nAgainst: conflict, Huntington\nSecular ties\nMarxist: false unity\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess Marxist views of religion.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Marx, Lenin\nRuling-class ideology\nAlthusser\nAgainst: Weber, Bloch, Maduro\nFunctionalist\nReligion declines yet capitalism stays\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that new religious movements appeal to people on the margins of society.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Weber: theodicy of disprivilege\nGlock and Stark\nAgainst: Wallis: world-affirming attract the successful\nHeelas\nBarker on Moonies: young and middle class\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that religion causes social change.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Weber\nBloch\nLiberation theology\nCivil rights\nNew Christian Right\nAgainst: Marx, functionalist, feminist\nEconomic causes\nConclusion: dual character\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that the main role of religion is to control people.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Marxist, feminist\nSocial control by norms\nAgainst: functionalist support\nWeber\nIndividual choice of faith\nPostmodern\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Assess the view that religious organisations can be clearly divided into churches, denominations, sects and cults.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Troeltsch, Niebuhr\nWallis: claim to truth\nAgainst: types overlap and change\nWestern, Christian basis\n\"Cult\" is a loaded term\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   }
+  ]
+ },
+ "RB.2": {
+  "name": "Religion: Patterns and Trends",
+  "questions": [
+   {
+    "q": "Outline two ways of measuring religious participation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Counting attendance (1), such as people at Sunday services (1)\nAsking about affiliation (1), such as the census question (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two features of fundamentalism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "A sacred text is seen as without error (1), so it can't be questioned (1)\n\"Us and them\" thinking (1), as outsiders are seen as a threat (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why young people may be less religious.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Religion is seen as boring or out of step (1), for example on sexuality (1)\nFewer are taught religion at home (1), as parents are less religious (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which religious organisations may limit women.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Leadership (1), as some posts are closed to them (1)\nRules (1), such as those on dress or divorce (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons for the growth of Pentecostalism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It offers hope and support to the poor (1), especially in fast-growing cities (1)\nIts worship is lively and personal (1), so people feel involved (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three social factors that may affect a person's religiosity.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Age (1), as older people attend more (1)\nGender (1), as women are more likely to pray (1)\nEthnicity (1), as minority groups may use religion for support (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "In what ways is social class linked with religion?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Middle class in the established church\nMethodism and Catholicism in the working class in the past\nSects and deprivation, Weber\nWorld-affirming and New Age: middle class\nAhern and Davie on inner-city belief without belonging\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways is ethnicity linked with religion?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Higher levels among South Asian, Black African and Caribbean groups\nCultural defence and transition, Bruce, Pryce\nModood\nRacism, Bird\nDifferences by generation\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways does religion vary between more and less developed countries?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Norris and Inglehart: security\nGrowth in Africa and Latin America, Pentecostalism\nDecline in Europe\nUSA as exception\nPopulation\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways has migration affected religion in Britain?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "New faiths and places of worship\nPentecostal and Polish Catholic churches grow\nDiversity\nCultural defence\nTension and Islamophobia\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that religion is more important to ethnic minority groups than to the majority.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Statistics\nCultural defence, transition\nModood\nAgainst: age profile, class\nDecline by generation\nMajority may be \"Christian\" in identity\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that young people are not interested in religion.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Voas and Crockett\nAttendance\nAgainst: young Muslims\nLynch, new forms\nSpirituality\nPentecostal churches\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that men and women have different reasons for being religious.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Socialisation, roles, deprivation\nNew Age\nAgainst: same needs, meaning\nChange\nIntersection\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that religion is a cause of conflict in the modern world.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Huntington\nExamples\nAgainst: Jackson: Western view of Islam\nPolitics, land\nReligion as peace-maker\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that religion is growing across the world.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Africa, Asia, birth rates, Berger's change of mind\nAgainst: Europe, no religion\nNorris and Inglehart\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that social class is the most important influence on religious belief and practice.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Weber, Marx\nSects, church\nNew Age\nAgainst: gender, ethnicity, age, global location\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that patterns of religious belief are shaped mainly by economic insecurity.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Norris and Inglehart: existential security\nSects\nUSA inequality\nAgainst: Vasquez\nPositive appeal of religion\nSocialisation\nIdentity\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that religion remains a strong source of identity for many groups.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Jacobson, Modood\nCultural defence\nWoodhead on veil\nNationalism in India, Nanda\nAgainst: secularisation\nConsumer identity\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate feminist explanations of gender differences in religion.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Patriarchy: Armstrong, de Beauvoir\nStained-glass ceiling\nWoodhead: religious feminism\nAgainst: Hakim-like preference\nFunctionalist\nEthnicity, Black feminist\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Assess the view that older people are more religious because of their age.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Ageing effect: death, isolation, family\nAgainst: generational effect, Voas and Crockett\nPeriod effect\nEthnicity and migration\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   }
+  ]
+ },
+ "RB.3": {
+  "name": "Religion: The Secularisation Debate",
+  "questions": [
+   {
+    "q": "Outline three reasons for the decline in church attendance in the UK.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Rationalisation (1): people look for scientific explanations (1)\nSocial differentiation (1): the state has taken over schools and welfare (1)\nDiversity (1): with so many beliefs, none seems certainly true (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Evaluate the view that religious pluralism leads to religious growth.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Stark and Bainbridge: compensators, cycle, historical variation, supply\nNorris and Inglehart: against, as Catholic countries with a near monopoly are religious\nBruce: diversity weakens faith\nUS attendance claims exaggerated: Hadaway\nState regulation\nBeckford\nExistential security as an alternative\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline two examples of secularisation in everyday life.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Shops open on Sundays (1), as it is no longer a holy day for most (1)\nMost weddings are not religious (1), and take place in hotels or register offices (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two features of the holistic milieu.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Practices such as yoga or healing (1), which aim at the whole person (1)\nA focus on inner experience (1) and not on rules from a church (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of religious market theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bruce says that diversity weakens faith (1), as each religion makes others seem less certain (1)\nSome countries with one main church are very religious (1), such as Catholic countries in Latin America (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two examples of religion in public life in the UK today.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bishops sit in the House of Lords (1), so they can vote on laws (1)\nFaith schools (1) are paid for by the state (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which science may weaken religion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It explains natural events (1), such as disease or storms (1)\nIt gives practical solutions (1), so people turn to doctors and not only to prayer (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "In what ways has the decline in church attendance been explained?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rationalisation, Weber\nBruce: technology\nDifferentiation, Parsons\nDecline of community, Wilson\nDiversity, Berger\nGender change, Brown\nGenerations, Voas\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways may people \"believe without belonging\"?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Davie\nSurveys of belief against attendance\nRites of passage\nVicarious religion, national events\nCritics: Voas and Crockett: both decline\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways does religion adapt to survive?",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Internal secularisation, Herberg\nModern worship, online services\nConsumer choice, spiritual shopping\nWomen priests\nPolitical campaigns\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Assess the view that church attendance is the best measure of secularisation.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Clear, long-term\nAgainst: private belief, other faiths, past pressure, double counting\nNeed belief and institutions\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that religion has been replaced by spirituality.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Heelas and Woodhead\nGrowth of holistic milieu\nAgainst: Bruce, small and weak\nAge and gender\nMany combine both\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that religious belief has become a matter of personal choice.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Davie, Hervieu-Léger, Lyon\nSpiritual shopping\nAgainst: family, ethnic and community ties\nFundamentalism\nBruce\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the view that science has caused the decline of religion.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Weber, Bruce\nAgainst: many believe both\nIndustrial and social change\nTschannen\nGould on separate areas\nPluralism\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess postmodern views of religion.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Lyon, Bauman, Lyotard\nChoice, media, loss of metanarratives\nAgainst: Bruce\nFundamentalism\nPower and inequality\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that religion has declined in importance.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Attendance, affiliation, institutions\nWilson, Bruce\nAgainst: Davie, Heelas, Stark\nMinority faiths\nGlobal growth\nDefinitions\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that competition between religions keeps them strong.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Stark and Bainbridge, Finke\nUSA\nAgainst: Bruce, Norris and Inglehart\nEurope\nMinority faiths\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that sociologists cannot agree on whether secularisation is happening.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Definitions\nMeasures\nTime period\nPlaces\nTheories: Weberian, functionalist, postmodern, market\nEvidence for each\nCommon ground\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline two rites of passage that may be religious.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Weddings (1), which may be held in a church or temple (1)\nFunerals (1), which may be led by a religious leader (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Assess the view that religion still influences social policy in Britain.",
+    "marks": 20,
+    "command": "Assess",
+    "markScheme": "Bishops, faith schools, collective worship, food banks\nAgainst: laws on marriage, abortion, Sunday trading\nDisengagement\nPressure group among many\nJudgement\n\nLevel 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   }
+  ]
  }
 };
 

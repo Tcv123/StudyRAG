@@ -48,6 +48,8 @@ This is the second key question of the Media option: **what effect do the media 
 
 *Is the idea out of date?* **McRobbie and Thornton** say that there are now many media and many views, so panics come and go quickly. Folk devils can answer back online. **Left realists** add that some fears, such as fear of crime in poor areas, are **reasonable**.
 
+**Why do panics start?** **Hall** and others (1978) said that a panic over "mugging" drew attention away from an economic crisis. **Interactionists** look instead at how news is made and at the need for a good story.
+
 ## Which theory is best?
 
 | Kind of theory | Strength | Weakness |

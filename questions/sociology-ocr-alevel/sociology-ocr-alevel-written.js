@@ -1095,6 +1095,708 @@ const SOCIOLOGY_OCR_ALEVEL_WRITTEN = {
     "marks_scheme": "Level 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
    }
   ]
+ },
+ "CD.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why victims may not report a crime to the police.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• They may think that it is too trivial, so it is not worth their time\n• They may fear revenge from the offender, for example in domestic abuse",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two types of white-collar or corporate crime.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Financial crime, such as tax evasion or false accounting\n• Crimes against employees, such as breaking health and safety laws",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two examples of global crime.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trafficking of people, for example for sex work or cheap labour\n• Cybercrime, such as online fraud aimed at victims in other countries",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two types of primary green crime.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crimes of air pollution, such as burning fossil fuels, which add to climate change\n• Crimes of deforestation, such as illegal logging in the Amazon",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two reasons why working-class crime appears higher than middle-class crime.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Real difference: strain, marginalisation and poverty cause more street crime\n• Constructed: Chambliss's \"saints\" and \"roughnecks\" shows how middle-class boys escaped labels\n• White-collar crime is hidden",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two strengths and limitations of victim surveys as a measure of crime.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Strength: they uncover unreported crime and use the same questions each year, so trends are reliable\n• Limitation: they leave out crimes without a clear victim, such as drug use, and crimes against business\n• People may forget or not wish to say",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which green crime is linked to globalisation.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• One world: pollution crosses borders, as with Chernobyl or carbon emissions\n• Beck's global risk society\n• One economy: firms move dirty work to places with weak laws\n• Workers and local people in poorer countries suffer most",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways are crime and deviance socially constructed?",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Relative to time: suicide and homosexuality were once crimes in England\n• Relative to place: alcohol is banned in some countries\n• Relative to who does it: Becker, no act is deviant in itself\n• Newburn: law is made by people with power\n• Examples applied to each",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Evaluate the view that globalisation has increased crime.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Held on interconnectedness\n• Castells on the global criminal economy\n• Taylor on inequality\n• Rothe and Friedrichs on the IMF and World Bank\n• Hobbs and Dunningham: glocal\n• Glenny: McMafia\n• Green crime and Beck's risk society\n• Policing across borders and surveillance\n• Against: most crime is local, hard to measure, transnational crime is not new\n• Conclusion",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that official statistics give a false picture of crime.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Under-reporting and under-recording, dark figure\n• Police practice, selective enforcement\n• Marxist, feminist and interactionist critiques\n• Ethnicity and stop and search\n• For statistics: trends, serious crime is well recorded\n• Left realists: real patterns\n• Victim surveys and self-report\n• Conclusion: use several sources",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "CD.2": {
+  "green": [
+   {
+    "q": "Outline two functions of crime, according to functionalists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Boundary maintenance: punishing offenders unites people and reminds them of the rules\n• Adaptation and change: new ideas may start as deviance, which helps society to develop",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ways in which people may respond to strain, according to Merton.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Innovation: they accept the goal of money but use illegal means, such as theft\n• Retreatism: they reject both the goal and the means and drop out, as some drug users do",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two effects of labelling a person as criminal.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• It may become their master status, so that people see them only as a criminal\n• They may be rejected by employers, which pushes them towards a deviant career",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two causes of crime, according to right realists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poor socialisation, especially in families without a father\n• Rational choice, when the likely rewards of crime are greater than the risk of being caught",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two differences between left and right realist explanations of crime.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Causes: left realists stress inequality, through relative deprivation and marginalisation\n• Right realists stress biology, poor socialisation and choice\n• Solutions: left realists want more equal opportunities and democratic policing\n• Right realists want target hardening and zero tolerance\n• Both agree that crime is a real problem for poor areas",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which functionalists see crime as normal.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Not everyone is socialised equally well: in modern society there are many subcultures with different values\n• So some deviance is certain\n• It performs functions: it unites people against the offender and warns society of problems\n• A. K. Cohen said that truancy may show a fault in schools",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which neo-Marxists differ from traditional Marxists on crime.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Free will: Taylor, Walton and Young reject determinism and see some crime as a conscious choice to resist\n• Traditional Marxists say that workers are driven to crime by poverty\n• Meaning and labelling: neo-Marxists take in societal reaction\n• Critics say that they romanticise offenders as Robin Hoods",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two explanations of why men commit more crime than women.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Masculinity: Messerschmidt says that crime is a resource for \"doing gender\"\n• Men without power at work or school may use violence\n• Winlow links this to the loss of industrial jobs\n• Socialisation and control: boys are socialised to be tough and are allowed out more\n• This gives them more chances to offend\n• Critics say that not all men use crime in this way",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Evaluate the usefulness of labelling theory in understanding crime and deviance.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Becker: deviance is in the eye of the beholder, and moral entrepreneurs\n• Cicourel: typifications and negotiation of justice\n• Lemert: primary and secondary deviance\n• Young's hippies\n• S. Cohen: folk devils and amplification\n• Braithwaite: shaming\n• Policy: decriminalise and avoid naming\n• Strengths: law is not neutral, statistics are constructed\n• Criticism: deterministic, ignores first deviance, offender seen as victim, fails to explain the source of power (Marxists)\n• Realists: ignores real victims\n• Conclusion",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the usefulness of Marxist theories in understanding crime and deviance.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Criminogenic capitalism: Gordon\n• Law: Chambliss, Snider\n• Selective enforcement: Reiman\n• Ideological functions: Pearce\n• Neo-Marxism: Taylor, Walton and Young's fully social theory\n• Hall on mugging\n• Corporate crime: Carson, Slapper and Tombs\n• Criticism: too deterministic, ignores gender and ethnicity\n• Japan and Switzerland have low crime\n• Left realists: ignores working-class victims\n• Functionalist and right realist alternatives\n• Conclusion",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "CD.3": {
+  "green": [
+   {
+    "q": "Outline two examples of situational crime prevention.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Target hardening, such as locks and alarms, which make crime harder\n• Surveillance, such as CCTV, which raises the risk of being caught",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two aims of punishment.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deterrence: punishing a person puts them and others off crime\n• Rehabilitation: helping offenders to change through education or treatment",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of zero tolerance policing.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• It can lead to harassment of minority groups (1), which damages trust (1)\n• It may only move disorder to another area (1), so the cause is not dealt with (1)",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two problems with using prison as a punishment.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• High reoffending (1), as contacts with other criminals teach new skills (1)\n• Loss of job and family ties (1), which makes it harder to go straight (1)",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two sociological views of the purpose of punishment.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Functionalist: Durkheim says that it expresses shared values\n• Retributive justice in traditional society and restitutive justice in modern society\n• Marxist: Rusche and Kirchheimer say that the form of punishment reflects the economy\n• Prison and the factory share discipline and a fixed time\n• Durkheim was wrong that traditional societies were always more severe",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which surveillance has changed in recent years.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Technology: Haggerty and Ericson write of surveillant assemblages that join data, such as CCTV and face recognition\n• Prediction: Feeley and Simon say that risk groups are managed, not reformed\n• Lyon calls this social sorting\n• It can become a self-fulfilling prophecy",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two functions of prison in modern society.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Control and reform of offenders: rehabilitation programmes and skills\n• But high reoffending suggests limited success\n• Ideology: Reiman says that prisons full of the poor hide crimes of the rich\n• Marxists see it as part of the repressive state apparatus",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways would left-wing sociologists try to reduce crime?",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Left realists: fair pay, jobs, housing, community policing, Lea and Young\n• Social prevention: Perry pre-school\n• Marxist: change the economic system and enforce laws on corporate crime\n• Restorative justice\n• Each linked to a cause",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Assess the role of prisons and punishment in controlling crime.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Aims: deterrence, incapacitation, rehabilitation, retribution\n• Right realists: prison works\n• Durkheim: solidarity\n• Marxists: Thompson, Rusche and Kirchheimer, Melossi and Pavarini\n• Foucault: sovereign and disciplinary power\n• Evidence: reoffending rates are high, around half of those on short sentences\n• Garland on mass incarceration\n• Alternatives: community sentences, and Cohen on net widening\n• Restorative justice\n• Labelling: prison as a school for crime\n• Conclusion",
+    "marks_scheme": "Level 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the usefulness of different approaches to crime prevention.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Situational: Clarke, Felson, displacement types, Chaiken\n• Environmental: Wilson and Kelling, zero tolerance, New York doubts\n• Social and community: Perry project\n• Realist policy links\n• Missing: Whyte says that agendas ignore crimes of the powerful\n• Surveillance\n• Marxist and labelling views\n• Conclusion that weighs short-term and long-term effects",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "ED.1": {
+  "green": [
+   {
+    "q": "Outline two functions that education performs for society, according to functionalists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Social solidarity: teaching a shared culture and history makes pupils feel part of one community\n• Role allocation: exams sift pupils so that the most able reach the most important jobs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ways in which school may mirror the world of work, according to Marxists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hierarchy: pupils obey teachers as workers obey managers, so they get used to taking orders\n• External rewards: pupils work for grades as workers work for wages, not for enjoyment of the task",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of the functionalist view of education.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Education may not be meritocratic, since pupils from poorer homes do worse even when they are equally able\n• The values that schools pass on may be those of the ruling class, not values that everyone shares",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ideas that the New Right have about education.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Schools should compete for pupils, because competition makes them respond to parents\n• The state is an inefficient provider, because it offers the same service whatever people need",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two ways in which education may prepare young people for work.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Skills: Durkheim says that modern industry has a complex division of labour, so school teaches the specialist knowledge that each job needs\n• Role allocation then matches people to jobs through exams, as Davis and Moore argue\n• Attitudes: Bowles and Gintis say that pupils learn punctuality and obedience through the hidden curriculum\n• This corresponds to work under capitalism, where most people have little control over what they do\n• Willis shows that pupils may also prepare themselves, since the lads' counter-culture resembled shop-floor culture",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two differences between functionalist and New Right views of education.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• The state: functionalists accept that the state can run schools for the good of all\n• The New Right say that state schools are inefficient because they do not have to answer to parents\n• The solution: functionalists focus on what education already does well, such as creating solidarity\n• The New Right want change, with parents as consumers in a market, as in Chubb and Moe's vouchers",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two functions of education, according to Durkheim.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Social solidarity: a complex society needs people to cooperate with others who are neither family nor friends\n• Shared history and rules bind them into one community\n• School is society in miniature\n• Specialist skills: the division of labour means that each product needs many workers with different knowledge\n• Families can't teach all of this, so school does",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which Willis's study adds to our understanding of education.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• It shows that pupils are active: the lads chose to reject school and saw through the promise of meritocracy\n• This challenges the simple brainwashing view of Bowles and Gintis\n• It explains how inequality is reproduced: the lads valued manual work and masculinity, so they were ready for low-skilled jobs\n• Their own culture, not only teachers, led them there",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Assess the view that the main function of the education system is to benefit society as a whole.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Durkheim: solidarity and specialist skills\n• Parsons: a bridge between family and society, based on universalistic standards\n• Davis and Moore: role allocation through a sifting process\n• Tumin's criticism that the argument is circular\n• Evidence of unequal achievement by class and ethnicity challenges meritocracy\n• Althusser: education reproduces and legitimises inequality\n• Bowles and Gintis: correspondence and the myth of meritocracy\n• Willis: pupils resist but still end up in working-class jobs\n• The New Right agree about shared values but say that the state fails its consumers\n• Feminists say that schools have reproduced patriarchy\n• Conclusion: education does teach skills and shared rules, but the benefits are not shared equally",
+    "marks_scheme": "Level 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Assess the usefulness of Marxist views in understanding the role of education.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Althusser: repressive and ideological state apparatuses\n• Bowles and Gintis: their study of 237 students, the correspondence principle and the giant myth-making machine\n• Willis: the lads and partial penetration of ideology\n• Cohen on youth training\n• Strength: they explain why inequality continues across generations\n• Postmodernists say that work is now more varied, so the link is out of date\n• Morrow and Torres say that they take a class-first approach and ignore gender and ethnicity\n• Functionalists say that education does reward talent\n• Marxists disagree with each other about how far pupils are free\n• Conclusion: useful for explaining class inequality, but not the whole picture",
+    "marks_scheme": "Level 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   }
+  ]
+ },
+ "ED.2": {
+  "green": [
+   {
+    "q": "Outline two material factors that may affect the achievement of working-class pupils.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poor housing: overcrowding leaves no quiet place to study\n• Diet and health: poor nutrition can weaken the immune system, so pupils miss school",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two cultural factors that may affect the achievement of working-class pupils.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Language: pupils who use the restricted code may struggle with textbooks and exams, which use the elaborated code\n• Parents' attitudes: some parents may place less value on education, so they give less encouragement",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two reasons why girls' achievement has improved, apart from factors inside school.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Changes in work: laws on equal pay and more jobs for women give girls a reason to gain qualifications\n• The impact of feminism: girls now see women in professional roles and have higher ambitions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ways in which teachers may label pupils.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• By appearance and speech: a pupil with a middle-class accent may be seen as bright\n• By home background: a pupil from a poor area may be expected to do badly",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two cultural factors that may lead to social class differences in achievement.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Language: Bernstein says that the elaborated code is used by teachers and exams\n• Middle-class pupils are at home with it, while working-class pupils may feel excluded and be less successful\n• Troyna and Williams reply that the problem is the school's attitude to language\n• Cultural capital: Bourdieu says that middle-class children gain the tastes and knowledge that the school rewards\n• Sullivan found that reading complex fiction went with greater cultural knowledge and better GCSEs",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two reasons for ethnic differences in educational achievement, apart from factors inside school.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Material: pupils from some minority groups are more likely to be in low-income homes with poor housing\n• Yet Indian and Chinese pupils on free school meals do well, so it is not only material\n• Family culture: Lupton links Asian families' respect for adults with good behaviour at school\n• Some writers have blamed family structure for the results of Black Caribbean boys\n• Keddie sees this as victim-blaming and points to ethnocentric schools",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two factors within schools that may lead to ethnic differences in achievement.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Teachers' racialised expectations: Gillborn and Youdell found that Black pupils were disciplined more quickly\n• This leads to conflict, exclusion and lower sets\n• The ethnocentric curriculum: Coard argued that ignoring Black history lowers self-esteem\n• Stone replies that Black children do not in fact have low self-esteem",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two external reasons why gender differences in achievement have changed since the 1980s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Changing work: more service jobs and equal pay laws give girls a reason to work hard\n• Boys saw traditional jobs disappear\n• Changing families and feminism: more women are breadwinners\n• Sharpe found that girls' priorities moved from marriage to careers",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Evaluate the view that cultural deprivation is the main cause of social class differences in achievement.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Language: Bereiter and Engelmann, Bernstein\n• Parents' education: Douglas, Feinstein\n• Subculture: Sugarman, Hyman\n• Compensatory education such as Head Start and Sure Start\n• Keddie: a victim-blaming myth\n• Blackstone and Mortimore: long hours, not lack of interest\n• Material factors: housing, diet, Howard, hidden costs\n• Bourdieu links cultural, economic and educational capital\n• Internal factors: labelling, streaming, subcultures\n• Conclusion: cultural and material factors work together and shape how schools treat pupils",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that racism in schools is the main cause of ethnic differences in achievement.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Teacher racism: Gillborn and Youdell, Wright, Mirza\n• Institutional racism: critical race theory, Gillborn on assessment and access to opportunities\n• Ethnocentric curriculum: Coard, Ball, Troyna and Williams\n• Pupil responses: Fuller, Mac an Ghaill\n• Sewell: most boys were conformists, and outside factors matter more\n• High results of Chinese and Indian pupils\n• Gillborn: the \"model minority\" idea hides racism\n• External: poverty and family support\n• Conclusion weighing internal and external",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "ED.3": {
+  "green": [
+   {
+    "q": "Outline two policies that have increased competition between schools.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• League tables: results are published, so parents can compare schools\n• Formula funding: money follows pupils, so schools have to attract them",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two policies that have aimed to reduce inequality in education.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pupil Premium: schools get extra money for each disadvantaged pupil\n• Education Maintenance Allowance: payments to low-income students helped them to stay on after 16",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two examples of privatisation in education.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Private companies run school inspections, supply teaching or exams for profit\n• Some academies are run by trusts that buy services from businesses",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline three policies that were part of the 1988 Education Reform Act.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• The national curriculum (1), so that all state pupils study the same core subjects (1)\n• Formula funding (1), so that money follows pupils (1)\n• Open enrolment (1), so that popular schools can take more pupils (1)",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 6."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two ways in which globalisation has affected educational policy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• International comparison: PISA scores lead governments to copy others, such as Nordic free schools and East Asian maths teaching\n• This assumes that methods can move between cultures\n• Global companies: firms such as Pearson sell exams, software and textbooks across the world\n• Policy is exported too, as UK firms run services abroad\n• Buckingham and Scanlon noted that the UK's leading educational software firms were owned by global companies",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two effects of policies on gender or ethnic inequality in education.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gender: the 11-plus set a higher pass mark for girls in many areas, but since the 1970s policies such as GIST and the national curriculum have opened up subjects\n• Ethnicity: assimilation in the 1960s focused on language and ignored racism\n• Multicultural education tried to value all cultures, but Stone and others called it tokenism",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which marketisation may reproduce social class inequality.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• School choice: Gewirtz's types of parent show that economic and cultural capital decide real choice\n• Selection by schools: league tables and funding lead to cream-skimming\n• Working-class pupils end up in underfunded schools\n• Ball calls this the myth of parentocracy",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two arguments for and against the privatisation of education.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• For: the New Right say that profit makes firms efficient and responsive to parents\n• Schools can buy expert services\n• Against: money leaves education as profit\n• Ball warns that schools become commodities\n• Molnar notes that brands target schools because they carry goodwill",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Evaluate the view that marketisation has increased social class inequality in education.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• 1988 Act: league tables, open enrolment, formula funding\n• Bartlett: cream-skimming and silt-shifting\n• Gewirtz's three types of parent\n• Ball: the myth of parentocracy\n• Gillborn and Youdell: triage\n• New Right defence: Chubb and Moe, rising results\n• New Labour: Education Action Zones, EMA, but Benn's paradox\n• Coalition: academies and free schools\n• Inequality existed before 1988 under the tripartite system\n• Conclusion on whether it caused or continued inequality",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that government policies have created greater equality of opportunity in education.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• 1944: free secondary schooling, but class division\n• Comprehensives: some gain in access, but streaming and local intake\n• Compensatory policies: EPAs, Sure Start, EAZs, EMA, Pupil Premium\n• Gender: Sex Discrimination Act, GIST\n• Ethnicity: assimilation, multicultural education, social inclusion\n• Marketisation works against them\n• Private schools have been left untouched\n• Bourdieu: middle-class capital survives reform\n• Whitty: policies can't make up for inequality outside school\n• Conclusion separating equal access from equal outcome",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "RB.1": {
+  "green": [
+   {
+    "q": "Outline two functions of religion, according to functionalists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Social solidarity: shared rituals bind people together and remind them of their values\n• Help with stress: religion gives comfort at times such as birth, marriage and death",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two features of a sect.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• It is small and expects strong commitment from its members\n• It claims to have the only truth and may be hostile to wider society",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two types of new religious movement, according to Wallis.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• World-rejecting (1), such as the Moonies, who cut contact with society (1)\n• World-affirming (1), such as Scientology, which offers success in this world (1)",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of functionalist views of religion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• They ignore religious conflict (1), such as that between Protestants and Catholics (1)\n• They ignore inequality (1), as religion can support patriarchy (1)",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two ways in which religion may act as a conservative force.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Beliefs: many religions support traditional values on marriage and gender\n• Feminists say that this keeps patriarchy in place\n• Functions: Durkheim says that rituals maintain solidarity\n• Marxists say that it does this for the ruling class, by promising a reward after death\n• Weber's work shows that it may also bring change",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two differences between churches and sects.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Relationship with society: churches accept the wider world and are often linked to the state\n• Sects are hostile\n• Membership: churches are open to all and place few demands\n• Sects are exclusive and need commitment, often with a charismatic leader\n• Bruce adds that churches once claimed a monopoly of truth",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two ways in which religion may support capitalism, according to Marxists.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ideology: it hides exploitation and makes inequality seem God-given\n• Lenin called it \"spiritual gin\"\n• Alienation: it dulls the pain of exploitation, as opium does\n• So workers do not seek the real cause\n• Critics say that it does not work on everyone, as Abercrombie argued of peasants",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways do sociologists define religion?",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Substantive: belief in God or the supernatural, Weber\n• Exclusive\n• Functional: what it does, Durkheim, Yinger\n• Inclusive\n• Social constructionist: how people themselves use the word, Aldridge\n• Example of a group that fits one and not another",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Assess the view that religion mainly prevents social change.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Conservative: functionalism, Marxism, feminism\n• Change: Weber on Calvinism, and comparison with China and India\n• American civil rights and the New Christian Right (Bruce)\n• Marxists: Engels, Bloch, liberation theology (Maduro, Löwy)\n• Millenarian movements (Worsley)\n• Gramsci and Billings on hegemony\n• Conclusion: depends on beliefs, organisation and social setting",
+    "marks_scheme": "Level 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate functionalist views of the role of religion.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Durkheim: sacred, collective conscience\n• Malinowski\n• Parsons\n• Bellah\n• Criticism: conflict between and within religions, secular society, evidence on Arunta\n• Marxist, feminist, Weberian\n• Conclusion",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "RB.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why women may be more religious than men.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Socialisation: women are taught to be caring and obedient, which religion also values\n• Social position: women may turn to religion for support because they are more likely to be poor or to have a caring role",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two reasons why older people may be more religious.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• They may think more about death and seek comfort\n• They grew up when religion was a normal part of school and family life",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two reasons why religion may be important to migrants.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• It gives support and contacts in a new place\n• It keeps alive the language and culture of home",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ways in which religious belief varies across the world.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• It is growing in much of Africa\n• It is falling in much of Western Europe",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two reasons for religious diversity by ethnic group in Britain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cultural defence: Bruce says that religion protects identity in a hostile society\n• Bird notes that it can be a way to cope with racism\n• Cultural transition: Will Herberg says that religion eases the move to a new culture\n• Pryce's study of Pentecostalism in Bristol shows this\n• Also, many migrants come from countries with a stronger religious culture",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two effects of globalisation on religious belief and practice.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Growth and change: Nanda shows how Hinduism in India has been linked with the success of a new middle class\n• Lehmann shows how Pentecostalism spreads by using local beliefs\n• Conflict: fundamentalism is a reaction to rapid change, as Castells says of \"resistant identity\"",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain two reasons for gender differences in religious belief and practice.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Risk: Miller and Hoffman say that women are more averse to risk and so avoid the risk of not believing\n• Socialisation and roles: women care for children and the sick, so they face birth and death more closely\n• Paid work: Brown says that women have been leaving church since the 1960s",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways is age linked with religious belief and practice?",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Older people attend more\n• Ageing effect, Heelas\n• Generational effect, Voas and Crockett\n• Period effect\n• Socialisation: Sunday school decline\n• Exceptions: young Muslims, Pentecostal churches",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Evaluate the view that women are more religious than men because of socialisation.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Miller and Hoffman\n• Roles: Davie, Greeley\n• Compensators: Glock and Stark\n• New Age, Bruce\n• Against: change, Brown\n• Patriarchal limits\n• Class and ethnicity\n• Men more active in some faiths\n• Conclusion",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that religious fundamentalism is a reaction to globalisation.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Giddens, Bauman, Castells\n• Bruce: monotheism and threat\n• Cultural defence\n• Against: political and economic causes, colonial history\n• Haynes\n• Huntington critique\n• Not all reaction is violent\n• Conclusion",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "RB.3": {
+  "green": [
+   {
+    "q": "Outline two pieces of evidence for secularisation in Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Church attendance has fallen to a small minority of adults\n• Fewer people have a religious wedding or baptise their children",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two reasons why church attendance figures may be unreliable.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Churches may count in different ways\n• People may say in surveys that they attend more than they do",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two explanations of secularisation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rationalisation, as science explains events once put down to God\n• Social diversity, as no one religion seems certain when there are many",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two arguments against the view that religion is declining.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• People may believe without attending\n• New forms, such as yoga and meditation, are growing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for explaining it. Total 4."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain two ways in which postmodern society may have changed religion.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Choice: people shop for beliefs, as Hervieu-Léger says\n• Pilgrims and converts\n• Media and disembedding: Lyon describes religion online and \"televangelists\"\n• Helland compares religion online with online religion\n• Bruce replies that picking and choosing shows weak faith",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways has religion lost its influence on social institutions?",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• State: laws on marriage and abortion no longer follow church teaching\n• Education, health and welfare moved to state (disengagement, differentiation)\n• Media and Sundays\n• But bishops in the Lords, faith schools",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways may religious belief be measured?",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Surveys on belief in God\n• Attendance\n• Affiliation in the census\n• Importance in daily life\n• Rites of passage\n• Problems of meaning and honesty\n• Example of each",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "In what ways has religion changed and not simply declined?",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Davie: believing without belonging, choice\n• Hervieu-Léger: pilgrims and converts\n• Lyon: online and consumer\n• Heelas and Woodhead: spirituality\n• New movements",
+    "marks_scheme": "Level 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 6, AO2 4. Evaluation is not needed."
+   }
+  ],
+  "red": [
+   {
+    "q": "Assess the view that religion is declining in importance in modern society.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Evidence: attendance, belief, institutions (Wilson, Bruce)\n• Explanations: Weber's rationalisation, Parsons on structural differentiation, Berger on diversity\n• Against: Davie, Hervieu-Léger's spiritual shoppers, Lyon's Jesus in Disneyland\n• Kendal\n• Market theory: Stark and Bainbridge\n• Existential security\n• Global view: growth in poorer countries\n• Berger changed his mind\n• Conclusion: it depends on the definition and place",
+    "marks_scheme": "Level 4 (16 to 20 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (11 to 15): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (6 to 10): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 5): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 8."
+   },
+   {
+    "q": "Evaluate the view that secularisation is taking place across the world.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Wilson, Bruce, Weber\n• Europe\n• No religion\n• Norris and Inglehart\n• Against: Africa, Latin America, Islam\n• Berger\n• USA\n• Existential security\n• Cultural defence\n• Eurocentric\n• Conclusion",
+    "marks_scheme": "Level 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
  }
 };
 

@@ -1,0 +1,55 @@
+# Religion: definitions and role
+## green
+@sociology-aqa-alevel/3.2.5.green 1-5,8-15,20
+What is a "denomination"? | A smaller, more tolerant religious organisation than a church | A larger, more powerful religious organisation than a church | A group that expects the end of the world very soon | A group that sells courses to improve people's success
+What is a "new religious movement"? | A religious group that has formed in recent times | A plan to build new churches in growing cities | A dance that is performed at a religious festival | A religion that has moved to another country
+What is "polytheism"? | Belief in many gods | Belief in one god | Belief in no god | Belief in good luck
+What is "spiritual shopping"? | Choosing beliefs from several sources to suit yourself | Buying food for a religious festival in the family | Giving money to a church instead of buying presents | Selling religious books and pictures in the street
+What is a "ritual"? | A set of actions with special or sacred meaning | A story about the lives of ancient kings | A building in which believers may meet | A person who leads others in prayer
+What is "liberation theology"? | A movement that uses Christianity to help the poor | A movement that wants to free people from religion | A movement that takes the Bible to be word for word true | A movement that supports the rich against the poor
+## amber
+@sociology-aqa-alevel/3.2.5.amber 1-13
+What problem comes with a functional definition of religion? | It may count football or nationalism as a religion | It may leave out any religion that has a god | It may count only religions found in the West | It may leave out all beliefs that unite people
+What did Berger mean by religion as a "sacred canopy"? | It gives meaning and shelter from chaos | It covers churches with a protective roof | It hides the crimes of religious leaders | It keeps rich and poor people separated
+What does de Beauvoir say religion does to women? | It deceives them into accepting an inferior place | It frees them from any duty to care for others | It gives them more power than men in public life | It teaches them to ignore promises about heaven
+What did Glock and Stark link with religious sects? | Relative deprivation | High levels of income | Lack of free time | Fear of new technology
+Which question does Weber call the "problem of theodicy"? | Why good people suffer while bad people do well | Why some people go to church and others do not | Why there are more women than men in religion | Why rich countries have more churches than poor ones
+What did Gramsci say about religion? | It can support hegemony but may also help workers to resist | It can never change and always serves the ruling class | It has no link with ideas and concerns only money | It is found only in societies that have no social classes
+What do world-affirming movements offer? | Success and happiness in this life | Escape from a world seen as evil | Preparation for the end of time | A return to a country's old religion
+## red
+@sociology-aqa-alevel/3.2.5.red 1,2
+Football fans sing together, wear colours and feel part of something larger. Which definition of religion might include this? | A functional one, as it looks at what beliefs and rituals do | A substantive one, as it looks at belief in a god or spirit | A Marxist one, as it looks at who owns the football clubs | A feminist one, as it looks at the roles of men and women
+Why might Marx's view of religion be criticised? | Religion has sometimes led people to challenge the powerful | Religion has always led workers to accept their suffering | Religion has existed only in countries with a ruling class | Religion has no effect on how people understand suffering
+In many countries religion divides people. How might a functionalist reply? | It can still unite members inside each group | It can't be a true religion if people disagree | It has divided people only in the last ten years | It divides people because it has no functions
+Which evidence best supports Weber's case for the Protestant ethic? | Early capitalism grew in areas with many Calvinists | Early capitalism grew in areas with no religion at all | Early capitalism grew only after factories were built | Early capitalism grew where priests were very wealthy
+How might a neo-Marxist explain the part played by churches in the US civil rights movement? | Religion can be a resource for resistance as well as control | Religion can only ever hide the real causes of oppression | Religion can bring change only when all churches agree | Religion can bring change only when leaders are wealthy
+Why is it hard to draw a line between a sect and a cult? | Groups change, and writers define the terms differently | Groups all have the same beliefs and number of members | Groups refuse to have any members, leaders or beliefs | Groups are given one of these names by the law of the land
+A Muslim woman says that the veil frees her from being judged on her looks. What does this suggest for feminist theory? | Women may give religious practice their own meaning | Women never have a view on their religious practice | Women who wear a veil have rejected their religion | Women's views should be left out of studies of religion
+Which statement best sums up the role of religion? | It may support or challenge society, depending on the situation | It always supports society, whatever the time or the place | It always challenges society, whatever the time or the place | It has no effect on society, as belief is a private matter
+## w-green
+@sociology-aqa-alevel/3.2.5.w-green 1,2
+@sociology-aqa-alevel/3.2.5.practice 1,2
+## w-amber
+@sociology-aqa-alevel/3.2.5.w-amber 1
+@sociology-aqa-alevel/3.2.5.practice 11,13
+N10 | do sociologists define religion? | Substantive: belief in God or the supernatural, Weber; exclusive; Functional: what it does, Durkheim, Yinger; inclusive; Social constructionist: how people themselves use the word, Aldridge; Example of a group that fits one and not another
+## w-red
+@sociology-aqa-alevel/3.2.5.w-red 2
+F40 | functionalist views of the role of religion. | Durkheim: sacred, collective conscience; Malinowski; Parsons; Bellah; Criticism: conflict between and within religions, secular society, evidence on Arunta; Marxist, feminist, Weberian; Conclusion
+## practice
+@sociology-aqa-alevel/3.2.5.practice 3,4,16,17,19
+O4 | differences between a church and a denomination. | A church may claim to be the only true way (1), while a denomination accepts others (1); A church is often tied to the state (1), while a denomination is separate from it (1)
+O4 | features of a cult. | Loosely organised (1), with few rules for members (1); Focus on the individual (1), such as personal success or healing (1)
+O4 | ways in which religion may bring about social change. | It gives leaders and a meeting place (1), such as Black churches in the USA (1); It gives moral arguments (1), such as equality before God (1)
+O4 | Marxist criticisms of religion. | It dulls the pain of exploitation (1), like a drug (1); It makes inequality seem God-given (1), so people accept their place (1)
+O6 | functions of religion for individuals. | Meaning (1), as it explains suffering (1); Comfort (1), as rituals help at a funeral (1); Belonging (1), as members share beliefs (1)
+N10 | do sects differ from other religious institutions? | Size and membership; Commitment and rules; Leader: charismatic; View of world: rejecting; Claim to truth; Compare with church, denomination and cult; Example: Jehovah's Witnesses or the People's Temple
+N10 | may religion act as a force for change? | Weber, Calvinism; Civil rights, King; Liberation theology, Maduro; Iran 1979; Arguments and organisation
+N10 | may religion support patriarchy? | Texts and rules; exclusion from posts; control of dress and sexuality; de Beauvoir, El Saadawi, Armstrong; Also notes of change
+A20 | the view that religion is a negative force in society. | Marxist: opium; feminist: patriarchy; conflict and terror; Against: functionalist; comfort; charity; civil rights; Judgement
+A20 | the view that religion brings people together. | Durkheim, Parsons, Bellah; minority communities; Against: conflict, Huntington; secular ties; Marxist: false unity; Judgement
+A20 | Marxist views of religion. | Marx, Lenin; ruling-class ideology; Althusser; Against: Weber, Bloch, Maduro; functionalist; religion declines yet capitalism stays; Judgement
+A20 | the view that new religious movements appeal to people on the margins of society. | Weber: theodicy of disprivilege; Glock and Stark; Against: Wallis: world-affirming attract the successful; Heelas; Barker on Moonies: young and middle class; Judgement
+F40 | the view that religion causes social change. | Weber; Bloch; liberation theology; civil rights; New Christian Right; Against: Marx, functionalist, feminist; economic causes; Conclusion: dual character
+F40 | the view that the main role of religion is to control people. | Marxist, feminist; social control by norms; Against: functionalist support; Weber; individual choice of faith; postmodern; Conclusion
+A20 | the view that religious organisations can be clearly divided into churches, denominations, sects and cults. | Troeltsch, Niebuhr; Wallis: claim to truth; Against: types overlap and change; Western, Christian basis; "Cult" is a loaded term; Judgement

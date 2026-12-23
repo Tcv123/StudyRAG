@@ -1,0 +1,23 @@
+# Education: policy
+## green
+@sociology-aqa-alevel/3.1.1D.green 1-20
+## amber
+@sociology-aqa-alevel/3.1.1D.amber 1-20
+## red
+@sociology-aqa-alevel/3.1.1D.red 1-10
+## w-green
+@sociology-aqa-alevel/3.1.1D.w-green 1,2,4
+@sociology-aqa-alevel/3.1.1D.practice 7
+## w-amber
+@sociology-aqa-alevel/3.1.1D.w-amber 3,4
+@sociology-aqa-alevel/3.1.1D.practice 14,15
+## w-red
+@sociology-aqa-alevel/3.1.1D.w-red 1,2
+## practice
+@sociology-aqa-alevel/3.1.1D.practice 1-6,8-10,16-20
+N10 | have educational policies since 1988 increased competition between schools? | 1988 Act: league tables, open enrolment, formula funding, Ofsted; Specialist schools; Academies and free schools; Marketing by schools; Effect: schools chase pupils and results
+N10 | did New Labour try to reduce inequality in education? | Sure Start; Education Action Zones, Excellence in Cities; EMA; Aimhigher; City Academies in deprived areas; Linked to barriers of money and aspiration
+N10 | has ideology shaped educational policy? | Social democratic: comprehensives, equality; Neoliberal: market, choice; Neoconservative: national curriculum, tradition; New Labour third way; Examples since 1988
+A20 | the view that academies and free schools have raised standards. | Freedom, choice; some strong results; Against: mixed evidence, Allen on Sweden; selection, exclusions; loss of local control; Judgement
+A20 | New Right views of educational policy. | Chubb and Moe; choice, league tables; standards; Against: Gewirtz, Ball: middle-class gain; Marxist; feminists; contradiction with national curriculum; Judgement
+F40 | the view that educational policies since 1988 have increased social inequality. | Marketisation: Gewirtz, Bartlett, league tables; tuition fees, EMA cut; Against: Sure Start, Pupil Premium, girls' gains, university growth; Factors outside policy; Theories; Conclusion

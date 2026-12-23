@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR ED.2 — Education: Differences in Achievement</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>ED.2 Education: Differences in Achievement</h1>
+<p class="spec-ref">OCR A-level Sociology (H580) &mdash; Component 3, Section B, Option 2</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is the second key question on Education: <strong>what are the patterns and causes of differences in achievement?</strong> You need patterns by <strong>class, gender and ethnicity</strong>, factors <strong>outside and inside</strong> school, and educational inequality in a <strong>global</strong> context.</p>
+
+<h2>1. The patterns</h2>
+
+<ul>
+    <li><strong>Class:</strong> pupils on <strong>free school meals</strong> (FSM) get lower average results than others at every stage. The gap is already there at age five.</li>
+    <li><strong>Gender:</strong> girls do better than boys on average in most GCSE subjects and are more likely to go to university. The gap is widest in English.</li>
+    <li><strong>Ethnicity:</strong> Chinese and Indian pupils do best on average. Black Caribbean, Gypsy Roma and Traveller pupils are below average. White British pupils are near the average overall, but white pupils on FSM have some of the lowest results.</li>
+</ul>
+
+<div class="exam-tip">FSM measures low income, not class as a whole. Many pupils from working-class homes are not on FSM. Point this out when you use the figures.</div>
+
+<h2>2. Class: cultural explanations</h2>
+
+<div class="definition">
+    <strong>Cultural deprivation</strong> theory says that some working-class homes fail to give children the language, attitudes and knowledge that they need for school.
+</div>
+
+<h3>Language</h3>
+
+<p><strong>Basil Bernstein</strong> (1975) described two speech codes.</p>
+
+<table>
+    <tr><th>Restricted code</th><th>Elaborated code</th></tr>
+    <tr><td>Short, simple, often unfinished sentences</td><td>Complex, full sentences</td></tr>
+    <tr><td>Limited vocabulary</td><td>Wide vocabulary</td></tr>
+    <tr><td>Depends on context: the listener has to know the background</td><td>Free of context: anyone can follow it</td></tr>
+    <tr><td>More typical of the working class</td><td>More typical of the middle class</td></tr>
+</table>
+
+<p>Teachers, textbooks and exams use the elaborated code. Middle-class pupils already know it. Bernstein did not only blame the home: he said that schools fail to teach the code to those who need it.</p>
+
+<h3>Parents' education</h3>
+
+<ul>
+    <li><strong>Douglas</strong> (1964) found that working-class parents gave their children less encouragement and visited the school less often.</li>
+    <li><strong>Feinstein</strong> (2008) argued that parents' <strong>own education</strong> matters most, whatever their class or income. Better-educated parents read more to their children and know how to help.</li>
+</ul>
+
+<h3>Working-class subculture</h3>
+
+<p><strong>Sugarman</strong> (1970) named four values that hold pupils back.</p>
+
+<ul>
+    <li><strong>Fatalism:</strong> "whatever will be, will be".</li>
+    <li><strong>Collectivism:</strong> the group matters more than individual success.</li>
+    <li><strong>Immediate gratification:</strong> pleasure now and not later.</li>
+    <li><strong>Present-time orientation:</strong> living for today, with no long-term plans.</li>
+</ul>
+
+<p>Middle-class jobs are secure careers, which encourages planning ahead and <strong>deferred gratification</strong>.</p>
+
+<h3>Compensatory education</h3>
+
+<p>Governments have tried to make up for deprivation with extra help. <strong>Operation Head Start</strong> (USA, 1960s), <strong>Educational Priority Areas</strong> (UK, 1960s) and <strong>Sure Start</strong> (UK, from 1999) are examples.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Keddie</strong> (1973) calls cultural deprivation a <strong>myth</strong> that blames the victim. Working-class culture is different, not deficient.</li>
+    <li><strong>Troyna and Williams</strong> say that the school's <strong>attitude</strong> to working-class speech is the problem, not the speech.</li>
+    <li><strong>Blackstone and Mortimore</strong> say that parents may miss meetings because of long hours at work or because school puts them off, not because they do not care.</li>
+</ul>
+
+<h2>3. Class: material explanations</h2>
+
+<div class="definition">
+    <strong>Material deprivation</strong> means poverty and a lack of things such as good housing and income.
+</div>
+
+<ul>
+    <li><strong>Housing.</strong> Overcrowding means less space for homework and less sleep. Cold or damp homes cause illness. Families in temporary housing may move often.</li>
+    <li><strong>Diet and health.</strong> <strong>Howard</strong> (2001) noted that young people from poorer homes have lower intakes of energy, vitamins and minerals. This can weaken health and lead to absence.</li>
+    <li><strong>Costs.</strong> <strong>Bull</strong> (1980) wrote of the "costs of free schooling": uniform, trips, equipment. Fear of stigma stops some families from claiming free school meals, as <strong>Flaherty</strong> noted.</li>
+    <li><strong>Fear of debt.</strong> <strong>Callender and Jackson</strong> (2005) surveyed nearly 2,000 students. The most debt-averse were over five times less likely to apply to university, and they were most often working class.</li>
+</ul>
+
+<p><em>Limit:</em> some poor pupils do well, so money can't be the whole answer. <strong>Mortimore and Whitty</strong> still say that tackling poverty would have more effect than anything schools do.</p>
+
+<h2>4. Class: cultural capital</h2>
+
+<p><strong>Pierre Bourdieu</strong> (1984) joins the two sides. He describes three kinds of <strong>capital</strong> that middle-class families have more of.</p>
+
+<ul>
+    <li><strong>Cultural capital:</strong> the knowledge, attitudes, tastes and language of the middle class. Schools value this culture and devalue others.</li>
+    <li><strong>Economic capital:</strong> money, which pays for tutors, trips or a house near a good school.</li>
+    <li><strong>Educational capital:</strong> qualifications.</li>
+</ul>
+
+<p>Each can be turned into another. <strong>Leech and Campos</strong> (2003) found that houses near popular schools in Coventry cost 15% to 19% more. This is <strong>selection by mortgage</strong>.</p>
+
+<p><strong>Alice Sullivan</strong> (2001) gave questionnaires to 465 pupils in four schools. Those who read complex fiction and watched serious documentaries had wider vocabularies and more cultural knowledge, and did better at GCSE. But middle-class pupils still did better than working-class pupils with the <strong>same</strong> cultural capital, so it is only part of the answer.</p>
+
+<h2>5. Labelling</h2>
+
+<div class="definition">
+    <strong>Labelling</strong> means attaching a meaning to a person. Teachers may label a pupil as bright or slow, helpful or trouble.
+</div>
+
+<ul>
+    <li><strong>Becker</strong> (1971) interviewed 60 high school teachers in Chicago. They judged pupils by how well they fitted an image of the <strong>ideal pupil</strong>. Middle-class pupils came closest.</li>
+    <li><strong>Rist</strong> (1970) watched an American kindergarten. By the eighth day, the teacher had seated children at different tables. Fast learners, whom she called "tigers", were mostly middle class and sat near her. The others were seated further away and given easier books.</li>
+    <li><strong>Dunne and Gazeley</strong> (2008) interviewed teachers in nine English secondary schools. Teachers <strong>normalised</strong> failure by working-class pupils and felt that they could do little about it. They blamed the home.</li>
+</ul>
+
+<h3>The self-fulfilling prophecy</h3>
+
+<p><strong>Rosenthal and Jacobson</strong> (1968) told teachers in a Californian primary school that a new test had found the 20% of pupils who were about to "spurt". In fact, the test was an ordinary IQ test and the pupils had been picked <strong>at random</strong>. A year later, 47% of these pupils had made significant progress. Teachers' beliefs seem to have changed how they treated them.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Labels can be rejected.</strong> <strong>Mary Fuller</strong> (1984) studied Black girls in a London comprehensive. They were labelled as low achievers but worked hard to prove teachers wrong. They did so without seeking the teachers' approval.</li>
+    <li><strong>It can be deterministic.</strong> The theory sometimes suggests that a label seals a pupil's fate.</li>
+    <li><strong>Marxists</strong> say that it blames teachers and does not ask why they label by class.</li>
+</ul>
+
+<h2>6. Pupil subcultures</h2>
+
+<p><strong>Colin Lacey</strong> (1970) studied Hightown, a boys' grammar school. He named two steps.</p>
+
+<ul>
+    <li><strong>Differentiation:</strong> teachers rank pupils by ability and behaviour.</li>
+    <li><strong>Polarisation:</strong> pupils respond by moving to one of two "poles".</li>
+</ul>
+
+<table>
+    <tr><th>Pro-school subculture</th><th>Anti-school subculture</th></tr>
+    <tr><td>Mostly high streams</td><td>Mostly low streams</td></tr>
+    <tr><td>Gains status through success</td><td>Gains status by breaking rules</td></tr>
+</table>
+
+<ul>
+    <li><strong>Hargreaves</strong> (1967) found the same in a secondary modern. Boys who had failed twice, first the 11-plus and then streaming, formed a delinquent subculture.</li>
+    <li><strong>Ball</strong> (1981) studied Beachside, a comprehensive that was removing <strong>banding</strong>. Polarisation mostly faded, but teachers still labelled middle-class pupils as more able.</li>
+</ul>
+
+<h3>Other responses</h3>
+
+<p><strong>Woods</strong> (1979) said that there are more than two. They include <strong>ingratiation</strong> (being the teacher's pet), <strong>ritualism</strong> (going through the motions), <strong>retreatism</strong> (daydreaming) and <strong>rebellion</strong>. <strong>Furlong</strong> (1984) added that pupils are not fixed in one response. They may act differently with different teachers.</p>
+
+<h2>7. Gender and school</h2>
+
+<h3>Why have girls improved?</h3>
+
+<ul>
+    <li><strong>Equal opportunities policies</strong>, such as <strong>GIST</strong> and <strong>WISE</strong>, and a national curriculum that made more subjects compulsory for all.</li>
+    <li><strong>Role models:</strong> more women as teachers and heads.</li>
+    <li><strong>Coursework:</strong> <strong>Mitsos and Browne</strong> say that girls were better organised. <em>Limit:</em> most coursework has been removed from GCSEs since 2015, and girls are still ahead.</li>
+    <li><strong>Teachers' attention:</strong> <strong>Francis</strong> (2001) found that boys got more attention but were punished more. <strong>Swann</strong> found that boys dominate whole-class talk, while girls do better in group work.</li>
+    <li><strong>Textbooks</strong> have lost many stereotypes.</li>
+    <li><strong>League tables</strong> make high-achieving girls attractive to schools (<strong>Jackson</strong>).</li>
+</ul>
+
+<h3>Why have boys fallen behind?</h3>
+
+<ul>
+    <li><strong>Laddish subcultures.</strong> <strong>Epstein</strong> (1998) found that working-class boys risk being bullied as "swots" or called gay if they work hard. "Real boys don't work."</li>
+    <li><strong>Feminisation.</strong> Some, such as <strong>Sewell</strong>, say that schools have become feminised and have too few male teachers. <em>Limit:</em> <strong>Read</strong> (2008) found that most primary teachers, male and female, used a "masculine" disciplinarian style.</li>
+</ul>
+
+<h3>Gender identity</h3>
+
+<p>School also teaches pupils what it means to be a boy or a girl.</p>
+
+<ul>
+    <li><strong>Double standards:</strong> <strong>Sue Lees</strong> (1993) found that boys boast of sexual experience but call girls names for the same.</li>
+    <li><strong>The male gaze:</strong> <strong>Mac an Ghaill</strong> describes this as a form of control. Girls are looked up and down and judged.</li>
+    <li><strong>Verbal abuse:</strong> Lees and <strong>Paechter</strong> see name-calling as a way to police gender.</li>
+    <li><strong>Teachers</strong> may tell boys off for "behaving like girls" and ignore boys' abuse of girls.</li>
+</ul>
+
+<h3>Subject choice</h3>
+
+<ul>
+    <li><strong>Subject image.</strong> <strong>Kelly</strong> (1987) said that science seems to be a boys' subject, since the teachers, examples and lessons were dominated by males.</li>
+    <li><strong>Peer pressure.</strong> <strong>Paechter</strong> found that girls who like sport have to deal with an image that conflicts with the usual feminine one.</li>
+    <li><strong>Single-sex schools.</strong> <strong>Leonard</strong> (2006) found that girls in girls' schools were more likely to take maths and science, and boys in boys' schools were more likely to take English and languages.</li>
+</ul>
+
+<h2>8. Ethnicity and school</h2>
+
+<h3>Labelling and racism</h3>
+
+<ul>
+    <li><strong>Gillborn and Youdell</strong> (2000) found that teachers had <strong>racialised expectations</strong>. They saw Black pupils' behaviour as a threat and punished it more quickly. The pupils then felt picked on, which led to more conflict.</li>
+    <li><strong>Wright</strong> (1992) found that teachers in multi-ethnic primary schools assumed that Asian pupils had poor English and left them out of discussions.</li>
+    <li><strong>Archer</strong> (2008) describes how even success can be labelled. Chinese pupils may be seen as passive and too hard-working.</li>
+</ul>
+
+<h3>Pupils' responses</h3>
+
+<ul>
+    <li><strong>Mirza</strong> (1992) studied ambitious Black girls who faced racist teachers: the colour-blind, the liberal chauvinist and the overt racist. The girls avoided some teachers and lessons, which limited their choices.</li>
+    <li><strong>Sewell</strong> (1997) named four responses among Black boys: <strong>rebels</strong>, <strong>conformists</strong> (the largest group), <strong>retreatists</strong> and <strong>innovators</strong>. Rebels were few, but teachers came to see all Black boys in this way.</li>
+    <li><strong>Mac an Ghaill</strong> (1992) found that Black and Asian college students did not always accept negative labels.</li>
+</ul>
+
+<h3>The ethnocentric curriculum</h3>
+
+<div class="definition">
+    An <strong>ethnocentric curriculum</strong> gives priority to the culture of one ethnic group and ignores others.
+</div>
+
+<ul>
+    <li><strong>Troyna and Williams</strong> noted that it favours white culture, for example by teaching mainly European languages.</li>
+    <li><strong>Ball</strong> criticised a history of "little Englandism" that ignores Black and Asian people.</li>
+    <li><strong>Coard</strong> (1971) said that it lowers Black children's self-esteem. <em>Limit:</em> <strong>Stone</strong> (1981) argued that Black children do not have low self-esteem.</li>
+</ul>
+
+<h3>Institutional racism</h3>
+
+<p><strong>Critical race theory</strong> says that racism is part of the way that society works, not only the act of a few people. <strong>Gillborn</strong> calls inequality so <strong>locked in</strong> that it keeps going without anyone meaning it to. He points to sets, entry tiers and gifted programmes, where white pupils are chosen more often.</p>
+
+<p><em>Limit:</em> <strong>Evans</strong> and others ask why Indian and Chinese pupils do so well if schools are racist. Gillborn replies that the idea of a "model minority" makes the system look fair and hides the racism that these groups also face.</p>
+
+<h2>9. Inequality around the world</h2>
+
+<p>Education is also unequal <strong>between</strong> countries.</p>
+
+<ul>
+    <li><strong>UNESCO</strong> counts more than <strong>200 million</strong> children and young people who are out of school. Rates are highest in <strong>sub-Saharan Africa</strong>.</li>
+    <li><strong>Poverty.</strong> Fees, uniforms and books cost money, and some children must work.</li>
+    <li><strong>Gender.</strong> Girls may be kept at home, married early or lack safe toilets at school. In many richer countries girls now do <strong>better</strong> than boys.</li>
+    <li><strong>Conflict.</strong> War closes schools and forces families to move.</li>
+</ul>
+
+<p><em>Theories.</em> <strong>Modernisation</strong> writers see schooling as the way to growth. <strong>Dependency</strong> writers say that school systems set up under <strong>colonial</strong> rule served the coloniser, and that brain drain still helps richer countries.</p>
+
+<h2>10. Internal and external factors together</h2>
+
+<p>Home background shapes the labels that teachers give. Labels shape sets, and sets shape subcultures. Government policy, such as league tables, then pushes schools to sort pupils even more.</p>
+
+<div class="exam-tip">Avoid writing "teachers label pupils, so they fail". Say how: less time, lower sets, lower self-esteem. Then use Fuller to show that it is not certain.</div>
+
+<p><strong>Worked example.</strong> <em>Outline two criticisms of labelling theory. (4 marks)</em></p>
+
+<div class="answer">
+    <p>One criticism is that it is deterministic. It suggests that a labelled pupil has no choice but to fail, but Fuller's girls rejected their label and did well.</p>
+    <p>Another is that it ignores wider structures. Marxists say that it does not explain why teachers see working-class pupils as less able.</p>
+</div>
+
+<div class="exam-tip">In a question on one group, use the others to evaluate. White British boys on free school meals do poorly, so gender, class and ethnicity must be looked at <strong>together</strong>.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe patterns for class, gender and ethnicity?</li>
+    <li>Can you explain cultural and material deprivation?</li>
+    <li>Can you use Bourdieu and Bernstein?</li>
+    <li>Can you explain labelling and pupil subcultures?</li>
+    <li>Can you give three reasons why children around the world miss school?</li>
+</ul>
+
+</div>
+</body>
+</html>

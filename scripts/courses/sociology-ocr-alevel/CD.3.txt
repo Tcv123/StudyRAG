@@ -1,0 +1,41 @@
+# Crime: reducing crime
+## green
+@sociology-aqa-alevel/3.3.1D.green 1-14,17-20
+What do "right-wing" policies on crime tend to stress? | Punishment and strong policing | Higher benefits and more jobs | Better housing in poor areas | Ending the use of all prisons
+What do "left-wing" policies on crime tend to stress? | Tackling poverty and inequality | Longer prison sentences for all | More cameras in every street | Tougher rules on single parents
+## amber
+@sociology-aqa-alevel/3.3.1D.amber 1-14
+@sociology-aqa-alevel/3.3.1A.amber 11,19
+What is "community policing"? | Officers work closely with local people to gain trust | Officers live together in a community far from the city | Local people take over all of the duties of the police | Local people are paid to report on their own neighbours
+What did left realists such as Lea and Young want from the police? | To be accountable and to win public support | To be armed and to patrol in larger numbers | To be replaced by private security companies | To be free to act without any local control
+What is "social crime prevention"? | Tackling root causes such as poverty and poor schooling | Tackling crime by fitting stronger locks and brighter lights | Tackling crime by sending more offenders to prison for longer | Tackling crime by moving offenders to other parts of the city
+What do right realists believe will put people off crime? | A high chance of being caught and punished | A high chance of being given a better job | A lower number of police officers on patrol | A lower number of laws that can be broken
+## red
+@sociology-aqa-alevel/3.3.1D.red 1-5,7,9,10
+A town adds youth clubs and job training, and crime falls slowly over ten years. Why might politicians prefer cameras? | Cameras show quick, visible action before the next election | Cameras deal with the deeper causes of crime in the area | Cameras cost more, so they show that the town is wealthy | Cameras are supported by all sociologists of every school
+Which point best shows that left and right approaches can be combined? | Good locks cut burglary now, while better jobs may cut it later | Good locks make better jobs unnecessary, as no one will steal | Better jobs make good locks harmful, as people will feel watched | Neither locks nor jobs have been shown to have any effect at all
+## w-green
+@sociology-aqa-alevel/3.3.1D.w-green 1,2
+@sociology-aqa-alevel/3.3.1D.practice 3,4
+## w-amber
+@sociology-aqa-alevel/3.3.1D.w-amber 3
+@sociology-aqa-alevel/3.3.1D.practice 13,14
+N10 | would left-wing sociologists try to reduce crime? | Left realists: fair pay, jobs, housing, community policing, Lea and Young; Social prevention: Perry pre-school; Marxist: change the economic system and enforce laws on corporate crime; Restorative justice; Each linked to a cause
+## w-red
+@sociology-aqa-alevel/3.3.1D.w-red 1,2
+## practice
+@sociology-aqa-alevel/3.3.1D.practice 1,5,6,8,18-20
+O4 | ways in which right realists would reduce crime. | Zero tolerance (1), so that small offences do not lead to worse ones (1); Longer sentences (1), which put people off and keep offenders away (1)
+O4 | examples of social and community crime prevention. | Pre-school programmes (1), which improve later behaviour and jobs (1); Youth projects (1), which give young people something to do and support (1)
+O4 | features of restorative justice. | The offender meets or writes to the victim (1), to see the harm done (1); The offender makes amends (1), for example by repairing damage (1)
+N10 | would right-wing sociologists try to reduce crime? | Situational prevention: Clarke, target hardening; Environmental: Wilson and Kelling, zero tolerance; Punishment: prison, incapacitation; Family: Murray, two-parent family, cut dependency; Each linked to a cause
+N10 | may surveillance reduce crime? | CCTV as deterrent and evidence; Foucault, self-surveillance; Actuarial justice, risk; Tagging; Examples, such as car parks and shops
+N10 | may the media and technology help the police to reduce crime? | Appeals and sharing images; databases, facial recognition; online tracking; public as witnesses; Limits noted briefly, such as bias
+A20 | the view that right-wing solutions to crime are effective. | Zero tolerance, New York; situational; prison; Against: displacement, Felson and Clarke; reoffending; crime fell elsewhere; ignores causes and corporate crime; Judgement
+A20 | the view that left-wing solutions to crime are effective. | Perry project; left realism, community policing; Sure Start; Against: slow, costly; does not explain why most poor people do not offend; soft on crime, right realists; Marxist: only reform; Judgement
+A20 | the view that zero tolerance policing reduces crime. | Broken windows; New York homicide fall; Against: more officers, better economy, crack decline; fell in other cities; targets minorities, labelling; Judgement
+A20 | the view that restorative justice is better than prison. | Braithwaite, reintegrative shaming; victims' voice; lower reoffending in some studies; Against: needs guilt admitted, unsuited to some crimes; public demand for punishment; Judgement
+A20 | the view that feminist ideas should shape policies on crime. | Domestic abuse laws, refuges, training for police; safe public space; Against: radical feminists want deeper change; gaps for minority women; men as victims; Judgement
+F40 | the view that crime can be reduced only by tackling its social causes. | Left realist, Marxist, functionalist strain; evidence: Perry, inequality and crime rates; Against: right realist, rational choice; situational success; prison incapacitates; Family; Combination; Conclusion
+F40 | the view that crime prevention policies serve the interests of the powerful. | Marxist: focus on street crime; Foucault: control; surveillance and minorities; privatised prisons; Against: poor are main victims, left realist; functionalist: benefits all; laws on corporate crime exist; Conclusion
+F40 | the view that tougher policing and punishment are the best ways to reduce crime. | Right realism: Wilson, Murray; deterrence, incapacitation; Against: prison numbers and reoffending; Garland, mass incarceration; labelling; trust, military policing; Left alternatives; Conclusion

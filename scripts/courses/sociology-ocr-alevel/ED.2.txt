@@ -1,0 +1,26 @@
+# Education: differences in achievement
+## green
+@sociology-aqa-alevel/3.1.1B.green 1,2,4,7,8,12-14,17,19
+@sociology-aqa-alevel/3.1.1C.green 1,2,4-6,9,10,12,14,15
+## amber
+@sociology-aqa-alevel/3.1.1B.amber 1,3-5,7,10,12,14,15,19
+@sociology-aqa-alevel/3.1.1C.amber 1,3,6,11,13,15-17,19,20
+## red
+@sociology-aqa-alevel/3.1.1B.red 2,3,5,7,10
+@sociology-aqa-alevel/3.1.1C.red 1,2,4,5,9
+## w-green
+@sociology-aqa-alevel/3.1.1B.w-green 1-3
+@sociology-aqa-alevel/3.1.1C.w-green 1
+## w-amber
+@sociology-aqa-alevel/3.1.1B.w-amber 2,4
+@sociology-aqa-alevel/3.1.1C.w-amber 3
+@sociology-aqa-alevel/3.1.1B.practice 16
+## w-red
+@sociology-aqa-alevel/3.1.1B.w-red 1
+@sociology-aqa-alevel/3.1.1C.w-red 2
+## practice
+@sociology-aqa-alevel/3.1.1B.practice 1,2,5,8,14,15,18-20
+@sociology-aqa-alevel/3.1.1B.w-red 2
+@sociology-aqa-alevel/3.1.1C.practice 1,4,6,14-16,18-20
+@sociology-aqa-alevel/3.1.1C.w-red 1
+N10 | is access to education unequal across the world? | Fewer years of school in low-income countries; Girls more likely to miss out where families are poor or conflict is present (UNESCO figures); Causes: fees, distance, child labour, war; Effects: work, health, birth rates; Role of aid and NGOs

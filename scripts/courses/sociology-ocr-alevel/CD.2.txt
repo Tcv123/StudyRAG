@@ -1,0 +1,23 @@
+# Crime: explanations
+## green
+@sociology-aqa-alevel/3.3.1A.green 5-20
+@sociology-aqa-alevel/3.3.1B.green 6,8,10,12
+## amber
+@sociology-aqa-alevel/3.3.1A.amber 1,3-8,10,12,14,15,18,20
+@sociology-aqa-alevel/3.3.1B.amber 6,8,9,12-15
+## red
+@sociology-aqa-alevel/3.3.1A.red 1-5,7-10
+@sociology-aqa-alevel/3.3.1B.red 4
+## w-green
+@sociology-aqa-alevel/3.3.1A.w-green 1-4
+## w-amber
+@sociology-aqa-alevel/3.3.1A.w-amber 3
+@sociology-aqa-alevel/3.3.1A.practice 13,14
+@sociology-aqa-alevel/3.3.1B.w-amber 3
+## w-red
+@sociology-aqa-alevel/3.3.1A.w-red 1,2
+## practice
+@sociology-aqa-alevel/3.3.1A.practice 3,5-8,15-20
+@sociology-aqa-alevel/3.3.1B.w-green 2
+@sociology-aqa-alevel/3.3.1B.practice 2,5,7,16,18,20
+@sociology-aqa-alevel/3.3.1B.w-red 1,2

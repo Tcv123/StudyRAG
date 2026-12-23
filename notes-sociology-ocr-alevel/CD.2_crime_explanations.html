@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR CD.2 — Crime: Explanations</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CD.2 Crime: Explanations</h1>
+<p class="spec-ref">OCR A-level Sociology (H580) &mdash; Component 3, Section B, Option 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is the second key question on Crime and deviance: <strong>how can crime and deviance be explained?</strong> You need functionalist, strain, subcultural, labelling, Marxist, realist and feminist ideas, and you need to use them to explain patterns by <strong>class, gender and ethnicity</strong>.</p>
+
+<h2>1. Functionalist theory</h2>
+
+<p><strong>Durkheim</strong> said that crime is <strong>inevitable</strong>, because not everyone is socialised equally well and modern societies have many subcultures. Too much crime threatens society. Too little means that people are not free to change.</p>
+
+<p><strong>Positive functions</strong></p>
+
+<ul>
+    <li><strong>Boundary maintenance.</strong> Crime brings people together to condemn it. Punishment reaffirms the shared rules.</li>
+    <li><strong>Adaptation and change.</strong> New ideas start as deviance.</li>
+    <li><strong>Safety valve.</strong> <strong>Kingsley Davis</strong> said that prostitution lets men release tension without threatening the family.</li>
+    <li><strong>Warning light.</strong> <strong>A. K. Cohen</strong> said that deviance can show that an institution is not working. High truancy may point to problems in schools.</li>
+</ul>
+
+<p><strong>Evaluation:</strong> Durkheim does not say how much crime is the right amount. He explains its effects, not its causes. Crime may unite some people but isolate others, such as women who are afraid to go out.</p>
+
+<h2>2. Strain theory</h2>
+
+<p><strong>Merton</strong> (1938) adapted Durkheim's idea of <strong>anomie</strong>. American culture tells all people to aim for money success. The structure of society blocks many from reaching it by legal means. This <strong>strain</strong> leads to five responses.</p>
+
+<table>
+    <tr><th>Response</th><th>Goal</th><th>Means</th><th>Example</th></tr>
+    <tr><td>Conformity</td><td>Accept</td><td>Accept</td><td>Working hard</td></tr>
+    <tr><td>Innovation</td><td>Accept</td><td>Reject</td><td>Theft, fraud</td></tr>
+    <tr><td>Ritualism</td><td>Reject</td><td>Accept</td><td>A dead-end office job</td></tr>
+    <tr><td>Retreatism</td><td>Reject</td><td>Reject</td><td>Drug addicts, dropouts</td></tr>
+    <tr><td>Rebellion</td><td>Replace</td><td>Replace</td><td>Revolutionaries</td></tr>
+</table>
+
+<p><strong>Evaluation:</strong> it fits the pattern of property crime in official figures. But it assumes that everyone shares one goal, over-represents working-class crime, and does not explain group or violent crime.</p>
+
+<p><strong>Later version:</strong> <strong>Messner and Rosenfeld</strong> say that American culture values winning at any cost, and that economic goals undermine the family and school.</p>
+
+<h2>3. Subcultural strain theories</h2>
+
+<ul>
+    <li><strong>Albert Cohen</strong> (1955): working-class boys fail in a middle-class school system. They suffer <strong>status frustration</strong>. They join a subculture that <strong>inverts</strong> mainstream values, so vandalism brings respect. This explains crime that brings no money.</li>
+    <li><strong>Cloward and Ohlin</strong> (1960): what forms depends on <strong>illegitimate opportunities</strong> in the area.</li>
+</ul>
+
+<table>
+    <tr><th>Subculture</th><th>Where</th></tr>
+    <tr><td><strong>Criminal</strong></td><td>Stable areas with adult crime networks to learn from</td></tr>
+    <tr><td><strong>Conflict</strong></td><td>Areas with a high turnover of people. Gangs fight for territory</td></tr>
+    <tr><td><strong>Retreatist</strong></td><td>"Double failures", who turn to drugs</td></tr>
+</table>
+
+<p><strong>Evaluation:</strong> <strong>Miller</strong> says that the lower class has its own values, so boys are not reacting to failure. <strong>Matza</strong> says that most delinquents share mainstream values. They <strong>drift</strong> in and out of crime and use <strong>techniques of neutralisation</strong>, such as "they can afford it".</p>
+
+<h2>4. Hirschi: control theory</h2>
+
+<p><strong>Hirschi</strong> asked why most people do <strong>not</strong> commit crime. His answer is four bonds: <strong>attachment, commitment, involvement</strong> and <strong>belief</strong>. Weak bonds make crime more likely.</p>
+
+<h2>5. Labelling theory</h2>
+
+<p><strong>Becker</strong> (1963): "social groups create deviance by creating the rules". An act is deviant only when people label it so.</p>
+
+<ul>
+    <li><strong>Moral entrepreneurs</strong> campaign for new laws. This creates a new group of outsiders and gives more power to control agencies.</li>
+    <li><strong>Who is labelled?</strong> <strong>Cicourel</strong> (1968) found that police had <strong>typifications</strong> of a delinquent. Working-class youths fitted them. Middle-class parents could <strong>negotiate</strong> a warning. So crime figures are a <strong>topic</strong> to study, not a resource to trust.</li>
+</ul>
+
+<h3>Effects of labelling</h3>
+
+<ul>
+    <li><strong>Lemert</strong> (1951): <strong>primary deviance</strong> is common and has little effect. <strong>Secondary deviance</strong> results from being labelled. The label becomes a <strong>master status</strong>.</li>
+    <li><strong>Young</strong> (1971) found that police action against hippy drug users pushed them to see themselves as outsiders. Drug use became central to their lives.</li>
+    <li><strong>Stanley Cohen</strong> (1972) showed how reaction to mods and rockers caused a <strong>deviancy amplification spiral</strong>.</li>
+    <li><strong>Braithwaite</strong> (1989): <strong>disintegrative</strong> shaming labels the person as well as the crime. <strong>Reintegrative</strong> shaming labels only the act and keeps the person in the community.</li>
+</ul>
+
+<p><strong>Evaluation:</strong> it shows that law is not neutral. But it is <strong>deterministic</strong>, does not explain primary deviance, and may make the offender into the victim. Marxists say that it does not ask who has the power to make rules.</p>
+
+<h2>6. Marxist theories</h2>
+
+<h3>Traditional Marxism</h3>
+
+<ul>
+    <li><strong>Criminogenic capitalism.</strong> Poverty, consumer pressure and alienation lead to working-class crime. Competition leads to crime by businesses. <strong>Gordon</strong> says that crime is a rational response to capitalism.</li>
+    <li><strong>The state and law making.</strong> <strong>Chambliss</strong> (1975) showed how British tax laws in East Africa forced people to work on plantations. <strong>Snider</strong> (1993) says that states are slow to pass laws that threaten profits.</li>
+    <li><strong>Selective enforcement.</strong> Working-class and minority people are criminalised, while crimes of the powerful are ignored.</li>
+    <li><strong>Ideological functions.</strong> Some laws seem to help workers. <strong>Pearce</strong> says that health and safety law keeps workers fit for work and gives capitalism a caring face.</li>
+</ul>
+
+<p><strong>Evaluation:</strong> it links law with power. But it plays down gender and ethnicity, and not all capitalist societies have high crime. Japan and Switzerland have much less than the USA. Left realists say that it ignores crime <strong>within</strong> the working class.</p>
+
+<h3>Neo-Marxism: critical criminology</h3>
+
+<p><strong>Taylor, Walton and Young</strong> (1973), in <em>The New Criminology</em>, said that people have free will and that crime may be a political act. They wanted a <strong>fully social theory of deviance</strong> that covers six aspects, from the wider origins of the act to the effects of labelling.</p>
+
+<p><strong>Evaluation:</strong> left realists say that it is a romantic view of criminals as "Robin Hoods". It is also hard to apply. <strong>Feminists</strong> say that it is gender-blind.</p>
+
+<h2>7. Right realism</h2>
+
+<p>Right realists see crime as a real and growing problem. They want practical solutions, not theories about causes.</p>
+
+<ul>
+    <li><strong>Biology:</strong> <strong>Wilson and Herrnstein</strong> (1985) say that some people are born more likely to offend.</li>
+    <li><strong>Socialisation and the underclass:</strong> <strong>Murray</strong> blames welfare for a growing underclass and lone-parent families.</li>
+    <li><strong>Rational choice:</strong> <strong>Clarke</strong> says that people commit crime if the rewards outweigh the costs. <strong>Felson's</strong> routine activity theory needs a motivated offender, a suitable target and no capable guardian.</li>
+</ul>
+
+<p><strong>Evaluation:</strong> it ignores poverty and corporate crime. It overstates how rational offenders are. <strong>Lilly</strong> and others found that IQ explains very little of the differences in offending.</p>
+
+<h2>8. Left realism</h2>
+
+<p><strong>Lea and Young</strong> (1984) say that crime is a real problem, above all for poor people, women and ethnic minorities. Society must be made more equal, step by step.</p>
+
+<table>
+    <tr><th>Cause</th><th>Meaning</th></tr>
+    <tr><td><strong>Relative deprivation</strong></td><td>Feeling poorer than others, and seeing it as unfair</td></tr>
+    <tr><td><strong>Subculture</strong></td><td>A group solution to deprivation, which may be criminal</td></tr>
+    <tr><td><strong>Marginalisation</strong></td><td>Having no clear goals or organisation, so frustration turns into crime</td></tr>
+</table>
+
+<p><strong>Young</strong> (2002) says that late modern society has made this worse. Jobs are less secure, while the media show everyone what they are missing: a "bulimic society".</p>
+
+<p><strong>Evaluation:</strong> Marxists say that it ignores the powerful. It does not say why most deprived people do not offend. Its focus on inner cities makes crime look like a problem only of the poor.</p>
+
+<h2>9. Feminist explanations</h2>
+
+<p>Feminists say that most theories were written by men about men.</p>
+
+<ul>
+    <li><strong>Heidensohn</strong> (1985): women are <strong>controlled</strong> at home, in public and at work, so they have fewer chances to offend.</li>
+    <li><strong>Carlen</strong> (1988): most women in her study had missed out on the rewards of work and family. Crime then seemed worth the risk.</li>
+    <li><strong>Smart</strong> (1976): the justice system ignored crimes against women, such as domestic abuse.</li>
+</ul>
+
+<p><strong>Messerschmidt</strong> (1993) turned to men. Crime can be a way of <strong>"doing masculinity"</strong> for those who lack other means, such as a well-paid job.</p>
+
+<p><em>Limit:</em> most men do not offend, so masculinity alone can't be the answer. Women's lives have also changed a great deal since Heidensohn wrote.</p>
+
+<h2>10. Using theories to explain patterns</h2>
+
+<table>
+    <tr><th>Pattern</th><th>Theory</th><th>Explanation</th></tr>
+    <tr><td><strong>Class</strong></td><td>Merton</td><td>Blocked goals lead to innovation</td></tr>
+    <tr><td><strong>Class</strong></td><td>Marxism</td><td>The law targets the poor, while the crimes of the rich are ignored</td></tr>
+    <tr><td><strong>Gender</strong></td><td>Heidensohn</td><td>Women are controlled more closely</td></tr>
+    <tr><td><strong>Ethnicity</strong></td><td>Left realism</td><td>Racism and deprivation cause marginalisation and real offending</td></tr>
+    <tr><td><strong>Ethnicity</strong></td><td>Hall</td><td>Black youth were made scapegoats in a crisis</td></tr>
+    <tr><td><strong>Age</strong></td><td>Subcultural theory</td><td>Young people gain status from the group</td></tr>
+</table>
+
+<h2>11. Comparing the theories</h2>
+
+<table>
+    <tr><th>Theory</th><th>Cause of crime</th><th>Where is the blame?</th></tr>
+    <tr><td>Functionalist, strain</td><td>Anomie, blocked goals</td><td>Society's structure</td></tr>
+    <tr><td>Labelling</td><td>Social reaction</td><td>Those who label</td></tr>
+    <tr><td>Marxist</td><td>Capitalism</td><td>The economic system</td></tr>
+    <tr><td>Right realist</td><td>Choice, poor socialisation</td><td>The person and family</td></tr>
+    <tr><td>Left realist</td><td>Deprivation, subculture</td><td>Inequality</td></tr>
+</table>
+
+<div class="exam-tip">In a 30-mark essay, keep linking back to the named theory. Each criticism should say what that theory fails to explain and which one explains it better.</div>
+
+<p><strong>Worked example.</strong> <em>Outline two criticisms of labelling theory. (4 marks)</em></p>
+
+<div class="answer">
+    <p>One is that it does not explain primary deviance. It says what happens after a person is labelled, but not why they broke the rule at first.</p>
+    <p>Another is that it is deterministic. It suggests that a label always leads to a deviant career, but some people reject the label.</p>
+</div>
+
+<div class="exam-tip">In the 40-mark question, plan four or five theories. Use one to criticise another, and reach a judgement on the view in the question.</div>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Assess the view that crime is caused by strain." (20 marks)</em></p>
+
+<div class="answer">
+    <p>Merton argued that crime results from a gap between goals and means. In a society that values money, people without good jobs may innovate, for example by selling drugs. This helps to explain why property crime is higher in poor areas. However, it does not explain crime that brings no money, such as vandalism. Cohen's idea of status frustration deals better with this, as he shows that boys who fail at school may gain respect from the group by breaking rules.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name Merton's five responses to strain?</li>
+    <li>Can you explain how a label may lead to more crime?</li>
+    <li>Can you compare right and left realists?</li>
+    <li>Can you explain gender patterns with two theories?</li>
+    <li>Can you give one criticism of each theory?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Education: role in society
+## green
+@sociology-aqa-alevel/3.1.1A.green 1-20
+## amber
+@sociology-aqa-alevel/3.1.1A.amber 1-20
+## red
+@sociology-aqa-alevel/3.1.1A.red 1-10
+## w-green
+@sociology-aqa-alevel/3.1.1A.w-green 1-4
+## w-amber
+@sociology-aqa-alevel/3.1.1A.w-amber 2,4
+@sociology-aqa-alevel/3.1.1A.practice 14,15
+## w-red
+@sociology-aqa-alevel/3.1.1A.w-red 1,2
+## practice
+@sociology-aqa-alevel/3.1.1A.practice 1-5,7-9,16-20
+N10 | is education linked to the world of work? | Skills: Durkheim, vocational courses; Role allocation: Davis and Moore; Correspondence: Bowles and Gintis; Hidden curriculum; Qualifications and credentials; New Right: serve employers' needs
+N10 | does the hidden curriculum affect pupils? | Meaning; Obedience and time-keeping, Bowles and Gintis; Values and merit, Parsons; Gender: Heaton and Lawson on books, staff roles; Ethnicity: whose culture is valued
+A20 | the view that the role of education is to produce an obedient workforce. | Bowles and Gintis; Althusser; Willis; Against: functionalist, shared values and merit; New Right, skills; postmodern, diversity; Liberal: personal growth, Dewey, Illich critique; Judgement
+A20 | liberal and critical views of the role of education. | Dewey: develop the whole person; Illich: de-schooling, schools teach obedience; Freire; Against: functionalist, New Right standards; cost; Marxist: reform is not enough; Judgement
+A20 | feminist views of the role of education. | Reproduces patriarchy; hidden curriculum; staff hierarchy; subject choice; Liberal: progress for girls; Radical; Against: girls' achievement; boys' underachievement; class and ethnicity; Judgement
+F40 | the view that schools prepare pupils to accept inequality. | Marxist: ideology, myth of meritocracy; Bourdieu; Willis; feminist; Against: functionalist; New Right; working-class success; schools can be critical; postmodern; Conclusion
+F40 | the view that education gives everybody an equal chance to succeed. | Functionalist, meritocracy; policies; Against: class, ethnicity and gender evidence; private schools; Bowles and Gintis; Bourdieu; New Right: market needed; Conclusion

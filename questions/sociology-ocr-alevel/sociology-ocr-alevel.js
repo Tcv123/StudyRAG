@@ -7129,6 +7129,4587 @@ const SOCIOLOGY_OCR_ALEVEL_QUESTIONS = {
     "answer": 0
    }
   ]
+ },
+ "CD.1": {
+  "name": "Crime: Definitions, Measurement and Patterns",
+  "green": [
+   {
+    "q": "What is \"crime\"?",
+    "options": [
+     "Behaviour that breaks any social norm",
+     "Behaviour that most people would dislike",
+     "Behaviour that breaks the law",
+     "Behaviour that harms the person who does it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"deviance\"?",
+    "options": [
+     "Behaviour that always leads to a prison term",
+     "Behaviour that breaks the norms of a group",
+     "Behaviour that is approved of by most people",
+     "Behaviour that is copied from one's parents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are \"official crime statistics\" based on?",
+    "options": [
+     "Crimes recorded by the police and convictions",
+     "Crimes that people say they have committed",
+     "Crimes reported in newspapers and on television",
+     "Crimes that sociologists have seen for themselves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"victim survey\"?",
+    "options": [
+     "Asking people about crimes they have committed",
+     "Asking the police about crimes they have solved",
+     "Asking judges about the sentences they have passed",
+     "Asking people about crimes they have suffered"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"self-report study\"?",
+    "options": [
+     "Asking people about crimes they have suffered",
+     "Asking people to report crimes to the police",
+     "Asking people about crimes they have committed",
+     "Asking people to write reports about their area"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"dark figure\" of crime?",
+    "options": [
+     "Crime that is committed during the night",
+     "Crime that is not reported or recorded",
+     "Crime that involves members of a gang",
+     "Crime that is shown in horror films"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which gender commits most recorded crime?",
+    "options": [
+     "Men",
+     "Women",
+     "Neither, as it is equal",
+     "It depends on the year"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which group is over-represented in prison in England and Wales?",
+    "options": [
+     "White people",
+     "Women",
+     "People over 60",
+     "Black people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"stop and search\"?",
+    "options": [
+     "A customs power to open letters from abroad",
+     "A right of shops to check customers' bags",
+     "A police power to search people they suspect",
+     "A right of teachers to look in school lockers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"white-collar crime\"?",
+    "options": [
+     "Crime against people who work in an office",
+     "Crime by people of high status in their work",
+     "Crime by members of the police or army",
+     "Crime against people of one ethnic group"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"corporate crime\"?",
+    "options": [
+     "Crime by a company to benefit the company",
+     "Crime by a worker to steal from a company",
+     "Crime by a gang that calls itself a company",
+     "Crime by a customer against a small shop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"transnational organised crime\"?",
+    "options": [
+     "Crime by tourists while they are on holiday",
+     "Crime by one person in several towns",
+     "Crime by workers in the transport industry",
+     "Crime by groups that works across borders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of these is an example of global crime?",
+    "options": [
+     "Dropping litter in a local park",
+     "Stealing from a village shop",
+     "Trafficking people between countries",
+     "Vandalising a bus shelter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"green crime\"?",
+    "options": [
+     "Crime by environmental protesters",
+     "Crime against the environment",
+     "Crime that takes place on farms",
+     "Crime by people who are jealous"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"cybercrime\"?",
+    "options": [
+     "Crime that uses computers and networks",
+     "Crime that is committed by robots",
+     "Crime in science fiction films",
+     "Crime against electricity companies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of these is a form of cybercrime?",
+    "options": [
+     "Fly-tipping",
+     "Shoplifting",
+     "Drink-driving",
+     "Identity theft online"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"global risk consciousness\"?",
+    "options": [
+     "Growing awareness of how to travel safely",
+     "A list of dangerous jobs in every country",
+     "Growing awareness of dangers that cross borders",
+     "A company's insurance against world events"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are \"secondary green crimes\"?",
+    "options": [
+     "Crimes that harm forests more than they harm rivers",
+     "Crimes from breaking rules meant to prevent disasters",
+     "Crimes that take place after the first one is reported",
+     "Crimes that are committed by young people at school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which age group is most at risk of violent crime?",
+    "options": [
+     "Young people",
+     "People over 75",
+     "People in their fifties",
+     "Babies and toddlers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"repeat victimisation\"?",
+    "options": [
+     "Reporting a crime a second time",
+     "Committing the same crime again",
+     "Being accused of a crime twice",
+     "Being a victim more than once"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why do victim surveys find more crime than police records do?",
+    "options": [
+     "Many victims report the same crime several times",
+     "Many crimes have no victims who can be asked",
+     "Many victims do not report crimes to the police",
+     "Many police records include crimes from abroad"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which problem do self-report studies have?",
+    "options": [
+     "People may be asked about crimes against them",
+     "People may hide or exaggerate their offending",
+     "People may be arrested before they can reply",
+     "People may be too honest about serious crimes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do labelling theorists say about class and crime statistics?",
+    "options": [
+     "They show whom the police choose to target",
+     "They show who is truly most likely to offend",
+     "They show which laws are hardest to enforce",
+     "They show how poverty forces people to steal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Farrington and Morris find in a study of magistrates' courts?",
+    "options": [
+     "Women were given far more lenient sentences",
+     "Women were never sent to prison for theft",
+     "Women were always defended by better lawyers",
+     "Women were not given more lenient sentences"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do self-report studies suggest about ethnicity and offending?",
+    "options": [
+     "Asian people have much higher rates than all others",
+     "Black people have much higher rates than white people",
+     "White and Black people have similar rates of offending",
+     "White people have no offending that they will admit to"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which explanation of stop and search points to who is on the street?",
+    "options": [
+     "Police racism",
+     "Demographic factors",
+     "Ethnic differences in offending",
+     "Media reporting"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"low discretion\" mean in stop and search?",
+    "options": [
+     "Police act on information about a specific offence",
+     "Police act on their own feelings about a person",
+     "Police act only when a senior officer is with them",
+     "Police act without having to keep any record"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is corporate crime often invisible?",
+    "options": [
+     "The harm is done in one place and is seen by everyone",
+     "The media report it more often than they do street crime",
+     "The police spend most of their time on investigating it",
+     "The harm is spread out and victims may not know of it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Carson find about 200 firms in south-east England?",
+    "options": [
+     "None had broken safety laws in the time he studied",
+     "All had broken safety laws, and most were prosecuted",
+     "All had broken safety laws, but few were prosecuted",
+     "Few had broken safety laws, but all were prosecuted"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does globalisation create new demand and supply for crime?",
+    "options": [
+     "Rich countries supply drugs and labour that poor countries want",
+     "Rich countries want drugs and labour that poor countries supply",
+     "Poor countries stop trading with rich ones, so crime falls",
+     "Rich countries stop trading with poor ones, so crime falls"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Castells say about the global criminal economy?",
+    "options": [
+     "It is worth over £1 trillion a year",
+     "It is worth less than £1 million a year",
+     "It has fallen since the internet began",
+     "It exists only in the poorest countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Taylor say that globalisation leads to crime?",
+    "options": [
+     "Free markets create equality, security and fewer chances for the rich",
+     "Governments have taken over the economy and so ended competition",
+     "Governments have closed their borders and so ended all of world trade",
+     "Free markets create inequality, insecurity and new chances for the rich"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"glocal\" mean in Hobbs and Dunningham's work?",
+    "options": [
+     "Crime is global and has no local links",
+     "Crime is the same in every part of the world",
+     "Crime is local but has global links",
+     "Crime is found only in very large cities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Glenny call \"McMafia\"?",
+    "options": [
+     "Criminal groups that steal food from restaurants and supermarkets",
+     "Criminal groups that sell their brand and methods like a franchise",
+     "Police groups that work together across the borders of Europe",
+     "Families that have controlled one Italian village for centuries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Glenny link the rise of McMafia to?",
+    "options": [
+     "The fall of communism and sale of Russia's state industries",
+     "The rise of communism and end of private business in Russia",
+     "The end of the Second World War and rebuilding of Europe",
+     "The growth of tourism and cheap flights in the 1960s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of these is a primary green crime, according to South?",
+    "options": [
+     "Bribing an official",
+     "Dumping toxic waste",
+     "Attacking protesters",
+     "Deforestation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why do Western firms dump waste in poorer countries?",
+    "options": [
+     "It is safer and the rules are stricter",
+     "They are paid by those countries to do so",
+     "It is cheaper and the rules are weaker",
+     "They are not allowed to keep it at home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"environmental discrimination\"?",
+    "options": [
+     "Animals suffer more than plants from pollution",
+     "Poorer groups suffer most from pollution",
+     "Wealthy groups are blamed for all pollution",
+     "Countries refuse to share weather information"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are Wall's four types of cybercrime?",
+    "options": [
+     "Trespass, deception and theft, pornography, violence",
+     "Hacking, shopping, gaming, bullying",
+     "Political, economic, social, cultural",
+     "Fraud, forgery, bribery, blackmail"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why are the poorest people more likely to be victims?",
+    "options": [
+     "They own more goods that are worth stealing",
+     "They have better security than wealthy people",
+     "They report fewer crimes than wealthy people",
+     "Crime rates are often highest in deprived areas"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Black people are far more likely than white people to be stopped, but self-report studies show similar offending. What does this suggest?",
+    "options": [
+     "Offending must explain the whole gap in the statistics",
+     "Self-report studies must be measuring crimes by the police",
+     "Policing may explain part of the gap in the statistics",
+     "Stop and search has no effect at all on who is convicted"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do left realists reject the idea that racism alone explains the figures?",
+    "options": [
+     "Most crimes are found by the police, not reported by the public",
+     "Most crimes are reported by the public, not found by the police",
+     "Most police officers come from the same areas as offenders",
+     "Most victims are not able to describe the person who did it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence weakens the liberation thesis?",
+    "options": [
+     "Most female offenders are poor and not \"liberated\"",
+     "Most female offenders have high-paid careers",
+     "Women's crime began to rise only after men's fell",
+     "Women now make up about half of all prisoners"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Steffensmeier and Schwartz's work challenge the rise in girls' violence?",
+    "options": [
+     "Policing stayed the same, while victim surveys showed a rise",
+     "Girls admitted to more violence, but the police ignored it",
+     "Girls were arrested less often, but surveys showed more crime",
+     "Policing changed, while victim surveys showed no rise"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Marxists say is wrong with the class pattern in official statistics?",
+    "options": [
+     "It leaves out much crime by the poor",
+     "It counts each corporate crime twice",
+     "It leaves out much crime by the powerful",
+     "It counts only crimes against property"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which method would best test whether the courts are biased by ethnicity?",
+    "options": [
+     "Compare the number of prisoners in two countries",
+     "Compare sentences for similar offences and records",
+     "Ask judges if they have ever been biased in court",
+     "Ask the public if they trust the courts to be fair"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is it hard to police global crime?",
+    "options": [
+     "Laws and police forces stop at national borders",
+     "Laws and police forces are the same everywhere",
+     "Criminals rarely use the internet or cross borders",
+     "Criminals have no contact with others outside their area"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a weakness of green criminology?",
+    "options": [
+     "With strict legal limits, it leaves out harm by big companies",
+     "It ignores the environment and focuses only on street crime",
+     "It relies on the police to collect data on every kind of harm",
+     "Without legal limits, it is hard to say what counts as crime"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How could a Marxist explain why dumping waste abroad is seldom punished?",
+    "options": [
+     "Poorer countries do not mind having waste on their land",
+     "Waste dumping does no harm to people or to the environment",
+     "Powerful states and firms shape laws in their own interests",
+     "Workers in rich countries have asked for it to be allowed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might women report greater fear of crime but have lower rates of violence by strangers?",
+    "options": [
+     "Domestic and sexual violence is over-recorded",
+     "Domestic and sexual violence is under-recorded",
+     "Women are not asked about crime in surveys",
+     "Women are more often attacked by strangers"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "CD.2": {
+  "name": "Crime: Explanations",
+  "green": [
+   {
+    "q": "What is \"anomie\"?",
+    "options": [
+     "A state of complete agreement",
+     "A fear of large crowds",
+     "A love of rules",
+     "A state of normlessness"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which functionalist said that crime is normal and has positive functions?",
+    "options": [
+     "Robert Merton",
+     "Travis Hirschi",
+     "Émile Durkheim",
+     "Albert Cohen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does strain theory say causes deviance?",
+    "options": [
+     "A gap between the old and the young in a family",
+     "A gap between goals and the means to reach them",
+     "A lack of police officers in the poorest areas",
+     "A lack of laws to tell people what is wrong"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who developed strain theory?",
+    "options": [
+     "Robert Merton",
+     "Howard Becker",
+     "Jock Young",
+     "Stanley Cohen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"status frustration\"?",
+    "options": [
+     "Anger at having to wait a long time in a queue",
+     "Boredom caused by having too much free time",
+     "Worry about losing a job that is well paid",
+     "Anger at failing to gain respect from society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote about three types of deviant subculture?",
+    "options": [
+     "Clarke and Felson",
+     "Lea and Young",
+     "Cloward and Ohlin",
+     "Wilson and Kelling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who said that deviance is a label, not a quality of the act?",
+    "options": [
+     "Émile Durkheim",
+     "Howard Becker",
+     "William Chambliss",
+     "Ernest van den Haag"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"moral entrepreneur\"?",
+    "options": [
+     "Someone who campaigns to change the law",
+     "Someone who sells goods that are stolen",
+     "Someone who runs a business for charity",
+     "Someone who studies right and wrong"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"master status\"?",
+    "options": [
+     "The highest-paid job in a company",
+     "The first job that a person ever has",
+     "A title that is passed on at birth",
+     "A label that overrides all the others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"primary deviance\"?",
+    "options": [
+     "The most serious crimes that people commit",
+     "Crimes that are committed by young children",
+     "Acts that have not been publicly labelled",
+     "Acts that result from being labelled"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"secondary deviance\"?",
+    "options": [
+     "Deviance that is seen as less serious",
+     "Deviance that results from being labelled",
+     "Deviance carried out by two people",
+     "Deviance that has never been noticed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"criminogenic\" mean?",
+    "options": [
+     "By its very nature causing crime",
+     "By its very nature preventing crime",
+     "Passed on through a person's genes",
+     "Known only to people in prison"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which approach says that crime is taken seriously because it harms the working class?",
+    "options": [
+     "Critical criminology",
+     "Right realism",
+     "Functionalism",
+     "Left realism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which approach says that people choose crime when the rewards outweigh the risks?",
+    "options": [
+     "Left realism",
+     "Marxism",
+     "Right realism",
+     "Labelling theory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which three factors do Lea and Young say cause crime?",
+    "options": [
+     "Biology, socialisation and choice",
+     "Relative deprivation, subculture and marginalisation",
+     "Anomie, ritualism and retreatism",
+     "Poverty, peer pressure and prison"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"relative deprivation\"?",
+    "options": [
+     "Feeling poor compared with others",
+     "Having too little food to survive",
+     "Being cut off from one's relatives",
+     "Losing one's job without warning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"chivalry thesis\"?",
+    "options": [
+     "The justice system is more severe with women",
+     "Women commit crime in order to protect men",
+     "Men commit crime in order to protect women",
+     "The justice system is more lenient to women"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"liberation thesis\"?",
+    "options": [
+     "As women become freer, they stop committing crime",
+     "As prisoners are set free, crime by women goes up",
+     "As women become freer, their crime becomes more like men's",
+     "As laws become fairer, men commit fewer crimes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Heidensohn say best explains women's conformity?",
+    "options": [
+     "Women's natural kindness",
+     "Patriarchal control over women",
+     "Women's higher intelligence",
+     "A lack of laws aimed at women"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who linked masculinity with crime?",
+    "options": [
+     "James Messerschmidt",
+     "Paul Gilroy",
+     "Edwin Sutherland",
+     "Ernest Mandel"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How does crime strengthen society, according to Durkheim?",
+    "options": [
+     "Public punishment frightens offenders into finding a job",
+     "Crime gives people money that they would not have had",
+     "Crime gives the police more power over the public",
+     "Public punishment reminds people of the shared rules"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In Merton's theory, who is an \"innovator\"?",
+    "options": [
+     "A person who gives up on the goal but follows the rules",
+     "A person who rejects both the goal and the means",
+     "A person who accepts the goal but uses illegal means",
+     "A person who wants to replace society's goals and means"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In Merton's theory, who is a \"ritualist\"?",
+    "options": [
+     "A thief who wants to become rich by breaking the law",
+     "A clerk who follows rules but has given up on success",
+     "A drug user who has dropped out of society",
+     "A rebel who wants to create a new kind of society"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Cohen's theory differ from Merton's?",
+    "options": [
+     "He explains group crime that brings no money",
+     "He explains crime by individuals who want money",
+     "He explains only crime by the rich and powerful",
+     "He explains why most people never commit crime"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In Cohen's subculture, how do boys gain status?",
+    "options": [
+     "By working harder than their teachers expect",
+     "By earning more money than their parents do",
+     "By helping the police to prevent crime",
+     "By turning mainstream values upside down"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which subculture forms where there is an adult criminal network?",
+    "options": [
+     "Conflict",
+     "Retreatist",
+     "Criminal",
+     "Ritualist"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Cicourel find about juvenile justice?",
+    "options": [
+     "Officers treated all young people in just the same way",
+     "Officers' ideas of a typical delinquent shaped who was charged",
+     "Officers' decisions were based only on the evidence available",
+     "Officers were stricter with middle-class than working-class youth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"deviancy amplification\"?",
+    "options": [
+     "Attempts to control deviance lead to more of it",
+     "Attempts to control deviance lead to less of it",
+     "Deviance is spread by loud music and large crowds",
+     "Deviance is made to look smaller than it really is"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do traditional Marxists explain working-class crime?",
+    "options": [
+     "Working-class families fail to teach self-control",
+     "Working-class people are born with criminal genes",
+     "Police officers have too little power to stop it",
+     "Capitalism creates poverty, greed and frustration"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Marxists mean by \"selective enforcement\"?",
+    "options": [
+     "The law is applied more to the powerful than to the poor",
+     "The police choose their officers from the middle class",
+     "The law is applied more to the poor than to the powerful",
+     "The courts choose which lawyers can defend the poor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the aim of a \"fully social theory of deviance\"?",
+    "options": [
+     "To combine functionalism and biology",
+     "To combine Marxism and labelling theory",
+     "To replace all theories with statistics",
+     "To show that crime has no causes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whom does Murray blame for crime?",
+    "options": [
+     "An underclass with poor socialisation",
+     "A ruling class with too much power",
+     "A police force with too few officers",
+     "A middle class with too much money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"marginalisation\" mean in left realism?",
+    "options": [
+     "Having too many clear goals and too many groups to join",
+     "Being near the edge of a town with good transport links",
+     "Being given too much attention by political parties",
+     "Having no clear goals and no group to stand up for you"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which two \"deals\" keep women conforming, according to Carlen?",
+    "options": [
+     "The school deal and the work deal",
+     "The money deal and the marriage deal",
+     "The class deal and the gender deal",
+     "The crime deal and the prison deal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do feminists such as Heidensohn say about how courts judge women?",
+    "options": [
+     "Women who break gender norms are treated more leniently",
+     "Women who break gender norms are treated more harshly",
+     "All women are treated more leniently because of chivalry",
+     "All women are treated in the same way as men by courts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Parsons explain gender differences in crime?",
+    "options": [
+     "Boys lack a male role model at home and rebel",
+     "Girls lack a female role model at home and rebel",
+     "Boys are given stricter rules than girls at home",
+     "Girls are born with less energy than boys have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Winlow's study of bouncers in Sunderland show?",
+    "options": [
+     "Violence is only used by men who have no job of any kind",
+     "Work in clubs has made men less violent than in the past",
+     "Work in factories gave men a reason to become bouncers",
+     "Violence can be a way to earn money and show masculinity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Hall and others explain the \"mugging\" panic of the 1970s?",
+    "options": [
+     "It showed that street crime had really doubled in a year",
+     "It was caused by films that made robbery look exciting",
+     "It drew attention away from a crisis in capitalism",
+     "It proved that the police had lost control of the streets"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Gilroy call the idea that Black people are more criminal?",
+    "options": [
+     "A fact that is shown by all statistics",
+     "A myth based on racist stereotypes",
+     "A result of poor schools in the cities",
+     "A theory that needs far more evidence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do Lea and Young explain ethnic differences in crime?",
+    "options": [
+     "Racism leads to marginalisation and relative deprivation",
+     "Racism has no effect, so differences must be due to culture",
+     "The police invent all of the crimes that they record",
+     "Ethnic minorities have no wish to be part of society"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the main weakness of using Durkheim to explain crime?",
+    "options": [
+     "He shows why some people commit crime but not what it does",
+     "He looks only at individuals and not at society as a whole",
+     "He looks only at crimes that are carried out by the state",
+     "He shows what crime does but not why some people commit it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Matza says that delinquents \"drift\". Which idea does this challenge?",
+    "options": [
+     "That offenders share some values with other people",
+     "That offenders often make excuses for what they do",
+     "That offenders are strongly committed to a subculture",
+     "That offenders usually stop as they grow older"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which question does labelling theory leave unanswered?",
+    "options": [
+     "How the police use their power on the street",
+     "Why people commit the first deviant act",
+     "Why the same act is not always seen as deviant",
+     "How a label can change a person's self-image"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which statement would left and right realists both accept?",
+    "options": [
+     "Street crime is a real problem that needs practical solutions",
+     "Street crime is mostly a panic that has been created by the media",
+     "Capitalism has to be replaced before crime can ever fall",
+     "Crime is caused by biology more than by any social factor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does functionalist strain theory link with left realism?",
+    "options": [
+     "Both say that the police create most crime by labelling the poor",
+     "Both say that crime has the function of holding society together",
+     "Both say that the poor choose crime because they lack self-control",
+     "Both say that people want things that they can't get by legal means"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A bank worker steals large sums although they are well paid. Which theory struggles most with this?",
+    "options": [
+     "Gordon's Marxist theory",
+     "Hirschi's control theory",
+     "Merton's strain theory",
+     "Clarke's rational choice theory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What would Hirschi ask instead of \"Why do people commit crime?\"",
+    "options": [
+     "Why do the police label some people?",
+     "Why do most people not commit crime?",
+     "Why does capitalism cause crime?",
+     "Why does crime help society?"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which finding best supports the idea of selective enforcement?",
+    "options": [
+     "Benefit fraud is prosecuted more readily than tax evasion",
+     "Street crime is more common in cities than in the countryside",
+     "Young men are more often convicted than older women",
+     "Burglary rates fell when home security became better"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A label sometimes leads a person to change for the better. Which criticism of labelling theory does this support?",
+    "options": [
+     "It pays too little attention to the police and courts",
+     "It denies that there are any victims of crime at all",
+     "It relies too heavily on official crime statistics",
+     "It is too deterministic about the effects of a label"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best criticism of Messerschmidt's theory?",
+    "options": [
+     "It may explain why most men obey the law without describing male offenders",
+     "It says nothing about how men in different positions show their masculinity",
+     "It may describe male offenders without explaining why most men obey the law",
+     "It says that men and women commit crime for exactly the same set of reasons"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "CD.3": {
+  "name": "Crime: Reducing Crime",
+  "green": [
+   {
+    "q": "What does \"situational crime prevention\" aim to do?",
+    "options": [
+     "Reduce the opportunities for crime",
+     "Remove the causes of poverty",
+     "Change offenders' beliefs",
+     "Increase the length of sentences"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"target hardening\"?",
+    "options": [
+     "Making prison life harder, for example with less free time",
+     "Teaching children to be tougher when they are bullied",
+     "Setting the police higher targets for making arrests",
+     "Making it harder to commit a crime, for example with locks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"displacement\"?",
+    "options": [
+     "Crime stops because the area has changed",
+     "Offenders are moved to a different prison",
+     "Crime moves to another time, place or target",
+     "Victims are moved to a safer home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wrote the article \"Broken Windows\"?",
+    "options": [
+     "Lea and Young",
+     "Wilson and Kelling",
+     "Clarke and Mayhew",
+     "Rusche and Kirchheimer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"zero tolerance\" policing?",
+    "options": [
+     "Acting against even the smallest signs of disorder",
+     "Ignoring small crimes to focus on serious ones",
+     "Allowing no complaints against police officers",
+     "Using no force of any kind in making an arrest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"criminal justice system\"?",
+    "options": [
+     "Parliament, ministers and the civil service",
+     "Schools, hospitals and social workers",
+     "Newspapers, television and social media",
+     "Police, courts, prisons and related agencies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"deterrence\" mean?",
+    "options": [
+     "Changing offenders so that they no longer offend",
+     "Locking offenders up so that they cannot offend",
+     "Putting people off crime through fear of punishment",
+     "Making offenders pay for the harm they have done"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"rehabilitation\" mean?",
+    "options": [
+     "Punishing offenders because they deserve to suffer",
+     "Reforming offenders so that they do not offend again",
+     "Moving offenders to a prison that is further away",
+     "Making victims feel safe in their homes again"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"incapacitation\" mean?",
+    "options": [
+     "Removing an offender's ability to offend again",
+     "Teaching an offender the skills for a new job",
+     "Giving an offender a warning but no sentence",
+     "Asking an offender to say sorry to the victim"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"retribution\" mean?",
+    "options": [
+     "Paying victims for what they have lost",
+     "Persuading offenders to change their ways",
+     "Preventing offenders from finding a target",
+     "Punishing offenders because they deserve it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Foucault call the modern form of power based on surveillance?",
+    "options": [
+     "Sovereign power",
+     "Economic power",
+     "Disciplinary power",
+     "Charismatic power"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"panopticon\"?",
+    "options": [
+     "A tool that measures how much crime there is",
+     "A prison design that lets guards see every cell",
+     "A court in which every member of the public can sit",
+     "A camera that records the speed of passing cars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"surveillance\"?",
+    "options": [
+     "Watching people in order to control behaviour",
+     "Asking people about crimes that they have suffered",
+     "Helping people who have been victims of crime",
+     "Hiding information from the general public"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"victimology\"?",
+    "options": [
+     "The study of how prisons work",
+     "The study of how courts reach a verdict",
+     "The study of offenders' families",
+     "The study of victims of crime"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"restorative justice\"?",
+    "options": [
+     "Returning stolen goods to the shops they came from",
+     "Sending offenders back to the country they came from",
+     "Bringing offenders and victims together to repair harm",
+     "Rebuilding areas that have been damaged by crime"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"recidivism\" mean?",
+    "options": [
+     "Refusing to give evidence in court",
+     "Going back to crime after punishment",
+     "Being found not guilty by a jury",
+     "Asking for a shorter sentence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is CCTV used for?",
+    "options": [
+     "Watching public places by camera",
+     "Counting votes in an election",
+     "Teaching prisoners new skills",
+     "Recording phone calls at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which type of sentence is served outside prison?",
+    "options": [
+     "A life sentence",
+     "A custodial sentence",
+     "A remand sentence",
+     "A community sentence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do \"right-wing\" policies on crime tend to stress?",
+    "options": [
+     "Higher benefits and more jobs",
+     "Better housing in poor areas",
+     "Punishment and strong policing",
+     "Ending the use of all prisons"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do \"left-wing\" policies on crime tend to stress?",
+    "options": [
+     "Longer prison sentences for all",
+     "Tackling poverty and inequality",
+     "More cameras in every street",
+     "Tougher rules on single parents"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How do Marxists explain imprisonment under capitalism?",
+    "options": [
+     "Loss of time fits a society where time is money",
+     "Loss of time is a kinder way to treat the poor",
+     "Prison trains people for the best-paid jobs",
+     "Prison removes the rich and helps the poor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Durkheim link punishment with solidarity in traditional society?",
+    "options": [
+     "Mild punishment repairs the damage between people",
+     "Severe punishment is used only to save money",
+     "Mild punishment is used to win new members",
+     "Severe punishment expresses collective anger"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"restitutive justice\"?",
+    "options": [
+     "Taking revenge, for example by punishing people in public",
+     "Removing a person from society, for example by a life sentence",
+     "Restoring things to how they were, for example by compensation",
+     "Ignoring small offences, for example by dropping charges"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Felson's example of the Port Authority Bus Terminal show?",
+    "options": [
+     "Changing the design of a place always increases deviance",
+     "Changing the design of a place can reduce deviance",
+     "More police officers are the only way to reduce deviance",
+     "Making a place larger is the best way to reduce deviance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which finding supported situational prevention in the case of gas suicides?",
+    "options": [
+     "Changing to less toxic gas cut suicides with little displacement",
+     "Changing to less toxic gas moved all suicides to other methods",
+     "Raising the price of gas cut suicides among the elderly only",
+     "Raising the price of gas had no effect on the number of suicides"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Perry pre-school project find?",
+    "options": [
+     "Those in the programme had more arrests by age 40",
+     "Those in the programme had the same arrests by age 40",
+     "Those in the programme had left school by the age of 14",
+     "Those in the programme had fewer arrests by age 40"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which approach does the Perry project illustrate?",
+    "options": [
+     "Situational crime prevention",
+     "Environmental crime prevention",
+     "Social and community crime prevention",
+     "Zero tolerance policing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do critics doubt that zero tolerance cut crime in New York?",
+    "options": [
+     "Crime rose in every city that tried to use it",
+     "Crime also fell in cities that did not use it",
+     "New York had no police at the time it was used",
+     "New York had very little crime before it was used"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Foucault say that disciplinary power works?",
+    "options": [
+     "People learn to watch and control themselves",
+     "People are controlled by public displays of pain",
+     "People are controlled only by laws made by a king",
+     "People are left alone unless they break the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Mathiesen mean by the \"synopticon\"?",
+    "options": [
+     "The few watch the many, and nobody can watch the few",
+     "Nobody watches anyone, because all people control themselves",
+     "Machines watch people, but no person ever sees the results",
+     "The many watch the few, as well as the few watching the many"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Feeley and Simon mean by \"actuarial justice\"?",
+    "options": [
+     "Predicting risk by looking into offenders' eyes",
+     "Giving each offender a sentence that they choose",
+     "Predicting risk by using groups' statistics",
+     "Giving each victim a payment from the state"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"labelling\" by CCTV operators, as found by Norris and Armstrong?",
+    "options": [
+     "They watch elderly white women more than others",
+     "They watch young Black men far more than others",
+     "They watch every person for the same length of time",
+     "They watch only people who have asked for help"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Garland call the high rate of imprisonment in the USA?",
+    "options": [
+     "Mass incarceration",
+     "Restorative justice",
+     "Penal welfarism",
+     "Transcarceration"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"transcarceration\"?",
+    "options": [
+     "Moving people from prison back to family life for good",
+     "Moving prisoners between countries to serve their time",
+     "Moving prisons from the city out to the countryside",
+     "Moving people between care, prison and hospital through life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Braithwaite's \"reintegrative shaming\" work?",
+    "options": [
+     "It labels the person as bad but not the act",
+     "It labels both the person and the act as bad",
+     "It labels the act as bad but not the person",
+     "It avoids any kind of label or disapproval"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Clarke's rational choice theory say about crime?",
+    "options": [
+     "Offenders act without thinking of any results",
+     "Offenders weigh up rewards, risks and costs",
+     "Offenders have no choice, because they are poor",
+     "Offenders are labelled by those with power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"community policing\"?",
+    "options": [
+     "Officers work closely with local people to gain trust",
+     "Officers live together in a community far from the city",
+     "Local people take over all of the duties of the police",
+     "Local people are paid to report on their own neighbours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did left realists such as Lea and Young want from the police?",
+    "options": [
+     "To be armed and to patrol in larger numbers",
+     "To be replaced by private security companies",
+     "To be free to act without any local control",
+     "To be accountable and to win public support"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"social crime prevention\"?",
+    "options": [
+     "Tackling crime by fitting stronger locks and brighter lights",
+     "Tackling crime by sending more offenders to prison for longer",
+     "Tackling root causes such as poverty and poor schooling",
+     "Tackling crime by moving offenders to other parts of the city"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do right realists believe will put people off crime?",
+    "options": [
+     "A high chance of being given a better job",
+     "A high chance of being caught and punished",
+     "A lower number of police officers on patrol",
+     "A lower number of laws that can be broken"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which criticism of situational prevention would a Marxist be most likely to make?",
+    "options": [
+     "It focuses on petty street crime and ignores corporate crime",
+     "It focuses on corporate crime and ignores petty street crime",
+     "It assumes that offenders act without thinking about the risks",
+     "It assumes that offenders do not mind being caught in the act"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What would left realists add to target hardening?",
+    "options": [
+     "Policies that increase the powers of the police and courts",
+     "Policies that send more young offenders to prison for longer",
+     "Policies that remove welfare from families of offenders",
+     "Policies that tackle inequality and involve the community"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "The prison population has risen while recorded crime has fallen. Why is this not proof that prison works?",
+    "options": [
+     "Crime falls only when the police stop recording offences",
+     "Prisons hold only those who have never committed a crime",
+     "Other changes, such as security, may have reduced crime",
+     "Most crimes are committed by people who are in prison"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the clearest link between surveillance and labelling theory?",
+    "options": [
+     "Watching everyone equally leads to fewer people being labelled",
+     "Watching certain groups more leads to more of them being caught",
+     "Watching nobody at all leads to a rise in recorded crime",
+     "Watching only the powerful leads to more corporate convictions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might community sentences fail to cut the prison population?",
+    "options": [
+     "They may widen the net by drawing in minor offenders",
+     "They may narrow the net by letting serious offenders go",
+     "They may cost far more than keeping a person in prison",
+     "They may be banned by the courts in most countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the idea of the \"safety of the many watching the few\" affect the powerful?",
+    "options": [
+     "Politicians can no longer be recorded because of privacy laws",
+     "Politicians have more power because nobody can see their acts",
+     "Politicians now choose which acts may be filmed by the public",
+     "Politicians' wrongdoing can be recorded and shared by the public"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which shift does Garland describe in the control of crime since the 1970s?",
+    "options": [
+     "From a culture of control to penal welfarism",
+     "From mass imprisonment to the closing of prisons",
+     "From penal welfarism to a culture of control",
+     "From public punishment to the use of the panopticon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a key problem in deciding whether rehabilitation works?",
+    "options": [
+     "Reoffending is never recorded once a sentence is over",
+     "Reoffending is known only if a person is caught again",
+     "People who are rehabilitated always tell the police",
+     "People who are rehabilitated are never given a job"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A town adds youth clubs and job training, and crime falls slowly over ten years. Why might politicians prefer cameras?",
+    "options": [
+     "Cameras show quick, visible action before the next election",
+     "Cameras deal with the deeper causes of crime in the area",
+     "Cameras cost more, so they show that the town is wealthy",
+     "Cameras are supported by all sociologists of every school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which point best shows that left and right approaches can be combined?",
+    "options": [
+     "Good locks make better jobs unnecessary, as no one will steal",
+     "Better jobs make good locks harmful, as people will feel watched",
+     "Neither locks nor jobs have been shown to have any effect at all",
+     "Good locks cut burglary now, while better jobs may cut it later"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "ED.1": {
+  "name": "Education: Role in Society",
+  "green": [
+   {
+    "q": "Which theory sees education as good for society as a whole?",
+    "options": [
+     "Marxism",
+     "Functionalism",
+     "Interactionism",
+     "Postmodernism"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"social solidarity\" mean?",
+    "options": [
+     "A feeling of belonging to one society",
+     "A ranking of people by their income",
+     "A set of rules made by the state",
+     "A conflict between two classes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who said that school acts as \"society in miniature\"?",
+    "options": [
+     "Louis Althusser",
+     "Paul Willis",
+     "Ivan Illich",
+     "Émile Durkheim"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are \"specialist skills\" in Durkheim's theory?",
+    "options": [
+     "Skills learned only at home",
+     "Skills used to pass an IQ test",
+     "Skills needed for a particular job",
+     "Skills shared by every citizen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who called school the \"focal socialising agency\"?",
+    "options": [
+     "Samuel Bowles",
+     "Talcott Parsons",
+     "Basil Bernstein",
+     "Pierre Bourdieu"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"meritocracy\"?",
+    "options": [
+     "A society where rewards depend on ability and effort",
+     "A society where rewards depend on family and birth",
+     "A society where everyone is given equal rewards",
+     "A society where the state decides who gets rewards"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are \"universalistic standards\"?",
+    "options": [
+     "Rules that apply only within one family",
+     "Rules that change from one pupil to the next",
+     "Rules that pupils make for themselves",
+     "Rules that apply to everyone in the same way"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"role allocation\"?",
+    "options": [
+     "Teaching boys and girls in separate classes",
+     "Giving each parent a job in the school",
+     "Sorting people into jobs that suit their talents",
+     "Sharing out housework in the family"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two sociologists wrote about role allocation in 1945?",
+    "options": [
+     "Bowles and Gintis",
+     "Davis and Moore",
+     "Chubb and Moe",
+     "Halsey and Heath"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which approach wants schools to compete in a market?",
+    "options": [
+     "The New Right",
+     "Marxism",
+     "Radical feminism",
+     "Functionalism"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two writers argued for an education market in the USA?",
+    "options": [
+     "Davis and Moore",
+     "Ball and Bowe",
+     "Rosenthal and Jacobson",
+     "Chubb and Moe"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"voucher\" in Chubb and Moe's plan?",
+    "options": [
+     "A certificate that is given to pupils who pass exams",
+     "A bonus that is paid to teachers with good results",
+     "Money for each family to spend on a school place",
+     "A loan that students pay back when they start work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Althusser call education?",
+    "options": [
+     "A repressive state apparatus",
+     "An ideological state apparatus",
+     "A bridge between home and society",
+     "The focal socialising agency"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"correspondence principle\"?",
+    "options": [
+     "School mirrors the world of work",
+     "School mirrors life in the family",
+     "Schools copy one another's rules",
+     "Schools reply to parents' wishes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who developed the correspondence principle?",
+    "options": [
+     "Davis and Moore",
+     "Rosenthal and Jacobson",
+     "Becker and Lacey",
+     "Bowles and Gintis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"hidden curriculum\"?",
+    "options": [
+     "Lessons taught only to the top sets",
+     "Subjects dropped from the timetable",
+     "Lessons learned without being openly taught",
+     "Exam content that teachers keep secret"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Willis call the group of boys that he studied?",
+    "options": [
+     "The ear'oles",
+     "The lads",
+     "The achievers",
+     "The pathfinders"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the title of Willis's 1977 study?",
+    "options": [
+     "Learning to Labour",
+     "Schooling in Capitalist America",
+     "Schooling the Smash Street Kids",
+     "Deschooling Society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an \"ideology\" in Marxist theory?",
+    "options": [
+     "Skills that make workers productive",
+     "Laws that protect the rights of workers",
+     "Facts that have been proved by science",
+     "Ideas that hide or justify inequality"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do feminists say that education reproduces?",
+    "options": [
+     "Meritocracy",
+     "Anomie",
+     "Patriarchy",
+     "Secularisation"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "A school makes every pupil study British history. How would Durkheim explain this?",
+    "options": [
+     "It prepares pupils for jobs that need the same skills",
+     "It gives pupils a shared heritage and binds them together",
+     "It hides class conflict from working-class pupils",
+     "It lets parents choose what their children learn"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At home Zara is loved as a daughter. At school she is judged by her marks. Which idea of Parsons does this show?",
+    "options": [
+     "A move from ascribed to achieved status",
+     "A move from achieved to ascribed status",
+     "A move from conflict to consensus values",
+     "A move from formal to informal control"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Davis and Moore think that unequal rewards are needed?",
+    "options": [
+     "To make sure that every worker earns enough to live",
+     "To stop rich parents from buying school places",
+     "To punish pupils who refuse to work at school",
+     "To make talented people compete for important jobs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Bowles and Gintis find when they studied 237 New York high school students?",
+    "options": [
+     "Creative students were given higher grades",
+     "Working-class students had better results",
+     "Obedient students were given higher grades",
+     "Students had more power than teachers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of these is an example of the correspondence principle?",
+    "options": [
+     "Pupils choosing a subject because they enjoy it",
+     "Pupils working for grades as workers work for wages",
+     "Teachers treating each child as an individual",
+     "Parents voting for governors at a local school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do Bowles and Gintis mean by \"the myth of meritocracy\"?",
+    "options": [
+     "The false idea that success comes only from merit",
+     "The true idea that hard work is always rewarded",
+     "The old idea that only the rich should be taught",
+     "The new idea that parents should run schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do Willis's findings differ from Bowles and Gintis's?",
+    "options": [
+     "The lads believed everything that school told them",
+     "The lads wanted to go to university after school",
+     "The lads came from wealthy middle-class homes",
+     "The lads saw through school and resisted it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the lads' behaviour end up helping capitalism?",
+    "options": [
+     "It led them to join revolutionary parties",
+     "It led them to start their own companies",
+     "It led them into unskilled manual jobs",
+     "It led them to stay longer in education"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which view do functionalists and the New Right share?",
+    "options": [
+     "The state should run and plan every local school",
+     "Some people are naturally more talented than others",
+     "Education mainly helps the ruling class to stay rich",
+     "Schools should teach pupils to question authority"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On which point do the New Right disagree with functionalists?",
+    "options": [
+     "Whether the state can run education well",
+     "Whether schools should teach shared values",
+     "Whether some people have more talent than others",
+     "Whether schools should prepare pupils for work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Chubb and Moe say was wrong with state education?",
+    "options": [
+     "It gives parents too much choice of school",
+     "It spends too little time on religious teaching",
+     "It is run by large private companies for profit",
+     "It does not have to answer to its consumers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What two roles do the New Right keep for the state?",
+    "options": [
+     "Owning every school and setting every teacher's pay",
+     "Choosing pupils and allocating them to local schools",
+     "Setting a framework and passing on a shared culture",
+     "Ending exams and closing all of the private schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"one size fits all\" mean as a New Right criticism?",
+    "options": [
+     "Classes are too large for teachers to know their pupils well",
+     "The state gives the same service whatever local people need",
+     "Pupils have to wear a uniform that does not suit them all",
+     "Private schools offer more subjects than the state schools do"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do vocational courses serve capitalism, according to Phil Cohen?",
+    "options": [
+     "They teach attitudes for low-paid work, not real skills",
+     "They give working-class pupils the best-paid careers",
+     "They teach pupils to join trade unions and to strike",
+     "They let pupils avoid work by staying on in education"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"reproduction\" of class inequality?",
+    "options": [
+     "Persuading people that inequality is a good thing",
+     "Measuring how unequal two groups in society are",
+     "Reducing inequality through taxes and benefits",
+     "Passing inequality on from one generation to the next"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"legitimation\" of class inequality?",
+    "options": [
+     "Passing laws to make inequality illegal",
+     "Handing wealth on to one's own children",
+     "Making inequality seem fair and natural",
+     "Explaining inequality through biology alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which criticism of Davis and Moore did Tumin make?",
+    "options": [
+     "We already know that all jobs are equally well paid in practice",
+     "We only know that a job is important because it is well paid",
+     "We can never find out how much money people in top jobs earn",
+     "We should pay people according to how long they have worked"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which criticism did Dennis Wrong make of functionalism?",
+    "options": [
+     "It sees people as puppets of society's values",
+     "It sees people as too rebellious to be taught",
+     "It pays too much attention to class conflict",
+     "It pays too much attention to small groups"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do postmodernists reject the correspondence principle?",
+    "options": [
+     "Work now needs more obedient factory workers",
+     "Class conflict has become stronger than ever",
+     "Schools now have no link at all with the economy",
+     "Work now needs flexible and creative workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Morrow and Torres criticise about class-based theories?",
+    "options": [
+     "They ignore income, wealth and occupation",
+     "They pay too little attention to the economy",
+     "They ignore gender, ethnicity and sexuality",
+     "They pay too much attention to religion"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Which finding is the biggest problem for the functionalist idea of meritocracy?",
+    "options": [
+     "Pupils in the same school study some different subjects",
+     "Pupils of equal ability do worse if they are from poor homes",
+     "Pupils with more qualifications tend to earn higher wages",
+     "Pupils are given the same exam papers in every region"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How could a Marxist explain why some working-class pupils do reach top jobs?",
+    "options": [
+     "A few successes make the system look fair to everyone else",
+     "A few successes prove that class no longer has any effect",
+     "A few successes show that schools have ended capitalism",
+     "A few successes mean that the ruling class wants equality"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statement would both Parsons and Bowles and Gintis accept?",
+    "options": [
+     "School rewards pupils fairly for ability and effort",
+     "School mainly serves the interests of the ruling class",
+     "School is based on values that everyone in society shares",
+     "School helps to prepare pupils for their place in work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is Willis's study described as a \"neo-Marxist\" account?",
+    "options": [
+     "It joins a functionalist view of values with official statistics",
+     "It replaces the idea of class with ideas about gender and race",
+     "It joins a Marxist view of class with an interest in meanings",
+     "It replaces the study of schools with a study of the economy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the strongest limit on generalising from Willis's study?",
+    "options": [
+     "He used only questionnaires and tests",
+     "He followed only 12 boys in one school",
+     "He studied pupils from several countries",
+     "He did his research after the year 2000"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which point best shows a contradiction in New Right ideas?",
+    "options": [
+     "They want parental choice but also a national curriculum",
+     "They want competition but also school league tables",
+     "They want lower taxes and also less state spending",
+     "They want strong schools and also strong discipline"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Gewirtz and Ball argue that marketisation helps the middle class. Which New Right claim does this challenge?",
+    "options": [
+     "The state should provide a legal framework",
+     "Some people are more talented than others",
+     "Schools should pass on a shared culture",
+     "Choice raises standards for all pupils"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which question would an interactionist ask that structural theories ignore?",
+    "options": [
+     "How does school help the economy to run smoothly?",
+     "How does school keep the ruling class in power?",
+     "How do pupils and teachers see each other in class?",
+     "How do governments pay for the education system?"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which evidence would best support the correspondence principle today?",
+    "options": [
+     "Employers and schools both say that they value new ideas",
+     "Employers and schools both reward punctuality and obedience",
+     "Pupils from poorer homes often live close to one another",
+     "Pupils can now stay in education or training until they are 18"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the best summary of the difference between Althusser and Durkheim?",
+    "options": [
+     "One sees ruling-class ideas where the other sees shared values",
+     "One sees shared values where the other sees equal opportunity",
+     "One sees education as harmful, while the other ignores its role",
+     "One studies small groups, while the other studies whole societies"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ED.2": {
+  "name": "Education: Differences in Achievement",
+  "green": [
+   {
+    "q": "What is \"material deprivation\"?",
+    "options": [
+     "Lacking the values needed for school success",
+     "Lacking the language that schools prefer",
+     "Lacking money and things that money can buy",
+     "Lacking contact with parents and grandparents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"cultural deprivation\"?",
+    "options": [
+     "Lacking the money needed for a uniform and books",
+     "Lacking the attitudes and skills needed for school",
+     "Lacking a museum or theatre in the local area",
+     "Lacking the right to choose a religion at school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who described the restricted and elaborated speech codes?",
+    "options": [
+     "Basil Bernstein",
+     "Barry Sugarman",
+     "Leon Feinstein",
+     "Pierre Bourdieu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who developed the idea of cultural capital?",
+    "options": [
+     "Basil Bernstein",
+     "Nell Keddie",
+     "Diane Reay",
+     "Pierre Bourdieu"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"cultural capital\"?",
+    "options": [
+     "Money and property that middle-class parents hand on",
+     "Museums and theatres paid for by the government",
+     "Knowledge, tastes and language valued by the middle class",
+     "Skills in reading and maths that all children learn"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which gender does better on average at GCSE in England?",
+    "options": [
+     "Boys",
+     "Girls",
+     "Neither, as results are equal",
+     "It changes every year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which ethnic group has the highest average GCSE results in England?",
+    "options": [
+     "Chinese",
+     "White British",
+     "Black Caribbean",
+     "Pakistani"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an \"external factor\" in achievement?",
+    "options": [
+     "One inside school, such as setting by ability",
+     "One outside the country, such as world trade",
+     "One inside a person, such as their eyesight",
+     "One outside school, such as home background"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In the 1990s, what did Sharpe's girls see as most important?",
+    "options": [
+     "Love and marriage",
+     "Looking after younger children",
+     "Careers and being independent",
+     "Leaving school as early as possible"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"ethnocentric\" mean?",
+    "options": [
+     "Treating all cultures as equally valuable",
+     "Judging others from the viewpoint of one culture",
+     "Belonging to more than one ethnic group",
+     "Moving to a country to look for work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"labelling\"?",
+    "options": [
+     "Attaching a meaning or definition to a person",
+     "Putting pupils' names on their equipment",
+     "Giving every pupil the same target grade",
+     "Asking pupils to describe their teachers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"self-fulfilling prophecy\"?",
+    "options": [
+     "A prediction that is made after an event",
+     "A promise that a pupil makes to a teacher",
+     "A goal that is too hard for anyone to reach",
+     "A prediction that comes true because it was made"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which study told teachers that some pupils would \"spurt\"?",
+    "options": [
+     "Bowles and Gintis",
+     "Gillborn and Youdell",
+     "Rosenthal and Jacobson",
+     "Hargreaves and Lacey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"streaming\"?",
+    "options": [
+     "Putting pupils in mixed-ability groups for all subjects",
+     "Putting pupils in one ability group for all subjects",
+     "Showing lessons online for pupils at home",
+     "Moving pupils to a new school each year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"pupil subculture\"?",
+    "options": [
+     "A group of pupils who share values and behaviour",
+     "A group of parents who help to run the school",
+     "A group of subjects that most pupils avoid",
+     "A group of teachers who share a staffroom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an \"anti-school subculture\"?",
+    "options": [
+     "Pupils who gain status by getting high marks",
+     "Parents who teach their children at home",
+     "Teachers who want fewer rules at school",
+     "Pupils who gain status by breaking school rules"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do teachers do in \"educational triage\"?",
+    "options": [
+     "Focus on pupils who are certain to fail",
+     "Give equal time to each pupil in the class",
+     "Focus on pupils who could just reach a key grade",
+     "Send ill pupils home to protect the rest"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is meant by \"habitus\"?",
+    "options": [
+     "A class's shared income, wealth and property",
+     "A class's shared ways of thinking, being and acting",
+     "The place where a group of pupils likes to meet",
+     "The habit of arriving late at school or work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an \"ethnocentric curriculum\"?",
+    "options": [
+     "One that reflects the culture of one ethnic group",
+     "One that gives equal space to every culture",
+     "One that is taught in several languages",
+     "One that pupils design for themselves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"institutional racism\"?",
+    "options": [
+     "Insults made by one person against another in private",
+     "A law that says that ethnic groups must be separate",
+     "A policy that gives extra help to minority pupils",
+     "Discrimination built into the way an organisation works"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "How might overcrowded housing affect achievement?",
+    "options": [
+     "There is too much cultural capital at home",
+     "There is less need for a pupil to revise",
+     "There is no quiet space for homework",
+     "There is a greater choice of local schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the \"hidden costs\" of free schooling include?",
+    "options": [
+     "Teachers' pay and pensions",
+     "Uniform, trips and equipment",
+     "School buildings and heating",
+     "The cost of marking exam papers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which four working-class values did Sugarman link with underachievement?",
+    "options": [
+     "Fatalism, collectivism, immediate gratification, present-time orientation",
+     "Fatalism, individualism, deferred gratification, future-time orientation",
+     "Optimism, collectivism, immediate gratification, future-time orientation",
+     "Optimism, individualism, deferred gratification, present-time orientation"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Douglas say was the most important factor in achievement?",
+    "options": [
+     "The size of the school",
+     "The number of brothers and sisters",
+     "The quality of school meals",
+     "Parents' interest in education"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Keddie mean by calling cultural deprivation a \"myth\"?",
+    "options": [
+     "Working-class children all do well at school",
+     "Working-class parents never read to children",
+     "Working-class culture is different, not lacking",
+     "Working-class homes have no culture at all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Sullivan find in her survey of 465 pupils in four schools?",
+    "options": [
+     "Those who watched soap operas had more cultural knowledge",
+     "Those who read complex fiction had more cultural knowledge",
+     "Those who had the most money did not have better results",
+     "Those who visited museums did worse in their GCSE exams"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do Chinese and Indian pupils weaken the claim that a home language other than English causes failure?",
+    "options": [
+     "Many speak another language at home but achieve highly",
+     "Most of them speak only English both at home and school",
+     "They achieve less than pupils who speak only English",
+     "They are not entered for GCSE exams in English language"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why are white working-class pupils a concern for policy?",
+    "options": [
+     "They have some of the highest results but the lowest job prospects",
+     "They are the smallest group and so are often left out of the statistics",
+     "They are more likely than other groups to be sent to private schools",
+     "They have some of the lowest results and rates of entry to university"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might feminism have raised girls' achievement?",
+    "options": [
+     "It ended the need for them to pass exams",
+     "It made boys less able to choose subjects",
+     "It raised their expectations and self-esteem",
+     "It persuaded mothers to stay in the home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How can class and gender interact in achievement?",
+    "options": [
+     "Working-class girls always do better than middle-class girls",
+     "Working-class girls still do worse than middle-class girls",
+     "Middle-class boys always do worse than working-class girls",
+     "Middle-class girls do worse than all of the other groups"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Rosenthal and Jacobson find a year after giving the test?",
+    "options": [
+     "Nearly half of the \"spurters\" had made significant progress",
+     "None of the \"spurters\" had made significant progress",
+     "All of the pupils had made the same amount of progress",
+     "All of the \"spurters\" had done worse than other pupils"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Rist find in an American kindergarten?",
+    "options": [
+     "The teacher seated children by their scores in reading tests",
+     "The teacher let children choose their own table each morning",
+     "The teacher seated children by age, with the youngest in front",
+     "The teacher seated children by appearance and home background"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Ball find when Beachside school abolished banding?",
+    "options": [
+     "Polarisation rose, but labelling by teachers came to an end",
+     "Both polarisation and labelling by teachers came to an end",
+     "Polarisation fell, but labelling by teachers continued",
+     "Neither polarisation nor labelling by teachers was affected"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Gillborn and Youdell find about teachers and Black pupils?",
+    "options": [
+     "They were slower to discipline them for the same behaviour",
+     "They were quicker to discipline them for the same behaviour",
+     "They gave them more places in the top sets than others",
+     "They treated them in the same way as they did white pupils"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the girls in Fuller's study respond to negative labels?",
+    "options": [
+     "They worked hard without seeking teachers' approval",
+     "They gave up on exams and left school early",
+     "They changed school to escape from their teachers",
+     "They joined boys in disrupting most of the lessons"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which group in Sewell's study did teachers fear most, though it was a small minority?",
+    "options": [
+     "The conformists",
+     "The retreatists",
+     "The innovators",
+     "The rebels"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"locked-in inequality\" mean in critical race theory?",
+    "options": [
+     "Pupils who break the rules are kept behind after school",
+     "Schools are not allowed to change the way that they group pupils",
+     "Past discrimination is so great that it now continues by itself",
+     "Exams are marked in a way that no school can ever question"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How might GIST and WISE have helped girls?",
+    "options": [
+     "They replaced all male teachers with female ones",
+     "They encouraged girls into science and engineering",
+     "They gave girls easier exams than boys took",
+     "They banned boys from science lessons at school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Francis say about boys and teachers' attention?",
+    "options": [
+     "Boys got more attention but were disciplined more harshly",
+     "Boys got less attention and were disciplined less harshly",
+     "Boys and girls got equal attention from all their teachers",
+     "Boys got more attention because teachers praised them more"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Epstein's phrase \"real boys don't work\" describe?",
+    "options": [
+     "Employers who prefer to give office jobs to girls",
+     "Teachers who set less homework for boys than for girls",
+     "Parents who tell their sons to leave school at sixteen",
+     "Peer pressure on boys to avoid looking studious"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which finding best supports cultural rather than material explanations?",
+    "options": [
+     "Some poor pupils do badly when their homes are cold and damp",
+     "Most rich pupils have both private tutors and a room of their own",
+     "Some poor pupils do well when their parents are well educated",
+     "Most poor pupils say that they can't afford to go on school trips"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which finding suggests that class explains only part of ethnic differences?",
+    "options": [
+     "On free school meals, Chinese pupils do no better than white pupils do",
+     "On free school meals, Chinese pupils still do far better than white pupils",
+     "Pupils who are not on free school meals do better in every ethnic group",
+     "Pupils on free school meals are found in every one of the ethnic groups"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which statement joins cultural and material factors, as Bourdieu does?",
+    "options": [
+     "Money can buy the experiences that give cultural capital",
+     "Money has no link with the culture that children learn",
+     "Culture matters only for those who already have no money",
+     "Culture is the same in every class, but money is not"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Girls achieve more than boys, but women still earn less on average. What does this show?",
+    "options": [
+     "Success in exams is the only thing employers value",
+     "Failure at school leads women to lower-paid jobs",
+     "Failure at school no longer matters for men's pay",
+     "Success in exams does not remove inequality at work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the best conclusion about internal and external factors?",
+    "options": [
+     "They are separate, as home background has no effect inside schools",
+     "Only internal factors matter, as pupils are all alike on arrival",
+     "They interact, as home background shapes how schools treat pupils",
+     "Only external factors matter, as all of the schools are the same"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the strongest Marxist criticism of labelling theory?",
+    "options": [
+     "It pays too much attention to capitalism and its needs",
+     "It ignores where teachers' ideas about class come from",
+     "It says that teachers have no effect on their pupils",
+     "It relies on official statistics and not on observation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which study best shows that a negative label does not always lead to failure?",
+    "options": [
+     "Fuller's study of Black girls in London",
+     "Rist's study of an American kindergarten",
+     "Lacey's study of Hightown Grammar",
+     "Becker's study of 60 Chicago teachers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do Gillborn and Youdell mean by \"racialised expectations\"?",
+    "options": [
+     "Black pupils expect trouble from teachers and so stay away from lessons",
+     "Teachers expect all pupils to behave alike and so ignore their ethnicity",
+     "Parents expect schools to teach about race and so complain when they do not",
+     "Teachers expect trouble from Black pupils and so read behaviour as a threat"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A working-class girl gains approval at school by losing her accent and style. Which dilemma does this show?",
+    "options": [
+     "Success may mean that she has no more need to work",
+     "Failure may mean that she gains status with her teachers",
+     "Success may mean giving up part of her identity",
+     "Failure may mean that her family has more income"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might external and internal factors be hard to separate?",
+    "options": [
+     "Teachers' labels are based on nothing but test results",
+     "Teachers' labels are often based on pupils' home background",
+     "Home background has no effect once a pupil starts school",
+     "Home background is recorded in the same way as exam results"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "ED.3": {
+  "name": "Education: Policy",
+  "green": [
+   {
+    "q": "Which Act brought in the tripartite system?",
+    "options": [
+     "The 1870 Education Act",
+     "The 1988 Education Reform Act",
+     "The 2010 Academies Act",
+     "The 1944 Education Act"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which exam decided a child's school in the tripartite system?",
+    "options": [
+     "The GCSE",
+     "The SAT",
+     "The 11-plus",
+     "The A-level"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which type of school was meant for pupils with academic ability?",
+    "options": [
+     "Secondary modern",
+     "Grammar school",
+     "Technical school",
+     "Comprehensive school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a comprehensive school?",
+    "options": [
+     "One that takes all local pupils, whatever their ability",
+     "One that takes only pupils who have passed an entry test",
+     "One that takes only pupils whose parents pay the fees",
+     "One that takes only pupils who have left another school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"marketisation\"?",
+    "options": [
+     "Teaching pupils about buying and selling",
+     "Raising money for schools through local taxes",
+     "Closing schools that have too many pupils",
+     "Bringing competition and choice into education"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Act of 1988 brought in many market policies?",
+    "options": [
+     "The Butler Act",
+     "The Children Act",
+     "The Education Reform Act",
+     "The Equality Act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do league tables show?",
+    "options": [
+     "How much teachers are paid in each area",
+     "How schools compare in exam results",
+     "How many pupils play sport each week",
+     "How far pupils live from each school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"parentocracy\"?",
+    "options": [
+     "A system ruled by parents' wealth and wishes",
+     "A system ruled by pupils' own ability and effort",
+     "A school that is run by a group of head teachers",
+     "A family in which parents make all the decisions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is formula funding?",
+    "options": [
+     "Giving schools money for good science results",
+     "Giving parents money to teach children at home",
+     "Giving schools the same total, whatever their size",
+     "Giving schools the same amount for each pupil"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"cream-skimming\"?",
+    "options": [
+     "Good schools giving away their best teachers to weak ones",
+     "Poor schools choosing the pupils who are hardest to teach",
+     "Good schools choosing the pupils who are easiest to teach",
+     "Poor schools spending all their money on new buildings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"silt-shifting\"?",
+    "options": [
+     "Good schools sharing their results with weaker schools",
+     "Good schools avoiding pupils who may get poor results",
+     "Moving money from the richest schools to the poorest",
+     "Moving teachers from one subject to another each year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the Pupil Premium?",
+    "options": [
+     "Extra money for schools with disadvantaged pupils",
+     "A prize for pupils with the highest exam results",
+     "A fee that parents pay for a place at a school",
+     "A loan for students who want to go to university"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an academy?",
+    "options": [
+     "A private school that charges fees to all its pupils",
+     "A school that is owned and run by the local council",
+     "A college that teaches only adults in the evening",
+     "A state-funded school outside local authority control"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who can set up a free school?",
+    "options": [
+     "Only the local authority and its councillors",
+     "Only universities that train new teachers",
+     "Parents, teachers, faith groups or businesses",
+     "Only the Department for Education itself"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"privatisation\" of education?",
+    "options": [
+     "Moving pupils from mixed to single-sex schools",
+     "Moving services from the state to private companies",
+     "Keeping exam results private from other parents",
+     "Teaching each pupil alone in a private room"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the EMA?",
+    "options": [
+     "Payments to encourage poorer students to stay on after 16",
+     "Payments to reward teachers for staying in their jobs",
+     "Exams that every pupil had to take at the age of 14",
+     "Exams that pupils took to enter a grammar school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"globalisation\" mean?",
+    "options": [
+     "The growing power of local councils over schools",
+     "The movement of people from towns to villages",
+     "The movement of jobs from offices to homes",
+     "The growing links between societies across the world"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is PISA?",
+    "options": [
+     "A national test taken by all pupils aged 11",
+     "A European law on the rights of school pupils",
+     "An international comparison of 15-year-olds' skills",
+     "A charity that builds new schools around the world"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which body inspects schools in England?",
+    "options": [
+     "Ofqual",
+     "Ofsted",
+     "PISA",
+     "UCAS"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Sex Discrimination Act of 1975 do for education?",
+    "options": [
+     "Made it illegal to treat pupils unfairly because of their sex",
+     "Made it compulsory for all pupils to attend mixed schools",
+     "Made all schools appoint equal numbers of men and women",
+     "Made it illegal for schools to teach boys and girls apart"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the tripartite system reproduce class inequality?",
+    "options": [
+     "It sent most working-class pupils to grammar schools",
+     "It sent all of the pupils to the same kind of school",
+     "It sent most middle-class pupils to technical schools",
+     "It sent most working-class pupils to secondary moderns"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the tripartite system legitimise inequality?",
+    "options": [
+     "It said that ability was learned and could grow over time",
+     "It said that all pupils had the same ability at the age of 11",
+     "It said that ability was inborn and could be tested early",
+     "It said that ability did not matter for success at school"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the tripartite system treat girls unfairly?",
+    "options": [
+     "They were never allowed to take the 11-plus exam at all",
+     "They often needed higher marks than boys to pass the 11-plus",
+     "They were given places at grammar school without any test",
+     "They were all sent to technical schools to learn a trade"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What limited the effect of comprehensive schools on inequality?",
+    "options": [
+     "Streaming, labelling and catchment areas remained",
+     "The 11-plus had to be passed by every pupil first",
+     "Fees were charged to parents in poorer areas",
+     "The law did not allow girls to attend them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which three types of parent did Gewirtz find?",
+    "options": [
+     "Privileged-local, disconnected-skilled and non-choosers",
+     "Skilled, unskilled and professional choosers",
+     "Rich, poor and undecided choosers",
+     "Privileged-skilled, disconnected-local and semi-skilled choosers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were \"disconnected-local\" choosers at a disadvantage?",
+    "options": [
+     "They had good knowledge of the system but too many choices",
+     "They lived too far away from any school to have a choice",
+     "They had little knowledge of the system and high travel costs",
+     "They had plenty of money but were not interested in school"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Gewirtz say about \"semi-skilled choosers\"?",
+    "options": [
+     "They were wealthy but lacked any ambition for their child",
+     "They were ambitious but lacked the right cultural capital",
+     "They were middle class but did not understand appeals",
+     "They were teachers who chose schools for other parents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does formula funding increase inequality between schools?",
+    "options": [
+     "Popular schools gain pupils and money, while others lose both",
+     "Popular schools lose pupils and money, while others gain both",
+     "All schools gain the same total, but some have more teachers",
+     "All schools lose money each year, but some have fewer pupils"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did New Labour mean by \"personalised learning\" and Education Action Zones?",
+    "options": [
+     "Help aimed at the pupils with the best results",
+     "A return to selection at the age of eleven",
+     "A plan to end the teaching of whole classes",
+     "Help aimed at pupils and areas in need"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"New Labour paradox\", according to Benn?",
+    "options": [
+     "It ended marketisation but kept inequality",
+     "It raised fees but gave more money to students",
+     "It tackled inequality but kept marketisation",
+     "It closed academies but opened grammar schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did academies change after 2010?",
+    "options": [
+     "Only schools with deprived pupils could become one from then on",
+     "Any school could become one, not only those with deprived pupils",
+     "Every one of them was returned to control by the local council",
+     "Every one of them had to charge a fee to parents who used it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Allen find about Sweden, where free schools were already used?",
+    "options": [
+     "They benefited children from well-educated families",
+     "They benefited children from the poorest families most",
+     "They closed the gap between the social classes",
+     "They had better results than any other country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is meant by \"fragmented centralisation\"?",
+    "options": [
+     "A single type of school, with more power for local councils",
+     "A patchwork of schools, with more power for local councils",
+     "A single type of school, with more power for the parents",
+     "A patchwork of schools, with more power for the government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Ofsted find about some uses of Pupil Premium money?",
+    "options": [
+     "It was always given straight to the parents of poor pupils",
+     "It was mostly saved by schools for new sports facilities",
+     "It was not always spent on those it was meant to help",
+     "It was only spent by schools that had no poor pupils"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"cola-isation\" of schools?",
+    "options": [
+     "Private firms teach pupils how soft drinks are made",
+     "Private firms use schools to sell and promote brands",
+     "Schools ban sweets and fizzy drinks to improve health",
+     "Schools sell their buildings to pay for school meals"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Ball mean by the \"education services industry\"?",
+    "options": [
+     "Companies make profits from running parts of education",
+     "Teachers have set up unions to protect their services",
+     "Schools offer training to people who work in industry",
+     "Parents volunteer to give free services to schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Hall say about academies?",
+    "options": [
+     "They give power back to working-class communities",
+     "They end the influence of business on education",
+     "They are the best way to make society more equal",
+     "They hand public services to private companies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How have international tests affected policy?",
+    "options": [
+     "Governments refuse to take part in any comparison",
+     "Governments have made schools teach the same lessons",
+     "Governments copy ideas from countries with high scores",
+     "Governments have closed the schools with low scores"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the aim of compensatory education policies?",
+    "options": [
+     "To punish parents who do not support the school",
+     "To tackle disadvantage by giving extra resources",
+     "To reward schools that already have good results",
+     "To make pupils pay for lessons that they miss"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which phrase describes middle-class parents who move house to get a school place?",
+    "options": [
+     "Selection by mortgage",
+     "Covert selection",
+     "Open enrolment",
+     "Educational triage"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why does Ball call parentocracy a \"myth\"?",
+    "options": [
+     "It hides the fact that all parents have equal choice",
+     "It claims that parents have no interest in schools",
+     "It claims that teachers choose schools for the parents",
+     "It hides the fact that not all parents have equal choice"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which evidence best suggests that marketisation has not raised standards for all?",
+    "options": [
+     "Average exam results rose for most groups during the 1990s",
+     "Many schools now have websites and well-designed brochures",
+     "The gap between pupils on free school meals and others remains",
+     "Most parents say that they are happy with their local school"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which comparison of 1944 and 1988 is most accurate?",
+    "options": [
+     "One let parents and schools choose, the other sorted children by test",
+     "One sorted children by test, the other let parents and schools choose",
+     "Both aimed to give each child a place at the same kind of school",
+     "Both aimed to take schools away from the control of the state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might ending the EMA and closing Sure Start centres weaken the Pupil Premium?",
+    "options": [
+     "One policy helps poor pupils while others remove support",
+     "One policy helps rich pupils while others help the poor",
+     "All three policies gave the same money to the same pupils",
+     "All three policies were paid for by private companies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which view would a Marxist take of private firms running academy services?",
+    "options": [
+     "Education has at last been freed from the influence of capitalism",
+     "Education will improve because firms respond to consumers",
+     "Education will become fairer because profits go to teachers",
+     "Education has become a new source of profit for capitalism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How could a functionalist defend comprehensive schools?",
+    "options": [
+     "They sort pupils early into three types of ability",
+     "They give parents a wide choice of competing schools",
+     "They bring social classes together and build solidarity",
+     "They allow private companies to improve standards"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Pring argues that academies and free schools lead to fragmentation. What is the main worry?",
+    "options": [
+     "Equal provision, because all schools have to follow the same rules",
+     "Unequal provision, because comprehensives are replaced by a mix",
+     "Too few types of school for parents to be able to make a choice",
+     "Too much control of schools by councils that are close to home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is it hard to prove that one policy caused a change in achievement?",
+    "options": [
+     "Many social and school changes happen at the same time",
+     "Exam results have never been recorded by the government",
+     "Policies are applied to only one pupil at any one time",
+     "Sociologists are not allowed to study government policy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do both New Labour and the Coalition policies show about policy since 1997?",
+    "options": [
+     "Market ideas were dropped and equality came first",
+     "Equality ideas were dropped and markets were banned",
+     "Neither markets nor equality have had any influence",
+     "Market ideas and equality ideas have been mixed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which policy is most like universal provision, not one aimed at one group?",
+    "options": [
+     "The Pupil Premium",
+     "Educational Priority Areas",
+     "Comprehensive schools",
+     "The Education Maintenance Allowance"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "RB.1": {
+  "name": "Religion: Definitions and Role",
+  "green": [
+   {
+    "q": "What is a \"substantive\" definition of religion?",
+    "options": [
+     "One that says what religion is, such as belief in God",
+     "One that says what religion does for society",
+     "One that says how each person sees their faith",
+     "One that says how religions begin and end"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"functional\" definition of religion?",
+    "options": [
+     "One based on belief in a supernatural being",
+     "One based on the number of people in a church",
+     "One based on the history of a religious building",
+     "One based on what religion does for people or society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"sacred\", according to Durkheim?",
+    "options": [
+     "Things that are ordinary and everyday",
+     "Things that have been proved by science",
+     "Things set apart that inspire awe",
+     "Things that belong to the church"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Durkheim call ordinary, everyday things?",
+    "options": [
+     "Sacred",
+     "Profane",
+     "Secular",
+     "Totemic"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Marx call religion?",
+    "options": [
+     "The opium of the people",
+     "The iron cage of the people",
+     "The sacred canopy",
+     "The spiritual marketplace"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"theodicy\"?",
+    "options": [
+     "A religious building for prayer",
+     "A song that is used in worship",
+     "A person who studies the Bible",
+     "A religious explanation of suffering"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"church\" in Troeltsch's sense?",
+    "options": [
+     "A small and strict group that is hostile to society",
+     "A loose group with no fixed set of beliefs",
+     "A large organisation with a professional clergy",
+     "A group of friends who meet online to pray"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"sect\"?",
+    "options": [
+     "A large organisation that is linked with the state",
+     "A small exclusive group that demands real commitment",
+     "A loose set of customers who buy spiritual goods",
+     "A country in which there is only one legal faith"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"cult\"?",
+    "options": [
+     "A loose group based on shared interests or experiences",
+     "A large group with a long history and set beliefs",
+     "A strict group that broke away from a church",
+     "A government office that deals with religion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"New Age\" refer to?",
+    "options": [
+     "A new branch of science that began in the 1990s",
+     "A church that was founded by Henry VIII",
+     "A law that gave people the freedom to worship",
+     "Beliefs and practices such as astrology and healing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which concept describes a Protestant idea that God has already chosen who will be saved?",
+    "options": [
+     "Reincarnation",
+     "Secularisation",
+     "Predestination",
+     "Rationalisation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who linked Calvinism with the rise of capitalism?",
+    "options": [
+     "Karl Marx",
+     "Max Weber",
+     "Émile Durkheim",
+     "Grace Davie"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"charismatic leader\"?",
+    "options": [
+     "One who attracts followers by personal magnetism",
+     "One who has been elected by a church council",
+     "One who inherits a position from a parent",
+     "One who is paid by the state to lead prayers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an \"ideology\"?",
+    "options": [
+     "A test that is used to prove a theory false",
+     "A place that is used for worship",
+     "A ritual that marks a stage in life",
+     "A set of ideas that may serve a group's interests"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"denomination\"?",
+    "options": [
+     "A larger, more powerful religious organisation than a church",
+     "A group that expects the end of the world very soon",
+     "A smaller, more tolerant religious organisation than a church",
+     "A group that sells courses to improve people's success"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"new religious movement\"?",
+    "options": [
+     "A plan to build new churches in growing cities",
+     "A religious group that has formed in recent times",
+     "A dance that is performed at a religious festival",
+     "A religion that has moved to another country"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"polytheism\"?",
+    "options": [
+     "Belief in many gods",
+     "Belief in one god",
+     "Belief in no god",
+     "Belief in good luck"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"spiritual shopping\"?",
+    "options": [
+     "Buying food for a religious festival in the family",
+     "Giving money to a church instead of buying presents",
+     "Selling religious books and pictures in the street",
+     "Choosing beliefs from several sources to suit yourself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"ritual\"?",
+    "options": [
+     "A story about the lives of ancient kings",
+     "A building in which believers may meet",
+     "A set of actions with special or sacred meaning",
+     "A person who leads others in prayer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"liberation theology\"?",
+    "options": [
+     "A movement that wants to free people from religion",
+     "A movement that uses Christianity to help the poor",
+     "A movement that takes the Bible to be word for word true",
+     "A movement that supports the rich against the poor"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Durkheim conclude from the Arunta clan's worship of a totem?",
+    "options": [
+     "They were really worshipping society itself",
+     "They were really worshipping their ancestors' wealth",
+     "They were too simple to understand science",
+     "They were trying to control the weather"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When do people turn to religion, according to Malinowski?",
+    "options": [
+     "When an event is minor, controllable and quite relaxing",
+     "When an event is planned, expected and well understood",
+     "When an event is distant, historical and soon forgotten",
+     "When an event is important, uncontrollable and stressful"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Malinowski find in the Trobriand Islands?",
+    "options": [
+     "Rituals were used for safe fishing in the lagoon",
+     "Rituals were used for both kinds of fishing",
+     "Rituals were used for dangerous ocean fishing",
+     "Rituals were used for neither kind of fishing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Bellah mean by \"civil religion\"?",
+    "options": [
+     "A polite discussion between members of different religious groups",
+     "Shared loyalty to the nation, shown through symbols and rituals",
+     "A law that forces all citizens to take part in weekly worship",
+     "A church in which the priests are paid as civil servants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might religion hide oppression, according to Marxists?",
+    "options": [
+     "It promises rewards in heaven for suffering on earth",
+     "It promises higher wages for workers who go on strike",
+     "It teaches that all people should have equal incomes",
+     "It teaches that rulers can be removed by the people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which feminist said that Islam is not itself the cause of women's oppression, but later patriarchal readings of it are?",
+    "options": [
+     "Linda Woodhead",
+     "Simone de Beauvoir",
+     "Karen Armstrong",
+     "Nawal El Saadawi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Woodhead mean by \"religious feminism\"?",
+    "options": [
+     "Women reject all religion because it is always patriarchal",
+     "Women take the place of men in every religious organisation",
+     "Women use religion to gain greater freedom and respect",
+     "Women set up new religions that men are not able to join"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Weber say that Calvinists worked so hard?",
+    "options": [
+     "Success would let them retire at an early age",
+     "Success seemed a sign that they were saved",
+     "Hard work was a punishment ordered by priests",
+     "Hard work would earn them forgiveness for sins"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which movement shows religion acting as a force for change in the USA?",
+    "options": [
+     "The civil rights movement led by Martin Luther King",
+     "The New Christian Right led by business owners",
+     "The temperance movement led by brewers",
+     "The labour movement led by atheists"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Bloch mean by the \"dual character\" of religion?",
+    "options": [
+     "It has male and female gods in equal numbers",
+     "It is practised at home as well as in a church",
+     "It uses both words and music in its services",
+     "It can inspire protest as well as hold people back"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is liberation theology?",
+    "options": [
+     "A movement of Protestant priests in the USA who sided with business",
+     "A movement of Muslim scholars in Iran who opposed the use of oil wealth",
+     "A movement of Catholic priests in Latin America who sided with the poor",
+     "A movement of Hindu leaders in India who wanted to end all religion"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which three types of new religious movement did Wallis describe?",
+    "options": [
+     "World-rejecting, world-ignoring, world-destroying",
+     "World-rejecting, world-accommodating, world-affirming",
+     "World-building, world-accommodating, world-escaping",
+     "World-leading, world-following, world-affirming"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Niebuhr say about sects?",
+    "options": [
+     "They die out or become denominations within a generation",
+     "They grow into churches with state support within a year",
+     "They never change their beliefs or their way of life",
+     "They always join together to form a much larger sect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What problem comes with a functional definition of religion?",
+    "options": [
+     "It may leave out any religion that has a god",
+     "It may count only religions found in the West",
+     "It may leave out all beliefs that unite people",
+     "It may count football or nationalism as a religion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Berger mean by religion as a \"sacred canopy\"?",
+    "options": [
+     "It covers churches with a protective roof",
+     "It hides the crimes of religious leaders",
+     "It gives meaning and shelter from chaos",
+     "It keeps rich and poor people separated"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does de Beauvoir say religion does to women?",
+    "options": [
+     "It frees them from any duty to care for others",
+     "It deceives them into accepting an inferior place",
+     "It gives them more power than men in public life",
+     "It teaches them to ignore promises about heaven"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Glock and Stark link with religious sects?",
+    "options": [
+     "Relative deprivation",
+     "High levels of income",
+     "Lack of free time",
+     "Fear of new technology"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which question does Weber call the \"problem of theodicy\"?",
+    "options": [
+     "Why some people go to church and others do not",
+     "Why there are more women than men in religion",
+     "Why rich countries have more churches than poor ones",
+     "Why good people suffer while bad people do well"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Gramsci say about religion?",
+    "options": [
+     "It can never change and always serves the ruling class",
+     "It has no link with ideas and concerns only money",
+     "It can support hegemony but may also help workers to resist",
+     "It is found only in societies that have no social classes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do world-affirming movements offer?",
+    "options": [
+     "Escape from a world seen as evil",
+     "Success and happiness in this life",
+     "Preparation for the end of time",
+     "A return to a country's old religion"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which example is the biggest problem for Durkheim's theory of religion?",
+    "options": [
+     "Religious conflict within one society",
+     "Rituals that bring a village together",
+     "Sacred objects that stand for a clan",
+     "Songs that express shared beliefs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Weber's work differ from Marx's view of religion?",
+    "options": [
+     "Religious ideas can never affect the economy",
+     "Religion exists only because of private property",
+     "Religion is a distraction from class struggle",
+     "Religious ideas can help to cause economic change"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Football fans sing together, wear colours and feel part of something larger. Which definition of religion might include this?",
+    "options": [
+     "A substantive one, as it looks at belief in a god or spirit",
+     "A Marxist one, as it looks at who owns the football clubs",
+     "A functional one, as it looks at what beliefs and rituals do",
+     "A feminist one, as it looks at the roles of men and women"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might Marx's view of religion be criticised?",
+    "options": [
+     "Religion has always led workers to accept their suffering",
+     "Religion has sometimes led people to challenge the powerful",
+     "Religion has existed only in countries with a ruling class",
+     "Religion has no effect on how people understand suffering"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In many countries religion divides people. How might a functionalist reply?",
+    "options": [
+     "It can still unite members inside each group",
+     "It can't be a true religion if people disagree",
+     "It has divided people only in the last ten years",
+     "It divides people because it has no functions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which evidence best supports Weber's case for the Protestant ethic?",
+    "options": [
+     "Early capitalism grew in areas with no religion at all",
+     "Early capitalism grew only after factories were built",
+     "Early capitalism grew where priests were very wealthy",
+     "Early capitalism grew in areas with many Calvinists"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might a neo-Marxist explain the part played by churches in the US civil rights movement?",
+    "options": [
+     "Religion can only ever hide the real causes of oppression",
+     "Religion can bring change only when all churches agree",
+     "Religion can be a resource for resistance as well as control",
+     "Religion can bring change only when leaders are wealthy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is it hard to draw a line between a sect and a cult?",
+    "options": [
+     "Groups all have the same beliefs and number of members",
+     "Groups change, and writers define the terms differently",
+     "Groups refuse to have any members, leaders or beliefs",
+     "Groups are given one of these names by the law of the land"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A Muslim woman says that the veil frees her from being judged on her looks. What does this suggest for feminist theory?",
+    "options": [
+     "Women may give religious practice their own meaning",
+     "Women never have a view on their religious practice",
+     "Women who wear a veil have rejected their religion",
+     "Women's views should be left out of studies of religion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statement best sums up the role of religion?",
+    "options": [
+     "It always supports society, whatever the time or the place",
+     "It always challenges society, whatever the time or the place",
+     "It has no effect on society, as belief is a private matter",
+     "It may support or challenge society, depending on the situation"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "RB.2": {
+  "name": "Religion: Patterns and Trends",
+  "green": [
+   {
+    "q": "What is \"fundamentalism\"?",
+    "options": [
+     "A loss of faith caused by learning about the natural sciences",
+     "A return to what are seen as the basic, literal truths of a faith",
+     "A mix of ideas that are taken from many different religions",
+     "A wish to change religious teaching so as to fit modern life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which gender is more likely to attend church in the UK?",
+    "options": [
+     "Women",
+     "Men",
+     "Neither, as it is equal",
+     "It is not known"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"believing without belonging\" mean?",
+    "options": [
+     "Going to church without holding any beliefs",
+     "Belonging to two religions at the same time",
+     "Believing in science and rejecting religion",
+     "Holding religious beliefs without going to church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whose phrase is \"believing without belonging\"?",
+    "options": [
+     "Steve Bruce",
+     "Bryan Wilson",
+     "Grace Davie",
+     "Peter Berger"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which religion has the most followers in the world?",
+    "options": [
+     "Islam",
+     "Christianity",
+     "Hinduism",
+     "Buddhism"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the second largest religion in England and Wales?",
+    "options": [
+     "Islam",
+     "Sikhism",
+     "Judaism",
+     "Buddhism"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the 2021 census show about \"no religion\" in England and Wales?",
+    "options": [
+     "It had fallen to under a tenth of people",
+     "It had stayed the same since the year 1951",
+     "It was not recorded because it is private",
+     "It had grown to over a third of people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"religiosity\" mean?",
+    "options": [
+     "How old a religion or church is",
+     "How many religions a country has",
+     "How religious a person or group is",
+     "How strict the laws on religion are"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"religious observance\"?",
+    "options": [
+     "Watching a programme about religion",
+     "Taking part in religious practice",
+     "Studying religion at a university",
+     "Changing from one religion to another"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"affiliation\" to a religion mean?",
+    "options": [
+     "Saying that you belong to it",
+     "Knowing its history in detail",
+     "Giving all of your money to it",
+     "Working in one of its schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the \"ageing effect\" say about religion?",
+    "options": [
+     "People turn from religion as they get older",
+     "Religions grow weaker as they get older",
+     "Religious buildings cost more as they age",
+     "People turn to religion as they get older"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the \"generational effect\" say about religion?",
+    "options": [
+     "Each new generation is more religious than the last",
+     "Religion passes from children to their parents",
+     "Each new generation is less religious than the last",
+     "Religion is the same in all generations of a family"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"stained-glass ceiling\"?",
+    "options": [
+     "A barrier to young people entering old churches",
+     "A barrier to women rising in religious organisations",
+     "A window that shows scenes from a holy book",
+     "A law that bans changes to historic buildings"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"vicar\" or \"imam\" an example of?",
+    "options": [
+     "A religious leader",
+     "A religious text",
+     "A religious building",
+     "A religious festival"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where has Christianity grown most in recent decades?",
+    "options": [
+     "Western Europe",
+     "Scandinavia",
+     "The United Kingdom",
+     "Sub-Saharan Africa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"Pentecostalism\"?",
+    "options": [
+     "A strict form of Buddhism that stresses silent meditation",
+     "A set of beliefs that rejects all religious music and song",
+     "A lively form of Christianity that stresses the Holy Spirit",
+     "A movement that wishes to end the use of churches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"cultural transition\" in studies of religion?",
+    "options": [
+     "Religion changes into a form of art and music",
+     "Religion helps migrants to settle in a new society",
+     "Migrants give up all of their beliefs on arrival",
+     "Migrants make others give up their religion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"cultural defence\"?",
+    "options": [
+     "Religion protects a group's identity against a threat",
+     "Religion protects old buildings against bad weather",
+     "Soldiers are taught about the religion of others",
+     "Governments ban festivals of minority groups"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which class is over-represented in Church of England congregations?",
+    "options": [
+     "The unskilled working class",
+     "The unemployed",
+     "The very poorest",
+     "The middle class"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does a \"census\" question on religion usually measure?",
+    "options": [
+     "How often people pray in private",
+     "What people know about their faith",
+     "What people say they belong to",
+     "How much people give to their church"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why do young people attend church less, according to Voas and Crockett?",
+    "options": [
+     "Each young person becomes less religious as they grow old",
+     "Each new generation is less religious than the one before",
+     "Churches have raised the age at which people may join in",
+     "Schools have banned pupils from attending on weekdays"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might religion be strong among ethnic minority groups?",
+    "options": [
+     "It gives support and a sense of identity in a new country",
+     "It is a legal condition for people who enter the country",
+     "It is cheaper for migrants than other leisure activities",
+     "It is weaker in the countries from which migrants come"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might women be more religious, according to Miller and Hoffman?",
+    "options": [
+     "They are paid to attend by their employers and families",
+     "They are given most of the senior posts in religious bodies",
+     "They are less likely than men to believe in life after death",
+     "They are socialised to be more obedient and to avoid risk"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may women's paid work have affected church attendance, according to Brown?",
+    "options": [
+     "Women gained more time to help at church during the week",
+     "Women were asked by their employers to join a church",
+     "Women lost the time and the identity that tied them to church",
+     "Women became leaders in most churches during the 1960s"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Davie say about women, birth and death?",
+    "options": [
+     "Being close to both makes women turn away from religion",
+     "Being close to both may lead women to ask deeper questions",
+     "Women have less contact than men with either of the two",
+     "Women see both as matters for doctors and not for priests"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Modood find among ethnic minority groups in Britain?",
+    "options": [
+     "Religion was important to most South Asian people's identity",
+     "Religion was important only to people born in this country",
+     "Religion mattered less to them than to white British people",
+     "Religion had been given up by nearly all of those who moved"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Bird say about religion and minority ethnic groups?",
+    "options": [
+     "It can bring wealth and a way to avoid all paid employment",
+     "It can bring conflict and a way to break up the family",
+     "It can bring status and a way to join the upper class",
+     "It can bring solidarity and a way to cope with oppression"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did some Black migrants to Britain in the 1950s form their own churches?",
+    "options": [
+     "They were told to do so by the government",
+     "They had never been Christians in the past",
+     "They met with racism in established churches",
+     "They wished to follow a non-Christian religion"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did El Saadawi or Badawi suggest about Islam and women?",
+    "options": [
+     "All practices were invented by governments in recent years",
+     "Some practices come from patriarchal culture, not the faith",
+     "The faith has no teaching on the lives of men or of women",
+     "The faith gives all of its leading positions to women"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might class be linked with sects, according to Weber?",
+    "options": [
+     "Sects appeal to the poor as they explain and promise to end suffering",
+     "Sects appeal to the rich as they protect wealth and social position",
+     "Sects appeal to all classes as they have no beliefs about suffering",
+     "Sects appeal to no one class as they exist only in the richest countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Voas say about religious families in Britain?",
+    "options": [
+     "Parents pass on their faith almost every time",
+     "Children bring most parents back to the faith",
+     "Children never share any beliefs of their parents",
+     "Parents pass on their faith only about half the time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why do young people in some minority groups stay more religious?",
+    "options": [
+     "Weak links with their family and community",
+     "A lack of any contact with secular schools",
+     "Strong family and community socialisation",
+     "A law that makes them attend services"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Lynch say about young people and religion?",
+    "options": [
+     "They may find the sacred only in their local church",
+     "They may find the sacred in music, film or nature instead",
+     "They have less interest in meaning than older people",
+     "They have more knowledge of doctrine than their parents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Giddens call people who hold fixed beliefs in a global world?",
+    "options": [
+     "Fundamentalists, as opposed to cosmopolitans",
+     "Cosmopolitans, as opposed to fundamentalists",
+     "Modernists, as opposed to individualists",
+     "Pluralists, as opposed to traditionalists"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Bruce say may trigger fundamentalism?",
+    "options": [
+     "A long period of agreement and stability",
+     "A rise in the income of the whole country",
+     "A fall in the number of religious leaders",
+     "A perceived threat from change or outsiders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Norris and Inglehart find about religion around the world?",
+    "options": [
+     "Richer, more equal societies are more religious",
+     "Religion is falling fastest in the poorest places",
+     "Poorer, less secure societies are more religious",
+     "Religion has no link with inequality or poverty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is the world's population becoming more religious, overall?",
+    "options": [
+     "Secular countries tend to have higher birth rates",
+     "Religious countries tend to have higher birth rates",
+     "More people in Europe have begun to go to church",
+     "More governments have made worship a legal duty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"New Christian Right\"?",
+    "options": [
+     "A conservative movement in US politics",
+     "A group that helps the poor in Brazil",
+     "A liberal movement in the Church of England",
+     "A set of new churches founded in China"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do Drane and others say about class and spirituality?",
+    "options": [
+     "New Age ideas appeal most to the unemployed",
+     "New Age ideas appeal most to factory workers",
+     "New Age ideas appeal equally to all classes",
+     "New Age ideas appeal most to the middle class"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"McDonaldisation of religion\", in Drane's work?",
+    "options": [
+     "Churches sell fast food after each service",
+     "Churches move into empty restaurants in towns",
+     "Churches become too standard and predictable",
+     "Churches grow by offering a longer service"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How does fundamentalism relate to globalisation, in Giddens' view?",
+    "options": [
+     "It is a cause of the spread of free trade and tourism",
+     "It is a reaction that offers certainty in an uncertain world",
+     "It is a survival from the past, untouched by modern media",
+     "It is a sign that all religions are becoming the same"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Huntington describes a \"clash of civilisations\". What is the strongest criticism?",
+    "options": [
+     "It ignores deep divisions within each religion",
+     "It ignores differences between any two religions",
+     "It pays too much attention to economic causes of war",
+     "It pays too much attention to the lives of the poor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Older people are more religious than the young. Why can one survey not tell us whether this is due to ageing or generation?",
+    "options": [
+     "It shows many moments but leaves out all older people",
+     "It asks about belief but never records a person's age",
+     "It asks everyone, so no comparison can be made at all",
+     "It shows one moment and does not follow people over time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Many people tick \"Christian\" on a form but never go to church. What does this show about measuring religion?",
+    "options": [
+     "Belonging, belief and practice always go together",
+     "People who tick \"Christian\" are giving false answers",
+     "Belonging, belief and practice are different things",
+     "People who go to church do not fill in official forms"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which explanation of women's religiosity focuses on social roles and not on personality?",
+    "options": [
+     "Women are born with a more fearful nature than men are",
+     "Women are often the ones who bring up and teach children",
+     "Women are naturally more likely to follow a strong leader",
+     "Women have a different kind of brain, which prefers ritual"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might ethnic differences in religion shrink over time?",
+    "options": [
+     "Later generations mix more and may face less need of cultural transition",
+     "Later generations are certain to face more hostility than the first did",
+     "Later generations are always more religious than their grandparents",
+     "Later generations return to the country that their families came from"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the growth of the New Christian Right fit with globalisation theory?",
+    "options": [
+     "It can be seen as a wish to mix the beliefs of every culture",
+     "It can be seen as proof that no one resists social change now",
+     "It can be seen as proof that religion has no role in politics",
+     "It can be seen as a defence of tradition in a changing world"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which fact is the biggest problem for the claim that modern societies always become secular?",
+    "options": [
+     "Sweden is rich and modern and has few churchgoers",
+     "Poorer countries in Africa have high religious belief",
+     "The USA is rich and modern but still quite religious",
+     "Church attendance in Britain has fallen since 1950"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Middle-class people attend church more, yet sects may attract the poor. What does this show?",
+    "options": [
+     "Religion has the same meaning for people of every class",
+     "Different kinds of religion may meet different needs",
+     "The poor have no wish to belong to any organisation",
+     "The middle class have given up all forms of religion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the best comment on the claim that \"religion causes conflict\" in the world?",
+    "options": [
+     "Religion often overlaps with land, power and poverty",
+     "Religion is the only cause of every war in history",
+     "Religion has never been linked with any kind of war",
+     "Religion causes conflict only in secular countries"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "RB.3": {
+  "name": "Religion: The Secularisation Debate",
+  "green": [
+   {
+    "q": "What is \"secularisation\"?",
+    "options": [
+     "The growth of religion's importance in society",
+     "The spread of one religion to other countries",
+     "The decline of religion's importance in society",
+     "The joining together of several churches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"metanarrative\"?",
+    "options": [
+     "A short story that is told by one person",
+     "A big story that claims to explain everything",
+     "A study that combines many other studies",
+     "A theory that applies only to small groups"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is meant by a \"secular\" society?",
+    "options": [
+     "One in which religion has little influence",
+     "One in which religion controls the state",
+     "One in which there is only one religion",
+     "One in which people pray several times a day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who defined secularisation as religion losing \"social significance\"?",
+    "options": [
+     "Rodney Stark",
+     "Emile Durkheim",
+     "Grace Davie",
+     "Bryan Wilson"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"disengagement\" of the church mean?",
+    "options": [
+     "It has ended its links with every other religion",
+     "It has stopped marrying couples in its buildings",
+     "It has withdrawn from many of its public roles",
+     "It has asked its members to leave paid work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"religious pluralism\"?",
+    "options": [
+     "One religion controls all others",
+     "Many religions exist side by side",
+     "People hold no religious beliefs",
+     "A person has more than one job"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"rationalisation\" mean?",
+    "options": [
+     "Thinking based on reason and science replaces faith",
+     "Food and goods are shared out by the government",
+     "People give good excuses for not going to church",
+     "Religious ideas replace those based on science"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"structural differentiation\"?",
+    "options": [
+     "Churches build new halls in a different style from the old",
+     "Religions become more alike as they borrow from each other",
+     "People of different classes attend separate services",
+     "Separate institutions take over jobs once done by religion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the main idea of \"resacralisation\"?",
+    "options": [
+     "Religion is being removed from schools",
+     "Churches are being sold as private homes",
+     "Religion or spirituality is being renewed",
+     "Science is being used to test religion"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"holistic milieu\"?",
+    "options": [
+     "The group of people who lead the main churches",
+     "Yoga, meditation and other spiritual practices",
+     "A set of laws on religious education in schools",
+     "The area around a cathedral in an old city"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Lyon call the spread of religion through the media and consumer culture?",
+    "options": [
+     "Jesus in Disneyland",
+     "Pie in the sky",
+     "The sacred canopy",
+     "The iron cage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"vicarious religion\"?",
+    "options": [
+     "The majority practise religion on behalf of a minority",
+     "A vicar works in more than one church in the same week",
+     "People worship at home by following services online",
+     "A minority practise religion on behalf of the majority"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"postmodern religion\" like?",
+    "options": [
+     "Fixed, strict and inherited",
+     "Run and paid for by the state",
+     "Personal, flexible and chosen",
+     "Limited to old village churches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are \"rites of passage\"?",
+    "options": [
+     "Journeys made to visit famous churches",
+     "Ceremonies such as weddings and funerals",
+     "Rules on how to walk through a temple",
+     "Books that are used in Sunday school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What has happened to Church of England Sunday attendance since 1960?",
+    "options": [
+     "It has fallen greatly",
+     "It has risen greatly",
+     "It has stayed the same",
+     "It has doubled in cities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Bruce think is happening to religion in Britain?",
+    "options": [
+     "It is growing in new forms",
+     "It has never been strong",
+     "It has returned to its peak",
+     "It is in steady decline"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who changed his mind and wrote about \"desecularisation\"?",
+    "options": [
+     "Bryan Wilson",
+     "Steve Bruce",
+     "Peter Berger",
+     "Max Weber"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"spiritual revolution\" said to be a move towards?",
+    "options": [
+     "Formal religion instead of personal spirituality",
+     "Personal spirituality instead of formal religion",
+     "Government by religious leaders in every country",
+     "The end of interest in meaning and in the self"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"supply\" mean in religious market theory?",
+    "options": [
+     "The range and quality of religion on offer",
+     "The number of people who want to join",
+     "The money that a church pays its leaders",
+     "The food that is given out at festivals"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country is often used as an example of a religious market?",
+    "options": [
+     "Denmark",
+     "China",
+     "France",
+     "The USA"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Which measure did Wilson use to show secularisation?",
+    "options": [
+     "Rising numbers of people who read about religion online",
+     "Falling numbers of people who say that they are happy",
+     "Falling church attendance and fewer church weddings",
+     "Rising sales of books on healing and astrology"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Weber mean by \"disenchantment\"?",
+    "options": [
+     "People lose interest in their work because of low pay",
+     "Rational thinking replaces magical and religious thinking",
+     "Followers lose faith in a leader who has lied to them",
+     "People feel sad when an old church is closed down"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Bruce mean by the \"technological worldview\"?",
+    "options": [
+     "We look for natural causes when things go wrong",
+     "We look for supernatural causes when things go wrong",
+     "We believe that machines have spirits of their own",
+     "We believe that God speaks to us through machines"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"religious market theory\" claim?",
+    "options": [
+     "Competition between churches leads to less religion",
+     "Religion grows where one church has a monopoly",
+     "Religion falls where churches advertise themselves",
+     "Competition between churches leads to more religion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Norris and Inglehart mean by \"existential security\"?",
+    "options": [
+     "Feeling sure that God exists and is good",
+     "Feeling protected by a strong police force",
+     "Feeling safe that basic needs will be met",
+     "Feeling that a church will always be open"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What three areas can be used to look for secularisation?",
+    "options": [
+     "Class, gender and ethnicity",
+     "Belief, practice and institutions",
+     "Church, sect and denomination",
+     "Birth, marriage and death"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"internal secularisation\" mean?",
+    "options": [
+     "Religions change their message to fit modern society",
+     "Religions refuse to change any part of their message",
+     "Religious services are now held only inside buildings",
+     "Religious leaders are chosen from inside the family"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What evidence suggests that people still value religion?",
+    "options": [
+     "Most still go to church twice on every Sunday",
+     "All schools still teach only one set of beliefs",
+     "Religious leaders still write the country's laws",
+     "Many still want a religious wedding or funeral"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Heelas and Woodhead study in Kendal?",
+    "options": [
+     "Only the history of a single church",
+     "The number of schools run by churches",
+     "Both churches and the holistic milieu",
+     "Young people who had left the town"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does Bruce think that spirituality will not replace religion?",
+    "options": [
+     "It is strong, public and always passed on to children",
+     "It is weak, private and seldom passed on to children",
+     "It is banned by most of the established churches",
+     "It is followed by too many people to be measured"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Hadden say about \"secularisation theory\"?",
+    "options": [
+     "It was a doctrine that sociologists accepted without good proof",
+     "It was a law of nature that had been proved in every society",
+     "It was a religious belief that was held by most ordinary people",
+     "It was a policy that governments used in order to close churches"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Davie describe religion in late modern Britain?",
+    "options": [
+     "It has moved from choice to obligation",
+     "It has moved from private to public life",
+     "It has moved from cities to the villages",
+     "It has moved from obligation to choice"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Hervieu-Léger mean by \"cultural amnesia\"?",
+    "options": [
+     "Older people forget the prayers that they learned as a child",
+     "Churches lose the records of those who were once members",
+     "Children no longer inherit religious knowledge from family",
+     "Religions copy ideas and forget where they came from"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does she mean by \"pilgrims\"?",
+    "options": [
+     "People who have been forced to leave their country",
+     "People who follow their own path to find meaning",
+     "People who guard religious buildings for a living",
+     "People who attend the same church for their whole life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Stark and Bainbridge reject the idea of a \"golden age\" of religion?",
+    "options": [
+     "They thought that religion rises and falls in a cycle",
+     "They thought that religion had never existed in the past",
+     "They thought that religion had always been equally strong",
+     "They thought that religion had been invented by scholars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are \"compensators\" in their theory?",
+    "options": [
+     "Payments made to people who have left a church",
+     "Gifts that are made to the poor by the wealthy",
+     "Extra services that are held on public holidays",
+     "Supernatural rewards when real ones can't be had"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do critics say about the view that people were very religious in the past?",
+    "options": [
+     "High attendance has been proved to have been a lie",
+     "Records show that churches were always quite empty",
+     "High attendance may have been due to social pressure",
+     "Records show that everyone believed the same things"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Durkheim see happening as societies became more complex?",
+    "options": [
+     "Religion would gain more functions than it ever had before",
+     "Religion would lose some of its functions but not vanish",
+     "Religion would be banned in order to protect science",
+     "Religion would be the only thing people had in common"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might online religion affect the debate?",
+    "options": [
+     "Belief may be active although fewer people attend a building",
+     "Belief must have ended, as fewer people attend a building",
+     "Online services are counted in all official church figures",
+     "Online services have replaced every church in the country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do state schools in Britain still have to provide by law?",
+    "options": [
+     "A place for every pupil in a church choir or a brass band",
+     "A religious leader to teach science and mathematics lessons",
+     "A test of faith that pupils must pass before they can enter",
+     "Religious education and a daily act of collective worship"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the main criticism of using past church attendance to prove secularisation?",
+    "options": [
+     "We can be sure that nobody in the past ever missed a service",
+     "Records in the past show only people who did not attend",
+     "We can't be sure that the past was a \"golden age\" of faith",
+     "Attendance in the past was lower than it is at present"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Heelas and Woodhead studied Kendal. What did their findings show?",
+    "options": [
+     "Spirituality grew by more than enough to make up for church decline",
+     "Spirituality grew, but not enough to make up for church decline",
+     "Spirituality and church attendance both grew at the same rate",
+     "Spirituality and church attendance were both unchanged in Kendal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which argument best defends religious market theory against Bruce?",
+    "options": [
+     "Some countries with many churches, like the USA, are quite religious",
+     "Some countries with one church, like Poland, are quite religious",
+     "Many people in Europe never go to any kind of religious service",
+     "Many people in Europe have religious needs that never change"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lyotard sees science as one more metanarrative. What does this imply?",
+    "options": [
+     "It is the only path to the truth",
+     "It is slowly turning into a religion",
+     "It can be used only by scientists",
+     "It has no special claim to truth"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Bishops still sit in the House of Lords, yet few people go to church. What does this suggest?",
+    "options": [
+     "Religion has lost its formal role as practice grows",
+     "Religion has no formal role and practice has ended",
+     "Religion may keep a formal role as practice declines",
+     "Religion has the same influence as it did in 1850"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which question must be answered first in any debate on secularisation?",
+    "options": [
+     "Which religion is true, and how should people worship?",
+     "What do we mean by religion, and how is it measured?",
+     "How many churches are there, and who should own them?",
+     "When did science begin, and who should have paid for it?"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might a secularisation theorist explain high attendance in the USA?",
+    "options": [
+     "People over-report it, and churches have become less religious",
+     "People under-report it, and churches have become more strict",
+     "People attend because of a law that makes worship a duty",
+     "People attend because the USA is not a modern society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the best criticism of the \"spiritual revolution\" claim?",
+    "options": [
+     "Only a small share of people took part, mostly young men",
+     "Too many people took part for the results to be checked",
+     "No one took part, as the study looked only at churches",
+     "Only a small share of people took part, mostly older women"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A postmodernist and a secularisation theorist see fewer people in church. How do they differ?",
+    "options": [
+     "One sees religion fading and the other sees it growing fast",
+     "Both think that belief has ended and will never return",
+     "One sees religion changing form and the other sees it fading",
+     "Both think that churches will soon be as full as before"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might secularisation be a \"Western\" idea?",
+    "options": [
+     "Decline is clearest in Africa and not in most of Europe",
+     "Decline is clearest in Europe and not in much of the world",
+     "Decline is found only in countries that lie near the sea",
+     "Decline has been the same in every country in the world"
+    ],
+    "answer": 1
+   }
+  ]
  }
 };
 
