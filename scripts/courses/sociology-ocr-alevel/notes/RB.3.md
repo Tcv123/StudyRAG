@@ -86,7 +86,7 @@ So religion has **lost power** over the law but still plays a part in public lif
 
 ! Start with the **definition**. With a substantive definition, falling belief in God is proof of decline. With a functional one, religion may only have changed its form.
 
-**Worked example.** *One paragraph for "Outline and evaluate the view that religion has declined in importance." (40 marks)*
+**Worked example.** *One paragraph for "Evaluate the view that religion has declined in importance." (40 marks)*
 
 = Wilson points to falling attendance as evidence that religion has lost significance. Only about one in twenty people now attends church in a typical week. However, attendance is only one measure. Davie argues that many people still believe but no longer feel a duty to attend. Voas and Crockett challenge her, as surveys show that belief has fallen too. This suggests that Davie describes a stage on the way to decline and not a lasting pattern, at least in Britain.
 

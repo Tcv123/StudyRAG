@@ -1,7 +1,7 @@
 paper: Component 3, Section B, Option 1
 ## What this topic covers
 
-This option has **70 marks** on the paper: one question of **10** marks ("In what ways …"), one of **20** marks ("Assess …") and one of **40** marks ("Outline and evaluate …"). You answer on **one** option only.
+This option has **70 marks** on the paper: one question of **10** marks ("In what ways …"), one of **20** marks ("Assess …") and one of **40** marks ("Evaluate …"). You answer on **one** option only.
 
 This page covers the first key question: **how are crime and deviance defined and measured?** It also covers **patterns and trends** by class, gender, ethnicity and age, and crime in a **global** world.
 

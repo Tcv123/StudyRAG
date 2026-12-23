@@ -1,7 +1,7 @@
 paper: Component 3, Section B, Option 3
 ## What this topic covers
 
-This option has **70 marks** on the paper: one question of **10** marks ("In what ways …"), one of **20** marks ("Assess …") and one of **40** marks ("Outline and evaluate …"). You answer on **one** option only.
+This option has **70 marks** on the paper: one question of **10** marks ("In what ways …"), one of **20** marks ("Assess …") and one of **40** marks ("Evaluate …"). You answer on **one** option only.
 
 This page covers the first key question: **how are religion, belief and faith defined, and what is the role of religion?** You need types of definition and institution, theories of religion, and religion as a cause of **social change** or a brake on it.
 
