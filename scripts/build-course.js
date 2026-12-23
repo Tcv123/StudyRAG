@@ -12,6 +12,7 @@
  *   @2AB.1.green 1,4-6                reuse rows from another topic (counted within the section)
  *   @history-aqa-gcse/1AB.1.red 2     reuse rows from another course
  *   a course's config can add its own short forms (cfg.practice, cfg.written)
+ *   and turn one practice row into several (cfg.expand)
  * "\n" in a question starts a new line. The correct option is written first
  * here and moved when built.
  * Notes: notes/<topic>.md (format in notes-markdown.js; first line "paper: ...").
@@ -92,7 +93,7 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
       return { q, marks: +marks, tier, modelAnswer: split(model).map(p => `• ${p}`).join('\n'), marks_scheme: cfg.levels[ms] || ms };
     });
   }
-  practice[id] = { name, questions: src.practice.map(c => {
+  practice[id] = { name, questions: src.practice.flatMap(c => (cfg.expand ? cfg.expand(c).map(r => Object.assign(r, { at: c.at })) : [c])).map(c => {
     if (cfg.practice) { const at = c.at; c = cfg.practice(c, id); c.at = at; }
     need(c, 4);
     const [marks, command, q, ms] = c;
