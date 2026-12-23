@@ -1,0 +1,42 @@
+# Y223.2: development of the Cold War in Europe, 1946 to 1955
+## green
+@history-aqa-alevel/2R.1.green 4,5,6,7,8,9,10,12,16,17,18,19,20
+@history-aqa-alevel/2R.2.green 1,18,19,20
+What was the salami tactic? | Taking power from rivals slice by slice | Cutting off food supplies to West Berlin | Dividing Germany into very small states | Paying for elections with American money
+Which country's civil war led to the Truman Doctrine? | Greece | Spain | Poland | Hungary
+Which Yugoslav leader followed his own path to communism? | Tito | Rákosi | Gomulka | Ulbricht
+## amber
+@history-aqa-alevel/2R.1.amber 4,5,6,7,8,9,11,12,13,14,15,16,19
+@history-aqa-alevel/2R.2.amber 16,17,18,19
+How were Stalin's trials of communist leaders in Eastern Europe used after 1948? | To remove anyone who might follow Tito's example | To punish officers who had fought for the Germans | To please voters before free elections were held | To show the West that the Red Army would leave
+Why did Greece not become communist? | Britain and then the USA helped the government to win | The Red Army had crossed the border to keep order there | The communists had won the election but refused to rule | Tito had sent his army to defend the Greek king
+What did the East German rising of June 1953 show? | Soviet control rested on force and not on support | The West was ready to fight for the people of the East | Workers in the East were better paid than in the West | Stalin had been planning to give up East Germany
+## red
+@history-aqa-alevel/2R.1.red 1,2,3,6,7,8,10
+@history-aqa-alevel/2R.2.red 8
+Which best explains why Stalin could control Eastern Europe so quickly? | The Red Army was there, and local communists ran the police | Every country had voted for communism in a free election | The Western powers had agreed to send weapons to the police | The people of each country had asked to join the USSR
+How had Europe changed between 1949 and 1955? | Two armed blocs had formed, but the front line had settled | The blocs had begun to break up as Germany became neutral | The superpowers had fought twice in Europe with small armies | Most states in Europe had chosen to join neither of the sides
+## w-green
+@history-aqa-alevel/2R.1.w-green 1
+O4 | ways in which communists took power in Eastern Europe. | Joined coalitions; Controlled the police; Arrested rivals; Unfair elections; Red Army nearby
+O4 | reasons for the foundation of NATO. | Prague coup; Berlin Blockade; Need for US troops; Fear of Soviet numbers
+O6 | events that divided Europe between 1946 and 1955. | Iron Curtain speech; Truman Doctrine; Marshall Plan; Prague coup; Blockade; NATO; Warsaw Pact
+## w-amber
+@history-aqa-alevel/2R.1.w-amber 2-4
+@history-aqa-alevel/2R.2.w-amber 3
+## w-red
+@history-aqa-alevel/2R.1.w-red 1
+W10 | Which of the following did more to divide Europe by 1949? ~ The Truman Doctrine ~ The Marshall Plan | (i) Set out the policy, aid to Greece and Turkey; (ii) Forced states to choose, led to Cominform and Comecon; Judgement
+## practice
+O4 | effects of Marshall Aid. | Recovery of Western Europe; Trade with the USA; Cominform and Comecon; East kept out
+O4 | reasons why Yugoslavia broke with the USSR. | Tito won power himself; Refused orders; Plans in the Balkans; Trade dispute
+O4 | results of the Berlin Blockade. | Two German states; NATO; Stalin seen as the aggressor; West Berlin stays open
+O4 | signs of a thaw in Europe after 1953. | Austrian treaty; Geneva Summit; Visit to Tito, 1955; Talks with Adenauer
+O6 | states that came under Soviet control by 1948. | Poland; Hungary; Romania; Bulgaria; Czechoslovakia; Albania; East Germany
+@history-aqa-alevel/2R.1.practice 9-18
+P10 | Explain why the Warsaw Pact was formed in 1955. | West Germany in NATO; Legal reason for troops; Control of allied armies; A card to trade in talks
+P10 | Explain why Austria was treated differently from Germany. | Smaller; Neutral by treaty; Both sides could leave; Soviet wish to look peaceful
+E25 | The death of Stalin changed little in Europe in the years 1953 to 1955. | For: blocs stayed, rising crushed, Warsaw Pact; Against: Austria, Geneva, tone; Judgement
+W10 | Which of the following was more important for Soviet control of Eastern Europe? ~ The Red Army ~ Cominform | (i) Force behind each government; (ii) Common line, expelled Tito; Judgement
+W10 | Which of the following had the greater effect on the Cold War in Europe? ~ The Berlin Blockade ~ The rearming of West Germany | (i) First crisis, NATO, two states; (ii) Warsaw Pact, permanent armies; Judgement
+W10 | Which of the following did more to start the Cold War? ~ Soviet policy in Eastern Europe ~ American economic power | (i) One-party states, broken promises; (ii) Loans, open markets, bomb; Judgement

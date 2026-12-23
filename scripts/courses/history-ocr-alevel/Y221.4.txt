@@ -1,0 +1,65 @@
+# Y221.4: divided Germany, 1949 to 1963
+## green
+@history-aqa-alevel/1L.4.green 1,2,4,5,6,7,8,9,10,18,19,20
+Which party did Kurt Schumacher lead until 1952? | The SPD | The CDU | The FDP | The SED
+Which country's friendship did Adenauer secure by treaty in January 1963? | France | Poland | The USSR | Austria
+Which community did West Germany help to found in 1957? | The European Economic Community | The Warsaw Pact | The Commonwealth | The League of Nations
+Which region came back to West Germany in 1957 after a vote? | The Saar | The Ruhr | Alsace | Silesia
+Who followed Adenauer as Chancellor in October 1963? | Ludwig Erhard | Willy Brandt | Kurt Kiesinger | Helmut Schmidt
+Who was Mayor of West Berlin when the Wall was built? | Willy Brandt | Konrad Adenauer | Ernst Reuter | Walter Ulbricht
+What was the East German parliament called? | The Volkskammer | The Bundestag | The Reichstag | The Bundesrat
+Which magazine's offices were raided in October 1962? | Der Spiegel | Der Stern | Neues Deutschland | Bild
+## amber
+@history-aqa-alevel/1L.4.amber 1-9
+How did the voting system of 1949 give voters two kinds of choice? | One vote for a local member and one for a party | One vote for the President and one for the Chancellor | One vote for the east and one for the west | One vote for a man and one for a woman
+What was "Chancellor democracy"? | Adenauer's strong personal control within a democratic system | A system in which the people elected the Chancellor directly | Rule by a Chancellor who could ignore the Bundestag by law | A system in which each state had a Chancellor of its own
+Why did the CDU win a clear majority in the election of 1957? | Rising wages, new pensions and trust in Adenauer | Fear of a war with France and a rise in food prices | A ban on the SPD and a promise to leave NATO | A promise to unite with the East in the same year
+What changed for the SPD at Bad Godesberg in 1959? | It gave up Marxism and accepted the market economy | It joined with the communists in the eastern zone | It called for West Germany to leave the EEC at once | It chose Ludwig Erhard as its leader for the next election
+What did the Equalisation of Burdens Act of 1952 do? | It taxed property to help those who had lost most in the war | It shared the cost of the army with the other NATO countries | It made East Germany pay for the refugees who had fled west | It gave men and women the same rate of pay for the same work
+What was the Hallstein Doctrine of 1955? | West Germany would cut ties with states that recognised the GDR | West Germany would never keep troops of its own on its own soil | East Germany would shoot at anybody who tried to cross to the west | East Germany would trade only with members of the Warsaw Pact
+Why did Stalin's Note of March 1952 fail? | The West thought that a neutral Germany would be at risk | The West agreed, but the East German leaders turned it down | Adenauer wanted unity at any price but the USA did not | Stalin asked for all of Germany to join the Warsaw Pact
+Why was the Spiegel Affair of 1962 damaging? | It looked like an attack on the freedom of the press | It proved that Adenauer had once been a Nazi official | It showed that the army had planned to attack the East | It revealed secret talks between Bonn and East Berlin
+How did East Germany change its farms by 1960? | Most were joined into collective farms | Most were given back to the old landowners | Most were sold to families from Poland | Most were turned into state forests
+Why did Adenauer's reputation suffer in August 1961? | He was slow to go to Berlin after the border had closed | He had agreed to the building of the Wall in advance | He called for NATO to attack the workers who built it | He said that the people of Berlin should move to the west
+Why did the Constitutional Court ban two parties in the 1950s? | They were thought to be a danger to democracy | They had won too few votes to sit in parliament | They had been paid for by the American government | They had called for a united and neutral Europe
+## red
+@history-aqa-alevel/1L.4.red 1,2,3
+Which best explains why Bonn did not go the way of Weimar? | Wealth, a careful constitution and moderate parties worked together | The Allies kept full control over every government until 1963 | Germans had no memory of the problems of the years before 1933 | Extreme parties were allowed to share in every government
+How far was Adenauer responsible for the division of Germany? | He put ties with the West first, but the powers had already split it | He alone chose to divide the country against the wishes of the USA | He worked for unity above all else and offered to leave NATO for it | He had no influence at all, as the Allies ran all of his policies
+Which was Adenauer's most lasting achievement? | Making West Germany a trusted partner in the West | Bringing the two German states closer to unity | Ending the influence of the churches in politics | Removing every former Nazi from public life
+How should the East German economy before 1961 be judged? | It grew in heavy industry but lost skilled people and lacked goods | It grew faster than the West and offered higher wages to workers | It failed to grow at all, as every factory had gone to the USSR | It depended on tourists and trade with the countries of the West
+What does the rising of June 1953 show about the GDR? | It relied on Soviet force more than on popular support | It had won over most workers by the time that Stalin died | It was ready to share power with the parties of the West | It could control its people without any outside help at all
+Which best compares the two German states by 1963? | One had won consent through wealth, the other had closed its border | Both had stable governments that were chosen in free elections | Both depended on armies of occupation to stop risings every year | One was a dictatorship in name only, as many parties shared power
+An East German newspaper of 1961 calls the Wall an "anti-fascist protection wall". Why is this useful to an historian? | It shows how the state tried to justify closing the border | It proves that West Germany had planned to invade the East | It shows that most East Germans had asked for a wall | It proves that the Wall was built to keep out spies
+## w-green
+O4 | features of the Basic Law. | Five per cent rule; Vote of no confidence must name a new Chancellor; Weak President; Constitutional Court; Basic rights
+O4 | parties in the Bundestag in the 1950s. | CDU/CSU; SPD; FDP; Smaller parties such as the refugee party
+O4 | groups that the social policies of the FRG helped. | Refugees; War victims; Pensioners, 1957; Families in need of homes
+O6 | features of East Germany under Ulbricht. | SED rule; Planned economy; Collective farms; Stasi; Warsaw Pact member; Loss of people to the west
+## w-amber
+@history-aqa-alevel/1L.4.w-amber 1-2
+@history-aqa-alevel/1L.4.practice 8,9
+## w-red
+E25 | Adenauer's leadership was the main reason for the success of West Germany in the years 1949 to 1963. | For: western ties, stability, pensions; Against: Erhard, Marshall Aid, Basic Law, world boom; Judgement
+W10 | Which of the following did more to make West Germany stable by 1963? ~ The Basic Law ~ The economic miracle | (i) Five per cent rule, court, stronger governments; (ii) Jobs, wages, refugees settled; Judgement
+## practice
+O4 | reasons for the economic miracle. | Marshall Aid; New currency; Skilled refugees; Demand during the Korean War; Good relations between unions and employers
+O4 | reasons why people left East Germany before 1961. | Higher wages in the West; Collective farms; Lack of freedom; Shortages; Family in the West
+O4 | aims of Adenauer's foreign policy. | Equal place for West Germany; Ties with the USA; Friendship with France; Protection from the USSR
+O4 | criticisms of Adenauer. | Former Nazis in office; Strong personal rule; Put the West before unity; Spiegel Affair; Stayed too long
+O4 | effects of the Berlin Wall on East Germany. | Loss of workers stopped; Economy steadier; Families split; Harm to its image
+O6 | steps by which West Germany joined the Western world. | Council of Europe; Coal and Steel Community, 1951; NATO, 1955; EEC, 1957; Treaty with France, 1963
+O6 | differences between the FRG and the GDR by 1963. | Free elections or one party; Market or plan; NATO or Warsaw Pact; Courts; Travel; Living standards
+@history-aqa-alevel/1L.4.practice 10,12
+P10 | Explain why West Germany was allowed to join NATO in 1955. | Korean War fears; Need for troops; French plan for a European army failed, 1954; Adenauer's promises on weapons
+P10 | Explain why Adenauer resigned in 1963. | Age; Spiegel Affair; Loss of votes in 1961; Pressure from the FDP and his own party
+P10 | Explain why the refugees did not become a source of extremism in West Germany. | Jobs; Equalisation of Burdens; Housing; Chance to vote for main parties
+E25 | The Spiegel Affair did more than the Berlin Wall to end Adenauer's career. | For: FDP ministers left, press freedom; Against: slow reaction in 1961, lost majority, age; Judgement
+E25 | Adenauer put close ties with the West above German unity. | For: 1952 Note, NATO, Hallstein Doctrine; Against: he said that strength would bring unity, no real Soviet offer; Judgement
+E25 | East Germany was a failed state by 1961. | For: loss of people, 1953, shortages; Against: industry grew, SED in control, Soviet support; Judgement
+E25 | The rising of June 1953 was the most serious crisis for East Germany in the years 1949 to 1963. | For: many towns, tanks needed; Against: loss of people to 1961, collectivisation; Judgement
+E25 | West Germany owed its economic success to the USA in the years 1949 to 1963. | For: Marshall Aid, open markets, defence; Against: Erhard, workers, existing industry, Korea; Judgement
+E25 | By 1963 West Germany had become a secure democracy. | For: elections, moderate parties, courts; Against: no change of party yet, Spiegel, former Nazis; Judgement
+W10 | Which of the following was more important in West Germany's recovery? ~ Marshall Aid ~ The work of Ludwig Erhard | (i) About 1.4 billion dollars, imports and confidence; (ii) Currency, end of price controls, social market; Judgement
+W10 | Which of the following did more to help the GDR survive to 1963? ~ The Stasi ~ The Berlin Wall | (i) Informers, fear; (ii) Kept skilled workers, ended the way out; Soviet troops lay behind both; Judgement
+W10 | Which of the following was the greater success for Adenauer? ~ Joining NATO in 1955 ~ The treaty with France in 1963 | (i) Own army, near full independence; (ii) End of a long quarrel, base for Europe; Judgement

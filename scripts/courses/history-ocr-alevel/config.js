@@ -1,0 +1,103 @@
+/* OCR A-level History A (H505). Ids are OCR's unit codes plus a part:
+   Y1xx British period study and enquiry, Y2xx non-British period study,
+   Y3xx thematic study (.1 to .4 themes, .5 to .7 depth studies).
+   EQ is the Mid Tudor enquiry, which Y106 and Y107 share.
+   The level descriptors are in our own words. Passages and sources were written
+   for this site. Many rows come from the AQA A-level course and are turned into
+   OCR's question styles here.
+     O4 O6  rest of "Outline two/three ..."  (recall checks)
+     P10    full "Explain why ..." question  (paragraph practice)
+     E25    a statement                      "... How far do you agree?" (20 or 25)
+     W10    question ~ (i) ~ (ii)            Y2xx short question (10)
+     S30    view ~ A ~ B ~ C ~ D             Y1xx enquiry, four sources (30)
+     C30    topic ~ A ~ B                    Y3xx depth study, two passages (30) */
+const make = (bands, tops, note) => tops.map((t, i) => `Level ${tops.length - i} (${bands[i]}${i ? '' : ' marks'}): ${t}`).join('\n') + `\n${note}`;
+const essay = [
+  'answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.',
+  'keeps to the question, with accurate evidence and good analysis. The judgement is supported.',
+  'mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.',
+  'partly answers the question, with some evidence and simple explanation.',
+  'limited focus. Mostly description, with a judgement that is not explained.',
+  'a few general points about the topic.'];
+const theme = [
+  'answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.',
+  'covers most of the period and makes several developed comparisons. The judgement is supported.',
+  'covers a good part of the period. Some points are compared, and there is a fair judgement.',
+  'uses examples from different times, but mostly one after another with little comparison.',
+  'narrow coverage or mostly description, with a judgement that is not explained.',
+  'a few general points about the topic.'];
+const thirty = ['26 to 30', '21 to 25', '16 to 20', '11 to 15', '6 to 10', '1 to 5'];
+const levels = {
+  P10: 'Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions.',
+  W10: make(['9 to 10', '7 to 8', '5 to 6', '3 to 4', '2', '1'], [
+    'analyses both options with exact evidence, compares them and reaches a well-supported judgement.',
+    'analyses both options with good evidence and reaches a supported judgement.',
+    'explains both options and gives a judgement with some support.',
+    'explains one well or both thinly, with a simple judgement.',
+    'describes one or both, with little explanation.',
+    'a general point about one of them.'], 'All 10 marks are for AO1. A choice with no comparison cannot reach the top.'),
+  E20: make(['17 to 20', '13 to 16', '10 to 12', '7 to 9', '4 to 6', '1 to 3'], essay, 'All 20 marks are for AO1.'),
+  E25: make(['21 to 25', '17 to 20', '13 to 16', '9 to 12', '5 to 8', '1 to 4'], theme, 'All 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time.'),
+  D25: make(['21 to 25', '17 to 20', '13 to 16', '9 to 12', '5 to 8', '1 to 4'], essay, 'This is planning practice. The real paper examines this depth study with two passages.'),
+  S30: make(thirty, [
+    'tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.',
+    'uses all four sources with good context and provenance, and reaches a supported judgement.',
+    'uses the sources to answer the question, with some context or provenance, and gives a fair judgement.',
+    'partly tests the view. The sources are used mostly for what they say.',
+    'describes the sources, with a weak link to the view.',
+    'a few points taken from the sources.'], 'All 30 marks are for AO2. The question is about how far the sources, as a set, support the view.'),
+  C30: make(thirty, [
+    'judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.',
+    'judges both interpretations with good knowledge and reaches a supported choice.',
+    'judges both with generally relevant knowledge and makes a fair choice.',
+    'explains the interpretations with some knowledge, but the judgement is thin.',
+    'mostly describes the passages, or tests one only by using the other.',
+    'copies or rewords parts of the passages.'], 'All 30 marks are for AO3. Judge the argument, not who might have written it.'),
+};
+const LETTERS = 'ABCD';
+const zone = id => (/^(EQ|Y113\.[123]$)/.test(id) ? 'enquiry' : /^Y3/.test(id) ? (/\.[1-4]$/.test(id) ? 'theme' : 'depth') : 'period');
+function practice(c, id) {
+  if (c.length !== 3) return c;
+  const [code, text, points] = c;
+  const z = zone(id);
+  if (/^O[46]$/.test(code)) return [code[1], 'Outline', `Outline ${code === 'O6' ? 'three' : 'two'} ${text}`, `${points}; Total ${code[1]}; This is a recall check: the real papers set longer questions`];
+  if (code === 'P10') return ['10', 'Explain', text, `${points} @@ P10`];
+  if (code === 'E25') {
+    const [n, level] = { theme: ['25', 'E25'], depth: ['25', 'D25'], period: ['20', 'E20'], enquiry: ['20', 'E20'] }[z];
+    return [n, 'How far do you agree?', `"${text}" How far do you agree?`, `${points} @@ ${level}`];
+  }
+  const [first, ...parts] = text.split(' ~ ');
+  const want = { W10: ['period', 2], S30: ['enquiry', 4], C30: ['depth', 2] }[code];
+  if (!want) throw new Error(`${id}: no style ${code}`);
+  if (parts.length !== want[1]) throw new Error(`${id}: ${code} needs ${want[1]} parts`);
+  if (z !== want[0] || (code === 'W10' && !/^Y2/.test(id))) throw new Error(`${id}: ${code} does not belong to this unit`);
+  if (code === 'W10') return ['10', 'Which of the following?', `${first}\n(i) ${parts[0]}\n(ii) ${parts[1]}\nExplain your answer with reference to both (i) and (ii).`, `${points} @@ W10`];
+  if (code === 'S30') return ['30', 'How far do the sources support the view?', `${parts.map((p, i) => `Source ${LETTERS[i]}: ${p}`).join('\n')}\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that ${first}`, `${points} @@ S30`];
+  return ['30', 'Which interpretation is more convincing?', `${parts.map((p, i) => `Passage ${LETTERS[i]}: ${p}`).join('\n')}\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of ${first}`, `${points} @@ C30`];
+}
+function written(c, id) {
+  if (c.length !== 3) return c;
+  const [marks, , q, ms] = practice(c, id);
+  return [marks, q, c[2], ms.split(' @@ ')[1] || `1 mark for identifying each one and 1 more for exact detail. Total ${marks}. This is a recall check: the real papers set longer questions.`];
+}
+/* Shared notes carry AQA exam tips: leave those out. Each page has its own OCR tip. */
+const fix = s => s.split('\n').filter(l => !(/^! /.test(l) && /AQA/.test(l))).join('\n');
+const list = (code, name, parts) => Object.fromEntries(parts.map((p, i) => [`${code}.${i + 1}`, `${name}: ${p}`]));
+module.exports = {
+  practice, written, levels, fix, practiceCount: 20,
+  subject: 'History', board: 'OCR', level: 'alevel', levelName: 'A-level', code: 'H505',
+  colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
+  topics: {
+    ...list('Y106', 'Early Tudors', ['Henry VII’s Government', 'Henry VII’s Foreign Policy', 'Henry VIII and Wolsey', 'Henry VIII after 1529']),
+    ...list('Y107', 'Later Tudors', ['Elizabeth and Religion', 'Monarchy, Government and Parliament', 'Finance, Trade and Social Policy', 'The Later Years, 1588–1603']),
+    ...list('EQ', 'Mid Tudor Crises', ['The Stability of the Monarchy', 'Religious Changes', 'Rebellion and Unrest']),
+    ...list('Y113', 'Britain 1930–1997', ['Churchill’s View of Events, 1929–40', 'Churchill as Wartime Prime Minister', 'Churchill and International Diplomacy, 1939–51', 'Conservative Domination, 1951–64', 'Labour and Conservative Governments, 1964–79', 'Thatcher and the End of Consensus, 1979–97', 'Britain’s Position in the World, 1951–97']),
+    ...list('Y219', 'Russia', ['The Rule of Nicholas II', 'The 1917 Revolutions', 'The Civil War and Lenin', 'The Rule of Stalin']),
+    ...list('Y221', 'Germany', ['The Weimar Republic, 1919–33', 'The Nazi Dictatorship, 1933–39', 'War and Defeat, 1939–49', 'Divided Germany, 1949–63']),
+    ...list('Y223', 'Cold War in Europe', ['Origins to 1945', 'Development, 1946–55', 'The Cold War, 1956–84', 'The End, 1984–95']),
+    ...list('Y306', 'Tudor Rebellions', ['Causes', 'Frequency and Nature', 'Impact on Government', 'Maintaining Stability', 'Depth Study: Pilgrimage of Grace', 'Depth Study: Western Rebellion', 'Depth Study: Tyrone’s Rebellion']),
+    ...list('Y318', 'Russia and its Rulers', ['The Nature of Government', 'Economy and Society', 'War and Revolution', 'Empire and Nationalities', 'Depth Study: Alexander II', 'Depth Study: Provisional Government', 'Depth Study: Khrushchev']),
+    ...list('Y319', 'Civil Rights in the USA', ['African Americans', 'Trade Unions and Workers', 'Native Americans', 'Women', 'Depth Study: Gilded Age', 'Depth Study: New Deal', 'Depth Study: Black Power']),
+  },
+  diagrams: { ...require('../history-aqa-alevel/diagrams.js'), ...require('./diagrams.js') },
+};

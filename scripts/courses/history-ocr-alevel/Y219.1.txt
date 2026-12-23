@@ -1,0 +1,19 @@
+# Y219.1: rows shared with AQA 1H.2
+## green
+@history-aqa-alevel/1H.2.green 1-20
+## amber
+@history-aqa-alevel/1H.2.amber 1-20
+## red
+@history-aqa-alevel/1H.2.red 1-10
+## w-green
+@history-aqa-alevel/1H.2.w-green 1-4
+## w-amber
+@history-aqa-alevel/1H.2.w-amber 1-4
+## w-red
+@history-aqa-alevel/1H.2.w-red 1
+W10 | Which of the following did more to weaken Nicholas II before 1914? ~ The Russo-Japanese War ~ The growth of opposition groups | (i) Defeat at Port Arthur and Tsushima, prices, 1905; (ii) SRs, Social Democrats and liberals, but divided and watched by the Okhrana; War turned complaint into revolution; Judgement
+## practice
+@history-aqa-alevel/1H.2.practice 1-18
+W10 | Which of the following was more important in keeping Nicholas II in power from 1905 to 1914? ~ The October Manifesto ~ The use of force | (i) Split liberals from workers; (ii) Army stayed loyal, Moscow rising crushed, Stolypin's courts; Judgement
+W10 | Which of the following had the greater influence on Russia before 1914? ~ Witte ~ Stolypin | (i) Railways, foreign loans, gold standard, the Manifesto; (ii) Land reform, order, new voting law; Time each had; Judgement
+W10 | Which of the following was the greater problem for the Tsar in 1914? ~ The peasants ~ The industrial workers | (i) Land hunger, but quieter after 1907; (ii) Lena, strikes in 1912 to 1914, crowded in the capital; Judgement

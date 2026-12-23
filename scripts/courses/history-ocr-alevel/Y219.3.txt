@@ -1,0 +1,19 @@
+# Y219.3: rows shared with AQA 2N.2
+## green
+@history-aqa-alevel/2N.2.green 1-20
+## amber
+@history-aqa-alevel/2N.2.amber 1-20
+## red
+@history-aqa-alevel/2N.2.red 1-10
+## w-green
+@history-aqa-alevel/2N.2.w-green 1-4
+## w-amber
+@history-aqa-alevel/2N.2.w-amber 1-4
+## w-red
+@history-aqa-alevel/2N.2.w-red 1
+W10 | Which of the following did more to keep the Bolsheviks in power from 1918 to 1921? ~ War Communism ~ The Cheka | (i) Fed the army, but caused famine and risings; (ii) Ended open opposition by fear; Judgement
+## practice
+@history-aqa-alevel/2N.2.practice 1-18
+W10 | Which of the following was the more important reason for the Red victory in the Civil War? ~ Control of the central area and railways ~ The divisions among the Whites | (i) Arms works, people, movement of troops; (ii) No shared aim, far apart, lost peasant support; Judgement
+W10 | Which of the following was the greater threat to Lenin's government? ~ Foreign intervention ~ The Kronstadt rising | (i) Many countries, but few troops and little will; (ii) Former supporters, near Petrograd, led to change; Judgement
+W10 | Which of the following had the greater effect on ordinary Russians by 1924? ~ War Communism ~ The New Economic Policy | (i) Grain seizures, hunger, flight from the towns; (ii) Markets, recovery, Nepmen, unemployment; Judgement

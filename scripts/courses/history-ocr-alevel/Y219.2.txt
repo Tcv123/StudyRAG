@@ -1,0 +1,19 @@
+# Y219.2: rows shared with AQA 2N.1
+## green
+@history-aqa-alevel/2N.1.green 1-20
+## amber
+@history-aqa-alevel/2N.1.amber 1-20
+## red
+@history-aqa-alevel/2N.1.red 1-10
+## w-green
+@history-aqa-alevel/2N.1.w-green 1-4
+## w-amber
+@history-aqa-alevel/2N.1.w-amber 1-4
+## w-red
+@history-aqa-alevel/2N.1.w-red 1
+W10 | Which of the following did more to bring the Bolsheviks to power in October 1917? ~ Lenin's return in April ~ The Kornilov affair in August | (i) April Theses, no support for the government, clear slogans; (ii) Red Guards armed, party freed from blame for July, majorities in soviets; Judgement
+## practice
+@history-aqa-alevel/2N.1.practice 1-18
+W10 | Which of the following was the greater reason for the fall of the Tsar? ~ Food shortages in the cities ~ Military defeats | (i) Bread queues, inflation, strikes in Petrograd; (ii) Losses, Tsar in command from 1915, morale; Links through transport; Judgement
+W10 | Which of the following did more to weaken the Provisional Government? ~ The decision to go on fighting ~ The power of the Petrograd Soviet | (i) June offensive, desertion, July Days; (ii) Order No. 1, control of troops and railways; Judgement
+W10 | Which of the following was more important in the October Revolution? ~ Lenin ~ Trotsky | (i) Pushed the party to act; (ii) Military Revolutionary Committee, planning; Judgement

@@ -1,0 +1,45 @@
+# Y221.3: war and defeat, 1939 to 1949
+## green
+@history-aqa-alevel/2O.6.green 1,3,4,5,6,7,9,10,12,15,17
+@history-aqa-alevel/1L.3.green 17,18,19,20
+@history-aqa-alevel/2R.1.green 8,9
+What was the Morgenthau Plan of 1944? | A US idea to turn Germany into a farming country | A US loan to rebuild the factories of the Ruhr | A British plan to bomb the dams of the Ruhr | A Soviet plan to hold free elections in Berlin
+What were the "rubble women"? | Women who cleared bombed cities by hand | Women who guarded the borders of Berlin | Women who worked in arms factories underground | Women who had joined the army in 1945
+Which new currency came into use in the western zones in June 1948? | The Deutschmark | The Rentenmark | The Reichsmark | The Ostmark
+## amber
+@history-aqa-alevel/2O.6.amber 1,3,4,5,6,8,10,11,12,13,17
+@history-aqa-alevel/1L.3.amber 17,18,19,20
+Who were the German "expellees" after 1945? | Germans driven out of lands to the east | Nazis who had been banned from office | Jews who had come back from the camps | Soldiers who were held in British camps
+Why was the SED formed in the Soviet zone in April 1946? | The SPD was forced to merge with the communists | The CDU chose to join with the communists | The communists had won a free vote in every zone | The Western powers asked for one party of the left
+Why did the Western powers join their zones together? | To help the economy recover and to share the costs | To prepare for an attack on the Soviet zone in 1947 | To stop Germans from moving to the west of the country | To make sure that Germany paid more to the USSR
+What did the Parliamentary Council do in 1948 to 1949? | It wrote the Basic Law for a West German state | It ran the airlift that kept Berlin supplied | It chose the judges for the trials at Nuremberg | It set the level of reparations for each zone
+Why did the Soviet zone recover more slowly than the western zones? | The USSR took away factories and goods as reparations | The USSR gave most of its Marshall Aid to Poland | The west had stopped all food from reaching the zone | The zone had lost all of its farmland to Poland
+## red
+@history-aqa-alevel/2O.6.red 1,3,4,5,7
+@history-aqa-alevel/1L.3.red 8,9
+Which best explains why denazification had limited results? | Skilled people were needed again as the Cold War began | Every former Nazi had left Germany by the end of 1945 | The Germans had already put all of the guilty on trial | The Allies had agreed at Potsdam not to punish anyone
+Which mattered most in making the division of Germany permanent by 1949? | Two economies and two governments had already been built | A vote of the German people had asked for two states | The French had refused to give up their zone until 1955 | The airlift had failed to bring enough food to Berlin
+How should the effects of total war on German society be judged? | It broke up families, cities and old class barriers alike | It had little effect beyond the towns close to the borders | It helped the Nazis to complete the national community | It mattered less than the changes that came after 1933
+## w-green
+@history-aqa-alevel/2O.6.w-green 1-2
+O4 | problems that faced ordinary Germans in 1945. | Ruined homes; Hunger; Millions of refugees; Money of little value; Men missing or held as prisoners
+O4 | steps towards the division of Germany from 1946 to 1949. | SED formed; Bizonia; New currency; Blockade; Basic Law; GDR set up
+## w-amber
+@history-aqa-alevel/2O.6.w-amber 1-2
+@history-aqa-alevel/1L.3.w-amber 3
+P10 | Explain why the Western powers changed their policy towards Germany after 1945. | Cost of occupation; Fear of communism; Europe needed German industry; Breakdown of talks with the USSR
+## w-red
+E25 | The Western powers were more responsible than the USSR for the division of Germany by 1949. | For: Bizonia, currency reform, Basic Law; Against: SED, reparations, Blockade; Judgement
+W10 | Which of the following did more to weaken civilian morale in Germany from 1943 to 1945? ~ Allied bombing ~ Defeats on the Eastern Front | (i) About 400,000 killed, homes lost, but anger at the Allies too; (ii) Stalingrad, loss of sons, end of faith in victory; Judgement
+## practice
+@history-aqa-alevel/2O.6.practice 1-3,8-10,12-15
+@history-aqa-alevel/1L.3.practice 18
+P10 | Explain why Berlin became a centre of conflict in 1948. | Inside the Soviet zone; Shared by four powers; New currency; Stalin wanted the West out
+P10 | Explain why the trials at Nuremberg were important. | New crimes defined; Evidence made public; Leaders held to account; Limits: seen by some as the winners' justice
+E25 | The Berlin Blockade was the most important cause of the division of Germany. | For: end of joint control, NATO, West German state; Against: Bizonia and currency came first, deeper mistrust; Judgement
+E25 | Germany was in ruins in 1945, but recovery had begun by 1949. | For: new money, goods in shops, Marshall Aid; Against: housing, refugees, slower in the east; Judgement
+W10 | Which of the following did more to divide Germany? ~ The currency reform of 1948 ~ The creation of the SED in 1946 | (i) Two economies, led to the Blockade; (ii) One-party control in the east, two political systems; Judgement
+W10 | Which of the following had the greater effect on the German war effort? ~ The work of Albert Speer ~ The use of forced labour | (i) Fewer types, mass production, output trebled; (ii) Over seven million workers by 1944, poor treatment cut output; Judgement
+W10 | Which of the following was the more serious threat to Hitler during the war? ~ Opposition in the army ~ Opposition from young people | (i) July Plot, armed and close to him; (ii) White Rose, Edelweiss Pirates, brave but few; Judgement
+E25 | Denazification was a failure. | For: millions of forms, former Nazis back at work; Against: leaders tried, party destroyed, no return of Nazism; Judgement
+E25 | The Holocaust was made possible by the war. | For: millions of Jews under German rule, cover of war, brutality in the East; Against: earlier hatred, laws and violence from 1933; Judgement

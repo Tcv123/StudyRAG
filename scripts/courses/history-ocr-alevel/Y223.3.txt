@@ -1,0 +1,51 @@
+# Y223.3: the Cold War in Europe, 1956 to 1984
+## green
+@history-aqa-alevel/2R.3.green 1,2,3,12,14,17
+@history-aqa-alevel/2R.4.green 9,10,11,13,14
+@history-aqa-alevel/2R.5.green 1,2,8,15,16,17
+Which Polish leader kept his post in 1956 by promising to stay loyal to Moscow? | Gomulka | Nagy | Dubcek | Jaruzelski
+Who was put in charge of Hungary after the rising of 1956? | János Kádár | Imre Nagy | Mátyás Rákosi | Lech Walesa
+Who was put in charge of Czechoslovakia in 1969 after Dubcek? | Gustáv Husák | Václav Havel | Antonín Novotny | János Kádár
+## amber
+@history-aqa-alevel/2R.3.amber 1,2,3,5,6,7
+@history-aqa-alevel/2R.4.amber 6,7,8,9,18,19
+@history-aqa-alevel/2R.5.amber 3,4,5,9,13,14,19
+Why did Khrushchev let Gomulka stay in Poland in October 1956? | He promised to keep Poland in the Warsaw Pact | He had asked the USA to send troops to help him | He agreed to return land to East Germany | He had won a free election against the communists
+## red
+@history-aqa-alevel/2R.3.red 4,6
+@history-aqa-alevel/2R.4.red 4,9
+@history-aqa-alevel/2R.5.red 3,7
+Which best explains why Hungary was invaded in 1956 but Poland was not? | Hungary tried to leave the Warsaw Pact, while Poland did not | Hungary had asked for NATO troops, and they had arrived | Poland was ruled by a king whom the USSR did not dare to attack | Poland had more tanks than the USSR could defeat at that time
+What did Hungary in 1956 and Czechoslovakia in 1968 have in common? | Moscow used force when it feared that it would lose control | The West sent weapons but was too late to change the result | The reformers wanted to bring back the kings of the 1930s | The local armies fought for several months against the USSR
+Which best describes the effect of the Berlin Wall on the Cold War in Europe? | It was cruel, but it made the centre of Europe more stable | It led at once to a war between East and West Germany | It ended the interest of both superpowers in the city | It caused the USA to take its troops out of West Germany
+Why did the Eastern bloc last until the 1980s in spite of so much unrest? | Force, better living standards and western caution held it together | Its people were free to leave, so those who stayed were content | The USA had agreed by treaty to pay for its food and its fuel | Every state had its own nuclear weapons to protect its borders
+## w-green
+@history-aqa-alevel/2R.3.w-green 1-2
+@history-aqa-alevel/2R.4.w-green 1
+@history-aqa-alevel/2R.5.w-green 1
+## w-amber
+@history-aqa-alevel/2R.3.w-amber 1-2
+@history-aqa-alevel/2R.4.w-amber 2
+@history-aqa-alevel/2R.5.w-amber 3
+## w-red
+E25 | The Soviet Union kept control of Eastern Europe in the years 1956 to 1984 only by force. | For: 1956, 1968, 1981; Against: reforms under Kádár, cheap prices, fear of Germany, local parties; Judgement
+W10 | Which of the following was the greater challenge to Soviet control? ~ The Hungarian Uprising ~ The Prague Spring | (i) Armed revolt, plan to leave the Pact; (ii) Reform from inside the party, ideas could spread; Judgement
+## practice
+@history-aqa-alevel/2R.3.practice 1
+@history-aqa-alevel/2R.4.practice 4
+O4 | demands of Solidarity in 1980. | Free trade unions; Right to strike; Less censorship; Better pay and food supplies
+O4 | effects of Ostpolitik. | Treaties with Moscow and Warsaw; Four Power Agreement on Berlin, 1971; Basic Treaty; More visits
+O4 | features of life in the Eastern bloc by the 1970s. | Jobs for all; Low rents; Queues; Censorship; Secret police
+O6 | crises in Eastern Europe between 1956 and 1984. | Poland, 1956; Hungary; Berlin, 1961; Prague, 1968; Polish strikes, 1970; Solidarity; Martial law
+O6 | arms issues that affected Europe between 1956 and 1984. | Rapacki Plan; Test Ban, 1963; SALT; SS-20s; Cruise and Pershing; Peace protests
+@history-aqa-alevel/2R.4.practice 9,10
+@history-aqa-alevel/2R.5.practice 9,11
+P10 | Explain why the West did not act in Hungary in 1956 or in Czechoslovakia in 1968. | Risk of nuclear war; Spheres of influence; Suez; Vietnam; Hope for détente
+P10 | Explain why Poland was so difficult for the USSR to control. | Catholic Church; Private farms; History; Organised workers; Price rises
+E25 | The building of the Berlin Wall was a victory for the West. | For: showed failure, people fled; Against: GDR saved, West could do nothing; Judgement
+@history-aqa-alevel/2R.4.practice 16
+@history-aqa-alevel/2R.5.practice 12,18
+E25 | The Brezhnev Doctrine made Eastern Europe more stable. | For: no more invasions to 1984, Helsinki borders; Against: anger, dissidents, Poland; Judgement
+W10 | Which of the following did more to threaten Soviet power in Eastern Europe by 1984? ~ The Helsinki Accords ~ Solidarity | (i) Rights groups, Charter 77; (ii) Ten million members, workers against a workers' state; Judgement
+W10 | Which of the following did more to reduce tension in Europe? ~ Ostpolitik ~ The Berlin Wall | (i) Borders accepted, talks; (ii) Ended the crisis of 1958 to 1961, at a human cost; Judgement
+W10 | Which of the following was more dangerous for peace in Europe? ~ The Berlin crisis of 1958 to 1961 ~ The new missiles of 1977 to 1984 | (i) Tanks at Checkpoint Charlie; (ii) Short warning time, Able Archer; Judgement
