@@ -1,0 +1,48 @@
+# The defeat of the Aztecs and its effects
+## green
+@history-ocr-b-gcse/AZ.2.green 4,6,14-18,20
+@history-ocr-b-gcse/AZ.3.green 1-4,6-10
+What does "ransom" mean? | Money or goods paid to free a prisoner | A tax on goods from another country | A promise to join a religion | A share of land given to a soldier
+Which metal from the Americas flooded into Europe later in the 1500s? | Silver | Iron | Tin | Copper
+Which food crop came to Europe from the Americas? | Maize | Wheat | Rice | Barley
+## amber
+@history-ocr-b-gcse/AZ.2.amber 6-11,17-20
+@history-ocr-b-gcse/AZ.3.amber 1,2,4,8,11-14
+What is inflation? | A general rise in prices | A fall in the number of people | A rise in the level of the sea | A tax on goods from abroad
+How did American silver affect prices in Europe? | More money was chasing the same goods, so prices rose | People stopped using coins, so prices fell to nothing | Shops could sell only silver, so food became free | Kings fixed all prices, so nothing changed at all
+## red
+@history-ocr-b-gcse/AZ.2.red 1,2,5,9
+@history-ocr-b-gcse/AZ.3.red 1,2,6,8
+Which best describes the effect of the conquest on Spain? | It became rich and powerful, but silver also pushed prices up | It became poor at once, as the king had to pay for the war | It gave up its colonies, as they were too far from home | It stayed the same, as no goods were ever sent back
+How far was the fall of the Aztecs a civil war as well as a Spanish conquest? | To a great extent, as most of the fighters on Cortés's side were native | Not at all, as every native group in Mexico had fought against the Spanish | Completely, as Cortés and his men had gone home before the fighting began | To a small extent, as only three or four native people helped the Spanish
+## w-green
+T5 | From a native account: "The streets were so full of the dead and sick that our men walked over nothing but bodies." ~ the siege of Tenochtitlan | May to August 1521; Causeways and fresh water cut off; Thirteen ships on the lake; Smallpox and hunger; Tens of thousands of native allies; Houses were pulled down; Cuauhtémoc was captured on 13 August
+T5 | A drawing in the Florentine Codex shows people covered in spots, lying on mats, and too weak to move. ~ the effects of disease on native people | Smallpox came in 1520; No resistance; The emperor Cuitláhuac died; Measles and other diseases followed; Population fell from many millions by perhaps 80 to 90 per cent in a century; Too few people to farm
+P8 | A report by a friar to Spain, 1531: "We have baptised more than a million souls and thrown down five hundred temples." ~ | Purpose: to show success and to get more money and friars; Large numbers are meant to impress; It proves loyalty to Church and king; Many people kept old beliefs, which he leaves out
+P8 | A coat of arms given to Cortés by King Charles, 1525: it shows a city on a lake and seven heads on a chain. ~ | Purpose: to reward him and to show his victory; The heads stand for native rulers; It made him look noble; The king also wanted to keep him loyal while limiting his power
+## w-amber
+N10 | the Spanish conquest brought progress to Mexico ~ "Schools, churches, wheat and horses: a new nation was born." (a Spanish school book, 1950s) ~ "A great civilisation was robbed, burned and buried under a cathedral." (a guide at an Aztec site) | Interpretation 1 supports it; New crops and animals; Interpretation 2 does not; Temples and books destroyed; Millions died; Why they differ: national pride in Spain, against pride in the Aztec past; Judgement: some new things came, but at a terrible cost
+M11 | From a letter by Cortés to the king, 1522: "It was pitiful to see how they died of hunger. I offered peace many times." ~ From an Aztec poem of about 1523: "Broken spears lie in the roads. The walls are red with blood." ~ the fall of Tenochtitlan | Source C is by the Spanish leader; He wants to seem kind; It gives details of the siege; Source D shows the feelings of the defeated; It is a poem and gives few facts; Judgement: C for events, D for the human effect; Use both
+M11 | From the account book of a silver mine, 1560: "Sent to Seville: forty chests." ~ From a complaint in a Spanish city, 1558: "A loaf now costs double what it did when I was a boy." ~ the economic effects of the conquest | Source C shows wealth going to Spain; It is a business record; Source D shows rising prices; One person's memory; Together they show a link between silver and inflation; Judgement: both are useful, with D showing the effect on ordinary people
+@history-ocr-b-gcse/AZ.2.w-amber 4
+## w-red
+@history-ocr-b-gcse/AZ.2.w-red 2
+V16 | The conquest of Mexico did more good than harm. | Agree: new crops and animals; End of sacrifice; Trade; Disagree: millions died; Forced work; Loss of culture and religion; Slaves brought from Africa; Why views differ: older Spanish histories stress faith and trade, while modern ones listen to native voices; Judgement: the harm to native people was far greater
+## practice
+@history-ocr-b-gcse/AZ.2.practice 13-16,18,19
+@history-ocr-b-gcse/AZ.3.practice 13,15,16
+T5 | From the memories of a soldier, about the night of 30 June 1520: "So loaded with gold were some that they sank in the lake." ~ the Spanish flight from Tenochtitlan | Called the Night of Sorrows; They left along a causeway in the dark; They were heard and attacked; Hundreds of Spaniards and more than a thousand allies died; Much gold was lost; They went back to Tlaxcala
+T5 | A plan of Mexico City, about 1524: straight streets, a large square, and a church where the temple had stood. ~ the founding of Mexico City | Built on the ruins of the Aztec capital; Stones from temples were used; Native workers; Spanish lived in the centre; It showed who was now in charge; Capital of New Spain
+T5 | From an Aztec account: "They took the emperor and held him, and asked him for gold, and he gave them the treasure of his fathers." ~ the capture of Montezuma | November 1519; Held in his own city; Cortés ruled through him; Gold was melted down; Nobles lost respect for him; He died in June 1520
+P8 | A play written by friars in Nahuatl, 1539: Adam and Eve are thrown out of a garden, and an angel speaks kindly to them. ~ | Purpose: to teach Christianity; It was in the local language so that all could follow; Aztecs already loved plays and song; It shows how friars mixed the old and the new
+P8 | A speech by a friar, Antonio de Montesinos, 1511: "Are these not men? You are all in mortal sin!" ~ | Purpose: to make settlers stop treating native people badly; He uses fear of hell; Spoken in a church on Hispaniola; Settlers were angry; It led to new laws in 1512
+P8 | A law of the Spanish king, 1512: "Indians shall be taught the faith and shall work nine months of the year." ~ | Purpose: to control work and spread Christianity; It gives some protection; It also gives settlers workers; It shows that profit and faith went together; It was often not obeyed
+N10 | Montezuma was a weak ruler ~ "He dithered, and his empire died." (a popular history) ~ "He was testing guests whom he could have crushed. It was Alvarado who ruined everything." (a historian of the Aztecs) | Interpretation 1 supports it; Interpretation 2 does not; Knowledge: letting them in may have been a plan to watch them; Why they differ: one judges by the result; Judgement: he made a fatal mistake, but was not simply weak
+N10 | European trade gained most from the conquest ~ "Silver from America bought silk from China." (an economic historian) ~ "The first result was not trade but the loss of a people." (a historian of Mexico) | Interpretation 1 supports it; Interpretation 2 looks at people and not money; Knowledge: Seville grew rich; Inflation; Why they differ: different subjects; Judgement: trade gained, but the human loss was the greater effect
+M11 | From the Florentine Codex: "They came for gold. They picked it up and fingered it like monkeys." ~ From a letter by a Spanish soldier to his father, 1521: "I came to serve God and the king, and also to get rich." ~ the motives of the Spanish | Source C shows how the Aztecs saw them; It is bitter and was written later; Source D is by a Spaniard; It gives three motives; Judgement: D is more useful on motives, as he admits to greed as well as faith
+M11 | From a count of people made by officials, 1568: "In this town are 300 who pay tribute. Before the war there were 3,000." ~ From a letter by a bishop, 1530: "They die like fish in a bucket." ~ the fall in population | Source C gives numbers; It was made for tax, so people may have hidden; The figure for the past is a guess; Source D shows the shock felt; It gives no figures; Judgement: C is more useful on scale
+M11 | From a letter by a settler to his wife, about 1550: "Here a poor man can live as a lord." ~ From a court case brought by a native village, 1550: "His cattle have eaten our corn for three years." ~ life in New Spain | Source C shows why the Spanish came; He wanted her to join him; Source D shows harm to native farmers; It also shows that they used the courts; Judgement: D is more useful on how the two groups lived together
+## cards
+@history-ocr-b-gcse/AZ.2.cards 3-5
+@history-ocr-b-gcse/AZ.3.cards 1
+How did the conquest affect Europe? ~~ Gold and silver made Spain rich, trade grew, new foods arrived, and prices rose (inflation).

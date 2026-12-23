@@ -34,8 +34,8 @@ M11 | From the memoirs of Usama ibn Munqidh, a Syrian noble, written about 1180:
 @history-ocr-b-gcse/FC.3.w-red 2
 V16 | The crusader states were always likely to fail. | Agree: few settlers; Long borders; Rulers quarrelled; Relied on help from Europe; Disagree: they lasted nearly two hundred years; Castles; Italian ships; Divided enemies; Trade made them rich; Why views differ: we know that they fell in the end, but people in 1120 did not; Judgement: they were weak in numbers but not doomed from the start
 ## practice
-@history-ocr-b-gcse/FC.2.practice 14,15
-@history-ocr-b-gcse/FC.3.practice 16,17,20
+@history-ocr-b-gcse/FC.2.practice 14-17
+@history-ocr-b-gcse/FC.3.practice 13,16,17,19,20
 @history-ocr-b-gcse/FC.3.w-amber 3
 T5 | From a history by a priest, about 1101: "The Turks howled like wolves and shot arrows like rain." ~ the Battle of Dorylaeum | 1 July 1097; Turkish horse archers; The first group was surrounded; Knights made a wall around the camp; The second group came to help; Kilij Arslan fled with the loss of his treasure
 T5 | A plan of a castle on a hill, with two rings of walls and a store for a year's food. ~ how the crusader states were defended | Stone castles; Built on hills or near borders; Stores for long sieges; Small numbers of soldiers; Later held by the Military Orders; Ports defended by Italian ships

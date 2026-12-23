@@ -1,0 +1,45 @@
+# The Aztecs and Cortés
+## green
+@history-ocr-b-gcse/AZ.1.green 1,3,4,8-11,13,16,18,19
+@history-ocr-b-gcse/AZ.2.green 1-3,8,9,11,12
+Which people on the coast were the first to become allies of Cortés? | The Totonacs | The Incas | The Tainos | The Maya
+What is a codex? | A book of pictures and signs | A temple with steep steps | A long cloak made of feathers | A boat cut from one tree
+## amber
+@history-ocr-b-gcse/AZ.1.amber 1,2,8,9,11-16,20
+@history-ocr-b-gcse/AZ.2.amber 1-4,12,14-16
+Who were the Nahuas? | Peoples of central Mexico who spoke Nahuatl | Spanish sailors who had come from Cuba | Priests who worked for the king of Spain | Traders who lived on the coast of Peru
+## red
+@history-ocr-b-gcse/AZ.1.red 1-5,7
+@history-ocr-b-gcse/AZ.2.red 3,7,8
+Why was the massacre at Cholula so useful to Cortés? | It showed other cities what might happen if they resisted | It gave him control of the only gold mine in Mexico | It made the people of Cholula his most loyal friends | It destroyed the whole of the Aztec army in one day
+## w-green
+T5 | From a codex: a page of drawings shows feather shields, jars of honey, rolls of cloth and jaguar skins beside the names of towns. ~ the tribute system of the Aztecs | Conquered towns paid with goods; Cloth, food, feathers and war dress; Officials kept records in codices; Paid several times a year; It made the capital rich; It made others hate the Aztecs
+T5 | From the memories of Bernal Díaz, a soldier with Cortés: "When we saw so many cities built in the water, some asked if it was a dream." ~ Tenochtitlan | On an island in Lake Texcoco; Perhaps 200,000 people; Causeways and canals; Great Temple; Market at Tlatelolco; Gardens called chinampas; Larger than any city in Spain
+P8 | A letter from Cortés to King Charles, July 1519: "Velázquez thinks only of his own gain. We ask your Majesty to give us the right to settle here in your name." ~ | Purpose: to win the king's support; Cortés had broken Velázquez's orders; He attacks the governor; He sets up Veracruz so that he answers only to the king; He sent gold with the letter
+P8 | A statue of the goddess Coatlicue, with a skirt of snakes and a necklace of hearts and hands. ~ | Purpose: to show the power of the gods and to cause fear; It stood near the Great Temple; It reminded people that life and death were linked; It supported the need for sacrifice
+## w-amber
+N10 | Cortés was a clever leader ~ "He won by words before he won by swords. He turned the enemies of the Aztecs into an army." (a military historian) ~ "He was a gambler who disobeyed orders and got lucky." (a journalist) | Interpretation 1 supports the view; Allies such as the Tlaxcalans; Use of Malinche; Interpretation 2 does not; He broke with Velázquez; Knowledge: he did plan, for example by sinking his ships; Why they differ: one studies methods of war, the other wants a lively story; Judgement: clever, though luck helped him
+M11 | From a letter by Cortés to the king, 1520: "The men of Cholula planned to kill us, so I had to strike first." ~ From the Florentine Codex, made with Aztec elders in the years 1545 to 1577: "They came with no weapons, and without warning they were killed." ~ the massacre at Cholula | Source C is by the man who gave the order; He has a reason to excuse it; Source D gives a native view; It was recorded decades later by a friar and by people who were no friends of Cholula; Judgement: both are one-sided, but together they show why it is argued over; D is more useful on the victims
+M11 | From a book by a Spanish friar, about 1580: "In four days they gave eighty thousand hearts to their devils." ~ From a report by archaeologists, 2017: "The skull rack at the Great Temple held several thousand skulls, women and children among them." ~ human sacrifice | Source C gives a number that is impossible to believe; He wanted to show that the religion was evil; Source D uses physical remains; It proves that it took place on a large scale; It does not tell us what people felt; Judgement: D is far more reliable and so more useful
+@history-ocr-b-gcse/AZ.1.w-amber 4
+## w-red
+@history-ocr-b-gcse/AZ.1.w-red 2
+V16 | Cortés owed his early success to his native allies. | Agree: Totonacs and Tlaxcalans gave men, food and news; He had only about 500 men; Malinche explained local politics; Disagree: horses, steel and guns; His own leadership; Moctezuma did not attack him; Why views differ: Spanish writers left out the allies, but Tlaxcalan records show their part; Judgement: without them he would not have reached the capital
+## practice
+@history-ocr-b-gcse/AZ.1.practice 13-17,19,20
+@history-ocr-b-gcse/AZ.2.practice 17
+@history-ocr-b-gcse/AZ.1.w-amber 3
+T5 | A plan of the Great Temple: two shrines at the top, one painted red and one painted blue. ~ Aztec beliefs | Red for Huitzilopochtli, god of war and the sun; Blue for Tlaloc, god of rain; War and farming were the base of life; Sacrifice fed the sun; Festivals every month; Priests read a calendar
+T5 | From an Aztec poem: "Proud of itself is the city of Mexico. Here no one fears to die in war." ~ Aztec warriors | War was honoured; Eagle and jaguar knights; They captured prisoners alive; Success brought a higher rank; Dying in battle gave a special place after death; War brought tribute
+T5 | From the story of a Tlaxcalan noble: "We fought them first, and when we could not win, we made them our friends." ~ the alliance between Cortés and the Tlaxcalans | Battles in September 1519; They were enemies of the Aztecs; They had been cut off from salt and cotton; They gave thousands of fighters; They stayed loyal after the Night of Sorrows; They were given privileges later
+P8 | A speech by Cortés to his men at Veracruz, 1519: "Ahead lie gold and glory. Behind lies nothing, for the ships are gone." ~ | Purpose: to make the men go on; Some had wanted to return to Cuba; He offers riches; He removes any other choice; It was risky but it worked
+P8 | Gifts sent by Moctezuma to the coast, 1519: a gold disc like the sun, as big as a cartwheel. ~ | Purpose: to show his wealth and power; To persuade the strangers to go away; Perhaps to honour them; It had the opposite effect; The Spanish wanted more gold
+P8 | An order by Velázquez, October 1518: "You are to explore and trade, but not to settle." ~ | Purpose: to limit what Cortés could do; Velázquez wanted any conquest for himself; He did not trust Cortés; He later tried to stop him; Cortés left Cuba before he could be replaced
+N10 | the Aztecs ruled only by fear ~ "Every town paid in goods and in blood." (a television programme) ~ "Local lords kept their thrones, and trade tied the valley together." (an expert on Mexico) | Interpretation 1 supports it; Tribute and sacrifice; Interpretation 2 does not; Local rulers were left in place; Marriages and trade; Why they differ: television looks for drama; Judgement: fear was important but not the only link
+N10 | Malinche betrayed her people ~ "Her name still means traitor." (a Mexican song) ~ "She had been sold as a slave by those people. What did she owe them?" (a writer on women's history) | Interpretation 1 supports it; Interpretation 2 does not; Knowledge: she was given to the Spanish as a slave; She did not come from the Aztec capital; Why they differ: national feeling against women's history; Judgement: "betrayed" is unfair
+M11 | From a letter by Cortés, 1520: "The markets have all that can be found in any land. The people live almost as we do in Spain." ~ From a modern model of the city in a museum in Mexico. ~ life in Tenochtitlan | Source C is by an eyewitness; He wanted to show the king that the land was worth having; Source D shows the plan, based on digs; It cannot show how people thought; Judgement: C gives life and detail, and D gives a reliable plan
+M11 | From the Florentine Codex: "A comet appeared, and a woman was heard crying in the night." ~ From a letter by Cortés, 1520: "Moctezuma said that his people had long expected a lord from the east." ~ how Moctezuma saw the Spanish | Source C was written after defeat, when people looked for signs; Source D helps Cortés to claim the right to rule; He relied on translators; Judgement: neither is fully reliable, but they show how each side explained the events
+M11 | From the Codex Mendoza, made for the Spanish in about 1541: "At ten a disobedient boy is beaten. At fifteen he goes to school." ~ From a clay figure of a woman grinding maize. ~ family life | Source C gives details of ages and rules; It was made after the conquest for a Spanish reader; Source D was made by Aztecs themselves; It shows women's work; Judgement: C tells us more, but D has no Spanish influence
+## cards
+@history-ocr-b-gcse/AZ.1.cards 1-3
+@history-ocr-b-gcse/AZ.2.cards 1-2
