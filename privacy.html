@@ -398,6 +398,7 @@
 
     <h2>6. AI marking</h2>
     <p>When you ask for feedback on a written answer, the text of that answer, along with the question and the subject, is sent to <strong>Groq</strong>, which runs the AI model that produces the marking. <strong>Your name, email address and account identifier are not sent.</strong></p>
+    <p>If you upload a photo of a handwritten answer, the photo is sent to Groq so that the writing can be turned into text, and the text is then marked in the same way. <strong>We do not keep the photo.</strong> Location and other details saved in the photo by your phone are removed before it leaves your device. Please photograph only your answer, without your name, your face or anyone else in the picture.</p>
     <p>AI marking is there to help you practise. It is an estimate produced by software, not a mark awarded by an examiner, and it carries no weight with any exam board.</p>
 
     <h2>7. Teachers and classes</h2>
@@ -412,7 +413,7 @@
         <tr><td>Supabase</td><td>Our database and sign-in system. Holds your account and revision data.</td></tr>
         <tr><td>Cloudflare</td><td>Hosts the website and runs its server code.</td></tr>
         <tr><td>Stripe</td><td>Takes payments and manages subscriptions. Receives your name and email address.</td></tr>
-        <tr><td>Groq</td><td>Provides the AI model used for marking. Receives answer text, without your name or email.</td></tr>
+        <tr><td>Groq</td><td>Provides the AI model used for marking. Receives answer text, and photos of handwritten answers if you upload them, without your name or email.</td></tr>
         <tr><td>Resend</td><td>Delivers our emails. Receives your email address and first name.</td></tr>
         <tr><td>Google Fonts, jsDelivr, DiceBear</td><td>Serve fonts, code libraries and avatar images to your browser. Like any website resource, your browser's request reaches them, which necessarily includes your IP address. They receive nothing else about you from us.</td></tr>
       </tbody>
