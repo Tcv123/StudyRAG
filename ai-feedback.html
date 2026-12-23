@@ -91,6 +91,7 @@
     .answer-textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-dim); }
     .toolbar { display: flex; gap: 10px; margin-top: 12px; align-items: center; flex-wrap: wrap; }
     .btn { display: inline-flex; align-items: center; gap: 7px; padding: 10px 18px; border-radius: 10px; font-weight: 500; font-size: 14px; border: 1px solid var(--border); background: var(--surface); cursor: pointer; color: var(--text); font-family: var(--font-body); }
+    .btn[hidden] { display: none; }
     .btn:hover { border-color: var(--accent); }
     .btn.primary { background: var(--accent-solid, var(--accent)); color: white; border-color: var(--accent-solid, var(--accent)); }
     .btn.primary:hover { background: var(--accent-dark); }
@@ -261,6 +262,7 @@
         <textarea class="answer-textarea" id="answerInput" placeholder="Write your answer here…"></textarea>
         <div class="toolbar">
           <button class="btn primary" id="markBtn">✦ Mark my answer</button>
+          <a class="btn primary" id="freeUpgrade" href="pricing-app.html" hidden>✦ Upgrade to Pro</a>
           <button class="btn" id="showModelBtn">🤔 I don't know — show me a model answer</button>
         </div>
       </div>
@@ -303,18 +305,45 @@
   // helpers (levelLookup etc.) agree with it.
   const userLevel = profile?.level ? window.levelSuffix(profile.level) : window.levelSuffix();
   if (profile?.level) { try { localStorage.setItem('cached_level', profile.level); } catch (_) {} }
-  if (!isPro) {
+  function showLock(message) {
     document.getElementById('pageBody').innerHTML = `
       <div class="lock-overlay">
         <div class="lock-icon">🔒</div>
         <div class="lock-title">Pro feature</div>
-        <div class="lock-msg">AI feedback is available with a Pro subscription.</div>
+        <div class="lock-msg">${message}</div>
         <a class="lock-btn" href="pricing-app.html">✦ Upgrade to Pro</a>
       </div>`;
-    return;
   }
 
-  // Pro user — wire up the AI feedback UI
+  // A free student gets a few markings to try this with, on question bank
+  // (practice) questions only. The server counts them; this only shows the number.
+  let freeLeft = null;
+  if (!isPro) {
+    try {
+      const { data: { session } } = await supabaseClient.auth.getSession();
+      const r = await fetch('/api/mark-essay', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${session.access_token}` },
+        body: JSON.stringify({ freeCheck: true }),
+      });
+      freeLeft = r.ok ? (await r.json()).freeLeft : 0;
+    } catch (e) { freeLeft = 0; }
+    if (!(freeLeft > 0)) {
+      showLock('You have no free AI markings left. AI feedback on every answer comes with a Pro subscription.');
+      return;
+    }
+  }
+
+  function renderFreeLeft() {
+    if (isPro) return;
+    document.querySelector('.page-sub').textContent = freeLeft > 0
+      ? `Get examiner-style feedback on your written answers. You have ${freeLeft} free AI marking${freeLeft === 1 ? '' : 's'} left.`
+      : 'That was your last free AI marking. Upgrade to Pro to have more answers marked.';
+    document.getElementById('markBtn').style.display = freeLeft > 0 ? '' : 'none';
+    document.getElementById('freeUpgrade').hidden = freeLeft > 0;
+  }
+
+  // Wire up the AI feedback UI
   const answerInput = document.getElementById('answerInput');
   const answerMeta = document.getElementById('answerMeta');
   const markBtn = document.getElementById('markBtn');
@@ -330,7 +359,8 @@
   // papersFor (below) reads each paper's questions, which the deployed
   // papers-config.js leaves out until loaded. Fetch them for the student's
   // own subjects and boards only — the subject picker offers nothing else.
-  await window.loadPaperDetails((userSubjects || []).flatMap(row => {
+  // Paper questions are Pro content, so a free student's list is empty.
+  await window.loadPaperDetails((isPro ? userSubjects || [] : []).flatMap(row => {
     const sub = (window.SUBJECTS || []).find(s => s.name === row.subject);
     const b = sub && (sub.boards || []).find(x => normBoard(x.board) === normBoard(row.exam_board));
     return (b && b.papers) || [];
@@ -348,7 +378,8 @@
   // De-duplicate to one row per subject (a user can have a subject under one board)
   const subjectMap = new Map();
   (userSubjects || []).forEach(row => {
-    if (BANKLESS_SUBJECTS.has(row.subject) &&
+    // Free markings use the practice questions, which every subject has.
+    if (isPro && BANKLESS_SUBJECTS.has(row.subject) &&
         !window.levelLookup(window.AI_FEEDBACK_BUNDLE_MAP || {}, `${row.subject}_${row.exam_board}`, userLevel) &&
         !subjectHasAttemptablePapers(row.subject, row.exam_board)) return;
     if (!subjectMap.has(row.subject)) subjectMap.set(row.subject, row);
@@ -390,7 +421,7 @@
     subject: savedMatch ? saved.subject : (subjects[0]?.subject || 'Geography'),
     board:   savedMatch ? saved.board   : (subjects[0]?.exam_board || 'AQA'),
     topic:   savedMatch ? (saved.topic || '') : '',
-    source:  savedMatch ? (saved.source || 'bank') : 'bank',  // 'bank' | 'paper'
+    source:  isPro && savedMatch ? (saved.source || 'bank') : 'bank',  // 'bank' | 'paper'
     paper:   savedMatch ? (saved.paper || '') : '',
     marks: 12,
     command: 'Assess',
@@ -624,16 +655,23 @@
     const subjectKey = `${state.subject}_${state.board}`;
     // Prefer the dedicated AI feedback bank (essay-style worded questions).
     // Fall back to the practice bank if no AI feedback bank is wired up yet.
-    try { await window.loadAiFeedbackBundle?.(subjectKey); } catch (e) { console.warn('AI feedback bundle load failed:', e); }
+    // The AI feedback bank is Pro content, so a free marking uses the practice bank.
+    if (isPro) {
+      try { await window.loadAiFeedbackBundle?.(subjectKey); } catch (e) { console.warn('AI feedback bundle load failed:', e); }
+    }
     const topics = topicsForSelected() || [];
     const topic = topics.find(t => t.name === state.topic);
     const topicId = topic?.id;
-    let aiQs = window.getAiFeedbackTopicQuestions
+    let aiQs = isPro && window.getAiFeedbackTopicQuestions
       ? window.getAiFeedbackTopicQuestions(subjectKey, topicId)
       : [];
     if (!aiQs.length) {
       try { await window.loadPracticeBundle(subjectKey); } catch (e) { console.warn('Practice bundle load failed:', e); }
-      aiQs = window.getPracticeTopicQuestions(subjectKey, topicId);
+      // Written answers only: the marker cannot see a drawing, and a one-word
+      // answer is not worth a marking. The mark scheme is what it marks against.
+      aiQs = window.getPracticeTopicQuestions(subjectKey, topicId)
+        .filter(q => !q.diagram && q.marks >= 3)
+        .map(q => ({ ...q, modelAnswer: q.modelAnswer || q.markScheme || '' }));
     }
     topicQuestions = bankQuestionsWithMaterial(aiQs, subjectKey, topicId);
   }
@@ -875,7 +913,7 @@
 
   const sourceDd = setupDropdown('source', [
     { value: 'bank',  label: 'Question bank' },
-    { value: 'paper', label: 'Past papers' },
+    ...(isPro ? [{ value: 'paper', label: 'Past papers' }] : []),
   ], (opt) => {
     state.source = opt.value;
     sourceDd.setLabel(opt.label);
@@ -894,6 +932,9 @@
   });
 
   refreshTopicAndRender();
+  renderFreeLeft();
+  // Model answers written by the AI are Pro only.
+  if (!isPro) document.getElementById('showModelBtn').style.display = 'none';
 
   // Live word count
   const updateWordCount = () => {
@@ -1231,10 +1272,11 @@
       markedText = answerInput.value;
       clearDraft();
       renderFeedback(data.feedback);
+      if (typeof data.freeLeft === 'number') { freeLeft = data.freeLeft; renderFreeLeft(); }
 
       // The model answer is a second AI request against the same daily limit,
       // so it is fetched only when the student asks for it.
-      appendShowModelButton();
+      if (isPro) appendShowModelButton();
     } catch (err) {
       console.error('Mark request failed:', err);
       showFeedbackError(err.message || 'Unknown error.');

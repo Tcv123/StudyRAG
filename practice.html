@@ -21,6 +21,8 @@
   <script src="nav-gating.js"></script>
   <script src="admin-nav.js"></script>
   <script src="practice-bank-config.js"></script>
+  <script src="topics-config.js"></script>
+  <script src="mark-points.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -455,17 +457,20 @@
     .breakdown-section-body.empty { color: var(--muted); font-style: italic; }
 
     /* ── SELF-MARK ── */
-    .self-mark-row { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
-    .self-mark-btn {
-      flex: 1; min-width: 120px; padding: 12px 14px;
-      border-radius: 12px; border: 2px solid;
-      font-family: var(--font-body); font-size: 14px; font-weight: 700;
-      cursor: pointer; transition: all 0.15s;
-    }
-    .self-mark-btn.full    { background: var(--green-bg); border-color: var(--green-border); color: var(--green); }
-    .self-mark-btn.partial { background: var(--amber-bg); border-color: var(--amber-border); color: var(--amber); }
-    .self-mark-btn.miss    { background: var(--red-bg);   border-color: var(--red-border);   color: var(--red); }
-    .self-mark-btn:hover   { filter: brightness(1.1); transform: translateY(-1px); }
+    .mark-points { display: flex; flex-direction: column; gap: 4px; padding: 10px; }
+    .mark-point { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 8px; cursor: pointer; font-size: 14px; line-height: 1.6; color: var(--text); }
+    .mark-point:hover { background: var(--accent-dim); }
+    .mark-point input { width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; accent-color: var(--accent); cursor: pointer; }
+    .mark-point span { min-width: 0; overflow-wrap: anywhere; }
+    .mark-note { padding: 4px 10px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .mark-hint { font-size: 13px; color: var(--muted); margin-top: 14px; text-align: center; }
+    .mark-row { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; align-items: center; justify-content: center; }
+    .mark-step { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 20px; line-height: 1; cursor: pointer; }
+    .mark-step:hover { border-color: var(--accent); }
+    .mark-count { min-width: 64px; text-align: center; font-size: 18px; color: var(--text); }
+    .retest-box { margin: 0 auto 20px; padding: 16px; max-width: 520px; border: 1px solid var(--border); border-radius: 12px; background: var(--accent-dim); display: flex; flex-direction: column; gap: 10px; align-items: center; }
+    .retest-box a { text-decoration: none; }
+    .retest-box p { font-size: 14px; line-height: 1.6; color: var(--text); text-align: center; margin: 0; }
   
     /* Mobile menu */
     .mobile-menu-btn {
@@ -2500,7 +2505,7 @@ async function init() {
 
   /* ── Load enrolled subjects ── */
   const { data: subjects } = await supabaseClient
-    .from('user_subjects').select('subject, exam_board, emoji')
+    .from('user_subjects').select('subject, exam_board, emoji, options')
     .eq('user_id', currentUser.id);
 
   // Keep every enrolled subject — even if SUBJECT_TOPICS has no entry yet.
@@ -2515,6 +2520,22 @@ async function init() {
   progressData = progress || [];
 
   showSubjectCards();
+  await openFromLink();
+}
+
+// practice.html?subject=…&board=…&topic=… opens that topic, and &mixed=1 the
+// weak-topic mix. Only a subject the student has set up can be opened, so
+// nothing from the address reaches the page unchecked.
+async function openFromLink() {
+  const params = new URLSearchParams(location.search);
+  const row = enrolledSubjects.find(s => s.subject === params.get('subject') && s.exam_board === params.get('board'));
+  if (!row) return;
+  const level = (localStorage.getItem('cached_level') || 'gcse').toLowerCase();
+  if (window.SUBJECTS_CONFIG?.isComingSoonAlevel?.(row.subject, level)) return;
+  await selectSubject(`${row.subject}_${row.exam_board}`);
+  if (params.get('mixed')) { if (weakTopics().length > 1) selectMixed(); return; }
+  const btn = document.getElementById(`topicBtn-${params.get('topic')}`);
+  if (btn) { selectTopic(params.get('topic'), btn); btn.scrollIntoView({ block: 'center' }); }
 }
 
 function showSubjectCards() {
@@ -2629,6 +2650,20 @@ async function selectSubject(key) {
       oninput="filterTopics(this.value)">
   </div>`;
 
+  const weak = weakTopics();
+  if (weak.length > 1) {
+    html += `
+      <button class="topic-btn" id="topicBtn-${MIXED}" onclick="selectMixed()">
+        <div class="topic-main">
+          <div class="topic-num">Mix</div>
+          <div class="topic-info">
+            <div class="topic-name">Mixed weak topics</div>
+            <div class="topic-sub">Questions from your ${weak.length} red and amber topics</div>
+          </div>
+        </div>
+      </button>`;
+  }
+
   config.sections.forEach(sec => {
     html += `<div class="paper-label">${sec.label}</div>`;
     sec.topics.forEach(t => {
@@ -2655,6 +2690,50 @@ async function selectSubject(key) {
     const dot = document.getElementById(`rag-${row.topic}`);
     if (dot) dot.classList.add(row.rag_status);
   });
+}
+
+/* ═══════════════════════════════════════
+   MIXED WEAK TOPICS
+   One set drawn from every red and amber topic of the open subject.
+═══════════════════════════════════════ */
+const MIXED = 'mixed';
+
+function topicStatus(topicId) {
+  return progressData.find(p => `${p.subject}_${p.exam_board}` === activeSubjectKey && String(p.topic) === String(topicId))?.rag_status || null;
+}
+
+// Red topics first. Skips topics from an option the student does not study.
+function weakTopics() {
+  const entry = _lvLookup(window.DIAG_TOPICS, activeSubjectKey);
+  if (!entry) return [];
+  const row = enrolledSubjects.find(s => `${s.subject}_${s.exam_board}` === activeSubjectKey);
+  const weak = window.TOPICS_VISIBLE(entry, row?.options)
+    .map(t => ({ id: t.id, code: t.code || t.id, name: t.name, status: topicStatus(t.id) }))
+    .filter(t => (t.status === 'red' || t.status === 'amber') && getPracticeData(t.id)?.questions?.length);
+  return weak.sort((a, b) => (a.status === 'red' ? 0 : 1) - (b.status === 'red' ? 0 : 1));
+}
+
+// Deals one question from each topic in turn, so a set of five covers five
+// topics rather than whichever topic has the biggest bank.
+function mixedQuestions() {
+  const piles = weakTopics().map(t => shuffle(getPracticeData(t.id).questions)
+    .map(q => ({ ...q, topicId: t.id, topicLabel: `${t.code} — ${t.name}` })));
+  const dealt = [];
+  for (let i = 0; piles.some(p => p.length > i); i++) {
+    piles.forEach(p => { if (p[i]) dealt.push(p[i]); });
+  }
+  return dealt;
+}
+
+function selectMixed() {
+  selectTopic(MIXED, document.getElementById(`topicBtn-${MIXED}`));
+}
+
+// What selectTopic, startExam and renderResults work from: a topic's bank, or
+// the mix in the same shape.
+function activeSet(topicKey) {
+  if (topicKey !== MIXED) return getPracticeData(topicKey);
+  return { name: 'Mixed weak topics', questions: mixedQuestions() };
 }
 
 function filterTopics(q) {
@@ -2693,12 +2772,14 @@ function selectTopic(topicKey, btn) {
   // Some topics show the specification number, not the saved id
   const topicCode = btn.querySelector('.topic-num')?.textContent.trim() || topicKey;
 
-  const data = getPracticeData(topicKey);
+  const mixed = topicKey === MIXED;
+  const data = activeSet(topicKey);
   if (!data) { showEmpty('No questions available for this topic yet.'); return; }
 
   const total = data.questions ? data.questions.length : 0;
 
-  document.getElementById('contentTitle').textContent = `${topicCode} — ${data.name}`;
+  const title = mixed ? data.name : `${topicCode} — ${data.name}`;
+  document.getElementById('contentTitle').textContent = title;
   document.getElementById('contentSub').textContent = 'Choose how many questions';
   document.getElementById('headerActions').innerHTML = '';
 
@@ -2707,7 +2788,7 @@ function selectTopic(topicKey, btn) {
       <div class="mode-card">
         <h2>Exam Practice</h2>
         <p style="color:var(--muted);font-size:13.5px;line-height:1.7;max-width:520px;margin:0 auto 20px;">Practice answering written exam-style questions. Questions use command words (State, Describe, Explain, Compare, Discuss) with detailed mark schemes so you can self-assess your answers.</p>
-        <p>Written exam-style questions for <strong>${topicCode} — ${data.name}</strong><br>
+        <p>Written exam-style questions for <strong>${title}</strong><br>
         <span style="font-size:12px;color:var(--muted2);">${total} questions available</span></p>
         <div class="mode-grid">
           ${buildModes(data.questions).map(m => `
@@ -2735,8 +2816,9 @@ function startExam(count, minutes) {
   qIndex = 0;
   results = [];
 
-  const data = getPracticeData(activeTopic);
-  questions = shuffle([...data.questions]).slice(0, count);
+  const data = activeSet(activeTopic);
+  // The mix is already dealt topic by topic; shuffling it would undo that.
+  questions = (activeTopic === MIXED ? data.questions : shuffle([...data.questions])).slice(0, count);
 
   document.getElementById('contentSub').textContent = `${count} questions · ${minutes} min`;
   document.getElementById('headerActions').innerHTML =
@@ -2799,45 +2881,30 @@ function updateTimerDisplay() {
 }
 
 function timeUp() {
-  // Capture current Q if user was mid-answer
+  closeQuestions('miss');
+  renderResults(true);
+}
+
+// Ends the set: keeps the mark on screen if the student was marking, and gives
+// every question they did not reach 0.
+function closeQuestions(level) {
   if (results.length === qIndex && qIndex < questions.length) {
-    const q = questions[qIndex];
-    const input = document.getElementById('writtenInput');
-    const userAnswer = input ? input.value : '';
-    results.push({
-      marks: q.marks, earned: 0, level: 'miss',
-      question: q.q, markScheme: q.markScheme, userAnswer,
-    });
+    if (selfMarks !== null && selfMarks > 0) recordMark(selfMarks);
+    else recordMark(0, level);
   }
   while (results.length < questions.length) {
     const q = questions[results.length];
     results.push({
-      marks: q.marks, earned: 0, level: 'miss',
+      marks: q.marks, earned: 0, level, topicId: q.topicId,
       question: q.q, markScheme: q.markScheme, userAnswer: '',
     });
   }
-  renderResults(true);
 }
 
 function confirmQuit() {
   if (confirm('End this practice early? Your progress so far will be shown.')) {
     stopTimer();
-    if (results.length === qIndex && qIndex < questions.length) {
-      const q = questions[qIndex];
-      const input = document.getElementById('writtenInput');
-      const userAnswer = input ? input.value : '';
-      results.push({
-        marks: q.marks, earned: 0, level: 'skip',
-        question: q.q, markScheme: q.markScheme, userAnswer,
-      });
-    }
-    while (results.length < questions.length) {
-      const q = questions[results.length];
-      results.push({
-        marks: q.marks, earned: 0, level: 'skip',
-        question: q.q, markScheme: q.markScheme, userAnswer: '',
-      });
-    }
+    closeQuestions('skip');
     renderResults(false);
   }
 }
@@ -2885,6 +2952,7 @@ function renderQuestion() {
   const q = questions[qIndex];
   const total = questions.length;
   const pct = (qIndex / total) * 100;
+  selfMarks = null;
 
   body.innerHTML = `
     <div class="quiz-wrap">
@@ -2908,6 +2976,7 @@ function renderQuestion() {
           <span class="q-badge written">✏️ Written</span>
           <span class="q-marks">[${q.marks} mark${q.marks > 1 ? 's' : ''}]</span>
         </div>
+        ${q.topicLabel ? `<div style="font-size:12px;color:var(--muted);margin-bottom:8px;">${escQ(q.topicLabel)}</div>` : ''}
         ${questionHtml(q.q)}
 
         ${q.diagram ? `<div class="diagram-area">
@@ -2951,13 +3020,17 @@ function renderQuestion() {
         <div id="markSchemeWrap" style="display:none">
           <div class="mark-scheme-wrap">
             <div class="mark-scheme-label">📋 Mark Scheme — ${q.marks} mark${q.marks > 1 ? 's' : ''}</div>
-            <div class="mark-scheme-text">${escQ(q.markScheme)}</div>
+            ${markSchemeHtml(q)}
           </div>
-          <p style="font-size:13px;color:var(--muted);margin-top:14px;text-align:center;">How did you do? Be honest — it helps you learn.</p>
-          <div class="self-mark-row">
-            <button class="self-mark-btn full" onclick="selfMark('full', ${q.marks})">✓ Full marks</button>
-            <button class="self-mark-btn partial" onclick="selfMark('partial', ${q.marks})">~ Partial marks</button>
-            <button class="self-mark-btn miss" onclick="selfMark('miss', ${q.marks})">✗ Missed it</button>
+          <div id="markPanel">
+            <p class="mark-hint">${markPoints(q) ? 'Tick each point your answer makes. Be honest — it helps you learn.' : 'Compare your answer with the mark scheme and give yourself a mark. Be honest — it helps you learn.'}</p>
+            <div class="mark-row">
+              <button type="button" class="mark-step" onclick="setMarks(selfMarks - 1)" aria-label="One mark less">−</button>
+              <span class="mark-count" aria-live="polite"><strong id="markCount">0</strong> / ${q.marks}</span>
+              <button type="button" class="mark-step" onclick="setMarks(selfMarks + 1)" aria-label="One mark more">+</button>
+              <button type="button" class="btn-outline" onclick="setMarks(0)">None</button>
+              <button type="button" class="btn-outline" onclick="setMarks(${q.marks})">Full marks</button>
+            </div>
           </div>
         </div>
 
@@ -3089,50 +3162,70 @@ function clearCanvas() {
   s.ctx.fillStyle = '#fff'; s.ctx.fillRect(0,0,s.canvas.width,s.canvas.height); saveUndoState();
 }
 
+// The marks being given to the question on screen, or null before the mark
+// scheme is shown (and after an empty answer, which scores 0 by itself).
+let selfMarks = null;
+
+// The scheme as tick-boxes, or null when it cannot be split safely.
+function markPoints(q) {
+  return window.MARK_POINTS.parse(q.markScheme, q.marks);
+}
+
+function markSchemeHtml(q) {
+  const points = markPoints(q);
+  if (!points) return `<div class="mark-scheme-text">${escQ(q.markScheme)}</div>`;
+  return `<div class="mark-points">${points.map(p => p.marks
+    ? `<label class="mark-point"><input type="checkbox" data-marks="${p.marks}" onchange="countTicks()"><span>${escQ(p.text)}</span></label>`
+    : `<div class="mark-note">${escQ(p.text)}</div>`).join('')}</div>`;
+}
+
 function revealMarkScheme() {
   document.getElementById('btnReveal').style.display = 'none';
   document.getElementById('markSchemeWrap').style.display = 'block';
 
   const input = document.getElementById('writtenInput');
-  const answerEmpty = !input || !input.value.trim();
-
-  if (answerEmpty) {
-    const q = questions[qIndex];
-    const totalMarks = q.marks || 0;
-    results.push({
-      marks: totalMarks, earned: 0, level: 'miss',
-      question: q.q, markScheme: q.markScheme, userAnswer: '',
-    });
-    document.querySelectorAll('.self-mark-btn').forEach(b => { b.disabled = true; b.style.opacity = '0.5'; });
-    const row = document.querySelector('.self-mark-row');
-    if (row) {
-      const note = document.createElement('p');
-      note.style.cssText = 'font-size:13px;color:var(--red);margin-top:12px;text-align:center;width:100%;';
-      note.textContent = 'No answer written — auto-marked 0. Review the example answer above.';
-      row.parentNode.insertBefore(note, row.nextSibling);
-    }
-    document.getElementById('btnNext').classList.add('show');
+  const drew = drawState.canvas && drawState.canvas.isConnected && drawState.undoStack.length > 1;
+  if ((!input || !input.value.trim()) && !drew) {
+    recordMark(0);
+    document.querySelectorAll('.mark-point input').forEach(b => { b.disabled = true; });
+    document.getElementById('markPanel').innerHTML =
+      '<p class="mark-hint" style="color:var(--red);">No answer written — auto-marked 0. Review the mark scheme above.</p>';
+  } else {
+    setMarks(0);
   }
+  document.getElementById('btnNext').classList.add('show');
 }
 
-function selfMark(level, totalMarks) {
-  const earned = level === 'full' ? totalMarks : level === 'partial' ? Math.ceil(totalMarks / 2) : 0;
-  const q = questions[qIndex];
-  const input = document.getElementById('writtenInput');
-  const userAnswer = input ? input.value : '';
-  results.push({
-    marks: totalMarks, earned, level,
-    question: q.q, markScheme: q.markScheme, userAnswer,
-  });
+// Ticks can add up to more than the question is worth ("any two from…"), so
+// the total stops at the maximum.
+function countTicks() {
+  const ticked = [...document.querySelectorAll('.mark-point input:checked')];
+  setMarks(ticked.reduce((n, box) => n + Number(box.dataset.marks), 0));
+}
 
-  document.querySelectorAll('.self-mark-btn').forEach(b => { b.disabled = true; b.style.opacity = '0.5'; });
-  document.getElementById('btnNext').classList.add('show');
+function setMarks(n) {
+  const max = questions[qIndex].marks;
+  selfMarks = Math.min(max, Math.max(0, n));
+  document.getElementById('markCount').textContent = selfMarks;
+  const last = qIndex + 1 >= questions.length;
+  document.getElementById('btnNext').textContent =
+    `Save ${selfMarks} / ${max} and ${last ? 'see results' : 'continue'} →`;
+}
+
+function recordMark(earned, level) {
+  const q = questions[qIndex];
+  results.push({
+    marks: q.marks, earned, level: level || window.MARK_POINTS.levelFor(earned, q.marks),
+    topicId: q.topicId, question: q.q, markScheme: q.markScheme,
+    userAnswer: document.getElementById('writtenInput')?.value || '',
+  });
 }
 
 /* ═══════════════════════════════════════
    NAVIGATION
 ═══════════════════════════════════════ */
 function nextQuestion() {
+  if (results.length === qIndex) recordMark(selfMarks || 0);
   qIndex++;
   if (qIndex < questions.length) {
     renderQuestion();
@@ -3202,7 +3295,7 @@ function renderResults(timedOut) {
     const parts = activeSubjectKey.split('_');
     const subject = parts[0];
     const board = parts.slice(1).join('_');
-    const data = getPracticeData(activeTopic);
+    const data = activeTopic === MIXED ? { name: 'Mixed weak topics' } : getPracticeData(activeTopic);
     const details = results.map(r => ({
       question: r.question || '',
       userAnswer: r.userAnswer || '',
@@ -3210,6 +3303,7 @@ function renderResults(timedOut) {
       marks: r.marks,
       earned: r.earned,
       level: r.level,
+      ...(r.topicId ? { topic: r.topicId } : {}),
     }));
     savePracticeAttempt({
       user_id: currentUser.id,
@@ -3262,6 +3356,8 @@ function renderResults(timedOut) {
   const msg = timedOut ? 'Time\'s up!' : pct >= 70 ? 'Great work!' : pct >= 40 ? 'Getting there — keep practising' : 'Keep revising this topic';
 
   document.getElementById('headerActions').innerHTML = '';
+  // Worked out before the set is thrown away by "Try Again".
+  const retest = retestHtml(pct);
 
   body.innerHTML = `
     <div class="quiz-wrap">
@@ -3274,6 +3370,7 @@ function renderResults(timedOut) {
           <span>⏱ ${fmtTime(timeUsed)} used</span>
         </div>
         <div class="result-breakdown">${chips}</div>
+        ${retest}
         <div class="result-actions">
           <button class="btn-primary" onclick="startExam(${questionCount}, ${timeLimitSec/60})">Try Again</button>
           <button class="btn-outline" onclick="selectTopic('${activeTopic}', document.getElementById('topicBtn-${activeTopic}'))">Change Mode</button>
@@ -3284,6 +3381,34 @@ function renderResults(timedOut) {
       </div>
     </div>
   `;
+}
+
+// Practice never changes a topic's colour by itself, because the student marks
+// their own answers. A good score offers the diagnostic, which does.
+const RETEST_PCT = 70;
+
+function retestHtml(pct) {
+  const diag = _lvLookup(DIAG_PAGE, activeSubjectKey);
+  if (!diag) return '';
+  const link = (id, label) =>
+    `<a class="btn-primary" href="${diag.url}?topic=${encodeURIComponent(id)}">${escQ(label)}</a>`;
+
+  if (activeTopic !== MIXED) {
+    const status = topicStatus(activeTopic);
+    if (pct < RETEST_PCT || status === 'green') return '';
+    const why = status
+      ? `This topic is still ${status}. You scored ${pct}% here, so retake the short diagnostic to move it up.`
+      : `You scored ${pct}% here. Take the short diagnostic to give this topic a colour.`;
+    return `<div class="retest-box"><p>${why}</p>${link(activeTopic, status ? 'Retest this topic' : 'Test this topic')}</div>`;
+  }
+
+  const ready = weakTopics().filter(t => {
+    const mine = results.filter(r => r.topicId === t.id);
+    const max = mine.reduce((n, r) => n + r.marks, 0);
+    return max > 0 && mine.reduce((n, r) => n + r.earned, 0) / max * 100 >= RETEST_PCT;
+  }).slice(0, 4);
+  if (!ready.length) return '';
+  return `<div class="retest-box"><p>You did well on ${ready.length === 1 ? 'this topic' : 'these topics'}. Retake the short diagnostic to move ${ready.length === 1 ? 'it' : 'them'} up a colour.</p>${ready.map(t => link(t.id, `Retest ${t.code} — ${t.name}`)).join('')}</div>`;
 }
 
 function toggleBreakdown() {

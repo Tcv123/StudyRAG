@@ -12,6 +12,7 @@
   <script src="../level-config.js"></script>
   <script src="../supabase-config.js"></script>
   <script src="../medals-engine.js"></script>
+  <script src="../diagnostic-next.js"></script>
   <script src="../study-tracker.js"></script>
   <script src="../nav-gating.js"></script>
   <script src="../admin-nav.js"></script>
@@ -504,6 +505,7 @@ function confirmMCQ() {
   }
 
   results.push({ type: 'mcq', tier: q.tier, pts: correct ? W[q.tier] : 0, correct });
+  if (!correct) window.DIAG_NEXT?.wrongAnswer(q);
   document.getElementById('btnNext').classList.add('show');
 }
 
@@ -577,6 +579,7 @@ async function renderResult() {
   sessionStorage.removeItem(`diag_physics_edexcel_${topicKey}`);
   document.getElementById('savingRow').style.display = 'none';
   document.getElementById('resultActions').style.display = 'flex';
+  window.DIAG_NEXT?.result('Physics_Edexcel', rag);
 }
 
 async function saveResult(rag, results) {

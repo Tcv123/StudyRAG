@@ -10,6 +10,7 @@
   <script src="../level-config.js"></script>
   <script src="../supabase-config.js"></script>
   <script src="../medals-engine.js"></script>
+  <script src="../diagnostic-next.js"></script>
   <script src="../study-tracker.js"></script>
   <script src="../questions/biology-edexcel-igcse/biology-edexcel-igcse.js"></script>
   <script src="../questions/biology-edexcel-igcse/biology-edexcel-igcse-written.js"></script>
@@ -741,6 +742,7 @@ function confirmMCQ() {
 
   // Record
   results.push({ type: 'mcq', tier: q.tier, pts: correct ? W[q.tier] : 0, correct });
+  if (!correct) window.DIAG_NEXT?.wrongAnswer(q);
 
   document.getElementById('btnNext').classList.add('show');
 }
@@ -830,6 +832,7 @@ async function renderResult() {
   sessionStorage.removeItem(`diag_biology_edexcel_igcse_${topicKey}`);
   document.getElementById('savingRow').style.display = 'none';
   document.getElementById('resultActions').style.display = 'flex';
+  window.DIAG_NEXT?.result('Biology_Edexcel IGCSE', rag);
 }
 
 /* ═══════════════════════════════════════
