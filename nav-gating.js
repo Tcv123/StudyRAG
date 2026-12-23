@@ -118,6 +118,7 @@
     if (!pro) {
       // Cache may have been stale — undo any optimistic override.
       removeOverrideStyle();
+      openFreeAiFeedback();
       return;
     }
 
@@ -160,6 +161,21 @@
       );
       el.style.cursor = 'pointer';
       el.style.pointerEvents = 'auto';
+    });
+  }
+
+  // Students without Pro get a few AI markings to try (FREE_MARKINGS in
+  // api/_ai-quota.js), so that one link opens for everyone. The page itself
+  // says how many are left and shows the upgrade once they are used.
+  function openFreeAiFeedback() {
+    const depth = computeDepthFromRoot();
+    document.querySelectorAll('.nav-item').forEach(el => {
+      if (!(el.textContent || '').toLowerCase().includes('ai feedback')) return;
+      el.setAttribute('href', '../'.repeat(depth) + PRO_LINKS['ai feedback']);
+      el.classList.remove('locked');
+      el.style.opacity = '';
+      const badge = el.querySelector('span[style*="font-size:10px"]');
+      if (badge) badge.textContent = '3 FREE';
     });
   }
 

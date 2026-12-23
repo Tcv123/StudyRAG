@@ -23,6 +23,7 @@
   <script src="nav-gating.js"></script>
   <script src="admin-nav.js"></script>
   <script src="predicted-grade.js"></script>
+  <script src="study-next.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -258,6 +259,20 @@
       .ea-premium-banner { flex-wrap: wrap; }
       .ea-premium-banner .ea-actions { width: 100%; justify-content: flex-end; }
     }
+
+    .study-next { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 16px; padding: 18px 22px; margin-bottom: 20px; }
+    .study-next[hidden] { display: none; }
+    .sn-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+    .sn-kicker { font-size: 13px; font-weight: 600; color: var(--accent-dark); }
+    .sn-another { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 13px; color: var(--accent-dark); cursor: pointer; white-space: nowrap; }
+    .sn-another:hover { text-decoration: underline; }
+    .sn-title { font-size: 18px; font-weight: 600; color: var(--text); line-height: 1.35; overflow-wrap: anywhere; }
+    .sn-reason { font-size: 14px; color: var(--muted); line-height: 1.6; margin: 4px 0 14px; }
+    .sn-steps { display: flex; gap: 10px; flex-wrap: wrap; }
+    .sn-step { padding: 10px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 14px; font-weight: 500; text-decoration: none; }
+    .sn-step:hover { border-color: var(--accent); }
+    .sn-step.now { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+    .sn-mixed { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--accent-dark); }
 
     .level-banner {
       background: linear-gradient(135deg, #2E7BAE 0%, #2563EB 100%);
@@ -727,6 +742,11 @@
         <button class="ea-dismiss" onclick="dismissEaPremiumBanner()">Got it</button>
       </div>
     </div>
+
+    <!-- ══ STUDY NEXT ═════════════════════════════════════════════════
+         One topic to open now. Filled by renderStudyNext(); the choice is
+         made in study-next.js. -->
+    <section class="study-next" id="studyNext" aria-labelledby="studyNextTitle" hidden></section>
 
     <!-- ══ INFO ROWS ══════════════════════════════════════════════════ -->
     <div class="info-rows">
@@ -1558,7 +1578,7 @@ async function load() {
     supabaseClient.from('user_subjects').select('*').eq('user_id', user.id).order('created_at'),
     supabaseClient.from('user_medals').select('*').eq('user_id', user.id),
     supabaseClient.from('topic_progress').select('subject, exam_board, topic, rag_status, updated_at').eq('user_id', user.id),
-    supabaseClient.from('practice_attempts').select('subject, exam_board, earned, total_marks, taken_at').eq('user_id', user.id).gte('taken_at', practiceSince)
+    supabaseClient.from('practice_attempts').select('subject, exam_board, topic, pct, earned, total_marks, taken_at').eq('user_id', user.id).gte('taken_at', practiceSince)
   ]);
   // Supabase reports failures as { error } rather than throwing. Treating a
   // failed query as empty data showed a wrong picture (and a failed profile
@@ -1644,11 +1664,60 @@ async function load() {
   renderSubjectsProgress(subjectList, topicRows, recentAttempts || [], level);
   renderDiagnosticList(subjectList, topicRows);
   renderExamDates(subjectList, level).catch(e => console.error('Exam dates error:', e));
+  renderStudyNext(subjectList, topicRows, recentAttempts || [], level).catch(e => console.error('Study next error:', e));
   renderRecentActivity(topicRows, medals || [], profile);
 
   // Streak
   renderStreak(profile?.streak_count || 0, profile?.last_study_date || null);
   setInterval(updateStreakProgress, 30000);
+}
+
+// ── Study next ────────────────────────────────────────────────────────────
+async function renderStudyNext(subjects, topicRows, attempts, level) {
+  const card = document.getElementById('studyNext');
+  if (!card || !subjects.length) return;
+  await window.ExamDates.load(subjects, level);
+
+  const list = window.STUDY_NEXT.suggest({
+    subjects, topicRows, attempts,
+    examRows: (subject, board) => window.ExamDates.resolve(subject, board, level),
+    isAvailable: subject => !window.SUBJECTS_CONFIG?.isComingSoonAlevel?.(subject, level),
+  });
+
+  if (!list.length) {
+    // Subjects without topics yet have nothing to suggest, so no card.
+    if (!topicRows.length) return;
+    card.innerHTML = `
+      <div class="sn-kicker" id="studyNextTitle">Study next</div>
+      <div class="sn-title">Every topic is green</div>
+      <p class="sn-reason" style="margin-bottom:0;">Nothing needs work today. Green topics come back here after ${window.STUDY_NEXT.GREEN_CHECK_DAYS} days so you can check they have stuck.</p>`;
+    card.hidden = false;
+    return;
+  }
+
+  let at = 0;
+  const draw = () => {
+    const s = list[at];
+    const step = (id, label) =>
+      `<a class="sn-step ${s.step === id ? 'now' : ''}" href="${escapeHtml(s.links[id])}">${label}</a>`;
+    const tested = s.status !== 'untested';
+    card.innerHTML = `
+      <div class="sn-top">
+        <div class="sn-kicker" id="studyNextTitle">Study next</div>
+        ${list.length > 1 ? '<button type="button" class="sn-another">Show another topic</button>' : ''}
+      </div>
+      <div class="sn-title">${s.emoji || '📚'} ${escapeHtml(`${s.subject}: ${s.code} ${s.name}`)}</div>
+      <p class="sn-reason">${escapeHtml(window.STUDY_NEXT.reason(s))}</p>
+      <div class="sn-steps">
+        ${tested
+          ? step('notes', '1. Read the notes') + step('practice', '2. Practise') + step('diagnostic', '3. Retest')
+          : step('diagnostic', 'Take the diagnostic') + step('notes', 'Read the notes first')}
+      </div>
+      ${s.weakCount > 1 ? `<a class="sn-mixed" href="${escapeHtml(s.links.mixed)}">Or mix all ${s.weakCount} of your red and amber ${escapeHtml(s.subject)} topics →</a>` : ''}`;
+    card.querySelector('.sn-another')?.addEventListener('click', () => { at = (at + 1) % list.length; draw(); });
+  };
+  draw();
+  card.hidden = false;
 }
 
 // ── Recent Activity ───────────────────────────────────────────────────────
