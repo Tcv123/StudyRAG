@@ -1,0 +1,70 @@
+# Y318.2: impact of the regimes on the economy and society
+## green
+@history-aqa-alevel/1H.1.green 3,5,6,19
+@history-aqa-alevel/1H.2.green 2,3
+@history-aqa-alevel/1H.3.green 6,8,13,14,15,19
+@history-aqa-alevel/1H.4.green 14,15
+@history-aqa-alevel/2N.2.green 10
+Which law gave Russian serfs their freedom? | The Emancipation Edict of 1861 | The October Manifesto of 1905 | The Decree on Land of 1917 | The Fundamental Laws of 1906
+What was a Five-Year Plan? | A set of targets for the whole economy | A timetable for elections to the soviets | A scheme for training new army officers | A loan that had to be paid back to France
+In which decade were the largest gains made in teaching Russian adults to read? | The 1930s | The 1860s | The 1880s | The 1900s
+Which famine of 1921 to 1922 killed about five million people? | The Volga famine | The Baltic famine | The Siberian famine | The Moscow famine
+What were khrushchevki? | Cheap blocks of small flats | Private plots on state farms | Large tractors for new land | Holiday camps for workers
+## amber
+@history-aqa-alevel/1H.1.amber 3,4,17
+@history-aqa-alevel/1H.2.amber 2,8,9
+@history-aqa-alevel/1H.3.amber 4,11,13,16
+@history-aqa-alevel/1H.4.amber 15,18
+How did redemption payments affect peasants after 1861? | They tied most of them to the mir and kept them poor | They gave most of them the money to buy new machines | They were paid by nobles to those who had lost work | They were a reward for serving in the Tsar's army
+Why did both Witte and Stalin squeeze the peasants? | They wanted grain to sell abroad to pay for industry | They wanted peasants to leave Russia for other lands | They wanted to raise the price of bread in the towns | They wanted to give land back to the noble families
+What did peasants gain from the Decree on Land and lose again by 1930? | Control of their own strips of land | The right to vote for their Tsar | Freedom to leave the Orthodox Church | Cheap loans from the Peasant Land Bank
+How did workers' conditions in the 1890s compare with those of the early 1930s? | In both, fast growth brought crowded housing and strict discipline | In both, slow growth brought high wages and short working hours | In the first there were free unions, and in the second there were none | In the first there was no industry, and in the second there was plenty
+How did government policy towards religion change after 1917? | Church land was taken, and belief was mocked and punished | Church land was doubled, and belief was made compulsory | The Church was moved abroad, and priests kept their pay | The Church was put in charge of all schools and hospitals
+How did opportunities for women change over the period? | Education and paid work grew, but home duties mostly stayed | Education and paid work fell, but home duties were shared | Women gained the vote in 1861 but lost it again in 1917 | Women were banned from factory work after the year 1936
+Why did living standards rise for many people after 1953? | More was spent on housing, pensions and consumer goods | Private firms were allowed to run most of the factories | The land was given back to peasants as private property | The USSR received large loans and gifts from the USA
+What did the zemstva do for ordinary people before 1917? | They built schools, clinics and roads in the countryside | They set the wages of all workers in the large factories | They gave land to any peasant who asked them for a farm | They ran the railways and the ports for the Tsar's army
+## red
+Which group suffered most often from economic policy across the period? | Peasants, who paid for growth under Tsars and communists | Nobles, who paid for growth under Stalin and Khrushchev | Factory owners, who were taxed heavily under each regime | Party officials, who had to live on the lowest food ration
+Which is the best argument that Emancipation was the greatest social change? | It ended the legal ownership of over 20 million people | It ended poverty in the villages in less than ten years | It gave peasants the same income as noble landowners | It created a modern farming system all over the country
+Which is the best argument that collectivisation was the greatest change? | It ended peasant farming as a way of life within a few years | It ended food shortages in the USSR for the rest of the century | It allowed farmers to choose what they wished to grow and sell | It brought nearly all of the city workers back to the villages
+How did the aims of industrial growth stay alike? | Rulers wanted to catch up with the West and be strong in war | Rulers wanted to make goods that workers could buy cheaply | Rulers wanted to give private owners more freedom to trade | Rulers wanted to keep people in the villages and out of towns
+Why were famines a feature of both regimes? | The state took too much grain, and farming methods were weak | The state gave away too much grain, and farms were too large | The population was falling, and there were too few to work | The climate had changed for ever, and nothing would grow
+Which judgement on education is best supported? | It grew under both, but communist rule brought it to almost everyone | It shrank under both, but the Tsars brought it to nearly every child | It was free of political control under both the Tsars and the communists | It was open only to the children of nobles in the years 1855 to 1964
+How far did communist rule create equality? | Old classes went, but officials and skilled workers gained privileges | All differences in pay and status had disappeared by the late 1930s | The nobles kept their land, but peasants were given equal wages | Workers became poorer than peasants, and officials had no benefits
+Which period brought the fastest industrial growth? | The 1930s, under the first Five-Year Plans | The 1860s, just after the end of serfdom | The 1880s, under Alexander III and Bunge | The early 1920s, under War Communism
+Which best supports the view that the NEP years were unusual? | The state allowed small private trade and left most peasants alone | The state banned all private trade and moved peasants to the towns | The state sold the railways and the banks to investors from France | The state gave the Church its land back and paid for new schools
+Which overall judgement is best supported? | Living standards rose slowly and unevenly, with terrible setbacks | Living standards rose quickly and steadily from 1855 up to 1964 | Living standards fell in each decade, as nothing had been improved | Living standards stayed the same, as each regime ignored the economy
+## w-green
+O4 | policies that affected peasants. | Emancipation; Stolypin; Decree on Land; Requisitioning; NEP; Collectivisation; Virgin Lands
+O4 | famines or food crises. | 1891; 1921 to 1922; 1932 to 1933; 1946 to 1947
+O4 | policies for industry. | Reutern's railways; Witte; War Communism; Five-Year Plans; Regional councils under Khrushchev
+O6 | changes in the lives of workers. | Growth of cities; Strikes; Eight-hour day; Labour books; Stakhanovites; Housing; Shorter week after 1956
+## w-amber
+@history-aqa-alevel/1H.1.w-amber 4
+P10 | Explain why Russian rulers wanted industrial growth. | Defeat in war; Great-power status; Tax income; Ideology; Arms
+P10 | Explain why farming stayed weak for most of the period. | Mir; Lack of money; Requisitioning; Collective farms; Climate; Poor planning
+P10 | Explain why education spread between 1855 and 1964. | Zemstva; Need for skills; Propaganda; Literacy drives; Women
+## w-red
+E25 | The lives of peasants did not improve in the years 1855 to 1964. | For: redemption, famine, collectivisation; Against: freedom, NEP, schools, pensions by 1964; Judgement
+E25 | Communist rulers changed Russian society more than the Tsars did. | For: class, religion, women, cities; Against: Emancipation, Witte, Stolypin; Judgement
+## practice
+O4 | ways in which women's lives changed after 1917. | Easier divorce; Work; Education; Abortion law changes; Double burden
+O4 | restrictions placed on ordinary people. | Mir and passports; Labour books; Censorship; Travel; Religion
+O4 | differences between Witte's policies and the Five-Year Plans. | Foreign loans or none; Private owners or state; Targets; Terror
+O6 | groups in Russian society and what happened to them. | Nobles; Peasants; Workers; Kulaks; Clergy; Nepmen; Party officials
+P10 | Explain why the living conditions of workers were poor in the 1890s and in the 1930s. | Speed; Housing; Low priority; Weak unions; Food
+P10 | Explain why the Church was attacked after 1917. | Tsarist ally; Marxist ideas; Land and wealth; Rival loyalty
+P10 | Explain why the NEP was popular with many peasants. | Tax in place of seizure; Trade; Own land; Recovery
+P10 | Explain why housing was such a problem in Soviet cities. | Speed of growth; War damage; Heavy industry first; Khrushchev's programme
+E25 | Stalin's policies did more to modernise the economy than those of any other ruler. | For: output, cities; Against: human cost, farming, Witte's base; Judgement
+E25 | Economic policy in Russia was always driven by the needs of war. | For: Crimea, 1905, War Communism, 1930s; Against: ideology, order, living standards after 1953; Judgement
+E25 | Workers benefited more than peasants from the rule of the communists. | Workers: status, housing, pensions; Peasants: famine, low pay; but strict control for both; Judgement
+E25 | Emancipation in 1861 was the most important turning point for Russian society in the period. | For: 20 million freed; Against: 1917, 1929; Judgement
+E25 | Famine was the result of government policy throughout the period. | For: 1891 exports, 1921, 1932; Against: drought, war, farming methods; Judgement
+E25 | Khrushchev improved living standards more than any other Russian ruler. | For: housing, pensions, wages; Against: food prices in 1962, Alexander II, NEP; Judgement
+E25 | Religion mattered less to Russian people in 1964 than in 1855. | For: closures, schools, cities; Against: belief survived, 1940s revival; Judgement
+E25 | The Tsars and the communists had the same economic aims but different methods. | Same: catch up, power; Different: ideology, ownership, terror; Judgement
+E25 | Russian rulers cared little about the welfare of the people. | For: grain exports, plans; Against: zemstva, education, 1956 pensions; Judgement
+E25 | Education was the greatest social achievement of Soviet rule. | For: literacy, women, science; Against: control, equality, health, work; Judgement
+E25 | The years 1928 to 1941 saw greater social change than any other part of the period. | For: collectivisation, cities; Against: 1861, 1917 to 1921, 1953 to 1964; Judgement
+E25 | Change in the countryside was always forced from above. | For: 1861, Stolypin, 1929; Against: seizures in 1905 and 1917, resistance, bagmen; Judgement

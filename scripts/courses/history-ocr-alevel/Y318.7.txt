@@ -1,0 +1,59 @@
+# Y318.7: depth study, Khrushchev in power, 1956 to 1964
+## green
+@history-aqa-alevel/1H.4.green 11,12,14,15,16,17,18,19,20
+At which party congress was the Secret Speech given? | The Twentieth | The Tenth | The Fourteenth | The Thirtieth
+Which city was renamed Volgograd in 1961? | Stalingrad | Leningrad | Petrograd | Sverdlovsk
+Whose body was moved out of the mausoleum on Red Square in 1961? | Stalin's | Lenin's | Kirov's | Beria's
+Which two men took the main posts when Khrushchev fell? | Brezhnev and Kosygin | Molotov and Malenkov | Beria and Bulganin | Zhukov and Kaganovich
+Which marshal helped Khrushchev to defeat his rivals in June 1957? | Zhukov | Voroshilov | Tukhachevsky | Budyonny
+What was Sputnik, launched in October 1957? | The first satellite to orbit the Earth | The first rocket to land on the Moon | The first jet plane to cross the Atlantic | The first submarine with nuclear power
+What were the sovnarkhozy, set up in 1957? | Regional councils that managed the economy | Farms on which workers were paid in goods | Schools that trained officers for the army | Courts that dealt with cases against Stalin
+Which writer was forced to refuse the Nobel Prize in 1958? | Boris Pasternak | Maxim Gorky | Mikhail Sholokhov | Alexander Solzhenitsyn
+What was closed in 1958, so that farms could buy their own tractors? | The Machine Tractor Stations | The State Planning Committee | The Virgin Lands Ministry | The Central Union of Farmers
+In which town were strikers shot in June 1962? | Novocherkassk | Kronstadt | Magnitogorsk | Vladivostok
+What did Khrushchev promise that the USSR would reach by 1980? | Full communism | A free market | Free elections | A war with China
+## amber
+@history-aqa-alevel/1H.4.amber 11,12,13,14,15,16,17,18,19,20
+Why did the Central Committee matter in the crisis of June 1957? | Khrushchev used it to overturn a vote against him in the Presidium | Khrushchev used it to hold a national election against Molotov | Khrushchev closed it so that his rivals had nowhere to meet | Khrushchev asked it to choose Zhukov as the new head of state
+What was new about the treatment of the Anti-Party Group? | They were given minor jobs and were not killed | They were allowed to form a legal opposition | They were sent to live in the United States | They were tried and shot within the same week
+What did Khrushchev do about the camps after 1956? | He released large numbers of prisoners and cleared many names | He filled them again with people who had supported Stalin | He moved them all to Ukraine and gave them to the army | He opened them to foreign visitors as places of learning
+Why did price rises in 1962 cause protest? | Meat and butter became much dearer while wages were being cut | Vodka and tobacco were banned while taxes were being raised | Rents and fares had doubled while pensions were being ended | Books and newspapers were rationed while schools were closing
+How did Khrushchev try to improve workers' lives? | He raised the lowest wages, cut hours and improved pensions | He gave them shares, free cars and longer holidays abroad | He ended food queues, closed night shifts and banned targets | He allowed free unions, strikes and private shops in each town
+Why did many managers dislike the regional councils of 1957? | They broke links between ministries and factories in different areas | They gave far too much power to ministries that were based in Moscow | They let private owners take over the best factories in each region | They stopped every factory from making any goods apart from weapons
+What was the Seven-Year Plan of 1959 meant to do? | Develop chemicals, housing and consumer goods | Return the farms to the peasants who worked them | Build a navy larger than that of the United States | Move the capital from Moscow to the Virgin Lands
+Why did Khrushchev's education reforms annoy many parents? | Pupils had to spend time working in factories or on farms | Pupils had to pay high fees to stay on at secondary school | Pupils had to learn in the languages of other republics | Pupils had to study religion for several hours each week
+How did the growing quarrel with China affect Khrushchev at home? | It gave his critics another reason to call him reckless | It made him so popular that no one dared to criticise him | It ended the need for arms and freed money for housing | It forced him to bring back Stalin's allies to the government
+Why did the grain harvest of 1963 embarrass the government? | It was so poor that the USSR had to buy wheat from abroad | It was so large that much of it had to be burned in fields | It was sold to China at a price that was lower than its cost | It was kept secret until foreign journalists had stolen the figures
+## red
+@history-aqa-alevel/1H.4.red 5,6,7,8,9,10
+Which is the best argument that Khrushchev was a reformer? | He gave up mass terror and spent more on ordinary people | He allowed other parties to compete with the communists | He returned the collective farms to private ownership | He gave the republics the right to leave the Soviet Union
+Which is the best argument that he remained a man of Stalin's system? | He kept one-party rule, censorship and attacks on religion | He kept show trials, mass purges and the cult of Stalin | He kept Beria as head of police until the autumn of 1964 | He kept all prisoners in the camps until his fall from power
+What does the publication of Solzhenitsyn's novel in 1962 suggest? | The Thaw depended on what suited Khrushchev at the time | The Thaw had ended all control over writers and editors | The Thaw had been forced on Khrushchev by the KGB | The Thaw was popular with every member of the Presidium
+Which best explains why he fell peacefully? | The party leaders had become strong enough to vote him out | The army had surrounded the Kremlin and taken him prisoner | The people had chosen Brezhnev in a free national election | The Americans had demanded his removal after the Cuban crisis
+## w-green
+@history-aqa-alevel/1H.4.w-green 3,4
+O4 | economic changes made by Khrushchev. | Virgin Lands; Maize; Regional councils; End of tractor stations; Seven-Year Plan
+O6 | events of Khrushchev's years in power. | Secret Speech, 1956; Anti-Party Group, 1957; Sputnik, 1957; Seven-Year Plan, 1959; Gagarin, 1961; Novocherkassk, 1962; Fall, 1964
+## w-amber
+@history-aqa-alevel/1H.4.w-amber 4
+@history-aqa-alevel/1H.4.practice 13,14
+P10 | Explain why the Anti-Party Group failed to remove Khrushchev. | Central Committee; Zhukov's planes; Regional support; Rivals tied to Stalin
+## w-red
+C30 | how far Khrushchev changed the Soviet Union ~ The country that Khrushchev left in 1964 was not the one that he had taken over. Millions had come home from the camps. A citizen could tell a joke, complain about a queue or read about life in the Gulag without expecting a knock at the door. Families moved out of shared flats into homes of their own. Pensioners had enough to live on for the first time. Most striking of all, his own colleagues voted him out and sent him home to his garden. In Stalin's time every one of them would have been afraid to speak. ~ Khrushchev repaired the house but did not touch its foundations. The party still allowed no rival. Planners in Moscow still decided what a farm in Kazakhstan should grow. Writers were free only until they displeased the leader, as Pasternak found. Thousands of churches were closed, and when workers at Novocherkassk marched against higher prices, they were shot. The Secret Speech blamed one dead man for crimes in which the speaker had shared. The style was new, but the system was Stalin's. | Passage A: real change; support: releases, housing, 1964; Passage B: limits; support: Pasternak, churches, Novocherkassk; Judgement
+@history-aqa-alevel/1H.4.w-red 1
+## practice
+C30 | why Khrushchev fell from power ~ Khrushchev was brought down by his failures. He had promised to overtake American meat production within a few years, and by 1963 the USSR was buying American and Canadian wheat. The Virgin Lands had turned to dust. Prices went up and workers were shot. Abroad he had risked nuclear war over Cuba and then backed away in public, and he had turned China from a friend into an enemy. No government forgives a leader who makes it look foolish so often. ~ Failure alone did not finish Khrushchev, since Soviet leaders had survived far worse. He fell because he threatened the people who kept him in office. In 1962 he split the party into two halves, one for farming and one for industry, and cut the power of local secretaries overnight. He made officials give up their posts after fixed terms. He insulted colleagues in meetings and announced policies before he had told them. By 1964 the men whom he had promoted wanted one thing above all, which was to feel safe in their jobs. | Passage A: policy failures; support: 1963 harvest, Cuba; Passage B: lost party support; support: 1962 split, fixed terms; Judgement on how they link
+C30 | the success of Khrushchev's farming policy ~ Critics of Khrushchev's farming forget where he began. In 1953 the villages were starved of money, and harvests were hardly better than under the last Tsar. He raised the prices that the state paid, cut the taxes on private plots and sent 300,000 volunteers to plough new land. Grain output rose by half in five years. For the first time Soviet farm workers saw their incomes grow quickly. If later years were poorer, they were still far better than anything that Stalin had achieved. ~ Khrushchev farmed as he governed, by sudden campaigns. The Virgin Lands gave great harvests in 1956 and 1958, but the thin soil was ploughed year after year without rest, and the wind carried it off. Maize was planted as far north as the Baltic, where it rotted. Farms were forced to buy old tractors at high prices and fell into debt. In 1963 a superpower had to go shopping for bread. A policy that ends in empty shops cannot be called a success because it began well. | Passage A: success to 1958; support: prices, output; Passage B: failure in the long run; support: erosion, maize, imports; Judgement
+@history-aqa-alevel/1H.4.practice 9,10,11,12,15,16
+P10 | Explain why the Virgin Lands scheme ran into trouble. | Soil; Climate; Poor storage; No rest for land; Too few experts
+P10 | Explain why Khrushchev attacked the Church. | Ideology; Break with Stalin's wartime deal; Education; Easy target for party support
+P10 | Explain why cultural freedom went up and down under Khrushchev. | Hungary; Party critics; His own taste; Use against Stalin
+E25 | The Secret Speech was the most important event of Khrushchev's years in power. | For: ended terror, satellites; Against: 1957, 1962, economic change; Judgement
+E25 | Khrushchev's economic policies failed. | For: farming, targets; Against: housing, space, incomes; Judgement
+E25 | De-Stalinisation was a weapon against Khrushchev's rivals and not a policy of principle. | For: timing, Molotov; Against: releases, risk, 1961; Judgement
+E25 | Ordinary Soviet people gained more under Khrushchev than under Lenin or Stalin. | For: housing, pensions, safety; Against: prices, churches; Judgement
+E25 | The party, and not the people, brought about the fall of Khrushchev. | For: vote, 1962 reforms; Against: unpopularity, food; Judgement
+E25 | Khrushchev's foreign policy damaged his position at home. | For: Cuba, China, Berlin; Against: farm failures, style, space success; Judgement
+E25 | Khrushchev was a true believer in communism. | For: promises for 1980, Church, equality; Against: practical changes, own survival; Judgement
+E25 | Khrushchev never had full control of the Soviet Union. | For: 1957, 1964, Presidium; Against: posts held after 1958, changes pushed through; Judgement
+O4 | ways in which ordinary life changed under Khrushchev. | New flats; Pensions; Shorter working week; Fewer arrests; More consumer goods

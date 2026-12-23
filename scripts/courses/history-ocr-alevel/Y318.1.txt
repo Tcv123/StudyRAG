@@ -1,0 +1,77 @@
+# Y318.1: the nature of government, 1855 to 1964
+## green
+@history-aqa-alevel/1H.1.green 7,11,14,20
+@history-aqa-alevel/1H.2.green 7,15
+@history-aqa-alevel/1H.3.green 1,10,17
+@history-aqa-alevel/1H.4.green 11,12
+What is an autocracy? | Rule by one person with unlimited power | Rule by an elected parliament and its ministers | Rule by a group of landowners in each province | Rule by priests in the name of the Church
+What does "totalitarian" mean? | Trying to control every part of people's lives | Trying to share power among several parties | Trying to give each region its own government | Trying to limit the state to defence and law
+Which ideology did the Soviet rulers claim to follow? | Marxism-Leninism | Slavophilism | Liberalism | Populism
+What did "democratic centralism" mean in the Communist Party? | Debate was allowed until a decision, which all then had to obey | Every town could vote on whether to follow the leaders' decisions | Members of all parties sat together in one central government | The people chose the head of the party in a free election each year
+Who ruled Russia from 1855 to 1881? | Alexander II | Alexander III | Nicholas I | Nicholas II
+Who became leader of the USSR after the struggle for power of the 1920s? | Stalin | Trotsky | Bukharin | Kamenev
+What was the nomenklatura? | A list of important posts filled with the party's approval | A secret prison for officials who had broken party rules | A newspaper that printed the decisions of the government | A group of nobles who had advised the last three Tsars
+What was the Supreme Soviet, set up in 1936? | The parliament of the USSR | The highest army command | The security police force | The body that ran the farms
+Which part of the state did the KGB replace in 1954? | The security police | The planning office | The foreign ministry | The council of ministers
+## amber
+@history-aqa-alevel/1H.1.amber 7,12,14
+@history-aqa-alevel/1H.2.amber 7
+@history-aqa-alevel/1H.3.amber 1,8,17
+@history-aqa-alevel/2N.2.amber 17
+@history-aqa-alevel/1H.4.amber 13
+What did both Tsars and Soviet leaders refuse to accept for long? | A legal opposition that could remove them | A secret police that could arrest its critics | A large army that could be used at home | A central government that sat in one city
+How did the reasons given for absolute power differ before and after 1917? | Tsars said that God had chosen them, and communists spoke for the workers | Tsars said that the workers had chosen them, and communists spoke for God | Tsars said that they had won elections, and communists had seized the crown | Tsars said that the nobles had chosen them, and communists spoke for farmers
+How did the role of the Church in government change after 1917? | It went from a pillar of the state to a target of attack | It went from a target of attack to a pillar of the state | It stayed the official voice of the state in both periods | It gained control of the schools, courts and local councils
+What was the main difference between the Okhrana and the NKVD? | The NKVD worked on a far larger scale and killed many more | The Okhrana worked in the open and had to answer to the Duma | The NKVD dealt only with foreign spies and never with citizens | The Okhrana had its own army and ran most of Russia's industry
+How did the zemstva compare with the local soviets by the 1930s? | Zemstva had some real freedom, while soviets carried out party orders | Zemstva were run by peasants alone, while soviets were run by nobles | Zemstva controlled the police and army, while soviets had none at all | Zemstva were chosen by the Tsar in person, while soviets chose Stalin
+How did Lenin's decree on the press in 1917 affect political life? | It let the new government close newspapers that opposed it | It ended the censorship that had been in place since 1881 | It allowed each political party to print one daily paper | It gave the control of all printing to the trade unions
+Why did Russian rulers rely so heavily on officials? | The country was vast and had few elected bodies with real power | The country was small and had too many elected bodies with power | The law banned rulers from giving any orders to their own ministers | The nobles had refused to pay their taxes unless officials asked them
+Which period had the widest political freedom? | February to October 1917 | 1881 to 1894 | 1929 to 1941 | 1953 to 1964
+What was new about government under Khrushchev after 1953? | Defeated rivals were sacked or moved and not shot | Defeated rivals were allowed to form a new party | Defeated rivals were tried by a jury in open court | Defeated rivals were elected to govern the regions
+How did the Tsars treat ideas from the West about government? | They borrowed some methods but feared limits on their power | They copied the British system of cabinets and elections | They banned all contact with foreigners from 1855 to 1917 | They let foreign advisers write a new constitution in 1861
+Why did reform from above often lead to repression? | Change raised hopes that rulers were not willing to meet | Change made people so content that police had nothing to do | Change was ordered by foreign powers that wanted control | Change was carried out only after opponents had taken power
+## red
+Which statement on continuity is best supported? | Central control, police and limits on opposition lasted through the period | Free elections, open courts and local power lasted through the whole period | The role of the Church and the nobility stayed the same after 1917 | The secret police was abolished in 1917 and was never brought back
+Which was the most important change in the nature of government? | The one-party state after 1917, which aimed to reshape society | The start of the zemstva in 1864, which ended the Tsar's power | The Duma of 1906, which gave ministers to an elected majority | The fall of Beria in 1953, which gave power to a new parliament
+How far does the phrase "Red Tsar" fit Stalin? | It fits his personal power but hides the role of party and ideology | It fits his descent from the Romanovs but hides his military weakness | It fits his belief in God's will but hides his respect for the zemstva | It fits his love of parliaments but hides his fear of the secret police
+Which ruler best fits the idea of reform followed by reaction? | Alexander II, before and after the attempt on his life in 1866 | Alexander III, before and after the famine that began in 1891 | Stalin, before and after the murder of Kirov in late 1934 | Lenin, before and after the end of the Civil War in 1920
+Which is the best argument that autocracy ended in 1917 only for a time? | Lenin and Stalin soon held more power than any Tsar | The Romanovs were soon brought back to the throne | The Provisional Government was itself led by a Tsar | The Constituent Assembly chose a new emperor in 1918
+Which is the best argument that Khrushchev's rule was a real break? | Mass terror ended, and the Politburo could remove its leader | Free elections were held, and other parties were made legal | The party lost its power, and the army ran the government | The secret police was closed, and all censorship was ended
+How did the aims of repression differ between Alexander III and Stalin? | One wanted to keep an old order, and the other to force a new one | One wanted to force a new order, and the other to keep an old one | Both wanted to bring back serfdom, but only one of them succeeded | Both wanted to protect the peasants from landlords and officials
+Why was opposition more effective in 1905 and 1917 than at other times? | War had weakened the state, and many groups acted at once | Police had been disbanded, and the press was fully free | Leaders in exile had returned with a large foreign army | Peasants had taken control of the government in the cities
+What is the best evidence that local government never had real power for long? | The Tsars limited the zemstva, and the party controlled the soviets | The zemstva collected all taxes, and the soviets chose the Politburo | The Tsars let the zemstva pass laws, and the soviets could veto them | The zemstva ran the army, and the soviets decided on foreign policy
+Which judgement is best supported across the period? | The forms of rule changed greatly, but power stayed in few hands | The forms of rule stayed the same, but power passed to the people | Both the forms of rule and the spread of power changed each decade | Neither ideas nor methods of rule changed at all from 1855 to 1964
+## w-green
+O4 | similarities between Tsarist and Soviet government. | Strong leader; Secret police; Censorship; Limits on opposition; Rule by officials
+O4 | tools of repression used by Russian rulers. | Third Section and Okhrana; Cheka and NKVD; Exile and camps; Censorship; Executions
+O4 | attempts at political reform. | Zemstva, 1864; Loris-Melikov, 1881; October Manifesto, 1905; Provisional Government, 1917; De-Stalinisation, 1956
+O6 | groups that opposed Russian governments, 1855 to 1964. | Populists; People's Will; Liberals; SRs; Marxists; National groups; Kronstadt sailors; Left and Right in the party
+## w-amber
+P10 | Explain why Tsars were unwilling to share power. | Belief in divine right; Fear of revolution; Advice of Pobedonostsev; Size and backwardness; 1881
+P10 | Explain why the Soviet state became a one-party dictatorship. | Ideology; Civil War; Closing of the Assembly; Ban on factions; Cheka
+P10 | Explain why the secret police was important to Russian rulers. | Size; Opposition; Information; Fear; Party control
+P10 | Explain why local government mattered to Russian rulers. | Vast country; Taxes; Schools and roads; Control; Danger of independent ideas
+## w-red
+E25 | Russian government was repressive throughout the period from 1855 to 1964. | For: Okhrana, Cheka, NKVD, censorship; Against: 1860s, 1905 to 1906, 1917, after 1953; Degree and aim differ; Judgement
+E25 | The October Revolution of 1917 was the most important turning point in the government of Russia between 1855 and 1964. | For: one party, ideology, state control; Against: February 1917, 1929, 1861, 1953; continuity of autocracy; Judgement
+## practice
+O4 | changes in central government after 1917. | Tsar gone; Sovnarkom and Politburo; One party; Constitutions of 1918, 1924 and 1936
+O4 | reforms made to win support or avoid revolt. | Emancipation; October Manifesto; NEP; De-Stalinisation
+O4 | ways in which Khrushchev's rule differed from Stalin's. | No mass terror; Rivals spared; Party over police; Some freedom in the arts
+O6 | features of Tsarist government in 1855. | Autocracy; Council and ministers; Nobles; Church; Third Section; Censorship; Army
+P10 | Explain why Alexander III reversed some of his father's policies. | Murder of 1881; Pobedonostsev; Own beliefs; Fear of zemstva
+P10 | Explain why the Dumas had little power. | Fundamental Laws; Dissolution; 1907 electoral law; Upper chamber; Ministers
+P10 | Explain why Lenin's government turned to terror in 1918. | Civil War; Attempt on his life; SRs; Food; Belief in class war
+P10 | Explain why collective leadership did not last after Lenin or after Stalin. | No rules on succession; Control of party posts; Rivalry; Skilled manager won
+E25 | The Tsars were more willing to reform than the communists. | For: 1861 to 1874, 1905; Against: forced or partial, NEP, 1956; Judgement
+E25 | Stalin was the only Russian ruler to hold total power. | For: terror, party, economy; Against: limits, Tsars' claims, Lenin; Judgement
+E25 | Opposition had little effect on the way in which Russia was governed. | For: 1866 to 1881 backfired, purges; Against: 1905, 1917, 1921; Judgement
+E25 | Ideology was more important to the communists than to the Tsars. | Communists: class, planning; Tsars: Orthodoxy, Autocracy, Nationality; both used it to justify power; Judgement
+E25 | Alexander II was the most successful reformer of Russian government in the period. | For: courts, zemstva; Against: autocracy kept; Lenin, Khrushchev, 1905; Judgement
+E25 | Local government in Russia was always controlled from the centre. | For: governors, Land Captains, party; Against: zemstva, mir, soviets in 1917; Judgement
+E25 | Russian rulers used repression only when reform had failed. | For: after 1866, 1907, 1918; Against: Alexander III, Stalin; Judgement
+E25 | The secret police was the most important support of Russian rulers from 1855 to 1964. | For: every regime; Against: army, party, Church, propaganda, success; Judgement
+E25 | Nicholas II and Khrushchev fell for the same reasons. | Similar: lost elite support, failed policies; Different: revolution and war, peaceful vote; Judgement
+E25 | Lenin changed the nature of Russian government more than Stalin did. | Lenin: one party, Cheka, ban on factions; Stalin: personal rule, terror, planning; Judgement
+E25 | The attitude of the ruler mattered more than any institution in Russian government. | For: Alexander II and III, Stalin; Against: party, officials, ideology; Judgement
+E25 | The years 1905 to 1917 were the best chance for Russia to become a democracy. | For: Duma, parties, 1917; Against: Fundamental Laws, war, 1861 to 1881; Judgement
