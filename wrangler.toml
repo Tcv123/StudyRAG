@@ -20,3 +20,7 @@ STRIPE_PRICE_ID_MONTHLY = "price_1UTfQMGz8hIl88D9h5wJSzMS"   # £9.99 / month
 # api/create-checkout-session.js. Earlier subscribers stay on the old Stripe
 # prices: price_1UTfQyGz8hIl88D9MZqalX2A (£56.00 / 6 months) and
 # price_1UTfQlGz8hIl88D9PdmMXeAf (£100.00 / year).
+
+# Cloudflare's own AI models, used to read photos of handwritten answers.
+[ai]
+binding = "AI"
