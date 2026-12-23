@@ -14,13 +14,14 @@ const spag = 'The full exam question has 4 more marks for spelling, punctuation,
      H16          statement ~ site
      S4           Source A described ~ what it shows ("Source A is critical of ...")
      U12          Source B ~ Source C ~ topic      U8  Source A ~ topic
+     F16          full factor question ("Has war been the main factor in ...")
      G8           rest of "Explain the significance of ..."
      M8           first ~ second ~ 'similar' or 'different'
      H8           Interpretation A ~ topic
      B12  stem ~ first bullet ~ second bullet
      I4 R4 C8   subject ~ interpretation A ~ interpretation B */
 const commands = { D4: 'Describe', W8: 'In what ways?', B12: 'Which was more important?', I4: 'How do they differ?', R4: 'Why might they differ?', C8: 'Which is more convincing?',
-  S4: 'How do you know?', U12: 'How useful are the sources?', U8: 'How useful is the source?', A8: 'Write an account', G8: 'Explain the significance', M8: 'Compare', H8: 'How convincing?', E16: 'How far do you agree?', H16: 'How far do you agree?' };
+  S4: 'How do you know?', U12: 'How useful are the sources?', U8: 'How useful is the source?', A8: 'Write an account', G8: 'Explain the significance', M8: 'Compare', H8: 'How convincing?', E16: 'How far do you agree?', F16: 'Has it been the main factor?', H16: 'How far do you agree?' };
 const asks = { I4: s => `How does Interpretation B differ from Interpretation A about ${s}? Explain your answer using Interpretations A and B.`,
   R4: s => `Why might the authors of Interpretations A and B have a different view about ${s}?`,
   C8: s => `Which interpretation do you find more convincing about ${s}? Explain your answer using Interpretations A and B and your contextual knowledge.` };
@@ -36,6 +37,7 @@ function practice(c, id) {
   const parts = text.split(' ~ ');
   if (code === 'A8') q = `Write an account of how ${text}`;
   if (code === 'E16') q = `"${text}" How far do you agree with this statement? Explain your answer.`;
+  if (code === 'F16') q = text;
   if (code === 'H16') q = `"${parts[0]}" How far does a study of ${parts[1]} support this statement? Explain your answer.`;
   if (code === 'G8') q = `Explain the significance of ${text}`;
   if (code === 'M8') q = `Explain two ways in which ${parts[0]} and ${parts[1]} were ${parts[2]}.`;
@@ -87,6 +89,7 @@ module.exports = {
     M8: levels(four, ['explains two similarities or differences in depth, with detailed knowledge of both events.', 'a developed explanation of a similarity or difference, using both events.', 'a simple point of comparison.', 'basic facts about one or both events.']),
     H8: levels(four, ['judges how convincing the interpretation is, using detailed knowledge on several of its points.', 'a developed explanation that tests it against accurate knowledge.', 'a simple reason linked to basic knowledge.', 'repeats what it says.']),
     E16: levels(['13 to 16', '9 to 12', '5 to 8', '1 to 4'], ['a sustained argument that explains the named factor and others in detail and reaches a supported judgement.', 'developed explanation of the named factor and at least one other.', 'simple explanation of one or more factors.', 'basic points.'], spag),
+    F16: levels(['13 to 16', '9 to 12', '5 to 8', '1 to 4'], ['a sustained argument that explains the named factor and others across time and reaches a supported judgement.', 'developed explanation of the named factor and at least one other, with examples from different times.', 'simple explanation of one or more factors.', 'basic points.'], spag),
     H16: levels(['13 to 16', '9 to 12', '5 to 8', '1 to 4'], ['a sustained argument that uses detailed knowledge of the site and of the wider period to reach a supported judgement.', 'developed explanation using the site and at least one other factor.', 'simple explanation with some knowledge of the site.', 'basic points about the site.']),
   },
 };
