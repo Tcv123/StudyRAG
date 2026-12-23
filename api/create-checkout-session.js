@@ -16,11 +16,6 @@ const supabaseAdmin = createClient(
  * for every plan on the site. The same guard covers the keys below. */
 const env = (name) => (process.env[name] || '').trim();
 
-const PRICE_IDS = {
-  monthly:   env('STRIPE_PRICE_ID_MONTHLY'),
-  annual:    env('STRIPE_PRICE_ID_ANNUAL'),
-};
-
 /* The 3-month exam plan is one payment, not a subscription: nothing renews and
  * there is nothing to cancel. Pro simply expires (EXAM_PLAN_MONTHS in
  * stripe-webhook.js). The price is set here rather than as a Stripe price id,
@@ -28,18 +23,25 @@ const PRICE_IDS = {
  * terms.html. */
 const EXAM_PLAN_PENCE = 2499;
 
-/* The 6-month plan is a normal renewing subscription, but its price is also set
- * here: £44.99, so that it costs less than two exam plans (£49.98). Stripe keeps
+/* The 6-month and annual plans are normal renewing subscriptions, but their
+ * prices are set here too. Each has to cost less than buying the shorter plan
+ * twice: two exam plans are £49.98, two 6-month plans £89.98. Stripe keeps
  * existing subscribers on the price they bought at. Same pages to keep in step. */
-const BIANNUAL_LINE_ITEM = {
+const recurringItem = (name, pence, months) => ({
   quantity: 1,
   price_data: {
     currency: 'gbp',
-    unit_amount: 4499,
+    unit_amount: pence,
     tax_behavior: 'inclusive',
-    recurring: { interval: 'month', interval_count: 6 },
-    product_data: { name: 'RAG Pro: 6 months' },
+    recurring: { interval: 'month', interval_count: months },
+    product_data: { name },
   },
+});
+
+const SUBSCRIPTION_ITEMS = {
+  monthly:  { price: env('STRIPE_PRICE_ID_MONTHLY'), quantity: 1 },
+  biannual: recurringItem('RAG Pro: 6 months', 4499, 6),
+  annual:   recurringItem('RAG Pro: annual', 7999, 12),
 };
 
 const TAX_ENABLED = process.env.STRIPE_TAX_ENABLED === 'true';
@@ -61,12 +63,11 @@ module.exports = async function handler(req, res) {
 
     const { plan } = req.body || {};
     const isExamPlan = plan === 'exam';
-    const isBiannual = plan === 'biannual';
     // Own keys only: a plan of "toString" or "constructor" used to find the
     // Object prototype's function here and fail inside Stripe with a 500.
-    const knownPlan = typeof plan === 'string' && Object.prototype.hasOwnProperty.call(PRICE_IDS, plan);
-    const priceId = knownPlan ? PRICE_IDS[plan] : undefined;
-    if (!isExamPlan && !isBiannual && !priceId) {
+    const knownPlan = typeof plan === 'string' && Object.prototype.hasOwnProperty.call(SUBSCRIPTION_ITEMS, plan);
+    const lineItem = knownPlan ? SUBSCRIPTION_ITEMS[plan] : undefined;
+    if (!isExamPlan && !(lineItem?.price || lineItem?.price_data)) {
       // Either the caller sent a plan we do not sell, or its price id is not
       // configured on this deployment. They look identical from the client.
       if (!knownPlan) return res.status(400).json({ error: 'invalid_plan' });
@@ -229,7 +230,7 @@ module.exports = async function handler(req, res) {
         payment_intent_data: { metadata: { supabase_user_id: user.id, plan } },
       } : {
         mode: 'subscription',
-        line_items: [isBiannual ? BIANNUAL_LINE_ITEM : { price: priceId, quantity: 1 }],
+        line_items: [lineItem],
         subscription_data: {
           metadata: { supabase_user_id: user.id, plan },
           ...(trialEnd ? { trial_end: trialEnd } : {}),
