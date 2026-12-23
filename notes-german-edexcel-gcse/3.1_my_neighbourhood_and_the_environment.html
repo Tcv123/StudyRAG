@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.1 — My Neighbourhood and the Environment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 My Neighbourhood and the Environment</h1>
+<p class="spec-ref">Edexcel GCSE German (1GN1) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>What this topic covers</h2>
+
+<p>Describe your home, town and region, and talk about problems that affect the planet and what we can do.</p>
+
+<div class="exam-tip">Learn a few words at a time. Cover the English, say it aloud, and check. The same words are in your flashcards.</div>
+
+<h2>1. Key words</h2>
+
+<h3>At home</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/39ce694a4d89.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Haus</strong></td><td>house</td></tr>
+    <tr><td><strong>die Wohnung</strong></td><td>flat</td></tr>
+    <tr><td><strong>die Küche</strong></td><td>kitchen</td></tr>
+    <tr><td><strong>das Badezimmer</strong></td><td>bathroom</td></tr>
+    <tr><td><strong>der Garten</strong></td><td>garden</td></tr>
+</table>
+
+<h3>In town</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/bf3ae236e1b9.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Geschäft</strong></td><td>shop</td></tr>
+    <tr><td><strong>der Markt</strong></td><td>market</td></tr>
+    <tr><td><strong>die Bibliothek</strong></td><td>library</td></tr>
+    <tr><td><strong>der Park</strong></td><td>park</td></tr>
+    <tr><td><strong>die Stadtmitte</strong></td><td>town centre</td></tr>
+</table>
+
+<h3>Places</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/b73a0182ad7a.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Stadt</strong></td><td>town</td></tr>
+    <tr><td><strong>das Dorf</strong></td><td>village</td></tr>
+    <tr><td><strong>das Land</strong></td><td>countryside</td></tr>
+    <tr><td><strong>das Viertel</strong></td><td>neighbourhood</td></tr>
+    <tr><td><strong>das Gebäude</strong></td><td>building</td></tr>
+</table>
+
+<h3>Problems</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/ec8eaeb25c31.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Müll</strong></td><td>rubbish</td></tr>
+    <tr><td><strong>der Lärm</strong></td><td>noise</td></tr>
+    <tr><td><strong>der Verkehr</strong></td><td>traffic</td></tr>
+    <tr><td><strong>die Luftverschmutzung</strong></td><td>air pollution</td></tr>
+    <tr><td><strong>der Obdachlose</strong></td><td>homeless person</td></tr>
+</table>
+
+<h3>The planet</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/1cef939ec172.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Umwelt</strong></td><td>environment</td></tr>
+    <tr><td><strong>der Klimawandel</strong></td><td>climate change</td></tr>
+    <tr><td><strong>die Erde</strong></td><td>earth</td></tr>
+    <tr><td><strong>der Baum</strong></td><td>tree</td></tr>
+    <tr><td><strong>das Tier</strong></td><td>animal</td></tr>
+</table>
+
+<h3>Actions</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/9b8ef217894a.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>recyceln</strong></td><td>to recycle</td></tr>
+    <tr><td><strong>sparen</strong></td><td>to save (water)</td></tr>
+    <tr><td><strong>wegwerfen</strong></td><td>to throw away</td></tr>
+    <tr><td><strong>reduzieren</strong></td><td>to reduce</td></tr>
+    <tr><td><strong>verschmutzen</strong></td><td>to pollute</td></tr>
+</table>
+
+<h3>Materials and energy</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/5dc5ab3b5f56.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Plastik</strong></td><td>plastic</td></tr>
+    <tr><td><strong>das Glas</strong></td><td>glass</td></tr>
+    <tr><td><strong>die Flasche</strong></td><td>bottle</td></tr>
+    <tr><td><strong>die Energie</strong></td><td>energy</td></tr>
+    <tr><td><strong>der Strom</strong></td><td>electricity</td></tr>
+</table>
+
+<h3>Describing places</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/99a113f5057a.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>sauber</strong></td><td>clean</td></tr>
+    <tr><td><strong>schmutzig</strong></td><td>dirty</td></tr>
+    <tr><td><strong>ruhig</strong></td><td>quiet</td></tr>
+    <tr><td><strong>modern</strong></td><td>modern</td></tr>
+    <tr><td><strong>industriell</strong></td><td>industrial</td></tr>
+</table>
+
+<h2>2. Useful sentences</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/675c2d02a664.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>In meiner Stadt kann man viel machen.</td><td>There is a lot to do in my town.</td></tr>
+    <tr><td>Ich wohne in der Nähe vom Bahnhof.</td><td>I live near the station.</td></tr>
+    <tr><td>Wir müssen den Planeten schützen.</td><td>We must protect the planet.</td></tr>
+    <tr><td>Ich recycle alle meine Flaschen.</td><td>I recycle all my bottles.</td></tr>
+    <tr><td>Mein Zimmer ist größer als die Küche.</td><td>My bedroom is bigger than the kitchen.</td></tr>
+    <tr><td>Früher gab es hier ein Kino.</td><td>There used to be a cinema here.</td></tr>
+    <tr><td>Ich möchte am Meer wohnen.</td><td>I would like to live by the sea.</td></tr>
+    <tr><td>Gestern haben wir Blumen gepflanzt.</td><td>Yesterday we planted flowers.</td></tr>
+</table>
+
+<h2>3. Read and listen</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/6bcb984fec31.mp3"></audio></p>
+
+<div class="answer">
+    <p>Als meine Mutter jung war, gab es Felder, wo jetzt die Fabrik ist. Sie ist oft im Fluss geschwommen, der zu schmutzig geworden ist. Das Rathaus hat gerade entschieden, das Wasser zu reinigen. Wenn wir alle zusammenarbeiten würden, würden die Fische zurückkommen.</p>
+</div>
+
+<p><strong>In English:</strong> When my mother was young, there were fields where the factory is now. She used to swim in the river, which has become too dirty. The town council has just decided to clean the water. If we all worked together, the fish would come back.</p>
+
+<h2>4. Speaking: questions and answers</h2>
+
+<p>Try to answer first. Then compare your answer with the model.</p>
+
+<h3>Beschreib die Gegend, wo du wohnst.</h3>
+
+<p><em>Describe the area where you live.</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/bc34322f98f3.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich wohne in einer Industriestadt im Norden. Es gibt viele Geschäfte, aber nicht genug Bäume.</p>
+</div>
+
+<h3>Was hast du in letzter Zeit für die Umwelt gemacht?</h3>
+
+<p><em>What have you done recently to help the environment?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/77ea854421c3.mp3"></audio></p>
+
+<div class="answer">
+    <p>Letztes Wochenende habe ich mit meinem Club Müll gesammelt und bin mit dem Bus statt mit dem Auto gefahren.</p>
+</div>
+
+<h3>Magst du lieber die Stadt oder das Land?</h3>
+
+<p><em>Do you prefer the town or the countryside?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/1da107006220.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich mag lieber die Stadt, weil man mehr machen kann, obwohl es auf dem Land ruhiger ist.</p>
+</div>
+
+<h3>Wo möchtest du in der Zukunft wohnen?</h3>
+
+<p><em>Where would you like to live in the future?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/669f8d12d311.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich möchte in einem modernen Haus am Meer wohnen, mit Solaranlage.</p>
+</div>
+
+<h2>5. Exam practice: writing</h2>
+
+<p><strong>Task.</strong> You are writing a blog about your town and the environment. Write 80 to 90 words.</p>
+
+<ul>
+    <li>the good and bad points of your town</li>
+    <li>something that you did to help your area</li>
+    <li>how you would improve your town</li>
+</ul>
+
+<div class="answer">
+    <p>Meine Stadt ist lebendig und man kann immer etwas machen. Ich mag vor allem den alten Markt und die Bibliothek. Leider sind die Straßen oft schmutzig und es gibt zu viele Autos. Letzten Monat habe ich mit meiner Klasse einen Putztag organisiert. Wir haben zwanzig Säcke mit Müll gefüllt und ein Journalist hat ein Foto von uns gemacht. Wenn ich Bürgermeister wäre, würde ich in jeder Straße Bäume pflanzen und die Busse wären kostenlos. Ich würde auch ein Jugendzentrum bauen, weil vielen Jugendlichen am Abend langweilig ist.</p>
+</div>
+
+<div class="exam-tip">Notice how the answer covers each bullet, gives reasons and uses verbs in the past, the present and the future.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say ten key words without looking?</li>
+    <li>Can you give two opinions, each with a reason?</li>
+    <li>Can you say something about the past and something about the future?</li>
+    <li>Can you answer the four speaking questions?</li>
+</ul>
+
+</div>
+</body>
+</html>

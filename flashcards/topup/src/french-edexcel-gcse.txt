@@ -1,0 +1,903 @@
+deck: French|Edexcel|gcse
+# Edexcel GCSE French (1FR1).
+# Made by scripts/build-course.js from scripts/courses/french-edexcel-gcse/.
+
+## 1.1
+la belle-mère ~~ stepmother
+le demi-frère ~~ half-brother
+l'enfant unique ~~ only child
+les grands-parents ~~ grandparents
+le cousin ~~ cousin (male)
+grand ~~ tall
+les cheveux courts ~~ short hair
+les cheveux bouclés ~~ curly hair
+les yeux bleus ~~ blue eyes
+les lunettes ~~ glasses
+drôle ~~ funny
+gentil ~~ kind
+travailleur ~~ hard-working
+honnête ~~ honest
+patient ~~ patient
+paresseux ~~ lazy
+égoïste ~~ selfish
+jaloux ~~ jealous
+embêtant ~~ annoying
+timide ~~ shy
+s'entendre bien avec ~~ to get on well with
+se disputer ~~ to argue
+faire confiance à ~~ to trust
+aider ~~ to help
+partager ~~ to share
+tomber amoureux ~~ to fall in love
+le mariage ~~ wedding
+marié ~~ married
+séparé ~~ separated
+célibataire ~~ single
+l'âge ~~ age
+l'anniversaire ~~ birthday
+le prénom ~~ first name
+la langue ~~ language
+le pays ~~ country
+la meilleure amie ~~ best friend (female)
+l'amitié ~~ friendship
+le secret ~~ secret
+rire ~~ to laugh
+connaître ~~ to know (a person)
+Say in French: I am fifteen years old. ~~ J'ai quinze ans.
+Say in French: She has long hair. ~~ Elle a les cheveux longs.
+Say in French: My father is kind. ~~ Mon père est gentil.
+Say in French: I do not have a brother. ~~ Je n'ai pas de frère.
+Say in French: We live in a small house. ~~ Nous habitons dans une petite maison.
+Say in French: My friends make me laugh. ~~ Mes amis me font rire.
+Say in French: I argued with my sister. ~~ Je me suis disputé avec ma sœur.
+Say in French: I would like to get married one day. ~~ Je voudrais me marier un jour.
+
+## 1.2
+Noël ~~ Christmas
+Pâques ~~ Easter
+la Saint-Sylvestre ~~ New Year's Eve
+le jour férié ~~ public holiday
+le carnaval ~~ carnival
+fêter ~~ to celebrate
+offrir un cadeau ~~ to give a present
+décorer ~~ to decorate
+danser ~~ to dance
+remercier ~~ to thank
+le gâteau ~~ cake
+la bougie ~~ candle
+l'invité ~~ guest
+la carte ~~ card
+la surprise ~~ surprise
+la rue ~~ street
+le feu d'artifice ~~ fireworks
+le défilé ~~ procession
+la foule ~~ crowd
+le costume ~~ costume
+la tradition ~~ tradition
+la culture ~~ culture
+la religion ~~ religion
+l'église ~~ church
+la mosquée ~~ mosque
+le poulet ~~ chicken
+le fromage ~~ cheese
+les bonbons ~~ sweets
+la glace ~~ ice cream
+goûter ~~ to taste
+le printemps ~~ spring
+l'été ~~ summer
+l'automne ~~ autumn
+l'hiver ~~ winter
+la neige ~~ snow
+heureux ~~ happy
+fier ~~ proud
+inoubliable ~~ unforgettable
+bruyant ~~ noisy
+ensemble ~~ together
+Say in French: My birthday is in winter. ~~ Mon anniversaire est en hiver.
+Say in French: We decorate the house. ~~ Nous décorons la maison.
+Say in French: I gave my mother a present. ~~ J'ai offert un cadeau à ma mère.
+Say in French: There are a lot of people in the street. ~~ Il y a beaucoup de monde dans la rue.
+Say in French: The party was too noisy. ~~ La fête était trop bruyante.
+Say in French: We sing and dance together. ~~ Nous chantons et dansons ensemble.
+Say in French: I am going to invite my friends. ~~ Je vais inviter mes amis.
+Say in French: This festival is very popular. ~~ Cette fête est très populaire.
+
+## 2.1
+les légumes ~~ vegetables
+les fruits ~~ fruit
+la viande ~~ meat
+le pain ~~ bread
+le poisson ~~ fish
+le petit-déjeuner ~~ breakfast
+le déjeuner ~~ lunch
+le dîner ~~ dinner
+la boisson ~~ drink
+le goûter ~~ snack
+la tête ~~ head
+le dos ~~ back
+la jambe ~~ leg
+le ventre ~~ stomach
+le cœur ~~ heart
+courir ~~ to run
+nager ~~ to swim
+s'entraîner ~~ to train
+faire du vélo ~~ to ride a bike
+marcher ~~ to walk
+malade ~~ ill
+fatigué ~~ tired
+un mal de tête ~~ headache
+le médecin ~~ doctor
+l'hôpital ~~ hospital
+dormir ~~ to sleep
+éviter ~~ to avoid
+fumer ~~ to smoke
+arrêter ~~ to give up (a habit)
+se détendre ~~ to relax
+sain ~~ healthy
+sucré ~~ sweet
+frais ~~ fresh
+dangereux ~~ dangerous
+fort ~~ strong
+tous les jours ~~ every day
+jamais ~~ never
+parfois ~~ sometimes
+deux fois par semaine ~~ twice a week
+souvent ~~ often
+Say in French: I drink water every day. ~~ Je bois de l'eau tous les jours.
+Say in French: I have a headache. ~~ J'ai mal à la tête.
+Say in French: He does not eat meat. ~~ Il ne mange pas de viande.
+Say in French: We ride our bikes in the park. ~~ Nous faisons du vélo dans le parc.
+Say in French: Fruit is healthier than chocolate. ~~ Les fruits sont plus sains que le chocolat.
+Say in French: You must sleep well. ~~ Il faut bien dormir.
+Say in French: I ate too much yesterday. ~~ J'ai trop mangé hier.
+Say in French: I am going to do more sport. ~~ Je vais faire plus de sport.
+
+## 2.2
+la lecture ~~ reading
+la danse ~~ dancing
+les jeux vidéo ~~ video games
+la randonnée ~~ hiking
+la pêche ~~ fishing
+l'équipe ~~ team
+le match ~~ match
+la piscine ~~ swimming pool
+le joueur ~~ player (male)
+la compétition ~~ competition
+sortir ~~ to go out
+se promener ~~ to go for a walk
+retrouver ~~ to meet up with
+s'amuser ~~ to have fun
+inviter ~~ to invite
+la chanson ~~ song
+le chanteur ~~ singer (male)
+chanter ~~ to sing
+le groupe ~~ band
+jouer d'un instrument ~~ to play an instrument
+le film ~~ film
+l'émission ~~ programme
+les informations ~~ the news
+le dessin animé ~~ cartoon
+l'écran ~~ screen
+passionnant ~~ exciting
+ennuyeux ~~ boring
+génial ~~ great
+divertissant ~~ entertaining
+relaxant ~~ relaxing
+les vêtements ~~ clothes
+dépenser ~~ to spend (money)
+bon marché ~~ cheap
+cher ~~ expensive
+le cadeau ~~ present
+le week-end ~~ at the weekend
+le soir ~~ in the evening
+après l'école ~~ after school
+en été ~~ in summer
+le temps libre ~~ free time
+Say in French: I like listening to music. ~~ J'aime écouter de la musique.
+Say in French: He plays football every weekend. ~~ Il joue au foot tous les week-ends.
+Say in French: We are going to the cinema. ~~ Nous allons au cinéma.
+Say in French: I prefer swimming to running. ~~ Je préfère nager que courir.
+Say in French: The match was exciting. ~~ Le match était passionnant.
+Say in French: I spend too much money. ~~ Je dépense trop d'argent.
+Say in French: She played the piano last night. ~~ Elle a joué du piano hier soir.
+Say in French: Would you like to go out on Friday? ~~ Est-ce que tu voudrais sortir vendredi ?
+
+## 3.1
+la maison ~~ house
+l'appartement ~~ flat
+la cuisine ~~ kitchen
+la salle de bains ~~ bathroom
+le jardin ~~ garden
+le magasin ~~ shop
+le marché ~~ market
+la bibliothèque ~~ library
+le parc ~~ park
+le centre-ville ~~ town centre
+la ville ~~ town
+le village ~~ village
+la campagne ~~ countryside
+le quartier ~~ neighbourhood
+le bâtiment ~~ building
+les déchets ~~ rubbish
+le bruit ~~ noise
+la circulation ~~ traffic
+la pollution de l'air ~~ air pollution
+le sans-abri ~~ homeless person
+l'environnement ~~ environment
+le changement climatique ~~ climate change
+la terre ~~ earth
+l'arbre ~~ tree
+l'animal ~~ animal
+recycler ~~ to recycle
+économiser ~~ to save (water)
+jeter ~~ to throw away
+réduire ~~ to reduce
+polluer ~~ to pollute
+le plastique ~~ plastic
+le verre ~~ glass
+la bouteille ~~ bottle
+l'énergie ~~ energy
+l'électricité ~~ electricity
+propre ~~ clean
+sale ~~ dirty
+calme ~~ quiet
+moderne ~~ modern
+industriel ~~ industrial
+Say in French: There is a lot to do in my town. ~~ Il y a beaucoup de choses à faire dans ma ville.
+Say in French: I live near the station. ~~ J'habite près de la gare.
+Say in French: We must protect the planet. ~~ Il faut protéger la planète.
+Say in French: I recycle all my bottles. ~~ Je recycle toutes mes bouteilles.
+Say in French: My bedroom is bigger than the kitchen. ~~ Ma chambre est plus grande que la cuisine.
+Say in French: There used to be a cinema here. ~~ Il y avait un cinéma ici.
+Say in French: I would like to live by the sea. ~~ Je voudrais habiter au bord de la mer.
+Say in French: Yesterday we planted flowers. ~~ Hier, nous avons planté des fleurs.
+
+## 4.1
+le portable ~~ mobile phone
+l'ordinateur ~~ computer
+l'écran ~~ screen
+la tablette ~~ tablet
+la console de jeux ~~ game console
+Internet ~~ internet
+les réseaux sociaux ~~ social media
+le site web ~~ website
+le mot de passe ~~ password
+en ligne ~~ online
+télécharger ~~ to download
+envoyer ~~ to send
+partager ~~ to share
+chercher ~~ to look for
+utiliser ~~ to use
+le mail ~~ email
+le message ~~ message
+la vidéo ~~ video
+recevoir ~~ to receive
+appeler ~~ to call
+l'émission ~~ programme
+les informations ~~ the news
+le dessin animé ~~ cartoon
+le documentaire ~~ documentary
+la publicité ~~ advert
+le film ~~ film
+la comédie ~~ comedy
+le film d'horreur ~~ horror film
+l'histoire ~~ story
+les effets spéciaux ~~ special effects
+dangereux ~~ dangerous
+utile ~~ useful
+rapide ~~ fast
+l'avantage ~~ advantage
+l'inconvénient ~~ disadvantage
+protéger ~~ to protect
+effacer ~~ to delete
+l'inconnu ~~ stranger
+accro ~~ addicted
+le risque ~~ risk
+Say in French: I forgot my password. ~~ J'ai oublié mon mot de passe.
+Say in French: My phone does not work. ~~ Mon portable ne marche pas.
+Say in French: I watch the news every evening. ~~ Je regarde les informations tous les soirs.
+Say in French: The internet can be dangerous. ~~ Internet peut être dangereux.
+Say in French: I am going to watch a comedy. ~~ Je vais regarder une comédie.
+Say in French: She shared the video with me. ~~ Elle a partagé la vidéo avec moi.
+Say in French: There are too many adverts. ~~ Il y a trop de publicités.
+Say in French: You must protect your photos. ~~ Il faut protéger ses photos.
+
+## 4.2
+la célébrité ~~ celebrity
+la vedette ~~ star
+l'acteur ~~ actor
+la chanteuse ~~ singer (female)
+le sportif ~~ sportsman
+célèbre ~~ famous
+riche ~~ rich
+doué ~~ talented
+la vie privée ~~ private life
+le succès ~~ success
+le magazine ~~ magazine
+le journal ~~ newspaper
+l'interview ~~ interview
+l'article ~~ article
+la photo ~~ photo
+admirer ~~ to admire
+suivre ~~ to follow
+reconnaître ~~ to recognise
+rencontrer ~~ to meet
+rêver ~~ to dream
+l'influence ~~ influence
+le modèle ~~ role model
+inspirer ~~ to inspire
+critiquer ~~ to criticise
+soutenir ~~ to support
+la scène ~~ stage
+le théâtre ~~ theatre
+le rôle ~~ role
+la série ~~ series
+le prix ~~ prize
+l'association caritative ~~ charity (organisation)
+la pauvreté ~~ poverty
+donner ~~ to give (money)
+lutter contre ~~ to fight against
+collecter de l'argent ~~ to raise money
+courageux ~~ brave
+arrogant ~~ arrogant
+modeste ~~ modest
+beau ~~ beautiful
+créatif ~~ creative
+Say in French: She is a famous singer. ~~ C'est une chanteuse célèbre.
+Say in French: I admire her because she is brave. ~~ Je l'admire parce qu'elle est courageuse.
+Say in French: He plays an important role in the film. ~~ Il joue un rôle important dans le film.
+Say in French: I do not follow celebrities. ~~ Je ne suis pas les célébrités.
+Say in French: Money is not everything. ~~ L'argent n'est pas tout.
+Say in French: I met a football player last year. ~~ J'ai rencontré un joueur de foot l'année dernière.
+Say in French: She gives money to a hospital. ~~ Elle donne de l'argent à un hôpital.
+Say in French: I would not like to be famous. ~~ Je ne voudrais pas être célèbre.
+
+## 5.1
+les maths ~~ maths
+l'histoire ~~ history
+les sciences ~~ science
+le dessin ~~ art
+les langues ~~ languages
+le professeur ~~ teacher (male)
+l'élève ~~ pupil (male)
+le directeur ~~ headteacher (male)
+la classe ~~ class
+le copain ~~ friend (male)
+l'uniforme ~~ uniform
+les devoirs ~~ homework
+la récréation ~~ break
+la règle ~~ rule
+l'emploi du temps ~~ timetable
+l'examen ~~ exam
+la note ~~ mark
+réussir un examen ~~ to pass an exam
+échouer ~~ to fail
+réviser ~~ to revise
+apprendre ~~ to learn
+écrire ~~ to write
+lire ~~ to read
+écouter ~~ to listen
+comprendre ~~ to understand
+l'infirmière ~~ nurse (female)
+le policier ~~ police officer (male)
+l'ingénieur ~~ engineer (male)
+l'avocat ~~ lawyer (male)
+le serveur ~~ waiter
+gagner de l'argent ~~ to earn money
+l'entreprise ~~ company
+le patron ~~ boss (male)
+le petit boulot ~~ part-time job
+le collègue ~~ colleague (male)
+l'université ~~ university
+la carrière ~~ career
+le rêve ~~ dream
+devenir ~~ to become
+continuer les études ~~ to continue studying
+Say in French: I like history. ~~ J'aime l'histoire.
+Say in French: School starts at nine o'clock. ~~ L'école commence à neuf heures.
+Say in French: We have too much homework. ~~ Nous avons trop de devoirs.
+Say in French: The uniform is ugly but practical. ~~ L'uniforme est moche mais pratique.
+Say in French: You must not use your phone. ~~ Il ne faut pas utiliser son portable.
+Say in French: My mother works in a hospital. ~~ Ma mère travaille dans un hôpital.
+Say in French: I passed my exam. ~~ J'ai réussi mon examen.
+Say in French: I want to go to university. ~~ Je veux aller à l'université.
+
+## 6.1
+les vacances ~~ holidays
+la plage ~~ beach
+la mer ~~ sea
+la montagne ~~ mountain
+à l'étranger ~~ abroad
+l'avion ~~ plane
+le train ~~ train
+le bateau ~~ boat
+la voiture ~~ car
+la gare ~~ station
+l'hôtel ~~ hotel
+le camping ~~ campsite
+la chambre ~~ room
+la clé ~~ key
+réserver ~~ to book
+le billet ~~ ticket
+la valise ~~ suitcase
+le passeport ~~ passport
+le retour ~~ return journey
+le retard ~~ delay
+il y a du soleil ~~ it is sunny
+il fait froid ~~ it is cold
+il fait chaud ~~ it is hot
+il pleut ~~ it is raining
+le vent ~~ wind
+le château ~~ castle
+le musée ~~ museum
+visiter ~~ to visit
+le touriste ~~ tourist
+le souvenir ~~ souvenir
+la carte ~~ menu
+l'addition ~~ bill
+le serveur ~~ waiter
+le plat ~~ dish
+commander ~~ to order
+à gauche ~~ on the left
+à droite ~~ on the right
+tout droit ~~ straight on
+près ~~ near
+Say in French: I would like a room with a shower. ~~ Je voudrais une chambre avec une douche.
+Say in French: The train is late. ~~ Le train est en retard.
+Say in French: Where is the station, please? ~~ Où est la gare, s'il vous plaît ?
+Say in French: We spent two weeks in Spain. ~~ Nous avons passé deux semaines en Espagne.
+Say in French: The bill, please. ~~ L'addition, s'il vous plaît.
+Say in French: I went to the beach every day. ~~ Je suis allé à la plage tous les jours.
+Say in French: It was windy yesterday. ~~ Il y avait du vent hier.
+Say in French: I am going to travel by boat. ~~ Je vais voyager en bateau.
+What does “les vacances” mean? ~~ holidays.
+
+## G.1
+How do you say “the” in French? ~~ le (masculine), la (feminine), l' (before a vowel or silent h), les (plural)
+How do you say “a” and “some” in French? ~~ un (masculine), une (feminine), des (plural)
+How do you say “some” with food and drink? ~~ du (m), de la (f), de l' (before a vowel), des (plural)
+What happens to un, une, du, de la and des after “ne … pas”? ~~ They usually change to de (d' before a vowel).
+What do à + le and à + les become? ~~ au and aux
+What do de + le and de + les become? ~~ du and des
+Where do most French adjectives go? ~~ After the noun: une voiture rouge
+Name six adjectives that go before the noun. ~~ grand, petit, bon, beau, nouveau, vieux (also jeune, mauvais, joli)
+How do you usually make an adjective feminine? ~~ Add e, if it does not end in e already: petit → petite
+What happens to adjectives ending in -eux and -if in the feminine? ~~ -eux becomes -euse, and -if becomes -ive
+What are the feminine forms of beau, nouveau and vieux? ~~ belle, nouvelle, vieille
+When do you use bel, nouvel and vieil? ~~ Before a masculine noun that starts with a vowel or silent h: un bel homme
+How do nouns ending in -al and -eau form the plural? ~~ -al becomes -aux (animaux), -eau becomes -eaux (gâteaux)
+How do you say “my”? ~~ mon (m), ma (f), mes (plural); mon before any vowel: mon amie
+How do you say “his” or “her”? ~~ son (m), sa (f), ses (plural). It agrees with the thing owned.
+How do you say “our”, “your” (vous) and “their”? ~~ notre / nos, votre / vos, leur / leurs
+How do you say “this” and “these”? ~~ ce (m), cet (m before a vowel), cette (f), ces (plural)
+How do you compare two things? ~~ plus … que (more), moins … que (less), aussi … que (as)
+How do you say “the most …”? ~~ le / la / les plus + adjective: la plus grande ville
+What is the difference between meilleur and mieux? ~~ meilleur describes a noun (un meilleur film); mieux describes a verb (il joue mieux)
+Say in French: The house is white. ~~ La maison est blanche.
+Say in French: My brother is small. ~~ Mon frère est petit.
+Say in French: I have a red bag. ~~ J'ai un sac rouge.
+Say in French: The girls are tall. ~~ Les filles sont grandes.
+Say in French: We have two cats. ~~ Nous avons deux chats.
+Say in French: Her father is nice. ~~ Son père est gentil.
+Say in French: This book is interesting. ~~ Ce livre est intéressant.
+Say in French: I eat bread and cheese. ~~ Je mange du pain et du fromage.
+Say in French: My friend Sara is very sporty. ~~ Mon amie Sara est très sportive.
+Say in French: It is a beautiful day. ~~ C'est une belle journée.
+Say in French: He has long hair. ~~ Il a les cheveux longs.
+Say in French: There are some good shops. ~~ Il y a de bons magasins.
+Say in French: I do not have a sister. ~~ Je n'ai pas de sœur.
+Say in French: Their car is new. ~~ Leur voiture est nouvelle.
+Say in French: She is more serious than me. ~~ Elle est plus sérieuse que moi.
+Say in French: The film is less funny than the book. ~~ Le film est moins drôle que le livre.
+Say in French: I am going to the market. ~~ Je vais au marché.
+Say in French: She talks to the pupils. ~~ Elle parle aux élèves.
+Say in French: This pupil is intelligent. ~~ Cet élève est intelligent.
+Say in French: We drink water. ~~ Nous buvons de l'eau.
+Say in French: It is the biggest town in the region. ~~ C'est la plus grande ville de la région.
+Say in French: Your shoes are dirty. ~~ Tes chaussures sont sales.
+Say in French: I have too much homework. ~~ J'ai trop de devoirs.
+Say in French: All my friends are here. ~~ Tous mes amis sont ici.
+Say in French: He plays better than his brother. ~~ Il joue mieux que son frère.
+Say in French: My grandmother lives in an old house. ~~ Ma grand-mère habite dans une vieille maison.
+Say in French: These exercises are easy. ~~ Ces exercices sont faciles.
+Say in French: Our teacher is as strict as my mother. ~~ Notre professeur est aussi strict que ma mère.
+
+## G.2
+What are the present endings of -er verbs? ~~ je -e, tu -es, il/elle/on -e, nous -ons, vous -ez, ils/elles -ent
+What are the present endings of verbs like finir? ~~ -is, -is, -it, -issons, -issez, -issent
+What are the present endings of verbs like attendre? ~~ -s, -s, (nothing), -ons, -ez, -ent
+Say the present of être. ~~ je suis, tu es, il est, nous sommes, vous êtes, ils sont
+Say the present of avoir. ~~ j'ai, tu as, il a, nous avons, vous avez, ils ont
+Say the present of aller. ~~ je vais, tu vas, il va, nous allons, vous allez, ils vont
+Say the present of faire. ~~ je fais, tu fais, il fait, nous faisons, vous faites, ils font
+Say the present of pouvoir. ~~ je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent
+Say the present of vouloir. ~~ je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent
+Say the present of devoir. ~~ je dois, tu dois, il doit, nous devons, vous devez, ils doivent
+Say the present of prendre. ~~ je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent
+Say the present of venir. ~~ je viens, tu viens, il vient, nous venons, vous venez, ils viennent
+What comes after pouvoir, vouloir, devoir and aimer? ~~ An infinitive: je peux venir, j'aime lire
+What are the reflexive pronouns? ~~ me, te, se, nous, vous, se: je me lave, ils se lavent
+Name five phrases that use avoir where English uses “to be”. ~~ avoir faim, soif, chaud, froid, peur (and avoir quinze ans)
+How do you say “have been doing” with depuis? ~~ Present tense + depuis: j'habite ici depuis dix ans
+How do you say “have just done”? ~~ venir de + infinitive: je viens de manger
+How do you give orders in French? ~~ Use the tu, nous or vous form without the pronoun: Écoute ! Écoutons ! Écoutez !
+What happens to the tu form of -er verbs in orders? ~~ It loses the s: tu regardes → Regarde !
+What does “on” mean and which verb form does it use? ~~ “we”, “people” or “one”, with the il/elle form: on va
+Say in French: I speak French. ~~ Je parle français.
+Say in French: We live in London. ~~ Nous habitons à Londres.
+Say in French: She is very tired. ~~ Elle est très fatiguée.
+Say in French: They play football. ~~ Ils jouent au foot.
+Say in French: I have two brothers. ~~ J'ai deux frères.
+Say in French: He goes to school by bus. ~~ Il va au collège en bus.
+Say in French: We do our homework. ~~ Nous faisons nos devoirs.
+Say in French: You eat too much sugar. ~~ Tu manges trop de sucre.
+Say in French: I get up at seven o'clock. ~~ Je me lève à sept heures.
+Say in French: My friends are called Tom and Inès. ~~ Mes amis s'appellent Tom et Inès.
+Say in French: She wants to be a doctor. ~~ Elle veut être médecin.
+Say in French: I can come tomorrow. ~~ Je peux venir demain.
+Say in French: You must work hard. ~~ Tu dois travailler dur.
+Say in French: We finish at three o'clock. ~~ Nous finissons à quinze heures.
+Say in French: He is waiting for the train. ~~ Il attend le train.
+Say in French: They drink coffee. ~~ Ils boivent du café.
+Say in French: I read a lot of books. ~~ Je lis beaucoup de livres.
+Say in French: Do you know the answer? ~~ Tu sais la réponse ?
+Say in French: She is thirsty. ~~ Elle a soif.
+Say in French: It is hot today. ~~ Il fait chaud aujourd'hui.
+Say in French: I have lived here for ten years. ~~ J'habite ici depuis dix ans.
+Say in French: He has just left. ~~ Il vient de partir.
+Say in French: We often go to the cinema. ~~ Nous allons souvent au cinéma.
+Say in French: My parents take the train. ~~ Mes parents prennent le train.
+Say in French: I hate getting up early. ~~ Je déteste me lever tôt.
+Say in French: She writes to her grandfather. ~~ Elle écrit à son grand-père.
+Say in French: They come from Senegal. ~~ Ils viennent du Sénégal.
+Say in French: You need to sleep. ~~ Tu as besoin de dormir.
+
+## G.3
+How do you form the perfect tense with most verbs? ~~ avoir in the present + past participle: j'ai joué
+How do you form regular past participles? ~~ -er → é, -ir → i, -re → u
+Name the main verbs that use être in the perfect. ~~ aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner
+Which other verbs use être in the perfect? ~~ All reflexive verbs: je me suis levé
+What happens to the past participle after être? ~~ It agrees with the subject: elle est allée, ils sont partis
+When do you use the perfect tense? ~~ For a completed action in the past: Hier, j'ai vu Paul.
+When do you use the imperfect tense? ~~ For descriptions, habits (“used to”) and actions in progress (“was doing”)
+How do you form the imperfect? ~~ nous form of the present, minus -ons, plus -ais, -ais, -ait, -ions, -iez, -aient
+Which verb has an irregular stem in the imperfect? ~~ être: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient
+How do you make the perfect tense negative? ~~ ne … pas goes round avoir or être: je n'ai pas mangé
+What is the past participle of avoir? ~~ eu (j'ai eu)
+What is the past participle of être? ~~ été (j'ai été)
+What are the past participles of mettre and prendre? ~~ mis and pris
+What are the past participles of lire, voir and boire? ~~ lu, vu and bu
+What are the past participles of pouvoir, vouloir and devoir? ~~ pu, voulu and dû
+What are the past participles of dire, écrire and faire? ~~ dit, écrit and fait
+What are the past participles of venir and devenir? ~~ venu and devenu
+How do you say “ago”? ~~ il y a + time: il y a deux ans
+What is the pluperfect and how do you form it? ~~ “had done”: imperfect of avoir or être + past participle: j'avais fini
+How do you say “after doing” something? ~~ après avoir / être + past participle: après avoir mangé
+Say in French: I watched a film yesterday. ~~ Hier, j'ai regardé un film.
+Say in French: She went to France. ~~ Elle est allée en France.
+Say in French: We ate in a restaurant. ~~ Nous avons mangé au restaurant.
+Say in French: It was very interesting. ~~ C'était très intéressant.
+Say in French: He bought a new phone. ~~ Il a acheté un nouveau portable.
+Say in French: There were many people. ~~ Il y avait beaucoup de monde.
+Say in French: I did my homework. ~~ J'ai fait mes devoirs.
+Say in French: They arrived at ten o'clock. ~~ Ils sont arrivés à dix heures.
+Say in French: I did not see your brother. ~~ Je n'ai pas vu ton frère.
+Say in French: Last week I read a good book. ~~ La semaine dernière, j'ai lu un bon livre.
+Say in French: The weather was bad. ~~ Il faisait mauvais.
+Say in French: My mother worked in a bank. (used to) ~~ Ma mère travaillait dans une banque.
+Say in French: We took the train. ~~ Nous avons pris le train.
+Say in French: She got up late. ~~ Elle s'est levée tard.
+Say in French: I was tired but happy. ~~ J'étais fatigué mais content.
+Say in French: He wrote a letter to his friend. ~~ Il a écrit une lettre à son ami.
+Say in French: Two years ago I visited Spain. ~~ Il y a deux ans, j'ai visité l'Espagne.
+Say in French: When I was little, I had a dog. ~~ Quand j'étais petit, j'avais un chien.
+Say in French: They used to live in a village. ~~ Ils habitaient dans un village.
+Say in French: I lost my keys this morning. ~~ J'ai perdu mes clés ce matin.
+Say in French: My sister was born in winter. ~~ Ma sœur est née en hiver.
+Say in French: We stayed at home because it was raining. ~~ Nous sommes restés à la maison parce qu'il pleuvait.
+Say in French: Did you receive my message? ~~ Est-ce que tu as reçu mon message ?
+Say in French: I had to work on Saturday. ~~ J'ai dû travailler samedi.
+Say in French: She was listening to music when I arrived. ~~ Elle écoutait de la musique quand je suis arrivé.
+Say in French: I had forgotten my bag. ~~ J'avais oublié mon sac.
+Say in French: He fell off his bike. ~~ Il est tombé de son vélo.
+Say in French: After eating, we danced. ~~ Après avoir mangé, nous avons dansé.
+
+## G.4
+How do you say “going to do” something? ~~ aller in the present + infinitive: je vais jouer
+How do you make the near future negative? ~~ ne … pas goes round aller: je ne vais pas venir
+How do you form the simple future? ~~ infinitive (without a final e) + -ai, -as, -a, -ons, -ez, -ont: je parlerai
+How do you form the conditional (“would”)? ~~ same stem as the future + -ais, -ais, -ait, -ions, -iez, -aient: je parlerais
+What is the future stem of être? ~~ ser-: je serai, ce sera
+What is the future stem of avoir? ~~ aur-: j'aurai, il y aura
+What is the future stem of aller? ~~ ir-: j'irai
+What is the future stem of faire? ~~ fer-: je ferai
+What is the future stem of pouvoir? ~~ pourr-: je pourrai
+What is the future stem of vouloir? ~~ voudr-: je voudrai
+What is the future stem of devoir? ~~ devr-: je devrai
+What is the future stem of venir? ~~ viendr-: je viendrai
+What is the future stem of voir? ~~ verr-: je verrai
+Name four ways to talk about plans without the future tense. ~~ je voudrais, j'aimerais, j'espère, j'ai l'intention de (+ infinitive)
+Which tenses go in a likely “if” sentence? ~~ si + present, then future: Si j'ai le temps, je viendrai.
+Which tenses go in an imaginary “if” sentence? ~~ si + imperfect, then conditional: Si j'étais riche, je voyagerais.
+Which tense follows quand when you mean the future? ~~ The future: Quand je serai grand …
+How do you say “you should”? ~~ tu devrais (or vous devriez) + infinitive
+How do you say “it would be”? ~~ ce serait
+Name four time phrases for the future. ~~ demain, la semaine prochaine, l'année prochaine, à l'avenir
+Say in French: I am going to buy a bike. ~~ Je vais acheter un vélo.
+Say in French: We are going to visit Paris. ~~ Nous allons visiter Paris.
+Say in French: She is going to be late. ~~ Elle va être en retard.
+Say in French: I would like a coffee. ~~ Je voudrais un café.
+Say in French: They are going to play tennis tomorrow. ~~ Ils vont jouer au tennis demain.
+Say in French: What are you going to do? ~~ Qu'est-ce que tu vas faire ?
+Say in French: I am not going to eat meat. ~~ Je ne vais pas manger de viande.
+Say in French: He would like to work in a hospital. ~~ Il voudrait travailler dans un hôpital.
+Say in French: It is going to rain this evening. ~~ Il va pleuvoir ce soir.
+Say in French: Next year I will study maths. ~~ L'année prochaine, j'étudierai les maths.
+Say in French: I will be happy. ~~ Je serai content.
+Say in French: You will have a lot of work. ~~ Tu auras beaucoup de travail.
+Say in French: We will go to the beach. ~~ Nous irons à la plage.
+Say in French: It will be hot. ~~ Il fera chaud.
+Say in French: I would like to travel. ~~ J'aimerais voyager.
+Say in French: My ideal house would be big. ~~ Ma maison idéale serait grande.
+Say in French: There would be a garden. ~~ Il y aurait un jardin.
+Say in French: We could go to the cinema. ~~ Nous pourrions aller au cinéma.
+Say in French: You should sleep more. ~~ Tu devrais dormir plus.
+Say in French: I hope to go to university. ~~ J'espère aller à l'université.
+Say in French: She intends to learn Spanish. ~~ Elle a l'intention d'apprendre l'espagnol.
+Say in French: One day he will be famous. ~~ Un jour, il sera célèbre.
+Say in French: They will come next week. ~~ Ils viendront la semaine prochaine.
+Say in French: I will see my cousins this summer. ~~ Je verrai mes cousins cet été.
+Say in French: If I have enough money, I will buy a car. ~~ Si j'ai assez d'argent, j'achèterai une voiture.
+Say in French: If I were rich, I would help my family. ~~ Si j'étais riche, j'aiderais ma famille.
+Say in French: When I am older, I will live in Canada. ~~ Quand je serai plus âgé, j'habiterai au Canada.
+Say in French: It would be better to wait. ~~ Ce serait mieux d'attendre.
+
+## G.5
+What are the three ways to ask a yes or no question? ~~ raise your voice (Tu viens ?), add est-ce que (Est-ce que tu viens ?), swap verb and subject (Viens-tu ?)
+How do you ask “what” before a verb? ~~ Qu'est-ce que …? Qu'est-ce que tu veux ?
+What are the four forms of quel? ~~ quel (m), quelle (f), quels (m plural), quelles (f plural)
+Name six question words. ~~ qui (who), que (what), où (where), quand (when), pourquoi (why), comment (how)
+Where do the two parts of a negative go? ~~ ne before the verb and pas after it: je ne sais pas
+Where do negatives go in the perfect tense? ~~ round avoir or être: je n'ai rien vu (but personne goes after: je n'ai vu personne)
+What do ne … jamais, ne … rien and ne … plus mean? ~~ never, nothing, no longer
+How do you say “only” with ne? ~~ ne … que: je n'ai que dix euros
+How do you say “neither … nor”? ~~ ne … ni … ni: je n'aime ni le thé ni le café
+What are the direct object pronouns? ~~ me, te, le / la, nous, vous, les (l' before a vowel)
+What are the indirect object pronouns (“to me”, “to him”)? ~~ me, te, lui, nous, vous, leur
+Where do object pronouns go? ~~ before the verb: je le vois; before the infinitive: je vais le voir
+What does y replace? ~~ à + a place or thing: J'y vais. (I am going there.)
+What does en replace? ~~ de + a noun, or a quantity: J'en ai trois. (I have three of them.)
+What are the stressed pronouns? ~~ moi, toi, lui, elle, nous, vous, eux, elles
+When do you use stressed pronouns? ~~ after a preposition (avec moi), after que in comparisons (que lui) and after c'est
+When do you use qui (relative)? ~~ for the subject, followed by a verb: la fille qui chante
+When do you use que (relative)? ~~ for the object, followed by a subject: le film que j'aime
+What does où mean in the middle of a sentence? ~~ where or when: la ville où j'habite, le jour où il est arrivé
+What does dont mean? ~~ whose, of whom, of which: l'homme dont je parle
+Say in French: Where do you live? ~~ Où habites-tu ?
+Say in French: I do not like fish. ~~ Je n'aime pas le poisson.
+Say in French: What time does the film start? ~~ À quelle heure commence le film ?
+Say in French: He never does his homework. ~~ Il ne fait jamais ses devoirs.
+Say in French: Who is your best friend? ~~ Qui est ton meilleur ami ?
+Say in French: Do you want to come with me? ~~ Tu veux venir avec moi ?
+Say in French: Why are you sad? ~~ Pourquoi es-tu triste ?
+Say in French: I do not understand anything. ~~ Je ne comprends rien.
+Say in French: How much does it cost? ~~ Combien ça coûte ?
+Say in French: I love her. ~~ Je l'aime.
+Say in French: We see them every day. ~~ Nous les voyons tous les jours.
+Say in French: She sends me messages. ~~ Elle m'envoie des messages.
+Say in French: I speak to him in English. ~~ Je lui parle en anglais.
+Say in French: Nobody knows the answer. ~~ Personne ne sait la réponse.
+Say in French: They no longer live here. ~~ Ils n'habitent plus ici.
+Say in French: I am going there on Monday. ~~ J'y vais lundi.
+Say in French: How many books do you have? ~~ Combien de livres as-tu ?
+Say in French: I have three of them. ~~ J'en ai trois.
+Say in French: It is a sport that I love. ~~ C'est un sport que j'adore.
+Say in French: I have a friend who lives in Paris. ~~ J'ai un ami qui habite à Paris.
+Say in French: It is the town where I was born. ~~ C'est la ville où je suis né.
+Say in French: She is waiting for us. ~~ Elle nous attend.
+Say in French: I did not see him. ~~ Je ne l'ai pas vu.
+Say in French: We are going to visit them. ~~ Nous allons leur rendre visite.
+Say in French: I only have ten euros. ~~ Je n'ai que dix euros.
+Say in French: He likes neither tea nor coffee. ~~ Il n'aime ni le thé ni le café.
+Say in French: What did you do yesterday? ~~ Qu'est-ce que tu as fait hier ?
+Say in French: I have not told them anything. ~~ Je ne leur ai rien dit.
+
+## E.1
+What should you do in the 5 minutes of reading time? ~~ Read every question, underline key words and predict the words you might hear.
+How many times is each listening recording played? ~~ Three times
+How many times is each dictation sentence read? ~~ Three times: all of it, then in short parts, then all of it again.
+What should you do during the first reading of a dictation sentence? ~~ Listen for the meaning. Do not write every word yet.
+What should you do in the last reading of a dictation sentence? ~~ Check each word, its ending and any accents.
+Why do speakers in listening exams change their minds? ~~ To test that you wait for the whole answer. Listen for “but”, “however” and “in the end”.
+Name three time clues to listen for. ~~ Yesterday, now and tomorrow words, plus the verb endings.
+What do you do if you miss an answer? ~~ Leave a gap, move on, and fill it in the next time you hear it.
+Should you ever leave a multiple-choice question blank? ~~ No. A guess might be right and you do not lose marks.
+In which language do you answer the comprehension questions? ~~ English. Only the dictation is in French.
+How should you practise dictation at home? ~~ Listen to a short sentence, write it, check it against the text, then say the hard words aloud.
+What is a distractor? ~~ A detail that you hear which is not the answer, put there to test careful listening.
+Which French letters are often silent at the end of a word? ~~ s, t, d, x, p and the final e: petit, grand, deux
+How do é, er and ez sound at the end of a word? ~~ The same: allé, aller, allez
+How does “eau” sound? ~~ Like “oh”: beau, l'eau. The spellings au and o can sound the same.
+How do “on”, “an” and “in” sound? ~~ Through the nose: maison, enfant, matin
+How does “oi” sound? ~~ Like “wa”: moi, trois, voiture
+How does “ch” sound in French? ~~ Like English “sh”: chat, chercher
+How does “ille” usually sound? ~~ Like “ee-y”: famille, fille (but ville sounds like “veel”)
+What is a liaison? ~~ A silent last letter is heard before a vowel: les amis sounds like “lez-amis”.
+Say in French: My sister is very funny. ~~ Ma sœur est très drôle.
+Say in French: We have a big garden. ~~ Nous avons un grand jardin.
+Say in French: I often go to the cinema. ~~ Je vais souvent au cinéma.
+Say in French: There are many shops here. ~~ Il y a beaucoup de magasins ici.
+Say in French: Yesterday it was very hot. ~~ Hier, il a fait très chaud.
+Say in French: Last year I visited a museum in the city. ~~ L'année dernière, j'ai visité un musée en ville.
+Say in French: You must drink more water every day. ~~ Il faut boire plus d'eau tous les jours.
+Say in French: My friends will arrive at eight o'clock. ~~ Mes amis vont arriver à huit heures.
+Say in French: The teacher speaks too quickly. ~~ Le professeur parle trop vite.
+Say in French: I hate working at the weekend. ~~ Je déteste travailler le week-end.
+Say in French: His brother lives in the country. ~~ Son frère habite à la campagne.
+Say in French: The food was cheap and good. ~~ La nourriture était bon marché et bonne.
+Say in French: Young people spend too much time online. ~~ Les jeunes passent trop de temps en ligne.
+Say in French: In my opinion, music is important. ~~ À mon avis, la musique est importante.
+Say in French: We could protect the environment better. ~~ Nous pourrions mieux protéger l'environnement.
+Say in French: If it is sunny, we will go to the beach. ~~ S'il y a du soleil, nous irons à la plage.
+Say in French: My mother works in an office. ~~ Ma mère travaille dans un bureau.
+Say in French: I do not have any money. ~~ Je n'ai pas d'argent.
+Say in French: The bus arrives in five minutes. ~~ Le bus arrive dans cinq minutes.
+Say in French: Our house is quite old. ~~ Notre maison est assez vieille.
+Say in French: She wants to become a doctor. ~~ Elle veut devenir médecin.
+Say in French: They have already eaten breakfast. ~~ Ils ont déjà pris le petit-déjeuner.
+Say in French: My favourite day is Friday. ~~ Mon jour préféré est le vendredi.
+Say in French: I was tired after the match. ~~ J'étais fatigué après le match.
+Say in French: The streets are cleaner than before. ~~ Les rues sont plus propres qu'avant.
+Say in French: Nobody understood the question. ~~ Personne n'a compris la question.
+Say in French: When I was little, I liked drawing. ~~ Quand j'étais petit, j'aimais dessiner.
+Say in French: The girl who sings well is my cousin. ~~ La fille qui chante bien est ma cousine.
+
+## E.2
+What are the parts of the speaking test? ~~ Read aloud with two questions, role play, and picture task with questions and conversation
+How long is the speaking test? ~~ 7 to 9 minutes at Foundation, 10 to 12 minutes at Higher
+How should you use the preparation time? ~~ Role play answers first, then notes for the photos, then the sounds in the reading text.
+What makes a good role play answer? ~~ One clear sentence with a verb that does exactly what the task says.
+How many questions do you ask in the role play? ~~ One at Foundation and two at Higher
+What order works well for describing a photo? ~~ Who, where, what they are doing, what they look like, your opinion
+What is the PEEL idea for conversation answers? ~~ Make a point, explain it with a reason, give an example, then link to a past or future plan.
+What should you do before you read aloud? ~~ Find the hard words, the silent letters and the places to pause.
+How can you practise speaking alone? ~~ Record yourself on your phone, listen back, and compare with a model answer.
+Which three time frames should a Higher conversation include? ~~ Past, present and future
+What should you do if your mind goes blank? ~~ Use a thinking phrase, then say something simple that you do know.
+What does the teacher do if you do not understand? ~~ They can repeat the question if you ask in French, but they cannot translate it.
+Say “Can you repeat, please?” in French. ~~ Pouvez-vous répéter, s'il vous plaît ?
+Say “In the photo there is …” in French. ~~ Sur la photo, il y a …
+Say “In the foreground” and “in the background” in French. ~~ Au premier plan; à l'arrière-plan (or au fond)
+Say “They look happy” in French. ~~ Ils ont l'air contents.
+Say “Personally, I think that …” in French. ~~ Personnellement, je pense que …
+Say “It depends” in French. ~~ Ça dépend.
+Say “That is a good question” in French. ~~ C'est une bonne question.
+Say “On the other hand” in French. ~~ Par contre
+Say in French: In the photo I can see two girls. ~~ Sur la photo, je vois deux filles.
+Say in French: They are in a park. ~~ Elles sont dans un parc.
+Say in French: On the left there is a man. ~~ À gauche, il y a un homme.
+Say in French: On the right there is a table. ~~ À droite, il y a une table.
+Say in French: The woman is wearing a black coat. ~~ La femme porte un manteau noir.
+Say in French: He is talking on the phone. ~~ Il parle au téléphone.
+Say in French: The weather is good. ~~ Il fait beau.
+Say in French: I think they are friends. ~~ Je pense que ce sont des amis.
+Say in French: It is perhaps summer. ~~ C'est peut-être l'été.
+Say in French: What time does it start? ~~ Ça commence à quelle heure ?
+Say in French: How much does it cost? ~~ Ça coûte combien ?
+Say in French: Is there a café near here? ~~ Il y a un café près d'ici ?
+Say in French: What do you do at the weekend? ~~ Qu'est-ce que tu fais le week-end ?
+Say in French: Do you like sport? ~~ Tu aimes le sport ?
+Say in French: I would like two tickets. ~~ Je voudrais deux billets.
+Say in French: I am looking for the station. ~~ Je cherche la gare.
+Say in French: I have been here for two days. ~~ Je suis ici depuis deux jours.
+Say in French: I have a problem with my room. ~~ J'ai un problème avec ma chambre.
+Say in French: I agree with you. ~~ Je suis d'accord avec toi.
+Say in French: I do not know, but I think so. ~~ Je ne sais pas, mais je pense que oui.
+Say in French: I like it because it is relaxing. ~~ J'aime ça parce que c'est relaxant.
+Say in French: For example, last week I went swimming. ~~ Par exemple, la semaine dernière, j'ai fait de la natation.
+Say in French: When I was younger, I played with my brother. ~~ Quand j'étais plus jeune, je jouais avec mon frère.
+Say in French: In the future I would like to live abroad. ~~ À l'avenir, je voudrais habiter à l'étranger.
+Say in French: It is better than before. ~~ C'est mieux qu'avant.
+Say in French: The advantage is that it is free. ~~ L'avantage, c'est que c'est gratuit.
+Say in French: The problem is that it is dangerous. ~~ Le problème, c'est que c'est dangereux.
+Say in French: What do you think of it? ~~ Qu'est-ce que tu en penses ?
+
+## E.3
+What are the two sections of the reading paper? ~~ Questions in English on French texts (40 marks) and a translation into English (10 marks)
+How long is the reading paper? ~~ 45 minutes at Foundation, 1 hour at Higher
+What should you do before you read a text? ~~ Read the title and the questions, so that you know what to look for.
+What does “work out from context” mean? ~~ Use the words around a new word to guess its meaning.
+Why should you answer in full detail? ~~ “His old blue car” may need both details to get the mark.
+Can you give two answers to be safe? ~~ No. If one is wrong, you can lose the mark.
+Name five ways to work out a new word. ~~ Like English, part of a word you know, the topic, the sentence, and the type of word (noun, verb, adjective)
+What do you check in each sentence of a translation? ~~ Who, tense, what, and all the small words
+How should a translation sound? ~~ Like normal English, not like a word-by-word copy.
+What should you do with a set phrase? ~~ Learn its meaning as a whole. Do not translate each word.
+How long should you spend on the translation? ~~ About 10 to 15 minutes, with time to read it again
+What should you never leave in the reading paper? ~~ A blank. A sensible guess can get a mark.
+What does “venir de” + infinitive mean in French? ~~ to have just done: je viens de manger (I have just eaten)
+What does “ne … que” mean? ~~ only: je n'ai que dix euros
+What does “depuis” + present tense mean? ~~ has been doing for or since
+What do “avoir besoin de” and “avoir envie de” mean? ~~ to need, and to want or feel like
+What does “y” often mean? ~~ there: j'y vais (I am going there)
+What does “en” often mean as a pronoun? ~~ some, of it, of them: j'en ai deux (I have two of them)
+What does “il s'agit de” mean? ~~ it is about
+What do “quand même” and “tout de suite” mean? ~~ all the same, and straight away
+Say in French: unfortunately ~~ malheureusement
+Say in French: luckily ~~ heureusement
+Say in French: however ~~ cependant
+Say in French: therefore, so ~~ donc
+Say in French: although ~~ bien que
+Say in French: thanks to ~~ grâce à
+Say in French: because of ~~ à cause de
+Say in French: in spite of ~~ malgré
+Say in French: according to ~~ selon
+Say in French: instead of ~~ au lieu de
+Say in French: almost ~~ presque
+Say in French: especially ~~ surtout
+Say in French: already ~~ déjà
+Say in French: still ~~ encore, toujours
+Say in French: suddenly ~~ soudain
+Say in French: at the same time ~~ en même temps
+Say in French: at least ~~ au moins
+Say in French: too much, too many ~~ trop de
+Say in French: enough ~~ assez de
+Say in French: each, every ~~ chaque
+Say in French: the same ~~ le même
+Say in French: both ~~ tous les deux
+Say in French: nowadays ~~ de nos jours
+Say in French: half ~~ la moitié
+Say in French: most people ~~ la plupart des gens
+Say in French: everyone ~~ tout le monde
+Say in French: everywhere ~~ partout
+Say in French: to succeed in ~~ réussir à
+
+## E.4
+What are the Foundation writing tasks? ~~ A picture (four sentences), 40 to 50 words, 80 to 90 words, and a translation
+What are the Higher writing tasks? ~~ 80 to 90 words, 130 to 150 words, and a translation
+What do you need in every sentence about a photo? ~~ A verb: he is playing, there is, she has
+How do you plan a longer answer? ~~ Two or three key words, one opinion and one tense for each bullet.
+What should you use to show a range of language? ~~ Different tenses, linking words, opinions with reasons and comparisons
+What do you check at the end? ~~ Verbs, agreement, word order, accents or special letters, and that every bullet is covered.
+What if you do not know a word? ~~ Say it another way with words that you do know.
+How many marks does a missing bullet cost? ~~ It keeps you out of the top level, so write at least one sentence on each.
+How do you turn a simple opinion into a strong one? ~~ Opinion + reason + example: I like it because …, for example …
+Should you memorise a long answer? ~~ Learn useful phrases, not whole answers. A memorised answer may not fit the bullets.
+What is a safe way to use three time frames? ~~ Before I …, now I …, in future I would like to …
+How should you translate into French? ~~ One sentence at a time. Check the tense, the person and the small words.
+Give three French linking words better than “et”. ~~ donc (so), cependant (however), car (because)
+Say “First, then, finally” in French. ~~ D'abord, ensuite, enfin
+Say “The best thing was …” in French. ~~ Le mieux, c'était …
+Say “I would recommend it because …” in French. ~~ Je le recommanderais parce que …
+Say “After eating” and “before leaving” in French. ~~ Après avoir mangé; avant de partir
+Say “I had a great time” in French. ~~ Je me suis bien amusé.
+Which accents do you need to check in French? ~~ é, è, ê, à, ç: j'ai mangé, mère, être, à, français
+What must agree in French? ~~ Adjectives with nouns, and past participles after être: elle est allée
+Say in French: in my opinion ~~ à mon avis
+Say in French: I think that ~~ je pense que
+Say in French: first of all ~~ d'abord
+Say in French: then, next ~~ ensuite, puis
+Say in French: finally ~~ enfin, finalement
+Say in French: for example ~~ par exemple
+Say in French: also ~~ aussi
+Say in French: that is why ~~ c'est pourquoi
+Say in French: on the one hand ~~ d'un côté
+Say in French: on the other hand ~~ de l'autre côté, par contre
+Say in French: last weekend ~~ le week-end dernier
+Say in French: two years ago ~~ il y a deux ans
+Say in French: in the past, before ~~ autrefois, avant
+Say in French: next year ~~ l'année prochaine
+Say in French: in the future ~~ à l'avenir
+Say in French: every day ~~ tous les jours
+Say in French: from time to time ~~ de temps en temps
+Say in French: It was great. ~~ C'était génial.
+Say in French: It is worth it. ~~ Ça vaut la peine.
+Say in French: I had to help. ~~ J'ai dû aider.
+Say in French: I was able to rest. ~~ J'ai pu me reposer.
+Say in French: I would recommend this film. ~~ Je recommanderais ce film.
+Say in French: It is important to learn languages. ~~ C'est important d'apprendre des langues.
+Say in French: I am going to tell you about my school. ~~ Je vais te parler de mon école.
+Say in French: The film was better than the book. ~~ Le film était mieux que le livre.
+Say in French: It is the most beautiful place in the world. ~~ C'est le plus bel endroit du monde.
+Say in French: Write to me soon! ~~ Écris-moi vite !
+Say in French: What do you think? ~~ Qu'en penses-tu ?

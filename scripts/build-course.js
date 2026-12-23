@@ -144,6 +144,7 @@ const stylePage = fs.readFileSync(path.join(ROOT, 'notes-psychology-aqa-alevel',
 const [c1, c2, c3, c4, c5] = cfg.colours;
 const top = stylePage.slice(0, stylePage.indexOf('<h1>'))
   .replace(/#ea580c/g, c1).replace(/#9a3412/g, c2).replace(/#7c2d12/g, c3).replace(/#ffedd5/g, c4).replace(/#fff7ed/g, c5);
+const listenStyle = "    .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }\n        .listen audio { height: 38px; min-width: 240px; }\n        @media print { .listen { display: none; } }\n    </style>";
 const render = require('./notes-markdown.js')(cfg.diagrams || {}, cfg.passage || null);
 const NOTES = path.join(ROOT, `notes-${slug}`);
 fs.mkdirSync(NOTES, { recursive: true });
@@ -175,7 +176,7 @@ for (const [id, name] of Object.entries(cfg.topics)) {
     `<h1>${id} ${name}</h1>\n<p class="spec-ref">${course.replace(/ \(/, ' (')} &mdash; ${cfg.paper ? cfg.paper(id) : paper.replace('paper: ', '')}</p>\n\n` +
     render(text, `${slug} ${id}`) + '\n\n</div>\n</body>\n</html>\n';
   const out = `${id}_${name.toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/_$/, '')}.html`;
-  fs.writeFileSync(path.join(NOTES, out), html);
+  fs.writeFileSync(path.join(NOTES, out), html.includes('class="listen"') ? html.replace('</style>', listenStyle) : html);
   const words = text.split(/\s+/).length;
   console.log(`${out}  ${words} words${words < 1100 ? '   <-- short' : ''}`);
 }

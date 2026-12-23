@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.3 — Education and Work</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Education and Work</h1>
+<p class="spec-ref">AQA GCSE German (8662) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>What this topic covers</h2>
+
+<p>Talk about school, rules, exams, jobs and your plans for the future.</p>
+
+<div class="exam-tip">Learn a few words at a time. Cover the English, say it aloud, and check. The same words are in your flashcards.</div>
+
+<h2>1. Key words</h2>
+
+<h3>School subjects</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/3b109852d5ee.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>Mathe</strong></td><td>maths</td></tr>
+    <tr><td><strong>Geschichte</strong></td><td>history</td></tr>
+    <tr><td><strong>Naturwissenschaften</strong></td><td>science</td></tr>
+    <tr><td><strong>Kunst</strong></td><td>art</td></tr>
+    <tr><td><strong>Fremdsprachen</strong></td><td>languages</td></tr>
+</table>
+
+<h3>People at school</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/959e3053cc32.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>der Lehrer</strong></td><td>teacher (male)</td></tr>
+    <tr><td><strong>der Schüler</strong></td><td>pupil (male)</td></tr>
+    <tr><td><strong>der Schulleiter</strong></td><td>headteacher (male)</td></tr>
+    <tr><td><strong>die Klasse</strong></td><td>class</td></tr>
+    <tr><td><strong>der Freund</strong></td><td>friend (male)</td></tr>
+</table>
+
+<h3>School life</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/4db41010a742.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Uniform</strong></td><td>uniform</td></tr>
+    <tr><td><strong>die Hausaufgaben</strong></td><td>homework</td></tr>
+    <tr><td><strong>die Pause</strong></td><td>break</td></tr>
+    <tr><td><strong>die Regel</strong></td><td>rule</td></tr>
+    <tr><td><strong>der Stundenplan</strong></td><td>timetable</td></tr>
+</table>
+
+<h3>Exams and marks</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/17f49b0f3d28.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Prüfung</strong></td><td>exam</td></tr>
+    <tr><td><strong>die Note</strong></td><td>mark</td></tr>
+    <tr><td><strong>eine Prüfung bestehen</strong></td><td>to pass an exam</td></tr>
+    <tr><td><strong>durchfallen</strong></td><td>to fail</td></tr>
+    <tr><td><strong>wiederholen</strong></td><td>to revise</td></tr>
+</table>
+
+<h3>Classroom verbs</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/058bd3baf86c.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>lernen</strong></td><td>to learn</td></tr>
+    <tr><td><strong>schreiben</strong></td><td>to write</td></tr>
+    <tr><td><strong>lesen</strong></td><td>to read</td></tr>
+    <tr><td><strong>zuhören</strong></td><td>to listen</td></tr>
+    <tr><td><strong>verstehen</strong></td><td>to understand</td></tr>
+</table>
+
+<h3>Jobs</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/0071af16facb.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Krankenschwester</strong></td><td>nurse (female)</td></tr>
+    <tr><td><strong>der Polizist</strong></td><td>police officer (male)</td></tr>
+    <tr><td><strong>der Ingenieur</strong></td><td>engineer (male)</td></tr>
+    <tr><td><strong>der Rechtsanwalt</strong></td><td>lawyer (male)</td></tr>
+    <tr><td><strong>der Kellner</strong></td><td>waiter</td></tr>
+</table>
+
+<h3>Work</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/691483b2838b.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>Geld verdienen</strong></td><td>to earn money</td></tr>
+    <tr><td><strong>die Firma</strong></td><td>company</td></tr>
+    <tr><td><strong>der Chef</strong></td><td>boss (male)</td></tr>
+    <tr><td><strong>der Nebenjob</strong></td><td>part-time job</td></tr>
+    <tr><td><strong>der Kollege</strong></td><td>colleague (male)</td></tr>
+</table>
+
+<h3>The future</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/be56241ef807.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Universität</strong></td><td>university</td></tr>
+    <tr><td><strong>die Karriere</strong></td><td>career</td></tr>
+    <tr><td><strong>der Traum</strong></td><td>dream</td></tr>
+    <tr><td><strong>werden</strong></td><td>to become</td></tr>
+    <tr><td><strong>weiter lernen</strong></td><td>to continue studying</td></tr>
+</table>
+
+<h2>2. Useful sentences</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/1c9d8e2fa221.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Ich mag Geschichte.</td><td>I like history.</td></tr>
+    <tr><td>Die Schule beginnt um neun Uhr.</td><td>School starts at nine o'clock.</td></tr>
+    <tr><td>Wir haben zu viele Hausaufgaben.</td><td>We have too much homework.</td></tr>
+    <tr><td>Die Uniform ist hässlich, aber praktisch.</td><td>The uniform is ugly but practical.</td></tr>
+    <tr><td>Man darf das Handy nicht benutzen.</td><td>You must not use your phone.</td></tr>
+    <tr><td>Meine Mutter arbeitet in einem Krankenhaus.</td><td>My mother works in a hospital.</td></tr>
+    <tr><td>Ich habe meine Prüfung bestanden.</td><td>I passed my exam.</td></tr>
+    <tr><td>Ich will auf die Universität gehen.</td><td>I want to go to university.</td></tr>
+</table>
+
+<h2>3. Read and listen</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/8fbdb3027aa9.mp3"></audio></p>
+
+<div class="answer">
+    <p>Letzten Sommer habe ich im Geschäft meines Onkels gearbeitet. Ich habe gelernt, mit Kunden zu sprechen, und genug Geld verdient, um einen Computer zu kaufen. Nach meinen Prüfungen möchte ich weiter lernen. Meine Mutter denkt, dass ich Rechtsanwalt werden sollte, aber ich arbeite lieber draußen.</p>
+</div>
+
+<p><strong>In English:</strong> Last summer I worked in my uncle's shop. I learned to talk to customers and I earned enough money to buy a computer. After my exams, I would like to continue my studies. My mother thinks that I should become a lawyer, but I prefer to work outside.</p>
+
+<h2>4. Speaking: questions and answers</h2>
+
+<p>Try to answer first. Then compare your answer with the model.</p>
+
+<h3>Was ist dein Lieblingsfach und warum?</h3>
+
+<p><em>What is your favourite subject, and why?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/935d098cdbb2.mp3"></audio></p>
+
+<div class="answer">
+    <p>Mein Lieblingsfach ist Kunst, weil ich kreativ bin und der Lehrer lustig ist.</p>
+</div>
+
+<h3>Was denkst du über die Regeln in deiner Schule?</h3>
+
+<p><em>What do you think of your school rules?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/eedab802f535.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich denke, dass die Regeln nützlich sind, aber ich mag die Uniform nicht, weil sie nicht bequem ist.</p>
+</div>
+
+<h3>Was hast du gestern in der Schule gemacht?</h3>
+
+<p><em>What did you do at school yesterday?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/4b7002bb5794.mp3"></audio></p>
+
+<div class="answer">
+    <p>Gestern habe ich in Musik ein Lied gelernt und mit Hugo in der Kantine gegessen.</p>
+</div>
+
+<h3>Was möchtest du nach deinen Prüfungen machen?</h3>
+
+<p><em>What would you like to do after your exams?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/09b4f322667a.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich möchte weiter lernen und Ingenieur werden, weil ich Naturwissenschaften liebe.</p>
+</div>
+
+<h2>5. Exam practice: writing</h2>
+
+<p><strong>Task.</strong> You are writing a blog about your school and your future. Write about 90 words.</p>
+
+<ul>
+    <li>your opinion of your school</li>
+    <li>a school trip that you went on</li>
+    <li>your plans for next year</li>
+</ul>
+
+<div class="answer">
+    <p>Ich mag meine Schule, weil die Lehrer uns viel helfen. Aber die Tage sind lang und es gibt zu viele Tests. Im März haben wir eine Klassenfahrt nach Berlin gemacht. Wir haben zwei Museen besucht und in den Geschäften Deutsch gesprochen. Es war ein unvergessliches Erlebnis! Nächstes Jahr werde ich Geschichte, Englisch und Musik lernen. Ich möchte auch einen Nebenjob finden, um ein bisschen Geld zu verdienen. Später möchte ich Journalist werden, weil ich gern schreibe und Leute kennenlerne.</p>
+</div>
+
+<div class="exam-tip">Notice how the answer covers each bullet, gives reasons and uses verbs in the past, the present and the future.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say ten key words without looking?</li>
+    <li>Can you give two opinions, each with a reason?</li>
+    <li>Can you say something about the past and something about the future?</li>
+    <li>Can you answer the four speaking questions?</li>
+</ul>
+
+</div>
+</body>
+</html>

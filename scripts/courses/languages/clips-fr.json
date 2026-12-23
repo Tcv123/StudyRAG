@@ -19,9 +19,21 @@
   "kind": "dictation",
   "text": "Mes parents me font confiance. / Je me dispute rarement avec mes amis. / Hier, j'ai aidé mon grand-père. / Je voudrais une grande famille."
  },
+ "49828af685a9": {
+  "kind": "words",
+  "text": "Il y a cinq personnes dans ma famille. / Ma mère est grande. / Le week-end, nous faisons du vélo. / J'aime ma famille parce qu'elle est drôle. / Est-ce que tu as des frères et sœurs ?"
+ },
+ "21153f0926bd": {
+  "kind": "words",
+  "text": "Il est honnête et sportif. / Je l'ai rencontré à l'école. / Nous avons regardé un film. / Les amis sont importants parce qu'ils nous aident. / Qu'est-ce que tu voudrais faire samedi ?"
+ },
  "53b1e67e6707": {
   "kind": "text",
   "text": "Ma famille est assez petite. J'ai une sœur qui s'appelle Clara. Elle est plus jeune que moi. Le soir, nous regardons souvent la télévision ensemble. Hier, elle m'a raconté une histoire très drôle."
+ },
+ "f9b3aa46155a": {
+  "kind": "text",
+  "text": "Sur la première photo, il y a trois amis dans un parc. Ils rient et je pense qu'ils sont heureux. Il fait beau. Sur la deuxième photo, un homme prépare un repas avec un enfant. L'homme porte des lunettes. C'est peut-être son grand-père. Ils sont dans une cuisine."
  },
  "3ef7ed1fac9b": {
   "kind": "text",
@@ -43,121 +55,21 @@
   "kind": "dictation",
   "text": "Le sommeil est important pour la santé. / Mon oncle a arrêté de fumer. / J'ai mal à la tête depuis hier. / Il faut éviter le sucre."
  },
+ "e6c02c698f2d": {
+  "kind": "words",
+  "text": "Je voudrais du poulet avec du riz. / Je voudrais de l'eau, s'il vous plaît. / Je n'aime pas le fromage. / Le restaurant est très joli. / Qu'est-ce qu'il y a comme dessert ?"
+ },
+ "d370e894de11": {
+  "kind": "words",
+  "text": "J'ai mal au ventre. / Ça a commencé hier soir. / J'ai mangé du poisson au restaurant. / Je fais du sport tous les jours. / Qu'est-ce que je dois faire maintenant ?"
+ },
  "b4a64c083fdb": {
   "kind": "text",
   "text": "Je mange assez bien. Le matin, je prends du pain et un fruit. Mon frère préfère les gâteaux. Après l'école, nous jouons au basket pendant une heure. Hier soir, je me suis couché trop tard."
  },
- "4a327d6ef22a": {
-  "kind": "words",
-  "text": "la belle-mère / le demi-frère / l'enfant unique / les grands-parents / le cousin"
- },
- "afe8c0cb0355": {
-  "kind": "words",
-  "text": "grand / les cheveux courts / les cheveux bouclés / les yeux bleus / les lunettes"
- },
- "90128a900eb6": {
-  "kind": "words",
-  "text": "drôle / gentil / travailleur / honnête / patient"
- },
- "c2060d50765d": {
-  "kind": "words",
-  "text": "paresseux / égoïste / jaloux / embêtant / timide"
- },
- "0ecd55e6ae0c": {
-  "kind": "words",
-  "text": "s'entendre bien avec / se disputer / faire confiance à / aider / partager"
- },
- "0c5705997db9": {
-  "kind": "words",
-  "text": "tomber amoureux / le mariage / marié / séparé / célibataire"
- },
- "294fb6661262": {
-  "kind": "words",
-  "text": "l'âge / l'anniversaire / le prénom / la langue / le pays"
- },
- "4c720ed6af81": {
-  "kind": "words",
-  "text": "la meilleure amie / l'amitié / le secret / rire / connaître"
- },
- "ab7bf8a98aa2": {
+ "513ce0c18444": {
   "kind": "text",
-  "text": "J'ai quinze ans. Elle a les cheveux longs. Mon père est gentil. Je n'ai pas de frère. Nous habitons dans une petite maison. Mes amis me font rire. Je me suis disputé avec ma sœur. Je voudrais me marier un jour."
- },
- "f77b81192cea": {
-  "kind": "text",
-  "text": "Je connais ma meilleure amie depuis l'école primaire. Quand nous étions petites, nous nous disputions pour tout. Maintenant, je lui fais confiance parce qu'elle dit toujours la vérité. Si j'avais un problème grave, je lui parlerais avant de parler à mes parents."
- },
- "7ace6fd07621": {
-  "kind": "text",
-  "text": "Ma meilleure amie s'appelle Laura. Elle est patiente et elle me fait toujours rire."
- },
- "258b7733e4e7": {
-  "kind": "text",
-  "text": "Oui, je m'entends bien avec ma famille parce que nous parlons beaucoup, mais mon frère est parfois embêtant."
- },
- "bcec0e8cbca8": {
-  "kind": "text",
-  "text": "Samedi, j'ai mangé chez mes grands-parents et dimanche nous sommes allés à la plage."
- },
- "3f2621fabb09": {
-  "kind": "text",
-  "text": "Je ne sais pas. Pour moi, l'amour est plus important que le mariage, mais je voudrais avoir des enfants."
- },
- "af27bf3f4793": {
-  "kind": "words",
-  "text": "les légumes / les fruits / la viande / le pain / le poisson"
- },
- "9a3cb33bf705": {
-  "kind": "words",
-  "text": "le petit-déjeuner / le déjeuner / le dîner / la boisson / le goûter"
- },
- "ed8843c28511": {
-  "kind": "words",
-  "text": "la tête / le dos / la jambe / le ventre / le cœur"
- },
- "1d41780bdc23": {
-  "kind": "words",
-  "text": "courir / nager / s'entraîner / faire du vélo / marcher"
- },
- "b8ce1919d091": {
-  "kind": "words",
-  "text": "malade / fatigué / un mal de tête / le médecin / l'hôpital"
- },
- "1c5be6997afd": {
-  "kind": "words",
-  "text": "dormir / éviter / fumer / arrêter / se détendre"
- },
- "086cff92b05a": {
-  "kind": "words",
-  "text": "sain / sucré / frais / dangereux / fort"
- },
- "fa5b27da3254": {
-  "kind": "words",
-  "text": "tous les jours / jamais / parfois / deux fois par semaine / souvent"
- },
- "60863fd91bd4": {
-  "kind": "text",
-  "text": "Je bois de l'eau tous les jours. J'ai mal à la tête. Il ne mange pas de viande. Nous faisons du vélo dans le parc. Les fruits sont plus sains que le chocolat. Il faut bien dormir. J'ai trop mangé hier. Je vais faire plus de sport."
- },
- "c831351f3519": {
-  "kind": "text",
-  "text": "Quand j'étais plus jeune, je mangeais trop de sucre et j'étais souvent malade. Il y a un an, j'ai décidé de changer mon mode de vie. Maintenant, je dors mieux et j'ai plus d'énergie. Si tu veux être en bonne santé, tu devrais bien manger et éviter le stress."
- },
- "d0510bb2be22": {
-  "kind": "text",
-  "text": "Le matin, je mange des céréales. À midi, je prends un sandwich et le soir, nous mangeons des pâtes ou du riz."
- },
- "39717ff4d358": {
-  "kind": "text",
-  "text": "Je fais du vélo trois fois par semaine et j'essaie de dormir huit heures. Je ne fume pas parce que c'est dangereux."
- },
- "92bb3fce436b": {
-  "kind": "text",
-  "text": "La semaine dernière, j'ai joué au foot avec mes amis et j'ai nagé à la piscine. C'était fatigant mais amusant."
- },
- "27ecde091901": {
-  "kind": "text",
-  "text": "Je vais manger moins de sucre et je vais me coucher plus tôt parce que je suis souvent fatigué."
+  "text": "Sur la première photo, une femme achète des fruits au marché. Elle porte un manteau rouge. Il y a des pommes et des oranges. Sur la deuxième photo, il y a un groupe de jeunes. Ils dansent dans une grande salle. Ils ont l'air contents et je pense qu'ils sont en forme."
  },
  "752b2908d382": {
   "kind": "text",
@@ -179,9 +91,21 @@
   "kind": "dictation",
   "text": "Je voudrais devenir médecin. / Elle a réussi tous ses examens. / Il faut travailler dur pour réussir. / Mon frère cherche un emploi."
  },
+ "f243b7beedd9": {
+  "kind": "words",
+  "text": "J'aime les sciences. / Mon école commence à neuf heures. / Mon uniforme est noir. / Mes professeurs sont patients. / Est-ce que ton école est grande ?"
+ },
+ "80288e511188": {
+  "kind": "words",
+  "text": "Je veux ce travail parce que j'aime parler aux gens. / J'ai travaillé dans un magasin l'été dernier. / Je suis poli et travailleur. / Je peux commencer lundi. / Quels sont les horaires ?"
+ },
  "d33a90ffbdb5": {
   "kind": "text",
   "text": "Je vais à l'école en bus. Ma première leçon commence à neuf heures. Mon ami étudie deux langues étrangères. Nous mangeons ensemble à midi. Hier, nous avons eu un examen très difficile."
+ },
+ "46e33672cd20": {
+  "kind": "text",
+  "text": "Sur la première photo, il y a deux étudiants dans une bibliothèque. Ils lisent des livres. Je pense qu'ils préparent un examen. Sur la deuxième photo, un serveur apporte des boissons. Il porte une chemise blanche. Les clients sont assis dehors parce qu'il fait beau."
  },
  "ec32cf1dd7c8": {
   "kind": "text",
@@ -203,121 +127,21 @@
   "kind": "dictation",
   "text": "Notre équipe a gagné le match. / Je préfère lire des romans. / Demain, nous irons à la piscine. / Ce jeu est vraiment passionnant."
  },
+ "3681af73511f": {
+  "kind": "words",
+  "text": "Je voudrais voir une comédie. / Je voudrais trois billets. / Je suis avec mes amis. / J'aime ce cinéma parce qu'il est moderne. / À quelle heure commence le film ?"
+ },
+ "0640fa0e4f89": {
+  "kind": "words",
+  "text": "On pourrait aller à la piscine samedi. / J'adore nager. / Le week-end dernier, j'ai fait du vélo et j'ai regardé un match. / Nous allons nous retrouver devant la gare. / Quels sont tes passe-temps préférés ?"
+ },
  "67fbcecb6d12": {
   "kind": "text",
   "text": "J'ai beaucoup de passe-temps. Le lundi, je fais de la natation. Mon frère joue de la batterie dans sa chambre. C'est trop bruyant pour moi ! Dimanche, nous avons vu un film au cinéma."
  },
- "cea5e3ab0a7b": {
-  "kind": "words",
-  "text": "les maths / l'histoire / les sciences / le dessin / les langues"
- },
- "5d1e268bd1fb": {
-  "kind": "words",
-  "text": "le professeur / l'élève / le directeur / la classe / le copain"
- },
- "fe40b609c6d1": {
-  "kind": "words",
-  "text": "l'uniforme / les devoirs / la récréation / la règle / l'emploi du temps"
- },
- "fe7cbf48df07": {
-  "kind": "words",
-  "text": "l'examen / la note / réussir un examen / échouer / réviser"
- },
- "2ac4441e8400": {
-  "kind": "words",
-  "text": "apprendre / écrire / lire / écouter / comprendre"
- },
- "bdf83b6d2862": {
-  "kind": "words",
-  "text": "l'infirmière / le policier / l'ingénieur / l'avocat / le serveur"
- },
- "519498dcd99a": {
-  "kind": "words",
-  "text": "gagner de l'argent / l'entreprise / le patron / le petit boulot / le collègue"
- },
- "e323b5834c1f": {
-  "kind": "words",
-  "text": "l'université / la carrière / le rêve / devenir / continuer les études"
- },
- "f6b7832d85c1": {
+ "28bf756c1e76": {
   "kind": "text",
-  "text": "J'aime l'histoire. L'école commence à neuf heures. Nous avons trop de devoirs. L'uniforme est moche mais pratique. Il ne faut pas utiliser son portable. Ma mère travaille dans un hôpital. J'ai réussi mon examen. Je veux aller à l'université."
- },
- "8aeae271aa54": {
-  "kind": "text",
-  "text": "L'été dernier, j'ai travaillé dans le magasin de mon oncle. J'ai appris à parler aux clients et j'ai gagné assez d'argent pour acheter un ordinateur. Après mes examens, je voudrais continuer mes études. Ma mère pense que je devrais devenir avocat, mais je préfère travailler dehors."
- },
- "83874040fb30": {
-  "kind": "text",
-  "text": "Ma matière préférée est le dessin parce que je suis créatif et le professeur est drôle."
- },
- "500d2a0e8a79": {
-  "kind": "text",
-  "text": "Je pense que les règles sont utiles, mais je n'aime pas l'uniforme parce qu'il n'est pas confortable."
- },
- "00eebd02dcfe": {
-  "kind": "text",
-  "text": "Hier, j'ai appris une chanson en musique et j'ai mangé à la cantine avec Hugo."
- },
- "530270686bb3": {
-  "kind": "text",
-  "text": "Je voudrais continuer mes études et devenir ingénieur parce que j'adore les sciences."
- },
- "cfc20663099f": {
-  "kind": "words",
-  "text": "la lecture / la danse / les jeux vidéo / la randonnée / la pêche"
- },
- "3e5893711e25": {
-  "kind": "words",
-  "text": "l'équipe / le match / la piscine / le joueur / la compétition"
- },
- "92517387f69d": {
-  "kind": "words",
-  "text": "sortir / se promener / retrouver / s'amuser / inviter"
- },
- "4c5bf1e88d1d": {
-  "kind": "words",
-  "text": "la chanson / le chanteur / chanter / le groupe / jouer d'un instrument"
- },
- "b332940873c7": {
-  "kind": "words",
-  "text": "le film / l'émission / les informations / le dessin animé / l'écran"
- },
- "cfe40444ccc5": {
-  "kind": "words",
-  "text": "passionnant / ennuyeux / génial / divertissant / relaxant"
- },
- "164320ecbe1e": {
-  "kind": "words",
-  "text": "les vêtements / dépenser / bon marché / cher / le cadeau"
- },
- "77f969f04124": {
-  "kind": "words",
-  "text": "le week-end / le soir / après l'école / en été / le temps libre"
- },
- "7179af6e826d": {
-  "kind": "text",
-  "text": "J'aime écouter de la musique. Il joue au foot tous les week-ends. Nous allons au cinéma. Je préfère nager que courir. Le match était passionnant. Je dépense trop d'argent. Elle a joué du piano hier soir. Est-ce que tu voudrais sortir vendredi ?"
- },
- "86326ac14d0d": {
-  "kind": "text",
-  "text": "J'ai toujours aimé la musique. Quand j'étais petit, je chantais dans le jardin. Il y a deux ans, j'ai rejoint un groupe et nous avons donné notre premier concert le mois dernier. Il n'y avait pas beaucoup de monde, mais c'était passionnant. Un jour, je voudrais écrire mes propres chansons."
- },
- "40804a06e1de": {
-  "kind": "text",
-  "text": "Je joue au basket avec mon équipe et j'écoute de la musique. Le dimanche, je dessine."
- },
- "b78012149171": {
-  "kind": "text",
-  "text": "Je préfère aller au cinéma parce que l'écran est plus grand, mais c'est assez cher."
- },
- "69d271d3fa02": {
-  "kind": "text",
-  "text": "Samedi, je suis allé en ville et j'ai acheté un tee-shirt. Dimanche, j'ai fait mes devoirs."
- },
- "809f1b084a72": {
-  "kind": "text",
-  "text": "Je voudrais essayer le ski parce que j'aime la montagne et les sports rapides."
+  "text": "Sur la première photo, il y a une équipe de foot. Les joueurs portent des maillots verts. Ils ont gagné et ils sont très contents. Sur la deuxième photo, une fille lit un livre sous un arbre. Elle est seule, mais elle a l'air heureuse. Je pense que c'est le printemps."
  },
  "bd52ebdd8216": {
   "kind": "text",
@@ -339,9 +163,21 @@
   "kind": "dictation",
   "text": "Les enfants portent des costumes. / J'ai reçu une belle carte. / La fête a duré trois jours. / Nous allons inviter nos voisins."
  },
+ "5b72f2f9257a": {
+  "kind": "words",
+  "text": "Ma fête est samedi. / C'est chez moi. / Nous allons manger des pizzas. / J'adore les fêtes d'anniversaire. / Quelle musique est-ce que tu aimes ?"
+ },
+ "05a766326bd3": {
+  "kind": "words",
+  "text": "Je voudrais voir le carnaval. / Je voyage avec ma famille. / L'année dernière, je suis allé à une fête de la musique. / J'aime les fêtes parce qu'on peut danser. / À quelle heure commence le défilé ?"
+ },
  "a377287657ae": {
   "kind": "text",
   "text": "Chez nous, le Nouvel An est très important. Toute la famille se réunit dans la cuisine. Mon oncle raconte des blagues. À minuit, nous sortons dans la rue. L'année dernière, il y avait de la neige."
+ },
+ "d00841589057": {
+  "kind": "text",
+  "text": "Sur la première photo, il y a beaucoup de gens dans la rue. Ils portent des costumes de toutes les couleurs et ils dansent. Je pense que c'est le carnaval. Sur la deuxième photo, une famille ouvre des cadeaux. Il y a un arbre de Noël. Les enfants sont très contents."
  },
  "1fbb480e4d67": {
   "kind": "text",
@@ -363,121 +199,21 @@
   "kind": "dictation",
   "text": "Les vedettes ont peu de vie privée. / Il ne faut pas croire tous les journaux. / Cette chanteuse aide les enfants pauvres. / Je ne voudrais pas être célèbre."
  },
+ "3a5214037282": {
+  "kind": "words",
+  "text": "Ma star préférée est une actrice anglaise. / Elle a les cheveux noirs. / Je l'aime parce qu'elle est drôle. / Je lis des articles en ligne. / Quel genre de films aimes-tu ?"
+ },
+ "986de9f05907": {
+  "kind": "words",
+  "text": "Non, parce que je veux une vie privée. / L'année dernière, j'ai vu un match de tennis. / On est toujours critiqué. / J'aiderais ma famille. / Qui est-ce que vous admirez ?"
+ },
  "9ded72ccb14b": {
   "kind": "text",
   "text": "Mon cousin adore les célébrités. Il regarde leurs photos chaque jour. Moi, je trouve cela ennuyeux. Je préfère lire de bons romans. Hier, une actrice connue a visité notre ville."
  },
- "0a99d7f727f7": {
-  "kind": "words",
-  "text": "Noël / Pâques / la Saint-Sylvestre / le jour férié / le carnaval"
- },
- "082c6ad092ff": {
-  "kind": "words",
-  "text": "fêter / offrir un cadeau / décorer / danser / remercier"
- },
- "bf6a1881c3d7": {
-  "kind": "words",
-  "text": "le gâteau / la bougie / l'invité / la carte / la surprise"
- },
- "9a16053a9635": {
-  "kind": "words",
-  "text": "la rue / le feu d'artifice / le défilé / la foule / le costume"
- },
- "50455d654aee": {
-  "kind": "words",
-  "text": "la tradition / la culture / la religion / l'église / la mosquée"
- },
- "925f463f4acb": {
-  "kind": "words",
-  "text": "le poulet / le fromage / les bonbons / la glace / goûter"
- },
- "245375f4a855": {
-  "kind": "words",
-  "text": "le printemps / l'été / l'automne / l'hiver / la neige"
- },
- "639aa2b7d974": {
-  "kind": "words",
-  "text": "heureux / fier / inoubliable / bruyant / ensemble"
- },
- "72bcce39ea77": {
+ "24851833a6e1": {
   "kind": "text",
-  "text": "Mon anniversaire est en hiver. Nous décorons la maison. J'ai offert un cadeau à ma mère. Il y a beaucoup de monde dans la rue. La fête était trop bruyante. Nous chantons et dansons ensemble. Je vais inviter mes amis. Cette fête est très populaire."
- },
- "5af08b6d8edc": {
-  "kind": "text",
-  "text": "Quand j'étais enfant, je ne pouvais pas dormir la nuit avant mon anniversaire. Mon père cachait toujours les cadeaux et je devais les chercher. Maintenant, je préfère passer la journée avec mes amis. Pour mon prochain anniversaire, je voudrais aller à un concert et manger au restaurant."
- },
- "8e1c7741a7b2": {
-  "kind": "text",
-  "text": "Ma fête préférée est l'Aïd parce que nous mangeons des plats délicieux et je vois tous mes cousins."
- },
- "637254c66357": {
-  "kind": "text",
-  "text": "D'habitude, j'invite des amis chez moi. Nous écoutons de la musique et nous mangeons du gâteau."
- },
- "0c9778531ffd": {
-  "kind": "text",
-  "text": "Je suis resté à la maison avec ma famille. Nous avons joué à des jeux et regardé le feu d'artifice à la télévision."
- },
- "7cd42efe4f59": {
-  "kind": "text",
-  "text": "Je voudrais voir le carnaval de Nice parce que j'adore les fleurs et les costumes."
- },
- "05e3c4eaa0ad": {
-  "kind": "words",
-  "text": "la célébrité / la vedette / l'acteur / la chanteuse / le sportif"
- },
- "a22eaa8eadc7": {
-  "kind": "words",
-  "text": "célèbre / riche / doué / la vie privée / le succès"
- },
- "41d84eb40bed": {
-  "kind": "words",
-  "text": "le magazine / le journal / l'interview / l'article / la photo"
- },
- "487988113f7c": {
-  "kind": "words",
-  "text": "admirer / suivre / reconnaître / rencontrer / rêver"
- },
- "8caa103c62c6": {
-  "kind": "words",
-  "text": "l'influence / le modèle / inspirer / critiquer / soutenir"
- },
- "d3772d3f30ed": {
-  "kind": "words",
-  "text": "la scène / le théâtre / le rôle / la série / le prix"
- },
- "a8663e8b65fa": {
-  "kind": "words",
-  "text": "l'association caritative / la pauvreté / donner / lutter contre / collecter de l'argent"
- },
- "4c43b994f800": {
-  "kind": "words",
-  "text": "courageux / arrogant / modeste / beau / créatif"
- },
- "2a23198a05f1": {
-  "kind": "text",
-  "text": "C'est une chanteuse célèbre. Je l'admire parce qu'elle est courageuse. Il joue un rôle important dans le film. Je ne suis pas les célébrités. L'argent n'est pas tout. J'ai rencontré un joueur de foot l'année dernière. Elle donne de l'argent à un hôpital. Je ne voudrais pas être célèbre."
- },
- "bb4e2dcf14f8": {
-  "kind": "text",
-  "text": "Je pensais que les gens célèbres avaient une vie facile. Puis j'ai lu une interview d'une actrice qui avait été malade pendant des mois à cause du stress. Maintenant, je crois que l'argent ne fait pas le bonheur. Si j'étais riche, je donnerais la moitié de mon argent aux personnes qui vivent dans la pauvreté."
- },
- "ca0ecc3001ed": {
-  "kind": "text",
-  "text": "J'admire une joueuse de tennis parce qu'elle travaille dur et elle ne se plaint jamais."
- },
- "4d6184611aa0": {
-  "kind": "text",
-  "text": "Certaines célébrités sont de bons modèles parce qu'elles aident les autres, mais d'autres sont égoïstes."
- },
- "610522651a81": {
-  "kind": "text",
-  "text": "Oui, il y a deux ans, j'ai vu un chanteur à la gare. Il était gentil et nous avons pris une photo."
- },
- "7deeef03b0a7": {
-  "kind": "text",
-  "text": "Non, je ne voudrais pas être célèbre parce que les journalistes me suivraient partout."
+  "text": "Sur la première photo, un acteur parle à des journalistes. Il porte un costume noir. Il y a beaucoup de monde et je pense que c'est un festival de cinéma. Sur la deuxième photo, un joueur de foot rend visite à des enfants malades. Ils sont à l'hôpital. Les enfants sourient parce qu'ils sont contents."
  },
  "32172911288f": {
   "kind": "text",
@@ -499,9 +235,21 @@
   "kind": "dictation",
   "text": "Nous voulons une chambre calme. / La plage était propre et belle. / Je vais voyager en Afrique. / Tournez à gauche après le pont."
  },
+ "c91a38f30579": {
+  "kind": "words",
+  "text": "Je voudrais une chambre pour deux personnes. / Je reste trois nuits. / J'ai voyagé en train. / La ville est très belle. / À quelle heure est le petit déjeuner ?"
+ },
+ "d89634c85147": {
+  "kind": "words",
+  "text": "Je suis arrivé lundi. / Je voudrais visiter le musée et faire du vélo. / Hier, j'ai mangé dans un bon restaurant. / J'aime l'hôtel parce qu'il est calme. / Pour aller au château, s'il vous plaît ?"
+ },
  "e88b1726dcaa": {
   "kind": "text",
   "text": "Mes voisins partent en vacances demain. Ils vont prendre l'avion pour le Sénégal. Leur fille a peur de voler. Son frère a mis dix livres dans sa valise. Ils rentreront dans quinze jours."
+ },
+ "8d7ffd1b27e5": {
+  "kind": "text",
+  "text": "Sur la première photo, il y a une famille à l'aéroport. Les parents ont trois valises et les enfants sont assis. Ils ont l'air fatigués. Sur la deuxième photo, des touristes prennent des photos d'un vieux château. Il fait beau. Je pense qu'ils sont en vacances parce qu'ils portent des lunettes de soleil."
  },
  "6bccc56e3eaf": {
   "kind": "text",
@@ -523,121 +271,21 @@
   "kind": "dictation",
   "text": "On peut apprendre beaucoup en ligne. / Il faut protéger les enfants. / J'ai effacé toutes mes photos. / Les informations commencent à huit heures."
  },
+ "427116517a08": {
+  "kind": "words",
+  "text": "J'utilise surtout mon portable. / Je l'utilise le soir. / Je regarde des vidéos. / Je pense que les réseaux sociaux sont amusants. / Quel est ton film préféré ?"
+ },
+ "a370ea69951f": {
+  "kind": "words",
+  "text": "L'écran est cassé. / Je l'ai acheté il y a six mois. / J'en ai besoin pour appeler mes parents. / Je peux payer cinquante euros. / Quand est-ce qu'il sera prêt ?"
+ },
  "43dcd23cd938": {
   "kind": "text",
   "text": "Ma sœur a créé une chaîne de vidéos. Elle parle de livres et de voyages. Chaque semaine, elle reçoit vingt messages. Notre père est un peu inquiet. Il pense qu'elle devrait sortir plus."
  },
- "d2a2141664b2": {
-  "kind": "words",
-  "text": "les vacances / la plage / la mer / la montagne / à l'étranger"
- },
- "dbb567207d4e": {
-  "kind": "words",
-  "text": "l'avion / le train / le bateau / la voiture / la gare"
- },
- "dedbea1ac0ed": {
-  "kind": "words",
-  "text": "l'hôtel / le camping / la chambre / la clé / réserver"
- },
- "1ffe4b47e016": {
-  "kind": "words",
-  "text": "le billet / la valise / le passeport / le retour / le retard"
- },
- "8cc02b460589": {
-  "kind": "words",
-  "text": "il y a du soleil / il fait froid / il fait chaud / il pleut / le vent"
- },
- "288e1e96a274": {
-  "kind": "words",
-  "text": "le château / le musée / visiter / le touriste / le souvenir"
- },
- "c2c673a99bd2": {
-  "kind": "words",
-  "text": "la carte / l'addition / le serveur / le plat / commander"
- },
- "32b55cc402b5": {
-  "kind": "words",
-  "text": "à gauche / à droite / tout droit / près / la carte"
- },
- "be087fee69cb": {
+ "0a3a85b59836": {
   "kind": "text",
-  "text": "Je voudrais une chambre avec une douche. Le train est en retard. Où est la gare, s'il vous plaît ? Nous avons passé deux semaines en Espagne. L'addition, s'il vous plaît. Je suis allé à la plage tous les jours. Il y avait du vent hier. Je vais voyager en bateau."
- },
- "85e52a53eda0": {
-  "kind": "text",
-  "text": "Quand nous sommes arrivés à l'aéroport, mon père a remarqué qu'il avait oublié son passeport. Nous avons dû rentrer à la maison en taxi et nous avons raté l'avion. Le prochain vol était le soir, alors nous avons attendu sept heures. Si je voyageais encore avec ma famille, je vérifierais tout deux fois."
- },
- "c1fbe22c2233": {
-  "kind": "text",
-  "text": "D'habitude, je vais au bord de la mer avec ma famille parce que nous adorons nager."
- },
- "cffc7d4d00bf": {
-  "kind": "text",
-  "text": "Je suis allé au pays de Galles et j'ai fait du camping. Il a plu, mais c'était amusant."
- },
- "e8acf3390b44": {
-  "kind": "text",
-  "text": "Je préfère le train parce que je peux lire et c'est mieux pour la planète que l'avion."
- },
- "9dfd171bb54a": {
-  "kind": "text",
-  "text": "Mes vacances idéales seraient au Canada. Je ferais du ski et je dormirais dans une petite maison en bois."
- },
- "f269068d0301": {
-  "kind": "words",
-  "text": "le portable / l'ordinateur / l'écran / la tablette / la console de jeux"
- },
- "529b36134bc3": {
-  "kind": "words",
-  "text": "Internet / les réseaux sociaux / le site web / le mot de passe / en ligne"
- },
- "427d4eea2295": {
-  "kind": "words",
-  "text": "télécharger / envoyer / partager / chercher / utiliser"
- },
- "02514828e86d": {
-  "kind": "words",
-  "text": "le mail / le message / la vidéo / recevoir / appeler"
- },
- "13e53c6fcac1": {
-  "kind": "words",
-  "text": "l'émission / les informations / le dessin animé / le documentaire / la publicité"
- },
- "62841d5ee678": {
-  "kind": "words",
-  "text": "le film / la comédie / le film d'horreur / l'histoire / les effets spéciaux"
- },
- "6723e45adfb8": {
-  "kind": "words",
-  "text": "dangereux / utile / rapide / l'avantage / l'inconvénient"
- },
- "39a15d6e1b28": {
-  "kind": "words",
-  "text": "protéger / effacer / l'inconnu / accro / le risque"
- },
- "d51eada5144f": {
-  "kind": "text",
-  "text": "J'ai oublié mon mot de passe. Mon portable ne marche pas. Je regarde les informations tous les soirs. Internet peut être dangereux. Je vais regarder une comédie. Elle a partagé la vidéo avec moi. Il y a trop de publicités. Il faut protéger ses photos."
- },
- "83ad171cee17": {
-  "kind": "text",
-  "text": "Mes grands-parents ont acheté leur premier ordinateur l'année dernière. Avant, ils avaient toujours eu peur de la technologie. Maintenant, ils nous appellent tous les dimanches et nous envoient des photos amusantes. S'ils n'avaient pas appris à l'utiliser, nous les verrions seulement deux fois par an."
- },
- "fcd3c3bb213d": {
-  "kind": "text",
-  "text": "Je l'utilise pour parler avec mes amis, prendre des photos et faire mes devoirs."
- },
- "00a07d0c93c8": {
-  "kind": "text",
-  "text": "Samedi dernier, j'ai regardé un documentaire sur les océans. C'était triste, mais très intéressant."
- },
- "83507fa80a1e": {
-  "kind": "text",
-  "text": "On peut perdre beaucoup de temps et certaines personnes écrivent des messages méchants."
- },
- "3e7f5a5bd5bb": {
-  "kind": "text",
-  "text": "Je pourrais vivre sans Internet pendant une semaine, mais ce serait difficile pour mes études."
+  "text": "Sur la première photo, un garçon joue à un jeu vidéo. Il est seul dans sa chambre et il fait nuit. À mon avis, il devrait dormir. Sur la deuxième photo, une femme âgée parle avec sa famille sur une tablette. Elle est assise dans la cuisine et elle sourit. Je crois que ses petits-enfants habitent loin."
  },
  "2f079988ad6d": {
   "kind": "text",
@@ -659,65 +307,21 @@
   "kind": "dictation",
   "text": "Il faut protéger les animaux. / On a construit une nouvelle bibliothèque. / Je voudrais habiter à la campagne. / Les plages sont pleines de plastique."
  },
+ "9d03259ec52f": {
+  "kind": "words",
+  "text": "J'habite dans une petite ville. / Ma maison a trois chambres. / Il y a un parc et un cinéma. / J'aime mon quartier parce qu'il est calme. / Est-ce que tu as un jardin ?"
+ },
+ "df21e1403aca": {
+  "kind": "words",
+  "text": "Le plus grand problème est la circulation. / Je recycle le papier et j'économise l'eau. / La semaine dernière, je suis allé au collège à pied. / La ville devrait construire des pistes cyclables. / Comment allez-vous au travail ?"
+ },
  "6fd41b5288e0": {
   "kind": "text",
   "text": "Ma grand-mère habite près d'une forêt. Elle connaît tous les oiseaux. Autrefois, la rivière était propre. Maintenant, on y trouve des sacs en plastique. Nous voulons changer cette situation."
  },
- "baf7fabca1a6": {
-  "kind": "words",
-  "text": "la maison / l'appartement / la cuisine / la salle de bains / le jardin"
- },
- "36a12f245ced": {
-  "kind": "words",
-  "text": "le magasin / le marché / la bibliothèque / le parc / le centre-ville"
- },
- "4210d07db4b2": {
-  "kind": "words",
-  "text": "la ville / le village / la campagne / le quartier / le bâtiment"
- },
- "ef77fa11dde7": {
-  "kind": "words",
-  "text": "les déchets / le bruit / la circulation / la pollution de l'air / le sans-abri"
- },
- "6394faf29015": {
-  "kind": "words",
-  "text": "l'environnement / le changement climatique / la terre / l'arbre / l'animal"
- },
- "c1d6dc2f9369": {
-  "kind": "words",
-  "text": "recycler / économiser / jeter / réduire / polluer"
- },
- "e7e50804030b": {
-  "kind": "words",
-  "text": "le plastique / le verre / la bouteille / l'énergie / l'électricité"
- },
- "da1b1b0f91f7": {
-  "kind": "words",
-  "text": "propre / sale / calme / moderne / industriel"
- },
- "a6afeebe02e5": {
+ "54230e50329e": {
   "kind": "text",
-  "text": "Il y a beaucoup de choses à faire dans ma ville. J'habite près de la gare. Il faut protéger la planète. Je recycle toutes mes bouteilles. Ma chambre est plus grande que la cuisine. Il y avait un cinéma ici. Je voudrais habiter au bord de la mer. Hier, nous avons planté des fleurs."
- },
- "aca09ffc15ac": {
-  "kind": "text",
-  "text": "Quand ma mère était jeune, il y avait des champs là où se trouve l'usine maintenant. Elle nageait dans la rivière, qui est devenue trop sale. La mairie vient de décider de nettoyer l'eau. Si nous travaillions tous ensemble, les poissons reviendraient."
- },
- "a1360668c88d": {
-  "kind": "text",
-  "text": "J'habite dans une ville industrielle au nord. Il y a beaucoup de magasins, mais pas assez d'arbres."
- },
- "80899f46d0f1": {
-  "kind": "text",
-  "text": "Le week-end dernier, j'ai ramassé des déchets avec mon club et j'ai pris le bus au lieu de la voiture."
- },
- "8486c9e0dbcc": {
-  "kind": "text",
-  "text": "Je préfère la ville parce qu'il y a plus de choses à faire, même si la campagne est plus calme."
- },
- "cfacc5327225": {
-  "kind": "text",
-  "text": "Je voudrais habiter dans une maison moderne au bord de la mer, avec des panneaux solaires."
+  "text": "Sur la première photo, il y a beaucoup de voitures et de camions. Le ciel est gris et je pense que l'air est très pollué. Les conducteurs ont l'air stressés. Sur la deuxième photo, des jeunes plantent des arbres dans un parc. Ils portent des gants et ils travaillent ensemble. C'est une bonne idée parce que les arbres nettoient l'air."
  },
  "043ee0ab474d": {
   "kind": "dictation",
@@ -734,22 +338,6 @@
  "3a39f7d099a1": {
   "kind": "dictation",
   "text": "Je déteste me lever tôt. / Elle écrit à son grand-père. / Ils viennent du Sénégal. / Tu as besoin de dormir."
- },
- "0d6560a3d791": {
-  "kind": "text",
-  "text": "le père, la mère, l'école, les enfants"
- },
- "e98b96cac411": {
-  "kind": "text",
-  "text": "heureux, heureuse. sportif, sportive. blanc, blanche."
- },
- "6ae27c75dbc8": {
-  "kind": "text",
-  "text": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
- },
- "be6f85466df4": {
-  "kind": "text",
-  "text": "je suis, j'ai, je vais, je fais. ils sont, ils ont, ils vont, ils font."
  },
  "bcdcbd47bdc1": {
   "kind": "dictation",
@@ -774,26 +362,6 @@
  "670a3ed1293a": {
   "kind": "dictation",
   "text": "Je n'ai que dix euros. / Il n'aime ni le thé ni le café. / Qu'est-ce que tu as fait hier ? / Je ne leur ai rien dit."
- },
- "882c2ede88ee": {
-  "kind": "text",
-  "text": "j'ai mangé, tu as fini, il a vendu, nous avons joué, vous avez choisi, ils ont attendu"
- },
- "0251f3e0634e": {
-  "kind": "text",
-  "text": "c'était, il y avait, il faisait beau, j'étais, j'avais"
- },
- "789784e05507": {
-  "kind": "text",
-  "text": "Nous allons manger au restaurant. Je ne vais pas venir."
- },
- "18f8b7c8acc2": {
-  "kind": "text",
-  "text": "je serai, j'aurai, j'irai, je ferai, je pourrai, je viendrai"
- },
- "c2719ffa060b": {
-  "kind": "text",
-  "text": "Tu aimes le sport ? Est-ce que tu aimes le sport ? Aimes-tu le sport ?"
  },
  "e487f26dc92b": {
   "kind": "text",
@@ -1111,6 +679,546 @@
   "kind": "text",
   "text": "À mon avis, c'est important."
  },
+ "4a327d6ef22a": {
+  "kind": "words",
+  "text": "la belle-mère / le demi-frère / l'enfant unique / les grands-parents / le cousin"
+ },
+ "afe8c0cb0355": {
+  "kind": "words",
+  "text": "grand / les cheveux courts / les cheveux bouclés / les yeux bleus / les lunettes"
+ },
+ "90128a900eb6": {
+  "kind": "words",
+  "text": "drôle / gentil / travailleur / honnête / patient"
+ },
+ "c2060d50765d": {
+  "kind": "words",
+  "text": "paresseux / égoïste / jaloux / embêtant / timide"
+ },
+ "0ecd55e6ae0c": {
+  "kind": "words",
+  "text": "s'entendre bien avec / se disputer / faire confiance à / aider / partager"
+ },
+ "0c5705997db9": {
+  "kind": "words",
+  "text": "tomber amoureux / le mariage / marié / séparé / célibataire"
+ },
+ "294fb6661262": {
+  "kind": "words",
+  "text": "l'âge / l'anniversaire / le prénom / la langue / le pays"
+ },
+ "4c720ed6af81": {
+  "kind": "words",
+  "text": "la meilleure amie / l'amitié / le secret / rire / connaître"
+ },
+ "ab7bf8a98aa2": {
+  "kind": "text",
+  "text": "J'ai quinze ans. Elle a les cheveux longs. Mon père est gentil. Je n'ai pas de frère. Nous habitons dans une petite maison. Mes amis me font rire. Je me suis disputé avec ma sœur. Je voudrais me marier un jour."
+ },
+ "f77b81192cea": {
+  "kind": "text",
+  "text": "Je connais ma meilleure amie depuis l'école primaire. Quand nous étions petites, nous nous disputions pour tout. Maintenant, je lui fais confiance parce qu'elle dit toujours la vérité. Si j'avais un problème grave, je lui parlerais avant de parler à mes parents."
+ },
+ "7ace6fd07621": {
+  "kind": "text",
+  "text": "Ma meilleure amie s'appelle Laura. Elle est patiente et elle me fait toujours rire."
+ },
+ "258b7733e4e7": {
+  "kind": "text",
+  "text": "Oui, je m'entends bien avec ma famille parce que nous parlons beaucoup, mais mon frère est parfois embêtant."
+ },
+ "bcec0e8cbca8": {
+  "kind": "text",
+  "text": "Samedi, j'ai mangé chez mes grands-parents et dimanche nous sommes allés à la plage."
+ },
+ "3f2621fabb09": {
+  "kind": "text",
+  "text": "Je ne sais pas. Pour moi, l'amour est plus important que le mariage, mais je voudrais avoir des enfants."
+ },
+ "af27bf3f4793": {
+  "kind": "words",
+  "text": "les légumes / les fruits / la viande / le pain / le poisson"
+ },
+ "9a3cb33bf705": {
+  "kind": "words",
+  "text": "le petit-déjeuner / le déjeuner / le dîner / la boisson / le goûter"
+ },
+ "ed8843c28511": {
+  "kind": "words",
+  "text": "la tête / le dos / la jambe / le ventre / le cœur"
+ },
+ "1d41780bdc23": {
+  "kind": "words",
+  "text": "courir / nager / s'entraîner / faire du vélo / marcher"
+ },
+ "b8ce1919d091": {
+  "kind": "words",
+  "text": "malade / fatigué / un mal de tête / le médecin / l'hôpital"
+ },
+ "1c5be6997afd": {
+  "kind": "words",
+  "text": "dormir / éviter / fumer / arrêter / se détendre"
+ },
+ "086cff92b05a": {
+  "kind": "words",
+  "text": "sain / sucré / frais / dangereux / fort"
+ },
+ "fa5b27da3254": {
+  "kind": "words",
+  "text": "tous les jours / jamais / parfois / deux fois par semaine / souvent"
+ },
+ "60863fd91bd4": {
+  "kind": "text",
+  "text": "Je bois de l'eau tous les jours. J'ai mal à la tête. Il ne mange pas de viande. Nous faisons du vélo dans le parc. Les fruits sont plus sains que le chocolat. Il faut bien dormir. J'ai trop mangé hier. Je vais faire plus de sport."
+ },
+ "c831351f3519": {
+  "kind": "text",
+  "text": "Quand j'étais plus jeune, je mangeais trop de sucre et j'étais souvent malade. Il y a un an, j'ai décidé de changer mon mode de vie. Maintenant, je dors mieux et j'ai plus d'énergie. Si tu veux être en bonne santé, tu devrais bien manger et éviter le stress."
+ },
+ "d0510bb2be22": {
+  "kind": "text",
+  "text": "Le matin, je mange des céréales. À midi, je prends un sandwich et le soir, nous mangeons des pâtes ou du riz."
+ },
+ "39717ff4d358": {
+  "kind": "text",
+  "text": "Je fais du vélo trois fois par semaine et j'essaie de dormir huit heures. Je ne fume pas parce que c'est dangereux."
+ },
+ "92bb3fce436b": {
+  "kind": "text",
+  "text": "La semaine dernière, j'ai joué au foot avec mes amis et j'ai nagé à la piscine. C'était fatigant mais amusant."
+ },
+ "27ecde091901": {
+  "kind": "text",
+  "text": "Je vais manger moins de sucre et je vais me coucher plus tôt parce que je suis souvent fatigué."
+ },
+ "cea5e3ab0a7b": {
+  "kind": "words",
+  "text": "les maths / l'histoire / les sciences / le dessin / les langues"
+ },
+ "5d1e268bd1fb": {
+  "kind": "words",
+  "text": "le professeur / l'élève / le directeur / la classe / le copain"
+ },
+ "fe40b609c6d1": {
+  "kind": "words",
+  "text": "l'uniforme / les devoirs / la récréation / la règle / l'emploi du temps"
+ },
+ "fe7cbf48df07": {
+  "kind": "words",
+  "text": "l'examen / la note / réussir un examen / échouer / réviser"
+ },
+ "2ac4441e8400": {
+  "kind": "words",
+  "text": "apprendre / écrire / lire / écouter / comprendre"
+ },
+ "bdf83b6d2862": {
+  "kind": "words",
+  "text": "l'infirmière / le policier / l'ingénieur / l'avocat / le serveur"
+ },
+ "519498dcd99a": {
+  "kind": "words",
+  "text": "gagner de l'argent / l'entreprise / le patron / le petit boulot / le collègue"
+ },
+ "e323b5834c1f": {
+  "kind": "words",
+  "text": "l'université / la carrière / le rêve / devenir / continuer les études"
+ },
+ "f6b7832d85c1": {
+  "kind": "text",
+  "text": "J'aime l'histoire. L'école commence à neuf heures. Nous avons trop de devoirs. L'uniforme est moche mais pratique. Il ne faut pas utiliser son portable. Ma mère travaille dans un hôpital. J'ai réussi mon examen. Je veux aller à l'université."
+ },
+ "8aeae271aa54": {
+  "kind": "text",
+  "text": "L'été dernier, j'ai travaillé dans le magasin de mon oncle. J'ai appris à parler aux clients et j'ai gagné assez d'argent pour acheter un ordinateur. Après mes examens, je voudrais continuer mes études. Ma mère pense que je devrais devenir avocat, mais je préfère travailler dehors."
+ },
+ "83874040fb30": {
+  "kind": "text",
+  "text": "Ma matière préférée est le dessin parce que je suis créatif et le professeur est drôle."
+ },
+ "500d2a0e8a79": {
+  "kind": "text",
+  "text": "Je pense que les règles sont utiles, mais je n'aime pas l'uniforme parce qu'il n'est pas confortable."
+ },
+ "00eebd02dcfe": {
+  "kind": "text",
+  "text": "Hier, j'ai appris une chanson en musique et j'ai mangé à la cantine avec Hugo."
+ },
+ "530270686bb3": {
+  "kind": "text",
+  "text": "Je voudrais continuer mes études et devenir ingénieur parce que j'adore les sciences."
+ },
+ "cfc20663099f": {
+  "kind": "words",
+  "text": "la lecture / la danse / les jeux vidéo / la randonnée / la pêche"
+ },
+ "3e5893711e25": {
+  "kind": "words",
+  "text": "l'équipe / le match / la piscine / le joueur / la compétition"
+ },
+ "92517387f69d": {
+  "kind": "words",
+  "text": "sortir / se promener / retrouver / s'amuser / inviter"
+ },
+ "4c5bf1e88d1d": {
+  "kind": "words",
+  "text": "la chanson / le chanteur / chanter / le groupe / jouer d'un instrument"
+ },
+ "b332940873c7": {
+  "kind": "words",
+  "text": "le film / l'émission / les informations / le dessin animé / l'écran"
+ },
+ "cfe40444ccc5": {
+  "kind": "words",
+  "text": "passionnant / ennuyeux / génial / divertissant / relaxant"
+ },
+ "164320ecbe1e": {
+  "kind": "words",
+  "text": "les vêtements / dépenser / bon marché / cher / le cadeau"
+ },
+ "77f969f04124": {
+  "kind": "words",
+  "text": "le week-end / le soir / après l'école / en été / le temps libre"
+ },
+ "7179af6e826d": {
+  "kind": "text",
+  "text": "J'aime écouter de la musique. Il joue au foot tous les week-ends. Nous allons au cinéma. Je préfère nager que courir. Le match était passionnant. Je dépense trop d'argent. Elle a joué du piano hier soir. Est-ce que tu voudrais sortir vendredi ?"
+ },
+ "86326ac14d0d": {
+  "kind": "text",
+  "text": "J'ai toujours aimé la musique. Quand j'étais petit, je chantais dans le jardin. Il y a deux ans, j'ai rejoint un groupe et nous avons donné notre premier concert le mois dernier. Il n'y avait pas beaucoup de monde, mais c'était passionnant. Un jour, je voudrais écrire mes propres chansons."
+ },
+ "40804a06e1de": {
+  "kind": "text",
+  "text": "Je joue au basket avec mon équipe et j'écoute de la musique. Le dimanche, je dessine."
+ },
+ "b78012149171": {
+  "kind": "text",
+  "text": "Je préfère aller au cinéma parce que l'écran est plus grand, mais c'est assez cher."
+ },
+ "69d271d3fa02": {
+  "kind": "text",
+  "text": "Samedi, je suis allé en ville et j'ai acheté un tee-shirt. Dimanche, j'ai fait mes devoirs."
+ },
+ "809f1b084a72": {
+  "kind": "text",
+  "text": "Je voudrais essayer le ski parce que j'aime la montagne et les sports rapides."
+ },
+ "0a99d7f727f7": {
+  "kind": "words",
+  "text": "Noël / Pâques / la Saint-Sylvestre / le jour férié / le carnaval"
+ },
+ "082c6ad092ff": {
+  "kind": "words",
+  "text": "fêter / offrir un cadeau / décorer / danser / remercier"
+ },
+ "bf6a1881c3d7": {
+  "kind": "words",
+  "text": "le gâteau / la bougie / l'invité / la carte / la surprise"
+ },
+ "9a16053a9635": {
+  "kind": "words",
+  "text": "la rue / le feu d'artifice / le défilé / la foule / le costume"
+ },
+ "50455d654aee": {
+  "kind": "words",
+  "text": "la tradition / la culture / la religion / l'église / la mosquée"
+ },
+ "925f463f4acb": {
+  "kind": "words",
+  "text": "le poulet / le fromage / les bonbons / la glace / goûter"
+ },
+ "245375f4a855": {
+  "kind": "words",
+  "text": "le printemps / l'été / l'automne / l'hiver / la neige"
+ },
+ "639aa2b7d974": {
+  "kind": "words",
+  "text": "heureux / fier / inoubliable / bruyant / ensemble"
+ },
+ "72bcce39ea77": {
+  "kind": "text",
+  "text": "Mon anniversaire est en hiver. Nous décorons la maison. J'ai offert un cadeau à ma mère. Il y a beaucoup de monde dans la rue. La fête était trop bruyante. Nous chantons et dansons ensemble. Je vais inviter mes amis. Cette fête est très populaire."
+ },
+ "5af08b6d8edc": {
+  "kind": "text",
+  "text": "Quand j'étais enfant, je ne pouvais pas dormir la nuit avant mon anniversaire. Mon père cachait toujours les cadeaux et je devais les chercher. Maintenant, je préfère passer la journée avec mes amis. Pour mon prochain anniversaire, je voudrais aller à un concert et manger au restaurant."
+ },
+ "8e1c7741a7b2": {
+  "kind": "text",
+  "text": "Ma fête préférée est l'Aïd parce que nous mangeons des plats délicieux et je vois tous mes cousins."
+ },
+ "637254c66357": {
+  "kind": "text",
+  "text": "D'habitude, j'invite des amis chez moi. Nous écoutons de la musique et nous mangeons du gâteau."
+ },
+ "0c9778531ffd": {
+  "kind": "text",
+  "text": "Je suis resté à la maison avec ma famille. Nous avons joué à des jeux et regardé le feu d'artifice à la télévision."
+ },
+ "7cd42efe4f59": {
+  "kind": "text",
+  "text": "Je voudrais voir le carnaval de Nice parce que j'adore les fleurs et les costumes."
+ },
+ "05e3c4eaa0ad": {
+  "kind": "words",
+  "text": "la célébrité / la vedette / l'acteur / la chanteuse / le sportif"
+ },
+ "a22eaa8eadc7": {
+  "kind": "words",
+  "text": "célèbre / riche / doué / la vie privée / le succès"
+ },
+ "41d84eb40bed": {
+  "kind": "words",
+  "text": "le magazine / le journal / l'interview / l'article / la photo"
+ },
+ "487988113f7c": {
+  "kind": "words",
+  "text": "admirer / suivre / reconnaître / rencontrer / rêver"
+ },
+ "8caa103c62c6": {
+  "kind": "words",
+  "text": "l'influence / le modèle / inspirer / critiquer / soutenir"
+ },
+ "d3772d3f30ed": {
+  "kind": "words",
+  "text": "la scène / le théâtre / le rôle / la série / le prix"
+ },
+ "a8663e8b65fa": {
+  "kind": "words",
+  "text": "l'association caritative / la pauvreté / donner / lutter contre / collecter de l'argent"
+ },
+ "4c43b994f800": {
+  "kind": "words",
+  "text": "courageux / arrogant / modeste / beau / créatif"
+ },
+ "2a23198a05f1": {
+  "kind": "text",
+  "text": "C'est une chanteuse célèbre. Je l'admire parce qu'elle est courageuse. Il joue un rôle important dans le film. Je ne suis pas les célébrités. L'argent n'est pas tout. J'ai rencontré un joueur de foot l'année dernière. Elle donne de l'argent à un hôpital. Je ne voudrais pas être célèbre."
+ },
+ "bb4e2dcf14f8": {
+  "kind": "text",
+  "text": "Je pensais que les gens célèbres avaient une vie facile. Puis j'ai lu une interview d'une actrice qui avait été malade pendant des mois à cause du stress. Maintenant, je crois que l'argent ne fait pas le bonheur. Si j'étais riche, je donnerais la moitié de mon argent aux personnes qui vivent dans la pauvreté."
+ },
+ "ca0ecc3001ed": {
+  "kind": "text",
+  "text": "J'admire une joueuse de tennis parce qu'elle travaille dur et elle ne se plaint jamais."
+ },
+ "4d6184611aa0": {
+  "kind": "text",
+  "text": "Certaines célébrités sont de bons modèles parce qu'elles aident les autres, mais d'autres sont égoïstes."
+ },
+ "610522651a81": {
+  "kind": "text",
+  "text": "Oui, il y a deux ans, j'ai vu un chanteur à la gare. Il était gentil et nous avons pris une photo."
+ },
+ "7deeef03b0a7": {
+  "kind": "text",
+  "text": "Non, je ne voudrais pas être célèbre parce que les journalistes me suivraient partout."
+ },
+ "d2a2141664b2": {
+  "kind": "words",
+  "text": "les vacances / la plage / la mer / la montagne / à l'étranger"
+ },
+ "dbb567207d4e": {
+  "kind": "words",
+  "text": "l'avion / le train / le bateau / la voiture / la gare"
+ },
+ "dedbea1ac0ed": {
+  "kind": "words",
+  "text": "l'hôtel / le camping / la chambre / la clé / réserver"
+ },
+ "1ffe4b47e016": {
+  "kind": "words",
+  "text": "le billet / la valise / le passeport / le retour / le retard"
+ },
+ "8cc02b460589": {
+  "kind": "words",
+  "text": "il y a du soleil / il fait froid / il fait chaud / il pleut / le vent"
+ },
+ "288e1e96a274": {
+  "kind": "words",
+  "text": "le château / le musée / visiter / le touriste / le souvenir"
+ },
+ "c2c673a99bd2": {
+  "kind": "words",
+  "text": "la carte / l'addition / le serveur / le plat / commander"
+ },
+ "32b55cc402b5": {
+  "kind": "words",
+  "text": "à gauche / à droite / tout droit / près / la carte"
+ },
+ "be087fee69cb": {
+  "kind": "text",
+  "text": "Je voudrais une chambre avec une douche. Le train est en retard. Où est la gare, s'il vous plaît ? Nous avons passé deux semaines en Espagne. L'addition, s'il vous plaît. Je suis allé à la plage tous les jours. Il y avait du vent hier. Je vais voyager en bateau."
+ },
+ "85e52a53eda0": {
+  "kind": "text",
+  "text": "Quand nous sommes arrivés à l'aéroport, mon père a remarqué qu'il avait oublié son passeport. Nous avons dû rentrer à la maison en taxi et nous avons raté l'avion. Le prochain vol était le soir, alors nous avons attendu sept heures. Si je voyageais encore avec ma famille, je vérifierais tout deux fois."
+ },
+ "c1fbe22c2233": {
+  "kind": "text",
+  "text": "D'habitude, je vais au bord de la mer avec ma famille parce que nous adorons nager."
+ },
+ "cffc7d4d00bf": {
+  "kind": "text",
+  "text": "Je suis allé au pays de Galles et j'ai fait du camping. Il a plu, mais c'était amusant."
+ },
+ "e8acf3390b44": {
+  "kind": "text",
+  "text": "Je préfère le train parce que je peux lire et c'est mieux pour la planète que l'avion."
+ },
+ "9dfd171bb54a": {
+  "kind": "text",
+  "text": "Mes vacances idéales seraient au Canada. Je ferais du ski et je dormirais dans une petite maison en bois."
+ },
+ "f269068d0301": {
+  "kind": "words",
+  "text": "le portable / l'ordinateur / l'écran / la tablette / la console de jeux"
+ },
+ "529b36134bc3": {
+  "kind": "words",
+  "text": "Internet / les réseaux sociaux / le site web / le mot de passe / en ligne"
+ },
+ "427d4eea2295": {
+  "kind": "words",
+  "text": "télécharger / envoyer / partager / chercher / utiliser"
+ },
+ "02514828e86d": {
+  "kind": "words",
+  "text": "le mail / le message / la vidéo / recevoir / appeler"
+ },
+ "13e53c6fcac1": {
+  "kind": "words",
+  "text": "l'émission / les informations / le dessin animé / le documentaire / la publicité"
+ },
+ "62841d5ee678": {
+  "kind": "words",
+  "text": "le film / la comédie / le film d'horreur / l'histoire / les effets spéciaux"
+ },
+ "6723e45adfb8": {
+  "kind": "words",
+  "text": "dangereux / utile / rapide / l'avantage / l'inconvénient"
+ },
+ "39a15d6e1b28": {
+  "kind": "words",
+  "text": "protéger / effacer / l'inconnu / accro / le risque"
+ },
+ "d51eada5144f": {
+  "kind": "text",
+  "text": "J'ai oublié mon mot de passe. Mon portable ne marche pas. Je regarde les informations tous les soirs. Internet peut être dangereux. Je vais regarder une comédie. Elle a partagé la vidéo avec moi. Il y a trop de publicités. Il faut protéger ses photos."
+ },
+ "83ad171cee17": {
+  "kind": "text",
+  "text": "Mes grands-parents ont acheté leur premier ordinateur l'année dernière. Avant, ils avaient toujours eu peur de la technologie. Maintenant, ils nous appellent tous les dimanches et nous envoient des photos amusantes. S'ils n'avaient pas appris à l'utiliser, nous les verrions seulement deux fois par an."
+ },
+ "fcd3c3bb213d": {
+  "kind": "text",
+  "text": "Je l'utilise pour parler avec mes amis, prendre des photos et faire mes devoirs."
+ },
+ "00a07d0c93c8": {
+  "kind": "text",
+  "text": "Samedi dernier, j'ai regardé un documentaire sur les océans. C'était triste, mais très intéressant."
+ },
+ "83507fa80a1e": {
+  "kind": "text",
+  "text": "On peut perdre beaucoup de temps et certaines personnes écrivent des messages méchants."
+ },
+ "3e7f5a5bd5bb": {
+  "kind": "text",
+  "text": "Je pourrais vivre sans Internet pendant une semaine, mais ce serait difficile pour mes études."
+ },
+ "baf7fabca1a6": {
+  "kind": "words",
+  "text": "la maison / l'appartement / la cuisine / la salle de bains / le jardin"
+ },
+ "36a12f245ced": {
+  "kind": "words",
+  "text": "le magasin / le marché / la bibliothèque / le parc / le centre-ville"
+ },
+ "4210d07db4b2": {
+  "kind": "words",
+  "text": "la ville / le village / la campagne / le quartier / le bâtiment"
+ },
+ "ef77fa11dde7": {
+  "kind": "words",
+  "text": "les déchets / le bruit / la circulation / la pollution de l'air / le sans-abri"
+ },
+ "6394faf29015": {
+  "kind": "words",
+  "text": "l'environnement / le changement climatique / la terre / l'arbre / l'animal"
+ },
+ "c1d6dc2f9369": {
+  "kind": "words",
+  "text": "recycler / économiser / jeter / réduire / polluer"
+ },
+ "e7e50804030b": {
+  "kind": "words",
+  "text": "le plastique / le verre / la bouteille / l'énergie / l'électricité"
+ },
+ "da1b1b0f91f7": {
+  "kind": "words",
+  "text": "propre / sale / calme / moderne / industriel"
+ },
+ "a6afeebe02e5": {
+  "kind": "text",
+  "text": "Il y a beaucoup de choses à faire dans ma ville. J'habite près de la gare. Il faut protéger la planète. Je recycle toutes mes bouteilles. Ma chambre est plus grande que la cuisine. Il y avait un cinéma ici. Je voudrais habiter au bord de la mer. Hier, nous avons planté des fleurs."
+ },
+ "aca09ffc15ac": {
+  "kind": "text",
+  "text": "Quand ma mère était jeune, il y avait des champs là où se trouve l'usine maintenant. Elle nageait dans la rivière, qui est devenue trop sale. La mairie vient de décider de nettoyer l'eau. Si nous travaillions tous ensemble, les poissons reviendraient."
+ },
+ "a1360668c88d": {
+  "kind": "text",
+  "text": "J'habite dans une ville industrielle au nord. Il y a beaucoup de magasins, mais pas assez d'arbres."
+ },
+ "80899f46d0f1": {
+  "kind": "text",
+  "text": "Le week-end dernier, j'ai ramassé des déchets avec mon club et j'ai pris le bus au lieu de la voiture."
+ },
+ "8486c9e0dbcc": {
+  "kind": "text",
+  "text": "Je préfère la ville parce qu'il y a plus de choses à faire, même si la campagne est plus calme."
+ },
+ "cfacc5327225": {
+  "kind": "text",
+  "text": "Je voudrais habiter dans une maison moderne au bord de la mer, avec des panneaux solaires."
+ },
+ "0d6560a3d791": {
+  "kind": "text",
+  "text": "le père, la mère, l'école, les enfants"
+ },
+ "e98b96cac411": {
+  "kind": "text",
+  "text": "heureux, heureuse. sportif, sportive. blanc, blanche."
+ },
+ "6ae27c75dbc8": {
+  "kind": "text",
+  "text": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+ },
+ "be6f85466df4": {
+  "kind": "text",
+  "text": "je suis, j'ai, je vais, je fais. ils sont, ils ont, ils vont, ils font."
+ },
+ "882c2ede88ee": {
+  "kind": "text",
+  "text": "j'ai mangé, tu as fini, il a vendu, nous avons joué, vous avez choisi, ils ont attendu"
+ },
+ "0251f3e0634e": {
+  "kind": "text",
+  "text": "c'était, il y avait, il faisait beau, j'étais, j'avais"
+ },
+ "789784e05507": {
+  "kind": "text",
+  "text": "Nous allons manger au restaurant. Je ne vais pas venir."
+ },
+ "18f8b7c8acc2": {
+  "kind": "text",
+  "text": "je serai, j'aurai, j'irai, je ferai, je pourrai, je viendrai"
+ },
+ "c2719ffa060b": {
+  "kind": "text",
+  "text": "Tu aimes le sport ? Est-ce que tu aimes le sport ? Aimes-tu le sport ?"
+ },
  "fdd55184b132": {
   "kind": "text",
   "text": "Je voudrais visiter le château. Nous sommes quatre. C'est combien ?"
@@ -1122,5 +1230,17 @@
  "53555d15c8e9": {
   "kind": "text",
   "text": "J'aime le sport parce que c'est amusant. Par exemple, je joue au tennis le samedi. L'année dernière, j'ai gagné un match. Plus tard, je voudrais essayer le ski."
+ },
+ "454dd67adcb7": {
+  "kind": "text",
+  "text": "Sur la photo, il y a deux garçons qui jouent au foot. Il pleut et ils sont sales, mais ils ont l'air heureux. Au fond, des gens regardent le match. Le garçon à gauche porte un short rouge. Je pense que c'est l'hiver."
+ },
+ "14058798fe88": {
+  "kind": "text",
+  "text": "Sur la photo, il y a une famille dans une cuisine. La mère coupe des légumes et le fils prépare une salade. À droite, une petite fille boit du lait. Ils parlent et ils ont l'air contents. À mon avis, c'est important de cuisiner ensemble."
+ },
+ "082074b951c6": {
+  "kind": "text",
+  "text": "Sur la photo, un chanteur est sur scène devant beaucoup de gens. Il porte une chemise blanche et il joue de la guitare. Les gens dansent et prennent des photos. C'est le soir. Je pense que le concert est génial."
  }
 }

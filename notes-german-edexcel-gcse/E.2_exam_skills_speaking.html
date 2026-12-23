@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel E.2 — Exam Skills: Speaking</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>E.2 Exam Skills: Speaking</h1>
+<p class="spec-ref">Edexcel GCSE German (1GN1) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>1. What the test looks like</h2>
+
+<p>You take the test with a <strong>teacher</strong>. It is worth <strong>25%</strong> of the GCSE and has <strong>50 marks</strong>. It lasts <strong>7 to 9 minutes</strong> at Foundation and <strong>10 to 12 minutes</strong> at Higher. You get about <strong>15 minutes</strong> to prepare, and you can use the notes that you make in that time.</p>
+
+<table>
+    <tr><th>Part</th><th>What you do</th><th>Marks</th></tr>
+    <tr><td>Read aloud</td><td>Read a short text aloud, then answer two questions.</td><td>8 + 4</td></tr>
+    <tr><td>Role play</td><td>Five short tasks. You ask one question at Foundation and two at Higher.</td><td>10</td></tr>
+    <tr><td>Picture task</td><td>Describe one picture, answer two questions, then have a conversation.</td><td>8 + 4 + 16</td></tr>
+</table>
+
+<h2>2. The 15 minutes before the test</h2>
+
+<ul>
+    <li>Write one <strong>short sentence with a verb</strong> for each role play task.</li>
+    <li>Make notes for the picture: <strong>who, where, what, opinion</strong>.</li>
+    <li>Look at the reading text. Mark <strong>silent letters</strong> and hard words. You are silent for the first 14 minutes. Then you get one minute to practise it aloud.</li>
+</ul>
+
+<h2>3. Role play</h2>
+
+<p>Each task is worth <strong>2 marks</strong>. You get both marks when the message is clear. <strong>Short is best.</strong></p>
+
+<table>
+    <tr><th>Task on the card</th><th>Good answer in German</th></tr>
+    <tr><td>Say what you want to visit.</td><td>Ich möchte das Schloss besuchen.</td></tr>
+    <tr><td>Say how many people there are.</td><td>Wir sind vier Personen.</td></tr>
+    <tr><td>Ask a question about the price.</td><td>Was kostet das?</td></tr>
+</table>
+
+<p class="listen"><span>Hear it</span> <audio controls preload="none" src="../audio/de/712f61fbe260.mp3"></audio></p>
+
+<div class="exam-tip">Read the scene first. Use the polite word for “you” with an adult that you do not know.</div>
+
+<h2>4. Reading aloud</h2>
+
+<ul>
+    <li>Read <strong>slowly and clearly</strong>. Pause at commas and full stops.</li>
+    <li>Say every word, even if you are not sure of one.</li>
+    <li>Use the sound rules from the listening topic.</li>
+</ul>
+
+<div class="answer">
+    <p>Mein bester Freund heißt Lukas. Er ist fünfzehn Jahre alt und wohnt in meiner Nähe.</p>
+</div>
+
+<p class="listen"><span>Hear it</span> <audio controls preload="none" src="../audio/de/a9204adf5407.mp3"></audio></p>
+
+<p>The questions that follow are on the same subject as the text. Give a full sentence and add one detail.</p>
+
+<h2>5. Talking about a picture</h2>
+
+<div class="definition">
+    <strong>Who?</strong> <strong>Where?</strong> <strong>Doing what?</strong> <strong>What do I think?</strong>
+</div>
+
+<table>
+    <tr><th>English</th><th>German</th></tr>
+    <tr><td>In the photo there is …</td><td>Auf dem Foto gibt es …</td></tr>
+    <tr><td>On the left / on the right</td><td>links / rechts</td></tr>
+    <tr><td>In the background</td><td>im Hintergrund</td></tr>
+    <tr><td>He is wearing …</td><td>er trägt …</td></tr>
+    <tr><td>They look happy.</td><td>Sie sehen glücklich aus.</td></tr>
+    <tr><td>I think that …</td><td>ich denke, dass …</td></tr>
+</table>
+
+<div class="exam-tip">Choose the picture that you have the most words for, not the one that you like best.</div>
+
+<h2>6. The conversation</h2>
+
+<p>Make short answers longer in four steps.</p>
+
+<ul>
+    <li><strong>Answer</strong> the question.</li>
+    <li><strong>Because:</strong> give a reason.</li>
+    <li><strong>For example:</strong> give a detail.</li>
+    <li><strong>Another time:</strong> add something from the past or the future.</li>
+</ul>
+
+<div class="answer">
+    <p>Ich mag Sport, <strong>weil</strong> er Spaß macht. <strong>Zum Beispiel</strong> spiele ich am Samstag Tennis. <strong>Letztes Jahr</strong> habe ich ein Spiel gewonnen. <strong>Später</strong> möchte ich Ski fahren.</p>
+</div>
+
+<p class="listen"><span>Hear it</span> <audio controls preload="none" src="../audio/de/8c768449c716.mp3"></audio></p>
+
+<h2>7. If you get stuck</h2>
+
+<ul>
+    <li><strong>Können Sie das bitte wiederholen?</strong> (Can you repeat, please?)</li>
+    <li><strong>Das ist eine gute Frage.</strong> (That is a good question.)</li>
+    <li><strong>Es kommt darauf an.</strong> (It depends.)</li>
+</ul>
+
+<p>Do not worry about small mistakes. Correct yourself quickly and carry on.</p>
+
+<h2>8. How to practise</h2>
+
+<ul>
+    <li>Say your answers <strong>aloud</strong>. Reading them in your head is not enough.</li>
+    <li>Record yourself on your phone and compare with the recordings on this site.</li>
+    <li>Practise the four speaking questions at the end of every topic.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe a photo for one minute without stopping?</li>
+    <li>Can you ask five different questions?</li>
+    <li>Can you ask someone to repeat a question?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA G.5 — Grammar: Questions, Negatives and Pronouns</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>G.5 Grammar: Questions, Negatives and Pronouns</h1>
+<p class="spec-ref">AQA GCSE French (8652) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>1. Asking questions</h2>
+
+<p><strong>Yes or no questions</strong></p>
+
+<ol>
+    <li>Raise your voice: <em>Tu aimes le sport ?</em></li>
+    <li>Start with <strong>est-ce que</strong>: <em><strong>Est-ce que</strong> tu aimes le sport ?</em></li>
+    <li>Swap the verb and subject (more formal): <em><strong>Aimes-tu</strong> le sport ?</em></li>
+</ol>
+
+<p class="listen"><span>Hear it</span> <audio controls preload="none" src="../audio/fr/c2719ffa060b.mp3"></audio></p>
+
+<p><strong>Question words</strong></p>
+
+<table>
+    <tr><th>French</th><th>English</th><th>Example</th></tr>
+    <tr><td>qui</td><td>who</td><td>Qui est-ce ?</td></tr>
+    <tr><td>qu'est-ce que</td><td>what</td><td>Qu'est-ce que tu manges ?</td></tr>
+    <tr><td>où</td><td>where</td><td>Où habites-tu ?</td></tr>
+    <tr><td>quand</td><td>when</td><td>Quand est ta fête ?</td></tr>
+    <tr><td>pourquoi</td><td>why</td><td>Pourquoi es-tu en retard ?</td></tr>
+    <tr><td>comment</td><td>how</td><td>Comment vas-tu ?</td></tr>
+    <tr><td>combien (de)</td><td>how much, how many</td><td>Combien de frères as-tu ?</td></tr>
+    <tr><td>à quelle heure</td><td>at what time</td><td>À quelle heure finis-tu ?</td></tr>
+    <tr><td>quel / quelle / quels / quelles</td><td>which, what</td><td>Quelle est ta matière préférée ?</td></tr>
+</table>
+
+<div class="exam-tip">In the role play you must ask a question. Learn three safe ones, such as <em>Tu aimes … ?</em>, <em>À quelle heure … ?</em> and <em>Combien coûte … ?</em></div>
+
+<h2>2. Negatives</h2>
+
+<p>Put <strong>ne</strong> before the verb and the second word after it. <strong>Ne</strong> becomes <strong>n'</strong> before a vowel.</p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>ne … pas</td><td>not</td></tr>
+    <tr><td>ne … jamais</td><td>never</td></tr>
+    <tr><td>ne … rien</td><td>nothing</td></tr>
+    <tr><td>ne … personne</td><td>nobody</td></tr>
+    <tr><td>ne … plus</td><td>no longer, no more</td></tr>
+    <tr><td>ne … que</td><td>only</td></tr>
+    <tr><td>ne … ni … ni</td><td>neither … nor</td></tr>
+</table>
+
+<ul>
+    <li>Je <strong>ne</strong> mange <strong>jamais</strong> de viande.</li>
+    <li><strong>Personne n'</strong>est venu. (Nobody came.)</li>
+    <li>In the perfect: Je <strong>n'ai rien</strong> fait. But: Je <strong>n'ai vu personne</strong>.</li>
+</ul>
+
+<h2>3. Him, her, it, them</h2>
+
+<table>
+    <tr><th></th><th>“him, it…” (direct)</th><th>“to him…” (indirect)</th><th>after a preposition</th></tr>
+    <tr><td>me</td><td>me</td><td>me</td><td>moi</td></tr>
+    <tr><td>you (tu)</td><td>te</td><td>te</td><td>toi</td></tr>
+    <tr><td>him, it / her, it</td><td>le / la</td><td>lui</td><td>lui / elle</td></tr>
+    <tr><td>us</td><td>nous</td><td>nous</td><td>nous</td></tr>
+    <tr><td>you (vous)</td><td>vous</td><td>vous</td><td>vous</td></tr>
+    <tr><td>them</td><td>les</td><td>leur</td><td>eux / elles</td></tr>
+</table>
+
+<p>These pronouns go <strong>before the verb</strong>.</p>
+
+<ul>
+    <li>Je <strong>le</strong> vois. (I see him.) Je <strong>lui</strong> parle. (I speak to him.)</li>
+    <li>Je vais <strong>la</strong> voir. (I am going to see her.)</li>
+    <li>Je <strong>l'</strong>ai acheté. (I bought it.)</li>
+    <li>Viens avec <strong>moi</strong>.</li>
+</ul>
+
+<div class="exam-tip">In translation, <em>Je l'aime</em> can mean “I love him”, “I love her” or “I love it”. Look at the sentence before to decide.</div>
+
+<h2>4. y and en (Higher)</h2>
+
+<ul>
+    <li><strong>y</strong> = there, to it: <em>Tu vas au parc ? Oui, j'<strong>y</strong> vais.</em></li>
+    <li><strong>en</strong> = of it, of them, some: <em>J'<strong>en</strong> ai deux.</em></li>
+</ul>
+
+<h2>5. Joining sentences: who, which, that, where</h2>
+
+<table>
+    <tr><th>Word</th><th>Followed by</th><th>Example</th></tr>
+    <tr><td><strong>qui</strong> (subject)</td><td>a verb</td><td>l'ami <strong>qui habite</strong> à Lyon</td></tr>
+    <tr><td><strong>que</strong> (object)</td><td>a person or thing</td><td>le film <strong>que j'aime</strong></td></tr>
+    <tr><td><strong>où</strong></td><td>a person or thing</td><td>la ville <strong>où je suis né</strong></td></tr>
+    <tr><td><strong>dont</strong> (Higher)</td><td>a person or thing</td><td>l'homme <strong>dont je parle</strong></td></tr>
+</table>
+
+<div class="definition">
+    One <em>qui</em> or <em>que</em> joins two short sentences into a longer one. <em>J'ai un frère. Il s'appelle Max.</em> → <em>J'ai un frère <strong>qui</strong> s'appelle Max.</em>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you ask five questions with five different question words?</li>
+    <li>Can you say something that you never do and something that you no longer do?</li>
+    <li>Can you join two sentences with <em>qui</em> and two with <em>que</em>?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.1 — Lifestyle and Wellbeing: Food and Health</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Lifestyle and Wellbeing: Food and Health</h1>
+<p class="spec-ref">Edexcel GCSE French (1FR1) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>What this topic covers</h2>
+
+<p>Talk about food, exercise, sleep and stress, and say what you do to stay healthy.</p>
+
+<div class="exam-tip">Learn a few words at a time. Cover the English, say it aloud, and check. The same words are in your flashcards.</div>
+
+<h2>1. Key words</h2>
+
+<h3>Food</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/af27bf3f4793.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>les légumes</strong></td><td>vegetables</td></tr>
+    <tr><td><strong>les fruits</strong></td><td>fruit</td></tr>
+    <tr><td><strong>la viande</strong></td><td>meat</td></tr>
+    <tr><td><strong>le pain</strong></td><td>bread</td></tr>
+    <tr><td><strong>le poisson</strong></td><td>fish</td></tr>
+</table>
+
+<h3>Meals</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/9a3cb33bf705.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>le petit-déjeuner</strong></td><td>breakfast</td></tr>
+    <tr><td><strong>le déjeuner</strong></td><td>lunch</td></tr>
+    <tr><td><strong>le dîner</strong></td><td>dinner</td></tr>
+    <tr><td><strong>la boisson</strong></td><td>drink</td></tr>
+    <tr><td><strong>le goûter</strong></td><td>snack</td></tr>
+</table>
+
+<h3>The body</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/ed8843c28511.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>la tête</strong></td><td>head</td></tr>
+    <tr><td><strong>le dos</strong></td><td>back</td></tr>
+    <tr><td><strong>la jambe</strong></td><td>leg</td></tr>
+    <tr><td><strong>le ventre</strong></td><td>stomach</td></tr>
+    <tr><td><strong>le cœur</strong></td><td>heart</td></tr>
+</table>
+
+<h3>Exercise</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/1d41780bdc23.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>courir</strong></td><td>to run</td></tr>
+    <tr><td><strong>nager</strong></td><td>to swim</td></tr>
+    <tr><td><strong>s'entraîner</strong></td><td>to train</td></tr>
+    <tr><td><strong>faire du vélo</strong></td><td>to ride a bike</td></tr>
+    <tr><td><strong>marcher</strong></td><td>to walk</td></tr>
+</table>
+
+<h3>Feeling ill</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/b8ce1919d091.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>malade</strong></td><td>ill</td></tr>
+    <tr><td><strong>fatigué</strong></td><td>tired</td></tr>
+    <tr><td><strong>un mal de tête</strong></td><td>headache</td></tr>
+    <tr><td><strong>le médecin</strong></td><td>doctor</td></tr>
+    <tr><td><strong>l'hôpital</strong></td><td>hospital</td></tr>
+</table>
+
+<h3>Habits</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/1c5be6997afd.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>dormir</strong></td><td>to sleep</td></tr>
+    <tr><td><strong>éviter</strong></td><td>to avoid</td></tr>
+    <tr><td><strong>fumer</strong></td><td>to smoke</td></tr>
+    <tr><td><strong>arrêter</strong></td><td>to give up (a habit)</td></tr>
+    <tr><td><strong>se détendre</strong></td><td>to relax</td></tr>
+</table>
+
+<h3>Describing food and health</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/086cff92b05a.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>sain</strong></td><td>healthy</td></tr>
+    <tr><td><strong>sucré</strong></td><td>sweet</td></tr>
+    <tr><td><strong>frais</strong></td><td>fresh</td></tr>
+    <tr><td><strong>dangereux</strong></td><td>dangerous</td></tr>
+    <tr><td><strong>fort</strong></td><td>strong</td></tr>
+</table>
+
+<h3>How often</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/fr/fa5b27da3254.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td><strong>tous les jours</strong></td><td>every day</td></tr>
+    <tr><td><strong>jamais</strong></td><td>never</td></tr>
+    <tr><td><strong>parfois</strong></td><td>sometimes</td></tr>
+    <tr><td><strong>deux fois par semaine</strong></td><td>twice a week</td></tr>
+    <tr><td><strong>souvent</strong></td><td>often</td></tr>
+</table>
+
+<h2>2. Useful sentences</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/fr/60863fd91bd4.mp3"></audio></p>
+
+<table>
+    <tr><th>French</th><th>English</th></tr>
+    <tr><td>Je bois de l'eau tous les jours.</td><td>I drink water every day.</td></tr>
+    <tr><td>J'ai mal à la tête.</td><td>I have a headache.</td></tr>
+    <tr><td>Il ne mange pas de viande.</td><td>He does not eat meat.</td></tr>
+    <tr><td>Nous faisons du vélo dans le parc.</td><td>We ride our bikes in the park.</td></tr>
+    <tr><td>Les fruits sont plus sains que le chocolat.</td><td>Fruit is healthier than chocolate.</td></tr>
+    <tr><td>Il faut bien dormir.</td><td>You must sleep well.</td></tr>
+    <tr><td>J'ai trop mangé hier.</td><td>I ate too much yesterday.</td></tr>
+    <tr><td>Je vais faire plus de sport.</td><td>I am going to do more sport.</td></tr>
+</table>
+
+<h2>3. Read and listen</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/c831351f3519.mp3"></audio></p>
+
+<div class="answer">
+    <p>Quand j'étais plus jeune, je mangeais trop de sucre et j'étais souvent malade. Il y a un an, j'ai décidé de changer mon mode de vie. Maintenant, je dors mieux et j'ai plus d'énergie. Si tu veux être en bonne santé, tu devrais bien manger et éviter le stress.</p>
+</div>
+
+<p><strong>In English:</strong> When I was younger, I ate too much sugar and I was often ill. A year ago I decided to change my lifestyle. Now I sleep better and I have more energy. If you want to be healthy, you should eat well and avoid stress.</p>
+
+<h2>4. Speaking: questions and answers</h2>
+
+<p>Try to answer first. Then compare your answer with the model.</p>
+
+<h3>Qu'est-ce que tu manges d'habitude ?</h3>
+
+<p><em>What do you usually eat?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/d0510bb2be22.mp3"></audio></p>
+
+<div class="answer">
+    <p>Le matin, je mange des céréales. À midi, je prends un sandwich et le soir, nous mangeons des pâtes ou du riz.</p>
+</div>
+
+<h3>Qu'est-ce que tu fais pour rester en forme ?</h3>
+
+<p><em>What do you do to stay healthy?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/39717ff4d358.mp3"></audio></p>
+
+<div class="answer">
+    <p>Je fais du vélo trois fois par semaine et j'essaie de dormir huit heures. Je ne fume pas parce que c'est dangereux.</p>
+</div>
+
+<h3>Quel sport as-tu fait la semaine dernière ?</h3>
+
+<p><em>What sport did you do last week?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/92bb3fce436b.mp3"></audio></p>
+
+<div class="answer">
+    <p>La semaine dernière, j'ai joué au foot avec mes amis et j'ai nagé à la piscine. C'était fatigant mais amusant.</p>
+</div>
+
+<h3>Qu'est-ce que tu vas changer pour vivre mieux à l'avenir ?</h3>
+
+<p><em>What will you change to live better in the future?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/fr/27ecde091901.mp3"></audio></p>
+
+<div class="answer">
+    <p>Je vais manger moins de sucre et je vais me coucher plus tôt parce que je suis souvent fatigué.</p>
+</div>
+
+<h2>5. Exam practice: writing</h2>
+
+<p><strong>Task.</strong> You are writing a blog about healthy living. Write 80 to 90 words.</p>
+
+<ul>
+    <li>what you eat and drink</li>
+    <li>a healthy activity that you did recently</li>
+    <li>how you will improve your lifestyle</li>
+</ul>
+
+<div class="answer">
+    <p>En général, je mange assez bien. Je prends toujours un petit-déjeuner et je mange des fruits à l'école. Cependant, j'adore les bonbons ! Je ne bois presque jamais de coca parce que c'est trop sucré. Le week-end dernier, j'ai fait une randonnée à la montagne avec mon club. Nous avons marché pendant quatre heures. C'était difficile, mais la vue était magnifique. À l'avenir, je vais dormir plus. Je vais éteindre mon portable à neuf heures et je vais lire un livre. Je voudrais aussi apprendre à cuisiner des plats sains pour ma famille.</p>
+</div>
+
+<div class="exam-tip">Notice how the answer covers each bullet, gives reasons and uses verbs in the past, the present and the future.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say ten key words without looking?</li>
+    <li>Can you give two opinions, each with a reason?</li>
+    <li>Can you say something about the past and something about the future?</li>
+    <li>Can you answer the four speaking questions?</li>
+</ul>
+
+</div>
+</body>
+</html>

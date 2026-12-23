@@ -167,7 +167,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
       `! Learn a few words at a time. Cover the English, say it aloud, and check. The same words are in your flashcards.`, '',
       '## Key words', '', ...words,
       '## Useful sentences', '', listen(short.map(s => s[1]).join(' '), 'Hear the sentences'), '', `| ${NAME} | English |`, ...short.map(([en, x]) => `| ${x} | ${en} |`), '',
-      '## Read and listen', '', listen(line('in2'), 'Hear this text'), '', `= ${line('in2')}`, '', `**In English:** ${english(T.in2)}`, '',
+      '## Read and listen', '', listen(line('in2'), 'Hear this text'), '', `> ${line('in2')}`, '', `**In English:** ${english(T.in2)}`, '',
       '## Speaking: questions and answers', '', 'Try to answer first. Then compare your answer with the model.', '',
       ...ask.flatMap(a => [`### ${a[lang][0]}`, `*${a.en}*`, '', listen(a[lang][1], 'Hear the answer'), '', `= ${a[lang][1]}`, '']),
       '## Exam practice: writing', '', `**Task.** ${english(T.w90)} Write ${M.w90[1]}.`, '', ...T.w90.rows.filter(r => r.startsWith('- ')), '', `= ${line('w90')}`, '',
@@ -228,7 +228,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
         const b = out[out.length - 1];
         if (r.startsWith('en ')) b.en = r.slice(3);
         else if (r.startsWith(`${lang} `)) b.text = r.slice(3);
-        else if (r.startsWith('- ')) b.bullets.push(`• ${r.slice(2)}`);
+        else if (r.startsWith('- ')) b.bullets.push(/^- \d/.test(r) ? r.slice(2) : `• ${r.slice(2)}`);
         else if (r.startsWith('* ')) b.open.push(r.slice(2).split(' | '));
         else if (!/^(fr|es|de) /.test(r)) throw new Error(`${key} ${name}: ${r}`);
       });

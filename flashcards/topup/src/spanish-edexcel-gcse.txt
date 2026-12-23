@@ -1,0 +1,903 @@
+deck: Spanish|Edexcel|gcse
+# Edexcel GCSE Spanish (1SP1).
+# Made by scripts/build-course.js from scripts/courses/spanish-edexcel-gcse/.
+
+## 1.1
+la madrastra ~~ stepmother
+el medio hermano ~~ half-brother
+el hijo único ~~ only child
+los abuelos ~~ grandparents
+el primo ~~ cousin (male)
+alto ~~ tall
+el pelo corto ~~ short hair
+el pelo rizado ~~ curly hair
+los ojos azules ~~ blue eyes
+las gafas ~~ glasses
+divertido ~~ funny
+amable ~~ kind
+trabajador ~~ hard-working
+honesto ~~ honest
+paciente ~~ patient
+perezoso ~~ lazy
+egoísta ~~ selfish
+celoso ~~ jealous
+molesto ~~ annoying
+tímido ~~ shy
+llevarse bien con ~~ to get on well with
+discutir ~~ to argue
+confiar en ~~ to trust
+ayudar ~~ to help
+compartir ~~ to share
+enamorarse ~~ to fall in love
+la boda ~~ wedding
+casado ~~ married
+separado ~~ separated
+soltero ~~ single
+la edad ~~ age
+el cumpleaños ~~ birthday
+el nombre ~~ first name
+la lengua ~~ language
+el país ~~ country
+la mejor amiga ~~ best friend (female)
+la amistad ~~ friendship
+el secreto ~~ secret
+reír ~~ to laugh
+conocer ~~ to know (a person)
+Say in Spanish: I am fifteen years old. ~~ Tengo quince años.
+Say in Spanish: She has long hair. ~~ Tiene el pelo largo.
+Say in Spanish: My father is kind. ~~ Mi padre es amable.
+Say in Spanish: I do not have a brother. ~~ No tengo hermanos.
+Say in Spanish: We live in a small house. ~~ Vivimos en una casa pequeña.
+Say in Spanish: My friends make me laugh. ~~ Mis amigos me hacen reír.
+Say in Spanish: I argued with my sister. ~~ Discutí con mi hermana.
+Say in Spanish: I would like to get married one day. ~~ Me gustaría casarme algún día.
+
+## 1.2
+la Navidad ~~ Christmas
+la Semana Santa ~~ Easter
+la Nochevieja ~~ New Year's Eve
+el día festivo ~~ public holiday
+el carnaval ~~ carnival
+celebrar ~~ to celebrate
+regalar ~~ to give a present
+decorar ~~ to decorate
+bailar ~~ to dance
+dar las gracias ~~ to thank
+el pastel ~~ cake
+la vela ~~ candle
+el invitado ~~ guest
+la tarjeta ~~ card
+la sorpresa ~~ surprise
+la calle ~~ street
+los fuegos artificiales ~~ fireworks
+el desfile ~~ procession
+la multitud ~~ crowd
+el disfraz ~~ costume
+la tradición ~~ tradition
+la cultura ~~ culture
+la religión ~~ religion
+la iglesia ~~ church
+la mezquita ~~ mosque
+el pollo ~~ chicken
+el queso ~~ cheese
+los caramelos ~~ sweets
+el helado ~~ ice cream
+probar ~~ to taste
+la primavera ~~ spring
+el verano ~~ summer
+el otoño ~~ autumn
+el invierno ~~ winter
+la nieve ~~ snow
+feliz ~~ happy
+orgulloso ~~ proud
+inolvidable ~~ unforgettable
+ruidoso ~~ noisy
+juntos ~~ together
+Say in Spanish: My birthday is in winter. ~~ Mi cumpleaños es en invierno.
+Say in Spanish: We decorate the house. ~~ Decoramos la casa.
+Say in Spanish: I gave my mother a present. ~~ Le regalé algo a mi madre.
+Say in Spanish: There are a lot of people in the street. ~~ Hay mucha gente en la calle.
+Say in Spanish: The party was too noisy. ~~ La fiesta fue demasiado ruidosa.
+Say in Spanish: We sing and dance together. ~~ Cantamos y bailamos juntos.
+Say in Spanish: I am going to invite my friends. ~~ Voy a invitar a mis amigos.
+Say in Spanish: This festival is very popular. ~~ Esta fiesta es muy popular.
+
+## 2.1
+las verduras ~~ vegetables
+la fruta ~~ fruit
+la carne ~~ meat
+el pan ~~ bread
+el pescado ~~ fish
+el desayuno ~~ breakfast
+la comida ~~ lunch
+la cena ~~ dinner
+la bebida ~~ drink
+la merienda ~~ snack
+la cabeza ~~ head
+la espalda ~~ back
+la pierna ~~ leg
+el estómago ~~ stomach
+el corazón ~~ heart
+correr ~~ to run
+nadar ~~ to swim
+entrenar ~~ to train
+montar en bici ~~ to ride a bike
+caminar ~~ to walk
+enfermo ~~ ill
+cansado ~~ tired
+un dolor de cabeza ~~ headache
+el médico ~~ doctor
+el hospital ~~ hospital
+dormir ~~ to sleep
+evitar ~~ to avoid
+fumar ~~ to smoke
+dejar ~~ to give up (a habit)
+relajarse ~~ to relax
+sano ~~ healthy
+dulce ~~ sweet
+fresco ~~ fresh
+peligroso ~~ dangerous
+fuerte ~~ strong
+todos los días ~~ every day
+nunca ~~ never
+a veces ~~ sometimes
+dos veces por semana ~~ twice a week
+a menudo ~~ often
+Say in Spanish: I drink water every day. ~~ Bebo agua todos los días.
+Say in Spanish: I have a headache. ~~ Me duele la cabeza.
+Say in Spanish: He does not eat meat. ~~ No come carne.
+Say in Spanish: We ride our bikes in the park. ~~ Montamos en bici en el parque.
+Say in Spanish: Fruit is healthier than chocolate. ~~ La fruta es más sana que el chocolate.
+Say in Spanish: You must sleep well. ~~ Hay que dormir bien.
+Say in Spanish: I ate too much yesterday. ~~ Ayer comí demasiado.
+Say in Spanish: I am going to do more sport. ~~ Voy a hacer más deporte.
+
+## 2.2
+la lectura ~~ reading
+el baile ~~ dancing
+los videojuegos ~~ video games
+el senderismo ~~ hiking
+la pesca ~~ fishing
+el equipo ~~ team
+el partido ~~ match
+la piscina ~~ swimming pool
+el jugador ~~ player (male)
+la competición ~~ competition
+salir ~~ to go out
+dar un paseo ~~ to go for a walk
+quedar con ~~ to meet up with
+divertirse ~~ to have fun
+invitar ~~ to invite
+la canción ~~ song
+el cantante ~~ singer (male)
+cantar ~~ to sing
+el grupo ~~ band
+tocar un instrumento ~~ to play an instrument
+la película ~~ film
+el programa ~~ programme
+las noticias ~~ the news
+los dibujos animados ~~ cartoon
+la pantalla ~~ screen
+emocionante ~~ exciting
+aburrido ~~ boring
+genial ~~ great
+entretenido ~~ entertaining
+relajante ~~ relaxing
+la ropa ~~ clothes
+gastar ~~ to spend (money)
+barato ~~ cheap
+caro ~~ expensive
+el regalo ~~ present
+el fin de semana ~~ at the weekend
+por la noche ~~ in the evening
+después de clase ~~ after school
+en verano ~~ in summer
+el tiempo libre ~~ free time
+Say in Spanish: I like listening to music. ~~ Me gusta escuchar música.
+Say in Spanish: He plays football every weekend. ~~ Juega al fútbol todos los fines de semana.
+Say in Spanish: We are going to the cinema. ~~ Vamos al cine.
+Say in Spanish: I prefer swimming to running. ~~ Prefiero nadar a correr.
+Say in Spanish: The match was exciting. ~~ El partido fue emocionante.
+Say in Spanish: I spend too much money. ~~ Gasto demasiado dinero.
+Say in Spanish: She played the piano last night. ~~ Ella tocó el piano anoche.
+Say in Spanish: Would you like to go out on Friday? ~~ ¿Te gustaría salir el viernes?
+
+## 3.1
+la casa ~~ house
+el piso ~~ flat
+la cocina ~~ kitchen
+el cuarto de baño ~~ bathroom
+el jardín ~~ garden
+la tienda ~~ shop
+el mercado ~~ market
+la biblioteca ~~ library
+el parque ~~ park
+el centro de la ciudad ~~ town centre
+la ciudad ~~ town
+el pueblo ~~ village
+el campo ~~ countryside
+el barrio ~~ neighbourhood
+el edificio ~~ building
+la basura ~~ rubbish
+el ruido ~~ noise
+el tráfico ~~ traffic
+la contaminación del aire ~~ air pollution
+la persona sin hogar ~~ homeless person
+el medio ambiente ~~ environment
+el cambio climático ~~ climate change
+la tierra ~~ earth
+el árbol ~~ tree
+el animal ~~ animal
+reciclar ~~ to recycle
+ahorrar ~~ to save (water)
+tirar ~~ to throw away
+reducir ~~ to reduce
+contaminar ~~ to pollute
+el plástico ~~ plastic
+el vidrio ~~ glass
+la botella ~~ bottle
+la energía ~~ energy
+la electricidad ~~ electricity
+limpio ~~ clean
+sucio ~~ dirty
+tranquilo ~~ quiet
+moderno ~~ modern
+industrial ~~ industrial
+Say in Spanish: There is a lot to do in my town. ~~ Hay mucho que hacer en mi ciudad.
+Say in Spanish: I live near the station. ~~ Vivo cerca de la estación.
+Say in Spanish: We must protect the planet. ~~ Hay que proteger el planeta.
+Say in Spanish: I recycle all my bottles. ~~ Reciclo todas mis botellas.
+Say in Spanish: My bedroom is bigger than the kitchen. ~~ Mi habitación es más grande que la cocina.
+Say in Spanish: There used to be a cinema here. ~~ Antes había un cine aquí.
+Say in Spanish: I would like to live by the sea. ~~ Me gustaría vivir en la costa.
+Say in Spanish: Yesterday we planted flowers. ~~ Ayer plantamos flores.
+
+## 4.1
+el móvil ~~ mobile phone
+el ordenador ~~ computer
+la pantalla ~~ screen
+la tableta ~~ tablet
+la consola ~~ game console
+internet ~~ internet
+las redes sociales ~~ social media
+la página web ~~ website
+la contraseña ~~ password
+en línea ~~ online
+descargar ~~ to download
+enviar ~~ to send
+compartir ~~ to share
+buscar ~~ to look for
+usar ~~ to use
+el correo electrónico ~~ email
+el mensaje ~~ message
+el vídeo ~~ video
+recibir ~~ to receive
+llamar ~~ to call
+el programa ~~ programme
+las noticias ~~ the news
+los dibujos animados ~~ cartoon
+el documental ~~ documentary
+el anuncio ~~ advert
+la película ~~ film
+la comedia ~~ comedy
+la película de terror ~~ horror film
+la historia ~~ story
+los efectos especiales ~~ special effects
+peligroso ~~ dangerous
+útil ~~ useful
+rápido ~~ fast
+la ventaja ~~ advantage
+la desventaja ~~ disadvantage
+proteger ~~ to protect
+borrar ~~ to delete
+el desconocido ~~ stranger
+adicto ~~ addicted
+el riesgo ~~ risk
+Say in Spanish: I forgot my password. ~~ Olvidé mi contraseña.
+Say in Spanish: My phone does not work. ~~ Mi móvil no funciona.
+Say in Spanish: I watch the news every evening. ~~ Veo las noticias todas las noches.
+Say in Spanish: The internet can be dangerous. ~~ Internet puede ser peligroso.
+Say in Spanish: I am going to watch a comedy. ~~ Voy a ver una comedia.
+Say in Spanish: She shared the video with me. ~~ Compartió el vídeo conmigo.
+Say in Spanish: There are too many adverts. ~~ Hay demasiados anuncios.
+Say in Spanish: You must protect your photos. ~~ Hay que proteger las fotos.
+
+## 4.2
+la celebridad ~~ celebrity
+la estrella ~~ star
+el actor ~~ actor
+la cantante ~~ singer (female)
+el deportista ~~ sportsman
+famoso ~~ famous
+rico ~~ rich
+con talento ~~ talented
+la vida privada ~~ private life
+el éxito ~~ success
+la revista ~~ magazine
+el periódico ~~ newspaper
+la entrevista ~~ interview
+el artículo ~~ article
+la foto ~~ photo
+admirar ~~ to admire
+seguir ~~ to follow
+reconocer ~~ to recognise
+encontrarse con ~~ to meet
+soñar ~~ to dream
+la influencia ~~ influence
+el modelo a seguir ~~ role model
+inspirar ~~ to inspire
+criticar ~~ to criticise
+apoyar ~~ to support
+el escenario ~~ stage
+el teatro ~~ theatre
+el papel ~~ role
+la serie ~~ series
+el premio ~~ prize
+la organización benéfica ~~ charity (organisation)
+la pobreza ~~ poverty
+dar ~~ to give (money)
+luchar contra ~~ to fight against
+recaudar dinero ~~ to raise money
+valiente ~~ brave
+arrogante ~~ arrogant
+modesto ~~ modest
+guapo ~~ beautiful
+creativo ~~ creative
+Say in Spanish: She is a famous singer. ~~ Es una cantante famosa.
+Say in Spanish: I admire her because she is brave. ~~ La admiro porque es valiente.
+Say in Spanish: He plays an important role in the film. ~~ Tiene un papel importante en la película.
+Say in Spanish: I do not follow celebrities. ~~ No sigo a los famosos.
+Say in Spanish: Money is not everything. ~~ El dinero no lo es todo.
+Say in Spanish: I met a football player last year. ~~ Conocí a un jugador de fútbol el año pasado.
+Say in Spanish: She gives money to a hospital. ~~ Da dinero a un hospital.
+Say in Spanish: I would not like to be famous. ~~ No me gustaría ser famoso.
+
+## 5.1
+las matemáticas ~~ maths
+la historia ~~ history
+las ciencias ~~ science
+el dibujo ~~ art
+los idiomas ~~ languages
+el profesor ~~ teacher (male)
+el alumno ~~ pupil (male)
+el director ~~ headteacher (male)
+la clase ~~ class
+el amigo ~~ friend (male)
+el uniforme ~~ uniform
+los deberes ~~ homework
+el recreo ~~ break
+la regla ~~ rule
+el horario ~~ timetable
+el examen ~~ exam
+la nota ~~ mark
+aprobar un examen ~~ to pass an exam
+suspender ~~ to fail
+repasar ~~ to revise
+aprender ~~ to learn
+escribir ~~ to write
+leer ~~ to read
+escuchar ~~ to listen
+entender ~~ to understand
+la enfermera ~~ nurse (female)
+el policía ~~ police officer (male)
+el ingeniero ~~ engineer (male)
+el abogado ~~ lawyer (male)
+el camarero ~~ waiter
+ganar dinero ~~ to earn money
+la empresa ~~ company
+el jefe ~~ boss (male)
+el trabajo a tiempo parcial ~~ part-time job
+el compañero de trabajo ~~ colleague (male)
+la universidad ~~ university
+la carrera ~~ career
+el sueño ~~ dream
+llegar a ser ~~ to become
+seguir estudiando ~~ to continue studying
+Say in Spanish: I like history. ~~ Me gusta la historia.
+Say in Spanish: School starts at nine o'clock. ~~ Las clases empiezan a las nueve.
+Say in Spanish: We have too much homework. ~~ Tenemos demasiados deberes.
+Say in Spanish: The uniform is ugly but practical. ~~ El uniforme es feo pero práctico.
+Say in Spanish: You must not use your phone. ~~ No se puede usar el móvil.
+Say in Spanish: My mother works in a hospital. ~~ Mi madre trabaja en un hospital.
+Say in Spanish: I passed my exam. ~~ Aprobé mi examen.
+Say in Spanish: I want to go to university. ~~ Quiero ir a la universidad.
+
+## 6.1
+las vacaciones ~~ holidays
+la playa ~~ beach
+el mar ~~ sea
+la montaña ~~ mountain
+en el extranjero ~~ abroad
+el avión ~~ plane
+el tren ~~ train
+el barco ~~ boat
+el coche ~~ car
+la estación ~~ station
+el hotel ~~ hotel
+el camping ~~ campsite
+la habitación ~~ room
+la llave ~~ key
+reservar ~~ to book
+el billete ~~ ticket
+la maleta ~~ suitcase
+el pasaporte ~~ passport
+la vuelta ~~ return journey
+el retraso ~~ delay
+hace sol ~~ it is sunny
+hace frío ~~ it is cold
+hace calor ~~ it is hot
+llueve ~~ it is raining
+el viento ~~ wind
+el castillo ~~ castle
+el museo ~~ museum
+visitar ~~ to visit
+el turista ~~ tourist
+el recuerdo ~~ souvenir
+la carta ~~ menu
+la cuenta ~~ bill
+el camarero ~~ waiter
+el plato ~~ dish
+pedir ~~ to order
+a la izquierda ~~ on the left
+a la derecha ~~ on the right
+todo recto ~~ straight on
+cerca ~~ near
+el mapa ~~ map
+Say in Spanish: I would like a room with a shower. ~~ Quisiera una habitación con ducha.
+Say in Spanish: The train is late. ~~ El tren lleva retraso.
+Say in Spanish: Where is the station, please? ~~ ¿Dónde está la estación, por favor?
+Say in Spanish: We spent two weeks in Spain. ~~ Pasamos dos semanas en España.
+Say in Spanish: The bill, please. ~~ La cuenta, por favor.
+Say in Spanish: I went to the beach every day. ~~ Fui a la playa todos los días.
+Say in Spanish: It was windy yesterday. ~~ Ayer hacía viento.
+Say in Spanish: I am going to travel by boat. ~~ Voy a viajar en barco.
+
+## G.1
+How do you say “the” in Spanish? ~~ el (masculine), la (feminine), los and las (plural)
+How do you say “a” and “some” in Spanish? ~~ un (masculine), una (feminine), unos and unas (plural)
+Which nouns are usually masculine and which are feminine? ~~ Most in -o are masculine. Most in -a, -ción and -dad are feminine.
+Name four common nouns that break the rule. ~~ la mano, el día, el problema, el mapa
+How do you make nouns plural? ~~ Vowel: add s. Consonant: add es. A final z becomes ces: lápiz → lápices
+What does a + el become? ~~ al: Voy al parque.
+What does de + el become? ~~ del: la puerta del colegio
+Where do most Spanish adjectives go? ~~ After the noun: un coche rojo
+Which common adjectives often go before the noun? ~~ bueno, malo, primero, tercero and grande (they become buen, mal, primer, tercer and gran)
+How do adjectives ending in -o change? ~~ -o, -a, -os, -as: alto, alta, altos, altas
+How do adjectives ending in -e or a consonant change? ~~ Only in the plural: verde → verdes, azul → azules
+How do you say “my” and “your” (tú)? ~~ mi / mis, tu / tus
+How do you say “his”, “her”, “their” and polite “your”? ~~ su (one thing), sus (more than one thing)
+How do you say “our”? ~~ nuestro, nuestra, nuestros, nuestras
+How do you say “this” and “these”? ~~ este, esta, estos, estas
+How do you say “that” and “those”? ~~ ese, esa, esos, esas (aquel, aquella … for further away)
+How do you compare two things? ~~ más … que (more), menos … que (less), tan … como (as)
+How do you say “the most …”? ~~ el / la / los / las … más: la ciudad más grande
+What are the irregular comparatives? ~~ mejor (better), peor (worse), mayor (older), menor (younger)
+What is the difference between muy and mucho? ~~ muy = very (muy alto); mucho/a/os/as = a lot of (muchos amigos)
+Say in Spanish: The house is white. ~~ La casa es blanca.
+Say in Spanish: My brother is small. ~~ Mi hermano es pequeño.
+Say in Spanish: I have a red bag. ~~ Tengo un bolso rojo.
+Say in Spanish: The girls are tall. ~~ Las chicas son altas.
+Say in Spanish: We have two cats. ~~ Tenemos dos gatos.
+Say in Spanish: Her father is nice. ~~ Su padre es simpático.
+Say in Spanish: This book is interesting. ~~ Este libro es interesante.
+Say in Spanish: I eat bread and cheese. ~~ Como pan y queso.
+Say in Spanish: My friend Sara is very sporty. ~~ Mi amiga Sara es muy deportista.
+Say in Spanish: It is a beautiful day. ~~ Es un día precioso.
+Say in Spanish: He has long hair. ~~ Tiene el pelo largo.
+Say in Spanish: There are some good shops. ~~ Hay unas tiendas buenas.
+Say in Spanish: I do not have a sister. ~~ No tengo hermana.
+Say in Spanish: Their car is new. ~~ Su coche es nuevo.
+Say in Spanish: She is more serious than me. ~~ Es más seria que yo.
+Say in Spanish: The film is less funny than the book. ~~ La película es menos divertida que el libro.
+Say in Spanish: I am going to the market. ~~ Voy al mercado.
+Say in Spanish: I have many friends. ~~ Tengo muchos amigos.
+Say in Spanish: This student (girl) is intelligent. ~~ Esta alumna es inteligente.
+Say in Spanish: The water is cold. ~~ El agua está fría.
+Say in Spanish: It is the biggest town in the region. ~~ Es la ciudad más grande de la región.
+Say in Spanish: Your shoes are dirty. ~~ Tus zapatos están sucios.
+Say in Spanish: I have too much homework. ~~ Tengo demasiados deberes.
+Say in Spanish: All my friends are here. ~~ Todos mis amigos están aquí.
+Say in Spanish: He plays better than his brother. ~~ Juega mejor que su hermano.
+Say in Spanish: My grandmother lives in an old house. ~~ Mi abuela vive en una casa antigua.
+Say in Spanish: These exercises are easy. ~~ Estos ejercicios son fáciles.
+Say in Spanish: Our teacher is as strict as my mother. ~~ Nuestro profesor es tan estricto como mi madre.
+
+## G.2
+What are the present endings of -ar verbs? ~~ -o, -as, -a, -amos, -áis, -an
+What are the present endings of -er verbs? ~~ -o, -es, -e, -emos, -éis, -en
+What are the present endings of -ir verbs? ~~ -o, -es, -e, -imos, -ís, -en
+Say the present of ser. ~~ soy, eres, es, somos, sois, son
+Say the present of estar. ~~ estoy, estás, está, estamos, estáis, están
+Say the present of tener. ~~ tengo, tienes, tiene, tenemos, tenéis, tienen
+Say the present of ir. ~~ voy, vas, va, vamos, vais, van
+Say the present of hacer. ~~ hago, haces, hace, hacemos, hacéis, hacen
+Say the present of poder. ~~ puedo, puedes, puede, podemos, podéis, pueden
+Say the present of querer. ~~ quiero, quieres, quiere, queremos, queréis, quieren
+When do you use ser? ~~ What something is like, jobs, nationality, time: Soy inglés. Es alto.
+When do you use estar? ~~ Place and how someone feels now: Estoy en casa. Estoy cansado.
+Which verbs have an irregular yo form in -go? ~~ tengo, hago, salgo, pongo, vengo, digo
+What is a stem-changing verb? ~~ The vowel changes, but not with nosotros or vosotros: juego, jugamos
+How does gustar work? ~~ me/te/le/nos/os/les + gusta (one thing or a verb) or gustan (more than one)
+What are the reflexive pronouns? ~~ me, te, se, nos, os, se: me ducho, se ducha
+How do you say “I have to” and “one must”? ~~ tengo que + infinitive; hay que + infinitive
+How do you say “have been doing” with desde hace? ~~ Present tense + desde hace: vivo aquí desde hace diez años
+How do you say “have just done”? ~~ acabar de + infinitive: acabo de comer
+How do you say what is happening right now? ~~ estar + -ando or -iendo: estoy hablando, estoy comiendo
+Say in Spanish: I speak Spanish. ~~ Hablo español.
+Say in Spanish: We live in London. ~~ Vivimos en Londres.
+Say in Spanish: She is very tired. ~~ Está muy cansada.
+Say in Spanish: They play football. ~~ Juegan al fútbol.
+Say in Spanish: I have two brothers. ~~ Tengo dos hermanos.
+Say in Spanish: He goes to school by bus. ~~ Va al instituto en autobús.
+Say in Spanish: We do our homework. ~~ Hacemos los deberes.
+Say in Spanish: You eat too much sugar. ~~ Comes demasiado azúcar.
+Say in Spanish: I get up at seven o'clock. ~~ Me levanto a las siete.
+Say in Spanish: My friends are called Tom and Inés. ~~ Mis amigos se llaman Tom e Inés.
+Say in Spanish: She wants to be a doctor. ~~ Quiere ser médica.
+Say in Spanish: I can come tomorrow. ~~ Puedo venir mañana.
+Say in Spanish: You have to work hard. ~~ Tienes que trabajar mucho.
+Say in Spanish: Lessons finish at three o'clock. ~~ Las clases terminan a las tres.
+Say in Spanish: I like this song. ~~ Me gusta esta canción.
+Say in Spanish: They drink coffee. ~~ Beben café.
+Say in Spanish: I read a lot of books. ~~ Leo muchos libros.
+Say in Spanish: Do you know the answer? ~~ ¿Sabes la respuesta?
+Say in Spanish: She is thirsty. ~~ Tiene sed.
+Say in Spanish: It is hot today. ~~ Hoy hace calor.
+Say in Spanish: I have lived here for ten years. ~~ Vivo aquí desde hace diez años.
+Say in Spanish: He has just left. ~~ Acaba de salir.
+Say in Spanish: We often go to the cinema. ~~ Vamos a menudo al cine.
+Say in Spanish: My parents take the train. ~~ Mis padres cogen el tren.
+Say in Spanish: I hate getting up early. ~~ Odio levantarme temprano.
+Say in Spanish: She writes to her grandfather. ~~ Escribe a su abuelo.
+Say in Spanish: They come from Peru. ~~ Son de Perú.
+Say in Spanish: You need to sleep. ~~ Necesitas dormir.
+
+## G.3
+When do you use the preterite? ~~ For a completed action in the past: Ayer comí pizza.
+When do you use the imperfect? ~~ For descriptions, habits (“used to”) and actions in progress (“was doing”)
+What are the preterite endings of -ar verbs? ~~ -é, -aste, -ó, -amos, -asteis, -aron
+What are the preterite endings of -er and -ir verbs? ~~ -í, -iste, -ió, -imos, -isteis, -ieron
+Say the preterite of ir and ser. ~~ fui, fuiste, fue, fuimos, fuisteis, fueron (the same for both)
+Say the preterite of hacer. ~~ hice, hiciste, hizo, hicimos, hicisteis, hicieron
+Say the preterite of tener. ~~ tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron
+What are the yo forms of estar, poder and poner in the preterite? ~~ estuve, pude, puse
+What are the yo forms of ver, dar and decir in the preterite? ~~ vi, di, dije
+Which spelling changes happen in the yo preterite? ~~ jugar → jugué, sacar → saqué, empezar → empecé
+What are the imperfect endings of -ar verbs? ~~ -aba, -abas, -aba, -ábamos, -abais, -aban
+What are the imperfect endings of -er and -ir verbs? ~~ -ía, -ías, -ía, -íamos, -íais, -ían
+Which three verbs are irregular in the imperfect? ~~ ser (era), ir (iba), ver (veía)
+How do you form the perfect tense (“have done”)? ~~ he, has, ha, hemos, habéis, han + past participle
+How do you form regular past participles? ~~ -ar → -ado, -er and -ir → -ido
+Name five irregular past participles. ~~ hecho, visto, escrito, dicho, puesto (also abierto, roto, vuelto)
+How do you say “ago”? ~~ hace + time: hace dos años
+How do you say “it was” in an opinion? ~~ fue for one event (fue genial); era for a description (era grande)
+What is the pluperfect? ~~ “had done”: había, habías, había … + past participle: había terminado
+How do you say “after doing” something? ~~ después de + infinitive: después de comer
+Say in Spanish: I watched a film yesterday. ~~ Ayer vi una película.
+Say in Spanish: She went to France. ~~ Fue a Francia.
+Say in Spanish: We ate in a restaurant. ~~ Comimos en un restaurante.
+Say in Spanish: It was very interesting. ~~ Fue muy interesante.
+Say in Spanish: He bought a new phone. ~~ Compró un móvil nuevo.
+Say in Spanish: There were many people. ~~ Había mucha gente.
+Say in Spanish: I did my homework. ~~ Hice los deberes.
+Say in Spanish: They arrived at ten o'clock. ~~ Llegaron a las diez.
+Say in Spanish: I did not see your brother. ~~ No vi a tu hermano.
+Say in Spanish: Last week I read a good book. ~~ La semana pasada leí un buen libro.
+Say in Spanish: The weather was bad. ~~ Hacía mal tiempo.
+Say in Spanish: My mother worked in a bank. (used to) ~~ Mi madre trabajaba en un banco.
+Say in Spanish: We took the train. ~~ Cogimos el tren.
+Say in Spanish: She got up late. ~~ Se levantó tarde.
+Say in Spanish: I was tired but happy. ~~ Estaba cansado pero contento.
+Say in Spanish: He wrote a letter to his friend. ~~ Escribió una carta a su amigo.
+Say in Spanish: Two years ago I visited Spain. ~~ Hace dos años visité España.
+Say in Spanish: When I was little, I had a dog. ~~ Cuando era pequeño, tenía un perro.
+Say in Spanish: They used to live in a village. ~~ Vivían en un pueblo.
+Say in Spanish: I lost my keys this morning. ~~ He perdido mis llaves esta mañana.
+Say in Spanish: My sister was born in winter. ~~ Mi hermana nació en invierno.
+Say in Spanish: We stayed at home because it was raining. ~~ Nos quedamos en casa porque llovía.
+Say in Spanish: Have you received my message? ~~ ¿Has recibido mi mensaje?
+Say in Spanish: I had to work on Saturday. ~~ Tuve que trabajar el sábado.
+Say in Spanish: She was listening to music when I arrived. ~~ Escuchaba música cuando llegué.
+Say in Spanish: I had forgotten my bag. ~~ Había olvidado mi bolso.
+Say in Spanish: He fell off his bike. ~~ Se cayó de la bici.
+Say in Spanish: After eating, we danced. ~~ Después de comer, bailamos.
+
+## G.4
+How do you say “going to do” something? ~~ ir in the present + a + infinitive: voy a jugar
+How do you make “going to” negative? ~~ Put no in front of ir: no voy a venir
+How do you form the simple future? ~~ infinitive + -é, -ás, -á, -emos, -éis, -án: hablaré
+How do you form the conditional (“would”)? ~~ infinitive + -ía, -ías, -ía, -íamos, -íais, -ían: hablaría
+What is the future stem of tener? ~~ tendr-: tendré
+What is the future stem of hacer? ~~ har-: haré
+What is the future stem of poder? ~~ podr-: podré
+What is the future stem of venir? ~~ vendr-: vendré
+What is the future stem of salir? ~~ saldr-: saldré
+What is the future stem of poner? ~~ pondr-: pondré
+What is the future stem of decir? ~~ dir-: diré
+What is the future stem of querer? ~~ querr-: querré
+What is the future of hay? ~~ habrá (there will be); habría (there would be)
+Name four ways to talk about plans without the future tense. ~~ me gustaría, quiero, espero, tengo la intención de (+ infinitive)
+Which tenses go in a likely “if” sentence? ~~ si + present, then future: Si tengo tiempo, iré.
+Which phrases start an imaginary “if” sentence? ~~ si fuera (if I were), si tuviera (if I had), si pudiera (if I could), then the conditional
+What follows cuando when you mean the future? ~~ The present subjunctive: cuando sea mayor (when I am older)
+How do you say “you should”? ~~ deberías + infinitive
+What happens after querer que and es importante que? ~~ The verb goes into the subjunctive: quiero que vengas
+Name four time phrases for the future. ~~ mañana, la semana que viene, el año próximo, en el futuro
+Say in Spanish: I am going to buy a bike. ~~ Voy a comprar una bici.
+Say in Spanish: We are going to visit Madrid. ~~ Vamos a visitar Madrid.
+Say in Spanish: She is going to be late. ~~ Va a llegar tarde.
+Say in Spanish: I would like a coffee. ~~ Me gustaría un café.
+Say in Spanish: They are going to play tennis tomorrow. ~~ Van a jugar al tenis mañana.
+Say in Spanish: What are you going to do? ~~ ¿Qué vas a hacer?
+Say in Spanish: I am not going to eat meat. ~~ No voy a comer carne.
+Say in Spanish: He would like to work in a hospital. ~~ Le gustaría trabajar en un hospital.
+Say in Spanish: It is going to rain this evening. ~~ Va a llover esta tarde.
+Say in Spanish: Next year I will study maths. ~~ El año que viene estudiaré matemáticas.
+Say in Spanish: I will be happy. ~~ Seré feliz.
+Say in Spanish: You will have a lot of work. ~~ Tendrás mucho trabajo.
+Say in Spanish: We will go to the beach. ~~ Iremos a la playa.
+Say in Spanish: It will be hot. ~~ Hará calor.
+Say in Spanish: I want to travel. ~~ Quiero viajar.
+Say in Spanish: My ideal house would be big. ~~ Mi casa ideal sería grande.
+Say in Spanish: There would be a garden. ~~ Habría un jardín.
+Say in Spanish: We could go to the cinema. ~~ Podríamos ir al cine.
+Say in Spanish: You should sleep more. ~~ Deberías dormir más.
+Say in Spanish: I hope to go to university. ~~ Espero ir a la universidad.
+Say in Spanish: She intends to learn French. ~~ Tiene la intención de aprender francés.
+Say in Spanish: One day he will be famous. ~~ Un día será famoso.
+Say in Spanish: They will come next week. ~~ Vendrán la semana que viene.
+Say in Spanish: I will see my cousins this summer. ~~ Veré a mis primos este verano.
+Say in Spanish: If I have enough money, I will buy a car. ~~ Si tengo bastante dinero, compraré un coche.
+Say in Spanish: If I were rich, I would help my family. ~~ Si fuera rico, ayudaría a mi familia.
+Say in Spanish: When I am older, I will live in Chile. ~~ Cuando sea mayor, viviré en Chile.
+Say in Spanish: It would be better to wait. ~~ Sería mejor esperar.
+
+## G.5
+How do you ask a yes or no question in Spanish? ~~ Put ¿ … ? round the sentence and raise your voice: ¿Vives aquí?
+What do all question words have in writing? ~~ An accent: qué, quién, dónde, cuándo, cómo, cuánto, cuál
+What is the difference between ¿por qué? and porque? ~~ ¿por qué? = why; porque = because
+What are the four forms of cuánto? ~~ cuánto, cuánta (how much), cuántos, cuántas (how many)
+When do you use ¿cuál es …? ~~ For “what is …?” when you choose or name something: ¿Cuál es tu asignatura preferida?
+Where does “no” go in a negative sentence? ~~ In front of the verb: No tengo dinero.
+What do nunca, nada and nadie mean? ~~ never, nothing, nobody
+How do you use nunca, nada and nadie after the verb? ~~ Put no before the verb: No como nada.
+How do you say “neither … nor”? ~~ ni … ni: No me gusta ni el té ni el café.
+What does ninguno mean and how does it change? ~~ no, not any: ningún libro, ninguna casa
+What are the direct object pronouns? ~~ me, te, lo / la, nos, os, los / las
+What are the indirect object pronouns (“to me”, “to him”)? ~~ me, te, le, nos, os, les
+Where do object pronouns go? ~~ before the verb: lo compro; or joined to an infinitive: voy a comprarlo
+What happens to le or les before lo, la, los, las? ~~ It changes to se: Se lo doy.
+Which pronouns go after para, sin and de? ~~ mí, ti, él, ella, nosotros, vosotros, ellos, ellas
+How do you say “with me” and “with you”? ~~ conmigo, contigo
+What does que mean in the middle of a sentence? ~~ who, which or that: la chica que canta
+How do you say “where” in the middle of a sentence? ~~ donde (no accent): la ciudad donde vivo
+How do you say “what” meaning “the thing that”? ~~ lo que: Lo que me gusta es el mar.
+What is the difference between algo, alguien and alguno? ~~ algo = something, alguien = someone, alguno = some, any
+Say in Spanish: Where do you live? ~~ ¿Dónde vives?
+Say in Spanish: I do not like fish. ~~ No me gusta el pescado.
+Say in Spanish: What time does the film start? ~~ ¿A qué hora empieza la película?
+Say in Spanish: He never does his homework. ~~ Nunca hace los deberes.
+Say in Spanish: Who is your best friend? ~~ ¿Quién es tu mejor amigo?
+Say in Spanish: Do you want to come with me? ~~ ¿Quieres venir conmigo?
+Say in Spanish: Why are you sad? ~~ ¿Por qué estás triste?
+Say in Spanish: I do not understand anything. ~~ No entiendo nada.
+Say in Spanish: How much does it cost? ~~ ¿Cuánto cuesta?
+Say in Spanish: I love her. ~~ La quiero.
+Say in Spanish: We see them every day. ~~ Los vemos todos los días.
+Say in Spanish: She sends me messages. ~~ Me envía mensajes.
+Say in Spanish: I speak to him in English. ~~ Le hablo en inglés.
+Say in Spanish: Nobody knows the answer. ~~ Nadie sabe la respuesta.
+Say in Spanish: They no longer live here. ~~ Ya no viven aquí.
+Say in Spanish: There is something in the bag. ~~ Hay algo en la bolsa.
+Say in Spanish: How many books do you have? ~~ ¿Cuántos libros tienes?
+Say in Spanish: I have the tickets, but I cannot find them now. ~~ Tengo las entradas, pero no las encuentro ahora.
+Say in Spanish: It is a sport that I love. ~~ Es un deporte que me encanta.
+Say in Spanish: I have a friend who lives in Madrid. ~~ Tengo un amigo que vive en Madrid.
+Say in Spanish: It is the town where I was born. ~~ Es la ciudad donde nací.
+Say in Spanish: She is waiting for us. ~~ Ella nos espera.
+Say in Spanish: I did not see him. ~~ No lo vi.
+Say in Spanish: We are going to visit them. ~~ Vamos a visitarlos.
+Say in Spanish: I only have ten euros. ~~ Solo tengo diez euros.
+Say in Spanish: I like neither tea nor coffee. ~~ No me gusta ni el té ni el café.
+Say in Spanish: What did you do yesterday? ~~ ¿Qué hiciste ayer?
+Say in Spanish: I have not told them anything. ~~ No les he dicho nada.
+
+## E.1
+What should you do in the 5 minutes of reading time? ~~ Read every question, underline key words and predict the words you might hear.
+How many times is each listening recording played? ~~ Three times
+How many times is each dictation sentence read? ~~ Three times: all of it, then in short parts, then all of it again.
+What should you do during the first reading of a dictation sentence? ~~ Listen for the meaning. Do not write every word yet.
+What should you do in the last reading of a dictation sentence? ~~ Check each word, its ending and any accents.
+Why do speakers in listening exams change their minds? ~~ To test that you wait for the whole answer. Listen for “but”, “however” and “in the end”.
+Name three time clues to listen for. ~~ Yesterday, now and tomorrow words, plus the verb endings.
+What do you do if you miss an answer? ~~ Leave a gap, move on, and fill it in the next time you hear it.
+Should you ever leave a multiple-choice question blank? ~~ No. A guess might be right and you do not lose marks.
+In which language do you answer the comprehension questions? ~~ English. Only the dictation is in Spanish.
+How should you practise dictation at home? ~~ Listen to a short sentence, write it, check it against the text, then say the hard words aloud.
+What is a distractor? ~~ A detail that you hear which is not the answer, put there to test careful listening.
+Which letter is always silent in Spanish? ~~ h: hola, hermano
+How do “b” and “v” sound in Spanish? ~~ The same: vaca and baca sound alike, so learn the spelling.
+How does “ll” sound? ~~ Like an English “y”: llamar, calle
+How does “j” sound? ~~ A strong “h” from the throat: jugar, trabajo
+How do “ge” and “gi” sound? ~~ Like the Spanish j: gente, gimnasio
+How does “ñ” sound? ~~ Like “ny” in canyon: España, mañana
+What does “qu” sound like? ~~ Like “k”: queso, quiero
+What does an accent on a vowel tell you? ~~ That part of the word is said more strongly: jugó, está, inglés
+Say in Spanish: My sister is very funny. ~~ Mi hermana es muy divertida.
+Say in Spanish: We have a big garden. ~~ Tenemos un jardín grande.
+Say in Spanish: I often go to the cinema. ~~ Voy al cine a menudo.
+Say in Spanish: There are many shops here. ~~ Hay muchas tiendas aquí.
+Say in Spanish: Yesterday it was very hot. ~~ Ayer hizo mucho calor.
+Say in Spanish: Last year I visited a museum in the city. ~~ El año pasado visité un museo en la ciudad.
+Say in Spanish: You must drink more water every day. ~~ Hay que beber más agua todos los días.
+Say in Spanish: My friends will arrive at eight o'clock. ~~ Mis amigos van a llegar a las ocho.
+Say in Spanish: The teacher speaks too quickly. ~~ El profesor habla demasiado rápido.
+Say in Spanish: I hate working at the weekend. ~~ Odio trabajar los fines de semana.
+Say in Spanish: His brother lives in the country. ~~ Su hermano vive en el campo.
+Say in Spanish: The food was cheap and good. ~~ La comida era barata y buena.
+Say in Spanish: Young people spend too much time online. ~~ Los jóvenes pasan demasiado tiempo en línea.
+Say in Spanish: In my opinion, music is important. ~~ En mi opinión, la música es importante.
+Say in Spanish: We could protect the environment better. ~~ Podríamos proteger mejor el medio ambiente.
+Say in Spanish: If it is sunny, we will go to the beach. ~~ Si hace sol, iremos a la playa.
+Say in Spanish: My mother works in an office. ~~ Mi madre trabaja en una oficina.
+Say in Spanish: I do not have any money. ~~ No tengo dinero.
+Say in Spanish: The bus arrives in five minutes. ~~ El autobús llega en cinco minutos.
+Say in Spanish: Our house is quite old. ~~ Nuestra casa es bastante vieja.
+Say in Spanish: She wants to become a doctor. ~~ Ella quiere ser médica.
+Say in Spanish: They have already eaten breakfast. ~~ Ya han desayunado.
+Say in Spanish: My favourite day is Friday. ~~ Mi día favorito es el viernes.
+Say in Spanish: I was tired after the match. ~~ Estaba cansado después del partido.
+Say in Spanish: The streets are cleaner than before. ~~ Las calles están más limpias que antes.
+Say in Spanish: Nobody understood the question. ~~ Nadie entendió la pregunta.
+Say in Spanish: When I was little, I liked drawing. ~~ Cuando era pequeño, me gustaba dibujar.
+Say in Spanish: The girl who sings well is my cousin. ~~ La chica que canta bien es mi prima.
+
+## E.2
+What are the parts of the speaking test? ~~ Read aloud with two questions, role play, and picture task with questions and conversation
+How long is the speaking test? ~~ 7 to 9 minutes at Foundation, 10 to 12 minutes at Higher
+How should you use the preparation time? ~~ Role play answers first, then notes for the photos, then the sounds in the reading text.
+What makes a good role play answer? ~~ One clear sentence with a verb that does exactly what the task says.
+How many questions do you ask in the role play? ~~ One at Foundation and two at Higher
+What order works well for describing a photo? ~~ Who, where, what they are doing, what they look like, your opinion
+What is the PEEL idea for conversation answers? ~~ Make a point, explain it with a reason, give an example, then link to a past or future plan.
+What should you do before you read aloud? ~~ Find the hard words, the silent letters and the places to pause.
+How can you practise speaking alone? ~~ Record yourself on your phone, listen back, and compare with a model answer.
+Which three time frames should a Higher conversation include? ~~ Past, present and future
+What should you do if your mind goes blank? ~~ Use a thinking phrase, then say something simple that you do know.
+What does the teacher do if you do not understand? ~~ They can repeat the question if you ask in Spanish, but they cannot translate it.
+Say “Can you repeat, please?” in Spanish. ~~ ¿Puede repetir, por favor?
+Say “In the photo there is …” in Spanish. ~~ En la foto hay …
+Say “In the foreground” and “in the background” in Spanish. ~~ En primer plano; al fondo
+Say “They look happy” in Spanish. ~~ Parecen contentos.
+Say “Personally, I think that …” in Spanish. ~~ Personalmente, creo que …
+Say “It depends” in Spanish. ~~ Depende.
+Say “That is a good question” in Spanish. ~~ Es una buena pregunta.
+Say “On the other hand” in Spanish. ~~ Por otro lado
+Say in Spanish: In the photo I can see two girls. ~~ En la foto veo a dos chicas.
+Say in Spanish: They are in a park. ~~ Están en un parque.
+Say in Spanish: On the left there is a man. ~~ A la izquierda hay un hombre.
+Say in Spanish: On the right there is a table. ~~ A la derecha hay una mesa.
+Say in Spanish: The woman is wearing a black coat. ~~ La mujer lleva un abrigo negro.
+Say in Spanish: He is talking on the phone. ~~ Está hablando por teléfono.
+Say in Spanish: The weather is good. ~~ Hace buen tiempo.
+Say in Spanish: I think they are friends. ~~ Creo que son amigos.
+Say in Spanish: It is perhaps summer. ~~ Quizás es verano.
+Say in Spanish: What time does it start? ~~ ¿A qué hora empieza?
+Say in Spanish: How much does it cost? ~~ ¿Cuánto cuesta?
+Say in Spanish: Is there a café near here? ~~ ¿Hay una cafetería cerca de aquí?
+Say in Spanish: What do you do at the weekend? ~~ ¿Qué haces los fines de semana?
+Say in Spanish: Do you like sport? ~~ ¿Te gusta el deporte?
+Say in Spanish: I would like two tickets. ~~ Quisiera dos entradas.
+Say in Spanish: I am looking for the station. ~~ Busco la estación.
+Say in Spanish: I have been here for two days. ~~ Estoy aquí desde hace dos días.
+Say in Spanish: I have a problem with my room. ~~ Tengo un problema con mi habitación.
+Say in Spanish: I agree with you. ~~ Estoy de acuerdo contigo.
+Say in Spanish: I do not know, but I think so. ~~ No lo sé, pero creo que sí.
+Say in Spanish: I like it because it is relaxing. ~~ Me gusta porque es relajante.
+Say in Spanish: For example, last week I went swimming. ~~ Por ejemplo, la semana pasada hice natación.
+Say in Spanish: When I was younger, I played with my brother. ~~ Cuando era más joven, jugaba con mi hermano.
+Say in Spanish: In the future I would like to live abroad. ~~ En el futuro me gustaría vivir en el extranjero.
+Say in Spanish: It is better than before. ~~ Es mejor que antes.
+Say in Spanish: The advantage is that it is free. ~~ La ventaja es que es gratis.
+Say in Spanish: The problem is that it is dangerous. ~~ El problema es que es peligroso.
+Say in Spanish: What do you think of it? ~~ ¿Qué piensas?
+
+## E.3
+What are the two sections of the reading paper? ~~ Questions in English on Spanish texts (40 marks) and a translation into English (10 marks)
+How long is the reading paper? ~~ 45 minutes at Foundation, 1 hour at Higher
+What should you do before you read a text? ~~ Read the title and the questions, so that you know what to look for.
+What does “work out from context” mean? ~~ Use the words around a new word to guess its meaning.
+Why should you answer in full detail? ~~ “His old blue car” may need both details to get the mark.
+Can you give two answers to be safe? ~~ No. If one is wrong, you can lose the mark.
+Name five ways to work out a new word. ~~ Like English, part of a word you know, the topic, the sentence, and the type of word (noun, verb, adjective)
+What do you check in each sentence of a translation? ~~ Who, tense, what, and all the small words
+How should a translation sound? ~~ Like normal English, not like a word-by-word copy.
+What should you do with a set phrase? ~~ Learn its meaning as a whole. Do not translate each word.
+How long should you spend on the translation? ~~ About 10 to 15 minutes, with time to read it again
+What should you never leave in the reading paper? ~~ A blank. A sensible guess can get a mark.
+What does “acabar de” + infinitive mean in Spanish? ~~ to have just done: acabo de comer (I have just eaten)
+What does “soler” + infinitive mean? ~~ usually: suelo leer (I usually read)
+What does “desde hace” + present tense mean? ~~ has been doing for
+What do “tener que” and “tener ganas de” mean? ~~ to have to, and to feel like
+What does “lo que” mean? ~~ what, the thing that: lo que me gusta (what I like)
+What does “volver a” + infinitive mean? ~~ to do again: volví a leerlo (I read it again)
+What does “se trata de” mean? ~~ it is about
+What do “en seguida” and “de repente” mean? ~~ straight away, and suddenly
+Say in Spanish: unfortunately ~~ desafortunadamente
+Say in Spanish: luckily ~~ por suerte
+Say in Spanish: however ~~ sin embargo
+Say in Spanish: therefore, so ~~ por lo tanto
+Say in Spanish: although ~~ aunque
+Say in Spanish: thanks to ~~ gracias a
+Say in Spanish: because of ~~ a causa de
+Say in Spanish: in spite of ~~ a pesar de
+Say in Spanish: according to ~~ según
+Say in Spanish: instead of ~~ en vez de
+Say in Spanish: almost ~~ casi
+Say in Spanish: especially ~~ sobre todo
+Say in Spanish: already ~~ ya
+Say in Spanish: still ~~ todavía
+Say in Spanish: suddenly ~~ de repente
+Say in Spanish: at the same time ~~ al mismo tiempo
+Say in Spanish: at least ~~ al menos
+Say in Spanish: too much, too many ~~ demasiado
+Say in Spanish: enough ~~ bastante, suficiente
+Say in Spanish: each, every ~~ cada
+Say in Spanish: the same ~~ el mismo
+Say in Spanish: both ~~ los dos
+Say in Spanish: nowadays ~~ hoy en día
+Say in Spanish: half ~~ la mitad
+Say in Spanish: most people ~~ la mayoría de la gente
+Say in Spanish: everyone ~~ todo el mundo
+Say in Spanish: everywhere ~~ en todas partes
+Say in Spanish: to succeed in ~~ lograr
+
+## E.4
+What are the Foundation writing tasks? ~~ A picture (four sentences), 40 to 50 words, 80 to 90 words, and a translation
+What are the Higher writing tasks? ~~ 80 to 90 words, 130 to 150 words, and a translation
+What do you need in every sentence about a photo? ~~ A verb: he is playing, there is, she has
+How do you plan a longer answer? ~~ Two or three key words, one opinion and one tense for each bullet.
+What should you use to show a range of language? ~~ Different tenses, linking words, opinions with reasons and comparisons
+What do you check at the end? ~~ Verbs, agreement, word order, accents or special letters, and that every bullet is covered.
+What if you do not know a word? ~~ Say it another way with words that you do know.
+How many marks does a missing bullet cost? ~~ It keeps you out of the top level, so write at least one sentence on each.
+How do you turn a simple opinion into a strong one? ~~ Opinion + reason + example: I like it because …, for example …
+Should you memorise a long answer? ~~ Learn useful phrases, not whole answers. A memorised answer may not fit the bullets.
+What is a safe way to use three time frames? ~~ Before I …, now I …, in future I would like to …
+How should you translate into Spanish? ~~ One sentence at a time. Check the tense, the person and the small words.
+Give three Spanish linking words better than “y”. ~~ así que (so), sin embargo (however), ya que (because)
+Say “First, then, finally” in Spanish. ~~ Primero, luego, por último
+Say “The best thing was …” in Spanish. ~~ Lo mejor fue …
+Say “I would recommend it because …” in Spanish. ~~ Lo recomendaría porque …
+Say “After eating” and “before leaving” in Spanish. ~~ Después de comer; antes de salir
+Say “I had a great time” in Spanish. ~~ Lo pasé genial.
+Which accents do you need to check in Spanish? ~~ Past tense endings (jugué, comió), question words (qué) and ñ
+What must agree in Spanish? ~~ Adjectives and articles with nouns: las casas blancas
+Say in Spanish: in my opinion ~~ en mi opinión
+Say in Spanish: I think that ~~ creo que
+Say in Spanish: first of all ~~ primero
+Say in Spanish: then, next ~~ luego, después
+Say in Spanish: finally ~~ por último, finalmente
+Say in Spanish: for example ~~ por ejemplo
+Say in Spanish: also ~~ también
+Say in Spanish: that is why ~~ por eso
+Say in Spanish: on the one hand ~~ por un lado
+Say in Spanish: on the other hand ~~ por otro lado
+Say in Spanish: last weekend ~~ el fin de semana pasado
+Say in Spanish: two years ago ~~ hace dos años
+Say in Spanish: in the past, before ~~ antes
+Say in Spanish: next year ~~ el año que viene
+Say in Spanish: in the future ~~ en el futuro
+Say in Spanish: every day ~~ todos los días
+Say in Spanish: from time to time ~~ de vez en cuando
+Say in Spanish: It was great. ~~ Fue genial.
+Say in Spanish: It is worth it. ~~ Vale la pena.
+Say in Spanish: I had to help. ~~ Tuve que ayudar.
+Say in Spanish: I was able to rest. ~~ Pude descansar.
+Say in Spanish: I would recommend this film. ~~ Recomendaría esta película.
+Say in Spanish: It is important to learn languages. ~~ Es importante aprender idiomas.
+Say in Spanish: I am going to tell you about my school. ~~ Voy a hablarte de mi instituto.
+Say in Spanish: The film was better than the book. ~~ La película fue mejor que el libro.
+Say in Spanish: It is the most beautiful place in the world. ~~ Es el lugar más bonito del mundo.
+Say in Spanish: Write to me soon! ~~ ¡Escríbeme pronto!
+Say in Spanish: What do you think? ~~ ¿Qué opinas tú?

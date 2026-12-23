@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA G.5 — Grammar: Questions, Negatives and Pronouns</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>G.5 Grammar: Questions, Negatives and Pronouns</h1>
+<p class="spec-ref">AQA GCSE Spanish (8692) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>1. Asking questions</h2>
+
+<p><strong>Yes or no questions</strong> are easy. Use a normal sentence, raise your voice, and write <strong>¿ … ?</strong></p>
+
+<ul>
+    <li><em>Te gusta el deporte.</em> → <em>¿Te gusta el deporte?</em></li>
+</ul>
+
+<p class="listen"><span>Hear it</span> <audio controls preload="none" src="../audio/es/1cfad6f4e391.mp3"></audio></p>
+
+<p><strong>Question words</strong> always have an accent.</p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th><th>Example</th></tr>
+    <tr><td>¿quién?</td><td>who?</td><td>¿Quién es?</td></tr>
+    <tr><td>¿qué?</td><td>what?</td><td>¿Qué comes?</td></tr>
+    <tr><td>¿dónde? / ¿adónde?</td><td>where? / where to?</td><td>¿Dónde vives?</td></tr>
+    <tr><td>¿cuándo?</td><td>when?</td><td>¿Cuándo es tu cumpleaños?</td></tr>
+    <tr><td>¿por qué?</td><td>why?</td><td>¿Por qué llegas tarde?</td></tr>
+    <tr><td>¿cómo?</td><td>how?</td><td>¿Cómo estás?</td></tr>
+    <tr><td>¿cuánto/a/os/as?</td><td>how much? how many?</td><td>¿Cuántos hermanos tienes?</td></tr>
+    <tr><td>¿a qué hora?</td><td>at what time?</td><td>¿A qué hora terminas?</td></tr>
+    <tr><td>¿cuál? / ¿cuáles?</td><td>which one? what?</td><td>¿Cuál es tu asignatura preferida?</td></tr>
+</table>
+
+<div class="exam-tip">In the role play you must ask a question. Learn three safe ones, such as <em>¿Te gusta …?</em>, <em>¿A qué hora …?</em> and <em>¿Cuánto cuesta …?</em></div>
+
+<h2>2. Negatives</h2>
+
+<p>Put <strong>no</strong> before the verb: <em><strong>No</strong> como carne.</em></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>nunca</td><td>never</td></tr>
+    <tr><td>nada</td><td>nothing</td></tr>
+    <tr><td>nadie</td><td>nobody</td></tr>
+    <tr><td>ya no</td><td>no longer</td></tr>
+    <tr><td>ninguno / ningún / ninguna</td><td>no, not any</td></tr>
+    <tr><td>ni … ni</td><td>neither … nor</td></tr>
+    <tr><td>tampoco</td><td>not either</td></tr>
+</table>
+
+<ul>
+    <li>After the verb, you need <strong>no</strong> as well: <em><strong>No</strong> como <strong>nada</strong>. <strong>No</strong> vi a <strong>nadie</strong>.</em></li>
+    <li>Before the verb, you do not: <em><strong>Nunca</strong> como carne. <strong>Nadie</strong> vino.</em></li>
+</ul>
+
+<h2>3. Him, her, it, them</h2>
+
+<table>
+    <tr><th></th><th>“him, it…” (direct)</th><th>“to him…” (indirect)</th><th>after a preposition</th></tr>
+    <tr><td>me</td><td>me</td><td>me</td><td>mí</td></tr>
+    <tr><td>you (tú)</td><td>te</td><td>te</td><td>ti</td></tr>
+    <tr><td>him, it / her, it</td><td>lo / la</td><td>le</td><td>él / ella</td></tr>
+    <tr><td>us</td><td>nos</td><td>nos</td><td>nosotros</td></tr>
+    <tr><td>you (vosotros)</td><td>os</td><td>os</td><td>vosotros</td></tr>
+    <tr><td>them</td><td>los / las</td><td>les</td><td>ellos / ellas</td></tr>
+</table>
+
+<ul>
+    <li>They go <strong>before</strong> the verb: <em><strong>Lo</strong> compro. <strong>Le</strong> escribo.</em></li>
+    <li>They can be <strong>joined to an infinitive</strong>: <em>Voy a comprar<strong>lo</strong>.</em></li>
+    <li><strong>conmigo</strong> = with me, <strong>contigo</strong> = with you.</li>
+    <li>Le or les becomes <strong>se</strong> before lo, la, los or las (Higher): <em><strong>Se lo</strong> doy.</em> (I give it to him.)</li>
+</ul>
+
+<div class="exam-tip">Use <strong>a</strong> before a person: <em>Veo <strong>a</strong> mi amigo. Visito <strong>a</strong> mi abuela.</em> English has no word for this.</div>
+
+<h2>4. Joining sentences</h2>
+
+<table>
+    <tr><th>Word</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>que</strong></td><td>who, which, that</td><td>el amigo <strong>que</strong> vive en Madrid</td></tr>
+    <tr><td><strong>donde</strong></td><td>where</td><td>la ciudad <strong>donde</strong> nací</td></tr>
+    <tr><td><strong>lo que</strong></td><td>what, the thing that</td><td><strong>Lo que</strong> me gusta es el mar.</td></tr>
+    <tr><td><strong>con quien</strong> (Higher)</td><td>with whom</td><td>la chica <strong>con quien</strong> trabajo</td></tr>
+</table>
+
+<div class="definition">
+    One <em>que</em> joins two short sentences into a longer one. <em>Tengo un hermano. Se llama Max.</em> → <em>Tengo un hermano <strong>que</strong> se llama Max.</em>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you ask five questions with five different question words?</li>
+    <li>Can you say something that you never do and something that you no longer do?</li>
+    <li>Can you say “I am going to buy it” in two ways?</li>
+</ul>
+
+</div>
+</body>
+</html>

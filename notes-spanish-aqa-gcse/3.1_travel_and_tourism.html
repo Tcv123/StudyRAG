@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1 — Travel and Tourism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #d97706; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #b45309; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #b45309; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Travel and Tourism</h1>
+<p class="spec-ref">AQA GCSE Spanish (8692) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>What this topic covers</h2>
+
+<p>Talk about holidays, book rooms and tickets, solve travel problems and describe a trip that you went on.</p>
+
+<div class="exam-tip">Learn a few words at a time. Cover the English, say it aloud, and check. The same words are in your flashcards.</div>
+
+<h2>1. Key words</h2>
+
+<h3>Holidays</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/5220a846ccbc.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>las vacaciones</strong></td><td>holidays</td></tr>
+    <tr><td><strong>la playa</strong></td><td>beach</td></tr>
+    <tr><td><strong>el mar</strong></td><td>sea</td></tr>
+    <tr><td><strong>la montaña</strong></td><td>mountain</td></tr>
+    <tr><td><strong>en el extranjero</strong></td><td>abroad</td></tr>
+</table>
+
+<h3>Transport</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/43d1c822e190.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el avión</strong></td><td>plane</td></tr>
+    <tr><td><strong>el tren</strong></td><td>train</td></tr>
+    <tr><td><strong>el barco</strong></td><td>boat</td></tr>
+    <tr><td><strong>el coche</strong></td><td>car</td></tr>
+    <tr><td><strong>la estación</strong></td><td>station</td></tr>
+</table>
+
+<h3>Places to stay</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/21c1add336bf.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el hotel</strong></td><td>hotel</td></tr>
+    <tr><td><strong>el camping</strong></td><td>campsite</td></tr>
+    <tr><td><strong>la habitación</strong></td><td>room</td></tr>
+    <tr><td><strong>la llave</strong></td><td>key</td></tr>
+    <tr><td><strong>reservar</strong></td><td>to book</td></tr>
+</table>
+
+<h3>Tickets and luggage</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/e9e1b304b5c2.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el billete</strong></td><td>ticket</td></tr>
+    <tr><td><strong>la maleta</strong></td><td>suitcase</td></tr>
+    <tr><td><strong>el pasaporte</strong></td><td>passport</td></tr>
+    <tr><td><strong>la vuelta</strong></td><td>return journey</td></tr>
+    <tr><td><strong>el retraso</strong></td><td>delay</td></tr>
+</table>
+
+<h3>Weather</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/6a5425e2deda.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>hace sol</strong></td><td>it is sunny</td></tr>
+    <tr><td><strong>hace frío</strong></td><td>it is cold</td></tr>
+    <tr><td><strong>hace calor</strong></td><td>it is hot</td></tr>
+    <tr><td><strong>llueve</strong></td><td>it is raining</td></tr>
+    <tr><td><strong>el viento</strong></td><td>wind</td></tr>
+</table>
+
+<h3>Sightseeing</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/aa8985a5a189.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>el castillo</strong></td><td>castle</td></tr>
+    <tr><td><strong>el museo</strong></td><td>museum</td></tr>
+    <tr><td><strong>visitar</strong></td><td>to visit</td></tr>
+    <tr><td><strong>el turista</strong></td><td>tourist</td></tr>
+    <tr><td><strong>el recuerdo</strong></td><td>souvenir</td></tr>
+</table>
+
+<h3>At the restaurant</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/041ce61a6141.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>la carta</strong></td><td>menu</td></tr>
+    <tr><td><strong>la cuenta</strong></td><td>bill</td></tr>
+    <tr><td><strong>el camarero</strong></td><td>waiter</td></tr>
+    <tr><td><strong>el plato</strong></td><td>dish</td></tr>
+    <tr><td><strong>pedir</strong></td><td>to order</td></tr>
+</table>
+
+<h3>Directions</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/es/4858ce919891.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td><strong>a la izquierda</strong></td><td>on the left</td></tr>
+    <tr><td><strong>a la derecha</strong></td><td>on the right</td></tr>
+    <tr><td><strong>todo recto</strong></td><td>straight on</td></tr>
+    <tr><td><strong>cerca</strong></td><td>near</td></tr>
+    <tr><td><strong>el mapa</strong></td><td>map</td></tr>
+</table>
+
+<h2>2. Useful sentences</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/es/30cd1a96c3ec.mp3"></audio></p>
+
+<table>
+    <tr><th>Spanish</th><th>English</th></tr>
+    <tr><td>Quisiera una habitación con ducha.</td><td>I would like a room with a shower.</td></tr>
+    <tr><td>El tren lleva retraso.</td><td>The train is late.</td></tr>
+    <tr><td>¿Dónde está la estación, por favor?</td><td>Where is the station, please?</td></tr>
+    <tr><td>Pasamos dos semanas en España.</td><td>We spent two weeks in Spain.</td></tr>
+    <tr><td>La cuenta, por favor.</td><td>The bill, please.</td></tr>
+    <tr><td>Fui a la playa todos los días.</td><td>I went to the beach every day.</td></tr>
+    <tr><td>Ayer hacía viento.</td><td>It was windy yesterday.</td></tr>
+    <tr><td>Voy a viajar en barco.</td><td>I am going to travel by boat.</td></tr>
+</table>
+
+<h2>3. Read and listen</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/9d68fe60ec97.mp3"></audio></p>
+
+<div class="answer">
+    <p>Cuando llegamos al aeropuerto, mi padre notó que había olvidado su pasaporte. Tuvimos que volver a casa en taxi y perdimos el avión. El próximo vuelo era por la noche, así que esperamos siete horas. Si viajara otra vez con mi familia, comprobaría todo dos veces.</p>
+</div>
+
+<p><strong>In English:</strong> When we arrived at the airport, my father noticed that he had forgotten his passport. We had to take a taxi home and we missed the plane. The next flight was in the evening, so we waited for seven hours. If I travelled again with my family, I would check everything twice.</p>
+
+<h2>4. Speaking: questions and answers</h2>
+
+<p>Try to answer first. Then compare your answer with the model.</p>
+
+<h3>¿Adónde vas de vacaciones normalmente?</h3>
+
+<p><em>Where do you usually go on holiday?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/d150f84bd293.mp3"></audio></p>
+
+<div class="answer">
+    <p>Normalmente voy a la costa con mi familia porque nos encanta nadar.</p>
+</div>
+
+<h3>¿Qué hiciste durante tus últimas vacaciones?</h3>
+
+<p><em>What did you do during your last holiday?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/0af352c0f696.mp3"></audio></p>
+
+<div class="answer">
+    <p>Fui a Gales e hice camping. Llovió, pero fue divertido.</p>
+</div>
+
+<h3>¿Cómo prefieres viajar y por qué?</h3>
+
+<p><em>How do you prefer to travel, and why?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/8016ba098f41.mp3"></audio></p>
+
+<div class="answer">
+    <p>Prefiero el tren porque puedo leer y es mejor para el planeta que el avión.</p>
+</div>
+
+<h3>Describe tus vacaciones ideales.</h3>
+
+<p><em>Describe your ideal holiday.</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/es/f0870fe90905.mp3"></audio></p>
+
+<div class="answer">
+    <p>Mis vacaciones ideales serían en Argentina. Vería las montañas y dormiría en una casa pequeña de madera.</p>
+</div>
+
+<h2>5. Exam practice: writing</h2>
+
+<p><strong>Task.</strong> You are writing a blog about holidays. Write about 90 words.</p>
+
+<ul>
+    <li>what you like to do on holiday</li>
+    <li>a problem that you had on a trip</li>
+    <li>where you will go next</li>
+</ul>
+
+<div class="answer">
+    <p>En vacaciones me gusta descubrir lugares nuevos y probar platos diferentes. Nunca me quedo mucho tiempo en la playa porque me parece aburrido. El año pasado fuimos a Irlanda. Nuestro coche se averió en medio del campo y no había cobertura. Por suerte, un granjero nos ayudó y su mujer nos dio té. En agosto voy a ir a Portugal con mi club de música. Daremos tres conciertos y visitaremos Lisboa. ¡Espero que el autobús no se averíe!</p>
+</div>
+
+<div class="exam-tip">Notice how the answer covers each bullet, gives reasons and uses verbs in the past, the present and the future.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say ten key words without looking?</li>
+    <li>Can you give two opinions, each with a reason?</li>
+    <li>Can you say something about the past and something about the future?</li>
+    <li>Can you answer the four speaking questions?</li>
+</ul>
+
+</div>
+</body>
+</html>

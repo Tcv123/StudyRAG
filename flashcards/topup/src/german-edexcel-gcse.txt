@@ -1,0 +1,903 @@
+deck: German|Edexcel|gcse
+# Edexcel GCSE German (1GN1).
+# Made by scripts/build-course.js from scripts/courses/german-edexcel-gcse/.
+
+## 1.1
+die Stiefmutter ~~ stepmother
+der Halbbruder ~~ half-brother
+das Einzelkind ~~ only child
+die Großeltern ~~ grandparents
+der Cousin ~~ cousin (male)
+groß ~~ tall
+kurze Haare ~~ short hair
+lockige Haare ~~ curly hair
+blaue Augen ~~ blue eyes
+die Brille ~~ glasses
+lustig ~~ funny
+nett ~~ kind
+fleißig ~~ hard-working
+ehrlich ~~ honest
+geduldig ~~ patient
+faul ~~ lazy
+egoistisch ~~ selfish
+eifersüchtig ~~ jealous
+nervig ~~ annoying
+schüchtern ~~ shy
+sich gut verstehen mit ~~ to get on well with
+streiten ~~ to argue
+vertrauen ~~ to trust
+helfen ~~ to help
+teilen ~~ to share
+sich verlieben ~~ to fall in love
+die Hochzeit ~~ wedding
+verheiratet ~~ married
+getrennt ~~ separated
+ledig ~~ single
+das Alter ~~ age
+der Geburtstag ~~ birthday
+der Vorname ~~ first name
+die Sprache ~~ language
+das Land ~~ country
+die beste Freundin ~~ best friend (female)
+die Freundschaft ~~ friendship
+das Geheimnis ~~ secret
+lachen ~~ to laugh
+kennen ~~ to know (a person)
+Say in German: I am fifteen years old. ~~ Ich bin fünfzehn Jahre alt.
+Say in German: She has long hair. ~~ Sie hat lange Haare.
+Say in German: My father is kind. ~~ Mein Vater ist nett.
+Say in German: I do not have a brother. ~~ Ich habe keinen Bruder.
+Say in German: We live in a small house. ~~ Wir wohnen in einem kleinen Haus.
+Say in German: My friends make me laugh. ~~ Meine Freunde bringen mich zum Lachen.
+Say in German: I argued with my sister. ~~ Ich habe mit meiner Schwester gestritten.
+Say in German: I would like to get married one day. ~~ Ich möchte eines Tages heiraten.
+
+## 1.2
+Weihnachten ~~ Christmas
+Ostern ~~ Easter
+Silvester ~~ New Year's Eve
+der Feiertag ~~ public holiday
+der Karneval ~~ carnival
+feiern ~~ to celebrate
+schenken ~~ to give a present
+schmücken ~~ to decorate
+tanzen ~~ to dance
+sich bedanken ~~ to thank
+der Kuchen ~~ cake
+die Kerze ~~ candle
+der Gast ~~ guest
+die Karte ~~ card
+die Überraschung ~~ surprise
+die Straße ~~ street
+das Feuerwerk ~~ fireworks
+der Umzug ~~ procession
+die Menschenmenge ~~ crowd
+das Kostüm ~~ costume
+die Tradition ~~ tradition
+die Kultur ~~ culture
+die Religion ~~ religion
+die Kirche ~~ church
+die Moschee ~~ mosque
+das Hähnchen ~~ chicken
+der Käse ~~ cheese
+die Süßigkeiten ~~ sweets
+das Eis ~~ ice cream
+probieren ~~ to taste
+der Frühling ~~ spring
+der Sommer ~~ summer
+der Herbst ~~ autumn
+der Winter ~~ winter
+der Schnee ~~ snow
+glücklich ~~ happy
+stolz ~~ proud
+unvergesslich ~~ unforgettable
+laut ~~ noisy
+zusammen ~~ together
+Say in German: My birthday is in winter. ~~ Mein Geburtstag ist im Winter.
+Say in German: We decorate the house. ~~ Wir schmücken das Haus.
+Say in German: I gave my mother a present. ~~ Ich habe meiner Mutter ein Geschenk gegeben.
+Say in German: There are a lot of people in the street. ~~ Es sind viele Leute auf der Straße.
+Say in German: The party was too noisy. ~~ Die Party war zu laut.
+Say in German: We sing and dance together. ~~ Wir singen und tanzen zusammen.
+Say in German: I am going to invite my friends. ~~ Ich werde meine Freunde einladen.
+Say in German: This festival is very popular. ~~ Dieses Fest ist sehr beliebt.
+
+## 2.1
+das Gemüse ~~ vegetables
+das Obst ~~ fruit
+das Fleisch ~~ meat
+das Brot ~~ bread
+der Fisch ~~ fish
+das Frühstück ~~ breakfast
+das Mittagessen ~~ lunch
+das Abendessen ~~ dinner
+das Getränk ~~ drink
+der Snack ~~ snack
+der Kopf ~~ head
+der Rücken ~~ back
+das Bein ~~ leg
+der Bauch ~~ stomach
+das Herz ~~ heart
+laufen ~~ to run
+schwimmen ~~ to swim
+trainieren ~~ to train
+Rad fahren ~~ to ride a bike
+zu Fuß gehen ~~ to walk
+krank ~~ ill
+müde ~~ tired
+Kopfschmerzen ~~ headache
+der Arzt ~~ doctor
+das Krankenhaus ~~ hospital
+schlafen ~~ to sleep
+vermeiden ~~ to avoid
+rauchen ~~ to smoke
+aufhören ~~ to give up (a habit)
+sich entspannen ~~ to relax
+gesund ~~ healthy
+süß ~~ sweet
+frisch ~~ fresh
+gefährlich ~~ dangerous
+stark ~~ strong
+jeden Tag ~~ every day
+nie ~~ never
+manchmal ~~ sometimes
+zweimal pro Woche ~~ twice a week
+oft ~~ often
+Say in German: I drink water every day. ~~ Ich trinke jeden Tag Wasser.
+Say in German: I have a headache. ~~ Ich habe Kopfschmerzen.
+Say in German: He does not eat meat. ~~ Er isst kein Fleisch.
+Say in German: We ride our bikes in the park. ~~ Wir fahren im Park Rad.
+Say in German: Fruit is healthier than chocolate. ~~ Obst ist gesünder als Schokolade.
+Say in German: You must sleep well. ~~ Man muss gut schlafen.
+Say in German: I ate too much yesterday. ~~ Ich habe gestern zu viel gegessen.
+Say in German: I am going to do more sport. ~~ Ich werde mehr Sport machen.
+
+## 2.2
+das Lesen ~~ reading
+das Tanzen ~~ dancing
+Videospiele ~~ video games
+das Wandern ~~ hiking
+das Angeln ~~ fishing
+die Mannschaft ~~ team
+das Spiel ~~ match
+das Schwimmbad ~~ swimming pool
+der Spieler ~~ player (male)
+der Wettbewerb ~~ competition
+ausgehen ~~ to go out
+spazieren gehen ~~ to go for a walk
+sich treffen mit ~~ to meet up with
+Spaß haben ~~ to have fun
+einladen ~~ to invite
+das Lied ~~ song
+der Sänger ~~ singer (male)
+singen ~~ to sing
+die Band ~~ band
+ein Instrument spielen ~~ to play an instrument
+der Film ~~ film
+die Sendung ~~ programme
+die Nachrichten ~~ the news
+der Zeichentrickfilm ~~ cartoon
+der Bildschirm ~~ screen
+spannend ~~ exciting
+langweilig ~~ boring
+toll ~~ great
+unterhaltsam ~~ entertaining
+entspannend ~~ relaxing
+die Kleidung ~~ clothes
+ausgeben ~~ to spend (money)
+billig ~~ cheap
+teuer ~~ expensive
+das Geschenk ~~ present
+am Wochenende ~~ at the weekend
+am Abend ~~ in the evening
+nach der Schule ~~ after school
+im Sommer ~~ in summer
+die Freizeit ~~ free time
+Say in German: I like listening to music. ~~ Ich höre gern Musik.
+Say in German: He plays football every weekend. ~~ Er spielt jedes Wochenende Fußball.
+Say in German: We are going to the cinema. ~~ Wir gehen ins Kino.
+Say in German: I prefer swimming to running. ~~ Ich schwimme lieber, als zu laufen.
+Say in German: The match was exciting. ~~ Das Spiel war spannend.
+Say in German: I spend too much money. ~~ Ich gebe zu viel Geld aus.
+Say in German: She played the piano last night. ~~ Sie hat gestern Abend Klavier gespielt.
+Say in German: Would you like to go out on Friday? ~~ Möchtest du am Freitag ausgehen?
+
+## 3.1
+das Haus ~~ house
+die Wohnung ~~ flat
+die Küche ~~ kitchen
+das Badezimmer ~~ bathroom
+der Garten ~~ garden
+das Geschäft ~~ shop
+der Markt ~~ market
+die Bibliothek ~~ library
+der Park ~~ park
+die Stadtmitte ~~ town centre
+die Stadt ~~ town
+das Dorf ~~ village
+das Land ~~ countryside
+das Viertel ~~ neighbourhood
+das Gebäude ~~ building
+der Müll ~~ rubbish
+der Lärm ~~ noise
+der Verkehr ~~ traffic
+die Luftverschmutzung ~~ air pollution
+der Obdachlose ~~ homeless person
+die Umwelt ~~ environment
+der Klimawandel ~~ climate change
+die Erde ~~ earth
+der Baum ~~ tree
+das Tier ~~ animal
+recyceln ~~ to recycle
+sparen ~~ to save (water)
+wegwerfen ~~ to throw away
+reduzieren ~~ to reduce
+verschmutzen ~~ to pollute
+das Plastik ~~ plastic
+das Glas ~~ glass
+die Flasche ~~ bottle
+die Energie ~~ energy
+der Strom ~~ electricity
+sauber ~~ clean
+schmutzig ~~ dirty
+ruhig ~~ quiet
+modern ~~ modern
+industriell ~~ industrial
+Say in German: There is a lot to do in my town. ~~ In meiner Stadt kann man viel machen.
+Say in German: I live near the station. ~~ Ich wohne in der Nähe vom Bahnhof.
+Say in German: We must protect the planet. ~~ Wir müssen den Planeten schützen.
+Say in German: I recycle all my bottles. ~~ Ich recycle alle meine Flaschen.
+Say in German: My bedroom is bigger than the kitchen. ~~ Mein Zimmer ist größer als die Küche.
+Say in German: There used to be a cinema here. ~~ Früher gab es hier ein Kino.
+Say in German: I would like to live by the sea. ~~ Ich möchte am Meer wohnen.
+Say in German: Yesterday we planted flowers. ~~ Gestern haben wir Blumen gepflanzt.
+
+## 4.1
+das Handy ~~ mobile phone
+der Computer ~~ computer
+der Bildschirm ~~ screen
+das Tablet ~~ tablet
+die Spielkonsole ~~ game console
+das Internet ~~ internet
+die sozialen Medien ~~ social media
+die Webseite ~~ website
+das Passwort ~~ password
+online ~~ online
+herunterladen ~~ to download
+schicken ~~ to send
+teilen ~~ to share
+suchen ~~ to look for
+benutzen ~~ to use
+die E-Mail ~~ email
+die Nachricht ~~ message
+das Video ~~ video
+bekommen ~~ to receive
+anrufen ~~ to call
+die Sendung ~~ programme
+die Nachrichten ~~ the news
+der Zeichentrickfilm ~~ cartoon
+der Dokumentarfilm ~~ documentary
+die Werbung ~~ advert
+der Film ~~ film
+die Komödie ~~ comedy
+der Horrorfilm ~~ horror film
+die Geschichte ~~ story
+die Spezialeffekte ~~ special effects
+gefährlich ~~ dangerous
+nützlich ~~ useful
+schnell ~~ fast
+der Vorteil ~~ advantage
+der Nachteil ~~ disadvantage
+schützen ~~ to protect
+löschen ~~ to delete
+der Fremde ~~ stranger
+süchtig ~~ addicted
+das Risiko ~~ risk
+Say in German: I forgot my password. ~~ Ich habe mein Passwort vergessen.
+Say in German: My phone does not work. ~~ Mein Handy funktioniert nicht.
+Say in German: I watch the news every evening. ~~ Ich sehe jeden Abend die Nachrichten.
+Say in German: The internet can be dangerous. ~~ Das Internet kann gefährlich sein.
+Say in German: I am going to watch a comedy. ~~ Ich werde eine Komödie sehen.
+Say in German: She shared the video with me. ~~ Sie hat das Video mit mir geteilt.
+Say in German: There are too many adverts. ~~ Es gibt zu viel Werbung.
+Say in German: You must protect your photos. ~~ Man muss seine Fotos schützen.
+
+## 4.2
+der Prominente ~~ celebrity
+der Star ~~ star
+der Schauspieler ~~ actor
+die Sängerin ~~ singer (female)
+der Sportler ~~ sportsman
+berühmt ~~ famous
+reich ~~ rich
+talentiert ~~ talented
+das Privatleben ~~ private life
+der Erfolg ~~ success
+die Zeitschrift ~~ magazine
+die Zeitung ~~ newspaper
+das Interview ~~ interview
+der Artikel ~~ article
+das Foto ~~ photo
+bewundern ~~ to admire
+folgen ~~ to follow
+erkennen ~~ to recognise
+treffen ~~ to meet
+träumen ~~ to dream
+der Einfluss ~~ influence
+das Vorbild ~~ role model
+inspirieren ~~ to inspire
+kritisieren ~~ to criticise
+unterstützen ~~ to support
+die Bühne ~~ stage
+das Theater ~~ theatre
+die Rolle ~~ role
+die Serie ~~ series
+der Preis ~~ prize
+die Wohltätigkeitsorganisation ~~ charity (organisation)
+die Armut ~~ poverty
+spenden ~~ to give (money)
+kämpfen gegen ~~ to fight against
+Geld sammeln ~~ to raise money
+mutig ~~ brave
+arrogant ~~ arrogant
+bescheiden ~~ modest
+schön ~~ beautiful
+kreativ ~~ creative
+Say in German: She is a famous singer. ~~ Sie ist eine berühmte Sängerin.
+Say in German: I admire her because she is brave. ~~ Ich bewundere sie, weil sie mutig ist.
+Say in German: He plays an important role in the film. ~~ Er spielt eine wichtige Rolle im Film.
+Say in German: I do not follow celebrities. ~~ Ich folge keinen Stars.
+Say in German: Money is not everything. ~~ Geld ist nicht alles.
+Say in German: I met a football player last year. ~~ Ich habe letztes Jahr einen Fußballspieler getroffen.
+Say in German: She gives money to a hospital. ~~ Sie gibt einem Krankenhaus Geld.
+Say in German: I would not like to be famous. ~~ Ich möchte nicht berühmt sein.
+
+## 5.1
+Mathe ~~ maths
+Geschichte ~~ history
+Naturwissenschaften ~~ science
+Kunst ~~ art
+Fremdsprachen ~~ languages
+der Lehrer ~~ teacher (male)
+der Schüler ~~ pupil (male)
+der Schulleiter ~~ headteacher (male)
+die Klasse ~~ class
+der Freund ~~ friend (male)
+die Uniform ~~ uniform
+die Hausaufgaben ~~ homework
+die Pause ~~ break
+die Regel ~~ rule
+der Stundenplan ~~ timetable
+die Prüfung ~~ exam
+die Note ~~ mark
+eine Prüfung bestehen ~~ to pass an exam
+durchfallen ~~ to fail
+wiederholen ~~ to revise
+lernen ~~ to learn
+schreiben ~~ to write
+lesen ~~ to read
+zuhören ~~ to listen
+verstehen ~~ to understand
+die Krankenschwester ~~ nurse (female)
+der Polizist ~~ police officer (male)
+der Ingenieur ~~ engineer (male)
+der Rechtsanwalt ~~ lawyer (male)
+der Kellner ~~ waiter
+Geld verdienen ~~ to earn money
+die Firma ~~ company
+der Chef ~~ boss (male)
+der Nebenjob ~~ part-time job
+der Kollege ~~ colleague (male)
+die Universität ~~ university
+die Karriere ~~ career
+der Traum ~~ dream
+werden ~~ to become
+weiter lernen ~~ to continue studying
+Say in German: I like history. ~~ Ich mag Geschichte.
+Say in German: School starts at nine o'clock. ~~ Die Schule beginnt um neun Uhr.
+Say in German: We have too much homework. ~~ Wir haben zu viele Hausaufgaben.
+Say in German: The uniform is ugly but practical. ~~ Die Uniform ist hässlich, aber praktisch.
+Say in German: You must not use your phone. ~~ Man darf das Handy nicht benutzen.
+Say in German: My mother works in a hospital. ~~ Meine Mutter arbeitet in einem Krankenhaus.
+Say in German: I passed my exam. ~~ Ich habe meine Prüfung bestanden.
+Say in German: I want to go to university. ~~ Ich will auf die Universität gehen.
+
+## 6.1
+die Ferien ~~ holidays
+der Strand ~~ beach
+das Meer ~~ sea
+der Berg ~~ mountain
+im Ausland ~~ abroad
+das Flugzeug ~~ plane
+der Zug ~~ train
+das Schiff ~~ boat
+das Auto ~~ car
+der Bahnhof ~~ station
+das Hotel ~~ hotel
+der Campingplatz ~~ campsite
+das Zimmer ~~ room
+der Schlüssel ~~ key
+reservieren ~~ to book
+die Fahrkarte ~~ ticket
+der Koffer ~~ suitcase
+der Reisepass ~~ passport
+die Rückfahrt ~~ return journey
+die Verspätung ~~ delay
+es ist sonnig ~~ it is sunny
+es ist kalt ~~ it is cold
+es ist heiß ~~ it is hot
+es regnet ~~ it is raining
+der Wind ~~ wind
+das Schloss ~~ castle
+das Museum ~~ museum
+besichtigen ~~ to visit
+der Tourist ~~ tourist
+das Andenken ~~ souvenir
+die Speisekarte ~~ menu
+die Rechnung ~~ bill
+der Kellner ~~ waiter
+das Gericht ~~ dish
+bestellen ~~ to order
+links ~~ on the left
+rechts ~~ on the right
+geradeaus ~~ straight on
+in der Nähe ~~ near
+die Karte ~~ map
+Say in German: I would like a room with a shower. ~~ Ich möchte ein Zimmer mit Dusche.
+Say in German: The train is late. ~~ Der Zug hat Verspätung.
+Say in German: Where is the station, please? ~~ Wo ist der Bahnhof, bitte?
+Say in German: We spent two weeks in Spain. ~~ Wir haben zwei Wochen in Spanien verbracht.
+Say in German: The bill, please. ~~ Die Rechnung, bitte.
+Say in German: I went to the beach every day. ~~ Ich bin jeden Tag zum Strand gegangen.
+Say in German: It was windy yesterday. ~~ Gestern war es windig.
+Say in German: I am going to travel by boat. ~~ Ich werde mit dem Schiff fahren.
+
+## G.1
+How do you say “the” in German? ~~ der (masculine), die (feminine), das (neuter), die (plural)
+How do you say “a” in German? ~~ ein (masculine), eine (feminine), ein (neuter)
+What are the four cases in German? ~~ nominative (subject), accusative (direct object), dative (to or for someone), genitive (of)
+Which article changes in the accusative? ~~ Only the masculine: der → den, ein → einen
+What are the dative forms of “the”? ~~ dem (masculine), der (feminine), dem (neuter), den (plural, with -n on the noun)
+What are the dative forms of “a”? ~~ einem (masculine), einer (feminine), einem (neuter)
+Which prepositions always take the accusative? ~~ für, durch, gegen, ohne, um
+Which prepositions always take the dative? ~~ aus, bei, mit, nach, seit, von, zu
+Which prepositions can take either case? ~~ in, an, auf, über, unter, vor, hinter, neben, zwischen: accusative for movement to a place, dative for position
+What do im, ins, am, zum and zur stand for? ~~ in dem, in das, an dem, zu dem, zu der
+Which words change in the same way as ein? ~~ kein, mein, dein, sein, ihr, unser, euer, Ihr
+How do you say my, your, his, her? ~~ mein, dein, sein, ihr
+How do you say our, your (plural), their, your (formal)? ~~ unser, euer, ihr, Ihr
+When does an adjective have an ending? ~~ In front of a noun (ein alter Mann), but not after sein (Der Mann ist alt)
+What are the adjective endings after der, die, das (subject)? ~~ -e: der alte Mann, die alte Frau, das alte Haus; plural -en: die alten Häuser
+What are the adjective endings after ein, eine, ein (subject)? ~~ -er, -e, -es: ein alter Mann, eine alte Frau, ein altes Haus
+How do you compare two things? ~~ Add -er and use als: kleiner als. For “as … as” use so … wie.
+How do you say “the most …”? ~~ der / die / das …-ste before a noun, or am …-sten: am schönsten
+What are the comparatives of gut, viel and gern? ~~ besser, mehr, lieber (and am besten, am meisten, am liebsten)
+How do you say that you like doing something? ~~ verb + gern: Ich lese gern.
+Say in German: The house is white. ~~ Das Haus ist weiß.
+Say in German: My brother is small. ~~ Mein Bruder ist klein.
+Say in German: I have a red bag. ~~ Ich habe eine rote Tasche.
+Say in German: The girls are tall. ~~ Die Mädchen sind groß.
+Say in German: We have two cats. ~~ Wir haben zwei Katzen.
+Say in German: Her father is nice. ~~ Ihr Vater ist nett.
+Say in German: This book is interesting. ~~ Dieses Buch ist interessant.
+Say in German: I eat bread and cheese. ~~ Ich esse Brot und Käse.
+Say in German: I have a dog. ~~ Ich habe einen Hund.
+Say in German: It is a beautiful day. ~~ Es ist ein schöner Tag.
+Say in German: He has long hair. ~~ Er hat lange Haare.
+Say in German: There is no swimming pool. ~~ Es gibt kein Schwimmbad.
+Say in German: I do not have a sister. ~~ Ich habe keine Schwester.
+Say in German: Their car is new. ~~ Ihr Auto ist neu.
+Say in German: She is older than me. ~~ Sie ist älter als ich.
+Say in German: The film is not as funny as the book. ~~ Der Film ist nicht so lustig wie das Buch.
+Say in German: I go by bus. ~~ Ich fahre mit dem Bus.
+Say in German: The present is for my mother. ~~ Das Geschenk ist für meine Mutter.
+Say in German: We live in a small town. ~~ Wir wohnen in einer kleinen Stadt.
+Say in German: I like drinking water. ~~ Ich trinke gern Wasser.
+Say in German: Berlin is the biggest city in Germany. ~~ Berlin ist die größte Stadt in Deutschland.
+Say in German: Your shoes are dirty. ~~ Deine Schuhe sind schmutzig.
+Say in German: I have too much homework. ~~ Ich habe zu viele Hausaufgaben.
+Say in German: All my friends are here. ~~ Alle meine Freunde sind hier.
+Say in German: He plays better than his brother. ~~ Er spielt besser als sein Bruder.
+Say in German: My grandmother lives in an old house. ~~ Meine Oma wohnt in einem alten Haus.
+Say in German: These exercises are easy. ~~ Diese Übungen sind leicht.
+Say in German: After school I go to the park. ~~ Nach der Schule gehe ich in den Park.
+
+## G.2
+What are the present tense endings? ~~ ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en
+Say the present of sein. ~~ ich bin, du bist, er ist, wir sind, ihr seid, sie sind
+Say the present of haben. ~~ ich habe, du hast, er hat, wir haben, ihr habt, sie haben
+Say the present of werden. ~~ ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden
+What do some strong verbs do with du and er? ~~ They change the vowel: fahren → du fährst, er fährt
+Give three verbs that change e to ie or i. ~~ sehen → er sieht, lesen → er liest, essen → er isst
+Name the six modal verbs. ~~ können (can), müssen (must), wollen (want), dürfen (may), sollen (should), mögen (like)
+What happens to the second verb after a modal verb? ~~ It is an infinitive at the end: Ich kann gut schwimmen.
+Say können with ich, du, er and wir. ~~ ich kann, du kannst, er kann, wir können
+Say müssen with ich, du, er and wir. ~~ ich muss, du musst, er muss, wir müssen
+What is a separable verb? ~~ The first part goes to the end: aufstehen → Ich stehe um sieben Uhr auf.
+Name five separable verbs. ~~ aufstehen, fernsehen, anrufen, einkaufen, ankommen
+Where does the verb go in a main sentence? ~~ Always second: Am Montag spiele ich Tennis.
+In what order do time, manner and place go? ~~ Time, manner, place: Ich fahre heute mit dem Bus nach Bonn.
+What do weil, dass, wenn and obwohl do to the verb? ~~ They send it to the end: …, weil es Spaß macht.
+Which joining words do not change the word order? ~~ und, aber, oder, denn, sondern
+How do you say “have been doing” with seit? ~~ Present tense + seit + dative: Ich lerne seit fünf Jahren Deutsch.
+How do you say “in order to”? ~~ um … zu + infinitive: um fit zu bleiben
+How do you give orders in German? ~~ du: Komm! ihr: Kommt! Sie: Kommen Sie!
+What are the reflexive pronouns? ~~ mich, dich, sich, uns, euch, sich: ich wasche mich
+Say in German: I speak German. ~~ Ich spreche Deutsch.
+Say in German: We live in London. ~~ Wir wohnen in London.
+Say in German: She is very tired. ~~ Sie ist sehr müde.
+Say in German: They play football. ~~ Sie spielen Fußball.
+Say in German: I have two brothers. ~~ Ich habe zwei Brüder.
+Say in German: He goes to school by bus. ~~ Er fährt mit dem Bus zur Schule.
+Say in German: We do our homework. ~~ Wir machen unsere Hausaufgaben.
+Say in German: You eat too much sugar. ~~ Du isst zu viel Zucker.
+Say in German: I get up at seven o'clock. ~~ Ich stehe um sieben Uhr auf.
+Say in German: My friends are called Tom and Ines. ~~ Meine Freunde heißen Tom und Ines.
+Say in German: She wants to be a doctor. ~~ Sie will Ärztin werden.
+Say in German: I can come tomorrow. ~~ Ich kann morgen kommen.
+Say in German: You must work hard. ~~ Du musst viel arbeiten.
+Say in German: School finishes at three o'clock. ~~ Die Schule endet um drei Uhr.
+Say in German: I like maths because it is easy. ~~ Ich mag Mathe, weil es leicht ist.
+Say in German: They drink coffee. ~~ Sie trinken Kaffee.
+Say in German: He reads a lot of books. ~~ Er liest viele Bücher.
+Say in German: Do you know the answer? ~~ Weißt du die Antwort?
+Say in German: She is thirsty. ~~ Sie hat Durst.
+Say in German: It is hot today. ~~ Heute ist es heiß.
+Say in German: I have lived here for ten years. ~~ Ich wohne seit zehn Jahren hier.
+Say in German: We are not allowed to eat here. ~~ Wir dürfen hier nicht essen.
+Say in German: On Saturday we go to the cinema. ~~ Am Samstag gehen wir ins Kino.
+Say in German: My parents are watching TV. ~~ Meine Eltern sehen fern.
+Say in German: I think that he is right. ~~ Ich denke, dass er recht hat.
+Say in German: When I have time, I play guitar. ~~ Wenn ich Zeit habe, spiele ich Gitarre.
+Say in German: They come from Austria. ~~ Sie kommen aus Österreich.
+Say in German: I am looking forward to the weekend. ~~ Ich freue mich auf das Wochenende.
+
+## G.3
+How do you form the perfect tense? ~~ haben or sein in the present + past participle at the end: Ich habe Tennis gespielt.
+How do you form a regular past participle? ~~ ge- + stem + -t: gespielt, gekauft, gemacht
+How do irregular past participles usually end? ~~ In -en, often with a vowel change: getrunken, geschrieben
+Which verbs use sein in the perfect? ~~ Verbs of movement or change: gehen, fahren, fliegen, kommen, and also bleiben, sein, werden
+Which verbs have no ge- in the past participle? ~~ Verbs with be-, ge-, ver-, er- or -ieren: besucht, vergessen, telefoniert
+Where does ge- go in a separable verb? ~~ Between the two parts: aufgestanden, ferngesehen
+What are the past participles of essen, trinken and sehen? ~~ gegessen, getrunken, gesehen
+What are the past participles of gehen, fahren and fliegen? ~~ gegangen, gefahren, geflogen
+What are the past participles of lesen, schreiben and sprechen? ~~ gelesen, geschrieben, gesprochen
+What are the past participles of kommen, bleiben and sein? ~~ gekommen, geblieben, gewesen
+What are the past participles of nehmen, finden and treffen? ~~ genommen, gefunden, getroffen
+What are the past participles of bringen and denken? ~~ gebracht, gedacht
+Say the simple past of sein. ~~ ich war, du warst, er war, wir waren, ihr wart, sie waren
+Say the simple past of haben. ~~ ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten
+What are the simple past forms of the modal verbs with ich? ~~ konnte, musste, wollte, durfte, sollte
+How do you form the simple past of regular verbs? ~~ stem + -te: ich spielte, du spieltest, er spielte, wir spielten
+What does “es gab” mean? ~~ There was or there were
+When do you use als and when do you use wenn? ~~ als = one time in the past (als ich klein war); wenn = whenever, or if
+How do you say “ago”? ~~ vor + dative: vor zwei Jahren, vor einer Woche
+What is the pluperfect? ~~ “had done”: hatte or war + past participle: Ich hatte gegessen.
+Say in German: I watched a film yesterday. ~~ Gestern habe ich einen Film gesehen.
+Say in German: She went to France. ~~ Sie ist nach Frankreich gefahren.
+Say in German: We ate in a restaurant. ~~ Wir haben im Restaurant gegessen.
+Say in German: It was very interesting. ~~ Es war sehr interessant.
+Say in German: He bought a new phone. ~~ Er hat ein neues Handy gekauft.
+Say in German: There were many people. ~~ Es gab viele Leute.
+Say in German: I did my homework. ~~ Ich habe meine Hausaufgaben gemacht.
+Say in German: They arrived at ten o'clock. ~~ Sie sind um zehn Uhr angekommen.
+Say in German: I did not see your brother. ~~ Ich habe deinen Bruder nicht gesehen.
+Say in German: Last week I read a good book. ~~ Letzte Woche habe ich ein gutes Buch gelesen.
+Say in German: The weather was bad. ~~ Das Wetter war schlecht.
+Say in German: My mother used to work in a bank. ~~ Meine Mutter hat früher in einer Bank gearbeitet.
+Say in German: We took the train. ~~ Wir haben den Zug genommen.
+Say in German: She got up late. ~~ Sie ist spät aufgestanden.
+Say in German: I was tired but happy. ~~ Ich war müde, aber glücklich.
+Say in German: He wrote a letter to his friend. ~~ Er hat seinem Freund einen Brief geschrieben.
+Say in German: Two years ago I visited Spain. ~~ Vor zwei Jahren habe ich Spanien besucht.
+Say in German: When I was little, I had a dog. ~~ Als ich klein war, hatte ich einen Hund.
+Say in German: We had a lot of fun. ~~ Wir hatten viel Spaß.
+Say in German: I lost my keys this morning. ~~ Heute Morgen habe ich meine Schlüssel verloren.
+Say in German: My sister was born in winter. ~~ Meine Schwester ist im Winter geboren.
+Say in German: We stayed at home because it rained. ~~ Wir sind zu Hause geblieben, weil es geregnet hat.
+Say in German: Did you receive my message? ~~ Hast du meine Nachricht bekommen?
+Say in German: I had to work on Saturday. ~~ Ich musste am Samstag arbeiten.
+Say in German: She could not come. ~~ Sie konnte nicht kommen.
+Say in German: I had forgotten my bag. ~~ Ich hatte meine Tasche vergessen.
+Say in German: He fell off his bike. ~~ Er ist vom Rad gefallen.
+Say in German: We danced and sang all evening. ~~ Wir haben den ganzen Abend getanzt und gesungen.
+
+## G.4
+How do you form the future tense? ~~ werden (second) + infinitive (end): Ich werde Tennis spielen.
+Say the present of werden. ~~ ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden
+How can you talk about the future without werden? ~~ Present tense + a future time phrase: Morgen spiele ich Tennis.
+How do you say “would” in German? ~~ würde + infinitive at the end: Ich würde nach Rom fahren.
+Say the forms of würde. ~~ ich würde, du würdest, er würde, wir würden, ihr würdet, sie würden
+How do you say “would be”? ~~ wäre: Das wäre toll.
+How do you say “would have”? ~~ hätte: Ich hätte einen großen Garten.
+How do you say “there would be”? ~~ es gäbe (or es würde … geben)
+How do you say “I would like to”? ~~ Ich möchte + infinitive at the end
+Say the forms of möchte. ~~ ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten
+How do you say “could” and “should”? ~~ könnte (could), sollte (should) + infinitive at the end
+What is the difference between ich will and ich werde? ~~ ich will = I want; ich werde = I will
+What is the difference between werden, würden and wurden? ~~ werden = will or become; würden = would; wurden = became or were (passive)
+How do you say “I hope to …”? ~~ Ich hoffe, … zu + infinitive: Ich hoffe, Arzt zu werden.
+How do you say “I intend to …”? ~~ Ich habe vor, … zu + infinitive
+How do you make a likely “if” sentence? ~~ wenn + present, then the verb first: Wenn ich Zeit habe, komme ich.
+How do you make an imaginary “if” sentence? ~~ wenn … hätte or wäre, würde ich …: Wenn ich reich wäre, würde ich reisen.
+What happens to the verb after wenn? ~~ It goes to the end of that part of the sentence.
+How do you say that you want to be something? ~~ werden + the job, with no article: Ich will Lehrer werden.
+Name four time phrases for the future. ~~ morgen, nächste Woche, nächstes Jahr, in der Zukunft
+Say in German: I will buy a bike. ~~ Ich werde ein Rad kaufen.
+Say in German: We will visit Berlin. ~~ Wir werden Berlin besuchen.
+Say in German: She will be late. ~~ Sie wird zu spät kommen.
+Say in German: I would like a coffee. ~~ Ich möchte einen Kaffee.
+Say in German: They will play tennis tomorrow. ~~ Morgen werden sie Tennis spielen.
+Say in German: What will you do? ~~ Was wirst du machen?
+Say in German: I will not eat meat. ~~ Ich werde kein Fleisch essen.
+Say in German: He would like to work in a hospital. ~~ Er möchte in einem Krankenhaus arbeiten.
+Say in German: It will rain this evening. ~~ Heute Abend wird es regnen.
+Say in German: Next year I will study maths. ~~ Nächstes Jahr werde ich Mathe lernen.
+Say in German: I will be happy. ~~ Ich werde glücklich sein.
+Say in German: You will have a lot of work. ~~ Du wirst viel Arbeit haben.
+Say in German: We are going to the beach tomorrow. ~~ Wir gehen morgen zum Strand.
+Say in German: It will be hot. ~~ Es wird heiß sein.
+Say in German: I want to travel. ~~ Ich will reisen.
+Say in German: My ideal house would be big. ~~ Mein ideales Haus wäre groß.
+Say in German: I would have a garden. ~~ Ich hätte einen Garten.
+Say in German: We could go to the cinema. ~~ Wir könnten ins Kino gehen.
+Say in German: You should sleep more. ~~ Du solltest mehr schlafen.
+Say in German: I hope to go to university. ~~ Ich hoffe, auf die Uni zu gehen.
+Say in German: She plans to learn French. ~~ Sie hat vor, Französisch zu lernen.
+Say in German: One day he will be famous. ~~ Eines Tages wird er berühmt sein.
+Say in German: They will come next week. ~~ Sie werden nächste Woche kommen.
+Say in German: I will see my cousins in summer. ~~ Im Sommer werde ich meine Cousins sehen.
+Say in German: If I have enough money, I will buy a car. ~~ Wenn ich genug Geld habe, werde ich ein Auto kaufen.
+Say in German: If I were rich, I would help my family. ~~ Wenn ich reich wäre, würde ich meiner Familie helfen.
+Say in German: When I am older, I will live in Austria. ~~ Wenn ich älter bin, werde ich in Österreich wohnen.
+Say in German: It would be better to wait. ~~ Es wäre besser zu warten.
+
+## G.5
+How do you ask a yes or no question in German? ~~ Put the verb first: Spielst du Tennis?
+How do you ask a question with a question word? ~~ Question word, verb, subject: Wo wohnst du?
+Name six question words. ~~ wer (who), was (what), wo (where), wann (when), warum (why), wie (how)
+What is the difference between wo, wohin and woher? ~~ wo = where, wohin = where to, woher = where from
+How does welcher change? ~~ Like der, die, das: welcher Film, welche Farbe, welches Buch
+When do you use nicht and when do you use kein? ~~ kein with a noun (kein Geld); nicht for everything else (Ich schlafe nicht)
+Where does nicht usually go? ~~ After the verb and the object, but before a place, an adjective or a second verb: Ich gehe nicht ins Kino.
+What do nie, nichts and niemand mean? ~~ never, nothing, nobody
+How do you say “no longer” and “not yet”? ~~ nicht mehr and noch nicht
+How do you say “neither … nor”? ~~ weder … noch
+What are the accusative pronouns? ~~ mich, dich, ihn / sie / es, uns, euch, sie / Sie
+What are the dative pronouns? ~~ mir, dir, ihm / ihr / ihm, uns, euch, ihnen / Ihnen
+When do you use dative pronouns? ~~ “to” or “for” someone, after mit, bei, von, zu, and with helfen and gefallen
+Name four phrases with mir. ~~ Es geht mir gut. Mir ist kalt. Das gefällt mir. Mein Kopf tut mir weh.
+What are the three words for “you”? ~~ du (one friend), ihr (friends), Sie (formal, one or more)
+What does man mean? ~~ “one”, “you” or “people”: Man kann hier schwimmen.
+How do you say “who” or “that” in the middle of a sentence? ~~ der, die, das (matching the noun), with the verb at the end: der Mann, der hier wohnt
+What does den mean in “der Film, den ich mag”? ~~ that or which: it is accusative because it is the object
+What does ob mean? ~~ if or whether: Ich weiß nicht, ob er kommt.
+Where does the verb go in an indirect question? ~~ At the end: Ich weiß nicht, wo er wohnt.
+Say in German: Where do you live? ~~ Wo wohnst du?
+Say in German: I do not like fish. ~~ Ich mag keinen Fisch.
+Say in German: What time does the film start? ~~ Wann beginnt der Film?
+Say in German: He never does his homework. ~~ Er macht nie seine Hausaufgaben.
+Say in German: Who is your best friend? ~~ Wer ist dein bester Freund?
+Say in German: Do you want to come with me? ~~ Willst du mit mir kommen?
+Say in German: Why are you sad? ~~ Warum bist du traurig?
+Say in German: I do not understand anything. ~~ Ich verstehe nichts.
+Say in German: How much does it cost? ~~ Wie viel kostet das?
+Say in German: I love her. ~~ Ich liebe sie.
+Say in German: We see them every day. ~~ Wir sehen sie jeden Tag.
+Say in German: She sends me messages. ~~ Sie schickt mir Nachrichten.
+Say in German: I am helping him. ~~ Ich helfe ihm.
+Say in German: Nobody knows the answer. ~~ Niemand weiß die Antwort.
+Say in German: They no longer live here. ~~ Sie wohnen nicht mehr hier.
+Say in German: How are you? ~~ Wie geht es dir?
+Say in German: How many books do you have? ~~ Wie viele Bücher hast du?
+Say in German: I do not have any money. ~~ Ich habe kein Geld.
+Say in German: You can swim here. ~~ Man kann hier schwimmen.
+Say in German: I have a friend who lives in Berlin. ~~ Ich habe einen Freund, der in Berlin wohnt.
+Say in German: Which subject do you like? ~~ Welches Fach magst du?
+Say in German: She is waiting for us. ~~ Sie wartet auf uns.
+Say in German: I did not see him. ~~ Ich habe ihn nicht gesehen.
+Say in German: We are going to visit them. ~~ Wir werden sie besuchen.
+Say in German: I only have ten euros. ~~ Ich habe nur zehn Euro.
+Say in German: I do not know where he is. ~~ Ich weiß nicht, wo er ist.
+Say in German: What did you do yesterday? ~~ Was hast du gestern gemacht?
+Say in German: The film that I saw was funny. ~~ Der Film, den ich gesehen habe, war lustig.
+
+## E.1
+What should you do in the 5 minutes of reading time? ~~ Read every question, underline key words and predict the words you might hear.
+How many times is each listening recording played? ~~ Three times
+How many times is each dictation sentence read? ~~ Three times: all of it, then in short parts, then all of it again.
+What should you do during the first reading of a dictation sentence? ~~ Listen for the meaning. Do not write every word yet.
+What should you do in the last reading of a dictation sentence? ~~ Check each word, its ending and any accents.
+Why do speakers in listening exams change their minds? ~~ To test that you wait for the whole answer. Listen for “but”, “however” and “in the end”.
+Name three time clues to listen for. ~~ Yesterday, now and tomorrow words, plus the verb endings.
+What do you do if you miss an answer? ~~ Leave a gap, move on, and fill it in the next time you hear it.
+Should you ever leave a multiple-choice question blank? ~~ No. A guess might be right and you do not lose marks.
+In which language do you answer the comprehension questions? ~~ English. Only the dictation is in German.
+How should you practise dictation at home? ~~ Listen to a short sentence, write it, check it against the text, then say the hard words aloud.
+What is a distractor? ~~ A detail that you hear which is not the answer, put there to test careful listening.
+How does “w” sound in German? ~~ Like an English “v”: wohnen, Wasser
+How does “v” usually sound in German? ~~ Like an English “f”: Vater, vier
+How does “z” sound in German? ~~ Like “ts”: Zeit, zehn
+How do “ei” and “ie” sound? ~~ ei sounds like “eye” (mein); ie sounds like “ee” (sieben)
+How do “ä”, “ö” and “ü” change a word? ~~ They are different sounds from a, o, u and can change the meaning: schon (already), schön (beautiful)
+How does “sch” sound? ~~ Like English “sh”: Schule. St and sp at the start sound like “sht” and “shp”.
+How do “b”, “d” and “g” sound at the end of a word? ~~ Harder, like p, t and k: gelb, Hund, Tag
+What must you remember about nouns in a German dictation? ~~ Every noun starts with a capital letter: der Hund, die Schule.
+Say in German: My sister is very funny. ~~ Meine Schwester ist sehr lustig.
+Say in German: We have a big garden. ~~ Wir haben einen großen Garten.
+Say in German: I often go to the cinema. ~~ Ich gehe oft ins Kino.
+Say in German: There are many shops here. ~~ Es gibt hier viele Geschäfte.
+Say in German: Yesterday it was very hot. ~~ Gestern war es sehr heiß.
+Say in German: Last year I visited a museum in the city. ~~ Letztes Jahr habe ich ein Museum in der Stadt besucht.
+Say in German: You must drink more water every day. ~~ Man muss jeden Tag mehr Wasser trinken.
+Say in German: My friends will arrive at eight o'clock. ~~ Meine Freunde werden um acht Uhr ankommen.
+Say in German: The teacher speaks too quickly. ~~ Der Lehrer spricht zu schnell.
+Say in German: I hate working at the weekend. ~~ Ich hasse es, am Wochenende zu arbeiten.
+Say in German: His brother lives in the country. ~~ Sein Bruder wohnt auf dem Land.
+Say in German: The food was cheap and good. ~~ Das Essen war billig und gut.
+Say in German: Young people spend too much time online. ~~ Junge Leute verbringen zu viel Zeit online.
+Say in German: In my opinion, music is important. ~~ Meiner Meinung nach ist Musik wichtig.
+Say in German: We could protect the environment better. ~~ Wir könnten die Umwelt besser schützen.
+Say in German: If it is sunny, we will go to the beach. ~~ Wenn die Sonne scheint, gehen wir zum Strand.
+Say in German: My mother works in an office. ~~ Meine Mutter arbeitet in einem Büro.
+Say in German: I do not have any money. ~~ Ich habe kein Geld.
+Say in German: The bus arrives in five minutes. ~~ Der Bus kommt in fünf Minuten an.
+Say in German: Our house is quite old. ~~ Unser Haus ist ziemlich alt.
+Say in German: She wants to become a doctor. ~~ Sie möchte Ärztin werden.
+Say in German: They have already eaten breakfast. ~~ Sie haben schon gefrühstückt.
+Say in German: My favourite day is Friday. ~~ Mein Lieblingstag ist Freitag.
+Say in German: I was tired after the match. ~~ Ich war nach dem Spiel müde.
+Say in German: The streets are cleaner than before. ~~ Die Straßen sind sauberer als früher.
+Say in German: Nobody understood the question. ~~ Niemand hat die Frage verstanden.
+Say in German: When I was little, I liked drawing. ~~ Als ich klein war, habe ich gern gemalt.
+Say in German: The girl who sings well is my cousin. ~~ Das Mädchen, das gut singt, ist meine Cousine.
+
+## E.2
+What are the parts of the speaking test? ~~ Read aloud with two questions, role play, and picture task with questions and conversation
+How long is the speaking test? ~~ 7 to 9 minutes at Foundation, 10 to 12 minutes at Higher
+How should you use the preparation time? ~~ Role play answers first, then notes for the photos, then the sounds in the reading text.
+What makes a good role play answer? ~~ One clear sentence with a verb that does exactly what the task says.
+How many questions do you ask in the role play? ~~ One at Foundation and two at Higher
+What order works well for describing a photo? ~~ Who, where, what they are doing, what they look like, your opinion
+What is the PEEL idea for conversation answers? ~~ Make a point, explain it with a reason, give an example, then link to a past or future plan.
+What should you do before you read aloud? ~~ Find the hard words, the silent letters and the places to pause.
+How can you practise speaking alone? ~~ Record yourself on your phone, listen back, and compare with a model answer.
+Which three time frames should a Higher conversation include? ~~ Past, present and future
+What should you do if your mind goes blank? ~~ Use a thinking phrase, then say something simple that you do know.
+What does the teacher do if you do not understand? ~~ They can repeat the question if you ask in German, but they cannot translate it.
+Say “Can you repeat, please?” in German. ~~ Können Sie das bitte wiederholen?
+Say “In the photo there is …” in German. ~~ Auf dem Foto gibt es …
+Say “In the foreground” and “in the background” in German. ~~ Im Vordergrund; im Hintergrund
+Say “They look happy” in German. ~~ Sie sehen glücklich aus.
+Say “Personally, I think that …” in German. ~~ Ich persönlich denke, dass …
+Say “It depends” in German. ~~ Es kommt darauf an.
+Say “That is a good question” in German. ~~ Das ist eine gute Frage.
+Say “On the other hand” in German. ~~ Andererseits
+Say in German: In the photo I can see two girls. ~~ Auf dem Foto sehe ich zwei Mädchen.
+Say in German: They are in a park. ~~ Sie sind in einem Park.
+Say in German: On the left there is a man. ~~ Links gibt es einen Mann.
+Say in German: On the right there is a table. ~~ Rechts gibt es einen Tisch.
+Say in German: The woman is wearing a black coat. ~~ Die Frau trägt einen schwarzen Mantel.
+Say in German: He is talking on the phone. ~~ Er spricht am Telefon.
+Say in German: The weather is good. ~~ Das Wetter ist schön.
+Say in German: I think they are friends. ~~ Ich denke, sie sind Freunde.
+Say in German: It is perhaps summer. ~~ Es ist vielleicht Sommer.
+Say in German: What time does it start? ~~ Wann beginnt es?
+Say in German: How much does it cost? ~~ Was kostet das?
+Say in German: Is there a café near here? ~~ Gibt es hier in der Nähe ein Café?
+Say in German: What do you do at the weekend? ~~ Was machst du am Wochenende?
+Say in German: Do you like sport? ~~ Magst du Sport?
+Say in German: I would like two tickets. ~~ Ich möchte zwei Karten.
+Say in German: I am looking for the station. ~~ Ich suche den Bahnhof.
+Say in German: I have been here for two days. ~~ Ich bin seit zwei Tagen hier.
+Say in German: I have a problem with my room. ~~ Ich habe ein Problem mit meinem Zimmer.
+Say in German: I agree with you. ~~ Ich stimme dir zu.
+Say in German: I do not know, but I think so. ~~ Ich weiß es nicht, aber ich glaube schon.
+Say in German: I like it because it is relaxing. ~~ Ich mag das, weil es entspannend ist.
+Say in German: For example, last week I went swimming. ~~ Zum Beispiel bin ich letzte Woche schwimmen gegangen.
+Say in German: When I was younger, I played with my brother. ~~ Als ich jünger war, habe ich mit meinem Bruder gespielt.
+Say in German: In the future I would like to live abroad. ~~ In der Zukunft möchte ich im Ausland leben.
+Say in German: It is better than before. ~~ Es ist besser als früher.
+Say in German: The advantage is that it is free. ~~ Der Vorteil ist, dass es kostenlos ist.
+Say in German: The problem is that it is dangerous. ~~ Das Problem ist, dass es gefährlich ist.
+Say in German: What do you think of it? ~~ Was denkst du darüber?
+
+## E.3
+What are the two sections of the reading paper? ~~ Questions in English on German texts (40 marks) and a translation into English (10 marks)
+How long is the reading paper? ~~ 45 minutes at Foundation, 1 hour at Higher
+What should you do before you read a text? ~~ Read the title and the questions, so that you know what to look for.
+What does “work out from context” mean? ~~ Use the words around a new word to guess its meaning.
+Why should you answer in full detail? ~~ “His old blue car” may need both details to get the mark.
+Can you give two answers to be safe? ~~ No. If one is wrong, you can lose the mark.
+Name five ways to work out a new word. ~~ Like English, part of a word you know, the topic, the sentence, and the type of word (noun, verb, adjective)
+What do you check in each sentence of a translation? ~~ Who, tense, what, and all the small words
+How should a translation sound? ~~ Like normal English, not like a word-by-word copy.
+What should you do with a set phrase? ~~ Learn its meaning as a whole. Do not translate each word.
+How long should you spend on the translation? ~~ About 10 to 15 minutes, with time to read it again
+What should you never leave in the reading paper? ~~ A blank. A sensible guess can get a mark.
+How do you read a very long German noun? ~~ Start at the end: the last part is the main thing. Schultasche = bag for school.
+What does “seit” + present tense mean? ~~ has been doing for or since
+Where might the rest of a German verb be? ~~ At the end of the sentence, so read to the full stop first.
+What does “um … zu” + infinitive mean? ~~ in order to
+What does “erst” mean with a time? ~~ not until, only: erst um zehn (not until ten)
+What does “es geht um” mean? ~~ it is about
+What do “doch” and “schon” often mean? ~~ but yes or after all, and already
+What do “trotzdem” and “deshalb” mean? ~~ nevertheless, and for this reason
+Say in German: unfortunately ~~ leider
+Say in German: luckily ~~ zum Glück
+Say in German: however ~~ jedoch
+Say in German: therefore, so ~~ deshalb
+Say in German: although ~~ obwohl
+Say in German: thanks to ~~ dank
+Say in German: because of ~~ wegen
+Say in German: in spite of ~~ trotz
+Say in German: according to ~~ laut
+Say in German: instead of ~~ statt
+Say in German: almost ~~ fast
+Say in German: especially ~~ besonders
+Say in German: already ~~ schon
+Say in German: still ~~ noch
+Say in German: suddenly ~~ plötzlich
+Say in German: at the same time ~~ gleichzeitig
+Say in German: at least ~~ mindestens
+Say in German: too much, too many ~~ zu viel, zu viele
+Say in German: enough ~~ genug
+Say in German: each, every ~~ jeder
+Say in German: the same ~~ der gleiche
+Say in German: both ~~ beide
+Say in German: nowadays ~~ heutzutage
+Say in German: half ~~ die Hälfte
+Say in German: most people ~~ die meisten Leute
+Say in German: everyone ~~ alle
+Say in German: everywhere ~~ überall
+Say in German: to succeed in ~~ es schaffen
+
+## E.4
+What are the Foundation writing tasks? ~~ A picture (four sentences), 40 to 50 words, 80 to 90 words, and a translation
+What are the Higher writing tasks? ~~ 80 to 90 words, 130 to 150 words, and a translation
+What do you need in every sentence about a photo? ~~ A verb: he is playing, there is, she has
+How do you plan a longer answer? ~~ Two or three key words, one opinion and one tense for each bullet.
+What should you use to show a range of language? ~~ Different tenses, linking words, opinions with reasons and comparisons
+What do you check at the end? ~~ Verbs, agreement, word order, accents or special letters, and that every bullet is covered.
+What if you do not know a word? ~~ Say it another way with words that you do know.
+How many marks does a missing bullet cost? ~~ It keeps you out of the top level, so write at least one sentence on each.
+How do you turn a simple opinion into a strong one? ~~ Opinion + reason + example: I like it because …, for example …
+Should you memorise a long answer? ~~ Learn useful phrases, not whole answers. A memorised answer may not fit the bullets.
+What is a safe way to use three time frames? ~~ Before I …, now I …, in future I would like to …
+How should you translate into German? ~~ One sentence at a time. Check the tense, the person and the small words.
+Give three German linking words better than “und”. ~~ deshalb (so), jedoch (however), weil (because)
+Say “First, then, finally” in German. ~~ Zuerst, dann, zum Schluss
+Say “The best thing was …” in German. ~~ Das Beste war …
+Say “I would recommend it because …” in German. ~~ Ich würde es empfehlen, weil …
+Say “in order to learn” in German. ~~ um zu lernen
+Say “I had a great time” in German. ~~ Ich hatte viel Spaß.
+Which letters do you need to check in German? ~~ ä, ö, ü, ß and a capital letter for every noun
+What must you check in German word order? ~~ Verb second in a main sentence, and verb at the end after weil, dass and wenn
+Say in German: in my opinion ~~ meiner Meinung nach
+Say in German: I think that ~~ ich denke, dass
+Say in German: first of all ~~ zuerst
+Say in German: then, next ~~ dann, danach
+Say in German: finally ~~ zum Schluss, schließlich
+Say in German: for example ~~ zum Beispiel
+Say in German: also ~~ auch
+Say in German: that is why ~~ deshalb
+Say in German: on the one hand ~~ einerseits
+Say in German: on the other hand ~~ andererseits
+Say in German: last weekend ~~ letztes Wochenende
+Say in German: two years ago ~~ vor zwei Jahren
+Say in German: in the past, before ~~ früher
+Say in German: next year ~~ nächstes Jahr
+Say in German: in the future ~~ in der Zukunft
+Say in German: every day ~~ jeden Tag
+Say in German: from time to time ~~ ab und zu
+Say in German: It was great. ~~ Es war toll.
+Say in German: It is worth it. ~~ Es lohnt sich.
+Say in German: I had to help. ~~ Ich musste helfen.
+Say in German: I was able to rest. ~~ Ich konnte mich ausruhen.
+Say in German: I would recommend this film. ~~ Ich würde diesen Film empfehlen.
+Say in German: It is important to learn languages. ~~ Es ist wichtig, Sprachen zu lernen.
+Say in German: I am going to tell you about my school. ~~ Ich erzähle dir von meiner Schule.
+Say in German: The film was better than the book. ~~ Der Film war besser als das Buch.
+Say in German: It is the most beautiful place in the world. ~~ Es ist der schönste Ort der Welt.
+Say in German: Write to me soon! ~~ Schreib mir bald!
+Say in German: What do you think? ~~ Was meinst du?

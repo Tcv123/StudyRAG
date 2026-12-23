@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA E.3 — Exam Skills: Reading and Translation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>E.3 Exam Skills: Reading and Translation</h1>
+<p class="spec-ref">AQA GCSE German (8662) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>1. What the paper looks like</h2>
+
+<table>
+    <tr><th></th><th>Foundation</th><th>Higher</th></tr>
+    <tr><td>Time</td><td>45 minutes</td><td>1 hour</td></tr>
+    <tr><td>Section A: questions in English</td><td>40 marks</td><td>40 marks</td></tr>
+    <tr><td>Section B: translate into English</td><td>10 marks</td><td>10 marks</td></tr>
+</table>
+
+<p>The reading paper is worth <strong>25%</strong> of the GCSE. You cannot use a dictionary.</p>
+
+<h2>2. A method for every text</h2>
+
+<ul>
+    <li><strong>Read the title and the questions first.</strong> They tell you the topic.</li>
+    <li><strong>Underline</strong> the key words in each question.</li>
+    <li>Find the right part of the text. The questions usually follow the <strong>same order</strong> as the text.</li>
+    <li>Read <strong>the whole sentence</strong> before you answer.</li>
+    <li>Write a <strong>short, exact</strong> answer in English.</li>
+</ul>
+
+<div class="exam-tip">Do not add extra guesses. If one part of your answer is wrong, you may lose the mark.</div>
+
+<h2>3. How to work out a new word</h2>
+
+<ul>
+    <li>Does it look like an <strong>English</strong> word?</li>
+    <li>Do you know <strong>part</strong> of it?</li>
+    <li>Is it a <strong>noun, a verb or an adjective</strong>?</li>
+    <li>What would make sense in this <strong>sentence</strong> and this <strong>topic</strong>?</li>
+</ul>
+
+<p>German joins words together. Start at the <strong>end</strong>: <em>die Schul<strong>tasche</strong></em> is a bag (<em>Tasche</em>) for school (<em>Schule</em>).</p>
+
+<h2>4. False friends</h2>
+
+<p>These words look English but mean something else.</p>
+
+<table>
+    <tr><th>German</th><th>It means</th><th>It does not mean</th></tr>
+    <tr><td>bekommen</td><td>to get</td><td>to become</td></tr>
+    <tr><td>also</td><td>so</td><td>also</td></tr>
+    <tr><td>das Gymnasium</td><td>a secondary school</td><td>gym</td></tr>
+    <tr><td>der Chef</td><td>the boss</td><td>chef</td></tr>
+    <tr><td>bald</td><td>soon</td><td>bald</td></tr>
+    <tr><td>das Gift</td><td>poison</td><td>gift</td></tr>
+    <tr><td>aktuell</td><td>current</td><td>actual</td></tr>
+</table>
+
+<h2>5. Small words with a big job</h2>
+
+<table>
+    <tr><th>English</th><th>German</th></tr>
+    <tr><td>however</td><td>jedoch</td></tr>
+    <tr><td>although</td><td>obwohl</td></tr>
+    <tr><td>unfortunately</td><td>leider</td></tr>
+    <tr><td>thanks to / because of</td><td>dank / wegen</td></tr>
+    <tr><td>almost</td><td>fast</td></tr>
+    <tr><td>only / not until</td><td>nur / erst</td></tr>
+    <tr><td>no longer</td><td>nicht mehr</td></tr>
+</table>
+
+<h2>6. The translation into English</h2>
+
+<div class="definition">
+    Put the <strong>meaning</strong> into natural English. Keep every detail.
+</div>
+
+<ul>
+    <li>Read the whole passage once.</li>
+    <li>Translate one sentence at a time.</li>
+    <li>Check <strong>who</strong> is doing it and <strong>when</strong>.</li>
+    <li>Do not miss words such as <em>very</em>, <em>often</em>, <em>also</em> and <em>too</em>.</li>
+    <li>At the end, cover the German and read only your English. Does it make sense?</li>
+</ul>
+
+<div class="answer">
+    <p>Ich habe gerade meine Hausaufgaben gemacht, also kann ich ausgehen.</p>
+</div>
+
+<p><strong>Good:</strong> I have just finished my homework, so I can go out.</p>
+
+<p><strong>Weak:</strong> I have straight my homework made, so can I go out. (The word order is still German.)</p>
+
+<h2>7. Phrases to learn whole</h2>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>ich habe Hunger</td><td>I am hungry</td></tr>
+    <tr><td>es gibt</td><td>there is, there are</td></tr>
+    <tr><td>vor zwei Jahren</td><td>two years ago</td></tr>
+    <tr><td>ich brauche</td><td>I need</td></tr>
+    <tr><td>seit fünf Jahren</td><td>for five years (and still now)</td></tr>
+    <tr><td>alle</td><td>everyone</td></tr>
+</table>
+
+<h2>8. How to practise</h2>
+
+<ul>
+    <li>Read one short text a day. Every topic on this site has three.</li>
+    <li>Write down five new words from each text and add them to your cards.</li>
+    <li>Translate a few lines, then compare with the model.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name five false friends?</li>
+    <li>Can you explain how to work out a new word?</li>
+    <li>Can you give the English for five linking words?</li>
+</ul>
+
+</div>
+</body>
+</html>

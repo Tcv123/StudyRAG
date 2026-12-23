@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6.1 — Travel and Tourism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #dc2626; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #991b1b; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fee2e2; }
+        h3 { font-size: 1.15rem; color: #7f1d1d; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fef2f2; color: #991b1b; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.1 Travel and Tourism</h1>
+<p class="spec-ref">Edexcel GCSE German (1GN1) &mdash; used in all four papers: listening, speaking, reading and writing</p>
+
+<h2>What this topic covers</h2>
+
+<p>Talk about holidays, book rooms and tickets, solve travel problems and describe a trip that you went on.</p>
+
+<div class="exam-tip">Learn a few words at a time. Cover the English, say it aloud, and check. The same words are in your flashcards.</div>
+
+<h2>1. Key words</h2>
+
+<h3>Holidays</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/19ab41404128.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Ferien</strong></td><td>holidays</td></tr>
+    <tr><td><strong>der Strand</strong></td><td>beach</td></tr>
+    <tr><td><strong>das Meer</strong></td><td>sea</td></tr>
+    <tr><td><strong>der Berg</strong></td><td>mountain</td></tr>
+    <tr><td><strong>im Ausland</strong></td><td>abroad</td></tr>
+</table>
+
+<h3>Transport</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/6f0a63c0b286.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Flugzeug</strong></td><td>plane</td></tr>
+    <tr><td><strong>der Zug</strong></td><td>train</td></tr>
+    <tr><td><strong>das Schiff</strong></td><td>boat</td></tr>
+    <tr><td><strong>das Auto</strong></td><td>car</td></tr>
+    <tr><td><strong>der Bahnhof</strong></td><td>station</td></tr>
+</table>
+
+<h3>Places to stay</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/54afb402c8fa.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Hotel</strong></td><td>hotel</td></tr>
+    <tr><td><strong>der Campingplatz</strong></td><td>campsite</td></tr>
+    <tr><td><strong>das Zimmer</strong></td><td>room</td></tr>
+    <tr><td><strong>der Schlüssel</strong></td><td>key</td></tr>
+    <tr><td><strong>reservieren</strong></td><td>to book</td></tr>
+</table>
+
+<h3>Tickets and luggage</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/421965e44518.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Fahrkarte</strong></td><td>ticket</td></tr>
+    <tr><td><strong>der Koffer</strong></td><td>suitcase</td></tr>
+    <tr><td><strong>der Reisepass</strong></td><td>passport</td></tr>
+    <tr><td><strong>die Rückfahrt</strong></td><td>return journey</td></tr>
+    <tr><td><strong>die Verspätung</strong></td><td>delay</td></tr>
+</table>
+
+<h3>Weather</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/1ba72ff7394d.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>es ist sonnig</strong></td><td>it is sunny</td></tr>
+    <tr><td><strong>es ist kalt</strong></td><td>it is cold</td></tr>
+    <tr><td><strong>es ist heiß</strong></td><td>it is hot</td></tr>
+    <tr><td><strong>es regnet</strong></td><td>it is raining</td></tr>
+    <tr><td><strong>der Wind</strong></td><td>wind</td></tr>
+</table>
+
+<h3>Sightseeing</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/bf43d1b4038f.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>das Schloss</strong></td><td>castle</td></tr>
+    <tr><td><strong>das Museum</strong></td><td>museum</td></tr>
+    <tr><td><strong>besichtigen</strong></td><td>to visit</td></tr>
+    <tr><td><strong>der Tourist</strong></td><td>tourist</td></tr>
+    <tr><td><strong>das Andenken</strong></td><td>souvenir</td></tr>
+</table>
+
+<h3>At the restaurant</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/0685cb6e5936.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>die Speisekarte</strong></td><td>menu</td></tr>
+    <tr><td><strong>die Rechnung</strong></td><td>bill</td></tr>
+    <tr><td><strong>der Kellner</strong></td><td>waiter</td></tr>
+    <tr><td><strong>das Gericht</strong></td><td>dish</td></tr>
+    <tr><td><strong>bestellen</strong></td><td>to order</td></tr>
+</table>
+
+<h3>Directions</h3>
+
+<p class="listen"><span>Hear these words</span> <audio controls preload="none" src="../audio/de/7d7378c72b92.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td><strong>links</strong></td><td>on the left</td></tr>
+    <tr><td><strong>rechts</strong></td><td>on the right</td></tr>
+    <tr><td><strong>geradeaus</strong></td><td>straight on</td></tr>
+    <tr><td><strong>in der Nähe</strong></td><td>near</td></tr>
+    <tr><td><strong>die Karte</strong></td><td>map</td></tr>
+</table>
+
+<h2>2. Useful sentences</h2>
+
+<p class="listen"><span>Hear the sentences</span> <audio controls preload="none" src="../audio/de/e9b94b1a8a21.mp3"></audio></p>
+
+<table>
+    <tr><th>German</th><th>English</th></tr>
+    <tr><td>Ich möchte ein Zimmer mit Dusche.</td><td>I would like a room with a shower.</td></tr>
+    <tr><td>Der Zug hat Verspätung.</td><td>The train is late.</td></tr>
+    <tr><td>Wo ist der Bahnhof, bitte?</td><td>Where is the station, please?</td></tr>
+    <tr><td>Wir haben zwei Wochen in Spanien verbracht.</td><td>We spent two weeks in Spain.</td></tr>
+    <tr><td>Die Rechnung, bitte.</td><td>The bill, please.</td></tr>
+    <tr><td>Ich bin jeden Tag zum Strand gegangen.</td><td>I went to the beach every day.</td></tr>
+    <tr><td>Gestern war es windig.</td><td>It was windy yesterday.</td></tr>
+    <tr><td>Ich werde mit dem Schiff fahren.</td><td>I am going to travel by boat.</td></tr>
+</table>
+
+<h2>3. Read and listen</h2>
+
+<p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/ba18533ca2a2.mp3"></audio></p>
+
+<div class="answer">
+    <p>Als wir am Flughafen ankamen, hat mein Vater bemerkt, dass er seinen Reisepass vergessen hatte. Wir mussten mit dem Taxi nach Hause fahren und haben das Flugzeug verpasst. Der nächste Flug war am Abend, also haben wir sieben Stunden gewartet. Wenn ich noch einmal mit meiner Familie reisen würde, würde ich alles zweimal prüfen.</p>
+</div>
+
+<p><strong>In English:</strong> When we arrived at the airport, my father noticed that he had forgotten his passport. We had to take a taxi home and we missed the plane. The next flight was in the evening, so we waited for seven hours. If I travelled again with my family, I would check everything twice.</p>
+
+<h2>4. Speaking: questions and answers</h2>
+
+<p>Try to answer first. Then compare your answer with the model.</p>
+
+<h3>Wohin fährst du normalerweise in den Ferien?</h3>
+
+<p><em>Where do you usually go on holiday?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/062deab5fe87.mp3"></audio></p>
+
+<div class="answer">
+    <p>Normalerweise fahre ich mit meiner Familie ans Meer, weil wir sehr gern schwimmen.</p>
+</div>
+
+<h3>Was hast du in deinen letzten Ferien gemacht?</h3>
+
+<p><em>What did you do during your last holiday?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/3ba5a8fda18e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich bin nach Wales gefahren und habe gezeltet. Es hat geregnet, aber es hat Spaß gemacht.</p>
+</div>
+
+<h3>Wie reist du am liebsten und warum?</h3>
+
+<p><em>How do you prefer to travel, and why?</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/a0838071492f.mp3"></audio></p>
+
+<div class="answer">
+    <p>Ich fahre am liebsten mit dem Zug, weil ich lesen kann und er besser für den Planeten ist als das Flugzeug.</p>
+</div>
+
+<h3>Beschreib deine idealen Ferien.</h3>
+
+<p><em>Describe your ideal holiday.</em></p>
+
+<p class="listen"><span>Hear the answer</span> <audio controls preload="none" src="../audio/de/866ccc88b99e.mp3"></audio></p>
+
+<div class="answer">
+    <p>Meine idealen Ferien wären in der Schweiz. Ich würde Ski fahren und in einem kleinen Haus aus Holz schlafen.</p>
+</div>
+
+<h2>5. Exam practice: writing</h2>
+
+<p><strong>Task.</strong> You are writing a blog about holidays. Write 80 to 90 words.</p>
+
+<ul>
+    <li>what you like to do on holiday</li>
+    <li>a problem that you had on a trip</li>
+    <li>where you will go next</li>
+</ul>
+
+<div class="answer">
+    <p>In den Ferien entdecke ich gern neue Orte und probiere andere Gerichte. Ich bleibe nie lange am Strand, weil ich das langweilig finde. Letztes Jahr sind wir nach Irland gefahren. Unser Auto hatte mitten auf dem Land eine Panne und es gab kein Handynetz. Zum Glück hat uns ein Bauer geholfen und seine Frau hat uns Tee gegeben. Im August werde ich mit meiner Musikgruppe nach Österreich fahren. Wir werden drei Konzerte geben und Wien besuchen. Ich hoffe, dass der Bus keine Panne hat!</p>
+</div>
+
+<div class="exam-tip">Notice how the answer covers each bullet, gives reasons and uses verbs in the past, the present and the future.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say ten key words without looking?</li>
+    <li>Can you give two opinions, each with a reason?</li>
+    <li>Can you say something about the past and something about the future?</li>
+    <li>Can you answer the four speaking questions?</li>
+</ul>
+
+</div>
+</body>
+</html>
