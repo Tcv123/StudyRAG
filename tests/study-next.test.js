@@ -113,7 +113,7 @@ function load(files, level) {
   check('marks that do not reach the total are not trusted', parse('one (1)\ntwo', 3) === null);
   check('levels', levelFor(3, 3) === 'full' && levelFor(1, 3) === 'partial' && levelFor(0, 3) === 'miss');
 
-  let total = 0, split = 0, broken = 0;
+  let total = 0, split = 0, broken = 0, essays = 0;
   const dir = path.join(ROOT, 'questions');
   const files = fs.readdirSync(dir, { recursive: true }).map(String).filter(f => /practice[^/]*\.js$/.test(f));
   for (const f of files) {
@@ -124,6 +124,8 @@ function load(files, level) {
     const walk = v => {
       if (!v || typeof v !== 'object') return;
       if (typeof v.markScheme === 'string' && v.q) {
+        // Levels-marked essays are never split, on purpose, so they don't count here.
+        if (/\blevel [1-5]\b/i.test(v.markScheme)) { essays++; return; }
         total++;
         const p = parse(v.markScheme, v.marks);
         if (!p) return;

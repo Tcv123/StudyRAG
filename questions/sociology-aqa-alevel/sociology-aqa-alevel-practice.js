@@ -1318,6 +1318,12 @@ const SOCIOLOGY_AQA_ALEVEL_PRACTICE = {
     "markScheme": "\"Only for the money\": instrumental attitude, Goldthorpe and Lockwood\nAlienation\n\"Who she is\": professional identity and job satisfaction\nAttitudes vary by class and type of job\nAnalysis: Marxists say that attitudes reflect conditions, not free choice\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
    },
    {
+    "q": "Outline and explain two reasons why some groups are more likely than others to be in poverty.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Position in the job market: Weberians say that women, disabled people and some ethnic minority groups are more often in the secondary labour market, with low pay and little security\nLone parents may work only part time\nPosition in the welfare system: benefits may not cover the extra costs of disability or children\nMarxists add that all these groups form a cheap reserve army of labour\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
     "q": "Outline and explain two reasons for changes in the distribution of income since the 1970s.",
     "marks": 10,
     "command": "Outline and explain",
@@ -1560,6 +1566,12 @@ const SOCIOLOGY_AQA_ALEVEL_PRACTICE = {
     "marks": 10,
     "command": "Analyse",
     "markScheme": "\"A small part of the price\": unequal terms of trade, power of TNCs\nDependency theory\n\"Agree a minimum price\": fair trade gives security and money for schools\nAnalysis: neoliberals say that this distorts markets and that free trade has cut poverty in Asia\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two ways in which international agencies may influence development.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Loans with conditions: the IMF and World Bank asked for structural adjustment, so cuts and privatisation were forced on poor countries\nStiglitz says that rich countries control them\nRules and goals: the WTO sets trade rules, and the UN sets goals such as the SDGs\nSupporters say that this brings order and shared aims, but goals are hard to enforce\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
    },
    {
     "q": "Outline and explain two ways in which neoliberal ideas have influenced development.",

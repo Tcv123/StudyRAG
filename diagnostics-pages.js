@@ -91,6 +91,7 @@
     'History_Edexcel|gcse': 'diagnostics/history-edexcel-gcse-diagnostic.html',
     'History_OCR A|gcse': 'diagnostics/history-ocr-a-gcse-diagnostic.html',
     'History_OCR B|gcse': 'diagnostics/history-ocr-b-gcse-diagnostic.html',
+    'Sociology_AQA|alevel': 'diagnostics/sociology-aqa-alevel-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

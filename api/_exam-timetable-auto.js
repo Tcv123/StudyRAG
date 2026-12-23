@@ -57,6 +57,7 @@ const SPECS = [
   aqa('Geography',           'AQA', 'alevel', [['Paper 1 — Physical Geography', '7037/1'], ['Paper 2 — Human Geography', '7037/2']]),
   aqa('English Language',    'AQA', 'alevel', [['Paper 1 — Language, the Individual and Society', '7702/1'], ['Paper 2 — Language Diversity and Change', '7702/2']]),
   aqa('Politics',            'AQA', 'alevel', [['Paper 1 — Government and Politics of the UK', '7152/1'], ['Paper 2 — Government and Politics of the USA & Comparative', '7152/2'], ['Paper 3 — Political Ideas', '7152/3']]),
+  aqa('Sociology',           'AQA', 'alevel', [['Paper 1 — Education with Theory and Methods', '7192/1'], ['Paper 2 — Topics in Sociology', '7192/2'], ['Paper 3 — Crime and Deviance with Theory and Methods', '7192/3']]),
   aqa('Psychology',          'AQA', 'alevel', [['Paper 1 — Introductory Topics in Psychology', '7182/1'], ['Paper 2 — Psychology in Context', '7182/2'], ['Paper 3 — Issues and Options in Psychology', '7182/3']]),
 
   /* ── AQA GCSE ── */

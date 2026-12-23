@@ -102,6 +102,12 @@ const EXAM_DATES = {
     { paper: 'British History', date: '2027-05-28', time: 'AM', duration: '1h 45m' },
     { paper: 'World History', date: '2027-06-09', time: 'PM', duration: '1h 45m' },
   ],
+  // AQA 7192, from AQA's key-dates page for the May/June 2027 series.
+  'Sociology_AQA|alevel': [
+    { paper: 'Paper 1 — Education with Theory and Methods', date: '2027-05-14', time: 'PM', duration: '2h' },
+    { paper: 'Paper 2 — Topics in Sociology', date: '2027-05-21', time: 'AM', duration: '2h' },
+    { paper: 'Paper 3 — Crime and Deviance with Theory and Methods', date: '2027-06-10', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
