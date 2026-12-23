@@ -49,7 +49,7 @@
     'History':             ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     // Add a board here only when its content is built.
     'Psychology':          ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
-    'Sociology':           ['AQA'],
+    'Sociology':           ['AQA', 'OCR'],
     // Only Edexcel (9BS0) is built. Add a board here when its content exists,
     // or students can pick a board whose diagnostics and notes are empty.
     'Business Studies':    ['Edexcel'],

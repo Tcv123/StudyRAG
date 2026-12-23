@@ -108,6 +108,12 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Topics in Sociology', date: '2027-05-21', time: 'AM', duration: '2h' },
     { paper: 'Paper 3 — Crime and Deviance with Theory and Methods', date: '2027-06-10', time: 'AM', duration: '2h' },
   ],
+  // OCR H580, from OCR's June 2027 final timetable.
+  'Sociology_OCR|alevel': [
+    { paper: 'Component 1 — Socialisation, Culture and Identity', date: '2027-05-14', time: 'PM', duration: '1h 30m' },
+    { paper: 'Component 2 — Researching and Understanding Social Inequalities', date: '2027-05-21', time: 'AM', duration: '2h 15m' },
+    { paper: 'Component 3 — Debates in Contemporary Society', date: '2027-06-10', time: 'AM', duration: '2h 15m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
