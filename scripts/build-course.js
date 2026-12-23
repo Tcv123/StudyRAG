@@ -13,6 +13,8 @@
  *   @history-aqa-gcse/1AB.1.red 2     reuse rows from another course
  *   a course's config can add its own short forms (cfg.practice, cfg.written)
  *   and turn one practice row into several (cfg.expand)
+ *   cfg.from takes every topic file from another course's folder; cfg.notes and
+ *   cfg.paper then give the board's own exam guidance and paper line.
  * "\n" in a question starts a new line. The correct option is written first
  * here and moved when built.
  * Notes: notes/<topic>.md (format in notes-markdown.js; first line "paper: ...").
@@ -31,6 +33,9 @@ const TIERS = ['green', 'amber', 'red'];
 const split = s => s.split(/;\s+/).map(p => `${p[0].toUpperCase()}${p.slice(1)}`);
 const nums = s => s.split(',').flatMap(r => { const [a, b = a] = r.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, i) => a + i); });
 const locate = (ref, sub, ext) => { const [c, t] = ref.includes('/') ? ref.split('/') : [slug, ref]; return path.join(ALL, c, sub, `${t}.${ext}`); };
+
+// A board can take a topic from a course written for several boards: cfg.from = 'english-literature-shared'.
+const home = cfg.from ? path.join(ALL, cfg.from) : SRC;
 
 const cache = {};
 function read(file) {
@@ -63,7 +68,7 @@ const mcq = {}, written = {}, practice = {};
 const course = `${cfg.board} ${cfg.levelName} ${cfg.subject} (${cfg.code})`;
 let deck = `deck: ${cfg.subject}|${cfg.boardKey || cfg.board}|${cfg.level}\n# ${course}.\n# Made by scripts/build-course.js from scripts/courses/${slug}/.\n`;
 Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
-  const file = path.join(SRC, `${id}.txt`);
+  const file = path.join(home, `${id}.txt`);
   if (!fs.existsSync(file)) { console.log(`${id}: no source yet`); process.exitCode = 1; return; }
   const src = read(file);
   mcq[id] = { name };
@@ -151,15 +156,15 @@ function expand(md, name) {
   }).map(l => (/^## (?!What this topic|Check yourself)/.test(l) ? `## ${++n}. ${l.slice(3).replace(/^\d+\. /, '')}` : l)).join('\n');
 }
 for (const [id, name] of Object.entries(cfg.topics)) {
-  const file = path.join(SRC, 'notes', `${id}.md`);
+  const file = path.join(home, 'notes', `${id}.md`);
   if (!fs.existsSync(file)) { console.log(`${id}: no notes yet`); process.exitCode = 1; continue; }
   const [paper, ...rest] = fs.readFileSync(file, 'utf8').split('\n');
-  const text = expand(rest.join('\n'), id);
+  const text = expand(cfg.notes ? cfg.notes(rest.join('\n'), id) : rest.join('\n'), id);
   const others = ['AQA', 'Edexcel', 'OCR', 'Eduqas'].filter(b => !cfg.board.includes(b));
   const stray = text.split('\n').filter(l => others.some(b => l.includes(b)));
   if (stray.length) console.log(`  notes ${id} mentions another board:\n   ${stray.join('\n   ')}`);
   const html = top.replace(/<title>.*?<\/title>/, `<title>RAG Learning — ${cfg.board} ${id} — ${name}</title>`) +
-    `<h1>${id} ${name}</h1>\n<p class="spec-ref">${course.replace(/ \(/, ' (')} &mdash; ${paper.replace('paper: ', '')}</p>\n\n` +
+    `<h1>${id} ${name}</h1>\n<p class="spec-ref">${course.replace(/ \(/, ' (')} &mdash; ${cfg.paper ? cfg.paper(id) : paper.replace('paper: ', '')}</p>\n\n` +
     render(text, `${slug} ${id}`) + '\n\n</div>\n</body>\n</html>\n';
   const out = `${id}_${name.toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/_$/, '')}.html`;
   fs.writeFileSync(path.join(NOTES, out), html);
