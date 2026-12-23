@@ -8,7 +8,15 @@ const four = ['7 to 8', '5 to 6', '3 to 4', '1 to 2'];
 const spag = 'The full exam question has 4 more marks for spelling, punctuation, grammar and use of specialist terms.';
 /* Practice rows can be written in short form as "CODE | question | points":
      D4   question                          "Describe two ..."
-     W8 A8 G8 M8 U8 U12 E16 H16 S4 H8       the question as it is
+     W8           question as it is
+     A8           rest of "Write an account of how ..."
+     E16          statement                 "'...' How far do you agree ..."
+     H16          statement ~ site
+     S4           Source A described ~ what it shows ("Source A is critical of ...")
+     U12          Source B ~ Source C ~ topic      U8  Source A ~ topic
+     G8           rest of "Explain the significance of ..."
+     M8           first ~ second ~ 'similar' or 'different'
+     H8           Interpretation A ~ topic
      B12  stem ~ first bullet ~ second bullet
      I4 R4 C8   subject ~ interpretation A ~ interpretation B */
 const commands = { D4: 'Describe', W8: 'In what ways?', B12: 'Which was more important?', I4: 'How do they differ?', R4: 'Why might they differ?', C8: 'Which is more convincing?',
@@ -23,10 +31,27 @@ function practice(c) {
   if (code === 'B12') { const [stem, a, b] = text.split(' ~ '); q = `${stem}\n• ${a}\n• ${b}\nExplain your answer with reference to both.`; }
   if (asks[code]) { const [s, a, b] = text.split(' ~ '); q = `Interpretation A (written for this question): ${a}\nInterpretation B (written for this question): ${b}\n${asks[code](s)}`; }
   if (code === 'D4') q = `Describe two ${text}`;
+  const know = 'and your contextual knowledge.';
+  const parts = text.split(' ~ ');
+  if (code === 'A8') q = `Write an account of how ${text}`;
+  if (code === 'E16') q = `"${text}" How far do you agree with this statement? Explain your answer.`;
+  if (code === 'H16') q = `"${parts[0]}" How far does a study of ${parts[1]} support this statement? Explain your answer.`;
+  if (code === 'G8') q = `Explain the significance of ${text}`;
+  if (code === 'M8') q = `Explain two ways in which ${parts[0]} and ${parts[1]} were ${parts[2]}.`;
+  if (code === 'S4') q = `Source A: ${parts[0]}\n(Written for practice, so it may not be a real historical source.)\n${parts[1]} How do you know? Explain your answer using Source A ${know}`;
+  if (code === 'U8') q = `Source A: ${parts[0]}\n(Written for practice, so it may not be a real historical source.)\nHow useful is Source A to a historian studying ${parts[1]}? Explain your answer using Source A ${know}`;
+  if (code === 'U12') q = `Source B: ${parts[0]}\nSource C: ${parts[1]}\n(Written for practice, so they may not be real historical sources.)\nHow useful are Sources B and C to a historian studying ${parts[2]}? Explain your answer using Sources B and C ${know}`;
+  if (code === 'H8') q = `Interpretation A (written for this question): ${parts[0]}\nHow convincing is Interpretation A about ${parts[1]}? Explain your answer using Interpretation A ${know}`;
   return [code.replace(/\D/g, ''), commands[code], q, code === 'D4' ? points : `${points} @@ ${code}`];
 }
+/* Written diagnostic rows can be "CODE | question | model points" too. */
+function written(c, id) {
+  if (c.length !== 3 || !commands[c[0]]) return c;
+  const [marks, , q] = practice(c);
+  return [marks, q, c[2], c[0] === 'D4' ? `For each one: 1 mark for identifying it and 1 mark for adding detail. Total 4.${id.startsWith('1A') ? '' : ' This is a recall check, not an exam-style question.'}` : c[0]];
+}
 module.exports = {
-  practice, practiceCount: 24,
+  practice, written, practiceCount: 24,
   subject: 'History', board: 'AQA', level: 'gcse', levelName: 'GCSE', code: '8145',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {

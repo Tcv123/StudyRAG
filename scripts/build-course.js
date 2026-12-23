@@ -11,7 +11,7 @@
  *   ## cards                          question ~~ answer (topped up to 30 from the green rows)
  *   @2AB.1.green 1,4-6                reuse rows from another topic (counted within the section)
  *   @history-aqa-gcse/1AB.1.red 2     reuse rows from another course
- *   a course's config can add its own short forms for practice rows (cfg.practice)
+ *   a course's config can add its own short forms (cfg.practice, cfg.written)
  * "\n" in a question starts a new line. The correct option is written first
  * here and moved when built.
  * Notes: notes/<topic>.md (format in notes-markdown.js; first line "paper: ...").
@@ -84,8 +84,10 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
     });
     if (longest / src[tier].length > 0.4) console.log(`  ${id} ${tier}: correct answer is clearly longest in ${longest} of ${src[tier].length}`);
     written[id][tier] = src[`w-${tier}`].map(c => {
-      need(c, 4); once(c);
+      if (cfg.written) { const at = c.at; c = cfg.written(c, id); c.at = at; }
+      need(c, 4);
       const [marks, q, model, ms] = c;
+      once([q]);
       if (/^[A-Z]+\d+$/.test(ms) && !cfg.levels[ms]) throw new Error(`${c.at}: no level ${ms}`);
       return { q, marks: +marks, tier, modelAnswer: split(model).map(p => `• ${p}`).join('\n'), marks_scheme: cfg.levels[ms] || ms };
     });
@@ -160,5 +162,5 @@ for (const [id, name] of Object.entries(cfg.topics)) {
   const out = `${id}_${name.toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/_$/, '')}.html`;
   fs.writeFileSync(path.join(NOTES, out), html);
   const words = text.split(/\s+/).length;
-  console.log(`${out}  ${words} words${words < 1650 ? '   <-- short' : ''}`);
+  console.log(`${out}  ${words} words${words < 1500 ? '   <-- short' : ''}`);
 }
