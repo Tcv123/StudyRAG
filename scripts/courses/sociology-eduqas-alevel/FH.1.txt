@@ -1,0 +1,15 @@
+# FH.1: shared with OCR FR.1
+## green
+@sociology-ocr-alevel/FR.1.green 1-20
+## amber
+@sociology-ocr-alevel/FR.1.amber 1-20
+## red
+@sociology-ocr-alevel/FR.1.red 1-10
+## w-green
+@sociology-ocr-alevel/FR.1.w-green 1-4
+## w-amber
+@sociology-ocr-alevel/FR.1.w-amber 1-4
+## w-red
+@sociology-ocr-alevel/FR.1.w-red 1-2
+## practice
+@sociology-ocr-alevel/FR.1.practice 1-20

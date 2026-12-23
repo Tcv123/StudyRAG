@@ -1,0 +1,63 @@
+# World sociology: inequality and theories
+## green
+@sociology-aqa-alevel/3.2.6.green 1-5,16-20
+What is "absolute poverty"? | Not having enough for basic needs such as food | Having less money than most other people have | Having no savings in a bank or building society | Not being able to afford a holiday every year
+What does "LEDC" stand for? | Less economically developed country | Large European defence committee | Low-energy domestic cooker | Leading exporter of developed crops
+What is meant by the "Global South"? | Poorer countries, mostly in Africa, Asia and Latin America | Only the countries that lie below the line of the equator | The richest countries, mostly in Europe and North America | The oceans and islands that are close to the South Pole
+What are the Sustainable Development Goals? | Aims set by the United Nations for 2030 | Laws passed by the UK for its own farms | Targets set by one large oil company | Rules for the use of national parks
+What does "literacy rate" measure? | The share of people who can read and write | The share of people who buy a newspaper | The number of schools built in one year | The number of books in a public library
+What is the "core" in world-systems theory? | The rich countries that dominate trade | The poor countries that supply crops | The centre of a large modern city | The oldest part of a trade union
+What is the "periphery" in world-systems theory? | Poor countries that supply cheap labour and goods | Rich countries that control banks and technology | The wealthy suburbs that surround a capital city | The border zone between two countries at war
+What does "exploitation" mean in dependency theory? | Rich countries gain unfairly from poor ones | Poor countries learn new skills from rich ones | Travellers explore new lands to make maps | Countries trade with each other on equal terms
+What is an "export"? | A good sold to another country | A good bought from another country | A tax paid by poor farmers | A person who moves for work
+What is "extreme inequality"? | A very wide gap between rich and poor | A society in which all have equal pay | A small gap between two age groups | A country with no poor people at all
+## amber
+@sociology-aqa-alevel/3.2.6.amber 1-6,14,15,18,20
+What did Lerner say that developing societies needed? | Modern, forward-looking attitudes, spread by the media | A return to the customs and faith of their ancestors | An end to all contact with cities, schools and trade | A long period of rule by the richest Western countries
+What did Inkeles suggest about "modern man"? | People become open to change and new ideas through school and work | People become less open to change when they leave their village | People in modern societies never follow any customs or traditions | People are born modern or traditional and can't change during life
+What does "cultural convergence" suggest? | Developing countries will become more like the West | Developing countries will move away from the West | Rich countries will copy the traditions of the poor | All countries will return to small-scale farming
+What did Frank recommend that satellite countries should do? | Break away from the capitalist system | Open their markets to foreign companies | Follow the five stages set by Rostow | Ask for a return to colonial rule
+What did Cardoso argue about "associated-dependent development"? | Some growth can take place while a country is still dependent | No growth can take place until a country has become communist | All growth in poor countries is caused by gifts from the rich | Growth in poor countries always leads to complete independence
+How do feminists criticise modernisation theory? | It ignored women or treated them only as mothers | It argued that women should lead every company | It gave too much space to the work done by women | It showed that women gain most from development
+What does "colonial legacy" refer to? | Lasting effects such as borders and cash-crop economies | Money that a person leaves to their children when they die | Laws that ban the teaching of history in former colonies | Gifts sent by former colonies to the countries that ruled them
+Which measure shows health in a country? | Infant mortality rate | Unemployment rate | Internet speed | Exchange rate
+What do neo-modernisation writers now accept? | Some traditional values can support growth | All traditional values must be destroyed first | Western countries should stop trading at once | Only a revolution can bring about development
+What did Bauer (New Right) argue about poor countries? | Free markets and enterprise lead to growth | State planning is always the best way to grow | Colonialism explains all present-day poverty | Rich countries should cancel all debts at once
+## red
+@sociology-aqa-alevel/3.2.6.red 1-4,8,10
+Two countries have the same income per person. In one, girls leave school at ten. What does this show? | Income alone can't measure development | Income is the best measure of development | School has no link with a country's income | The figures for one country must be false
+Ghana and Malaysia had similar incomes in 1957, but Malaysia then grew much faster. What problem does this raise for dependency theory? | Both were colonies, so colonial rule alone can't explain the gap | Neither was a colony, so the theory can't be used in either case | Malaysia had no trade, so contact with the West was not a factor | Ghana had no resources, so there was nothing for others to take
+A sociologist says that "poor countries lack enterprise". Which criticism is strongest? | It blames the victims and ignores history and world trade | It blames the rich countries and ignores the local culture | It puts too much weight on the effects of colonial rule | It relies too much on what the poor say about themselves
+What do modernisation and Marxist dependency theories have in common? | Both see development mainly as economic growth and industry | Both see contact with the West as the best way to develop | Both see revolution as the only way to reach development | Both see culture as the main reason why countries are poor
+## w-green
+@sociology-aqa-alevel/3.2.6.w-green 1,2
+@sociology-aqa-alevel/3.2.6.practice 1,2
+## w-amber
+@sociology-aqa-alevel/3.2.6.w-amber 1
+@sociology-aqa-alevel/3.2.6.practice 14
+Y20 | gender can lead to social inequality in developing countries. | Education: fewer years for girls in some countries; Work: informal, low pay, unpaid care and water collection; Health: maternal deaths; Property and law; Feminist: Boserup, Mies; Effects of conflict
+Y20 | colonialism is the cause of poverty in some countries today. | Frank; slave trade; cash crops; borders drawn by colonisers; destroyed local industry, such as Indian textiles; Neo-colonialism: debt and TNCs; Examples
+## w-red
+@sociology-aqa-alevel/3.2.6.w-red 1
+@sociology-aqa-alevel/3.2.6.practice 17
+## practice
+O4 | criticisms of modernisation theory. | It sees the West as the best model (1), which is ethnocentric (1); It ignores colonialism (1), which took wealth out of poor countries (1)
+O4 | indicators of poor health in a developing country. | High infant mortality (1), as babies die from disease and lack of clean water (1); Low life expectancy (1), due to poor diet and few doctors (1)
+O4 | features of the periphery. | It sells raw materials (1), which have low and changing prices (1); Its workers are paid little (1), so core companies make more profit (1)
+@sociology-aqa-alevel/3.2.6.practice 5
+O6 | ways of measuring inequality between countries. | Income (1), such as GNI per person (1); Health (1), such as life expectancy (1); Education (1), such as years in school (1)
+X10 | ways in which education is unequal across the world. | Years of schooling; Girls out of school; Conflict zones; Quality: class size, trained teachers; Child labour; Cost; Effects on work and health
+X10 | reasons why health is worse in poor countries. | Poverty and food; clean water; few doctors, brain drain; Disease: malaria, HIV; Cost of drugs; War; Debt cuts to services
+X10 | ways in which employment differs between rich and poor countries. | Farming and informal work; Child labour; Sweatshops; Few contracts or unions; Women's unpaid work; TNC jobs; Migration for work
+X10 | ideas of world-systems theory. | Core, semi-periphery, periphery; One capitalist system; Exploitation through unequal exchange; Countries can move; Wallerstein against Frank
+Y20 | traditional values hold back development. | Parsons: ascription, collectivism; Rostow; Lerner; McClelland, need for achievement; Religion, fatalism; Weber and Protestant ethic
+Y20 | global inequality is getting worse. | Oxfam figures on the richest; Bottom billion, Collier; Debt and climate change; Unequal gains from globalisation; Covid-19 and vaccines; Sub-Saharan Africa
+V40 | dependency theory as an explanation of global inequality. | Frank; colonialism; neo-colonialism; Against: Asian tigers; Wallerstein; modernisation, internal causes; corruption, Bauer; feminist; Conclusion
+V40 | modernisation theory of development. | Rostow, Parsons; aid, education; Asian tigers; Against: ethnocentric; Frank; environment; post-development, Escobar; Conclusion
+V40 | world-systems theory as an explanation of global inequality. | Wallerstein; flexible; China; Against: ignores culture and internal politics; too economic; Marxist critics; modernisation; Conclusion
+V40 | feminist explanations of global inequality. | Boserup; Mies; WID and GAD; women in TNC factories, Elson and Pearson; Against: class and country matter; Mohanty: Western feminists see "third world women" as one group; Conclusion
+D40 | poor countries are responsible for their own poverty. | Modernisation, New Right: culture, corruption, Bauer; Against: dependency, trade rules, debt; Collier: traps of conflict and geography; Conclusion
+D40 | development should be measured by more than economic growth. | GNI; HDI; Sen: freedoms; happiness; environment; Against: growth pays for services; hard to measure; ethnocentric goals; Conclusion
+D40 | gender is the main cause of inequality in the developing world. | Education, health, work evidence; Against: class, ethnicity, region, colonial history; theories; Conclusion
+D40 | population growth is the main cause of poverty in the developing world. | Malthus, Ehrlich; Against: Adamson, poverty causes high birth rates; Boserup; demographic transition; consumption by rich countries; Women's education; Conclusion
+D40 | all countries can follow the same path to development. | Rostow; convergence; Against: Frank; Wallerstein; post-development; environment limits; different routes such as China; Conclusion

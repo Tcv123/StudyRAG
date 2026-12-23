@@ -1,0 +1,59 @@
+# World sociology: trade, aid and change
+## green
+@sociology-aqa-alevel/3.2.6.green 6-15
+What is meant by "Third World debt"? | Money that poorer countries owe to banks and richer states | Money that richer countries owe to workers in poorer states | Money that tourists spend when they visit poorer countries | Money that poorer countries pay to their own school pupils
+What is a "shanty town"? | An area of makeshift homes, often with few services | A new area of large homes for the wealthy middle class | A small village where people farm their own plots of land | A holiday resort that is owned by a foreign company
+What does the World Bank do? | Lends money for development projects | Prints the money used in each country | Runs a bank account for every citizen | Pays the wages of all aid workers
+What does the World Trade Organization deal with? | Rules for trade between countries | Rules for sport between countries | Health care in poorer countries | Passports for people who travel
+What is a "free trade" policy? | Few taxes or limits on imports and exports | Goods given to other countries at no charge | A ban on buying goods from other countries | Trade that is controlled by one government
+What is "emergency aid"? | Help after a disaster such as a flood | A loan to build a new power station | Money for a ten-year school project | Weapons sold to a friendly country
+What is a "cash crop"? | A crop grown to be sold, often abroad | A crop grown to feed the farmer's family | A crop that is used to make bank notes | A crop that can't be sold for any money
+What does "marginalisation" mean? | Being pushed to the edge of society | Being given the most important roles | Being moved to the centre of a city | Being paid a large sum for your land
+What is a "push factor" in migration to cities? | Lack of land or work in the countryside | Higher wages in factories in the city | Better hospitals and schools in the city | Friends who already live in the city
+What is an "export processing zone"? | An area with low taxes to attract foreign firms | An area where exports from abroad are banned | An airport that is used only by aid workers | A farm where crops are grown for local shops
+## amber
+@sociology-aqa-alevel/3.2.6.amber 7-13,16,17,19
+What do pessimists say about globalisation and poor countries? | It spreads Western power and widens inequality | It gives all countries an equal share of power | It has ended the influence of large companies | It protects local cultures from any change
+What did Elson and Pearson (1981) say about women in TNC factories? | They were hired as cheap workers thought to have "nimble fingers" | They were hired as managers because of their degrees and training | They were paid far more than men who did the same kind of work | They were kept out of factories by rules set by the companies
+What is the "race to the bottom"? | Countries cut wages and rules in order to attract companies | Countries compete to dig the deepest mines for rare metals | Companies compete to pay the highest wages to local workers | Charities compete to spend the least money on their offices
+What is the main argument against giving large loans as aid? | Interest payments take money away from health and schools | Loans can't be used to build things such as roads or dams | Loans are always given in food and not in any kind of money | Loans have to be paid back by the people of the rich country
+Why did the Make Poverty History campaign of 2005 call for debt relief? | So that poor countries could spend more on their own people | So that rich banks could lend more money to their customers | So that poor countries could buy more goods from the West | So that rich countries could stop giving any emergency aid
+How do dependency theorists see cities in poor countries? | As links in a chain that moves wealth to the rich world | As signs that a country has reached the last of five stages | As places where all migrants soon find well-paid factory work | As centres of traditional values that slow down any change
+What do modernisation theorists say about urbanisation? | Cities break old ties and supply workers for industry | Cities destroy industry and return people to farming | Cities keep people tied to their extended family | Cities have no link with economic development
+What did Hancock criticise in "Lords of Poverty"? | Aid officials who live well while projects fail the poor | Farmers who refuse to grow food for people in the cities | Shoppers who buy fair trade goods to feel better | Women who set up small companies with micro-loans
+What is "micro-credit", as used by the Grameen Bank? | Small loans to poor people, often to women | Large loans to governments, often for dams | Free food for families in a time of war | Low taxes for companies that move abroad
+What is an anti-globalisation movement likely to protest against? | The power of large companies and bodies such as the WTO | The spread of free schools and hospitals in the world | The growth of fair trade and other ethical companies | The right of workers to join a trade union abroad
+## red
+@sociology-aqa-alevel/3.2.6.red 5-7,9
+A mine brings jobs, but the river is polluted and profits go abroad. Which is the fairest conclusion? | A TNC can bring both gains and harm, and the harm often falls on locals | A TNC brings only gains, as any jobs are better than having none at all | A TNC brings only harm, as no local person can gain from working there | A TNC has no effect, as the local people would have mined it themselves
+Millions move to a city where there are few factory jobs. What does this suggest about modernisation theory? | Urbanisation does not always come with industry and better lives | Urbanisation always comes with industry and with much better lives | Urbanisation can't take place unless a country has first grown rich | Urbanisation has the same causes and effects in every single country
+A government must cut food subsidies to get a loan. Who would see this as neo-colonial? | A dependency theorist, as outsiders control the policy of a poor state | A neoliberal, as free markets need a government to control food prices | A modernisation theorist, as subsidies are part of the drive to maturity | A functionalist, as the loan helps to keep value consensus in the world
+An NGO builds a well but trains nobody to repair it. After two years it breaks. What does this show? | Aid works best when local people are involved and have the skills | Aid works best when it is planned only by experts from overseas | Aid never works, so every form of help to poor countries should end | Aid always works, so the villagers must have damaged the well
+Fast fashion gives work to women in Bangladesh, yet conditions may be unsafe. How might feminists be divided? | Some see a step to independence, and others see new exploitation | Some see men gaining all the jobs, and others see only machines | Some see a return to farming, and others see an end to all trade | Some see higher wages for all, and others see no change in prices
+How might climate change affect global inequality? | Poorer countries did least to cause it but often suffer most | Richer countries did least to cause it but often suffer most | It harms all countries equally, so inequality will not change | It harms no one at present, so it can't affect any inequality
+## w-green
+@sociology-aqa-alevel/3.2.6.w-green 3,4
+@sociology-aqa-alevel/3.2.6.practice 3,6
+## w-amber
+@sociology-aqa-alevel/3.2.6.w-amber 4
+@sociology-aqa-alevel/3.2.6.practice 11
+Y20 | urbanisation increases poverty in developing countries. | Rapid growth without jobs; shanty towns; informal work; disease and poor water; crime; Dependency view of cities; Push factors: land loss; Examples such as Lagos or Mumbai
+Y20 | aid does more harm than good. | Hayter; tied aid; Moyo, dependency; Hancock, waste; corruption; debt from loans; local farmers undercut by food aid; Examples
+## w-red
+@sociology-aqa-alevel/3.2.6.w-red 2
+@sociology-aqa-alevel/3.2.6.practice 18
+## practice
+@sociology-aqa-alevel/3.2.6.practice 4,12,13,15,16,19,20
+@sociology-aqa-alevel/3.2.6.w-amber 3
+O4 | criticisms of transnational corporations. | They pay low wages (1), as in clothing factories (1); They may harm the environment (1), as rules are weaker in some countries (1)
+O4 | advantages of NGOs over government aid. | They often work with local people (1), so projects meet real needs (1); They are not tied to a government (1), so aid has fewer political conditions (1)
+O4 | reasons why people move to cities in developing countries. | Work (1), as there may be more jobs than in farming (1); Services (1), such as schools and hospitals (1)
+O6 | ways in which debt may harm poor countries. | Less money for services (1), such as schools (1); Growing cash crops for export (1), so less food is grown (1); Loss of control (1), as lenders set conditions (1)
+Y20 | world trade is unfair to poorer countries. | Tariffs and subsidies in rich countries; low prices for raw materials; WTO dominated by the rich; TNC tax avoidance; Dependency: unequal exchange; Fair trade as reply
+Y20 | transnational corporations exploit poorer countries. | Low pay, sweatshops, Fröbel; profit sent home; tax avoidance; pollution, Bhopal 1984; political influence; women workers, Elson and Pearson
+V40 | neoliberal views of development. | Free market, structural adjustment, Bauer; growth in parts of Asia; Against: cuts to services; dependency; state-led growth; feminists; Conclusion
+D40 | globalisation benefits developing countries. | Jobs, investment, technology, lower poverty in China and India; Against: inequality, culture, race to the bottom, environment; Transformationalists; Conclusion
+D40 | NGOs are the best way to help poorer countries. | Local, flexible, emergency; Against: small scale, depends on donors, neo-Marxist: hides causes; government and trade reform; Conclusion
+D40 | world trade is a better route out of poverty than aid. | Trade: growth, Asian tigers, comparative advantage; Moyo; Against: unfair rules, raw materials; Sachs: aid for health; fair trade; Conclusion
+D40 | aid is a major cause of inequality in poorer countries. | Hayter, Moyo, corruption, elites gain; Against: health and vaccines, Sachs; causes in trade, colonialism, debt; Types of aid; Conclusion
+D40 | urbanisation is a sign of progress in developing countries. | Modernisation: jobs, services, break with tradition; Against: dependency; shanty towns; overurbanisation; environment; varied examples; Conclusion

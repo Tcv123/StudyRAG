@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas HD.1 — Health: Patterns and Explanations</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>HD.1 Health: Patterns and Explanations</h1>
+<p class="spec-ref">Eduqas A-level Sociology (A200) &mdash; Component 3, Section B, Option 2</p>
+
+<h2>What this topic covers</h2>
+
+<p>Section B of Component 3 is worth <strong>60 marks</strong>. You choose <strong>one</strong> option: crime, health and disability, politics or world sociology. There is one <strong>20-mark</strong> question and one essay from a choice of two, worth <strong>40 marks</strong>.</p>
+
+<p>This page covers the <strong>evidence</strong> on health by <strong>class, gender, ethnicity</strong> and <strong>age</strong>, the <strong>explanations</strong> for it, and the effect of <strong>policy</strong> on the nation's health.</p>
+
+<h2>1. Key terms</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Morbidity</strong></td><td>The amount of illness in a population</td></tr>
+    <tr><td><strong>Mortality</strong></td><td>The number of deaths in a population</td></tr>
+    <tr><td><strong>Life expectancy</strong></td><td>How long a person can expect to live</td></tr>
+    <tr><td><strong>Healthy life expectancy</strong></td><td>How many of those years are likely to be in good health</td></tr>
+    <tr><td><strong>Health inequality</strong></td><td>An unfair difference in health between groups</td></tr>
+</table>
+
+<h2>2. Unequal health chances</h2>
+
+<h3>Social class</h3>
+
+<p>There is a <strong>social gradient</strong>: at each step down in class, health gets worse. People in the most deprived areas of England live about seven to ten years less than those in the least deprived. Key reports are the <strong>Black Report</strong> (1980), the <strong>Acheson Report</strong> (1998) and the <strong>Marmot Review</strong> (2010).</p>
+
+<table>
+    <tr><th>Explanation</th><th>Idea</th><th>Criticism</th></tr>
+    <tr><td><strong>Artefact</strong></td><td>The gap comes from how we measure class</td><td>It appears with many different measures</td></tr>
+    <tr><td><strong>Social selection</strong></td><td>Ill people move down. Healthy people move up</td><td>Most differences exist first</td></tr>
+    <tr><td><strong>Cultural</strong></td><td>Smoking, diet, alcohol, lack of exercise</td><td>Victim blaming. Behaviour is shaped by conditions</td></tr>
+    <tr><td><strong>Material</strong></td><td>Low income, bad housing, dangerous work</td><td>Poor people in rich areas may do better, so community matters</td></tr>
+</table>
+
+<p><strong>Marmot's Whitehall studies</strong> followed civil servants, all with secure jobs. Even so, those in lower grades had more heart disease. Low <strong>control</strong> at work may be the reason. <strong>Wilkinson and Pickett</strong> (2009) say that inequality itself causes stress.</p>
+
+<h3>Gender</h3>
+
+<p>Women live longer (about 83 years against 79 in the UK) but report more illness.</p>
+
+<ul>
+    <li><strong>Biology:</strong> some protection against heart disease before menopause.</li>
+    <li><strong>Risk and work:</strong> men have had more dangerous jobs and take more risks.</li>
+    <li><strong>Help-seeking:</strong> men put off seeing a doctor.</li>
+    <li><strong>Roles:</strong> women's <strong>triple shift</strong> and poverty affect their health. <strong>Graham</strong> found that some mothers smoked as a way of coping.</li>
+</ul>
+
+<h3>Ethnicity</h3>
+
+<p>Pakistani and Bangladeshi people report worse health. South Asians have more heart disease and diabetes. During COVID-19, death rates were higher in several minority groups.</p>
+
+<ul>
+    <li><strong>Genetic:</strong> only a small part, such as sickle cell disease.</li>
+    <li><strong>Cultural:</strong> diet or health beliefs. <em>Limit:</em> this may blame the victim.</li>
+    <li><strong>Material:</strong> <strong>Nazroo</strong> (1997) says that differences in living standards explain much of it.</li>
+    <li><strong>Racism:</strong> stress and unequal treatment.</li>
+</ul>
+
+<h3>Region</h3>
+
+<p>Health is worse in much of the north of England, Scotland and Wales than in the south-east. This follows deprivation and the loss of industry.</p>
+
+<h2>3. The five explanations</h2>
+
+<p>The <strong>Black Report</strong> (1980) set out four explanations. Eduqas adds <strong>access to care</strong>.</p>
+
+<table>
+    <tr><th>Explanation</th><th>Claim</th><th>Criticism</th></tr>
+    <tr><td><strong>Artefact</strong></td><td>The gap comes from how class and health are measured</td><td>Studies with other measures still find a gap</td></tr>
+    <tr><td><strong>Self-selection</strong></td><td>Ill people move down the class structure</td><td>Most of the gap appears before people fall ill</td></tr>
+    <tr><td><strong>Cultural</strong></td><td>Smoking, diet and drinking differ by class</td><td>Ignores why people make these choices</td></tr>
+    <tr><td><strong>Material</strong></td><td>Poor housing, low pay and unsafe work cause illness</td><td>Does not explain differences in habits among people on the same income</td></tr>
+    <tr><td><strong>Access to care</strong></td><td>The best services are where they are needed least</td><td>Medicine affects health less than living conditions do</td></tr>
+</table>
+
+<p><strong>Marmot</strong> showed that health follows a <strong>social gradient</strong>: each step down the class structure has worse health than the one above. It isn't only a problem of the very poor. <strong>Wilkinson</strong> adds that <strong>inequality</strong> itself harms health, through stress and low trust.</p>
+
+<p><strong>Graham</strong> (1993) links culture and material life. She found that poor mothers smoked to <strong>cope</strong> with stress. A "bad" choice can make sense in a hard life.</p>
+
+<h2>4. Age and health</h2>
+
+<ul>
+    <li>Older people have more <strong>long-term illness</strong>, partly from biology.</li>
+    <li>But <strong>income</strong> matters too. A cold home or poor diet does more harm in old age.</li>
+    <li><strong>Class</strong> gaps built up over a life are carried into old age.</li>
+    <li><strong>Ageism</strong> may lead doctors to treat an illness as "just your age".</li>
+</ul>
+
+<h2>5. Access to health care</h2>
+
+<div class="definition">
+    The <strong>inverse care law</strong> (<strong>Tudor Hart</strong>, 1971): good medical care tends to vary inversely with the need for it.
+</div>
+
+<ul>
+    <li><strong>Provision:</strong> fewer doctors in some deprived areas. Funding differs from place to place.</li>
+    <li><strong>Demand:</strong> less time, transport or confidence. <strong>Cartwright and O'Brien</strong> found that middle-class patients had longer consultations.</li>
+    <li><strong>Private care</strong> lets some avoid waiting lists.</li>
+    <li><strong>Language and culture</strong> can be barriers for some groups.</li>
+</ul>
+
+<h2>6. Policy and the nation's health</h2>
+
+<table>
+    <tr><th>Policy</th><th>Aim</th></tr>
+    <tr><td><strong>NHS</strong> (1948)</td><td>Free care for all, paid for by taxes</td></tr>
+    <tr><td><strong>Smoking bans</strong> (2006 to 2007)</td><td>Less smoke in public places</td></tr>
+    <tr><td><strong>Sugar levy</strong> (2018)</td><td>Less sugar in soft drinks</td></tr>
+    <tr><td><strong>Sure Start</strong> (from 1998)</td><td>Help for young children in poorer areas</td></tr>
+</table>
+
+<p><em>Has policy worked?</em> Life expectancy rose for decades. But the <strong>2020 Marmot review</strong> said that in England the rise had almost stopped, and that the gap between rich and poor areas had grown. <strong>Covid-19</strong> then hit poorer areas and some ethnic groups hardest.</p>
+
+<ul>
+    <li><strong>New Right:</strong> people should take care of their own health.</li>
+    <li><strong>Social democratic:</strong> the state should cut poverty.</li>
+    <li><strong>Marxist:</strong> health will be unequal as long as capitalism lasts. Firms profit from harmful goods and unsafe work.</li>
+    <li><strong>Feminist:</strong> policy must take account of women's <strong>double burden</strong> of paid work and care.</li>
+</ul>
+
+<h2>7. In the exam</h2>
+
+<p><strong>The 20-mark question</strong> has 12 marks for knowledge and 8 for using it. Explain several reasons and support each with evidence. Do not evaluate.</p>
+
+<p><strong>The 40-mark essay</strong> has 14 marks for knowledge, 14 for using it and 12 for evaluation. Argue for the view, argue against it, and reach a judgement.</p>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Discuss whether cultural factors are the main cause of health inequalities." (40 marks)</em></p>
+
+<div class="answer">
+    <p>The cultural explanation says that lifestyle causes the gap. Rates of smoking are higher in manual jobs than in professional ones, and smoking causes many early deaths. However, Graham found that mothers on low incomes smoked to cope with stress. Their choice was shaped by their material life. Marmot also found a gap between grades of civil servants even when smoking was taken into account. This suggests that culture is part of the answer, but that material life lies behind it.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe health patterns for four social groups?</li>
+    <li>Can you explain and criticise all five explanations?</li>
+    <li>Can you explain the social gradient?</li>
+    <li>Can you explain the inverse care law?</li>
+    <li>Can you judge how far policy has reduced inequality?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — Identity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Identity</h1>
+<p class="spec-ref">Eduqas A-level Sociology (A200) &mdash; Component 1, Section A (compulsory)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers <strong>socialisation and the acquisition of identity</strong>: gender, class, ethnicity and nationality. Age, disability and sexuality are useful extra examples. Section A is for everyone and is worth <strong>20 marks</strong>: a <strong>5-mark</strong> question on the meaning of a term and a <strong>15-mark</strong> question. Both use an <strong>item</strong>, which is a short passage.</p>
+
+<h2>1. The self and identity</h2>
+
+<ul>
+    <li><strong>Cooley:</strong> the <strong>looking-glass self</strong>. We see ourselves in the reactions of others.</li>
+    <li><strong>Mead:</strong> the self has two parts. The <strong>"I"</strong> is the active, private self. The <strong>"me"</strong> is the social self, which sees itself as others do.</li>
+    <li><strong>Goffman</strong> (1959): life is like a play. We use <strong>impression management</strong>. We have a front and a back region.</li>
+    <li><strong>Goffman</strong> on <strong>stigma</strong> (1963): a mark of disgrace leads to a <strong>spoiled identity</strong>. In total institutions, such as prisons, the old self is stripped away (<strong>mortification of the self</strong>).</li>
+    <li><strong>Jenkins</strong> (1996): identity is formed where <strong>internal</strong> definitions meet <strong>external</strong> ones.</li>
+    <li><strong>Giddens:</strong> in late modernity, the self is a <strong>reflexive project</strong> that we keep working on.</li>
+</ul>
+
+<h2>2. Identity and social groups</h2>
+
+<h3>Class</h3>
+
+<ul>
+    <li><strong>Working class:</strong> traditionally pride in manual work, community and "us and them". This has weakened with the loss of heavy industry.</li>
+    <li><strong>Middle class:</strong> education, career and home ownership.</li>
+    <li><strong>Upper class:</strong> inherited wealth, private schools and <strong>social closure</strong>.</li>
+    <li><strong>Skeggs</strong> (1997) found that working-class women tried to show <strong>respectability</strong> and avoided the class label.</li>
+    <li><strong>Savage</strong> (2001) found that people in Manchester knew about class but were unwilling to place themselves in it.</li>
+</ul>
+
+<h3>Gender</h3>
+
+<ul>
+    <li><strong>Margaret Mead</strong> (1935) described three societies in New Guinea with different gender roles. This suggests that gender is cultural. <em>Limit:</em> her findings have been questioned.</li>
+    <li><strong>Connell</strong> says that there are several <strong>masculinities</strong>, and one is <strong>hegemonic</strong>.</li>
+    <li><strong>Butler</strong> sees gender as a <strong>performance</strong>.</li>
+</ul>
+
+<h3>Sexuality</h3>
+
+<p><strong>McIntosh</strong> (1968) said that the "homosexual role" is a social creation. <strong>Weeks</strong> shows that sexual identities change over time. Laws and attitudes have changed greatly since 1967, though stigma remains.</p>
+
+<h3>Ethnicity</h3>
+
+<ul>
+    <li>It is passed on through language, religion, food, dress and family.</li>
+    <li><strong>Jacobson</strong> (1997) found that many young British Pakistanis held on to an Islamic identity, partly in response to exclusion.</li>
+    <li><strong>Hybrid identities:</strong> <strong>Back</strong> (1996) studied young people on two council estates in south London. They mixed styles and speech from different groups.</li>
+    <li><strong>Gilroy</strong> (1993): the <strong>Black Atlantic</strong> is a shared culture that belongs to no single nation.</li>
+</ul>
+
+<h3>Nationality</h3>
+
+<p><strong>Anderson</strong> (1983) called the nation an <strong>imagined community</strong>. Its members never meet most of the others but feel a bond, built by newspapers, schools, flags and sport. <strong>Kumar</strong> notes that English identity has been hard to define. Devolution has made Scottish and Welsh identities stronger.</p>
+
+<h3>Age and disability</h3>
+
+<ul>
+    <li><strong>Youth</strong> became a separate stage with longer schooling and more spending power.</li>
+    <li><strong>Old age</strong> may be a stigmatised identity in the West, but active "third-age" lifestyles challenge this.</li>
+    <li><strong>Shakespeare</strong> (1996) says that disabled people are often isolated from each other and are socialised to see themselves as victims. The <strong>social model</strong> has helped to create a positive shared identity.</li>
+</ul>
+
+<div class="exam-tip">These identities overlap. A strong answer shows how two of them, such as class and gender, work together.</div>
+
+<h2>3. More evidence for your answers</h2>
+
+<table>
+    <tr><th>Aspect</th><th>Study</th><th>Finding</th></tr>
+    <tr><td><strong>Ethnicity</strong></td><td><strong>Jacobson</strong> (1997)</td><td>Many young British Pakistanis saw <strong>Islam</strong> as their main identity</td></tr>
+    <tr><td><strong>Ethnicity</strong></td><td><strong>Ghuman</strong> (1999)</td><td>Second-generation Asian teenagers mixed both cultures</td></tr>
+    <tr><td><strong>Class</strong></td><td><strong>Mackintosh and Mooney</strong> (2000)</td><td>The upper class uses <strong>social closure</strong>: private schools, marriage and social events</td></tr>
+    <tr><td><strong>Gender</strong></td><td><strong>Connell</strong> (1995)</td><td><strong>Hegemonic</strong> masculinity is still powerful, beside subordinate, complicit and marginalised forms</td></tr>
+    <tr><td><strong>Gender</strong></td><td><strong>Wilkinson</strong> (1994)</td><td>A "<strong>genderquake</strong>" in young women's attitudes to work and family</td></tr>
+    <tr><td><strong>Age</strong></td><td><strong>Hockey and James</strong> (1993)</td><td>Older people in care may be treated like children</td></tr>
+    <tr><td><strong>Disability</strong></td><td><strong>Shakespeare</strong> (1996)</td><td>Disabled people may be socialised to see themselves as inferior</td></tr>
+    <tr><td><strong>Disability</strong></td><td><strong>Murugami</strong> (2009)</td><td>A person can accept an impairment without being defined by it</td></tr>
+    <tr><td><strong>Sexuality</strong></td><td><strong>Weeks</strong> (1991)</td><td>Sexual identity is shaped by society, not only by biology</td></tr>
+</table>
+
+<h2>4. Hybrid identities</h2>
+
+<div class="definition">
+    A <strong>hybrid identity</strong> mixes parts of two or more cultures.
+</div>
+
+<p><strong>Johal</strong> (1998) wrote of a "<strong>Brasian</strong>" identity, British and Asian. Some young people wear a "<strong>white mask</strong>" and play down their ethnicity when they need to fit in. <strong>Code switching</strong> means changing how you speak or act for different people.</p>
+
+<p>Hybrid identities are more common because of <strong>migration, global media</strong> and <strong>mixed families</strong>.</p>
+
+<h2>5. How identities intersect</h2>
+
+<div class="definition">
+    <strong>Intersectionality</strong> means that parts of identity overlap, so each one changes how the others are lived.
+</div>
+
+<ul>
+    <li>A <strong>Black working-class</strong> boy may face teachers' labels that a <strong>Black middle-class</strong> boy does not.</li>
+    <li>An older <strong>man</strong> may be seen as "distinguished", while an older <strong>woman</strong> may be seen as past her best.</li>
+    <li>A disabled person's experience depends on <strong>class</strong>, as money can buy support.</li>
+</ul>
+
+<h2>6. Are identities changing?</h2>
+
+<table>
+    <tr><th>More choice</th><th>Limits on choice</th></tr>
+    <tr><td>Old communities based on heavy industry have declined</td><td>Class still shapes school, health and taste</td></tr>
+    <tr><td>Gender and sexual identities are more open</td><td>Prejudice and hate crime continue</td></tr>
+    <tr><td>Consumption lets people build a lifestyle</td><td>Not everyone can afford it</td></tr>
+    <tr><td>Global media offer new models</td><td>Others may <strong>label</strong> us, whatever we choose</td></tr>
+</table>
+
+<p><strong>Bradley</strong> (1996) says that identities have become <strong>fragmented</strong>. We have many of them, and some are "passive" until something happens to make them active, such as racism.</p>
+
+<h2>7. In the exam</h2>
+
+<p><strong>The 15-mark question</strong> has 9 marks for knowledge and 6 for using it. Give two or three clear reasons, each with a study or an example. Do not evaluate.</p>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Using material from the item and sociological knowledge, explain how people learn a national identity." (15 marks)</em></p>
+
+<div class="answer">
+    <p>The woman in the item paints a flag on her face at a match. Anderson calls the nation an imagined community, because members feel a bond with people whom they will never meet. Sport makes that bond visible, as everybody wears the same colours and sings the same anthem. Schools add to it through a shared language and history.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between primary and secondary identities?</li>
+    <li>Can you name one study for each aspect of identity?</li>
+    <li>Can you explain hybridity and code switching with examples?</li>
+    <li>Can you show how two aspects of identity intersect?</li>
+</ul>
+
+</div>
+</body>
+</html>

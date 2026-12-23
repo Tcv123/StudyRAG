@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas CD.3 — Crime: Reducing Crime</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CD.3 Crime: Reducing Crime</h1>
+<p class="spec-ref">Eduqas A-level Sociology (A200) &mdash; Component 3, Section B, Option 1</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers the <strong>impact of policy</strong> on crime. It is useful for essays on <strong>right</strong> and <strong>left realism</strong>, where the solutions matter as much as the causes. Section B of Component 3 is worth <strong>60 marks</strong>. You choose <strong>one</strong> option: crime, health and disability, politics or world sociology. There is one <strong>20-mark</strong> question and one essay from a choice of two, worth <strong>40 marks</strong>.</p>
+
+<h2>1. Two sides of the debate</h2>
+
+<table>
+    <tr><th></th><th>Right-wing</th><th>Left-wing</th></tr>
+    <tr><td><strong>Cause of crime</strong></td><td>Choice, weak control, poor socialisation</td><td>Poverty, inequality, marginalisation</td></tr>
+    <tr><td><strong>Main aim</strong></td><td>Make crime harder and riskier</td><td>Remove the causes of crime</td></tr>
+    <tr><td><strong>Policies</strong></td><td>Situational and environmental prevention, zero tolerance, longer sentences</td><td>Jobs, housing, early education, community policing, restorative justice</td></tr>
+    <tr><td><strong>Main writers</strong></td><td><strong>Wilson, Clarke, Murray</strong></td><td><strong>Lea and Young, Kinsey</strong></td></tr>
+</table>
+
+<p><strong>Marxists</strong> go further than left realists. They say that crime will only fall when <strong>capitalism</strong> and its inequalities end. They also want the crimes of <strong>companies</strong> and <strong>states</strong> to be punished.</p>
+
+<h2>2. Situational crime prevention</h2>
+
+<div class="definition">
+    <strong>Situational crime prevention</strong> reduces opportunities for crime by changing the place, not the person.
+</div>
+
+<p><strong>Clarke</strong> (1992) bases this on <strong>rational choice</strong>. If crime is harder, riskier or less rewarding, fewer people will do it. <strong>Target hardening</strong> means locks, alarms, shutters and tags.</p>
+
+<p><strong>Felson</strong> (2002) describes the Port Authority Bus Terminal in New York. It had many places for deviance. Changes in design helped. For example, large sinks where homeless people washed were replaced by small hand basins.</p>
+
+<h3>Displacement</h3>
+
+<p>Crime may simply move. <strong>Chaiken</strong> and others (1974) found that a crackdown on robberies on the New York subway moved them to the streets above.</p>
+
+<table>
+    <tr><th>Type</th><th>The offender chooses another</th></tr>
+    <tr><td>Spatial</td><td>Place</td></tr>
+    <tr><td>Temporal</td><td>Time</td></tr>
+    <tr><td>Target</td><td>Victim</td></tr>
+    <tr><td>Tactical</td><td>Method</td></tr>
+    <tr><td>Functional</td><td>Type of crime</td></tr>
+</table>
+
+<p>But it does not always happen. When Britain changed from poisonous coal gas to less toxic gas, gas suicides fell to almost nothing and few people switched to other methods.</p>
+
+<p><strong>Evaluation:</strong> it works for some petty crime. It ignores corporate and state crime, assumes that offenders are rational and does not deal with causes.</p>
+
+<h2>3. Environmental crime prevention</h2>
+
+<p><strong>Wilson and Kelling</strong> (1982) say that signs of disorder, such as <strong>broken windows</strong>, show that nobody cares. Bullies and drug dealers move in and respectable people move out.</p>
+
+<ul>
+    <li><strong>Repair</strong> every sign of damage at once.</li>
+    <li><strong>Zero tolerance</strong>: police act on even minor disorder, such as begging.</li>
+</ul>
+
+<p>In New York, crime fell greatly in the 1990s after this was tried. <em>Limits:</em> there were also 7,000 more police officers, more jobs and less crack cocaine. Crime also fell in cities without the policy.</p>
+
+<h2>4. Social and community prevention</h2>
+
+<p>This deals with <strong>root causes</strong>, such as poverty, unemployment and poor schooling.</p>
+
+<p>The <strong>Perry pre-school project</strong> in Michigan gave two years of enrichment to disadvantaged Black children aged 3 and 4. By age 40, they had fewer arrests than a control group, and more had finished school and had jobs. It was calculated that every $1 spent saved $17.</p>
+
+<p><strong>Whyte</strong> says that all three approaches ignore something: crimes by the powerful.</p>
+
+<h2>5. Policing by consent</h2>
+
+<p><strong>Lea and Young</strong>, and <strong>Kinsey</strong>, argue that the police rely on the <strong>public</strong> for information. If people lose trust, information dries up. The police then turn to <strong>military policing</strong>, such as mass stop and search. That loses more trust.</p>
+
+<p>Their answer is <strong>community policing</strong> under local control, with more time spent on the crimes that matter to residents, such as domestic abuse and racist attacks.</p>
+
+<p><em>Limit:</em> right realists say that this is slow and soft. Marxists say that it leaves the causes of inequality in place.</p>
+
+<div class="exam-tip">Always say <strong>why</strong> a policy should work. "More CCTV" is a list item. "CCTV raises the risk of being caught, which matters if offenders weigh up costs, as Clarke says" is analysis.</div>
+
+<h2>6. Surveillance</h2>
+
+<div class="definition">
+    <strong>Surveillance</strong> means watching people and collecting data about them in order to control their behaviour.
+</div>
+
+<h3>Foucault: from the body to the mind</h3>
+
+<p><strong>Foucault</strong> (1975) compared two kinds of power.</p>
+
+<table>
+    <tr><th>Sovereign power</th><th>Disciplinary power</th></tr>
+    <tr><td>Before the 19th century</td><td>From the 19th century</td></tr>
+    <tr><td>Control by a ruler over the <strong>body</strong></td><td>Control of the <strong>mind</strong> through surveillance</td></tr>
+    <tr><td>Public punishment, a spectacle</td><td>Prison and rehabilitation</td></tr>
+</table>
+
+<p>His model is the <strong>panopticon</strong>, a prison design in which guards could see every cell but prisoners could not see the guards. Not knowing when they were watched, they had to behave at all times. Surveillance became <strong>self-surveillance</strong>. The same idea has spread to schools, factories and barracks.</p>
+
+<p><em>Limits:</em> <strong>Goffman</strong> shows that inmates can resist. Many offenders say that CCTV does not put them off.</p>
+
+<h3>Newer ideas</h3>
+
+<ul>
+    <li><strong>Synopticon.</strong> <strong>Mathiesen</strong> (1997) says that the many can now also watch the few, for example through the media and phone cameras.</li>
+    <li><strong>Surveillant assemblages.</strong> <strong>Haggerty and Ericson</strong> (2000) describe how separate technologies, such as CCTV and databases, are joined together.</li>
+    <li><strong>Actuarial justice.</strong> <strong>Feeley and Simon</strong> (1994) say that the aim is now to <strong>predict</strong> who is a risk, as an insurance company does. This may lead to profiling.</li>
+    <li><strong>Labelling.</strong> <strong>Norris and Armstrong</strong> (1999) found that CCTV operators watched young Black men far more than others.</li>
+</ul>
+
+<h2>7. Punishment</h2>
+
+<table>
+    <tr><th>Aim</th><th>How it reduces crime</th></tr>
+    <tr><td><strong>Deterrence</strong></td><td>Fear of being caught and punished</td></tr>
+    <tr><td><strong>Rehabilitation</strong></td><td>Reforms the offender, for example through education</td></tr>
+    <tr><td><strong>Incapacitation</strong></td><td>Removes the ability to offend, for example through prison</td></tr>
+    <tr><td><strong>Retribution</strong></td><td>Does not aim to reduce crime. Offenders get what they deserve</td></tr>
+</table>
+
+<h3>Sociological views</h3>
+
+<ul>
+    <li><strong>Functionalist: Durkheim.</strong> Punishment expresses shared values. Traditional societies use <strong>retributive</strong> justice, which is severe and expressive. Modern ones use <strong>restitutive</strong> justice, which restores what was damaged.</li>
+    <li><strong>Marxist: Rusche and Kirchheimer</strong> (1939). Punishment fits the economy. Under capitalism, prison is the main form, because time has a price and workers need discipline.</li>
+    <li><strong>Weberian.</strong> Only the state has the right to punish, through impersonal rules.</li>
+</ul>
+
+<h3>Does prison work?</h3>
+
+<ul>
+    <li>Numbers in prison have roughly doubled since the early 1990s in England and Wales.</li>
+    <li>Reoffending is high, above all after short sentences.</li>
+    <li><strong>Garland</strong> (2001) says that we have moved from <strong>penal welfarism</strong>, which aimed to reform, to a <strong>culture of control</strong>. The USA has <strong>mass incarceration</strong>.</li>
+    <li><strong>Transcarceration</strong> means that some people move between care, young offenders' institutions, prison and mental hospitals.</li>
+</ul>
+
+<p><strong>Alternatives.</strong> Community sentences and tagging are cheaper. <strong>Stanley Cohen</strong> warned that they may <strong>widen the net</strong> and draw more people into the system. <strong>Restorative justice</strong> brings offenders and victims together, which links to Braithwaite's reintegrative shaming.</p>
+
+<h2>8. In the exam</h2>
+
+<p><strong>The 40-mark essay</strong> has 14 marks for knowledge, 14 for using it and 12 for evaluation. Argue for the view, argue against it, and reach a judgement.</p>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Discuss whether right realist policies reduce crime." (40 marks)</em></p>
+
+<div class="answer">
+    <p>Right realists favour zero tolerance. Crime in New York fell sharply after the police began to deal with minor offences. However, it also fell in cities that did not use the policy. The change may have come from more jobs and more police officers. A left realist would add that the policy may damage trust, so that people give the police less information.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you link four policies to the theory behind them?</li>
+    <li>Can you explain displacement?</li>
+    <li>Can you give evidence for and against prison?</li>
+    <li>Can you explain why left realists value community policing?</li>
+    <li>Can you say how Marxists criticise both sides?</li>
+</ul>
+
+</div>
+</body>
+</html>

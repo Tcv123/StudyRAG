@@ -1,0 +1,54 @@
+# Media: ownership, control and news
+## green
+@sociology-aqa-alevel/3.2.7.green 1-9,17-20
+What is "synergy" in the media? | Selling one idea across several products | Paying for news with public money | Reporting both sides of an argument | Stopping harmful content from being shown
+What is a "press baron"? | A powerful owner of newspapers | A person who reads the news | A government media regulator | A reporter with a noble title
+What is "news values"? | The ideas used to judge what makes a good story | The price that is charged for a newspaper | The moral rules that are taught to reporters | The money that a journalist earns each year
+What does "bias" in the news mean? | A one-sided view of events | A very short news report | A story about foreign countries | A report that has no pictures
+What is meant by "media ownership"? | Who has control of media companies | Who appears most often on television | Who buys newspapers and magazines | Who invented each form of media
+What does Ofcom do in the UK? | Regulates broadcasting | Prints newspapers | Owns the BBC | Trains film actors
+What is a "moral panic"? | Exaggerated public fear about a group or issue | A drop in the number of people buying newspapers | A rule that protects children from adult films | A dispute between two owners of a television channel
+## amber
+@sociology-aqa-alevel/3.2.7.amber 1-11,20
+What did Murdock and Golding study? | How economic power shapes media content | How children copy violence seen in cartoons | How viewers use television to relax at home | How religion is shown in magazines and films
+What did Whale argue about the owners of newspapers? | They must give readers what they want in order to sell | They write most of the stories in their own newspapers | They have no interest in making a profit from their papers | They are told what to print each day by the government
+What did Miliband say about the media? | They spread a dominant ideology that supports the ruling class | They give an equal voice to people of every social class | They have no effect on the way that people think or vote | They are controlled by the workers who produce the news
+What did Becker mean by the "hierarchy of credibility"? | People at the top are more likely to be believed | People at the bottom are more likely to be believed | Newspapers are believed more often than television | Older journalists earn more than younger ones do
+What did Hall mean by "primary definers"? | Powerful sources whose view of events is reported first | Dictionary writers who decide what a word should mean | Reporters who are the first to arrive at an accident | Viewers who are the first to comment on a news story
+What do feminists note about who controls the media? | Most senior posts have been held by men | Most senior posts have been held by women | Senior posts are shared out equally by law | Senior posts have no effect on media content
+How do advertisers influence media content, according to Marxists? | Companies avoid stories that may upset those who pay them | Companies write most of the news that is read out on the BBC | Companies are banned by law from placing adverts near news | Companies pay viewers to watch programmes they dislike
+What did Schlesinger say about news production? | It is planned and shaped by time and routine | It is random, as no one can plan for any events | It is decided each day by a vote of the viewers | It is written each morning by the government
+## red
+@sociology-aqa-alevel/3.2.7.red 1-3,6,7,9
+A paper backs one party for years, but switches when most of its readers do. Which view does this support? | Pluralist, as the paper follows its audience in order to sell | Marxist, as the owner forces readers to change their votes | Feminist, as the paper is run mainly by men for other men | Postmodernist, as the readers can no longer tell what is real
+A channel cuts its foreign reporters to save money and uses agency stories. What might a Marxist say? | Profit comes before the quality and range of news | Audiences have asked for more news from abroad | Journalists have too much power over the owners | The state has taken control of what is broadcast
+Which evidence would best test the claim that owners control content? | A comparison of papers before and after a change of owner | A survey asking readers whether they enjoy their newspaper | A count of how many people own a television in each region | An interview with one owner about their favourite reporter
+Why might public service broadcasting be a problem for simple Marxist views? | It is not run for the profit of a private owner | It is paid for only by the sale of advertising | It is watched only by members of the ruling class | It is banned from making any news programmes
+## w-green
+@sociology-aqa-alevel/3.2.7.w-green 1,2
+@sociology-aqa-alevel/3.2.7.practice 2,5
+## w-amber
+@sociology-aqa-alevel/3.2.7.w-amber 1
+@sociology-aqa-alevel/3.2.7.practice 11,13
+Y20 | the ownership of the media is a threat to democracy. | Concentration: few companies, Curran and Seaton, Bagdikian; Owners' political views, Murdoch papers; Agenda setting limits debate, Glasgow Media Group; Cross-media ownership and synergy; Advertisers' power; Examples
+## w-red
+@sociology-aqa-alevel/3.2.7.w-red 1
+D40 | the news is a true picture of what happens in the world. | For: professional standards, impartiality rules, many sources; pluralist; Against: news values, Galtung and Ruge; gatekeeping, White; practical limits; Glasgow Media Group; Hall, primary definers; churnalism, Davies; Postmodern: Baudrillard; Conclusion
+## practice
+@sociology-aqa-alevel/3.2.7.practice 1,16,18,19
+@sociology-aqa-alevel/3.2.7.w-amber 4
+O4 | reasons why news may be shaped by practical factors. | Time (1), as deadlines limit checks (1); Money (1), as reporters abroad cost a lot (1)
+O4 | criticisms of the Marxist view of media ownership. | Audiences can reject a message (1), as active audience studies show (1); Many owners care mainly about profit (1), so they follow demand (1)
+O4 | ways in which governments may influence the media. | Laws (1), such as those on secrets and libel (1); Briefings (1), as spin doctors choose what to release (1)
+O6 | ways in which media companies grow. | Vertical integration (1), such as a studio that owns cinemas (1); Horizontal integration (1), such as buying other papers (1); Synergy (1), such as a film with toys and music (1)
+X10 | ways in which gatekeepers may shape the news. | Editors choose and drop stories, White; News values; Owners' and advertisers' views; Placing: front page or late in bulletin; Online: algorithms choose what is seen
+X10 | reasons why owners may have less control over content than Marxists claim. | Market: readers' demand, Whale; Professional journalists and codes; Regulation, Ofcom, public service duty; New media and citizen journalism; Too large to control each day
+X10 | ways in which government policy may affect the media. | Licence fee and public service broadcasting; Ofcom and impartiality; Rules on ownership and mergers; Age ratings and online safety law; Libel and secrecy laws
+Y20 | new media have changed the power of owners. | Citizen journalism; Low cost of entry; Two-way communication; Protest movements; But mainly explain the claim: gatekeepers lose control, wider choice; Examples such as filmed police violence
+Y20 | the news is socially constructed. | Selection by gatekeepers; News values; Language, Glasgow Media Group; Sources and hierarchy of credibility; Time, money and space; Example: strikes shown from managers' side
+V40 | pluralist views of the ownership and control of the media. | Whale; choice, market, professional journalists; new media; Against: Marxist, Miliband; neo-Marxist, Hall, Glasgow; concentration, Curran; feminist; Conclusion
+V40 | neo-Marxist views of the media. | Hegemony, Gramsci; shared background of journalists; Glasgow Media Group; primary definers; Against: instrumental Marxist; pluralist; active audience; new media; Conclusion
+V40 | the view that media content reflects the wishes of the audience. | Pluralist; ratings, choice; uses and gratifications; Against: Marxist: needs are shaped; agenda setting; limited range; algorithms; feminists; Conclusion
+D40 | new media have made the media more democratic. | Neophiliacs: choice, voice, protest; Against: cultural pessimists: Cornford and Robins; ownership; digital divide; surveillance; fake news; Curran; Conclusion
+D40 | the state should regulate the media. | For: protect children, impartiality, limit monopolies, fake news; Against: free speech, pluralist market; state abuse of power; Marxist: state serves the rich; Difficulty online; Conclusion
+D40 | the media create a single global culture. | Cultural imperialism; Ritzer; Flew; Against: hybrid and local, Robertson; active audience; flows both ways; Conclusion

@@ -1,0 +1,15 @@
+# 2.2: shared with OCR 2.2
+## green
+@sociology-ocr-alevel/2.2.green 1-20
+## amber
+@sociology-ocr-alevel/2.2.amber 1-20
+## red
+@sociology-ocr-alevel/2.2.red 1-10
+## w-green
+@sociology-ocr-alevel/2.2.w-green 1-4
+## w-amber
+@sociology-ocr-alevel/2.2.w-amber 1-4
+## w-red
+@sociology-ocr-alevel/2.2.w-red 1-2
+## practice
+@sociology-ocr-alevel/2.2.practice 1-20

@@ -1,0 +1,931 @@
+deck: Sociology|Eduqas|alevel
+# Eduqas A-level Sociology (A200).
+# Made by scripts/build-course.js from scripts/courses/sociology-eduqas-alevel/.
+
+## 1.1
+What is "culture"? ~~ The shared way of life of a group or society.
+What are "norms"? ~~ Rules about how to behave in a situation.
+What are "values"? ~~ General beliefs about what is right and worthwhile.
+What is a "role"? ~~ The behaviour expected of a person in a position.
+What is "socialisation"? ~~ Learning the culture of the society that we live in.
+What is "primary socialisation"? ~~ Early learning, mainly in the family.
+What is "folk culture"? ~~ Traditional culture passed down in local communities.
+What is "high culture"? ~~ Culture seen as superior, such as opera and ballet.
+What is "mass culture"? ~~ Standardised products made by companies for large audiences.
+What is a "subculture"? ~~ A smaller group with some of its own norms and values.
+What is "global culture"? ~~ Cultural products and ideas shared across the world.
+What is "social control"? ~~ The ways in which society makes people follow its rules.
+Which is an example of formal social control? ~~ The police.
+What is the "hidden curriculum"? ~~ Lessons learned without being openly taught.
+What is "informal social control"? ~~ Control through everyday reactions such as praise or teasing.
+What is a "sanction"? ~~ A reward or punishment that encourages people to conform.
+What is "cultural diversity"? ~~ Differences between and within cultures.
+What is "consumer culture"? ~~ A culture in which buying goods is central to life.
+What does "nurture" mean in the nature and nurture debate? ~~ The influence of upbringing and society.
+What do feral children show about human behaviour? ~~ Much of it has to be learned from other people.
+How do functionalists see socialisation? ~~ It passes on shared values and keeps society stable.
+How do Marxists see socialisation? ~~ It passes on ideology that supports capitalism.
+What did Adorno and the Frankfurt School say about mass culture? ~~ It makes people passive and creates false needs.
+What do postmodernists say about high and popular culture? ~~ The line between them has become blurred.
+How did Oakley say that parents socialise gender? ~~ Manipulation, canalisation, verbal appellation and different activities.
+What does "canalisation" mean in Oakley's work? ~~ Guiding children towards certain toys and objects.
+What does it mean to say that norms are "relative"? ~~ They differ between societies and over time.
+How does the peer group encourage conformity? ~~ Members fear being left out or mocked.
+How may the workplace resocialise adults? ~~ New staff learn its rules, dress and ways of behaving.
+What is "canteen culture", in studies of the police? ~~ Values that officers pick up informally from colleagues.
+
+## 1.2
+What is "identity"? ~~ How we see ourselves and how others see us.
+What is a "hybrid identity"? ~~ One that mixes two or more cultures.
+What is "ethnicity"? ~~ Shared culture, such as language, history or religion.
+What is "gender"? ~~ Social and cultural ideas about being male or female.
+What is a "nation"? ~~ A group with a sense of shared history and identity.
+What is "conspicuous consumption"? ~~ Buying goods to show off wealth and status.
+What did Mead mean by the "me"? ~~ The part of the self that sees itself as others do.
+What does "stigma" mean? ~~ A mark of disgrace that spoils a person's identity.
+What is "hegemonic masculinity"? ~~ The dominant ideal of being a "real man".
+What does it mean to say that identity is "socially constructed"? ~~ It is shaped by society and not fixed at birth.
+What is a "primary identity", according to Jenkins? ~~ One formed early in life, such as gender.
+What is a "secondary identity"? ~~ One gained later in life, such as an occupation.
+What is "nationality"? ~~ Belonging to a particular nation, often as a citizen.
+What is "sexuality"? ~~ A person's sexual orientation and desires.
+What does "white mask" mean in work on ethnic identity? ~~ Playing down one's ethnicity in order to fit in.
+What is "ascribed" status? ~~ A position that you are born into.
+What is "youth" as a stage of life? ~~ The time between childhood and adulthood.
+What is a "New Man"? ~~ A man who is caring and shares domestic work.
+What is an "impairment"? ~~ A physical or mental condition that limits a person.
+What does "intersect" mean when used of identities? ~~ They overlap and affect one another.
+What did Goffman mean by "mortification of the self"? ~~ An institution strips away a person's old identity.
+Which writer called national groups "imagined communities"? ~~ Benedict Anderson.
+Why are nations "imagined", in this view? ~~ Members feel a bond with people whom they will never meet.
+What did Hall say about cultural identity in a global age? ~~ It is fragmented and always in the process of change.
+What did Bourdieu link with class identity? ~~ Taste in food, music and leisure.
+What did Savage find about how people talk about class in Manchester? ~~ They were aware of class but unwilling to claim it for themselves.
+What does Gilroy's idea of the "Black Atlantic" describe? ~~ A shared Black culture formed across several continents.
+What did Back find among young people on two London estates? ~~ New mixed identities that borrowed from several cultures.
+How do Clarke and Critcher see leisure? ~~ It is shaped by capitalism and by class.
+What does "postmodern identity" mean, according to Bradley? ~~ Identity has become more fluid and people have several.
+
+## FH.1
+What is a "household"? ~~ One person or a group who live together.
+What is a "nuclear family"? ~~ Two parents and their dependent children.
+What is an "extended family"? ~~ A family that includes kin beyond parents and children.
+What is a "reconstituted family"? ~~ A stepfamily formed by a new partnership.
+What does "cohabitation" mean? ~~ Living together as a couple without being married.
+Which functionalist said that the family has four essential functions? ~~ G. P. Murdock.
+What are Murdock's four functions of the family? ~~ Sexual, reproductive, economic, educational.
+Which two functions did Parsons call "irreducible"? ~~ Primary socialisation and stabilising adult personalities.
+What is the "birth rate"? ~~ Live births per thousand people per year.
+What is the "total fertility rate"? ~~ The average number of children women will have.
+What is "net migration"? ~~ The difference between immigration and emigration.
+Which law made divorce possible after "irretrievable breakdown"? ~~ The Divorce Reform Act 1969.
+What does "family diversity" mean? ~~ A range of different family types in society.
+What is a "lone-parent family"? ~~ One parent living with dependent children.
+What is the "cereal packet" family? ~~ An image of an ideal nuclear family used in adverts.
+Who used the phrase "cereal packet image of the family"? ~~ Edmund Leach.
+What is a "family of choice"? ~~ A network of people treated as family without blood ties.
+What is "serial monogamy"? ~~ Having one partner after another over a lifetime.
+What is a "single-person household"? ~~ One person living alone.
+What did Parsons say that industrial society needed? ~~ A mobile workforce, which suits the nuclear family.
+Which evidence challenges Parsons' view of the pre-industrial family? ~~ Laslett found that most English households were nuclear.
+How did Engels explain the monogamous nuclear family? ~~ Men needed to be sure that heirs were their own.
+What ideological function did Zaretsky say that the family performs? ~~ It seems to be a haven from work under capitalism.
+How do Marxists see the family and consumption? ~~ Advertisers target families and use children's "pester power".
+What is Smart's "personal life perspective" known for? ~~ Seeing friends, pets and even the dead as part of family life.
+Which reason best explains the long-term fall in the birth rate? ~~ Changes in the position of women.
+What did Tranter say caused most of the fall in the death rate up to 1970? ~~ Fewer deaths from infectious diseases.
+What does Giddens mean by a "pure relationship"? ~~ One that lasts only as long as both partners' needs are met.
+What does Beck call the new, less stable family? ~~ The negotiated family.
+Which five types of diversity did the Rapoports describe? ~~ Organisational, cultural, class, life-course and cohort.
+
+## FH.2
+What is a "symmetrical family"? ~~ One in which roles are more equal and similar.
+What are "segregated conjugal roles"? ~~ Clear separation between husband's and wife's tasks.
+What is the "dual burden"? ~~ Paid work plus unpaid housework.
+What does the "triple shift" add to the dual burden? ~~ Emotional work.
+What does "life expectancy" mean? ~~ How long a person can expect to live on average.
+What is the "dependency ratio"? ~~ The size of the non-working population compared with the working one.
+What is a "beanpole family"? ~~ A family that is long and thin, with few people in each generation.
+What is the "domestic division of labour"? ~~ How housework and childcare are shared in the home.
+What is the "expressive role" in Parsons' theory? ~~ Caring and giving emotional support.
+What is the "instrumental role" in Parsons' theory? ~~ Being the main earner for the family.
+What is a "child-centred" family? ~~ One that puts its children's needs first.
+What is the "dark side of the family"? ~~ Abuse and harm that happen inside families.
+What is "coercive control"? ~~ A pattern of threats and rules that limits a partner.
+What is the "sandwich generation"? ~~ Adults who care for both children and ageing parents.
+What does "conjugal roles" mean? ~~ The parts played by husband and wife, or by partners.
+What are "joint conjugal roles"? ~~ Partners share housework, childcare and leisure.
+What is "emotion work"? ~~ Managing feelings and keeping family members happy.
+Who wrote about the "triple shift"? ~~ Duncombe and Marsden.
+Who described the "symmetrical family"? ~~ Young and Willmott.
+What does "socially constructed" mean when used of childhood? ~~ Ideas about childhood differ between times and places.
+What do Marxist feminists such as Ansley say about wives? ~~ They are "takers of shit" who absorb workers' anger.
+What does radical feminist Germaine Greer suggest? ~~ All-female "matrilocal" households.
+What did Oakley criticise in Young and Willmott's work? ~~ "Helping" once a week is not evidence of equality.
+What did Gershuny argue about women in paid work? ~~ Couples share housework more equally when the wife works full time.
+What did Pahl and Vogler find about money in couples? ~~ Pooling is common, but men usually make the major decisions.
+What did Dobash and Dobash conclude about domestic violence? ~~ It is often set off when a man feels that his authority is challenged.
+What did Ariès argue about childhood in the Middle Ages? ~~ It did not exist as a separate stage of life.
+What is the "march of progress" view of childhood? ~~ Children's lives have steadily improved over time.
+What did Postman say was causing childhood to disappear? ~~ Television, which shows children the adult world.
+What does Palmer mean by "toxic childhood"? ~~ Rapid change has harmed children's development.
+
+## YC.1
+What is a "subculture"? ~~ A smaller group with some of its own norms and values.
+What is "youth culture"? ~~ Shared norms, values and tastes of young people.
+What is a "generation gap"? ~~ Differences in outlook between young people and adults.
+What is a "spectacular" youth subculture? ~~ One with a striking style that is easy to notice.
+What does CCCS stand for? ~~ Centre for Contemporary Cultural Studies.
+What does "resistance through rituals" mean? ~~ Using style and behaviour to oppose the ruling class.
+What is "bricolage"? ~~ Giving new meanings to everyday objects by combining them.
+Who wrote about punk style and bricolage? ~~ Dick Hebdige.
+What does "incorporation" mean in work on subcultures? ~~ Business takes over a style and sells it to everyone.
+What is "bedroom culture"? ~~ Girls spending time together at home with music and magazines.
+Who wrote about girls and bedroom culture? ~~ McRobbie and Garber.
+What is a "neo-tribe"? ~~ A loose, short-lived group based on shared taste.
+Who is linked with the idea of neo-tribes? ~~ Michel Maffesoli.
+What is "subcultural capital"? ~~ Knowledge and style that give status within a group.
+Who studied subcultural capital among clubbers? ~~ Sarah Thornton.
+What did Abrams call young people in 1959? ~~ A new group of consumers.
+What is a "hybrid" youth subculture? ~~ One that mixes styles from different cultures.
+Which music style is linked with Jamaican culture and Rastafari? ~~ Reggae.
+How did Parsons see youth culture? ~~ As a bridge between childhood in the family and adult life.
+What did Eisenstadt say that youth culture offers? ~~ A safety valve and a place to deal with anxiety.
+What is the main functionalist claim about youth culture? ~~ It helps to integrate young people into society.
+How did Phil Cohen explain skinheads in East London? ~~ They tried to recover a working-class community that was being lost.
+Why did the CCCS call subcultural solutions "magical"? ~~ They solved problems only in a symbolic way, not in real life.
+What did Jefferson say about the Teddy boys' Edwardian jackets? ~~ They borrowed upper-class style to claim status.
+What did the skinheads' boots and braces stand for, in the CCCS view? ~~ An exaggerated form of traditional working-class dress.
+Which criticism did McRobbie and Garber make of early subcultural studies? ~~ They left girls out or showed them only as girlfriends.
+What did Hebdige say about black style and white youth? ~~ White subcultures borrowed from Black music and style.
+How do postmodernists see youth groups today? ~~ Fluid, with people moving between styles.
+What did Bennett find among clubbers in Newcastle? ~~ Groups formed loosely around music, with little link to class.
+What does Polhemus mean by a "supermarket of style"? ~~ Young people pick and mix from many past and present styles.
+
+## YC.2
+What is "status frustration"? ~~ Anger at failing to gain respect from society.
+Who wrote about three types of deviant subculture? ~~ Cloward and Ohlin.
+What is a "moral panic"? ~~ An exaggerated reaction to a group seen as a threat.
+What is a "folk devil"? ~~ A group blamed as a threat to society's values.
+Who studied the moral panic about mods and rockers? ~~ Stanley Cohen.
+What is a "pupil subculture"? ~~ A group of pupils who share values and behaviour.
+What is an "anti-school subculture"? ~~ Pupils who gain status by breaking school rules.
+What did Willis call the group of boys that he studied? ~~ The lads.
+What was the title of Willis's 1977 study? ~~ Learning to Labour.
+What is a "delinquent"? ~~ A young person who breaks the law or social rules.
+What is a "gang", in most sociological definitions? ~~ A lasting group with an identity that is linked with crime.
+What are "focal concerns", in Miller's theory? ~~ Values that are central to lower-class culture.
+Who wrote about the "focal concerns" of the lower class? ~~ Walter Miller.
+What does "drift" mean in Matza's work? ~~ Moving in and out of delinquency without commitment.
+What is "deviance amplification"? ~~ An increase in deviance caused by the reaction to it.
+Which two youth groups clashed at Clacton in 1964? ~~ Mods and rockers.
+What are "techniques of neutralisation"? ~~ Excuses that offenders use to reduce guilt.
+What is an "anti-social behaviour order" an example of? ~~ A formal measure to control young people's behaviour.
+What are "ladettes"? ~~ Young women who act in ways linked with "lads".
+How does Cohen's theory differ from Merton's? ~~ He explains group crime that brings no money.
+Which subculture forms where there is an adult criminal network? ~~ Criminal.
+What did Stanley Cohen's study of mods and rockers show? ~~ Reaction by the media and police can increase deviance.
+How do Willis's findings differ from Bowles and Gintis's? ~~ The lads saw through school and resisted it.
+Why did the lads' behaviour end up helping capitalism? ~~ It led them into unskilled manual jobs.
+What did Lacey find about boys in the top stream of Hightown Grammar? ~~ They tended to join a pro-school subculture.
+How does Miller's theory differ from Albert Cohen's? ~~ Miller sees lower-class values as separate, not as a reaction.
+What did Matza mean by "subterranean values"? ~~ Hidden values, such as thrill-seeking, that most people share.
+Which groups did Mac an Ghaill find among boys at school? ~~ Macho lads, academic achievers and new enterprisers.
+What did Harding mean by the "street casino"? ~~ Gang members compete for street capital as if in a game.
+How did Messerschmidt explain gangs? ~~ Boys use them as a way to act out masculinity.
+
+## ED.1
+Which theory sees education as good for society as a whole? ~~ Functionalism.
+What does "social solidarity" mean? ~~ A feeling of belonging to one society.
+Who said that school acts as "society in miniature"? ~~ Émile Durkheim.
+What are "specialist skills" in Durkheim's theory? ~~ Skills needed for a particular job.
+Who called school the "focal socialising agency"? ~~ Talcott Parsons.
+What is a "meritocracy"? ~~ A society where rewards depend on ability and effort.
+What are "universalistic standards"? ~~ Rules that apply to everyone in the same way.
+What is "role allocation"? ~~ Sorting people into jobs that suit their talents.
+Which two sociologists wrote about role allocation in 1945? ~~ Davis and Moore.
+Which approach wants schools to compete in a market? ~~ The New Right.
+Which two writers argued for an education market in the USA? ~~ Chubb and Moe.
+What is a "voucher" in Chubb and Moe's plan? ~~ Money for each family to spend on a school place.
+What did Althusser call education? ~~ An ideological state apparatus.
+What is the "correspondence principle"? ~~ School mirrors the world of work.
+Who developed the correspondence principle? ~~ Bowles and Gintis.
+What is the "hidden curriculum"? ~~ Lessons learned without being openly taught.
+What did Willis call the group of boys that he studied? ~~ The lads.
+What was the title of Willis's 1977 study? ~~ Learning to Labour.
+What is an "ideology" in Marxist theory? ~~ Ideas that hide or justify inequality.
+What do feminists say that education reproduces? ~~ Patriarchy.
+Why did Davis and Moore think that unequal rewards are needed? ~~ To make talented people compete for important jobs.
+What did Bowles and Gintis find when they studied 237 New York high school students? ~~ Obedient students were given higher grades.
+What do Bowles and Gintis mean by "the myth of meritocracy"? ~~ The false idea that success comes only from merit.
+How do Willis's findings differ from Bowles and Gintis's? ~~ The lads saw through school and resisted it.
+Why did the lads' behaviour end up helping capitalism? ~~ It led them into unskilled manual jobs.
+Which view do functionalists and the New Right share? ~~ Some people are naturally more talented than others.
+What did Chubb and Moe say was wrong with state education? ~~ It does not have to answer to its consumers.
+What two roles do the New Right keep for the state? ~~ Setting a framework and passing on a shared culture.
+What does "one size fits all" mean as a New Right criticism? ~~ The state gives the same service whatever local people need.
+How do vocational courses serve capitalism, according to Phil Cohen? ~~ They teach attitudes for low-paid work, not real skills.
+
+## ED.2
+What is "material deprivation"? ~~ Lacking money and things that money can buy.
+What is "cultural deprivation"? ~~ Lacking the attitudes and skills needed for school.
+Who described the restricted and elaborated speech codes? ~~ Basil Bernstein.
+Who developed the idea of cultural capital? ~~ Pierre Bourdieu.
+What is "cultural capital"? ~~ Knowledge, tastes and language valued by the middle class.
+Which gender does better on average at GCSE in England? ~~ Girls.
+Which ethnic group has the highest average GCSE results in England? ~~ Chinese.
+What is an "external factor" in achievement? ~~ One outside school, such as home background.
+What does "ethnocentric" mean? ~~ Judging others from the viewpoint of one culture.
+What is "labelling"? ~~ Attaching a meaning or definition to a person.
+What is a "self-fulfilling prophecy"? ~~ A prediction that comes true because it was made.
+Which study told teachers that some pupils would "spurt"? ~~ Rosenthal and Jacobson.
+What is "streaming"? ~~ Putting pupils in one ability group for all subjects.
+What is a "pupil subculture"? ~~ A group of pupils who share values and behaviour.
+What is an "anti-school subculture"? ~~ Pupils who gain status by breaking school rules.
+What do teachers do in "educational triage"? ~~ Focus on pupils who could just reach a key grade.
+What is meant by "habitus"? ~~ A class's shared ways of thinking, being and acting.
+What is an "ethnocentric curriculum"? ~~ One that reflects the culture of one ethnic group.
+What is "institutional racism"? ~~ Discrimination built into the way an organisation works.
+How might overcrowded housing affect achievement? ~~ There is no quiet space for homework.
+What do the "hidden costs" of free schooling include? ~~ Uniform, trips and equipment.
+Which four working-class values did Sugarman link with underachievement? ~~ Fatalism, collectivism, immediate gratification, present-time orientation.
+What did Douglas say was the most important factor in achievement? ~~ Parents' interest in education.
+What did Keddie mean by calling cultural deprivation a "myth"? ~~ Working-class culture is different, not lacking.
+What did Sullivan find in her survey of 465 pupils in four schools? ~~ Those who read complex fiction had more cultural knowledge.
+Why do Chinese and Indian pupils weaken the claim that a home language other than English causes failure? ~~ Many speak another language at home but achieve highly.
+Why are white working-class pupils a concern for policy? ~~ They have some of the lowest results and rates of entry to university.
+How might feminism have raised girls' achievement? ~~ It raised their expectations and self-esteem.
+How can class and gender interact in achievement? ~~ Working-class girls still do worse than middle-class girls.
+What did Rosenthal and Jacobson find a year after giving the test? ~~ Nearly half of the "spurters" had made significant progress.
+
+## ED.3
+Which Act brought in the tripartite system? ~~ The 1944 Education Act.
+Which exam decided a child's school in the tripartite system? ~~ The 11-plus.
+Which type of school was meant for pupils with academic ability? ~~ Grammar school.
+What is a comprehensive school? ~~ One that takes all local pupils, whatever their ability.
+What is "marketisation"? ~~ Bringing competition and choice into education.
+Which Act of 1988 brought in many market policies? ~~ The Education Reform Act.
+What do league tables show? ~~ How schools compare in exam results.
+What is "parentocracy"? ~~ A system ruled by parents' wealth and wishes.
+What is formula funding? ~~ Giving schools the same amount for each pupil.
+What is "cream-skimming"? ~~ Good schools choosing the pupils who are easiest to teach.
+What is "silt-shifting"? ~~ Good schools avoiding pupils who may get poor results.
+What is the Pupil Premium? ~~ Extra money for schools with disadvantaged pupils.
+What is an academy? ~~ A state-funded school outside local authority control.
+Who can set up a free school? ~~ Parents, teachers, faith groups or businesses.
+What is the "privatisation" of education? ~~ Moving services from the state to private companies.
+What was the EMA? ~~ Payments to encourage poorer students to stay on after 16.
+What does "globalisation" mean? ~~ The growing links between societies across the world.
+What is PISA? ~~ An international comparison of 15-year-olds' skills.
+Which body inspects schools in England? ~~ Ofsted.
+What did the Sex Discrimination Act of 1975 do for education? ~~ Made it illegal to treat pupils unfairly because of their sex.
+How did the tripartite system reproduce class inequality? ~~ It sent most working-class pupils to secondary moderns.
+How did the tripartite system legitimise inequality? ~~ It said that ability was inborn and could be tested early.
+How did the tripartite system treat girls unfairly? ~~ They often needed higher marks than boys to pass the 11-plus.
+What limited the effect of comprehensive schools on inequality? ~~ Streaming, labelling and catchment areas remained.
+Which three types of parent did Gewirtz find? ~~ Privileged-skilled, disconnected-local and semi-skilled choosers.
+Why were "disconnected-local" choosers at a disadvantage? ~~ They had little knowledge of the system and high travel costs.
+What did Gewirtz say about "semi-skilled choosers"? ~~ They were ambitious but lacked the right cultural capital.
+How does formula funding increase inequality between schools? ~~ Popular schools gain pupils and money, while others lose both.
+What did New Labour mean by "personalised learning" and Education Action Zones? ~~ Help aimed at pupils and areas in need.
+What is the "New Labour paradox", according to Benn? ~~ It tackled inequality but kept marketisation.
+
+## ME.1
+What are the "new media"? ~~ Digital and interactive media, such as social networks.
+What is "convergence"? ~~ Different kinds of media available on one device.
+What is "interactivity"? ~~ Users can respond to and create content.
+What is the "digital divide"? ~~ Unequal access to digital technology.
+What is "vertical integration"? ~~ One company owns every stage of making and selling media.
+What is "horizontal integration"? ~~ One company owns several outlets of the same kind of media.
+What is a "media conglomerate"? ~~ A large company that owns many kinds of media.
+What is "agenda setting"? ~~ Deciding which topics people think about.
+What is "gatekeeping" in the media? ~~ Choosing which stories are let through and which are not.
+What is "public service broadcasting"? ~~ Broadcasting paid for by the public and meant to serve all.
+How is the BBC mainly paid for? ~~ The television licence fee.
+What is "popular culture"? ~~ Culture enjoyed by large numbers of ordinary people.
+What is "cultural imperialism"? ~~ One society's culture dominating others through the media.
+What is "synergy" in the media? ~~ Selling one idea across several products.
+What is a "press baron"? ~~ A powerful owner of newspapers.
+What is "news values"? ~~ The ideas used to judge what makes a good story.
+What does "bias" in the news mean? ~~ A one-sided view of events.
+What is meant by "media ownership"? ~~ Who has control of media companies.
+What does Ofcom do in the UK? ~~ Regulates broadcasting.
+What is a "moral panic"? ~~ Exaggerated public fear about a group or issue.
+What do Marxists of the manipulative (instrumental) kind say about owners? ~~ They directly control content to spread ruling-class ideas.
+What do pluralists say decides media content? ~~ What audiences want to buy.
+How do neo-Marxists (hegemonic) explain bias in the media? ~~ Journalists share a white, male, middle-class view of the world.
+What did Curran and Seaton say about ownership in Britain? ~~ A few "press barons" and companies have owned most papers.
+What did Bagdikian show about US media? ~~ Ownership has become concentrated in fewer companies.
+What do "neophiliacs" think about the new media? ~~ They give people more choice and voice.
+What do "cultural pessimists" think about the new media? ~~ Old companies dominate them, and they spread poor-quality content.
+What did Galtung and Ruge write about? ~~ News values.
+Why does "personalisation" make a story more newsworthy? ~~ People relate to stories about individuals.
+What did the Glasgow University Media Group argue about news? ~~ Language and images favour the views of the powerful.
+
+## ME.2
+What is "agenda setting"? ~~ Deciding which topics people think about.
+What is "gatekeeping" in the media? ~~ Choosing which stories are let through and which are not.
+What is a "stereotype"? ~~ A fixed, oversimplified image of a group.
+What is "symbolic annihilation"? ~~ Leaving a group out, or showing it in a trivial way.
+Who used "symbolic annihilation" to describe how women are shown? ~~ Gaye Tuchman.
+What is "popular culture"? ~~ Culture enjoyed by large numbers of ordinary people.
+What is a media "representation"? ~~ How a group or event is shown in the media.
+What is "tokenism" in the media? ~~ Including one member of a minority just for show.
+What is the "male gaze"? ~~ Showing women as objects for men to look at.
+Who used the term "male gaze" for the way in which films show women? ~~ Laura Mulvey.
+What is meant by "under-representation"? ~~ A group appears less often than its share of the population.
+What is "Islamophobia"? ~~ Fear of or prejudice against Muslims.
+What does "moral panic" have to do with representation? ~~ The media may show a group as a threat to society.
+Which class are most senior journalists and editors from? ~~ The middle and upper classes.
+What does "media content" mean? ~~ What is shown or written in the media.
+What is "content analysis" used for in media research? ~~ Counting how often something appears.
+Which age group is often shown as a threat, for example as "hoodies"? ~~ Young people.
+What is "infantilisation" of older people? ~~ Treating them as if they were children.
+What is a "positive representation"? ~~ One that shows a group in a good or fair light.
+What does "patriarchal ideology" in the media do? ~~ It makes male power seem natural.
+What did Mulvey mean by the "male gaze" in film? ~~ The camera shows women as objects for men to look at.
+What did Jhally say of women in music videos? ~~ They are shown to appeal to men's fantasies.
+How has the working class often been shown, according to Newman? ~~ As a problem, or in a narrow range of roles.
+How did van Dijk describe news stories about ethnic minorities? ~~ They link minorities with crime, threat and problems.
+How did Barnes describe images of disabled people? ~~ As pitiable, evil, brave or a burden.
+What did Hall say newspapers did in the "mugging" panic of the 1970s? ~~ Linked Black youth with street crime.
+What did Alvarado and others find about how Black people were shown? ~~ As exotic, dangerous, humorous or pitied.
+What does Said's idea of "Orientalism" mean? ~~ The West shows the East as strange and inferior.
+What did Poole find about British newspapers and Muslims? ~~ Islam was often shown as a threat to security.
+What does Malik say about Black people on television? ~~ They are more visible now but may still be stereotyped.
+
+## ME.3
+What does "norm setting" mean? ~~ Encouraging some behaviour and discouraging other behaviour.
+What is the hypodermic syringe model? ~~ Media messages directly affect a passive audience.
+What is the two-step flow model? ~~ Opinion leaders pass on and shape media messages.
+Which model asks what people do with the media? ~~ Uses and gratifications.
+What is a "moral panic"? ~~ An exaggerated reaction to a group seen as a threat.
+What is a "folk devil"? ~~ A group blamed as a threat to society's values.
+Who studied the moral panic about mods and rockers? ~~ Stanley Cohen.
+What is a "media effect"? ~~ An influence of the media on what people think or do.
+What does the "active audience" approach say? ~~ People choose and interpret what they see.
+What is an "opinion leader"? ~~ A respected person who passes on media messages.
+What is "desensitisation"? ~~ Becoming less shocked after seeing a lot of violence.
+What is "copycat" behaviour? ~~ Imitating something seen in the media.
+What is "catharsis" in debates on media violence? ~~ Releasing aggression safely by watching violence.
+What is the "preferred reading" of a media text? ~~ The meaning that its makers want us to accept.
+What is a "negotiated reading"? ~~ Accepting the main message but changing parts of it.
+Which psychologist used a Bobo doll to study imitation? ~~ Albert Bandura.
+What is "diversion" in the uses and gratifications model? ~~ Using the media to escape from everyday problems.
+What are the "uses" of the media in this model? ~~ The needs that people meet through the media.
+What is "drip, drip" a description of in media theory? ~~ Slow, long-term influence of repeated messages.
+What does "deviancy amplification" mean? ~~ Media reaction leads to more deviance.
+What does Hall mean by an "oppositional reading"? ~~ The audience rejects the message.
+What did Morley find when he studied viewers of the programme Nationwide? ~~ Groups read the programme in different ways.
+What did Bandura's Bobo doll experiment suggest? ~~ Children may copy violence that they see.
+What did Stanley Cohen's study of mods and rockers show? ~~ Reaction by the media and police can increase deviance.
+What is "deviancy amplification"? ~~ Attempts to control deviance lead to more of it.
+How might the media cause crime through relative deprivation? ~~ By showing goods that some people can't afford.
+What did Fawbert find about news stories on "hoodies"? ~~ They rose sharply and linked the clothing with crime.
+How do McRobbie and Thornton say moral panics have changed? ~~ They are now more common, and those attacked can answer back.
+What does the hypodermic syringe model assume about audiences? ~~ They are passive and all react in the same way.
+Which event is often used to support the hypodermic model? ~~ Panic after the 1938 War of the Worlds radio play.
+
+## RE.1
+What is a "substantive" definition of religion? ~~ One that says what religion is, such as belief in God.
+What is a "functional" definition of religion? ~~ One based on what religion does for people or society.
+What is the "sacred", according to Durkheim? ~~ Things set apart that inspire awe.
+What did Durkheim call ordinary, everyday things? ~~ Profane.
+What did Marx call religion? ~~ The opium of the people.
+What is a "theodicy"? ~~ A religious explanation of suffering.
+What is a "church" in Troeltsch's sense? ~~ A large organisation with a professional clergy.
+What is a "sect"? ~~ A small exclusive group that demands real commitment.
+What is a "cult"? ~~ A loose group based on shared interests or experiences.
+What does "New Age" refer to? ~~ Beliefs and practices such as astrology and healing.
+Which concept describes a Protestant idea that God has already chosen who will be saved? ~~ Predestination.
+Who linked Calvinism with the rise of capitalism? ~~ Max Weber.
+What is a "charismatic leader"? ~~ One who attracts followers by personal magnetism.
+What is an "ideology"? ~~ A set of ideas that may serve a group's interests.
+What is a "denomination"? ~~ A smaller, more tolerant religious organisation than a church.
+What is a "new religious movement"? ~~ A religious group that has formed in recent times.
+What is "polytheism"? ~~ Belief in many gods.
+What is "spiritual shopping"? ~~ Choosing beliefs from several sources to suit yourself.
+What is a "ritual"? ~~ A set of actions with special or sacred meaning.
+What is "liberation theology"? ~~ A movement that uses Christianity to help the poor.
+What did Durkheim conclude from the Arunta clan's worship of a totem? ~~ They were really worshipping society itself.
+When do people turn to religion, according to Malinowski? ~~ When an event is important, uncontrollable and stressful.
+What did Malinowski find in the Trobriand Islands? ~~ Rituals were used for dangerous ocean fishing.
+What does Bellah mean by "civil religion"? ~~ Shared loyalty to the nation, shown through symbols and rituals.
+How might religion hide oppression, according to Marxists? ~~ It promises rewards in heaven for suffering on earth.
+Which feminist said that Islam is not itself the cause of women's oppression, but later patriarchal readings of it are? ~~ Nawal El Saadawi.
+What does Woodhead mean by "religious feminism"? ~~ Women use religion to gain greater freedom and respect.
+Why did Weber say that Calvinists worked so hard? ~~ Success seemed a sign that they were saved.
+Which movement shows religion acting as a force for change in the USA? ~~ The civil rights movement led by Martin Luther King.
+What does Bloch mean by the "dual character" of religion? ~~ It can inspire protest as well as hold people back.
+
+## RE.2
+What is "fundamentalism"? ~~ A return to what are seen as the basic, literal truths of a faith.
+Which gender is more likely to attend church in the UK? ~~ Women.
+What does "believing without belonging" mean? ~~ Holding religious beliefs without going to church.
+Whose phrase is "believing without belonging"? ~~ Grace Davie.
+Which religion has the most followers in the world? ~~ Christianity.
+Which is the second largest religion in England and Wales? ~~ Islam.
+What did the 2021 census show about "no religion" in England and Wales? ~~ It had grown to over a third of people.
+What does "religiosity" mean? ~~ How religious a person or group is.
+What is "religious observance"? ~~ Taking part in religious practice.
+What does "affiliation" to a religion mean? ~~ Saying that you belong to it.
+What does the "ageing effect" say about religion? ~~ People turn to religion as they get older.
+What does the "generational effect" say about religion? ~~ Each new generation is less religious than the last.
+What is the "stained-glass ceiling"? ~~ A barrier to women rising in religious organisations.
+What is a "vicar" or "imam" an example of? ~~ A religious leader.
+Where has Christianity grown most in recent decades? ~~ Sub-Saharan Africa.
+What is "Pentecostalism"? ~~ A lively form of Christianity that stresses the Holy Spirit.
+What is "cultural transition" in studies of religion? ~~ Religion helps migrants to settle in a new society.
+What is "cultural defence"? ~~ Religion protects a group's identity against a threat.
+Which class is over-represented in Church of England congregations? ~~ The middle class.
+What does a "census" question on religion usually measure? ~~ What people say they belong to.
+Why do young people attend church less, according to Voas and Crockett? ~~ Each new generation is less religious than the one before.
+Why might religion be strong among ethnic minority groups? ~~ It gives support and a sense of identity in a new country.
+Why might women be more religious, according to Miller and Hoffman? ~~ They are socialised to be more obedient and to avoid risk.
+How may women's paid work have affected church attendance, according to Brown? ~~ Women lost the time and the identity that tied them to church.
+What does Davie say about women, birth and death? ~~ Being close to both may lead women to ask deeper questions.
+What did Modood find among ethnic minority groups in Britain? ~~ Religion was important to most South Asian people's identity.
+What does Bird say about religion and minority ethnic groups? ~~ It can bring solidarity and a way to cope with oppression.
+Why did some Black migrants to Britain in the 1950s form their own churches? ~~ They met with racism in established churches.
+What did El Saadawi or Badawi suggest about Islam and women? ~~ Some practices come from patriarchal culture, not the faith.
+How might class be linked with sects, according to Weber? ~~ Sects appeal to the poor as they explain and promise to end suffering.
+
+## RE.3
+What is "secularisation"? ~~ The decline of religion's importance in society.
+What is a "metanarrative"? ~~ A big story that claims to explain everything.
+What is meant by a "secular" society? ~~ One in which religion has little influence.
+Who defined secularisation as religion losing "social significance"? ~~ Bryan Wilson.
+What does "disengagement" of the church mean? ~~ It has withdrawn from many of its public roles.
+What is "religious pluralism"? ~~ Many religions exist side by side.
+What does "rationalisation" mean? ~~ Thinking based on reason and science replaces faith.
+What is "structural differentiation"? ~~ Separate institutions take over jobs once done by religion.
+What is the main idea of "resacralisation"? ~~ Religion or spirituality is being renewed.
+What is the "holistic milieu"? ~~ Yoga, meditation and other spiritual practices.
+What did Lyon call the spread of religion through the media and consumer culture? ~~ Jesus in Disneyland.
+What is "vicarious religion"? ~~ A minority practise religion on behalf of the majority.
+What is "postmodern religion" like? ~~ Personal, flexible and chosen.
+What are "rites of passage"? ~~ Ceremonies such as weddings and funerals.
+What has happened to Church of England Sunday attendance since 1960? ~~ It has fallen greatly.
+What does Bruce think is happening to religion in Britain? ~~ It is in steady decline.
+Who changed his mind and wrote about "desecularisation"? ~~ Peter Berger.
+What is a "spiritual revolution" said to be a move towards? ~~ Personal spirituality instead of formal religion.
+What does "supply" mean in religious market theory? ~~ The range and quality of religion on offer.
+Which country is often used as an example of a religious market? ~~ The USA.
+Which measure did Wilson use to show secularisation? ~~ Falling church attendance and fewer church weddings.
+What does Weber mean by "disenchantment"? ~~ Rational thinking replaces magical and religious thinking.
+What does Bruce mean by the "technological worldview"? ~~ We look for natural causes when things go wrong.
+What does "religious market theory" claim? ~~ Competition between churches leads to more religion.
+What do Norris and Inglehart mean by "existential security"? ~~ Feeling safe that basic needs will be met.
+What three areas can be used to look for secularisation? ~~ Belief, practice and institutions.
+What does "internal secularisation" mean? ~~ Religions change their message to fit modern society.
+What evidence suggests that people still value religion? ~~ Many still want a religious wedding or funeral.
+What did Heelas and Woodhead study in Kendal? ~~ Both churches and the holistic milieu.
+Why does Bruce think that spirituality will not replace religion? ~~ It is weak, private and seldom passed on to children.
+
+## 2.1
+What is "primary data"? ~~ Data that the sociologist collects.
+What is "secondary data"? ~~ Data that already exists and was collected by others.
+What is "quantitative data"? ~~ Information in the form of numbers.
+What is "qualitative data"? ~~ Information about meanings and feelings, usually in words.
+What does "reliability" mean? ~~ If repeated, the method would give the same result.
+What does "validity" mean? ~~ The method gives a true picture of what is studied.
+What does "representativeness" mean? ~~ Those studied are a typical cross-section of the group.
+What is a "pilot study"? ~~ A small trial run before the main research.
+What is a "random sample"? ~~ One in which every person has an equal chance of being picked.
+What is a "snowball sample"? ~~ One contact leads to others in the same group.
+What is "stratified random sampling"? ~~ Dividing people into groups, then picking at random in proportion.
+What does "objectivity" mean? ~~ Being free of personal bias.
+What did Durkheim call the things outside us that shape our behaviour? ~~ Social facts.
+What is a "hypothesis"? ~~ A statement that research sets out to test.
+What does "operationalise" mean? ~~ Turn a concept into something that can be measured.
+What is "informed consent"? ~~ Agreeing to take part after being told what is involved.
+What is a "sampling frame"? ~~ A list from which a sample is chosen.
+What is a "gatekeeper" in research? ~~ Someone who can allow or refuse access to a group.
+What does "generalisability" mean? ~~ Results can be applied to a wider group.
+What does "verstehen" mean? ~~ Understanding by seeing things as others see them.
+Why do positivists like questionnaires? ~~ They give reliable data that can show patterns.
+Why do interpretivists prefer unstructured interviews? ~~ People can explain meanings in their own words.
+What ethical problem does covert observation raise? ~~ People can't give informed consent.
+Why did Humphreys' "Tearoom Trade" cause concern? ~~ He observed men secretly and traced them later.
+What did Weber say about values in research? ~~ They guide the choice of topic but not the collection of data.
+Which side did Becker say that sociologists should take? ~~ The side of the underdog.
+What is "committed sociology"? ~~ Research that openly takes a moral or political side.
+What is "researcher imposition"? ~~ The researcher's own ideas shape what people can say.
+What is "quota sampling"? ~~ Filling set numbers of people from each group.
+What is "systematic sampling"? ~~ Choosing every nth person from a list.
+
+## 2.2
+What is a "closed-ended" question? ~~ One with a set choice of answers.
+What is the "comparative method"? ~~ A thought experiment that compares two similar groups.
+What is an "unstructured interview"? ~~ A guided conversation with open questions.
+What is "overt" observation? ~~ The people know that they are being studied.
+What is "covert" observation? ~~ The researcher's identity is hidden from the group.
+What does "going native" mean? ~~ Becoming so involved that you stop observing.
+What are "official statistics"? ~~ Numerical data collected by government or official bodies.
+What is "content analysis"? ~~ A way of studying media or documents, often by counting.
+What is "triangulation"? ~~ Using two or more methods to check findings.
+What is a "social survey"? ~~ Asking a large group the same set of questions.
+What is a "semi-structured interview"? ~~ One with set topics but room to explore answers.
+What is "ethnography"? ~~ A study of a group's way of life from the inside.
+What are "non-official statistics"? ~~ Figures collected by groups other than the government.
+What is a "questionnaire"? ~~ A list of written questions for people to answer.
+What is a "group interview" or "focus group"? ~~ Several people discuss a topic together.
+What is an "observation schedule"? ~~ A form for recording how often things happen.
+What are "mixed methods"? ~~ Using quantitative and qualitative methods together.
+What does "Likert scale" describe? ~~ Answers that run from "strongly agree" to "strongly disagree".
+What is "non-participant" observation? ~~ Watching without joining in.
+What is a "documentary source"? ~~ Written, visual or recorded material used as evidence.
+Which problem do postal questionnaires often have? ~~ A low response rate.
+What is "interviewer bias"? ~~ The interviewer influences the answers that are given.
+What does "social desirability" lead people to do? ~~ Give answers that make them look good.
+Which experiment did Rosenhan carry out to study psychiatric hospitals? ~~ "Pseudopatients" said that they heard voices.
+Why are laboratory experiments rare in sociology? ~~ Society is too complex to be controlled in a laboratory.
+Which study of suicide used the comparative method? ~~ Durkheim's.
+What is a strength of covert participant observation? ~~ People are more likely to behave naturally.
+How did Venkatesh get to know a gang in Chicago? ~~ He met the leader by chance while doing a survey.
+What does "getting in, staying in and getting out" describe? ~~ The stages of participant observation.
+What do interactionists say about crime statistics? ~~ They are socially constructed by police decisions.
+
+## 2.3
+What is a "pilot study"? ~~ A small trial run before the main research.
+What is a "random sample"? ~~ One in which every person has an equal chance of being picked.
+What is a "hypothesis"? ~~ A statement that research sets out to test.
+What does "operationalise" mean? ~~ Turn a concept into something that can be measured.
+What is "informed consent"? ~~ Agreeing to take part after being told what is involved.
+What is a "sampling frame"? ~~ A list from which a sample is chosen.
+What is a "gatekeeper" in research? ~~ Someone who can allow or refuse access to a group.
+Who is a likely gatekeeper for research in a school? ~~ The head teacher.
+What is a DBS check for? ~~ To see if someone is suitable to work with children.
+Who usually has to give consent for research with young children, besides the child? ~~ A parent or guardian.
+What is the Hawthorne effect? ~~ People change what they do because they are studied.
+What is a "sampling frame" for research on teachers likely to be? ~~ A list of staff in the school.
+What is "vulnerability" in research with pupils? ~~ Being more at risk of harm because of age and lack of power.
+What is meant by "confidentiality"? ~~ Keeping people's identities and details private.
+What is a "target population"? ~~ The whole group that a researcher wants to study.
+What is a "research design"? ~~ A plan for how a study will be done.
+What is the "right to withdraw"? ~~ People may leave a study at any time.
+What does "debriefing" mean? ~~ Explaining the study to people afterwards.
+What does "access" mean in research? ~~ Getting to the people or data you need.
+What is a "representative" sample? ~~ One that is a small copy of the target population.
+What is "quota sampling"? ~~ Filling set numbers of people from each group.
+What is "systematic sampling"? ~~ Choosing every nth person from a list.
+What is "purposive sampling"? ~~ Picking people because they fit the aim of the study.
+Why do researchers review earlier studies first? ~~ To learn what is known and find gaps to explore.
+What is "attrition" in a longitudinal study? ~~ People drop out as time goes on.
+Why might parents of truants be hard to survey by questionnaire? ~~ They may not return forms sent out by the school.
+What can a researcher do to reduce the power gap with pupils? ~~ Use an informal style and meet somewhere relaxed.
+Why should you choose a method before writing a sampling plan? ~~ The size and type of sample depend on how data will be collected.
+Why is an opportunity sample often used by students? ~~ It is quick and needs no list of names.
+Which step best protects people's identity? ~~ Changing names and removing details of places.
+
+## 3.1
+What are "life chances"? ~~ Opportunities for things that society values, such as health.
+What is "wealth"? ~~ The value of what a person owns, such as property.
+What is "income"? ~~ A flow of money, such as wages.
+What does NS-SEC stand for? ~~ National Statistics Socio-economic Classification.
+What is "the glass ceiling"? ~~ An unseen barrier that stops women reaching top jobs.
+What is the "gender pay gap"? ~~ The difference between men's and women's average pay.
+What is "ageism"? ~~ Prejudice or discrimination based on age.
+What is "absolute poverty"? ~~ Lacking the basics needed to survive.
+What is "relative poverty"? ~~ Being poor compared with others in your society.
+What is the UK government's usual measure of relative low income? ~~ Below 60% of median household income.
+What does "worklessness" mean? ~~ Not being in paid work.
+What is "social inequality"? ~~ An unfair or uneven share of resources and chances.
+What is "horizontal segregation" at work? ~~ Men and women work in different types of job.
+What is "vertical segregation" at work? ~~ One group holds most of the senior positions.
+What does "in-work poverty" mean? ~~ Having a job but still being on a low income.
+What is the "ethnicity pay gap"? ~~ Difference in average pay between ethnic groups.
+What is an "ageing workforce"? ~~ A growing share of workers who are older.
+Which law of 2010 bans unfair treatment by age, sex and race? ~~ The Equality Act.
+What is "elite self-recruitment"? ~~ The children of the powerful fill powerful jobs.
+What is the "motherhood penalty"? ~~ Loss of pay and promotion after having children.
+Which group is at a higher risk of poverty? ~~ Lone-parent families.
+What is an advantage of the NS-SEC over the older Registrar General's scale? ~~ It is based on employment relations and covers the unemployed.
+What is the main problem with using occupation to measure class? ~~ It leaves out those without jobs and ignores inherited wealth.
+What did the Great British Class Survey (Savage, 2013) add to occupation? ~~ Social and cultural capital.
+How many classes did the Great British Class Survey describe? ~~ Seven.
+What did the Oxford Mobility Study (Goldthorpe, 1980) find? ~~ Much upward mobility, but unequal relative chances.
+What is the "1:2:4 rule of relative hope"? ~~ Middle-class boys had about four times the chance of working-class boys.
+Why did Goldthorpe's early work on mobility attract criticism from feminists? ~~ It left out women.
+What did Heath and Britten point out about "cross-class" families? ~~ A wife's job may be of a higher class than her husband's.
+What pattern in health is found between social classes? ~~ People in higher classes live longer on average.
+
+## 3.2
+What is "social stratification"? ~~ Society arranged in unequal layers.
+Who sorted people into "party", "class" and "status"? ~~ Max Weber.
+What did Weber mean by "status"? ~~ Social honour or prestige.
+What is an "underclass"? ~~ A group at the bottom, cut off from the rest of society.
+What is the "bourgeoisie" in Marx's theory? ~~ The class that owns the means of production.
+What is "embourgeoisement"? ~~ Workers taking on middle-class lifestyles and values.
+What is "proletarianisation"? ~~ Office workers becoming more like the working class.
+What is "false consciousness"? ~~ Not seeing that you are being exploited.
+What did Gramsci call the rule of ideas by the ruling class? ~~ Hegemony.
+What is "patriarchy"? ~~ A society in which men hold power over women.
+Which feminists seek change through laws and policies? ~~ Liberal feminists.
+What is "meritocracy"? ~~ A system in which rewards depend on ability and effort.
+Which theory says that inequality is needed so that top jobs are filled? ~~ Functionalism.
+What is the "means of production"? ~~ Land, factories and capital used to make goods.
+What is "exploitation" in Marxist theory? ~~ Paying workers less than the value they produce.
+What is a "reserve army of labour"? ~~ People who can be hired in a boom and dropped in a slump.
+What is "party" in Weber's theory of stratification? ~~ Power gained through organised groups.
+What is "social closure"? ~~ Groups keep others out so as to protect advantages.
+What does "discrimination" mean? ~~ Treating people unfairly because of their group.
+What is "human capital"? ~~ Skills, education and experience that a worker has.
+Why did Davis and Moore see stratification as necessary? ~~ It makes sure that the most able people fill the most important roles.
+Which criticism did Tumin make of Davis and Moore? ~~ Stratification may waste talent by blocking the poor.
+How did Weber's idea of class differ from Marx's? ~~ He saw market position, skills and qualifications as important.
+What did Goldthorpe and Lockwood's Luton study find? ~~ Affluent workers had not become middle class.
+What did Saunders say explains most of social mobility? ~~ Merit, based on ability and effort.
+What do Barron and Norris mean by the "dual labour market"? ~~ Secure, well-paid jobs and insecure, badly paid ones.
+Which sociologist listed six structures of patriarchy, including paid work and violence? ~~ Sylvia Walby.
+What is Hakim's "preference theory"? ~~ Women choose different balances of work and home.
+How do Marxists such as Castles and Kosack see migrant workers? ~~ As a reserve army of labour that divides the working class.
+What did Pakulski and Waters claim in 1996? ~~ Class is dead, as status and lifestyle matter more.
+
+## CD.1
+What is "crime"? ~~ Behaviour that breaks the law.
+What is "deviance"? ~~ Behaviour that breaks the norms of a group.
+What are "official crime statistics" based on? ~~ Crimes recorded by the police and convictions.
+What is a "victim survey"? ~~ Asking people about crimes they have suffered.
+What is a "self-report study"? ~~ Asking people about crimes they have committed.
+What is the "dark figure" of crime? ~~ Crime that is not reported or recorded.
+Which gender commits most recorded crime? ~~ Men.
+Which group is over-represented in prison in England and Wales? ~~ Black people.
+What is "stop and search"? ~~ A police power to search people they suspect.
+What is "white-collar crime"? ~~ Crime by people of high status in their work.
+What is "corporate crime"? ~~ Crime by a company to benefit the company.
+What is "transnational organised crime"? ~~ Crime by groups that works across borders.
+What is "green crime"? ~~ Crime against the environment.
+What is "cybercrime"? ~~ Crime that uses computers and networks.
+What is "global risk consciousness"? ~~ Growing awareness of dangers that cross borders.
+What are "secondary green crimes"? ~~ Crimes from breaking rules meant to prevent disasters.
+Which age group is most at risk of violent crime? ~~ Young people.
+What is "repeat victimisation"? ~~ Being a victim more than once.
+Why do victim surveys find more crime than police records do? ~~ Many victims do not report crimes to the police.
+Which problem do self-report studies have? ~~ People may hide or exaggerate their offending.
+What do labelling theorists say about class and crime statistics? ~~ They show whom the police choose to target.
+What did Farrington and Morris find in a study of magistrates' courts? ~~ Women were not given more lenient sentences.
+What do self-report studies suggest about ethnicity and offending? ~~ White and Black people have similar rates of offending.
+Which explanation of stop and search points to who is on the street? ~~ Demographic factors.
+What does "low discretion" mean in stop and search? ~~ Police act on information about a specific offence.
+Why is corporate crime often invisible? ~~ The harm is spread out and victims may not know of it.
+What did Carson find about 200 firms in south-east England? ~~ All had broken safety laws, but few were prosecuted.
+How does globalisation create new demand and supply for crime? ~~ Rich countries want drugs and labour that poor countries supply.
+What does Castells say about the global criminal economy? ~~ It is worth over £1 trillion a year.
+How does Taylor say that globalisation leads to crime? ~~ Free markets create inequality, insecurity and new chances for the rich.
+
+## CD.2
+What is "anomie"? ~~ A state of normlessness.
+Which functionalist said that crime is normal and has positive functions? ~~ Émile Durkheim.
+What does strain theory say causes deviance? ~~ A gap between goals and the means to reach them.
+Who developed strain theory? ~~ Robert Merton.
+What is "status frustration"? ~~ Anger at failing to gain respect from society.
+Who wrote about three types of deviant subculture? ~~ Cloward and Ohlin.
+Who said that deviance is a label, not a quality of the act? ~~ Howard Becker.
+What is a "moral entrepreneur"? ~~ Someone who campaigns to change the law.
+What is a "master status"? ~~ A label that overrides all the others.
+What is "primary deviance"? ~~ Acts that have not been publicly labelled.
+What is "secondary deviance"? ~~ Deviance that results from being labelled.
+What does "criminogenic" mean? ~~ By its very nature causing crime.
+Which approach says that crime is taken seriously because it harms the working class? ~~ Left realism.
+Which approach says that people choose crime when the rewards outweigh the risks? ~~ Right realism.
+Which three factors do Lea and Young say cause crime? ~~ Relative deprivation, subculture and marginalisation.
+What is "relative deprivation"? ~~ Feeling poor compared with others.
+What is the "chivalry thesis"? ~~ The justice system is more lenient to women.
+What is the "liberation thesis"? ~~ As women become freer, their crime becomes more like men's.
+What did Heidensohn say best explains women's conformity? ~~ Patriarchal control over women.
+Who linked masculinity with crime? ~~ James Messerschmidt.
+How does crime strengthen society, according to Durkheim? ~~ Public punishment reminds people of the shared rules.
+How does Cohen's theory differ from Merton's? ~~ He explains group crime that brings no money.
+Which subculture forms where there is an adult criminal network? ~~ Criminal.
+What did Cicourel find about juvenile justice? ~~ Officers' ideas of a typical delinquent shaped who was charged.
+What is "deviancy amplification"? ~~ Attempts to control deviance lead to more of it.
+How do traditional Marxists explain working-class crime? ~~ Capitalism creates poverty, greed and frustration.
+What do Marxists mean by "selective enforcement"? ~~ The law is applied more to the poor than to the powerful.
+What is the aim of a "fully social theory of deviance"? ~~ To combine Marxism and labelling theory.
+Whom does Murray blame for crime? ~~ An underclass with poor socialisation.
+What does "marginalisation" mean in left realism? ~~ Having no clear goals and no group to stand up for you.
+
+## CD.3
+What does "situational crime prevention" aim to do? ~~ Reduce the opportunities for crime.
+What is "target hardening"? ~~ Making it harder to commit a crime, for example with locks.
+What is "displacement"? ~~ Crime moves to another time, place or target.
+Who wrote the article "Broken Windows"? ~~ Wilson and Kelling.
+What is "zero tolerance" policing? ~~ Acting against even the smallest signs of disorder.
+What is the "criminal justice system"? ~~ Police, courts, prisons and related agencies.
+What does "deterrence" mean? ~~ Putting people off crime through fear of punishment.
+What does "rehabilitation" mean? ~~ Reforming offenders so that they do not offend again.
+What does "incapacitation" mean? ~~ Removing an offender's ability to offend again.
+What does "retribution" mean? ~~ Punishing offenders because they deserve it.
+What did Foucault call the modern form of power based on surveillance? ~~ Disciplinary power.
+What is the "panopticon"? ~~ A prison design that lets guards see every cell.
+What is "surveillance"? ~~ Watching people in order to control behaviour.
+What is "victimology"? ~~ The study of victims of crime.
+What is "restorative justice"? ~~ Bringing offenders and victims together to repair harm.
+What does "recidivism" mean? ~~ Going back to crime after punishment.
+What is CCTV used for? ~~ Watching public places by camera.
+Which type of sentence is served outside prison? ~~ A community sentence.
+What do "right-wing" policies on crime tend to stress? ~~ Punishment and strong policing.
+What do "left-wing" policies on crime tend to stress? ~~ Tackling poverty and inequality.
+How do Marxists explain imprisonment under capitalism? ~~ Loss of time fits a society where time is money.
+How did Durkheim link punishment with solidarity in traditional society? ~~ Severe punishment expresses collective anger.
+What is "restitutive justice"? ~~ Restoring things to how they were, for example by compensation.
+What did Felson's example of the Port Authority Bus Terminal show? ~~ Changing the design of a place can reduce deviance.
+Which finding supported situational prevention in the case of gas suicides? ~~ Changing to less toxic gas cut suicides with little displacement.
+What did the Perry pre-school project find? ~~ Those in the programme had fewer arrests by age 40.
+Which approach does the Perry project illustrate? ~~ Social and community crime prevention.
+Why do critics doubt that zero tolerance cut crime in New York? ~~ Crime also fell in cities that did not use it.
+How does Foucault say that disciplinary power works? ~~ People learn to watch and control themselves.
+What does Mathiesen mean by the "synopticon"? ~~ The many watch the few, as well as the few watching the many.
+
+## HD.1
+What is "morbidity"? ~~ The amount of illness in a population.
+What is "mortality"? ~~ The number of deaths in a population.
+What is "infant mortality"? ~~ Deaths of babies in their first year.
+What does "epidemiology" study? ~~ Patterns of disease in populations.
+What is the "inverse care law"? ~~ Those who need care most tend to get the least.
+Who wrote about the inverse care law in 1971? ~~ Julian Tudor Hart.
+Which report of 1980 showed class inequalities in health? ~~ The Black Report.
+Which gender lives longer on average in the UK? ~~ Women.
+When was the National Health Service founded? ~~ 1948.
+What is "the artefact explanation" of health inequality? ~~ The gap is created by how class and health are measured.
+What does "life expectancy" mean? ~~ How long a person can expect to live.
+What are "health inequalities"? ~~ Unfair differences in health between groups.
+What does "healthy life expectancy" measure? ~~ Years that people can expect to live in good health.
+What is a "cultural" explanation of poor health? ~~ One that points to lifestyle and values.
+What is a "material" explanation of poor health? ~~ One that points to income, housing and work.
+What is a "postcode lottery" in health care? ~~ Care depends on where you live.
+Which report on health inequalities was led by Michael Marmot in 2010? ~~ Fair Society, Healthy Lives.
+Which nation in the UK first banned smoking in enclosed public places, in 2006? ~~ Scotland.
+What is "private health care"? ~~ Care that people or insurers pay for.
+What does "self-selection" (or social selection) say about health? ~~ Illness causes people to move down the class structure.
+Which explanation says that smoking and diet cause class differences in health? ~~ Cultural or behavioural.
+Which explanation says that low income, work and housing cause class differences? ~~ Material or structural.
+What does the "social selection" explanation claim? ~~ Poor health causes people to move down the class scale.
+What did Marmot's Whitehall studies of civil servants find? ~~ Health got worse at each step down the job ladder.
+What is meant by the "social gradient" in health? ~~ Each class has worse health than the one above it.
+How does Wilkinson explain poor health in rich but unequal countries? ~~ Inequality causes stress and weakens social bonds.
+Why might women report more illness than men but live longer? ~~ They are more likely to visit a doctor.
+How may masculinity affect men's health? ~~ Men may take risks and put off seeing a doctor.
+What did Nazroo argue about ethnicity and health? ~~ Socio-economic inequality explains much of the difference.
+How might racism affect health? ~~ By causing stress and unequal treatment.
+
+## HD.2
+What does the "biomedical model" see as the cause of illness? ~~ A physical fault in the body.
+What does the "social model" of health stress? ~~ Social and environmental causes of illness.
+What is the "sick role"? ~~ Rights and duties of a person who is ill.
+Who described the sick role? ~~ Talcott Parsons.
+What does "iatrogenesis" mean? ~~ Illness caused by medicine or doctors.
+Who wrote about iatrogenesis? ~~ Ivan Illich.
+What is "medicalisation"? ~~ Treating normal life events as medical problems.
+What is an "impairment"? ~~ A loss or limit in how the body or mind works.
+What does the social model say causes disability? ~~ Barriers and attitudes in society.
+What did Szasz call mental illness? ~~ A myth.
+What does it mean to say that illness is "socially constructed"? ~~ Its meaning depends on society and its norms.
+What is "disablism"? ~~ Prejudice and discrimination against disabled people.
+Which law of 2010 protects disabled people from discrimination in Britain? ~~ The Equality Act.
+What does the "medical model" of disability focus on? ~~ What is wrong with the person's body.
+What is "stigma"? ~~ A mark of shame that others attach to someone.
+What is a "profession"? ~~ An occupation with high status and long training.
+What is "alternative" or complementary medicine? ~~ Treatment outside mainstream medicine.
+What is a "label" in the sociology of mental illness? ~~ A name given to a person that shapes how they are treated.
+What does the "clinical gaze" mean in Foucault's work? ~~ Doctors see the patient as a body to be examined.
+What is a "total institution", according to Goffman? ~~ A place where people live cut off from the outside world.
+How do Marxists such as Navarro see medicine? ~~ It keeps workers fit for work and makes profit for capitalists.
+What do functionalists say about the power of doctors? ~~ Their high status is earned by serving society.
+What do Weberians say about the medical profession? ~~ It uses social closure to protect its own rewards.
+What did Oakley show about childbirth? ~~ Male doctors took control of it from women.
+What did Rosenhan's study suggest about psychiatric diagnosis? ~~ Once a person was labelled, normal acts seemed ill.
+How do Brown and Harris explain depression among working-class women? ~~ Life events combined with vulnerability factors.
+What does Conrad mean by "deviant" behaviour being medicalised? ~~ Actions once seen as bad are now seen as illness.
+What is "disease mongering"? ~~ Drug companies widen what counts as illness to sell more.
+What did Oliver argue about disability? ~~ Society disables people through barriers and attitudes.
+What did Shakespeare say about the media and disabled people? ~~ They are used as "dustbins" for other people's fears.
+
+## PO.1
+What does "political participation" mean? ~~ Taking part in politics, for example by voting.
+What is "turnout"? ~~ The share of people able to vote who do so.
+What is a "general election"? ~~ An election to choose all MPs.
+What is a "referendum"? ~~ A public vote on a single question.
+What is "partisanship"? ~~ A strong, lasting tie to one party.
+What is "partisan dealignment"? ~~ A fall in people's loyalty to one party.
+What is "class dealignment"? ~~ A weaker link between class and voting.
+What is a "floating voter"? ~~ Someone who may change party between elections.
+What is a "manifesto"? ~~ A party's published plans before an election.
+Which party has working-class voters traditionally supported in Britain? ~~ Labour.
+What is a "deviant voter" in studies of class and voting? ~~ Someone who does not vote as their class usually does.
+What is a "marginal seat"? ~~ One that could be won by more than one party.
+What does "political socialisation" mean? ~~ Learning political ideas from family and others.
+What is "abstention"? ~~ Choosing not to vote.
+What is an "exit poll"? ~~ A survey of people as they leave the polling station.
+What is "tactical voting"? ~~ Voting to stop a party that you dislike.
+What is the "youth vote"? ~~ How the youngest group of adults votes.
+What does "e-petition" mean? ~~ An online request that people can sign.
+What did Butler and Stokes find in the 1960s? ~~ Class was the strongest guide to how people voted.
+What did Crewe argue in the 1980s? ~~ A "new working class" of home owners in the south was leaving Labour.
+What does the "embourgeoisement" thesis claim about voting? ~~ Better-off workers adopt middle-class values and vote Conservative.
+What did Goldthorpe and Lockwood find about affluent workers in Luton? ~~ They still voted Labour, but for what they could gain from it.
+Which model sees voters as shoppers who compare policies? ~~ The rational choice (consumer) model.
+What does the "party identification" model say? ~~ People feel a lasting bond with a party that they learn at home.
+What did Dunleavy and Husbands say shaped voting? ~~ Whether people used public or private housing, transport and care.
+What does the "dominant ideology" model say about voting? ~~ The media and powerful groups shape how people see the issues.
+How has the link between education and voting changed in recent UK elections? ~~ Graduates are now more likely than others to vote for Labour or Greens.
+What is the main link between age and voting in recent UK elections? ~~ Older people are more likely to vote and to vote Conservative.
+Which explanation says that people turn to the right as they grow older? ~~ The life-cycle effect.
+How did women tend to vote in Britain until about the 1980s? ~~ They were slightly more likely than men to vote Conservative.
+
+## PO.2
+What did Weber mean by "power"? ~~ Getting your own way even when others resist.
+What is "authority"? ~~ Power that people accept as right.
+What is "charismatic authority"? ~~ Obedience due to a leader's special qualities.
+What is "traditional authority"? ~~ Obedience based on long-standing custom.
+What is "rational-legal authority"? ~~ Obedience to rules and the posts people hold.
+What is "coercion"? ~~ Power that is based on force or threats.
+What is a "pressure group"? ~~ A group that tries to influence those in power.
+What is a "political party"? ~~ A group that seeks to win elections and govern.
+What is an "insider" group? ~~ A pressure group with close links to government.
+What is an "outsider" group? ~~ A pressure group with no close link to government.
+What does "pluralism" mean in the study of power? ~~ Power is spread among many groups.
+What does "elite theory" claim? ~~ A small minority always rules.
+What is the "ruling class" in Marxist theory? ~~ Those who own the means of production.
+What does "the state" mean? ~~ The institutions that govern a country.
+What does "protective" (or sectional) pressure group mean? ~~ One that defends its own members' interests.
+What does "promotional" (or cause) pressure group mean? ~~ One that campaigns for a cause or belief.
+What is an "anti-capitalist" movement against? ~~ A system run for private profit.
+What is "lobbying"? ~~ Trying to persuade those who make decisions.
+What did Pareto mean by the "circulation of elites"? ~~ One elite is replaced by another, as "lions" and "foxes" take turns.
+Why did Mosca think that elites rule? ~~ A minority can organise itself better than the masses can.
+What did C. Wright Mills call the leaders of the US government, military and big business? ~~ The power elite.
+What is Michels' "iron law of oligarchy"? ~~ All large organisations end up being ruled by a few.
+What did Dahl find when he studied decisions in New Haven? ~~ Different groups had influence over different issues.
+What do elite pluralists say about power? ~~ Groups are led by elites, who compete and must take notice of others.
+What are Lukes' three faces of power? ~~ Making decisions, setting the agenda and shaping desires.
+What is "non-decision-making", as Bachrach and Baratz use it? ~~ Keeping some issues off the agenda.
+What did Miliband say about the people who run the state? ~~ They share the background and interests of the ruling class.
+How did Poulantzas disagree with Miliband? ~~ He said that the state serves capitalism because of its structure.
+What did Gramsci mean by "hegemony"? ~~ Rule by winning consent to the ruling group's ideas.
+What did Foucault say about power? ~~ It works everywhere, through knowledge and daily practice.
+
+## WS.1
+What is "development"? ~~ Social and economic change that improves people's lives.
+What does "GNI per person" measure? ~~ Average income in a country.
+What does the Human Development Index combine? ~~ Income, education and life expectancy.
+What is "colonialism"? ~~ Control of one country by another.
+What is "neo-colonialism"? ~~ Control of poorer countries by economic means.
+Which theory says that poor countries should follow the West's path? ~~ Modernisation theory.
+Which theory says that rich countries keep poor countries poor? ~~ Dependency theory.
+Who wrote about the "development of underdevelopment"? ~~ André Gunder Frank.
+Who developed world-systems theory? ~~ Immanuel Wallerstein.
+What is the "demographic transition"? ~~ A change from high to low birth and death rates.
+What is "absolute poverty"? ~~ Not having enough for basic needs such as food.
+What does "LEDC" stand for? ~~ Less economically developed country.
+What is meant by the "Global South"? ~~ Poorer countries, mostly in Africa, Asia and Latin America.
+What are the Sustainable Development Goals? ~~ Aims set by the United Nations for 2030.
+What does "literacy rate" measure? ~~ The share of people who can read and write.
+What is the "core" in world-systems theory? ~~ The rich countries that dominate trade.
+What is the "periphery" in world-systems theory? ~~ Poor countries that supply cheap labour and goods.
+What does "exploitation" mean in dependency theory? ~~ Rich countries gain unfairly from poor ones.
+What is an "export"? ~~ A good sold to another country.
+What is "extreme inequality"? ~~ A very wide gap between rich and poor.
+What are Rostow's five stages? ~~ Traditional, preconditions, take-off, drive to maturity, high mass consumption.
+Which stage of Rostow's model needs investment to start growth that feeds itself? ~~ Take-off.
+What did Parsons see as barriers to development? ~~ Traditional values, such as fatalism and ascription.
+What did Frank mean by "metropolis" and "satellite"? ~~ Rich core countries and the poor ones they exploit.
+Which policy do neoliberals favour for development? ~~ Free markets, privatisation and less state spending.
+What did Malthus claim about population? ~~ It grows faster than food supply.
+How would Boserup or Adamson answer Malthus? ~~ Poverty causes high birth rates, not the other way round.
+What does Escobar's "post-development" view claim? ~~ Development is a Western idea imposed on others.
+What does Collier mean by the "bottom billion"? ~~ People in countries stuck in traps such as conflict.
+What did Lerner say that developing societies needed? ~~ Modern, forward-looking attitudes, spread by the media.
+
+## WS.2
+What is a "transnational corporation"? ~~ A company that works in many countries.
+What does "NGO" stand for? ~~ Non-governmental organisation.
+What is "bilateral aid"? ~~ Aid given by one country directly to another.
+What is "multilateral aid"? ~~ Aid given through an international body.
+What is "tied aid"? ~~ Aid that must be spent on goods from the donor.
+What is "fair trade"? ~~ Trade that gives producers a better, stable price.
+What is "urbanisation"? ~~ A growing share of people living in towns and cities.
+What is "industrialisation"? ~~ A shift from farming to manufacturing.
+What does "sustainable development" mean? ~~ Meeting today's needs without harming the future.
+What is meant by "Third World debt"? ~~ Money that poorer countries owe to banks and richer states.
+What is a "shanty town"? ~~ An area of makeshift homes, often with few services.
+What does the World Bank do? ~~ Lends money for development projects.
+What does the World Trade Organization deal with? ~~ Rules for trade between countries.
+What is a "free trade" policy? ~~ Few taxes or limits on imports and exports.
+What is "emergency aid"? ~~ Help after a disaster such as a flood.
+What is a "cash crop"? ~~ A crop grown to be sold, often abroad.
+What does "marginalisation" mean? ~~ Being pushed to the edge of society.
+What is a "push factor" in migration to cities? ~~ Lack of land or work in the countryside.
+What is an "export processing zone"? ~~ An area with low taxes to attract foreign firms.
+What were "structural adjustment programmes"? ~~ Loans that required market reforms and cuts in spending.
+How did Hayter describe aid? ~~ A form of imperialism that serves the donor.
+What did Moyo argue about aid to Africa? ~~ It has led to dependency and corruption.
+What does Sachs argue about aid? ~~ Enough well-targeted aid can break the poverty trap.
+How can TNCs harm poorer countries? ~~ By paying low wages and taking profits out.
+What did Fröbel and others mean by the "new international division of labour"? ~~ Manufacturing moved to developing countries with cheap labour.
+What did Boserup show about women and development? ~~ Development plans often ignored women's work in farming.
+What does "comparative advantage" mean in trade? ~~ Countries gain by making what they produce most efficiently.
+What is the problem with relying on one cash crop? ~~ A fall in the world price can ruin the economy.
+How may war affect development? ~~ It destroys schools, health care and trade.
+What do pessimists say about globalisation and poor countries? ~~ It spreads Western power and widens inequality.

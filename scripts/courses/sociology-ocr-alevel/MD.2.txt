@@ -19,7 +19,7 @@ What does "deviancy amplification" mean? | Media reaction leads to more deviance
 @sociology-aqa-alevel/3.2.7.amber 17-19
 @sociology-aqa-alevel/3.3.1A.amber 9,10
 @sociology-aqa-alevel/3.3.1C.amber 19
-@YS.2.amber 18,20
+@sociology-ocr-alevel/YS.2.amber 18,20
 What does the hypodermic syringe model assume about audiences? | They are passive and all react in the same way | They are active and each react in their own way | They are critical and reject most of the messages | They are loyal and watch only a single channel
 Which event is often used to support the hypodermic model? | Panic after the 1938 War of the Worlds radio play | Joy after the 1966 World Cup final in England | Protest after the 1984 miners' strike in Britain | Silence after the 1969 landing on the Moon
 Who developed the two-step flow model? | Katz and Lazarsfeld | Marcuse and Adorno | Cohen and Young | Galtung and Ruge

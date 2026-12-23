@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.1 — Research: Concepts, Theories and Sampling</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Research: Concepts, Theories and Sampling</h1>
+<p class="spec-ref">Eduqas A-level Sociology (A200) &mdash; Component 2 (compulsory)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 2 lasts <strong>1 hour 45 minutes</strong>, is worth <strong>60 marks</strong> and has no choice of question. The first question gives you a study to read, with parts worth <strong>5, 5</strong> and <strong>20</strong> marks. The second asks you to <strong>design</strong> a study, for <strong>30 marks</strong>.</p>
+
+<p>This page covers <strong>key concepts, theories of research, sampling</strong> and <strong>ethics</strong>.</p>
+
+<h2>1. Positivism, interpretivism and realism</h2>
+
+<table>
+    <tr><th>Approach</th><th>Aim</th><th>Data</th><th>Methods</th></tr>
+    <tr><td><strong>Positivism</strong></td><td>Find <strong>social facts</strong>, patterns and causes, as science does</td><td><strong>Quantitative</strong></td><td>Surveys, structured interviews, official statistics</td></tr>
+    <tr><td><strong>Interpretivism</strong></td><td>Understand <strong>meanings</strong> (<strong>verstehen</strong>)</td><td><strong>Qualitative</strong></td><td>Unstructured interviews, participant observation, personal documents</td></tr>
+    <tr><td><strong>Realism</strong></td><td>Find the hidden <strong>structures</strong> behind what we see</td><td>Both</td><td>Whatever suits, often mixed</td></tr>
+</table>
+
+<p><strong>Feminist</strong> researchers such as <strong>Oakley</strong> add that research should not be a one-way process. The researcher should share something of herself and treat the people studied as equals.</p>
+
+<h3>Four concepts to know well</h3>
+
+<table>
+    <tr><th>Concept</th><th>Question to ask</th><th>Strong methods</th><th>Weak methods</th></tr>
+    <tr><td><strong>Validity</strong></td><td>Is it a true picture?</td><td>Unstructured interviews, participant observation</td><td>Closed questionnaires</td></tr>
+    <tr><td><strong>Reliability</strong></td><td>Would it give the same result again?</td><td>Structured questionnaires</td><td>Participant observation</td></tr>
+    <tr><td><strong>Representativeness</strong></td><td>Are these people typical?</td><td>Large random samples</td><td>Case studies</td></tr>
+    <tr><td><strong>Generalisability</strong></td><td>Can we apply it to a wider group?</td><td>Large surveys</td><td>Snowball samples</td></tr>
+</table>
+
+<h2>2. Key terms</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Ask yourself</th></tr>
+    <tr><td><strong>Reliability</strong></td><td>Repeating the method would give the same results</td><td>Could someone copy it?</td></tr>
+    <tr><td><strong>Validity</strong></td><td>It gives a true picture of what is studied</td><td>Is this what really happens?</td></tr>
+    <tr><td><strong>Representativeness</strong></td><td>Those studied are typical of a wider group</td><td>Can we generalise?</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Primary data</strong> is collected by the sociologist. <strong>Secondary data</strong> already exists, such as official statistics or diaries.
+</div>
+
+<div class="definition">
+    <strong>Quantitative data</strong> is numerical. <strong>Qualitative data</strong> is about meanings and feelings, usually in words.
+</div>
+
+<h2>3. Other research concepts</h2>
+
+<ul>
+    <li><strong>Objectivity:</strong> keeping your own values out. <strong>Subjectivity:</strong> they affect the work.</li>
+    <li><strong>Value freedom:</strong> the idea that research should not be shaped by values. <strong>Weber</strong> said that values guide the <strong>choice</strong> of topic but should not affect the results. <strong>Becker</strong> and <strong>Gouldner</strong> said that no research is free of values.</li>
+    <li><strong>Reflexivity:</strong> thinking about how you, the researcher, affect what you find.</li>
+    <li><strong>Respondent validation:</strong> asking those studied to check the findings.</li>
+    <li><strong>Researcher imposition:</strong> your questions force your own ideas on people.</li>
+    <li><strong>Rapport:</strong> a relationship of trust.</li>
+</ul>
+
+<h2>4. The stages of research</h2>
+
+<ol>
+    <li><strong>Hypothesis or aim.</strong> A hypothesis is a statement that can be tested. Interpretivists often prefer a broad aim.</li>
+    <li><strong>Operationalising.</strong> Turn an idea into something that can be measured. "Class" might become "parents' jobs".</li>
+    <li><strong>Pilot study.</strong> A small trial run to find problems.</li>
+    <li><strong>Sampling.</strong> Choose who to study.</li>
+</ol>
+
+<h3>Sampling</h3>
+
+<table>
+    <tr><th>Type</th><th>How it works</th></tr>
+    <tr><td>Random</td><td>Everyone on the <strong>sampling frame</strong> (the list) has an equal chance</td></tr>
+    <tr><td>Systematic</td><td>Every <em>n</em>th person on the list</td></tr>
+    <tr><td>Stratified random</td><td>Divide the list into groups, then pick at random in proportion</td></tr>
+    <tr><td>Quota</td><td>Researchers find set numbers of each type</td></tr>
+    <tr><td>Snowball</td><td>One contact leads to the next. Used for hidden groups</td></tr>
+    <tr><td>Opportunity</td><td>Whoever is easiest to reach</td></tr>
+</table>
+
+<h2>5. Sampling</h2>
+
+<div class="definition">
+    The <strong>target population</strong> is everyone you want to know about. The <strong>sampling frame</strong> is a list of them. The <strong>sample</strong> is the people whom you study.
+</div>
+
+<table>
+    <tr><th>Type</th><th>How it works</th><th>Good for</th><th>Problem</th></tr>
+    <tr><td><strong>Random</strong></td><td>Each person has an equal chance</td><td>Avoiding bias</td><td>Needs a full list. May miss small groups</td></tr>
+    <tr><td><strong>Systematic</strong></td><td>Every nth name</td><td>Quick</td><td>The list may have a pattern</td></tr>
+    <tr><td><strong>Stratified</strong></td><td>Random within each group, in the right share</td><td>Representative</td><td>Needs details of everyone</td></tr>
+    <tr><td><strong>Quota</strong></td><td>Interviewers fill set numbers</td><td>Cheap, no list</td><td>Interviewers choose who is easy to reach</td></tr>
+    <tr><td><strong>Snowball</strong></td><td>One person leads to another</td><td>Hidden groups</td><td>Not representative</td></tr>
+    <tr><td><strong>Volunteer</strong></td><td>People offer</td><td>Sensitive topics</td><td>They may have strong views</td></tr>
+    <tr><td><strong>Purposive</strong></td><td>Chosen to fit the aim</td><td>Small, deep studies</td><td>Can't be generalised</td></tr>
+</table>
+
+<h2>6. Access and ethics</h2>
+
+<p>A <strong>gatekeeper</strong>, such as a head teacher or prison governor, can let you in or keep you out. They may also steer you towards people who will say good things.</p>
+
+<p>Ethical rules include:</p>
+
+<ul>
+    <li><strong>informed consent</strong> and the <strong>right to withdraw</strong>;</li>
+    <li><strong>anonymity</strong> and <strong>confidentiality</strong>;</li>
+    <li><strong>no harm</strong>, including emotional harm;</li>
+    <li><strong>honesty</strong> about what the research is for;</li>
+    <li>extra care with <strong>children</strong> and <strong>vulnerable</strong> people.</li>
+</ul>
+
+<p><em>A dilemma:</em> what should you do if someone tells you about a serious crime?</p>
+
+<h2>7. Choosing a method: P, E and T</h2>
+
+<ul>
+    <li><strong>Practical:</strong> time, money, funding, access, the researcher's own skills and characteristics.</li>
+    <li><strong>Ethical:</strong> informed consent, confidentiality, no harm, extra care with vulnerable groups, and avoiding deception.</li>
+    <li><strong>Theoretical:</strong> what you think society is like and what counts as good evidence.</li>
+</ul>
+
+<table>
+    <tr><th></th><th>Positivists</th><th>Interpretivists</th></tr>
+    <tr><td>Aim</td><td>Find patterns and causes, as in natural science</td><td>Understand the meanings behind actions</td></tr>
+    <tr><td>Prefer</td><td>Quantitative data</td><td>Qualitative data</td></tr>
+    <tr><td>Value most</td><td>Reliability and representativeness</td><td>Validity</td></tr>
+    <tr><td>Typical methods</td><td>Questionnaires, structured interviews, official statistics</td><td>Participant observation, unstructured interviews, personal documents</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Verstehen</strong> is a German word used by Weber. It means understanding by putting yourself in someone else's place.
+</div>
+
+<h3>Choosing a topic</h3>
+
+<p>The choice depends on the sociologist's own views, on society's concerns at the time, on <strong>funding</strong> and on practical limits.</p>
+
+<h2>8. In the exam</h2>
+
+<p><strong>The first 5-mark part</strong> asks what a term means. Define it, then use the item as an example.</p>
+
+<p><strong>The second 5-mark part</strong> asks for one reason. Give <strong>one</strong> and explain it fully with the item. Three of the five marks are for using the item.</p>
+
+<p><strong>The 20-mark part</strong> asks for strengths and weaknesses. Give several of each and name <strong>at least two</strong> real studies.</p>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Give one reason why the researchers wanted to select participants at random." (5 marks)</em></p>
+
+<div class="answer">
+    <p>One reason is to make the sample representative. Random selection gives each person on the list the same chance of being picked, so the researchers can't favour one type of person. In the item, homes were chosen from a full address list, so the results could be applied to the whole town.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare positivism, interpretivism and realism?</li>
+    <li>Can you define validity, reliability, representativeness and generalisability?</li>
+    <li>Can you explain seven types of sample?</li>
+    <li>Can you name five ethical rules?</li>
+</ul>
+
+</div>
+</body>
+</html>

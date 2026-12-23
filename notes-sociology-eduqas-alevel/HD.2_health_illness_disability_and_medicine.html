@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas HD.2 — Health: Illness, Disability and Medicine</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>HD.2 Health: Illness, Disability and Medicine</h1>
+<p class="spec-ref">Eduqas A-level Sociology (A200) &mdash; Component 3, Section B, Option 2</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers how <strong>health, illness</strong> and <strong>disability</strong> are <strong>socially constructed</strong>, <strong>medicalisation</strong>, and the role of <strong>health professionals</strong>. Section B of Component 3 is worth <strong>60 marks</strong>. You choose <strong>one</strong> option: crime, health and disability, politics or world sociology. There is one <strong>20-mark</strong> question and one essay from a choice of two, worth <strong>40 marks</strong>.</p>
+
+<h2>1. Key terms</h2>
+
+<div class="definition">
+    <strong>Mortality</strong> means deaths. <strong>Morbidity</strong> means illness. <strong>Epidemiology</strong> is the study of patterns of disease in populations.
+</div>
+
+<div class="definition">
+    An <strong>impairment</strong> is a loss or limit in how the body or mind works. A <strong>disability</strong>, in the social model, is the disadvantage that society adds.
+</div>
+
+<h2>2. Models of health</h2>
+
+<table>
+    <tr><th></th><th>Biomedical model</th><th>Social model</th></tr>
+    <tr><td>Cause</td><td>A fault in the body, such as a germ</td><td>Poverty, housing, work, pollution</td></tr>
+    <tr><td>Focus</td><td>The sick individual</td><td>The whole society</td></tr>
+    <tr><td>Solution</td><td>Doctors, drugs, surgery</td><td>Prevention and social change</td></tr>
+    <tr><td>Weakness</td><td>Ignores social causes and patients' views</td><td>May play down biology</td></tr>
+</table>
+
+<p><strong>McKeown</strong> (1976) said that most of the fall in deaths came <strong>before</strong> modern medicine. Better food and living standards were the main reason.</p>
+
+<h3>Health as a social construction</h3>
+
+<ul>
+    <li>What counts as "ill" differs by culture, age and class. <strong>Blaxter</strong> (1990) found that people define health in many ways: not being ill, being fit, or being able to cope.</li>
+    <li><strong>Lay referral:</strong> people talk to family and friends before they go to a doctor.</li>
+    <li>So figures for illness depend on who seeks help. Much illness is never recorded: the <strong>clinical iceberg</strong>.</li>
+</ul>
+
+<h3>The body</h3>
+
+<p>Ideas about the ideal body change over time. <strong>Shilling</strong> says that in modern society the body is a <strong>project</strong> to work on, through exercise, diet or surgery. <strong>Orbach</strong> links the pressure to be thin with women's position in society.</p>
+
+<h3>Disability</h3>
+
+<ul>
+    <li><strong>Medical model:</strong> the impairment is the problem.</li>
+    <li><strong>Social model:</strong> barriers and attitudes disable people. <strong>Oliver</strong> and <strong>Barnes</strong> support this.</li>
+    <li><strong>Shakespeare</strong> says that both matter. Pain and fatigue are real, whatever society does.</li>
+</ul>
+
+<h2>3. Disability in more depth</h2>
+
+<table>
+    <tr><th></th><th>Medical model</th><th>Social model</th></tr>
+    <tr><td><strong>Problem lies in</strong></td><td>The person's body</td><td>Barriers in society</td></tr>
+    <tr><td><strong>Answer</strong></td><td>Treatment and care</td><td>Ramps, rights and fair attitudes</td></tr>
+    <tr><td><strong>Disabled people are</strong></td><td>Patients</td><td>Citizens with rights</td></tr>
+</table>
+
+<ul>
+    <li><strong>Finkelstein</strong> (1980) imagined a village built for wheelchair users, with low doorways. Visitors who could walk kept hitting their heads. <strong>They</strong> became the disabled ones.</li>
+    <li><strong>Oliver</strong> (1990) said that disabled people were pushed out of work as <strong>factories</strong> replaced work at home. Disability is tied to the rise of <strong>capitalism</strong>.</li>
+    <li><strong>Scott</strong> (1969) found that agencies taught blind people to be dependent. This is <strong>learned helplessness</strong>.</li>
+    <li><strong>Shakespeare</strong> later warned that the social model may leave out <strong>pain</strong> and the limits of the body.</li>
+</ul>
+
+<p>The <strong>Equality Act 2010</strong> makes discrimination against disabled people illegal in Britain.</p>
+
+<h2>4. Mental illness</h2>
+
+<p>About one in four people have a mental health problem each year. Rates differ by group.</p>
+
+<ul>
+    <li><strong>Class:</strong> higher among the poor.</li>
+    <li><strong>Gender:</strong> women are more often treated for depression and anxiety. Men are more likely to die by suicide.</li>
+    <li><strong>Ethnicity:</strong> Black people are several times more likely than white people to be detained under the Mental Health Act.</li>
+</ul>
+
+<table>
+    <tr><th>Approach</th><th>View</th></tr>
+    <tr><td><strong>Biomedical</strong></td><td>Brain chemistry or genes</td></tr>
+    <tr><td><strong>Structural</strong></td><td>Poverty, unemployment, inequality. <strong>Brown and Harris</strong> (1978) found that depression in women came from <strong>life events</strong> plus <strong>vulnerability</strong>, such as no close friend or three young children at home</td></tr>
+    <tr><td><strong>Labelling</strong></td><td><strong>Scheff</strong>: a label becomes a role. <strong>Rosenhan</strong> (1973): staff read normal acts as signs of illness. <strong>Goffman</strong> (1961): asylums strip away identity</td></tr>
+    <tr><td><strong>Szasz</strong></td><td>"Mental illness" is a <strong>myth</strong>. The label controls people who are difficult</td></tr>
+    <tr><td><strong>Foucault</strong></td><td>"Madness" was defined as reason became valued. Psychiatry is a form of power</td></tr>
+</table>
+
+<p><em>Limit of labelling:</em> <strong>Gove</strong> says that most people who are treated have serious problems before they get a label.</p>
+
+<h2>5. Medicine, the professions and the global industry</h2>
+
+<h3>Views of doctors</h3>
+
+<ul>
+    <li><strong>Functionalist.</strong> <strong>Parsons</strong> (1951) described the <strong>sick role</strong>. Illness is a kind of deviance, because the ill can't do their tasks.</li>
+</ul>
+
+<table>
+    <tr><th>Rights</th><th>Duties</th></tr>
+    <tr><td>Excused from normal tasks</td><td>Must want to get well</td></tr>
+    <tr><td>Not blamed for being ill</td><td>Must seek and follow medical advice</td></tr>
+</table>
+
+<p><em>Limits:</em> it does not fit long-term illness, and some conditions are blamed on the patient.</p>
+
+<ul>
+    <li><strong>Weberian.</strong> Doctors use <strong>social closure</strong> to keep out rivals. <strong>Friedson</strong> wrote of professional dominance.</li>
+    <li><strong>Marxist.</strong> <strong>Navarro</strong> says that medicine keeps workers fit and hides the social causes of illness.</li>
+    <li><strong>Feminist.</strong> <strong>Oakley</strong> shows how male doctors took over childbirth. <strong>Witz</strong> shows how women were kept out of the profession.</li>
+</ul>
+
+<h3>Too much medicine?</h3>
+
+<p><strong>Illich</strong> (1976) named three kinds of <strong>iatrogenesis</strong>.</p>
+
+<ul>
+    <li><strong>Clinical:</strong> harm from treatment, such as side-effects.</li>
+    <li><strong>Social:</strong> people come to depend on medicine.</li>
+    <li><strong>Cultural:</strong> people lose their own ways of coping with pain and death.</li>
+</ul>
+
+<p><strong>Medicalisation</strong> means that parts of ordinary life become medical problems. <strong>Conrad</strong> gives the example of behaviour in children.</p>
+
+<h3>The global health industry</h3>
+
+<p>Large drug firms, private hospital groups and technology companies work across borders. <strong>Goldacre</strong> says that firms can hide poor results. <strong>Disease mongering</strong> widens the market. Doctors and nurses migrate from poorer to richer countries, which may leave a shortage at home.</p>
+
+<h3>Complementary medicine</h3>
+
+<p>More people use treatments such as acupuncture. <strong>Giddens</strong> links this to choice in late modernity and less trust in experts. Users are more often middle class.</p>
+
+<div class="exam-tip">In essays on class, do not only list the four explanations. Show how they connect: low income affects behaviour, and stress affects both.</div>
+
+<h2>6. What does each theory say?</h2>
+
+<table>
+    <tr><th>Theory</th><th>View of health and medicine</th><th>Limit</th></tr>
+    <tr><td><strong>Functionalist</strong></td><td>Illness is deviance. The <strong>sick role</strong> keeps it under control</td><td>Does not fit long-term illness</td></tr>
+    <tr><td><strong>Marxist</strong></td><td>Medicine keeps workers fit and makes profit</td><td>The NHS was also a gain won by workers</td></tr>
+    <tr><td><strong>Interactionist</strong></td><td>Illness is a label with a meaning</td><td>May ignore real pain and causes</td></tr>
+    <tr><td><strong>Feminist</strong></td><td>Male doctors took control of women's bodies</td><td>Many doctors today are women</td></tr>
+    <tr><td><strong>Postmodernist</strong></td><td>People choose from many kinds of treatment</td><td>Choice depends on money</td></tr>
+    <tr><td><strong>Biomedical</strong></td><td>Illness is a fault in the body to be fixed</td><td>Ignores social causes</td></tr>
+</table>
+
+<h2>7. In the exam</h2>
+
+<p><strong>The 20-mark question</strong> has 12 marks for knowledge and 8 for using it. Explain several reasons and support each with evidence. Do not evaluate.</p>
+
+<p><strong>The 40-mark essay</strong> has 14 marks for knowledge, 14 for using it and 12 for evaluation. Argue for the view, argue against it, and reach a judgement.</p>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Discuss whether mental illness is a social construct." (40 marks)</em></p>
+
+<div class="answer">
+    <p>Rosenhan's study supports this view. He and others went to hospitals and said that they heard voices. They were admitted, and once labelled, even normal acts such as taking notes were seen as signs of illness. This suggests that the label shaped what staff saw. However, the study shows only that doctors can make mistakes. It does not prove that nobody is really ill. Brown and Harris found that depression was linked with loss and poverty, so there are real causes behind the distress.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the biomedical and social models?</li>
+    <li>Can you explain the social model of disability and one criticism?</li>
+    <li>Can you explain Illich's three types of iatrogenesis?</li>
+    <li>Can you give two views of the medical profession?</li>
+    <li>Can you argue both sides on mental illness?</li>
+</ul>
+
+</div>
+</body>
+</html>

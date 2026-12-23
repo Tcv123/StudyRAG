@@ -1,0 +1,57 @@
+# Health: illness, disability and medicine
+## green
+@sociology-aqa-alevel/3.2.3.green 1,2,7,8,11-15,20
+What does it mean to say that illness is "socially constructed"? | Its meaning depends on society and its norms | It is always caused by germs or by injury | It can be cured only by a team of builders | It is the same in all times and all places
+What is "disablism"? | Prejudice and discrimination against disabled people | A medical treatment for people with weak muscles | A law that protects disabled people in their jobs | A belief that disability has only physical causes
+Which law of 2010 protects disabled people from discrimination in Britain? | The Equality Act | The Health Act | The Welfare Act | The Care Act
+What does the "medical model" of disability focus on? | What is wrong with the person's body | What is wrong with buildings and laws | What disabled people say about pride | What governments spend on benefits
+What is "stigma"? | A mark of shame that others attach to someone | A pain felt in the body after a long illness | A rule about who can become a doctor or nurse | A payment for people who are too ill to work
+What is a "profession"? | An occupation with high status and long training | Any paid job that is done outside of the home | A job in which nobody needs to be qualified | A hobby that a person does for no payment
+What is "alternative" or complementary medicine? | Treatment outside mainstream medicine | Treatment given only in a hospital ward | Treatment that is paid for by the state | Treatment that uses only new machines
+What is a "label" in the sociology of mental illness? | A name given to a person that shapes how they are treated | A printed list of the side effects of taking a medicine | A badge that is worn by the staff who work on a ward | A code used to keep a patient's records in order
+What does the "clinical gaze" mean in Foucault's work? | Doctors see the patient as a body to be examined | Patients watch their doctors to check for mistakes | Nurses look after several patients at the same time | Hospitals use cameras to protect staff at night
+What is a "total institution", according to Goffman? | A place where people live cut off from the outside world | A hospital that is able to treat every known illness | A school that has pupils of all ages from three to eighteen | A company that owns all of the shops found in a town
+## amber
+@sociology-aqa-alevel/3.2.3.amber 13-20
+What did Oliver argue about disability? | Society disables people through barriers and attitudes | Disabled people are ill and need to be cured by doctors | Disability has never had any link with work or capitalism | Only the family should be responsible for disabled people
+What did Shakespeare say about the media and disabled people? | They are used as "dustbins" for other people's fears | They are given most of the leading roles in new films | They are shown in the same way as anyone else would be | They are often shown as wealthy and powerful leaders
+What criticism has been made of the social model of disability? | It may overlook the pain and limits of impairment | It pays too much attention to the work of doctors | It blames disabled people for their own exclusion | It says that barriers in society do not exist
+What did Goffman find that patients in asylums lost? | Their sense of self, as their belongings and choices were removed | Their fear of doctors, as they came to know the staff very well | Their physical strength, as they were given no food by the staff | Their legal right to vote, as a result of a new law on mental health
+Which three kinds of iatrogenesis did Illich describe? | Clinical, social and cultural | Physical, mental and spiritual | Local, national and global | Mild, moderate and severe
+What did Freidson say about the medical profession? | It gained a monopoly and the right to control its own work | It lost its power when the first medical schools were opened | It has less freedom than most other occupations in society | It shares its knowledge equally with all other health workers
+How might the internet have changed the doctor's role? | Patients can look up information and question advice | Patients can no longer obtain any information on health | Patients now trust doctors more than at any time before | Patients are no longer able to see a doctor in person
+What did Scheff say about mental illness? | It is a label for rule-breaking that has no other name | It is a disease of the brain that is passed on by parents | It is found only in countries with very high incomes | It is a choice made by people who wish to avoid work
+What does McKeown's work suggest? | Better food and sanitation cut deaths before modern medicine did | Modern drugs were the only reason that deaths fell after 1850 | Doctors in the past had better cures than doctors do today | Deaths from disease have risen steadily since the year 1850
+What is a criticism of Parsons' sick role? | It does not fit long-term illness, where people can't just get well | It gives no part to doctors, although they decide who is really ill | It says that sick people should be punished for not going to work | It was based on people who had never been ill at any time in their life
+What did Finkelstein imagine to explain disability? | A village built for wheelchair users, where others become disabled | A village without any doctors, where nobody would ever become ill | A village where all disabled people were given a cure on arrival | A village in which disabled and other people lived in separate areas
+How do biomedical views differ from interactionist ones? | They see illness as a fact in the body, not as a meaning that people give | They see illness as a meaning that people give, not as a fact in the body | They see illness as a result of capitalism and the search for more profit | They see illness as a role that keeps the whole of society working well
+## red
+@sociology-aqa-alevel/3.2.3.red 4,5,7-9
+A deaf woman says, "I'm not disabled. I belong to a community with its own language." Which idea does this support? | Disability is a social construct, as its meaning depends on the setting | Disability is a medical fact, as she can't hear in the usual way at all | Disability is a form of the sick role, as she is excused from her duties | Disability is an artefact, as it exists only in the official statistics
+Shyness is now sometimes treated with drugs. How might a Marxist explain this? | Drug companies profit when normal behaviour is seen as illness | Drug companies lose money when people see shyness as an illness | Doctors have at last found the one gene that causes shyness | Society needs shy people to fulfil the duties of the sick role
+Which point is the best defence of the medical profession? | Training and codes of ethics protect patients from harm | Doctors are paid more, so they must know what is best | Patients never disagree with what they are told to do | Medicine has solved all health problems in the UK today
+A patient with chronic pain is told that tests show nothing wrong. What problem does this show? | Her experience of illness does not match the biomedical idea of disease | Her experience of illness proves that the tests were done by a machine | Her experience of illness shows that she accepts all parts of the sick role | Her experience of illness shows that pain is found only in some cultures
+Why may the closure of large asylums not have ended the exclusion of mentally ill people? | Stigma and a lack of community support can still cut people off | Everyone who left was at once given a well-paid job and a new home | The asylums had been popular with all of the people who lived in them | Mental illness came to an end when the last of the asylums was closed
+## w-green
+@sociology-aqa-alevel/3.2.3.w-green 1,2
+@sociology-aqa-alevel/3.2.3.practice 1,2
+## w-amber
+@sociology-aqa-alevel/3.2.3.w-amber 3,4
+Y20 | disability is caused by society. | Social model, Oliver: barriers, buildings, attitudes; Finkelstein's village; Stereotypes, Shakespeare; Exclusion from work with industrial capitalism; Labelling and learned helplessness, Scott
+Y20 | modern medicine can make people ill. | Illich, iatrogenesis: clinical: side effects, infections; social: medicalisation; cultural: loss of ability to cope; Drug companies and disease mongering; Childbirth, Oakley; Examples such as opioids
+## w-red
+@sociology-aqa-alevel/3.2.3.w-red 2
+D40 | mental illness is a social construct. | Szasz, Scheff, Rosenhan, Goffman; Changes over time: homosexuality removed as an illness; Cultural differences; Against: biomedical, brain and genes; structural causes, Brown and Harris; Real distress; Social realism, Pilgrim and Rogers; Conclusion
+## practice
+@sociology-aqa-alevel/3.2.3.practice 3,5,12-17,20
+O4 | ways in which people may resist a medical label. | They may refuse treatment (1), as they disagree with the diagnosis (1); They may join a group (1) that challenges stigma (1)
+O4 | functions of the medical profession, according to functionalists. | To control access to the sick role (1), so people do not avoid work (1); To return people to health (1), so that they can carry out their roles (1)
+O4 | types of barrier that disabled people may face. | Physical (1), such as steps with no ramp (1); Attitudes (1), such as employers who think that they can't do a job (1)
+O6 | types of iatrogenesis. | Clinical (1), such as harm from a drug (1); Social (1), as more of life is controlled by doctors (1); Cultural (1), as people lose the ability to deal with pain and death (1)
+Y20 | the medical profession acts in its own interests. | Freidson: monopoly; Weberian social closure, Parry and Parry; Marxist: agents of capitalism; Feminist: male control, Witz; Illich
+V40 | interactionist views of health and illness. | Labelling; meaning; Goffman; Rosenhan; lay referral, Freidson; Against: biomedical; structural: Marxist, material; feminist; Conclusion
+V40 | functionalist views of health and medicine. | Parsons, sick role; doctors' role; Against: chronic illness, blame; Marxist: serves capital; Freidson: conditional legitimacy; feminist; Conclusion
+D40 | the medical profession is losing its power. | Managers, NHS targets; internet and expert patients; alternative medicine; Postmodern: distrust of experts; Against: prescribing, status, medicalisation spreads; Foucault; drug companies; Conclusion
+Y20 | ideas about health and illness vary between cultures. | Meanings of symptoms; mental distress; ideas of the body; folk and complementary medicine; Homosexuality once seen as an illness; Western medicine as one view; Examples from other societies
+V40 | the social model of disability. | Oliver, Finkelstein; barriers, rights movement, Equality Act; Against: ignores impairment, Shakespeare; medical model; class, gender and ethnicity vary experience; Conclusion
+D40 | medicine is the main reason that people live longer today. | Vaccines, antibiotics, surgery; Against: McKeown: food, housing, clean water; public health; Illich; inequality; Conclusion
