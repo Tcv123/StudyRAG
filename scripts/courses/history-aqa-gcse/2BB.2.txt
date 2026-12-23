@@ -83,6 +83,9 @@ D4 | ways in which peasants served their lord. | They worked on his land for sev
 D4 | roles of the Church in people's lives. | Priests baptised, married and buried people; Monks and friars helped the poor and the sick
 D4 | reasons why coins were changed in 1279. | People had cut silver from the edges; Foreign merchants did not trust English money
 D4 | features of medieval education. | Boys learned Latin at schools run by the Church; University students studied subjects such as law and religion
+D4 | reasons why wool was important to Edward. | He could tax every sack that was sold abroad; Bankers would lend him money because the tax would pay them back
+D4 | ways in which villages dealt with crime. | Everyone had to join the hue and cry; Men were in tithings, which were responsible for their members
+D4 | results of the expulsion of the Jews. | Between 2,000 and 3,000 people had to leave the country; Parliament gave Edward a large tax
 ## cards
 Put these in order: re-coinage, Statute of Winchester, expulsion of the Jews, first tax on wool. ~~ Wool tax (1275), re-coinage (1279), Winchester (1285), expulsion (1290).
 Give the statutes about crime and justice. ~~ Westminster I (1275), Gloucester (1278) and Winchester (1285).
