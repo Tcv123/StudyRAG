@@ -293,11 +293,11 @@
           <div class="form-grid">
             <div class="form-group">
               <label for="name">Your name</label>
-              <input type="text" id="name" name="name" placeholder="Alex Smith" required>
+              <input type="text" id="name" name="name" placeholder="Alex Smith" maxlength="100" required>
             </div>
             <div class="form-group">
               <label for="email">Your email</label>
-              <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+              <input type="email" id="email" name="email" placeholder="alex@example.com" maxlength="254" required>
             </div>
           </div>
           <div class="form-group">
@@ -316,7 +316,9 @@
           </div>
           <div class="form-group">
             <label for="message">Message</label>
-            <textarea id="message" name="message" placeholder="Describe your question or issue…" required></textarea>
+            <textarea id="message" name="message" placeholder="Describe your question or issue…" maxlength="5000" required></textarea>
+            <!-- Spam trap: hidden from people, filled in by bots. -->
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">
           </div>
 
           <div id="errMsg" class="msg"></div>
@@ -368,7 +370,8 @@
       errMsg.className = 'msg';
     }
 
-    form.addEventListener('submit', async (e) => {
+    const FORM_OPENED_AT = Date.now(); // the server turns away instant (scripted) sends
+  form.addEventListener('submit', async (e) => {
       e.preventDefault();
       clearError();
 
@@ -388,7 +391,7 @@
         const res = await fetch('/api/contact', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, email, subject, message }),
+          body: JSON.stringify({ name, email, subject, message, website: form.website.value, elapsed: Date.now() - FORM_OPENED_AT }),
         });
         const data = await res.json();
 

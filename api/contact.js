@@ -50,10 +50,36 @@ module.exports = async function handler(req, res) {
   }
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
-  const { name, email, subject, message } = req.body || {};
+  /* Spam limits, added 2026-12-23. Before this, a script could post here as
+   * fast as it liked: every post was an email to the company inbox and used
+   * up the Resend daily quota that the reminder emails share.
+   *   - A browser always sends Origin on this POST; a bare script often does not.
+   *   - `website` is a hidden field people never see; bots fill it in. They
+   *     are told it worked, so they have no reason to try another way.
+   *   - `elapsed` is how long the form was open. Under 3 seconds is a script.
+   *   - Field lengths are capped.
+   *   - At most RATE_LIMIT sends per hour from one connection (see rateLimited). */
+  if (!origin) return res.status(403).json({ error: 'Forbidden' });
+
+  const { name, email, subject, message, website, elapsed } = req.body || {};
+
+  if (website) return res.status(200).json({ ok: true });
+  if (typeof elapsed !== 'number' || elapsed < 3000) {
+    return res.status(400).json({ error: 'Please wait a moment and try again.' });
+  }
 
   if (!name || !email || !message) {
     return res.status(400).json({ error: 'Name, email and message are required.' });
+  }
+  if ([name, email, message].some(v => typeof v !== 'string') || (subject != null && typeof subject !== 'string')) {
+    return res.status(400).json({ error: 'Name, email and message are required.' });
+  }
+  if (name.length > 100 || email.length > 254 || (subject || '').length > 200 || message.length > 5000) {
+    return res.status(413).json({ error: 'That message is too long. Please keep it under 5,000 characters.' });
+  }
+
+  if (await rateLimited(req.headers['cf-connecting-ip'])) {
+    return res.status(429).json({ error: 'You have sent several messages already. Please try again in an hour, or email us directly.' });
   }
 
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -126,4 +152,28 @@ function escHtml(str) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
+}
+
+/* Per-connection limit kept in Cloudflare's edge cache, so it needs no
+ * database. The address is hashed (with a fixed prefix) and the entry expires
+ * after an hour; nothing is stored anywhere else. The cache is per data
+ * centre, so this stops a script hammering the form, not a spread-out botnet.
+ * Fails open: if the cache API is missing, the send goes ahead. */
+const RATE_LIMIT = 5;
+async function rateLimited(ip) {
+  try {
+    const cache = globalThis.caches && globalThis.caches.default;
+    if (!cache || !ip) return false;
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('rag-contact:' + ip));
+    const id = Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 32);
+    const keyUrl = `https://contact-rate.raglearning.internal/${id}`;
+    const hit = await cache.match(keyUrl);
+    const count = hit ? parseInt(await hit.text(), 10) || 0 : 0;
+    if (count >= RATE_LIMIT) return true;
+    await cache.put(keyUrl, new Response(String(count + 1), { headers: { 'Cache-Control': 'max-age=3600' } }));
+    return false;
+  } catch (e) {
+    console.warn('[contact] rate limit check failed:', e?.message || e);
+    return false;
+  }
 }
