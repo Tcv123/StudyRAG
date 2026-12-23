@@ -1,0 +1,74 @@
+# Y106.3: Henry VIII and Wolsey, 1509 to 1529
+## green
+@history-aqa-alevel/1C.2.green 1,2,3,4,5,17,19
+How old was Henry when he became king in 1509? | 17 | 12 | 21 | 25
+Which two ministers did the new king have executed in 1510? | Empson and Dudley | Morton and Fox | More and Fisher | Bray and Lovell
+Which French town did Henry capture in 1513 and later sell back? | Tournai | Calais | Boulogne | Dieppe
+Which Scottish king died at Flodden in 1513? | James IV | James V | James III | Robert II
+Who became King of France in 1515? | Francis I | Louis XII | Charles VIII | Henry II
+Who was elected Holy Roman Emperor in 1519? | Charles V | Maximilian I | Philip II | Ferdinand I
+What was agreed in London in 1518? | A treaty of peace among the powers of Europe | A plan to invade Scotland from the sea | The marriage of Henry and Anne Boleyn | The closing of the smaller monasteries
+Which palace did Wolsey build and later give to the king? | Hampton Court | Richmond | Greenwich | Nonsuch
+What was a papal legate? | A man who acted with the Pope's authority | A lawyer who worked for the royal household | A soldier who guarded the city of Rome | A priest who heard the king's confession
+Which duke was executed for treason in 1521? | The Duke of Buckingham | The Duke of Norfolk | The Duke of Suffolk | The Duke of Somerset
+Which court did Wolsey use to help the poor against the rich? | The Court of Requests | The Court of Augmentations | The Council of the North | The Court of Wards
+At which battle in 1525 was Francis I captured? | Pavia | Marignano | Flodden | The Spurs
+What was the subsidy? | A tax based on what people really owned | A payment made by France to the English king | Money that was given to poor students | A fine on nobles who kept private armies
+## amber
+@history-aqa-alevel/1C.2.amber 1-7
+Why did Henry go to war with France in 1512? | He wanted glory like that of Henry V | He had been attacked by the French navy | He needed money from a French pension | He wanted to end the marriage to Catherine
+How did Wolsey pay for the king's wars? | He set up a more realistic subsidy and asked for loans | He sold off most of the land that belonged to monasteries | He put less silver in the coins and kept the difference | He taxed only the clergy, as the nobles would not pay
+How did Wolsey deal with enclosure? | He set up inquiries and took offenders to court | He made it legal for every landowner in England | He gave all common land to the royal household | He paid farmers to change from sheep to corn
+What were the Eltham Ordinances of 1526? | Plans to reform the king's household | Rules for the marriage of royal princes | Laws against Lutheran books in London | Orders for the defence of the north
+What was Wolsey's own position as an example of Church faults? | He held several posts at once and had children | He could not read Latin and never said Mass | He had bought his post from the King of France | He refused to give any of his money to schools
+What did Wolsey do with about thirty small monasteries? | He closed them to pay for colleges | He sold them to French merchants | He gave them to the northern earls | He turned them into royal palaces
+Why did many nobles dislike Wolsey? | He was a butcher's son who had more power than they did | He was a foreigner who spoke only French at the court | He wanted to make the Church in England Protestant | He had led the army that was defeated in Scotland
+Why did the Treaty of London of 1518 bring Wolsey glory? | It made England look like the peacemaker of Europe | It gave the English king control over northern France | It made Wolsey the next Pope after the death of Leo X | It ended the threat of a rebellion within England
+Why did Henry's alliance with Charles V bring him little? | Charles did not share his gains after Pavia | Charles was captured and could not pay his debts | Charles had been in secret contact with the Scots | Charles refused to fight against the French king
+Why did England change sides to France after 1525? | Charles V had become too strong and gave no reward | Francis I had offered to give up his throne to Henry | The Scots had asked for English help against France | The Pope had ordered all rulers to join the French side
+Why did the Sack of Rome in 1527 matter to Henry? | The Pope came under the control of Catherine's nephew | The Pope lost the papers that proved Henry's marriage | The Pope was killed before he could agree to a divorce | The Pope fled to England and asked Wolsey for shelter
+What was the main ground on which Henry asked for his marriage to be ended? | Catherine had been his brother's wife | Catherine had refused to live in England | Catherine had never been baptised | Catherine had plotted with the Scots
+What happened at the court at Blackfriars in 1529? | Campeggio stopped the case without a decision | Catherine agreed to become a nun in England | Wolsey declared that the marriage was at an end | The judges found that Anne had broken the law
+## red
+@history-aqa-alevel/1C.2.red 9
+Which best describes Wolsey's foreign policy? | He tried to serve the king's honour in a contest of richer rulers | He always supported the Pope, whatever this might cost the king | He kept England out of European affairs from 1515 until his fall | He worked in secret for the French king from the start to the end
+How far did Wolsey reform the Church? | He had the power to do so but changed very little | He closed every monastery and began a new Church | He made all priests live in their parishes and marry | He ended the payment of tithes across the country
+Why did Wolsey last so long as chief minister? | He gave Henry what he wanted until the annulment | He had the support of the great noble families | He was protected by a law that Parliament had passed | He controlled the only army in the south of England
+How should Wolsey's work in the courts be judged? | Justice was open to more people, but cases piled up | It helped only the rich, as fees were raised each year | It ended the use of common law throughout the country | It was of no importance, as he never sat as a judge
+Which was the more important reason for Wolsey's fall? | Failure over the annulment, as he then had no friends to save him | The hatred of the common people, who marched on London in 1529 | The discovery that he had hidden papers about Prince Arthur | The loss of Calais, which was blamed on his choice of generals
+What does the Amicable Grant tell us about royal power? | Even a strong king had to give way when many refused to pay | A strong king could raise any tax he wished without Parliament | The army was used to collect taxes in every county of England | The nobles were ready to remove the king and choose another
+Did Wolsey or Henry control policy? | Henry set the aims and left the detail to Wolsey | Wolsey ruled alone and the king knew nothing of it | Parliament told both of them what they could do | The Privy Chamber made all decisions about war
+How new was the style of monarchy after 1509? | The court was more splendid, but much government stayed the same | Every method of Henry VII was ended by law in the first month | The king gave up all of his power to an elected council of nobles | It was exactly the same, as the same ministers ruled until 1529
+A poet, John Skelton, wrote that people should go to Hampton Court and not to the king's court. What should an historian note? | He was an enemy of Wolsey and wrote to mock his power | He was a close friend of Wolsey and wrote to praise him | He was the king's own minister and wrote official records | He was a French visitor who had never been to England
+## w-green
+O4 | aims of Henry VIII in 1509. | Glory in war; Be unlike his father; Marriage to Catherine; Win over the nobility
+@history-aqa-alevel/1C.2.w-green 1
+O4 | successes of Wolsey at home. | Star Chamber; Court of Requests; Subsidy; Enclosure inquiries; Order kept
+O6 | events in foreign policy between 1512 and 1529. | War with France; Flodden; Treaty of London; Cloth of Gold; War of 1522; Pavia; Switch to France; Peace of Cambrai
+## w-amber
+P10 | Explain why Wolsey rose to power so quickly. | War of 1513; Hard work; Henry's dislike of business; Church posts; Older councillors stepped back
+P10 | Explain why the Amicable Grant was a failure. | No consent from Parliament; Earlier taxes; Unemployment in cloth towns; Risings in Suffolk
+P10 | Explain why England gained so little from its alliances in the 1520s. | Less money and fewer men than France and Spain; Charles V's own aims; Changes of side
+P10 | Explain why the Pope would not end Henry's marriage. | Charles V; Earlier papal permission; Fear of loss of authority; Hoped that Henry would tire of Anne
+## w-red
+@history-aqa-alevel/1C.2.practice 12
+E25 | Wolsey was more successful at home than abroad. | For: justice, tax, order; Against: Church, Amicable Grant, Treaty of London, 1518; Judgement
+## practice
+@history-aqa-alevel/1C.2.practice 1,2,8
+O4 | criticisms made of Wolsey. | Wealth and pride; Several posts; Son in the Church; Low birth; Power over the law
+O4 | reasons why Henry wanted an annulment. | No son; Leviticus; Love for Anne Boleyn; Fear of civil war
+O4 | features of the court of the young Henry VIII. | Jousts; Music; Privy Chamber friends; Hunting; Display
+O6 | posts held by Wolsey. | Almoner; Archbishop of York; Cardinal; Lord Chancellor; Papal legate; Bishop of Bath and Wells, Durham and then Winchester
+O6 | rulers who shaped Henry's foreign policy to 1529. | Louis XII; Francis I; Maximilian; Charles V; James IV; Pope Clement VII
+P10 | Explain why the victory at Flodden mattered. | Death of James IV; Safer border; Won while Henry was abroad; Catherine's part
+P10 | Explain why the Duke of Buckingham was executed in 1521. | Royal blood; Loose talk; Large estates; King's fear for the succession
+P10 | Explain why Wolsey's fall came in 1529. | Failure of the court at Blackfriars; Peace of Cambrai; Boleyn group; No other support
+E25 | Henry VIII had little interest in government before 1529. | For: left detail to Wolsey, sport; Against: chose war, annulment, checked policy; Judgement
+E25 | The search for glory was the main aim of English foreign policy between 1509 and 1529. | For: 1513, Cloth of Gold; Against: peace of 1518, papacy, trade, annulment; Judgement
+E25 | Wolsey's greatest success was the Treaty of London of 1518. | For: status, peace; Against: broken by 1522, legal reform lasted; Judgement
+E25 | Wolsey did nothing to reform the Church. | For: few councils, held many posts; Against: closed poor houses, Cardinal College, visits; Judgement
+E25 | The years 1509 to 1514 were a complete break with the rule of Henry VII. | For: war, spending, Empson and Dudley; Against: same councillors, Parliament used for tax; Judgement
+E25 | Henry's need for a son was the main reason for Wolsey's fall. | For: annulment; Against: nobles, taxes, foreign failure; Judgement
+E25 | Wolsey was hated because he was too powerful. | For: legal cases, wealth, control of access to the king; Against: taxes, birth, Church; Judgement
+E25 | Finance was the main limit on Henry VIII's ambitions before 1529. | For: Amicable Grant, cost of 1513 and 1523; Against: stronger rivals, unreliable allies; Judgement
+E25 | The annulment crisis was the only serious failure of Wolsey's career. | For: long royal trust, 1518, justice; Against: Amicable Grant, Pavia, Church, enclosure; Judgement

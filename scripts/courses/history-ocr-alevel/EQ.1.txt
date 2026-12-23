@@ -1,0 +1,61 @@
+# EQ.1: Mid Tudor enquiry: the stability of the monarchy, 1547 to 1558
+## green
+@history-aqa-alevel/1C.3.green 1,2,3,12,13,14,15,16,17,20
+How old was Edward VI when he became king? | Nine | Five | Fifteen | Eighteen
+Which title did John Dudley take in October 1551? | Duke of Northumberland | Duke of Somerset | Duke of Norfolk | Earl of Essex
+Who was the husband of Lady Jane Grey? | Guildford Dudley | Edward Courtenay | Philip of Spain | Thomas Seymour
+In which month and year did Edward VI die? | July 1553 | January 1547 | November 1558 | October 1549
+Who was Mary I's mother? | Catherine of Aragon | Anne Boleyn | Jane Seymour | Catherine Parr
+Where did Mary go to gather support in July 1553? | East Anglia | Cornwall | Yorkshire | Scotland
+Who was Mary's Lord Chancellor until 1555? | Stephen Gardiner | Reginald Pole | Thomas Cranmer | William Cecil
+Which sister did Mary send to the Tower in 1554? | Elizabeth | Jane | Margaret | Catherine
+When did Mary I die? | November 1558 | July 1553 | January 1554 | March 1556
+Which brother of Somerset was executed in March 1549? | Thomas Seymour | Robert Dudley | Henry Grey | Edward Courtenay
+## amber
+@history-aqa-alevel/1C.3.amber 1,2,3,7,8,10,11,12,13,16,17
+Why did a child king cause problems for the monarchy? | Rival nobles could fight to rule in his name | Laws could not be passed until he was of age | Foreign rulers had the right to choose his council | The Church refused to hold services for him
+Why was the "Devise" weak in law? | It had not been agreed by Parliament | It had been written in Latin by a priest | It had been signed by the king of France | It had left the crown to a foreign prince
+Why did Mary's position as a ruling queen worry people? | They expected a husband to take over her power | They believed that a woman could not own land | They thought that a queen could not call Parliament | They feared that she would give up the throne
+Why did Mary's false pregnancy of 1555 matter? | Hopes of a Catholic heir faded | Philip became king in his own right | Parliament passed the crown to Jane | The Pope ended her marriage
+How large was Mary's Privy Council, and why has it been criticised? | About fifty men, which some thought too large to work well | About five men, which some thought too small to be fair | About fifty women, which angered the great noble families | About a hundred priests, which upset the common lawyers
+Why have historians become kinder to Mary's Council? | A small group of experienced men did most of the work | All its members agreed about every one of her policies | It stopped the war with France and won back Calais | It was chosen by free elections in each of the counties
+How did Philip affect English government? | He gave advice but was seldom in the country | He ruled England alone from 1554 until 1558 | He refused ever to visit England or meet Mary | He took control of the courts and the coinage
+What did Northumberland gain from being Lord President and not Lord Protector? | He could seem to work with the Council | He could rule without the king's knowledge | He could pass the crown on to his own father | He could close Parliament for good
+Why did the great nobles not take the throne for themselves? | They respected the royal line and had much to lose | They had been locked in the Tower since Bosworth | They had no money, land or armed men of their own | They had promised the Pope that they would obey
+## red
+@history-aqa-alevel/1C.3.red 1,2,3,7,8
+Which best explains Mary's success in July 1553? | Belief in lawful succession was stronger than fear of her religion | Spanish troops had landed in Kent to support her cause | Most of the country had become Protestant and wanted her to rule | Northumberland had agreed to step aside in return for land
+How weak was the monarchy in 1549? | The Protector fell, but nobody attacked the king's own right to rule | The king was captured by rebels and forced to agree to their demands | Royal power ended for a year, as the nobles ruled their own lands | The crown passed to another family until the rebels had been beaten
+What do the events of 1553 suggest about the power of the Council? | It could not override what people saw as the true line | It could choose any ruler whom it wanted in England | It was more powerful than the law and the gentry together | It had no part in deciding who would follow Edward
+Which was the greater problem for Mary as queen? | The lack of an heir, as it put all of her work at risk | The size of her Council, as it could never reach a decision | The loss of Calais, as it had ended all English trade | The return of Pole, as he had opposed her marriage
+A Spanish ambassador wrote home in 1553 that Mary was "easily influenced and inexpert in worldly matters". How should this be used? | With care, as he hoped to guide her himself | As proof, as ambassadors were always neutral | As proof, as he had known her for many years | Not at all, as he had never met the queen
+## w-green
+@history-aqa-alevel/1C.3.practice 3
+O4 | reasons why Mary won the throne in 1553. | Lawful heir; Speed; Support in East Anglia; Northumberland disliked; Council changed sides
+O4 | weaknesses of royal government between 1547 and 1558. | Child king; Woman ruler with a foreign husband; Debt; Rival factions; Unclear succession
+@history-aqa-alevel/1C.3.practice 5
+## w-amber
+@history-aqa-alevel/1C.3.w-amber 1,2,3
+P10 | Explain why the succession was a problem between 1547 and 1558. | Age and health of Edward; Women heirs; Religion; Devise; No child for Mary
+## w-red
+S30 | the monarchy was in serious danger in July 1553. ~ From a letter by a member of the Privy Council, 8 July 1553. "The king is dead, and we keep it secret. The duke has the Tower, the ships and the guns. Yet I hear that my lady Mary has fled, and I do not sleep." ~ From a proclamation by Mary, 9 July 1553. "The crown is ours by the laws of God and of this realm. We command you to put aside the false claim that has been made in London, and we shall forgive those who return to their duty." ~ From the diary of a London merchant, 19 July 1553. "When Queen Mary was proclaimed, men threw their caps in the air and lit fires in every street. For the lady Jane not one voice had been raised." ~ From the memoirs of a gentleman of Suffolk, written in the 1580s. "I am of the reformed religion, and so was my father. But he rode to Mary, because she was King Harry's daughter, and that was enough." | A: danger seen from inside, but written in fear; B: a claim to the crown, meant to win support, confident tone; C: eyewitness, shows relief and joy, but after the result was known; D: memory, long after, but explains why Protestants helped; Context: Devise, Council changed sides, nine days; Judgement on the set
+E25 | The weakness of the rulers was the main threat to the stability of the monarchy in the years 1547 to 1558. | For: child, queen without heir, Protector's mistakes; Against: religion, economy, faction; Judgement
+## practice
+O4 | rulers or leaders who governed between 1547 and 1558 and one problem that each faced. | Somerset: rebellion; Northumberland: succession; Mary: marriage and heir
+O4 | terms of Mary's marriage treaty. | Philip had no power of his own; No foreigners in office; England not to be drawn into Spain's wars; No claim if Mary died
+O4 | ways in which Mary's government was effective. | New Book of Rates; Navy; Militia reform; Plans for new coins
+O4 | mistakes made by Somerset. | Ignored the Council; War in Scotland; Slow in 1549; His brother's execution
+O6 | threats to the monarchy between 1547 and 1558. | Seymour plot; Rebellions of 1549; Devise; Wyatt; Plots from France; No heir
+O6 | groups or people who helped the monarchy to survive. | Privy Council; Gentry and JPs; Parliament; Paget and Cecil; Loyal London; Belief in lawful succession
+@history-aqa-alevel/1C.3.practice 9
+P10 | Explain why Northumberland's reputation has improved. | Finance; Council; Order; Peace; Older view shaped by Lady Jane
+P10 | Explain why Mary's choice of husband caused so much trouble. | Fear of Spain; Xenophobia; Offices; War; Wyatt
+P10 | Explain why the Privy Council was important in these years. | Ruled for Edward; Changed sides in 1553; Daily business under Mary; Factions
+@history-aqa-alevel/1C.3.practice 13,14,15
+E25 | Faction was the greatest danger to stable government in the years 1547 to 1558. | For: fall of Somerset, 1553, Gardiner and Paget; Against: government went on, religion, money; Judgement
+E25 | Northumberland acted only for himself. | For: marriage of his son, land; Against: Edward's own wishes, reforms, risk; Judgement
+E25 | Mary I was a capable ruler. | For: 1553, speech in 1554, reforms; Against: marriage, burnings, war; Judgement
+S30 | Somerset was to blame for the crisis of 1549. ~ From a letter by William Paget to Somerset, July 1549. "I told your Grace the truth and was not believed. You care too much for the good word of the people. Had you used force at the first stir, this would not have grown." ~ From a proclamation in Somerset's name, June 1549. "The king is moved by the complaints of his poor subjects against those who enclose their land. Let every man return home and trust to the king's justice." ~ From the charges drawn up by the Council, October 1549. "He did all things by his own will. He took no advice, he spoke harshly to the councillors, and he left the king's forts without men." ~ From a letter by a foreign visitor to London, 1549. "Food has doubled in price, and the money is so bad that shops refuse it. The people are angry, and they say that the lords grow fat while they starve." | A: inside view, a friend, blames softness; B: official, shows his policy raised hopes; C: written to justify his arrest; D: outsider, points to prices, not one man; Context: Prayer Book, Kett, Scotland; Judgement on the set
+S30 | Mary's marriage to Philip weakened her rule. ~ From a speech by Mary at the Guildhall, February 1554. "I am already married to this realm. If I thought that this marriage would hurt any of you, I would never agree to it while I lived." ~ From a report by the Spanish ambassador, 1554. "The treaty gives the prince little but a title. The English hate strangers, and the lords want his gold and not his advice." ~ From a ballad sold in London, about 1554. "The Spaniard comes to wear our crown, to take our land and pull us down." ~ From a letter by an English councillor, 1557. "We are drawn into the king's war, though we have neither money nor corn. Many said that it would come to this." | A: public speech in a crisis, won over London; B: well placed, shows limits on Philip; C: popular fear, meant to stir anger; D: looks back, war and Calais; Context: Wyatt, treaty; Judgement on the set
+S30 | government was well run in the years 1547 to 1558. ~ From a paper by William Cecil, 1551. "The debts must be paid, the coin made good, and the Council meet at fixed hours. We have begun, but there is much to do." ~ From the journal of Edward VI, 1552. "It was agreed that commissioners should look into all of my courts of money, for much is owed and little is known." ~ From a sermon by a Protestant exile, 1556. "The land is ruled by priests and strangers. Harvests fail, honest men burn, and God has turned his face from England." ~ From a report by an officer of the customs, 1558. "By the new book of rates the Queen's income from the ports is far greater than in any year before." | A: planner, reform under way; B: the king's interest, admits disorder; C: hostile, from abroad, religious aim; D: official figures, limited to one area; Context: Northumberland's reforms, Mary's finance, flu and harvests; Judgement on the set
+P10 | Explain why the Devise failed to change the succession. | Not passed by Parliament; Mary's claim known; Haste; Distrust of Northumberland; Local gentry

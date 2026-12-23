@@ -1,0 +1,37 @@
+# Y106.4: Henry VIII after 1529
+## green
+@history-aqa-alevel/1C.2.green 6-16,18,20
+@history-ocr-a-gcse/09.4.green 18
+@history-ocr-a-gcse/09.5.green 15,16,19
+@history-ocr-a-gcse/09.6.green 17
+Which daughter did Anne Boleyn give birth to in September 1533? | Elizabeth | Mary | Margaret | Jane
+Which duke led the conservative group at court in the 1540s? | The Duke of Norfolk | The Duke of Buckingham | The Duke of Northumberland | The Duke of Parma
+## amber
+@history-aqa-alevel/1C.2.amber 8-20
+@history-ocr-a-gcse/09.4.amber 18,19
+@history-ocr-a-gcse/09.5.amber 12,14,18
+What did the Treason Act of 1534 make a crime? | Speaking against the king's new title or marriage | Selling English cloth to merchants from France | Owning a copy of the Bible in the Latin language | Leaving the parish without the priest's permission
+What was the Privy Council that had formed by 1540? | A smaller group of leading councillors who met regularly | A group of bishops who chose the new head of the Church | A court of common lawyers who judged cases of theft | A band of soldiers who guarded the king's bedchamber
+## red
+@history-aqa-alevel/1C.2.red 1,3,5,6,7,8,10
+@history-ocr-a-gcse/09.5.red 10
+Which best explains why Cromwell rose to power? | He found a legal way to end the marriage through Parliament | He had married into the king's own family before Wolsey fell | He led the army that defeated the northern rebels in 1536 | He had persuaded the Pope to give Henry what he wanted
+How far did factions control Henry in his last years? | They competed for his favour, but he still made the final choice | They ruled in his name, as he had been too ill to act since 1540 | They had no part in politics, as all rivals had been executed | They agreed on every matter and governed through one council
+## w-green
+@history-aqa-alevel/1C.2.w-green 2,3
+O4 | reasons for the fall of Thomas Cromwell. | Cleves marriage; Norfolk and Gardiner; Accused of heresy; Catherine Howard
+O6 | ministers and advisers of Henry VIII after 1529. | Cromwell; Cranmer; More; Norfolk; Gardiner; Edward Seymour
+## w-amber
+@history-aqa-alevel/1C.2.w-amber 1-4
+## w-red
+@history-aqa-alevel/1C.2.w-red 1
+E25 | Thomas Cromwell was the main architect of the break with Rome. | For: Parliament, Appeals, propaganda; Against: Henry's aims, Cranmer, earlier pressure on the clergy; Judgement
+## practice
+@history-aqa-alevel/1C.2.practice 3-7,9-11,13-16,18
+O4 | foreign policy aims of Henry VIII in the 1540s. | Honour; Land in France; Control of Scotland; Marriage of Edward and Mary
+P10 | Explain why England was at war with Scotland and France in the 1540s. | Solway Moss; Marriage plan; Old alliance; Search for glory; Alliance with Charles V
+E25 | The dissolution of the monasteries was the most important change of Henry VIII's reign. | For: land, wealth, end of a way of life; Against: supremacy, role of Parliament; Judgement
+E25 | Money was the main reason for the closing of the monasteries. | For: Valor, Augmentations, defence; Against: loyalty to Rome, reform, Cromwell's beliefs; Judgement
+E25 | There was no serious opposition to Henry VIII after 1529. | For: oath taken, few deaths; Against: Pilgrimage, More, Fisher, Barton, Carthusians; Judgement
+E25 | Henry VIII left his kingdom in a weak state in 1547. | For: debt, debased coins, war, child heir; Against: strong crown, Wales, Privy Council, clear succession; Judgement
+E25 | Foreign policy after 1529 was driven by events at home. | For: annulment, fear of a Catholic league, Cleves; Against: glory, Scotland, France in the 1540s; Judgement

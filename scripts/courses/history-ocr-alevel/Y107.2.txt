@@ -1,0 +1,55 @@
+# Y107.2: the monarchy, government and Parliament
+## green
+@history-aqa-alevel/1C.4.green 1,2,15,16,17
+@history-aqa-gcse/2BC.1.green 4,8,9,10,11,12,13,14,17
+@history-ocr-b-gcse/EL.1.green 19
+@history-edexcel-gcse/B4.1.green 19
+Who became Secretary of State in 1596? | Robert Cecil | Walter Raleigh | Robert Devereux | Francis Drake
+Which MP was sent to the Tower for demanding free speech? | Peter Wentworth | William Allen | Robert Dudley | John Hawkins
+What was the Speaker's role? | To lead debate in the House of Commons | To read out the queen's letters to Spain | To judge cases of treason in the Lords | To write the sermons read out in church
+What was a "favourite" at court? | A person who enjoyed the queen's special trust | A servant who tasted the queen's food for poison | A foreign prince who had offered to marry the queen | A judge who had been chosen by the House of Lords
+## amber
+@history-aqa-alevel/1C.4.amber 1,2,3,16,20
+@history-aqa-gcse/2BC.1.amber 3,4,5,6,8,10,11,12,13,14,15,16
+What did the Privy Council do? | It advised the queen and ran daily government | It chose the queen's heir and arranged her marriage | It passed laws when Parliament was not meeting | It led prayers for the queen in every parish church
+How did Leicester and Burghley differ in the 1570s and 1580s? | Leicester wanted to help the Dutch, and Burghley was cautious | Leicester was a Catholic, and Burghley was a strict Puritan | Leicester wanted peace with Spain, and Burghley wanted war | Leicester backed Mary Stuart, and Burghley backed James VI
+How did Burghley manage Parliament for the queen? | He sat in the Lords and used his friends in the Commons | He paid each member to vote for every one of her bills | He closed it whenever a member asked to speak at all | He chose all of the members from his own family
+## red
+@history-aqa-alevel/1C.4.red 2,3,6
+@history-aqa-gcse/2BC.1.red 2,3,4,6,9
+Which best describes the relationship between Elizabeth and her Council? | They argued at times, but both sides wanted stable government | They were enemies, and she ruled without its advice after 1570 | They always agreed, as she let its members make every decision | They hardly met, as she had moved the court to the north
+How powerful was the queen in practice? | She had the final word but relied on others to carry it out | She controlled every parish through her own paid officials | She had no real power, as Burghley made each decision alone | She could make any law she wanted without calling Parliament
+## w-green
+@history-aqa-alevel/1C.4.practice 1
+O4 | powers of the monarch that were part of the royal prerogative. | War and peace; Marriage; Calling Parliament; Choosing ministers; Church
+O4 | reasons why Elizabeth called Parliament. | Taxes; Laws; Advice; Threats such as Mary Stuart
+@history-aqa-alevel/1C.4.practice 7
+## w-amber
+@history-aqa-alevel/1C.4.practice 11
+P10 | Explain why the court was important to Elizabeth's rule. | Access; Patronage; Display; News; Control of nobles
+P10 | Explain why Elizabeth and her Parliaments sometimes disagreed. | Marriage; Succession; Religion; Free speech; Monopolies
+P10 | Explain why William Cecil was so valuable to the queen. | Loyalty; Hard work; Caution; Finance; Skill in Parliament
+## w-red
+@history-aqa-alevel/1C.4.practice 14
+E25 | Elizabeth controlled faction at court successfully. | For: balance of Leicester and Cecil, division of rewards; Against: Essex, 1590s, disputes over war; Judgement
+## practice
+O4 | methods used by Elizabeth to win loyalty. | Progresses; Portraits; Patronage; Speeches; Memory of names
+O4 | suitors of Elizabeth I. | Philip II; Archduke Charles; Robert Dudley; Duke of Anjou; Eric of Sweden
+O4 | officials who governed the counties. | Lord Lieutenants; JPs; Sheriffs; Overseers of the poor
+O6 | councillors of Elizabeth I and one thing that each did. | Burghley: finance and advice; Walsingham: spies; Leicester: Netherlands; Hatton: Parliament; Robert Cecil: succession; Knollys: Puritan views
+O6 | issues discussed in Elizabeth's Parliaments. | Settlement; Taxes; Marriage; Mary Stuart; Puritan bills; Poor laws; Monopolies
+O6 | arguments for and against marriage. | Heir; Alliance; Fulfils duty; Foreign control; Jealous nobles; Loss of power
+P10 | Explain why Elizabeth did not marry the Duke of Anjou. | Catholic; Public anger; Stubbs's pamphlet; Divided Council; Age
+P10 | Explain why the illness of 1562 alarmed the political nation. | No heir; Memory of 1553; Mary Stuart; Civil war in France
+P10 | Explain why Elizabeth limited free speech in the Commons. | Prerogative; Marriage; Religion; Order
+P10 | Explain why royal progresses were useful. | Seen by the people; Hosts paid; Loyalty of gentry; Healthier air
+E25 | Parliament became more powerful in the reign of Elizabeth I. | For: confidence, monopolies; Against: called rarely, prerogative kept, mostly co-operation; Judgement
+E25 | Elizabeth's refusal to marry was good for England. | For: independence, diplomacy; Against: uncertainty, Mary Stuart; Judgement
+E25 | William Cecil was the real ruler of Elizabethan England. | For: skill, long service, 1587; Against: queen's vetoes, delays, other councillors; Judgement
+@history-aqa-alevel/1C.4.practice 15
+E25 | Patronage was the most important tool of Elizabethan government. | For: posts, land, monopolies; Against: Council, JPs, image, Parliament; Judgement
+E25 | Being a woman was the greatest difficulty that Elizabeth faced as ruler. | For: marriage, war, preachers such as Knox; Against: religion, money, foreign threats, she used it well; Judgement
+E25 | Elizabeth's Privy Council worked well until the 1590s. | For: skilled, daily business, few changes; Against: quarrels over war and marriage; Judgement
+E25 | Elizabeth failed in her duty to settle the succession. | For: risk of war; Against: named heir would be a danger, peaceful 1603; Judgement
+E25 | Propaganda kept Elizabeth popular. | For: portraits, accession day, progresses; Against: results, Armada, limits in the 1590s; Judgement
+E25 | The main purpose of Parliament under Elizabeth was to grant taxes. | For: eleven of thirteen sessions asked for money; Against: laws, settlement, advice, local bills; Judgement

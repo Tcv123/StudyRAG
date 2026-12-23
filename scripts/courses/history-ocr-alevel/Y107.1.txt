@@ -1,0 +1,68 @@
+# Y107.1: Elizabeth and religion
+## green
+@history-aqa-alevel/1C.4.green 3,4,8,9,19
+@history-edexcel-gcse/B4.1.green 11,12,16
+@history-aqa-gcse/2BC.3.green 4,8
+@history-ocr-b-gcse/EL.1.green 20
+Who was Elizabeth's first Archbishop of Canterbury? | Matthew Parker | John Whitgift | Edmund Grindal | Reginald Pole
+Which Archbishop was suspended for refusing to stop the "prophesyings"? | Edmund Grindal | Matthew Parker | John Whitgift | Thomas Cranmer
+What were "prophesyings"? | Meetings where clergy practised preaching | Books that foretold the end of the world | Secret Masses held in country houses | Trials of priests who had come from Rome
+What were the Thirty-Nine Articles? | The official beliefs of the Church of England | A list of complaints sent by Puritan members | The rules for the training of Jesuit priests | The charges that were made against Mary Stuart
+Who set up a college at Douai to train English priests? | William Allen | Edmund Campion | Robert Persons | John Gerard
+What did Presbyterians want? | A Church run without bishops | A Church ruled by the Pope | A Church with more ceremonies | A Church run by the queen's Council
+Who were the Separatists? | Puritans who left the Church altogether | Catholics who attended two services | Bishops who had been appointed by Mary | Lords who supported the Spanish king
+Which MP brought in a "Bill and Book" to change the Church in 1587? | Anthony Cope | Robert Cecil | Francis Bacon | Walter Raleigh
+What were the Marprelate Tracts of 1588 to 1589? | Secret pamphlets that mocked the bishops | Letters between Mary Stuart and Spain | Sermons that praised the queen's victory | Lists of families who refused to go to church
+## amber
+@history-aqa-alevel/1C.4.amber 6,7,8,9
+@history-aqa-alevel/1C.3.amber 18,19
+@history-edexcel-gcse/B4.1.amber 12,13,14,15,16
+@history-aqa-gcse/2BC.3.amber 6,7,10
+@history-ocr-b-gcse/EL.1.amber 20
+Why did Elizabeth not act harshly against Catholics before 1570? | She hoped that the old faith would slowly die out | She had promised the Pope that she would do nothing | She planned to become a Catholic when she married | She did not know that there were any in England
+What were Whitgift's Three Articles of 1583? | Points that all clergy had to accept or lose their posts | Prayers that all Catholics had to say in front of a judge | Rules that let each parish choose its own form of service | Demands that Puritans sent to the queen and her Council
+Why did John Field's group try to set up "classes"? | To create a Presbyterian system inside the Church | To teach poor children how to read the Latin Bible | To train soldiers for the war in the Netherlands | To help Catholic priests to hide from the law
+Why did the number of Catholics fall in the reign? | Old priests died and most families came to accept the new services | Most Catholics were executed during the ten years after 1570 | Most Catholics moved to Spain and France before the year 1580 | The Pope told English Catholics that they should become Protestant
+Why did many leading councillors protect Puritans? | They shared their fear of Catholicism | They wished to weaken the queen's power | They were paid for it by the Dutch rebels | They wanted to close the universities
+## red
+@history-aqa-alevel/1C.4.red 1,7
+@history-aqa-alevel/1C.3.red 9
+@history-edexcel-gcse/B4.1.red 7,10
+@history-aqa-gcse/2BC.3.red 1,10
+Which was the greater challenge to the Church settlement, Catholics or Puritans? | Catholics had foreign support, but Puritans attacked from inside | Catholics sat in every Parliament, but Puritans had none of its seats | Puritans had an army abroad, but Catholics only wrote pamphlets | Neither group made any complaint after the laws of 1559 had passed
+Why did Puritanism decline as a movement after 1590? | Its leaders at court had died, and Whitgift was strict | Its main demands had all been accepted by the queen | Its followers had all left England for the Netherlands | Its members had joined with the Catholics against her
+How far was the settlement of 1559 Elizabeth's own work? | It fitted her wishes, though Parliament and the Lords shaped it | It was forced on her by Puritans who had a majority in both Houses | It was written by the Pope's agents and then approved by the Lords | It was the work of Philip II, who had advised her on every detail
+## w-green
+@history-aqa-alevel/1C.3.practice 4
+O4 | ways in which the Catholic threat grew after 1568. | Mary, Queen of Scots; Northern Rebellion; Papal bull; Seminary priests; Jesuits
+@history-aqa-alevel/1C.4.practice 2
+O6 | laws and actions against Catholics. | Fines of 1559; Treason laws of 1571; Fines of 20 pounds a month, 1581; Act against priests, 1585; Executions; Limits on travel, 1593
+## w-amber
+@history-aqa-alevel/1C.3.w-amber 4
+@history-aqa-alevel/1C.4.practice 9
+P10 | Explain why laws against Catholics became harsher from 1571. | Bull; Plots; Priests; Spain; Fears of Parliament
+P10 | Explain why most Catholics stayed loyal to Elizabeth. | Dislike of foreign rule; Local ties; Light enforcement; Risk to land
+## w-red
+@history-aqa-alevel/1C.4.practice 12
+E25 | The Puritans were a greater problem to Elizabeth than the Catholics. | For: inside Church and Commons, tracts; Against: plots, Pope, Spain; Judgement
+## practice
+O4 | types of Puritan. | Moderates who wanted simpler services; Presbyterians; Separatists
+O4 | parts of the religious settlement that pleased Catholics. | Clothing of priests; Bishops kept; Wording on the bread and wine; Ornaments
+O4 | actions of the Catholic mission after 1574. | Secret Masses; Books; Support for gentry families; Campion's debates
+O4 | actions of Archbishop Whitgift. | Three Articles; High Commission; Removal of ministers; Search for the Marprelate printers
+O6 | Puritan challenges to the settlement. | Vestments; Prophesyings; Cartwright's lectures; Strickland, 1571; Cope, 1587; Marprelate
+O6 | people involved in religious disputes under Elizabeth. | Parker; Grindal; Whitgift; Cartwright; Allen; Campion; Field
+P10 | Explain why the papal bull of 1570 was a mistake for the Catholic cause. | Loyalty made suspect; Harsher laws; No foreign army; Few obeyed
+P10 | Explain why Elizabeth defended the settlement of 1559 so firmly. | Royal authority; Order; Unity; Dislike of preaching; Fear of change
+P10 | Explain why Grindal lost the queen's favour. | Prophesyings; Refused an order; Letter to the queen
+P10 | Explain why the Jesuits frightened the government. | Loyalty to the Pope; Skill; Timing with Spain; Secret networks
+P10 | Explain why Puritan attempts to use Parliament failed. | Royal prerogative; Councillors would not oppose her; Arrests; Short sessions
+E25 | The religious settlement of 1559 was a success. | For: lasted, avoided war; Against: critics on both sides, poor clergy; Judgement
+E25 | Elizabeth's treatment of Catholics was too harsh. | For: executions, fines; Against: slow start, plots, treason and not faith; Judgement
+E25 | By 1603 England was a Protestant nation. | For: a generation raised in it, preaching, anti-Spanish feeling; Against: old customs, recusants, weak knowledge; Judgement
+E25 | The Catholic threat was more imagined than real. | For: small numbers, loyalty in 1588; Against: plots, Pope, Spain; Judgement
+E25 | Puritanism had been defeated by 1603. | For: classes broken, leaders dead; Against: many in the clergy, hopes of James; Judgement
+E25 | Foreign events shaped Elizabeth's religious policy more than events at home. | For: Rome, France, Spain; Against: settlement, Puritans, Mary Stuart; Judgement
+E25 | Archbishop Whitgift did more than anyone else to protect the settlement. | For: Three Articles, High Commission; Against: queen's own will, Parker, passing of time; Judgement
+E25 | The arrival of the seminary priests was the turning point in the Catholic threat. | For: kept the faith alive; Against: 1568, 1570, 1585; Judgement
+E25 | Elizabeth cared more about obedience than belief. | For: outward attendance, no "windows into men's souls"; Against: punished open Catholics and Puritans, own Protestant prayers; Judgement

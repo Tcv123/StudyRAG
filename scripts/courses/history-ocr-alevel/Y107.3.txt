@@ -1,0 +1,63 @@
+# Y107.3: Elizabeth's management of finance, trade and social policy
+## green
+@history-aqa-alevel/1C.4.green 14,18
+@history-edexcel-gcse/B4.3.green 4,5,6,7,8,12,15
+@history-aqa-gcse/2BC.2.green 2,13,20
+@history-ocr-b-gcse/EL.3.green 10,15
+Who was Lord Treasurer from 1572 to 1598? | Lord Burghley | Francis Walsingham | The Earl of Leicester | Christopher Hatton
+What was wardship? | The Crown's control of heirs who were under age | A tax on the goods that came through the ports | A payment that Catholics made to avoid church | The right to sell wine or salt in one town
+What were customs duties? | Taxes on goods moved in and out of the ports | Fines paid for breaking local traditions | Rents that were paid by royal tenants | Gifts given to the queen on progress
+What did Thomas Gresham set up in London in 1571? | The Royal Exchange | The Globe Theatre | The Bank of England | The Royal Navy
+Which company, founded in 1555, traded with Russia? | The Muscovy Company | The Levant Company | The Eastland Company | The East India Company
+What was the recoinage of 1560 to 1561? | The replacement of bad coins with good silver ones | The printing of the first paper money in England | The use of foreign coins in the English markets | The melting of church bells to make new pennies
+## amber
+@history-aqa-alevel/1C.4.amber 14,17,18
+@history-edexcel-gcse/B4.3.amber 2,3,4,5,6,7,8,14,20
+@history-aqa-gcse/2BC.2.amber 1,16
+Why was the recoinage a success? | It brought back trust in the money that people used | It doubled the weight of gold in each of the coins | It ended the rise in prices for the rest of the reign | It let the Crown borrow large sums from Spain
+Why did the Crown's income fail to keep up with prices? | Old rents and tax values were not raised | The queen had stopped taxing the clergy | The Pope took a third of all her income | Merchants had moved their trade to France
+Why did Elizabeth sell Crown lands? | To pay for war without asking for even more tax | To give poor families farms of their own to work | To please the Pope and the Catholic nobles | To raise the rents that her tenants would pay
+What was wrong with the way that the subsidy was collected? | Rich men were allowed to declare much less than they owned | Poor men were made to pay more than the nobles by law | It could be collected only in years when the harvest was good | It was sent to the King of Spain as part of a peace treaty
+Why did merchants look beyond Antwerp after the 1560s? | Quarrels with Spain closed the market there more than once | The city had been destroyed by a great fire and a flood | The queen had banned English cloth from being sold abroad | The Dutch had refused to buy anything that came by sea
+What did the Statute of Artificers of 1563 say about wages? | JPs were to set the highest rates each year | Workers could choose a wage for themselves | Wages had to rise as fast as the price of food | Wages were to be paid in corn and not coins
+## red
+@history-aqa-alevel/1C.4.red 9
+@history-aqa-gcse/2BC.2.red 1,2,3,9,10
+How well did Elizabeth manage royal finance? | She avoided disaster by care, but left the system unreformed | She doubled her income by reforming all of the old taxes | She ruined the Crown by spending freely in years of peace | She left no debts at all and a large store of gold to James
+Which was the greatest strain on royal finance? | The wars with Spain and in Ireland after 1585 | The cost of new palaces built during the reign | The payments made to the poor in each parish | The losses caused by the recoinage of 1560
+Why did poor relief become national by 1601? | Local schemes had shown what worked, and hunger had raised fears | The queen had visited the poor and promised to end all poverty | The Church had refused to help any more people after the Armada | Spain had offered to feed the poor if they became Catholics
+How far did overseas trade change England by 1603? | New companies opened distant markets, but cloth for Europe still led | Trade with Asia and America had replaced the sale of cloth to Europe | Trade had almost ended, as the sea was controlled by Spanish ships | Trade was run by the state, as private merchants had been banned
+## w-green
+@history-aqa-alevel/1C.4.practice 6
+O4 | sources of royal income under Elizabeth. | Crown lands; Customs; Wardship; Subsidies; Fines on Catholics
+O4 | reasons for the growth of poverty. | Population; Prices; Enclosure; End of the monasteries; Bad harvests
+O6 | government actions on social and economic problems. | Recoinage; Statute of Artificers, 1563; Vagrancy Act, 1572; Act of 1576; Poor Laws of 1598 and 1601; Grain orders
+## w-amber
+@history-aqa-alevel/1C.4.w-amber 3
+P10 | Explain why royal finances were under strain by 1603. | War; Inflation; Out-of-date tax values; Sale of land; Corruption
+P10 | Explain why English trade spread to new areas. | Trouble at Antwerp; Companies; Spanish rivalry; Better ships; Hope of profit
+P10 | Explain why the government feared vagrants. | Crime; Rebellion; Disease; No police; Growth of towns
+## w-red
+E25 | Elizabeth managed the finances of the Crown well. | For: debts of 1558 cleared, coinage, thrift; Against: no reform, land sold, monopolies; Judgement
+@history-aqa-alevel/1C.4.practice 16
+## practice
+O4 | ways in which Elizabeth saved money. | Few new peers; Small household; Progresses paid by hosts; Privateers; Low salaries
+O4 | effects of inflation in the reign. | Real wages fell; Landowners gained; Crown income fell behind; More poverty
+O4 | terms of the Poor Law of 1601. | Poor rate; Overseers; Work for the able; Care for the old; Punishment for the idle
+O4 | towns that set up their own help for the poor. | London; Norwich; York; Ipswich
+O6 | trading companies and where they traded. | Muscovy: Russia; Eastland: Baltic; Levant: Turkey; Barbary: Morocco; East India: Asia; Merchant Adventurers: Low Countries and Germany
+O6 | groups who gained or lost in the Elizabethan economy. | Gentry; Yeomen; Merchants; Labourers; The Crown; Weavers
+P10 | Explain why the coinage was reformed in 1560 to 1561. | Debasement under Henry VIII and Edward VI; Prices; Trade; Trust
+P10 | Explain why Parliament complained about monopolies in 1597 and 1601. | High prices; Favourites; Everyday goods; Royal prerogative
+P10 | Explain why landowners did well under Elizabeth. | Food prices; Rents; Land for sale; Better farming; Wool
+P10 | Explain why the Statute of Artificers was passed. | Labour shortage after the flu; Fear of disorder; Wages; Training
+P10 | Explain why the harvest failures of the 1590s were so serious. | Four in a row; War taxes; Poor wages; Plague; Fear of riot
+E25 | The Poor Laws were the greatest social achievement of Elizabeth's reign. | For: lasted to 1834, national; Against: slow, harsh on vagrants, late; Judgement
+E25 | Population growth was the main cause of poverty in Elizabethan England. | For: 3 million to over 4 million, wages; Against: enclosure, war, harvests, monasteries; Judgement
+E25 | Elizabeth's government did little to help English trade. | For: monopolies, war; Against: charters, coinage, privateers; Judgement
+E25 | Fear was the main reason why the government helped the poor. | For: riots, vagrants, 1590s; Against: religion, local example, duty; Judgement
+E25 | War with Spain ruined the royal finances. | For: cost of over 4 million pounds, land sold; Against: weak tax system, inflation, Ireland; Judgement
+E25 | Elizabethan England was a prosperous country. | For: houses, trade, gentry; Against: wages, vagrants, 1590s; Judgement
+E25 | Elizabeth's failure to reform taxation was her greatest mistake at home. | For: left James a weak system; Against: risk of revolt, other mistakes over monopolies and the succession; Judgement
+E25 | Enclosure caused more harm than any other economic change in the years 1558 to 1603. | For: jobs, homes, 1596 rising in Oxfordshire; Against: limited areas, prices, population; Judgement
+E25 | Private people and towns did more than the queen's government to solve economic and social problems. | For: Norwich, charity, merchants; Against: statutes, coinage, grain orders; Judgement

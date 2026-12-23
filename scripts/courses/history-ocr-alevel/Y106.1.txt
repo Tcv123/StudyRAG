@@ -1,0 +1,38 @@
+# Y106.1: the government of Henry VII and threats to his rule
+## green
+@history-aqa-alevel/1C.1.green 1-12,17,18
+Which duchess in Burgundy gave help to the pretenders? | Margaret, sister of Edward IV | Anne, daughter of Louis XI | Mary, wife of Maximilian | Joan, sister of Catherine
+Who was executed in 1495 for contact with Warbeck? | Sir William Stanley | Sir Reginald Bray | John Morton | Richard Fox
+Which Yorkist earl was handed back to Henry in 1506? | The Earl of Suffolk | The Earl of Lincoln | The Earl of Warwick | The Earl of Surrey
+What was the Star Chamber? | A court linked with the king's Council | A room where royal jewels were kept | A school for the sons of noblemen | A tax office that collected customs
+In which city was Lambert Simnel crowned in 1487? | Dublin | York | Bruges | Edinburgh
+Who was Henry's Lord Chancellor and Archbishop of Canterbury? | John Morton | Richard Empson | Edmund Dudley | Thomas Wolsey
+## amber
+@history-aqa-alevel/1C.1.amber 1-13,17,20
+What did the laws against retaining try to do? | Stop nobles from building private armies | Stop merchants from selling cloth to Flanders | Stop priests from leaving their own parish | Stop farmers from fencing off common land
+Why did Henry rarely call Parliament? | He avoided foreign wars and did not need many taxes | He had been told by the Pope to rule without one | He feared that its members would choose a new king | He had lost the right to do so after Bosworth
+How did the Council of the North help Henry? | It brought royal power to a region that had backed Richard III | It gave the Scots a voice in how the border lands were ruled | It allowed the northern earls to raise taxes for their own use | It chose the bishops who would serve in York and in Durham
+Why did Henry move control of money to the Chamber? | He could check it himself and use it more quickly | He wished to hide his debts from the French king | He had closed the Exchequer after a great fire | He wanted Parliament to be able to watch over it
+Why did Henry reverse some Acts of Attainder? | To reward good service and to keep men hoping | To obey an order that the Pope had sent him | To raise a large army for the war with France | To please the Commons before he asked for a tax
+## red
+@history-aqa-alevel/1C.1.red 1,2,3,4,5,7,8,9,10
+Which best compares the two pretenders? | Simnel came closer to victory, but Warbeck was a problem for longer | Warbeck won a great battle, but Simnel never had foreign support | Simnel was a real prince, but Warbeck was the son of a boatman | Both had wide support among the English nobles and the clergy
+## w-green
+@history-aqa-alevel/1C.1.w-green 1-4
+## w-amber
+@history-aqa-alevel/1C.1.w-amber 1,2,4
+P10 | Explain why the nobility accepted Henry VII's rule. | Bonds; Rewards; Fear of civil war; No good rival; Losses at Bosworth
+## w-red
+@history-aqa-alevel/1C.1.w-red 1
+E25 | The nobility were the greatest threat to Henry VII's government. | For: Lincoln, Stanley, Suffolk, retaining; Against: taxes and popular risings, foreign rulers, deaths in the family; Judgement
+## practice
+@history-aqa-alevel/1C.1.practice 1,2,3,5,6,8,10
+O4 | reasons why the Yorkist cause failed. | Few English supporters; Death of Lincoln at Stoke; Warwick in the Tower; Marriage to Elizabeth of York; Foreign help came and went
+P10 | Explain why the Battle of Stoke was so important. | Last battle of the wars; Lincoln killed; Lovell gone; Henry seemed safer
+P10 | Explain why the Council Learned in the Law was hated. | No jury; Empson and Dudley; Old debts; Heavy fines
+@history-aqa-alevel/1C.1.practice 12,13,14,17,18
+E25 | Henry VII's methods of raising money did more harm than good. | For: resentment, Empson and Dudley, arrests in 1509; Against: solvent, independent, orderly; Judgement
+E25 | Perkin Warbeck was the most serious threat to Henry VII. | For: eight years, foreign rulers, Stanley; Against: Simnel fought a battle, Cornish reached London, no English rising; Judgement
+E25 | By 1509 Henry VII had restored strong royal government. | For: finance, JPs, Council, peaceful succession; Against: relied on fear, one heir, reaction in 1509; Judgement
+E25 | Good administration was more important than force in keeping Henry VII on the throne. | For: Council, Chamber, JPs, income; Against: Bosworth, Stoke, executions, bonds; Judgement
+E25 | Henry VII was more secure in 1497 than in 1509. | For: Arthur alive, Warbeck caught; Against: Cornish rising, pretender still living, later no rival with support; Judgement

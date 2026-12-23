@@ -1,0 +1,70 @@
+# Y107.4: Elizabeth's later years, 1588 to 1603
+## green
+@history-aqa-alevel/1C.4.green 12,13,16,17,20
+@history-aqa-gcse/2BC.1.green 17,19
+@history-aqa-gcse/2BC.2.green 6
+@history-aqa-gcse/2BC.3.green 18
+Which favourite died in September 1588, soon after the Armada? | The Earl of Leicester | The Earl of Essex | Sir Walter Raleigh | Sir Philip Sidney
+Which port did Essex help to capture in 1596? | Cadiz | Lisbon | Calais | Dunkirk
+Who became Lord Deputy of Ireland in 1600 and defeated the rebels? | Lord Mountjoy | Lord Burghley | The Earl of Essex | Sir Francis Drake
+At which battle of 1601 were the Irish and Spanish beaten? | Kinsale | Yellow Ford | Stoke | Gravelines
+Which battle of 1598 was the worst English defeat in Ireland? | Yellow Ford | Kinsale | Flodden | Smerwick
+In which county was a rising planned in 1596 over enclosure? | Oxfordshire | Yorkshire | Devon | Norfolk
+What did Edmund Spenser write in honour of Elizabeth? | The Faerie Queene | The Book of Martyrs | Doctor Faustus | The Canterbury Tales
+What was held each year on 17 November? | Celebrations of the day when Elizabeth became queen | A fast to remember the victims of the plague | Elections for the new members of the House of Commons | A fair to raise money for sailors who had been hurt
+Which king of France did Elizabeth help in the 1590s? | Henry IV | Francis I | Louis XII | Charles IX
+Who wrote music for the Chapel Royal although he was a Catholic? | William Byrd | John Dowland | Thomas Morley | Ben Jonson
+What did Essex do without permission in September 1599? | He left Ireland and burst in on the queen | He sailed to Spain and signed a peace treaty | He married the queen's cousin in secret | He burned the ships in Cadiz harbour
+## amber
+@history-aqa-alevel/1C.4.amber 13,15,16,19,20
+@history-aqa-gcse/2BC.1.amber 18,19,20
+@history-aqa-gcse/2BC.2.amber 3,8,12
+Why did the war with Spain go on after 1588? | Philip rebuilt his fleet, and fighting spread to France and Ireland | Elizabeth had decided to conquer Spain and end the Catholic Church | The Dutch had changed sides and were now fighting against England | The two rulers had agreed to settle the matter by a battle each year
+What happened to the Spanish fleets of 1596 and 1597? | Storms drove them back | They landed in Wales | They took the Isle of Wight | They joined the Dutch
+Why did Tyrone's rebellion worry the queen so much? | Spain could use Ireland as a base to attack England | Ireland supplied most of England's silver and corn | Tyrone had a strong claim to the throne of England | Scottish troops had already landed at Dublin
+Why did the deaths of old councillors matter? | Fewer advisers were left, and Robert Cecil gained great power | No one was left who could read the letters that came from Spain | The queen had to take her new councillors from the Commons | The Council had to close until the new king had arrived
+Why did so few people support Essex in February 1601? | He offered no clear cause, and the Council acted fast | He had asked for help from Spain, and people knew it | He was a Catholic, and London was a Protestant city | He had spent years in Ireland and had been forgotten
+How did Elizabeth end the row over monopolies in 1601? | She promised to cancel the worst of them | She sent all of the complainers to the Tower | She gave each member a monopoly of his own | She closed Parliament and never called it again
+Why were portraits of the older queen carefully controlled? | They showed a young face to hide her age and calm fears | They were sent to foreign princes who might marry her | They had to be approved by the Puritans in Parliament | They were sold to raise money for the war with Spain
+What was the "cult of Gloriana"? | The praise of Elizabeth as a glorious, almost holy ruler | A secret group of Catholics who prayed for her death | A style of building used in the houses of rich merchants | A company of actors that was paid for by the Crown
+Why did Robert Cecil write secretly to James VI from 1601? | To prepare for a peaceful change of ruler | To warn him not to claim the English throne | To ask for Scottish troops against Tyrone | To plan the release of the Earl of Essex
+## red
+@history-aqa-alevel/1C.4.red 4,8
+@history-aqa-gcse/2BC.1.red 4,5,7,10
+@history-aqa-gcse/2BC.3.red 9
+Were the 1590s a crisis? | They were hard years, but order held and the state survived | They were calm years, as war, plague and hunger had ended | They were a collapse, as London was held by rebels for months | They were a time of growth, as real wages rose to a new high
+How did the war of 1585 to 1603 affect England most? | It drained money and strained loyalty without a clear victory | It won an empire in America that paid for the next two reigns | It destroyed the navy and left the coast open to invasion | It brought England under the control of the Dutch Republic
+How should the "Golden Age" of culture be linked with politics? | It praised the queen and hid some of the strains of her last years | It had no link, as writers were forbidden to mention the queen | It attacked the queen, so that most theatres were closed for good | It was paid for by Spain in order to weaken Protestant belief
+## w-green
+@history-aqa-alevel/1C.4.w-green 3,4
+O4 | reasons why Essex rebelled. | Lost sweet wine monopoly; Failure in Ireland; Rivalry with Cecil; Debt; Pride
+O4 | events in the war with Spain after 1588. | Portugal, 1589; Cadiz, 1596; Storms of 1596 and 1597; Kinsale, 1601
+## w-amber
+@history-aqa-alevel/1C.4.w-amber 4
+@history-aqa-alevel/1C.4.practice 10
+P10 | Explain why Essex lost the queen's favour. | Ireland; Truce with Tyrone; Return without leave; Temper; Cecil
+P10 | Explain why James VI came to the throne without trouble. | Cecil's plans; Protestant; Tudor blood; No strong rival; Wish for stability
+## w-red
+E25 | Elizabeth's government was failing by 1603. | For: war costs, monopolies, Essex, harvests; Against: Poor Law, Kinsale, order, peaceful succession; Judgement
+@history-aqa-alevel/1C.4.practice 13
+## practice
+O4 | difficulties that Mountjoy faced in Ireland. | Bogs and forests; Supply; Spanish landing; Local support for Tyrone
+O4 | complaints made in Parliament in 1601. | Monopolies; Taxes; Cost of war; Corruption
+O4 | writers and musicians of the later reign. | Shakespeare; Marlowe; Spenser; Byrd; Dowland
+O4 | effects of the bad harvests of 1594 to 1597. | Food prices; Deaths; Riots; Poor Laws; Theft
+O6 | people who shaped the last years of Elizabeth's reign. | Essex; Robert Cecil; Burghley; Raleigh; Mountjoy; Tyrone; James VI
+O6 | problems that England faced after 1588. | War; Ireland; Harvests; Plague; Faction; Monopolies; Succession
+P10 | Explain why the war with Spain was not won after 1588. | Money; Joint-stock voyages with mixed aims; Weather; Spanish recovery; Cautious queen
+P10 | Explain why the defeat of the Armada helped Elizabeth's image. | Portrait; Tilbury; Medals; God's favour; Sermons
+P10 | Explain why Robert Cecil became so powerful. | Training; Father; Control of posts; Fall of Essex; Succession
+P10 | Explain why there was no large popular rebellion in the 1590s. | Poor relief; JPs; Grain orders; No leaders; War abroad took young men
+P10 | Explain why theatre became so popular in London. | Growing city; Low price; Noble patrons; Great writers
+E25 | The rivalry between Essex and Cecil was the most serious problem of Elizabeth's last years. | For: 1601, patronage; Against: war, Ireland, harvests; Judgement
+E25 | Elizabeth ruled less well after 1588 than before. | For: age, delays, one minister; Against: harder problems, Golden Speech; Judgement
+E25 | Ireland was a greater problem than Spain in the years 1588 to 1603. | For: cost of about two million pounds, Yellow Ford; Against: fleets, Netherlands, link between them; Judgement
+E25 | The Golden Speech shows that Elizabeth had not lost her political skill. | For: calmed anger, dignity; Against: gave way only in part, complaint had been ignored since 1597; Judgement
+E25 | The "Golden Age" was a myth. | For: poverty, plague, censorship; Against: drama, music, peace at home; Judgement
+E25 | The rebellion of Essex was of little importance. | For: a few hours, few followers; Against: noble revolt, London, cost to her authority; Judgement
+E25 | Social distress was the main threat to order in the 1590s. | For: harvests, Oxfordshire; Against: faction, war, no real rising; Judgement
+E25 | Elizabeth left her successor a strong kingdom. | For: Church, peace in Ireland, navy; Against: debts, taxes, unresolved war; Judgement
+E25 | War was the main cause of the difficulties of the years 1588 to 1603. | For: taxes, monopolies, Ireland; Against: harvests, age, faction; Judgement

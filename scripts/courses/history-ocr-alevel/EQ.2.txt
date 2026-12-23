@@ -1,0 +1,63 @@
+# EQ.2: Mid Tudor enquiry: religious changes, 1547 to 1558
+## green
+@history-aqa-alevel/1C.3.green 4,5,8,9,10,15,18,19
+@history-ocr-a-gcse/09.6.green 12,13,16,18
+Which Archbishop of Canterbury was burned in Oxford in March 1556? | Thomas Cranmer | Matthew Parker | William Warham | Reginald Pole
+Which two bishops were burned together in Oxford in October 1555? | Latimer and Ridley | Gardiner and Bonner | Fisher and More | Hooper and Parker
+What did the Act of Uniformity of 1552 enforce? | The second Book of Common Prayer | The return of the Latin Mass | The payment of money to Rome | The closing of all chantries
+What were the Forty-Two Articles of 1553? | A statement of Protestant beliefs | A list of demands by northern rebels | A set of taxes on the clergy | A treaty between England and Spain
+What does "heresy" mean? | Belief that goes against Church teaching | Stealing money or land from a church | Refusing to pay taxes to the monarch | Marrying a person of another country
+What is the "Mass"? | The main Catholic service of worship | A tax that was paid to the parish priest | A meeting of bishops held in London | A book of prayers written in English
+Who were the "Marian exiles"? | Protestants who went abroad under Mary | Catholics who had to leave under Edward | Spanish nobles who came with Philip | Monks who returned to Westminster
+Which synod did Cardinal Pole hold in 1555 to 1556 to improve the clergy? | The London Synod | The Council of Trent | The Diet of Worms | The Synod of Whitby
+## amber
+@history-aqa-alevel/1C.3.amber 9,14,15
+@history-ocr-a-gcse/09.6.amber 7,8,9,10,11,12,16,17,18
+Why did reform move faster under Northumberland than under Somerset? | Reformers led the Council, and Edward himself wanted change | The Pope had agreed to let the English Church alter its services | Parliament had been closed, so that there was nobody to object | The rebels of 1549 had asked for a more Protestant prayer book
+Who influenced the Prayer Book of 1552? | Reformers from Europe such as Martin Bucer | Catholic scholars who had been sent from Rome | Spanish priests who had come with Prince Philip | Scottish lords who had been taken at Pinkie
+Which law ended Protestant services in 1553? | Mary's first Act of Repeal | The Act of Six Articles | The Act of Supremacy of 1534 | The Treason Act of 1547
+What had to happen before England could rejoin Rome in 1554? | Owners of monastic land had to be told that they could keep it | All of the monasteries had to be rebuilt at the Crown's expense | Every Protestant bishop had to go to Rome to ask for pardon | Elizabeth had to agree to give up her place in the succession
+Why did Mary bring back the heresy laws? | To allow the burning of those who refused to give up their beliefs | To raise money by fining those who had bought Church land in the past | To punish the men who had marched to London with Sir Thomas Wyatt | To stop Spanish priests from preaching in the churches of London
+Who were most of the people burned under Mary? | Ordinary men and women, mostly from the south-east | Nobles and bishops, mostly from Wales and the north | Foreign merchants, mostly from Antwerp and Hamburg | Rich landowners, mostly from Devon and Cornwall
+What was Pole's plan for the long term? | Better-trained priests from new colleges | A Spanish inquisition in each English town | A Bible in English placed in every home | A Church without any bishops or tithes
+Why did relations between Mary and the Pope break down after 1555? | Paul IV was an enemy of Spain and took away Pole's powers | Paul IV wanted England to become a Protestant country again | Mary refused to allow the Latin Mass inside her own chapel | Mary had made peace with France against the wishes of Rome
+## red
+@history-aqa-alevel/1C.3.red 4,6,10
+@history-ocr-a-gcse/09.6.red 3,4,6
+How Protestant was England when Edward died? | Its laws were Protestant, but few parishes had truly changed belief | Every parish had become Protestant, so Mary faced a united country | No Protestant laws had been passed, so little had to be undone | Only the north was Protestant, so the south welcomed the Mass
+Which best explains the ease of Mary's early changes? | Many people were glad to have the old services back | Spanish troops had been placed in every large town | Protestants had all been killed during the year 1549 | Parliament had not been told what she was planning
+Did the burnings fail? | They ended some leaders but gave Protestants stories to rally round | They succeeded, as no Protestants were left in England by 1558 | They had no effect, as nobody outside London knew about them | They succeeded, as Foxe praised Mary's Church for its mercy
+Why is it hard to judge what ordinary people believed? | Most left no record, and obeying did not mean agreeing | Most wrote diaries, but these were burned by the state | Most answered a survey, but the results were kept secret | Most changed their faith each year and told nobody
+## w-green
+@history-aqa-alevel/1C.3.w-green 2,3
+O4 | reasons why religious change was unpopular. | Loss of old customs; Fear for the souls of the dead; Orders from London; Lost local wealth
+@history-aqa-alevel/1C.3.practice 6
+## w-amber
+P10 | Explain why the Church of England became more Protestant in the years 1547 to 1553. | Edward's beliefs; Cranmer; Reformers from Europe; Northumberland; Money from the Church
+P10 | Explain why Mary was able to restore the Mass so quickly. | Popular support; Shallow Protestantism; Parliament; Reformers fled; Royal authority
+P10 | Explain why Mary did not restore the monasteries. | Landowners; Cost; Pope's agreement; Lack of monks; Short reign
+P10 | Explain why the burnings of Protestants have shaped Mary's reputation. | Foxe; Numbers; Courage of victims; Protestant England after 1558
+## w-red
+S30 | religious change was welcomed by most people in the years 1547 to 1553. ~ From a letter by a reformer in London to a friend in Zurich, 1550. "The altars are down, and the people hear the Word gladly. In this city you would think that the Pope had never been." ~ From the account book of a churchwarden in Devon, 1549 to 1550. "Paid for taking down the images, 12 pence. Paid for the new book, 4 shillings. Sold the silver cross, for so we were ordered." ~ From the demands of the western rebels, 1549. "We will have the Mass in Latin, as it was before, and we will not receive the new service, for it is like a Christmas game." ~ From a report by a bishop on his visit to his clergy, 1551. "Of three hundred priests, more than half could not say the Ten Commandments. They use the new book as if it were the old Mass." | A: keen reformer, London only; B: neutral record, shows obedience not belief; C: rebels, strong views, one region; D: reforming bishop, shows weak change on the ground; Context: Prayer Books, visitations; Judgement on the set
+E25 | Mary I's religious policy was a failure. | For: burnings, death without heir, Protestants survived; Against: Mass popular, Pole's plans, conformity; Judgement
+## practice
+O4 | beliefs that divided Catholics and Protestants. | The Mass; Authority of the Pope; Purgatory; Faith or good works; Marriage of priests
+O4 | Protestant reformers of the reign of Edward VI. | Cranmer; Ridley; Latimer; Hooper; Bucer
+O4 | things that disappeared from parish churches under Edward VI. | Images; Stone altars; Wall paintings; Chantries; Latin services
+O4 | steps by which Mary restored Catholicism. | Repeal of Edward's laws, 1553; Return to Rome, 1554; Heresy laws; Pole's synod
+O6 | laws about religion passed between 1547 and 1558. | Chantries Act, 1547; Uniformity, 1549; Uniformity, 1552; First Repeal, 1553; Second Repeal, 1554 to 1555; Heresy laws
+O6 | reasons why Protestantism survived under Mary. | Exiles; Secret groups in London; Books from abroad; Short reign; Elizabeth as heir; Burnings
+P10 | Explain why the first Prayer Book of 1549 pleased few people. | Too new for Catholics; Too old for reformers; English in Cornwall; Unclear on the Mass
+P10 | Explain why the chantries were closed. | Purgatory; Money for war; Crown control; Weak defence
+P10 | Explain why Cardinal Pole achieved less than he had hoped. | Came late; Shortage of priests; Pope Paul IV; Money; Death in 1558
+P10 | Explain why England became Protestant by law again in 1559. | Elizabeth's own faith; Her birth; Exiles; Death of Catholic bishops; Support in the Commons
+E25 | The beliefs of the monarch were the most important influence on religious change between 1547 and 1558. | For: each change of ruler; Against: advisers, landowners, foreign reformers, local obedience; Judgement
+E25 | Religious change was the work of a small group of people. | For: Cranmer, Council, Pole; Against: Parliament, support in towns, parishes had to act; Judgement
+E25 | England was still a Catholic country in 1558. | For: Mass welcomed, old habits, north and west; Against: London, exiles, young people raised under Edward; Judgement
+E25 | Northumberland's religious policy was driven by greed. | For: church plate, bishops' lands; Against: 1552 Prayer Book, Edward, Hooper; Judgement
+E25 | The burnings turned England against Catholicism. | For: Foxe, crowds in London; Against: local limits, accepted practice, other causes such as Spain; Judgement
+E25 | Religious policy under Edward VI caused more unrest than religious policy under Mary I. | For: 1549; Against: Wyatt, burnings; Judgement
+E25 | Cranmer was the most important figure in the religious changes of these years. | For: Prayer Books, Articles; Against: Edward, Northumberland, Mary, Pole; Judgement
+S30 | Mary's persecution of Protestants was a mistake. ~ From John Foxe's Book of Martyrs, adapted. "The more they burned, the more came to the truth. The people wept, and cried out that God would strengthen the poor man in the fire." ~ From a letter by Mary to her Council, 1554. "Touching the punishment of heretics, I believe it should be done without haste, but justice should be shown to those who deceive the simple." ~ From a report by the ambassador of Venice, 1555. "Two days ago a preacher was burned in London. The crowd was so angry that I fear a rising, if this goes on." ~ From a book by a Catholic writer, 1556. "They call them martyrs, but they die for pride. Since these fires were lit, the churches are full, and men kneel who would not kneel before." | A: Protestant, written later to honour the dead; B: Mary's own aim, order and care for souls; C: outsider in London, anger; D: defends policy, claims success; Context: 280 deaths, south-east, exiles; Judgement on the set
+S30 | the changes of Edward's reign were forced on the people. ~ From a royal order to the bishops, 1550. "All altars shall be taken down, and a table set in their place, and those who refuse shall answer for it to the Council." ~ From a sermon by Hugh Latimer, 1549. "I see many who hear and few who follow. The Devil is the busiest preacher in England, for he is never idle." ~ From the will of a cloth worker in Suffolk, 1551. "I trust to be saved only by the blood of Christ. I leave my English Bible to my son, and nothing for masses." ~ From the memories of a Yorkshire priest, written in the reign of Mary. "Then the holy things were cast out, and we wept in silence, for none dared to speak." | A: official, shows force; B: reformer, admits slow progress; C: private and sincere, shows true belief in one area; D: conservative, written when it was safe; Context: regions differed, 1549; Judgement on the set
+S30 | Mary's restoration of the Catholic Church was popular. ~ From the diary of a London undertaker, 1553. "At St Paul's the bells rang, and there was Mass again, and many came for love and not by order." ~ From a letter by a Protestant in hiding, 1554. "Someone has hung a dead cat, dressed as a priest, in Cheapside. The people laugh at the shavelings." ~ From the accounts of a parish in Somerset, 1554. "Given freely by the men of the parish for a new altar, a cross and candles, 3 pounds." ~ From a speech by Cardinal Pole to Parliament, November 1554. "I come not to condemn but to call back. You were lost, and you return with willing hearts." | A: eyewitness, Catholic sympathy; B: hostile, London, shows mockery; C: local money freely given, strong evidence; D: public speech at a ceremony, hopeful; Context: few risings over the Mass, landowners; Judgement on the set
