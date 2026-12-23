@@ -226,7 +226,6 @@
     .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     .shot { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 6px 24px rgba(37,99,235,0.08); }
     .shot-wide { grid-column: 1 / -1; }
-    .shot a { display: block; }
     .shot img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--border); }
     .shot:not(.shot-wide) img { aspect-ratio: 960 / 700; object-fit: cover; object-position: top left; }
     .shot-wide img { aspect-ratio: 1000 / 690; object-fit: cover; object-position: top; }
@@ -845,15 +844,15 @@
     <p class="section-p">Real screens from RAG Learning, shown with an example student's progress. All three are in the free plan.</p>
     <div class="shots">
       <figure class="shot shot-wide">
-        <a href="img/app-breakdown.webp" target="_blank" rel="noopener"><img src="img/app-breakdown.webp" width="1000" height="690" loading="lazy" alt="Breakdown page for a GCSE student: 17 green, 10 amber and 5 red topics, with a coloured progress bar for each subject"></a>
+        <img src="img/app-breakdown.webp" width="1000" height="690" loading="lazy" alt="Breakdown page for a GCSE student: 17 green, 10 amber and 5 red topics, with a coloured progress bar for each subject">
         <figcaption><strong>Every topic, colour-coded.</strong> See what is green, amber or red in each subject.</figcaption>
       </figure>
       <figure class="shot">
-        <a href="img/app-practice.webp" target="_blank" rel="noopener"><img src="img/app-practice.webp" width="960" height="760" loading="lazy" alt="GCSE Physics practice question on electricity, worth 2 marks, with a timer and a box to write the answer"></a>
+        <img src="img/app-practice.webp" width="960" height="760" loading="lazy" alt="GCSE Physics practice question on electricity, worth 2 marks, with a timer and a box to write the answer">
         <figcaption><strong>Exam-style practice.</strong> GCSE Physics: answer, then check the mark scheme.</figcaption>
       </figure>
       <figure class="shot">
-        <a href="img/app-notes.webp" target="_blank" rel="noopener"><img src="img/app-notes.webp" width="900" height="620" loading="lazy" alt="A Level Biology notes on cell structure, with a definition box and a table of organelles"></a>
+        <img src="img/app-notes.webp" width="900" height="620" loading="lazy" alt="A Level Biology notes on cell structure, with a definition box and a table of organelles">
         <figcaption><strong>Notes for your board.</strong> A Level Biology, written to the AQA specification.</figcaption>
       </figure>
     </div>
