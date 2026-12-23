@@ -52,17 +52,19 @@ function row(c) {
   return [code.replace(/\D/g, ''), ask(code, text), points, code];
 }
 const expand = c => (c[0] === 'SET' ? c[2].split(' || ').map((p, i) => [['M4', 'R4', 'H16'][i], c[1], p]) : [c]);
-function practice(c) {
+/* On Paper 1 the 16-mark question also has marks for spelling and grammar. */
+const level = (code, id) => (code === 'J16' && id.startsWith('1') ? 'J20' : code);
+function practice(c, id) {
   const r = row(c);
   if (!r) return c;
   const [marks, q, points, code] = r;
-  return [marks, commands[code], q, short[code] ? `${points}; ${short[code]}` : `${points} @@ ${code}`];
+  return [marks, commands[code], q, short[code] ? `${points}; ${short[code]}` : `${points} @@ ${level(code, id)}`];
 }
-function written(c) {
+function written(c, id) {
   const r = row(c);
   if (!r) return c;
   const [marks, q, points, code] = r;
-  return [marks, q, points, short[code] || code];
+  return [marks, q, points, short[code] || level(code, id)];
 }
 /* This course names the 1917 revolutions by the old Russian calendar, and
    follows the specification in saying Indigenous peoples. */
@@ -106,3 +108,4 @@ module.exports = {
     H16: levels(['13 to 16', '9 to 12', '5 to 8', '1 to 4'], ['weighs both interpretations precisely against detailed knowledge and reaches a clear overall judgement.', 'uses both interpretations and good knowledge to support an evaluation.', 'some support or challenge, using one or both interpretations.', 'a simple comment that agrees or disagrees.'], spag),
   },
 };
+module.exports.levels.J20 = `${module.exports.levels.J16}\n${spag}`;
