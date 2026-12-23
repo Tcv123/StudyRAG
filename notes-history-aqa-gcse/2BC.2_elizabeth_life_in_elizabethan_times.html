@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2BC.2 — Elizabeth: Life in Elizabethan Times</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2BC.2 Elizabeth: Life in Elizabethan Times</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section B, option C, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part asks whether Elizabeth's reign was really a "Golden Age". It looks at the rich, the theatre, the poor and the sailors who explored the world.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1562</td><td>John Hawkins begins to trade in enslaved Africans</td></tr>
+    <tr><td>1572</td><td>Vagabonds Act</td></tr>
+    <tr><td>1576</td><td>The Theatre opens in London</td></tr>
+    <tr><td>1577–1580</td><td>Drake sails around the world</td></tr>
+    <tr><td>1585</td><td>First colony at Roanoke</td></tr>
+    <tr><td>1594–1598</td><td>Bad harvests</td></tr>
+    <tr><td>1599</td><td>The Globe opens</td></tr>
+    <tr><td>1601</td><td>Elizabethan Poor Law</td></tr>
+</table>
+
+<h2>1. A "Golden Age"?</h2>
+
+<div class="definition">
+    A <strong>Golden Age</strong> is a time when a country is thought to be at its best: peaceful, rich and creative.
+</div>
+
+<table>
+    <tr><th>Evidence for</th><th>Evidence against</th></tr>
+    <tr><td>Plays by Shakespeare and Marlowe</td><td>Many people became poorer</td></tr>
+    <tr><td>Great houses, such as Hardwick Hall and Burghley House</td><td>Beggars were whipped</td></tr>
+    <tr><td>Drake's voyage and the defeat of the Armada</td><td>War with Spain and in Ireland was very costly</td></tr>
+    <tr><td>Few serious rebellions</td><td>Bad harvests and riots in the 1590s</td></tr>
+</table>
+
+<p>Remember that the idea came partly from Elizabeth's own <strong>propaganda</strong>. Later writers, who did not like the Stuart kings, looked back and made it sound even better.</p>
+
+<h3>Living standards and the rise of the gentry</h3>
+
+<p>The <strong>gentry</strong> were landowners below the nobles. They did very well in this period.</p>
+
+<ul>
+    <li>They had bought land from the monasteries that Henry VIII closed.</li>
+    <li>Population growth pushed up food prices and rents, so land brought in more money.</li>
+    <li>They became JPs and MPs and sent their sons to university.</li>
+</ul>
+
+<p>The merchant class also grew richer from trade. Labourers did not, because wages rose more slowly than prices.</p>
+
+<h3>Houses</h3>
+
+<p>In the <strong>Great Rebuilding</strong> many families rebuilt or improved their homes.</p>
+
+<ul>
+    <li>England was more peaceful, so houses no longer needed moats and thick walls.</li>
+    <li>They had large glass windows, tall chimneys and a balanced, symmetrical shape. This style came from the Renaissance.</li>
+    <li><strong>Long galleries</strong> were used for walking, talking and showing pictures.</li>
+    <li><strong>Hardwick Hall</strong>, built in the 1590s for Bess of Hardwick, was so full of windows that people said it was "more glass than wall".</li>
+</ul>
+
+<h3>Fashion</h3>
+
+<p>Clothes showed your rank. Rich men wore <strong>doublets</strong>, <strong>hose</strong> and <strong>ruffs</strong>. Rich women wore wide skirts held out by a <strong>farthingale</strong>. Laws tried to stop people from wearing cloth that was above their class, but these were hard to enforce.</p>
+
+<h2>2. The theatre</h2>
+
+<h3>How it grew</h3>
+
+<ul>
+    <li>Early actors travelled and played in inn yards.</li>
+    <li>From 1572 actors needed the support of a noble, or they could be treated as vagabonds.</li>
+    <li><strong>James Burbage</strong> built <strong>The Theatre</strong> in 1576. The Curtain, the Rose, the Swan and the <strong>Globe</strong> (1599) came next.</li>
+    <li>Theatres were built outside the city walls, because London's leaders did not want them.</li>
+</ul>
+
+<h3>What it was like</h3>
+
+<ul>
+    <li>The building was round and open to the sky, so plays were in the afternoon.</li>
+    <li><strong>Groundlings</strong> stood in the pit for a penny. Richer people sat in covered galleries.</li>
+    <li>Boys played the parts of women.</li>
+    <li>Plays had bright costumes, music, fights and trapdoors.</li>
+</ul>
+
+<h3>For and against</h3>
+
+<table>
+    <tr><th>Supporters</th><th>Opponents</th></tr>
+    <tr><td>The queen enjoyed plays at court</td><td><strong>Puritans</strong> thought that plays were sinful</td></tr>
+    <tr><td>Nobles gained status from their own companies</td><td>City leaders blamed theatres for crime and plague</td></tr>
+    <tr><td>Ordinary people loved cheap fun</td><td>Employers said that workers missed work</td></tr>
+</table>
+
+<p><strong>Why was it important to the government?</strong> Plays such as Shakespeare's histories showed that rebellion led to disaster, and praised the Tudors.</p>
+
+<div class="exam-tip">Link the theatre to other topics. It shows culture, social class, royal image and religious conflict all at once.</div>
+
+<h2>3. The problem of poverty</h2>
+
+<h3>Why did poverty grow?</h3>
+
+<ol>
+    <li><strong>Population.</strong> It rose from about 3 million to 4 million. There were too few jobs and homes.</li>
+    <li><strong>Rising prices.</strong> Food cost far more, but wages did not keep up.</li>
+    <li><strong>Enclosure.</strong> Landowners fenced off fields for sheep. Fewer workers were needed, and people lost common land.</li>
+    <li><strong>Bad harvests</strong>, above all from 1594 to 1598.</li>
+    <li><strong>The closing of the monasteries</strong> in the 1530s. They had helped the poor.</li>
+    <li><strong>The cloth trade</strong> had bad years, for example when war closed Antwerp.</li>
+    <li><strong>Soldiers and sailors</strong> came back from war with no work.</li>
+</ol>
+
+<h3>Attitudes to the poor</h3>
+
+<table>
+    <tr><th>Group</th><th>Who they were</th><th>How people saw them</th></tr>
+    <tr><td>Helpless or deserving poor</td><td>Old, sick, orphans</td><td>They should be helped</td></tr>
+    <tr><td>Able-bodied poor</td><td>Wanted work but could not find it</td><td>They should be given work</td></tr>
+    <tr><td>Idle poor or vagabonds</td><td>Said to be able to work but unwilling</td><td>They should be punished</td></tr>
+</table>
+
+<p>People feared <strong>vagabonds</strong>. A writer called Thomas Harman described tricks that some were said to use. A "Counterfeit Crank" pretended to have fits by sucking soap.</p>
+
+<h3>Government action</h3>
+
+<table>
+    <tr><th>Date</th><th>What was done</th></tr>
+    <tr><td>1572</td><td><strong>Vagabonds Act</strong>: whipping and a hole burned through the ear. Local people had to pay to support the helpless poor</td></tr>
+    <tr><td>1576</td><td>Towns had to provide work. Those who refused went to a House of Correction</td></tr>
+    <tr><td>1598 and <strong>1601</strong></td><td><strong>Elizabethan Poor Law</strong>: every parish had overseers, who collected a poor rate. The helpless were cared for, the able-bodied were given work and the idle were punished</td></tr>
+</table>
+
+<p>Some towns had already acted. <strong>Norwich</strong> counted its poor in 1570 and found work for them. York, Ipswich and London had their own schemes.</p>
+
+<p><strong>Why did the government act?</strong> It wanted to help, but it was also afraid. Food riots and a planned rising in Oxfordshire in 1596 made leaders fear rebellion.</p>
+
+<p><strong>How well did it work?</strong> Many people were saved from starving, and the system lasted until 1834. But help depended on the parish, and there were still many vagabonds.</p>
+
+<h2>4. English sailors</h2>
+
+<h3>Why did exploration grow?</h3>
+
+<ul>
+    <li><strong>Money.</strong> Spain was rich from gold and silver in the Americas. English merchants wanted a share.</li>
+    <li><strong>Trade.</strong> The old cloth trade with Antwerp had been damaged by war.</li>
+    <li><strong>Rivalry.</strong> Protestant England wanted to weaken Catholic Spain.</li>
+    <li><strong>Technology.</strong> Faster ships called galleons, better maps and the <strong>astrolabe</strong> made long journeys possible.</li>
+</ul>
+
+<h3>Hawkins, Drake and Raleigh</h3>
+
+<p><strong>John Hawkins</strong> made three voyages in the 1560s. He took Africans by force and sold them in the Spanish Caribbean. The queen lent him a ship. In 1568 the Spanish attacked his fleet at <strong>San Juan de Ulúa</strong>. He later rebuilt the navy with faster ships.</p>
+
+<div class="definition">
+    Hawkins's wealth came from the <strong>trade in enslaved people</strong>. This caused terrible suffering, and is an important reason to question the idea of a Golden Age.
+</div>
+
+<p><strong>Francis Drake</strong> was with Hawkins in 1568 and hated Spain ever after.</p>
+
+<ul>
+    <li>He left in December <strong>1577</strong> with five ships and secret support from the queen.</li>
+    <li>He raided Spanish ports in South America and seized a treasure ship.</li>
+    <li>He sailed on across the Pacific and got home in September <strong>1580</strong> with only the <em>Golden Hind</em>.</li>
+    <li>He was the first Englishman to sail around the world. The queen's share of the treasure was greater than her income for a year.</li>
+    <li>In 1581 she knighted him on his ship. Philip II was furious.</li>
+</ul>
+
+<p><strong>Walter Raleigh</strong> wanted an English colony in America. He named the land <strong>Virginia</strong> after the Virgin Queen.</p>
+
+<ul>
+    <li><strong>1585:</strong> about 100 men settled on <strong>Roanoke</strong> Island. They ran short of food and fell out with the local people. They went home in 1586.</li>
+    <li><strong>1587:</strong> a second group included women and children. War with Spain delayed supplies. When a ship came in 1590, they had disappeared.</li>
+</ul>
+
+<h3>Why did the voyages matter?</h3>
+
+<table>
+    <tr><th>Short term</th><th>Long term</th></tr>
+    <tr><td>Treasure for the queen and investors</td><td>The beginning of an empire</td></tr>
+    <tr><td>National pride</td><td>Trading companies, such as the <strong>East India Company</strong> (1600)</td></tr>
+    <tr><td>Worse relations with Spain, which led to war</td><td>English involvement in slavery</td></tr>
+    <tr><td>Skilled sailors for 1588</td><td>Lessons that helped Jamestown to survive after 1607</td></tr>
+</table>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write an account of how the treatment of the poor changed in Elizabeth's reign. (8 marks)</em></p>
+
+<div class="answer">
+    <p>At the start of the reign the poor depended on charity, and beggars were often simply punished. As numbers grew, the government became worried, so in 1572 it ordered vagabonds to be whipped and burned through the ear. However, the same law made local people pay towards the helpless poor, which shows that attitudes were beginning to change.</p>
+    <p>Punishment did not reduce poverty, and this led towns to try other ideas. Norwich counted its poor, gave work to those who were fit and care to those who were not. The success of this showed the government what could be done.</p>
+    <p>The turning point was the run of bad harvests from 1594. Hunger led to riots, and leaders feared a rebellion. As a result Parliament passed the Poor Laws of 1598 and 1601, which made every parish raise a tax and care for its own poor.</p>
+</div>
+
+<div class="exam-tip">Notice the link words. Each paragraph explains how one stage led to the next.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you argue for and against a Golden Age, with two facts for each side?</li>
+    <li>Can you explain why the gentry grew richer while labourers grew poorer?</li>
+    <li>Can you say who supported and opposed the theatre, and why?</li>
+    <li>Can you name five causes of poverty and three laws about it?</li>
+    <li>Can you explain the importance of Hawkins, Drake and Raleigh?</li>
+</ul>
+
+</div>
+</body>
+</html>

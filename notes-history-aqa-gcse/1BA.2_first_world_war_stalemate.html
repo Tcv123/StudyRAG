@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1BA.2 — First World War: Stalemate</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1BA.2 First World War: Stalemate</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section B, option A, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>Everyone expected a short war. Instead armies dug in, and millions died for a few miles of mud. This part explains why there was a <strong>stalemate</strong> and how each side tried to break it, on land and at sea.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>September 1914</td><td>Battle of the Marne</td></tr>
+    <tr><td>April 1915 – January 1916</td><td>Gallipoli</td></tr>
+    <tr><td>February–December 1916</td><td>Verdun</td></tr>
+    <tr><td>31 May 1916</td><td>Jutland</td></tr>
+    <tr><td>July–November 1916</td><td>The Somme</td></tr>
+    <tr><td>July–November 1917</td><td>Passchendaele</td></tr>
+</table>
+
+<h2>1. Why the Schlieffen Plan failed</h2>
+
+<ul>
+    <li><strong>Belgium</strong> fought back and slowed the advance.</li>
+    <li>The <strong>British Expeditionary Force (BEF)</strong> held the Germans up at Mons.</li>
+    <li><strong>Russia</strong> was ready sooner than expected, so 100,000 German troops were sent east.</li>
+    <li>German soldiers were tired and short of supplies.</li>
+    <li>They turned to the east of Paris and not around it.</li>
+</ul>
+
+<p>In September the French and British stopped them at the <strong>River Marne</strong>. The Germans fell back and dug trenches. Both sides then tried to get round the other in the "<strong>Race to the Sea</strong>". By November a line of trenches ran for 400 miles.</p>
+
+<div class="exam-tip">The Marne mattered because Germany now had to fight a long war on <strong>two fronts</strong>, which was exactly what it had wanted to avoid.</div>
+
+<h2>2. The Western Front</h2>
+
+<h3>Trench warfare</h3>
+
+<table>
+    <tr><th>Part of the system</th><th>Purpose</th></tr>
+    <tr><td>Front line</td><td>Fighting. Built in zigzags to limit damage from blasts</td></tr>
+    <tr><td>Support and reserve trenches</td><td>Rest and extra men</td></tr>
+    <tr><td>Communication trenches</td><td>Moving men and supplies</td></tr>
+    <tr><td>Barbed wire</td><td>Slowing the enemy</td></tr>
+    <tr><td>Dugouts</td><td>Shelter. German ones could be ten metres deep</td></tr>
+</table>
+
+<p>Life was cold, wet and dangerous. Soldiers suffered from <strong>trench foot</strong>, lice, rats and shell shock. They usually spent a few days at the front and then moved back to rest.</p>
+
+<h3>Why was it a stalemate?</h3>
+
+<p>Defenders had the advantage. Attackers had to cross <strong>no man's land</strong> through wire and mud, facing machine guns. If they took a trench, the defenders could bring up more men by train before the attackers could move on.</p>
+
+<h3>New weapons</h3>
+
+<table>
+    <tr><th>Weapon</th><th>Use</th><th>Limits</th></tr>
+    <tr><td><strong>Artillery</strong></td><td>Caused most deaths</td><td>Broke up the ground. Did not always cut the wire</td></tr>
+    <tr><td><strong>Machine guns</strong></td><td>Hundreds of bullets a minute</td><td>Best for defence</td></tr>
+    <tr><td><strong>Gas</strong></td><td>From 1915. Caused fear, blindness and death</td><td>The wind could change. Masks were made</td></tr>
+    <tr><td><strong>Tanks</strong></td><td>From September 1916</td><td>Slow and broke down</td></tr>
+    <tr><td><strong>Aircraft</strong></td><td>Watching the enemy, later fighting and bombing</td><td>Small and fragile at first</td></tr>
+</table>
+
+<h2>3. Key battles</h2>
+
+<div class="definition">
+    <strong>Attrition</strong> means wearing the enemy down until it has no more men or supplies.
+</div>
+
+<h3>Verdun, 1916</h3>
+
+<p>Germany wanted to "bleed France white". It attacked forts that the French would not give up. After ten months each side had lost more than 300,000 men. France held Verdun but was very weak.</p>
+
+<h3>The Somme, 1916</h3>
+
+<p><strong>Aims:</strong> break through, and take pressure off Verdun.</p>
+
+<p>After a week of shelling, British soldiers went over the top on <strong>1 July</strong>. Many shells had failed to explode, and the Germans had been safe in deep dugouts. About <strong>57,000</strong> British soldiers were killed or wounded that day, of whom 19,000 died.</p>
+
+<p>General <strong>Haig</strong> went on until November. About six miles were gained. All sides together lost over a million men.</p>
+
+<h3>Passchendaele, 1917</h3>
+
+<p>This was the Third Battle of Ypres. Haig wanted to break out towards the U-boat bases on the coast. Shells destroyed the drains, and it rained heavily. Men drowned in mud. About five miles were gained for around 275,000 British losses.</p>
+
+<h3>Was Haig a "butcher"?</h3>
+
+<table>
+    <tr><th>Yes</th><th>No</th></tr>
+    <tr><td>He repeated attacks that were failing</td><td>He had to help the French</td></tr>
+    <tr><td>He was too hopeful</td><td>Attrition did weaken Germany</td></tr>
+    <tr><td>Huge losses for little land</td><td>He learned, and his army won in 1918</td></tr>
+</table>
+
+<h2>4. The wider war</h2>
+
+<h3>Gallipoli, 1915</h3>
+
+<p><strong>Winston Churchill</strong> and others wanted to defeat <strong>Turkey</strong> and open a sea route to Russia.</p>
+
+<div class="answer">
+    <p>March: The navy tries to sail through the straits. Mines sink several ships.</p>
+    <p>25 April: Troops land on narrow beaches below cliffs. The Turks are ready.</p>
+    <p>Summer: Heat, flies and disease. Attacks fail.</p>
+    <p>December to January: Troops are taken off with almost no losses.</p>
+</div>
+
+<p>About 44,000 Allied soldiers died, many of them from Australia and New Zealand (<strong>ANZACs</strong>). None of the aims was met.</p>
+
+<h3>The war at sea</h3>
+
+<p>Both sides tried to starve the other.</p>
+
+<ul>
+    <li><strong>The British blockade</strong> stopped ships going to Germany. By 1917 Germans were very hungry.</li>
+    <li><strong>Jutland</strong> (31 May 1916) was the only great sea battle. Britain lost 14 ships and Germany 11. But the German fleet hardly left port again, so Britain kept control of the sea.</li>
+    <li><strong>U-boats</strong> sank merchant ships. In May 1915 the <strong>Lusitania</strong> was sunk and about 1,200 people died, including 128 Americans.</li>
+    <li>In February 1917 Germany began <strong>unrestricted submarine warfare</strong>. In April one ship in four that left Britain was lost.</li>
+    <li><strong>Convoys</strong> solved the problem. Merchant ships sailed in groups with warships. Depth charges, mines and Q-ships also helped.</li>
+</ul>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write an account of how the war at sea affected Britain in 1917. (8 marks)</em></p>
+
+<div class="answer">
+    <p>In February 1917 Germany decided to sink any ship near Britain without warning. It hoped to starve Britain before the USA could help. As a result losses rose so fast that by April there was wheat for only about six weeks.</p>
+    <p>Because of this danger the government forced the navy to try convoys. Ships sailed together with warships to protect them, so U-boats found it harder to attack.</p>
+    <p>Losses fell from the summer, so food and weapons kept arriving. The German plan had also brought the USA into the war in April, and convoys then carried American soldiers to France. So the U-boat campaign nearly beat Britain, but in the end it helped the Allies.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four reasons why the Schlieffen Plan failed?</li>
+    <li>Can you explain why defence was stronger than attack?</li>
+    <li>Can you compare the aims and results of Verdun, the Somme and Passchendaele?</li>
+    <li>Can you explain why Gallipoli failed?</li>
+    <li>Can you explain who won at Jutland?</li>
+</ul>
+
+</div>
+</body>
+</html>

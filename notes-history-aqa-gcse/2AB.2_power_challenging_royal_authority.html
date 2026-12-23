@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AB.2 — Power: Challenging Royal Authority</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AB.2 Power: Challenging Royal Authority</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option B, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>Between 1500 and 1800 people challenged royal power in three different ways. Northern pilgrims asked a king to change his mind. Parliament fought and executed a king. American colonists threw off a king's rule altogether.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1536–1537</td><td>Pilgrimage of Grace</td></tr>
+    <tr><td>1629–1640</td><td>Charles I rules without Parliament</td></tr>
+    <tr><td>1642–1649</td><td>Civil Wars</td></tr>
+    <tr><td>30 January 1649</td><td>Charles I is executed</td></tr>
+    <tr><td>1649–1660</td><td>England is a republic</td></tr>
+    <tr><td>1776</td><td>American Declaration of Independence</td></tr>
+    <tr><td>1783</td><td>Britain recognises the United States</td></tr>
+</table>
+
+<h2>1. Popular uprisings against the Crown: the Pilgrimage of Grace</h2>
+
+<h3>Causes</h3>
+
+<p>Henry VIII broke away from the Pope in 1534 and made himself Head of the Church of England. In 1536 his minister, <strong>Thomas Cromwell</strong>, began to close the smaller <strong>monasteries</strong>.</p>
+
+<table>
+    <tr><th>Type of cause</th><th>Detail</th></tr>
+    <tr><td><strong>Religious</strong></td><td>People loved the old faith. Monasteries gave prayers, food and shelter</td></tr>
+    <tr><td><strong>Economic</strong></td><td>Harvests had been bad, rents were rising and there was a new tax</td></tr>
+    <tr><td><strong>Political</strong></td><td>Nobles in the north disliked Cromwell, who was not of noble birth</td></tr>
+    <tr><td><strong>Rumour</strong></td><td>People heard that parish churches and even cattle would be taxed</td></tr>
+</table>
+
+<h3>Events</h3>
+
+<div class="answer">
+    <p>October 1536: A rising begins in Lincolnshire and soon ends.</p>
+    <p>A lawyer, <strong>Robert Aske</strong>, leads a much larger rising in Yorkshire. Up to 40,000 people join. They carry banners of the wounds of Christ and take York and Pontefract Castle.</p>
+    <p>The king's army under the Duke of Norfolk is much smaller. Norfolk makes promises: a pardon, a Parliament in the north and help for the monasteries.</p>
+    <p>December: Aske believes him and sends everyone home.</p>
+    <p>Early 1537: A small new rising breaks out. Henry uses it as an excuse to break his word.</p>
+</div>
+
+<h3>Results</h3>
+
+<ul>
+    <li>About 200 people were executed. Aske was hanged in York.</li>
+    <li>The larger monasteries were closed as well. All had gone by 1540.</li>
+    <li>A stronger <strong>Council of the North</strong> was set up to control the area.</li>
+    <li>Henry's power was greater than before.</li>
+</ul>
+
+<div class="exam-tip">The pilgrims said that they were <strong>loyal</strong> to the king and only against his "evil advisers". The rebels of 1381 said the same. This is a good similarity for the comparison question.</div>
+
+<h2>2. Divine Right and parliamentary authority</h2>
+
+<div class="definition">
+    <strong>Divine Right</strong> was the belief that God chose the king, so nobody could judge him.
+</div>
+
+<h3>Causes of the English Revolution</h3>
+
+<table>
+    <tr><th>Factor</th><th>What happened</th></tr>
+    <tr><td><strong>Government</strong></td><td>Charles I ruled without Parliament from 1629 to 1640</td></tr>
+    <tr><td><strong>Economy</strong></td><td>He raised <strong>Ship Money</strong>, a tax for the navy, in peacetime and from inland areas</td></tr>
+    <tr><td><strong>Religion</strong></td><td>Archbishop <strong>Laud</strong> put altars and decorations back in churches. <strong>Puritans</strong> feared a return to Catholicism. Charles's wife was Catholic</td></tr>
+    <tr><td><strong>War</strong></td><td>In 1637 he forced a new prayer book on Scotland. The Scots invaded, so he had to call Parliament in 1640 to ask for money</td></tr>
+    <tr><td><strong>Individuals</strong></td><td>John Pym led Parliament's demands. Charles would not compromise</td></tr>
+</table>
+
+<p>In January 1642 Charles went to Parliament with soldiers to arrest five MPs. They had already left. In August he raised his flag at Nottingham, and war began.</p>
+
+<h3>The New Model Army</h3>
+
+<p>At first neither side could win. In 1645 Parliament set up the <strong>New Model Army</strong>.</p>
+
+<ul>
+    <li>It had regular pay, uniforms and training.</li>
+    <li>Officers were promoted for ability.</li>
+    <li>Many soldiers were strongly religious.</li>
+    <li><strong>Thomas Fairfax</strong> led it, and <strong>Oliver Cromwell</strong> led its cavalry.</li>
+</ul>
+
+<p>It won the <strong>Battle of Naseby</strong> in 1645, and Charles gave himself up in 1646.</p>
+
+<h3>Radical ideas</h3>
+
+<p>War made ordinary people think about power.</p>
+
+<table>
+    <tr><th>Group</th><th>What they wanted</th></tr>
+    <tr><td><strong>Levellers</strong></td><td>Votes for most men, elections every two years and religious freedom</td></tr>
+    <tr><td><strong>Diggers</strong></td><td>Land to be shared by everyone</td></tr>
+</table>
+
+<p>Cromwell had Leveller leaders shot in 1649. Their demands were too much for landowners in Parliament.</p>
+
+<h3>Trial and execution</h3>
+
+<p>Charles made a secret deal with the Scots and started a second war in 1648. The army lost patience. It removed MPs who wanted to make peace with him. Those who were left, the <strong>Rump Parliament</strong>, put him on trial for making war on his own people.</p>
+
+<p>He refused to accept that the court had any right to judge him. He was found guilty and beheaded on 30 January 1649.</p>
+
+<h3>Cromwell and the Commonwealth</h3>
+
+<p>England became a republic. From 1653 Cromwell ruled as <strong>Lord Protector</strong>.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Brought order after war</td><td>Closed Parliaments, just as Charles had</td></tr>
+    <tr><td>Gave freedom to most Protestants and let Jews return</td><td>Killed thousands at Drogheda and Wexford in Ireland</td></tr>
+    <tr><td>Refused to become king</td><td>Used army major-generals to control local areas</td></tr>
+</table>
+
+<p>He died in 1658, and his son could not keep control. In 1660 Charles II was invited to be king.</p>
+
+<p><strong>Significance.</strong> The monarchy came back, but no later king could rule for long without Parliament.</p>
+
+<h2>3. Royal authority and the right to representation: the American Revolution</h2>
+
+<p>By 1760 there were thirteen British colonies on the east coast of America. Britain had borrowed heavily to defend them against France, and it wanted them to pay part of the cost.</p>
+
+<h3>Causes</h3>
+
+<ul>
+    <li><strong>1765 Stamp Act:</strong> a tax on printed paper. Colonists cried "<strong>no taxation without representation</strong>", because they had no MPs.</li>
+    <li><strong>1770 Boston Massacre:</strong> British soldiers fired on a crowd and killed five people.</li>
+    <li><strong>1773 Boston Tea Party:</strong> colonists dressed as Native Americans threw 342 chests of tea into the harbour.</li>
+    <li><strong>1774:</strong> Britain closed the port of Boston. Other colonies joined the protest.</li>
+    <li><strong>Ideas:</strong> Thomas Paine's <em>Common Sense</em> (1776) said that it was foolish for an island to rule a continent.</li>
+</ul>
+
+<h3>Events</h3>
+
+<p>Fighting began at Lexington in 1775. On 4 July 1776 the colonies issued the <strong>Declaration of Independence</strong>, which said that "all men are created equal". France joined them in 1778. In 1781 a British army surrendered at <strong>Yorktown</strong>. Britain accepted defeat in 1783.</p>
+
+<h3>Significance</h3>
+
+<ul>
+    <li>A new country was set up without a king.</li>
+    <li>Its leaders used ideas from Magna Carta and the English Revolution.</li>
+    <li>It inspired the French Revolution of 1789.</li>
+    <li>In Britain it encouraged people to demand reform of Parliament.</li>
+    <li>Britain lost land, but trade soon recovered.</li>
+</ul>
+
+<div class="exam-tip">"All men" did not include enslaved people, Native Americans or women. This is a useful limit to mention.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain two ways in which the Pilgrimage of Grace and the English Civil War were different. (8 marks)</em></p>
+
+<div class="answer">
+    <p>One difference was the aim. The pilgrims of 1536 wanted Henry VIII to change his policies, reopen monasteries and sack Cromwell. They still called themselves his loyal subjects. In the 1640s Parliament raised its own army to limit the king's power, and in the end it removed him.</p>
+    <p>A second difference was the result. Henry tricked the pilgrims and executed Aske, so royal power grew stronger. In 1649 it was the king who was executed, and England became a republic for eleven years. This shows how much weaker the Crown had become, partly because Parliament could raise taxes and a trained army.</p>
+</div>
+
+<div class="exam-tip">Write <strong>two separate paragraphs</strong>, each about one difference, with details from <strong>both</strong> events.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give a religious, an economic and a political cause of the Pilgrimage of Grace?</li>
+    <li>Can you explain four causes of the Civil War?</li>
+    <li>Can you say why the New Model Army mattered in war and in politics?</li>
+    <li>Can you judge whether Cromwell was better than a king?</li>
+    <li>Can you explain "no taxation without representation"?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2BC.4 — Elizabeth: Spanish Armada (2027 site)</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2BC.4 Elizabeth: Spanish Armada (2027 site)</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section B, option C, historic environment for the 2027 exam</p>
+
+<h2>What this topic covers</h2>
+
+<p>AQA names a new historic site for each exam year. For exams in <strong>summer 2027</strong> it is <strong>the Spanish Armada</strong>. The site question is worth 16 marks.</p>
+
+<div class="exam-tip">Check your exam year. In 2028 the site is Kenilworth Castle, so these notes are for 2027 only.</div>
+
+<p>You need to know:</p>
+
+<ul>
+    <li><strong>where</strong> it happened, and why the location mattered</li>
+    <li><strong>who</strong> was involved</li>
+    <li><strong>what</strong> happened, and in what order</li>
+    <li><strong>why</strong> it happened then</li>
+    <li><strong>how</strong> it shows something about the wider history of Elizabeth's reign.</li>
+</ul>
+
+<table>
+    <tr><th>Date (new calendar)</th><th>Event</th></tr>
+    <tr><td>April 1587</td><td>Drake attacks Cadiz</td></tr>
+    <tr><td>May 1588</td><td>The Armada leaves Lisbon</td></tr>
+    <tr><td>29 July</td><td>It is seen off Cornwall</td></tr>
+    <tr><td>31 July–4 August</td><td>Fighting in the Channel</td></tr>
+    <tr><td>6 August</td><td>It anchors off Calais</td></tr>
+    <tr><td>7–8 August, at night</td><td>Fireships</td></tr>
+    <tr><td>8 August</td><td>Battle of Gravelines</td></tr>
+    <tr><td>19 August</td><td>Elizabeth speaks at Tilbury</td></tr>
+    <tr><td>September–October</td><td>Shipwrecks off Scotland and Ireland</td></tr>
+</table>
+
+<p>Some books give dates ten days earlier, because England still used an older calendar.</p>
+
+<h2>1. The location</h2>
+
+<p>The "site" is not one building. It is a stretch of sea and coast from Cornwall to the North Sea.</p>
+
+<table>
+    <tr><th>Place</th><th>Why it mattered</th></tr>
+    <tr><td><strong>The English Channel</strong></td><td>It was England's main defence. Spain's army was much stronger, so it had to be stopped at sea</td></tr>
+    <tr><td><strong>Plymouth</strong></td><td>The base of the main English fleet. From there it could get <strong>upwind</strong> of the Armada</td></tr>
+    <tr><td><strong>The south coast</strong></td><td>Beacons on hills passed on the warning. English ships could get food and powder from nearby ports</td></tr>
+    <tr><td><strong>Calais</strong></td><td>The Armada had to wait in the open sea here, with no harbour to protect it</td></tr>
+    <tr><td><strong>The Spanish Netherlands</strong></td><td>Parma's army was here. The coast was shallow with sandbanks, so large ships could not come close</td></tr>
+    <tr><td><strong>Gravelines</strong></td><td>The main battle was fought off this coast</td></tr>
+    <tr><td><strong>Tilbury</strong></td><td>An army guarded the way up the Thames to London</td></tr>
+    <tr><td><strong>Scotland and Ireland</strong></td><td>Rocky coasts and storms wrecked ships on the way home</td></tr>
+</table>
+
+<div class="definition">
+    Being <strong>upwind</strong> of the enemy means that the wind blows from you towards them. You can choose when to attack, and your fireships will be blown the right way.
+</div>
+
+<h2>2. The people</h2>
+
+<table>
+    <tr><th>Person</th><th>Part played</th></tr>
+    <tr><td><strong>Philip II</strong></td><td>Planned the campaign from his palace. His orders were strict and hard to change</td></tr>
+    <tr><td><strong>Duke of Medina Sidonia</strong></td><td>Commanded the Armada after Santa Cruz died. He was a good organiser but had little experience at sea</td></tr>
+    <tr><td><strong>Duke of Parma</strong></td><td>Led Spain's army in the Netherlands. He was not ready when the fleet arrived</td></tr>
+    <tr><td><strong>Lord Howard of Effingham</strong></td><td>Commanded the English fleet</td></tr>
+    <tr><td><strong>Francis Drake</strong></td><td>Vice-admiral. He raided Cadiz in 1587 and captured the <em>Rosario</em> in 1588</td></tr>
+    <tr><td><strong>John Hawkins</strong></td><td>Rebuilt the navy in the 1580s and fought in the battle</td></tr>
+    <tr><td><strong>Elizabeth I</strong></td><td>Inspired her people, but was slow to pay for food, powder and wages</td></tr>
+</table>
+
+<h2>3. Why was the Armada sent?</h2>
+
+<ul>
+    <li><strong>Religion.</strong> Philip wanted to bring back the Catholic faith. The Pope gave his support and promised money.</li>
+    <li><strong>The Netherlands.</strong> Elizabeth had helped the Dutch rebels since 1585. Philip thought that he could not beat them unless he beat England first.</li>
+    <li><strong>Treasure.</strong> English sailors had robbed Spanish ships for twenty years.</li>
+    <li><strong>Mary, Queen of Scots.</strong> After her execution in 1587 there was no Catholic heir for him to support, so he claimed the English throne for his own family.</li>
+</ul>
+
+<div class="exam-tip">These causes come from part three. The site question rewards you for making links like this.</div>
+
+<h2>4. What happened?</h2>
+
+<h3>1. The Channel, 29 July to 6 August</h3>
+
+<p>About 130 ships carried 8,000 sailors and 18,000 soldiers. A chain of <strong>beacons</strong> spread the news.</p>
+
+<p>The English left Plymouth at night and sailed round behind the Spanish. For a week they followed and fired. They did little harm, because they stayed too far away. The Spanish kept their <strong>crescent</strong>.</p>
+
+<div class="definition">
+    The <strong>crescent</strong> put the strongest ships at the points and the supply ships in the middle. An enemy that sailed into the curve would be surrounded.
+</div>
+
+<h3>2. Calais, 6 to 8 August</h3>
+
+<p>Medina Sidonia stopped to wait for Parma. But Parma's men were not on board, and Dutch ships had blocked them in port.</p>
+
+<p>The English filled <strong>eight old ships</strong> with tar and loaded guns, set them on fire and let the wind and tide carry them in. The Spanish cut their anchor cables and fled in the dark. No ship was burned, but the crescent was broken.</p>
+
+<h3>3. Gravelines, 8 August</h3>
+
+<p>The English now came close and fired at the hulls for about nine hours. The Spanish could not reload quickly and could not get near enough to board. About 1,000 Spaniards died. Then the wind changed and carried the Armada north.</p>
+
+<h3>4. The voyage home</h3>
+
+<p>The English followed as far as Scotland, by which time they had run out of powder. The Spanish were short of water and many ships had lost their anchors. Storms drove them onto the rocks of Scotland and Ireland. Around half of the ships, and perhaps 15,000 men, were lost.</p>
+
+<p>English sailors suffered as well. Thousands died of disease in port, and many were not paid on time.</p>
+
+<h2>5. Why did the English win?</h2>
+
+<table>
+    <tr><th>Factor</th><th>Evidence from the site</th></tr>
+    <tr><td><strong>Technology</strong></td><td>Hawkins's ships were long, low and fast. Guns on small carriages were quick to reload</td></tr>
+    <tr><td><strong>Tactics</strong></td><td>They stayed upwind, avoided boarding and used fireships</td></tr>
+    <tr><td><strong>Leaders</strong></td><td>Howard, Drake and Hawkins had great experience</td></tr>
+    <tr><td><strong>Spanish planning</strong></td><td>No deep port, slow messages, and orders that could not be changed</td></tr>
+    <tr><td><strong>Supplies</strong></td><td>Drake had burned barrel wood at Cadiz, so Spanish food went bad</td></tr>
+    <tr><td><strong>Allies</strong></td><td>Dutch ships kept Parma in port</td></tr>
+    <tr><td><strong>Weather</strong></td><td>Storms turned defeat into disaster</td></tr>
+</table>
+
+<p><strong>How were these linked?</strong> Fast ships let the English get upwind. This let them use fireships. The fireships worked because the plan had left the Armada in the open at Calais. Because the cables had been cut, many ships had no anchors when the storms came.</p>
+
+<h2>6. What does it tell us about Elizabethan England?</h2>
+
+<ul>
+    <li><strong>Government.</strong> Lord Lieutenants raised troops and beacons were ready. A small government could act through the counties.</li>
+    <li><strong>Religion.</strong> Most Catholics stayed loyal. Protestants saw the victory as a sign from God.</li>
+    <li><strong>Elizabeth's image.</strong> The <strong>Armada Portrait</strong> shows her with a hand on a globe. Behind her are calm seas for England and storms for Spain.</li>
+    <li><strong>Money.</strong> The queen was careful with her spending, sometimes too careful.</li>
+    <li><strong>Exploration.</strong> Success gave sailors the confidence to challenge Spain around the world.</li>
+    <li><strong>Limits.</strong> The war lasted until 1604. New fleets came in 1596 and 1597, and taxes rose.</li>
+</ul>
+
+<h2>7. How to answer the 16-mark question</h2>
+
+<p>The question gives you a statement. You must say how far a study of the Armada supports it.</p>
+
+<ol>
+    <li><strong>Agree.</strong> Explain the factor in the statement, with details from the Armada.</li>
+    <li><strong>Other factors.</strong> Explain at least two, using the site and your wider knowledge.</li>
+    <li><strong>Link</strong> the factors.</li>
+    <li><strong>Judge.</strong> Say which mattered most, and why.</li>
+</ol>
+
+<p><strong>Worked example.</strong> <em>"The main reason for the defeat of the Armada was the skill of English sailors." How far does a study of the Spanish Armada support this statement? (16 marks)</em></p>
+
+<div class="answer">
+    <p><strong>Agree.</strong> English sailors showed great skill. They left Plymouth against the wind at night and got behind the Spanish. At Calais they chose the right moment for fireships, when wind and tide were in their favour. This did what a week of gunfire had not done: it broke the crescent.</p>
+    <p><strong>Other factors.</strong> However, their skill worked only because of better ships. Hawkins had built faster galleons with guns that could be reloaded quickly, so at Gravelines they could fire again and again. The Spanish plan was also weak. Parma's army was not ready and there was no deep port, so the Armada was stuck in the open sea. This was Philip's mistake, not the result of English skill.</p>
+    <p><strong>Judgement.</strong> The weather made the losses much worse, but by then the invasion had already failed. I think that the poor plan was the most important reason, because it gave the English their chance at Calais. Their skill was that they took it.</p>
+</div>
+
+<div class="exam-tip">Don't tell the whole story. Pick the details that prove your point.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the Channel, Calais and the Netherlands coast mattered?</li>
+    <li>Can you describe the four stages of the campaign?</li>
+    <li>Can you give two facts for each factor in the table?</li>
+    <li>Can you link the Armada to religion, the Netherlands and Mary, Queen of Scots?</li>
+    <li>Can you plan an answer to "Religion was the main cause of conflict with Spain"?</li>
+</ul>
+
+</div>
+</body>
+</html>

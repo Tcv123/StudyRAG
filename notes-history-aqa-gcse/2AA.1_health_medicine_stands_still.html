@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AA.1 — Health: Medicine Stands Still</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AA.1 Health: Medicine Stands Still</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option A, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is the first part of "Britain: Health and the people". It covers medieval medicine, from about 1000 to 1500. The big question is why ideas changed so little for so long.</p>
+
+<div class="definition">
+    In this thematic study you must show <strong>change and continuity</strong> over a thousand years, and explain which <strong>factors</strong> caused it.
+</div>
+
+<table>
+    <tr><th>Factor</th><th>An example from this period</th></tr>
+    <tr><td>War</td><td>Battle wounds gave surgeons practice</td></tr>
+    <tr><td>Superstition and religion</td><td>The Church supported Galen</td></tr>
+    <tr><td>Chance</td><td>Few examples yet, but watch for it later</td></tr>
+    <tr><td>Government</td><td>Some towns passed health laws</td></tr>
+    <tr><td>Communication</td><td>Books had to be copied by hand</td></tr>
+    <tr><td>Science and technology</td><td>No microscopes, so nobody knew about germs</td></tr>
+    <tr><td>The individual</td><td>Hippocrates, Galen, Ibn Sina</td></tr>
+</table>
+
+<h2>1. Medieval medicine</h2>
+
+<h3>Natural ideas about illness</h3>
+
+<p><strong>Hippocrates</strong> was a Greek doctor who lived around 400 BC. He said that illness had natural causes. Doctors should observe the patient and write down the symptoms.</p>
+
+<p><strong>Galen</strong> worked in Rome about 600 years later. He built on these ideas and learned about the body by dissecting animals. Some of what he taught was wrong for that reason. For example, he said that the human jaw was made of two bones.</p>
+
+<div class="definition">
+    The <strong>theory of the four humours</strong> said that the body contains blood, phlegm, yellow bile and black bile. If they are out of balance, you become ill.
+</div>
+
+<table>
+    <tr><th>Humour</th><th>Season</th><th>Quality</th></tr>
+    <tr><td>Blood</td><td>Spring</td><td>Hot and wet</td></tr>
+    <tr><td>Yellow bile</td><td>Summer</td><td>Hot and dry</td></tr>
+    <tr><td>Black bile</td><td>Autumn</td><td>Cold and dry</td></tr>
+    <tr><td>Phlegm</td><td>Winter</td><td>Cold and wet</td></tr>
+</table>
+
+<p><strong>Treatments</strong> tried to restore the balance:</p>
+
+<ul>
+    <li><strong>Bloodletting</strong> by cutting a vein or using leeches</li>
+    <li><strong>Purging</strong> to make the patient vomit or empty the bowels</li>
+    <li><strong>Opposites</strong>, Galen's idea. Someone with a cold might be given hot pepper</li>
+    <li>Rest, diet and herbs. Some of these worked, such as honey on wounds.</li>
+</ul>
+
+<h3>Supernatural ideas about illness</h3>
+
+<ul>
+    <li><strong>God</strong> sent illness as a punishment or a test. The answer was prayer, fasting or a pilgrimage.</li>
+    <li><strong>The planets</strong> affected the body. Doctors checked star charts before they treated a patient.</li>
+    <li><strong>Evil spirits or witches</strong> could cause madness. Charms might keep them away.</li>
+</ul>
+
+<p>Most people believed in natural and supernatural causes at the same time.</p>
+
+<h3>Who treated the sick?</h3>
+
+<table>
+    <tr><th>Healer</th><th>Training</th><th>Work</th></tr>
+    <tr><td>Physician</td><td>About seven years at university, reading Galen</td><td>Checked urine and the stars and gave advice. Very expensive. Few in number</td></tr>
+    <tr><td>Barber-surgeon</td><td>Learned as an apprentice</td><td>Let blood, pulled teeth and did small operations</td></tr>
+    <tr><td>Apothecary</td><td>Learned as an apprentice</td><td>Mixed and sold medicines</td></tr>
+    <tr><td>Wise woman</td><td>Experience passed down</td><td>Herbs, charms and childbirth. Most people used these</td></tr>
+</table>
+
+<h2>2. Medical progress</h2>
+
+<h3>The influence of Christianity</h3>
+
+<table>
+    <tr><th>How the Church helped</th><th>How the Church held medicine back</th></tr>
+    <tr><td>It cared for the sick, as Jesus had done</td><td>It taught that Galen was right, because his ideas fitted a body designed by God</td></tr>
+    <tr><td>It ran more than 500 hospitals in England by 1400</td><td>It punished people who challenged old ideas. Roger Bacon was put in prison</td></tr>
+    <tr><td>Monks copied and kept medical books</td><td>It did not like dissection, so mistakes were not found</td></tr>
+    <tr><td>It ran the universities where physicians trained</td><td>It taught people to look to God for the cause of illness</td></tr>
+</table>
+
+<p><strong>Hospitals</strong> gave rest, warmth, food and prayer. Few had a doctor. Many turned away people with infectious diseases, although <strong>lazar houses</strong> took people with leprosy.</p>
+
+<div class="exam-tip">Don't write that the Church was "bad for medicine". The best answers say that it was good for <em>care</em> but not for <em>new ideas</em>.</div>
+
+<h3>Islamic medicine and surgery</h3>
+
+<p>Around the year 1000 medicine in the Islamic world was well ahead of Europe. The Qur'an taught that people should care for the sick, and rulers paid for hospitals and learning.</p>
+
+<ul>
+    <li><strong>Al-Razi (Rhazes)</strong> showed that smallpox and measles were different diseases. He admired Galen but wrote a book called <em>Doubts about Galen</em>.</li>
+    <li><strong>Ibn Sina (Avicenna)</strong> wrote the <em>Canon of Medicine</em>, a huge guide to medicine and more than 700 drugs. It was used in Europe until the 1600s.</li>
+    <li><strong>Al-Zahrawi (Albucasis)</strong> wrote about surgery, with drawings of tools he had designed. He used cat gut for stitches inside the body.</li>
+    <li><strong>Ibn al-Nafis</strong> said that Galen was wrong about how blood moves through the heart. Europe did not learn of this until much later.</li>
+</ul>
+
+<p>Hospitals in Baghdad, Damascus and Cairo treated patients, kept records and trained doctors. These ideas reached Europe through Spain, Italy and the Crusades, as Greek and Arabic books were translated into Latin.</p>
+
+<h3>Medieval surgery</h3>
+
+<p>Surgeons faced three great problems: <strong>pain, infection and bleeding</strong>.</p>
+
+<table>
+    <tr><th>Method</th><th>What it was</th></tr>
+    <tr><td>Cauterisation</td><td>A hot iron or oil was used to seal a wound</td></tr>
+    <tr><td>Amputation</td><td>Cutting off a limb</td></tr>
+    <tr><td>Trepanning</td><td>Drilling into the skull to let out spirits or relieve pressure</td></tr>
+</table>
+
+<p>There was some progress.</p>
+
+<ul>
+    <li><strong>Hugh and Theodoric of Lucca</strong> (1200s) used wine on wounds and said that pus was not a good sign.</li>
+    <li><strong>John of Arderne</strong> (1300s) learned during the Hundred Years' War. He used opium to dull pain, though too much could kill.</li>
+    <li><strong>John Bradmore</strong> made a tool to remove an arrow from the face of the future Henry V in 1403.</li>
+</ul>
+
+<p>But most surgeons still thought that pus was healthy, and surgery inside the body was almost always fatal.</p>
+
+<h2>3. Public health in the Middle Ages</h2>
+
+<h3>Towns</h3>
+
+<p>Towns were small but crowded. Few had clean water.</p>
+
+<ul>
+    <li>Waste went into streets, rivers and cesspits. These leaked into wells.</li>
+    <li>Butchers, leather workers and animals added to the filth.</li>
+    <li>Coventry and London passed laws and fined people who dumped rubbish. <strong>Gong farmers</strong> emptied cesspits.</li>
+    <li>Town councils had little money, and people often ignored the rules.</li>
+</ul>
+
+<h3>Monasteries</h3>
+
+<p>Monasteries were cleaner. They were near rivers and had pipes, wash places and lavatories over running water. Monks had rules about washing, and they had money, space and discipline.</p>
+
+<table>
+    <tr><th></th><th>Towns</th><th>Monasteries</th></tr>
+    <tr><td>Water</td><td>Rivers and wells, often dirty</td><td>Piped and sometimes filtered</td></tr>
+    <tr><td>Waste</td><td>Cesspits and streets</td><td>Carried away by running water</td></tr>
+    <tr><td>Money</td><td>Little, and people disliked taxes</td><td>Rich from land and gifts</td></tr>
+    <tr><td>Rules</td><td>Hard to enforce</td><td>Strict</td></tr>
+</table>
+
+<h3>The Black Death</h3>
+
+<p>The plague reached England in summer <strong>1348</strong>. It killed at least a third of the people within about two years.</p>
+
+<p><strong>What was it really?</strong> It was caused by bacteria carried by fleas on rats. The bubonic form gave people painful swellings called <strong>buboes</strong>. The pneumonic form attacked the lungs and spread by breath.</p>
+
+<table>
+    <tr><th>What people thought caused it</th><th>What they did about it</th></tr>
+    <tr><td>God's punishment</td><td>Prayed, fasted, whipped themselves (flagellants)</td></tr>
+    <tr><td>Miasma, or bad air</td><td>Carried herbs, burned scented wood, cleaned streets</td></tr>
+    <tr><td>Humours out of balance</td><td>Bled the sick or cut open the buboes</td></tr>
+    <tr><td>The planets</td><td>Consulted the stars</td></tr>
+    <tr><td>Strangers</td><td>Kept travellers out. In parts of Europe, Jews were blamed and murdered</td></tr>
+</table>
+
+<p>Keeping travellers away was the most useful step, though nobody knew why it helped.</p>
+
+<p><strong>Effects</strong></p>
+
+<ul>
+    <li><strong>Short term:</strong> villages were deserted, fields were not farmed and food became scarce.</li>
+    <li><strong>Long term:</strong> there were fewer workers, so they could ask for higher wages. This helped to weaken the feudal system.</li>
+    <li><strong>Medicine:</strong> ideas about causes hardly changed.</li>
+</ul>
+
+<h2>4. Exam skills</h2>
+
+<p>This option has four questions worth 40 marks, plus 4 marks for spelling and grammar.</p>
+
+<table>
+    <tr><th>Question</th><th>Marks</th><th>What to do</th></tr>
+    <tr><td>How useful is Source A?</td><td>8</td><td>Use its content, who made it and why, and your own knowledge</td></tr>
+    <tr><td>Explain the significance of...</td><td>8</td><td>Say why it mattered <strong>then</strong> and <strong>later</strong></td></tr>
+    <tr><td>Explain two similarities or differences</td><td>8</td><td>Two clear points, each about both things</td></tr>
+    <tr><td>Has [factor] been the main factor?</td><td>16 + 4</td><td>Write about the named factor and others, across the whole period</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>Explain the significance of Galen for medicine in the Middle Ages. (8 marks)</em></p>
+
+<div class="answer">
+    <p>Galen was significant at the time because his ideas were at the centre of a doctor's training. Physicians learned from his books that illness came from humours out of balance, so they treated patients by bleeding and purging. This gave medicine a clear system.</p>
+    <p>He was also significant because of what he prevented. The Church taught that his work was right, so doctors did not look for mistakes. He had dissected animals and not people, but his errors were repeated for over a thousand years.</p>
+    <p>In the longer term he mattered as a target. When Vesalius showed in 1543 that Galen was wrong about the jaw bone, doctors saw that they should test ideas for themselves. So even the changes of the Renaissance were partly a reaction to Galen.</p>
+</div>
+
+<div class="exam-tip">For "significance", always give at least one long-term point.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the four humours and three treatments based on them?</li>
+    <li>Can you give two ways in which the Church helped medicine and two in which it did not?</li>
+    <li>Can you name three Islamic doctors and what each did?</li>
+    <li>Can you compare public health in towns and monasteries?</li>
+    <li>Can you explain what people thought caused the Black Death and what they did?</li>
+</ul>
+
+</div>
+</body>
+</html>

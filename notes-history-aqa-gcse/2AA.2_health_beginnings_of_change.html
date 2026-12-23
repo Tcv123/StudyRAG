@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AA.2 — Health: Beginnings of Change</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AA.2 Health: Beginnings of Change</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option A, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part runs from about 1500 to 1800. Doctors began to test old ideas and found that Galen had been wrong. Yet most patients were treated in much the same way as before. You need to explain both the change and the continuity.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1543</td><td>Vesalius publishes <em>The Fabric of the Human Body</em></td></tr>
+    <tr><td>1575</td><td>Paré publishes his works on surgery</td></tr>
+    <tr><td>1628</td><td>Harvey explains the circulation of the blood</td></tr>
+    <tr><td>1660</td><td>The Royal Society is founded</td></tr>
+    <tr><td>1665</td><td>Great Plague of London</td></tr>
+    <tr><td>1724</td><td>Guy's Hospital is founded</td></tr>
+    <tr><td>1796</td><td>Jenner tests vaccination</td></tr>
+    <tr><td>1853</td><td>Vaccination becomes compulsory</td></tr>
+</table>
+
+<h2>1. The impact of the Renaissance</h2>
+
+<div class="definition">
+    The <strong>Renaissance</strong> ("rebirth") was a time of new interest in art, science and learning. People began to ask questions and to look for evidence.
+</div>
+
+<p><strong>Why then?</strong></p>
+
+<ul>
+    <li><strong>Printing</strong> arrived in Europe in the 1450s. Ideas could spread quickly and with fewer mistakes.</li>
+    <li><strong>The Reformation</strong> weakened the Catholic Church's control over learning.</li>
+    <li><strong>Art</strong> became more realistic, so the body could be drawn accurately.</li>
+    <li><strong>New lands</strong> brought new plants, such as cinchona bark (quinine) for malaria.</li>
+</ul>
+
+<h3>Vesalius and anatomy</h3>
+
+<p>Andreas Vesalius was a professor in Padua, Italy. He dissected human bodies himself and did not leave it to an assistant.</p>
+
+<ul>
+    <li>He proved that Galen had made more than 200 mistakes. For example, the human jaw is one bone, not two.</li>
+    <li>His book had superb drawings and was copied all over Europe.</li>
+    <li>He told doctors to look for themselves.</li>
+</ul>
+
+<p><strong>Limits:</strong> he did not cure anyone. Some doctors were so loyal to Galen that they said the human body must have changed since his time. Vesalius lost his job.</p>
+
+<h3>Paré and surgery</h3>
+
+<p>Ambroise Paré was a French army surgeon.</p>
+
+<ul>
+    <li><strong>Gunshot wounds.</strong> Surgeons poured hot oil on them. In 1537 Paré ran out and used an ointment of egg yolk, oil of roses and turpentine. His patients slept well and healed better.</li>
+    <li><strong>Bleeding.</strong> He tied blood vessels with silk threads (<strong>ligatures</strong>) and did not burn them with a hot iron.</li>
+    <li><strong>False limbs.</strong> He designed arms and legs that moved.</li>
+</ul>
+
+<p><strong>Limits:</strong> ligatures were slow and could carry infection deep into a wound.</p>
+
+<div class="exam-tip">Paré is a perfect example of linked factors. <strong>War</strong> gave him patients, <strong>chance</strong> took away his oil, and his own <strong>skill</strong> made him notice the result.</div>
+
+<h3>Harvey and physiology</h3>
+
+<p>William Harvey was doctor to James I and Charles I. In <strong>1628</strong> he published his proof that blood <strong>circulates</strong>.</p>
+
+<ul>
+    <li>He cut open live cold-blooded animals, whose hearts beat slowly enough to watch.</li>
+    <li>He measured how much blood the heart pumped. It was far too much for the liver to make afresh, as Galen had said.</li>
+    <li>He showed that blood in the veins flows only one way.</li>
+    <li>The new water pumps of his time may have given him the idea.</li>
+</ul>
+
+<p><strong>Limits:</strong> his work did not help anyone to get better. Doctors went on bleeding patients. Harvey could not see how blood passed from arteries to veins, because he had no strong microscope. He said that he lost patients because of his ideas.</p>
+
+<h3>Opposition to change</h3>
+
+<p>Doctors had spent years learning Galen's work. New ideas threatened their pride and their income. Discoveries about the body also did not bring cures, so patients saw no reason to change.</p>
+
+<h2>2. Dealing with disease</h2>
+
+<h3>Treatments, old and new</h3>
+
+<table>
+    <tr><th>Continuity</th><th>Change</th></tr>
+    <tr><td>Bleeding, purging and the humours</td><td>New drugs from abroad, such as quinine and opium</td></tr>
+    <tr><td>Herbs from wise women</td><td>Printed books of remedies</td></tr>
+    <tr><td>Prayer and the royal touch for scrofula</td><td>Thomas Sydenham told doctors to observe each disease closely</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Quacks</strong> were people who sold cures that did not work. They sold pills and potions at fairs and in newspapers. People bought them because trained doctors were expensive and often no better.
+</div>
+
+<h3>The Great Plague, 1665</h3>
+
+<p>About 100,000 people died in London, close to a quarter of its people.</p>
+
+<p><strong>What people believed:</strong> God was angry, the planets were badly placed, or the air was poisoned.</p>
+
+<p><strong>What was done</strong></p>
+
+<ul>
+    <li>Houses with plague were shut up for forty days, marked with a red cross and guarded.</li>
+    <li>Women called <strong>searchers</strong> examined the dead. <strong>Bills of Mortality</strong> listed the causes each week.</li>
+    <li>Fires were lit to clean the air. Streets were swept.</li>
+    <li>Theatres were closed and large crowds were banned.</li>
+    <li>Cats and dogs were killed. This was a mistake, because they had killed rats.</li>
+</ul>
+
+<table>
+    <tr><th>Similar to 1348</th><th>Different from 1348</th></tr>
+    <tr><td>People blamed God and bad air</td><td>The government gave detailed orders</td></tr>
+    <tr><td>People carried herbs and wore charms</td><td>Quarantine was organised</td></tr>
+    <tr><td>Nobody knew about fleas and rats</td><td>Deaths were recorded, so patterns could be seen</td></tr>
+</table>
+
+<p>The plague died down in the winter. The Great Fire of 1666 did not end it, although people often say so.</p>
+
+<h3>Hospitals</h3>
+
+<p>In the 1530s Henry VIII closed the monasteries, and many hospitals went with them. Some were saved by towns, such as St Bartholomew's in London. In the 1700s there was a great growth.</p>
+
+<ul>
+    <li>Rich people gave money. <strong>Thomas Guy</strong> paid for Guy's Hospital in 1724.</li>
+    <li>Five new general hospitals were founded in London, and many more elsewhere.</li>
+    <li>They now had doctors and trained students on the wards.</li>
+    <li>Some were for special groups, such as the Foundling Hospital for children.</li>
+    <li>Treatment was often free, but infection was still a serious danger.</li>
+</ul>
+
+<h3>Surgeons, physicians and John Hunter</h3>
+
+<p>Surgeons had always had a lower status than physicians. This changed in the 1700s. In 1745 they broke away from the barbers, and in 1800 they gained their own Royal College.</p>
+
+<p><strong>John Hunter (1728–1793)</strong> did the most to raise their standing.</p>
+
+<ul>
+    <li>He taught students to <strong>observe, experiment and then act</strong>.</li>
+    <li>As an army surgeon he found that many gunshot wounds healed better if they were left alone.</li>
+    <li>In 1785 he saved a man's leg by tying off a damaged artery, so that he did not need to amputate.</li>
+    <li>He collected about 14,000 specimens of animals, plants and body parts.</li>
+    <li>His students included Edward Jenner.</li>
+</ul>
+
+<h2>3. Preventing smallpox</h2>
+
+<p>Smallpox killed many children and left others blind or scarred.</p>
+
+<h3>Inoculation</h3>
+
+<p><strong>Inoculation</strong> gave a healthy person a mild dose of smallpox. After that they were safe from it. It had been used in China, India and Turkey for centuries. <strong>Lady Mary Wortley Montagu</strong> saw it in Turkey and had her own children treated.</p>
+
+<p><strong>Problems:</strong> about 1 in 50 died, treated people could spread smallpox, and it cost too much for the poor.</p>
+
+<h3>Jenner and vaccination</h3>
+
+<p><strong>Edward Jenner</strong> was a country doctor in Gloucestershire. He had heard that milkmaids who caught <strong>cowpox</strong> did not catch smallpox.</p>
+
+<ol>
+    <li>In May 1796 he took matter from a cowpox sore on the hand of Sarah Nelmes.</li>
+    <li>He put it into cuts on the arm of James Phipps, aged eight.</li>
+    <li>Six weeks later he gave James smallpox. The boy did not fall ill.</li>
+    <li>He tested more people and published his results in 1798.</li>
+</ol>
+
+<table>
+    <tr><th>Opposition</th><th>Support</th></tr>
+    <tr><td>He could not explain why it worked</td><td>The royal family was vaccinated</td></tr>
+    <tr><td>Inoculators would lose money</td><td>Parliament gave him £10,000 in 1802 and £20,000 in 1807</td></tr>
+    <tr><td>Some thought that using animals was wrong</td><td>Napoleon had his army vaccinated</td></tr>
+    <tr><td>Careless doctors mixed cowpox and smallpox</td><td>Vaccination was free in 1840 and compulsory in 1853</td></tr>
+</table>
+
+<p><strong>Significance:</strong> deaths from smallpox fell sharply. Nobody knew why it worked, so doctors could not copy the idea for other diseases until Pasteur, 80 years later. In 1980 smallpox was declared ended.</p>
+
+<h2>4. Factors in this period</h2>
+
+<table>
+    <tr><th>Factor</th><th>How it helped</th></tr>
+    <tr><td>Individuals</td><td>Vesalius, Paré, Harvey, Hunter and Jenner</td></tr>
+    <tr><td>Communication</td><td>Printed books</td></tr>
+    <tr><td>War</td><td>Paré and Hunter treated soldiers</td></tr>
+    <tr><td>Chance</td><td>Paré's empty oil pot</td></tr>
+    <tr><td>Science and technology</td><td>Experiments, better pumps</td></tr>
+    <tr><td>Government</td><td>Plague orders, and money for Jenner</td></tr>
+    <tr><td>Religion</td><td>Less control over learning than before</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>Explain two ways in which the work of Paré and Hunter was similar. (8 marks)</em></p>
+
+<div class="answer">
+    <p>Both men learned from war. Paré treated soldiers in the French army in the 1500s, and it was there that he found that ointment was better than hot oil. In the same way, Hunter was an army surgeon in the 1760s and saw that many gunshot wounds healed well if they were not cut open.</p>
+    <p>Both also tested old methods instead of trusting them. Paré compared his patients and gave up hot oil. Hunter went further, as he taught students to experiment before they treated a patient. This helped to change surgery from a craft into a science.</p>
+</div>
+
+<div class="exam-tip">For a comparison question, name <strong>both</strong> things in <strong>every</strong> paragraph.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what Vesalius, Paré and Harvey each proved, and one limit of each?</li>
+    <li>Can you give three similarities and three differences between 1348 and 1665?</li>
+    <li>Can you explain how hospitals changed in the 1700s?</li>
+    <li>Can you explain the difference between inoculation and vaccination?</li>
+    <li>Can you give three reasons why some people opposed Jenner?</li>
+</ul>
+
+</div>
+</body>
+</html>

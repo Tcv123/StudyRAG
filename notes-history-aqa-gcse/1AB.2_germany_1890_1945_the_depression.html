@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1AB.2 — Germany 1890–1945: The Depression</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1AB.2 Germany 1890–1945: The Depression</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section A, option B, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part explains how the Depression helped the Nazis to grow, why Hitler was made Chancellor in January 1933, and how he turned Germany into a dictatorship by August 1934.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>October 1929</td><td>Wall Street Crash</td></tr>
+    <tr><td>March 1930</td><td>Brüning becomes Chancellor and soon rules by decree</td></tr>
+    <tr><td>July 1932</td><td>Nazis win 230 seats and become the largest party</td></tr>
+    <tr><td>30 January 1933</td><td>Hitler becomes Chancellor</td></tr>
+    <tr><td>27 February 1933</td><td>Reichstag Fire</td></tr>
+    <tr><td>23 March 1933</td><td>Enabling Act</td></tr>
+    <tr><td>14 July 1933</td><td>All other parties are banned</td></tr>
+    <tr><td>30 June 1934</td><td>Night of the Long Knives</td></tr>
+    <tr><td>2 August 1934</td><td>Hindenburg dies. Hitler becomes Führer</td></tr>
+</table>
+
+<h2>1. The impact of the Depression</h2>
+
+<h3>From New York to Germany</h3>
+
+<p>In October 1929 the price of shares in New York collapsed. This was the <strong>Wall Street Crash</strong>. American banks needed their money and called back the loans that they had made to Germany.</p>
+
+<ol>
+    <li>German firms lost their loans, so they cut jobs or closed.</li>
+    <li>People without work bought less, so more firms closed.</li>
+    <li>World trade fell, so Germany could not sell its goods abroad.</li>
+    <li>The government took in less tax but had to pay more in benefits.</li>
+</ol>
+
+<table>
+    <tr><th>Year</th><th>Unemployed (about)</th></tr>
+    <tr><td>1928</td><td>1.4 million</td></tr>
+    <tr><td>1930</td><td>3 million</td></tr>
+    <tr><td>1932</td><td>6 million</td></tr>
+</table>
+
+<h3>What it meant for people</h3>
+
+<ul>
+    <li><strong>Workers</strong> lost jobs, or had their wages cut. Some lost their homes and lived in camps of huts.</li>
+    <li><strong>Farmers</strong> had been struggling since 1927. Prices now fell further.</li>
+    <li><strong>Business owners</strong> lost trade and feared a workers' revolution.</li>
+    <li><strong>Young people</strong> left school with no hope of a job.</li>
+</ul>
+
+<h3>Government failure</h3>
+
+<p>The coalition fell apart in March 1930 because its parties could not agree about unemployment benefit. <strong>Heinrich Brüning</strong> became Chancellor. He cut spending and benefits and raised taxes. This pleased nobody, and he was called the "Hunger Chancellor".</p>
+
+<p>Brüning could not get his laws through the Reichstag, so President Hindenburg used <strong>Article 48</strong> to pass them by decree.</p>
+
+<div class="definition">
+    <strong>Rule by decree</strong> means that a leader makes laws without a vote in parliament. In 1932 there were more than 60 decrees but only 5 laws passed by the Reichstag.
+</div>
+
+<div class="exam-tip">Democracy was in trouble before Hitler took power. This is a strong point in any answer on why Weimar failed.</div>
+
+<h2>2. Growing support for the extremes</h2>
+
+<h3>The election results</h3>
+
+<table>
+    <tr><th>Party</th><th>1928</th><th>1930</th><th>July 1932</th><th>November 1932</th></tr>
+    <tr><td>Nazis</td><td>12</td><td>107</td><td>230</td><td>196</td></tr>
+    <tr><td>Communists (KPD)</td><td>54</td><td>77</td><td>89</td><td>100</td></tr>
+    <tr><td>SPD</td><td>153</td><td>143</td><td>133</td><td>121</td></tr>
+</table>
+
+<p>As unemployment rose, voters moved to the parties that offered the most extreme answers. The <strong>Communists</strong> gained support from workers in the cities. The <strong>Nazis</strong> gained it from nearly every group.</p>
+
+<h3>Why people supported the Nazis</h3>
+
+<table>
+    <tr><th>Group</th><th>What attracted them</th></tr>
+    <tr><td>Unemployed</td><td>"Work and bread"</td></tr>
+    <tr><td>Farmers</td><td>Higher prices, and protection of their land</td></tr>
+    <tr><td>Middle class</td><td>Order, and an end to the fear of losing everything again</td></tr>
+    <tr><td>Business owners</td><td>Protection from communism and trade unions</td></tr>
+    <tr><td>Young people</td><td>Excitement, uniforms and a sense of purpose</td></tr>
+    <tr><td>Nationalists</td><td>A promise to tear up the Treaty of Versailles</td></tr>
+</table>
+
+<h3>Hitler's appeal and propaganda</h3>
+
+<p>Hitler was a powerful speaker. Posters showed him as Germany's last hope. <strong>Joseph Goebbels</strong> ran the campaigns with rallies, posters, newspapers and films. In 1932 Hitler flew from city to city, so that he could speak to huge crowds in several places on one day.</p>
+
+<p>The Nazis blamed Germany's problems on simple targets: the "November Criminals", the Treaty of Versailles, the Communists and the Jews.</p>
+
+<h3>The role of the SA</h3>
+
+<p>The <strong>SA</strong> (Storm Troopers, or "Brownshirts") had about 400,000 members by 1932. They</p>
+
+<ul>
+    <li>marched through towns, which looked strong and orderly</li>
+    <li>gave unemployed young men food, a uniform and friends</li>
+    <li>fought Communists and broke up the meetings of other parties.</li>
+</ul>
+
+<p>So the SA caused much of the disorder that the Nazis promised to end.</p>
+
+<h2>3. The failure of democracy: how Hitler became Chancellor</h2>
+
+<ol>
+    <li><strong>April 1932.</strong> Hitler stood for president against Hindenburg. He lost but won over 13 million votes.</li>
+    <li><strong>May 1932.</strong> Hindenburg replaced Brüning with <strong>Franz von Papen</strong>, a rich conservative with little support.</li>
+    <li><strong>July 1932.</strong> The Nazis became the largest party. Hitler demanded to be Chancellor. Hindenburg refused.</li>
+    <li><strong>November 1932.</strong> In another election the Nazis lost 34 seats, but were still the largest party.</li>
+    <li><strong>December 1932.</strong> General <strong>von Schleicher</strong> became Chancellor. He could not win support either.</li>
+    <li><strong>January 1933.</strong> Papen wanted to return to power. He told Hindenburg that Hitler could be controlled if few Nazis were in the cabinet. Business leaders and landowners also pressed for a strong government.</li>
+    <li><strong>30 January 1933.</strong> Hindenburg made Hitler Chancellor, with Papen as Vice-Chancellor. Only three of the cabinet were Nazis.</li>
+</ol>
+
+<p>Papen thought that he had hired Hitler. It was one of the greatest mistakes in German history.</p>
+
+<div class="exam-tip">Hitler did not win a majority and did not seize power by force. He was appointed. Good answers explain both the votes that made him important and the deal that gave him office.</div>
+
+<h2>4. The establishment of Hitler's dictatorship</h2>
+
+<h3>Step 1: the Reichstag Fire, 27 February 1933</h3>
+
+<p>A young Dutch Communist, <strong>Marinus van der Lubbe</strong>, was caught in the burning building. Hitler said that it was the start of a Communist revolution.</p>
+
+<ul>
+    <li>About 4,000 Communists were arrested.</li>
+    <li>The next day Hindenburg signed a decree that suspended free speech and other rights. The police could hold people without trial.</li>
+</ul>
+
+<h3>Step 2: the election of 5 March 1933</h3>
+
+<p>The SA beat up opponents, and the Nazis controlled the radio. They won 288 seats, about 44% of the votes. It was still not a majority, but they had one with the help of the Nationalists.</p>
+
+<h3>Step 3: the Enabling Act, 23 March 1933</h3>
+
+<div class="definition">
+    The <strong>Enabling Act</strong> allowed Hitler to make laws for four years without the Reichstag or the president.
+</div>
+
+<p>It changed the constitution, so it needed two thirds of the votes. The Communists were kept out. The Catholic Centre Party was promised that the Church would be protected. SA men stood around the hall. Only the SPD voted against it.</p>
+
+<h3>Step 4: removing opposition</h3>
+
+<table>
+    <tr><th>Date</th><th>Action</th></tr>
+    <tr><td>2 May 1933</td><td>Trade unions were banned and their leaders arrested. Workers had to join the German Labour Front</td></tr>
+    <tr><td>June to July 1933</td><td>The SPD was banned and other parties closed down</td></tr>
+    <tr><td>14 July 1933</td><td>The Nazis became the only legal party</td></tr>
+    <tr><td>January 1934</td><td>State parliaments were ended. Nazi governors ran the states</td></tr>
+</table>
+
+<h3>Step 5: the Night of the Long Knives, 30 June 1934</h3>
+
+<p><strong>Ernst Röhm</strong> led the SA, which had about 3 million men. He wanted it to take over the army and to bring in a more socialist "second revolution".</p>
+
+<p><strong>Why Hitler acted</strong></p>
+
+<ul>
+    <li>The army's generals hated Röhm, and Hitler needed them.</li>
+    <li>Himmler and Göring wanted a rival out of the way.</li>
+    <li>Röhm's ideas worried big business.</li>
+</ul>
+
+<p>The <strong>SS</strong> arrested and shot Röhm and other SA leaders. Old enemies such as Schleicher were murdered too. Up to 200 people died.</p>
+
+<p><strong>What it changed</strong></p>
+
+<ul>
+    <li>The SA was no longer a threat, and the SS became more powerful.</li>
+    <li>The army was grateful to Hitler.</li>
+    <li>Hitler told the Reichstag that he had acted to save Germany. A law made the killings legal. Murder was now a tool of government.</li>
+</ul>
+
+<h3>Step 6: Hitler becomes Führer, August 1934</h3>
+
+<p>Hindenburg died on 2 August. Hitler joined the jobs of President and Chancellor and called himself <strong>Führer</strong>. Every soldier swore an oath of loyalty to him, not to Germany.</p>
+
+<h2>5. How the causes link together</h2>
+
+<p>Examiners often ask which reason was more important. Use this table to build a judgement.</p>
+
+<table>
+    <tr><th>Cause</th><th>Why it mattered</th><th>Its limit</th></tr>
+    <tr><td>Depression</td><td>It made voters desperate</td><td>The unemployed often voted Communist</td></tr>
+    <tr><td>Nazi methods</td><td>They turned anger into votes</td><td>They had won only 12 seats in 1928 with the same leader</td></tr>
+    <tr><td>Weak constitution</td><td>It allowed rule by decree</td><td>It had worked fairly well from 1924 to 1929</td></tr>
+    <tr><td>Papen and Hindenburg</td><td>They gave Hitler the job</td><td>They only dealt with him because of his votes</td></tr>
+    <tr><td>Divided opponents</td><td>The SPD and the Communists did not unite</td><td>Together they still had no majority</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>Describe two ways in which Hitler dealt with opponents in 1933. (4 marks)</em></p>
+
+<div class="answer">
+    <p>One way was to arrest Communists after the Reichstag Fire. About 4,000 were held, and their party could not campaign freely in the March election.</p>
+    <p>Another way was to ban trade unions in May 1933. Their leaders were sent to camps, and workers had to join the Nazi German Labour Front.</p>
+</div>
+
+<p><strong>Planning a 12-mark answer.</strong> <em>Which was the more important reason why Hitler became Chancellor: the Depression, or the actions of Papen and Hindenburg?</em></p>
+
+<ol>
+    <li>Explain how the Depression raised the Nazi vote from 12 seats to 230.</li>
+    <li>Explain how Papen persuaded Hindenburg, at a time when the Nazi vote was falling.</li>
+    <li>Link them. Papen needed Hitler only because of the votes that the Depression had brought.</li>
+    <li>Judge. For example, the Depression was the deeper cause, but the deal decided when and how it happened.</li>
+</ol>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain in four steps how the crash in New York led to unemployment in Germany?</li>
+    <li>Can you give a reason why each of four groups voted Nazi?</li>
+    <li>Can you explain why Hindenburg changed his mind about Hitler?</li>
+    <li>Can you put the six steps to dictatorship in order, with dates?</li>
+    <li>Can you explain why the Night of the Long Knives helped Hitler?</li>
+</ul>
+
+</div>
+</body>
+</html>

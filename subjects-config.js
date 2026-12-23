@@ -45,7 +45,8 @@
     'Politics':            ['AQA', 'Edexcel'],
     'English Language':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'English Literature':  ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
-    'History':             ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
+    // Add a board here only when its content is built.
+    'History':             ['AQA'],
     // Add a board here only when its content is built.
     'Psychology':          ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
@@ -85,10 +86,9 @@
 
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
-  // Computer Science, English Language.
+  // Computer Science, English Language, History.
   const comingSoonGcse = [
     'English Literature',
-    'History',
     'French',
     'German',
     'Spanish',

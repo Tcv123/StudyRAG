@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1BD.2 — Asia: Escalation in Vietnam</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1BD.2 Asia: Escalation in Vietnam</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section B, option D, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>Between 1954 and 1968 the USA moved from sending money to Vietnam to fighting a full war there. This part explains how it happened and why the strongest army in the world could not win.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>May 1954</td><td>French defeat at Dien Bien Phu</td></tr>
+    <tr><td>July 1954</td><td>Geneva Agreement divides Vietnam</td></tr>
+    <tr><td>1960</td><td>The Vietcong is formed</td></tr>
+    <tr><td>November 1963</td><td>Diem is overthrown. Kennedy is killed</td></tr>
+    <tr><td>August 1964</td><td>Gulf of Tonkin incident</td></tr>
+    <tr><td>March 1965</td><td>Bombing of the North begins. First US combat troops arrive</td></tr>
+    <tr><td>January 1968</td><td>Tet Offensive</td></tr>
+    <tr><td>March 1968</td><td>My Lai massacre</td></tr>
+</table>
+
+<h2>1. The end of French rule</h2>
+
+<p>Vietnam was part of the French empire. In the Second World War Japan took it over. <strong>Ho Chi Minh</strong> led the <strong>Vietminh</strong>, who were communists and also <strong>nationalists</strong>: they wanted a free Vietnam. When the French came back in 1946, war began.</p>
+
+<p>The USA paid up to 80% of France's costs, because it feared communism.</p>
+
+<p>In 1954 the French built a base in a valley at <strong>Dien Bien Phu</strong>. General <strong>Giap</strong> surrounded it with heavy guns, which his men had pulled through the jungle. After 55 days the French surrendered.</p>
+
+<h3>The Geneva Agreement, 1954</h3>
+
+<ul>
+    <li>France would leave.</li>
+    <li>Vietnam was divided at the <strong>17th Parallel</strong> for a time.</li>
+    <li>Elections would be held in 1956 to unite the country.</li>
+</ul>
+
+<h3>The domino theory</h3>
+
+<p>President <strong>Eisenhower</strong> said that if Vietnam fell to communism, the countries around it would fall too, like a row of dominoes. He knew that Ho Chi Minh would probably win an election, so the USA helped the South to avoid one.</p>
+
+<h2>2. Civil war in South Vietnam</h2>
+
+<h3>Opposition to Diem</h3>
+
+<p><strong>Ngo Dinh Diem</strong> ruled the South from 1955. He was against communism, but he was a poor leader.</p>
+
+<ul>
+    <li>He refused to hold the elections.</li>
+    <li>He gave the best jobs to his family.</li>
+    <li>He was Catholic and treated Buddhists, who were the majority, unfairly.</li>
+    <li>He helped landlords and not peasants.</li>
+</ul>
+
+<p>In 1963 a monk, <strong>Thich Quang Duc</strong>, burned himself to death in protest. The picture shocked the world. In November generals killed Diem. The USA had known about the plan.</p>
+
+<h3>The Vietcong</h3>
+
+<p>The <strong>Vietcong</strong> was formed in 1960 to overthrow the government. It was supported by the North.</p>
+
+<p><strong>Aims:</strong> unite Vietnam, remove the USA and give land to peasants.</p>
+
+<p><strong>Support:</strong> it told fighters to be polite, pay for food and help with the harvest. It also murdered village leaders who worked for the government.</p>
+
+<p><strong>Guerrilla tactics:</strong></p>
+
+<ul>
+    <li>Small surprise attacks, then escape</li>
+    <li>Traps, such as pits with sharp sticks and hidden bombs</li>
+    <li>Tunnels for hiding, hospitals and stores</li>
+    <li>Fighters wore ordinary clothes</li>
+    <li>Supplies came along the <strong>Ho Chi Minh Trail</strong> through Laos and Cambodia</li>
+</ul>
+
+<div class="definition">
+    Ho Chi Minh told his men: when the enemy advances, retreat. When he is tired, attack.
+</div>
+
+<h2>3. US involvement grows</h2>
+
+<table>
+    <tr><th>President</th><th>Actions</th></tr>
+    <tr><td><strong>Eisenhower</strong>, 1953–1961</td><td>Money for the French and then Diem. About 900 advisers</td></tr>
+    <tr><td><strong>Kennedy</strong>, 1961–1963</td><td>About 16,000 advisers. Helicopters. <strong>Strategic Hamlets</strong></td></tr>
+    <tr><td><strong>Johnson</strong>, 1963–1969</td><td>Bombing. Over 500,000 troops</td></tr>
+</table>
+
+<h3>Strategic Hamlets</h3>
+
+<p>Peasants were moved into new villages with fences, to keep them away from the Vietcong. They hated leaving their land and the graves of their families. Many turned against the government.</p>
+
+<h3>The Gulf of Tonkin, August 1964</h3>
+
+<p>The USA said that its ships had been attacked twice by the North. The second attack probably never happened. Congress passed the <strong>Gulf of Tonkin Resolution</strong>, which let Johnson do whatever he thought was needed. There was never a formal declaration of war.</p>
+
+<h2>4. Johnson's war</h2>
+
+<h3>US tactics</h3>
+
+<table>
+    <tr><th>Tactic</th><th>What it was</th><th>Problem</th></tr>
+    <tr><td><strong>Operation Rolling Thunder</strong></td><td>Bombing of the North from 1965 to 1968</td><td>The North kept fighting. Civilians died</td></tr>
+    <tr><td><strong>Search and Destroy</strong></td><td>Troops flew in by helicopter to find the Vietcong and burn villages that helped them</td><td>Made more enemies</td></tr>
+    <tr><td><strong>Napalm</strong></td><td>Burning jelly in bombs</td><td>Terrible burns to civilians</td></tr>
+    <tr><td><strong>Agent Orange</strong></td><td>Chemicals to kill trees and crops</td><td>Harmed health for many years</td></tr>
+    <tr><td><strong>Body count</strong></td><td>Counting enemy dead</td><td>Numbers were false, and civilians were included</td></tr>
+</table>
+
+<p>US soldiers were on average young, served for one year and could not tell friend from enemy. Morale fell, and some took drugs.</p>
+
+<h3>My Lai, March 1968</h3>
+
+<p>American soldiers entered the village of <strong>My Lai</strong>. They expected Vietcong but found old men, women and children. They killed between 300 and 500 people. The army hid it. The story came out in November 1969 and horrified Americans.</p>
+
+<h3>Protest at home</h3>
+
+<ul>
+    <li>Students protested against the <strong>draft</strong> and burned their call-up cards.</li>
+    <li><strong>Martin Luther King</strong> said that the war took money from the poor, and that too many Black soldiers were dying.</li>
+    <li>Television showed the reality of war. It was called the first "television war".</li>
+</ul>
+
+<h3>The Tet Offensive, January 1968</h3>
+
+<p>At the Vietnamese New Year about 80,000 communists attacked more than 100 towns. A small group got into the grounds of the <strong>US embassy</strong> in Saigon.</p>
+
+<table>
+    <tr><th>Military result</th><th>Political result</th></tr>
+    <tr><td>The attack was beaten back</td><td>Americans had been told that they were winning. They felt that they had been lied to</td></tr>
+    <tr><td>The Vietcong lost tens of thousands of fighters</td><td>Johnson would not stand for election again</td></tr>
+    <tr><td>No city was held for long</td><td>Peace talks began in Paris in May 1968</td></tr>
+</table>
+
+<div class="exam-tip">Tet was a military <strong>defeat</strong> but a political <strong>victory</strong> for the communists. Explain both halves.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"US tactics were the main reason why the Vietcong gained support." How far do you agree? (part of a 16-mark answer)</em></p>
+
+<div class="answer">
+    <p>I agree that US tactics increased support for the Vietcong. In Search and Destroy missions soldiers burned villages because they thought that people were hiding fighters. Families who lost their homes had a strong reason to help the enemy. Napalm and bombing had the same effect.</p>
+    <p>However, the Vietcong was already strong before US troops arrived in 1965. Diem had taken the side of landlords and had treated Buddhists badly, so many peasants wanted a change. The Vietcong promised them land.</p>
+    <p>So the main reason for its early growth was Diem's rule, while US tactics made sure that support did not fall after he had gone.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the French left Vietnam?</li>
+    <li>Can you give three reasons why Diem was unpopular?</li>
+    <li>Can you compare Vietcong and US tactics?</li>
+    <li>Can you explain why the Gulf of Tonkin was important?</li>
+    <li>Can you explain why Tet was a turning point?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1AC.1 — Russia 1894–1945: The End of Tsardom</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1AC.1 Russia 1894–1945: The End of Tsardom</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section A, option C, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1894 one man ruled the largest country in the world. By March 1917 he had lost his throne. This part explains the problems of Russia, why the Tsar survived a revolution in 1905, and why he fell in 1917.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1894</td><td>Nicholas II becomes Tsar</td></tr>
+    <tr><td>1904–1905</td><td>War with Japan</td></tr>
+    <tr><td>January 1905</td><td>Bloody Sunday</td></tr>
+    <tr><td>October 1905</td><td>October Manifesto</td></tr>
+    <tr><td>1906–1911</td><td>Stolypin is prime minister</td></tr>
+    <tr><td>August 1914</td><td>Russia enters the First World War</td></tr>
+    <tr><td>March 1917</td><td>The Tsar abdicates</td></tr>
+</table>
+
+<div class="exam-tip">Russia used an older calendar until 1918, which was 13 days behind. So the revolution of <strong>March</strong> 1917 is also called the <strong>February</strong> Revolution. These notes use the modern dates.</div>
+
+<h2>1. Russia's economy and society</h2>
+
+<h3>The land and the people</h3>
+
+<p>Russia covered a sixth of the world's land. About 125 million people lived there, and fewer than half were Russian. The rest were Poles, Ukrainians, Finns, Jews and many others. The policy of <strong>Russification</strong> forced them to use the Russian language, and Jews were attacked in violent riots.</p>
+
+<table>
+    <tr><th>Group</th><th>Share</th><th>Life</th></tr>
+    <tr><td>Peasants</td><td>About 80%</td><td>Small strips of land, old tools and hunger in bad years</td></tr>
+    <tr><td>Workers</td><td>About 4%</td><td>Long hours, low pay and crowded rooms</td></tr>
+    <tr><td>Middle class</td><td>Small but growing</td><td>Lawyers, doctors and factory owners. Many wanted a parliament</td></tr>
+    <tr><td>Nobles</td><td>About 1%</td><td>Owned about a quarter of the land</td></tr>
+</table>
+
+<h3>Industrialisation</h3>
+
+<p><strong>Sergei Witte</strong>, the finance minister, wanted Russia to catch up with the West. He used foreign loans and built the <strong>Trans-Siberian Railway</strong>. Coal, iron and oil production grew fast.</p>
+
+<p><strong>The cost</strong></p>
+
+<ul>
+    <li>Peasants paid high taxes.</li>
+    <li>Cities grew too quickly. Many families shared one room.</li>
+    <li>Work lasted 11 hours or more a day, and strikes were illegal.</li>
+    <li>Thousands of workers in one place could easily share new ideas.</li>
+</ul>
+
+<h2>2. Nicholas II's autocracy</h2>
+
+<div class="definition">
+    <strong>Autocracy</strong> means that one ruler has total power. Nicholas believed that God had chosen him.
+</div>
+
+<p>There was no parliament. Newspapers were censored. The secret police, the <strong>Okhrana</strong>, spied on people and sent enemies to Siberia. The Church taught people to obey.</p>
+
+<p>Nicholas was hard-working and loved his family, but he was not a strong leader. He dealt with small details, did not trust able ministers and would not share power.</p>
+
+<h3>Opposition</h3>
+
+<table>
+    <tr><th>Group</th><th>Aim</th><th>Method</th></tr>
+    <tr><td><strong>Liberals</strong></td><td>A parliament</td><td>Meetings and newspapers</td></tr>
+    <tr><td><strong>Social Revolutionaries</strong></td><td>Land for the peasants</td><td>Violence, including murder</td></tr>
+    <tr><td><strong>Mensheviks</strong></td><td>Workers' revolution in time</td><td>A large party</td></tr>
+    <tr><td><strong>Bolsheviks</strong>, led by <strong>Lenin</strong></td><td>Workers' revolution soon</td><td>A small, strict party</td></tr>
+</table>
+
+<h2>3. The 1905 Revolution</h2>
+
+<h3>Causes</h3>
+
+<ul>
+    <li>Hunger and poverty in towns and villages</li>
+    <li>Lack of freedom</li>
+    <li><strong>War with Japan</strong>, which Russia expected to win but lost</li>
+</ul>
+
+<p>On 22 January 1905, <strong>Bloody Sunday</strong>, a priest called <strong>Father Gapon</strong> led about 150,000 people to the Winter Palace. They carried pictures of the Tsar and asked for his help. Soldiers fired and killed hundreds. People no longer saw him as their "Little Father".</p>
+
+<p>Strikes spread. Peasants attacked landowners. Sailors on the battleship <strong>Potemkin</strong> mutinied. Workers in St Petersburg set up a council, or <strong>soviet</strong>.</p>
+
+<h3>How did the Tsar survive?</h3>
+
+<ul>
+    <li><strong>The October Manifesto</strong> promised an elected <strong>Duma</strong>, free speech and political parties. Liberals were pleased, so the opposition was divided.</li>
+    <li><strong>The army</strong> stayed mostly loyal. When it came back from the war it crushed the rising in Moscow.</li>
+</ul>
+
+<h3>The Dumas and Stolypin</h3>
+
+<table>
+    <tr><th>Duma</th><th>What happened</th></tr>
+    <tr><td>First (1906) and second (1907)</td><td>Criticised the Tsar and were closed</td></tr>
+    <tr><td>Third (1907–1912)</td><td>Voting rules now favoured the rich, so it was more loyal</td></tr>
+    <tr><td>Fourth (1912–1917)</td><td>Became more critical during the war</td></tr>
+</table>
+
+<p>In 1906 the <strong>Fundamental Laws</strong> said that the Tsar kept supreme power.</p>
+
+<p><strong>Peter Stolypin</strong> used both <strong>stick and carrot</strong>. He hanged over a thousand rebels: the noose was called "<strong>Stolypin's necktie</strong>". He also let peasants leave the commune and own their land. He hoped that richer peasants, or <strong>kulaks</strong>, would be loyal. He was murdered in 1911.</p>
+
+<p>By 1912 strikes were growing again. At the <strong>Lena Goldfields</strong> troops shot hundreds of striking miners.</p>
+
+<h2>4. The First World War</h2>
+
+<p>At first people supported the war. Then things went wrong.</p>
+
+<h3>On the battlefield</h3>
+
+<p>Russia lost badly at <strong>Tannenberg</strong> in 1914. Many soldiers had no rifles or boots. By 1917 up to two million had been killed.</p>
+
+<p>In August 1915 the Tsar <strong>took command of the army</strong>. Now he was blamed for each defeat.</p>
+
+<h3>At home</h3>
+
+<ul>
+    <li>Prices rose about four times between 1914 and 1917.</li>
+    <li>Trains carried army supplies, so cities ran out of food and fuel.</li>
+    <li>The <strong>Tsarina Alexandra</strong> was left in charge. She was German by birth, and people did not trust her.</li>
+    <li>She relied on <strong>Rasputin</strong>, a holy man who seemed to help her son, who had haemophilia. He influenced the choice of ministers. Nobles murdered him in December 1916.</li>
+</ul>
+
+<h3>Abdication, March 1917</h3>
+
+<div class="answer">
+    <p>8 March: Women march in Petrograd and call for bread. Strikers join them.</p>
+    <p>10 March: About 200,000 workers are on strike. The Tsar orders troops to fire.</p>
+    <p>12 March: Soldiers refuse and join the crowds.</p>
+    <p>The Duma sets up a new government. Workers and soldiers set up the <strong>Petrograd Soviet</strong>.</p>
+    <p>15 March: The generals tell the Tsar that he has lost the army. He <strong>abdicates</strong>.</p>
+</div>
+
+<div class="exam-tip">Compare 1905 with 1917. The key difference is the <strong>army</strong>. In 1905 it saved him. In 1917 it joined the crowds.</div>
+
+<h2>5. Exam practice</h2>
+
+<p>This option is in Paper 1, Section A: three interpretation questions (4, 4 and 8 marks), then "Describe two" (4), "In what ways" (8) and a choice of two bullet points (12).</p>
+
+<p><strong>Worked example.</strong> <em>In what ways were people in Russia affected by the First World War up to 1917? (8 marks)</em></p>
+
+<div class="answer">
+    <p>Soldiers and their families suffered most. Up to two million men were killed, often because they had no proper weapons. Peasant villages lost young men and horses, so it was harder to farm.</p>
+    <p>People in cities were affected in a different way. Trains were used for the army, so food and coal did not arrive. Prices rose about four times while wages did not keep up. Women waited for hours for bread, and this led directly to the strikes of March 1917.</p>
+    <p>The war also changed how people felt about the Tsar. After he took command in 1915, rich and poor blamed him, and the scandal of Rasputin made this worse.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe the lives of peasants and workers in 1900?</li>
+    <li>Can you explain the causes of the 1905 Revolution?</li>
+    <li>Can you explain how the Tsar survived in 1905?</li>
+    <li>Can you explain what "stick and carrot" meant under Stolypin?</li>
+    <li>Can you give five reasons why the Tsar fell in 1917?</li>
+</ul>
+
+</div>
+</body>
+</html>

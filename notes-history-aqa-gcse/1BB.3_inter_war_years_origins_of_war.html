@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1BB.3 — Inter-war Years: Origins of War</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1BB.3 Inter-war Years: Origins of War</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section B, option B, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part follows the road to war. It starts with Hitler's first steps in 1933 and ends with the invasion of Poland in September 1939. The key question is <strong>who or what was to blame</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>July 1934</td><td>Dollfuss Affair in Austria</td></tr>
+    <tr><td>January 1935</td><td>The Saar votes to join Germany</td></tr>
+    <tr><td>March 1935</td><td>Conscription announced in Germany</td></tr>
+    <tr><td>June 1935</td><td>Anglo-German Naval Agreement</td></tr>
+    <tr><td>March 1936</td><td>German troops enter the Rhineland</td></tr>
+    <tr><td>March 1938</td><td>Anschluss with Austria</td></tr>
+    <tr><td>September 1938</td><td>Munich Agreement</td></tr>
+    <tr><td>March 1939</td><td>Hitler takes the rest of Czechoslovakia</td></tr>
+    <tr><td>23 August 1939</td><td>Nazi-Soviet Pact</td></tr>
+    <tr><td>1 September 1939</td><td>Germany invades Poland</td></tr>
+    <tr><td>3 September 1939</td><td>Britain and France declare war</td></tr>
+</table>
+
+<h2>1. The development of tension</h2>
+
+<h3>Hitler's aims</h3>
+
+<ol>
+    <li><strong>Overturn the Treaty of Versailles</strong>, with its limits on land and weapons.</li>
+    <li><strong>Unite all German speakers</strong> in one country, a "Greater Germany".</li>
+    <li><strong>Win Lebensraum</strong> (living space) in Poland and the USSR.</li>
+    <li><strong>Destroy communism</strong>, which he linked with the Soviet Union.</li>
+</ol>
+
+<p>Historians disagree about how far he had a fixed plan. Some say that he followed the ideas in <em>Mein Kampf</em> step by step. Others think that he took chances as they came.</p>
+
+<h3>The Dollfuss Affair, July 1934</h3>
+
+<p>Austrian Nazis murdered the Austrian Chancellor, <strong>Dollfuss</strong>, in an attempt to take power. Mussolini did not want Germany on his border, so he moved troops there. Hitler backed down and said that he was not involved. He was not yet strong enough.</p>
+
+<h3>The Saar, January 1935</h3>
+
+<p>The League had run the Saar for 15 years. Now its people voted, and about 90% chose to return to Germany. It was legal and peaceful, and it was a great propaganda success.</p>
+
+<h3>Rearmament</h3>
+
+<p>Hitler left the Disarmament Conference in 1933 and began to rearm in secret. In March 1935 he made it public. He announced <strong>conscription</strong>, an army of over 500,000 men and an air force. All of this broke the Treaty of Versailles.</p>
+
+<p><strong>The Stresa Front (April 1935).</strong> Britain, France and Italy met and agreed to oppose any more changes. It did not last.</p>
+
+<ul>
+    <li>In June 1935 Britain signed the <strong>Anglo-German Naval Agreement</strong>. Germany could have a navy 35% of the size of Britain's. Britain had helped Hitler to break the treaty, and France was furious.</li>
+    <li>In October 1935 Italy invaded Abyssinia and fell out with Britain and France.</li>
+</ul>
+
+<div class="exam-tip">The Naval Agreement is a good example of appeasement before Chamberlain became Prime Minister.</div>
+
+<h2>2. The escalation of tension</h2>
+
+<h3>The Rhineland, March 1936</h3>
+
+<p>Hitler sent about 22,000 troops into the demilitarised zone. This broke both Versailles and Locarno. His generals were told to retreat if the French resisted.</p>
+
+<p><strong>Why did nobody stop him?</strong></p>
+
+<ul>
+    <li>France was about to have an election and would not act without Britain.</li>
+    <li>Many British people thought that he was only going into his own "back garden".</li>
+    <li>Both countries were busy with the Abyssinian crisis.</li>
+</ul>
+
+<p><strong>Why did it matter?</strong> Hitler's confidence and popularity grew. He could build forts on the French border. France's allies in the east now doubted that it would help them.</p>
+
+<h3>Mussolini, the Axis and the Anti-Comintern Pact</h3>
+
+<ul>
+    <li><strong>Spanish Civil War (1936–1939).</strong> Hitler and Mussolini both helped Franco. German pilots gained experience, as in the bombing of Guernica.</li>
+    <li><strong>Rome-Berlin Axis (1936).</strong> Germany and Italy agreed to work together.</li>
+    <li><strong>Anti-Comintern Pact (1936).</strong> Germany and Japan joined against communism. Italy joined in 1937.</li>
+</ul>
+
+<h3>The Anschluss, March 1938</h3>
+
+<ol>
+    <li>Austrian Nazis caused trouble. In February Hitler threatened the Chancellor, <strong>Schuschnigg</strong>, and made him give Nazis key jobs.</li>
+    <li>Schuschnigg planned a vote, so that Austrians could choose to stay independent.</li>
+    <li>Hitler could not risk losing. He sent troops to the border and told Schuschnigg to resign.</li>
+    <li>The new Nazi leader, Seyss-Inquart, invited the German army in on 12 March.</li>
+    <li>A vote was held under Nazi control. The result was over 99% in favour.</li>
+</ol>
+
+<p>Britain and France complained but did nothing. This time Mussolini did not object. Germany gained soldiers, gold and iron, and now surrounded western Czechoslovakia.</p>
+
+<h2>3. Appeasement</h2>
+
+<div class="definition">
+    <strong>Appeasement</strong> means giving in to demands that seem reasonable, in order to avoid war. <strong>Neville Chamberlain</strong> is most linked with it.
+</div>
+
+<table>
+    <tr><th>Reasons for</th><th>Reasons against</th></tr>
+    <tr><td>Memories of the First World War, and fear of bombing</td><td>It gave Hitler confidence and made Germany stronger</td></tr>
+    <tr><td>Britain's forces were not ready</td><td>It broke promises to smaller countries</td></tr>
+    <tr><td>Some thought that Versailles was too harsh</td><td>Hitler could not be trusted</td></tr>
+    <tr><td>Hitler seemed to be a barrier to communism</td><td>It pushed Stalin away</td></tr>
+    <tr><td>Help from the USA was not likely</td><td>Britain missed chances to stop him when he was weak</td></tr>
+</table>
+
+<h2>4. The outbreak of war</h2>
+
+<h3>The Sudeten Crisis and Munich, 1938</h3>
+
+<p>The <strong>Sudetenland</strong> was a border area of Czechoslovakia. About three million German speakers lived there. It had mountains, forts and industry, so the Czechs could not defend themselves without it.</p>
+
+<table>
+    <tr><th>Meeting</th><th>Date</th><th>What happened</th></tr>
+    <tr><td>Berchtesgaden</td><td>15 September</td><td>Chamberlain agreed that Hitler could have the areas where most people were German</td></tr>
+    <tr><td>Godesberg</td><td>22 September</td><td>Hitler wanted it all at once. Chamberlain refused, and Britain got ready for war</td></tr>
+    <tr><td>Munich</td><td>29 September</td><td>Britain, France, Italy and Germany agreed that Hitler should have the Sudetenland</td></tr>
+</table>
+
+<p>The Czechs were not invited. The USSR was not invited either. Chamberlain came home with a paper that said Britain and Germany would never fight again. He called it "peace for our time". Crowds cheered, but Churchill called it a defeat.</p>
+
+<h3>Czechoslovakia, March 1939</h3>
+
+<p>On 15 March German troops marched into Prague. This was a turning point.</p>
+
+<ul>
+    <li>These people were not Germans, so Hitler could not use self-determination as an excuse.</li>
+    <li>He had broken the promise made at Munich.</li>
+    <li>Britain gave up appeasement. It promised to defend <strong>Poland</strong> and brought in conscription.</li>
+</ul>
+
+<h3>The Nazi-Soviet Pact, August 1939</h3>
+
+<p>Britain and France talked to Stalin about an alliance. The talks went badly because neither side trusted the other, and Poland did not want the Red Army on its land.</p>
+
+<p>On <strong>23 August</strong> Germany and the USSR signed a pact. They agreed not to attack each other. In secret they agreed to divide Poland.</p>
+
+<table>
+    <tr><th>Why Hitler signed</th><th>Why Stalin signed</th></tr>
+    <tr><td>He could attack Poland and not face a war on two fronts</td><td>He gained time to prepare for war</td></tr>
+    <tr><td>He thought that Britain and France would now back down</td><td>He gained land in Poland and the Baltic</td></tr>
+    <tr><td></td><td>He thought that the West wanted Hitler to attack him</td></tr>
+</table>
+
+<h3>The invasion of Poland</h3>
+
+<p>Germany invaded on 1 September 1939. Britain told Hitler to leave. He did not reply, and on 3 September Britain and France declared war.</p>
+
+<h2>5. Who or what was responsible?</h2>
+
+<table>
+    <tr><th>Cause</th><th>How it led to war</th></tr>
+    <tr><td>Hitler</td><td>He wanted land and was ready to fight for it. The strongest argument</td></tr>
+    <tr><td>Appeasement</td><td>It let him grow strong and made him think that nobody would fight</td></tr>
+    <tr><td>Stalin</td><td>The pact made the attack on Poland safe</td></tr>
+    <tr><td>Versailles</td><td>It left Germans angry and new states weak</td></tr>
+    <tr><td>The League's failure</td><td>It showed that attackers were not punished</td></tr>
+    <tr><td>The Depression</td><td>It brought Hitler to power and weakened the democracies</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>Source A is a cartoon from 1938 that shows Chamberlain feeding small countries to a crocodile with Hitler's face. Source A is critical of appeasement. How do you know? (4 marks)</em></p>
+
+<div class="answer">
+    <p>The crocodile stands for Hitler. It will never be full, so the artist thinks that feeding it is foolish and that it will come back for more.</p>
+    <p>This fits what happened. Britain let Hitler have Austria in March 1938 and the Sudetenland in September, and by March 1939 he had taken the rest of Czechoslovakia.</p>
+</div>
+
+<p><strong>Planning a 16-mark answer.</strong> <em>"Appeasement was the main reason for the outbreak of war in 1939." How far do you agree?</em></p>
+
+<ol>
+    <li><strong>For.</strong> Explain how the Rhineland and Munich made Hitler bolder.</li>
+    <li><strong>Against.</strong> Explain Hitler's own aims, then the Nazi-Soviet Pact.</li>
+    <li><strong>Link.</strong> Appeasement at Munich helped to cause the pact, as Stalin stopped trusting the West.</li>
+    <li><strong>Judge.</strong> Decide between a cause that <em>made war possible</em> and one that <em>made war happen</em>.</li>
+</ol>
+
+<div class="exam-tip">Sort your causes into long-term (Versailles), medium-term (the Depression and appeasement) and short-term (the pact). It gives your essay a clear shape.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name Hitler's aims and match each step to one of them?</li>
+    <li>Can you explain why the Rhineland was a turning point?</li>
+    <li>Can you give three arguments for and three against appeasement?</li>
+    <li>Can you say what happened at each of Chamberlain's three meetings?</li>
+    <li>Can you explain why Stalin made a deal with his enemy?</li>
+</ul>
+
+</div>
+</body>
+</html>

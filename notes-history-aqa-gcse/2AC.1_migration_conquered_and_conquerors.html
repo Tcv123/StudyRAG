@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AC.1 — Migration: Conquered and Conquerors</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AC.1 Migration: Conquered and Conquerors</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option C, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>People have moved to and from Britain for more than a thousand years. In the Middle Ages Britain was first <strong>conquered</strong> by others and then became a <strong>conqueror</strong>. This part covers three stories: the Vikings, the Normans and Angevins, and the Hundred Years' War.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>793</td><td>Vikings attack Lindisfarne</td></tr>
+    <tr><td>878</td><td>Alfred defeats Guthrum at Edington</td></tr>
+    <tr><td>1016–1035</td><td>Cnut rules England</td></tr>
+    <tr><td>1066</td><td>Norman Conquest</td></tr>
+    <tr><td>1154–1189</td><td>Henry II rules the Angevin Empire</td></tr>
+    <tr><td>1204</td><td>John loses Normandy</td></tr>
+    <tr><td>1337–1453</td><td>Hundred Years' War</td></tr>
+</table>
+
+<div class="exam-tip">In this option ask three questions about each group: <strong>Why</strong> did they move? <strong>What</strong> happened to them and to Britain? <strong>How important</strong> was it in the long run?</div>
+
+<h2>1. Invasion: the Vikings</h2>
+
+<h3>Why did they come?</h3>
+
+<p>The Vikings came from Denmark, Norway and Sweden. They wanted <strong>treasure</strong>, <strong>farmland</strong> and <strong>trade</strong>. Fast ships let them attack without warning. Monasteries were rich and had no soldiers.</p>
+
+<h3>Alfred and Wessex</h3>
+
+<p>In 865 a "Great Army" landed. By 874 only <strong>Wessex</strong> was left. In 878 King <strong>Alfred</strong> won the Battle of <strong>Edington</strong>. The Danish leader <strong>Guthrum</strong> became a Christian and moved to the east.</p>
+
+<p>England was split. The Danes controlled the north and east, which became known as the <strong>Danelaw</strong>.</p>
+
+<p><strong>How Alfred protected Wessex:</strong></p>
+
+<ul>
+    <li>He built <strong>burhs</strong>, which were towns with walls.</li>
+    <li>He split the army, so that half fought while half farmed.</li>
+    <li>He built ships.</li>
+    <li>He supported schools, books and fair laws.</li>
+</ul>
+
+<p>His children and grandchildren won back the Danelaw. By 954 there was one kingdom of England.</p>
+
+<h3>The impact of the Vikings</h3>
+
+<p>They were not only raiders. Finds in York (<strong>Jorvik</strong>) show that they made combs, shoes and jewellery and traded with lands as far away as Asia. Words such as <em>sky</em>, <em>egg</em> and <em>window</em> come from them, and so do place names that end in <strong>-by</strong> and <strong>-thorpe</strong>.</p>
+
+<h3>Cnut, Emma and the North Sea Empire</h3>
+
+<p>Danish attacks began again under King Aethelred. He paid <strong>Danegeld</strong> to make them go away, but they came back for more. In 1002 he ordered Danes in England to be killed.</p>
+
+<p>In 1016 <strong>Cnut</strong> became King of England. He later ruled Denmark and Norway too.</p>
+
+<div class="definition">
+    The <strong>North Sea Empire</strong> was the group of lands around the North Sea that Cnut ruled from 1016 to 1035.
+</div>
+
+<p>He married <strong>Emma of Normandy</strong>, the widow of Aethelred. He kept English laws and gave gifts to the Church. England was peaceful. After his death the empire fell apart.</p>
+
+<p><strong>Emma</strong> linked England to Normandy. Her son Edward the Confessor became king in 1042. Her great-nephew was William of Normandy.</p>
+
+<h2>2. A Norman kingdom and the Angevin Empire</h2>
+
+<h3>1066</h3>
+
+<p><strong>William of Normandy</strong> defeated Harold at Hastings. A few thousand Normans took over almost all of the land. French became the language of the rich. England now looked to France, not to Scandinavia.</p>
+
+<h3>Henry II</h3>
+
+<p>In 1154 <strong>Henry II</strong> became king. He ruled England, Normandy and Anjou by inheritance, and <strong>Aquitaine</strong> by his marriage to <strong>Eleanor</strong>. This was the <strong>Angevin Empire</strong>. He held more of France than the French king did.</p>
+
+<h3>Ireland</h3>
+
+<p>Norman lords, such as <strong>Strongbow</strong>, had taken land in Ireland. Henry did not want them to become too powerful. In 1171 he arrived with an army, and Irish kings accepted him as lord. English control was small at first, but it was the start of centuries of conflict.</p>
+
+<h3>King John's losses</h3>
+
+<p>In 1204 King <strong>Philip II</strong> of France took Normandy. By 1206 John had lost most of the empire.</p>
+
+<p><strong>Results:</strong> barons had to choose one country. They began to see themselves as <strong>English</strong>. High taxes to win back the land led to Magna Carta.</p>
+
+<h2>3. The Hundred Years' War</h2>
+
+<p><strong>Causes:</strong> English kings still held land in the south-west of France. In 1337 <strong>Edward III</strong> claimed the French throne through his mother.</p>
+
+<table>
+    <tr><th>English success</th><th>French success</th></tr>
+    <tr><td>Crécy, 1346</td><td>Joan of Arc inspired the army from 1429</td></tr>
+    <tr><td>Poitiers, 1356</td><td>A strong king and better cannon</td></tr>
+    <tr><td>Agincourt, 1415</td><td>All of France except Calais won back by 1453</td></tr>
+</table>
+
+<p><strong>Impact:</strong></p>
+
+<div class="answer">
+    <p>England lost its lands in France.</p>
+    <p>The war cost a great deal, and taxes helped to cause the Peasants' Revolt.</p>
+    <p><strong>English identity</strong> grew. The French were now the enemy. English replaced French in law and at court.</p>
+    <p>Rulers later looked across the <strong>Atlantic</strong> for land and trade. That leads to part two.</p>
+</div>
+
+<h2>4. Exam practice</h2>
+
+<p>This option is in Paper 2, Section A. There are four questions: how useful is a source (8), explain the significance (8), explain two ways in which things are similar or different (8), and a factors essay (16, plus 4 for SPaG).</p>
+
+<p><strong>Worked example.</strong> <em>Explain the significance of the loss of Normandy in 1204. (8 marks)</em></p>
+
+<div class="answer">
+    <p>At the time it was significant because John lost land and money. He raised heavy taxes to win it back, but he was beaten in 1214. This made the barons rebel, and it led to Magna Carta in 1215.</p>
+    <p>In the longer term it was significant for identity. Lords who had lived in both countries had to choose, so the ruling class became English. It also left a quarrel over land that helped to cause the Hundred Years' War.</p>
+</div>
+
+<div class="exam-tip"><strong>Significance</strong> means importance over time. Write one paragraph about the effect at the time and one about later effects.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two reasons why the Vikings came and two ways in which they changed England?</li>
+    <li>Can you explain how Alfred saved Wessex?</li>
+    <li>Can you compare Cnut's empire with Henry II's?</li>
+    <li>Can you explain why John lost Normandy?</li>
+    <li>Can you explain how the Hundred Years' War changed English identity?</li>
+</ul>
+
+</div>
+</body>
+</html>

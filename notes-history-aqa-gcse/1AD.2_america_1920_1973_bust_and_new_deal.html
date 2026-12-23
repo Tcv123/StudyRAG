@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1AD.2 — America 1920–1973: Bust and New Deal</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1AD.2 America 1920–1973: Bust and New Deal</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section A, option D, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>In October 1929 the boom ended. Within three years a quarter of American workers had no job. This part looks at how people suffered, what Roosevelt did, and how war finally brought recovery.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>October 1929</td><td>Wall Street Crash</td></tr>
+    <tr><td>1932</td><td>Bonus Army. Roosevelt wins the election</td></tr>
+    <tr><td>March 1933</td><td>The Hundred Days and the First New Deal</td></tr>
+    <tr><td>1935</td><td>Second New Deal, with the Wagner Act and Social Security Act</td></tr>
+    <tr><td>1937–1938</td><td>Unemployment rises again</td></tr>
+    <tr><td>March 1941</td><td>Lend Lease</td></tr>
+    <tr><td>December 1941</td><td>Pearl Harbor. The USA enters the war</td></tr>
+</table>
+
+<h2>1. American society during the Depression</h2>
+
+<h3>Why did the boom end?</h3>
+
+<table>
+    <tr><th>Long-term weakness</th><th>Detail</th></tr>
+    <tr><td><strong>Overproduction</strong></td><td>Factories made more than people could buy</td></tr>
+    <tr><td><strong>Poor farmers</strong></td><td>Prices had been low for years</td></tr>
+    <tr><td><strong>Unequal wealth</strong></td><td>Too many families had too little money to spend</td></tr>
+    <tr><td><strong>Tariffs</strong></td><td>Other countries put taxes on US goods in return</td></tr>
+    <tr><td><strong>Credit</strong></td><td>People and banks had borrowed too much</td></tr>
+</table>
+
+<p>In September 1929 share prices began to slip. In October people panicked. On <strong>Black Tuesday</strong>, 29 October, over 16 million shares were sold. Those who had borrowed to buy shares could not pay their loans, so banks failed.</p>
+
+<div class="definition">
+    The cycle of depression: people buy less, firms cut jobs, the unemployed buy even less, and more firms close.
+</div>
+
+<h3>Unemployment</h3>
+
+<p>By 1933 nearly 13 million people were out of work. There was no national system of help.</p>
+
+<ul>
+    <li>People queued for free bread and soup.</li>
+    <li>Families who lost their homes lived in shanty towns called <strong>Hoovervilles</strong>.</li>
+    <li>About two million men travelled round the country looking for work.</li>
+</ul>
+
+<h3>Farmers</h3>
+
+<p>Prices were so low that it was not worth harvesting some crops. In the mid-1930s drought and wind turned the soil of the Midwest to dust. This area was called the <strong>Dust Bowl</strong>. Many "<strong>Okies</strong>" packed their cars and drove to California, where they were often not wanted.</p>
+
+<h3>Businessmen</h3>
+
+<p>Some lost everything. Others cut wages or closed factories. Ford reduced his workforce by more than half.</p>
+
+<h3>Hoover's responses</h3>
+
+<p>President <strong>Hoover</strong> believed in "rugged individualism": people should help themselves. He asked firms not to cut wages, reduced taxes, began some building projects and in 1932 lent money to banks. It was too little and too late.</p>
+
+<p>In the summer of 1932 about 20,000 former soldiers, the <strong>Bonus Army</strong>, camped in Washington to ask for money that they had been promised. Troops drove them out with tanks and tear gas. This shocked the country.</p>
+
+<h3>Roosevelt becomes president</h3>
+
+<p><strong>Franklin D. Roosevelt</strong> promised "a new deal for the American people". He won 42 of the 48 states in November 1932.</p>
+
+<h2>2. The New Deal</h2>
+
+<h3>Aims</h3>
+
+<ul>
+    <li><strong>Relief:</strong> help for people who were suffering</li>
+    <li><strong>Recovery:</strong> getting industry and farming going again</li>
+    <li><strong>Reform:</strong> making sure that it could not happen again</li>
+</ul>
+
+<p>In his first <strong>Hundred Days</strong> Roosevelt closed the banks for a few days, checked them and opened those that were safe. He explained what he was doing in <strong>fireside chats</strong> on the radio. People began to trust banks again.</p>
+
+<h3>The main agencies</h3>
+
+<table>
+    <tr><th>Agency</th><th>What it did</th></tr>
+    <tr><td><strong>CCC</strong></td><td>Gave about 2.5 million young men work, such as planting trees</td></tr>
+    <tr><td><strong>AAA</strong></td><td>Paid farmers to produce less, so that prices rose</td></tr>
+    <tr><td><strong>NRA</strong></td><td>Set fair wages, hours and prices</td></tr>
+    <tr><td><strong>TVA</strong></td><td>Built dams in a poor area of seven states. It gave jobs, power and flood control</td></tr>
+    <tr><td><strong>PWA and WPA</strong></td><td>Built schools, roads, bridges and hospitals. The WPA employed over eight million people</td></tr>
+</table>
+
+<h3>The Second New Deal, 1935</h3>
+
+<ul>
+    <li><strong>Wagner Act:</strong> workers had the right to join a union.</li>
+    <li><strong>Social Security Act:</strong> pensions, and pay for the unemployed.</li>
+</ul>
+
+<h3>Who opposed it?</h3>
+
+<table>
+    <tr><th>Critics</th><th>Their view</th></tr>
+    <tr><td><strong>Supreme Court</strong></td><td>Said that the NRA and AAA went beyond the government's powers</td></tr>
+    <tr><td><strong>Republicans and business</strong></td><td>It cost too much, and gave the state too much control</td></tr>
+    <tr><td><strong>Radicals</strong> such as <strong>Huey Long</strong></td><td>It did too little. He wanted to tax the rich and give every family $5,000</td></tr>
+</table>
+
+<p>In 1937 Roosevelt tried to add friendly judges to the Supreme Court. Even his own party was against this, and he had to drop it.</p>
+
+<h3>Was it a success?</h3>
+
+<table>
+    <tr><th>Success</th><th>Limits</th></tr>
+    <tr><td>Saved the banks and gave hope</td><td>Unemployment never fell below 14% in the 1930s</td></tr>
+    <tr><td>Created millions of jobs</td><td>It rose again when spending was cut in 1937</td></tr>
+    <tr><td>Built dams, schools and roads</td><td>Black workers and women often got less pay or no place</td></tr>
+    <tr><td>Set up pensions and union rights</td><td>Farm workers were not covered by pensions</td></tr>
+</table>
+
+<div class="exam-tip">A balanced judgement: the New Deal did not <strong>end</strong> the Depression, but it stopped it from getting worse and changed what Americans expected from their government.</div>
+
+<h3>Popular culture</h3>
+
+<p>People wanted to forget their troubles. About 60 to 80 million went to the cinema each week to see musicals, comedies and gangster films. Radio, comics such as <em>Superman</em> and swing music were popular too.</p>
+
+<h2>3. The impact of the Second World War</h2>
+
+<h3>Economic recovery</h3>
+
+<p>Even before the USA joined the war, it sold weapons to Britain. Under <strong>Lend Lease</strong> (1941) it supplied the Allies with about $50 billion of goods. After <strong>Pearl Harbor</strong> factories worked day and night. About 17 million new jobs were created, and unemployment almost disappeared.</p>
+
+<h3>Women</h3>
+
+<p>About six million more women went to work. They built planes and ships. The poster of "<strong>Rosie the Riveter</strong>" became a symbol. Most were paid less than men, and many had to leave when soldiers came home.</p>
+
+<h3>African-Americans</h3>
+
+<ul>
+    <li>Over a million moved to cities in the north and west for work.</li>
+    <li>About 1.2 million served in the armed forces, in separate units.</li>
+    <li>In 1941 Roosevelt banned discrimination in war factories, after a threat of a march on Washington.</li>
+    <li>There were race riots, as in Detroit in 1943.</li>
+    <li>The "<strong>Double V</strong>" campaign called for victory over fascism abroad and racism at home.</li>
+</ul>
+
+<div class="exam-tip">These changes helped to cause the civil rights movement of the 1950s. Use this link in part three.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Which was the more important reason for the end of the Depression: the New Deal or the Second World War? (12 marks)</em></p>
+
+<div class="answer">
+    <p>The New Deal was important because it stopped the collapse. By checking the banks in 1933 Roosevelt restored trust, and agencies such as the WPA gave jobs to millions. Unemployment fell from about 25% to 14% by 1937. However, when he cut spending, it jumped to 19%. This shows that recovery depended on government money.</p>
+    <p>The war was important because it created far more demand. Lend Lease and then the US war effort led to 17 million new jobs. By 1944 unemployment was under 2%.</p>
+    <p>Overall the war was more important in ending the Depression, because it did in three years what the New Deal had not done in eight. But the two are linked. The dams of the TVA gave power to aircraft factories, so the New Deal helped the USA to be ready for war production.</p>
+</div>
+
+<div class="exam-tip">In the 12-mark question write about <strong>both</strong> bullet points, then compare them in a judgement.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why shares crashed in 1929?</li>
+    <li>Can you describe the effects on farmers, workers and businessmen?</li>
+    <li>Can you name five New Deal agencies and what they did?</li>
+    <li>Can you explain why three groups opposed the New Deal?</li>
+    <li>Can you explain how the war changed life for women and Black Americans?</li>
+</ul>
+
+</div>
+</body>
+</html>

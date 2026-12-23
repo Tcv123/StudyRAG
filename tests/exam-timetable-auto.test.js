@@ -51,7 +51,14 @@ test('every spec is a subject/board a student can actually pick', () => {
   const sandbox = { window: { levelSuffix: () => '' } };
   vm.runInNewContext(src, sandbox);
   const boards = sandbox.window.SUBJECTS_CONFIG.boards;
+  /* Timetabled already, but the board stays off the site until its content is
+     built. Remove an entry when its board is added to subjects-config.js. */
+  const notBuilt = ['History|Edexcel', 'History|OCR', 'History|Eduqas'];
   for (const s of SPECS) {
+    if (notBuilt.includes(`${s.subject}|${s.board}`)) {
+      check(`${s.subject} ${s.board} is still unbuilt`, !(boards[s.subject] || []).includes(s.board));
+      continue;
+    }
     check(`${s.subject} ${s.board} is offered`, (boards[s.subject] || []).includes(s.board));
   }
 });

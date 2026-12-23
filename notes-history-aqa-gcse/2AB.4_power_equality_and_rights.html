@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AB.4 — Power: Equality and Rights</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AB.4 Power: Equality and Rights</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option B, part four</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1900 no woman could vote for Parliament, most workers had few rights, and Britain ruled a large empire. This part looks at three struggles in the twentieth century: for women, for workers and for minority groups.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1903</td><td>WSPU founded</td></tr>
+    <tr><td>1918 and 1928</td><td>Women gain the vote in two stages</td></tr>
+    <tr><td>1926</td><td>General Strike</td></tr>
+    <tr><td>1948</td><td>Empire Windrush arrives</td></tr>
+    <tr><td>1965, 1968 and 1976</td><td>Race Relations Acts</td></tr>
+    <tr><td>1970 and 1975</td><td>Equal Pay Act and Sex Discrimination Act</td></tr>
+    <tr><td>1981</td><td>Brixton riots and Scarman Report</td></tr>
+</table>
+
+<h2>1. Women's rights</h2>
+
+<h3>Why did women want the vote?</h3>
+
+<p>By 1900 women could vote in local elections, and some were doctors and teachers. But they could not vote for the MPs who made laws about their lives. People against change said that women were too emotional, or that a wife's place was in the home.</p>
+
+<table>
+    <tr><th></th><th>Suffragists (NUWSS)</th><th>Suffragettes (WSPU)</th></tr>
+    <tr><td>Leader</td><td><strong>Millicent Fawcett</strong></td><td><strong>Emmeline Pankhurst</strong> and her daughters</td></tr>
+    <tr><td>Began</td><td>1897</td><td>1903</td></tr>
+    <tr><td>Methods</td><td>Petitions, leaflets, meetings and peaceful marches</td><td>"Deeds not words": shouting at meetings, breaking windows, arson and hunger strikes</td></tr>
+    <tr><td>Members</td><td>Over 50,000</td><td>A few thousand</td></tr>
+</table>
+
+<h3>How did the government react?</h3>
+
+<ul>
+    <li>Over 1,000 suffragettes were put in prison. Those who refused food were <strong>force-fed</strong>, which was painful and dangerous.</li>
+    <li>The <strong>Cat and Mouse Act</strong> (1913) let the government release weak prisoners and arrest them again when they were better.</li>
+    <li>In 1913 <strong>Emily Davison</strong> ran onto the track at the Derby and was killed by the king's horse.</li>
+</ul>
+
+<h3>Why did women gain the vote in 1918?</h3>
+
+<ol>
+    <li><strong>War.</strong> More than a million women did new kinds of work, in weapons factories, transport and farming. This weakened old arguments.</li>
+    <li><strong>Earlier campaigns.</strong> Suffragists had won over many MPs. Nobody wanted suffragette violence to start again.</li>
+    <li><strong>Government.</strong> The voting law had to change anyway, so that soldiers could vote. It was easy to add women.</li>
+</ol>
+
+<p>Women over 30 who met a property rule gained the vote in 1918. In 1928 all women over 21 could vote, the same as men.</p>
+
+<div class="exam-tip">Do not say that the vote was simply a "reward" for war work. Most women who had worked in weapons factories were <strong>under 30</strong> and got nothing in 1918.</div>
+
+<h3>Equality in the later twentieth century</h3>
+
+<ul>
+    <li><strong>1968:</strong> women who sewed car seats at Ford in <strong>Dagenham</strong> went on strike because their work was graded below men's. The minister <strong>Barbara Castle</strong> helped to settle it.</li>
+    <li><strong>1970:</strong> the <strong>Equal Pay Act</strong> said that men and women must have the same pay for the same work. It came into force in 1975.</li>
+    <li><strong>1975:</strong> the <strong>Sex Discrimination Act</strong> banned unfair treatment at work and in education.</li>
+    <li>The women's movement also asked for free childcare and equal chances.</li>
+</ul>
+
+<h2>2. Workers' rights</h2>
+
+<h3>The General Strike, 1926</h3>
+
+<p><strong>Causes</strong></p>
+
+<ul>
+    <li>Britain's coal industry was losing sales to other countries after the First World War.</li>
+    <li>Mine owners wanted miners to work longer for less pay.</li>
+    <li>In 1925 the government paid money to keep wages up. This was called <strong>Red Friday</strong>. It ran out in May 1926.</li>
+    <li>The TUC had promised to support the miners.</li>
+</ul>
+
+<div class="definition">
+    The miners' slogan was "Not a penny off the pay, not a minute on the day."
+</div>
+
+<p><strong>What happened?</strong> From 4 May about three million workers stopped, including those in transport, printing, gas and steel.</p>
+
+<table>
+    <tr><th>The government</th><th>The TUC</th></tr>
+    <tr><td>Had nine months to prepare</td><td>Had made few plans</td></tr>
+    <tr><td>Used volunteers, special constables and the army</td><td>Told strikers to stay peaceful</td></tr>
+    <tr><td>Printed the <em>British Gazette</em></td><td>Printed the <em>British Worker</em></td></tr>
+    <tr><td>Said that the strike was an attack on Parliament</td><td>Said that it was only about wages</td></tr>
+</table>
+
+<p>After nine days the TUC called it off. The miners stayed out until hunger drove them back in the autumn, with longer hours and lower pay.</p>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>The <strong>Trade Disputes Act</strong> (1927) banned strikes in support of other workers.</li>
+    <li>Union membership fell.</li>
+    <li>Workers put more hope in the Labour Party.</li>
+</ul>
+
+<h3>Unions later in the century</h3>
+
+<p>Unions grew strong again after 1945 and took part in talks with governments. Strikes in the 1970s, above all in the winter of 1978 to 1979, made them unpopular with many people. In the 1980s Margaret Thatcher's government passed laws that made strikes harder. The defeat of the miners in 1985, after a year on strike, was a turning point.</p>
+
+<h2>3. Minority rights</h2>
+
+<h3>Migration after the war</h3>
+
+<p>After 1945 Britain needed workers to rebuild. The British Nationality Act of 1948 gave people in the Commonwealth the right to live here. In June 1948 the <strong>Empire Windrush</strong> brought about 500 people from the Caribbean. Many had fought for Britain. Later others came from India, Pakistan and East Africa.</p>
+
+<h3>Discrimination and protest</h3>
+
+<ul>
+    <li>Some landlords put up signs that refused Black tenants.</li>
+    <li>Skilled people were given low-paid work.</li>
+    <li>There were attacks in <strong>Notting Hill</strong> in 1958.</li>
+    <li>In 1963 the <strong>Bristol Bus Boycott</strong> forced a bus company to employ Black and Asian crews.</li>
+    <li>In 1968 the MP <strong>Enoch Powell</strong> gave a speech against immigration that increased hatred. He was sacked from his party's leading team.</li>
+</ul>
+
+<table>
+    <tr><th>Act</th><th>What it covered</th></tr>
+    <tr><td>Race Relations Act 1965</td><td>Public places, such as pubs and hotels</td></tr>
+    <tr><td>Race Relations Act 1968</td><td>Housing and jobs</td></tr>
+    <tr><td>Race Relations Act 1976</td><td>Indirect discrimination. It set up the Commission for Racial Equality</td></tr>
+</table>
+
+<h3>The Brixton riots, April 1981</h3>
+
+<p><strong>Long-term causes:</strong> high unemployment, poor housing, racism, and anger at the <strong>"sus" law</strong>, which let police stop anyone who looked suspicious.</p>
+
+<p><strong>Short-term cause:</strong> in <strong>Operation Swamp 81</strong> police stopped nearly 1,000 people in a few days, most of them young Black men.</p>
+
+<p>For three days there was fighting, burning and looting. Hundreds of people, mostly police, were injured. In July there were riots in other cities, such as Liverpool.</p>
+
+<h3>The Scarman Report</h3>
+
+<p>Lord <strong>Scarman</strong> said that the riots came from real social problems and a loss of trust in the police. He asked for more Black police officers, better training and closer work with local people.</p>
+
+<ul>
+    <li>The law on stop and search was changed in 1984.</li>
+    <li>A new body dealt with complaints about the police.</li>
+    <li>But he did not accept that the police as a whole were racist. In 1999 a report on the murder of <strong>Stephen Lawrence</strong> said that they were.</li>
+</ul>
+
+<h2>4. Looking back over the whole study</h2>
+
+<table>
+    <tr><th>Factor</th><th>Middle Ages</th><th>1500–1800</th><th>1800s</th><th>1900s</th></tr>
+    <tr><td><strong>War</strong></td><td>John's defeats</td><td>Scottish war, 1640</td><td>Soldiers return after 1815</td><td>Votes in 1918</td></tr>
+    <tr><td><strong>Religion</strong></td><td>John Ball</td><td>Pilgrimage of Grace</td><td>Quakers and slavery</td><td>Less important</td></tr>
+    <tr><td><strong>Economy</strong></td><td>Black Death</td><td>Ship Money</td><td>Factories and Corn Laws</td><td>Coal and unemployment</td></tr>
+    <tr><td><strong>Individuals</strong></td><td>De Montfort</td><td>Cromwell</td><td>Wilberforce</td><td>Pankhurst</td></tr>
+    <tr><td><strong>Communication</strong></td><td>Sermons</td><td>Printing</td><td>Post and railways</td><td>Newspapers, radio and TV</td></tr>
+</table>
+
+<div class="exam-tip">Learn one good example for each box. This is the best preparation for the 16-mark question.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain the significance of the General Strike. (8 marks)</em></p>
+
+<div class="answer">
+    <p>In the short term the strike was a defeat. It lasted only nine days, and the miners had to accept lower pay. The government then passed the 1927 Act, which banned strikes in support of other workers. This made unions weaker for the next 20 years.</p>
+    <p>In the longer term it changed how workers tried to win rights. Because a mass strike had failed against a prepared government, many turned to Parliament. Labour became the largest party in 1929. When it won in 1945, it ended the 1927 Act and took control of the coal mines, which miners had wanted for years.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the methods of Fawcett and Pankhurst?</li>
+    <li>Can you give three reasons why women gained the vote in 1918?</li>
+    <li>Can you explain why the General Strike failed?</li>
+    <li>Can you describe how the law on race changed from 1965 to 1976?</li>
+    <li>Can you give long-term and short-term causes of the Brixton riots?</li>
+</ul>
+
+</div>
+</body>
+</html>

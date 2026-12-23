@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2BD.2 — Restoration: Life in Restoration England</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2BD.2 Restoration: Life in Restoration England</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section B, option D, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>The 1660s brought plague, fire and war. They also brought theatre, coffee and new science. This part looks at how people, above all in London, lived in the reign of Charles II.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1660</td><td>Theatres open again. Pepys starts his diary</td></tr>
+    <tr><td>1662</td><td>Royal Society gets its charter</td></tr>
+    <tr><td>1665</td><td>Great Plague</td></tr>
+    <tr><td>2–6 September 1666</td><td>Great Fire of London</td></tr>
+    <tr><td>1667</td><td>Rebuilding Act</td></tr>
+    <tr><td>1675</td><td>Work begins on the new St Paul's. Charles tries to close coffee houses</td></tr>
+</table>
+
+<h2>1. Crisis one: the Great Plague, 1665</h2>
+
+<p><strong>What was it?</strong> Bubonic plague is spread by the fleas of rats. Victims had fever and painful swellings called <strong>buboes</strong>. Most died within days.</p>
+
+<p><strong>What did people think?</strong> That God was angry, that the planets were to blame, or that bad air (<strong>miasma</strong>) caused it.</p>
+
+<p><strong>Why was London hit so hard?</strong> It had about 400,000 people in crowded, dirty streets. The summer was hot.</p>
+
+<table>
+    <tr><th>Action</th><th>Did it help?</th></tr>
+    <tr><td>Houses were shut for 40 days and marked with a <strong>red cross</strong></td><td>It may have slowed the spread, but whole families died</td></tr>
+    <tr><td><strong>Searchers</strong> looked at bodies, and deaths were put in the <strong>bills of mortality</strong></td><td>Good records</td></tr>
+    <tr><td>Fires and herbs to clean the air</td><td>No</td></tr>
+    <tr><td>Cats and dogs were killed</td><td>No. More rats lived</td></tr>
+    <tr><td>Theatres and fairs were closed</td><td>Yes, a little</td></tr>
+    <tr><td>Bodies were buried at night in pits</td><td>Yes, a little</td></tr>
+</table>
+
+<p>The king and rich people left the city. The poor had to stay. At least 68,000 people died, and perhaps 100,000.</p>
+
+<h2>2. Crisis two: the Great Fire, 1666</h2>
+
+<div class="answer">
+    <p><strong>Sunday 2 September:</strong> a fire starts in Thomas Farriner's bakery in <strong>Pudding Lane</strong>. The Lord Mayor thinks that it is not serious.</p>
+    <p><strong>Same day:</strong> <strong>Samuel Pepys</strong> tells the king, who orders houses to be pulled down.</p>
+    <p><strong>Monday 3 and Tuesday 4 September:</strong> a strong wind spreads the fire. <strong>St Paul's</strong> burns.</p>
+    <p><strong>Wednesday 5 September:</strong> the wind drops. Gunpowder has been used to make gaps between houses.</p>
+    <p><strong>Thursday 6 September:</strong> the fire is out.</p>
+</div>
+
+<p><strong>Why did it spread?</strong> Wooden houses close together, a dry summer, a strong wind, stores of oil and wood, and a slow start.</p>
+
+<p><strong>Results:</strong> about 13,000 houses and 87 churches were gone. Few deaths were recorded, but perhaps 70,000 or more people lost their homes. <strong>Catholics and foreigners</strong> were blamed. A French watchmaker said that he had done it and was hanged, although he was innocent.</p>
+
+<h3>Rebuilding</h3>
+
+<p><strong>Christopher Wren</strong> planned a new city with wide, straight streets. It was not used, because people wanted their own land back. But the <strong>Rebuilding Act</strong> said that houses must be of brick or stone. Wren built 51 churches and the new <strong>St Paul's</strong>, which was finished in 1710.</p>
+
+<div class="exam-tip">Plague: <strong>many deaths, no damage</strong>. Fire: <strong>few deaths, great damage</strong>. This is the easiest way to compare them.</div>
+
+<h2>3. Restoration culture</h2>
+
+<h3>Theatre and comedy</h3>
+
+<p>Puritans had closed the theatres in 1642. Charles gave licences to two companies. <strong>Women</strong> could act for the first time. <strong>Restoration comedies</strong> were funny and often rude plays about love, money and marriage.</p>
+
+<h3>Women</h3>
+
+<table>
+    <tr><th>New chances</th><th>Limits</th></tr>
+    <tr><td>Actresses, such as <strong>Nell Gwyn</strong></td><td>A wife's property belonged to her husband</td></tr>
+    <tr><td>Writers, such as <strong>Aphra Behn</strong></td><td>Girls had little education</td></tr>
+    <tr><td>Widows could run businesses</td><td>Women could not vote or go to university</td></tr>
+    <tr><td>Mistresses could influence the king</td><td>They depended on his favour</td></tr>
+</table>
+
+<h3>Coffee houses</h3>
+
+<p>For a penny a man could drink coffee, read the news and talk. Merchants did business there. The insurance market <strong>Lloyd's</strong> started in one. Charles tried to close them in 1675, because people criticised him, but there was such anger that he gave way.</p>
+
+<h3>The Royal Society</h3>
+
+<p>This group studied <strong>science by experiment</strong>. Charles gave it a charter in 1662.</p>
+
+<ul>
+    <li><strong>Robert Hooke</strong> drew insects as seen through a microscope.</li>
+    <li><strong>Robert Boyle</strong> studied gases.</li>
+    <li><strong>Isaac Newton</strong> explained gravity and light.</li>
+    <li><strong>Christopher Wren</strong> worked on maths and stars before he became an architect.</li>
+</ul>
+
+<h3>Samuel Pepys</h3>
+
+<p><strong>Pepys</strong> worked for the navy. His diary (1660–1669) is written in shorthand, a type of code. It tells us about the plague, the fire, the court, food, plays and his own faults. It is honest because he did not plan to publish it. But he was well paid and lived in London, so it does not show how most people lived.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write an account of how London changed after the Great Fire of 1666. (8 marks)</em></p>
+
+<div class="answer">
+    <p>The fire destroyed about 13,000 houses, so the city had to be rebuilt. Wren and others drew plans with wide streets. However, owners wanted their land back quickly, so most streets stayed where they had been.</p>
+    <p>Even so, the government had learned from the fire. In 1667 the Rebuilding Act ordered brick or stone houses. This meant that fire could not spread so easily, and some streets were made wider.</p>
+    <p>A tax on coal paid for public buildings. As a result Wren could design 51 churches and St Paul's, whose dome changed the look of London. The city became safer and more modern within a few years.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the plague and the fire spread so fast?</li>
+    <li>Can you give three actions against each and say if they helped?</li>
+    <li>Can you explain how London changed after 1666?</li>
+    <li>Can you give evidence that women's lives did and did not improve?</li>
+    <li>Can you explain why coffee houses and the Royal Society were important?</li>
+</ul>
+
+</div>
+</body>
+</html>

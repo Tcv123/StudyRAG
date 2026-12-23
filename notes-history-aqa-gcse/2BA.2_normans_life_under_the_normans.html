@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2BA.2 — Normans: Life under the Normans</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2BA.2 Normans: Life under the Normans</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section B, option A, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part asks how much life changed after 1066. It looks at land, government, law, and daily life in towns and villages.</p>
+
+<div class="definition">
+    For every section, ask: what <strong>changed</strong>, what <strong>stayed the same</strong>, and <strong>for whom</strong>?
+</div>
+
+<table>
+    <tr><th>Group</th><th>Amount of change</th></tr>
+    <tr><td>English earls and thanes</td><td>Very great. Nearly all lost their land</td></tr>
+    <tr><td>Free peasants</td><td>Large. Many became villeins</td></tr>
+    <tr><td>Slaves</td><td>Some improvement. Slavery slowly ended</td></tr>
+    <tr><td>Villagers in general</td><td>Small in daily work, larger in rents and freedom</td></tr>
+</table>
+
+<h2>1. Feudalism and government</h2>
+
+<h3>The feudal system</h3>
+
+<p>William said that all land belonged to him, because he had won it in war. He kept about a fifth and gave a quarter to the Church. The rest went to his followers.</p>
+
+<table>
+    <tr><th>Level</th><th>What they received</th><th>What they gave</th></tr>
+    <tr><td><strong>King</strong></td><td>Owned all the land</td><td>Protection and law</td></tr>
+    <tr><td><strong>Barons and bishops</strong> (tenants-in-chief), about 200</td><td>Large estates</td><td>Loyalty, advice, and knights for the army</td></tr>
+    <tr><td><strong>Knights</strong> (under-tenants)</td><td>A smaller piece of land, called a fief</td><td>About 40 days a year of fighting or guarding a castle</td></tr>
+    <tr><td><strong>Peasants</strong>, mostly <strong>villeins</strong></td><td>Strips of land and protection</td><td>Two or three days' work a week, food and payments</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Homage</strong> was a ceremony. A man knelt, put his hands between his lord's hands and swore to be loyal.
+</div>
+
+<p><strong>How it helped the king</strong></p>
+
+<ul>
+    <li>He had an army of around 5,000 knights without having to pay for it.</li>
+    <li>He could take land back from anyone who rebelled.</li>
+    <li>Many barons had land in several counties, so it was harder to build up power in one place.</li>
+    <li>When a baron died, his heir had to pay a <strong>relief</strong> to take over the land.</li>
+</ul>
+
+<p><strong>Was it new?</strong> Anglo-Saxon lords also had to provide soldiers, and peasants also worked for lords. What was new was that <em>all</em> land was held from the king in return for a set number of knights.</p>
+
+<h3>Landholding</h3>
+
+<p>By 1086 only about 5% of the land was still held by English lords. This was one of the greatest changes in English history. Under Norman custom, land passed to the <strong>eldest son</strong>. Before 1066 it was often shared out in the family.</p>
+
+<h3>Royal government</h3>
+
+<table>
+    <tr><th>Kept from Anglo-Saxon times</th><th>Changed by the Normans</th></tr>
+    <tr><td>Shires and hundreds</td><td>Sheriffs were now Normans, with more power</td></tr>
+    <tr><td><strong>Writs</strong>: written orders with a seal</td><td>Writs were now in Latin and there were more of them</td></tr>
+    <tr><td>Taxes on land (the geld)</td><td>Taxes were heavier</td></tr>
+    <tr><td>Good silver coins</td><td>Earls had much smaller areas</td></tr>
+    <tr><td>Advice from leading men</td><td>The Witan was replaced by the king's great council</td></tr>
+</table>
+
+<p>William was often in Normandy. He left trusted men, such as Lanfranc, in charge. This made written orders more important.</p>
+
+<h3>The Domesday Book, 1086</h3>
+
+<p><strong>Why was it made?</strong> In 1085 the Danes threatened to invade, and William needed money. He also wanted to settle disputes about land.</p>
+
+<p><strong>How?</strong> Officials visited each shire. They asked who held the land in the time of King Edward, who held it now, how many people, ploughs, mills and animals there were, and what it was worth. The answers were checked by a second group.</p>
+
+<p><strong>Why does it matter?</strong></p>
+
+<ul>
+    <li>It showed the power and skill of the king's government.</li>
+    <li>It let him tax people more accurately.</li>
+    <li>It proves how much land had changed hands.</li>
+    <li>It covers more than 13,000 places. London, Winchester and parts of the north are missing.</li>
+</ul>
+
+<div class="exam-tip">In 1086 William also made important landholders swear loyalty to him at <strong>Salisbury</strong>. Domesday and the Salisbury Oath both reminded people that the king came first.</div>
+
+<h2>2. Law and justice</h2>
+
+<table>
+    <tr><th>Court</th><th>What it dealt with</th></tr>
+    <tr><td>King's court</td><td>Serious cases and arguments between barons</td></tr>
+    <tr><td>Shire court</td><td>Run by the sheriff. Land disputes and serious crimes</td></tr>
+    <tr><td>Hundred court</td><td>Smaller local cases</td></tr>
+    <tr><td>Manor court</td><td>Run by the lord for his peasants</td></tr>
+    <tr><td>Church court</td><td>Priests, marriage and wills</td></tr>
+</table>
+
+<p><strong>What stayed the same</strong></p>
+
+<ul>
+    <li>The hue and cry: everyone had to help to chase a criminal.</li>
+    <li><strong>Trial by ordeal</strong>. A person might hold hot iron or be lowered into cold water. People believed that God would show who was guilty.</li>
+    <li>Many of the old laws.</li>
+</ul>
+
+<p><strong>What was new</strong></p>
+
+<ul>
+    <li><strong>Trial by combat.</strong> Two people fought to settle a case. It came from Normandy.</li>
+    <li><strong>The murdrum fine.</strong> If a Norman was killed and the killer was not found, the whole hundred had to pay.</li>
+    <li><strong>Forest Laws.</strong> About a third of the country later became royal forest. Nobody could hunt deer, cut wood or carry a bow there. Punishments included blinding.</li>
+    <li>French was used in lords' courts, which many English people could not understand.</li>
+</ul>
+
+<h2>3. Towns</h2>
+
+<p>About one person in ten lived in a town. London was the largest, with perhaps 10,000 to 15,000 people.</p>
+
+<table>
+    <tr><th>Bad effects</th><th>Good effects</th></tr>
+    <tr><td>Houses were pulled down for castles: 166 in Lincoln and 98 in Norwich</td><td>Castles and cathedrals gave work and brought customers</td></tr>
+    <tr><td>York was damaged by fighting</td><td>Trade with Normandy and France grew</td></tr>
+    <tr><td>Trade with Scandinavia fell</td><td>New towns grew by castles and abbeys, such as Ludlow and Battle</td></tr>
+    <tr><td>Taxes went up</td><td>Merchants, including Jewish families from Rouen, lent money for building</td></tr>
+</table>
+
+<p><strong>Burgesses</strong> were townspeople with rights, such as being able to buy and sell property. Craftspeople included bakers, leather workers, weavers and smiths.</p>
+
+<h2>4. Villages</h2>
+
+<h3>Buildings</h3>
+
+<p>A typical village had a church, a manor house, a mill, and small houses along a road. Peasants' houses had one or two rooms, a wooden frame, walls of <strong>wattle and daub</strong> (sticks covered with mud) and a straw roof. There was a fire in the middle of the floor and no chimney. Animals often shared the building.</p>
+
+<h3>Work and the seasons</h3>
+
+<table>
+    <tr><th>Season</th><th>Work</th></tr>
+    <tr><td>Spring</td><td>Ploughing and sowing</td></tr>
+    <tr><td>Summer</td><td>Haymaking and weeding</td></tr>
+    <tr><td>August–September</td><td>Harvest. Everyone worked, including children</td></tr>
+    <tr><td>Autumn</td><td>Killing and salting meat for the winter</td></tr>
+    <tr><td>Winter</td><td>Mending tools, threshing and spinning</td></tr>
+</table>
+
+<p>Villagers shared large <strong>open fields</strong> divided into strips. One field was left empty (fallow) each year, so that the soil could recover.</p>
+
+<h3>Jobs in the village</h3>
+
+<ul>
+    <li>The <strong>reeve</strong> made sure that villeins did their work.</li>
+    <li>The <strong>miller</strong> ground corn. Villagers had to use the lord's mill and pay for it.</li>
+    <li>The <strong>bailiff</strong> collected taxes and looked after the lord's land.</li>
+    <li>The <strong>priest</strong> led services and was given a tenth of the crops, called a <strong>tithe</strong>.</li>
+</ul>
+
+<h3>Food</h3>
+
+<p>Peasants ate dark bread, <strong>pottage</strong> (thick vegetable soup), cheese and eggs, and drank weak ale. Meat was rare. A bad harvest meant hunger. Lords ate white bread, meat, fish and imported wine.</p>
+
+<h3>How did 1066 change village life?</h3>
+
+<ul>
+    <li>There was a new lord who spoke French.</li>
+    <li>Rents and taxes were often higher.</li>
+    <li>Many free peasants lost their freedom.</li>
+    <li>In the north, whole villages had been destroyed.</li>
+    <li>The daily routine, food and houses hardly changed.</li>
+</ul>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain what was important about the Domesday Book for Norman England. (8 marks)</em></p>
+
+<div class="answer">
+    <p>It was important because it gave William control over money. In 1085 he feared an attack from Denmark and needed to pay soldiers. Domesday told him what each manor was worth, so he could tax people fully and they could not hide their wealth.</p>
+    <p>It was also important for control of the barons. It recorded exactly who held each piece of land, so it settled quarrels and reminded lords that they held it from the king.</p>
+    <p>In the longer term it showed how strong English government had become. The survey worked only because the Normans used the old shires and courts. It was still being used to settle disputes hundreds of years later.</p>
+</div>
+
+<div class="exam-tip">"Explain what was important" needs <strong>effects</strong>, not a description. Use phrases such as "this meant that" and "this allowed the king to".</div>
+
+<h3>How to use this part in a longer answer</h3>
+
+<p>Many questions ask how much the Normans changed England. Sort your points by group. For the ruling class, change was fast and almost complete. For townspeople it was mixed. For villagers it was slow, and most of it came through higher rents, lost freedom and the Forest Laws. End with a clear judgement.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what each level of the feudal system gave and received?</li>
+    <li>Can you list four things that the Normans kept and four that they changed?</li>
+    <li>Can you explain two reasons why Domesday Book was made?</li>
+    <li>Can you describe the work of a villager in each season?</li>
+    <li>Can you argue whether 1066 changed the lives of ordinary people?</li>
+</ul>
+
+</div>
+</body>
+</html>

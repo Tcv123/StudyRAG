@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AA.4 — Health: Modern Medicine</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AA.4 Health: Modern Medicine</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option A, part four</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part takes the story from about 1900 to today. Drugs, surgery and technology have changed medicine, and government now takes responsibility for people's health.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1901</td><td>Blood groups discovered. Rowntree publishes his study of York</td></tr>
+    <tr><td>1906–1911</td><td>Liberal social reforms</td></tr>
+    <tr><td>1914–1918</td><td>First World War</td></tr>
+    <tr><td>1928</td><td>Fleming discovers penicillin</td></tr>
+    <tr><td>1942</td><td>Beveridge Report</td></tr>
+    <tr><td>1948</td><td>The NHS begins</td></tr>
+    <tr><td>1953</td><td>The structure of DNA is described</td></tr>
+    <tr><td>1967</td><td>First human heart transplant</td></tr>
+</table>
+
+<h2>1. Modern treatment of disease</h2>
+
+<h3>The story of penicillin</h3>
+
+<ol>
+    <li><strong>Discovery.</strong> In 1928 <strong>Alexander Fleming</strong> came back from holiday and found mould on a dish of bacteria. The germs around it had died. The mould was penicillium. He wrote about it, but could not make enough and nobody would pay for more research.</li>
+    <li><strong>Development.</strong> In 1939 <strong>Howard Florey</strong> and <strong>Ernst Chain</strong>, at Oxford, read his work. They made a small amount and tested it on mice. In 1941 they treated <strong>Albert Alexander</strong>, a policeman with a serious infection. He began to recover, but the penicillin ran out and he died.</li>
+    <li><strong>Mass production.</strong> When the USA joined the war, its government paid drug firms to make penicillin. By D-Day in June 1944 there was enough for all the Allied wounded.</li>
+</ol>
+
+<table>
+    <tr><th>Factor</th><th>Its part in the story</th></tr>
+    <tr><td>Chance</td><td>The mould landed on the dish</td></tr>
+    <tr><td>Individuals</td><td>Fleming noticed it. Florey and Chain developed it</td></tr>
+    <tr><td>War</td><td>Soldiers needed it, so work was speeded up</td></tr>
+    <tr><td>Government</td><td>American money paid for factories</td></tr>
+    <tr><td>Science and technology</td><td>Drying methods and huge tanks made production possible</td></tr>
+</table>
+
+<div class="exam-tip">Fleming alone did not "invent" penicillin as a drug. Show how the factors worked together.</div>
+
+<h3>The pharmaceutical industry</h3>
+
+<p>After the war, drug firms spent huge sums on research. New medicines treat high blood pressure, cancer, asthma and mental illness. Vaccines have almost ended polio, diphtheria and measles in Britain.</p>
+
+<p>There have been problems.</p>
+
+<ul>
+    <li><strong>Thalidomide</strong> was given to pregnant women for sickness in the late 1950s and early 1960s. It harmed thousands of babies. Drugs must now pass much stricter tests.</li>
+    <li>Some treatments cost so much that health services have to choose which to pay for.</li>
+</ul>
+
+<h3>New diseases and resistance</h3>
+
+<ul>
+    <li><strong>New diseases:</strong> HIV and AIDS in the 1980s, and Covid-19 from 2019. Travel by air lets disease spread quickly.</li>
+    <li><strong>Antibiotic resistance:</strong> bacteria change over time, so some drugs stop working. <strong>MRSA</strong> is one example. Overuse of antibiotics makes this worse.</li>
+    <li><strong>Lifestyle:</strong> smoking, alcohol, poor diet and lack of exercise lead to heart disease, cancer and diabetes.</li>
+</ul>
+
+<h3>Alternative treatments</h3>
+
+<p>Some people use acupuncture, homeopathy, herbal medicine or aromatherapy. They may dislike the side effects of drugs or want to treat the whole person. Many doctors say that there is little scientific proof that some of these work.</p>
+
+<h2>2. The impact of war and technology on surgery</h2>
+
+<h3>The First World War</h3>
+
+<table>
+    <tr><th>Area</th><th>What changed</th></tr>
+    <tr><td><strong>Blood</strong></td><td>Landsteiner had found blood groups in 1901. In the war sodium citrate stopped blood from clotting, so it could be stored</td></tr>
+    <tr><td><strong>X-rays</strong></td><td>Discovered by Röntgen in 1895. Mobile units found bullets near the front. Marie Curie helped to set these up in France</td></tr>
+    <tr><td><strong>Plastic surgery</strong></td><td><strong>Harold Gillies</strong> rebuilt faces with skin grafts. He and his team treated over 5,000 men</td></tr>
+    <tr><td><strong>Infection</strong></td><td>Surgeons cut away damaged flesh and washed wounds with salt solution</td></tr>
+</table>
+
+<h3>The Second World War</h3>
+
+<ul>
+    <li><strong>Archibald McIndoe</strong> treated badly burned airmen and helped them to rebuild their lives.</li>
+    <li>A national blood service was organised, with many thousands of donors.</li>
+    <li>Penicillin cut deaths from infected wounds.</li>
+</ul>
+
+<h3>Surgery since 1945</h3>
+
+<ul>
+    <li><strong>Transplants.</strong> The first kidney transplant was in 1954. <strong>Christiaan Barnard</strong> transplanted a heart in 1967. The body often rejected the new organ, but better drugs have helped since the 1980s.</li>
+    <li><strong>Keyhole surgery.</strong> Tiny cameras and tools need only a small cut. Patients heal faster.</li>
+    <li><strong>Lasers</strong> are used for eyes and to destroy tumours.</li>
+    <li><strong>Radiation therapy</strong> and chemotherapy treat cancer.</li>
+    <li><strong>Scanners</strong>, such as CT and MRI, let doctors see inside the body without surgery.</li>
+</ul>
+
+<h2>3. Modern public health</h2>
+
+<h3>Poverty and the Liberal reforms</h3>
+
+<p>In 1900 many people were still poor and unhealthy. Two researchers proved it.</p>
+
+<ul>
+    <li><strong>Charles Booth</strong> found that about 30% of Londoners were poor.</li>
+    <li><strong>Seebohm Rowntree</strong> found that about 28% of people in York were poor.</li>
+</ul>
+
+<p>They showed that low pay, illness and old age were to blame, not laziness.</p>
+
+<p>The <strong>Boer War (1899–1902)</strong> was a shock. More than a third of the men who tried to join the army were not fit enough. Politicians feared for Britain's empire and its industry.</p>
+
+<table>
+    <tr><th>Date</th><th>Liberal reform</th></tr>
+    <tr><td>1906</td><td>Councils could give free school meals</td></tr>
+    <tr><td>1907</td><td>Medical checks in schools</td></tr>
+    <tr><td>1908</td><td>Old age pensions for people over 70</td></tr>
+    <tr><td>1911</td><td><strong>National Insurance</strong>: sick pay and a doctor for many workers</td></tr>
+</table>
+
+<p><strong>Limits:</strong> school meals were not compulsory at first, pensions were small, and National Insurance did not cover a worker's wife or children.</p>
+
+<h3>The effect of two world wars</h3>
+
+<ul>
+    <li>After the <strong>First World War</strong>, Lloyd George promised "homes fit for heroes". Councils built many new houses, and slums were cleared in the 1930s.</li>
+    <li>In the <strong>Second World War</strong>, evacuation showed better-off families how poor some children were. Rationing meant that many poor people ate better than before. People got used to the government organising their lives, and wanted a fairer country after the war.</li>
+</ul>
+
+<h3>The Beveridge Report and the Welfare State</h3>
+
+<p>In 1942 <strong>William Beveridge</strong> named five "Giant Evils" that the government should fight.</p>
+
+<table>
+    <tr><th>Giant</th><th>Meaning</th><th>Action after 1945</th></tr>
+    <tr><td>Want</td><td>Poverty</td><td>National Insurance for all</td></tr>
+    <tr><td>Disease</td><td>Ill health</td><td>The NHS</td></tr>
+    <tr><td>Ignorance</td><td>Poor education</td><td>Free secondary schools</td></tr>
+    <tr><td>Squalor</td><td>Bad housing</td><td>Council houses and new towns</td></tr>
+    <tr><td>Idleness</td><td>Unemployment</td><td>Policies to keep people in work</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>Welfare State</strong> means that the government looks after people "from the cradle to the grave".
+</div>
+
+<h3>The National Health Service</h3>
+
+<p><strong>Aneurin Bevan</strong> was the Labour Minister of Health. The NHS began on <strong>5 July 1948</strong>. Care was free for all and was paid for by taxes.</p>
+
+<p><strong>Who was against it?</strong></p>
+
+<ul>
+    <li>Many doctors did not want to be controlled by the government or to lose income.</li>
+    <li>Some Conservatives said that it would cost too much.</li>
+    <li>Some councils and charities did not want to lose their hospitals.</li>
+</ul>
+
+<p>Bevan let consultants go on treating private patients. By July, nine out of ten doctors had joined.</p>
+
+<p><strong>Impact</strong></p>
+
+<ul>
+    <li>Demand was enormous. Millions of people asked for glasses and dental care.</li>
+    <li>Fewer babies and mothers died.</li>
+    <li>Life expectancy rose, although better food and housing helped too.</li>
+</ul>
+
+<h3>Costs and choices today</h3>
+
+<p>The NHS has cost more than was first expected. Charges for prescriptions came in during 1952.</p>
+
+<ul>
+    <li>People live longer, so more need care.</li>
+    <li>New drugs and machines are expensive.</li>
+    <li>Waiting lists and staff shortages are often in the news.</li>
+    <li>Health campaigns try to stop illness before it starts, for example with a ban on smoking in indoor public places in England from 2007.</li>
+</ul>
+
+<h2>4. Looking back over the whole study</h2>
+
+<p>The 16-mark question covers the whole period. Prepare examples for each factor from different centuries.</p>
+
+<table>
+    <tr><th>Factor</th><th>Medieval</th><th>1500–1800</th><th>1800s</th><th>Since 1900</th></tr>
+    <tr><td>Religion</td><td>Church and Galen</td><td>Plague seen as God's anger</td><td>Objections to pain relief</td><td>Little influence</td></tr>
+    <tr><td>War</td><td>Arrow wounds</td><td>Paré</td><td>French and German rivalry</td><td>Penicillin, blood</td></tr>
+    <tr><td>Government</td><td>A few town laws</td><td>Plague orders</td><td>1848 and 1875 Acts</td><td>Liberal reforms, NHS</td></tr>
+    <tr><td>Individuals</td><td>Ibn Sina</td><td>Harvey, Jenner</td><td>Pasteur, Snow</td><td>Fleming, Bevan</td></tr>
+    <tr><td>Technology</td><td>None to see germs</td><td>Printing</td><td>Microscopes</td><td>Scanners</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>Has government been the main factor in improving public health in Britain? (16 marks + 4)</em></p>
+
+<div class="answer">
+    <p><strong>Government</strong> has been very important in modern times. The 1875 Public Health Act forced councils to provide sewers and clean water, and the NHS gave everyone free care from 1948. Only government had the money and power to do this.</p>
+    <p><strong>However</strong>, for most of the period it did little. In the Middle Ages town laws were weak, and in 1665 orders came only in a crisis. When it did act, it was usually because of other factors. Cholera caused panic, Snow and Pasteur showed the cause, and the Boer War proved that the poor were unhealthy.</p>
+    <p><strong>Judgement.</strong> Government was the main factor after 1848, because it turned knowledge into action. Before that it was not. So the importance of each factor has changed over time.</p>
+</div>
+
+<div class="exam-tip">The best answers cover at least three different centuries and say <em>when</em> a factor mattered most.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you tell the story of penicillin and name the factor in each stage?</li>
+    <li>Can you give two advances in surgery from each world war?</li>
+    <li>Can you explain why the Liberals brought in their reforms, and one limit of them?</li>
+    <li>Can you name the five Giants?</li>
+    <li>Can you explain who opposed the NHS and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

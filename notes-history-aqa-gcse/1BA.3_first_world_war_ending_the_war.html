@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1BA.3 — First World War: Ending the War</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1BA.3 First World War: Ending the War</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section B, option A, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1917 one great power left the war and another joined it. In 1918 Germany came close to winning and then collapsed within months. This part explains why.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>February 1917</td><td>Unrestricted submarine warfare begins</td></tr>
+    <tr><td>6 April 1917</td><td>The USA declares war on Germany</td></tr>
+    <tr><td>November 1917</td><td>Bolsheviks take power in Russia</td></tr>
+    <tr><td>3 March 1918</td><td>Treaty of Brest-Litovsk</td></tr>
+    <tr><td>21 March 1918</td><td>Spring Offensive begins</td></tr>
+    <tr><td>8 August 1918</td><td>Battle of Amiens. The Hundred Days begin</td></tr>
+    <tr><td>9 November 1918</td><td>The Kaiser abdicates</td></tr>
+    <tr><td>11 November 1918</td><td>Armistice</td></tr>
+</table>
+
+<h2>1. Changes in the Allied forces</h2>
+
+<h3>Russia leaves</h3>
+
+<p>Russia had lost millions of men. People were hungry and angry. The <strong>Tsar</strong> gave up his throne in March 1917. In November the <strong>Bolsheviks</strong>, led by <strong>Lenin</strong>, took power. They promised "peace, land and bread".</p>
+
+<p>In the <strong>Treaty of Brest-Litovsk</strong> Russia lost about a third of its people, a third of its farmland and most of its coal.</p>
+
+<p><strong>What did this mean for Germany?</strong></p>
+
+<ul>
+    <li>It could move about 50 divisions to the west.</li>
+    <li>It hoped to get grain from Ukraine.</li>
+    <li>But up to a million soldiers had to stay in the east to control the area.</li>
+</ul>
+
+<h3>The USA joins</h3>
+
+<p>President <strong>Woodrow Wilson</strong> had kept the USA neutral. What changed?</p>
+
+<ol>
+    <li><strong>U-boats.</strong> Germany sank American ships from February 1917.</li>
+    <li><strong>The Zimmermann Telegram.</strong> Germany offered Mexico land in the USA if it joined the war. The British read the message and passed it on.</li>
+    <li><strong>Trade and loans.</strong> American banks had lent far more to the Allies than to Germany.</li>
+    <li><strong>Feeling.</strong> The sinking of the Lusitania had not been forgotten.</li>
+</ol>
+
+<p><strong>What did the USA bring?</strong> Money, food, warships and hope at once. Soldiers came more slowly. By the summer of 1918 about 250,000 were arriving each month, and by November there were about two million in France.</p>
+
+<div class="exam-tip">US entry changed the <strong>future</strong>. Germany knew that time was now against it. This explains why Ludendorff gambled in spring 1918.</div>
+
+<h2>2. Military developments in 1918</h2>
+
+<h3>The Ludendorff Spring Offensive</h3>
+
+<p><strong>Aim:</strong> win before the Americans arrived in large numbers.</p>
+
+<p><strong>New tactics:</strong> a short, very heavy bombardment, then gas and smoke. Small groups of <strong>stormtroopers</strong> went round strong points and moved fast.</p>
+
+<p>It began on <strong>21 March</strong>. The Germans moved about 40 miles, and shells fell on Paris. In April Haig told his men that they had their "backs to the wall".</p>
+
+<p><strong>Why did it fail?</strong></p>
+
+<ul>
+    <li>Supplies could not keep up over the broken ground.</li>
+    <li>Hungry soldiers stopped to eat in captured stores.</li>
+    <li>About 800,000 men were lost, including the best.</li>
+    <li>The Allies held together, and US troops filled gaps.</li>
+    <li>The new German line was longer and weaker.</li>
+</ul>
+
+<h3>The Hundred Days</h3>
+
+<p>On <strong>8 August</strong> the Allies attacked at <strong>Amiens</strong>. They used everything together:</p>
+
+<ul>
+    <li>a surprise bombardment, aimed with the help of aircraft</li>
+    <li>more than 400 tanks</li>
+    <li>foot soldiers close behind</li>
+    <li>aircraft attacking roads</li>
+</ul>
+
+<p>They moved up to eight miles in one day. Ludendorff called it "the black day of the German army". Attacks followed along the whole front. By the end of September they had broken the <strong>Hindenburg Line</strong>, the strongest German defences.</p>
+
+<h3>Haig and Foch</h3>
+
+<table>
+    <tr><th><strong>Foch</strong></th><th><strong>Haig</strong></th></tr>
+    <tr><td>French marshal who coordinated all Allied armies from March 1918</td><td>Commander of the British army</td></tr>
+    <tr><td>Planned attacks one after another, so the enemy had no rest</td><td>His army won Amiens and broke the Hindenburg Line</td></tr>
+    <tr><td>Accepted the German surrender</td><td>Had learned from the failures of 1916 and 1917</td></tr>
+</table>
+
+<h2>3. Germany surrenders</h2>
+
+<h3>The impact of the blockade</h3>
+
+<p>The British navy had stopped supplies since 1914.</p>
+
+<ul>
+    <li>The winter of 1916 to 1917 was called the "<strong>turnip winter</strong>".</li>
+    <li>Hundreds of thousands of civilians died from hunger and disease.</li>
+    <li>Factories were short of oil, rubber and metal.</li>
+    <li>Strikes and protests grew.</li>
+</ul>
+
+<p>In 1918 <strong>Spanish flu</strong> also spread among weak soldiers and civilians.</p>
+
+<h3>The end</h3>
+
+<div class="answer">
+    <p>29 September: Ludendorff tells the government to ask for an armistice.</p>
+    <p>September to early November: Bulgaria, Turkey and Austria-Hungary give up.</p>
+    <p>29 October: Sailors at <strong>Kiel</strong> refuse to go out for a last battle. Revolution spreads.</p>
+    <p>9 November: The <strong>Kaiser</strong> abdicates and goes to the Netherlands.</p>
+    <p>11 November: The <strong>armistice</strong> is signed in a railway carriage at Compiègne. Fighting stops at 11 a.m.</p>
+</div>
+
+<p><strong>Terms:</strong> German troops had to leave occupied land within two weeks. Germany had to give up guns, planes, trains and submarines. The blockade would continue.</p>
+
+<div class="exam-tip">The army was still on foreign land when the war ended. This let some Germans claim that it had been "stabbed in the back" by politicians. In fact it was the generals who had asked for peace.</div>
+
+<h2>4. Why did the Allies win?</h2>
+
+<table>
+    <tr><th>Reason</th><th>Short or long term</th></tr>
+    <tr><td>Blockade</td><td>Long</td></tr>
+    <tr><td>Attrition at Verdun, the Somme and Passchendaele</td><td>Long</td></tr>
+    <tr><td>US entry</td><td>Medium</td></tr>
+    <tr><td>Failure of the Spring Offensive</td><td>Short</td></tr>
+    <tr><td>Better Allied tactics and one commander</td><td>Short</td></tr>
+    <tr><td>Collapse of Germany's allies and unrest at home</td><td>Short</td></tr>
+</table>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"The blockade was the main reason for Germany's defeat." How far do you agree? (part of a 16-mark answer)</em></p>
+
+<div class="answer">
+    <p>The blockade was very important. It cut off food, so by 1918 German civilians were starving and soldiers were weak. This affected the fighting directly, because in the Spring Offensive hungry troops stopped to loot food and not to advance.</p>
+    <p>However, Germany was still able to launch a huge attack in March 1918, so the blockade had not beaten its army. It was the failure of that attack, with 800,000 losses, that left Germany unable to defend itself.</p>
+    <p>Then the Allies attacked at Amiens with tanks and aircraft and drove the Germans back for a hundred days. So the blockade weakened Germany over four years, but it was defeat in battle in 1918 that ended the war.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what Russia lost at Brest-Litovsk and why it mattered?</li>
+    <li>Can you give four reasons why the USA joined the war?</li>
+    <li>Can you explain why the Spring Offensive worked at first and then failed?</li>
+    <li>Can you describe how the Allies won at Amiens?</li>
+    <li>Can you put the events of autumn 1918 in order?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1AC.2 — Russia 1894–1945: Lenin’s New Society</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1AC.2 Russia 1894–1945: Lenin’s New Society</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section A, option C, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1917 Russia had two revolutions. The second gave power to Lenin's Bolsheviks. This part explains how a small party took control, won a civil war and tried to build a new society.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>March 1917</td><td>Provisional Government takes over</td></tr>
+    <tr><td>April 1917</td><td>Lenin returns</td></tr>
+    <tr><td>7–8 November 1917</td><td>Bolshevik Revolution</td></tr>
+    <tr><td>March 1918</td><td>Treaty of Brest-Litovsk</td></tr>
+    <tr><td>1918–1921</td><td>Civil War and War Communism</td></tr>
+    <tr><td>March 1921</td><td>Kronstadt rising. New Economic Policy</td></tr>
+    <tr><td>January 1924</td><td>Lenin dies</td></tr>
+</table>
+
+<div class="exam-tip">The Bolshevik takeover was in <strong>October</strong> in the old calendar and <strong>November</strong> in the new one. Both names are used.</div>
+
+<h2>1. The Provisional Government</h2>
+
+<p>When the Tsar fell, members of the Duma formed a government until elections could be held. But workers and soldiers had their own council, the <strong>Petrograd Soviet</strong>, which controlled the army, railways and post. This was called <strong>dual power</strong>.</p>
+
+<h3>Why was it unpopular?</h3>
+
+<table>
+    <tr><th>Problem</th><th>What it did</th><th>Result</th></tr>
+    <tr><td><strong>War</strong></td><td>Carried on fighting</td><td>A failed attack in June 1917. Soldiers deserted</td></tr>
+    <tr><td><strong>Land</strong></td><td>Told peasants to wait</td><td>They began to take it for themselves</td></tr>
+    <tr><td><strong>Food</strong></td><td>Could not solve shortages</td><td>Prices rose and people were hungry</td></tr>
+    <tr><td><strong>Elections</strong></td><td>Delayed them</td><td>People lost trust</td></tr>
+    <tr><td><strong>Freedom</strong></td><td>Allowed all parties to speak</td><td>The Bolsheviks could spread their message</td></tr>
+</table>
+
+<h2>2. The Bolshevik takeover</h2>
+
+<h3>Lenin returns</h3>
+
+<p>Germany helped <strong>Lenin</strong> to travel home in April 1917, because it hoped that he would take Russia out of the war. His <strong>April Theses</strong> said: end the war, give land to the peasants, and "all power to the soviets". The slogan was "<strong>Peace, land and bread</strong>".</p>
+
+<h3>From July to November</h3>
+
+<div class="answer">
+    <p>July: Riots in Petrograd are blamed on the Bolsheviks. Lenin flees to Finland. <strong>Kerensky</strong> becomes prime minister.</p>
+    <p>September: General <strong>Kornilov</strong> marches on Petrograd. Kerensky gives weapons to the Bolshevik <strong>Red Guards</strong>. Kornilov is stopped, and the Bolsheviks look like heroes.</p>
+    <p>By the end of September they control the Petrograd and Moscow soviets.</p>
+    <p>7–8 November: Red Guards take bridges, railway stations and the telephone exchange, and then the <strong>Winter Palace</strong>. There is little fighting.</p>
+</div>
+
+<p><strong>Trotsky</strong> planned the takeover. <strong>Lenin</strong> had persuaded doubtful members of the party to act.</p>
+
+<h3>Why did they succeed?</h3>
+
+<ul>
+    <li>The government had failed over war, land and food.</li>
+    <li>The Bolsheviks had clear promises.</li>
+    <li>They were well organised, with their own armed force.</li>
+    <li>Lenin and Trotsky were strong leaders.</li>
+    <li>Few soldiers would fight for Kerensky.</li>
+</ul>
+
+<h2>3. Lenin's dictatorship</h2>
+
+<h3>First changes</h3>
+
+<ul>
+    <li><strong>Decree on Land:</strong> peasants could take the land of nobles and the Church.</li>
+    <li><strong>Decree on Peace:</strong> talks with Germany began.</li>
+    <li>Workers were given an eight-hour day.</li>
+    <li>Women had equal rights, and divorce was easy.</li>
+</ul>
+
+<h3>Dealing with opposition</h3>
+
+<ul>
+    <li>Other newspapers were closed.</li>
+    <li>The <strong>Cheka</strong>, a new secret police, was set up in December 1917.</li>
+    <li>In elections to the <strong>Constituent Assembly</strong> the Bolsheviks won about a quarter of the votes. The Social Revolutionaries won more. Lenin closed it after one day in January 1918.</li>
+</ul>
+
+<h3>The end of the war</h3>
+
+<p>In the <strong>Treaty of Brest-Litovsk</strong> (March 1918) Russia lost Poland, Finland, Ukraine and the Baltic area. This was about a third of its people and farmland. Lenin said that peace was needed to save the revolution.</p>
+
+<h2>4. The Civil War, 1918 to 1921</h2>
+
+<table>
+    <tr><th></th><th>Reds</th><th>Whites</th></tr>
+    <tr><td>Who?</td><td>Bolsheviks</td><td>Nobles, army officers, liberals, other socialists, and foreign troops</td></tr>
+    <tr><td>Leader</td><td><strong>Trotsky</strong>, under Lenin</td><td>Kolchak, Denikin and Yudenich, who acted separately</td></tr>
+    <tr><td>Area</td><td>The centre, with cities, factories and railways</td><td>Around the edges</td></tr>
+    <tr><td>Support</td><td>Workers, and many peasants who feared losing their land</td><td>Foreign countries, but few peasants</td></tr>
+</table>
+
+<p><strong>Trotsky</strong> made the <strong>Red Army</strong> up to five million strong. He used officers from the Tsar's army and shot men who ran away. He travelled in an armoured train.</p>
+
+<p>In July 1918 the <strong>Tsar and his family</strong> were shot, as White troops were getting close.</p>
+
+<h3>War Communism</h3>
+
+<ul>
+    <li>Armed squads took grain from peasants.</li>
+    <li>The state ran all factories. Strikes were banned.</li>
+    <li>Food was rationed.</li>
+    <li>Private trade was illegal.</li>
+</ul>
+
+<p>It fed the army, but peasants grew less. In the <strong>famine</strong> of 1921 up to five million people died. Factory output was about a seventh of the level of 1913.</p>
+
+<h3>Kronstadt, March 1921</h3>
+
+<p>Sailors at the <strong>Kronstadt</strong> naval base had been loyal Bolsheviks. Now they demanded free elections and an end to grain seizures. Trotsky sent troops across the ice, and thousands were killed. Lenin saw that he had to change.</p>
+
+<h2>5. The New Economic Policy</h2>
+
+<table>
+    <tr><th>War Communism</th><th>NEP</th></tr>
+    <tr><td>All extra grain was taken</td><td>A tax was paid in grain. The rest could be sold</td></tr>
+    <tr><td>All factories belonged to the state</td><td>Small factories could be private</td></tr>
+    <tr><td>No private trade</td><td>Shops and markets returned</td></tr>
+    <tr><td></td><td>The state kept banks, transport and heavy industry</td></tr>
+</table>
+
+<p><strong>Success:</strong> by 1926 production was near the level of 1913. Food was easier to find.</p>
+
+<p><strong>Problems:</strong> traders called <strong>Nepmen</strong> and richer peasants, the <strong>kulaks</strong>, did well. Many communists thought that this was a return to capitalism.</p>
+
+<h2>6. How successful was Lenin?</h2>
+
+<table>
+    <tr><th>Achievements</th><th>Criticism</th></tr>
+    <tr><td>Took and kept power against great odds</td><td>Ended democracy</td></tr>
+    <tr><td>Peace with Germany</td><td>Lost huge areas of land</td></tr>
+    <tr><td>Land for peasants, and rights for women</td><td>Seized grain and caused famine</td></tr>
+    <tr><td>Economy recovered under the NEP</td><td>Used terror and banned other parties</td></tr>
+</table>
+
+<h2>7. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Which was the more important reason for the Bolshevik victory in the Civil War: geography or Trotsky? (12 marks)</em></p>
+
+<div class="answer">
+    <p>Geography mattered because the Bolsheviks held the centre of Russia. They had Moscow, Petrograd, most of the factories and the railway lines. This meant that they could make weapons and move soldiers quickly from one front to another. The Whites were hundreds of miles apart.</p>
+    <p>Trotsky mattered because he turned the Red Guards into a real army. He brought in conscription, used experienced officers and enforced harsh discipline. His visits to the front in his train raised morale.</p>
+    <p>Overall Trotsky was slightly more important. The central position was an advantage only because there was a strong army to use it. But if the Whites had worked together, even his army might have lost, so White divisions also explain the result.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four mistakes made by the Provisional Government?</li>
+    <li>Can you explain how Kornilov helped the Bolsheviks?</li>
+    <li>Can you compare the Reds and the Whites?</li>
+    <li>Can you explain why Lenin replaced War Communism with the NEP?</li>
+    <li>Can you judge whether Lenin was a success?</li>
+</ul>
+
+</div>
+</body>
+</html>

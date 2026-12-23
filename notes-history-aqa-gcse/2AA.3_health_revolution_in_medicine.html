@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AA.3 — Health: Revolution in Medicine</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AA.3 Health: Revolution in Medicine</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option A, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>In the nineteenth century medicine changed more than in the thousand years before. Scientists found the real cause of disease, surgery became safer, and government began to take responsibility for public health.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1831</td><td>Cholera reaches Britain</td></tr>
+    <tr><td>1842</td><td>Chadwick's report</td></tr>
+    <tr><td>1847</td><td>Simpson uses chloroform</td></tr>
+    <tr><td>1848</td><td>First Public Health Act</td></tr>
+    <tr><td>1854</td><td>Snow and the Broad Street pump</td></tr>
+    <tr><td>1858</td><td>The Great Stink</td></tr>
+    <tr><td>1861</td><td>Pasteur publishes germ theory</td></tr>
+    <tr><td>1865</td><td>Lister uses carbolic acid</td></tr>
+    <tr><td>1875</td><td>Second Public Health Act</td></tr>
+    <tr><td>1882</td><td>Koch finds the germ that causes tuberculosis</td></tr>
+    <tr><td>1909</td><td>Ehrlich's team finds Salvarsan 606</td></tr>
+</table>
+
+<h2>1. The development of germ theory</h2>
+
+<h3>Before Pasteur</h3>
+
+<p>Scientists had seen microbes since the 1600s. Most believed in <strong>spontaneous generation</strong>: rotting material <em>created</em> germs. Many doctors still blamed <strong>miasma</strong>, or bad air.</p>
+
+<h3>Pasteur's discovery, 1861</h3>
+
+<p><strong>Louis Pasteur</strong> was a French chemist. A company asked him why its alcohol was going sour, and he found microbes in it.</p>
+
+<ol>
+    <li>He boiled liquid in a flask with a long, bent neck, like a swan's.</li>
+    <li>Dust and germs were caught in the bend, so the liquid stayed fresh.</li>
+    <li>When he broke the neck, germs got in and the liquid went bad.</li>
+</ol>
+
+<div class="definition">
+    <strong>Germ theory:</strong> microbes in the air cause decay, and can also cause disease. They are not made by decay.
+</div>
+
+<p><strong>Impact in Britain.</strong> Some doctors did not believe that something so small could kill a person. Lister used the idea in surgery from 1865. By the 1880s, after Koch's work, most doctors accepted it.</p>
+
+<h3>Koch and the microbe hunters</h3>
+
+<p><strong>Robert Koch</strong> was a German doctor. He proved that one kind of microbe causes one disease.</p>
+
+<ul>
+    <li>He found the germs for <strong>anthrax (1876)</strong>, <strong>tuberculosis (1882)</strong> and <strong>cholera (1883)</strong>.</li>
+    <li>He grew bacteria on jelly, stained them with dyes and photographed them.</li>
+    <li>Others used his methods to find the germs for typhoid, diphtheria, tetanus and plague.</li>
+</ul>
+
+<p>France had lost a war to Germany in 1871. Both governments paid for research, because each wanted its own scientists to win.</p>
+
+<h3>Pasteur and vaccines</h3>
+
+<p>In 1879 Pasteur's assistant left some chicken cholera germs out over the summer holiday. When they were given to chickens, the birds did not die. They were also safe from fresh germs. Pasteur saw that <strong>weakened germs give protection</strong>.</p>
+
+<ul>
+    <li><strong>1881:</strong> anthrax vaccine, tested on sheep in public</li>
+    <li><strong>1885:</strong> rabies vaccine, used on a boy called Joseph Meister</li>
+</ul>
+
+<p>Pasteur knew <em>why</em> vaccines worked. Jenner had not. This is why new vaccines could now be made.</p>
+
+<h3>Ehrlich and magic bullets</h3>
+
+<p><strong>Paul Ehrlich</strong> had worked with Koch. He looked for a chemical that would attack one germ and leave the body alone. In 1909 his team tested compound number 606 again and found that it killed the germ that causes syphilis. <strong>Salvarsan 606</strong> was the first <strong>magic bullet</strong>.</p>
+
+<h3>Everyday remedies</h3>
+
+<p>Most people could not afford a doctor. They bought patent medicines, such as Beecham's Pills, or used herbs. Some contained alcohol or opium. Laws against false claims came only slowly.</p>
+
+<h2>2. A revolution in surgery</h2>
+
+<h3>Pain: anaesthetics</h3>
+
+<table>
+    <tr><th>Date</th><th>Who</th><th>What</th></tr>
+    <tr><td>1799</td><td>Humphry Davy</td><td>Noticed that nitrous oxide ("laughing gas") reduced pain</td></tr>
+    <tr><td>1846</td><td>William Morton</td><td>Showed the use of ether in the USA</td></tr>
+    <tr><td>1847</td><td>James Simpson</td><td>Found that chloroform worked and used it in childbirth</td></tr>
+</table>
+
+<p><strong>Opposition</strong></p>
+
+<ul>
+    <li>Some said that God meant childbirth to hurt.</li>
+    <li>The dose was hard to judge. <strong>Hannah Greener</strong>, aged 15, died in 1848.</li>
+    <li>Longer operations led to more infection and blood loss. This was the "black period" of surgery.</li>
+</ul>
+
+<p>In 1853 <strong>Queen Victoria</strong> used chloroform when she had a baby. After that it was widely accepted.</p>
+
+<h3>Infection: antiseptics</h3>
+
+<p>Surgeons wore old, blood-stained coats and did not wash their hands. <strong>Joseph Lister</strong> read about Pasteur's work and thought that germs caused wounds to rot. He knew that <strong>carbolic acid</strong> was used on sewage.</p>
+
+<ul>
+    <li>From 1865 he used it on wounds, bandages, tools and hands, and later as a spray.</li>
+    <li>Deaths after his amputations fell from about <strong>46% to 15%</strong>.</li>
+</ul>
+
+<p><strong>Opposition:</strong> carbolic cracked the skin, smelled bad and slowed the work. Many surgeons did not yet believe in germs. Lister also kept changing his method, so people thought that it did not work.</p>
+
+<h3>Aseptic surgery</h3>
+
+<p>By the 1890s surgeons tried to keep germs out altogether. This is <strong>aseptic</strong> surgery.</p>
+
+<ul>
+    <li>Tools were steamed.</li>
+    <li>Staff wore gowns and masks. <strong>William Halsted</strong> introduced rubber gloves.</li>
+    <li>Operating rooms were kept very clean.</li>
+</ul>
+
+<table>
+    <tr><th>Problem</th><th>Position in 1800</th><th>Position in 1900</th></tr>
+    <tr><td>Pain</td><td>Alcohol or opium, and speed</td><td>Anaesthetics</td></tr>
+    <tr><td>Infection</td><td>Not understood</td><td>Antiseptic and aseptic methods</td></tr>
+    <tr><td>Bleeding</td><td>Ligatures or cauterising</td><td>Safe ligatures, but transfusions were not yet reliable</td></tr>
+</table>
+
+<div class="exam-tip">Bleeding was the last of the three problems to be solved. Blood groups were found in 1901, which belongs to part four.</div>
+
+<h2>3. Improvements in public health</h2>
+
+<h3>Industrial towns</h3>
+
+<p>Towns such as Manchester and Leeds grew at great speed.</p>
+
+<ul>
+    <li>Houses were built back to back, with no running water.</li>
+    <li>Many families shared one privy.</li>
+    <li>Cesspits leaked into wells and rivers.</li>
+    <li>Tuberculosis, typhoid and cholera spread easily.</li>
+</ul>
+
+<h3>Cholera</h3>
+
+<p>Cholera came to Britain in <strong>1831</strong> and returned in 1848, 1854 and 1866. It could kill within a day. People blamed bad air. In fact it spread through water that was polluted by sewage.</p>
+
+<h3>The reformers</h3>
+
+<ul>
+    <li><strong>Edwin Chadwick.</strong> His report of <strong>1842</strong> showed that the poor were ill because of their dirty conditions. He said that it would be cheaper to clean the towns than to support the sick. He believed in miasma, but his advice was still useful.</li>
+    <li><strong>John Snow.</strong> In <strong>1854</strong> he mapped deaths in Soho and found that they were close to the <strong>Broad Street pump</strong>. The handle was removed and deaths fell. A cesspit had been leaking into the well.</li>
+    <li><strong>Joseph Bazalgette.</strong> He built about 1,300 miles of sewers for London. Work began after the <strong>Great Stink</strong> of 1858 and was finished by 1875.</li>
+</ul>
+
+<h3>Government action</h3>
+
+<div class="definition">
+    <strong>Laissez-faire</strong> was the belief that government should not interfere in people's lives. It delayed reform.
+</div>
+
+<table>
+    <tr><th></th><th>Public Health Act 1848</th><th>Public Health Act 1875</th></tr>
+    <tr><td>Type</td><td>Towns could choose, unless the death rate was very high</td><td>All councils had to act</td></tr>
+    <tr><td>What it did</td><td>Set up a Board of Health and allowed local boards</td><td>Clean water, sewers, street cleaning and medical officers</td></tr>
+    <tr><td>Result</td><td>Only about a third of towns set up a board. The national board closed in 1858</td><td>Conditions improved across the country</td></tr>
+</table>
+
+<p><strong>Why did the government change its mind?</strong></p>
+
+<ol>
+    <li>Cholera and the Great Stink made the danger clear.</li>
+    <li>Germ theory proved that dirt was dangerous.</li>
+    <li>Many working men could vote after <strong>1867</strong>, so politicians wanted to please them.</li>
+    <li>Statistics from <strong>William Farr</strong> showed where death rates were highest.</li>
+    <li>Some towns had shown what could be done. Birmingham's mayor, Joseph Chamberlain, brought in clean water and cleared slums.</li>
+</ol>
+
+<h2>4. Which factors mattered most?</h2>
+
+<table>
+    <tr><th>Factor</th><th>Best evidence</th></tr>
+    <tr><td>Individuals</td><td>Pasteur, Koch, Simpson, Lister, Chadwick, Snow</td></tr>
+    <tr><td>Science and technology</td><td>Microscopes, chemistry and steam</td></tr>
+    <tr><td>War and rivalry</td><td>France against Germany after 1871</td></tr>
+    <tr><td>Government</td><td>The 1875 Act</td></tr>
+    <tr><td>Chance</td><td>The chicken cholera germs</td></tr>
+    <tr><td>Communication</td><td>Journals, newspapers and the telegraph</td></tr>
+</table>
+
+<p><strong>Worked example.</strong> <em>How useful is Source A, a cartoon of 1858 that shows Death rowing on the Thames, to a historian studying public health? (8 marks)</em></p>
+
+<div class="answer">
+    <p>Source A is useful because it shows how people felt during the Great Stink. Death is rowing past dead animals, so the artist thinks that the river itself is killing people. This matches what we know. The Thames was full of sewage, and cholera had killed over 10,000 Londoners in 1854.</p>
+    <p>It is also useful because of when and why it was made. It appeared in summer 1858, when Parliament was arguing about money for sewers, so it was part of the pressure for reform. As a cartoon it exaggerates, but that helps us to see how strongly people felt.</p>
+    <p>It is less useful for causes. It could suggest that the smell was the danger, as many people believed. Snow had already argued that it was the water.</p>
+</div>
+
+<div class="exam-tip">Don't say that a source is "biased, so not useful". Say what its point of view can teach us.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain Pasteur's experiment in three steps?</li>
+    <li>Can you say how Koch's work was different from Pasteur's?</li>
+    <li>Can you explain why anaesthetics made surgery more dangerous at first?</li>
+    <li>Can you compare the Acts of 1848 and 1875?</li>
+    <li>Can you rank four reasons why government took action, and defend your order?</li>
+</ul>
+
+</div>
+</body>
+</html>

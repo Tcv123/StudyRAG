@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2BB.3 — Edward I: Military Campaigns</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2BB.3 Edward I: Military Campaigns</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section B, option B, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>Edward I was one of the great soldiers of the Middle Ages. He conquered Wales for good. He also tried to conquer Scotland, but in the end he failed. This part explains why the two stories were so different.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1277</td><td>First Welsh War</td></tr>
+    <tr><td>1282–1283</td><td>Second Welsh War</td></tr>
+    <tr><td>1284</td><td>Statute of Rhuddlan</td></tr>
+    <tr><td>1292</td><td>John Balliol becomes King of Scots</td></tr>
+    <tr><td>1296</td><td>Edward invades Scotland</td></tr>
+    <tr><td>11 September 1297</td><td>Battle of Stirling Bridge</td></tr>
+    <tr><td>22 July 1298</td><td>Battle of Falkirk</td></tr>
+    <tr><td>1305</td><td>Wallace is executed</td></tr>
+    <tr><td>1306</td><td>Robert the Bruce is crowned</td></tr>
+</table>
+
+<h2>1. Medieval warfare</h2>
+
+<table>
+    <tr><th>Part of the army</th><th>Role</th></tr>
+    <tr><td><strong>Knights</strong></td><td>Charged on horses in heavy armour</td></tr>
+    <tr><td><strong>Foot soldiers</strong></td><td>Used spears and defended ground</td></tr>
+    <tr><td><strong>Archers</strong></td><td>Many were Welsh. Used the <strong>longbow</strong> from far away</td></tr>
+    <tr><td><strong>Siege engineers</strong></td><td>Built <strong>trebuchets</strong> and dug tunnels under walls</td></tr>
+    <tr><td><strong>Ships</strong></td><td>Brought food and weapons</td></tr>
+</table>
+
+<p>Edward planned with great care. He made sure that food was ready, had roads cut through forests and hired workers from across the country.</p>
+
+<h2>2. The conquest of Wales</h2>
+
+<h3>The First Welsh War, 1277</h3>
+
+<p><strong>Llywelyn ap Gruffudd</strong> was Prince of Wales. He refused five times to do <strong>homage</strong> to Edward. He also planned to marry the daughter of Simon de Montfort.</p>
+
+<p>Edward invaded with about 15,000 men. His ships took the harvest on <strong>Anglesey</strong>. Llywelyn had no food and had to give in. He kept his title but lost most of his land.</p>
+
+<h3>The Second Welsh War, 1282 to 1283</h3>
+
+<p><strong>Causes:</strong> English officials were harsh, and English law was used against Welsh customs. Llywelyn's brother <strong>Dafydd</strong> had helped Edward in 1277 but felt that he had not been rewarded.</p>
+
+<p>In March 1282 Dafydd attacked a castle, and Llywelyn joined him. In December Llywelyn was killed. Dafydd was caught in 1283 and was hanged, drawn and quartered.</p>
+
+<h3>How did Edward keep control?</h3>
+
+<div class="answer">
+    <p><strong>Law:</strong> the <strong>Statute of Rhuddlan</strong> (1284) made counties with sheriffs. English law was used for crimes.</p>
+    <p><strong>Castles:</strong> Conwy, Caernarfon, Harlech and later Beaumaris were built by <strong>Master James of St George</strong>. Several were <strong>concentric</strong>, with one wall inside another.</p>
+    <p><strong>Towns:</strong> English settlers lived in walled towns beside the castles.</p>
+    <p><strong>Title:</strong> in 1301 Edward's son became <strong>Prince of Wales</strong>.</p>
+</div>
+
+<p>The castles cost about £80,000. In 1294 there was a large rising, but the castles held out.</p>
+
+<h2>3. Scotland</h2>
+
+<h3>The Great Cause</h3>
+
+<p>In 1286 King Alexander III of Scotland died. His heir was his young granddaughter, <strong>Margaret, the Maid of Norway</strong>. She was to marry Edward's son, but she died in 1290.</p>
+
+<p>Thirteen men claimed the throne. The Scots asked Edward to judge. First he made them accept him as <strong>overlord</strong>. In 1292 he chose <strong>John Balliol</strong>, who had the best legal claim, and not <strong>Robert Bruce</strong> (the grandfather of the later king).</p>
+
+<h3>Why did war begin?</h3>
+
+<p>Edward treated Balliol like a servant. He heard complaints against him in English courts. In 1294 he told him to send soldiers to fight in France. In 1295 the Scots made an <strong>alliance with France</strong> instead.</p>
+
+<p>In 1296 Edward invaded.</p>
+
+<ul>
+    <li>His men killed thousands in <strong>Berwick</strong>.</li>
+    <li>He won at <strong>Dunbar</strong>.</li>
+    <li>He removed Balliol and took the <strong>Stone of Scone</strong>.</li>
+    <li>About 2,000 Scots had to swear loyalty to him.</li>
+</ul>
+
+<h3>Wallace</h3>
+
+<p>In 1297 <strong>William Wallace</strong> and <strong>Andrew Moray</strong> led risings. They won at <strong>Stirling Bridge</strong> (see part four). In 1298 Edward came himself. At <strong>Falkirk</strong> his archers broke the Scottish <strong>schiltrons</strong>, which were tight groups of spearmen.</p>
+
+<p>Resistance went on. In 1304 Edward took Stirling Castle with a giant trebuchet called <strong>Warwolf</strong>. Wallace was betrayed in 1305 and executed in London.</p>
+
+<p>In 1306 <strong>Robert the Bruce</strong> was crowned. Edward marched north again, but he died near the border in July 1307.</p>
+
+<h3>"Hammer of the Scots"?</h3>
+
+<table>
+    <tr><th>Yes</th><th>No</th></tr>
+    <tr><td>He won at Dunbar and Falkirk</td><td>He lost at Stirling Bridge</td></tr>
+    <tr><td>Most nobles had given in by 1304</td><td>Bruce started the war again in 1306</td></tr>
+    <tr><td>He executed Wallace</td><td>Wallace became a hero</td></tr>
+    <tr><td>He took the Stone of Scone</td><td>The Scots won at Bannockburn in 1314</td></tr>
+</table>
+
+<h2>4. Why Wales but not Scotland?</h2>
+
+<ul>
+    <li>Wales was <strong>smaller, nearer and divided</strong> between rival princes. Scotland had been one kingdom for a long time.</li>
+    <li>In Wales Edward killed the ruling family. In Scotland new leaders kept coming.</li>
+    <li>He could pay for castles in Wales. By 1297 he had no money left.</li>
+    <li>After 1294 he was fighting <strong>France</strong> too.</li>
+</ul>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain what was important about the Statute of Rhuddlan for Wales. (8 marks)</em></p>
+
+<div class="answer">
+    <p>It was important because it changed how Wales was governed. The land of the princes was divided into counties such as Anglesey, with sheriffs who were chosen by the king. This meant that English power reached into local areas and not only the castles.</p>
+    <p>It was also important for Welsh identity. English law was now used for serious crimes, while some Welsh customs about land were kept. Many Welsh people felt like strangers in their own country, and this helped to cause the rising of 1294. The system lasted for about 250 years.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give a cause and a result of each war in Wales?</li>
+    <li>Can you explain three ways in which castles helped Edward?</li>
+    <li>Can you explain how the Great Cause led to war?</li>
+    <li>Can you explain why the English won at Falkirk?</li>
+    <li>Can you judge whether "Hammer of the Scots" is a fair name?</li>
+</ul>
+
+</div>
+</body>
+</html>

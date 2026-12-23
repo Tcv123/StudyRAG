@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1AC.3 — Russia 1894–1945: Stalin’s USSR</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1AC.3 Russia 1894–1945: Stalin’s USSR</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section A, option C, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>Between 1924 and 1945 Stalin became one of the most powerful dictators in history. He changed farming and industry, killed millions of his own people and led the USSR to victory over Germany.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1924–1929</td><td>Struggle for power</td></tr>
+    <tr><td>1928</td><td>First Five Year Plan</td></tr>
+    <tr><td>1929</td><td>Forced collectivisation begins</td></tr>
+    <tr><td>1932–1933</td><td>Famine</td></tr>
+    <tr><td>1934</td><td>Murder of Kirov</td></tr>
+    <tr><td>1936–1938</td><td>Height of the Terror</td></tr>
+    <tr><td>June 1941</td><td>Germany invades</td></tr>
+    <tr><td>May 1945</td><td>Germany surrenders</td></tr>
+</table>
+
+<h2>1. Stalin becomes a dictator</h2>
+
+<h3>The struggle for power</h3>
+
+<p>When Lenin died in 1924, most people expected <strong>Trotsky</strong> to lead. He had planned the revolution and led the Red Army. <strong>Stalin</strong> seemed dull. In a letter called his <strong>Testament</strong> Lenin had warned that Stalin was too rude and should be removed.</p>
+
+<table>
+    <tr><th>Why Stalin won</th><th>Why Trotsky lost</th></tr>
+    <tr><td>He was <strong>General Secretary</strong> and gave jobs to supporters</td><td>He was seen as arrogant</td></tr>
+    <tr><td>He was cunning and changed sides</td><td>He had joined the Bolsheviks only in 1917</td></tr>
+    <tr><td>"<strong>Socialism in one country</strong>" appealed to tired people</td><td>"Permanent revolution" sounded like more war</td></tr>
+    <tr><td>He acted as chief mourner at Lenin's funeral</td><td>He was absent. Stalin had told him the wrong date</td></tr>
+</table>
+
+<p>Stalin first joined with Zinoviev and Kamenev against Trotsky. Then he joined with Bukharin against them. Finally he turned on Bukharin. By 1929 he had no rivals.</p>
+
+<h3>The Terror and the Purges</h3>
+
+<p>In 1934 <strong>Kirov</strong>, a popular party leader, was murdered. Stalin may have been involved. He used it as an excuse to arrest "enemies".</p>
+
+<ul>
+    <li><strong>Show trials:</strong> old Bolsheviks such as Zinoviev, Kamenev and Bukharin confessed to crimes that they had not committed. They had been tortured, or their families were threatened.</li>
+    <li><strong>The army:</strong> about 35,000 officers were removed, including most of the top commanders.</li>
+    <li><strong>Ordinary people:</strong> the secret police, the <strong>NKVD</strong>, arrested people at night. Neighbours informed on each other.</li>
+    <li><strong>The Gulag:</strong> millions were sent to <strong>labour camps</strong> in cold and distant places. They dug canals and mines, and many died.</li>
+</ul>
+
+<p>About a million people were shot in 1937 and 1938 alone or died in prison.</p>
+
+<h3>Propaganda and the cult of Stalin</h3>
+
+<div class="definition">
+    A <strong>cult of personality</strong> makes a leader seem like a hero or a god.
+</div>
+
+<ul>
+    <li>Pictures and statues of Stalin were everywhere.</li>
+    <li>Photographs were changed to remove his rivals.</li>
+    <li>History books gave him a larger part in 1917.</li>
+    <li>Artists had to use <strong>Socialist Realism</strong>: happy, strong workers and a wise leader.</li>
+    <li>Churches were closed, and priests were arrested.</li>
+</ul>
+
+<h2>2. Stalin's modernisation of the USSR</h2>
+
+<h3>Collectivisation</h3>
+
+<p><strong>Why?</strong></p>
+
+<ul>
+    <li>Old-fashioned farms did not grow enough grain.</li>
+    <li>Cities needed food for more workers.</li>
+    <li>Grain could be sold abroad to buy machines.</li>
+    <li>Stalin wanted to end private farming and destroy the <strong>kulaks</strong>.</li>
+</ul>
+
+<p><strong>How?</strong> Peasants had to put their land, animals and tools into a collective farm, a <strong>kolkhoz</strong>. The state took a fixed amount of grain at a low price.</p>
+
+<p><strong>What happened?</strong></p>
+
+<ul>
+    <li>Peasants killed their animals rather than give them up. The number of cattle fell by almost half.</li>
+    <li>Kulaks were shot, sent to camps or moved to bad land.</li>
+    <li>In 1932 and 1933 there was a terrible <strong>famine</strong>, above all in Ukraine. Between five and seven million people may have died. Grain was still being exported.</li>
+    <li>By 1937 over 90% of farms were collective, and the state had its grain.</li>
+</ul>
+
+<h3>The Five Year Plans</h3>
+
+<p>Stalin said in 1931 that the USSR was "fifty or a hundred years behind the advanced countries" and had ten years to catch up.</p>
+
+<table>
+    <tr><th>Plan</th><th>Focus</th></tr>
+    <tr><td>First, 1928–1932</td><td>Coal, iron, steel and electricity</td></tr>
+    <tr><td>Second, 1933–1937</td><td>Machines, transport and chemicals</td></tr>
+    <tr><td>Third, from 1938</td><td>Weapons. Stopped by the war</td></tr>
+</table>
+
+<table>
+    <tr><th>Output (million tonnes)</th><th>1928</th><th>1937</th></tr>
+    <tr><td>Coal</td><td>35</td><td>128</td></tr>
+    <tr><td>Steel</td><td>4</td><td>18</td></tr>
+</table>
+
+<p>New cities such as <strong>Magnitogorsk</strong> were built from nothing. <strong>Stakhanov</strong>, a miner, was said to have dug 14 times his target in one shift. Others were told to copy him.</p>
+
+<p><strong>Problems:</strong> quality was poor, figures were false, accidents were common and prisoners were used as slave labour.</p>
+
+<h3>Effects on different groups</h3>
+
+<table>
+    <tr><th>Group</th><th>Effects</th></tr>
+    <tr><td><strong>Peasants</strong></td><td>Lost land and freedom. Many starved</td></tr>
+    <tr><td><strong>Workers</strong></td><td>Jobs, training and rewards for the best. Harsh discipline and few goods</td></tr>
+    <tr><td><strong>City dwellers</strong></td><td>Crowded flats, queues, but also cinemas, sport and the Moscow Metro</td></tr>
+    <tr><td><strong>Women</strong></td><td>More jobs and education. Still did the housework. From 1936 abortion was banned</td></tr>
+    <tr><td><strong>Children</strong></td><td>Free schooling. Strict lessons and youth groups</td></tr>
+</table>
+
+<div class="exam-tip">Ask who gained and who lost. A skilled worker and a kulak would give very different accounts of the 1930s.</div>
+
+<h2>3. The Great Patriotic War</h2>
+
+<p>In 1939 Stalin and Hitler had promised not to attack each other. On <strong>22 June 1941</strong> Hitler broke this promise. Stalin had ignored many warnings. In the first months millions of Soviet soldiers were killed or captured.</p>
+
+<h3>How did the USSR survive?</h3>
+
+<ul>
+    <li><strong>Scorched earth:</strong> retreating troops destroyed crops, bridges and factories.</li>
+    <li><strong>Industry:</strong> over 1,500 factories were moved east.</li>
+    <li><strong>People:</strong> women ran farms and worked in factories. Hundreds of thousands served in the army.</li>
+    <li><strong>Patriotism:</strong> Stalin called on people to defend their homeland. Churches were allowed to open.</li>
+    <li><strong>Discipline:</strong> Order 227 said "Not one step back".</li>
+    <li><strong>Allies:</strong> the USA and Britain sent trucks, food and planes.</li>
+</ul>
+
+<p>The siege of <strong>Leningrad</strong> lasted almost 900 days, and hundreds of thousands starved. The victory at <strong>Stalingrad</strong> in early 1943 was the turning point.</p>
+
+<h3>Results</h3>
+
+<p>About <strong>27 million</strong> Soviet people died. Over 1,700 towns were destroyed. But the USSR was now a superpower, its army controlled eastern Europe, and Stalin was a hero.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>In what ways were women affected by Stalin's rule? (8 marks)</em></p>
+
+<div class="answer">
+    <p>Many women gained new chances at work. The Five Year Plans needed millions of workers, so women became engineers, tractor drivers and doctors. By 1940 about four in ten industrial workers were women.</p>
+    <p>However, their family life became harder. They still did the cooking, queuing and childcare after a full day's work. In 1936 Stalin banned abortion and made divorce more difficult, because he wanted more children.</p>
+    <p>The effects were different in the countryside. Peasant women lost their animals and land to the collective farm, and in 1932 to 1933 many watched their children starve. So progress in the cities was not shared by all.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four reasons why Stalin beat Trotsky?</li>
+    <li>Can you explain the aims and results of collectivisation?</li>
+    <li>Can you argue for and against the Five Year Plans?</li>
+    <li>Can you explain how the Terror worked?</li>
+    <li>Can you explain why the USSR won the war?</li>
+</ul>
+
+</div>
+</body>
+</html>

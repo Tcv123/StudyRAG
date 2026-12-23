@@ -87,6 +87,7 @@
     'Psychology_Edexcel|alevel': 'diagnostics/psychology-edexcel-alevel-diagnostic.html',
     'Psychology_OCR|alevel': 'diagnostics/psychology-ocr-alevel-diagnostic.html',
     'Psychology_Eduqas|alevel': 'diagnostics/psychology-eduqas-alevel-diagnostic.html',
+    'History_AQA|gcse': 'diagnostics/history-aqa-gcse-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

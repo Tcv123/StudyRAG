@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1BD.1 — Asia: Conflict in Korea</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1BD.1 Asia: Conflict in Korea</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section B, option D, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>In June 1950 North Korea invaded South Korea. Within months the war involved the United Nations, the USA and China. This part explains why it began, how it changed and what it achieved.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1945</td><td>Korea is divided at the 38th Parallel</td></tr>
+    <tr><td>25 June 1950</td><td>North Korea invades the South</td></tr>
+    <tr><td>15 September 1950</td><td>UN landing at Inchon</td></tr>
+    <tr><td>October 1950</td><td>UN troops cross the 38th Parallel. China enters the war</td></tr>
+    <tr><td>April 1951</td><td>MacArthur is dismissed</td></tr>
+    <tr><td>July 1951</td><td>Peace talks begin</td></tr>
+    <tr><td>27 July 1953</td><td>Armistice</td></tr>
+</table>
+
+<h2>1. The causes of the Korean War</h2>
+
+<h3>Nationalism and division</h3>
+
+<p>Japan had ruled Korea since 1910. Koreans wanted to be free. In 1945 Soviet troops took the Japanese surrender in the north, and US troops did the same in the south. The dividing line was the <strong>38th Parallel</strong>.</p>
+
+<p>It was meant to last for a short time, but the superpowers could not agree on one government. By 1948 there were two states.</p>
+
+<table>
+    <tr><th></th><th>North Korea</th><th>South Korea</th></tr>
+    <tr><td>Leader</td><td><strong>Kim Il Sung</strong></td><td><strong>Syngman Rhee</strong></td></tr>
+    <tr><td>System</td><td>Communist</td><td>Capitalist, but not very democratic</td></tr>
+    <tr><td>Backed by</td><td>USSR and later China</td><td>USA</td></tr>
+    <tr><td>Aim</td><td>Unite Korea under his rule</td><td>Unite Korea under his rule</td></tr>
+</table>
+
+<h3>The wider Cold War</h3>
+
+<ul>
+    <li>In October 1949 <strong>China</strong> became communist. The USA had supported the losing side.</li>
+    <li>Americans feared the <strong>domino theory</strong>: if one country fell, others would follow.</li>
+    <li>US leaders wanted to protect Japan, their main ally in Asia.</li>
+    <li><strong>Stalin</strong> had just tested an atom bomb and felt stronger.</li>
+</ul>
+
+<h3>The invasion</h3>
+
+<p>Kim asked Stalin many times for permission. Stalin agreed in 1950 because he thought that the USA would not fight. On <strong>25 June 1950</strong> the North attacked with Soviet tanks. Its army was larger and better trained. It took the southern capital, <strong>Seoul</strong>, in three days.</p>
+
+<h3>Why did the USA and UN act?</h3>
+
+<p>The USA took the matter to the <strong>UN Security Council</strong>. The USSR could have stopped any action with its veto, but it was <strong>absent</strong>. It was protesting because communist China had not been given China's seat.</p>
+
+<p>The UN voted to help South Korea. Sixteen countries sent troops, but most were American. The commander was US General <strong>Douglas MacArthur</strong>.</p>
+
+<div class="exam-tip">Was it really a UN war? The UN gave approval, but the USA provided most of the soldiers, the planes, the money and the leader.</div>
+
+<h2>2. The development of the war</h2>
+
+<h3>1. The North advances, June to September 1950</h3>
+
+<p>South Korean and US troops were pushed back into a small area around <strong>Pusan</strong> in the south-east.</p>
+
+<h3>2. The UN fights back, September to October 1950</h3>
+
+<p>On 15 September MacArthur landed about 70,000 men at <strong>Inchon</strong>, far behind the enemy. It was a great risk because of the high tides, but it worked. The North's supplies were cut, and its army fell back.</p>
+
+<p>The UN's first aim had been met. Truman then allowed MacArthur to cross the 38th Parallel, to reunite Korea.</p>
+
+<h3>3. China attacks, October 1950 to January 1951</h3>
+
+<p>China had warned the UN to stay away from its border, the <strong>Yalu River</strong>. Mao feared that the USA would invade China next. Chinese "volunteers", about 300,000 of them, attacked by surprise. UN troops retreated in terrible cold. Seoul was lost again.</p>
+
+<h3>4. Stalemate, 1951 to 1953</h3>
+
+<p>The UN pushed the Chinese back to about the 38th Parallel. Both sides dug in.</p>
+
+<h3>Truman and MacArthur</h3>
+
+<table>
+    <tr><th>MacArthur</th><th>Truman</th></tr>
+    <tr><td>Wanted to win completely</td><td>Wanted a <strong>limited war</strong></td></tr>
+    <tr><td>Wanted to bomb China and perhaps use atom bombs</td><td>Feared war with the USSR</td></tr>
+    <tr><td>Said this in public</td><td>Dismissed him in April 1951</td></tr>
+</table>
+
+<p>Many Americans were angry, because MacArthur was a hero. But a president, not a general, decides on war.</p>
+
+<h2>3. The end of the war</h2>
+
+<h3>Peace talks and the armistice</h3>
+
+<p>Talks began in July 1951 and moved to the village of <strong>Panmunjom</strong>. They lasted two years. The main problem was <strong>prisoners of war</strong>. Many captured soldiers did not want to go back to China or North Korea.</p>
+
+<p>Why did the war end in 1953?</p>
+
+<ul>
+    <li><strong>Eisenhower</strong> became US president and had promised to end it.</li>
+    <li><strong>Stalin</strong> died in March, and new Soviet leaders wanted peace.</li>
+    <li>China was tired of heavy losses.</li>
+    <li>US bombing had destroyed most of the North's cities and dams.</li>
+</ul>
+
+<p>The armistice was signed on 27 July 1953. A <strong>demilitarised zone (DMZ)</strong> was set up along the front line. No peace treaty was ever signed.</p>
+
+<h3>Impact</h3>
+
+<table>
+    <tr><th>For</th><th>Result</th></tr>
+    <tr><td><strong>Korea</strong></td><td>Two to three million civilians were killed. Cities were ruined. The country stayed divided</td></tr>
+    <tr><td><strong>USA</strong></td><td>About 37,000 dead. Containment had worked, but there was no full victory. It now spent far more on arms</td></tr>
+    <tr><td><strong>China</strong></td><td>Hundreds of thousands were killed, but it had stood up to the USA and was respected</td></tr>
+    <tr><td><strong>UN</strong></td><td>It had acted quickly and saved the South, but it depended on the USA</td></tr>
+    <tr><td><strong>USSR</strong></td><td>It had avoided a direct war, but the USA and NATO were now stronger</td></tr>
+</table>
+
+<h2>4. Exam practice</h2>
+
+<p>This option is in Paper 1, Section B: one source question (4), two sources (12), an account (8) and a statement (16, and 4 for spelling and grammar).</p>
+
+<p><strong>Worked example.</strong> <em>Write an account of how the war changed between September and December 1950. (8 marks)</em></p>
+
+<div class="answer">
+    <p>In September UN troops were trapped at Pusan. MacArthur's landing at Inchon cut the North's supply lines, so its army had to retreat. Within weeks the South had been freed.</p>
+    <p>This success led to a new aim. Truman let the UN army cross the 38th Parallel to unite Korea. As it moved towards the Yalu River, China felt in danger and warned it to stop. MacArthur did not take this seriously.</p>
+    <p>As a result about 300,000 Chinese soldiers attacked in November. The UN army was driven back, and by January Seoul was lost again. The chance of a quick victory had gone, because the UN had tried to do more than save the South.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why there were two Koreas by 1948?</li>
+    <li>Can you explain why the UN could act in June 1950?</li>
+    <li>Can you describe the four stages of the war?</li>
+    <li>Can you explain why Truman dismissed MacArthur?</li>
+    <li>Can you judge how far the war was a success for containment?</li>
+</ul>
+
+</div>
+</body>
+</html>

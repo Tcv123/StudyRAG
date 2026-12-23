@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2BB.2 — Edward I: Life in Medieval England</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2BB.2 Edward I: Life in Medieval England</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section B, option B, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>Most people in Edward I's England were peasants who lived in villages. But trade was growing fast. This part looks at farming, wool, money, the Church, education and the law.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1275</td><td>First regular tax on wool. Statute of the Jewry</td></tr>
+    <tr><td>1278</td><td>Statute of Gloucester</td></tr>
+    <tr><td>1279</td><td>New coins</td></tr>
+    <tr><td>1283 and 1285</td><td>Statutes of Merchants</td></tr>
+    <tr><td>1285</td><td>Statute of Winchester</td></tr>
+    <tr><td>1290</td><td>Jews are expelled from England</td></tr>
+</table>
+
+<h2>1. Trade, towns and villages</h2>
+
+<h3>Farming</h3>
+
+<p>In the 1200s the <strong>population</strong> grew to perhaps five million.</p>
+
+<ul>
+    <li>Villages had <strong>three open fields</strong>. Two grew crops, and one was left to rest.</li>
+    <li>Lords farmed their own land, the <strong>demesne</strong>, and sold corn and wool at good prices.</li>
+    <li><strong>Villeins</strong> were not free. They had to work for the lord and could not leave without permission.</li>
+    <li>As numbers grew, plots became smaller. In years of bad harvests people went hungry.</li>
+</ul>
+
+<h3>The wool trade</h3>
+
+<p>English <strong>wool</strong> was the best in Europe. It was sold to <strong>Flanders</strong> (now part of Belgium), where it was made into cloth. Lords, peasants and above all <strong>monasteries</strong> kept sheep.</p>
+
+<p>In 1275 Parliament agreed to a tax on every sack of wool that was sold abroad. This gave Edward about £10,000 a year.</p>
+
+<h3>Merchants</h3>
+
+<p>Traders often had problems when people did not pay their debts. The <strong>Statutes of Merchants</strong> let them register a debt. If it was not paid, the debtor could lose goods or go to prison. Foreign traders felt safer, and towns grew.</p>
+
+<h2>2. Royal finance</h2>
+
+<table>
+    <tr><th>Way of raising money</th><th>Problem</th></tr>
+    <tr><td><strong>Tax on wool</strong></td><td>A very high rate in the 1290s made merchants angry</td></tr>
+    <tr><td><strong>Taxes on goods</strong>, agreed by Parliament</td><td>Needed consent</td></tr>
+    <tr><td><strong>Taxes on the Church</strong></td><td>The clergy and the Pope resisted</td></tr>
+    <tr><td><strong>Loans from Italian bankers</strong>, above all the <strong>Riccardi</strong></td><td>Had to be paid back from the wool tax. They failed in 1294</td></tr>
+    <tr><td><strong>Taxes on Jews</strong></td><td>They had little left by the 1280s</td></tr>
+</table>
+
+<h3>The re-coinage, 1279</h3>
+
+<p>People had been <strong>clipping</strong> silver from the edges of coins. Merchants did not trust them. Edward had new coins made. Trade grew, and he made a profit too.</p>
+
+<h3>The expulsion of the Jews, 1290</h3>
+
+<p>Jews had come to England after 1066. The Church said that Christians could not charge interest on loans, so many Jews were <strong>moneylenders</strong>. They paid high taxes to the king, who protected them because they were useful.</p>
+
+<div class="answer">
+    <p>Many Christians were <strong>prejudiced</strong>. False stories were told, and Jews were attacked in the 1260s.</p>
+    <p>In <strong>1275</strong> Edward banned them from lending money at interest, but most other jobs were closed to them.</p>
+    <p>In <strong>1278–79</strong> hundreds were hanged after they were accused of clipping coins.</p>
+    <p>In <strong>1290</strong> he ordered all Jews to leave. In return Parliament gave him a huge tax.</p>
+</div>
+
+<p>About 2,000 to 3,000 people left. Jews were not officially allowed back until the 1650s.</p>
+
+<div class="exam-tip">When you explain why, link <strong>three</strong> causes: religious prejudice, the loss of their wealth, and Edward's need for a tax.</div>
+
+<h2>3. The Church and education</h2>
+
+<p>The Church owned at least a quarter of the land. Priests led village life. <strong>Friars</strong> lived in towns and preached and helped the poor.</p>
+
+<p>Edward used churchmen as officials, but he quarrelled with <strong>Archbishop Peckham</strong>, who defended the rights of the Church. In 1296 the Pope told clergy not to pay the king's taxes. Edward took away the protection of the law from them until most paid.</p>
+
+<p><strong>Universities:</strong> Oxford and Cambridge taught law, religion and philosophy.</p>
+
+<ul>
+    <li><strong>Roger Bacon</strong> was a friar who said that ideas should be tested by <strong>experiment</strong>. He studied light and lenses.</li>
+    <li><strong>John Duns Scotus</strong> was a famous thinker who taught at Oxford about God and free will.</li>
+</ul>
+
+<h2>4. The legal system</h2>
+
+<table>
+    <tr><th>Court</th><th>Dealt with</th></tr>
+    <tr><td><strong>Manor court</strong></td><td>Small matters in the village</td></tr>
+    <tr><td><strong>County court</strong> (sheriff)</td><td>Local cases</td></tr>
+    <tr><td><strong>Royal courts</strong></td><td>Serious crime. Judges travelled on an <strong>eyre</strong></td></tr>
+    <tr><td><strong>Church courts</strong></td><td>Clergy, marriage and wills</td></tr>
+</table>
+
+<h3>Statutes on law and order</h3>
+
+<p><strong>Gloucester, 1278:</strong> began the inquiry into nobles' private courts, and improved royal justice.</p>
+
+<p><strong>Winchester, 1285:</strong></p>
+
+<ul>
+    <li>Town gates had to be closed from sunset to sunrise.</li>
+    <li>A <strong>watch</strong> had to guard each town in summer.</li>
+    <li>Trees and bushes had to be cut back for 200 feet on each side of main roads.</li>
+    <li>Everyone had to join the <strong>hue and cry</strong> to chase a criminal.</li>
+    <li>If the criminal was not caught, the area had to pay.</li>
+    <li>Every man had to have weapons to help keep the peace.</li>
+</ul>
+
+<p>Did it work? It set one rule for the country, but there were no police. Crime rose again when Edward was busy with war in the 1290s.</p>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write an account of the ways in which the wool trade affected Edwardian England. (8 marks)</em></p>
+
+<div class="answer">
+    <p>English wool was wanted by cloth makers in Flanders. Because of this, prices were high, and lords and monasteries kept larger flocks. Some, such as Rievaulx Abbey, had thousands of sheep.</p>
+    <p>As the trade grew, so did ports such as Boston, and the king saw a chance. In 1275 he put a tax on each sack. This meant that he had a regular income, and Italian bankers were willing to lend him money.</p>
+    <p>These loans paid for the wars and castles in Wales. But in the 1290s he raised the tax too high, and this helped to cause the crisis of 1297.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why peasants' lives became harder?</li>
+    <li>Can you explain the link between wool, the Riccardi and war?</li>
+    <li>Can you give three reasons for the expulsion of the Jews?</li>
+    <li>Can you say why Bacon and Duns Scotus were important?</li>
+    <li>Can you give four rules from the Statute of Winchester?</li>
+</ul>
+
+</div>
+</body>
+</html>

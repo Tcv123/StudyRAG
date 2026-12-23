@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AB.3 — Power: Reform and Reformers</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AB.3 Power: Reform and Reformers</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option B, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>The Industrial Revolution changed Britain. By 1850 half the people lived in towns, and many worked in factories. New groups wanted a say in how the country was run, fair treatment at work and an end to injustice.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1807</td><td>Slave trade abolished</td></tr>
+    <tr><td>1819</td><td>Peterloo</td></tr>
+    <tr><td>1832</td><td>Great Reform Act</td></tr>
+    <tr><td>1833</td><td>Slavery Abolition Act and Factory Act</td></tr>
+    <tr><td>1834</td><td>Tolpuddle Martyrs</td></tr>
+    <tr><td>1838–1848</td><td>Chartism</td></tr>
+    <tr><td>1846</td><td>Corn Laws repealed</td></tr>
+    <tr><td>1888 and 1889</td><td>Match girls' strike and dockers' strike</td></tr>
+</table>
+
+<h2>1. The extension of the franchise</h2>
+
+<div class="definition">
+    The <strong>franchise</strong> is the right to vote.
+</div>
+
+<h3>What was wrong with the old system?</h3>
+
+<ul>
+    <li>Only about 5% of the people could vote. All were men with property.</li>
+    <li>Large towns such as Manchester and Leeds had no MPs.</li>
+    <li><strong>Rotten boroughs</strong> had very few voters. Old Sarum had seven voters and two MPs.</li>
+    <li>Voting was in public, so voters could be bribed or threatened.</li>
+</ul>
+
+<h3>Radical protest and Peterloo</h3>
+
+<p>After 1815 food was dear and many people had no work. In August 1819 about 60,000 people met at St Peter's Field in Manchester to hear Henry Hunt speak for reform. Magistrates sent in soldiers on horses. At least 15 people died and hundreds were hurt. It was called <strong>Peterloo</strong>, a bitter joke about the Battle of Waterloo.</p>
+
+<p>The government did not give way. It passed the <strong>Six Acts</strong>, which limited meetings and newspapers.</p>
+
+<h3>The Great Reform Act, 1832</h3>
+
+<p>By 1830 pressure had grown. There was a revolution in France, farm riots in the south and riots in Bristol after the Lords rejected a reform bill. Lord Grey's government decided that reform was safer than revolution.</p>
+
+<table>
+    <tr><th>What changed</th><th>What did not</th></tr>
+    <tr><td>56 rotten boroughs lost both MPs</td><td>Working men could not vote</td></tr>
+    <tr><td>Towns such as Birmingham and Manchester gained MPs</td><td>Women were shut out by law</td></tr>
+    <tr><td>Voters rose by more than half</td><td>Voting was still in public</td></tr>
+</table>
+
+<h3>Chartism</h3>
+
+<p>Working people felt cheated. In 1838 the <strong>People's Charter</strong> made six demands: votes for all men over 21, a secret ballot, areas of equal size, pay for MPs, no property rule for MPs, and yearly elections.</p>
+
+<table>
+    <tr><th></th><th>Moral force</th><th>Physical force</th></tr>
+    <tr><td>Leader</td><td>William Lovett</td><td>Feargus O'Connor</td></tr>
+    <tr><td>Methods</td><td>Petitions, education and peaceful meetings</td><td>Threats, strikes and, if needed, violence</td></tr>
+    <tr><td>Example</td><td>Petitions of 1839, 1842 and 1848</td><td>Newport Rising of 1839, where about 20 people were shot dead</td></tr>
+</table>
+
+<p><strong>Why did it fail?</strong> Parliament would not listen. The leaders were divided. Many names on the 1848 petition were false. When food became cheaper, support fell.</p>
+
+<p><strong>Why did it matter?</strong> Five of the six points were law by 1918.</p>
+
+<h2>2. Protest and change</h2>
+
+<h3>The campaign against slavery</h3>
+
+<p>British ships had carried over three million Africans to the Americas. Why did this end?</p>
+
+<ul>
+    <li><strong>Campaigners.</strong> <strong>Thomas Clarkson</strong> collected evidence. <strong>William Wilberforce</strong> spoke in Parliament.</li>
+    <li><strong>Black voices.</strong> <strong>Olaudah Equiano</strong> wrote about being enslaved, and his book sold widely.</li>
+    <li><strong>Religion.</strong> Quakers were the first to organise against it.</li>
+    <li><strong>Ordinary people.</strong> About 300,000 refused to buy sugar grown by enslaved people. Women led this.</li>
+    <li><strong>Resistance.</strong> There were rebellions in Haiti (1791) and Jamaica (1831).</li>
+    <li><strong>Economy.</strong> Some said that the trade was making less money.</li>
+</ul>
+
+<p>The <strong>trade</strong> ended in 1807. <strong>Slavery</strong> in most of the empire was abolished by an Act of 1833. The owners received £20 million. The people who had been enslaved received nothing.</p>
+
+<h3>The Anti-Corn Law League</h3>
+
+<p>The <strong>Corn Laws</strong> of 1815 kept out cheap foreign grain. This helped landowners but made bread dear. The <strong>Anti-Corn Law League</strong> was set up in 1838 by <strong>Richard Cobden</strong> and <strong>John Bright</strong>.</p>
+
+<p>It had one clear aim, plenty of money from factory owners, and new ways to spread its message: the <strong>penny post</strong> and the <strong>railways</strong>. In 1845 the potato crop failed in Ireland. Prime Minister <strong>Robert Peel</strong> ended the Corn Laws in 1846, although it split his party.</p>
+
+<div class="exam-tip">Compare it with Chartism, which ran at the same time. The League had rich supporters and one aim. The Chartists were poorer, wanted six changes and frightened MPs.</div>
+
+<h3>Factory reform</h3>
+
+<table>
+    <tr><th>Act</th><th>What it did</th></tr>
+    <tr><td>1833 Factory Act</td><td>No children under nine in textile mills. Limits on hours. Inspectors</td></tr>
+    <tr><td>1842 Mines Act</td><td>No women, girls or boys under ten underground</td></tr>
+    <tr><td>1847 Ten Hours Act</td><td>Ten hours a day for women and young people</td></tr>
+</table>
+
+<p><strong>Lord Shaftesbury</strong> led the campaign in Parliament. Some owners also showed the way: <strong>Robert Owen</strong> gave his workers at New Lanark good homes, shorter hours and a school.</p>
+
+<h3>Social reform</h3>
+
+<ul>
+    <li><strong>Elizabeth Fry</strong> improved conditions for women in prisons.</li>
+    <li><strong>Edwin Chadwick</strong> showed how dirty towns made people ill.</li>
+    <li><strong>Josephine Butler</strong> campaigned for the rights of poor women.</li>
+</ul>
+
+<p>Many reformers were moved by Christian faith.</p>
+
+<h2>3. Workers' movements</h2>
+
+<h3>Early unions</h3>
+
+<p>In 1834 Robert Owen helped to set up the <strong>Grand National Consolidated Trades Union (GNCTU)</strong>. It hoped to join all workers together and soon had hundreds of thousands of supporters. It broke up within months because it had little money and employers fought back.</p>
+
+<p>In the same year six farm workers from <strong>Tolpuddle</strong> in Dorset formed a union after their wages were cut. Unions were legal, but they were arrested for swearing a <strong>secret oath</strong>. They were sent to Australia for seven years. After huge protests they were pardoned in 1836.</p>
+
+<h3>New Model Unions</h3>
+
+<p>From 1851 skilled workers, such as engineers, set up <strong>New Model Unions</strong>. Members paid high fees and received help when they were ill or out of work. They preferred to talk with employers. The TUC was founded in 1868, and laws in the 1870s protected unions.</p>
+
+<h3>New unionism</h3>
+
+<p>In the 1880s unskilled workers began to organise.</p>
+
+<table>
+    <tr><th></th><th>Match girls, 1888</th><th>Dockers, 1889</th></tr>
+    <tr><td>Complaints</td><td>Low pay, fines and <strong>phossy jaw</strong>, a disease caused by phosphorus</td><td>Low pay and not knowing each day if there would be work</td></tr>
+    <tr><td>Leaders</td><td>Workers such as Sarah Chapman, helped by <strong>Annie Besant</strong></td><td><strong>Ben Tillett</strong> and John Burns</td></tr>
+    <tr><td>Methods</td><td>Strike, newspaper articles and a visit to Parliament</td><td>Five-week strike, marches and money from Australia</td></tr>
+    <tr><td>Result</td><td>Fines ended. A union was formed</td><td>Sixpence an hour, called the "dockers' tanner"</td></tr>
+</table>
+
+<p>Within a few years union membership had doubled. Many union members then helped to found the Labour Party.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Has the economy been the main factor in causing protest? (part of a 16-mark answer)</em></p>
+
+<div class="answer">
+    <p>The economy was a very important cause in the nineteenth century. The match girls went on strike in 1888 because of low wages and fines, and dockers in 1889 wanted sixpence an hour. Chartism also drew its biggest support in years when bread was dear, such as 1842. This shows that hunger brought large numbers of people into protest.</p>
+    <p>However, the economy does not explain what people asked for. The Chartists did not simply demand cheaper bread. They wanted the vote, because they believed in the idea that every man should have a say. This idea of equality can be traced back to John Ball in 1381.</p>
+</div>
+
+<div class="exam-tip">A 16-mark answer needs the named factor and <strong>at least two others</strong>, from <strong>more than one period</strong>, and a judgement.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what the 1832 Act changed and did not change?</li>
+    <li>Can you name the six points of the Charter?</li>
+    <li>Can you give five reasons why slavery was abolished?</li>
+    <li>Can you compare the League with the Chartists?</li>
+    <li>Can you explain why the dockers won when the GNCTU had failed?</li>
+</ul>
+
+</div>
+</body>
+</html>

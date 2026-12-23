@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2BA.3 — Normans: Church and Monasticism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2BA.3 Normans: Church and Monasticism</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section B, option A, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>Nearly everyone in Norman England believed in God, heaven and hell. The Church was also rich and powerful. This part explains how the Normans changed it, how kings and popes argued over it, and what life was like in monasteries.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1070</td><td>Stigand is removed. Lanfranc becomes Archbishop of Canterbury</td></tr>
+    <tr><td>1072</td><td>Accord of Winchester: Canterbury is above York</td></tr>
+    <tr><td>1076</td><td>Council of Winchester: new priests may not marry</td></tr>
+    <tr><td>1089</td><td>Lanfranc dies. Canterbury is left empty for four years</td></tr>
+    <tr><td>1093</td><td>Anselm becomes archbishop. Work begins on Durham Cathedral</td></tr>
+    <tr><td>1097</td><td>Anselm leaves England</td></tr>
+</table>
+
+<h2>1. The Church in England</h2>
+
+<h3>The Saxon Church before the Conquest</h3>
+
+<p>The English Church had famous saints, beautiful books and many village churches. The Normans said that it was badly run. They pointed to:</p>
+
+<table>
+    <tr><th>Word</th><th>Meaning</th></tr>
+    <tr><td><strong>Simony</strong></td><td>Buying or selling Church jobs</td></tr>
+    <tr><td><strong>Pluralism</strong></td><td>Holding more than one job. Stigand was Bishop of Winchester and Archbishop of Canterbury</td></tr>
+    <tr><td><strong>Nepotism</strong></td><td>Giving jobs to relatives</td></tr>
+    <tr><td><strong>Marriage of priests</strong></td><td>The Pope wanted priests to be unmarried. Many in England were not</td></tr>
+</table>
+
+<div class="exam-tip">The Normans had a reason to make the English Church look bad, because the Pope had backed the invasion in order to reform it. Say this when you judge an interpretation.</div>
+
+<h3>Lanfranc's reforms</h3>
+
+<p>Lanfranc was an Italian monk and scholar. He was archbishop from 1070 to 1089. William trusted him completely.</p>
+
+<ul>
+    <li><strong>People.</strong> Norman bishops and abbots replaced English ones. By 1087 only one English bishop, <strong>Wulfstan</strong> of Worcester, was left.</li>
+    <li><strong>Order.</strong> The Accord of Winchester put Canterbury above York. <strong>Archdeacons</strong> checked on priests in each area.</li>
+    <li><strong>Behaviour.</strong> Simony was banned. No new priest could marry, although those already married could stay with their wives.</li>
+    <li><strong>Courts.</strong> Priests were now tried in separate <strong>Church courts</strong>.</li>
+    <li><strong>Place.</strong> Some bishops moved from small places to large towns. For example, Dorchester's bishop moved to Lincoln.</li>
+</ul>
+
+<h3>Building churches and cathedrals</h3>
+
+<p>The Normans rebuilt almost every cathedral and many parish churches. They used the <strong>Romanesque</strong> style: thick walls, round arches and huge pillars.</p>
+
+<p>Why?</p>
+
+<ul>
+    <li>To thank God and gain his favour</li>
+    <li>To show that the Normans were rich, powerful and staying</li>
+    <li>To have large churches in the towns where people lived</li>
+    <li>To replace buildings that reminded people of the old kings</li>
+</ul>
+
+<h3>Church organisation</h3>
+
+<div class="answer">
+    <p>Pope</p>
+    <p>Archbishops of Canterbury and York</p>
+    <p>Bishops, each in charge of a <strong>diocese</strong></p>
+    <p>Archdeacons and deans</p>
+    <p>Parish priests</p>
+</div>
+
+<h3>How important was the Church to ordinary people?</h3>
+
+<ul>
+    <li>The priest baptised, married and buried them.</li>
+    <li>They paid a <strong>tithe</strong>, a tenth of their crops.</li>
+    <li>Holy days gave them rest and feasts.</li>
+    <li>Paintings on church walls showed heaven and hell, as few people could read.</li>
+</ul>
+
+<p>For most villagers this was the same as before 1066. The change was mainly at the top.</p>
+
+<h2>2. Church, state and Papacy</h2>
+
+<h3>William I</h3>
+
+<p>William needed the Church, and the Church needed him.</p>
+
+<ul>
+    <li>Bishops could read and write, so they helped him to govern.</li>
+    <li>They held about a quarter of the land and owed him knights.</li>
+    <li>They told people that God wanted them to obey the king.</li>
+</ul>
+
+<p>But he made it clear that he was in charge. No bishop could leave the country, and no letter from the Pope could be received, without his permission. When Pope <strong>Gregory VII</strong> asked him to swear loyalty, he refused.</p>
+
+<div class="definition">
+    <strong>Investiture Controversy:</strong> a long quarrel in Europe about whether kings or the Pope should appoint bishops and give them the signs of their office.
+</div>
+
+<p>William I avoided a serious clash, because he chose good men and supported reform.</p>
+
+<h3>William II</h3>
+
+<table>
+    <tr><th>Issue</th><th>What happened</th></tr>
+    <tr><td><strong>Money</strong></td><td>He left posts empty and kept the income. His minister <strong>Ranulf Flambard</strong> organised this</td></tr>
+    <tr><td><strong>Canterbury</strong></td><td>It was empty from 1089 to 1093. He appointed <strong>Anselm</strong> only when he thought that he was dying</td></tr>
+    <tr><td><strong>Which Pope?</strong></td><td>There were two rival popes. Anselm recognised Urban II before the king had decided</td></tr>
+    <tr><td><strong>Authority</strong></td><td>Anselm said that he had to obey the Pope. William said that he had to obey the king</td></tr>
+</table>
+
+<p>In 1095 a meeting at <strong>Rockingham</strong> failed to end the quarrel. In 1097 Anselm left for Rome, and William took the income of Canterbury again.</p>
+
+<div class="exam-tip">Compare the two kings. William I and Lanfranc were partners. William II and Anselm were rivals. The law had not changed much. The people had.</div>
+
+<h2>3. Monasticism</h2>
+
+<h3>Reform</h3>
+
+<p>In 1066 there were about 50 monasteries in England, and almost none in the north. The Normans brought new energy.</p>
+
+<ul>
+    <li>Norman abbots took over and made rules stricter.</li>
+    <li>Lanfranc wrote a set of rules for the monks of Canterbury, which other houses copied.</li>
+    <li>The abbey of <strong>Cluny</strong> in France was famous for strict prayer. In about 1077 a Cluniac priory was founded at <strong>Lewes</strong>.</li>
+    <li>William built <strong>Battle Abbey</strong> where he had beaten Harold.</li>
+    <li>Monasteries returned to the north, for example at Whitby and Durham.</li>
+</ul>
+
+<p>Not everyone was happy. In 1083 at <strong>Glastonbury</strong> the Norman abbot sent armed men against monks who refused to change their style of singing, and several were killed or hurt.</p>
+
+<h3>The life of a monk</h3>
+
+<p>Most followed the <strong>Rule of Saint Benedict</strong>. They promised poverty, chastity and obedience.</p>
+
+<table>
+    <tr><th>Time</th><th>Activity</th></tr>
+    <tr><td>About 2 a.m.</td><td>First service of the day</td></tr>
+    <tr><td>Sunrise</td><td>Service, then reading</td></tr>
+    <tr><td>Morning</td><td>Meeting in the <strong>chapter house</strong>, then work</td></tr>
+    <tr><td>Midday</td><td>Main service and a meal eaten in silence</td></tr>
+    <tr><td>Afternoon</td><td>Work: copying books, gardening or caring for the sick</td></tr>
+    <tr><td>Evening</td><td>Last service, then bed</td></tr>
+</table>
+
+<h3>Why did monasteries matter?</h3>
+
+<ul>
+    <li><strong>Prayer.</strong> Lords gave land so that monks would pray for their souls.</li>
+    <li><strong>Learning.</strong> Monks copied books in the <strong>scriptorium</strong> and wrote histories.</li>
+    <li><strong>Care.</strong> They fed the poor, helped the sick and gave beds to travellers.</li>
+    <li><strong>Economy.</strong> They farmed large estates and helped towns to grow.</li>
+    <li><strong>Politics.</strong> Abbots were landholders who owed knights to the king.</li>
+</ul>
+
+<h2>4. Learning, Latin and the vernacular</h2>
+
+<p>Monastery and cathedral schools taught boys to read Latin and to sing. Lanfranc and Anselm were two of the greatest scholars in Europe.</p>
+
+<table>
+    <tr><th>Language</th><th>Who used it</th></tr>
+    <tr><td><strong>Latin</strong></td><td>The Church, scholars and, after about 1070, the king's writs</td></tr>
+    <tr><td><strong>French</strong></td><td>The new lords and their courts</td></tr>
+    <tr><td><strong>English</strong> (the vernacular)</td><td>Most people, in daily life</td></tr>
+</table>
+
+<p>Before 1066 English had been used in laws and official documents. Now this became rare. Monks at Peterborough went on writing the Anglo-Saxon Chronicle in English until 1154. Over time thousands of French words entered English, such as <em>castle</em>, <em>court</em> and <em>beef</em>.</p>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How convincing is an interpretation that says "Lanfranc's reforms were about power, not religion"? (8 marks)</em></p>
+
+<div class="answer">
+    <p>It is convincing in some ways. Lanfranc replaced English bishops with Normans, and by 1087 only one was left. These men held land and knights, so this gave William control in every part of England. Putting Canterbury above York also stopped the north from having its own Church leader.</p>
+    <p>However, it is not fully convincing. Lanfranc was a monk who believed in reform. Banning simony and marriage for new priests did not give William more land or soldiers, but it did follow what the Pope wanted. Stricter rules for monks were about worship.</p>
+    <p>Overall it is only partly convincing. Religion and power went together, because a well-run Church was good for both God and the king.</p>
+</div>
+
+<div class="exam-tip">In this question the marks are for using <strong>your own knowledge</strong> to test the interpretation. Give points for and against, and then judge.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define simony, pluralism and nepotism?</li>
+    <li>Can you explain four of Lanfranc's reforms?</li>
+    <li>Can you explain why William I and Gregory VII disagreed?</li>
+    <li>Can you compare how the two kings treated the Church?</li>
+    <li>Can you describe a monk's day and give three reasons why monasteries mattered?</li>
+</ul>
+
+</div>
+</body>
+</html>

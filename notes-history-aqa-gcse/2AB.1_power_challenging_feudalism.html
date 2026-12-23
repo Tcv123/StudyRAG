@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2AB.1 — Power: Challenging Feudalism</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2AB.1 Power: Challenging Feudalism</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 2, Section A, option B, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>This thematic study follows about 850 years of argument over one question: <strong>who should have power?</strong> Part one looks at the Middle Ages, when barons, and then peasants, challenged the king.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1204</td><td>King John loses Normandy</td></tr>
+    <tr><td>1215</td><td>Magna Carta</td></tr>
+    <tr><td>1258</td><td>Provisions of Oxford</td></tr>
+    <tr><td>1264–1265</td><td>Simon de Montfort in power. Parliament of 1265</td></tr>
+    <tr><td>1348–1350</td><td>Black Death</td></tr>
+    <tr><td>1351</td><td>Statute of Labourers</td></tr>
+    <tr><td>1381</td><td>Peasants' Revolt</td></tr>
+</table>
+
+<div class="exam-tip"><strong>Factors.</strong> The exam asks about factors that caused change: war, religion, chance, government, communication, the economy, ideas and individuals. For every event, note which factors were at work.</div>
+
+<h2>1. Constraints on kingship</h2>
+
+<p>A medieval king was powerful, but he needed the support of his <strong>barons</strong>, the great landowners. They gave him soldiers, money and advice. In return they expected him to rule fairly.</p>
+
+<h3>Why did the barons rebel against King John?</h3>
+
+<table>
+    <tr><th>Problem</th><th>Detail</th></tr>
+    <tr><td><strong>War</strong></td><td>He lost Normandy in 1204. His last attempt to win it back failed at <strong>Bouvines</strong> in 1214</td></tr>
+    <tr><td><strong>Tax</strong></td><td>He asked for <strong>scutage</strong> (money instead of military service) 11 times in 17 years</td></tr>
+    <tr><td><strong>Religion</strong></td><td>He quarrelled with the Pope over who should be Archbishop of Canterbury. Church services stopped from 1208 to 1214</td></tr>
+    <tr><td><strong>Justice</strong></td><td>He put barons in prison or took their land without a fair trial</td></tr>
+    <tr><td><strong>Character</strong></td><td>He was suspected of murdering his nephew Arthur</td></tr>
+</table>
+
+<p>In May 1215 rebel barons captured London. In June John met them at <strong>Runnymede</strong>, by the Thames, and agreed to <strong>Magna Carta</strong>.</p>
+
+<h3>What did Magna Carta say?</h3>
+
+<ul>
+    <li>The Church would be free to choose its own leaders.</li>
+    <li>No free man could be put in prison without a lawful judgement.</li>
+    <li>Some taxes could be raised only with the agreement of the leading men.</li>
+    <li>A council of 25 barons would make sure that the king kept his word.</li>
+</ul>
+
+<h3>Did it matter?</h3>
+
+<p><strong>Short term: not much.</strong> The Pope cancelled it within ten weeks. Civil war followed, and a French prince was invited to take the throne. John died in 1216. The charter was then reissued for his young son, Henry III.</p>
+
+<p><strong>Long term: a great deal.</strong> It set out the idea that <strong>even a king must obey the law</strong>. People used it against Charles I in the 1600s and in America in the 1700s.</p>
+
+<div class="exam-tip">Most people in 1215 were villeins, not free men. The charter gave them very little. Say this when you judge its significance at the time.</div>
+
+<h2>2. The origins of Parliament</h2>
+
+<h3>Henry III and his barons</h3>
+
+<p>Henry III (1216 to 1272) made his barons angry.</p>
+
+<ul>
+    <li>He gave land and jobs to his wife's French relatives.</li>
+    <li>He failed in wars in France.</li>
+    <li>He agreed to pay the Pope a huge sum so that his son could be King of <strong>Sicily</strong>.</li>
+    <li>Harvests were bad in the 1250s, but he still wanted money.</li>
+</ul>
+
+<h3>The Provisions of Oxford, 1258</h3>
+
+<p>The barons, with <strong>Simon de Montfort</strong> as a leader, made Henry share power.</p>
+
+<ul>
+    <li>A council of 15 would advise and control him.</li>
+    <li>Parliament would meet three times a year.</li>
+    <li>Local officials would be checked.</li>
+</ul>
+
+<p>In 1261 the Pope freed Henry from his promise. War followed.</p>
+
+<h3>Simon de Montfort</h3>
+
+<div class="answer">
+    <p>1264: He defeats and captures Henry at the <strong>Battle of Lewes</strong>. He rules in the king's name.</p>
+    <p>January 1265: He calls a Parliament. Two knights come from each county and two <strong>burgesses</strong> from certain towns.</p>
+    <p>August 1265: Prince Edward escapes and kills him at the <strong>Battle of Evesham</strong>.</p>
+</div>
+
+<p><strong>Why does the Parliament of 1265 matter?</strong> It was the first to include ordinary townsmen. Later, Edward I used the same pattern when he wanted taxes. In time the "commons" became a separate house.</p>
+
+<p><strong>Was he a hero?</strong> He called the burgesses because many barons had left him and he needed allies. But the results went far beyond his aims.</p>
+
+<h2>3. Medieval revolt and royal authority</h2>
+
+<h3>Long-term causes of the Peasants' Revolt</h3>
+
+<ul>
+    <li><strong>The Black Death</strong> (from 1348) killed between a third and a half of the people. Workers were scarce, so peasants asked for better pay.</li>
+    <li><strong>The Statute of Labourers</strong> (1351) tried to hold wages at the old level.</li>
+    <li><strong>Villeinage.</strong> Many peasants still had to work for their lord without pay and could not leave the village.</li>
+    <li><strong>Ideas.</strong> The priest <strong>John Ball</strong> preached that God had made everyone equal.</li>
+</ul>
+
+<div class="definition">
+    "When Adam delved and Eve span, who was then the gentleman?" John Ball's saying means that at the start of the world nobody was a lord.
+</div>
+
+<h3>Short-term causes</h3>
+
+<ul>
+    <li>England was losing the war with France, and taxes were high.</li>
+    <li><strong>Poll taxes</strong> were collected in 1377, 1379 and 1381. In the last one every adult over 15 had to pay a shilling, rich or poor.</li>
+    <li>Richard II was only 14. People blamed advisers such as his uncle <strong>John of Gaunt</strong>.</li>
+    <li>In May 1381 villagers in Essex attacked a tax collector.</li>
+</ul>
+
+<h3>What happened?</h3>
+
+<table>
+    <tr><th>Date in June 1381</th><th>Event</th></tr>
+    <tr><td>7</td><td><strong>Wat Tyler</strong> is chosen as leader in Kent. John Ball is freed from prison</td></tr>
+    <tr><td>13</td><td>Rebels enter London and burn John of Gaunt's palace</td></tr>
+    <tr><td>14</td><td>Richard meets them at <strong>Mile End</strong> and agrees to end villeinage. Others enter the Tower and kill Archbishop <strong>Sudbury</strong></td></tr>
+    <tr><td>15</td><td>At <strong>Smithfield</strong> the Lord Mayor kills Wat Tyler. Richard calms the crowd and tells them to go home</td></tr>
+</table>
+
+<p>Then Richard broke his promises. Ball and many others were executed.</p>
+
+<h3>Was it a failure?</h3>
+
+<table>
+    <tr><th>Failure</th><th>Success</th></tr>
+    <tr><td>Tyler and Ball were killed</td><td>There was no new poll tax for a very long time</td></tr>
+    <tr><td>Promises were broken</td><td>Parliament was more careful about taxes</td></tr>
+    <tr><td>Villeinage was not ended by law</td><td>Wages kept rising, and by about 1500 nearly all peasants were free</td></tr>
+</table>
+
+<div class="exam-tip">Villeinage ended mainly because workers were scarce after the plague, not because of the revolt. Good answers separate the effects of the two.</div>
+
+<h2>4. Comparing the three challenges</h2>
+
+<table>
+    <tr><th></th><th>1215</th><th>1258–1265</th><th>1381</th></tr>
+    <tr><td>Who</td><td>Barons</td><td>Barons, knights and burgesses</td><td>Peasants and craftsmen</td></tr>
+    <tr><td>Main causes</td><td>Tax, war, unfair rule</td><td>Foreign advisers, Sicily</td><td>Poll tax, wages, villeinage</td></tr>
+    <tr><td>Demand</td><td>King must obey the law</td><td>Share in government</td><td>Freedom and fair taxes</td></tr>
+    <tr><td>Short-term result</td><td>Cancelled, civil war</td><td>Leader killed</td><td>Leaders executed</td></tr>
+    <tr><td>Long-term result</td><td>Rule of law</td><td>Parliament</td><td>Idea of equality</td></tr>
+</table>
+
+<h2>5. Exam practice</h2>
+
+<p>Paper 2, Section A has four questions:</p>
+
+<ol>
+    <li>How useful is Source A? (8 marks)</li>
+    <li>Explain the significance of … (8 marks)</li>
+    <li>Explain two ways in which … and … were similar (or different) (8 marks)</li>
+    <li>Has … been the main factor in …? (16 marks and 4 for spelling and grammar)</li>
+</ol>
+
+<p><strong>Worked example.</strong> <em>Explain the significance of the Peasants' Revolt. (8 marks)</em></p>
+
+<div class="answer">
+    <p>At the time the revolt was significant because it frightened the government. The rebels killed the Archbishop of Canterbury and controlled London for two days. As a result the poll tax was dropped. But its main demand, freedom for villeins, was refused, so in the short term it failed.</p>
+    <p>In the longer term it was significant because it was the first large protest led by ordinary people. It showed that they could organise and that kings had to take account of them. John Ball's idea of equality was used again by later groups, such as the Levellers in the 1640s.</p>
+</div>
+
+<div class="exam-tip">"Significance" means effects <strong>at the time</strong> and <strong>later</strong>. Always write about both.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four reasons why barons rebelled against John?</li>
+    <li>Can you explain why Magna Carta was more important later than in 1215?</li>
+    <li>Can you explain what was new about the Parliament of 1265?</li>
+    <li>Can you sort the causes of the Peasants' Revolt into long and short term?</li>
+    <li>Can you name a factor for each event in this topic?</li>
+</ul>
+
+</div>
+</body>
+</html>

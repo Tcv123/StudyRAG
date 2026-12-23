@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1AD.1 — America 1920–1973: The Boom</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1AD.1 America 1920–1973: The Boom</h1>
+<p class="spec-ref">AQA GCSE History (8145) &mdash; Paper 1, Section A, option D, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>In the 1920s the USA was the richest country in the world. Many people bought cars, went to the cinema and danced to jazz. But not everyone shared in this wealth, and there was fear, crime and racism.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1919–1920</td><td>Red Scare</td></tr>
+    <tr><td>1920</td><td>Prohibition begins. Women can vote in national elections</td></tr>
+    <tr><td>1921 and 1924</td><td>Laws to limit immigration</td></tr>
+    <tr><td>1925</td><td>Ku Klux Klan at its strongest</td></tr>
+    <tr><td>1927</td><td>Sacco and Vanzetti are executed</td></tr>
+    <tr><td>October 1929</td><td>Wall Street Crash</td></tr>
+</table>
+
+<h2>1. The "Boom"</h2>
+
+<h3>Why did it happen?</h3>
+
+<table>
+    <tr><th>Cause</th><th>How it helped</th></tr>
+    <tr><td><strong>First World War</strong></td><td>US firms sold food, weapons and goods to Europe. Banks lent money</td></tr>
+    <tr><td><strong>Natural resources</strong></td><td>The USA had oil, coal, iron and good farmland</td></tr>
+    <tr><td><strong>Mass production</strong></td><td>Goods were made faster and more cheaply</td></tr>
+    <tr><td><strong>Credit</strong></td><td><strong>Hire purchase</strong> let people buy now and pay later</td></tr>
+    <tr><td><strong>Advertising</strong></td><td>Posters, magazines and radio made people want new goods</td></tr>
+    <tr><td><strong>Republican policies</strong></td><td>Low taxes, tariffs on foreign goods and little control of business</td></tr>
+    <tr><td><strong>Confidence</strong></td><td>People believed that things would keep getting better</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Laissez-faire</strong> means leaving business alone. President Coolidge said that "the chief business of the American people is business".
+</div>
+
+<h3>Henry Ford and the motor industry</h3>
+
+<p>Ford used a moving <strong>assembly line</strong> from 1913. Each worker did one job as the car moved past.</p>
+
+<ul>
+    <li>A Model T took about 12 hours to build before this, and about 90 minutes after it.</li>
+    <li>The price fell from $850 to under $300.</li>
+    <li>He paid $5 a day, about twice the normal wage, so his workers could buy cars too.</li>
+    <li>By 1929 there were about 23 million cars in the USA.</li>
+</ul>
+
+<p>The car industry used most of the country's rubber and glass and a lot of its steel. New roads, garages and suburbs created more jobs.</p>
+
+<div class="exam-tip">Show the <strong>links</strong>. Mass production made goods cheap, advertising made people want them, and credit let them buy.</div>
+
+<h3>The stock market</h3>
+
+<p>Ordinary people bought <strong>shares</strong>. Prices kept rising, so they seemed a safe way to get rich. Many bought "<strong>on the margin</strong>": they paid 10% and borrowed the rest. This worked only while prices went up.</p>
+
+<h3>Who missed out?</h3>
+
+<ul>
+    <li><strong>Farmers.</strong> They used machines and grew too much. Prices fell, and in 1924 about 600,000 lost their farms.</li>
+    <li><strong>Black Americans.</strong> Many worked for low pay on other people's land in the south.</li>
+    <li><strong>Workers in old industries</strong>, such as coal and textiles.</li>
+    <li><strong>Many immigrants</strong>, who had the lowest-paid jobs.</li>
+</ul>
+
+<p>About 60% of families earned less than they needed for a decent life.</p>
+
+<h2>2. Social and cultural developments</h2>
+
+<h3>Entertainment</h3>
+
+<ul>
+    <li><strong>Cinema.</strong> Up to 100 million tickets a week were sold by 1929. Stars such as Charlie Chaplin were famous everywhere. The first "talkie" was <em>The Jazz Singer</em> (1927).</li>
+    <li><strong>Jazz.</strong> It came from Black musicians in the south. Stars such as <strong>Louis Armstrong</strong> and <strong>Duke Ellington</strong> played in northern clubs.</li>
+    <li><strong>Radio and sport.</strong> About 10 million homes had a radio by 1929. Baseball and boxing drew huge crowds.</li>
+</ul>
+
+<h3>Women</h3>
+
+<table>
+    <tr><th>Change</th><th>Limits</th></tr>
+    <tr><td>The vote in 1920</td><td>Very few women were elected</td></tr>
+    <tr><td>More jobs: over 10 million women worked by 1929</td><td>They were paid less than men for the same work</td></tr>
+    <tr><td><strong>Flappers</strong> had short hair, short skirts and more freedom</td><td>They were mostly young, richer and from cities</td></tr>
+    <tr><td>Machines saved time in the home</td><td>Poorer families could not afford them</td></tr>
+</table>
+
+<p>In rural and religious areas many people disapproved of the new style of life.</p>
+
+<h2>3. A divided society</h2>
+
+<h3>Prohibition</h3>
+
+<p>From January 1920 it was illegal to make, sell or transport alcohol.</p>
+
+<p><strong>Why?</strong> Groups such as the <strong>Anti-Saloon League</strong> said that drink caused violence and poverty. Churches supported them. After the war many people disliked beer because brewers had German names.</p>
+
+<p><strong>Why did it fail?</strong></p>
+
+<ul>
+    <li>Millions of people still wanted to drink.</li>
+    <li>There were only a few thousand agents for the whole country.</li>
+    <li>Alcohol was smuggled from Canada and the Caribbean.</li>
+    <li>Police and judges took bribes.</li>
+</ul>
+
+<h3>Organised crime</h3>
+
+<p>Gangsters became rich by selling alcohol in <strong>speakeasies</strong>. <strong>Al Capone</strong> controlled much of Chicago and earned about $60 million a year. On <strong>St Valentine's Day 1929</strong> seven members of a rival gang were murdered. Prohibition ended in 1933.</p>
+
+<h3>Immigration</h3>
+
+<p>Millions had come to the USA for a better life. By 1920 many Americans wanted to stop this. They feared for jobs, and they disliked Catholics, Jews and people from southern and eastern Europe.</p>
+
+<p>Laws in 1921 and 1924 set <strong>quotas</strong>. They let in more people from northern Europe and very few from elsewhere.</p>
+
+<h3>The Red Scare</h3>
+
+<p>After the Russian Revolution of 1917 Americans feared communism. There were strikes in 1919 and bombs were sent to politicians. In the <strong>Palmer Raids</strong> thousands were arrested, often with no evidence.</p>
+
+<p><strong>Sacco and Vanzetti</strong> were Italian immigrants and anarchists. In 1921 they were found guilty of murder. The evidence was weak, and the judge disliked their beliefs. They were executed in 1927. The case shows how fear of immigrants and of radicals came together.</p>
+
+<h3>The experience of African-Americans</h3>
+
+<ul>
+    <li>In the south <strong>Jim Crow laws</strong> kept Black and white people apart in schools, buses and restaurants.</li>
+    <li>Most Black people were stopped from voting by unfair tests and threats.</li>
+    <li>They could be <strong>lynched</strong>, which means killed by a mob, and those responsible were rarely punished.</li>
+    <li>Hundreds of thousands moved to northern cities. They found work, but also poor housing and racism.</li>
+    <li>In New York the <strong>Harlem Renaissance</strong> brought pride and success to Black writers and musicians.</li>
+</ul>
+
+<h3>The Ku Klux Klan</h3>
+
+<p>The Klan believed that white Protestants were better than everyone else. It attacked Black Americans, Jews, Catholics and immigrants. It had several million members by the mid-1920s, including politicians and police. It lost support after 1925, when one of its leaders was found guilty of a brutal attack on a young woman who then died.</p>
+
+<h2>4. Exam practice</h2>
+
+<p>This option is in Paper 1, Section A. The six questions are:</p>
+
+<ol>
+    <li>How does Interpretation B differ from Interpretation A? (4 marks)</li>
+    <li>Why might the authors differ? (4 marks)</li>
+    <li>Which do you find more convincing? (8 marks)</li>
+    <li>Describe two … (4 marks)</li>
+    <li>In what ways …? (8 marks)</li>
+    <li>Which was the more important …? Two bullet points. (12 marks)</li>
+</ol>
+
+<p><strong>Worked example.</strong> <em>In what ways were American people affected by Prohibition? (8 marks)</em></p>
+
+<div class="answer">
+    <p>Prohibition changed how people spent their free time. Bars had to close, so many people went to secret speakeasies or made alcohol at home. Some homemade drink was poisonous and killed people.</p>
+    <p>It also affected safety in cities. Because alcohol was illegal, gangsters controlled the trade. In Chicago rival gangs fought in the streets, and ordinary people could not trust the police, as many took bribes.</p>
+    <p>The effects were different for different groups. Some poor families had more money for food at first, because drinking fell. Rich people could still buy good alcohol. So the law hurt respect for justice, because it was not applied equally.</p>
+</div>
+
+<div class="exam-tip">"In what ways" needs <strong>different kinds of change</strong> or <strong>different groups</strong>. Do not write a list of facts.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give five causes of the boom and link two of them?</li>
+    <li>Can you name four groups that did not gain from it?</li>
+    <li>Can you argue how far women's lives changed?</li>
+    <li>Can you explain why Prohibition failed?</li>
+    <li>Can you explain how fear of immigrants was shown in the 1920s?</li>
+</ul>
+
+</div>
+</body>
+</html>
