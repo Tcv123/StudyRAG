@@ -84,7 +84,7 @@ H18 | Cnut ruled England well. | Agree: about twenty years of peace; Fair laws; 
 H18 | Viking kings were very different from the Viking raiders of the 790s. | Agree: Christian; Ruled large kingdoms; Used law and coins; Disagree: they still depended on ships, silver and fear; Svein's attacks were raids on a large scale; Judgement: their methods of war were alike, but their aims and beliefs had changed greatly
 H18 | The conversion to Christianity was the most important change in the Viking world in the years 793 to 1050. | Agree: new beliefs, burials and art; Links with Europe; Stronger kings; End of raids on churches; Disagree: settlement in new lands; Growth of towns and trade; Rise of kingdoms; Judgement: it touched almost every part of life, so it was the most important, although it was slow and helped by the rise of strong kings
 H18 | Svein Forkbeard's success was greater than that of Harald Bluetooth. | Agree: he conquered England; He won great wealth; He took back power in Norway; Disagree: he ruled England for only about five weeks; Harald united and converted Denmark; Harald's forts and bridges; Judgement: Svein's conquest was more dramatic, but Harald's work lasted longer
-@history-ocr-a-gcse/08.1.practice 5
+@history-aqa-gcse/2AC.1.practice 5
 ## cards
 What did Harald Bluetooth achieve? ~~ United Denmark, made it Christian (c965) and built ring forts and a bridge.
 Why did Svein Forkbeard attack England? ~~ Danegeld, power, and perhaps revenge for the massacre of 1002.

@@ -40,7 +40,7 @@ What do the ruins at L'Anse aux Meadows prove? | Norse people reached America ab
 Why did Vikings in different places become so different? | They adapted to the land and people that they found in each place | They were ordered by one king to follow a different plan each time | They came from three countries that had never been in contact | They forgot how to speak within a few weeks of leaving home
 How should a historian use the sagas for Vinland? | With care, checking them against archaeology, as they were written later | With full trust, as they were written on the ships during the voyages | Not at all, as archaeology has shown that no one ever went there | Only for the names of gods, as they never mention any real people
 ## w-green
-@history-ocr-a-gcse/08.1.w-green 1
+@history-aqa-gcse/2AC.1.w-amber 1
 S9 | Viking settlement in Iceland and Greenland. | Iceland from about 870; Empty land and farming; Slaves from Ireland and Scotland; The Althing set up in 930; Erik the Red led settlers to Greenland in about 985; Farms, seals and walrus ivory; Contact with Norway for trade
 W10 | why the Vikings raided Britain from 793. | Monasteries were rich and undefended; Ships gave speed and surprise; Raids brought silver, slaves and fame; English kingdoms were divided; Limited land and power struggles at home pushed men abroad
 W10 | why the Great Heathen Army was so successful in the years 865 to 877. | It was large and stayed all year round; It used horses to move quickly; It took towns such as York in winter; English kingdoms did not work together; Northumbria was in a civil war; It used peace deals to gain time
@@ -51,7 +51,7 @@ H18 | Vikings did more harm than good to the places that they reached in the yea
 H18 | Surprise was the main reason for the success of Viking raids. | Agree: ships appeared without warning; They left before armies could gather; Disagree: weak and divided kingdoms; Rich targets without guards; Fighting skill; Payments of Danegeld that encouraged them; Judgement: surprise explains the early raids, but later conquest needed large armies and divided enemies
 ## w-red
 H18 | Settling in new lands was the greatest achievement of the Vikings. | Agree: Iceland still exists as a nation; Normandy; Dublin and York; They reached America; Disagree: trade routes to the East; Ships; Cnut's empire; Some settlements failed, such as Vinland; Judgement: settlement had the longest effects, but it depended on their skill in building and sailing ships
-@history-ocr-a-gcse/08.1.practice 16
+@history-edexcel-gcse/13.1.practice 16
 ## practice
 Q3 | (a) Name one place in Britain that Vikings raided. (b) Name one Viking leader. (c) What was the Danelaw? | Lindisfarne, Iona or Jarrow; Guthrum, Ivar the Boneless, Halfdan, Rollo or Erik the Red; The part of England under Viking rule and law
 Q3 | (a) Name one land in the Atlantic that Vikings settled. (b) What was the Althing? (c) Name one thing made in Jorvik. | Iceland, Greenland, the Faroes, Orkney or Shetland; Iceland's assembly; Combs, shoes, cups, jewellery or cloth
@@ -66,7 +66,7 @@ W10 | why the settlement of Greenland was possible. | Skilled sailors and strong
 W10 | why Dublin became an important Viking town. | It had a good harbour on the River Liffey; It lay between Norway, England and France; It had a slave market; Craftsmen worked there; It served as a base for armies
 W10 | how the Danelaw affected England. | Danish law and customs; Norse words and place names; Farming by free settlers; Trade in York and the Five Boroughs; It pushed the kings of Wessex to unite England
 W10 | why it is hard to know what Viking raids were really like. | Monks were the victims and wrote with anger; Vikings left few written records; Sagas are later; Archaeology shows trade more than violence; Mass graves can be hard to date
-@history-ocr-a-gcse/08.1.practice 8
+@history-edexcel-gcse/13.1.practice 8,10
 H18 | The Great Heathen Army was the most important turning point in Viking expansion in the west. | Agree: change from raids to conquest; Three kingdoms fell; Danelaw; Disagree: the first raids of 793; Winter camps began before 865; Settlement of Iceland; Normandy; Judgement: for England it was the turning point, but across the west the change was more gradual
 H18 | Jorvik was the most successful Viking settlement. | Agree: about 10,000 people by 1000; Trade across the known world; Crafts; Disagree: Iceland lasted as a Viking society; Normandy became a great power; Dublin; Judgement: it was the richest town, but Iceland was more successful as a new Viking country
 H18 | The Vikings settled in new lands mainly because of a lack of land at home. | Agree: Norway has little farmland; Farms went to the oldest son; Iceland and Greenland gave free land; Disagree: escape from kings; Wealth from trade; Adventure and fame; Weak enemies; Judgement: land was the main reason in the Atlantic, but power and silver mattered more in England and France
