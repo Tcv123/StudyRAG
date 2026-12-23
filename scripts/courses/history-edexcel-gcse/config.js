@@ -64,9 +64,10 @@ function written(c) {
   const [marks, q, points, code] = r;
   return [marks, q, points, short[code] || code];
 }
-/* This course names the 1917 revolutions by the old Russian calendar. */
+/* This course names the 1917 revolutions by the old Russian calendar, and
+   follows the specification in saying Indigenous peoples. */
 const fix = t => t.replace(/the revolution of March 1917/g, 'the February Revolution of 1917').replace(/revolution in March 1917/g, 'February Revolution of 1917')
-  .replace(/the revolution of October\/November 1917/g, 'the October Revolution of 1917').replace(/October\/November Revolution/g, 'October Revolution').replace(/\| March 1917 \| November 1917/g, '| March 1917 | October 1917');
+  .replace(/the revolution of October\/November 1917/g, 'the October Revolution of 1917').replace(/October\/November Revolution/g, 'October Revolution').replace(/Plains Indians/g, 'Indigenous peoples of the Plains').replace(/\| March 1917 \| November 1917/g, '| March 1917 | October 1917');
 module.exports = {
   fix,
   practice, written, expand, practiceCount: 20,
