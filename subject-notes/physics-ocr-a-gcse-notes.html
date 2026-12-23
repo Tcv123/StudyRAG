@@ -454,7 +454,7 @@ function openTopic(btn, num, name, path) {
   document.getElementById('emptyState').style.display = 'none';
   document.getElementById('viewerContent').style.display = 'flex';
 
-  document.getElementById('viewerTitle').textContent = `${num} — ${name}`;
+  document.getElementById('viewerTitle').textContent = `${btn.querySelector('.topic-num')?.textContent.trim() || num} — ${name}`;
   document.getElementById('viewerSub').textContent   = 'OCR A GCSE Physics (J249)';
 
   document.getElementById('pdfFrame').src     = path;

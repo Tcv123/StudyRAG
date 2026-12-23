@@ -918,9 +918,20 @@
       examinedTotal: 7,
       /* Component 2 is ONE of 2.2 / 2.3 and ONE of 2.4 / 2.5. Component 3 is
          TWO of the five debates (1.3 Hazardous Earth, 3.1 to 3.4), so 7 of
-         these 12 topics can be examined. The debates have no option group,
-         because a group records one choice and students choose two. */
+         these 14 topics can be examined. The debates have no option group,
+         because a group records one choice and students choose two.
+         Topic 1.1 is ONE of coastal, glaciated or dryland landscapes. */
       optionGroups: [
+        {
+          key: 'ls',
+          label: 'Landscape option',
+          prompt: 'Which landscape are you studying?',
+          choices: [
+            { value: '1.1', label: 'Coastal landscapes', prefix: '1.1' },
+            { value: '1.4', label: 'Glaciated landscapes', prefix: '1.4' },
+            { value: '1.5', label: 'Dryland landscapes', prefix: '1.5' },
+          ],
+        },
         {
           key: 'gs',
           label: 'Global systems option',
@@ -941,7 +952,10 @@
         },
       ],
       topics: [
-        { id: '1.1', name: 'Landscape Systems', sub: 'Coastal landscapes, waves, erosion, management' },
+        // code is the spec option students see. Ids stay as they were, so saved progress works
+        { id: '1.1', code: '1.1A', name: 'Coastal Landscapes', sub: 'Waves, landforms, sea-level change, human change — option A' },
+        { id: '1.4', code: '1.1B', name: 'Glaciated Landscapes', sub: 'Glacier systems, ice landforms, periglacial areas, human change — option B' },
+        { id: '1.5', code: '1.1C', name: 'Dryland Landscapes', sub: 'Aridity, wind and water landforms, past climates, human change — option C' },
         { id: '1.2', name: "Earth's Life Support Systems", sub: 'Water cycle, carbon cycle, climate change' },
         { id: '1.3', name: 'Hazardous Earth', sub: 'Plate tectonics, volcanoes, tropical storms' },
         { id: '2.1', name: 'Changing Spaces, Making Places', sub: 'Place profiles, identity, regeneration' },

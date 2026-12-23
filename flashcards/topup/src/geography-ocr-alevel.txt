@@ -1,16 +1,81 @@
 deck: Geography|OCR|alevel
+# 1.1, 1.4 and 1.5 are specification options 1.1A, 1.1B and 1.1C: see topics-config.js.
 
 ## 1.1
 What is a landscape system? ~~ A set of interrelated components (inputs, processes, stores, outputs) that together form a landscape, such as a coast or glacier.
 What is negative feedback in a landscape system? ~~ A process that counteracts change and restores equilibrium, e.g. a beach that eroded in a storm is rebuilt by constructive waves.
 What is positive feedback in a landscape system? ~~ A process that amplifies change, e.g. glacier retreat exposes darker ground, which absorbs more heat and accelerates melting.
+What is freeze–thaw weathering? ~~ Water enters cracks, freezes and expands, widening the cracks until the rock breaks.
+What is a fjord? ~~ A drowned glacial U-shaped valley flooded by sea-level rise.
+What is a shore platform? ~~ A gently sloping rock surface left at the foot of a cliff as it retreats. It is also called a wave-cut platform.
+What is a geo? ~~ A narrow, steep-sided inlet, worn by waves along a joint or fault in a cliff.
+How does a tombolo form? ~~ A ridge of sand or shingle grows until it joins an island to the mainland.
+Why does a delta form? ~~ A river brings sediment to the coast faster than waves and tides can remove it.
+How does salt marsh form? ~~ Silt settles in calm water, salt-tolerant plants trap more sediment, and the surface slowly rises.
+What is a ria? ~~ A river valley flooded by a rise in sea level, such as the Fal estuary.
+What is a raised beach? ~~ An old beach left above the sea after a fall in sea level compared with the land.
+What is a shingle beach such as Chesil Beach evidence of? ~~ Rising sea level after the last glacial period pushed sediment from the sea bed towards the land.
+What is fetch? ~~ The distance of open water over which the wind blows. A longer fetch gives larger waves.
+What is a sediment budget? ~~ The balance between sediment gained and lost in a coastal system. A deficit means that the beach gets smaller.
+How has the Aswan High Dam changed the Nile delta? ~~ It traps river sediment, so less reaches the coast and the outer edge of the delta is eroded.
+
+## 1.4
 What is plucking? ~~ Ice freezes onto rock and pulls it away as the glacier moves.
 What is glacial abrasion? ~~ Rocks embedded in the base of a glacier scrape and wear away the bedrock like sandpaper.
-What is freeze–thaw weathering? ~~ Water enters cracks, freezes and expands, widening the cracks until the rock breaks.
 What is a roche moutonnée? ~~ A rock outcrop smoothed by abrasion on the upstream side and plucked into a jagged shape on the downstream side.
 What is a hanging valley? ~~ A tributary valley left high above a main valley that was deepened more by a larger glacier; often has a waterfall.
-What is a fjord? ~~ A drowned glacial U-shaped valley flooded by sea-level rise.
 What is glacial mass balance? ~~ The difference between accumulation (snowfall) and ablation (melting) over a year.
+What is an ice sheet? ~~ A mass of ice of more than 50 000 km² that spreads outwards over the land, such as in Antarctica.
+What is basal sliding? ~~ A glacier slides over its bed on a thin layer of meltwater. It happens in warm-based glaciers.
+What is internal deformation? ~~ Ice crystals change shape and slip past each other under the weight of the ice above. It happens in all glaciers.
+What is the pressure melting point? ~~ The temperature at which ice under pressure melts. It is slightly below 0 °C under thick ice.
+How does snow turn into glacier ice? ~~ New snow presses on the layers below, air is squeezed out, and snow becomes firn and then ice.
+What is the equilibrium line of a glacier? ~~ The height at which accumulation and ablation are equal over a year.
+Why do many British corries face north to east? ~~ These slopes get less sun, and snow blown by south-westerly winds collects there.
+What is an arête? ~~ A sharp ridge left between two corries that have worn back towards each other, such as Striding Edge.
+What is a pyramidal peak? ~~ A sharp, pointed summit left where three or more corries have worn back, such as the Matterhorn.
+What is a terminal moraine? ~~ A ridge of till across the land that marks the furthest point reached by the ice.
+What is a recessional moraine? ~~ A ridge of till behind the terminal moraine, made when the retreat of the ice paused.
+How is till different from glacio-fluvial material? ~~ Till is unsorted, unlayered and angular. Glacio-fluvial material is sorted, layered and rounded.
+What is a kame? ~~ A mound of sand and gravel dropped by meltwater in a hollow on the ice or at its edge.
+What is an outwash plain? ~~ A wide, gently sloping area of sorted sand and gravel left by meltwater in front of the ice.
+How does patterned ground form? ~~ Frost heave lifts stones to the surface and they move outwards into polygons. On slopes they form stripes.
+How does a closed-system pingo form? ~~ A lake drains, permafrost grows into the wet ground, and trapped water freezes and pushes up a hill with an ice core.
+What is thermokarst? ~~ Uneven ground with hollows and ponds, made when ice in the ground melts and the surface sinks.
+How is the Trans-Alaska Pipeline kept from thawing the permafrost? ~~ About 420 of its 800 miles are raised on supports, and heat pipes move heat from the ground to the air.
+How has hydroelectric power changed the Borgne river in Val d'Hérens? ~~ Intakes remove most of the water and flush out sediment in bursts, so the bed has risen by up to 5 m in places since 1963.
+
+## 1.5
+What is a dryland? ~~ An area where potential evapotranspiration is much greater than precipitation, with an aridity index below 0.65.
+How is the aridity index calculated? ~~ Precipitation ÷ potential evapotranspiration. The lower the number, the drier the area.
+What are the UNEP limits for arid and semi-arid areas? ~~ Arid: 0.05 to 0.20. Semi-arid: 0.20 to 0.50. Below 0.05 is hyper-arid.
+What are the three types of dryland in the OCR specification? ~~ Polar drylands, mid- and low-latitude deserts, and semi-arid environments.
+Why are polar drylands dry? ~~ Very cold air holds little moisture and sinks, so there is hardly any precipitation, and water is frozen.
+What are the main inputs to a dryland system? ~~ Insolation, wind, rare rain, dew and fog, rivers from outside, and sediment.
+Why does sinking air cause deserts at about 20° to 30° latitude? ~~ It warms as it sinks and becomes drier, so clouds rarely form.
+What is a rain shadow? ~~ A dry area behind mountains, where air sinks and warms after losing its moisture on the other side.
+What is deflation? ~~ Wind removes loose, dry, fine material and lowers the surface.
+What is saltation? ~~ Sand grains bounce along in low jumps, mostly within 1 to 2 m of the ground.
+What is salt weathering? ~~ Salty water evaporates in rock pores, and growing crystals push the grains apart.
+What is thermal fracture? ~~ Rock cracks after expanding by day and contracting at night many times. It works better with some moisture.
+What is a wadi? ~~ A steep-sided, flat-floored channel that is dry except after storms, cut by flash floods.
+What is a pedestal rock? ~~ A rock with a narrow base and wider top, worn by blown sand and by weathering near the ground.
+What is a ventifact? ~~ A stone with smooth, flat faces and sharp edges, cut by sand carried in the wind.
+What is a desert pavement? ~~ A surface of closely packed stones, left when fine material is removed or raised by dust collecting below.
+What wind conditions form a barchan? ~~ Wind mostly from one direction, with a limited supply of sand. The horns point downwind.
+What is a linear dune? ~~ A long, narrow ridge of sand, formed where winds blow from two main directions or along the ridge.
+What is a star dune? ~~ A tall dune with several arms, formed where winds blow from several directions.
+What is an alluvial fan? ~~ A cone of sediment dropped where a wadi leaves the mountains and the water slows and spreads.
+What is a bajada? ~~ A gentle slope of sediment made when alluvial fans join along a mountain front.
+What is a pediment? ~~ A gently sloping surface of bare rock at the foot of a mountain, linked to past wetter periods.
+What is an inselberg? ~~ A steep, isolated hill of resistant rock on a plain, often first formed by deep weathering in a wetter climate.
+Name three periglacial features that can be found in drylands. ~~ Frost-shattered debris, nivation hollows and solifluction deposits, left from colder periods.
+Why is Death Valley so dry? ~~ It is in the rain shadow of the Sierra Nevada and other ranges. Average rain is about 55 mm a year.
+Where does the sand of the Namib Sand Sea mainly come from? ~~ The Orange River. Waves and currents carry it north, and wind blows it inland.
+Where are star dunes found in the Namib? ~~ Near the eastern edge of the sand sea, where winds are more varied. Some are over 300 m high.
+How has Glen Canyon Dam changed sand in the Grand Canyon? ~~ It traps sediment in Lake Powell. Sand supply has fallen by over 90%, and sandbars have shrunk.
+How do off-road vehicles change desert plains? ~~ They break crusts and pavements, so wind and water remove more material. Crusts may take from 5 to 530 years to recover.
+What is loess? ~~ Fine, wind-blown silt that is deposited at the edge of drylands or beyond.
 
 ## 1.2
 What is the residence time of water in stores? ~~ The average time water stays in a store, e.g. about 9 days in the atmosphere, thousands of years in oceans and ice sheets.

@@ -180,14 +180,34 @@
     </div>
     <div class="topics-body">
       <div class="paper-label">Component 1 &#x2014; Physical Geography</div>
-      <button class="topic-btn" id="topicBtn-1.1" onclick="openTopic(this, '1.1', 'Landscape Systems', '../notes-geography-ocr-alevel/1.1_landscape_systems.html')">
+      <button class="topic-btn" id="topicBtn-1.1" onclick="openTopic(this, '1.1', 'Coastal Landscapes', '../notes-geography-ocr-alevel/1.1_landscape_systems.html')">
         <div class="topic-main">
-          <div class="topic-num">1.1</div>
+          <div class="topic-num">1.1A</div>
           <div class="topic-info">
-            <div class="topic-name">Landscape Systems</div>
-            <div class="topic-sub">Coastal landscapes, waves, erosion, management</div>
+            <div class="topic-name">Coastal Landscapes</div>
+            <div class="topic-sub">Waves, landforms, sea-level change, human change — option A</div>
           </div>
           <span class="rag-dot" id="rag-1.1"></span>
+        </div>
+      </button>
+      <button class="topic-btn" id="topicBtn-1.4" onclick="openTopic(this, '1.4', 'Glaciated Landscapes', '../notes-geography-ocr-alevel/1.1B_glaciated_landscapes.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.1B</div>
+          <div class="topic-info">
+            <div class="topic-name">Glaciated Landscapes</div>
+            <div class="topic-sub">Glacier systems, ice landforms, periglacial areas, human change — option B</div>
+          </div>
+          <span class="rag-dot" id="rag-1.4"></span>
+        </div>
+      </button>
+      <button class="topic-btn" id="topicBtn-1.5" onclick="openTopic(this, '1.5', 'Dryland Landscapes', '../notes-geography-ocr-alevel/1.1C_dryland_landscapes.html')">
+        <div class="topic-main">
+          <div class="topic-num">1.1C</div>
+          <div class="topic-info">
+            <div class="topic-name">Dryland Landscapes</div>
+            <div class="topic-sub">Aridity, wind and water landforms, past climates, human change — option C</div>
+          </div>
+          <span class="rag-dot" id="rag-1.5"></span>
         </div>
       </button>
       <button class="topic-btn" id="topicBtn-1.2" onclick="openTopic(this, '1.2', 'Earth&#39;s Life Support Systems', '../notes-geography-ocr-alevel/1.2_earths_life_support_systems.html')">
@@ -356,7 +376,7 @@ function openTopic(btn, num, name, path) {
   btn.classList.add('active');
   document.getElementById('emptyState').style.display = 'none';
   document.getElementById('viewerContent').style.display = 'flex';
-  document.getElementById('viewerTitle').textContent = `${num} — ${name}`;
+  document.getElementById('viewerTitle').textContent = `${btn.querySelector('.topic-num')?.textContent.trim() || num} — ${name}`;
   document.getElementById('viewerSub').textContent = 'OCR A-Level Geography';
   document.getElementById('pdfFrame').src = path;
   document.getElementById('downloadBtn').href = path.replace(/.html$/, '.pdf');

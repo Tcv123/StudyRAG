@@ -719,7 +719,9 @@
       { num: 'T8', name: 'Health, Human Rights & Intervention' },
     ],
     'Geography|OCR': [
-      { num: '1.1', name: 'Landscape Systems' },
+      { num: '1.1', code: '1.1A', name: 'Coastal Landscapes' },
+      { num: '1.4', code: '1.1B', name: 'Glaciated Landscapes' },
+      { num: '1.5', code: '1.1C', name: 'Dryland Landscapes' },
       { num: '1.2', name: "Earth's Life Support Systems" },
       { num: '1.3', name: 'Hazardous Earth' },
       { num: '2.1', name: 'Changing Spaces, Making Places' },
