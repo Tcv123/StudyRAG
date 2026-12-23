@@ -37,21 +37,19 @@ ${language ? `\nThe answer is probably in ${language}, by a learner who makes mi
 Reply with the copied text only: no comments, no translation, no markdown. If there is no handwriting in the photo, reply with exactly NO_HANDWRITING. If the writing is sideways or upside down, do not copy it: reply with exactly TURN_90, TURN_180 or TURN_270, the degrees clockwise the photo must be turned to be upright.`;
 }
 
-function buildReadRequest(images, { language = null } = {}) {
+function buildReadRequest(photo, { language = null } = {}) {
   return {
     model: visionModel(),
     messages: [
       { role: 'system', content: systemPrompt(language) },
       { role: 'user', content: [
-        { type: 'text', text: images.length > 1
-          ? `Copy out the handwriting. These ${images.length} photos are the pages of one answer, in order.`
-          : 'Copy out the handwriting.' },
-        ...images.map(url => ({ type: 'image_url', image_url: { url } })),
+        { type: 'text', text: 'Copy out the handwriting.' },
+        { type: 'image_url', image_url: { url: photo } },
       ] },
     ],
     temperature: 0,
-    // Room for a full page each. Groq counts this against the per-minute limit, so no more than needed.
-    max_tokens: 800 + 1000 * images.length,
+    // Room for a full page. This counts against the per-minute limit, so no more than needed.
+    max_tokens: 1500,
     reasoning_effort: 'none',
   };
 }
@@ -63,4 +61,7 @@ function cleanReading(raw) {
   return t;
 }
 
-module.exports = { UNREADABLE, visionModel, languageOf, buildReadRequest, cleanReading };
+// How far clockwise the photo must be turned before it can be read, or 0.
+const turnNeeded = (text) => Number(/^TURN_(90|180|270)$/.exec(String(text).trim())?.[1] || 0);
+
+module.exports = { UNREADABLE, visionModel, languageOf, buildReadRequest, cleanReading, turnNeeded };

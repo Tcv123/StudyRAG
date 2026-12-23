@@ -18,6 +18,26 @@
     no_token: 'Your session has expired. Sign in again and retry.',
   };
 
+  const loadPhoto = (src) => new Promise((ok, fail) => {
+    const img = new Image();
+    img.onload = () => ok(img);
+    img.onerror = fail;
+    img.src = src;
+  });
+
+  async function turnPhoto(photo, degrees) {
+    const img = await loadPhoto(photo);
+    const canvas = document.createElement('canvas');
+    const sideways = degrees % 180 !== 0;
+    canvas.width = sideways ? img.height : img.width;
+    canvas.height = sideways ? img.width : img.height;
+    const ctx = canvas.getContext('2d');
+    ctx.translate(canvas.width / 2, canvas.height / 2);
+    ctx.rotate(degrees * Math.PI / 180);
+    ctx.drawImage(img, -img.width / 2, -img.height / 2);
+    return canvas.toDataURL('image/jpeg', 0.9);
+  }
+
   async function shrink(file) {
     let bitmap;
     try {
@@ -39,21 +59,30 @@
     return canvas.toDataURL('image/jpeg', 0.85);
   }
 
-  async function read(files, subject) {
-    if (files.length > MAX_PHOTOS) throw new Error(MESSAGES.too_many_photos);
-    const photos = [];
-    for (const f of files) photos.push(await shrink(f));
+  async function readPhoto(photo, subject, turned) {
     const { data: { session } } = await supabaseClient.auth.getSession();
     if (!session?.access_token) throw new Error(MESSAGES.no_token);
     const resp = await fetch('/api/read-handwriting', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${session.access_token}` },
-      body: JSON.stringify({ photos, subject }),
+      body: JSON.stringify({ photo, subject }),
     });
     const data = await resp.json().catch(() => ({}));
+    if (resp.ok && data.turn) {
+      if (turned) throw new Error(MESSAGES.photo_unclear);
+      return readPhoto(await turnPhoto(photo, data.turn), subject, true);
+    }
     if (resp.ok && data.text) return data;
     if (data.error === 'daily_limit_reached') throw new Error(data.message);
     throw new Error(MESSAGES[data.error] || "We couldn't read that photo right now. Try again in a minute, or type your answer.");
+  }
+
+  // One request per page: the model reads a single page more reliably.
+  async function read(files, subject) {
+    if (files.length > MAX_PHOTOS) throw new Error(MESSAGES.too_many_photos);
+    const pages = [];
+    for (const f of files) pages.push(await readPhoto(await shrink(f), subject, false));
+    return { text: pages.map(p => p.text).join('\n'), unread: pages.reduce((n, p) => n + p.unread, 0) };
   }
 
   function attach(button, { subject, onText }) {

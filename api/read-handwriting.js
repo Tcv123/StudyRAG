@@ -1,9 +1,9 @@
 /**
- * Reads photos of a student's handwritten answer and returns the text, which
+ * Reads one photo of a student's handwritten answer and returns the text, which
  * the page then sends to marking like a typed answer. Used by photo-answer.js.
  *
- * The photos are passed to the AI service and nowhere else: nothing here
- * stores or logs them, or the text read from them.
+ * The photo is passed to the AI service and nowhere else: nothing here
+ * stores or logs it, or the text read from it.
  *
  * Pro only. A read uses one of the day's AI requests.
  */
@@ -11,9 +11,8 @@ const Groq = require('groq-sdk');
 const { createClient } = require('@supabase/supabase-js');
 const { classifyGroqError } = require('./_groq');
 const { consumeAiCall, quotaExceeded } = require('./_ai-quota');
-const { UNREADABLE, languageOf, buildReadRequest, cleanReading } = require('./_handwriting');
+const { UNREADABLE, languageOf, buildReadRequest, cleanReading, turnNeeded } = require('./_handwriting');
 
-const MAX_PHOTOS = 3;                 // the model's own limit per request
 const MAX_PHOTO_CHARS = 4_000_000;    // about 3 MB; the page sends well under 1 MB
 
 let groq = null;
@@ -57,17 +56,19 @@ module.exports = async function handler(req, res) {
     const isPro = tier !== 'free' && ['active', 'trialing'].includes(status) && (!exp || exp > new Date());
     if (!isPro) return res.status(403).json({ error: 'pro_required' });
 
-    const { photos, subject } = req.body || {};
-    if (!Array.isArray(photos) || !photos.length) return res.status(400).json({ error: 'missing_photo' });
-    if (photos.length > MAX_PHOTOS) return res.status(400).json({ error: 'too_many_photos' });
-    if (!photos.every(isPhoto)) return res.status(400).json({ error: 'invalid_photo' });
+    const { photo, subject } = req.body || {};
+    if (!photo) return res.status(400).json({ error: 'missing_photo' });
+    if (!isPhoto(photo)) return res.status(400).json({ error: 'invalid_photo' });
 
     if (!(await consumeAiCall(supabaseAdmin, user.id))) return quotaExceeded(res);
 
-    const completion = await groq.chat.completions.create(buildReadRequest(photos, { language: languageOf(subject) }));
+    const completion = await groq.chat.completions.create(buildReadRequest(photo, { language: languageOf(subject) }));
     const choice = completion.choices?.[0];
     const text = cleanReading(choice?.message?.content);
     if (!text) return res.status(422).json({ error: 'no_handwriting' });
+    // Sideways or upside down: the page turns it and sends it again.
+    const turn = turnNeeded(text);
+    if (turn) return res.status(200).json({ turn });
     if (choice.finish_reason === 'length') return res.status(422).json({ error: 'answer_too_long' });
 
     // Marking a page that was mostly guesswork would cost the student marks

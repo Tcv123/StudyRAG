@@ -24,21 +24,22 @@ async function post(body, token = 'good') {
   return res;
 }
 (async () => {
-  let r = await post({ photos: [photo], subject: 'french' });
+  let r = await post({ photo, subject: 'french' });
   assert.equal(r.code, 200); assert.equal(r.body.text, 'Je suis allé');
   assert.match(calls[0].messages[0].content, /probably in French/);
-  assert.equal((await post({ photos: [photo] }, null)).code, 401);
-  assert.equal((await post({ photos: [photo] }, 'bad')).code, 401);
+  assert.equal((await post({ photo }, null)).code, 401);
+  assert.equal((await post({ photo }, 'bad')).code, 401);
   for (const bad of ['https://example.com/a.jpg', 'data:image/svg+xml;base64,AAAA', 5, 'data:image/jpeg;base64,' + 'A'.repeat(4_000_001)]) {
-    assert.equal((await post({ photos: [bad] })).code, 400); assert.equal(calls.length, 0);
+    assert.equal((await post({ photo: bad })).code, 400); assert.equal(calls.length, 0);
   }
-  assert.equal((await post({ photos: [photo, photo, photo, photo] })).body.error, 'too_many_photos');
+  assert.equal((await post({ photo: [photo] })).body.error, 'invalid_photo');
   assert.equal((await post({})).body.error, 'missing_photo');
-  tier = 'free'; assert.equal((await post({ photos: [photo] })).code, 403); tier = 'pro_monthly';
-  quota = false; assert.equal((await post({ photos: [photo] })).code, 429); assert.equal(calls.length, 0); quota = true;
-  reply = 'NO_HANDWRITING'; assert.equal((await post({ photos: [photo] })).body.error, 'no_handwriting');
-  reply = 'a [?] b [?] c [?] d'; assert.equal((await post({ photos: [photo] })).body.error, 'photo_unclear');
-  reply = 'text'; finish = 'length'; assert.equal((await post({ photos: [photo] })).body.error, 'answer_too_long');
+  tier = 'free'; assert.equal((await post({ photo })).code, 403); tier = 'pro_monthly';
+  quota = false; assert.equal((await post({ photo })).code, 429); assert.equal(calls.length, 0); quota = true;
+  reply = 'NO_HANDWRITING'; assert.equal((await post({ photo })).body.error, 'no_handwriting');
+  reply = 'a [?] b [?] c [?] d'; assert.equal((await post({ photo })).body.error, 'photo_unclear');
+  reply = 'TURN_90'; r = await post({ photo }); assert.equal(r.code, 200); assert.deepEqual(r.body, { turn: 90 });
+  reply = 'text'; finish = 'length'; assert.equal((await post({ photo })).body.error, 'answer_too_long');
   assert.equal(cleanReading('```\nabc\n```'), 'abc');
   assert.equal(languageOf('Spanish'), 'Spanish'); assert.equal(languageOf('history'), null);
   console.log('handwriting tests passed');
