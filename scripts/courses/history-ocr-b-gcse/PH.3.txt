@@ -1,0 +1,75 @@
+# The People's Health: Industrial Britain
+## green
+@history-aqa-gcse/2AA.3.green 1,14-20
+What was back-to-back housing? | Rows of houses that shared a rear wall | Houses with large gardens | Flats for the rich | Farms outside a town
+What was a cellar dwelling? | A home below the ground | A shop for wine | A type of prison | A hut on a farm
+Which disease, spread by body lice, was common in crowded slums? | Typhus | Malaria | Smallpox | Measles
+What did Titus Salt build near Bradford? | A model village for his workers | A new railway | A hospital for soldiers | A castle
+Who built the model village of Bournville? | The Cadbury family | The Tudor family | Joseph Bazalgette | John Snow
+Which act of 1875 made councils provide sewers and clean water? | The Public Health Act | The Gin Act | The Education Act | The Poor Law
+What was the Central Board of Health of 1848? | A body that could advise and help towns on health | A group of doctors in France | A trade union | A charity for sailors
+Who was Medical Officer of Health for London from 1848? | John Simon | William Hogarth | Titus Salt | Robert Koch
+What did some foods contain in the early nineteenth century to make more profit? | Chalk, sand or other cheap additions | Vitamins | Extra milk | Fresh herbs
+Which organisation grew after 1844 and sold pure food to working people? | The Co-operative movement | The East India Company | The Royal Society | The BBC
+What did Joseph Chamberlain improve in the 1870s? | Birmingham's housing, water and gas | The army in India | London's theatres | The railways in Wales
+What was a shared toilet in a yard called? | A privy | A pump | A parlour | A pantry
+## amber
+@history-aqa-gcse/2AA.3.amber 16-20
+@history-edexcel-gcse/11.3.amber 19
+Why did town populations rise so fast after 1750? | People came to work in new factories and mines | Farmers were given free houses in the towns | Soldiers were sent to live there after each war | Doctors told people that town air was healthier
+How did builders make housing worse? | They built quickly and cheaply, with no rules about drains | They built very large houses, which were hard to keep warm | They used too much brick, so there was none for hospitals | They built only for the rich, so workers slept in factories
+How did people try to explain cholera in the 1830s? | They blamed bad air, sin or the poor | They blamed germs in the water supply | They blamed rats that came on ships | They blamed food from the Americas
+How did some people react to doctors in the cholera riots of 1832? | They feared that bodies were being taken to be cut up | They asked doctors to run the government | They paid doctors to take the sick to the seaside | They thanked doctors for finding the germ
+What did Chadwick think caused disease? | Bad smells from dirt | Tiny germs in water | The anger of God alone | A lack of sunlight
+Why did the "Dirty Party" oppose public health reform? | They did not want to pay higher rates or to lose control | They thought that Chadwick's plans were too cheap | They wanted sewers to be built by the king | They believed that dirt could cure cholera
+What did Snow's map of 1854 show? | Deaths were close to one water pump | Deaths were close to one factory | Deaths were highest near the sea | Deaths were spread evenly over London
+How did sewers built after 1858 help London? | They carried waste away from the river in the city centre | They brought fresh water from the hills of Wales | They carried coal and gas to people's homes | They stopped the Great Fire from spreading
+Why did local action differ so much between towns? | Before 1875 councils could choose how much to do | Before 1875 each town had its own king and laws | Before 1875 only towns in the north had any dirt | Before 1875 the army ran most of the large towns
+How did model villages improve lives? | Workers had good houses, clean water and parks | Workers had free food, no work and high pensions | Workers had shops that sold gin at a low price | Workers had land so that they could leave the factory
+What did Octavia Hill do? | She improved and managed homes for poor tenants | She discovered the cause of cholera in water | She led the army nurses in the Crimean War | She designed London's network of sewers
+What did the Artisans' Dwellings Act of 1875 allow councils to do? | Clear slums and build better housing | Close all factories that used coal | Move workers back to the villages | Sell council houses to rich people
+Why did food become safer late in the nineteenth century? | Laws of 1872 and 1875 punished sellers who added harmful things | Shops were closed, and people had to grow all their own food | Bread and milk could be sold only by doctors and nurses | The government bought all food and tested it in the army
+How did railways help the health of people in towns? | They brought fresh milk, fish and vegetables quickly | They took the sick to hospitals in other countries | They carried water, as there were no pipes in towns | They stopped people from moving into crowded areas
+## red
+@history-aqa-gcse/2AA.3.red 3-5,8
+Which factor did most to turn health into a national issue? | Cholera, as it frightened rich and poor and showed that towns could not cope alone | Religion, as churches told everyone to stop building houses near to rivers | War, as soldiers had come home from France with new ideas about sewers | Sport, as teams wanted clean fields in the middle of each large town
+Why was change so slow before 1875? | Laissez-faire ideas, cost and arguments about the cause of disease held it back | There was no problem to solve, as death rates were already very low in towns | People had no complaints, as they liked living near to factories and rivers | Parliament met only once in the century, so no laws could be passed at all
+What is the best evidence that local action could work? | Birmingham cleared slums and took over its water supply in the 1870s | Every town had the same death rate in 1840 as it had in 1890 | Cholera killed more people in 1866 than in any year before that | Most councils had asked to be ruled by Parliament in 1848
+Which group gained least from public health changes by 1900? | The poorest, who still lived in slums that councils had not cleared | Factory owners, whose workers were now too healthy to be controlled | Middle-class families, whose new houses had no water or drains | Members of Parliament, who had to live near to the River Thames
+How did ideas and government work together after 1861? | Germ theory gave a clear reason for laws that made councils act | Germ theory showed that dirt was safe, so councils stopped work | Governments banned germ theory, so councils cleaned in secret | Governments paid Pasteur to clean the streets of British towns
+Which statement about the years c1750 to c1900 is best supported? | Conditions became much worse at first and then improved from the 1850s | Conditions improved at first and then became much worse after 1875 | Conditions stayed the same, as factories had no effect on towns | Conditions were good for all, so there was no need for new laws
+## w-green
+S9 | living conditions in industrial towns in the early nineteenth century | Towns such as Manchester grew very fast; Builders put up back-to-backs; Families lived in one room or a cellar; Many shared one privy and one pump; Waste lay in courts; Factory smoke filled the air; Food was poor and often had cheap additions; Disease such as typhus and TB was common; Average age at death was low; Better-off people moved to cleaner areas
+S9 | how people reacted to cholera in the nineteenth century | It came in 1831–32, 1848, 1853–54 and 1866; No one knew the cause; Some prayed; Some cleaned with lime or burned tar; There were riots against doctors; Boards of health were set up and then closed; The 1848 Act followed; Snow studied the Broad Street pump in 1854; Sewers were built after 1858; Reactions slowly became more scientific
+@history-edexcel-gcse/11.3.w-amber 3
+W10 | why living conditions were so bad in early nineteenth-century towns | People came to work in factories; Houses were needed quickly; There were no building rules; Landlords wanted profit; There were few sewers; Water companies served only those who paid; Councils were weak or did not care; The government believed in laissez-faire; People had low wages; No one understood germs
+## w-amber
+@history-edexcel-gcse/11.3.practice 12,14
+H18 | Cholera was the main reason why governments improved public health in the nineteenth century. | Agree: it caused great fear; Laws followed the epidemics of 1848 and 1866; Snow linked it to water; Disagree: Chadwick's report came first; The Great Stink; Germ theory; Votes for working men in 1867; Rich and caring individuals; Judgement: fear of cholera started action, but lasting change came when science and votes made leaders act
+@history-edexcel-gcse/11.3.practice 17
+## w-red
+@history-edexcel-gcse/11.3.w-red 2
+H18 | The people's health was worse in c1850 than it had been in c1750. | Agree: crowded slums; Cholera was new; Polluted rivers and air; Low life expectancy in Liverpool and Manchester; Disagree: vaccination cut smallpox; Plague had gone; Some food was cheaper; Many still lived in the country; Judgement: for people in the new industrial towns it was clearly worse, though not for all of Britain
+## practice
+Q3 | Name one disease that was common in industrial towns. Give one reason why slum housing was unhealthy. Name one person who worked to improve public health. | For example: cholera, typhus or TB; Damp, crowding or no drains; Chadwick, Snow, Simon or Bazalgette
+Q3 | Give one thing that the 1875 Public Health Act made councils do. Name one employer who built a model village. Give one thing added to food to cheat buyers. | For example: provide sewers or clean water; Salt, Cadbury or Lever; Chalk, sand or alum
+Q3 | Give the year when cholera first came to Britain. Name the event of 1858 that made Parliament act. Give one thing that people wrongly thought caused cholera. | 1831; The Great Stink; For example: bad air or God's anger
+S9 | changes in the role of government in public health between 1831 and 1875 | At first it left things to people and towns; Short-term boards were set up in 1831; Chadwick reported in 1842; The 1848 Act let towns act but did not force most of them; Vaccination was made compulsory in 1853; London's sewers were paid for after 1858; The 1866 Act made councils act more; The 1875 Act was compulsory; By then the state was taking charge
+S9 | how local people and employers improved towns in the nineteenth century | Chamberlain improved Birmingham; Liverpool had the first Medical Officer in 1847; Salt built Saltaire from 1851; Cadbury built Bournville; Octavia Hill improved homes in London; The Peabody Trust built flats; Parks were opened; They acted for religion, pride or better workers; They helped only some people
+S9 | food and diet in industrial Britain | Workers ate bread, potatoes, tea and a little bacon; Food was often old by the time it reached towns; Sellers added chalk, sand or worse; Town cows gave poor milk; The potato famine of the 1840s led to hunger in Ireland; Railways brought fresher food later; Co-ops sold pure goods; Laws of 1872 and 1875 made it safer; Tinned and frozen food came late in the century
+@history-aqa-gcse/2AA.3.practice 10,12,21
+@history-edexcel-gcse/11.3.practice 9-11
+W10 | why there was opposition to public health reform | It cost money; Ratepayers did not want to pay; Many believed in laissez-faire; Landlords and water companies feared losing profits; Towns did not want to be told what to do by London; Chadwick was rude and unpopular; Doctors disagreed about the cause of cholera; Some thought that the poor were to blame; The Dirty Party held power in some towns; The General Board was closed in the 1850s
+W10 | why the Public Health Act of 1875 was a turning point | Earlier acts had been weak; Now councils had to act; They had to provide clean water, sewers and lighting; They had to appoint Medical Officers and inspectors; New houses had to meet standards; Germ theory supported it; Working men had the vote; Death rates began to fall; It stayed in force for many years; But old slums remained
+W10 | why John Snow's work was important | He thought that cholera was carried by water; He mapped deaths in Soho in 1854; Most were near the Broad Street pump; The handle was taken off; A cesspit was found to leak close to the well; He compared water companies; He used evidence and not guesses; But he could not show the germ; Many still believed in bad air; Pasteur and Koch later proved that he was right
+H18 | Individuals did more than the government to improve health in the years c1750 to c1900. | Agree: Chadwick; Snow; Bazalgette; Employers and Octavia Hill; Disagree: only Parliament could pay for sewers; The 1875 Act was compulsory; Food laws; Vaccination; Judgement: individuals gave ideas and pressure, but it needed government to change the whole country
+@history-edexcel-gcse/11.3.practice 19
+@history-aqa-gcse/2AA.3.practice 19
+H18 | The growth of towns was a disaster for the people's health in the years c1750 to c1900. | Agree: slums; Cholera; Smoke; Short lives; Disagree: from the 1850s towns had sewers, hospitals and parks; Wages rose; Councils could do more than villages; Judgement: it was a disaster for the first two or three generations, but towns later became the places where health improved most
+H18 | Science was the most important factor in improving public health in the nineteenth century. | Agree: Snow; Germ theory; Engineering of sewers; Disagree: Chadwick was wrong about the cause but still helped; Laws and money were needed; Votes; Fear; Judgement: science proved why change was needed, but political will turned it into pipes and laws
+## cards
+Describe slum housing in three details. ~~ Back-to-backs or cellars, one shared privy and pump, and no drains.
+Put these in order: 1848 Act, Great Stink, first cholera, 1875 Act, Snow's map. ~~ Cholera 1831, 1848 Act, Snow 1854, Great Stink 1858, 1875 Act.
+Compare the Public Health Acts of 1848 and 1875. ~~ 1848: councils could act but most did not have to. 1875: they had to provide water and sewers.
+Name three local or private improvements. ~~ Chamberlain in Birmingham, model villages such as Saltaire, and Octavia Hill's housing.
+What was laissez-faire? ~~ The idea that government should not interfere. It slowed public health reform.

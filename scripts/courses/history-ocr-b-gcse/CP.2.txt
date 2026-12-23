@@ -1,0 +1,42 @@
+# Crime and Punishment: Early Modern Britain
+## green
+@history-edexcel-gcse/10.2.green 1-4,6-8,10-15,17,19,20
+@history-edexcel-gcse/10.3.green 1,2,16,17
+## amber
+@history-edexcel-gcse/10.2.amber 1-9,11,15-20
+@history-edexcel-gcse/10.3.amber 1
+What did church courts often deal with in this period? | Missing church, swearing and sex outside marriage | Murder, treason and theft of goods from the king | Fights between gangs of smugglers on the coast | Prices, wages and the hours that people worked
+What was a scold's bridle used for? | Punishing women who were said to talk or argue too much | Leading horses that had been stolen back to their owners | Keeping witches quiet when they were in church | Measuring how tall a prisoner was before a trial
+How did Puritan rule in the 1650s affect the idea of crime? | Drinking, swearing and Sunday games were punished more | Theft and murder were no longer seen as crimes at all | Poaching was allowed, as land belonged to everyone | Witchcraft was made legal by an act of Parliament
+## red
+@history-edexcel-gcse/10.2.red 1-5,7-10
+Why did the number of crimes with the death penalty rise so much by 1750? | Landowners in Parliament wanted to protect property and had no police to do it | Kings wanted to end the use of prison, as gaols had become too comfortable | The Church wanted all sins to be punished in the same way as they were in the Bible | Juries had asked for more hangings, as they thought that fines were too harsh
+## w-green
+S9 | how vagrants were treated in the years c1500 to c1750 | Their numbers grew as population and prices rose; They were seen as idle and dangerous; The law of 1531 had them whipped and sent home; In 1547 they could be made slaves, but this was soon ended; Ears could be burned after 1572; Houses of correction made them work; Poor Laws of 1598 and 1601 helped those who could not work; Attitudes mixed fear with a duty to help
+S9 | law enforcement in the years c1500 to c1750 | There was still no police force; Constables were unpaid and served for a year; Watchmen patrolled towns; The hue and cry was still used; Justices of the Peace did more; Thief-takers were paid by victims; Some, such as Jonathan Wild, were criminals; Rewards were offered; Towns were growing, so old methods worked less well
+@history-edexcel-gcse/10.2.w-amber 2,4
+## w-amber
+@history-edexcel-gcse/10.2.w-amber 1,3
+@history-edexcel-gcse/10.2.practice 16,17
+## w-red
+@history-edexcel-gcse/10.2.w-red 1
+H18 | The Bloody Code did not work. | Agree: crime did not fall; Juries refused to convict; Judges gave pardons; Hangings became like fairs; Disagree: it showed the power of the law; It protected landowners' ideas about property; Some people may have been put off; Judgement: it failed to stop crime because few people were actually hanged, although it did give power to those who could show mercy
+## practice
+Q3 | Name one crime linked with religion. Give one punishment for vagrants. Who was the Witchfinder General? | For example: heresy or missing church; Whipping, branding or a house of correction; Matthew Hopkins
+Q3 | Name one unpaid person who enforced the law. Give one crime that many people did not see as wrong. Where were criminals transported in the seventeenth century? | For example: constable or watchman; Smuggling or poaching; North America or the Caribbean
+Q3 | What was the Bloody Code? Name one famous highwayman. Give one group of people who were often accused of witchcraft. | A large number of crimes punished by death; Dick Turpin; Poor, old women or widows
+S9 | witchcraft as a crime in the years c1500 to c1750 | It was made a crime in 1542 and again in 1563; James I wrote about it; Many thought that the Devil worked through people; Most of the accused were poor women; Neighbours blamed them for illness or dead animals; Hopkins led hunts in 1645–47; Educated people began to doubt; The last execution in England was in the 1680s; The law was ended in 1736
+S9 | changes in punishment in the years c1500 to c1750 | The stocks, pillory and whipping went on; Heretics were burned under Mary I; Houses of correction were new; Transportation began in the seventeenth century and grew after 1718; The number of hanging crimes rose from about 50 in 1688; Prison was still mostly for those waiting for trial; There was more use of fear, but juries often showed mercy
+S9 | crimes against property in the early eighteenth century | Highway robbers attacked coaches on new roads; Smugglers brought in tea and brandy without paying tax; Poachers took deer and rabbits; The Black Act of 1723 made poaching a hanging crime; Theft in towns grew; Thief-takers returned goods for money; Many people bought smuggled goods; Landowners passed harsher laws
+@history-edexcel-gcse/10.2.practice 8-14
+W10 | why Jonathan Wild was able to become so powerful | There was no police force; Victims offered rewards; He ran gangs that stole goods; Then he sold them back to the owners; He gave thieves who crossed him to the courts; Newspapers praised him; The authorities needed him; He was found out and hanged in 1725; It showed that law enforcement was weak
+@history-edexcel-gcse/10.2.practice 18-20
+H18 | Smuggling was the most serious crime in the years c1500 to c1750. | Agree: it cost the government a great deal; Gangs were armed; Whole villages took part; Disagree: treason threatened the king; Highway robbery hurt travellers; People did not see smuggling as wrong; It became serious only after 1700; Judgement: it was serious for the government in the early eighteenth century, but for most of the period treason and theft worried people more
+H18 | Fear explains most changes in crime and punishment between c1500 and c1750. | Agree: fear of vagrants, Catholics, witches and thieves; Harsher laws; Disagree: greed and property; Religion; New colonies made transportation possible; Growth of towns; Judgement: fear was behind many laws, but it grew from real changes in religion, population and trade
+H18 | Law enforcement changed little between c1250 and c1750. | Agree: constables, watchmen and the hue and cry; Unpaid local people; Disagree: Justices of the Peace did much more; Thief-takers; Rewards; Tithings had gone; Judgement: the basic system stayed the same, and this is why it struggled in growing towns
+## cards
+Name four new or growing crimes between 1500 and 1750. ~~ Heresy, vagrancy, witchcraft and smuggling.
+How were vagrants punished, and how were the poor helped? ~~ Whipping, burning the ear and houses of correction. Poor Laws helped those who could not work.
+Why did witch-hunting rise and then fall? ~~ Rise: religious fear, war and poverty. Fall: educated people doubted and wanted proof.
+What was a thief-taker? ~~ A person paid to catch thieves. Jonathan Wild was one, and he was also a criminal.
+What was the Bloody Code for? ~~ To protect property through fear, as there was no police force.
