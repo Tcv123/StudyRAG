@@ -57,6 +57,7 @@ Grading principles:
 - Reward demonstration of knowledge, application, analysis and evaluation appropriate to the command word.
 - A top-band model answer is provided as a grading anchor — use it to calibrate the standard expected for full marks. The student does not need to match its wording, only its quality.
 - Penalise factual errors, irrelevance, or missing the question.
+- The answer may have been read from a photo of handwriting. "[?]" marks a word the software could not read: never take marks off for it or mention it as the student's mistake.
 ${grid ? '' : `- For higher-mark questions (12+), expect structured argument with introduction, balanced analysis and a justified conclusion.\n`}- For ${examLevel}, follow ${board} mark scheme conventions: ${examLevel === 'A-level' ? 'levels-of-response with AO1/AO2/AO3 weighting where applicable' : 'levels-of-response with clarity, accuracy and detail criteria'}.
 ${bandBlock}
 Write your comments in British English (e.g. "analyse", "behaviour"), except when quoting the student. Never take marks off for American spelling unless the mark scheme says so.

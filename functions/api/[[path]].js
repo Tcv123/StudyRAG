@@ -21,6 +21,7 @@ const ROUTES = {
   'generate-model-answer':     () => require('../../api/generate-model-answer.js'),
   'mark-against-scheme':       () => require('../../api/mark-against-scheme.js'),
   'mark-essay':                () => require('../../api/mark-essay.js'),
+  'read-handwriting':          () => require('../../api/read-handwriting.js'),
   'stripe-webhook':            () => require('../../api/stripe-webhook.js'),
   'unsubscribe':               () => require('../../api/unsubscribe.js'),
   'cron/exam-timetable-check': () => require('../../api/cron/exam-timetable-check.js'),

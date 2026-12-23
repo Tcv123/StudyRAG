@@ -21,6 +21,7 @@
   <script src="subjects-config.js"></script>
   <script src="practice-bank-config.js"></script>
   <script src="papers-config.js"></script>
+  <script src="photo-answer.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -262,6 +263,7 @@
         <textarea class="answer-textarea" id="answerInput" placeholder="Write your answer here…"></textarea>
         <div class="toolbar">
           <button class="btn primary" id="markBtn">✦ Mark my answer</button>
+          <button type="button" class="btn" id="photoBtn">📷 Upload a photo of my answer</button>
           <a class="btn primary" id="freeUpgrade" href="pricing-app.html" hidden>✦ Upgrade to Pro</a>
           <button class="btn" id="showModelBtn">🤔 I don't know — show me a model answer</button>
         </div>
@@ -935,6 +937,23 @@
   renderFreeLeft();
   // Model answers written by the AI are Pro only.
   if (!isPro) document.getElementById('showModelBtn').style.display = 'none';
+
+  // A handwritten answer: read it into the box after anything already there,
+  // then mark it straight away.
+  const photoBtn = document.getElementById('photoBtn');
+  if (!isPro) photoBtn.style.display = 'none';
+  let photoKey = null;
+  photoBtn.addEventListener('click', () => { photoKey = activeDraftKey; });
+  PhotoAnswer.attach(photoBtn, {
+    subject: () => state.subject,
+    onText: (text) => {
+      // The student moved to another question while the photo was being read.
+      if (photoKey !== activeDraftKey) return;
+      answerInput.value = [answerInput.value === markedText ? '' : answerInput.value.trim(), text].filter(Boolean).join('\n');
+      answerInput.dispatchEvent(new Event('input'));
+      markBtn.click();
+    },
+  });
 
   // Live word count
   const updateWordCount = () => {

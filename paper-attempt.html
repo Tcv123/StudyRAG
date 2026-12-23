@@ -47,6 +47,7 @@
   <script src="nav-gating.js"></script>
   <script src="admin-nav.js"></script>
   <script src="papers-config.js"></script>
+  <script src="photo-answer.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -1570,6 +1571,7 @@ builtins.input = __qbq_input
                 <span id="qbqWordCount">0 words</span>
                 <span>Autosaves as you type. You'll self-mark at the end.</span>
               </div>
+              <div class="btn-row" style="margin-top:10px;"><button type="button" class="btn" id="photoBtn">📷 Upload a photo of my answer</button></div>
               <div class="qbq-controls">
                 <button class="btn" id="prevBtn" ${idx === 0 ? 'disabled' : ''}>← Previous</button>
                 <button class="btn primary" id="nextBtn">${idx === totalParts - 1 ? 'Finish answering →' : 'Save & Next →'}</button>
@@ -1892,6 +1894,14 @@ builtins.input = __qbq_input
               attempt.responses[idx].answer = ta.value;
               saveAttempt(attempt);
               updateWordCount();
+            });
+            PhotoAnswer.attach(document.getElementById('photoBtn'), {
+              subject: () => paper.subject,
+              // Saved to this part even if the student has moved on to another.
+              onText: (text) => {
+                ta.value = [(attempt.responses[idx].answer || '').trim(), text].filter(Boolean).join('\n');
+                ta.dispatchEvent(new Event('input'));
+              },
             });
             // Ctrl+Enter / Cmd+Enter advances; plain Enter inserts a newline.
             ta.addEventListener('keydown', (e) => {

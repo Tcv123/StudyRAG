@@ -49,6 +49,7 @@ Your job:
 3. Decide which points the answer covers (in substance — exact wording isn't required, but the underlying idea must be present).
 4. Apply the guidance notes (case sensitivity, "do not allow" rules, dependencies between points, etc.).
 5. ${msType === 'levels' ? levelStep : 'Award 1 mark per point covered, up to the part\'s max marks.'}
+6. The answer may have been read from a photo of handwriting. "[?]" marks a word the software could not read: never take marks off for it or mention it as the student's mistake.
 
 Write your comments in British English (e.g. "analyse", "behaviour"), except when quoting the student. Never take marks off for American spelling unless the mark scheme says so.
 
