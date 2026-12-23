@@ -165,7 +165,7 @@ const ENGLISH_AQA_WRITTEN = {
 
   '3.1': {
     green: [
-      { q: 'State the word count for the AQA A-Level NEA Language Investigation, and whether data count toward it.', marks: 2, tier: 'green', modelAnswer: '• 2,000 words (1)\n• Excluding data, references and appendices (1)' },
+      { q: 'State the word count for the AQA A-Level NEA Language Investigation, and whether data count towards it.', marks: 2, tier: 'green', modelAnswer: '• 2,000 words (1)\n• Excluding data, references and appendices (1)' },
       { q: 'Name four sections a Language Investigation should include.', marks: 4, tier: 'green', modelAnswer: '• Introduction / research question + rationale (1)\n• Methodology (1)\n• Analysis (1)\n• Conclusion + references + appendices (1 for any of these)' },
       { q: 'Define "primary data" and "secondary data" with an example of each.', marks: 3, tier: 'green', modelAnswer: '• Primary data — data collected by the investigator, e.g. transcript of a conversation you recorded (1)\n• Secondary data — published sources used in your research, e.g. existing academic article on gender and language (1)\n• Most investigations use both: primary for analysis, secondary for theoretical context (1)' },
     ],

@@ -477,7 +477,7 @@ const MATHS_AQA_QUESTIONS = {
       { q: 'The change of sign method for finding roots relies on:', options: ['If \\(f(a)\\) and \\(f(b)\\) have opposite signs and \\(f\\) is continuous, a root lies between \\(a\\) and \\(b\\)', 'The function must be a polynomial', 'The function must be differentiable', 'Finding where \\(f(x) = 1\\)'], answer: 0 },
       { q: 'If \\(f(1) = -2\\) and \\(f(2) = 3\\), and \\(f\\) is continuous, there is a root between:', options: ['Cannot determine', '1 and 2', '0 and 1', '2 and 3'], answer: 1 },
       { q: 'The iteration formula \\(x_{n+1} = g(x_n)\\) converges if:', options: ['\\(g\'(x) = 1\\)', '\\(g(x) = x\\)', '\\(|g\'(x)| < 1\\) near the root', '\\(|g\'(x)| > 1\\) near the root'], answer: 2 },
-      { q: 'The trapezium rule approximates \\(\\int_a^b f(x)\\,dx\\) using:', options: ['Rectangles under the curve', 'Triangles', 'Circles', 'Trapezoids under the curve'], answer: 3 },
+      { q: 'The trapezium rule approximates \\(\\int_a^b f(x)\\,dx\\) using:', options: ['Rectangles under the curve', 'Triangles', 'Circles', 'Trapeziums under the curve'], answer: 3 },
       { q: 'The trapezium rule formula with \\(n\\) strips is:', options: ['\\(\\frac{h}{2}[y_0 + 2(y_1 + \\ldots + y_{n-1}) + y_n]\\)', '\\(h(y_0 + y_1 + \\ldots + y_n)\\)', '\\(\\frac{h}{3}[y_0 + 4y_1 + y_2]\\)', '\\(h[y_0 + y_n]\\)'], answer: 0 },
       { q: 'In the trapezium rule, \\(h\\) equals:', options: ['\\(\\frac{b+a}{n}\\)', '\\(\\frac{b-a}{n}\\)', '\\(\\frac{n}{b-a}\\)', '\\(b - a\\)'], answer: 1 },
       { q: "Using the iteration \\(x_{n+1} = \\sqrt{x_n + 3}\\) with \\(x_0 = 1\\), find \\(x_1\\).", options: ["4","\\(\\sqrt{3}\\)","2","\\(\\sqrt{7}\\)"], answer: 2 },
@@ -514,7 +514,7 @@ const MATHS_AQA_QUESTIONS = {
       { q: 'After 3 iterations of bisection on \\([0, 1]\\), the interval width is:', options: ['\\(\\frac{1}{4}\\)', '\\(\\frac{1}{3}\\)', '\\(\\frac{1}{16}\\)', '\\(\\frac{1}{8}\\)'], answer: 3 },
       { q: 'The Newton-Raphson method for \\(f(x) = x^3 - 2x - 5\\) with \\(x_0 = 2\\) gives \\(x_1 = \\)', options: ['\\(2 - \\frac{-1}{10} = 2.1\\)', '\\(2 - \\frac{-1}{-10} = 1.9\\)', '2.2', '1.9'], answer: 0 },
       { q: 'The trapezium rule with \\(n\\) strips for \\(\\int_0^{\\pi} \\sin x\\,dx\\) gives exact answer 2 when \\(n \\to \\infty\\). With \\(n = 2\\) it gives:', options: ['1', '\\(\\frac{\\pi}{4}(0 + 2(1) + 0) = \\frac{\\pi}{2} \\approx 1.571\\)', '2', '\\(\\pi\\)'], answer: 1 },
-      { q: 'When does a cobweb diagram show convergence?', options: ['When the graph is a parabola', 'Always', 'When iterates spiral inward toward the fixed point', 'When the iterates spiral outward from the fixed point'], answer: 2 },
+      { q: 'When does a cobweb diagram show convergence?', options: ['When the graph is a parabola', 'Always', 'When iterates spiral inward towards the fixed point', 'When the iterates spiral outward from the fixed point'], answer: 2 },
       { q: 'For \\(f(x) = x - \\tan x\\), there is a root near \\(x = 4.49\\). Why is change of sign tricky here?', options: ['The function has no roots', '\\(f\\) is not differentiable', 'The root is complex', '\\(\\tan x\\) has discontinuities (asymptotes) so sign changes may not indicate roots'], answer: 3 },
     ],
     red: [

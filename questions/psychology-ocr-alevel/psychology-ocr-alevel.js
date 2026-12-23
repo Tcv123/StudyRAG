@@ -1607,7 +1607,7 @@ const PSYCHOLOGY_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What toys were in the Funhaler?",
     "options": [
-     "A spinning disk and a whistle",
+     "A spinning disc and a whistle",
      "A ball and a bell",
      "A puppet and a drum",
      "A car and a light"

@@ -2839,7 +2839,7 @@ const BIOLOGY_EDEXCEL_A_QUESTIONS = {
         "q": "Explain how gel electrophoresis separates DNA fragments in genetic profiling.",
         "options": [
           "It separates by colour",
-          "DNA fragments (negatively charged) are placed in a gel and electric current applied; shorter fragments move faster/further toward the positive electrode; fragments separate by size, creating a banding pattern unique to an individual",
+          "DNA fragments (negatively charged) are placed in a gel and electric current applied; shorter fragments move faster/further towards the positive electrode; fragments separate by size, creating a banding pattern unique to an individual",
           "It does not separate DNA",
           "Only proteins are separated this way"
         ],
@@ -2879,7 +2879,7 @@ const BIOLOGY_EDEXCEL_A_QUESTIONS = {
         "q": "Explain how body temperature change after death can be used to estimate time of death.",
         "options": [
           "Body temperature rises after death",
-          "Body cools toward ambient temperature at a roughly predictable rate (Newton's law of cooling); measuring core temperature and using cooling curves adjusted for environmental conditions allows back-calculation of time of death",
+          "Body cools towards ambient temperature at a roughly predictable rate (Newton's law of cooling); measuring core temperature and using cooling curves adjusted for environmental conditions allows back-calculation of time of death",
           "Body temperature is irrelevant",
           "The rate is always exactly 1°C per hour whatever the conditions, so the time of death is found by subtracting the body temperature from 37 °C, and air temperature, clothing and body size have no effect on the estimate made from the reading"
         ],
@@ -3290,7 +3290,7 @@ const BIOLOGY_EDEXCEL_A_QUESTIONS = {
           "Filaments grow",
           "Only myosin moves",
           "Actin dissolves",
-          "Ca2+ binds troponin → tropomyosin moves exposing binding sites → myosin heads bind actin (cross-bridge) → power stroke pulls actin toward centre → ATP binds myosin causing detachment → myosin head re-cocks → cycle repeats"
+          "Ca2+ binds troponin → tropomyosin moves exposing binding sites → myosin heads bind actin (cross-bridge) → power stroke pulls actin towards centre → ATP binds myosin causing detachment → myosin head re-cocks → cycle repeats"
         ],
         "answer": 3
       },

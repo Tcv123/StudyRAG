@@ -256,7 +256,7 @@ const CHEMISTRY_AQA_QUESTIONS = {
       { q: 'Combustion of alkanes produces what in excess oxygen?', options: ['C and H2O', 'CO2 and H2', 'CO2 and H2O', 'CO and H2O (carbon monoxide)'], answer: 2 },
       { q: 'What is the name of CH3CH2OH?', options: ['Methanol', 'Propanol', 'Butanol', 'Ethanol'], answer: 3 },
       { q: 'What type of bond is C=C in alkenes?', options: ['One sigma and one pi bond', 'Two sigma bonds', 'Two pi bonds', 'One ionic and one covalent bond'], answer: 0 },
-      { q: 'What reagent is used to oxidise a primary alcohol to an aldehyde?', options: ['Bromine water', 'Acidified potassium dichromate (distill product)', 'Concentrated sulfuric acid', 'Sodium hydroxide'], answer: 1 },
+      { q: 'What reagent is used to oxidise a primary alcohol to an aldehyde?', options: ['Bromine water', 'Acidified potassium dichromate (distil product)', 'Concentrated sulfuric acid', 'Sodium hydroxide'], answer: 1 },
       { q: 'Structural isomers have the same what?', options: ['Functional group', 'Name', 'Molecular formula but different structural formula', 'Structural formula'], answer: 2 },
       { q: 'What is the IUPAC name of CH3CHBrCH3?', options: ['1-bromopropane', 'Bromopropane', '3-bromopropane', '2-bromopropane'], answer: 3 },
       { q: 'In mass spectrometry, what causes the molecular ion peak?', options: ['Removal of one electron from the molecule', 'Breaking bonds in the molecule', 'Addition of a proton', 'Removal of a neutron'], answer: 0 },

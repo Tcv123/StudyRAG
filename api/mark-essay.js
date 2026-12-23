@@ -59,6 +59,8 @@ Grading principles:
 - Penalise factual errors, irrelevance, or missing the question.
 ${grid ? '' : `- For higher-mark questions (12+), expect structured argument with introduction, balanced analysis and a justified conclusion.\n`}- For ${examLevel}, follow ${board} mark scheme conventions: ${examLevel === 'A-level' ? 'levels-of-response with AO1/AO2/AO3 weighting where applicable' : 'levels-of-response with clarity, accuracy and detail criteria'}.
 ${bandBlock}
+Write your comments in British English (e.g. "analyse", "behaviour"), except when quoting the student. Never take marks off for American spelling unless the mark scheme says so.
+
 You MUST respond with a single JSON object and nothing else. The object must have these exact fields:
 {
   "awarded":      integer marks awarded (0 to total),

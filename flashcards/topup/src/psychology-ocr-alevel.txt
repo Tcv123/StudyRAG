@@ -118,7 +118,7 @@ What toy did the model attack in Bandura's study? ~~ A Bobo doll.
 What was the Funhaler in Chaney et al. (2004)? ~~ An asthma spacer with toys attached.
 What condition did the children in Chaney et al. have? ~~ Asthma.
 Which idea is the Funhaler based on? ~~ Operant conditioning.
-What toys were in the Funhaler? ~~ A spinning disk and a whistle.
+What toys were in the Funhaler? ~~ A spinning disc and a whistle.
 How many boys were in Kohlberg's main sample? ~~ 75.
 How many levels of moral development did Kohlberg describe? ~~ Three.
 How many stages did Kohlberg describe? ~~ Six.

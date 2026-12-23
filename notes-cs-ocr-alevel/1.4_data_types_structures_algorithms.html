@@ -1071,7 +1071,7 @@ rgb       &larr; (255, 87, 51)
 
 <h4>Reverse Polish Notation</h4>
 
-<p>RPN is a <strong>postfix</strong> notation requiring no parentheses, evaluated by a stack. Infix <code>(3 + 4) * 5</code> becomes RPN <code>3 4 + 5 *</code>.</p>
+<p>RPN is a <strong>postfix</strong> notation requiring no brackets, evaluated by a stack. Infix <code>(3 + 4) * 5</code> becomes RPN <code>3 4 + 5 *</code>.</p>
 
 <pre>
 Evaluate  3 4 + 5 *
@@ -1396,7 +1396,7 @@ h(10) = 10 mod 7 = 3     &larr; collision again
   <text x="200" y="231" font-family="Consolas" font-size="12" fill="#9ca3af">&empty;</text>
   <text x="200" y="263" font-family="Consolas" font-size="12" fill="#9ca3af">&empty;</text>
   <text x="360" y="295" text-anchor="middle" font-size="10" fill="#6b7280" font-style="italic">Keys 17, 38, 45 and 10 all hash to index 3 and chain in insertion order.</text>
-  <text x="360" y="310" text-anchor="middle" font-size="10" fill="#dc2626">Long chains degrade lookup toward O(n). Resize / rehash when load factor gets high.</text>
+  <text x="360" y="310" text-anchor="middle" font-size="10" fill="#dc2626">Long chains degrade lookup towards O(n). Resize / rehash when load factor gets high.</text>
 </svg>
 
 <h4>Same Example with Linear Probing</h4>

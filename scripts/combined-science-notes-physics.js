@@ -395,7 +395,7 @@ ${tip('A very common mistake is to plot the <strong>length</strong> of the sprin
       [', and <strong>θ</strong> is the angle between force and displacement. If the force is in the direction of motion, cos(θ) = 1, so:', ' <strong>along the line of action of the force</strong>.'],
       ['Momentum (Higher/Triple)', 'Momentum (Higher)'],
       ['Free-Body Diagrams</h3>', 'Free-Body Diagrams (Higher)</h3>'],
-      ['traveled', 'travelled'],
+      ['travelled', 'travelled'],
     ],
     insert: [
       ['<h3>Hooke\'s Law</h3>', `

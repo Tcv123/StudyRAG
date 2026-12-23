@@ -718,7 +718,7 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
         answer: 3
       },
       {
-        q: 'From a v-t graph, a trapezoid shape is formed with parallel sides 10 m/s and 20 m/s, and width 8 s. What is the displacement?',
+        q: 'From a v-t graph, a trapezium shape is formed with parallel sides 10 m/s and 20 m/s, and width 8 s. What is the displacement?',
         options: ['\\(120 \\text{ m}\\)', '\\(80 \\text{ m}\\)', '\\(160 \\text{ m}\\)', '\\(60 \\text{ m}\\)'],
         answer: 0
       },
@@ -776,7 +776,7 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
         options: ['\\(u = 25 \\text{ m s}^{-1}\\), \\(s = 100 \\text{ m}\\)','\\(u = 20 \\text{ m s}^{-1}\\), \\(s = 160 \\text{ m}\\)','\\(u = 10 \\text{ m s}^{-1}\\), \\(s = 40 \\text{ m}\\)','\\(u = 20 \\text{ m s}^{-1}\\), \\(s = 80 \\text{ m}\\)'], answer: 3
       },
       {
-        q: 'Two particles P and Q are at positions 0 and 80 m respectively on the same line. P moves at 6 m/s toward Q; Q moves at 2 m/s away. How long until they meet?',
+        q: 'Two particles P and Q are at positions 0 and 80 m respectively on the same line. P moves at 6 m/s towards Q; Q moves at 2 m/s away. How long until they meet?',
         options: ['\\(20 \\text{ s}\\)','\\(16 \\text{ s}\\)','\\(40 \\text{ s}\\)','\\(10 \\text{ s}\\)'], answer: 0
       },
       {

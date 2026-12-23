@@ -458,7 +458,7 @@ const GEOGRAPHY_OCR_GCSE_QUESTIONS = {
       { q: "Why does urbanisation affect the environment locally?", options: ["Increased pollution, urban heat island, habitat loss","Reduces all pollution","Always improves habitats","Cools the city"], answer: 0 },
       { q: "Why is informal employment significant in LIDC megacities?", options: ["Employs no one","Provides income where formal jobs are scarce despite instability","Provides no income","Is the only legal sector"], answer: 1 },
       { q: "Why is housing affordability a AC city issue?", options: ["No demand","Wages are always sufficient","Demand outpaces supply raising prices","Too much supply"], answer: 2 },
-      { q: "Why do some AC inner cities show “donut” patterns of decline?", options: ["Everyone moves to inner cities","No one moves anywhere","All wealth concentrates centrally","Wealthier residents move to suburbs leaving deprivation centrally"], answer: 3 },
+      { q: "Why do some AC inner cities show “doughnut” patterns of decline?", options: ["Everyone moves to inner cities","No one moves anywhere","All wealth concentrates centrally","Wealthier residents move to suburbs leaving deprivation centrally"], answer: 3 },
       { q: "Why is the CBD the most accessible part of the city?", options: ["It has the most residential housing","It has the most parking spaces","It is at the intersection of major transport routes","It is built on flat land only"], answer: 2 },
     ],
     red: [

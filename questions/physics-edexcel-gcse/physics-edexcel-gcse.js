@@ -426,7 +426,7 @@ const PHYSICS_EDEXCEL_GCSE_QUESTIONS = {
       { q: 'Which of these is a contact force?', options: ['Electric','Gravity','Friction','Magnetic'], answer: 2 },
       { q: 'Which of these is a non-contact force?', options: ['Tension','Friction','Air resistance','Magnetic'], answer: 3 },
       { q: 'Weight on Earth uses g ≈…', options: ['10 N/kg','100 N/kg','1000 N/kg','1 N/kg'], answer: 0 },
-      { q: 'Weight is a vector acting…', options: ['horizontally','downward toward the centre of the Earth','randomly','upward'], answer: 1 },
+      { q: 'Weight is a vector acting…', options: ['horizontally','downward towards the centre of the Earth','randomly','upward'], answer: 1 },
     ],
     amber: [
       { q: 'Two forces of 6 N east and 8 N east act on an object. Resultant =', options: ['0 N','2 N east','14 N east','48 N east'], answer: 2 },

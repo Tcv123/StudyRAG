@@ -196,7 +196,7 @@
     <tr><td><strong>First Come First Served (FCFS)</strong></td><td>Runs processes in arrival order to completion; non-preemptive.</td><td>Simple but suffers from the <em>convoy effect</em> &mdash; one long job blocks many short ones.</td></tr>
     <tr><td><strong>Shortest Job First (SJF)</strong></td><td>Picks the ready process with the shortest expected CPU burst; non-preemptive.</td><td>Minimises average waiting time but can starve long jobs; burst length must be estimated.</td></tr>
     <tr><td><strong>Shortest Remaining Time (SRT)</strong></td><td>Preemptive SJF &mdash; if a newly arrived job is shorter than what's left of the current job, switch.</td><td>Even better throughput than SJF but higher overhead and still can starve long jobs.</td></tr>
-    <tr><td><strong>Priority scheduling</strong></td><td>Each process has a priority; highest-priority ready process runs.</td><td>Good for real-time. Low-priority jobs can starve &mdash; mitigated by <em>aging</em> (gradually raise priority of waiting jobs).</td></tr>
+    <tr><td><strong>Priority scheduling</strong></td><td>Each process has a priority; highest-priority ready process runs.</td><td>Good for real-time. Low-priority jobs can starve &mdash; mitigated by <em>ageing</em> (gradually raise priority of waiting jobs).</td></tr>
     <tr><td><strong>Multi-level Feedback Queues (MLFQ)</strong></td><td>Multiple queues at different priorities; a job that uses its full quantum drops to a lower queue; a job that blocks on I/O stays high.</td><td>Adaptive &mdash; favours interactive jobs, penalises CPU hogs. Used (in practice) by most modern OSes.</td></tr>
 </table>
 

@@ -446,14 +446,14 @@ Rejects:    "", "a", "b", "aabb", "aba" (trailing a is unmatched)</pre>
     <li>DFA, there is an equivalent regex (state elimination).</li>
 </ul>
 
-<p>So "regular language", "language accepted by some DFA", and "language described by some regex" denote exactly the same set of languages. This is why a regex <em>cannot</em> describe balanced parentheses, palindromes, or <code>{0<sup>n</sup>1<sup>n</sup>}</code> &mdash; none of these is regular.</p>
+<p>So "regular language", "language accepted by some DFA", and "language described by some regex" denote exactly the same set of languages. This is why a regex <em>cannot</em> describe balanced brackets, palindromes, or <code>{0<sup>n</sup>1<sup>n</sup>}</code> &mdash; none of these is regular.</p>
 
 <div class="exam-tip">AQA often asks you to write a regex <em>and</em> construct the equivalent FSM. Practise going both directions: regex &rarr; NFA by Thompson, and small DFA &rarr; regex by inspection. Remember regex cannot count unboundedly, so balanced brackets require a BNF grammar (next section) &mdash; not a regex.</div>
 
 <h2>4.4.14 Backus&ndash;Naur Form (BNF)</h2>
 
 <div class="definition">
-    <strong>Backus&ndash;Naur Form</strong> (BNF) is a notation for formally specifying a <em>context-free grammar</em>. A BNF grammar consists of <em>non-terminals</em> (surrounded by angle brackets), <em>terminals</em> (literal symbols), and <em>production rules</em> of the form <code>&lt;LHS&gt; ::= RHS<sub>1</sub> | RHS<sub>2</sub> | &hellip;</code>. BNF is strictly more expressive than regex &mdash; it can describe balanced parentheses and other recursive structures.
+    <strong>Backus&ndash;Naur Form</strong> (BNF) is a notation for formally specifying a <em>context-free grammar</em>. A BNF grammar consists of <em>non-terminals</em> (surrounded by angle brackets), <em>terminals</em> (literal symbols), and <em>production rules</em> of the form <code>&lt;LHS&gt; ::= RHS<sub>1</sub> | RHS<sub>2</sub> | &hellip;</code>. BNF is strictly more expressive than regex &mdash; it can describe balanced brackets and other recursive structures.
 </div>
 
 <h3>Components</h3>
@@ -468,7 +468,7 @@ Rejects:    "", "a", "b", "aabb", "aba" (trailing a is unmatched)</pre>
 
 <h3>Worked Example 1 &mdash; BNF for Simple Arithmetic Expressions</h3>
 
-<p>A grammar for integer arithmetic expressions with +, &minus;, *, / and parentheses, honouring precedence (* and / bind tighter than + and &minus;):</p>
+<p>A grammar for integer arithmetic expressions with +, &minus;, *, / and brackets, honouring precedence (* and / bind tighter than + and &minus;):</p>
 
 <pre>&lt;expr&gt;    ::= &lt;term&gt; | &lt;expr&gt; "+" &lt;term&gt; | &lt;expr&gt; "-" &lt;term&gt;
 &lt;term&gt;    ::= &lt;factor&gt; | &lt;term&gt; "*" &lt;factor&gt; | &lt;term&gt; "/" &lt;factor&gt;
@@ -509,7 +509,7 @@ Rejects:    "", "a", "b", "aabb", "aba" (trailing a is unmatched)</pre>
 
 <h3>Why BNF Beats Regex</h3>
 
-<p>Consider the language of balanced parentheses <code>{ "", "()", "(())", "()()", "((()))", &hellip; }</code>. The BNF grammar is a one-liner:</p>
+<p>Consider the language of balanced brackets <code>{ "", "()", "(())", "()()", "((()))", &hellip; }</code>. The BNF grammar is a one-liner:</p>
 
 <pre>&lt;brackets&gt; ::= "" | "(" &lt;brackets&gt; ")" &lt;brackets&gt;</pre>
 
@@ -691,7 +691,7 @@ ENDFUNCTION</pre>
     <li>List the regex metacharacters and construct regexes for signed integers, dates, and email-like strings.</li>
     <li>Explain the equivalence of regex, regular languages, and DFA/NFA.</li>
     <li>Write a BNF grammar for arithmetic expressions and UK postcodes; give a derivation of a short string.</li>
-    <li>Explain why BNF can describe balanced parentheses but regex cannot.</li>
+    <li>Explain why BNF can describe balanced brackets but regex cannot.</li>
     <li>State the formal definition of Big-O and justify why constants are dropped.</li>
     <li>List complexity classes from O(1) to O(n!) and name example algorithms for each.</li>
     <li>Distinguish tractable from intractable; polynomial from exponential.</li>

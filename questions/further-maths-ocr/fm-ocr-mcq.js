@@ -584,7 +584,7 @@ const FM_OCR_MCQ = {
     { q: 'Centripetal acceleration:', options: ['\\(a=r\\omega^2/v\\)', '\\(a=v^2/r=\\omega^2r\\)', '\\(a=\\omega r^2\\)', '\\(a=v\\omega\\)'], answer: 1 },
     { q: 'Period \\(T\\) and angular velocity \\(\\omega\\):', options: ['\\(T=2\\pi/\\omega^2\\)', '\\(T=\\omega/2\\pi\\)', '\\(T=2\\pi/\\omega\\)', '\\(T=\\omega\\)'], answer: 2 },
     { q: 'Centripetal force on mass \\(m\\) moving in circle of radius \\(r\\) at speed \\(v\\):', options: ['\\(mv^2\\)', '\\(m\\omega^2/r\\)', '\\(mvr\\)', '\\(mv^2/r\\)'], answer: 3 },
-    { q: 'In circular motion, the centripetal force acts:', options: ['Toward the centre', 'Tangentially', 'Outward from centre', 'In the direction of motion'], answer: 0 },
+    { q: 'In circular motion, the centripetal force acts:', options: ['Towards the centre', 'Tangentially', 'Outward from centre', 'In the direction of motion'], answer: 0 },
     { q: '1 revolution = how many radians?', options: ['\\(\\pi/2\\)', '\\(2\\pi\\)', '\\(\\pi\\)', '\\(3\\pi/2\\)'], answer: 1 },
     { q: 'For a conical pendulum: the horizontal component of tension provides the:', options: ['Normal reaction', 'Tangential force (forward)', 'Centripetal force', 'Weight'], answer: 2 },
     { q: 'On a banked road (no friction), the normal reaction provides:', options: ['Braking force', 'Weight component', 'Tangential force', 'Centripetal force (horizontal component)'], answer: 3 },
@@ -671,7 +671,7 @@ const FM_OCR_MCQ = {
     { q: 'The Travelling Salesman Problem (TSP) seeks to:', options: ['Find minimum weight Hamiltonian cycle', 'Colour the graph', 'Find a spanning tree', 'Find the shortest path between two vertices'], answer: 0 },
   ],
   amber: [
-    { q: 'In Dijkstra\'s algorithm, a vertex\'s label is finalized (permanent) when:', options: ['Its label exceeds others', 'It has the smallest temporary label', 'It is first reached', 'It is first reached from a permanent vertex'], answer: 1 },
+    { q: 'In Dijkstra\'s algorithm, a vertex\'s label is finalised (permanent) when:', options: ['Its label exceeds others', 'It has the smallest temporary label', 'It is first reached', 'It is first reached from a permanent vertex'], answer: 1 },
     { q: 'Route inspection: if all vertices have even degree, the minimum inspection route length equals:', options: ['Total edge weight minus shortest path', 'Longest path', 'Total weight of all edges', 'Half the total edge weight'], answer: 2 },
     { q: 'For a graph with 2 odd-degree vertices, the shortest route inspection adds:', options: ['Nothing extra', 'Longest path', 'All the edges again, doubling the whole network', 'Shortest path between the two odd vertices'], answer: 3 },
     { q: 'Upper bound for TSP: nearest neighbour heuristic gives a:', options: ['Feasible tour (not guaranteed optimal)', 'Guaranteed optimal solution (the shortest tour)', 'Lower bound', 'Provably poor solution'], answer: 0 },

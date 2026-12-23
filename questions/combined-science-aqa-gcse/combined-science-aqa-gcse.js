@@ -12087,7 +12087,7 @@ const COMBINED_SCIENCE_AQA_GCSE_QUESTIONS = {
     "answer": 0
    },
    {
-    "q": "A compass needle points toward:",
+    "q": "A compass needle points towards:",
     "options": [
      "Geographic South",
      "Earth's geographic North (magnetic south)",

@@ -264,7 +264,7 @@ ENDFUNCTION</pre>
 <h3>Recursion</h3>
 
 <div class="definition">
-    <strong>Recursion</strong> is a technique in which a subroutine solves a problem by calling itself on a smaller version of that problem. Every recursive definition must include a <strong>base case</strong> (the smallest instance, solved directly, no further call) and at least one <strong>recursive (general) case</strong> that reduces toward the base case.
+    <strong>Recursion</strong> is a technique in which a subroutine solves a problem by calling itself on a smaller version of that problem. Every recursive definition must include a <strong>base case</strong> (the smallest instance, solved directly, no further call) and at least one <strong>recursive (general) case</strong> that reduces towards the base case.
 </div>
 
 <p><strong>Why two cases are required:</strong> without a base case, recursion never stops and the program crashes with a <em>stack overflow</em>. Without a recursive case, the algorithm only handles the trivial input. Together they define an inductive process: solve the smallest case, then express bigger cases in terms of smaller ones.</p>

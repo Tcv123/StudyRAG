@@ -1004,7 +1004,7 @@ function renderTrendChart(sorted, avgPct) {
   const attrEsc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const dots = pts.map(p => {
     const dt = new Date(p.date);
-    const ds = dt.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+    const ds = dt.toLocaleDateString('en-GB', { weekday: 'short', month: 'short', day: 'numeric' });
     const lvl = sparkClass(p.pct);
     return `<circle class="trend-dot ${lvl}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4"`
       + ` data-topic="${attrEsc(p.topic)}" data-name="${attrEsc(p.topicName)}"`
@@ -1015,7 +1015,7 @@ function renderTrendChart(sorted, avgPct) {
   const labelEvery = Math.max(1, Math.ceil(n / 6));
   const xLabels = pts.map((p, i) => {
     if (i % labelEvery !== 0 && i !== n - 1) return '';
-    const ds = new Date(p.date).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+    const ds = new Date(p.date).toLocaleDateString('en-GB', { month: 'short', day: 'numeric' });
     return `<text class="x-label" x="${p.x.toFixed(1)}" y="${H - 6}">${ds}</text>`;
   }).join('');
 

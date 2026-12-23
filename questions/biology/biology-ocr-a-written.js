@@ -93,7 +93,7 @@ const BIOLOGY_OCR_A_WRITTEN = {
       {
         q: 'Describe how the structure of a phospholipid relates to the formation of a bilayer in aqueous conditions.',
         marks: 4, tier: 'amber',
-        modelAnswer: `• A phospholipid has a hydrophilic (polar) phosphate head and two hydrophobic (non-polar) fatty acid tails (1)\n• In water, the hydrophobic tails are repelled by water and face inward, away from the aqueous environment (1)\n• The hydrophilic heads face outward toward the water on both sides (1)\n• This spontaneously forms a bilayer — a stable barrier separating the cell\'s internal environment from the external aqueous surroundings (1)`
+        modelAnswer: `• A phospholipid has a hydrophilic (polar) phosphate head and two hydrophobic (non-polar) fatty acid tails (1)\n• In water, the hydrophobic tails are repelled by water and face inward, away from the aqueous environment (1)\n• The hydrophilic heads face outward towards the water on both sides (1)\n• This spontaneously forms a bilayer — a stable barrier separating the cell\'s internal environment from the external aqueous surroundings (1)`
       },
       {
         q: 'Explain the induced fit model of enzyme action.',

@@ -11980,7 +11980,7 @@ const COMBINED_SCIENCE_EDEXCEL_GCSE_QUESTIONS = {
     "q": "Weight is a vector acting…",
     "options": [
      "horizontally",
-     "downward toward the centre of the Earth",
+     "downward towards the centre of the Earth",
      "randomly",
      "upward"
     ],

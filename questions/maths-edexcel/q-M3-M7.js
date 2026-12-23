@@ -280,7 +280,7 @@ const EDEXCEL_MCQ_M3_M7 = {
     },
     {
       q: "A particle rests on a rough ladder. The friction from the ground on the base of the ladder acts in which direction?",
-      options: ["Horizontal, toward the wall", "Vertical, upward", "Horizontal, away from the wall", "Along the ladder, downward"],
+      options: ["Horizontal, towards the wall", "Vertical, upward", "Horizontal, away from the wall", "Along the ladder, downward"],
       answer: 0, tier: "amber"
     },
     {

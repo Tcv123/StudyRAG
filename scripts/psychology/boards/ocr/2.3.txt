@@ -7,7 +7,7 @@ What toy did the model attack in Bandura's study? | A Bobo doll | A teddy bear |
 What was the Funhaler in Chaney et al. (2004)? | An asthma spacer with toys attached | A game that teaches children to share | A mask that measures lung size | A doll that children could hit
 What condition did the children in Chaney et al. have? | Asthma | Autism | Diabetes | Epilepsy
 Which idea is the Funhaler based on? | Operant conditioning | Classical conditioning | The id, ego and superego | Context-dependent memory
-What toys were in the Funhaler? | A spinning disk and a whistle | A ball and a bell | A puppet and a drum | A car and a light
+What toys were in the Funhaler? | A spinning disc and a whistle | A ball and a bell | A puppet and a drum | A car and a light
 How many boys were in Kohlberg's main sample? | 75 | 40 | 120 | 24
 For how long did Kohlberg follow the boys? | 12 years | 12 weeks | 3 years | 40 years
 How many levels of moral development did Kohlberg describe? | Three | Two | Four | Six
@@ -78,7 +78,7 @@ Lee's children were tested one at a time and the order of questions was varied. 
 3 | Describe | Describe the sample in Chaney et al. (2004). | 32 children with asthma from Australia (1); aged 1½ to 6 (1); 22 boys and 10 girls (1)
 4 | Describe | Describe the results of Chaney et al. (2004). | 81% of children had been given their medicine the day before with the Funhaler (1), and 59% with the normal spacer (1); 80% took the recommended four or more breath cycles (1), compared with 50% (1)
 2 | Calculate | 59% of children had taken their medicine with the normal spacer and 81% with the Funhaler. Calculate the percentage increase to the nearest whole number. Show your working. | (81 − 59) ÷ 59 × 100 (1); 37% (1)
-4 | Explain | Explain how the Funhaler uses operant conditioning. | The child breathes in and out in the right way (1); The disk spins and the whistle sounds (1); This is a pleasant result, or positive reinforcement (1); so the child is more likely to do it again (1)
+4 | Explain | Explain how the Funhaler uses operant conditioning. | The child breathes in and out in the right way (1); The disc spins and the whistle sounds (1); This is a pleasant result, or positive reinforcement (1); so the child is more likely to do it again (1)
 4 | Explain | Explain one strength and one weakness of the sample in Chaney et al. (2004). | They had real asthma and had used a spacer before (1), so they could compare the two (1); There were only 32 children from one country (1), so it is hard to generalise (1)
 2 | Suggest | Suggest one reason why Chaney et al. phoned the parents at random times. | Parents could not prepare for the call (1); so the answers would give a truer picture of normal use (1)
 4 | Explain | Explain how Chaney et al. (2004) changes our understanding of external influences on children compared with Bandura et al. (1961). | Bandura showed that watching others can lead to bad behaviour (1); Chaney showed that rewards can increase good behaviour (1); in a real home and not a laboratory (1); so external influences can be used to improve health (1)

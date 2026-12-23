@@ -296,7 +296,7 @@ const FM_OCR_B_MCQ = {
   red: [
     { q: 'Car mass \\(m=1000\\), power \\(P=20\\) kW, resistance \\(R=500\\) N. At \\(v=20\\) m/s, acceleration:', options: ['\\(0\\) m/s²', '\\(0.25\\) m/s²', '\\(0.5\\) m/s²', '\\(1\\) m/s²'], answer: 2, explanation: 'F=1000 N, net=500, a=0.5' },
     { q: 'Elastic string modulus \\(\\lambda\\), natural length \\(\\ell_0\\), extension \\(x\\). EPE:', options: ['\\(\\lambda x\\)','\\(\\lambda x/\\ell_0\\)','\\(\\lambda x^2/\\ell_0\\) (no factor ½)','\\(\\lambda x^2/(2\\ell_0)\\)'], answer: 3 },
-    { q: 'Energy lost to friction = ', options: ['Friction force × distance traveled','Friction × acceleration','0 (always)','\\(\\mu R\\)'], answer: 0 },
+    { q: 'Energy lost to friction = ', options: ['Friction force × distance travelled','Friction × acceleration','0 (always)','\\(\\mu R\\)'], answer: 0 },
     { q: 'Pulling with force at angle \\(\\theta\\) above horizontal: horizontal work:', options: ['\\(Fs/\\cos\\theta\\)','\\(F\\cos\\theta\\cdot s\\)','\\(F\\sin\\theta\\cdot s\\)','\\(Fs\\)'], answer: 1 },
   ],
 },

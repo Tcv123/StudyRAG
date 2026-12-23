@@ -254,21 +254,21 @@ ENDPROCEDURE</pre>
 <table>
     <tr><th>Traversal</th><th>Output</th><th>Notation</th></tr>
     <tr><td>Pre-order</td><td>* + 3 4 &minus; 5 2</td><td>Prefix (Polish)</td></tr>
-    <tr><td>In-order</td><td>3 + 4 * 5 &minus; 2</td><td>Infix (but loses parentheses)</td></tr>
+    <tr><td>In-order</td><td>3 + 4 * 5 &minus; 2</td><td>Infix (but loses brackets)</td></tr>
     <tr><td>Post-order</td><td>3 4 + 5 2 &minus; *</td><td>Postfix (Reverse Polish)</td></tr>
 </table>
 
-<p>Notice that in-order drops the parentheses, so <code>3 + 4 * 5 &minus; 2</code> is ambiguous without them. Pre-order and post-order are <em>unambiguous</em> without parentheses, which is why compilers and calculators convert to RPN before evaluation.</p>
+<p>Notice that in-order drops the brackets, so <code>3 + 4 * 5 &minus; 2</code> is ambiguous without them. Pre-order and post-order are <em>unambiguous</em> without brackets, which is why compilers and calculators convert to RPN before evaluation.</p>
 
 <div class="exam-tip">A classic AQA question gives you a tree diagram and asks for one specific traversal. Circle each node in the correct order as you sweep through it; never try to read the answer off the tree diagram visually &mdash; always apply the recursive rule node-by-node.</div>
 
 <h2>4.3.3 Reverse Polish (Postfix) Notation</h2>
 
 <div class="definition">
-    <strong>Reverse Polish notation (RPN)</strong>, or <em>postfix</em>, writes each operator <em>after</em> its two operands: <code>3 4 +</code> means <code>3 + 4</code>. RPN requires no parentheses and no operator-precedence rules &mdash; the structure is implicit in the order.
+    <strong>Reverse Polish notation (RPN)</strong>, or <em>postfix</em>, writes each operator <em>after</em> its two operands: <code>3 4 +</code> means <code>3 + 4</code>. RPN requires no brackets and no operator-precedence rules &mdash; the structure is implicit in the order.
 </div>
 
-<p>Advantages over infix: (1) <strong>no parentheses required</strong>, (2) <strong>no precedence rules</strong> required at evaluation time, (3) evaluation is a simple stack loop, (4) the ordering maps directly onto post-order traversal of an expression tree. RPN is used internally by compilers and by calculators such as the HP 48.</p>
+<p>Advantages over infix: (1) <strong>no brackets required</strong>, (2) <strong>no precedence rules</strong> required at evaluation time, (3) evaluation is a simple stack loop, (4) the ordering maps directly onto post-order traversal of an expression tree. RPN is used internally by compilers and by calculators such as the HP 48.</p>
 
 <h3>Evaluating RPN with a Stack</h3>
 

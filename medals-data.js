@@ -144,7 +144,7 @@ const ALL_MEDALS = [
 
   // ── Secret / Fun ──
   { id: 'friday_night',      icon: '🎉', name: 'Friday Grind',      desc: 'Study on a Friday evening',                 cat: 'Secret' },
-  { id: 'new_year',          icon: '🎆', name: 'New Year Scholar',  desc: 'Study on January 1st',                      cat: 'Secret' },
+  { id: 'new_year',          icon: '🎆', name: 'New Year Scholar',  desc: 'Study on 1st January',                      cat: 'Secret' },
   { id: 'exam_season',       icon: '📋', name: 'Exam Season Warrior', desc: 'Study during May or June',                cat: 'Secret' },
   { id: 'midnight_oil',      icon: '🕯️', name: 'Midnight Oil',      desc: 'Study between midnight and 3am',            cat: 'Secret' },
 ];

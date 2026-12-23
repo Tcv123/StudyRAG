@@ -9,7 +9,7 @@ const CS_AQA_ALEVEL_WRITTEN = {
 
   '4.1': {
     green: [
-      { q: 'Define the term "recursion" and state the two essential features every recursive subroutine must contain.', marks: 3, marks_scheme: '1 mark: a subroutine that calls itself. 1 mark: must have a base case that terminates recursion. 1 mark: each recursive call must move toward the base case (reduce the problem).' },
+      { q: 'Define the term "recursion" and state the two essential features every recursive subroutine must contain.', marks: 3, marks_scheme: '1 mark: a subroutine that calls itself. 1 mark: must have a base case that terminates recursion. 1 mark: each recursive call must move towards the base case (reduce the problem).' },
       { q: 'Explain the difference between a procedure and a function.', marks: 2, marks_scheme: '1 mark: a procedure performs an action and does not return a value. 1 mark: a function returns a value that can be used in an expression.' },
     { q: 'State the difference between a local variable and a global variable.', marks: 2, modelAnswer: 'A local variable is declared inside a subroutine and can be used only there; it exists only while the subroutine runs. A global variable is declared outside the subroutines and can be used anywhere in the program, for as long as the program runs.' },
     { q: 'Explain what is meant by exception handling.', marks: 2, modelAnswer: 'Exception handling is code that deals with an unexpected event while a program is running, such as dividing by zero or a missing file. The program catches the exception and runs code to deal with it, so it does not crash.' },

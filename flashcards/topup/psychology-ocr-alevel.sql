@@ -111,7 +111,7 @@ WITH v(subject, exam_board, level, topic_id, topic_name, front, back, ord) AS (V
   ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'What was the Funhaler in Chaney et al. (2004)?', 'An asthma spacer with toys attached.', 17),
   ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'What condition did the children in Chaney et al. have?', 'Asthma.', 18),
   ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'Which idea is the Funhaler based on?', 'Operant conditioning.', 19),
-  ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'What toys were in the Funhaler?', 'A spinning disk and a whistle.', 20),
+  ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'What toys were in the Funhaler?', 'A spinning disc and a whistle.', 20),
   ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'How many boys were in Kohlberg''s main sample?', '75.', 21),
   ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'How many levels of moral development did Kohlberg describe?', 'Three.', 22),
   ('Psychology', 'OCR', 'alevel', '2.3', 'Developmental Core Studies', 'How many stages did Kohlberg describe?', 'Six.', 23),

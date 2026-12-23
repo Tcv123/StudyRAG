@@ -349,7 +349,7 @@ const FM_OCR_WRITTEN = {
     name: 'Circular Motion',
     green: [
       { q: 'Centripetal acceleration formula.', marks: 1, tier: 'green', modelAnswer: `v²/r or ω²r [B1]` },
-      { q: 'Direction of centripetal force.', marks: 1, tier: 'green', modelAnswer: `Toward centre [B1]` },
+      { q: 'Direction of centripetal force.', marks: 1, tier: 'green', modelAnswer: `Towards centre [B1]` },
       { q: 'ω in terms of T.', marks: 1, tier: 'green', modelAnswer: `2π/T [B1]` },
       { q: '1kg circling 2m at 3 rad/s — F.', marks: 2, tier: 'green', modelAnswer: `18 N [M1, A1]` },
     ],

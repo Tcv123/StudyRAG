@@ -102,6 +102,7 @@ Quality requirements:
 - Where the command word demands evaluation/discussion/assessment ('Discuss', 'Assess', 'Evaluate', 'To what extent'), include balanced argument and a clear, justified judgement.
 - Where the command word is descriptive ('Describe', 'Explain', 'Compare'), be precise and structured rather than evaluative.
 - Write in flowing prose, like a real exam answer. No bullet points, no numbered lists, no section headings unless they're conventional for the subject.
+- Write in British English (e.g. "analyse", "behaviour", "programme"), keeping the exam board's own spelling of technical terms such as "sulfur" and "computer program".
 - Do not introduce yourself, do not preface with "Here is..." or "This essay will...", do not comment on the question — go straight into the answer.
 
 ${topBand}${ruleBlock}

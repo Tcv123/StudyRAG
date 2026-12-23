@@ -818,7 +818,7 @@ const PSYCHOLOGY_OCR_ALEVEL_PRACTICE = {
     "q": "Explain how the Funhaler uses operant conditioning.",
     "marks": 4,
     "command": "Explain",
-    "markScheme": "The child breathes in and out in the right way (1)\nThe disk spins and the whistle sounds (1)\nThis is a pleasant result, or positive reinforcement (1)\nSo the child is more likely to do it again (1)"
+    "markScheme": "The child breathes in and out in the right way (1)\nThe disc spins and the whistle sounds (1)\nThis is a pleasant result, or positive reinforcement (1)\nSo the child is more likely to do it again (1)"
    },
    {
     "q": "Explain one strength and one weakness of the sample in Chaney et al. (2004).",
