@@ -1,0 +1,61 @@
+# Never Let Me Go: themes, context and critics
+## green
+@english-literature-shared/NLG.2.amber 1-20
+## amber
+@english-literature-shared/NLG.2.red 1-9
+In which year was the novel published? | 2005 | 1985 | 1995 | 2015
+Which prize did Ishiguro receive in 2017? | The Nobel Prize in Literature | The Pulitzer Prize for Fiction | The Carnegie Medal | The Women's Prize for Fiction
+Which scientific event of 1996 forms part of the background? | The birth of Dolly the sheep, the first mammal cloned from an adult cell | The first successful transplant of a human heart in a hospital in Cape Town | The launch of the first telescope that could photograph distant galaxies | The first complete map of the human brain made by a team in California
+What is a dystopia? | An imagined society in which something is terribly wrong | An imagined society in which everybody is happy | A true account of a country after a long war | A story about explorers on another planet
+How does the novel differ from most dystopias? | There is no visible police force, no rebel and no explanation of how the system works | There is a cruel dictator, a secret army and a detailed account of how the system began | It is set in the far future, and its characters travel to other worlds to find help | It is told by one of the rulers, who explains why the system is good for the country
+What is a euphemism? | A mild word used in place of a harsh one | A word that has two opposite meanings | A word that has been borrowed from science | A word that is used only by children
+What does the phrase "to complete" replace in the novel? | To die | To graduate | To marry | To escape
+What does Miss Emily say that people wanted once cures had been found? | To keep the cures and to believe that the clones were not really human | To give up the cures and to welcome the clones as equal citizens | To forget the past and to close all of the hospitals in the country | To learn the truth and to visit the clones in their schools
+What was the Morningdale scandal? | A scientist tried to create children with superior abilities, which frightened the public | A guardian sold paintings by the students, which made the public ask for the money back | A group of donors broke out of a hospital, which led to a change in the law on punishment | A politician was found to be a clone, which led to a new election in the following month
+How do critics link the novel with Ishiguro's The Remains of the Day? | Each has a narrator who serves a system loyally and sees too late what has been lost | Each has a narrator who fights a system bravely and is at last set free by a friend | Each is about a butler who discovers that his employer has been cloned in secret | Each is set in Japan after the war and told by a painter who regrets his work
+What did Ishiguro say about the students' short lives? | He saw them as a metaphor for the human condition, since all of us have limited time | He saw them as a prediction, since such a programme was already being planned in Britain | He saw them as a joke, since nobody could really believe in such a programme | He saw them as a warning, since he believed that all medical research should be stopped
+## red
+How might a Foucault-influenced critic read Hailsham? | Discipline works through care, health checks and hints, so that the students come to police themselves | Discipline works through violence, chains and hunger, so that the students must be guarded day and night | Discipline is entirely missing, so that the students learn to make their own rules and to elect leaders | Discipline is applied only to the guardians, so that the students feel sorry for them and try to help
+What does the novel suggest about the humanities and their power? | Art shows inner life and gives joy, but showing humanity to those who profit does not bring justice | Art changes the minds of all who see it, and the students' pictures finally bring the system to an end | Art is a waste of time, since the students would have been happier if they had been taught a trade | Art is a form of lying, since the guardians had painted the pictures themselves to raise money
+How can the clones be read as figures for exploited groups? | Others' health and comfort rest on hidden bodies that society describes as less than human | Others' health and comfort rest on volunteers, whom society describes as its greatest heroes | They own the hospitals and farms, and other people have to pay them for food and for medicine | They have been brought from abroad, and the government has promised to send them home again
+What is unsettling about the word "carer" when it is linked with "donor"? | Both suggest gifts freely given, and so hide the force behind the arrangement | Both suggest crimes freely chosen, and so excuse the force behind the arrangement | Both are medical terms from Latin, and so remind us that the story is set long ago | Both are terms of abuse, and so remind us that the clones are feared by the public
+How does the 1990s setting affect the science-fiction element? | An alternative past suggests that we may already be living with cruelties that we choose not to see | An alternative past suggests that such cruelties were ended long ago and need not worry us any more | A distant future suggests that we have plenty of time in which to prevent such cruelties from starting | A distant planet suggests that such cruelties belong to beings who are quite different from ourselves
+What might a feminist reading notice about Kathy's narrative? | Care, emotional labour and self-effacement are praised in her and are also how she is used | Anger, ambition and self-interest are praised in her and are also how she escapes from use | Her voice is constantly interrupted by men, who correct her account and give the true version | Her lack of interest in children is stressed, so that the song about the baby means nothing to her
+How does the novel handle the idea of a soul? | It never defines one, but makes the demand for proof look more inhuman than the clones | It gives an exact definition, and so shows that only the students from Hailsham have one | It proves that nobody has one, and so shows that the clones are treated as well as anyone | It leaves the question to Madame, who says in the last chapter that she has seen one leave
+What is the significance of Ishiguro's restraint of style? | Flat, chatty prose makes the reader supply the outrage that the narrator has been trained not to feel | Flat, chatty prose shows that the author has little interest in the moral side of his own story | Rich, poetic prose hides the horror so well that many readers never discover what the story is about | Angry, broken prose keeps the horror before us so that no reader can feel close to the narrator
+How does the novel compare with Frankenstein on the subject of science? | Shelley's creature accuses his maker, while Ishiguro's clones thank theirs, which may be more frightening | Shelley's creature thanks his maker, while Ishiguro's clones accuse theirs, which is much more frightening | Both novels end with the makers and the made living together in peace in a house beside a frozen sea | Both novels explain the science in detail, so that readers could repeat the experiment for themselves
+Which reading of the title's many senses is the fullest? | It is a mother's plea, a lover's plea, a friend's plea and a doomed plea to the old, kinder world | It is only the name of a tape, and it was chosen because the music was popular at that time | It is a threat made by the hospitals, and it warns the donors that they will never be released | It is a promise made by Miss Emily, and it is kept when she adopts Kathy as her own daughter
+## w-green
+Q | the official words used for organ removal and death ~ language and truth | Gentle; Gift; Hides force; Reader decodes
+Q | the song on the tape and what Kathy imagines about it ~ longing | Misreading; Baby; Impossible; Pillow
+Q | Madame's gallery ~ art and proof | Mystery; Honour; Souls; Failure
+Q | the fence and the woods round Hailsham ~ control | Stories; Safety; Prison; Self-policing
+## w-amber
+W | The novel is not really about cloning at all ~ science and the human condition | No explanations; Mortality; Work; Love; Exploitation; Setting; Ishiguro; Judgement
+W | Kindness can be a form of cruelty in Never Let Me Go ~ care and complicity | Hailsham; Miss Emily; Carer; Euphemism; Madame; Real comfort; Ruth; Judgement
+E | Chapter 7, where Miss Lucy tells the students about their future ~ truth and education | Rain; Film stars; "Told and not told"; Short facts; Embarrassed response; Dismissal; Timing; Reader's shock
+E | Chapter 22, where Miss Emily explains the history of the programme ~ society and responsibility | War; Cures; Shadows; Campaign; Morningdale; "Lucky pawns" idea; Defensive tone; Removal men
+## w-red
+W | The readers of the novel are the "normals" whom it accuses ~ complicity | "You"; Hidden suffering; Comfort; Miss Emily; Quiet tone; Today; Limits; Judgement
+X | the treatment of people as less than human | Labels; Use; Resistance; Voice; Reader; Other text; Judgement
+## practice
+Q | the students' bracelets, badges and small collections ~ identity | Ownership; Tokens; Childhood; What remains
+Q | the billboard with the open-plan office ~ ordinary life as fantasy | Advert; Small dream; Class; Pathos
+Q | the way the students talk about Norfolk ~ hope and myth | Joke; Shared belief; Coping; End
+Q | the balloons that Kathy sees bunched together ~ fragile bonds | Clown; Strings; Hailsham closing; Fear of floating away
+Q | Miss Emily's hidden face and failing body ~ change | Wheelchair; Dark; Power lost; Needs care herself
+Q | the title as the last words of the old world ~ change | Madame's view; New science; Kindness lost; Girl
+E | Chapter 1, Kathy and the donor who wants to hear about Hailsham ~ memory as comfort | Other places worse; Borrowed memories; Pain; Privilege
+E | Chapter 8, Kathy sees Miss Lucy scoring out her writing ~ anger and silence | Dark room; Pencil; Shock; Secret knowledge
+E | Chapter 14, the argument after the possible is lost ~ origins and worth | "Trash" idea; Class; Shame; Anger; Truth
+E | Chapter 19, Ruth's confession ~ guilt | Poster; Tears; Address; Chrissie; Forgiveness withheld
+W | The novel shows that people accept whatever they are taught to expect ~ education and power | Hints; Rules; Stories; Class; Reader; Judgement
+W | Art matters in the novel because it fails ~ art | Gallery; Tommy; Souls; Pleasure; Proof; Judgement
+W | The setting is so ordinary that it frightens us ~ setting | Service stations; Roads; Sheds; Weather; 1990s; Judgement
+W | Religion is strangely missing from the novel ~ belief | Souls; Comfort; Song; Death; Deferral as faith; Judgement
+W | The novel is a tragedy without a hero ~ genre | Fate; No fight; Pity; Recognition; Love; Judgement
+W | Memory is the only thing the students truly own ~ memory | Kathy; Donor; Ruth; Tape; End; Judgement
+X | science without responsibility | Maker; Made; Public; Silence; Other text
+X | conformity | Teaching; Fear; Rebels; Result; Other text
+X | mortality | Time; Denial; Love; Acceptance; Other text
+X | what makes us human | Feeling; Art; Speech; Rights; Other text
