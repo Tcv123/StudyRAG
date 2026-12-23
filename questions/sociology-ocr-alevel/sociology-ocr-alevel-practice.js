@@ -765,6 +765,1006 @@ const SOCIOLOGY_OCR_ALEVEL_PRACTICE = {
     "markScheme": "Cohen, Cloward and Ohlin, Miller\nStrength: explain group and non-profit crime\nAgainst: Matza\nFeminists\nLabelling\nPostmodern: Katz on thrill, Lyng on edgework\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
    }
   ]
+ },
+ "MD.1": {
+  "name": "Media Representations",
+  "questions": [
+   {
+    "q": "Outline two ways in which old age may be represented in the media.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Negative: as grumpy, dependent or a burden\nLee and others found that older people were under-represented in adverts, though some were shown in positive roles\nGender: older women are less visible than older men\nThe growing \"grey pound\" may bring more positive images\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two ways in which sexuality may be represented in the media.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Stereotypes: gay men shown as camp or as a source of comedy\nCowan found that lesbian, gay and bisexual people were shown very little in programmes for young people\nChange: more regular characters and equal treatment in dramas\nGill notes that images are often \"de-sexed\" so as not to offend\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two stereotypes of women in the media.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "As sex objects (1), judged on looks for the male gaze (1)\nAs housewives and mothers (1), shown cleaning or cooking in adverts (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two stereotypes of the working class in the media.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "As \"chavs\" or scroungers (1), shown as lazy on reality television (1)\nAs trouble-makers (1), for example in news about strikes (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two stereotypes of older people in the media.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "As a burden (1), who cost the health service money (1)\nAs confused or grumpy (1), often for comedy (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why some groups may be shown unfairly in the media.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Most editors are middle class, white and male (1), so they may not know other groups well (1)\nStereotypes are quick to understand (1), so they help to sell stories (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three types of masculinity shown in the media.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "The hero (1), who is strong and in control (1)\nThe \"new man\" (1), who shows feelings and cares for children (1)\nThe \"lad\" (1), who likes beer, sport and women (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which young people are represented in the media.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "As a threat: moral panics, folk devils, Wayne's study of news on youth crime, hoodies\nAs consumers or fun: adverts, music and lifestyle shows\nWhite and others on imagined youth\nEach with an example\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two ways in which representations of masculinity have changed.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "From traditional: strong, breadwinner, action hero\nTo wider: \"new man\", metrosexual, gay characters, Gauntlett\nBut lads' magazines and heroes keep older forms (Easthope)\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two ways in which the upper class is represented in the media.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Positive: costume dramas and royal news, wealth as taste (Newman)\nNairn on the royal family as national symbol\nCritical: \"toffs\" who are out of touch, bankers\nNeo-Marxist reading: makes inequality seem natural\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain and briefly evaluate the view that the media represent the working class negatively.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Newman, Jones\nGlasgow group on strikes\nReality television\nAgainst: soaps show community and humour\nPluralist: reflects audiences\nEvaluation: skilled \"salt of the earth\" and poor \"chav\" differ\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate the view that older people are ignored or stereotyped in the media.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Cuddy and Fiske\nSzmigin and Carrigan on advertising\nGender: older women disappear\nAgainst: grey pound, more positive roles (Lee)\nEvaluation: change is slow\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate the view that the media reinforce hegemonic masculinity.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Easthope\nAction heroes, sport coverage\nAgainst: Gauntlett\nNew man\nGay and disabled characters\nEvaluation: several masculinities, but not equal status\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate the view that new media have improved representations of minority groups.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Own channels, campaigns\nQuick reply to stereotypes\nAgainst: online abuse, algorithms, echo chambers\nEvaluation: reach is limited\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate pluralist views of media representations.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Media reflect demand\nChoice\nVariety of channels\nAgainst: Marxist, feminist\nWho works in the media\nEvaluation: demand is shaped by what is offered\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Assess feminist views of media representations.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Tuchman, Mulvey, McRobbie, Wolf's beauty myth, Gill\nLiberal, radical and Marxist strands\nAgainst: Gauntlett, pluralist\nPostmodern\nBlack feminist on whiteness\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess Marxist views of media representations.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Ruling-class ideology, Miliband\nHegemonic: Glasgow group, Hall\nClass, strike and benefit stories\nAgainst: pluralist\nFeminists\nPostmodern\nActive audience\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess the view that the media are patriarchal.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Symbolic annihilation\nMale gaze\nOwnership and senior jobs\nWomen's sport coverage\nAgainst: change, Gauntlett\nStrong female leads\nMen are also objects\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess the view that the media create moral panics about ethnic minority groups.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Hall\nVan Dijk\nPoole\nAsylum stories\nAgainst: pluralist\nMcRobbie and Thornton\nMinority media\nSome coverage of racism, such as Stephen Lawrence\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess postmodern views of media representations.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Many images, hyperreality (Baudrillard), choice of identity\nBlurred gender\nAgainst: Marxist and feminist evidence of patterns\nInequality of ownership\nNot all have access\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   }
+  ]
+ },
+ "MD.2": {
+  "name": "Media Effects",
+  "questions": [
+   {
+    "q": "Outline two stages in the amplification of deviance.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The media exaggerate an event (1), which labels a group (1)\nPolice act more strongly (1), so more arrests are made and deviance grows (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of the uses and gratifications model.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It exaggerates choice (1), as owners decide what is on offer (1)\nIt focuses on individuals (1) and ignores class and culture (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why opinion leaders may have influence.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They are trusted (1), as they are known to the group (1)\nThey follow the media closely (1), so others ask for their views (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which the media may affect body image.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Edited images set an ideal (1), so people feel that they fall short (1)\nAdverts link looks with success (1), which may lead to dieting (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three needs that the media may meet.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Diversion (1), such as a comedy after work (1)\nPersonal identity (1), such as learning how others dress (1)\nSurveillance (1), such as checking the news (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two explanations of indirect media effects.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Two-step flow: Katz and Lazarsfeld, opinion leaders in social networks\nCultural effects: Glasgow Media Group, drip feed, hegemony\nEach with an example\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two ways in which the media may affect young people.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Behaviour: imitation, consumption, body image\nIdentity: role models, belonging, online groups\nRisk and benefit both shown\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two features of a moral panic.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Exaggeration and prediction: Stan Cohen, mods and rockers\nFolk devils and public reaction: laws, policing\nGoode and Ben-Yehuda's five features\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two ways in which the media may influence political opinions.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Agenda setting: what is covered shapes what seems important\nCultural effects: repeated frames, Philo\nOr limited: people choose papers that fit their views, Klapper\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Outline two problems with researching media effects.",
+    "marks": 12,
+    "command": "Outline",
+    "markScheme": "Method: artificial experiments, imitation of a doll is not violence\nCause: other influences, long time scale, content changes quickly\nGauntlett\n\nLevel 4 (10 to 12 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (7 to 9): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (4 to 6): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 3): one or two simple points.\nAO1 8, AO2 4. Evaluation is not needed."
+   },
+   {
+    "q": "Explain and briefly evaluate the hypodermic syringe model.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Explains direct effects\nFrankfurt School\nWar of the Worlds\nPolicy on age ratings\nAgainst: audiences differ\nTwo-step flow\nReception studies\nEvaluation: may fit very young children better\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate the two-step flow model.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Katz and Lazarsfeld\nSocial networks matter\nInfluencers today\nAgainst: more than two steps\nSome have no opinion leader\nStill sees followers as passive\nEvaluation\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate the cultural effects model.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Long-term, subtle\nGlasgow group\nHall\nAgainst: hard to test\nPluralists\nAssumes one ideology\nEvaluation: fits ideas of class and gender well\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate the view that the media have a positive effect on audiences.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Education, health campaigns, belonging, democracy\nCatharsis\nAgainst: violence, body image, fake news\nEvaluation\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Explain and briefly evaluate the view that media reporting increases deviance.",
+    "marks": 16,
+    "command": "Explain and briefly evaluate",
+    "markScheme": "Amplification: Stan Cohen, Young on drug takers\nAgainst: other causes\nReporting can shame or warn\nEvaluation: effect depends on police reaction\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 4, AO3 4. Evaluation can be brief."
+   },
+   {
+    "q": "Assess the uses and gratifications model of media effects.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "McQuail and Blumler, Lull on families\nActive\nAgainst: Marxist, cultural effects, too individual\nUseful with new media\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess neo-Marxist views of the effects of the media.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Hegemony, Glasgow group, Hall\nPhilo\nAgainst: pluralist, postmodern, hypodermic, uses and gratifications\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess the view that the media have little effect on their audiences.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Klapper\nUses and gratifications\nPostmodern\nAgainst: Bandura, cultural effects, advertising spend\nPanics\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess the view that the media's effects depend on the social background of the audience.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Morley\nHall\nPhilo\nBuckingham on children's media literacy\nAgainst: hypodermic, mass society\nPostmodern: individuals\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   },
+   {
+    "q": "Assess the view that new media have made audiences more powerful.",
+    "marks": 24,
+    "command": "Assess",
+    "markScheme": "Users as producers, choice, citizen journalism\nAgainst: algorithms, data, ownership\nEcho chambers\nDigital divide\nJudgement\n\nLevel 4 (19 to 24 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 18): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 8, AO2 8, AO3 8. Evaluation counts for a third of the marks."
+   }
+  ]
+ },
+ "2.1": {
+  "name": "Theory, Concepts and the Research Process",
+  "questions": [
+   {
+    "q": "Outline three factors that influence a sociologist's choice of topic.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Their theoretical view (1), as a feminist may choose domestic violence (1)\nFunding (1), as the body that pays may want certain topics (1)\nSociety's values (1), as concerns such as inequality change over time (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two theoretical reasons why interpretivists prefer qualitative methods.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Meanings: people act on the basis of meanings, so sociologists must see the world as they do\nUnstructured interviews allow this\nGrounded theory: ideas grow from the data, as Glaser and Strauss argue\nFixed questions decide in advance what matters\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two ethical issues that sociologists need to consider.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Informed consent and deception: covert studies such as Humphreys' break this rule\nSome defend them if there is no other way\nHarm and confidentiality: people could lose jobs or be arrested if named\nExtra care is needed with vulnerable groups\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two reasons why some data on society may lack validity.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "People may not tell the truth: they lie, forget or say what looks good\nThis affects interviews and questionnaires\nData may be constructed: police and coroners decide what counts\nSo a crime or suicide rate may say more about officials than about behaviour\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two practical factors that may affect a sociologist's choice of research method.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Time and money: large surveys need staff and computers, while one person can carry out participant observation\nBut fieldwork may take years, so short projects may use existing statistics\nAccess and the researcher's characteristics: some groups are closed to outsiders\nA person's age, sex or ethnicity may help or prevent entry, as with Hobbs, who used his football coaching to meet detectives\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two reasons why positivists prefer quantitative methods.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Patterns: numbers show social facts that act on people from outside, as in Durkheim's study of suicide\nCorrelations allow cause and effect to be found\nReliability and objectivity: fixed questions can be repeated and keep the researcher detached\nInterpretivists reply that the researcher's own meanings are forced on people\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Outline two differences between positivism and interpretivism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Positivists prefer numbers (1), while interpretivists prefer detailed words (1)\nPositivists look for laws and causes (1), while interpretivists look for meanings (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two features of a good hypothesis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It can be tested (1), so data could show that it is wrong (1)\nIt is clear (1), as its concepts can be measured (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways of gaining access to a group.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Through a gatekeeper (1), such as a head teacher (1)\nThrough a contact in the group (1), who can introduce others (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three stages in the research process.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Choosing a topic and reading earlier work (1), to find a gap (1)\nChoosing a method and sample (1), then testing them in a pilot (1)\nAnalysing data (1) and reporting the findings (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Source A: Share of adults who agreed to take part in a health survey: aged 18 to 34, 31%; 35 to 54, 44%; 55 to 74, 63%; 75 and over, 40%.\n(The source was written for this question.)\nSummarise two conclusions that could be drawn about age and taking part in research.",
+    "marks": 4,
+    "command": "Summarise",
+    "markScheme": "People aged 55 to 74 were the most likely to take part (1), at 63% (1)\nThe youngest group were the least likely (1), at 31%, about half the rate of those aged 55 to 74 (1)\n\nFor each conclusion: 1 mark for a correct pattern and 1 for figures from the source. Total 4."
+   },
+   {
+    "q": "Source A: Average weekly hours of housework in a survey: women working full time, 14; men working full time, 8; women working part time, 21; men working part time, 11.\n(The source was written for this question.)\nSummarise two conclusions that could be drawn about gender and housework.",
+    "marks": 4,
+    "command": "Summarise",
+    "markScheme": "Women do more housework than men whatever their hours (1), such as 14 against 8 in full-time work (1)\nThose who work part time do more than those who work full time (1), such as 21 against 14 for women (1)\n\nFor each conclusion: 1 mark for a correct pattern and 1 for figures from the source. Total 4."
+   },
+   {
+    "q": "Source A: Before a study on debt, a researcher tried out her questions with six people. Two of them did not understand the word \"arrears\".\n(The source was written for this question.)\nWith reference to Source A, explain two reasons for carrying out a pilot study.",
+    "marks": 6,
+    "command": "Explain",
+    "markScheme": "Test wording, such as \"arrears\", so data is valid\nCheck time, length and sensitivity before spending money on the full study\n\nLevel 4 (5 to 6 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (3 to 4): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (2): basic knowledge with little development, or only partly about the question.\nLevel 1 (1): one or two simple points.\nAO1 2, AO2 4. Use the source in both points."
+   },
+   {
+    "q": "Source A: A researcher at a homeless shelter told each person what the study was about, let them leave at any time and changed their names.\n(The source was written for this question.)\nWith reference to Source A, explain two ethical guidelines that were followed.",
+    "marks": 6,
+    "command": "Explain",
+    "markScheme": "Informed consent and right to withdraw\nAnonymity protects people who may be at risk\n\nLevel 4 (5 to 6 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (3 to 4): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (2): basic knowledge with little development, or only partly about the question.\nLevel 1 (1): one or two simple points.\nAO1 2, AO2 4. Use the source in both points."
+   },
+   {
+    "q": "Source A: A sociologist wanted to interview company directors. He met one at a dinner, who then gave him the names of four others. By the end, he had spoken to 30.\n(The source was written for this question.)\nWith reference to Source A, explain two strengths of snowball sampling in this study.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Reaches a closed, powerful group with no public list of willing people\nTrust is passed on, so answers may be more open\nLimits may be noted but strengths carry the marks\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO2 4, AO3 6. Two clearly separate points, linked to the research."
+   },
+   {
+    "q": "Source A: Forty pupils were followed from the age of 11 to 25. By the end, 22 were still in the study.\n(The source was written for this question.)\nWith reference to Source A, explain two weaknesses of the longitudinal design in this study.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Attrition: 18 lost, and they may differ, so less representative\nTaking part may change behaviour, or cost and time\nChange in the team\nLinked to the source\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO2 4, AO3 6. Two clearly separate points, linked to the research."
+   },
+   {
+    "q": "Explain and evaluate the view that sociological research should be value free.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Positivists: Durkheim, objectivity\nWeber: values in choice, not in collection\nAgainst: Becker, Gouldner, feminists\nFunding\nReflexivity\nJudgement\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   },
+   {
+    "q": "Explain and evaluate the use of mixed methods to study social inequality.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Triangulation and complementarity\nValidity with reliability\nRealist\nAgainst: time, cost, clash of theory, results that conflict\nExample: survey of income with interviews\nJudgement\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   },
+   {
+    "q": "Source A: A questionnaire on family income was given to every fifth parent who came to a school's open evening.\n(The source was written for this question.)\nWith reference to Source A, explain two weaknesses of the sampling used in this study.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Open evening: only parents who came could be chosen, so those who work late or feel unwelcome are missed\nEvery fifth person looks systematic, but there is no full list, so the sample is not random\nEffect on data about income: poorer families may be under-counted\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO2 4, AO3 6. Two clearly separate points, linked to the research."
+   },
+   {
+    "q": "Explain and evaluate the use of longitudinal studies to study social inequality.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Follow the same people, show cause and change, such as class and later health\nBirth cohort studies\nProblems: attrition, cost, taking part changes people\nInterpretivist and positivist views\nJudgement\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   }
+  ]
+ },
+ "2.2": {
+  "name": "Research Methods",
+  "questions": [
+   {
+    "q": "Outline two types of document that sociologists use.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Personal documents (1), such as diaries and letters (1)\nPublic documents (1), such as government reports (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two problems with using unstructured interviews.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Practical: they take a long time to carry out and to write up, so samples are small\nInterviewers need training\nTheoretical: positivists say that they are not reliable, as each one is different\nInterviewer bias and social desirability may reduce validity\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two ways in which sociologists can use documents.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "To study meanings: Thomas and Znaniecki used 764 letters to study Polish migrants' experience\nTo study patterns: content analysis counts, for example, how women are shown in the media\nScott's four tests should be applied\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two differences between overt and covert participant observation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Validity: covert avoids the Hawthorne effect, while overt may change behaviour\nBut a covert observer can't ask naive questions\nEthics and practice: overt allows consent and open notes\nCovert is hard to enter and to maintain, and dangerous if discovered\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two advantages of using structured interviews.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Reliability: the same questions are asked in the same order, so the study can be repeated\nInterviewers can be trained quickly\nRepresentativeness: Young and Willmott interviewed 933 people\nResponse rates are better than for postal questionnaires\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two practical problems with participant observation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Getting in: contact depends on skills, chance and personal characteristics\nStaying in: the researcher must keep up the role without going native\nIt is stressful and can take years\nGetting out may be hard, both emotionally and because of loyalty\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain and evaluate the usefulness of participant observation in sociological research.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Insight, validity, flexibility\nStudies such as Whyte, Venkatesh and Patrick\nPractical and ethical problems\nPositivists: not representative, not reliable, biased\nStructural critics: it ignores wider forces\nOvert or covert\nCompare with interviews\nConclusion\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   },
+   {
+    "q": "Explain and evaluate the strengths and limitations of interviews in sociological research.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Structured: reliable, larger samples, but fixed\nUnstructured: rapport, depth, sensitive topics such as Dobash and Dobash on domestic violence\nFeminist view: Oakley\nInterviewer bias, status gaps, social desirability\nGroup interviews\nPositivist and interpretivist views\nConclusion\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   },
+   {
+    "q": "Explain and evaluate the usefulness of experiments in sociological research.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Laboratory: control, reliability, but artificial and small scale\nField experiments: Rosenhan, Rosenthal and Jacobson, Brown and Gay on job applications\nEthics\nHawthorne effect\nInterpretivists: free will can't be explained by cause and effect\nComparative method as a substitute\nConclusion\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   },
+   {
+    "q": "Explain and evaluate the usefulness of documents in sociological research.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Personal and public\nInterpretivists: rich and authentic, as in Thomas and Znaniecki\nOnly source for the past\nScott's tests\nPositivists: unreliable, unless content analysis is used\nTuchman on content analysis\nInterpretation by the researcher\nPractical: cheap but may be hard to obtain\nConclusion\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   },
+   {
+    "q": "Explain two problems with using experiments to study society.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Control: society has too many variables to separate in a laboratory\nA field experiment is more natural, but control is weaker\nEthics and the Hawthorne effect: people must not be harmed or deceived\nThose who know that they are being studied may change what they do\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Explain two advantages of using participant observation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Validity: the researcher sees what people do and not only what they say\nWhyte found that he learned answers to questions that he would not have thought of asking\nInsight and flexibility: by sharing the life of a group, the researcher gains verstehen\nNew ideas can be followed as they come up, unlike in a fixed questionnaire\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. Real papers ask this kind of question about a source."
+   },
+   {
+    "q": "Outline two strengths of questionnaires.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Large samples (1), so results can be generalised (1)\nSame questions for all (1), so they are reliable (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two features of ethnography.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The researcher spends a long time with a group (1), to see daily life (1)\nSeveral methods are used (1), such as observation and interviews (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Source A: In group discussions, teenage girls talked freely about magazines, laughing and finishing each other's sentences.\n(The source was written for this question.)\nWith reference to Source A, explain two reasons for using group interviews in this study.",
+    "marks": 6,
+    "command": "Explain",
+    "markScheme": "Interaction: members spark ideas, as in finishing sentences\nComfort: girls feel safe among friends, so data is more valid\n\nLevel 4 (5 to 6 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (3 to 4): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (2): basic knowledge with little development, or only partly about the question.\nLevel 1 (1): one or two simple points.\nAO1 2, AO2 4. Use the source in both points."
+   },
+   {
+    "q": "Source A: A sociologist compared the diaries of three women who worked as servants in the 1890s.\n(The source was written for this question.)\nWith reference to Source A, explain two problems with using personal documents in this study.",
+    "marks": 6,
+    "command": "Explain",
+    "markScheme": "Representativeness: only three, and most servants may not have kept diaries\nCredibility: written for a purpose, may leave out or exaggerate\n\nLevel 4 (5 to 6 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (3 to 4): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (2): basic knowledge with little development, or only partly about the question.\nLevel 1 (1): one or two simple points.\nAO1 2, AO2 4. Use the source in both points."
+   },
+   {
+    "q": "Source A: Observers sat at the back of 50 lessons and used a form to tick how often boys and girls were praised.\n(The source was written for this question.)\nWith reference to Source A, explain two strengths of structured observation in this study.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Quantitative and reliable: same form, so results can be checked and compared\nDirect: records what teachers do and not what they say they do\nApplied to gender and praise\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO2 4, AO3 6. Two clearly separate points, linked to the research."
+   },
+   {
+    "q": "Source A: A questionnaire about racism at work was sent by email to 3,000 staff. It had 20 closed questions.\n(The source was written for this question.)\nWith reference to Source A, explain two weaknesses of this method.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Closed questions: can't explain experiences, researcher imposition\nLow response and fear of being identified by the employer, so less valid and representative\nLinked to racism\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO2 4, AO3 6. Two clearly separate points, linked to the research."
+   },
+   {
+    "q": "Source A: A sociologist asked 60 people over 80 about their lives in long, open conversations in their homes.\n(The source was written for this question.)\nUsing Source A and your wider sociological knowledge, explain and evaluate the use of unstructured interviews to study older people.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Rapport, validity, flexibility, sensitive topics\nTiring, memory, small sample\nInterviewer effect\nEthics\nPositivist critique\nJudgement\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   },
+   {
+    "q": "Explain and evaluate the use of social surveys to study social class.",
+    "marks": 25,
+    "command": "Explain and evaluate",
+    "markScheme": "Large scale, reliable, trends, Great British Class Survey\nProblems: operationalising class, response, imposition\nInterpretivist critique\nMix\nJudgement\n\nLevel 4 (20 to 25 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (13 to 19): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (7 to 12): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 6): very limited knowledge, with little or no evaluation.\nAO1 5, AO2 5, AO3 15. Most marks are for evaluation of the method."
+   }
+  ]
+ },
+ "2.3": {
+  "name": "Patterns of Social Inequality",
+  "questions": [
+   {
+    "q": "Outline two ways in which age may lead to inequality.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Young workers may be paid less (1), as the minimum wage is lower for them (1)\nOlder workers may face ageism (1), so they find it hard to get a new job (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three barriers to upward social mobility.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Poorer schooling (1), so fewer qualifications (1)\nLack of social contacts (1), as many jobs are found through networks (1)\nCosts (1), such as unpaid internships that only some can afford (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two ways in which social class may affect life chances.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Health and length of life: people in poorer areas die several years earlier\nMarmot on the social gradient\nEducation and work: private schooling and networks lead to elite jobs\nThe Sutton Trust shows over-representation of the privately educated in top professions\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Explain two problems with studies of social mobility.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Women were left out: Goldthorpe used men's jobs, and Abbott and Payne found that women are often downwardly mobile\nOccupation: job titles change in status over time\nIt misses the very rich and those with no job\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Explain two changes in the position of the working class.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fragmentation: skill levels and types of work differ more\nCrompton on the service economy\nAffluence and values: Zweig's embourgeoisement idea was tested in Luton\nWorkers had an instrumental, not a middle-class, outlook\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Evaluate the view that Britain is a meritocracy.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Functionalists\nSaunders\nMobility studies: Glass, Goldthorpe, later studies such as Blanden on falling income mobility\nSocial Mobility Commission\nElite self-recruitment\nWomen and ethnic minorities\nAbsolute and relative\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline two reasons why studies of social mobility are important.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They show how open a society is, so they test the claim of meritocracy\nThey help to explain class identity, since a class whose members rarely change may be more united\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two reasons why it is difficult to define and measure social class.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Objective measures: occupation leaves out wealth and those outside work\nNS-SEC improves this but still can't show the very rich\nClass of the household: women's class was once taken from the husband\nSubjective class: people's own view may differ from the official one\nSavage includes social and cultural capital\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Explain two ways in which globalisation may affect stratification.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "At the top: Sklair's transnational capitalist class shares interests beyond any nation\nFreeland on a global super-rich\nAt the bottom: jobs move to low-wage countries and migrant workers do insecure jobs\nStanding's precariat\nNational governments find it harder to tax and regulate\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Outline two ways in which young people may be disadvantaged at work.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lower pay (1), as the minimum wage is lower for younger workers (1)\nInsecure contracts (1), such as zero-hours work in shops and cafés (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which older people may be disadvantaged.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ageism at work (1), such as being passed over for training (1)\nLow income (1), as some rely on the state pension alone (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two examples of horizontal segregation by gender.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Most primary teachers and nurses are women (1), which is linked to ideas about caring (1)\nMost engineers and builders are men (1), which is linked to ideas about strength (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two examples of ethnic inequality in the UK.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pay (1): Bangladeshi and Pakistani workers earn less on average (1)\nJustice (1): Black people are more likely to be stopped and searched (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why wealth is more unequal than income.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It can be inherited (1), so it builds up in some families (1)\nHouse and share prices have risen (1), which helps those who already own them (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline ways in which social class can influence a person's experience of education.",
+    "marks": 20,
+    "command": "Outline",
+    "markScheme": "Attainment: free school meals gap\nMaterial: diet, housing, hidden costs\nCultural capital and choice of school\nLabelling and setting\nUniversity entry and debt\nPrivate schools and top jobs\nStudies: Bourdieu, Gewirtz, Reay\n\nLevel 4 (16 to 20 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (11 to 15): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (6 to 10): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 5): one or two simple points.\nAO1 12, AO2 8. Give several ways. Evaluation is not needed."
+   },
+   {
+    "q": "Outline ways in which gender may influence a person's life chances apart from work.",
+    "marks": 20,
+    "command": "Outline",
+    "markScheme": "Education: girls achieve more, subject choice\nHealth: women live longer but report more illness, men and suicide\nFamily: housework, care, abuse\nCrime: men as offenders and victims, fear for women\nPoverty in old age\n\nLevel 4 (16 to 20 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (11 to 15): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (6 to 10): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 5): one or two simple points.\nAO1 12, AO2 8. Give several ways. Evaluation is not needed."
+   },
+   {
+    "q": "Outline ways in which wealth and income are unequally shared in the UK.",
+    "marks": 20,
+    "command": "Outline",
+    "markScheme": "Top tenth hold around half of wealth\nIncome: top and bottom fifth, taxes and benefits reduce gap\nBy region\nBy age: older home owners\nBy ethnicity\nBy gender: pensions\nReasons such as inheritance\n\nLevel 4 (16 to 20 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (11 to 15): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (6 to 10): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 5): one or two simple points.\nAO1 12, AO2 8. Give several ways. Evaluation is not needed."
+   },
+   {
+    "q": "Outline ways in which inequalities of class, gender, ethnicity and age may overlap.",
+    "marks": 20,
+    "command": "Outline",
+    "markScheme": "Intersectionality\nWorking-class white boys\nBlack women at work\nOlder women and pensions\nMuslim women and jobs\nDisabled people\nShow how each combination differs\n\nLevel 4 (16 to 20 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (11 to 15): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (6 to 10): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 5): one or two simple points.\nAO1 12, AO2 8. Give several ways. Evaluation is not needed."
+   },
+   {
+    "q": "Evaluate the view that social class is the most important influence on life chances.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Evidence: income, health, education, mobility, justice\nMarx, Weber, Bourdieu\nAgainst: gender, ethnicity, age, disability\nPostmodern: Pakulski and Waters\nIntersection\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that age is a neglected form of social inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Youth: work, housing, power\nOld age: poverty, ageism\nBradley\nLaws\nTheories: functionalist disengagement, Marxist reserve army (Phillipson), Weberian status (Parkin)\nAgainst: class shapes age\nMany older people are wealthy\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "2.4": {
+  "name": "Explanations of Social Inequality",
+  "questions": [
+   {
+    "q": "Explain two differences between Marxist and Weberian views of stratification.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Basis: Marx sees ownership as the root of class\nWeber adds market position, status and party\nChange: Marx expects polarisation and revolution\nWeber sees many groups with different interests, so revolution is unlikely\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Evaluate the usefulness of Marxist and Weberian explanations of stratification.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Marx: ownership, exploitation, class in itself and for itself\nNeo-Marxists: Wright's contradictory class locations\nWeber: class, status, party\nParkin: closure\nCriticism: both neglect gender\nFunctionalist alternative\nPostmodern\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate feminist explanations of gender inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Liberal: sex-role socialisation, law\nRadical: Firestone, Millett\nMarxist: Beechey, Benston\nDual systems: Walby, private to public patriarchy\nBlack feminism: intersectionality\nNon-feminist: Hakim, human capital\nBarron and Norris\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate explanations of ethnic inequalities in life chances.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Discrimination: tests\nFunctionalist: Patterson's immigrant-host model\nWeberian: Rex and Tomlinson\nMarxist: Castles and Kosack, Miles on racialised class fractions\nDifferences between groups\nClass and gender\nModood on changing patterns\nCulture\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Explain two explanations of ethnic inequality in the labour market.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Discrimination: studies with matched applications show that people with minority names get fewer interviews\nWeberians such as Parkin speak of social closure, and Rex and Tomlinson of an ethnic underclass\nMarxist: Castles and Kosack say that racism divides workers and gives employers a cheap reserve army\nDifferences between groups show that racism is not the whole story\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Evaluate functionalist and New Right explanations of social stratification.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Parsons: value consensus\nDavis and Moore: functional importance and rewards\nSaunders: unequal but fair, incentives, equality of opportunity\nCriticism: Tumin, inherited wealth, gender and ethnicity\nMarx: exploitation\nWeber: class, status and party\nFeminists\nEvidence on mobility\nGini and consequences, Wilkinson and Pickett\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that social class is no longer important in modern society.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Postmodernists: Pakulski and Waters, consumption\nBeck and Giddens: individualisation\nChanges: decline of manual work, embourgeoisement\nEvidence that class matters: health, education, mobility, wealth\nSavage: people avoid class labels but show awareness\nBourdieu: capital\nMarshall and others\nNeo-Marxist: Wright, Braverman\nGender and ethnicity\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Outline two criticisms of Davis and Moore.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Not everyone has the same chance to show talent (1), as wealth buys education (1)\nHigh pay does not always match importance (1), as nurses earn less than footballers (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two features of Weber's view of stratification.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Class depends on market position (1), such as skills that employers want (1)\nStatus is separate from class (1), as respect may not depend on money (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two criticisms of New Right views of inequality.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They blame the poor (1) and ignore low pay and lack of jobs (1)\nThey assume a fair race (1), though children start from unequal positions (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which patriarchy operates, according to Walby.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Paid work (1): women are kept in lower-paid jobs (1)\nThe household (1): women do unpaid work that benefits men (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three types of capital, according to Bourdieu.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Economic (1): money and property (1)\nCultural (1): knowledge and taste that schools value (1)\nSocial (1): contacts who can help (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline ways in which the New Right have explained social inequality.",
+    "marks": 20,
+    "command": "Outline",
+    "markScheme": "Saunders: unequal rewards are fair and create growth\nMurray: underclass by choice and culture\nWelfare dependency, Marsland\nGender: natural roles, Hakim's preferences\nEthnicity: cultural differences\nIndividual effort and freedom\n\nLevel 4 (16 to 20 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (11 to 15): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (6 to 10): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 5): one or two simple points.\nAO1 12, AO2 8. Give several ways. Evaluation is not needed."
+   },
+   {
+    "q": "Outline ways in which sociologists have explained ethnic inequality.",
+    "marks": 20,
+    "command": "Outline",
+    "markScheme": "Functionalist: host-immigrant\nMarxist: Castles and Kosack, Hall\nWeberian: Rex and Tomlinson, Parkin\nNew Right: culture\nRacism: institutional, Macpherson\nCritical race theory\n\nLevel 4 (16 to 20 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (11 to 15): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (6 to 10): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 5): one or two simple points.\nAO1 12, AO2 8. Give several ways. Evaluation is not needed."
+   },
+   {
+    "q": "Outline ways in which sociologists have explained inequalities of age.",
+    "marks": 20,
+    "command": "Outline",
+    "markScheme": "Functionalist: Parsons on youth, disengagement\nMarxist: Phillipson, reserve army\nWeberian: Parkin\nInteractionist: labels and stereotypes\nFeminist: double standard of ageing (Sontag)\n\nLevel 4 (16 to 20 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (11 to 15): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (6 to 10): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 5): one or two simple points.\nAO1 12, AO2 8. Give several ways. Evaluation is not needed."
+   },
+   {
+    "q": "Evaluate Marxist explanations of social inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Marx: two classes\nNeo-Marxist\nGender, ethnicity, age\nStrengths: links economy with power, evidence on wealth\nCriticism: economic determinism\nWeber\nFunctionalist\nFeminist\nPostmodern\nNo revolution\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate Weberian explanations of social inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Class, status, party\nClosure\nDual labour market\nRex\nStrengths: many dimensions\nCriticism: Marxist, plays down ownership\nFeminist\nDescribes and does not explain\nPostmodern\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that no single theory can explain all social inequalities.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Each theory's strength: class, gender, status, motivation\nIntersectionality\nBradley: fluid but structured\nPostmodern: Pakulski and Waters\nMarxist claim that class is basic\nWalby\nEvidence\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate the view that inequality is the result of individual choice and effort.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "New Right: Saunders, Murray, Hakim\nFunctionalist: Davis and Moore\nAgainst: inheritance, discrimination, evidence on mobility\nMarxist, Weberian, feminist\nBourdieu: advantage seems like merit\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   },
+   {
+    "q": "Evaluate postmodern views of social inequality.",
+    "marks": 40,
+    "command": "Evaluate",
+    "markScheme": "Pakulski and Waters: death of class\nConsumption and lifestyle\nBeck: individualisation\nMany identities\nAgainst: evidence on health, income and education\nMarxist, feminist\nBradley: fragmented but still structured\nSavage\nConclusion\n\nLevel 4 (31 to 40 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (21 to 30): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (11 to 20): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 10): very limited knowledge, with little or no evaluation.\nAO1 16, AO2 8, AO3 16. Reach a clear conclusion."
+   }
+  ]
+ },
+ "3.1": {
+  "name": "Globalisation and Digital Communication",
+  "questions": [
+   {
+    "q": "Outline two reasons for the digital divide.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Age (1), as many older people did not grow up with digital technology (1)\nClass (1), as some families can't afford devices or a fast connection (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Explain two reasons why new media may increase democracy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Access and voice: people can publish, organise and hold power to account, as in the Arab Spring\nSeaton and Itzoe on the internet as a public sphere\nChoice: more sources outside the main media\nBut governments can censor or track users and false news may spread\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Evaluate the view that the new media have changed society for the better.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Neophiliacs: choice, e-commerce, democracy, social life\nCultural pessimists: concentration (Curran), poor quality (Harvey), surveillance, harm to children\nDigital divide by class, age, region, and global\nPostmodernists: identity\nMarxists: commercialisation, Cornford and Robins\nConclusion\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Explain two ways in which globalisation has affected popular culture.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Homogenisation: Western brands, films and music are found everywhere\nCritics call this cultural imperialism or McDonaldisation\nHybridity: local cultures adapt global products\nBollywood and K-pop also spread to the West, so the flow goes both ways\n\nLevel 4 (9 to 10 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (6 to 8): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 5): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nTwo clearly separate points. This is practice for the longer questions."
+   },
+   {
+    "q": "Evaluate the impact of globalisation on culture and identity.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Homogenisation: Ritzer, cultural imperialism\nHall: three possible effects on identity\nHybridity\nResistance: revival of local or religious identity\nGlocalisation\nTransnational identities\nConsumption\nMarxist critique\nConclusion\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Outline two forms of digital communication.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Social media (1), such as sharing photographs with friends (1)\nMessaging and video calls (1), such as talking to relatives abroad (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which digital technology has changed business.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Online shopping (1), as goods can be bought from anywhere (1)\nGig work (1), as apps link workers with customers (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two views on how far globalisation has gone.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Globalists (1) say that it is changing every part of life (1)\nSceptics (1) say that nations are still the main power (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two examples of glocalisation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Fast-food chains change menus (1) to fit local diets (1)\nTalent shows use the same format (1) with local judges, music and language (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three types of globalisation.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Economic (1), such as companies that trade across the world (1)\nPolitical (1), such as the United Nations (1)\nCultural (1), such as films seen in many countries (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Source A: A student in Leeds plays a Korean song on a Chinese-made phone while chatting with a cousin in Lahore.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, explain the features of globalisation.",
+    "marks": 9,
+    "command": "Explain",
+    "markScheme": "Definition\nEconomic: phone made in China\nCultural: Korean pop\nSocial: family ties across borders, migration\nTime-space compression (Harvey)\nInterconnection, Cochrane and Pain\n\nLevel 4 (8 to 9 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (5 to 7): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 4): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 5, AO2 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: When a volcano closed airports, people used one short tag to share lifts home.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, explain social networks in the digital age.",
+    "marks": 9,
+    "command": "Explain",
+    "markScheme": "Definition of network\nCastells: network society\nSource: strangers link quickly for a purpose\nWeak ties\nNetworked individualism (Wellman)\nSpeed and reach\n\nLevel 4 (8 to 9 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (5 to 7): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 4): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 5, AO2 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: An online store knows what its customers buy, read and search for. It uses this to show each person different adverts.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, evaluate the view that technology companies have too much power.",
+    "marks": 10,
+    "command": "Evaluate",
+    "markScheme": "For: source on data\nZuboff\nMarxist\nFew firms\nAgainst: pluralist, free services, choice, law on data\nJudgement\n\nLevel 4 (9 to 10 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (6 to 8): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (3 to 5): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 2): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 2, AO3 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: A singer from Lagos puts a song online and is soon heard in fifty countries.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, evaluate the view that digital communication gives a voice to people in all parts of the world.",
+    "marks": 10,
+    "command": "Evaluate",
+    "markScheme": "For: source\nLow cost, no gatekeeper\nCitizen journalism\nAgainst: platforms owned in the West\nAlgorithms\nAccess and language\nJudgement\n\nLevel 4 (9 to 10 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (6 to 8): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (3 to 5): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 2): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 2, AO3 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Evaluate the view that we now live in a network society.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Castells: information, flows, flexible work\nWellman\nEvidence: gig work, online groups\nAgainst: access unequal\nLocal and family ties\nMarxist: still capitalism\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate postmodern views of digital communication.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Choice, identity play, hyperreality (Baudrillard)\nBlurred lines\nAgainst: Marxist, power and data\nFeminist, abuse\nOffline inequality online\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate feminist views of digital communication.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Fourth wave (Cochrane), campaigns\nCyberfeminism (Haraway)\nAgainst or limits: abuse, image pressure, male-dominated firms\nDifferences by class and country\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that the effects of globalisation have been exaggerated.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Sceptics: Hirst and Thompson\nNational media, language, borders\nAgainst: globalists\nPandemics, finance, climate\nTransformationalist: Held\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate functionalist views of digital communication.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "New links and support\nShared values, global events\nHelps education and work\nAgainst: isolation (Turkle), polarised groups\nMarxist\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that digital communication is controlled by a small number of companies.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Ownership\nCornford and Robins\nData\nAgainst: users create, start-ups, state regulation\nOpen projects such as Wikipedia\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   }
+  ]
+ },
+ "3.2": {
+  "name": "The Impact of Digital Communication",
+  "questions": [
+   {
+    "q": "Outline two types of cybercrime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cyber-trespass (1), such as hacking or spreading viruses (1)\nCyber-deception and theft (1), such as phishing for bank details (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which the internet may help to control crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Surveillance (1), as online activity can be tracked (1)\nPolice can appeal for information (1), so the public can help (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two reasons why some older people do not use the internet.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lack of skills (1), as they did not learn at school or work (1)\nLack of interest or trust (1), as they fear fraud (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two ways in which digital communication may affect culture.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It spreads global products (1), such as films and music (1)\nIt helps minority cultures (1), such as online lessons in Welsh (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline two benefits of virtual communities.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Support (1), for people who feel alone with an illness (1)\nShared interest (1), for people whose hobby is rare in their area (1)\nTotal 4\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Outline three social groups that may be affected by the digital divide.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Low-income families (1), who may share one device (1)\nOlder people (1), who may lack skills (1)\nPeople in poor countries (1), where networks are weak (1)\nTotal 6\nThis is a recall check: the real paper asks longer questions"
+   },
+   {
+    "q": "Source A: A family in Manila talks each evening by video with the mother, who works as a nurse in London.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, explain the impact of digital communication on family life.",
+    "marks": 9,
+    "command": "Explain",
+    "markScheme": "Transnational family\nSource\nEmotional ties and parenting at a distance\nMoney sent home\nGlobal care chain (Hochschild)\nLimits: no touch, time zones\nAlso changes at home: separate screens\n\nLevel 4 (8 to 9 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (5 to 7): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 4): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 5, AO2 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: A protest is filmed on a phone. Within hours, millions have seen it, and marches are held in twenty cities.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, explain how digital communication may lead to social change.",
+    "marks": 9,
+    "command": "Explain",
+    "markScheme": "Source: speed and reach\nCastells on networks of outrage and hope\nArab Spring\n#MeToo\nCitizen journalism\nGlobal support\n\nLevel 4 (8 to 9 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (5 to 7): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 4): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 5, AO2 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: In one school, all pupils were told to work from home online. Some had a laptop and a desk. Others shared a phone with two brothers.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, explain how social class may shape digital inequality.",
+    "marks": 9,
+    "command": "Explain",
+    "markScheme": "Source: access and space\nMertens and D'Haenens\nHelsper\nQuality of use\nParents' skills\nEffect on achievement\n\nLevel 4 (8 to 9 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (5 to 7): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 4): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 5, AO2 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: A hashtag against sexual harassment was used 12 million times in a day. Many who used it were then sent threats.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, evaluate the view that digital communication has benefited women.",
+    "marks": 10,
+    "command": "Evaluate",
+    "markScheme": "For: voice, solidarity, fourth wave (Cochrane)\nAgainst: threats, trolls\nImage pressure\nMen's dominance in design\nJudgement\n\nLevel 4 (9 to 10 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (6 to 8): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (3 to 5): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 2): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 2, AO3 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: A town's knitting group moved online and now has 3,000 members, but the weekly meeting in the library has closed.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, evaluate the view that virtual communities have replaced real ones.",
+    "marks": 10,
+    "command": "Evaluate",
+    "markScheme": "For: source, reach, Castells\nAgainst: loss of local ties, Putnam\nMany use both\nOlder members excluded\nJudgement\n\nLevel 4 (9 to 10 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (6 to 8): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (3 to 5): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 2): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 2, AO3 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Source A: A company can see how fast its delivery drivers move and for how long they stop.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, evaluate the view that digital communication has led to greater control over people.",
+    "marks": 10,
+    "command": "Evaluate",
+    "markScheme": "For: source\nFoucault, Zuboff\nWorkers and citizens\nAgainst: users can film the powerful\nLaw\nChoice\nJudgement\n\nLevel 4 (9 to 10 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (6 to 8): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (3 to 5): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 2): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 2, AO3 4. Use the source as well as your own knowledge."
+   },
+   {
+    "q": "Evaluate the view that the digital divide is closing.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Access rising, cheaper phones\nAgainst: skills and quality\nGlobal gaps\nClass, age, disability\nHelsper\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that young people are the main winners from digital communication.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Prensky\nLearning, friendship, jobs\nAgainst: bullying, pressure\nClass differences\nOlder people gain contact\nLivingstone\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that people have several identities in the digital world.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Turkle, postmodern, avatars, Goffman\nAgainst: most show their offline self\nSurveillance fixes identity\nClass and gender still shape\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that digital communication has a negative impact on culture.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Dumbing down (Keen), homogenisation\nAgainst: creativity, access to art, minority cultures\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that digital communication has made society less equal for people in developing countries.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Dependency, e-waste, low-paid digital work\nAgainst: phone banking, learning, voice\nDepends on state and infrastructure\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that social media create stronger political involvement.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Kirkpatrick\nYoung people\nPetitions\nAgainst: echo chambers, fake news, clicktivism\nThose involved online are often already involved\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Evaluate the view that digital communication mainly benefits the powerful.",
+    "marks": 16,
+    "command": "Evaluate",
+    "markScheme": "Marxist: data, profit, surveillance\nStates\nAgainst: leaks, protest, citizen journalism, small firms\nPluralist\nJudgement\n\nLevel 4 (13 to 16 marks): wide, detailed knowledge applied throughout, with developed evaluation that leads to a judgement.\nLevel 3 (9 to 12): good knowledge, mostly applied, with some developed evaluation.\nLevel 2 (5 to 8): basic knowledge, partly applied. Evaluation is thin or only listed.\nLevel 1 (1 to 4): very limited knowledge, with little or no evaluation.\nAO1 4, AO2 4, AO3 8. Half of the marks are for evaluation."
+   },
+   {
+    "q": "Source A: A phone app counts a runner's steps, sends the figures to friends and shows adverts for shoes.\n(The source was written for this question.)\nWith reference to Source A and your wider sociological knowledge, explain how digital communication may affect a person's identity.",
+    "marks": 9,
+    "command": "Explain",
+    "markScheme": "Source: self shown to others through data\nGoffman: impression management\nConsumer identity\nCase: phone as part of the self\nComparison and pressure\nBelonging to an online group\n\nLevel 4 (8 to 9 marks): detailed, accurate knowledge with a range of ideas or evidence, all applied clearly to the question.\nLevel 3 (5 to 7): good knowledge, though less full or less well developed. Most of it is applied.\nLevel 2 (3 to 4): basic knowledge with little development, or only partly about the question.\nLevel 1 (1 to 2): one or two simple points.\nAO1 5, AO2 4. Use the source as well as your own knowledge."
+   }
+  ]
  }
 };
 

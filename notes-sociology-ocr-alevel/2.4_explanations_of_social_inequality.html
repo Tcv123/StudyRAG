@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.4 — Explanations of Social Inequality</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Explanations of Social Inequality</h1>
+<p class="spec-ref">OCR A-level Sociology (H580) &mdash; Component 2, Section B (compulsory)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page covers the second key question of Section B: <strong>how can patterns and trends in social inequality and difference be explained?</strong> You need <strong>functionalism, Marxism, Weberian theory, feminism</strong> and the <strong>New Right</strong>, and you must be able to apply each one to <strong>class, gender, ethnicity</strong> and <strong>age</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Five explanations of inequality" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_explain" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="124.8" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="72.4" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Functionalist</text><text x="72.4" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Rewards for</text><text x="72.4" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">talent</text><rect x="148.8" y="10" width="124.8" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="211.20000000000002" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Marxist</text><text x="211.20000000000002" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Exploitation</text><text x="211.20000000000002" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">by class</text><rect x="287.6" y="10" width="124.8" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Weberian</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Class, status</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and party</text><rect x="426.40000000000003" y="10" width="124.8" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="488.8" y="49" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Feminist</text><text x="488.8" y="66" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Patriarchy</text><rect x="565.2" y="10" width="124.8" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="627.6" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">New Right</text><text x="627.6" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Choice</text><text x="627.6" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and effort</text>
+</svg></div>
+
+<h2>1. Theories</h2>
+
+<h3>Functionalism</h3>
+
+<ul>
+    <li><strong>Parsons:</strong> stratification comes from a shared value system. People are ranked by how well they meet its standards.</li>
+    <li><strong>Davis and Moore</strong> (1945): some roles are more important and need rare talent and training. High rewards attract the most able people.</li>
+</ul>
+
+<p><strong>Tumin's criticism:</strong> how do we measure importance? Talent is wasted when the poor are blocked. Inequality causes hostility, not unity.</p>
+
+<h3>New Right</h3>
+
+<p><strong>Saunders</strong> (1990) says that inequality is acceptable if there is <strong>equality of opportunity</strong>. Rewards give people a reason to work hard and take risks.</p>
+
+<h3>Marxism</h3>
+
+<p>Class is about <strong>ownership of the means of production</strong>. The bourgeoisie exploit the proletariat. Marx expected the classes to <strong>polarise</strong>, and workers to change from a <strong>class in itself</strong> to a <strong>class for itself</strong>.</p>
+
+<ul>
+    <li><strong>Braverman</strong> (1974): <strong>deskilling</strong> makes office workers more like the working class (<strong>proletarianisation</strong>).</li>
+    <li><strong>Wright:</strong> managers are in a <strong>contradictory class location</strong>. They control workers but are also employees.</li>
+</ul>
+
+<h3>Weber</h3>
+
+<p>Power has three sources.</p>
+
+<ul>
+    <li><strong>Class:</strong> position in the market, including skills.</li>
+    <li><strong>Status:</strong> honour or prestige.</li>
+    <li><strong>Party:</strong> groups that seek influence.</li>
+</ul>
+
+<p><strong>Parkin</strong> develops Weber's idea of <strong>social closure</strong>: groups keep others out to protect their rewards.</p>
+
+<h3>Feminism</h3>
+
+<ul>
+    <li><strong>Radical:</strong> patriarchy is the first and most basic inequality.</li>
+    <li><strong>Marxist:</strong> women are unpaid workers and a <strong>reserve army of labour</strong>.</li>
+    <li><strong>Dual systems:</strong> <strong>Walby</strong> (1990) names six structures of patriarchy: paid work, household production, culture, sexuality, violence and the state. She says that Britain has moved from <strong>private</strong> to <strong>public</strong> patriarchy.</li>
+    <li><strong>Black feminism:</strong> <strong>Crenshaw's</strong> <strong>intersectionality</strong> says that gender, ethnicity and class combine.</li>
+</ul>
+
+<h3>Postmodernism</h3>
+
+<p><strong>Pakulski and Waters</strong> (1996) say that class is dead. People choose their identity through <strong>consumption</strong> and lifestyle. <em>Limit:</em> choice depends on money, and class still affects how long we live.</p>
+
+<h2>2. Applying each theory</h2>
+
+<h3>Functionalism</h3>
+
+<ul>
+    <li><strong>Class:</strong> <strong>Davis and Moore</strong> say that high rewards attract the most able to the most important jobs.</li>
+    <li><strong>Gender:</strong> <strong>Parsons</strong> says that men's <strong>instrumental</strong> and women's <strong>expressive</strong> roles suit society.</li>
+    <li><strong>Ethnicity:</strong> the <strong>host-immigrant</strong> model says that newcomers start low, and rise as they adopt shared values (<strong>Patterson</strong>).</li>
+    <li><strong>Age:</strong> <strong>Cumming and Henry</strong> (1961) say that older people <strong>disengage</strong> so that younger people can take over.</li>
+</ul>
+
+<h3>Marxism</h3>
+
+<ul>
+    <li><strong>Class:</strong> the bourgeoisie <strong>exploit</strong> the proletariat. <strong>Bourdieu</strong> adds <strong>cultural</strong> and <strong>social</strong> capital.</li>
+    <li><strong>Gender:</strong> women are a <strong>reserve army of labour</strong> and do unpaid work that keeps workers going (<strong>Benston</strong>).</li>
+    <li><strong>Ethnicity:</strong> <strong>Castles and Kosack</strong> say that migrant workers are cheap labour, and that racism <strong>divides</strong> the working class.</li>
+    <li><strong>Age:</strong> <strong>Phillipson</strong> says that older people are pushed out when capitalism no longer needs them.</li>
+</ul>
+
+<h3>Weberian theory</h3>
+
+<ul>
+    <li><strong>Class:</strong> it depends on <strong>market situation</strong>, and is separate from <strong>status</strong> and <strong>party</strong>.</li>
+    <li><strong>Gender:</strong> <strong>Barron and Norris</strong> say that women are kept in the <strong>secondary labour market</strong>.</li>
+    <li><strong>Ethnicity:</strong> <strong>Rex and Tomlinson</strong> (1979) found that ethnic minorities in Handsworth, Birmingham, had poorer jobs, housing and schools, and lower status.</li>
+    <li><strong>Age:</strong> <strong>Parkin</strong> says that the old and the young have <strong>negatively privileged status</strong>. <strong>Social closure</strong> keeps them out of good jobs.</li>
+</ul>
+
+<h3>Feminism</h3>
+
+<ul>
+    <li><strong>Liberal:</strong> socialisation and discrimination. Laws and education can bring change.</li>
+    <li><strong>Marxist:</strong> capitalism gains from women's unpaid work.</li>
+    <li><strong>Radical:</strong> <strong>patriarchy</strong> is the basic cause.</li>
+    <li><strong>Dual systems:</strong> <strong>Walby</strong> lists six structures: paid work, the household, culture, sexuality, violence and the state.</li>
+    <li><strong>Black feminism:</strong> <strong>Crenshaw</strong> shows how racism and sexism <strong>intersect</strong>.</li>
+    <li><strong>Age:</strong> <strong>Sontag</strong> wrote of a <strong>double standard of ageing</strong>. Women lose status earlier than men.</li>
+</ul>
+
+<h3>The New Right</h3>
+
+<ul>
+    <li><strong>Class:</strong> <strong>Saunders</strong> says that unequal rewards are fair, as people start with <strong>equal opportunity</strong> and differ in ability and effort.</li>
+    <li><strong>Poverty:</strong> <strong>Murray</strong> blames an <strong>underclass</strong> and welfare dependency.</li>
+    <li><strong>Gender:</strong> differences are natural or chosen. <strong>Hakim</strong> says that many women <strong>prefer</strong> to put family first.</li>
+    <li><strong>Ethnicity:</strong> differences come from <strong>culture</strong> and family structure.</li>
+</ul>
+
+<h2>3. Strengths and weaknesses</h2>
+
+<table>
+    <tr><th>Theory</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Functionalist</strong></td><td>Shows why inequality is found in all societies</td><td><strong>Tumin</strong>: talent is wasted when the poor lack chances</td></tr>
+    <tr><td><strong>Marxist</strong></td><td>Links wealth with power</td><td>Reduces everything to class</td></tr>
+    <tr><td><strong>Weberian</strong></td><td>Covers class, status and power</td><td>Describes more than it explains</td></tr>
+    <tr><td><strong>Feminist</strong></td><td>Makes hidden inequality visible</td><td>Early work ignored ethnicity and class</td></tr>
+    <tr><td><strong>New Right</strong></td><td>Looks at choice and effort</td><td>Blames the victim, ignores discrimination</td></tr>
+    <tr><td><strong>Postmodern</strong></td><td>Notices new identities</td><td>Evidence shows that class still matters</td></tr>
+</table>
+
+<div class="exam-tip">The 40-mark question has 16 marks for knowledge, 8 for application and 16 for evaluation. Use the theory in the question on <strong>at least three</strong> kinds of inequality, and bring in rival theories to criticise it.</div>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Evaluate New Right explanations of different types of social inequality." (40 marks)</em></p>
+
+<div class="answer">
+    <p>The New Right explain class inequality through merit. Saunders argues that Britain gives people a fair chance, and that those who reach the top have more ability and work harder. Unequal rewards are therefore fair and also encourage growth. However, this ignores inherited advantage. Friedman and Laurison show that people from working-class homes earn less than their colleagues even when they reach the same professions. Bourdieu would explain this by cultural and social capital, such as accent and contacts. So effort alone does not decide where people end up.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you apply five theories to class, gender, ethnicity and age?</li>
+    <li>Can you give a strength and a weakness of each?</li>
+    <li>Can you explain social closure and the reserve army of labour?</li>
+    <li>Can you use Black feminism to criticise other theories?</li>
+</ul>
+
+</div>
+</body>
+</html>

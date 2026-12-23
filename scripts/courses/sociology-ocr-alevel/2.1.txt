@@ -1,0 +1,62 @@
+# Theory, Concepts and the Research Process
+## green
+@sociology-aqa-alevel/3.1.3A.green 1-11
+@sociology-aqa-alevel/3.1.3B.green 15,20
+What is a "hypothesis"? | A statement that research sets out to test | A summary of results at the end of a report | A list of people who may take part in a study | A rule that protects those who are studied
+What does "operationalise" mean? | Turn a concept into something that can be measured | Turn a set of numbers into a written report | Turn a small study into a much larger one | Turn a covert study into an overt one
+What is "informed consent"? | Agreeing to take part after being told what is involved | Agreeing to publish the results in a journal | Agreeing to pay people for taking part in a study | Agreeing to let the police read the notes
+What is a "sampling frame"? | A list from which a sample is chosen | A box in which completed forms are kept | A limit on how long a study can last | A chart that shows the final results
+What is a "gatekeeper" in research? | Someone who can allow or refuse access to a group | Someone who guards the data after a study has ended | Someone who writes the questions for an interview | Someone who takes part in more than one study
+What does "generalisability" mean? | Results can be applied to a wider group | Results can be read by the general public | Results are the same for every question asked | Results have been checked by a general expert
+What does "verstehen" mean? | Understanding by seeing things as others see them | Measuring by counting how often events happen | Testing by changing one factor at a time | Checking by asking the same question twice
+## amber
+@sociology-aqa-alevel/3.1.3A.amber 1,2,9,10
+@sociology-aqa-alevel/3.1.3B.amber 17-19
+What is "researcher imposition"? | The researcher's own ideas shape what people can say | The researcher asks people to pay for taking part | The researcher stays for too long with one group | The researcher leaves the group before the end
+What is "quota sampling"? | Filling set numbers of people from each group | Asking each person to suggest another person | Choosing every tenth name from a printed list | Drawing names at random from a computer list
+What is "systematic sampling"? | Choosing every nth person from a list | Choosing anyone who is passing at the time | Choosing people who offer to take part | Choosing friends of people already chosen
+What is "purposive sampling"? | Picking people because they fit the aim of the study | Picking people because their names come first on a list | Picking people because they happen to be in the street | Picking people because they have been in earlier studies
+Why might a sociologist use a volunteer sample? | The group is hard to reach in any other way | The group is on a full list held by the state | The study needs to stand for the whole country | The study needs people who dislike research
+What is "reflexivity"? | Thinking about how the researcher affects the research | Repeating the research with a different set of people | Reacting quickly to a question during an interview | Reading earlier studies before writing a hypothesis
+What is "respondent validation"? | Asking those studied whether the findings are accurate | Asking other sociologists to check all of the statistics | Asking the government to approve a plan for research | Asking people to prove who they are before they take part
+What is "rapport"? | A relationship of trust between researcher and subject | A report that is written at the end of a research project | A formal letter that asks for permission to do research | A gap between what people say and what they really do
+What is the "realist" approach to research? | Look for hidden structures and use both kinds of data | Look only at what can be seen and use only numbers | Look only at personal meanings and avoid all numbers | Look for stories that people enjoy and avoid theory
+Which group is most likely to use social surveys? | Positivists | Interpretivists | Interactionists | Ethnographers
+Why do researchers review earlier studies first? | To learn what is known and find gaps to explore | To copy the conclusions so as to save some time | To avoid having to collect any data of their own | To make sure that no one else reads those studies
+What does "anonymity" mean in research? | People can't be identified from the results | People do not know that they are being studied | People do not have to answer every question | People can read the report before it is printed
+What is "attrition" in a longitudinal study? | People drop out as time goes on | People are added as time goes on | People change their names over time | People give longer answers over time
+## red
+@sociology-aqa-alevel/3.1.3A.red 1,3,5,6,9
+@sociology-aqa-alevel/3.1.3B.red 5
+A researcher measures "class" by asking for job titles. What is this an example of? | Operationalising a concept | Respondent validation | Reflexivity in research | Snowball sampling
+A study of prisoners uses volunteers chosen by the governor. What is the main problem? | The governor may pick those who give a good impression | The governor may refuse to read the finished report | The prisoners are certain to give the same answers | The prisoners can't be asked about their experiences
+Which design would best suit a realist who studies unemployment? | Statistics on job losses together with in-depth interviews | Statistics on job losses with no contact with the unemployed | Interviews with three friends and no use of other evidence | A single observation in one job centre on a quiet morning
+Why might guaranteeing confidentiality create a dilemma? | The researcher may learn about serious harm or crime | The researcher may find that no one wants to take part | The researcher may have to use a very large sample | The researcher may be unable to use any qualitative data
+## w-green
+@sociology-aqa-alevel/3.1.3A.w-green 2,4
+@sociology-aqa-alevel/3.1.3A.practice 1,5
+## w-amber
+S6 | A sociologist wanted to study young carers. There is no public list of them, so she asked two charities to pass on a letter. Eleven families replied. ~ problems with the sample. | Access depended on a gatekeeper, so families not known to charities were missed; Small and self-selected, so it is not representative and findings can't be generalised; Use of the source in both
+S10 | A survey sent questions about income and health to 5,000 homes chosen at random from an address list. 2,100 were returned. ~ strengths of the sampling used in this study. | Random selection: each home had an equal chance, which reduces bias, though some groups may reply less; Large size: 2,100 replies allow comparison between groups and generalisation; Positivists value this; Applied to income and health
+M25 | A researcher spent a year with families who use a food bank. She wrote notes, held long conversations and asked the families to comment on her drafts. ~ the use of an interpretivist approach to study poverty. | Verstehen, validity, rapport; Respondent validation and reflexivity; Suits a sensitive topic and reveals shame and coping; Weaknesses: small sample, low reliability, researcher bias, time; Ethics: consent, dependence, stigma; Positivists would prefer figures on income; Mixed methods; Judgement on purpose
+M25 | Official figures on pay were compared for men and women in 300 types of job over ten years. ~ the use of a positivist approach to study gender inequality at work. | Quantitative, reliable, large scale, trends and correlation; Objective, replicable; Weaknesses: does not show why, or how it feels; definitions; hidden work; Interpretivist and feminist critique (Oakley); Realist: combine; Judgement
+## w-red
+@sociology-aqa-alevel/3.1.3A.practice 19
+M25 | A team asked 2,000 people from ten areas about health. In each area, interviewers had to find set numbers of men, women, older and younger people. ~ the use of quota sampling to study age and health inequalities. | Quick, cheap, no sampling frame needed; includes key groups; Weaknesses: not random, interviewer choice, those at home or willing; Can't calculate error; Alternatives: stratified random; Fit with older and housebound people; Judgement
+## practice
+@sociology-aqa-alevel/3.1.3A.practice 6,7,9,20
+@sociology-aqa-alevel/3.1.3A.w-amber 1,2
+O4 | differences between positivism and interpretivism. | Positivists prefer numbers (1), while interpretivists prefer detailed words (1); Positivists look for laws and causes (1), while interpretivists look for meanings (1)
+O4 | features of a good hypothesis. | It can be tested (1), so data could show that it is wrong (1); It is clear (1), as its concepts can be measured (1)
+O4 | ways of gaining access to a group. | Through a gatekeeper (1), such as a head teacher (1); Through a contact in the group (1), who can introduce others (1)
+O6 | stages in the research process. | Choosing a topic and reading earlier work (1), to find a gap (1); Choosing a method and sample (1), then testing them in a pilot (1); Analysing data (1) and reporting the findings (1)
+S4 | Share of adults who agreed to take part in a health survey: aged 18 to 34, 31%; 35 to 54, 44%; 55 to 74, 63%; 75 and over, 40%. ~ age and taking part in research. | People aged 55 to 74 were the most likely to take part (1), at 63% (1); The youngest group were the least likely (1), at 31%, about half the rate of those aged 55 to 74 (1)
+S4 | Average weekly hours of housework in a survey: women working full time, 14; men working full time, 8; women working part time, 21; men working part time, 11. ~ gender and housework. | Women do more housework than men whatever their hours (1), such as 14 against 8 in full-time work (1); Those who work part time do more than those who work full time (1), such as 21 against 14 for women (1)
+S6 | Before a study on debt, a researcher tried out her questions with six people. Two of them did not understand the word "arrears". ~ reasons for carrying out a pilot study. | Test wording, such as "arrears", so data is valid; Check time, length and sensitivity before spending money on the full study
+S6 | A researcher at a homeless shelter told each person what the study was about, let them leave at any time and changed their names. ~ ethical guidelines that were followed. | Informed consent and right to withdraw; Anonymity protects people who may be at risk
+S10 | A sociologist wanted to interview company directors. He met one at a dinner, who then gave him the names of four others. By the end, he had spoken to 30. ~ strengths of snowball sampling in this study. | Reaches a closed, powerful group with no public list of willing people; Trust is passed on, so answers may be more open; Limits may be noted but strengths carry the marks
+S10 | Forty pupils were followed from the age of 11 to 25. By the end, 22 were still in the study. ~ weaknesses of the longitudinal design in this study. | Attrition: 18 lost, and they may differ, so less representative; Taking part may change behaviour, or cost and time; Change in the team; Linked to the source
+M25 | the view that sociological research should be value free. | Positivists: Durkheim, objectivity; Weber: values in choice, not in collection; Against: Becker, Gouldner, feminists; funding; reflexivity; Judgement
+M25 | the use of mixed methods to study social inequality. | Triangulation and complementarity; validity with reliability; realist; Against: time, cost, clash of theory, results that conflict; Example: survey of income with interviews; Judgement
+S10 | A questionnaire on family income was given to every fifth parent who came to a school's open evening. ~ weaknesses of the sampling used in this study. | Open evening: only parents who came could be chosen, so those who work late or feel unwelcome are missed; Every fifth person looks systematic, but there is no full list, so the sample is not random; Effect on data about income: poorer families may be under-counted
+M25 | the use of longitudinal studies to study social inequality. | Follow the same people, show cause and change, such as class and later health; Birth cohort studies; Problems: attrition, cost, taking part changes people; Interpretivist and positivist views; Judgement

@@ -86,6 +86,16 @@ Many subcultures express **masculinity**: toughness, bikes and football. Girls m
 - **Nayak** (2003): in north-east England some white young people took on Black style ("white wannabes"), while others stressed a white, local identity.
 - **Back** (1996): Black and white young people in south London shared music and language.
 
+## The main debates
+
+| Question | One side | Other side |
+| **Resistance or integration?** | CCCS: style challenges the ruling class | Functionalists: youth culture helps young people to fit in |
+| **Class or taste?** | CCCS, Hollands: class shapes groups | Bennett, Maffesoli: people group around taste |
+| **Real or invented?** | Members create their own style | Thornton: the media and business name and sell it |
+| **Fixed or fluid?** | Hodkinson: goths stay committed | Polhemus: people pick and mix |
+
+The best answers join these up. A style may begin as resistance, be picked up by the media, be sold in shops, and end as one of many looks to choose from.
+
 ! Use the names of real groups. "Some young people dress differently" gains little. "Skinheads wore boots and braces, which Clarke saw as an exaggerated form of working-class dress" shows knowledge and application.
 
 **Worked example.** *One paragraph for "Explain and briefly evaluate the view that youth subcultures are a form of resistance." (16 marks)*

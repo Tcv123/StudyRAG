@@ -1,0 +1,57 @@
+# Explanations of Social Inequality
+## green
+@sociology-aqa-alevel/3.2.8.green 1,10,11,15-18
+@sociology-aqa-alevel/3.1.3B.green 7-10
+What is "meritocracy"? | A system in which rewards depend on ability and effort | A system in which rewards depend on the family one is born into | A system in which everybody is given the same rewards | A system in which rewards depend on age and experience
+Which theory says that inequality is needed so that top jobs are filled? | Functionalism | Marxism | Radical feminism | Interactionism
+What is the "means of production"? | Land, factories and capital used to make goods | Ways of selling goods in different countries | Methods of teaching skills to young workers | Machines that are used only in the home
+What is "exploitation" in Marxist theory? | Paying workers less than the value they produce | Paying workers more than the value they produce | Using new ideas so that goods are made faster | Using natural resources so that goods are made
+What is a "reserve army of labour"? | People who can be hired in a boom and dropped in a slump | Soldiers who are sent to work in factories during a war | People who have saved enough money to stop working | Workers who belong to a trade union in a heavy industry
+What is "party" in Weber's theory of stratification? | Power gained through organised groups | Prestige gained through the way you live | Income gained through skills in the market | Respect gained through your age or family
+What is "social closure"? | Groups keep others out so as to protect advantages | Groups break up when their members move away | Groups open their doors to anyone who will join | Groups lose their status when wages start to fall
+What does "discrimination" mean? | Treating people unfairly because of their group | Holding a private opinion about another person | Being able to tell one kind of thing from another | Giving extra help to people who are in need
+What is "human capital"? | Skills, education and experience that a worker has | Money that a worker has saved in the bank | The number of people that a company employs | The largest city in which people come to work
+## amber
+@sociology-aqa-alevel/3.2.8.amber 1-3,8,11,14-17,20
+@sociology-aqa-alevel/3.2.4.amber 5-7
+@sociology-aqa-alevel/3.1.3B.amber 6
+How do functionalists such as Parsons explain ethnic inequality? | Newcomers have yet to adopt the shared values of the host society | Newcomers are exploited so that employers can increase their profits | Newcomers are shut out by groups who wish to protect their status | Newcomers have chosen to live apart and do not wish to find work
+What did Cumming and Henry mean by "disengagement"? | Older people withdraw from roles, which helps society | Older people take on more roles, which helps society | Young people refuse roles, which harms the economy | Young people give up school, which harms their chances
+How did Phillipson explain the position of older people? | They are no longer useful to capitalism as workers | They have more power than workers of middle age | They are respected because of their long experience | They choose to have a lower income after the age of 65
+What did Rex and Tomlinson say about ethnic minority groups in Birmingham? | They formed an underclass, with poorer jobs, homes and schools | They formed a ruling class, with better jobs, homes and schools | They had the same chances as white workers in all areas of life | They were too few in number to be studied in a reliable way
+How do New Right thinkers such as Saunders view inequality? | It is fair, as it rewards effort and talent | It is unfair, as it rewards only the rich | It is an illusion, as all have equal incomes | It is dangerous, as it leads to revolution
+What does Bourdieu add to the Marxist view of class? | Culture and social contacts are also forms of capital | Class depends only on how much a person earns | Capital no longer has any influence on schooling | Workers have more cultural capital than the rich
+## red
+@sociology-aqa-alevel/3.2.8.red 4,6-9
+@sociology-aqa-alevel/3.2.4.red 5,6
+A Weberian and a Marxist look at two workers on the same pay, one a clerk and one a miner. What might the Weberian add? | The clerk may have higher status, so they are not in the same position | The miner owns the means of production, so they are not in the same class | The two are equal in every way, as they both work for the same wages | The two will soon unite, as they share the same interests in the end
+Why can functionalist accounts of inequality be called ideological? | They make unequal rewards seem natural and fair | They make unequal rewards seem cruel and unfair | They say that values differ between social classes | They say that conflict is found in every society
+Which criticism might Black feminists make of earlier feminism? | It took white, middle-class women's experience as that of all women | It took Black, working-class women's experience as that of all women | It paid too much attention to racism and not enough to patriarchy | It paid too much attention to slavery and not enough to housework
+## w-green
+@sociology-aqa-alevel/3.2.8.practice 1-3
+@sociology-aqa-alevel/3.2.8.w-green 1
+## w-amber
+L20 | functionalists have explained social inequality. | Durkheim: division of labour and different talents; Parsons: value consensus decides status; Davis and Moore: functional importance, scarce talent, sacrifice; Gender: instrumental and expressive roles; Ethnicity: host-immigrant model, Patterson; Age: disengagement, Cumming and Henry
+L20 | Marxists have explained social inequality. | Class: ownership, exploitation, ideology; Braverman, Westergaard; Gender: Benston, reserve army, unpaid labour; Ethnicity: Castles and Kosack, divided workforce, Miles; Age: Phillipson, older people as surplus; Neo-Marxists: Bourdieu, Gramsci
+L20 | Weberians have explained social inequality. | Class, status and party; Market situation; Social closure, Parkin; Gender: status and dual labour market, Barron and Norris; Ethnicity: Rex and Tomlinson, status inequality; Age: Parkin, negatively privileged status group, Turner
+L20 | feminists have explained gender inequality. | Liberal: socialisation and discrimination, Oakley; Marxist: reserve army, domestic labour, Benston; Radical: patriarchy, Millett, Firestone; Dual systems: Walby's six structures, Hartmann; Black feminism: Crenshaw, Bryan; Postmodern: Butler
+## w-red
+F40 | functionalist explanations of social inequality. | Parsons, Davis and Moore, Durkheim; Gender, ethnicity, age; Strengths: explains why inequality is found everywhere, motivation; Criticism: Tumin; Marx: ideology; feminist; Weber: conflict over status; Evidence: inheritance, private schools; New Right support; Conclusion
+F40 | New Right explanations of different types of social inequality. | Saunders: meritocracy, freedom; Murray: underclass, dependency; Hayek; Gender: Hakim, natural differences; Ethnicity: culture, Murray, Sewell on family; Criticism: evidence of mobility, structural causes, blames victims; Marxist, feminist, Weberian; Conclusion
+## practice
+@sociology-aqa-alevel/3.2.8.practice 11,16,17,19
+@sociology-aqa-alevel/3.2.8.w-amber 4
+@sociology-aqa-alevel/3.2.8.w-red 1,2
+O4 | criticisms of Davis and Moore. | Not everyone has the same chance to show talent (1), as wealth buys education (1); High pay does not always match importance (1), as nurses earn less than footballers (1)
+O4 | features of Weber's view of stratification. | Class depends on market position (1), such as skills that employers want (1); Status is separate from class (1), as respect may not depend on money (1)
+O4 | criticisms of New Right views of inequality. | They blame the poor (1) and ignore low pay and lack of jobs (1); They assume a fair race (1), though children start from unequal positions (1)
+O4 | ways in which patriarchy operates, according to Walby. | Paid work (1): women are kept in lower-paid jobs (1); The household (1): women do unpaid work that benefits men (1)
+O6 | types of capital, according to Bourdieu. | Economic (1): money and property (1); Cultural (1): knowledge and taste that schools value (1); Social (1): contacts who can help (1)
+L20 | the New Right have explained social inequality. | Saunders: unequal rewards are fair and create growth; Murray: underclass by choice and culture; Welfare dependency, Marsland; Gender: natural roles, Hakim's preferences; Ethnicity: cultural differences; Individual effort and freedom
+L20 | sociologists have explained ethnic inequality. | Functionalist: host-immigrant; Marxist: Castles and Kosack, Hall; Weberian: Rex and Tomlinson, Parkin; New Right: culture; Racism: institutional, Macpherson; Critical race theory
+L20 | sociologists have explained inequalities of age. | Functionalist: Parsons on youth, disengagement; Marxist: Phillipson, reserve army; Weberian: Parkin; Interactionist: labels and stereotypes; Feminist: double standard of ageing (Sontag)
+F40 | Marxist explanations of social inequality. | Marx: two classes; Neo-Marxist; Gender, ethnicity, age; Strengths: links economy with power, evidence on wealth; Criticism: economic determinism; Weber; functionalist; feminist; postmodern; no revolution; Conclusion
+F40 | Weberian explanations of social inequality. | Class, status, party; closure; dual labour market; Rex; Strengths: many dimensions; Criticism: Marxist, plays down ownership; feminist; describes and does not explain; postmodern; Conclusion
+F40 | the view that no single theory can explain all social inequalities. | Each theory's strength: class, gender, status, motivation; Intersectionality; Bradley: fluid but structured; Postmodern: Pakulski and Waters; Marxist claim that class is basic; Walby; Evidence; Conclusion
+F40 | the view that inequality is the result of individual choice and effort. | New Right: Saunders, Murray, Hakim; functionalist: Davis and Moore; Against: inheritance, discrimination, evidence on mobility; Marxist, Weberian, feminist; Bourdieu: advantage seems like merit; Conclusion
+F40 | postmodern views of social inequality. | Pakulski and Waters: death of class; consumption and lifestyle; Beck: individualisation; Many identities; Against: evidence on health, income and education; Marxist, feminist; Bradley: fragmented but still structured; Savage; Conclusion

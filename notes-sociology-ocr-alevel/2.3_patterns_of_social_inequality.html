@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.3 — Patterns of Social Inequality</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Patterns of Social Inequality</h1>
+<p class="spec-ref">OCR A-level Sociology (H580) &mdash; Component 2, Section B (compulsory)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Section B of Component 2 is worth <strong>60 marks</strong>: a <strong>20-mark</strong> "outline" question and a <strong>40-mark</strong> "evaluate" question. This page covers the first key question: <strong>what are the main patterns and trends in social inequality and difference?</strong> You need evidence on <strong>class, gender, ethnicity</strong> and <strong>age</strong>, in work and in life chances more widely.</p>
+
+<h2>1. Key terms</h2>
+
+<div class="definition">
+    <strong>Life chances</strong> are a person's chances of getting the good things in life, such as health, education, housing and a good job.
+</div>
+
+<ul>
+    <li><strong>Income</strong> is a flow of money. <strong>Wealth</strong> is the value of what you own.</li>
+    <li><strong>Horizontal segregation:</strong> groups do different <strong>types</strong> of job. <strong>Vertical segregation:</strong> one group holds the <strong>senior</strong> jobs.</li>
+    <li><strong>Intersectionality:</strong> forms of inequality overlap.</li>
+</ul>
+
+<h2>2. Defining and measuring class</h2>
+
+<table>
+    <tr><th>Scale</th><th>Based on</th><th>Strengths and problems</th></tr>
+    <tr><td><strong>Registrar General</strong> (to 2000)</td><td>Skill level of jobs</td><td>Simple. Left out people without jobs. Took a family's class from the husband</td></tr>
+    <tr><td><strong>NS-SEC</strong> (from 2001)</td><td>Employment relations and market position</td><td>Covers the unemployed and women's own jobs. Can't show the very rich</td></tr>
+    <tr><td><strong>Great British Class Survey</strong> (<strong>Savage</strong>, 2013)</td><td>Economic, social and cultural capital</td><td>Seven classes, from an elite to a <strong>precariat</strong>. First sample was self-selected and too middle class</td></tr>
+</table>
+
+<ul>
+    <li><strong>Objective</strong> class is measured by a researcher. <strong>Subjective</strong> class is what people think they are.</li>
+    <li><strong>Gender and class.</strong> <strong>Goldthorpe</strong> used the man's job. <strong>Heath and Britten</strong> pointed to <strong>cross-class families</strong>. <strong>Stanworth</strong> said that women should be classified in their own right.</li>
+</ul>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Four areas of inequality" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_ineq" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Class</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Wealth, health,</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">mobility</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Gender</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Pay gap,</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">glass ceiling</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Ethnicity</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Ethnic penalty,</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">stop and search</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Age</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Youth jobs,</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">pensions</text>
+</svg></div>
+
+<h2>3. Class</h2>
+
+<table>
+    <tr><th>Area</th><th>Pattern</th></tr>
+    <tr><td><strong>Income</strong></td><td>Inequality rose sharply in the 1980s and has stayed high</td></tr>
+    <tr><td><strong>Wealth</strong></td><td>The richest tenth of households hold around half of it</td></tr>
+    <tr><td><strong>Education</strong></td><td>Pupils on free school meals do worse on average at every stage</td></tr>
+    <tr><td><strong>Health</strong></td><td>People in the richest areas live years longer than those in the poorest</td></tr>
+    <tr><td><strong>Work</strong></td><td><strong>Friedman and Laurison</strong> (2019) found a <strong>class pay gap</strong>: people from working-class homes earn less even in the same top jobs</td></tr>
+    <tr><td><strong>Mobility</strong></td><td>Former private school pupils are over-represented among judges, ministers and senior journalists</td></tr>
+</table>
+
+<h2>4. Gender</h2>
+
+<ul>
+    <li><strong>Pay:</strong> women earn less per hour on average than men. The gap is small for younger full-time workers and grows after 40.</li>
+    <li><strong>Horizontal segregation:</strong> women are most of the staff in nursing, primary teaching and care.</li>
+    <li><strong>Vertical segregation:</strong> few chief executives are women. This is the <strong>glass ceiling</strong>. Men in "women's jobs" may ride a <strong>glass escalator</strong> to the top.</li>
+    <li><strong>Motherhood penalty:</strong> pay and promotion fall behind after having children.</li>
+    <li><strong>Poverty:</strong> women are more likely to be lone parents and have smaller pensions.</li>
+    <li><strong>Men</strong> face more dangerous work, shorter lives and higher rates of suicide.</li>
+</ul>
+
+<h2>5. Ethnicity</h2>
+
+<ul>
+    <li><strong>Pay and work:</strong> Chinese and Indian workers are among the higher earners on average. Bangladeshi and Pakistani workers are among the lowest.</li>
+    <li><strong>Ethnic penalty (Heath and Cheung):</strong> many groups do worse at work than white people with the <strong>same qualifications</strong>.</li>
+    <li><strong>Test applications:</strong> people with minority ethnic names get <strong>fewer replies</strong> for the same CV.</li>
+    <li><strong>Justice:</strong> Black people are more likely to be stopped and searched.</li>
+    <li><strong>Health and housing:</strong> some groups live in more crowded homes, and had higher death rates in the Covid-19 pandemic.</li>
+</ul>
+
+<p><em>Be careful:</em> "Asian" or "Black" are <strong>broad</strong> labels. Patterns differ between groups, and by class and gender inside each group.</p>
+
+<h2>6. Age</h2>
+
+<table>
+    <tr><th>Group</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Young people</strong></td><td>Highest unemployment, a lower minimum wage, insecure contracts, high housing costs</td></tr>
+    <tr><td><strong>Middle age</strong></td><td>The highest pay and most power, but often care for children and parents</td></tr>
+    <tr><td><strong>Older people</strong></td><td>Ageism at work, reliance on the state pension, loneliness, poorer health</td></tr>
+</table>
+
+<p>But there is great inequality <strong>within</strong> old age. Some own a home and have a good pension. Others, often women who lived alone or worked part time, have very little. <strong>Bradley</strong> calls age a <strong>neglected</strong> dimension of inequality.</p>
+
+<h2>7. How inequalities intersect</h2>
+
+<ul>
+    <li><strong>White working-class boys</strong> are one of the lowest-achieving groups at school.</li>
+    <li><strong>Black women</strong> may face both racism and sexism at work (<strong>Crenshaw</strong>).</li>
+    <li><strong>Older working-class women</strong> are at high risk of poverty.</li>
+</ul>
+
+<h2>8. Changes in the class structure</h2>
+
+<ul>
+    <li><strong>Upper class.</strong> <strong>Scott</strong> says that a small capitalist class still exists, linked by wealth, schools and business.</li>
+    <li><strong>Middle class.</strong> It has grown and split into professionals, managers and routine office workers.</li>
+    <li><strong>Working class.</strong> Manual jobs have declined. In the 1960s, <strong>Goldthorpe and Lockwood</strong> tested <strong>embourgeoisement</strong> among well-paid car workers in Luton. They found a <strong>privatised instrumentalism</strong>, not middle-class values.</li>
+    <li><strong>Underclass.</strong> <strong>Murray</strong> blames culture and benefits. Others blame a lack of jobs.</li>
+    <li><strong>Precariat.</strong> <strong>Standing</strong> (2011) uses this for people with insecure work.</li>
+</ul>
+
+<h3>Globalisation</h3>
+
+<ul>
+    <li><strong>Sklair</strong> (2000) says that a <strong>transnational capitalist class</strong> runs global firms and shares interests across borders.</li>
+    <li>Factories have moved to low-wage countries, so some workers in rich ones have lost secure jobs.</li>
+    <li>Governments find it harder to tax wealth that can move.</li>
+</ul>
+
+<h2>9. Social mobility</h2>
+
+<div class="definition">
+    <strong>Intergenerational</strong> mobility compares a person with their parents. <strong>Intragenerational</strong> mobility is within one person's life. <strong>Absolute</strong> mobility is the total amount. <strong>Relative</strong> mobility compares the chances of different classes.
+</div>
+
+<table>
+    <tr><th>Study</th><th>Finding</th></tr>
+    <tr><td><strong>Glass</strong> (1954)</td><td>Mostly short-range. The elite recruited from itself</td></tr>
+    <tr><td><strong>Goldthorpe</strong>, Oxford study (1980)</td><td>Much more upward mobility, because professional jobs grew. Relative chances stayed at about <strong>1:2:4</strong></td></tr>
+    <tr><td><strong>Saunders</strong> (1996)</td><td>Ability and effort explain most of the pattern</td></tr>
+    <tr><td><strong>Savage and Egerton</strong> (1997)</td><td>Of equally able men, those from higher classes still did better</td></tr>
+    <tr><td><strong>Blanden</strong> and others (2004)</td><td>Income mobility was lower for those born in 1970 than in 1958</td></tr>
+</table>
+
+<p><strong>Problems of measurement:</strong> women were left out; jobs change in status; the very rich and the unemployed are missed; results depend on the ages compared.</p>
+
+<div class="exam-tip">Always say which kind of mobility you mean. "Mobility has risen" is true of absolute mobility in the 20th century, but not clearly of relative mobility.</div>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Outline and explain two problems of measuring social class" (10 marks).</em></p>
+
+<div class="answer">
+    <p>One problem is that most scales use occupation. This leaves out people who have no paid work, such as full-time carers, students or the retired. It also hides the very rich, whose position comes from property and not from a job. A company owner living on dividends and a manager on a salary could be placed in the same group, although their wealth and power are quite different. Marxists say that such scales therefore hide the most important division in society, between owners and workers.</p>
+</div>
+
+<div class="exam-tip">In the 20-mark question, organise by <strong>area of life</strong>: work, education, health, housing, justice. Give a study or figure for each. Do not evaluate, as there are no marks for it.</div>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Outline ways in which gender may create inequality in the workplace." (20 marks)</em></p>
+
+<div class="answer">
+    <p>One way is through vertical segregation. Women are now a large part of the workforce, but they hold far fewer of the top posts. Many meet a glass ceiling: they can see senior jobs but are held back by unspoken barriers, such as informal networks among male managers. Having children makes this worse. Women who take time out or work part time often fall behind men with the same qualifications. This motherhood penalty helps to explain why the pay gap is much wider among workers over 40.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two pieces of evidence for class, gender, ethnicity and age?</li>
+    <li>Can you explain horizontal and vertical segregation?</li>
+    <li>Can you explain an ethnic penalty?</li>
+    <li>Can you give three examples of intersecting inequalities?</li>
+</ul>
+
+</div>
+</body>
+</html>

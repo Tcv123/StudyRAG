@@ -1,0 +1,48 @@
+# Research Methods
+## green
+@sociology-aqa-alevel/3.1.3A.green 12-20
+What is a "social survey"? | Asking a large group the same set of questions | Watching a small group over a long period of time | Reading diaries that were written in the past | Testing people in a specially designed room
+What is a "semi-structured interview"? | One with set topics but room to explore answers | One with fixed questions in a strict order | One with no plan or topics chosen before it starts | One that is held with half of the group at a time
+What is "ethnography"? | A study of a group's way of life from the inside | A study of old maps to trace how people moved | A study that compares countries using statistics | A study that is carried out only by post
+What are "non-official statistics"? | Figures collected by groups other than the government | Figures collected by the government but not published | Figures that have been proved to be completely false | Figures that are used only in school mathematics
+What is a "questionnaire"? | A list of written questions for people to answer | A group of people who meet to discuss a topic | A person who asks questions in the street | A record of what was seen in a classroom
+What is a "group interview" or "focus group"? | Several people discuss a topic together | Several researchers question one person | One person is interviewed several times | One person answers for a whole family
+What is an "observation schedule"? | A form for recording how often things happen | A timetable that shows when a researcher sleeps | A letter that asks for permission to observe | A list of people who do not wish to be observed
+What are "mixed methods"? | Using quantitative and qualitative methods together | Using two samples that were chosen in the same way | Using questions that have been put in random order | Using methods taken from physics and chemistry
+What does "Likert scale" describe? | Answers that run from "strongly agree" to "strongly disagree" | Answers that give the respondent's age in years and months | Answers that are written freely in the respondent's words | Answers that are weighed to show which is most important
+What is "non-participant" observation? | Watching without joining in | Joining in without watching | Asking without taking notes | Watching a recording of oneself
+What is a "documentary source"? | Written, visual or recorded material used as evidence | A television film that was made by a sociologist | A legal paper that allows research to take place | A person who tells a researcher where to look
+## amber
+@sociology-aqa-alevel/3.1.3A.amber 3-8,11-20
+Which method would best show how often women speak in news programmes? | Content analysis | A focus group | An unstructured interview | Covert participation
+What is a main advantage of online questionnaires? | They reach many people quickly at low cost | They are certain to reach people of every age | They let the researcher see people's reactions | They always produce long and detailed answers
+What is a key strength of semi-structured interviews? | Topics can be compared, and new points followed up | Questions never vary, so results are fully reliable | No training is needed, so anyone can carry them out | No time is needed, as answers can be ticked in a list
+What may happen in a focus group? | One person may dominate and others may stay silent | Everyone is certain to give an honest private answer | The researcher has no chance to hear people interact | Every member has to agree before the group can end
+## red
+@sociology-aqa-alevel/3.1.3A.red 2,4,7,8,10
+A government changes how it counts the unemployed, and the figure falls. What does this show? | Official statistics depend on how things are defined | Official statistics give a true picture of all social facts | Fewer people have been out of work since the change | More people have found work because of the change
+Which pair of methods would best study both how many pensioners are lonely and how it feels? | A survey and unstructured interviews | A survey and a second survey by post | Official statistics and an experiment | Content analysis and official statistics
+Interviewers of the same ethnic group as those interviewed may get fuller answers. Which idea does this support? | The interviewer's identity can affect the data collected | The interviewer's identity has no effect on any data | Interviews are always less valid than questionnaires | Interviews are always more reliable than questionnaires
+Content analysis counts 40 images of older people in adverts. What can it not tell us? | How viewers understood the images | How many images there were in all | Which products were being advertised | How often older women were shown
+Why might ethnography be hard to replicate? | It depends on one researcher's relationships at one time | It depends on fixed questions that are the same for everyone | It depends on large samples that are chosen by a computer | It depends on official records that are open to the public
+## w-green
+@sociology-aqa-alevel/3.1.3A.w-green 1,3
+@sociology-aqa-alevel/3.1.3A.practice 2,4
+## w-amber
+S6 | A sociologist read 200 news stories about people on benefits. He counted words such as "scrounger" and "fraud". ~ reasons for using content analysis in this study. | Produces quantitative data on patterns, such as how often "scrounger" is used; Cheap, no contact, can be repeated by others, so reliable
+S10 | Workers at a call centre were interviewed for about an hour each. The researcher had a list of topics but let workers talk about what mattered to them. ~ strengths of semi-structured interviews in this study. | Depth and validity: workers raise issues such as stress that the researcher had not thought of; Comparison: same topics for all, so patterns can be found; Rapport; Applied to work
+M25 | A researcher took a job as a cleaner for six months. Her manager knew about the study, but her workmates did not. ~ the use of covert participant observation to study low-paid work. | Validity, natural behaviour, insight into meanings; Practical: access, exhaustion, recording; Ethics: deception of workmates, no consent; Representativeness and reliability low; Examples: Ehrenreich, Toynbee; Alternatives: interviews, overt; Judgement
+M25 | Every ten years the census asks each household about age, ethnicity, housing and work. ~ the use of official statistics to study ethnic inequalities. | Large scale, representative, reliable, trends, cheap; Weaknesses: categories chosen by the state, some groups missed, no meanings; Social construction, Marxist and interpretivist critique; Add interviews; Judgement
+## w-red
+@sociology-aqa-alevel/3.1.3A.w-red 1,2
+## practice
+@sociology-aqa-alevel/3.1.3A.practice 3,8,10-12,14-18
+@sociology-aqa-alevel/3.1.3A.w-amber 3,4
+O4 | strengths of questionnaires. | Large samples (1), so results can be generalised (1); Same questions for all (1), so they are reliable (1)
+O4 | features of ethnography. | The researcher spends a long time with a group (1), to see daily life (1); Several methods are used (1), such as observation and interviews (1)
+S6 | In group discussions, teenage girls talked freely about magazines, laughing and finishing each other's sentences. ~ reasons for using group interviews in this study. | Interaction: members spark ideas, as in finishing sentences; Comfort: girls feel safe among friends, so data is more valid
+S6 | A sociologist compared the diaries of three women who worked as servants in the 1890s. ~ problems with using personal documents in this study. | Representativeness: only three, and most servants may not have kept diaries; Credibility: written for a purpose, may leave out or exaggerate
+S10 | Observers sat at the back of 50 lessons and used a form to tick how often boys and girls were praised. ~ strengths of structured observation in this study. | Quantitative and reliable: same form, so results can be checked and compared; Direct: records what teachers do and not what they say they do; Applied to gender and praise
+S10 | A questionnaire about racism at work was sent by email to 3,000 staff. It had 20 closed questions. ~ weaknesses of this method. | Closed questions: can't explain experiences, researcher imposition; Low response and fear of being identified by the employer, so less valid and representative; Linked to racism
+M25 | A sociologist asked 60 people over 80 about their lives in long, open conversations in their homes. ~ the use of unstructured interviews to study older people. | Rapport, validity, flexibility, sensitive topics; Tiring, memory, small sample; interviewer effect; Ethics; Positivist critique; Judgement
+M25 | the use of social surveys to study social class. | Large scale, reliable, trends, Great British Class Survey; Problems: operationalising class, response, imposition; Interpretivist critique; Mix; Judgement

@@ -1,0 +1,76 @@
+# Media Effects
+## green
+@sociology-aqa-alevel/3.2.7.green 10,14-16
+@sociology-aqa-alevel/3.3.1C.green 7-9
+What is a "media effect"? | An influence of the media on what people think or do | A special sound or image that is added to a film | A rule that media companies are required to follow | A type of advert that is shown before a programme
+What does the "active audience" approach say? | People choose and interpret what they see | People do exercise while they watch | People believe all that they are told | People play no part in making meaning
+What is an "opinion leader"? | A respected person who passes on media messages | A politician who writes laws about the media | A journalist who reads the news on television | A company that owns several newspapers
+What is "desensitisation"? | Becoming less shocked after seeing a lot of violence | Becoming more shocked after seeing a lot of violence | Becoming unable to see clearly after watching screens | Becoming less able to hear because of loud music
+What is "copycat" behaviour? | Imitating something seen in the media | Refusing to watch what others enjoy | Making illegal copies of films and music | Writing a review of a new programme
+What is "catharsis" in debates on media violence? | Releasing aggression safely by watching violence | Learning new ways to hurt people from violence | Feeling afraid to go out after watching violence | Cutting violent scenes from films for children
+What is the "preferred reading" of a media text? | The meaning that its makers want us to accept | The meaning that critics give after many years | The page that most readers turn to first | The version that costs the least to produce
+What is a "negotiated reading"? | Accepting the main message but changing parts of it | Accepting the whole message without any question | Rejecting the whole message as false or unfair | Paying to read a message on a news website
+Which psychologist used a Bobo doll to study imitation? | Albert Bandura | Stanley Milgram | Philip Zimbardo | Jean Piaget
+What is "diversion" in the uses and gratifications model? | Using the media to escape from everyday problems | Using the media to learn about local traffic | Using the media to build a sense of identity | Using the media to compare one's life with others
+What are the "uses" of the media in this model? | The needs that people meet through the media | The profits that owners make from the media | The harm that the media do to young children | The laws that limit what the media can show
+What is "drip, drip" a description of in media theory? | Slow, long-term influence of repeated messages | Sudden, strong influence of one single message | The leaking of secret stories to the newspapers | The loss of viewers to online services over time
+What does "deviancy amplification" mean? | Media reaction leads to more deviance | Media reaction leads to less deviance | Media reports are printed in louder colours | Media reports leave out deviant behaviour
+## amber
+@sociology-aqa-alevel/3.2.7.amber 17-19
+@sociology-aqa-alevel/3.3.1A.amber 9,10
+@sociology-aqa-alevel/3.3.1C.amber 19
+@YS.2.amber 18,20
+What does the hypodermic syringe model assume about audiences? | They are passive and all react in the same way | They are active and each react in their own way | They are critical and reject most of the messages | They are loyal and watch only a single channel
+Which event is often used to support the hypodermic model? | Panic after the 1938 War of the Worlds radio play | Joy after the 1966 World Cup final in England | Protest after the 1984 miners' strike in Britain | Silence after the 1969 landing on the Moon
+Who developed the two-step flow model? | Katz and Lazarsfeld | Marcuse and Adorno | Cohen and Young | Galtung and Ruge
+What are the four needs listed by McQuail and Blumler? | Diversion, relationships, identity and surveillance | Money, status, power and education | Food, shelter, safety and companionship | Violence, romance, comedy and news
+How does the cultural effects model see media influence? | Gradual, as repeated ideas come to seem like common sense | Instant, as one programme can change a person's behaviour | Absent, as people ignore everything that they see and read | Random, as no pattern in its influence can ever be found
+Which writers are linked with the cultural effects model? | Neo-Marxists such as the Glasgow Media Group | Functionalists such as Parsons and Durkheim | Pluralists such as Katz and McQuail | Psychologists such as Bandura and Milgram
+What did Philo's study of the miners' strike show? | People remembered images of violence but some doubted them | People remembered nothing and had no views on the strike | People believed the pickets because the news supported them | People stopped watching the news once the strike had begun
+What did Anderson find about video games and aggression? | A link between playing violent games and aggressive thoughts | A link between playing violent games and doing well at school | No player had ever had an aggressive thought after a game | Players had become calmer the longer they had played for
+Which stage of a moral panic comes first, in Cohen's account? | The media exaggerate an event or behaviour | The courts give out harsher sentences | The police set up a special unit | The public forget about the problem
+What does Klapper's idea of "selective filters" include? | Selective exposure, perception and retention | Selective schools, exams and universities | Selective breeding, feeding and growth | Selective entry, streaming and setting
+What did Goode and Ben-Yehuda list as features of a moral panic? | Concern, hostility, consensus, disproportion and volatility | Trouble, toughness, smartness, excitement and autonomy | Speed, accuracy, balance, fairness and independence | Conformity, innovation, ritualism, retreatism and rebellion
+How do postmodernists see media audiences? | They play with images and create their own meanings | They accept the views of the ruling class as facts | They are easily led by adverts and political leaders | They rely on opinion leaders to explain what they see
+## red
+@sociology-aqa-alevel/3.2.7.red 4,5
+@sociology-aqa-alevel/3.3.1C.red 1,2,10
+Children who watch more violent television are more aggressive. Why does this not prove an effect? | Aggressive children may choose violent programmes | Violent programmes are never watched by children | Television violence has been banned for many years | Aggression can't be found in children at any age
+Which model fits best if a friend persuades you that a news story is false? | Two-step flow | Hypodermic syringe | Desensitisation | Catharsis
+Why might the uses and gratifications model be criticised by Marxists? | It ignores how the media help to create the needs that they meet | It ignores how people choose between programmes and websites | It gives too much attention to ownership and to ruling-class ideas | It gives too much attention to the harm done by violent films
+A campaign with a pop star makes some teenagers eat less, but others laugh at it. What does this suggest? | Effects vary with the audience and its situation | Effects are the same for every person who watches | The media have no effect on any part of behaviour | The media affect only those who are over the age of 20
+What is the best overall conclusion on media effects? | The media influence people, but how far depends on message and audience | The media control people, and audiences can do nothing to resist them | The media have no influence, as audiences always make their own meaning | The media had influence in the past, but the internet has now ended this
+## w-green
+@sociology-aqa-alevel/3.2.7.w-green 4
+@sociology-aqa-alevel/3.2.7.practice 4
+O4 | features of the hypodermic syringe model. | The audience is passive and accepts messages; Effects are direct and immediate, like an injection
+O4 | criticisms of laboratory experiments on media violence. | The setting is artificial, so behaviour may not be natural; They measure only short-term effects
+## w-amber
+D12 | examples of the direct effect theories of the media. | Hypodermic syringe model: passive audience, War of the Worlds, Frankfurt School on mass culture; Imitation and desensitisation: Bandura's Bobo doll, Newson on violent videos; Each with concepts
+D12 | ways in which audiences may be active. | Uses and gratifications: McQuail and Blumler, four needs, people choose; Reception analysis: Hall and Morley, preferred, negotiated and oppositional readings depend on background
+E16 | the view that the media cause violence. | For: Bandura, Anderson, Newson; desensitisation; Against: Gauntlett on method; catharsis (Fesbach and Singer); context, family and poverty; Evaluation: correlation is not cause
+E16 | the view that the media create moral panics. | Stan Cohen; Hall; Fawbert; Goode and Ben-Yehuda; Against: McRobbie and Thornton; audiences doubt; some concern is reasonable (left realists); Evaluation
+## w-red
+@sociology-aqa-alevel/3.2.7.w-red 2
+F24 | the view that audiences are in control of the meaning of media messages. | Active audience: uses and gratifications, Hall, Morley, postmodernists; Klapper's filters; Against: hypodermic; cultural effects; Marxists on needs; agenda setting limits choice; Judgement
+## practice
+O4 | stages in the amplification of deviance. | The media exaggerate an event (1), which labels a group (1); Police act more strongly (1), so more arrests are made and deviance grows (1)
+O4 | criticisms of the uses and gratifications model. | It exaggerates choice (1), as owners decide what is on offer (1); It focuses on individuals (1) and ignores class and culture (1)
+O4 | reasons why opinion leaders may have influence. | They are trusted (1), as they are known to the group (1); They follow the media closely (1), so others ask for their views (1)
+O4 | ways in which the media may affect body image. | Edited images set an ideal (1), so people feel that they fall short (1); Adverts link looks with success (1), which may lead to dieting (1)
+O6 | needs that the media may meet. | Diversion (1), such as a comedy after work (1); Personal identity (1), such as learning how others dress (1); Surveillance (1), such as checking the news (1)
+D12 | explanations of indirect media effects. | Two-step flow: Katz and Lazarsfeld, opinion leaders in social networks; Cultural effects: Glasgow Media Group, drip feed, hegemony; Each with an example
+D12 | ways in which the media may affect young people. | Behaviour: imitation, consumption, body image; Identity: role models, belonging, online groups; Risk and benefit both shown
+D12 | features of a moral panic. | Exaggeration and prediction: Stan Cohen, mods and rockers; Folk devils and public reaction: laws, policing; Goode and Ben-Yehuda's five features
+D12 | ways in which the media may influence political opinions. | Agenda setting: what is covered shapes what seems important; Cultural effects: repeated frames, Philo; Or limited: people choose papers that fit their views, Klapper
+D12 | problems with researching media effects. | Method: artificial experiments, imitation of a doll is not violence; Cause: other influences, long time scale, content changes quickly; Gauntlett
+E16 | the hypodermic syringe model. | Explains direct effects; Frankfurt School; War of the Worlds; policy on age ratings; Against: audiences differ; two-step flow; reception studies; Evaluation: may fit very young children better
+E16 | the two-step flow model. | Katz and Lazarsfeld; social networks matter; influencers today; Against: more than two steps; some have no opinion leader; still sees followers as passive; Evaluation
+E16 | the cultural effects model. | Long-term, subtle; Glasgow group; Hall; Against: hard to test; pluralists; assumes one ideology; Evaluation: fits ideas of class and gender well
+E16 | the view that the media have a positive effect on audiences. | Education, health campaigns, belonging, democracy; catharsis; Against: violence, body image, fake news; Evaluation
+E16 | the view that media reporting increases deviance. | Amplification: Stan Cohen, Young on drug takers; Against: other causes; reporting can shame or warn; Evaluation: effect depends on police reaction
+F24 | the uses and gratifications model of media effects. | McQuail and Blumler, Lull on families; active; Against: Marxist, cultural effects, too individual; Useful with new media; Judgement
+F24 | neo-Marxist views of the effects of the media. | Hegemony, Glasgow group, Hall; Philo; Against: pluralist, postmodern, hypodermic, uses and gratifications; Judgement
+F24 | the view that the media have little effect on their audiences. | Klapper; uses and gratifications; postmodern; Against: Bandura, cultural effects, advertising spend; panics; Judgement
+F24 | the view that the media's effects depend on the social background of the audience. | Morley; Hall; Philo; Buckingham on children's media literacy; Against: hypodermic, mass society; postmodern: individuals; Judgement
+F24 | the view that new media have made audiences more powerful. | Users as producers, choice, citizen journalism; Against: algorithms, data, ownership; echo chambers; digital divide; Judgement

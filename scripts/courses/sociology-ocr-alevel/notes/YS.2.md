@@ -77,6 +77,17 @@ Police and teachers **label** some young people. Those who are labelled join tog
 
 *Has this changed?* **McRobbie and Thornton** (1995) say that panics are now more frequent and less powerful. Young people have their own media and can answer back. Some even want the attention.
 
+## Which explanation is best?
+
+| Explanation | Strength | Weakness |
+| **Subcultural** | Explains group crime that makes no money | Exaggerates how many join |
+| **Marxist** | Links deviance with inequality | Most poor young people do not offend |
+| **Interactionist** | Shows the effect of police, teachers and media | Does not explain the first act |
+| **New Right** | Looks at family and role models | Blames the poor |
+| **Gender-based** | Explains why most offenders are male | Most men do not join gangs |
+
+These can be **combined**. Poverty and racism may push, status and money may pull, and a label may then make it hard to leave.
+
 ! Stan Cohen (moral panics) and Albert Cohen (status frustration) are different people, and so is Phil Cohen (skinheads). Always use first names.
 
 **Worked example.** *One paragraph for "Outline two subcultural explanations of youth deviance." (12 marks)*

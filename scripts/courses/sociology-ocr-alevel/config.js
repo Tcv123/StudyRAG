@@ -59,9 +59,12 @@ const style = {
   A20: ['Assess', t => `Assess ${t}`],
 };
 const zone = id => (/^1/.test(id) ? 0 : /^(FR|YS|MD)/.test(id) ? 1 : /^2\.[12]/.test(id) ? 2 : /^2/.test(id) ? 3 : /^3/.test(id) ? 4 : 5);
-const two = ['X12', 'D12', 'X10', 'X10', 'X10', 'X10'];
+const two = ['X12', 'D12', 'X10', 'P10', 'P10', 'T10'];
 const essay = [['B20', 'B20'], ['E16', 'F24'], ['M25', 'M25'], ['F40', 'F40'], ['G16', 'G16'], ['A20', 'F40']];
-levels.X12 = levels.D12; style.X12 = ['Explain', style.X10[1]];
+levels.X12 = levels.D12;
+levels.P10 = make(10, explain, 'Two clearly separate points. This is practice for the longer questions.');
+levels.T10 = levels.N10;
+for (const k of ['X12', 'P10', 'T10']) style[k] = ['Explain', style.X10[1]];
 const unquote = s => s.replace(/; [^;]*Item [AB][^;]*/g, '');
 function practice(c, id) {
   let [code, text, points] = c;
@@ -71,6 +74,7 @@ function practice(c, id) {
     return [code[1], 'Outline', `Outline ${three ? 'three' : 'two'} ${text}`, `${points}; Total ${code[1]}; This is a recall check: the real paper asks longer questions`];
   }
   if (/^(V20|E30)$/.test(code)) { text = text.split(' ~ ')[1]; const e = essay[zone(id)]; code = e[[...text].reduce((n, ch) => n + ch.charCodeAt(0), 0) % 2]; points = unquote(points); }
+  if (code === 'T10') throw new Error(`${id}: T10 rows need their item`);
   if (code === 'X10') code = two[zone(id)];
   if (!style[code]) throw new Error(`${id}: no style ${code}`);
   const [command, stem] = style[code];

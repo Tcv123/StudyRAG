@@ -1,0 +1,79 @@
+# Globalisation and Digital Communication
+## green
+@sociology-aqa-alevel/3.2.7.green 1-4,20
+@sociology-aqa-alevel/3.1.1D.green 17
+@sociology-aqa-alevel/3.2.1.green 11
+@sociology-aqa-alevel/3.2.6.green 6
+What is "digital communication"? | Sending information by computers, phones and the internet | Sending information by hand in letters and notes | Sending information by face-to-face conversation | Sending information by flags, smoke and drums
+What is "social media"? | Online platforms where people create and share content | Newspapers that report on parties and famous people | Television programmes that deal with social problems | Meetings at which neighbours discuss local issues
+What is a "virtual community"? | A group of people who interact mainly online | A town that has been planned on a computer | A group of people who live in the same street | A game in which players work alone
+What is the "digital revolution"? | The rapid spread of digital technology into daily life | A violent protest that was planned on the internet | A change of government in the poorest countries | The replacement of all books by television
+What did McLuhan mean by a "global village"? | Media bring people across the world close together | Media make people move from cities to villages | Media are used only by those who live in villages | Media split the world into many small villages
+What does Castells call the present form of society? | A network society | A risk society | A mass society | A leisure society
+What is a "social network" in sociology? | A set of links between people or groups | A machine that connects two computers | A company that sells mobile phones | A list of the people who live in a town
+What does "time-space compression" mean? | The world feels smaller as communication gets faster | The world feels larger as communication gets slower | People have less room as cities become more crowded | People have more time as working hours become shorter
+What is "economic globalisation"? | Growing links between countries in trade and finance | Growing links between countries in music and film | Growing links between countries in laws and treaties | Growing links between countries in sport and travel
+What is "political globalisation"? | Growing influence of bodies that work across countries | Growing influence of films from the United States | Growing influence of local councils in small towns | Growing influence of one party in every country
+What does "homogenised culture" mean? | Cultures becoming more alike | Cultures becoming more different | Cultures changing very slowly | Cultures being fully forgotten
+What is "glocalisation"? | Adapting global products to suit local culture | Replacing all local products with global ones | Protecting local products from all trade | Selling local products only to tourists
+## amber
+@sociology-aqa-alevel/3.2.7.amber 6,7,20
+What do Cochrane and Pain list as a feature of globalisation? | Stretched social relations across borders | An end to all contact between countries | Equal incomes in every part of the world | A single language that is spoken by all
+How do "globalists" (hyperglobalists) see globalisation? | It is real, powerful and changing everything | It is a myth, as most trade is still local | It is a slow change that affects few people | It is a plan made by one country's leaders
+How do "traditionalists" or sceptics see globalisation? | Its extent is exaggerated, as nations still matter | Its extent is complete, as nations have disappeared | Its effects are always good for poorer countries | Its effects are felt only on the internet
+How do "transformationalists" see globalisation? | It is a real force, but its effects are uneven and can be changed | It is a complete myth that was made up by large companies | It is a finished process that no one can do anything about | It is a purely economic process that has no effect on culture
+What does Castells say about power in a network society? | It lies with those who control flows of information | It lies with those who own the most farmland | It lies with those who have the largest armies | It lies with those who live in small communities
+What does "convergence" allow a user to do? | Watch, call, shop and read on a single device | Buy a separate machine for each separate task | Send messages only to people in the same town | Use the internet only at certain times of day
+How do Marxists see the large technology companies? | They make profit from users' data and spread capitalist ideas | They give users full control over the information they share | They break up the power of the ruling class by sharing profit | They have no interest in what users read, watch or buy online
+What does Zuboff call the use of personal data for profit? | Surveillance capitalism | Subcultural capital | Cultural imperialism | Symbolic annihilation
+How do postmodernists see digital communication? | It offers endless choice and blurs image and reality | It offers little choice and makes reality much clearer | It forces everyone to take on one fixed identity | It returns people to traditional ways of living
+How might a feminist study digital communication? | By looking at online abuse of women and at women's campaigns | By looking only at the number of cables laid between countries | By looking at how men and women type at different speeds | By looking at why technology has no link with gender
+What does Cornford and Robins's view of new media suggest? | It is not as new as claimed and serves old economic interests | It is completely new and has ended the power of big companies | It is popular only among older people who live on their own | It is a danger to capitalism as it lets workers share profits
+What did Boyd say about teenagers and social media? | They use it to spend time with friends, as earlier teens used the street | They use it to avoid friends, as earlier teens used the library | They use it mainly to follow the news and political debates | They use it only when their parents are in the same room
+What does Miller's work in several countries show about social media? | People use it in ways that fit their own culture | People use it in the same way in every culture | People stop using it once they have made friends | People use it only to contact strangers abroad
+What is "user-generated content"? | Material made by ordinary people and not by media firms | Material made by media firms and tested on ordinary people | Material that is sold to users through a monthly payment | Material that can be seen only by the person who made it
+What does "networked individualism" mean? | People connect as individuals and not mainly through groups | People connect only through their family, church or village | People avoid contact and live without any social links | People share one account and have the same friends
+What may be a push behind cultural globalisation? | Migration, travel and streaming services | Import bans and high taxes on foreign films | A fall in the number of internet users | Laws that protect the national language
+What is meant by "the medium is the message"? | The form of communication shapes society as well as its content | The content of a message matters, but its form never does | The middle of a message is the part people remember | The person who sends a message is less important than its length
+## red
+@sociology-aqa-alevel/3.2.7.red 6,7
+Most of the world's largest online platforms are based in the USA. Which argument does this support? | Digital globalisation may spread Western power | Digital globalisation has made all nations equal | Digital globalisation has ended national culture | Digital globalisation has no link with business
+A fast-food chain sells different menus in India and Japan. Which idea does this best illustrate? | Glocalisation | Homogenisation | Isolation | Convergence
+Which evidence would a sceptic use against the claim of a "global village"? | Many people in poor countries still have no internet access | Many people in rich countries have more than one device | Many people send messages to relatives who live abroad | Many people watch the same sports events on television
+Why might "digital revolution" be a misleading phrase? | Changes build on older technology and do not reach everyone | Changes have been slow, and few people own a mobile phone | Changes have affected only the poorest countries in the world | Changes ended many years ago and have since been reversed
+How would a functionalist be most likely to judge social media? | They can build new links and shared values between people | They exist to make workers accept their low position | They give men a new way of controlling women's lives | They prove that no shared reality exists any longer
+Users give away personal data in return for free services. How would a pluralist reply to Marxist concerns? | Users choose the services and can leave if they are unhappy | Users are forced to join and can't leave even if they wish to | Users are paid a fair wage for the time that they spend online | Users have no idea that the services exist to make a profit
+Governments in some countries block websites. What does this show about globalisation? | Nation states still have power over information | Nation states have lost all power over information | Nation states have agreed on one set of global laws | Nation states no longer use digital technology
+What is the best summary of the link between digital technology and globalisation? | Each speeds up the other, but neither affects all places equally | Digital technology is the only cause, and it affects all places equally | Globalisation came to an end when digital technology first appeared | The two are separate and have no influence on one another at all
+## w-green
+@sociology-aqa-alevel/3.2.7.w-green 1
+O4 | features of globalisation. | Stretched relationships across borders, for example families who keep in touch online; Growing trade, as goods are made in one country and sold in another
+O4 | examples of virtual communities. | Online gaming groups, whose members play and talk together; Support forums, where people with the same illness share advice
+O4 | criticisms of the idea of a global village. | Many people have no internet access; Culture is dominated by a few rich countries and is not shared equally
+## w-amber
+G9 | A phone is used to pay for a bus ticket, watch a film, read the news and call a friend in Brazil, all within an hour. ~ media convergence. | Definition: separate media come together on one device or platform; Source: payment, film, news and calls; Technical and economic convergence, as firms merge (Jenkins); Link with globalisation: contact with Brazil; Boyle on on-demand culture
+G9 | A group of gamers from six countries meet online each night. Some have never met in person but call each other friends. ~ virtual communities. | Definition: people who share interests online; Source: gamers in six countries; Castells: networks replace place; Rheingold; Strength of ties: weak and strong; Global: time-space compression; Example of support groups
+G10 | Farmers in Kenya use their phones to check crop prices and to receive payments. In the same region, one in three adults has no phone. ~ the view that digital communication has created a global village. | For: McLuhan; phones link farmers to markets; Castells; Against: one in three has no phone, so a divide; Western firms gain; local ties remain; Judgement
+G16 | the view that globalisation has led to a homogenised culture. | For: Ritzer, brands, Hollywood, English online, cultural imperialism; Against: glocalisation (Robertson), hybridity, resistance; Flows go both ways: K-pop, Bollywood; Transformationalist; Judgement
+## w-red
+@sociology-aqa-alevel/3.2.7.practice 19
+G16 | Marxist views of digital forms of communication. | Ownership by a few firms; data and profit (Zuboff); ideology and consumerism; labour in warehouses and gig work; Against: pluralist choice, functionalist links, postmodern identity; use in protest; Judgement
+## practice
+@sociology-aqa-alevel/3.2.7.practice 1,11,16
+@sociology-aqa-alevel/3.2.7.w-amber 4
+@sociology-aqa-alevel/3.2.1.practice 17
+O4 | forms of digital communication. | Social media (1), such as sharing photographs with friends (1); Messaging and video calls (1), such as talking to relatives abroad (1)
+O4 | ways in which digital technology has changed business. | Online shopping (1), as goods can be bought from anywhere (1); Gig work (1), as apps link workers with customers (1)
+O4 | views on how far globalisation has gone. | Globalists (1) say that it is changing every part of life (1); Sceptics (1) say that nations are still the main power (1)
+O4 | examples of glocalisation. | Fast-food chains change menus (1) to fit local diets (1); Talent shows use the same format (1) with local judges, music and language (1)
+O6 | types of globalisation. | Economic (1), such as companies that trade across the world (1); Political (1), such as the United Nations (1); Cultural (1), such as films seen in many countries (1)
+G9 | A student in Leeds plays a Korean song on a Chinese-made phone while chatting with a cousin in Lahore. ~ the features of globalisation. | Definition; Economic: phone made in China; Cultural: Korean pop; Social: family ties across borders, migration; Time-space compression (Harvey); Interconnection, Cochrane and Pain
+G9 | When a volcano closed airports, people used one short tag to share lifts home. ~ social networks in the digital age. | Definition of network; Castells: network society; Source: strangers link quickly for a purpose; Weak ties; Networked individualism (Wellman); Speed and reach
+G10 | An online store knows what its customers buy, read and search for. It uses this to show each person different adverts. ~ the view that technology companies have too much power. | For: source on data; Zuboff; Marxist; few firms; Against: pluralist, free services, choice, law on data; Judgement
+G10 | A singer from Lagos puts a song online and is soon heard in fifty countries. ~ the view that digital communication gives a voice to people in all parts of the world. | For: source; low cost, no gatekeeper; citizen journalism; Against: platforms owned in the West; algorithms; access and language; Judgement
+G16 | the view that we now live in a network society. | Castells: information, flows, flexible work; Wellman; Evidence: gig work, online groups; Against: access unequal; local and family ties; Marxist: still capitalism; Judgement
+G16 | postmodern views of digital communication. | Choice, identity play, hyperreality (Baudrillard); blurred lines; Against: Marxist, power and data; feminist, abuse; offline inequality online; Judgement
+G16 | feminist views of digital communication. | Fourth wave (Cochrane), campaigns; cyberfeminism (Haraway); Against or limits: abuse, image pressure, male-dominated firms; Differences by class and country; Judgement
+G16 | the view that the effects of globalisation have been exaggerated. | Sceptics: Hirst and Thompson; national media, language, borders; Against: globalists; pandemics, finance, climate; Transformationalist: Held; Judgement
+G16 | functionalist views of digital communication. | New links and support; shared values, global events; helps education and work; Against: isolation (Turkle), polarised groups; Marxist; Judgement
+G16 | the view that digital communication is controlled by a small number of companies. | Ownership; Cornford and Robins; data; Against: users create, start-ups, state regulation; open projects such as Wikipedia; Judgement

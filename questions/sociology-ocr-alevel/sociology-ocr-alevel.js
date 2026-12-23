@@ -3057,6 +3057,4078 @@ const SOCIOLOGY_OCR_ALEVEL_QUESTIONS = {
     "answer": 0
    }
   ]
+ },
+ "MD.1": {
+  "name": "Media Representations",
+  "green": [
+   {
+    "q": "What is \"agenda setting\"?",
+    "options": [
+     "Writing a list of guests for a television show",
+     "Setting the price of an advertisement",
+     "Deciding which topics people think about",
+     "Choosing the times at which programmes are shown"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"gatekeeping\" in the media?",
+    "options": [
+     "Charging people a fee to read stories on a website",
+     "Choosing which stories are let through and which are not",
+     "Keeping photographers away from famous people's homes",
+     "Making sure that only adults can watch some films"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"stereotype\"?",
+    "options": [
+     "A fixed, oversimplified image of a group",
+     "A type of printer used for newspapers",
+     "A sound system used in cinemas",
+     "A person who is typical in every way"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"symbolic annihilation\"?",
+    "options": [
+     "Ending a television series with the hero's death",
+     "Destroying statues and symbols after a war",
+     "Showing a group in a wide range of realistic roles",
+     "Leaving a group out, or showing it in a trivial way"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who used \"symbolic annihilation\" to describe how women are shown?",
+    "options": [
+     "Marjorie Ferguson",
+     "Laura Mulvey",
+     "Gaye Tuchman",
+     "Angela McRobbie"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"popular culture\"?",
+    "options": [
+     "Culture enjoyed only by a small, wealthy group",
+     "Culture enjoyed by large numbers of ordinary people",
+     "Culture from the distant past that few know",
+     "Culture that is taught in universities only"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a media \"representation\"?",
+    "options": [
+     "How a group or event is shown in the media",
+     "How many people watch a programme",
+     "How a company chooses who will own it",
+     "How people complain about the media"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"tokenism\" in the media?",
+    "options": [
+     "Paying actors with tokens and not with money",
+     "Showing every ethnic group in equal numbers",
+     "Removing all minority groups from a programme",
+     "Including one member of a minority just for show"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"male gaze\"?",
+    "options": [
+     "Showing men as objects for women to look at",
+     "A type of camera that is used in sports events",
+     "Showing women as objects for men to look at",
+     "A survey of what men like to watch at home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who used the term \"male gaze\" for the way in which films show women?",
+    "options": [
+     "Stuart Hall",
+     "Laura Mulvey",
+     "Judith Butler",
+     "Angela McRobbie"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is meant by \"under-representation\"?",
+    "options": [
+     "A group appears less often than its share of the population",
+     "A group appears more often than its share of the population",
+     "A group appears in programmes shown only late at night",
+     "A group appears in a good light in every programme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"Islamophobia\"?",
+    "options": [
+     "Study of the history of Islamic art",
+     "A Muslim festival held once every year",
+     "A law to protect religious buildings",
+     "Fear of or prejudice against Muslims"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"moral panic\" have to do with representation?",
+    "options": [
+     "The media may show a group as heroes of society",
+     "The media may show a group exactly as it really is",
+     "The media may show a group as a threat to society",
+     "The media may show a group only in adverts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which class are most senior journalists and editors from?",
+    "options": [
+     "The unskilled working class",
+     "The middle and upper classes",
+     "The skilled working class",
+     "The long-term unemployed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"media content\" mean?",
+    "options": [
+     "What is shown or written in the media",
+     "The people who own a media company",
+     "The place where a newspaper is printed",
+     "The price of a subscription to a service"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"content analysis\" used for in media research?",
+    "options": [
+     "Asking viewers how they feel about news",
+     "Testing how violent films affect children",
+     "Watching how journalists do their work",
+     "Counting how often something appears"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which age group is often shown as a threat, for example as \"hoodies\"?",
+    "options": [
+     "People over 80",
+     "Parents of babies",
+     "Young people",
+     "People aged 40 to 60"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"infantilisation\" of older people?",
+    "options": [
+     "Asking them to look after their grandchildren",
+     "Treating them as if they were children",
+     "Giving them toys and games as presents",
+     "Showing how they looked when they were young"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"positive representation\"?",
+    "options": [
+     "One that shows a group in a good or fair light",
+     "One that shows a group only as victims of crime",
+     "One that was recorded with modern cameras",
+     "One that has been seen by a large audience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"patriarchal ideology\" in the media do?",
+    "options": [
+     "It makes women seem equal to men",
+     "It makes old people seem powerful",
+     "It makes the poor seem deserving",
+     "It makes male power seem natural"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Mulvey mean by the \"male gaze\" in film?",
+    "options": [
+     "The camera shows men as objects for women to look at",
+     "Most people who go to the cinema are men",
+     "The camera shows women as objects for men to look at",
+     "Most film stars look straight into the camera"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Jhally say of women in music videos?",
+    "options": [
+     "They are shown mainly as strong leaders",
+     "They are shown to appeal to men's fantasies",
+     "They are shown as less attractive than men",
+     "They are shown only in videos made by women"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How has the working class often been shown, according to Newman?",
+    "options": [
+     "As a problem, or in a narrow range of roles",
+     "As powerful, with a wide range of roles",
+     "As the group that owns most of the wealth",
+     "As the group that is best at managing money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did van Dijk describe news stories about ethnic minorities?",
+    "options": [
+     "They link minorities with success, wealth and power",
+     "They show minorities in the same way as the majority",
+     "They show minorities as the main source of news",
+     "They link minorities with crime, threat and problems"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Barnes describe images of disabled people?",
+    "options": [
+     "As powerful, wealthy, wise or kind",
+     "As ordinary people in everyday life",
+     "As pitiable, evil, brave or a burden",
+     "As the main heroes in most films"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Hall say newspapers did in the \"mugging\" panic of the 1970s?",
+    "options": [
+     "Linked older people with street crime",
+     "Linked Black youth with street crime",
+     "Praised Black youth for tackling crime",
+     "Said that street crime did not exist"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Alvarado and others find about how Black people were shown?",
+    "options": [
+     "As exotic, dangerous, humorous or pitied",
+     "As leaders, scientists, judges or doctors",
+     "As equal in number to white people in every role",
+     "As absent from all sport and all forms of music"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Said's idea of \"Orientalism\" mean?",
+    "options": [
+     "The West shows the East as modern and superior",
+     "The East shows the West as strange and inferior",
+     "The East has no media companies of its own",
+     "The West shows the East as strange and inferior"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Poole find about British newspapers and Muslims?",
+    "options": [
+     "Islam was often shown as a peaceful influence",
+     "Islam was hardly ever mentioned after 2001",
+     "Islam was often shown as a threat to security",
+     "Islam was reported in the same way as all faiths"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Malik say about Black people on television?",
+    "options": [
+     "They are less visible now than they were in the 1950s",
+     "They are more visible now but may still be stereotyped",
+     "They are shown only in programmes about crime",
+     "They are shown in more programmes than white people"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did McRobbie find in magazines of the 1990s compared with the 1970s?",
+    "options": [
+     "More about confidence and sex, and less about romance",
+     "More about romance, and less about confidence and sex",
+     "More about housework, and less about jobs and money",
+     "More about marriage, and less about friends and music"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gauntlett say about modern media and gender?",
+    "options": [
+     "They offer a narrower range of roles than in the past",
+     "They show only women who stay at home with children",
+     "They show only men who are ashamed of being weak",
+     "They offer a wider range of roles than in the past"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Gill say about women in adverts since the 1990s?",
+    "options": [
+     "They are shown as mothers only, which hides their working lives",
+     "They are shown as equal to men, so inequality has now ended",
+     "They are shown as choosing to be sexual, which hides inequality",
+     "They are shown less than men, so adverts have little influence"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the media often show the striking miners of 1984 to 1985?",
+    "options": [
+     "As calm and keen to negotiate",
+     "As violent and a threat to order",
+     "As rich and careless with money",
+     "As heroes who had saved the country"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Jones mean by the \"demonisation\" of the working class?",
+    "options": [
+     "They are mocked as \"chavs\" who are lazy and rude",
+     "They are praised as \"salt of the earth\" at all times",
+     "They are left out of all television and newspapers",
+     "They are shown as owning too much of the media"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the media often show the upper class, according to Newman?",
+    "options": [
+     "In a harsh light, as a drain on public money",
+     "In a neutral light, with no interest in their lives",
+     "In a comic light, as people who can't read well",
+     "In a favourable light, as cultured or glamorous"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which group did Cuddy and Fiske find was rarely shown on US television?",
+    "options": [
+     "Young adults, who had only 1.5% of the characters",
+     "White men, who had only 1.5% of the characters",
+     "Older people, who had only 1.5% of the characters",
+     "The middle class, who had only 1.5% of the characters"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why may older people now be shown more positively?",
+    "options": [
+     "They have less money to spend than ever before",
+     "They have spending power as the \"grey pound\"",
+     "They no longer watch television or read papers",
+     "They are no longer allowed to work in the media"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do pluralists explain stereotypes in the media?",
+    "options": [
+     "The media reflect what audiences want and believe",
+     "The media force ruling-class ideas on audiences",
+     "The media are run by men who wish to control women",
+     "The media are made by computers without human input"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do neo-Marxists explain the way that groups are shown?",
+    "options": [
+     "Owners write each story themselves so as to control the workers",
+     "Audiences vote on how each group in society should be shown",
+     "Governments pay the media to show every group in a fair way",
+     "Middle-class journalists share a view of the world that seems normal"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Gill says that women in adverts are now shown as active and choosing. Why does she still see a problem?",
+    "options": [
+     "Their power is based on having a good education",
+     "They are now shown less often than before",
+     "Their power is still based on being attractive",
+     "They are now shown only in jobs in politics"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How might a neo-Marxist explain positive images of the royal family and the wealthy?",
+    "options": [
+     "They make inequality seem unfair and in need of change",
+     "They make inequality seem natural and even attractive",
+     "They are demanded by the audiences who pay for papers",
+     "They are the result of random choices made by editors"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A soap opera adds one Asian family. Viewers praise the change, but the family are shopkeepers with a strict father. What is the best comment?",
+    "options": [
+     "Being visible is not the same as being shown fairly",
+     "Being visible always leads to a fair and full picture",
+     "A stereotype can't exist if a family appears each week",
+     "A stereotype is found only in newspapers and films"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might a researcher doubt a content analysis of adverts?",
+    "options": [
+     "It asks audiences for views but can't count any images",
+     "It uses only official figures and never looks at adverts",
+     "It depends on watching families while they are at home",
+     "It counts images but can't show how audiences read them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Reality television often shows people on benefits as lazy. How would a Marxist explain this?",
+    "options": [
+     "It helps the poor to unite and to challenge the ruling class",
+     "It shows what audiences would see in any unequal society",
+     "It blames the poor and draws attention away from inequality",
+     "It proves that people on benefits own the television channels"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which argument supports the view that representations of gender are changing?",
+    "options": [
+     "More women appear only as victims, and men only as heroes",
+     "More female leads appear, and \"new men\" are seen in family roles",
+     "Fewer women appear on screen, and fewer write or direct",
+     "Fewer men appear on screen, and they are always villains"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which idea explains why a middle-class viewer and a miner may see a report on a strike differently?",
+    "options": [
+     "Readings depend on social position",
+     "Readings depend on the size of the screen",
+     "Readings are fixed by the producer",
+     "Readings are the same for all viewers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Social media let minority groups tell their own stories. What limits this change?",
+    "options": [
+     "Large companies are no longer able to earn money from content",
+     "Members of minority groups are not allowed to post content",
+     "Members of majority groups have stopped using social media",
+     "Large companies still control which content most people see"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may several aspects of representation intersect?",
+    "options": [
+     "Older women are always shown in the same way as younger men",
+     "Age, gender and class are each shown separately in the media",
+     "Older women may be less visible than older men or younger women",
+     "Age matters in the media, but gender and class do not matter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What would a postmodernist say about representations today?",
+    "options": [
+     "There is one set of images that everybody has to accept",
+     "There are so many images that people pick their own meanings",
+     "Images reflect the real world more closely than ever before",
+     "Images are controlled by a small group of male owners"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "MD.2": {
+  "name": "Media Effects",
+  "green": [
+   {
+    "q": "What does \"norm setting\" mean?",
+    "options": [
+     "Making every news story the same length and style",
+     "Deciding on the wages of people in the media industry",
+     "Measuring how many people watch an average programme",
+     "Encouraging some behaviour and discouraging other behaviour"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the hypodermic syringe model?",
+    "options": [
+     "Media messages are discussed with opinion leaders first",
+     "Audiences use the media to meet their own needs",
+     "Media messages directly affect a passive audience",
+     "Audiences read media messages in different ways"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the two-step flow model?",
+    "options": [
+     "Media messages affect people directly and at once",
+     "Opinion leaders pass on and shape media messages",
+     "People watch a programme twice before they react",
+     "News goes from television first and then to papers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which model asks what people do with the media?",
+    "options": [
+     "Uses and gratifications",
+     "Hypodermic syringe",
+     "Cultural effects",
+     "Two-step flow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"moral panic\"?",
+    "options": [
+     "A sudden fear felt by a person who has done wrong",
+     "A quarrel between churches about a moral question",
+     "A rush by shoppers to buy goods before they run out",
+     "An exaggerated reaction to a group seen as a threat"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"folk devil\"?",
+    "options": [
+     "A character from an old children's story",
+     "A politician who is admired by the media",
+     "A group blamed as a threat to society's values",
+     "A victim of a crime who is seen as innocent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who studied the moral panic about mods and rockers?",
+    "options": [
+     "Stuart Hall",
+     "Stanley Cohen",
+     "Ulrich Beck",
+     "Howard Becker"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"media effect\"?",
+    "options": [
+     "An influence of the media on what people think or do",
+     "A special sound or image that is added to a film",
+     "A rule that media companies are required to follow",
+     "A type of advert that is shown before a programme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the \"active audience\" approach say?",
+    "options": [
+     "People do exercise while they watch",
+     "People believe all that they are told",
+     "People play no part in making meaning",
+     "People choose and interpret what they see"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an \"opinion leader\"?",
+    "options": [
+     "A politician who writes laws about the media",
+     "A journalist who reads the news on television",
+     "A respected person who passes on media messages",
+     "A company that owns several newspapers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"desensitisation\"?",
+    "options": [
+     "Becoming more shocked after seeing a lot of violence",
+     "Becoming less shocked after seeing a lot of violence",
+     "Becoming unable to see clearly after watching screens",
+     "Becoming less able to hear because of loud music"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"copycat\" behaviour?",
+    "options": [
+     "Imitating something seen in the media",
+     "Refusing to watch what others enjoy",
+     "Making illegal copies of films and music",
+     "Writing a review of a new programme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"catharsis\" in debates on media violence?",
+    "options": [
+     "Learning new ways to hurt people from violence",
+     "Feeling afraid to go out after watching violence",
+     "Cutting violent scenes from films for children",
+     "Releasing aggression safely by watching violence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"preferred reading\" of a media text?",
+    "options": [
+     "The meaning that critics give after many years",
+     "The page that most readers turn to first",
+     "The meaning that its makers want us to accept",
+     "The version that costs the least to produce"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"negotiated reading\"?",
+    "options": [
+     "Accepting the whole message without any question",
+     "Accepting the main message but changing parts of it",
+     "Rejecting the whole message as false or unfair",
+     "Paying to read a message on a news website"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which psychologist used a Bobo doll to study imitation?",
+    "options": [
+     "Albert Bandura",
+     "Stanley Milgram",
+     "Philip Zimbardo",
+     "Jean Piaget"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"diversion\" in the uses and gratifications model?",
+    "options": [
+     "Using the media to learn about local traffic",
+     "Using the media to build a sense of identity",
+     "Using the media to compare one's life with others",
+     "Using the media to escape from everyday problems"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are the \"uses\" of the media in this model?",
+    "options": [
+     "The profits that owners make from the media",
+     "The harm that the media do to young children",
+     "The needs that people meet through the media",
+     "The laws that limit what the media can show"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"drip, drip\" a description of in media theory?",
+    "options": [
+     "Sudden, strong influence of one single message",
+     "Slow, long-term influence of repeated messages",
+     "The leaking of secret stories to the newspapers",
+     "The loss of viewers to online services over time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"deviancy amplification\" mean?",
+    "options": [
+     "Media reaction leads to more deviance",
+     "Media reaction leads to less deviance",
+     "Media reports are printed in louder colours",
+     "Media reports leave out deviant behaviour"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What does Hall mean by an \"oppositional reading\"?",
+    "options": [
+     "The audience accepts the message in full",
+     "The audience accepts part of the message",
+     "The audience does not understand the message",
+     "The audience rejects the message"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Morley find when he studied viewers of the programme Nationwide?",
+    "options": [
+     "Groups all read the programme in the same way",
+     "Viewers did not remember the programme",
+     "Groups read the programme in different ways",
+     "Viewers believed all that they had seen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Bandura's Bobo doll experiment suggest?",
+    "options": [
+     "Children never copy violence that they see",
+     "Children may copy violence that they see",
+     "Adults copy violence more than children do",
+     "Toys make children less violent over time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Stanley Cohen's study of mods and rockers show?",
+    "options": [
+     "Reaction by the media and police can increase deviance",
+     "Reaction by the media and police always reduces deviance",
+     "Young people at seaside towns were not breaking any rules",
+     "Young people were copying crimes that they had seen in films"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"deviancy amplification\"?",
+    "options": [
+     "Attempts to control deviance lead to less of it",
+     "Deviance is spread by loud music and large crowds",
+     "Deviance is made to look smaller than it really is",
+     "Attempts to control deviance lead to more of it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might the media cause crime through relative deprivation?",
+    "options": [
+     "By showing the police catching offenders",
+     "By showing news about other countries only",
+     "By showing goods that some people can't afford",
+     "By showing how hard it is to escape from prison"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Fawbert find about news stories on \"hoodies\"?",
+    "options": [
+     "They fell sharply once shops had banned the clothing",
+     "They rose sharply and linked the clothing with crime",
+     "They showed that most wearers were older adults",
+     "They praised young people for their sense of style"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do McRobbie and Thornton say moral panics have changed?",
+    "options": [
+     "They are now more common, and those attacked can answer back",
+     "They are now so rare that the term is no longer of any use",
+     "They are now started only by governments and never by the media",
+     "They now last for many decades and always have the same effect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the hypodermic syringe model assume about audiences?",
+    "options": [
+     "They are active and each react in their own way",
+     "They are critical and reject most of the messages",
+     "They are loyal and watch only a single channel",
+     "They are passive and all react in the same way"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which event is often used to support the hypodermic model?",
+    "options": [
+     "Joy after the 1966 World Cup final in England",
+     "Protest after the 1984 miners' strike in Britain",
+     "Panic after the 1938 War of the Worlds radio play",
+     "Silence after the 1969 landing on the Moon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who developed the two-step flow model?",
+    "options": [
+     "Marcuse and Adorno",
+     "Katz and Lazarsfeld",
+     "Cohen and Young",
+     "Galtung and Ruge"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are the four needs listed by McQuail and Blumler?",
+    "options": [
+     "Diversion, relationships, identity and surveillance",
+     "Money, status, power and education",
+     "Food, shelter, safety and companionship",
+     "Violence, romance, comedy and news"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the cultural effects model see media influence?",
+    "options": [
+     "Instant, as one programme can change a person's behaviour",
+     "Absent, as people ignore everything that they see and read",
+     "Random, as no pattern in its influence can ever be found",
+     "Gradual, as repeated ideas come to seem like common sense"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which writers are linked with the cultural effects model?",
+    "options": [
+     "Functionalists such as Parsons and Durkheim",
+     "Pluralists such as Katz and McQuail",
+     "Neo-Marxists such as the Glasgow Media Group",
+     "Psychologists such as Bandura and Milgram"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Philo's study of the miners' strike show?",
+    "options": [
+     "People remembered nothing and had no views on the strike",
+     "People remembered images of violence but some doubted them",
+     "People believed the pickets because the news supported them",
+     "People stopped watching the news once the strike had begun"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Anderson find about video games and aggression?",
+    "options": [
+     "A link between playing violent games and aggressive thoughts",
+     "A link between playing violent games and doing well at school",
+     "No player had ever had an aggressive thought after a game",
+     "Players had become calmer the longer they had played for"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which stage of a moral panic comes first, in Cohen's account?",
+    "options": [
+     "The courts give out harsher sentences",
+     "The police set up a special unit",
+     "The public forget about the problem",
+     "The media exaggerate an event or behaviour"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Klapper's idea of \"selective filters\" include?",
+    "options": [
+     "Selective schools, exams and universities",
+     "Selective breeding, feeding and growth",
+     "Selective exposure, perception and retention",
+     "Selective entry, streaming and setting"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Goode and Ben-Yehuda list as features of a moral panic?",
+    "options": [
+     "Trouble, toughness, smartness, excitement and autonomy",
+     "Concern, hostility, consensus, disproportion and volatility",
+     "Speed, accuracy, balance, fairness and independence",
+     "Conformity, innovation, ritualism, retreatism and rebellion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do postmodernists see media audiences?",
+    "options": [
+     "They play with images and create their own meanings",
+     "They accept the views of the ruling class as facts",
+     "They are easily led by adverts and political leaders",
+     "They rely on opinion leaders to explain what they see"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which criticism of effects research do Gauntlett and others make?",
+    "options": [
+     "Laboratory settings show too clearly how people behave in real life",
+     "Children are never affected by what they see around them",
+     "Children in the studies were older than they said they were",
+     "Laboratory settings do not show how people behave in real life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the cultural effects model differ from the hypodermic model?",
+    "options": [
+     "It sees effects as instant and the same for all",
+     "It sees no effects at all on any kind of audience",
+     "It sees effects as slow and built up over time",
+     "It sees audiences as having control over owners"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is a moral panic about \"folk devils\" less likely today, according to McRobbie and Thornton?",
+    "options": [
+     "There are fewer media, fewer views and more shock",
+     "There are more media, more views and less shock",
+     "People now trust every news story that they read",
+     "People no longer hear any news about young people"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which criticism is made of the idea of moral panics?",
+    "options": [
+     "It assumes that the reaction is out of proportion, but who decides?",
+     "It assumes that the reaction is too weak, but who can prove that?",
+     "It explains only panics that were started by the government",
+     "It explains why panics last for ever, but not how they begin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might media effects studies not prove that violent media cause crime?",
+    "options": [
+     "Laboratory studies are natural and people read media in the same way",
+     "There has never been any violence in films, on television or in games",
+     "Everyone who watches violent media has later been convicted of a crime",
+     "Laboratory studies are artificial and people read media in different ways"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Children who watch more violent television are more aggressive. Why does this not prove an effect?",
+    "options": [
+     "Violent programmes are never watched by children",
+     "Television violence has been banned for many years",
+     "Aggressive children may choose violent programmes",
+     "Aggression can't be found in children at any age"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which model fits best if a friend persuades you that a news story is false?",
+    "options": [
+     "Hypodermic syringe",
+     "Two-step flow",
+     "Desensitisation",
+     "Catharsis"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might the uses and gratifications model be criticised by Marxists?",
+    "options": [
+     "It ignores how the media help to create the needs that they meet",
+     "It ignores how people choose between programmes and websites",
+     "It gives too much attention to ownership and to ruling-class ideas",
+     "It gives too much attention to the harm done by violent films"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A campaign with a pop star makes some teenagers eat less, but others laugh at it. What does this suggest?",
+    "options": [
+     "Effects are the same for every person who watches",
+     "The media have no effect on any part of behaviour",
+     "The media affect only those who are over the age of 20",
+     "Effects vary with the audience and its situation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the best overall conclusion on media effects?",
+    "options": [
+     "The media control people, and audiences can do nothing to resist them",
+     "The media have no influence, as audiences always make their own meaning",
+     "The media influence people, but how far depends on message and audience",
+     "The media had influence in the past, but the internet has now ended this"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "2.1": {
+  "name": "Theory, Concepts and the Research Process",
+  "green": [
+   {
+    "q": "What is \"primary data\"?",
+    "options": [
+     "Data that the sociologist collects",
+     "Data from primary schools only",
+     "Data that others have already collected",
+     "Data that is the most important in a study"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"secondary data\"?",
+    "options": [
+     "Data that is collected in a second visit to a school",
+     "Data that has been collected twice to check for mistakes",
+     "Data that comes from secondary schools",
+     "Data that already exists and was collected by others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"quantitative data\"?",
+    "options": [
+     "Information in the form of words",
+     "Information about a single person",
+     "Information in the form of numbers",
+     "Information that is kept secret"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"qualitative data\"?",
+    "options": [
+     "Information of high quality, usually in numbers",
+     "Information about meanings and feelings, usually in words",
+     "Information about large groups, usually in tables",
+     "Information from the government, usually in reports"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"reliability\" mean?",
+    "options": [
+     "If repeated, the method would give the same result",
+     "If published, the study would be trusted by all",
+     "The result gives a true picture of what is studied",
+     "The people studied are typical of a wider group"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"validity\" mean?",
+    "options": [
+     "The method can be repeated by another researcher",
+     "The method follows all of the ethical guidelines",
+     "The method uses a large sample of people",
+     "The method gives a true picture of what is studied"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"representativeness\" mean?",
+    "options": [
+     "Those studied have been elected by the wider group",
+     "Those studied can speak on behalf of the researcher",
+     "Those studied are a typical cross-section of the group",
+     "Those studied have all given their written consent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"pilot study\"?",
+    "options": [
+     "The last stage of a long research project",
+     "A small trial run before the main research",
+     "A study of people who work in aircraft",
+     "A study that is led by two researchers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"random sample\"?",
+    "options": [
+     "One in which every person has an equal chance of being picked",
+     "One made up of the first people that the researcher meets",
+     "One in which every tenth person on a list is picked",
+     "One made up of people who offer to take part"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"snowball sample\"?",
+    "options": [
+     "Every tenth name on a list is chosen",
+     "People are chosen in winter months only",
+     "A sample that loses people as time goes by",
+     "One contact leads to others in the same group"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"stratified random sampling\"?",
+    "options": [
+     "Asking people to volunteer, then choosing the best of them",
+     "Picking the first people to arrive, then dividing them up",
+     "Dividing people into groups, then picking at random in proportion",
+     "Asking one person to name another person to be interviewed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"objectivity\" mean?",
+    "options": [
+     "Having a clear personal opinion",
+     "Being free of personal bias",
+     "Studying objects and not people",
+     "Disagreeing with other sociologists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Durkheim call the things outside us that shape our behaviour?",
+    "options": [
+     "Social facts",
+     "Social roles",
+     "Social problems",
+     "Social contracts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"hypothesis\"?",
+    "options": [
+     "A summary of results at the end of a report",
+     "A list of people who may take part in a study",
+     "A rule that protects those who are studied",
+     "A statement that research sets out to test"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"operationalise\" mean?",
+    "options": [
+     "Turn a set of numbers into a written report",
+     "Turn a small study into a much larger one",
+     "Turn a concept into something that can be measured",
+     "Turn a covert study into an overt one"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"informed consent\"?",
+    "options": [
+     "Agreeing to publish the results in a journal",
+     "Agreeing to take part after being told what is involved",
+     "Agreeing to pay people for taking part in a study",
+     "Agreeing to let the police read the notes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"sampling frame\"?",
+    "options": [
+     "A list from which a sample is chosen",
+     "A box in which completed forms are kept",
+     "A limit on how long a study can last",
+     "A chart that shows the final results"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"gatekeeper\" in research?",
+    "options": [
+     "Someone who guards the data after a study has ended",
+     "Someone who writes the questions for an interview",
+     "Someone who takes part in more than one study",
+     "Someone who can allow or refuse access to a group"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"generalisability\" mean?",
+    "options": [
+     "Results can be read by the general public",
+     "Results are the same for every question asked",
+     "Results can be applied to a wider group",
+     "Results have been checked by a general expert"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"verstehen\" mean?",
+    "options": [
+     "Measuring by counting how often events happen",
+     "Understanding by seeing things as others see them",
+     "Testing by changing one factor at a time",
+     "Checking by asking the same question twice"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why do positivists like questionnaires?",
+    "options": [
+     "They give reliable data that can show patterns",
+     "They give deep insight into people's meanings",
+     "They let people talk about whatever they want",
+     "They let the researcher become part of a group"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do interpretivists prefer unstructured interviews?",
+    "options": [
+     "People are asked the same questions in the same order",
+     "Answers can be counted and compared across groups",
+     "Answers are not affected by the interviewer at all",
+     "People can explain meanings in their own words"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What ethical problem does covert observation raise?",
+    "options": [
+     "People know too much about the study",
+     "People are always paid to take part",
+     "People can't give informed consent",
+     "People can check what has been written"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Humphreys' \"Tearoom Trade\" cause concern?",
+    "options": [
+     "He paid men to break the law and then reported them",
+     "He observed men secretly and traced them later",
+     "He published the names of all the men he had met",
+     "He asked men to fill in forms that were too long"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Weber say about values in research?",
+    "options": [
+     "They guide the choice of topic but not the collection of data",
+     "They guide the collection of data but not the choice of topic",
+     "They must be kept out of every one of the stages of research",
+     "They must be allowed to shape every one of the results found"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which side did Becker say that sociologists should take?",
+    "options": [
+     "The side of the state",
+     "The side of the experts",
+     "The side of the police",
+     "The side of the underdog"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"committed sociology\"?",
+    "options": [
+     "Research that must be finished by a certain date",
+     "Research that is paid for by a government office",
+     "Research that openly takes a moral or political side",
+     "Research that claims to have no values at all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"researcher imposition\"?",
+    "options": [
+     "The researcher asks people to pay for taking part",
+     "The researcher's own ideas shape what people can say",
+     "The researcher stays for too long with one group",
+     "The researcher leaves the group before the end"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"quota sampling\"?",
+    "options": [
+     "Filling set numbers of people from each group",
+     "Asking each person to suggest another person",
+     "Choosing every tenth name from a printed list",
+     "Drawing names at random from a computer list"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"systematic sampling\"?",
+    "options": [
+     "Choosing anyone who is passing at the time",
+     "Choosing people who offer to take part",
+     "Choosing friends of people already chosen",
+     "Choosing every nth person from a list"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"purposive sampling\"?",
+    "options": [
+     "Picking people because their names come first on a list",
+     "Picking people because they happen to be in the street",
+     "Picking people because they fit the aim of the study",
+     "Picking people because they have been in earlier studies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might a sociologist use a volunteer sample?",
+    "options": [
+     "The group is on a full list held by the state",
+     "The group is hard to reach in any other way",
+     "The study needs to stand for the whole country",
+     "The study needs people who dislike research"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"reflexivity\"?",
+    "options": [
+     "Thinking about how the researcher affects the research",
+     "Repeating the research with a different set of people",
+     "Reacting quickly to a question during an interview",
+     "Reading earlier studies before writing a hypothesis"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"respondent validation\"?",
+    "options": [
+     "Asking other sociologists to check all of the statistics",
+     "Asking the government to approve a plan for research",
+     "Asking people to prove who they are before they take part",
+     "Asking those studied whether the findings are accurate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"rapport\"?",
+    "options": [
+     "A report that is written at the end of a research project",
+     "A formal letter that asks for permission to do research",
+     "A relationship of trust between researcher and subject",
+     "A gap between what people say and what they really do"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"realist\" approach to research?",
+    "options": [
+     "Look only at what can be seen and use only numbers",
+     "Look for hidden structures and use both kinds of data",
+     "Look only at personal meanings and avoid all numbers",
+     "Look for stories that people enjoy and avoid theory"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group is most likely to use social surveys?",
+    "options": [
+     "Positivists",
+     "Interpretivists",
+     "Interactionists",
+     "Ethnographers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do researchers review earlier studies first?",
+    "options": [
+     "To copy the conclusions so as to save some time",
+     "To avoid having to collect any data of their own",
+     "To make sure that no one else reads those studies",
+     "To learn what is known and find gaps to explore"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"anonymity\" mean in research?",
+    "options": [
+     "People do not know that they are being studied",
+     "People do not have to answer every question",
+     "People can't be identified from the results",
+     "People can read the report before it is printed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"attrition\" in a longitudinal study?",
+    "options": [
+     "People are added as time goes on",
+     "People drop out as time goes on",
+     "People change their names over time",
+     "People give longer answers over time"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "A study can be repeated with the same results, but it misses what people really mean. How would you describe it?",
+    "options": [
+     "Reliable but not valid",
+     "Valid but not reliable",
+     "Both valid and reliable",
+     "Neither valid nor reliable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which choice shows that theory shapes method?",
+    "options": [
+     "A student picks a survey because it is quick",
+     "A team picks a small town because it is nearby",
+     "A government pays for research on housing costs",
+     "An interpretivist picks diaries to study grief"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A researcher on domestic violence builds trust over long talks with women. Which argument supports this?",
+    "options": [
+     "Durkheim's view that people's reasons are not of interest",
+     "Popper's view that a theory must be open to being proved false",
+     "Oakley's view that a close relationship gives better data",
+     "Weber's view that values must be kept out of data collection"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does a large sample not guarantee a representative one?",
+    "options": [
+     "The people in it may all give different answers",
+     "The people in it may all be of a similar type",
+     "The researcher may have to pay for more staff",
+     "The researcher may need a longer sampling frame"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the choice of topic never purely theoretical?",
+    "options": [
+     "Funding, access and society's concerns also shape it",
+     "Sociologists have no theories about the topics they study",
+     "Every topic has only one method that can be used with it",
+     "Governments choose the topic of every sociological study"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument would an interpretivist use against Durkheim's study of suicide?",
+    "options": [
+     "It ignores the differences between countries and religions",
+     "It uses too few cases to show any kind of pattern at all",
+     "It uses too many interviews with friends and with families",
+     "It ignores the meanings of the act for those involved"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A researcher measures \"class\" by asking for job titles. What is this an example of?",
+    "options": [
+     "Respondent validation",
+     "Reflexivity in research",
+     "Operationalising a concept",
+     "Snowball sampling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A study of prisoners uses volunteers chosen by the governor. What is the main problem?",
+    "options": [
+     "The governor may refuse to read the finished report",
+     "The governor may pick those who give a good impression",
+     "The prisoners are certain to give the same answers",
+     "The prisoners can't be asked about their experiences"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which design would best suit a realist who studies unemployment?",
+    "options": [
+     "Statistics on job losses together with in-depth interviews",
+     "Statistics on job losses with no contact with the unemployed",
+     "Interviews with three friends and no use of other evidence",
+     "A single observation in one job centre on a quiet morning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might guaranteeing confidentiality create a dilemma?",
+    "options": [
+     "The researcher may find that no one wants to take part",
+     "The researcher may have to use a very large sample",
+     "The researcher may be unable to use any qualitative data",
+     "The researcher may learn about serious harm or crime"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2.2": {
+  "name": "Research Methods",
+  "green": [
+   {
+    "q": "What is a \"closed-ended\" question?",
+    "options": [
+     "One that is asked behind closed doors",
+     "One with a set choice of answers",
+     "One that can be answered in any way",
+     "One that the person refuses to answer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"comparative method\"?",
+    "options": [
+     "A thought experiment that compares two similar groups",
+     "An interview that compares two people in the same room",
+     "A survey that compares prices in several countries",
+     "An experiment in which two scientists compete"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an \"unstructured interview\"?",
+    "options": [
+     "A set of questions read out in a fixed order",
+     "A questionnaire that is filled in at home",
+     "A telephone call with a list of closed questions",
+     "A guided conversation with open questions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"overt\" observation?",
+    "options": [
+     "The people do not know that they are being studied",
+     "The researcher records everything with a hidden camera",
+     "The people know that they are being studied",
+     "The researcher watches from outside the building"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"covert\" observation?",
+    "options": [
+     "The researcher takes no part in the group's activity",
+     "The researcher's identity is hidden from the group",
+     "The researcher has the full agreement of the group",
+     "The researcher uses a fixed schedule of behaviour"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"going native\" mean?",
+    "options": [
+     "Becoming so involved that you stop observing",
+     "Moving back to the country where you were born",
+     "Asking local people to carry out the research",
+     "Refusing to take part in the group's activities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are \"official statistics\"?",
+    "options": [
+     "Numerical data collected by a sociologist's own survey",
+     "Written records of a person's private life and thoughts",
+     "Written reports by journalists on social problems",
+     "Numerical data collected by government or official bodies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"content analysis\"?",
+    "options": [
+     "A way of checking that a person is content with a study",
+     "A way of choosing which people to put into a sample",
+     "A way of studying media or documents, often by counting",
+     "A way of storing interview tapes on a computer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"triangulation\"?",
+    "options": [
+     "Interviewing people in groups of three",
+     "Using two or more methods to check findings",
+     "Drawing results on a three-sided graph",
+     "Choosing three people from each group"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"social survey\"?",
+    "options": [
+     "Asking a large group the same set of questions",
+     "Watching a small group over a long period of time",
+     "Reading diaries that were written in the past",
+     "Testing people in a specially designed room"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"semi-structured interview\"?",
+    "options": [
+     "One with fixed questions in a strict order",
+     "One with no plan or topics chosen before it starts",
+     "One that is held with half of the group at a time",
+     "One with set topics but room to explore answers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"ethnography\"?",
+    "options": [
+     "A study of old maps to trace how people moved",
+     "A study that compares countries using statistics",
+     "A study of a group's way of life from the inside",
+     "A study that is carried out only by post"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are \"non-official statistics\"?",
+    "options": [
+     "Figures collected by the government but not published",
+     "Figures collected by groups other than the government",
+     "Figures that have been proved to be completely false",
+     "Figures that are used only in school mathematics"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"questionnaire\"?",
+    "options": [
+     "A list of written questions for people to answer",
+     "A group of people who meet to discuss a topic",
+     "A person who asks questions in the street",
+     "A record of what was seen in a classroom"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"group interview\" or \"focus group\"?",
+    "options": [
+     "Several researchers question one person",
+     "One person is interviewed several times",
+     "One person answers for a whole family",
+     "Several people discuss a topic together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an \"observation schedule\"?",
+    "options": [
+     "A timetable that shows when a researcher sleeps",
+     "A letter that asks for permission to observe",
+     "A form for recording how often things happen",
+     "A list of people who do not wish to be observed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are \"mixed methods\"?",
+    "options": [
+     "Using two samples that were chosen in the same way",
+     "Using quantitative and qualitative methods together",
+     "Using questions that have been put in random order",
+     "Using methods taken from physics and chemistry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"Likert scale\" describe?",
+    "options": [
+     "Answers that run from \"strongly agree\" to \"strongly disagree\"",
+     "Answers that give the respondent's age in years and months",
+     "Answers that are written freely in the respondent's words",
+     "Answers that are weighed to show which is most important"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"non-participant\" observation?",
+    "options": [
+     "Joining in without watching",
+     "Asking without taking notes",
+     "Watching a recording of oneself",
+     "Watching without joining in"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"documentary source\"?",
+    "options": [
+     "A television film that was made by a sociologist",
+     "A legal paper that allows research to take place",
+     "Written, visual or recorded material used as evidence",
+     "A person who tells a researcher where to look"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Which problem do postal questionnaires often have?",
+    "options": [
+     "Too much rapport",
+     "A low response rate",
+     "Too much detail",
+     "A high cost per person"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"interviewer bias\"?",
+    "options": [
+     "The interviewer influences the answers that are given",
+     "The interviewer writes down every word that is said",
+     "The interviewer is trained to ask questions neutrally",
+     "The interviewer chooses a sample from a complete list"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"social desirability\" lead people to do?",
+    "options": [
+     "Give answers that they do not understand",
+     "Refuse to answer anything about society",
+     "Ask the interviewer questions in return",
+     "Give answers that make them look good"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which experiment did Rosenhan carry out to study psychiatric hospitals?",
+    "options": [
+     "Doctors were asked to fill in a questionnaire",
+     "Patients were given a drug and then observed",
+     "\"Pseudopatients\" said that they heard voices",
+     "Nurses were interviewed about their patients"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why are laboratory experiments rare in sociology?",
+    "options": [
+     "Laboratory experiments can never be repeated by others",
+     "Society is too complex to be controlled in a laboratory",
+     "Laboratory experiments give only words and not numbers",
+     "Society never changes, so there is nothing to be tested"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which study of suicide used the comparative method?",
+    "options": [
+     "Durkheim's",
+     "Goffman's",
+     "Venkatesh's",
+     "Humphreys'"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a strength of covert participant observation?",
+    "options": [
+     "People have all agreed to be studied",
+     "It is easy to take notes at any time",
+     "It is easy to repeat the study exactly",
+     "People are more likely to behave naturally"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Venkatesh get to know a gang in Chicago?",
+    "options": [
+     "He answered an advertisement in a local newspaper",
+     "He was introduced by the police who worked there",
+     "He met the leader by chance while doing a survey",
+     "He had been a member of the gang since childhood"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"getting in, staying in and getting out\" describe?",
+    "options": [
+     "The steps in filling in a questionnaire",
+     "The stages of participant observation",
+     "The parts of a laboratory experiment",
+     "The ways to select a random sample"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do interactionists say about crime statistics?",
+    "options": [
+     "They are socially constructed by police decisions",
+     "They are a full and true record of all crime",
+     "They are collected by sociologists in the field",
+     "They are of no interest to any sociologist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"hard\" statistic?",
+    "options": [
+     "One that is difficult for a reader to understand",
+     "One that only very few people have ever seen",
+     "One that depends on opinions, such as happiness",
+     "One that is not easily changed, such as births"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Marxists say about official statistics?",
+    "options": [
+     "They serve the interests of working people",
+     "They are a neutral record of social facts",
+     "They serve the interests of the ruling class",
+     "They are too expensive for a state to collect"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of Scott's tests asks whether a document is what it claims to be?",
+    "options": [
+     "Credibility",
+     "Authenticity",
+     "Representativeness",
+     "Meaning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of Scott's tests asks whether the author was sincere?",
+    "options": [
+     "Credibility",
+     "Authenticity",
+     "Representativeness",
+     "Meaning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"longitudinal study\"?",
+    "options": [
+     "One that covers a very wide area of the country",
+     "One that uses a questionnaire with many pages",
+     "One that looks at events from the distant past",
+     "One that follows the same people over a long period"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"case study\"?",
+    "options": [
+     "A study of cases that have come to court",
+     "A study of many countries at the same time",
+     "A detailed study of one person, group or event",
+     "A study that uses only closed-ended questions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which method would best show how often women speak in news programmes?",
+    "options": [
+     "A focus group",
+     "Content analysis",
+     "An unstructured interview",
+     "Covert participation"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a main advantage of online questionnaires?",
+    "options": [
+     "They reach many people quickly at low cost",
+     "They are certain to reach people of every age",
+     "They let the researcher see people's reactions",
+     "They always produce long and detailed answers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a key strength of semi-structured interviews?",
+    "options": [
+     "Questions never vary, so results are fully reliable",
+     "No training is needed, so anyone can carry them out",
+     "No time is needed, as answers can be ticked in a list",
+     "Topics can be compared, and new points followed up"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What may happen in a focus group?",
+    "options": [
+     "Everyone is certain to give an honest private answer",
+     "The researcher has no chance to hear people interact",
+     "One person may dominate and others may stay silent",
+     "Every member has to agree before the group can end"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why might a positivist reject participant observation?",
+    "options": [
+     "It uses too many people and gives too many numbers",
+     "It relies on one observer and can't be repeated exactly",
+     "It gives a true picture but only of whole societies",
+     "It keeps the observer too far away from the group"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which factor best explains why Barker used several methods to study the Moonies?",
+    "options": [
+     "Each method made up for weaknesses in the others",
+     "Each method gave exactly the same kind of data",
+     "Each method could be used without any consent",
+     "Each method took the same amount of time to use"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Atkinson argue about suicide statistics?",
+    "options": [
+     "They show the real rate, but not the reasons for it",
+     "They show that coroners always agree with each other",
+     "They show that suicide has the same causes everywhere",
+     "They show how coroners label deaths, not the real rate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best defence of using covert methods?",
+    "options": [
+     "Some groups like to be deceived by a researcher",
+     "It is always quicker than sending out questionnaires",
+     "Some closed groups could never be studied openly",
+     "It never puts the researcher in any kind of danger"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the main reason that triangulation might fail to settle a question?",
+    "options": [
+     "Different methods can never be used on one topic",
+     "Different methods may give results that conflict",
+     "The methods will always share the same weakness",
+     "The methods will always produce identical results"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A government changes how it counts the unemployed, and the figure falls. What does this show?",
+    "options": [
+     "Official statistics depend on how things are defined",
+     "Official statistics give a true picture of all social facts",
+     "Fewer people have been out of work since the change",
+     "More people have found work because of the change"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which pair of methods would best study both how many pensioners are lonely and how it feels?",
+    "options": [
+     "A survey and a second survey by post",
+     "Official statistics and an experiment",
+     "Content analysis and official statistics",
+     "A survey and unstructured interviews"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Interviewers of the same ethnic group as those interviewed may get fuller answers. Which idea does this support?",
+    "options": [
+     "The interviewer's identity has no effect on any data",
+     "Interviews are always less valid than questionnaires",
+     "The interviewer's identity can affect the data collected",
+     "Interviews are always more reliable than questionnaires"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Content analysis counts 40 images of older people in adverts. What can it not tell us?",
+    "options": [
+     "How many images there were in all",
+     "How viewers understood the images",
+     "Which products were being advertised",
+     "How often older women were shown"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might ethnography be hard to replicate?",
+    "options": [
+     "It depends on one researcher's relationships at one time",
+     "It depends on fixed questions that are the same for everyone",
+     "It depends on large samples that are chosen by a computer",
+     "It depends on official records that are open to the public"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2.3": {
+  "name": "Patterns of Social Inequality",
+  "green": [
+   {
+    "q": "What are \"life chances\"?",
+    "options": [
+     "Chances to win money in a lottery",
+     "The number of years that a person has lived",
+     "Opportunities for things that society values, such as health",
+     "Decisions about how to spend free time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"wealth\"?",
+    "options": [
+     "The amount that a person earns each month",
+     "The value of what a person owns, such as property",
+     "The amount that a person pays in taxes",
+     "The value of the benefits that a person gets"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"income\"?",
+    "options": [
+     "A flow of money, such as wages",
+     "The total value of a person's property",
+     "A sum that is left in a person's will",
+     "The price of a person's house"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does NS-SEC stand for?",
+    "options": [
+     "National Survey of Social and Economic Change",
+     "New System for Sorting Employers and Companies",
+     "National Standards for Safety and Equal Conditions",
+     "National Statistics Socio-economic Classification"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"the glass ceiling\"?",
+    "options": [
+     "A rule that stops women from working at night",
+     "A limit on how much money a company can earn",
+     "An unseen barrier that stops women reaching top jobs",
+     "A roof design used in modern office buildings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"gender pay gap\"?",
+    "options": [
+     "The difference between what men and women spend",
+     "The difference between men's and women's average pay",
+     "The time that women take off work to have a child",
+     "The fall in pay when a worker reaches retirement"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"ageism\"?",
+    "options": [
+     "Prejudice or discrimination based on age",
+     "The scientific study of how people grow old",
+     "The belief that wisdom comes with old age",
+     "The rise in the number of older people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"absolute poverty\"?",
+    "options": [
+     "Having less than most people in society",
+     "Having no savings left at the end of a month",
+     "Owing money to a bank or to a shop",
+     "Lacking the basics needed to survive"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"relative poverty\"?",
+    "options": [
+     "Being poor because your relatives are also poor",
+     "Lacking the food and water needed to stay alive",
+     "Being poor compared with others in your society",
+     "Living in poverty for only a short time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the UK government's usual measure of relative low income?",
+    "options": [
+     "Below 10% of the average house price",
+     "Below 60% of median household income",
+     "Below £1 a day for each person",
+     "Below the pay of a government minister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"worklessness\" mean?",
+    "options": [
+     "Not being in paid work",
+     "Doing work that is unpaid",
+     "Working without any breaks",
+     "Having a job with no purpose"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"social inequality\"?",
+    "options": [
+     "A difference in the opinions that people hold",
+     "A difference in the number of people in each town",
+     "An uneven number of men and women in a family",
+     "An unfair or uneven share of resources and chances"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"horizontal segregation\" at work?",
+    "options": [
+     "Men and women work on different floors of a building",
+     "Men and women work at different times of the day",
+     "Men and women work in different types of job",
+     "Men and women work for different lengths of time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"vertical segregation\" at work?",
+    "options": [
+     "One group holds all of the jobs in one industry",
+     "One group holds most of the senior positions",
+     "One group works only in very tall buildings",
+     "One group works longer hours than the others"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"in-work poverty\" mean?",
+    "options": [
+     "Having a job but still being on a low income",
+     "Having a job but no friends at the workplace",
+     "Having a job that has no training or prospects",
+     "Having a job in an area where many are poor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"ethnicity pay gap\"?",
+    "options": [
+     "Difference in the price of goods between two areas",
+     "Difference in the hours that ethnic groups work",
+     "Difference in the number of ethnic groups in jobs",
+     "Difference in average pay between ethnic groups"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an \"ageing workforce\"?",
+    "options": [
+     "A growing number of workers who retire early",
+     "A fall in the number of people over 50 in work",
+     "A growing share of workers who are older",
+     "A fall in the time that people spend at work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which law of 2010 bans unfair treatment by age, sex and race?",
+    "options": [
+     "The Education Act",
+     "The Equality Act",
+     "The Public Order Act",
+     "The Welfare Reform Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"elite self-recruitment\"?",
+    "options": [
+     "The children of the powerful fill powerful jobs",
+     "The army trains its own officers at a college",
+     "The government chooses people by means of a test",
+     "The rich pay others to do their work for them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"motherhood penalty\"?",
+    "options": [
+     "A tax that is paid by mothers of large families",
+     "A fine for parents whose children miss school",
+     "A cut in benefits for mothers who go to work",
+     "Loss of pay and promotion after having children"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Which group is at a higher risk of poverty?",
+    "options": [
+     "Couples with two full-time jobs",
+     "Married pensioners who own a home",
+     "Lone-parent families",
+     "Single people in professional jobs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is an advantage of the NS-SEC over the older Registrar General's scale?",
+    "options": [
+     "It is based on wealth and covers the richest owners of property",
+     "It is based on employment relations and covers the unemployed",
+     "It is based only on how much skill a manual job needs",
+     "It is based on what people think their own class is"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the main problem with using occupation to measure class?",
+    "options": [
+     "It leaves out those without jobs and ignores inherited wealth",
+     "It includes those without jobs and counts inherited wealth twice",
+     "It is impossible to find out what job most people do",
+     "It has no link at all with income, health or education"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Great British Class Survey (Savage, 2013) add to occupation?",
+    "options": [
+     "Age and religion",
+     "Height and health",
+     "Region and accent",
+     "Social and cultural capital"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many classes did the Great British Class Survey describe?",
+    "options": [
+     "Two",
+     "Three",
+     "Seven",
+     "Five"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Oxford Mobility Study (Goldthorpe, 1980) find?",
+    "options": [
+     "No upward mobility, but equal relative chances",
+     "Much upward mobility, but unequal relative chances",
+     "Much downward mobility and equal relative chances",
+     "No mobility of any kind and unequal relative chances"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"1:2:4 rule of relative hope\"?",
+    "options": [
+     "Middle-class boys had about four times the chance of working-class boys",
+     "Working-class boys had about four times the chance of middle-class boys",
+     "Four out of ten working-class boys reached the highest class of all",
+     "One out of four middle-class boys fell into the lowest class of all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Goldthorpe's early work on mobility attract criticism from feminists?",
+    "options": [
+     "It left out men",
+     "It used only interviews with women",
+     "It said that women were more mobile",
+     "It left out women"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Heath and Britten point out about \"cross-class\" families?",
+    "options": [
+     "A wife's job is always of the same class as her husband's",
+     "A wife's job has no effect on the family's income",
+     "A wife's job may be of a higher class than her husband's",
+     "A wife's job is less important than her children's jobs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What pattern in health is found between social classes?",
+    "options": [
+     "People in lower classes live longer on average",
+     "People in higher classes live longer on average",
+     "People in all classes live for the same length of time",
+     "People in the middle class have the shortest lives"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Friedman and Laurison call the extra pay of those from richer homes?",
+    "options": [
+     "The class pay gap",
+     "The poverty trap",
+     "The status bonus",
+     "The reserve army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of these groups has the highest average hourly pay in UK figures?",
+    "options": [
+     "People of Pakistani heritage",
+     "People of Bangladeshi heritage",
+     "People of Black African heritage",
+     "People of Chinese heritage"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Heath and Cheung call the job disadvantage that ethnic minorities still face after comparing qualifications?",
+    "options": [
+     "A cultural deficit",
+     "A glass escalator",
+     "An ethnic penalty",
+     "A dual burden"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What have experiments with matched job applications shown?",
+    "options": [
+     "Applicants with minority ethnic names get more replies",
+     "Applicants with minority ethnic names get fewer replies",
+     "Employers reply to every application in the same way",
+     "Employers reply only to those who write by hand"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which age groups face the highest unemployment in the UK?",
+    "options": [
+     "People aged 16 to 24",
+     "People aged 35 to 44",
+     "People aged 45 to 54",
+     "People aged 55 to 64"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why are older women more at risk of poverty than older men?",
+    "options": [
+     "Higher pay and longer careers lead to larger pensions",
+     "They are more likely than men to live with their children",
+     "They are less likely than men to live to an old age",
+     "Lower pay and career breaks lead to smaller pensions"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"glass escalator\" mean?",
+    "options": [
+     "Women in men's jobs are promoted faster",
+     "Older workers are kept in the lowest posts",
+     "Men in women's jobs are promoted faster",
+     "Young workers are moved between branches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Milburn's work on the professions show?",
+    "options": [
+     "State school pupils are over-represented in top jobs",
+     "Private school pupils are over-represented in top jobs",
+     "Most judges and doctors now come from poor families",
+     "School background no longer has any link with top jobs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Bradley say about age inequality?",
+    "options": [
+     "Youth and old age have less power than middle age",
+     "Middle age has less power than youth and old age",
+     "Age has no link with power in modern societies",
+     "Age matters more than class for people at work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the trend in UK income inequality since 1979?",
+    "options": [
+     "It fell sharply in the 1980s and has stayed low",
+     "It has stayed at the same level in every decade",
+     "It rose in the 1960s and has fallen ever since",
+     "It rose sharply in the 1980s and has stayed high"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Absolute mobility rises while relative mobility stays the same. What does this mean?",
+    "options": [
+     "More people move up, and class background no longer has any effect",
+     "Fewer people move up, and class background matters more than before",
+     "More people move up, but class background matters as much as before",
+     "Fewer people move up, but class background no longer has any effect"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What best explains the high upward mobility of the mid-twentieth century?",
+    "options": [
+     "A fall in the number of professional and managerial jobs",
+     "Growth in the number of professional and managerial jobs",
+     "A rise in the number of people who inherited property",
+     "A fall in the number of people who stayed on at school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Saunders says that class differences in ability explain much of the pattern. How would Savage and Egerton reply?",
+    "options": [
+     "Pupils of equal ability still had unequal chances",
+     "Pupils of equal ability always had equal chances",
+     "Ability can't be measured in people from any class",
+     "Ability has the same effect in every social class"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might intersectionality be useful for the study of life chances?",
+    "options": [
+     "It shows that class is always more important than other divisions",
+     "It shows that ethnicity and gender have the same effect on all",
+     "It shows that each division should be studied on its own",
+     "It shows how class, gender and ethnicity combine for one person"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Most working-age adults in poverty in the UK live in a household where someone works. Which view does this challenge?",
+    "options": [
+     "That poverty is caused by low wages and high rents",
+     "That poverty is caused by the way that society is organised",
+     "That poverty is caused by unwillingness to work",
+     "That poverty is caused by insecure and part-time jobs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Women earn less than men on average, even in the same broad occupation. What might explain part of this without direct discrimination?",
+    "options": [
+     "More women than men choose the most dangerous kinds of work",
+     "More women work part time and take breaks to care for others",
+     "More women than men have senior posts in large companies",
+     "More women than men have worked for the same firm since school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "An average for \"Asian\" pupils hides large differences between Indian and Bangladeshi groups. What does this warn us about?",
+    "options": [
+     "Broad categories may hide inequality within them",
+     "Broad categories give the most accurate picture",
+     "Averages can't be worked out for ethnic groups",
+     "Averages always make differences seem too large"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Two people have the same income, but one owns a house and has savings. What does this show?",
+    "options": [
+     "Income is the only fair way to measure inequality",
+     "Inequality can't be measured by any known method",
+     "Inequality exists only between countries and not within them",
+     "Wealth matters as well as income in measuring inequality"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A Black woman is held back at work by both racism and sexism. Which idea describes this best?",
+    "options": [
+     "Embourgeoisement",
+     "Absolute poverty",
+     "Intersectionality",
+     "Credentialism"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which conclusion about inequality in the UK best fits the evidence?",
+    "options": [
+     "All gaps have closed, so life chances are the same for everyone",
+     "Some gaps have narrowed, but life chances still vary by group",
+     "All gaps have widened, so no group has made any progress at all",
+     "No gaps can be found, as the figures are not collected any more"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2.4": {
+  "name": "Explanations of Social Inequality",
+  "green": [
+   {
+    "q": "What is \"social stratification\"?",
+    "options": [
+     "Society in which everyone is equal",
+     "Society with no contact between groups",
+     "Society that is ruled by religious leaders",
+     "Society arranged in unequal layers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who sorted people into \"party\", \"class\" and \"status\"?",
+    "options": [
+     "Karl Marx",
+     "Kingsley Davis",
+     "Max Weber",
+     "John Goldthorpe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Weber mean by \"status\"?",
+    "options": [
+     "Ownership of a factory",
+     "Social honour or prestige",
+     "Membership of a political party",
+     "The amount of wealth inherited"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an \"underclass\"?",
+    "options": [
+     "A group at the bottom, cut off from the rest of society",
+     "A group of pupils who have been put in the lowest set",
+     "A group of workers who work below ground in mines",
+     "A group that owns wealth but has no paid work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"bourgeoisie\" in Marx's theory?",
+    "options": [
+     "The class that sells its labour for a wage",
+     "The class that lives only on state benefits",
+     "The class that works in offices and shops",
+     "The class that owns the means of production"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"embourgeoisement\"?",
+    "options": [
+     "The middle class taking on working-class lifestyles",
+     "The rich losing their money in an economic crash",
+     "Workers taking on middle-class lifestyles and values",
+     "The poor being pushed out of cities by high rents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"proletarianisation\"?",
+    "options": [
+     "Factory workers becoming more like the middle class",
+     "Office workers becoming more like the working class",
+     "Workers becoming the owners of their own factories",
+     "Workers moving from the countryside to the towns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"false consciousness\"?",
+    "options": [
+     "Not seeing that you are being exploited",
+     "Pretending to be ill to avoid work",
+     "Telling a lie without feeling guilty",
+     "Remembering an event that never happened"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gramsci call the rule of ideas by the ruling class?",
+    "options": [
+     "Anomie",
+     "Verstehen",
+     "Falsification",
+     "Hegemony"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"patriarchy\"?",
+    "options": [
+     "A society in which the state owns the factories",
+     "A society in which older people make decisions",
+     "A society in which men hold power over women",
+     "A society in which women hold the power in families"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which feminists seek change through laws and policies?",
+    "options": [
+     "Radical feminists",
+     "Liberal feminists",
+     "Marxist feminists",
+     "Separatist feminists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"meritocracy\"?",
+    "options": [
+     "A system in which rewards depend on ability and effort",
+     "A system in which rewards depend on the family one is born into",
+     "A system in which everybody is given the same rewards",
+     "A system in which rewards depend on age and experience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which theory says that inequality is needed so that top jobs are filled?",
+    "options": [
+     "Marxism",
+     "Radical feminism",
+     "Interactionism",
+     "Functionalism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"means of production\"?",
+    "options": [
+     "Ways of selling goods in different countries",
+     "Methods of teaching skills to young workers",
+     "Land, factories and capital used to make goods",
+     "Machines that are used only in the home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"exploitation\" in Marxist theory?",
+    "options": [
+     "Paying workers more than the value they produce",
+     "Paying workers less than the value they produce",
+     "Using new ideas so that goods are made faster",
+     "Using natural resources so that goods are made"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"reserve army of labour\"?",
+    "options": [
+     "People who can be hired in a boom and dropped in a slump",
+     "Soldiers who are sent to work in factories during a war",
+     "People who have saved enough money to stop working",
+     "Workers who belong to a trade union in a heavy industry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"party\" in Weber's theory of stratification?",
+    "options": [
+     "Prestige gained through the way you live",
+     "Income gained through skills in the market",
+     "Respect gained through your age or family",
+     "Power gained through organised groups"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"social closure\"?",
+    "options": [
+     "Groups break up when their members move away",
+     "Groups open their doors to anyone who will join",
+     "Groups keep others out so as to protect advantages",
+     "Groups lose their status when wages start to fall"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"discrimination\" mean?",
+    "options": [
+     "Holding a private opinion about another person",
+     "Treating people unfairly because of their group",
+     "Being able to tell one kind of thing from another",
+     "Giving extra help to people who are in need"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"human capital\"?",
+    "options": [
+     "Skills, education and experience that a worker has",
+     "Money that a worker has saved in the bank",
+     "The number of people that a company employs",
+     "The largest city in which people come to work"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Davis and Moore see stratification as necessary?",
+    "options": [
+     "It makes sure that every person has the same rewards for their work",
+     "It gives the ruling class a way to exploit those who work for them",
+     "It gives people a reason to join together and to change society",
+     "It makes sure that the most able people fill the most important roles"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which criticism did Tumin make of Davis and Moore?",
+    "options": [
+     "Stratification rewards talent wherever it is found",
+     "Stratification makes everyone feel equally valued",
+     "Stratification may waste talent by blocking the poor",
+     "Stratification exists only in very small societies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Weber's idea of class differ from Marx's?",
+    "options": [
+     "He saw only the ownership of property as being important",
+     "He saw market position, skills and qualifications as important",
+     "He saw class as having no effect on what people could buy",
+     "He saw class as disappearing in every modern society"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Goldthorpe and Lockwood's Luton study find?",
+    "options": [
+     "Affluent workers had not become middle class",
+     "Affluent workers had become fully middle class",
+     "Affluent workers had joined the ruling class",
+     "Affluent workers earned less than office clerks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Saunders say explains most of social mobility?",
+    "options": [
+     "Luck, based on being in the right place",
+     "Class, based on inherited wealth",
+     "Education, based on type of school",
+     "Merit, based on ability and effort"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Barron and Norris mean by the \"dual labour market\"?",
+    "options": [
+     "Jobs in factories and jobs on farms or in forests",
+     "Jobs done by day and jobs done during the night",
+     "Secure, well-paid jobs and insecure, badly paid ones",
+     "Work for a wage and work for a family business"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which sociologist listed six structures of patriarchy, including paid work and violence?",
+    "options": [
+     "Catherine Hakim",
+     "Sylvia Walby",
+     "Shulamith Firestone",
+     "Christine Delphy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is Hakim's \"preference theory\"?",
+    "options": [
+     "Women choose different balances of work and home",
+     "Women are forced by law to stay out of work",
+     "Employers prefer to hire women for most jobs",
+     "Men prefer to stay at home if they are paid"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do Marxists such as Castles and Kosack see migrant workers?",
+    "options": [
+     "As a group of employers who exploit the working class",
+     "As the most highly paid part of the working class",
+     "As workers who have taken control of the trade unions",
+     "As a reserve army of labour that divides the working class"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Pakulski and Waters claim in 1996?",
+    "options": [
+     "Class is stronger, as status and lifestyle matter less",
+     "Class is hidden, as people refuse to say what they earn",
+     "Class is dead, as status and lifestyle matter more",
+     "Class is global, as all workers now earn the same wage"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Murray explain poverty?",
+    "options": [
+     "Capitalism needs a reserve army of labour",
+     "Welfare creates a dependent underclass",
+     "The rich have shut the poor out of good jobs",
+     "Women do most of the unpaid work at home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do Marxists explain poverty?",
+    "options": [
+     "It results from low wages and the needs of capitalism",
+     "It results from laziness and dependence on the state",
+     "It results from bad luck that could happen to anyone",
+     "It results from a lack of charities in poorer areas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gans say about the functions of poverty?",
+    "options": [
+     "The poor buy the most expensive goods",
+     "The poor help to raise the wages of others",
+     "The poor have the most time for education",
+     "The poor do dirty and dangerous jobs cheaply"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do dual systems feminists do?",
+    "options": [
+     "Combine ideas about religion and patriarchy",
+     "Argue that men and women are now fully equal",
+     "Combine ideas about capitalism and patriarchy",
+     "Argue that women should live apart from men"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do functionalists such as Parsons explain ethnic inequality?",
+    "options": [
+     "Newcomers are exploited so that employers can increase their profits",
+     "Newcomers have yet to adopt the shared values of the host society",
+     "Newcomers are shut out by groups who wish to protect their status",
+     "Newcomers have chosen to live apart and do not wish to find work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Cumming and Henry mean by \"disengagement\"?",
+    "options": [
+     "Older people withdraw from roles, which helps society",
+     "Older people take on more roles, which helps society",
+     "Young people refuse roles, which harms the economy",
+     "Young people give up school, which harms their chances"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Phillipson explain the position of older people?",
+    "options": [
+     "They have more power than workers of middle age",
+     "They are respected because of their long experience",
+     "They choose to have a lower income after the age of 65",
+     "They are no longer useful to capitalism as workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Rex and Tomlinson say about ethnic minority groups in Birmingham?",
+    "options": [
+     "They formed a ruling class, with better jobs, homes and schools",
+     "They had the same chances as white workers in all areas of life",
+     "They formed an underclass, with poorer jobs, homes and schools",
+     "They were too few in number to be studied in a reliable way"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do New Right thinkers such as Saunders view inequality?",
+    "options": [
+     "It is unfair, as it rewards only the rich",
+     "It is fair, as it rewards effort and talent",
+     "It is an illusion, as all have equal incomes",
+     "It is dangerous, as it leads to revolution"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Bourdieu add to the Marxist view of class?",
+    "options": [
+     "Culture and social contacts are also forms of capital",
+     "Class depends only on how much a person earns",
+     "Capital no longer has any influence on schooling",
+     "Workers have more cultural capital than the rich"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which argument shows that class still matters, against Pakulski and Waters?",
+    "options": [
+     "Class no longer affects how most people choose to vote",
+     "People now build identities through what they consume",
+     "People rarely talk about class in their everyday life",
+     "Class still affects health, education and length of life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best criticism of Davis and Moore from the evidence on wealth?",
+    "options": [
+     "Many of the richest had the best exam results",
+     "Many of the poorest have never had a job",
+     "Many of the richest inherited their position",
+     "Many of the poorest have rich parents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which finding would challenge Hakim's preference theory?",
+    "options": [
+     "Many mothers want part-time work and are happy with their hours",
+     "Many mothers want full-time work but can't find affordable childcare",
+     "Many women without children work full time in professional jobs",
+     "Many women with children have partners who earn a high wage"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a weakness of the \"underclass\" theory of Murray?",
+    "options": [
+     "It blames the culture of the poor and not the lack of jobs",
+     "It blames the lack of jobs and not the culture of the poor",
+     "It ignores lone parents and people who live on benefits",
+     "It ignores the part that welfare payments may have to play"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Braverman's argument about deskilling relate to class?",
+    "options": [
+     "Manual workers gain control over work and become more like managers",
+     "Managers lose their jobs and become part of the poorest group",
+     "Skilled workers leave their firms and become small employers",
+     "Office workers lose control over work and become more like manual workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which reply could a social democrat give to Murray?",
+    "options": [
+     "Benefits are too high, and jobs are easy to find everywhere",
+     "Benefits should be ended so that people have to find work",
+     "Benefits are too low to be attractive, and jobs are lacking",
+     "Benefits have no effect on the lives of those who get them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does feminist theory add to other explanations of poverty?",
+    "options": [
+     "It shows how women choose to be poor so as to care for others",
+     "It shows how unpaid care and unequal sharing leave women poorer",
+     "It shows that poverty is found only in families headed by men",
+     "It shows that income is always shared equally inside the home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A Weberian and a Marxist look at two workers on the same pay, one a clerk and one a miner. What might the Weberian add?",
+    "options": [
+     "The clerk may have higher status, so they are not in the same position",
+     "The miner owns the means of production, so they are not in the same class",
+     "The two are equal in every way, as they both work for the same wages",
+     "The two will soon unite, as they share the same interests in the end"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why can functionalist accounts of inequality be called ideological?",
+    "options": [
+     "They make unequal rewards seem cruel and unfair",
+     "They say that values differ between social classes",
+     "They say that conflict is found in every society",
+     "They make unequal rewards seem natural and fair"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which criticism might Black feminists make of earlier feminism?",
+    "options": [
+     "It took Black, working-class women's experience as that of all women",
+     "It paid too much attention to racism and not enough to patriarchy",
+     "It took white, middle-class women's experience as that of all women",
+     "It paid too much attention to slavery and not enough to housework"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "3.1": {
+  "name": "Globalisation and Digital Communication",
+  "green": [
+   {
+    "q": "What are the \"new media\"?",
+    "options": [
+     "Digital and interactive media, such as social networks",
+     "Newspapers and magazines that were set up last year",
+     "Television channels that show only news programmes",
+     "Films that are based on books that are still popular"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"convergence\"?",
+    "options": [
+     "Many people meeting in one place to watch a film",
+     "Two newspapers taking the same view on an issue",
+     "A company that sells only one kind of product",
+     "Different kinds of media available on one device"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"interactivity\"?",
+    "options": [
+     "Users can only watch or listen to content",
+     "Actors work closely with one another on a set",
+     "Users can respond to and create content",
+     "Newspapers agree to share their stories"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"digital divide\"?",
+    "options": [
+     "The split between AM and FM radio",
+     "Unequal access to digital technology",
+     "A gap between two political parties online",
+     "A screen that shows two pictures at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"cultural imperialism\"?",
+    "options": [
+     "One society's culture dominating others through the media",
+     "One society's army taking control of another by force",
+     "A ruler who pays for new museums and concert halls",
+     "A love of old buildings from the days of empire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"globalisation\" mean?",
+    "options": [
+     "The growing power of local councils over schools",
+     "The movement of people from towns to villages",
+     "The movement of jobs from offices to homes",
+     "The growing links between societies across the world"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"global culture\"?",
+    "options": [
+     "A culture found on one large island only",
+     "The study of maps and of the world's oceans",
+     "Cultural products and ideas shared across the world",
+     "A set of laws that all countries have to obey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"transnational corporation\"?",
+    "options": [
+     "A company that is owned by a government",
+     "A company that works in many countries",
+     "A company that sells only to its own country",
+     "A company that runs trains and buses"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"digital communication\"?",
+    "options": [
+     "Sending information by computers, phones and the internet",
+     "Sending information by hand in letters and notes",
+     "Sending information by face-to-face conversation",
+     "Sending information by flags, smoke and drums"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"social media\"?",
+    "options": [
+     "Newspapers that report on parties and famous people",
+     "Television programmes that deal with social problems",
+     "Meetings at which neighbours discuss local issues",
+     "Online platforms where people create and share content"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"virtual community\"?",
+    "options": [
+     "A town that has been planned on a computer",
+     "A group of people who live in the same street",
+     "A group of people who interact mainly online",
+     "A game in which players work alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"digital revolution\"?",
+    "options": [
+     "A violent protest that was planned on the internet",
+     "The rapid spread of digital technology into daily life",
+     "A change of government in the poorest countries",
+     "The replacement of all books by television"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did McLuhan mean by a \"global village\"?",
+    "options": [
+     "Media bring people across the world close together",
+     "Media make people move from cities to villages",
+     "Media are used only by those who live in villages",
+     "Media split the world into many small villages"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Castells call the present form of society?",
+    "options": [
+     "A risk society",
+     "A mass society",
+     "A leisure society",
+     "A network society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"social network\" in sociology?",
+    "options": [
+     "A machine that connects two computers",
+     "A company that sells mobile phones",
+     "A set of links between people or groups",
+     "A list of the people who live in a town"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"time-space compression\" mean?",
+    "options": [
+     "The world feels larger as communication gets slower",
+     "The world feels smaller as communication gets faster",
+     "People have less room as cities become more crowded",
+     "People have more time as working hours become shorter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"economic globalisation\"?",
+    "options": [
+     "Growing links between countries in trade and finance",
+     "Growing links between countries in music and film",
+     "Growing links between countries in laws and treaties",
+     "Growing links between countries in sport and travel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"political globalisation\"?",
+    "options": [
+     "Growing influence of films from the United States",
+     "Growing influence of local councils in small towns",
+     "Growing influence of one party in every country",
+     "Growing influence of bodies that work across countries"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"homogenised culture\" mean?",
+    "options": [
+     "Cultures becoming more different",
+     "Cultures changing very slowly",
+     "Cultures becoming more alike",
+     "Cultures being fully forgotten"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"glocalisation\"?",
+    "options": [
+     "Replacing all local products with global ones",
+     "Adapting global products to suit local culture",
+     "Protecting local products from all trade",
+     "Selling local products only to tourists"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What do \"neophiliacs\" think about the new media?",
+    "options": [
+     "They give people more choice and voice",
+     "They give people less choice and voice",
+     "They will soon be replaced by print",
+     "They have had no effect on society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do \"cultural pessimists\" think about the new media?",
+    "options": [
+     "New companies have ended the power of the older media firms",
+     "They have made democracy stronger and politics more honest",
+     "They have made audiences better informed than ever before",
+     "Old companies dominate them, and they spread poor-quality content"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Flew and others say about globalisation and popular culture?",
+    "options": [
+     "New media have cut countries off from each other",
+     "New media have ended the culture of consumption",
+     "New media spread a shared culture across the world",
+     "New media have made local culture impossible"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do Cochrane and Pain list as a feature of globalisation?",
+    "options": [
+     "An end to all contact between countries",
+     "Stretched social relations across borders",
+     "Equal incomes in every part of the world",
+     "A single language that is spoken by all"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do \"globalists\" (hyperglobalists) see globalisation?",
+    "options": [
+     "It is real, powerful and changing everything",
+     "It is a myth, as most trade is still local",
+     "It is a slow change that affects few people",
+     "It is a plan made by one country's leaders"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do \"traditionalists\" or sceptics see globalisation?",
+    "options": [
+     "Its extent is complete, as nations have disappeared",
+     "Its effects are always good for poorer countries",
+     "Its effects are felt only on the internet",
+     "Its extent is exaggerated, as nations still matter"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do \"transformationalists\" see globalisation?",
+    "options": [
+     "It is a complete myth that was made up by large companies",
+     "It is a finished process that no one can do anything about",
+     "It is a real force, but its effects are uneven and can be changed",
+     "It is a purely economic process that has no effect on culture"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Castells say about power in a network society?",
+    "options": [
+     "It lies with those who own the most farmland",
+     "It lies with those who control flows of information",
+     "It lies with those who have the largest armies",
+     "It lies with those who live in small communities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"convergence\" allow a user to do?",
+    "options": [
+     "Watch, call, shop and read on a single device",
+     "Buy a separate machine for each separate task",
+     "Send messages only to people in the same town",
+     "Use the internet only at certain times of day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do Marxists see the large technology companies?",
+    "options": [
+     "They give users full control over the information they share",
+     "They break up the power of the ruling class by sharing profit",
+     "They have no interest in what users read, watch or buy online",
+     "They make profit from users' data and spread capitalist ideas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Zuboff call the use of personal data for profit?",
+    "options": [
+     "Subcultural capital",
+     "Cultural imperialism",
+     "Surveillance capitalism",
+     "Symbolic annihilation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do postmodernists see digital communication?",
+    "options": [
+     "It offers little choice and makes reality much clearer",
+     "It offers endless choice and blurs image and reality",
+     "It forces everyone to take on one fixed identity",
+     "It returns people to traditional ways of living"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might a feminist study digital communication?",
+    "options": [
+     "By looking at online abuse of women and at women's campaigns",
+     "By looking only at the number of cables laid between countries",
+     "By looking at how men and women type at different speeds",
+     "By looking at why technology has no link with gender"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Cornford and Robins's view of new media suggest?",
+    "options": [
+     "It is completely new and has ended the power of big companies",
+     "It is popular only among older people who live on their own",
+     "It is a danger to capitalism as it lets workers share profits",
+     "It is not as new as claimed and serves old economic interests"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Boyd say about teenagers and social media?",
+    "options": [
+     "They use it to avoid friends, as earlier teens used the library",
+     "They use it mainly to follow the news and political debates",
+     "They use it to spend time with friends, as earlier teens used the street",
+     "They use it only when their parents are in the same room"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Miller's work in several countries show about social media?",
+    "options": [
+     "People use it in the same way in every culture",
+     "People use it in ways that fit their own culture",
+     "People stop using it once they have made friends",
+     "People use it only to contact strangers abroad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"user-generated content\"?",
+    "options": [
+     "Material made by ordinary people and not by media firms",
+     "Material made by media firms and tested on ordinary people",
+     "Material that is sold to users through a monthly payment",
+     "Material that can be seen only by the person who made it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"networked individualism\" mean?",
+    "options": [
+     "People connect only through their family, church or village",
+     "People avoid contact and live without any social links",
+     "People share one account and have the same friends",
+     "People connect as individuals and not mainly through groups"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What may be a push behind cultural globalisation?",
+    "options": [
+     "Import bans and high taxes on foreign films",
+     "A fall in the number of internet users",
+     "Migration, travel and streaming services",
+     "Laws that protect the national language"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is meant by \"the medium is the message\"?",
+    "options": [
+     "The content of a message matters, but its form never does",
+     "The form of communication shapes society as well as its content",
+     "The middle of a message is the part people remember",
+     "The person who sends a message is less important than its length"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "What would a postmodernist such as Strinati say about media today?",
+    "options": [
+     "The line between media images and reality has become blurred",
+     "The line between media images and reality is now much clearer",
+     "The media only reflect what already exists in the real world",
+     "The media have less influence now than at any time in the past"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument challenges the idea of cultural imperialism?",
+    "options": [
+     "Local audiences accept global products without any change",
+     "Western companies own most of the world's film studios",
+     "Western brands are found in almost every country",
+     "Local audiences adapt global products to their own culture"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Most of the world's largest online platforms are based in the USA. Which argument does this support?",
+    "options": [
+     "Digital globalisation has made all nations equal",
+     "Digital globalisation has ended national culture",
+     "Digital globalisation may spread Western power",
+     "Digital globalisation has no link with business"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A fast-food chain sells different menus in India and Japan. Which idea does this best illustrate?",
+    "options": [
+     "Homogenisation",
+     "Glocalisation",
+     "Isolation",
+     "Convergence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence would a sceptic use against the claim of a \"global village\"?",
+    "options": [
+     "Many people in poor countries still have no internet access",
+     "Many people in rich countries have more than one device",
+     "Many people send messages to relatives who live abroad",
+     "Many people watch the same sports events on television"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might \"digital revolution\" be a misleading phrase?",
+    "options": [
+     "Changes have been slow, and few people own a mobile phone",
+     "Changes have affected only the poorest countries in the world",
+     "Changes ended many years ago and have since been reversed",
+     "Changes build on older technology and do not reach everyone"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How would a functionalist be most likely to judge social media?",
+    "options": [
+     "They exist to make workers accept their low position",
+     "They give men a new way of controlling women's lives",
+     "They can build new links and shared values between people",
+     "They prove that no shared reality exists any longer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Users give away personal data in return for free services. How would a pluralist reply to Marxist concerns?",
+    "options": [
+     "Users are forced to join and can't leave even if they wish to",
+     "Users choose the services and can leave if they are unhappy",
+     "Users are paid a fair wage for the time that they spend online",
+     "Users have no idea that the services exist to make a profit"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Governments in some countries block websites. What does this show about globalisation?",
+    "options": [
+     "Nation states still have power over information",
+     "Nation states have lost all power over information",
+     "Nation states have agreed on one set of global laws",
+     "Nation states no longer use digital technology"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the best summary of the link between digital technology and globalisation?",
+    "options": [
+     "Digital technology is the only cause, and it affects all places equally",
+     "Globalisation came to an end when digital technology first appeared",
+     "The two are separate and have no influence on one another at all",
+     "Each speeds up the other, but neither affects all places equally"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "3.2": {
+  "name": "The Impact of Digital Communication",
+  "green": [
+   {
+    "q": "What is \"cybercrime\"?",
+    "options": [
+     "Crime that is committed by robots",
+     "Crime that uses computers and networks",
+     "Crime in science fiction films",
+     "Crime against electricity companies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these is a form of cybercrime?",
+    "options": [
+     "Identity theft online",
+     "Fly-tipping",
+     "Shoplifting",
+     "Drink-driving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"digital native\"?",
+    "options": [
+     "Someone who has never used the internet",
+     "Someone who was born in a small village",
+     "Someone who makes computers for a living",
+     "Someone who grew up with digital technology"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"digital immigrant\"?",
+    "options": [
+     "Someone who moved abroad to work with computers",
+     "Someone who refuses to use any digital device",
+     "Someone who learned to use technology as an adult",
+     "Someone who grew up with phones and tablets"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who first used the terms \"digital native\" and \"digital immigrant\"?",
+    "options": [
+     "Manuel Castells",
+     "Marc Prensky",
+     "Sherry Turkle",
+     "Zygmunt Bauman"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"cyberbullying\"?",
+    "options": [
+     "Using digital media to hurt or threaten someone",
+     "Using digital media to teach someone to code",
+     "Using strength to take away someone's phone",
+     "Using a computer that belongs to someone else"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"slacktivism\" or \"clicktivism\"?",
+    "options": [
+     "Refusing to work until wages are increased",
+     "Working online for many hours each day",
+     "Teaching older people to use a computer",
+     "Supporting a cause online with little effort"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an \"echo chamber\" online?",
+    "options": [
+     "A space where people hear many different views",
+     "A room that is designed for recording podcasts",
+     "A space where people hear only views like their own",
+     "A website that repeats every page in two languages"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"filter bubble\"?",
+    "options": [
+     "Being shown content chosen by your school",
+     "Being shown content that fits your past choices",
+     "Having a screen that blocks harmful light",
+     "Having an account that no one else can see"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an \"online identity\"?",
+    "options": [
+     "The image of yourself that you present on the internet",
+     "The number that is printed on your identity card",
+     "The password that you use to open an account",
+     "The name of the company that hosts your website"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"disinhibition\" mean online?",
+    "options": [
+     "Being too shy to write a message to a friend",
+     "Being unable to connect to a wireless network",
+     "Saying the same thing online as you do in person",
+     "Saying things that you would not say face to face"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"troll\"?",
+    "options": [
+     "Someone who gives money to good causes online",
+     "Someone who repairs broken computers for free",
+     "Someone who posts to upset or provoke others",
+     "Someone who writes the rules for a website"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"digital underclass\"?",
+    "options": [
+     "People who work beneath the streets on cables",
+     "People who lack access to or skills in technology",
+     "People who earn high wages in technology firms",
+     "People who post too often on social media"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"social capital\"?",
+    "options": [
+     "Useful links and trust between people",
+     "The money that a social worker is paid",
+     "The main city in which people like to meet",
+     "Wealth that is owned by the whole of society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"digital activism\"?",
+    "options": [
+     "Using the internet to sell sports goods",
+     "Using the internet to avoid paying taxes",
+     "Using the internet to play active games",
+     "Using the internet to campaign for change"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which movement of 2017 spread worldwide through a hashtag about sexual harassment?",
+    "options": [
+     "#KeepCalm",
+     "#OpenData",
+     "#MeToo",
+     "#NoMakeup"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"surveillance\" online involve?",
+    "options": [
+     "Teaching people how to write messages",
+     "Tracking what people do and search for",
+     "Turning off the internet late at night",
+     "Helping people to forget old passwords"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"fake news\"?",
+    "options": [
+     "False stories made to look like real reports",
+     "True stories that were first told long ago",
+     "News that is read out by an actor on stage",
+     "News that costs more than people can afford"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the \"generational digital divide\" describe?",
+    "options": [
+     "A gap in years between a parent and a child",
+     "A gap in pay between older and younger staff",
+     "A gap in price between old and new phones",
+     "A gap in use of technology between age groups"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"transnational family\"?",
+    "options": [
+     "A family that travels abroad on holiday each year",
+     "A family in which each person has a different surname",
+     "A family whose members live in different countries",
+     "A family that has lived in one country for generations"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What does Turkle argue in \"Alone Together\"?",
+    "options": [
+     "Constant connection always makes friendships deeper",
+     "Constant connection may weaken deep conversation",
+     "People who live alone never use digital technology",
+     "People who live together no longer have any devices"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Gardner and Davis say about the \"app generation\"?",
+    "options": [
+     "Apps may limit identity, intimacy and imagination",
+     "Apps have made young people more creative than ever",
+     "Apps are used mainly by people who are over the age of 60",
+     "Apps have no effect on how young people see themselves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Li and Kirkup find about gender and the internet?",
+    "options": [
+     "Women were more confident users than men",
+     "Neither men nor women used it for games",
+     "Women used it only for studying at school",
+     "Men were more confident users than women"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Mertens and D'Haenens find in Brussels?",
+    "options": [
+     "Social class had no link at all with the use of the internet",
+     "Working-class people used it more often for education",
+     "Social class affected the type and quality of internet use",
+     "Middle-class people used it only for games and chat"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Helsper mean by a digital underclass?",
+    "options": [
+     "The best educated and employed are left further behind",
+     "The least educated and unemployed are left further behind",
+     "Young people are kept away from technology by their parents",
+     "Office workers are replaced by machines and lose their pay"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Livingstone suggest about children online?",
+    "options": [
+     "Opportunities and risks go together",
+     "Opportunities are found, but no risks",
+     "Risks are found, but no opportunities",
+     "Neither risks nor opportunities are found"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Carter find in her study of an online community called Cybercity?",
+    "options": [
+     "People refused to share any personal details",
+     "People were interested only in making money",
+     "People stopped using it after a few days",
+     "People formed real and lasting friendships"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may digital communication help people who have migrated?",
+    "options": [
+     "They no longer need to learn any new language",
+     "They are given the right to vote in two countries",
+     "They can keep close contact with family abroad",
+     "They no longer face any racism in their new home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What role did social media play in the Arab Spring from 2010?",
+    "options": [
+     "Governments used it to give people new rights",
+     "Protesters used it to organise and share events",
+     "Schools used it to teach pupils about history",
+     "Companies used it to raise the price of oil"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do some doubt that social media caused the Arab Spring?",
+    "options": [
+     "Poverty and anger at rulers mattered, and few people were online",
+     "Poverty had ended, and nearly everyone was already online",
+     "Protesters had never owned a phone and did not know how to use one",
+     "Protests took place long before the internet had been invented"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How might social media affect the self, using Goffman's ideas?",
+    "options": [
+     "People can't control anything that others see online",
+     "People have no audience, so they show their true self",
+     "People have only one role and never change how they act",
+     "People manage impressions by choosing what to post"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What may be a harm of comparing yourself with others online?",
+    "options": [
+     "Higher self-esteem, as others show only their worst side",
+     "Loss of memory, as people have to store too many pictures",
+     "Lower self-esteem, as others show only their best side",
+     "Loss of income, as people have to pay for each comparison"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Case say about humans and technology?",
+    "options": [
+     "Phones have made people forget how to speak",
+     "Phones have become like an extra part of us",
+     "Phones have lost their importance to young people",
+     "Phones have no influence on how people behave"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Kirkpatrick claim about social media and politics?",
+    "options": [
+     "It gives ordinary people power to organise quickly",
+     "It gives ordinary people no way to share their views",
+     "It is used only by politicians who have retired",
+     "It has made people lose interest in all protest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Howard and Jones find about ways that migrants use the internet?",
+    "options": [
+     "To cut ties with home and to avoid their new neighbours",
+     "To find cheaper food but not to contact any relatives",
+     "To learn how to use a computer but not to use it again",
+     "To keep ties with home and to settle into a new place"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How has digital communication changed crime?",
+    "options": [
+     "It has ended theft, as no one now carries any cash",
+     "It has made it impossible for the police to find offenders",
+     "It has created new crimes and new ways to commit old ones",
+     "It has had no effect, as crime takes place only offline"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which claim fits the view of Berry on older people and technology?",
+    "options": [
+     "None are online, as they are not able to learn new skills",
+     "Many are online, though some lack skills or see no need",
+     "All are online, and they use it more than teenagers do",
+     "Most were online once but have now given it up for good"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might digital media support cultural identity?",
+    "options": [
+     "Minority languages and traditions can be shared online",
+     "Minority languages are banned from all online platforms",
+     "Traditions are replaced by a single global set of beliefs",
+     "Traditions can be shared only by people who live nearby"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"digital labour\" in Marxist analysis?",
+    "options": [
+     "Users are paid a fair wage for the content they create",
+     "Workers in factories make computers without any pay",
+     "Workers in schools teach children to type more quickly",
+     "Users create value for firms by posting and clicking"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may smartphones blur the line between home and work?",
+    "options": [
+     "Staff must leave their phones at home each day",
+     "Staff can no longer work from their own homes",
+     "Staff can be contacted at any hour of the day",
+     "Staff have fewer tasks because of new devices"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why might \"citizen journalism\" change news values?",
+    "options": [
+     "Ordinary people can stop the media from publishing events",
+     "Ordinary people can publish events that the media ignore",
+     "Journalists are no longer allowed to report from other countries",
+     "Journalists now have to pay ordinary people for each story"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which point best shows the limits of the digital revolution for democracy?",
+    "options": [
+     "Governments and companies can track and shape what users see",
+     "Governments and companies have no way to see what users do",
+     "Users can read news from many different countries",
+     "Users can sign petitions and organise protests"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is a moral panic about \"folk devils\" less likely today, according to McRobbie and Thornton?",
+    "options": [
+     "There are fewer media, fewer views and more shock",
+     "People now trust every news story that they read",
+     "People no longer hear any news about young people",
+     "There are more media, more views and less shock"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A teenager has 900 online friends but feels lonely. Which writer's argument does this fit best?",
+    "options": [
+     "Carter, who says that online friends are as real as any others",
+     "Prensky, who says that young people learn in a different way",
+     "Turkle, who says that connection is not the same as closeness",
+     "Castells, who says that power lies in networks of information"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might the term \"digital native\" be misleading?",
+    "options": [
+     "Not all older people were born in the same country",
+     "Not all young people have equal access or skills",
+     "All young people have the same skills and devices",
+     "All older people refuse to use any new technology"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "More homes now have the internet, but gaps in how it is used remain. What does this suggest?",
+    "options": [
+     "The divide has moved from access to skills and quality of use",
+     "The divide has disappeared, as nearly everyone is now online",
+     "The divide has moved from skills to the price of electricity",
+     "The divide exists only between countries and not within them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Protest spreads quickly online, but few laws change. What is the best evaluation?",
+    "options": [
+     "Digital activism never has any effect on what people know or do",
+     "Digital activism always brings change within a very short time",
+     "Digital activism is used only by those who already have power",
+     "Digital activism raises awareness, but power may need action offline"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which argument best challenges the idea that social media harm relationships?",
+    "options": [
+     "They take up time that people would have spent talking",
+     "They let people pretend to be someone they are not",
+     "They let distant or isolated people keep up contact",
+     "They make people compare their lives with others' lives"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Fewer girls than boys study computing. How does this link to inequality in the digital world?",
+    "options": [
+     "Those who design technology are chosen by all of its users",
+     "Those who design technology may not reflect all users' needs",
+     "Those who use technology are always the ones who design it",
+     "Those who study computing are always paid less than others"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the best overall judgement on the impact of digital communication?",
+    "options": [
+     "It can reduce or increase inequality, depending on access and power",
+     "It always reduces inequality, as the internet is open to everybody",
+     "It always increases inequality, as only the rich can use the internet",
+     "It has no impact on inequality, as it is only a means of entertainment"
+    ],
+    "answer": 0
+   }
+  ]
  }
 };
 

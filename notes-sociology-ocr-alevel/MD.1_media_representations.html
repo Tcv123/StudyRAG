@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR MD.1 — Media Representations</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>MD.1 Media Representations</h1>
+<p class="spec-ref">OCR A-level Sociology (H580) &mdash; Component 1, Section B, Option 3</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is the first key question of the Media option: <strong>how are different social groups represented in the media?</strong> You need representations of <strong>ethnicity, gender, social class</strong> and <strong>age</strong>, how they are <strong>changing</strong>, and what <strong>Marxist, neo-Marxist, pluralist, feminist</strong> and <strong>postmodern</strong> thinkers say about them.</p>
+
+<h2>1. Key terms</h2>
+
+<div class="definition">
+    A <strong>representation</strong> is the way in which a group, place or event is shown in the media. It is a <strong>choice</strong>, not a mirror of real life.
+</div>
+
+<ul>
+    <li><strong>Stereotype:</strong> a fixed, simple image of a whole group.</li>
+    <li><strong>Under-representation:</strong> a group appears less often than its share of the population.</li>
+    <li><strong>Symbolic annihilation (Tuchman):</strong> a group is left out, made to look unimportant or condemned.</li>
+    <li><strong>Tokenism:</strong> one member of a minority is included just for show.</li>
+</ul>
+
+<h2>2. Ethnicity</h2>
+
+<table>
+    <tr><th>Study</th><th>Finding</th></tr>
+    <tr><td><strong>van Dijk</strong> (1991)</td><td>News links minorities with <strong>crime</strong>, a <strong>threat</strong> to the majority, and being <strong>abnormal</strong></td></tr>
+    <tr><td><strong>Hall and others</strong> (1978)</td><td>The "<strong>mugging</strong>" panic linked Black youth with street crime</td></tr>
+    <tr><td><strong>Alvarado and others</strong> (1987)</td><td>Black people shown as <strong>exotic, dangerous, humorous</strong> or <strong>pitied</strong></td></tr>
+    <tr><td><strong>Said</strong> (1978)</td><td>"<strong>Orientalism</strong>": the West shows the East as strange and inferior</td></tr>
+    <tr><td><strong>Poole</strong> (2002)</td><td>British newspapers often linked <strong>Islam</strong> with extremism and threat</td></tr>
+</table>
+
+<p><strong>Change:</strong> there are more minority ethnic presenters, actors and channels, and comedies that play with stereotypes. But <strong>being visible is not the same as being shown fairly</strong>. <strong>Malik</strong> argues that old stereotypes can sit inside new, more varied roles.</p>
+
+<h2>3. Gender</h2>
+
+<ul>
+    <li><strong>Traditional femininity:</strong> housewife, mother or sex object. <strong>Mulvey</strong> calls this last one the <strong>male gaze</strong>.</li>
+    <li><strong>McRobbie:</strong> girls' magazines in the 1970s taught romance. By the 1990s they talked more of confidence and sex.</li>
+    <li><strong>Wolf</strong> (1990): the "<strong>beauty myth</strong>" sets an ideal that few can reach.</li>
+    <li><strong>Gill</strong> (2007): women in adverts now seem to <strong>choose</strong> to be sexual, but this may be sexism in a new form.</li>
+    <li><strong>Masculinity:</strong> heroes, sportsmen and "lads" are still common, beside the "<strong>new man</strong>". <strong>Gauntlett</strong> says that there is now a wider range of roles for both.</li>
+</ul>
+
+<h2>4. Social class</h2>
+
+<table>
+    <tr><th>Class</th><th>Common images</th></tr>
+    <tr><td><strong>Working class</strong></td><td>"<strong>Salt of the earth</strong>" in soaps, or trouble-makers in news about strikes. <strong>Jones</strong> (2011) writes of the "demonisation" of "<strong>chavs</strong>"</td></tr>
+    <tr><td><strong>Poor and unemployed</strong></td><td>"Scroungers" on reality television</td></tr>
+    <tr><td><strong>Middle class</strong></td><td>Normal, educated and sensible, as in many sitcoms</td></tr>
+    <tr><td><strong>Upper class</strong></td><td>Cultured and glamorous in costume dramas (<strong>Newman</strong>). Sometimes "toffs" who are out of touch</td></tr>
+</table>
+
+<h2>5. Age</h2>
+
+<ul>
+    <li><strong>Youth</strong> as a <strong>threat</strong> (gangs, hoodies) or as <strong>fun</strong> (music and adverts). <strong>Wayne and others</strong> (2008) found that most news stories about young people were about crime.</li>
+    <li><strong>Older people</strong> are often missing. <strong>Cuddy and Fiske</strong> (2004) found that only <strong>1.5%</strong> of characters on US television were older people, mostly in minor or comic roles.</li>
+    <li><strong>Older women</strong> disappear sooner than older men. This is where <strong>age and gender intersect</strong>.</li>
+    <li><strong>Change:</strong> the "<strong>grey pound</strong>" gives companies a reason to show active, healthy older people.</li>
+</ul>
+
+<h2>6. The selection and presentation of news</h2>
+
+<p><strong>1. Practical factors.</strong> Time, space, cost, deadlines and the use of news agencies. <strong>Davies</strong> (2008) uses the word <strong>churnalism</strong> for stories copied from press releases.</p>
+
+<p><strong>2. News values.</strong> <strong>Galtung and Ruge</strong> (1965) listed what makes an event newsworthy.</p>
+
+<table>
+    <tr><th>Value</th><th>Meaning</th></tr>
+    <tr><td>Extraordinariness</td><td>Rare or surprising</td></tr>
+    <tr><td>Threshold</td><td>Big in size</td></tr>
+    <tr><td>Unambiguity</td><td>Easy to understand</td></tr>
+    <tr><td>Elite persons or nations</td><td>Famous people, powerful countries</td></tr>
+    <tr><td>Personalisation</td><td>A human story</td></tr>
+    <tr><td>Negativity</td><td>Bad news</td></tr>
+</table>
+
+<p><strong>3. Ideology.</strong> GUMG studied reports of strikes. Workers were said to "demand", while managers "offered". <strong>Hall</strong> says that powerful people are <strong>primary definers</strong>, whose view is heard first. <strong>Becker</strong> called this the <strong>hierarchy of credibility</strong>.</p>
+
+<p><strong>4. Audiences and money.</strong> Papers need readers and advertisers.</p>
+
+<p><strong>Change.</strong> Citizen journalists film events on phones, so gatekeepers have less power. But false news also spreads.</p>
+
+<h2>7. Theories of representation</h2>
+
+<table>
+    <tr><th>Theory</th><th>Why are groups shown this way?</th><th>Problem</th></tr>
+    <tr><td><strong>Marxist</strong></td><td>Owners use the media to spread ruling-class ideas and blame the poor</td><td>Ignores audience choice</td></tr>
+    <tr><td><strong>Neo-Marxist</strong></td><td>Middle-class journalists share a "normal" view of the world (<strong>hegemony</strong>)</td><td>Hard to prove</td></tr>
+    <tr><td><strong>Pluralist</strong></td><td>The media give audiences what they want</td><td>Demand is shaped by what is on offer</td></tr>
+    <tr><td><strong>Feminist</strong></td><td>The media serve patriarchy</td><td>Images are changing</td></tr>
+    <tr><td><strong>Postmodernist</strong></td><td>There are so many images that we pick our own meanings</td><td>Patterns of inequality remain</td></tr>
+</table>
+
+<h2>8. Are representations changing?</h2>
+
+<table>
+    <tr><th>Evidence of change</th><th>Evidence of continuity</th></tr>
+    <tr><td>More leading roles for women and minority ethnic actors</td><td>Older women and disabled people are still rare</td></tr>
+    <tr><td>Laws and campaigns on equality</td><td>News on migration and Islam is often negative</td></tr>
+    <tr><td>Audiences can complain or answer back online</td><td>Large companies still own most of what we see</td></tr>
+    <tr><td>Minority groups make their own content</td><td>It may only reach people who already agree</td></tr>
+</table>
+
+<p><strong>Abercrombie</strong> (1996) said that soap operas had begun to show Black and Asian characters as ordinary members of a community. <strong>Barker</strong> (1999) replied that they were still often in minor roles, or shown with the problems that viewers expect.</p>
+
+<p><em>Overall:</em> change is real but <strong>uneven</strong>. It is faster for some groups, such as young women, than for others, such as poor or older people.</p>
+
+<div class="exam-tip">Representations <strong>intersect</strong>. Point out that a working-class, Black young man is not shown like a middle-class, Black older man.</div>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Outline two ways in which ethnicity is represented in the media." (12 marks)</em></p>
+
+<div class="answer">
+    <p>One way in which ethnic minority groups are represented is as a threat. Hall and others showed how newspapers in the 1970s used the word "mugging" to link Black young men with street crime, although this kind of crime was not new. Poole found a similar pattern in stories about Muslims, which often dealt with extremism. Such stories suggest a divide between "us" and "them", and may lead people to fear groups whom they have never met.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two studies for ethnicity, gender, class and age?</li>
+    <li>Can you explain symbolic annihilation, tokenism and the male gaze?</li>
+    <li>Can you say how each kind of representation has changed?</li>
+    <li>Can you compare Marxist, pluralist and feminist explanations?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+# Patterns of Social Inequality
+## green
+@sociology-aqa-alevel/3.2.8.green 6-9,12-14
+@sociology-aqa-alevel/3.2.4.green 1-3,20
+What is "social inequality"? | An unfair or uneven share of resources and chances | A difference in the opinions that people hold | A difference in the number of people in each town | An uneven number of men and women in a family
+What is "horizontal segregation" at work? | Men and women work in different types of job | Men and women work on different floors of a building | Men and women work at different times of the day | Men and women work for different lengths of time
+What is "vertical segregation" at work? | One group holds most of the senior positions | One group holds all of the jobs in one industry | One group works only in very tall buildings | One group works longer hours than the others
+What does "in-work poverty" mean? | Having a job but still being on a low income | Having a job but no friends at the workplace | Having a job that has no training or prospects | Having a job in an area where many are poor
+What is the "ethnicity pay gap"? | Difference in average pay between ethnic groups | Difference in the price of goods between two areas | Difference in the hours that ethnic groups work | Difference in the number of ethnic groups in jobs
+What is an "ageing workforce"? | A growing share of workers who are older | A growing number of workers who retire early | A fall in the number of people over 50 in work | A fall in the time that people spend at work
+Which law of 2010 bans unfair treatment by age, sex and race? | The Equality Act | The Education Act | The Public Order Act | The Welfare Reform Act
+What is "elite self-recruitment"? | The children of the powerful fill powerful jobs | The army trains its own officers at a college | The government chooses people by means of a test | The rich pay others to do their work for them
+What is the "motherhood penalty"? | Loss of pay and promotion after having children | A tax that is paid by mothers of large families | A fine for parents whose children miss school | A cut in benefits for mothers who go to work
+## amber
+@sociology-aqa-alevel/3.2.4.amber 9
+@sociology-aqa-alevel/3.2.8.amber 4-7,9,10,12,13
+What pattern in health is found between social classes? | People in higher classes live longer on average | People in lower classes live longer on average | People in all classes live for the same length of time | People in the middle class have the shortest lives
+What did Friedman and Laurison call the extra pay of those from richer homes? | The class pay gap | The poverty trap | The status bonus | The reserve army
+Which of these groups has the highest average hourly pay in UK figures? | People of Chinese heritage | People of Pakistani heritage | People of Bangladeshi heritage | People of Black African heritage
+What did Heath and Cheung call the job disadvantage that ethnic minorities still face after comparing qualifications? | An ethnic penalty | A cultural deficit | A glass escalator | A dual burden
+What have experiments with matched job applications shown? | Applicants with minority ethnic names get fewer replies | Applicants with minority ethnic names get more replies | Employers reply to every application in the same way | Employers reply only to those who write by hand
+Which age groups face the highest unemployment in the UK? | People aged 16 to 24 | People aged 35 to 44 | People aged 45 to 54 | People aged 55 to 64
+Why are older women more at risk of poverty than older men? | Lower pay and career breaks lead to smaller pensions | Higher pay and longer careers lead to larger pensions | They are more likely than men to live with their children | They are less likely than men to live to an old age
+What does "glass escalator" mean? | Men in women's jobs are promoted faster | Women in men's jobs are promoted faster | Older workers are kept in the lowest posts | Young workers are moved between branches
+What does Milburn's work on the professions show? | Private school pupils are over-represented in top jobs | State school pupils are over-represented in top jobs | Most judges and doctors now come from poor families | School background no longer has any link with top jobs
+What did Bradley say about age inequality? | Youth and old age have less power than middle age | Middle age has less power than youth and old age | Age has no link with power in modern societies | Age matters more than class for people at work
+What is the trend in UK income inequality since 1979? | It rose sharply in the 1980s and has stayed high | It fell sharply in the 1980s and has stayed low | It has stayed at the same level in every decade | It rose in the 1960s and has fallen ever since
+## red
+@sociology-aqa-alevel/3.2.8.red 1,2,3,5
+@sociology-aqa-alevel/3.2.4.red 3
+Women earn less than men on average, even in the same broad occupation. What might explain part of this without direct discrimination? | More women work part time and take breaks to care for others | More women than men choose the most dangerous kinds of work | More women than men have senior posts in large companies | More women than men have worked for the same firm since school
+An average for "Asian" pupils hides large differences between Indian and Bangladeshi groups. What does this warn us about? | Broad categories may hide inequality within them | Broad categories give the most accurate picture | Averages can't be worked out for ethnic groups | Averages always make differences seem too large
+Two people have the same income, but one owns a house and has savings. What does this show? | Wealth matters as well as income in measuring inequality | Income is the only fair way to measure inequality | Inequality can't be measured by any known method | Inequality exists only between countries and not within them
+A Black woman is held back at work by both racism and sexism. Which idea describes this best? | Intersectionality | Embourgeoisement | Absolute poverty | Credentialism
+Which conclusion about inequality in the UK best fits the evidence? | Some gaps have narrowed, but life chances still vary by group | All gaps have closed, so life chances are the same for everyone | All gaps have widened, so no group has made any progress at all | No gaps can be found, as the figures are not collected any more
+## w-green
+@sociology-aqa-alevel/3.2.8.w-green 2,3
+@sociology-aqa-alevel/3.2.4.w-green 2
+@sociology-aqa-alevel/3.2.4.practice 5
+## w-amber
+L20 | social class can influence a person's life chances. | Education: attainment gap, private schools, cultural capital; Work and income: class pay gap, insecure work, unemployment; Health: life expectancy, Marmot; Housing and wealth: home ownership, inheritance; Justice: treatment and victimisation; Social mobility: Goldthorpe, Sutton Trust; Data and studies for each
+L20 | gender may create inequality in the workplace. | Pay gap; Vertical segregation: glass ceiling, few women as chief executives; Horizontal segregation: caring and clerical work; Part-time and insecure work; Motherhood penalty; Sexual harassment; Men: dangerous work, unemployment after industrial decline; Links with class and ethnicity
+L20 | ethnic minority groups may be disadvantaged in the UK. | Work: ethnic penalty, unemployment, applications test; Income and poverty: Bangladeshi and Pakistani households; Education: exclusions, Black Caribbean pupils; Criminal justice: stop and search; Housing and health: overcrowding, Covid-19; Differences between groups
+L20 | age may affect a person's life chances. | Youth: unemployment, lower minimum wage, zero-hours, housing costs; Middle age: highest earnings and power; Old age: pension inequality, ageism at work, health and care, loneliness; Media images; Intersections with class and gender
+## w-red
+F40 | the view that gender is the main source of inequality in the UK today. | For: pay gap, domestic labour, violence, power, Walby; Against: class shapes health, education, income; ethnicity: penalty and justice; age; Intersectionality: Crenshaw, Bradley's fragmented identities; Progress for some women; Evidence and theory; Conclusion
+F40 | the view that ethnic inequalities in the UK are declining. | For: Indian and Chinese success, education progress, laws, more in the professions; Against: ethnic penalty, unemployment, stop and search, Covid-19; Differences between groups; Class and gender; Theories: Modood, CARE, Rex, Castles and Kosack; Conclusion
+## practice
+@sociology-aqa-alevel/3.2.8.practice 5,6,12,13,15,18
+@sociology-aqa-alevel/3.2.8.w-green 4
+@sociology-aqa-alevel/3.2.8.w-amber 1,3
+O4 | ways in which young people may be disadvantaged at work. | Lower pay (1), as the minimum wage is lower for younger workers (1); Insecure contracts (1), such as zero-hours work in shops and cafés (1)
+O4 | ways in which older people may be disadvantaged. | Ageism at work (1), such as being passed over for training (1); Low income (1), as some rely on the state pension alone (1)
+O4 | examples of horizontal segregation by gender. | Most primary teachers and nurses are women (1), which is linked to ideas about caring (1); Most engineers and builders are men (1), which is linked to ideas about strength (1)
+O4 | examples of ethnic inequality in the UK. | Pay (1): Bangladeshi and Pakistani workers earn less on average (1); Justice (1): Black people are more likely to be stopped and searched (1)
+O4 | reasons why wealth is more unequal than income. | It can be inherited (1), so it builds up in some families (1); House and share prices have risen (1), which helps those who already own them (1)
+L20 | social class can influence a person's experience of education. | Attainment: free school meals gap; Material: diet, housing, hidden costs; Cultural capital and choice of school; Labelling and setting; University entry and debt; Private schools and top jobs; Studies: Bourdieu, Gewirtz, Reay
+L20 | gender may influence a person's life chances apart from work. | Education: girls achieve more, subject choice; Health: women live longer but report more illness, men and suicide; Family: housework, care, abuse; Crime: men as offenders and victims, fear for women; Poverty in old age
+L20 | wealth and income are unequally shared in the UK. | Top tenth hold around half of wealth; Income: top and bottom fifth, taxes and benefits reduce gap; By region; By age: older home owners; By ethnicity; By gender: pensions; Reasons such as inheritance
+L20 | inequalities of class, gender, ethnicity and age may overlap. | Intersectionality; Working-class white boys; Black women at work; Older women and pensions; Muslim women and jobs; Disabled people; Show how each combination differs
+F40 | the view that social class is the most important influence on life chances. | Evidence: income, health, education, mobility, justice; Marx, Weber, Bourdieu; Against: gender, ethnicity, age, disability; Postmodern: Pakulski and Waters; Intersection; Conclusion
+F40 | the view that age is a neglected form of social inequality. | Youth: work, housing, power; Old age: poverty, ageism; Bradley; Laws; Theories: functionalist disengagement, Marxist reserve army (Phillipson), Weberian status (Parkin); Against: class shapes age; many older people are wealthy; Conclusion
