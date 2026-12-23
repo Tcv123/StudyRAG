@@ -1,0 +1,49 @@
+# Life under the Nazis and war, 1933–45
+## green
+@history-aqa-gcse/1AB.3.green 1-3,5,6,8,9,13-15
+@history-ocr-a-gcse/02.3.green 2,3,5-10,12,13
+## amber
+@history-aqa-gcse/1AB.3.amber 1-3,5-8,11-13,17
+@history-ocr-a-gcse/02.3.amber 4,7,9-13
+@history-edexcel-gcse/31.4.amber 14,15
+## red
+@history-aqa-gcse/1AB.3.red 1-4,8,9
+@history-ocr-a-gcse/02.3.red 2,3,5,6
+## w-green
+D5 | the ways in which the Nazis reduced unemployment | National Labour Service; Autobahns and public buildings; Conscription from 1935; Rearmament; Jews and married women left out of the figures; From 6 million in 1933 to about 300,000 in 1939
+D5 | the effects of Allied bombing on German civilians | Cities such as Hamburg, Cologne and Dresden were hit; About half a million killed; Millions lost their homes; Children were sent to the country; No gas, water or power; Shelters each night
+O9 | the lives of young people in Nazi Germany ~ schools ~ the Hitler Youth ~ the Edelweiss Pirates | Schools were most significant, as every child went and lessons taught race and obedience; The Hitler Youth had most young people by 1939 and trained boys for war; The Pirates were few, but they show that control was not complete; Link: strict youth groups pushed some to rebel
+O9 | the persecution of the Jews ~ the Nuremberg Laws ~ Kristallnacht ~ the Wannsee Conference | Wannsee was most significant, as it organised mass murder across Europe; The Nuremberg Laws took away citizenship in 1935 and made persecution legal; Kristallnacht brought open violence in 1938; Link: each step made the next one possible
+## w-amber
+@history-ocr-a-gcse/02.3.w-green 4
+@history-ocr-a-gcse/02.3.w-amber 1
+X6 | How far did the lives of women in Germany change in the years 1933 to 1945? | Change: lost professional jobs; Marriage loans and the Mother's Cross; Called back to work after 1937 and more so from 1943; Same: many had always been mothers and housewives; Farm women worked hard as before; Overall: policy changed twice, and the war changed most
+X6 | How far did life for German civilians change in the years 1939 to 1945? | Change: rationing; Bombing; Total war from 1943; Shortage of food by 1944; Same: Nazi control and propaganda; Work and school went on for as long as possible; Overall: little change until 1942, and then a great change for the worse
+## w-red
+Q12 | How important was terror in keeping the Nazis in control of Germany in the years 1933 to 1945? | Important: Gestapo; Camps; People's Court; Killings after July 1944; Other factors: jobs; Propaganda; Success abroad; Hitler's popularity; Divided opponents; Judgement: it was always there and grew in the war, but support mattered more in the 1930s
+Q12 | How important was the Battle of Stalingrad in the defeat of Germany? | Important: 90,000 taken prisoner in early 1943; First great defeat; Soviet advance followed; Other factors: US entry; Bombing; D-Day; War on two fronts; Shortage of oil; Judgement: a turning point in morale and in the East, but defeat had many causes
+## practice
+D5 | Nazi control of schools | Teachers joined the Nazi league; New textbooks; Race science; History of German glory; More PE; Different lessons for girls; Jewish children were kept out from 1938
+D5 | the July 1944 bomb plot | Army officers led by Stauffenberg; Bomb at Hitler's headquarters on 20 July; Hitler was only hurt; Plan to take Berlin failed; About 5,000 were executed; Shows late opposition from the army
+D5 | life on the German Home Front in the years 1939 to 1942 | Rationing of food and clothes from 1939; Hot water on only two days a week; Goods taken from conquered lands; Early victories raised spirits; Children were sent away from cities; Women asked to work
+D5 | the treatment of Jews in the ghettos | Walled areas in cities such as Warsaw; Overcrowded; Little food, so many starved; Disease; Forced work; Sent to death camps from 1942; Warsaw rising in 1943
+X6 | How far did the treatment of the Jews change in the years 1933 to 1942? | Change: boycott, then loss of citizenship, then violence, then ghettos and mass murder; Same: the hatred and the propaganda had been there from the start; Overall: a very great change, from persecution to murder
+X6 | How far did the lives of German workers change in the years 1933 to 1939? | Change: jobs; No unions; Strength through Joy; Longer hours; Same: wages much as in 1928; Food took much of their pay; Overall: work came back, but freedom was lost
+X6 | How far did opposition to the Nazis change in the years 1933 to 1944? | Change: from parties and unions, to youth groups and churches, to the army plot; It grew when the war went badly; Same: it was always small, divided and dangerous; Overall: its form changed, but it never came close to ending Nazi rule, except in July 1944
+O9 | Nazi economic policy ~ public works ~ rearmament ~ autarky | Rearmament was most significant, as it created most jobs and prepared for war; Public works helped first and looked good; Autarky had limited success, as a third of raw materials still came from abroad; Link: autarky and rearmament were both about getting ready for war
+O9 | the defeat of Germany ~ the war against the USSR ~ Allied bombing ~ the D-Day landings | The war in the East was most significant, as most German soldiers were lost there; D-Day opened a second front in June 1944; Bombing hit factories, oil and homes; Link: Germany could not fight on all sides at once
+O9 | opposition to the Nazis during the war ~ the White Rose ~ Cardinal Galen ~ the July 1944 plot | The plot was most significant, as it nearly killed Hitler; Galen's sermons in 1941 made the Nazis pause the killing of people with disabilities; The White Rose was brave but had little effect; Link: people in important positions could do more than students
+@history-ocr-a-gcse/02.2.w-amber 1
+@history-ocr-a-gcse/02.2.practice 9,11
+@history-ocr-a-gcse/02.3.practice 9,11
+@history-edexcel-gcse/31.4.practice 14
+Q12 | How important was the Hitler Youth in the lives of young Germans? | Important: over 7 million members by 1939; Camps, sport and military training; Loyalty above family; Other factors: school; Family; Church; Cinema; Limits: some stayed away or rebelled; Judgement: it was at the centre of life for many, but it did not win everyone
+Q12 | How important was rearmament in the recovery of the German economy in the years 1933 to 1939? | Important: jobs in steel, coal and arms; Conscription; Other factors: public works; World trade improved; Unpaid or hidden unemployment; Judgement: the most important reason after 1935, but it led the country towards war
+Q12 | How important was the war in making persecution of the Jews worse? | Important: millions more Jews came under Nazi rule; Secrecy; Killing squads in the USSR; Other factors: Nazi ideas; Laws of the 1930s; Himmler and Heydrich; Judgement: hatred was the cause, but the war made mass murder possible
+Q12 | How important was propaganda in keeping up German support for the war? | Important: Goebbels's total war speech; Films and radio; Hid defeats; Other factors: early victories; Terror; Fear of the Soviets; Judgement: it helped at first, but could not hide bombing and hunger after 1943
+## cards
+How did the Nazis cut unemployment? ~~ Public works, labour service, conscription, rearmament and leaving some groups out of the figures.
+What changed for women under the Nazis? ~~ They were pushed towards marriage and children, and then needed again in factories after 1937.
+Put in order the steps against the Jews. ~~ Boycott (1933), Nuremberg Laws (1935), Kristallnacht (1938), ghettos (1939–40), killing squads (1941), death camps (1942).
+Name three kinds of wartime opposition. ~~ The White Rose, Cardinal Galen's sermons and the July 1944 bomb plot.
+Why was Germany defeated? ~~ War against the USSR, the USA and Britain at once; Stalingrad; bombing; D-Day; and shortages of oil and men.

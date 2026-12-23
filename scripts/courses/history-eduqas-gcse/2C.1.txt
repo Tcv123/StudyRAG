@@ -1,0 +1,48 @@
+# Stalin's rule, 1924–41
+## green
+@history-edexcel-gcse/30.3.green 1-10
+@history-edexcel-gcse/30.4.green 1-8,11,12
+## amber
+@history-edexcel-gcse/30.3.amber 1-5,7,12,14,15,18
+@history-edexcel-gcse/30.4.amber 1-10
+## red
+@history-edexcel-gcse/30.3.red 1-5
+@history-edexcel-gcse/30.4.red 1-5
+## w-green
+D5 | the methods that Stalin used to defeat his rivals after 1924 | General Secretary, so he gave posts to his supporters; Told Trotsky the wrong date for Lenin's funeral; Joined Zinoviev and Kamenev against Trotsky; Then joined Bukharin against them; Turned on Bukharin over the NEP in 1928; "Socialism in one country"
+D5 | life on a collective farm | Land, animals and tools were shared; Quotas had to be given to the state; Tractors from Machine and Tractor Stations; Party officials kept watch; Small private plot from 1930; Low pay; Many went hungry in 1932 to 1933
+O9 | Stalin's control of the USSR ~ the Purges ~ propaganda ~ the secret police | The Purges were most significant, as they removed anyone who might oppose him; The secret police carried them out and ran the Gulag; Propaganda built the cult of Stalin; Link: fear and praise worked together, as people cheered because it was not safe to stay silent
+O9 | Stalin's plans to change the USSR ~ collectivisation ~ the first Five Year Plan ~ new cities | The first plan was most significant, as it built the heavy industry that the USSR needed; Collectivisation paid for it with grain and sent peasants to the factories; New cities such as Magnitogorsk were a result; Link: each depended on the others
+## w-amber
+@history-edexcel-gcse/30.3.w-amber 1
+@history-edexcel-gcse/30.4.w-amber 1
+X6 | How far did the lives of peasants change in the years 1924 to 1941? | Change: from small farms under the NEP to collective farms; Kulaks removed; Famine; Tractors and some schools and clinics; Same: hard work and poverty; Lived in villages; Private plots still fed families; Overall: a very great change that was forced on them
+X6 | How far did the lives of Soviet women change in the years 1924 to 1941? | Change: millions worked in industry; Crèches; More could read; Divorce made harder and abortion banned in 1936; Same: still did the housework; Lower pay and few top jobs; Overall: great change at work, but less at home
+## w-red
+Q12 | How important was terror in Stalin's control of the Soviet Union in the years 1928 to 1941? | Important: NKVD; Gulag; Show trials; Army leaders; Other factors: propaganda and the cult; Education and censorship; Jobs and privileges for loyal people; Real belief in communism; Judgement: terror was the most important, but he needed belief as well as fear
+Q12 | How important were the Five Year Plans in changing the USSR by 1941? | Important: coal, steel and electricity grew several times over; New cities; Many more workers and women in factories; Limits: poor quality; False figures; Few goods for people; Other factors: collectivisation; Terror; Education; Judgement: they made the USSR a great industrial power, at a terrible human cost
+## practice
+D5 | the cult of Stalin | Pictures and statues everywhere; Towns such as Stalingrad named after him; Shown as Lenin's friend and heir; Poems and songs; History books rewritten; Photographs changed; Clapping at meetings
+D5 | the show trials of the 1930s | 1936, 1937 and 1938; Zinoviev, Kamenev and Bukharin; Forced to confess to plots; Reported in newspapers and on the radio; Most were shot; Meant to warn others
+D5 | the famine of 1932 to 1933 | Worst in Ukraine; Grain taken for the cities and for export; Peasants had killed animals; Perhaps five million or more died; People could not leave their villages; The government denied that it was taking place
+D5 | working conditions in Soviet factories in the 1930s | High targets; Stakhanovites got rewards; Fines for being late; Many accidents; Training for some; Crowded flats; Women worked too, with crèches
+X6 | How far did Soviet industry change in the years 1928 to 1941? | Change: from the NEP to state plans; Huge growth in coal, steel and power; New cities; Same: poor quality; Shortage of goods for people; Shortage of skills at first; Overall: a very great change in size and control
+X6 | How far did Stalin's position change in the years 1924 to 1939? | Change: from one of several leaders to sole ruler by 1929 and then dictator; Rivals dead by 1940; Same: General Secretary all through; The Communist Party was the only party; Overall: a complete change in power
+X6 | How far did life in Soviet towns change in the years 1928 to 1941? | Change: millions moved in; Jobs for all; Metro in Moscow; Schools and health care; Same: crowded homes and shortages; Food was still often short; Overall: more work and services, but little comfort
+O9 | the struggle to replace Lenin ~ Stalin's post as General Secretary ~ Trotsky's mistakes ~ Lenin's Testament | The post was most significant, as it gave him supporters who voted for him; Trotsky's mistakes, such as missing the funeral, made it easier; The Testament could have stopped him, but it was not published; Link: rivals kept it quiet, as it criticised them too
+O9 | the effects of the Purges ~ on the army ~ on the Communist Party ~ on ordinary people | Effects on the army were most significant for the country, as it lost many skilled officers before the war; The party became loyal but afraid; Ordinary people lived in fear and millions were sent to camps; Link: skills were lost everywhere
+O9 | the effects of collectivisation ~ famine ~ the end of the kulaks ~ grain for the cities | Famine was most significant, as millions died; The attack on the kulaks lost the best farmers and helped to cause it; Grain for the cities was what Stalin wanted; Link: he got his grain because peasants went without
+@history-edexcel-gcse/30.3.w-amber 2,3
+@history-edexcel-gcse/30.3.practice 7
+@history-edexcel-gcse/30.4.w-amber 2
+@history-edexcel-gcse/30.4.practice 7,9
+Q12 | How important was propaganda in Stalin's rule? | Important: cult of Stalin; Changed history; Stakhanov; Socialist Realism; Other factors: terror; Control of the party; Success in industry; Judgement: it made people accept him, but it worked best because no other view was allowed
+Q12 | How important was collectivisation in changing the USSR? | Important: ended private farms; Fed the cities; Sent workers to factories; Famine; Other changes: Five Year Plans; Purges; Education; Judgement: it changed the lives of most people, as most lived in the countryside
+Q12 | How important were Trotsky's weaknesses in Stalin's rise to power? | Important: he seemed proud; He missed the funeral; Did not make friends in the party; Other factors: General Secretary; Socialism in one country; Changing sides; Testament kept secret; Judgement: they helped, but Stalin's skill and position mattered more
+Q12 | How important was fear of attack in Stalin's plans for industry? | Important: said in 1931 that the USSR was 50 to 100 years behind; Arms factories in the east; Hitler after 1933; Other reasons: communist belief in workers; Need for cash from exports; To build his own power; Judgement: it was the most urgent reason, and it helped the USSR to survive in 1941
+## cards
+How did Stalin win the struggle for power? ~~ He used his post as General Secretary to place his supporters, and he played his rivals off against each other.
+What was collectivisation, and what were its results? ~~ Farms were joined and run by the state. Kulaks were removed and millions died in the famine of 1932–33.
+What did the Five Year Plans achieve? ~~ Huge growth in coal, steel and power, but poor quality and few goods for people.
+How did Stalin control people? ~~ Purges, the NKVD, the Gulag, propaganda and the cult of Stalin.
+How did life change for women? ~~ Many more worked and learned to read, but they still did the housework, and divorce became harder in 1936.

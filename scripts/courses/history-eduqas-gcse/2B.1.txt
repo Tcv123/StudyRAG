@@ -1,0 +1,48 @@
+# Weimar and the rise of the Nazis, 1919–34
+## green
+@history-edexcel-gcse/31.1.green 1-6,8-10,15,18
+@history-edexcel-gcse/31.2.green 1-4,7,14
+@history-edexcel-gcse/31.3.green 3,7,12
+## amber
+@history-edexcel-gcse/31.1.amber 3-10,14,15
+@history-edexcel-gcse/31.2.amber 2-5,8,12
+@history-edexcel-gcse/31.3.amber 1,3,6,16
+## red
+@history-edexcel-gcse/31.1.red 2,3,6,7
+@history-edexcel-gcse/31.2.red 1,2,5
+@history-edexcel-gcse/31.3.red 1,2,3
+## w-green
+D5 | the effects of the Treaty of Versailles on Germany | Lost about 13 per cent of its land, such as Alsace-Lorraine; Army cut to 100,000; No air force or submarines; Reparations of £6,600 million; War guilt in Article 231; Anger at the "November Criminals"
+D5 | the effects of hyperinflation in 1923 | Prices rose by the hour; A loaf cost thousands of millions of marks; Savings and pensions became worthless; People swapped goods; People with debts gained; Trust in the government fell
+O9 | the recovery of Germany in the years 1923 to 1929 ~ the Rentenmark ~ the Dawes Plan ~ the League of Nations | The Rentenmark was most significant, as it ended hyperinflation, and nothing else could work without it; The Dawes Plan brought American loans and jobs; Joining the League in 1926 gave back respect, but changed daily life little; Link: safe money made the USA willing to lend
+O9 | how Hitler became a dictator ~ the Enabling Act ~ the Night of the Long Knives ~ the death of Hindenburg | The Enabling Act was most significant, as it gave him the power to make laws; The Night of the Long Knives removed rivals and won over the army; Hindenburg's death let him become head of state; Link: the army's support made it easy for him to take Hindenburg's place
+## w-amber
+@history-edexcel-gcse/31.2.w-amber 1
+@history-ocr-a-gcse/02.1.practice 11
+X6 | How far did the German economy change in the years 1923 to 1932? | Change: from hyperinflation to stable money and growth with loans; Then slump with six million unemployed; Same: it relied on other countries; Farmers were poor all through; Overall: very great change, up and then down
+X6 | How far did support for the Nazi Party change in the years 1923 to 1933? | Change: small and mostly in Bavaria in 1923; 12 seats in 1928; 230 in July 1932; Support from all classes; Same: Hitler as leader; The same main ideas; Workers in big cities mostly stayed with the left; Overall: a huge change after 1929
+## w-red
+Q12 | How important was the Depression in the rise of the Nazis? | Important: six million unemployed; Loss of faith in democracy; Seats rose from 12 to 230; Other factors: Hitler's speeches and Goebbels; Fear of communism; The deal between Papen and Hindenburg; Hatred of Versailles; Judgement: the most important reason for mass support, but the deal of 1933 gave him power
+Q12 | How important was Gustav Stresemann to Germany in the 1920s? | Important: ended hyperinflation; Dawes and Young Plans; Locarno; League of Nations; Limits: loans made Germany depend on the USA; Extremists were still there; Other factors: American money; Peace in Europe; Judgement: the most important politician of the Weimar years, though his work did not last
+## practice
+D5 | the Spartacist revolt of January 1919 | Communists led by Liebknecht and Luxemburg; Wanted a Soviet-style Germany; Seized newspaper offices in Berlin; Ebert used the army and the Freikorps; Leaders were murdered; It failed within days
+D5 | the Munich Putsch of 1923 | 8 November in a beer hall; Hitler and Ludendorff; Forced Kahr to support them; Marched the next day; Police opened fire and 16 Nazis died; Hitler was jailed for five years but served nine months
+D5 | the Night of the Long Knives | 30 June 1934; SS killed SA leaders; Röhm was shot; Perhaps 90 or more were killed; Old enemies such as Schleicher died too; The army was pleased
+D5 | the Nazi police state by 1934 | SS led by Himmler; Gestapo; Concentration camps such as Dachau from 1933; Judges had to follow Nazi ideas; Arrest without trial; Informers
+X6 | How far did Germany's relations with other countries change in the years 1919 to 1929? | Change: from defeated outcast to member of the League; Troops in the Ruhr in 1923 and then Locarno; Same: Versailles stayed; Reparations went on; Germans still wanted the lost land back; Overall: great change in mood, less in terms
+X6 | How far did the Weimar Republic become more stable in the years 1919 to 1929? | Change: revolts and hyperinflation ended; Money was safe; Fewer votes for extremists; Same: coalitions kept falling; Article 48; Judges and army disliked it; Overall: more stable, but not strong
+X6 | How far did the way in which Germany was governed change in the years 1932 to 1934? | Change: from democracy to a one-party state; No free elections; No trade unions; Hitler as Führer; Same: Article 48 had already bypassed the Reichstag; Many officials kept their posts; Overall: a complete change in who held power
+O9 | threats to the Weimar Republic in the years 1919 to 1923 ~ the Kapp Putsch ~ the Spartacist revolt ~ the occupation of the Ruhr | The Ruhr was most significant, as it led to hyperinflation that hurt everyone; Kapp was next, as the army would not defend the government; The Spartacists were beaten fast; Link: each showed how much the government relied on others
+O9 | support for the Nazis by 1932 ~ propaganda ~ fear of communism ~ unemployment | Unemployment was most significant, as votes followed job losses; Fear of communism won over business owners and farmers; Propaganda spread the message; Link: propaganda only worked because people were desperate and afraid
+O9 | the steps that ended democracy in 1933 ~ the Reichstag Fire ~ the Enabling Act ~ the ban on other parties | The Enabling Act was most significant, as it ended the role of the Reichstag; The fire gave the excuse to arrest Communists and end rights; The ban in July only confirmed what had already taken place; Link: the fire helped to win the vote for the act
+@history-edexcel-gcse/31.1.practice 7,8,13
+@history-edexcel-gcse/31.2.practice 9,10
+@history-edexcel-gcse/31.3.w-amber 2
+Q12 | How important was the Treaty of Versailles in causing problems for the Weimar Republic? | Important: "stab in the back" myth; Reparations; Loss of land and pride; Kapp Putsch; Other factors: weak constitution; Extremists; Cost of the war; Judgement: very important, as it linked the Republic with defeat from the start
+Q12 | How important was propaganda in the rise of the Nazis? | Important: posters for each group; Rallies; Radio and flights; Hitler's image; Other factors: Depression; Fear of communism; SA; Weak opponents; Judgement: it made the most of the crisis, but could not have worked without it
+Q12 | How important was President Hindenburg in Hitler's rise to power? | Important: used Article 48; Appointed Hitler; Signed the fire decree; Limits: millions of voters; Papen's plan; Depression; Judgement: he opened the door, but others had brought Hitler to it
+Q12 | How important was the Enabling Act in the setting up of the Nazi dictatorship? | Important: laws without the Reichstag; Trade unions and parties banned; Other steps: Reichstag Fire decree; Night of the Long Knives; Oath of the army; Judgement: the most important legal step, but terror was needed too
+## cards
+@history-edexcel-gcse/31.1.cards 1-2
+@history-edexcel-gcse/31.2.cards 1-2
+@history-edexcel-gcse/31.3.cards 1
