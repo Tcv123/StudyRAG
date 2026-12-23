@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA WL.3 — Worlds and Lives: Work, Home and Belonging</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>WL.3 Worlds and Lives: Work, Home and Belonging</h1>
+<p class="spec-ref">AQA GCSE English Literature (8702) &mdash; Paper 2, Section B: poetry anthology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Six modern poems. They are in copyright, so use your anthology and learn the lines in the <strong>"Find it"</strong> column.</p>
+
+<h2>1. The poems</h2>
+
+<table>
+    <tr><th>Poem</th><th>What is it about?</th><th>Find it</th></tr>
+    <tr><td><strong>A Century Later</strong> (Imtiaz Dharker)</td><td>A girl is shot for going to <strong>school</strong>, but she walks on</td><td>What cannot be killed</td></tr>
+    <tr><td><strong>The Jewellery Maker</strong> (Louisa Adjoa Parker)</td><td>A skilled man makes <strong>gold</strong> jewellery that his wife cannot have</td><td>The last line</td></tr>
+    <tr><td><strong>With Birds You're Never Lonely</strong> (Raymond Antrobus)</td><td>A <strong>deaf</strong> speaker finds connection in a forest</td><td>The grandfather's saying</td></tr>
+    <tr><td><strong>A Portable Paradise</strong> (Roger Robinson)</td><td>The speaker carries memories of <strong>Trinidad</strong> in secret</td><td>What to do under stress</td></tr>
+    <tr><td><strong>Like an Heiress</strong> (Grace Nichols)</td><td>A woman returns to her childhood beach and finds <strong>rubbish</strong></td><td>The turn that starts with "But"</td></tr>
+    <tr><td><strong>Thirteen</strong> (Caleb Femi)</td><td>A Black boy of 13 is stopped by the <strong>police</strong></td><td>The lines about stars</td></tr>
+</table>
+
+<h2>2. Images and methods</h2>
+
+<div class="answer">
+    <p><strong>A Century Later</strong>: words from <strong>war</strong>. School is the front line, and poppies stand for sacrifice.</p>
+    <p><strong>The Jewellery Maker</strong>: the <strong>senses</strong>, and a comparison with a surgeon.</p>
+    <p><strong>With Birds You're Never Lonely</strong>: <strong>silence</strong> that is full, and trees that seem to think.</p>
+    <p><strong>A Portable Paradise</strong>: an <strong>extended metaphor</strong>, and a list of worse and worse rooms.</p>
+    <p><strong>Like an Heiress</strong>: words about <strong>wealth</strong> for the sea and the sun.</p>
+    <p><strong>Thirteen</strong>: "<strong>you</strong>", and stars that turn out to be dying.</p>
+</div>
+
+<h2>3. Form</h2>
+
+<table>
+    <tr><th>Poem</th><th>Form</th><th>Why?</th></tr>
+    <tr><td><strong>A Century Later</strong></td><td>Free verse</td><td>She cannot be held back</td></tr>
+    <tr><td><strong>The Jewellery Maker</strong></td><td>Three verses</td><td>The mood changes in the last one</td></tr>
+    <tr><td><strong>With Birds You're Never Lonely</strong></td><td>Pairs of lines</td><td>It is about connection</td></tr>
+    <tr><td><strong>A Portable Paradise</strong></td><td>One block that begins with <strong>"And"</strong></td><td>It sounds like advice passed on</td></tr>
+    <tr><td><strong>Like an Heiress</strong></td><td>A loose <strong>sonnet</strong></td><td>The turn comes early, as joy ends quickly</td></tr>
+    <tr><td><strong>Thirteen</strong></td><td>Free verse</td><td>It sounds like someone telling us what happened</td></tr>
+</table>
+
+<h2>4. Context</h2>
+
+<ul>
+    <li><strong>Malala Yousafzai</strong> was shot in Pakistan in 2012 because she wanted girls to go to school.</li>
+    <li>Antrobus is a <strong>deaf</strong> poet with English and Jamaican parents.</li>
+    <li>Robinson was born in London to parents from <strong>Trinidad</strong>.</li>
+    <li>Nichols grew up in <strong>Guyana</strong>. Climate change worries her.</li>
+    <li>Femi grew up on an estate in <strong>Peckham</strong>, London.</li>
+</ul>
+
+<h2>5. Good pairs</h2>
+
+<ul>
+    <li><strong>A Century Later</strong> and <strong>Thirteen</strong>: young people in danger.</li>
+    <li><strong>A Portable Paradise</strong> and <strong>Homing</strong>: hidden treasure from home.</li>
+    <li><strong>Like an Heiress</strong> and <strong>Lines Written in Early Spring</strong>: nature and harm.</li>
+    <li><strong>The Jewellery Maker</strong> and <strong>A Wider View</strong>: work.</li>
+</ul>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Compare how poets present unfair treatment in 'Thirteen' and in one other poem.</em></p>
+
+<div class="answer">
+    <p>Same: "Both 'Thirteen' and 'England in 1819' show people in power who fail those they should protect."</p>
+    <p>Poem 1: "Femi uses 'you', so we feel the boy's fear."</p>
+    <p>Poem 2: "Shelley lists the king's faults: 'old, mad, blind'."</p>
+    <p>Different: "Femi's stars collapse. Shelley ends with a light that may burst out."</p>
+    <p>Context: "Femi writes about racism in modern London. Shelley writes after Peterloo."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you match each poem to its poet?</li>
+    <li>Can you explain the main image in each poem?</li>
+    <li>Can you explain how each form fits its poem?</li>
+    <li>Can you choose a partner for each poem?</li>
+</ul>
+
+</div>
+</body>
+</html>

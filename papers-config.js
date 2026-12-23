@@ -49841,6 +49841,27 @@ window.SUBJECTS = [
       },
     ],
   },
+  {
+    name: 'English Literature', icon: '📖',
+    boards: [
+      // ── AQA GCSE English Literature 8702. Print-only: links to AQA's own files, no transcribed questions.
+      // June 2022 is left out because its papers were arranged differently that year.
+      { board: 'AQA', specCode: '8702', level: 'gcse',
+        officialPageUrl: 'https://www.aqa.org.uk/subjects/english/gcse/english-8702/assessment-resources',
+        papers: [
+          { id: 'englit-aqa-8702-2023-p1', year: 'June 2023', paperName: 'Paper 1 — Shakespeare and the 19th-century Novel', paperCode: '8702/1', totalMarks: 64, durationMins: 105, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87021-QP-JUN23.PDF',
+            msUrl: 'https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87021-MS-JUN23.PDF' },
+          { id: 'englit-aqa-8702-2023-p2', year: 'June 2023', paperName: 'Paper 2 — Modern Texts and Poetry', paperCode: '8702/2', totalMarks: 96, durationMins: 135, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87022-QP-JUN23-CR.PDF',
+            msUrl: 'https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87022-MS-JUN23.PDF' },
+          { id: 'englit-aqa-8702-2019-p1', year: 'June 2019', paperName: 'Paper 1 — Shakespeare and the 19th-century Novel', paperCode: '8702/1', totalMarks: 64, durationMins: 105, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-87021-QP-JUN19.PDF',
+            msUrl: 'https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-87021-W-MS-JUN19.PDF' },
+        ],
+      },
+    ],
+  },
 ];
 
 // Flatten every direct paper across subjects/boards for paper-attempt.html lookups.

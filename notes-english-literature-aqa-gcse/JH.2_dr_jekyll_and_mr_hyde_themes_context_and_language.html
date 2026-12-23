@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA JH.2 — Dr Jekyll and Mr Hyde: Themes, Context and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>JH.2 Dr Jekyll and Mr Hyde: Themes, Context and Language</h1>
+<p class="spec-ref">AQA GCSE English Literature (8702) &mdash; Paper 1, Section B: the 19th-century novel</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page is about the <strong>ideas</strong> in the novel, the <strong>Victorian</strong> world, and Stevenson's <strong>methods</strong>.</p>
+
+<h2>1. Context</h2>
+
+<p>The novel came out in <strong>1886</strong>, when Victoria was queen.</p>
+
+<table>
+    <tr><th>Fact about the time</th><th>How does it help?</th></tr>
+    <tr><td><strong>Reputation</strong></td><td>A gentleman had to seem respectable. Desires were kept <strong>secret</strong></td></tr>
+    <tr><td><strong>Darwin</strong></td><td>He wrote in 1859 that living things had changed over time. People feared the <strong>animal</strong> in man</td></tr>
+    <tr><td><strong>Science and religion</strong></td><td>Some feared that science was taking the place of <strong>God</strong></td></tr>
+    <tr><td><strong>London</strong></td><td>Rich and poor lived close together. Fear of <strong>crime</strong> was high</td></tr>
+    <tr><td><strong>Gothic stories</strong></td><td>Readers enjoyed dark, frightening tales. Stevenson moves the horror to a <strong>modern city</strong></td></tr>
+</table>
+
+<h2>2. Duality</h2>
+
+<p><strong>Duality</strong> means having two sides. Jekyll says that "man is not truly one, but truly two". Many things in the book come in twos:</p>
+
+<ul>
+    <li>Jekyll and Hyde</li>
+    <li>the grand front door and the dirty back door</li>
+    <li>rich squares and poor Soho</li>
+    <li>day and night</li>
+</ul>
+
+<p>Jekyll tries to part good from evil. He fails, because they are <strong>joined</strong> in all of us.</p>
+
+<h2>3. Good and evil</h2>
+
+<p>Hyde is "pure evil", but other people are "commingled out of good and evil". Evil grows when it is fed: "My devil had been long caged, he came out roaring."</p>
+
+<h2>4. Reputation and secrecy</h2>
+
+<p>Enfield says "the more it looks like Queer Street, the less I ask". Utterson keeps quiet to protect Jekyll. Stevenson suggests that <strong>silence</strong> helps evil to grow. Look for locked doors, sealed letters and hidden papers.</p>
+
+<h2>5. Science</h2>
+
+<p><strong>Lanyon</strong> stands for safe science. <strong>Jekyll</strong> goes further than he should. Like Frankenstein, he asks what is possible and not what is <strong>right</strong>.</p>
+
+<h2>6. Language and structure</h2>
+
+<table>
+    <tr><th>Method</th><th>Example and effect</th></tr>
+    <tr><td><strong>Animal imagery</strong></td><td>"ape-like", "hissing". Hyde is less than human</td></tr>
+    <tr><td><strong>Setting and weather</strong></td><td>Fog like a "pall" over the city. It hides the truth and suggests death</td></tr>
+    <tr><td><strong>Symbols</strong></td><td>The door, the cane, the locked cabinet and the mirror</td></tr>
+    <tr><td><strong>Several narrators</strong></td><td>Utterson's view, Lanyon's letter and Jekyll's statement. The mystery is slowly solved</td></tr>
+    <tr><td><strong>Religious words</strong></td><td>"Satan", "devil", "damned". Evil is a danger to the soul</td></tr>
+    <tr><td><strong>Pronouns</strong></td><td>"He, I say—I cannot say, I." Jekyll no longer knows who he is</td></tr>
+</table>
+
+<h2>7. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does Stevenson use the setting to create fear?</em></p>
+
+<div class="answer">
+    <p>Point: "London is dark and hard to see, like the truth."</p>
+    <p>Evidence: "Fog hangs over it like a 'great chocolate-coloured pall'."</p>
+    <p>Method: "A 'pall' covers a coffin, so the city seems dead."</p>
+    <p>Whole text: "On the last night the moon seems 'tilted', as if nature is wrong."</p>
+    <p>Context: "Many readers lived in London, so the horror was close to home."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain duality with three examples?</li>
+    <li>Can you explain how Darwin's ideas link to Hyde?</li>
+    <li>Can you explain why reputation matters?</li>
+    <li>Can you give three symbols and say what they mean?</li>
+    <li>Can you explain the effect of several narrators?</li>
+</ul>
+
+</div>
+</body>
+</html>

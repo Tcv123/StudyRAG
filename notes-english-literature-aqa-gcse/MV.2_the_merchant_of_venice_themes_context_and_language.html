@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA MV.2 — The Merchant of Venice: Themes, Context and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>MV.2 The Merchant of Venice: Themes, Context and Language</h1>
+<p class="spec-ref">AQA GCSE English Literature (8702) &mdash; Paper 1, Section A: Shakespeare</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page is about the <strong>ideas</strong> in the play, the <strong>time</strong> when it was written, and Shakespeare's <strong>language</strong>.</p>
+
+<h2>1. Context</h2>
+
+<p>The play was written in about <strong>1597</strong>, when <strong>Elizabeth I</strong> was queen.</p>
+
+<table>
+    <tr><th>Fact</th><th>How does it help?</th></tr>
+    <tr><td><strong>Jewish people in England</strong></td><td>They had been forced out in <strong>1290</strong>. Few people in the audience had met one, but many believed cruel stories</td></tr>
+    <tr><td><strong>Venice</strong></td><td>It was a rich trading city. Jewish people had to live in the <strong>Ghetto</strong></td></tr>
+    <tr><td><strong>Moneylending</strong></td><td>Laws kept Jewish people out of most jobs. Christians called lending for interest (<strong>usury</strong>) a sin</td></tr>
+    <tr><td><strong>Doctor Lopez</strong></td><td>The Queen's doctor, who came from a Jewish family, was executed in <strong>1594</strong></td></tr>
+    <tr><td><strong>Women</strong></td><td>Fathers chose husbands. A wife's money became her husband's</td></tr>
+</table>
+
+<div class="exam-tip">Today we know about the <strong>Holocaust</strong>. Many people now feel more sympathy for Shylock than the first audience did.</div>
+
+<h2>2. Mercy and justice</h2>
+
+<p>Shylock wants the <strong>law</strong>. Portia asks for <strong>mercy</strong>: "It droppeth as the gentle rain from heaven". He refuses. Then the law is turned against him.</p>
+
+<p>But are the Christians <strong>merciful</strong>? They let him live, but they force him to become a Christian.</p>
+
+<h2>3. Prejudice</h2>
+
+<div class="answer">
+    <p>Shylock is called "the Jew" and a dog.</p>
+    <p>He asks: "If you prick us, do we not bleed?"</p>
+    <p>Morocco says: "Mislike me not for my complexion".</p>
+    <p>Portia must dress as a <strong>man</strong> to be heard.</p>
+</div>
+
+<h2>4. Appearance and reality</h2>
+
+<table>
+    <tr><th>Looks like</th><th>But really</th></tr>
+    <tr><td>The <strong>gold</strong> casket</td><td>It holds a skull: "All that glisters is not gold"</td></tr>
+    <tr><td>The dull <strong>lead</strong> casket</td><td>It holds Portia's picture</td></tr>
+    <tr><td>A "merry sport"</td><td>A bond that could kill</td></tr>
+    <tr><td>A young <strong>lawyer</strong></td><td>Portia</td></tr>
+</table>
+
+<h2>5. Love, friendship and money</h2>
+
+<p>People talk of love as if it were <strong>trade</strong>. Bassanio says that he owes Antonio "in money and in love". The ring trick asks who comes first, a <strong>friend</strong> or a <strong>wife</strong>.</p>
+
+<h2>6. Venice and Belmont</h2>
+
+<p><strong>Venice</strong> is about business, law and hate. <strong>Belmont</strong> is about music, moonlight and love. Shylock is not at Belmont, but we may still think of him.</p>
+
+<h2>7. Language</h2>
+
+<ul>
+    <li><strong>Verse</strong> for the nobles, and plain <strong>prose</strong> for Shylock's most famous speech.</li>
+    <li><strong>Animal</strong> words against Shylock.</li>
+    <li><strong>Questions</strong> that are hard to answer.</li>
+    <li><strong>Images</strong> of rain, gold and music.</li>
+</ul>
+
+<h2>8. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does Shakespeare present ideas about mercy?</em></p>
+
+<div class="answer">
+    <p>Point: "Portia says that mercy must be given freely."</p>
+    <p>Quotation: "'The quality of mercy is not strain'd.'"</p>
+    <p>Method: "She compares it with 'gentle rain', which falls on everyone and helps things to grow."</p>
+    <p>Whole play: "But Shylock is forced to change his religion, so the Christians do not live up to her words."</p>
+    <p>Context: "Some in the first audience may have thought that this saved his soul. Today it seems cruel."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain three facts about Jewish people at the time?</li>
+    <li>Can you explain the difference between mercy and justice?</li>
+    <li>Can you give four examples of false appearance?</li>
+    <li>Can you compare Venice and Belmont?</li>
+    <li>Can you explain why the ending is troubling?</li>
+</ul>
+
+</div>
+</body>
+</html>

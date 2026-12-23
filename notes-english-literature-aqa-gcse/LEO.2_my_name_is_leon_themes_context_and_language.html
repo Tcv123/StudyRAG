@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA LEO.2 — My Name is Leon: Themes, Context and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>LEO.2 My Name is Leon: Themes, Context and Language</h1>
+<p class="spec-ref">AQA GCSE English Literature (8702) &mdash; Paper 2, Section A: modern texts</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page is about the <strong>ideas</strong> in My Name is Leon, its <strong>context</strong> and de Waal's <strong>methods</strong>.</p>
+
+<h2>1. Context</h2>
+
+<table>
+    <tr><th>Fact</th><th>How does it help?</th></tr>
+    <tr><td><strong>Kit de Waal</strong></td><td>She grew up in <strong>Birmingham</strong> with an Irish mother and a Caribbean father. She worked with families and children in care. The novel came out in <strong>2016</strong></td></tr>
+    <tr><td><strong>1981 riots</strong></td><td>There were riots in Brixton, Toxteth, Handsworth and other places. People were angry about <strong>racism</strong>, <strong>police</strong> treatment and <strong>unemployment</strong></td></tr>
+    <tr><td><strong>Royal wedding</strong></td><td>Charles and Diana were married on <strong>29 July 1981</strong>. Many streets had parties</td></tr>
+    <tr><td><strong>Care and race</strong></td><td>White babies were quickly adopted. Black and mixed-race children, and older ones, often <strong>waited</strong></td></tr>
+    <tr><td><strong>Mental illness</strong></td><td>Women like Carol were often judged and given little help</td></tr>
+</table>
+
+<h2>2. Themes</h2>
+
+<ul>
+    <li><strong>Family</strong>: it can be <strong>made</strong> by people who care for each other.</li>
+    <li><strong>Identity</strong>: Leon needs to know who he is. Tufty helps him to be proud.</li>
+    <li><strong>Racism and injustice</strong>: in adoption, in the street and in the police.</li>
+    <li><strong>Loss</strong>: Leon loses Jake, his mother and, for a time, Maureen. Mr Devlin has lost a son.</li>
+    <li><strong>Power</strong>: adults make decisions about children without asking them.</li>
+    <li><strong>Hope</strong>: small acts of kindness matter.</li>
+</ul>
+
+<h2>3. Symbols</h2>
+
+<table>
+    <tr><th>Symbol</th><th>What does it suggest?</th></tr>
+    <tr><td><strong>Seeds and plants</strong></td><td>Growth and patience. Leon too needs a safe place</td></tr>
+    <tr><td><strong>The gun</strong></td><td>Leon wants power. It is only <strong>wood</strong></td></tr>
+    <tr><td><strong>The rucksack</strong></td><td>Escape and fear of being left</td></tr>
+    <tr><td><strong>Food</strong></td><td>Care</td></tr>
+    <tr><td><strong>The shed</strong></td><td>Secrets and grief</td></tr>
+    <tr><td><strong>Tufty's poem</strong></td><td>Words are stronger than weapons</td></tr>
+</table>
+
+<h2>4. Methods</h2>
+
+<ul>
+    <li><strong>Third person, close to Leon</strong>: we see only what he sees. We often understand <strong>more</strong> than he does.</li>
+    <li><strong>Present tense and simple sentences</strong>: we live through it with him.</li>
+    <li><strong>Overheard talk</strong>: Leon hears half of the truth, and this moves the plot.</li>
+    <li><strong>1980s details</strong>: toys, television and music make the time real.</li>
+    <li><strong>Contrast</strong>: a riot and a wedding party in the same summer.</li>
+</ul>
+
+<div class="exam-tip">The title is a <strong>statement</strong>. Leon tells the world that he is a person and not a file in an office.</div>
+
+<h2>5. Find it</h2>
+
+<ul>
+    <li>A place where we understand something that Leon does not.</li>
+    <li>The description of his plot.</li>
+    <li>The words in Tufty's poem that you find strongest.</li>
+    <li>What Leon does in the last paragraph.</li>
+</ul>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does de Waal explore ideas about injustice?</em></p>
+
+<div class="answer">
+    <p>Point: "De Waal shows that the care system is unfair to Leon."</p>
+    <p>Detail: "Jake is chosen, but his brother is left behind."</p>
+    <p>Method: "Leon overhears the truth, and the simple words make it more painful."</p>
+    <p>Link: "The police treat Castro unfairly too, and this leads to the riot."</p>
+    <p>Purpose: "She shows that people who are not heard will become angry."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what happened in 1981?</li>
+    <li>Can you explain five symbols?</li>
+    <li>Can you explain the effect of the close third person?</li>
+    <li>Can you link the riot to Leon's own feelings?</li>
+    <li>Can you explain why the ending is not completely happy?</li>
+</ul>
+
+</div>
+</body>
+</html>
