@@ -1,14 +1,13 @@
 # Cloudflare Pages response headers. Copied into dist/ by the build.
 #
-# Both folders hold files whose URL changes whenever their content does
-# (scripts/fingerprint-assets.js and scripts/split-papers-config.js), so
-# browsers can keep them without ever asking the server again. Everything
-# else keeps Pages' default of checking for a newer copy on each load.
+# static/ holds files whose URL changes whenever their content does
+# (scripts/fingerprint-assets.js), so browsers can keep them without ever
+# asking the server again. Everything else keeps Pages' default of checking
+# for a newer copy on each load. pro/ (Pro-only files, including the paper
+# details that used to sit in papers-data/) sets its own headers in
+# functions/pro/[[path]].js.
 
 /static/*
-  Cache-Control: public, max-age=31536000, immutable
-
-/papers-data/*
   Cache-Control: public, max-age=31536000, immutable
 
 # Baseline security headers on every response. SAMEORIGIN rather than DENY:
@@ -17,5 +16,6 @@
 /*
   X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
+  Strict-Transport-Security: max-age=15552000
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()

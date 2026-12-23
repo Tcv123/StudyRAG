@@ -48,11 +48,14 @@ module.exports = async function handler(req, res) {
 
     const { plan } = req.body || {};
     const isExamPlan = plan === 'exam';
-    const priceId = PRICE_IDS[plan];
+    // Own keys only: a plan of "toString" or "constructor" used to find the
+    // Object prototype's function here and fail inside Stripe with a 500.
+    const knownPlan = typeof plan === 'string' && Object.prototype.hasOwnProperty.call(PRICE_IDS, plan);
+    const priceId = knownPlan ? PRICE_IDS[plan] : undefined;
     if (!isExamPlan && !priceId) {
       // Either the caller sent a plan we do not sell, or its price id is not
       // configured on this deployment. They look identical from the client.
-      if (!(plan in PRICE_IDS)) return res.status(400).json({ error: 'invalid_plan' });
+      if (!knownPlan) return res.status(400).json({ error: 'invalid_plan' });
       console.error(`create-checkout-session: no price id configured for plan "${plan}"`);
       return res.status(500).json({ error: 'plan_not_configured', message: `No price is configured for the ${plan} plan.` });
     }

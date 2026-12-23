@@ -114,11 +114,8 @@ module.exports = async function handler(req, res) {
         token_prefix: token.slice(0, 30),
         token_length: token.length,
       });
-      return res.status(401).json({
-        error: 'invalid_token',
-        message: userErr?.message || 'No user returned for this token.',
-        detail:  userErr?.name || userErr?.status || 'no_user_returned',
-      });
+      // The parser's own error text stays in the log above, not the response.
+      return res.status(401).json({ error: 'invalid_token', message: 'Please sign in again.' });
     }
 
     // ---- Pro gate ----
@@ -136,21 +133,19 @@ module.exports = async function handler(req, res) {
 
     // ---- Validate body ----
     const body = req.body || {};
-    const {
-      question,
-      marks,
-      command,
-      modelAnswer,
-      studentAnswer,
-      subject,
-      board,
-      level,
-      topicName,
-    } = body;
+    const { question, marks, modelAnswer, studentAnswer } = body;
+    // These go into the system prompt: short labels only. Cut, not rejected,
+    // so an unusually long topic name never stops a student being marked.
+    const label = (v) => (typeof v === 'string' ? v.slice(0, 120) : undefined);
+    const command = label(body.command), subject = label(body.subject), board = label(body.board),
+          level = label(body.level), topicName = label(body.topicName);
 
     if (!question || typeof question !== 'string') return res.status(400).json({ error: 'missing_question' });
     if (!studentAnswer || typeof studentAnswer !== 'string') return res.status(400).json({ error: 'missing_answer' });
-    if (typeof marks !== 'number' || marks < 1) return res.status(400).json({ error: 'invalid_marks' });
+    if (typeof marks !== 'number' || !Number.isFinite(marks) || marks < 1 || marks > 100) return res.status(400).json({ error: 'invalid_marks' });
+    if (modelAnswer != null && (typeof modelAnswer !== 'string' || modelAnswer.length > 12000)) {
+      return res.status(413).json({ error: 'model_answer_too_long' });
+    }
     if (studentAnswer.length > 12000) return res.status(413).json({ error: 'answer_too_long' });
     // 10k, not 4k: a past-paper question arrives with its full stimulus attached,
     // and the longest scenario in papers-config runs to ~7.3k characters. Rejecting
