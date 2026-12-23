@@ -718,5 +718,49 @@
  "ba42b57342d6": {
   "kind": "text",
   "text": "Me gustaría vivir en una casa moderna en la costa, con paneles solares."
+ },
+ "ab2cea73b9ac": {
+  "kind": "dictation",
+  "text": "La casa es blanca. / Mi hermano es pequeño. / Tengo un bolso rojo. / Las chicas son altas."
+ },
+ "3f7e131ead8c": {
+  "kind": "dictation",
+  "text": "Juega mejor que su hermano. / Mi abuela vive en una casa antigua. / Estos ejercicios son fáciles. / Nuestro profesor es tan estricto como mi madre."
+ },
+ "ac727bf063da": {
+  "kind": "dictation",
+  "text": "Hablo español. / Vivimos en Londres. / Está muy cansada. / Juegan al fútbol."
+ },
+ "ede157975624": {
+  "kind": "dictation",
+  "text": "Odio levantarme temprano. / Escribe a su abuelo. / Son de Perú. / Necesitas dormir."
+ },
+ "34aa432a0108": {
+  "kind": "dictation",
+  "text": "Ayer vi una película. / Fue a Francia. / Comimos en un restaurante. / Fue muy interesante."
+ },
+ "7ac5976789a4": {
+  "kind": "dictation",
+  "text": "Escuchaba música cuando llegué. / Había olvidado mi bolso. / Se cayó de la bici. / Después de comer, bailamos."
+ },
+ "58082d153eec": {
+  "kind": "text",
+  "text": "el libro, la mesa, los libros, las mesas"
+ },
+ "884775d0e200": {
+  "kind": "text",
+  "text": "hablo, hablas, habla, hablamos, habláis, hablan"
+ },
+ "32dc2684e406": {
+  "kind": "text",
+  "text": "tengo, voy, hago. tienen, van, hacen"
+ },
+ "49ff53d7fdf1": {
+  "kind": "text",
+  "text": "hablé, habló. comí, comió. viví, vivió"
+ },
+ "9c5349368f3c": {
+  "kind": "text",
+  "text": "era, había, hacía sol, estaba contento"
  }
 }
