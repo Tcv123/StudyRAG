@@ -1,0 +1,84 @@
+# Component 1 Cognitive approach
+## green
+@5.green 10,11
+@ocr/2.2.green 2-7,20
+@2.green 17,18
+@edexcel/5.green 11
+Which of these is an assumption of the cognitive approach? | The mind works like a computer | The mind has a hidden part full of wishes | The mind is empty when we are born | The mind is just a set of chemicals
+Which of these is an internal mental process? | Attention | Reinforcement | Serotonin | Reflex
+Who developed Rational Emotive Behaviour Therapy (REBT)? | Albert Ellis | Aaron Beck | John Watson | Martin Seligman
+In the ABC model, what does B stand for? | Beliefs | Behaviour | Brain | Blame
+In the computer analogy, what is the "input"? | Information from our senses | The behaviour that we show | A decision that we have made | A memory stored for years
+What does CBT stand for? | Cognitive behavioural therapy | Conscious brain training | Controlled behaviour testing | Childhood based therapy
+What is eyewitness testimony? | A report by someone who saw a crime | A decision made by a jury | A test done on a suspect | A law about giving evidence
+What are "negative automatic thoughts"? | Quick gloomy thoughts that pop into our mind | Slow careful thoughts about a hard problem | Hidden wishes that we can never know about | Thoughts that make us feel proud of ourselves
+## amber
+@5.amber 9-12
+@ocr/2.2.amber 1-6
+@2.amber 14,16,17
+@edexcel/5.amber 9
+Which study suggests that schemas can change what we remember? | Bartlett's "War of the Ghosts" | Pavlov's study of dogs | Raine's study of murderers | Harlow's study of monkeys
+In REBT, what does "D" stand for in ABCDE? | Disputing the belief | Describing the event | Denying the feeling | Delaying the action
+In CBT, what is a "behavioural experiment"? | Testing a gloomy belief in real life | Giving a drug to half of the clients | Watching a client through a mirror | Rewarding a client with tokens
+Pete says, "Everyone at the party must like me." Which kind of belief would Ellis call this? | Irrational | Rational | Unconscious | Automatic
+In Loftus and Palmer's second experiment, how long was the gap before the question about glass? | One week | One hour | One day | One month
+Which finding suggests that children can be good witnesses? | They can be accurate when questions are open | They always recall more than adults do | They are never affected by leading questions | They remember faces better than adults do
+## red
+@5.red 7
+@ocr/2.2.red 1,2
+@2.red 9
+Why is the cognitive approach called "soft determinism"? | Schemas affect us, but we can choose to change our thoughts | Our genes fix how we think and nothing can change them | Rewards and punishments control everything that we do | We are free to think anything, with no limits at all
+Loftus and Palmer's study was cheap, controlled and easy to repeat. Which weakness goes with this? | Watching clips is not like a real crash | Nobody else has been able to repeat the results | The students could see what the study was about | The speeds were not measured with numbers
+A study finds that CBT is as good as drugs for depression after 16 weeks. What else would you need to know to compare them well? | How many people relapse in each group a year later | Which of the two groups had the older therapists | How many of the clients had been in a car crash | Which of the clients liked using a computer at home
+Why might CBT blame the client? | It says that faulty thoughts cause the problem, even if life is hard | It says that the client was born with a problem that can't be cured | It says that the client's parents were always the cause of the illness | It says that the client must have done something wrong as a child
+Why is it risky to convict someone on the word of one eyewitness? | Memory is rebuilt, so an honest witness can be wrong | Most witnesses decide to lie when they are in court | Witnesses can't recall anything after one week | Juries never believe what a witness says
+Which is a strength of the cognitive approach? | Its findings are used in therapy, schools and police work | It explains behaviour by looking only at genes and the brain | It never uses laboratory experiments to test its ideas | It gives a full account of emotion and relationships
+## w-green
+@ocr/2.2.w-green 3
+3 | Describe one assumption of the cognitive approach. | The mind works like a computer; information goes in through the senses, is processed and leads to an output; for example, we see a red light, recognise it and stop | 1 mark for the assumption, 1 for detail and 1 for an example. Credit internal mental processes or schemas.
+2 | Outline what is meant by a schema. | A packet of ideas about something, built from experience; it helps us to know what to expect, such as what happens in a restaurant | 1 mark for the idea and 1 for detail or an example.
+2 | Outline one finding from the second experiment in Loftus and Palmer (1974). | People who heard "smashed" were more likely to say that they had seen broken glass; 16 out of 50, compared with 7 out of 50 for "hit" | 1 mark for the finding and 1 for detail.
+## w-amber
+4 | Use two assumptions of the cognitive approach to explain why someone may be very anxious in social situations. | Schemas: past teasing may have built a schema that people are unkind; so the person expects to be laughed at; Internal mental processes: they pay attention to frowns and not to smiles; so they remember the event as a bad one, which makes them more anxious next time | Up to 2 marks for each assumption, 1 for the assumption and 1 for linking it to anxiety.
+6 | Describe the main components of one cognitive therapy. | CBT helps clients to find and change faulty thoughts; the therapist and client agree on goals; the client keeps a thought diary; they look for evidence for and against each thought, like a scientist; the behavioural part tests beliefs in real life and plans pleasant activities; homework is set between sessions, and treatment lasts about 5 to 20 sessions | D6
+4 | Explain how one assumption of the cognitive approach is used in CBT or REBT. | The approach says that internal mental processes affect behaviour; so a person who thinks in a faulty way will feel and act badly; CBT teaches the client to notice these thoughts; and to replace them with ones that fit the facts better | 1 mark for each point. Credit schemas or the computer analogy.
+4 | Explain why Loftus and Palmer (1974) can be criticised for low ecological validity. | People watched short films of crashes; they knew that they would be asked questions; there was no shock or danger, as in a real crash; so their memory may work differently from that of a real witness | 1 mark for each point.
+## w-red
+16 | Analyse and evaluate the methodology and social implications of Loftus and Palmer (1974), "Reconstruction of automobile destruction". | Laboratory experiments with good control, as only the verb changed; so cause and effect can be claimed; the second experiment ruled out response bias, because people reported glass that was not there; but films are not like real crashes; students are used to tests and may drive little, so they can't judge speed well; demand characteristics are possible; Yuille and Cutshall found that real witnesses resisted leading questions; ethics: low risk of harm, although people were not told the real aim; social implications: police now avoid leading questions, and courts are more careful with witnesses; overall it was very useful, although it may overstate the effect in real life | E16
+24 | "Eyewitness testimony is reliable." Discuss. | Against: Loftus and Palmer showed that one word can change a report; schemas can fill gaps with what we expect; weapon focus takes attention away from a face; Gabbert found that witnesses who talk to each other pick up false details; many people freed by DNA evidence in the USA had been identified by a witness; For: Yuille and Cutshall found that witnesses to a real shooting were accurate months later; the cognitive interview gets more correct details; flashbulb memories may be clear and lasting; Social and economic points: a wrong verdict harms an innocent person and leaves the criminal free, and appeals and payments cost money; but ignoring witnesses would mean that some crimes were never solved; Conclusion: it can be useful, but should be backed up by other evidence | D24
+## practice
+@5.practice 14-18,36
+@ocr/2.2.practice 2-10,37,38
+@2.practice 27,29-32
+@edexcel/5.practice 15,16
+1 | Identify | Which one of these is an assumption of the cognitive approach?\nA. Schemas\nB. Blank slate\nC. Authenticity of goodness\nD. Evolutionary influences | A
+6 | Describe | Describe two assumptions of the cognitive approach. | Computer analogy: the mind takes in information, processes it and gives an output; the brain is like hardware and the mind like software; Schemas: packets of ideas built from experience; they tell us what to expect; they can also make us remember things wrongly @@ D6
+12 | Describe | Describe the methodology and procedures of Loftus and Palmer (1974). | Two laboratory experiments with independent groups; experiment 1: 45 students in groups; they watched seven film clips of car accidents, 5 to 30 seconds long; after each they wrote what they had seen and answered questions; the critical question asked how fast the cars were going when they hit, smashed, collided, bumped or contacted; the dependent variable was the speed estimate; experiment 2: 150 students in three groups; they saw a one-minute film with a four-second crash; 50 were asked with "smashed", 50 with "hit" and 50 were not asked about speed; a week later they answered ten questions, one about broken glass; there was no glass @@ D12
+8 | Describe | Describe the findings and conclusions of Loftus and Palmer (1974). | "Smashed" gave the highest mean speed, 40.8 mph; "contacted" gave the lowest, 31.8 mph; in experiment 2, 16 in the "smashed" group reported glass; 7 did in the "hit" group and 6 in the control group; the form of a question can change an answer; this may be response bias or a real change in memory; the glass result suggests that memory itself is changed; information from after an event joins with the memory of it @@ D8
+6 | Evaluate | Evaluate the effectiveness of one cognitive therapy. | March found that CBT was as good as antidepressants for teenagers after 36 weeks, at 81% each; the two together did best, at 86%; gains often last, as clients learn skills; but it needs effort, so very ill clients may drop out; it depends on the skill of the therapist; it works less well when the client's life is truly hard @@ D6
+6 | Evaluate | Evaluate the ethical issues in one cognitive therapy. | The client is an equal partner and sets goals, so there is less risk of control; there are no physical side effects; but the client may feel blamed for their thoughts; REBT can be harsh, as the therapist argues with the client; saying what is "irrational" is a judgement; some gloomy thoughts are true @@ D6
+12 | Compare | Compare and contrast the cognitive approach and the positive approach. | Both look at how thoughts affect feelings; both have led to therapies that teach skills; both give people some control over their lives; the cognitive approach puts right faulty thinking, but the positive approach builds on strengths; the cognitive approach uses many experiments, while the positive approach often uses surveys and correlation; the cognitive approach is soft determinist, but the positive approach stresses free will; the cognitive approach explains many processes, such as memory, while the positive approach focuses on happiness @@ C12
+4 | Explain | Explain one strength and one weakness of the cognitive approach. | Strength: it uses controlled experiments, so cause and effect can be shown; Weakness: it compares people with machines, so it plays down emotion and genes
+4 | Explain | Explain one social and one economic implication of using eyewitness evidence in court. | Social: honest mistakes can send an innocent person to prison; and the public may lose trust in the courts; Economic: retrials and compensation cost money; but good evidence from witnesses can shorten a case
+4 | Explain | Nia failed one maths test and says, "I am useless at everything." Explain how CBT could help her. | The therapist helps Nia to spot the faulty thought; one bad result is spread to everything; she looks for evidence against it, such as other good marks; she then tests a new thought, such as "I can improve with practice"
+4 | Explain | Explain two ethical issues in Loftus and Palmer (1974). | Deception: students were not told that the verb was the real interest; but telling them would have spoiled the study; Risk of harm: films of crashes might upset someone who had been in one; so they should be told that they can stop
+3 | Outline | Outline the ABC model used in REBT. | A is the activating event; B is the belief about it; C is the consequence, which depends on the belief and not on the event
+4 | Compare | Compare the cognitive approach with the behaviourist approach on what psychologists should study. | The cognitive approach says that we should study thinking; it makes inferences from what people do in tests; the behaviourist approach says that thoughts can't be seen; so only behaviour should be studied
+4 | Explain | A witness to a robbery first describes a man with short hair. After talking to a friend she says that it was long. Explain why this may have happened. | Post-event discussion can change a memory; she may mix the friend's details with her own; or she may agree because she thinks that her friend is right; so witnesses should be interviewed before they talk to each other
+3 | Explain | Explain why Loftus and Palmer had a control group that was not asked about speed. | It showed how many people say that they saw glass without any question about speed; the number was 6 of 50; so the rise to 16 was caused by the word "smashed"
+4 | Evaluate | Evaluate the sample used in Loftus and Palmer (1974). | Strength: 150 students in experiment 2 is a fair size; and students were easy to find, so it can be repeated; Weakness: students are young and may drive little; so they may judge speed less well than other adults
+## cards
+What is the computer analogy? ~~ The idea that the mind takes in information, processes it and gives an output.
+What is an irrational belief in REBT? ~~ A rigid belief that is not logical, such as "I must always win".
+What does "reconstructive memory" mean? ~~ We rebuild a memory each time, using what we saw and what we expect.
+What are the three assumptions of the cognitive approach (Eduqas)? ~~ The computer analogy, internal mental processes and schemas.
+Loftus and Palmer (1974): who took part? ~~ 45 students in experiment 1 and 150 students in experiment 2.
+Loftus and Palmer (1974): give the highest and lowest mean speeds. ~~ "Smashed" 40.8 mph and "contacted" 31.8 mph.
+Loftus and Palmer (1974): how many reported broken glass in each group? ~~ Smashed 16, hit 7, control 6 (out of 50 each).
+Loftus and Palmer (1974): what did they conclude? ~~ Information from after an event can change the memory of it.
+What is the contemporary debate for the cognitive approach? ~~ The reliability of eyewitness testimony.
+Yuille and Cutshall (1986): what did they find? ~~ Witnesses to a real shooting were accurate months later and resisted leading questions.
+Name two choices of cognitive therapy on the Eduqas course. ~~ Cognitive behavioural therapy (CBT) or rational emotive behaviour therapy (REBT).
+What are the main parts of CBT? ~~ Find faulty thoughts, look for evidence, test beliefs in real life, and do homework.
+Give one strength of the cognitive approach. ~~ It uses controlled experiments and has useful applications, such as CBT.
+Give one weakness of the cognitive approach. ~~ It compares people with machines, so it plays down emotion and genes.

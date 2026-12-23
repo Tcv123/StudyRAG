@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.4 — Criminal Behaviours</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Criminal Behaviours</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 3, Section A (choose three of 3.1 to 3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 3 is a 2 hour 15 minute paper worth 100 marks. In <strong>Section A</strong> you answer questions on <strong>three</strong> of six behaviours, for 25 marks each. In <strong>Section B</strong> you answer one question on a controversy, for 25 marks. You need this topic only if you are studying <strong>criminal behaviours</strong>.</p>
+
+<table>
+    <tr><th>Biological</th><th>Individual differences</th><th>Social psychological</th><th>Methods of modifying</th></tr>
+    <tr><td>Disinhibition hypothesis</td><td>Eysenck's criminal personality</td><td>Differential association theory</td><td>Anger management</td></tr>
+    <tr><td>Inherited criminality</td><td>Intelligence</td><td>Gender socialisation</td><td>Restorative justice</td></tr>
+    <tr><td>Role of the amygdala</td><td>Psychopathic personality</td><td>Normalisation</td><td></td></tr>
+</table>
+
+<div class="exam-tip">In Section A, one part is often for <strong>describing</strong> (AO1) and the other for <strong>evaluating</strong> (AO3). If a question asks for <strong>two</strong> explanations and you write about only one, your mark is limited to about half.</div>
+
+<h2>1. Characteristics</h2>
+
+<p><strong>Criminal behaviour</strong> breaks the law and can be punished. What counts as a crime changes with <strong>time</strong>, <strong>culture</strong> and <strong>age</strong>.</p>
+
+<table>
+    <tr><th>Type</th><th>Example</th></tr>
+    <tr><td>Against a person</td><td>Assault, robbery</td></tr>
+    <tr><td>Against property</td><td>Burglary, damage</td></tr>
+    <tr><td>Against society</td><td>Fraud, drug dealing</td></tr>
+</table>
+
+<p>Traits often seen in offenders include acting on impulse, low empathy, little guilt and mixing with other offenders. Most offenders are male.</p>
+
+<h2>2. Biological explanations</h2>
+
+<p><strong>Disinhibition hypothesis.</strong> The <strong>prefrontal cortex</strong> holds back our impulses. Alcohol, drugs or brain damage can weaken it. The person then acts before thinking. Low serotonin may have the same effect.</p>
+
+<p><strong>Inherited criminality.</strong></p>
+
+<ul>
+    <li><strong>Twins.</strong> Christiansen (1977) found that male twins matched for crime in <strong>35%</strong> of identical and <strong>13%</strong> of non-identical pairs.</li>
+    <li><strong>Adoption.</strong> Mednick and others (1984) studied over 13,000 Danish adoptees. Sons were more likely to have a conviction if their <strong>biological</strong> parents did.</li>
+    <li><strong>Genes.</strong> Tiihonen and others (2015) linked the genes <strong>MAOA</strong> and <strong>CDH13</strong> with violent crime.</li>
+</ul>
+
+<p><strong>Role of the amygdala.</strong> The amygdala helps us to feel fear and to see it in others. If it works poorly, a person may not fear punishment or notice a victim's distress. Pardini and others (2014) scanned 56 men. Those with a <strong>smaller</strong> amygdala were more likely to be violent three years later.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Genes are not enough.</strong> Identical twins do not always match. In Mednick's study, risk was highest when <strong>both</strong> biological and adoptive parents had a record.</li>
+    <li><strong>Shared homes.</strong> Twins usually grow up together.</li>
+    <li><strong>Ethics.</strong> If biology causes crime, can we blame people? The law assumes free will.</li>
+    <li><strong>Reductionist.</strong> Many people with these differences never offend.</li>
+</ul>
+
+<h2>3. Individual differences explanations</h2>
+
+<h3>Eysenck's theory of the criminal personality</h3>
+
+<p>Eysenck said that personality comes from the type of nervous system that we inherit.</p>
+
+<table>
+    <tr><th>Dimension</th><th>High scorers</th><th>Biological basis</th></tr>
+    <tr><td>Extraversion (E)</td><td>Seek excitement, take risks</td><td>Underactive nervous system</td></tr>
+    <tr><td>Neuroticism (N)</td><td>Nervous, unstable, overreact</td><td>Highly reactive nervous system</td></tr>
+    <tr><td>Psychoticism (P)</td><td>Cold, no empathy, aggressive</td><td>Possibly testosterone</td></tr>
+</table>
+
+<p>The <strong>criminal personality</strong> is high on all three. Such people are hard to <strong>condition</strong>, so they do not learn to link antisocial acts with anxiety. They are immature and want things now.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Eysenck and Eysenck (1977) found that 2,070 male prisoners scored higher than 2,422 controls on all three.</li>
+    <li><strong>Evidence against.</strong> Farrington and others (1982) reviewed studies and found that offenders scored high on P but not on E or N.</li>
+    <li><strong>Too simple.</strong> Digman's (1990) <strong>five-factor model</strong> adds other traits. Moffitt (1993) said that offending that continues into adulthood is different from teenage offending.</li>
+    <li><strong>Culture.</strong> Bartol and Holanchock (1979) studied Hispanic and African American offenders in New York. They were <strong>less</strong> extravert than controls.</li>
+</ul>
+
+<p><strong>Intelligence.</strong> Hirschi and Hindelang (1977) reviewed studies and found that delinquents scored about <strong>8 IQ points</strong> lower than others. They may do badly at school, or find it harder to see the results of their actions.</p>
+
+<ul>
+    <li><strong>But</strong> clever offenders may not be caught, and IQ tests can be biased.</li>
+</ul>
+
+<p><strong>Psychopathic personality.</strong> <strong>Psychopaths</strong> lack empathy and guilt. They are charming, tell lies and act on impulse. <strong>Robert Hare</strong> made a checklist (the <strong>PCL-R</strong>) with 20 items and a top score of 40. About <strong>1%</strong> of people are psychopaths, but the share in prison is much higher.</p>
+
+<ul>
+    <li><strong>But</strong> most crime is not committed by psychopaths, and many psychopaths never break the law. The label may make people give up on someone.</li>
+</ul>
+
+<h2>4. Social psychological explanations</h2>
+
+<h3>Differential association theory</h3>
+
+<p>Sutherland (1939) said that offending is <strong>learned</strong> from people whom we are close to.</p>
+
+<ul>
+    <li>We learn <strong>attitudes</strong> towards crime. If we meet more attitudes that favour crime than oppose it, we will offend.</li>
+    <li>We learn <strong>techniques</strong>, such as how to disable an alarm.</li>
+    <li>The <strong>frequency, intensity and duration</strong> of contact should let us predict crime.</li>
+    <li>It explains reoffending, because prisoners learn from each other.</li>
+</ul>
+
+<p><strong>Farrington and others (2006)</strong> followed 411 boys from a poor area of South London from age 8 to 50. 41% had a conviction. About 7% were responsible for half of all the crime. Key risks were family crime, poverty and poor parenting.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>A new view.</strong> It moved blame from individuals to their social environment.</li>
+    <li><strong>Wide reach.</strong> It explains crime in all classes, including <strong>white-collar crime</strong>.</li>
+    <li><strong>Hard to test.</strong> We can't count attitudes.</li>
+    <li><strong>Stereotypes.</strong> It may suggest that everyone from a deprived area will offend. Many do not.</li>
+</ul>
+
+<p><strong>Gender socialisation.</strong> Sutherland said that girls are watched more closely and taught to care, while boys are pushed to take risks and be tough. So boys have more <strong>chance</strong> and more <strong>reason</strong> to offend. About 96% of prisoners in England and Wales are men.</p>
+
+<ul>
+    <li><strong>But</strong> the gap is found in nearly every culture, so biology may matter too. Most men never offend.</li>
+</ul>
+
+<p><strong>Normalisation.</strong> If many people around you break a rule, it seems <strong>normal</strong>. You feel less guilt. Karstedt and Farrall (2006) found that <strong>61%</strong> of people had committed some everyday offence, such as paying cash to avoid tax.</p>
+
+<ul>
+    <li><strong>But</strong> it explains minor crime better than murder.</li>
+</ul>
+
+<h2>5. Modifying: anger management</h2>
+
+<h3>Anger management</h3>
+
+<p>Novaco (1975) said that anger comes from how we interpret events. It is a form of CBT with three stages.</p>
+
+<ol>
+    <li><strong>Cognitive preparation:</strong> learn what triggers anger and that the response is irrational.</li>
+    <li><strong>Skills acquisition:</strong> learn to cope, for example by positive self-talk, relaxation or communication.</li>
+    <li><strong>Application practice:</strong> role play in a safe setting.</li>
+</ol>
+
+<ul>
+    <li><strong>Support.</strong> Keen and others (2000) found that young offenders aged 17 to 21 were more aware of their anger and had more self-control after an eight-session course.</li>
+    <li><strong>Better than behaviour modification.</strong> It deals with thoughts, so change may last.</li>
+    <li><strong>Limits.</strong> Blackburn (1993) said that there is little evidence that it reduces <strong>reoffending</strong>. It is expensive and needs offenders who want to change.</li>
+    <li><strong>Anger is not always the cause.</strong> Loza and Loza-Fanous (1999) found no differences in anger between violent and non-violent offenders.</li>
+</ul>
+
+<ul>
+    <li><strong>Who it suits.</strong> Howells and others (2005) found little effect overall. Prisoners who were <strong>motivated</strong> and very angry at the start gained most.</li>
+    <li><strong>Ethics.</strong> Prisoners may feel that they must attend to be released.</li>
+</ul>
+
+<h2>6. Modifying: restorative justice</h2>
+
+<h3>Restorative justice</h3>
+
+<div class="definition">
+    <strong>Restorative justice</strong> brings an offender and a victim together to repair the harm. The victim plays an active part.
+</div>
+
+<p>Both must agree. A trained person leads the meeting. The offender hears how the crime affected the victim and may apologise, pay for the damage or do work. It can happen before, with or instead of prison.</p>
+
+<ul>
+    <li><strong>Support.</strong> Shapland and others (2008) found, over seven years, that 85% of victims were satisfied and that each £1 spent saved about £8.</li>
+    <li><strong>Less reoffending.</strong> Strang and others (2013) reviewed ten studies and found less reoffending, most of all for violent crime.</li>
+    <li><strong>It can be abused.</strong> Offenders may take part to avoid prison and not because they are sorry.</li>
+    <li><strong>Not for every crime.</strong> Many believe that it should not be used for domestic violence, because of the balance of power.</li>
+</ul>
+
+<div class="exam-tip">For a long question on dealing with offending, compare your method with another one on <strong>cost</strong>, <strong>long-term change</strong> and <strong>who it suits</strong>.</div>
+
+<ul>
+    <li><strong>An easy option?</strong> Many offenders find it harder to face a victim than to sit in a cell.</li>
+    <li><strong>Ethics.</strong> Victims must be prepared well and never pushed, or they could be hurt again.</li>
+</ul>
+
+<h2>7. Model answer: 4 marks</h2>
+
+<p><strong>Question.</strong> Kyle, 15, grew up in a street where most families buy stolen goods. He has been caught selling stolen phones. Use one social psychological explanation to explain his behaviour.</p>
+
+<p><strong>Answer.</strong> Normalisation can explain this. Most families in Kyle's street buy stolen goods, so it seems like an ordinary thing to do. He may not see selling a stolen phone as a "real" crime, so he feels little guilt. As nothing stops him, he moves from buying stolen goods to selling them.</p>
+
+<p><strong>Why it scores well.</strong> It names one explanation and uses <strong>Kyle's street</strong> at each step.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What does disinhibition mean?</li>
+    <li>What did Christiansen find?</li>
+    <li>Name three traits of a psychopath.</li>
+    <li>How does gender socialisation explain why most prisoners are men?</li>
+    <li>Give one strength and one weakness of restorative justice.</li>
+</ol>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.3 — The Behaviourist Approach</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 The Behaviourist Approach</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 1 (Past to Present)</p>
+
+<h2>What this topic covers</h2>
+
+<table>
+    <tr><th>For each approach</th><th>In this topic</th></tr>
+    <tr><td>Assumptions</td><td>Blank slate, behaviour learned through conditioning, humans and animals learn in similar ways</td></tr>
+    <tr><td>One therapy</td><td>Aversion therapy <strong>or</strong> systematic desensitisation</td></tr>
+    <tr><td>Classic research</td><td>Watson and Rayner (1920), Little Albert</td></tr>
+    <tr><td>Contemporary debate</td><td>Using conditioning to control the behaviour of children</td></tr>
+    <tr><td>Evaluation</td><td>Strengths, weaknesses and a comparison with the other approaches</td></tr>
+</table>
+
+<h2>1. The three assumptions</h2>
+
+<p><strong>Humans are born as a blank slate.</strong> At birth nothing has been learned. Experience writes on the slate. <em>Example:</em> a child is not born aggressive but learns to be.</p>
+
+<p><strong>Behaviour is learned through conditioning.</strong> <strong>Classical conditioning</strong> is learning by association. <strong>Operant conditioning</strong> is learning from what follows: rewards make a behaviour more likely and punishment makes it less likely.</p>
+
+<p><strong>Humans and animals learn in similar ways.</strong> The same rules apply to both, so we can study rats, pigeons or dogs and apply the results to people. <em>Example:</em> systematic desensitisation grew from work with cats.</p>
+
+<h2>2. The behaviourist approach</h2>
+
+<h3>Assumptions</h3>
+
+<ul>
+    <li>Only behaviour that can be <strong>observed and measured</strong> should be studied.</li>
+    <li>All behaviour is <strong>learned</strong> from the environment. A baby's mind is a blank slate.</li>
+    <li>Animals and humans learn in the same ways, so animals can be used in research.</li>
+</ul>
+
+<h3>Classical conditioning: Pavlov</h3>
+
+<div class="definition">
+    <strong>Classical conditioning</strong> is learning by association. Two stimuli occur together until the second causes the response by itself.
+</div>
+
+<table>
+    <tr><th>Stage</th><th>Stimulus</th><th>Response</th></tr>
+    <tr><td>Before</td><td>Food (unconditioned stimulus, UCS)</td><td>Salivation (unconditioned response, UCR)</td></tr>
+    <tr><td>Before</td><td>Bell (neutral stimulus, NS)</td><td>None</td></tr>
+    <tr><td>During</td><td>Bell and food together, many times</td><td>Salivation</td></tr>
+    <tr><td>After</td><td>Bell (conditioned stimulus, CS)</td><td>Salivation (conditioned response, CR)</td></tr>
+</table>
+
+<h3>Operant conditioning: Skinner</h3>
+
+<div class="definition">
+    <strong>Operant conditioning</strong> is learning by consequences.
+</div>
+
+<table>
+    <tr><th>Consequence</th><th>What happens</th><th>Effect on behaviour</th><th>Example</th></tr>
+    <tr><td>Positive reinforcement</td><td>You receive something pleasant</td><td>More likely</td><td>Praise for homework</td></tr>
+    <tr><td>Negative reinforcement</td><td>You avoid something unpleasant</td><td>More likely</td><td>Doing homework to avoid a detention</td></tr>
+    <tr><td>Punishment</td><td>You receive something unpleasant</td><td>Less likely</td><td>A detention for talking</td></tr>
+</table>
+
+<p>Skinner (1953) put rats and pigeons in a box. A rat that pressed a lever by chance received food, and soon pressed it more often. Rats also learned to press a lever to avoid an electric shock.</p>
+
+<div class="exam-tip">Negative reinforcement is not punishment. <strong>Reinforcement</strong> always makes behaviour <strong>more</strong> likely.</div>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Scientific.</strong> It uses controlled laboratory methods and objective measures, which gave psychology more credibility.</li>
+    <li><strong>Real-life use.</strong> <strong>Token economies</strong> in prisons and hospitals are based on operant conditioning. Classical conditioning is used to treat phobias.</li>
+    <li><strong>Mechanistic.</strong> It treats people as passive and ignores thoughts. Social learning theory gives thinking a larger role.</li>
+    <li><strong>Environmental determinism.</strong> Skinner said that free will is an illusion. This leaves no room for choice.</li>
+    <li><strong>Ethics.</strong> Animals in Skinner's boxes were kept hungry and under stress. This may also have affected how they behaved.</li>
+</ul>
+
+<h2>3. Therapy: systematic desensitisation</h2>
+
+<p>It treats phobias by <strong>counter-conditioning</strong>: the person learns to feel calm in place of afraid.</p>
+
+<ol>
+    <li><strong>Relaxation.</strong> The client learns slow breathing or muscle relaxation.</li>
+    <li><strong>Anxiety hierarchy.</strong> Client and therapist list steps from least to most frightening. <em>Example:</em> a photo of a spider, then a spider in a jar, then a spider on the hand.</li>
+    <li><strong>Exposure.</strong> The client faces each step while relaxed. They move up only when calm.</li>
+</ol>
+
+<div class="definition">
+    <strong>Reciprocal inhibition</strong> means that you can't feel relaxed and afraid at the same time.
+</div>
+
+<p><strong>Is it effective?</strong> McGrath and others (1990) found that about <strong>75%</strong> of people with phobias got better. Real contact (<strong>in vivo</strong>) works better than imagining (<strong>in vitro</strong>). It is less useful for problems that are not fears, such as depression.</p>
+
+<p><strong>Is it ethical?</strong> The client sets the pace, so distress is low. This makes it kinder than <strong>flooding</strong>.</p>
+
+<h2>4. The other choice: aversion therapy</h2>
+
+<p>An unwanted habit is paired with something unpleasant. For alcohol, a drug such as <strong>disulfiram</strong> makes the person feel very sick if they drink. After several pairings, alcohol alone brings a bad feeling.</p>
+
+<ul>
+    <li><strong>Effective?</strong> It can work in the short term. The effect may fade when the person leaves the clinic.</li>
+    <li><strong>Ethical?</strong> It causes discomfort on purpose. In the past it was used on gay men to try to change them. This is now seen as abuse.</li>
+</ul>
+
+<h2>5. Classic research: Watson and Rayner (1920)</h2>
+
+<p><strong>Aim.</strong> To see if fear can be learned through classical conditioning.</p>
+
+<p><strong>Procedure.</strong> "Little Albert" was a calm, healthy baby. At 9 months he showed no fear of a white rat, a rabbit, a dog or masks. At about 11 months, a steel bar was struck behind him when he touched the rat. This was done seven times over a week.</p>
+
+<p><strong>Findings.</strong> Albert cried and moved away from the rat, with no noise. Five days later he also reacted to a rabbit, a dog, a fur coat and cotton wool. After a month the reaction was weaker but still there.</p>
+
+<p><strong>Conclusion.</strong> Fear can be learned, and it can spread to similar things.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> Only one baby.</li>
+    <li><strong>Reliability.</strong> The steps were planned and filmed.</li>
+    <li><strong>Application.</strong> It led to treatments for phobias.</li>
+    <li><strong>Validity.</strong> Good control, but the room was strange to him.</li>
+    <li><strong>Ethics.</strong> He was distressed, and the fear was never removed.</li>
+</ul>
+
+<p><strong>More detail for an "outline the procedures" question</strong></p>
+
+<ul>
+    <li>It was a <strong>controlled observation</strong> of one baby in a hospital. Sessions were filmed.</li>
+    <li>Albert was given <strong>building blocks</strong> between tests. He played happily, so he was not just upset in general.</li>
+    <li>He was also tested in a <strong>new room</strong>. The fear was weaker there.</li>
+    <li>Sucking his thumb seemed to block the fear, so it was often taken out of his mouth.</li>
+</ul>
+
+<p><strong>Social implications.</strong> The study led to therapies for phobias. It also showed that feelings can be shaped on purpose, which advertisers have used since.</p>
+
+<h2>6. Contemporary debate: conditioning to control children</h2>
+
+<p>Parents and schools use rewards and punishments every day. Should they?</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>McAllister and others (1969): praise and disapproval cut talking in a class</td><td>Lepper and others (1973): nursery children who were promised a reward for drawing later drew <strong>less</strong> in free time</td></tr>
+    <tr><td><strong>Token economies</strong> can improve behaviour in schools</td><td>Punishment can cause fear and does not teach the right behaviour</td></tr>
+    <tr><td><strong>Applied behaviour analysis</strong> can teach skills to some autistic children</td><td>Some autistic adults say that it taught them to hide who they are</td></tr>
+</table>
+
+<ul>
+    <li><strong>Ethical point.</strong> Children can't give consent, and adults decide what counts as good.</li>
+    <li><strong>Social point.</strong> Calm classes help everybody to learn.</li>
+    <li><strong>Economic point.</strong> Less antisocial behaviour and fewer exclusions save public money.</li>
+</ul>
+
+<p><strong>A fair conclusion.</strong> Praise and small rewards can help when they are used with care. Control for the adult's own benefit is hard to defend.</p>
+
+<h2>7. Evaluating the approach</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Scientific: it measures behaviour we can see</td><td>Ignores thoughts, feelings and genes</td></tr>
+    <tr><td>Useful therapies and classroom methods</td><td>Determinist: we seem to be controlled by our surroundings</td></tr>
+    <tr><td>Gives hope: what is learned can be unlearned</td><td>Results from animals may not apply to people</td></tr>
+</table>
+
+<p><strong>Compared with the others.</strong> It is on the <strong>nurture</strong> side, while the biological approach is on the <strong>nature</strong> side. The cognitive approach also uses experiments, but it studies the thinking that behaviourists leave out. The two are joined in <strong>CBT</strong>.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What does "blank slate" mean?</li>
+    <li>What are the three steps in systematic desensitisation?</li>
+    <li>In the Little Albert study, what were the unconditioned and conditioned stimuli?</li>
+    <li>Why was Albert given blocks?</li>
+    <li>What did Lepper find about rewards?</li>
+</ol>
+
+</div>
+</body>
+</html>

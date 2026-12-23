@@ -139,6 +139,7 @@ const SPECS = [
   /* ── Eduqas ──
    * GCSE Geography is spec B (C112) — the notes in notes-geography-eduqas-gcse
    * are B's themes and the 2026 config used B's component names. */
+  eduqas('Psychology',       'Eduqas', 'alevel', [['Component 1 — Psychology: Past to Present', 'A290U10-1'], ['Component 2 — Psychology: Investigating Behaviour', 'A290U20-1'], ['Component 3 — Psychology: Implications in the Real World', 'A290U30-1']]),
   eduqas('Geography',        'Eduqas', 'alevel', [['Component 1 — Changing Landscapes & Changing Places', 'A110U10-1'], ['Component 2 — Global Systems & Global Governance', 'A110U20-1'], ['Component 3 — Contemporary Themes', 'A110U30-1']]),
   eduqas('Geography',        'Eduqas', 'gcse',   [['Component 1 — Investigating Geographical Issues', 'C112U10-1'], ['Component 2 — Problem Solving Geography', 'C112U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C112U30-1']]),
   eduqas('English Language', 'Eduqas', 'alevel', [['Component 1', 'A700U10-1'], ['Component 2', 'A700U20-1'], ['Component 3', 'A700U30-1']]),

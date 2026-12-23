@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.7 — Controversies</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.7 Controversies</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 3, Section B (answer one question from two)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Section B is worth <strong>25 marks</strong>. You choose <strong>one</strong> question from two. There are five controversies.</p>
+
+<table>
+    <tr><th>Controversy</th><th>What to cover</th></tr>
+    <tr><td><strong>Cultural bias</strong></td><td>Cross-cultural studies; bias or difference; ethnocentrism; history and society</td></tr>
+    <tr><td><strong>Ethical costs of research</strong></td><td>Benefits to society; costs to participants; costs to society; managing risk</td></tr>
+    <tr><td><strong>Non-human animals</strong></td><td>Comparative psychology; animal ethics; use in therapy; speciesism</td></tr>
+    <tr><td><strong>Scientific status</strong></td><td>Benefits and costs of being a science; how science changes; methods</td></tr>
+    <tr><td><strong>Sexism</strong></td><td>Gender bias; heterosexism; invisibility of women; history and society</td></tr>
+</table>
+
+<div class="exam-tip">The best answers use examples from <strong>across the course</strong>. The classic studies in Component 1 and 2 are perfect for this.</div>
+
+<h2>1. Cultural bias</h2>
+
+<div class="definition">
+    <strong>Ethnocentrism</strong> is judging other cultures by the standards of your own.
+</div>
+
+<p><strong>The problem.</strong> Henrich and others (2010) said that <strong>96%</strong> of samples in top psychology journals came from <strong>WEIRD</strong> societies: Western, Educated, Industrialised, Rich and Democratic. These hold only about 12% of the world's people.</p>
+
+<p><strong>Bias or difference?</strong> A <strong>difference</strong> between cultures may be real. <strong>Bias</strong> is when a culture is judged unfairly, or a difference is ignored.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Imposed etic</td><td>A test from one culture is used in another</td><td>The <strong>Strange Situation</strong>, from the USA, used in Japan</td></tr>
+    <tr><td>Cultural relativism</td><td>Behaviour makes sense only within its culture</td><td>Hearing voices is accepted in some cultures</td></tr>
+    <tr><td>Universal</td><td>True everywhere</td><td>Kohlberg said that moral stages were universal</td></tr>
+</table>
+
+<p><strong>Cross-cultural studies</strong> help us to tell what is shared and what is learned. <strong>Example:</strong> Kohlberg tested boys in several countries. <strong>Myers and Diener</strong> compared nations, but "happy" may not mean the same in each language.</p>
+
+<p><strong>History and society.</strong> Psychology grew in Western universities. In 1917, Yerkes' IQ tests asked about American life, and the results were used to limit <strong>immigration</strong>.</p>
+
+<p><strong>On the other side.</strong> More research now comes from outside the West. Takano and Osaka (1999) found little support for the old idea that Japan is more collectivist than the USA. Researchers can work with <strong>local</strong> experts.</p>
+
+<h2>2. Ethical costs of conducting research</h2>
+
+<p><strong>Do the ends justify the means?</strong></p>
+
+<table>
+    <tr><th>Study</th><th>Benefit to society</th><th>Cost</th></tr>
+    <tr><td>Milgram (1963)</td><td>Shows how easily people obey; used in training</td><td>Severe stress; deception</td></tr>
+    <tr><td>Watson and Rayner (1920)</td><td>Led to therapies for phobias</td><td>A baby was distressed and the fear was not removed</td></tr>
+    <tr><td>Raine et al. (1997)</td><td>May help people at risk</td><td>People with brain differences may be feared</td></tr>
+    <tr><td>Bowlby (1944)</td><td>Changed hospital rules</td><td>Working mothers felt blamed</td></tr>
+</table>
+
+<p><strong>Costs to participants</strong> include stress, humiliation, loss of privacy and harm to relationships. <strong>Costs to society</strong> come when findings are used against a group. This is <strong>socially sensitive</strong> research.</p>
+
+<p><strong>Managing the risk</strong></p>
+
+<ul>
+    <li><strong>Ethics committees</strong> weigh costs and benefits before a study starts.</li>
+    <li><strong>Guidelines</strong> from the BPS set rules on consent, deception and harm.</li>
+    <li><strong>Debriefing</strong> tells people the truth and helps them to leave as they came.</li>
+</ul>
+
+<p><strong>A hard question.</strong> Benefits are difficult to predict. If we ban every risky study, society may lose something useful. That is also a cost.</p>
+
+<div class="exam-tip">Judge old studies in their <strong>time</strong>. Milgram did not "break the BPS guidelines", because detailed guidelines did not exist yet.</div>
+
+<h2>3. Non-human animals</h2>
+
+<p><strong>Comparative psychology</strong> studies animals to understand behaviour. Pavlov used dogs and Skinner used rats and pigeons.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Animals share basic biology with us</td><td>They lack human language and culture, so results may not apply</td></tr>
+    <tr><td>Short lives, so change can be followed</td><td>They can feel pain and can't consent</td></tr>
+    <tr><td>High control is possible</td><td>Laboratory animals may not behave normally</td></tr>
+    <tr><td>Research can help animals too</td><td><strong>Speciesism:</strong> Singer said that ignoring their pain is like racism</td></tr>
+</table>
+
+<p><strong>The law.</strong> The <strong>Animals (Scientific Procedures) Act 1986</strong> requires a licence. Researchers follow the <strong>3Rs</strong>.</p>
+
+<ul>
+    <li><strong>Replacement:</strong> use another method if you can.</li>
+    <li><strong>Reduction:</strong> use as few animals as possible.</li>
+    <li><strong>Refinement:</strong> cause less pain.</li>
+</ul>
+
+<div class="definition">
+    <strong>Bateson's cube</strong> weighs three things: how much the animals <strong>suffer</strong>, how <strong>good</strong> the research is, and how <strong>likely</strong> it is to help.
+</div>
+
+<p><strong>Animals in therapy.</strong> Stroking a trained dog may lower stress and loneliness in hospitals, care homes and schools. But the animal may become tired or stressed, and some people are allergic or afraid.</p>
+
+<p><strong>History and society.</strong> Views have changed. Harlow's work with baby monkeys in the 1950s would be very hard to approve today.</p>
+
+<h2>4. Scientific status</h2>
+
+<p><strong>Is psychology a science? Should it be?</strong></p>
+
+<table>
+    <tr><th>A science has</th><th>Does psychology?</th></tr>
+    <tr><td>Testable hypotheses</td><td>Yes, in most areas. But the Id can't be tested</td></tr>
+    <tr><td><strong>Falsifiability</strong> (Popper)</td><td>Weak for the psychodynamic approach</td></tr>
+    <tr><td>Controlled, repeatable methods</td><td>Yes: Loftus and Palmer. But some famous findings have not been repeated</td></tr>
+    <tr><td>Objectivity</td><td>Scans are objective. Interviews need judgement</td></tr>
+    <tr><td>A shared <strong>paradigm</strong> (Kuhn)</td><td>Not yet. There are many approaches</td></tr>
+</table>
+
+<p><strong>Benefits of being a science.</strong> Findings are trusted, so governments and hospitals use them. It brings money. Careful trials stop harmful treatments.</p>
+
+<p><strong>Costs of being a science.</strong> Controlled tasks may be artificial. People become numbers. Meaning, culture and free will may be lost.</p>
+
+<p><strong>Science itself changes.</strong> Early psychologists looked into their own minds (<strong>introspection</strong>). Behaviourists studied only what could be seen. Today, brain scans let us study thinking directly. What counts as scientific is not fixed.</p>
+
+<p><strong>A fair view.</strong> Some approaches, such as biological and behaviourist, are more scientific than others. Useful knowledge can also come from case studies and interviews.</p>
+
+<h2>5. Sexism</h2>
+
+<div class="definition">
+    <strong>Sexism</strong> in psychology is treating one sex as less important, or drawing unfair conclusions about it.
+</div>
+
+<p>A sexism question can ask about four things: <strong>gender bias</strong>, <strong>heterosexism</strong>, the <strong>invisibility of women</strong>, and how <strong>history and society</strong> shaped them.</p>
+
+<h2>6. Gender bias</h2>
+
+<div class="definition">
+    <strong>Universality</strong> is the aim of finding facts that apply to everyone, whatever their gender, culture or time. <strong>Bias</strong> gets in the way of it.
+</div>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Androcentrism</td><td>Male behaviour is taken as normal. Female behaviour is seen as different or abnormal</td><td>Milgram and Asch used only men in their main studies</td></tr>
+    <tr><td>Alpha bias</td><td>Differences between men and women are <strong>exaggerated</strong></td><td>Freud said that women have a weaker Superego</td></tr>
+    <tr><td>Beta bias</td><td>Differences are <strong>ignored</strong> or played down</td><td>Fight or flight was studied mostly in males, and it was assumed that females respond in the same way</td></tr>
+</table>
+
+<p>Alpha bias can sometimes favour women. Chodorow (1968) said that girls are closer to their mothers, so women are better at caring for others.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Differences may be presented as fixed facts.</strong> Maccoby and Jacklin (1974) said that girls have better verbal ability and boys better spatial ability because of the brain. Joel and others (2015) scanned brains and found no such clear differences. We should be careful when a social stereotype is presented as a biological fact.</li>
+    <li><strong>Sexism in research.</strong> There are fewer women in senior university posts in science. Research may not ask the questions that matter to women. Murphy and others (2014) described how lecturers are more likely to be men, although most psychology students are women.</li>
+    <li><strong>Research on gender bias is published less.</strong> Formanowicz and others (2018) looked at over 1,000 articles. Work on gender bias had less funding and appeared in less important journals.</li>
+    <li><strong>Beta bias can be positive.</strong> Treating men and women as the same has helped to give women equal treatment in law.</li>
+    <li><strong>How to reduce it.</strong> Use both sexes in samples, let women shape research, and use <strong>reflexivity</strong>, which means thinking about how your own values affect your work.</li>
+</ul>
+
+<h2>7. Heterosexism and the invisibility of women</h2>
+
+<p><strong>Heterosexism</strong> is treating heterosexual relationships as the normal kind.</p>
+
+<ul>
+    <li>Homosexuality was listed as a disorder in the <strong>DSM until 1973</strong>. Some people were given aversion therapy to try to change them.</li>
+    <li>Many studies of relationships looked only at <strong>straight</strong> couples.</li>
+    <li><strong>Today</strong> research includes same-sex couples, and guidelines ask for fair language.</li>
+</ul>
+
+<p><strong>The invisibility of women</strong></p>
+
+<ul>
+    <li><strong>In samples.</strong> Milgram's first study and Kohlberg's main sample had no females, but both were used to describe everyone.</li>
+    <li><strong>As psychologists.</strong> Mary Whiton Calkins finished her work for a doctorate at Harvard in 1895. The university refused to give it to her because she was a woman.</li>
+    <li><strong>In 1968</strong> Naomi Weisstein wrote that psychology knew almost nothing about what women are really like.</li>
+</ul>
+
+<p><strong>History and society.</strong> Psychology reflected its time. Many women now study and lead psychology, and feminist psychologists changed what is studied.</p>
+
+<p><strong>On the other side.</strong> Milgram later tested women and found the <strong>same</strong> rate. Some differences between the sexes are real, and ignoring them can harm women, for example when a drug is tested only on men.</p>
+
+<div class="exam-tip">For a sexism question, cover <strong>heterosexism</strong> as well as gender bias. Many students forget it.</div>
+
+<h2>8. How to plan a 25-mark answer</h2>
+
+<ol>
+    <li><strong>Underline</strong> the key words in the statement, such as "always" or "any cost".</li>
+    <li>Write three or four points <strong>for</strong> and three or four <strong>against</strong>. Give each one a study.</li>
+    <li>For each point say <strong>why</strong> it supports or challenges the statement.</li>
+    <li>Add a point on <strong>history and society</strong>.</li>
+    <li>Finish with a <strong>conclusion</strong> that answers the statement and is not just a summary.</li>
+</ol>
+
+<p><strong>Example of one point.</strong> "The statement says that <em>any</em> cost is acceptable. Milgram's study helps us to understand blind obedience, which has real value for hospitals and armies. But three people had seizures. If any cost were acceptable, there would be no limit to the harm that researchers could do, so the word 'any' goes too far."</p>
+
+<p><strong>Why it scores well.</strong> It uses the exact <strong>word</strong> in the statement, gives evidence and draws a conclusion.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What does WEIRD stand for?</li>
+    <li>What are the 3Rs?</li>
+    <li>Give one cost to participants and one cost to society.</li>
+    <li>What is falsifiability?</li>
+    <li>What is heterosexism? Give an example.</li>
+</ol>
+
+</div>
+</body>
+</html>

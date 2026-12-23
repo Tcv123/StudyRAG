@@ -1,0 +1,92 @@
+# Component 1 Biological approach
+## green
+@6.green 8,9,14,16-18
+@5.green 12,13
+@edexcel/3.green 14,18,20
+@edexcel/5.green 12
+Which of these is an assumption of the biological approach? | Behaviour can be explained by neurotransmitters | People are born as a blank slate | Behaviour is driven by hidden childhood conflicts | People have free will and seek the good life
+In psychology, what does "evolutionary" mean? | Behaviour was passed on because it helped survival | Behaviour changes each time we are rewarded | Behaviour depends on how we store information | Behaviour is copied from parents and friends
+What does "localisation of brain function" mean? | Certain areas of the brain do certain jobs | All of the brain does every job equally | The brain can move jobs to a new area | Only the left side of the brain is used
+What is psychosurgery? | Surgery on the brain to change behaviour | A drug that changes levels of serotonin | Talking to a therapist about childhood | A brain scan done before an operation
+What do most drug therapies for mental disorders change? | The levels or action of neurotransmitters | The size of the main areas of the brain | The genes that a person was born with | The memories stored in the unconscious
+What is neuroscience? | The study of the brain and nervous system | The study of how people behave in groups | The study of dreams and hidden wishes | The study of learning by reward
+How many murderers did Raine et al. (1997) scan? | 41 | 14 | 88 | 141
+Which kind of brain scan did Raine et al. (1997) use? | PET | EEG | fMRI | X-ray
+## amber
+@6.amber 2,4,12,16
+@5.amber 13-15
+@edexcel/5.amber 11
+@edexcel/3.amber 12,13,16-18
+A man becomes aggressive after an injury to the front of his brain. Which assumption does this fit best? | Localisation of brain function | Evolutionary influences | Neurotransmitters | The blank slate
+People all over the world fear snakes more than cars. Which assumption explains this best? | Evolutionary influences | Neurotransmitters | Localisation of brain function | Internal mental processes
+What had all of the murderers in Raine's study pleaded? | Not guilty by reason of insanity | Guilty, with no excuse offered | Self-defence against an attacker | Mistaken identity by a witness
+What did people in Raine's study do before the scan? | A task that needed them to keep concentrating | A test of how angry they were with other people | A task where they gave shocks to a stranger | A questionnaire about their own childhood
+What is a stereotactic cingulotomy? | An operation that makes tiny cuts in part of the brain | A drug that blocks serotonin from being taken up again | A scan that shows how active each part of the brain is | A test of how well a patient can focus on one task
+What does "adaptive" mean in evolution? | It helps an animal to survive and have young | It is learned again in each new generation | It changes from one day to the next | It is found only in human beings
+What is neuromarketing? | Using brain research to find out what makes people buy | Selling brain scans to people who worry about illness | Teaching shoppers how advertisers try to trick them | Marketing new drugs that act on the nervous system
+## red
+@6.red 10
+@5.red 6,9
+@edexcel/3.red 3,7
+Raine's controls were matched on age and sex, and six were matched for schizophrenia. Why does this matter? | Differences are less likely to be caused by those things | It proves that brain differences cause murder | It makes the sample large enough to stand for all murderers | It means that nobody in the study was mentally ill
+A court wants to use brain scans to set a sentence. Which point from Raine best argues against this? | The results show a link in a group, not the cause for one person | The scans were made with equipment that no hospital uses | The murderers' brains were exactly the same as the controls' | The study found that only women have these brain differences
+Which is the best criticism of drug therapy? | Symptoms may come back when the drug is stopped | It takes many years before any drug has an effect | Patients must talk about painful childhood memories | It has never been compared with a placebo
+Why is the biological approach said to be determinist? | It says that biology controls behaviour, so free will is limited | It says that people can choose how to use their own strengths | It says that we can never measure what goes on inside the brain | It says that every person's behaviour is unique and can't be studied
+Which is the strongest ethical worry about psychosurgery? | Its effects can't be undone | It takes a few hours in hospital | It is done by trained surgeons | It is used only as a last choice
+## w-green
+@5.w-green 3
+3 | Describe one assumption of the biological approach. | Behaviour can be explained by neurotransmitters; these are chemicals that pass messages between neurons across a synapse; for example, low serotonin has been linked to depression | 1 mark for the assumption, 1 for detail and 1 for an example. Credit evolution or localisation.
+2 | Outline what is meant by localisation of brain function. | Different parts of the brain do different jobs; for example, Broca's area is used to produce speech | 1 mark for the idea and 1 for an example or detail.
+3 | Describe the sample in Raine et al. (1997). | 41 people charged with murder or manslaughter in California, 39 men and 2 women; all had pleaded not guilty by reason of insanity; 41 controls matched on age and sex | 1 mark for each point.
+## w-amber
+@5.w-amber 4
+4 | Use two assumptions of the biological approach to explain why a person may be aggressive. | Localisation: damage to the prefrontal cortex may make it harder to control impulses; Raine found less activity there in murderers; Neurotransmitters: low serotonin is linked with acting on impulse; so the person may lash out without thinking | Up to 2 marks for each assumption, 1 for the assumption and 1 for linking it to aggression.
+6 | Describe the main components of one biological therapy. | Drug therapy treats a disorder by changing brain chemistry; an SSRI stops serotonin from being taken back up; so more stays in the synapse and keeps acting on the next neuron; a doctor chooses the drug and dose and checks for side effects; antidepressants take a few weeks to work; the dose is lowered slowly when treatment ends | D6
+4 | Explain two ethical issues raised by research in neuroscience. | Privacy: a brain scan could show that someone may become ill or violent before they have done anything; an employer or court could treat them unfairly; Consent: patients with brain disorders may not fully understand the risks; so they can't give valid consent | 1 mark for each issue and 1 for explaining it.
+## w-red
+16 | Analyse and evaluate the methods and ethical issues of Raine et al. (1997), "Brain abnormalities in murderers indicated by positron emission tomography". | PET scans give objective evidence of brain activity; each murderer was matched with a control of the same age and sex, which rules out some other causes; but the study is a quasi-experiment, so other differences such as drug use or upbringing may matter; the scans were made after the crimes, so we can't tell cause from effect; the sample had all pleaded insanity, so it can't stand for all violent people; ethics: the murderers may not have been able to give valid consent, and a tracer was injected; but they were off medication for two weeks and could be helped by the findings; overall the study shows a link and not a cause, as Raine himself said | E16
+24 | "The benefits of neuroscience are greater than its ethical costs." Discuss. | Benefits: scans help doctors to find tumours and to plan operations; drugs based on neuroscience help many people with depression or schizophrenia; Raine's work could lead to early help for people at risk; Costs: findings may be used to label people as dangerous before they do anything; neuromarketing may influence shoppers without their knowledge; drugs that improve thinking may give rich students an unfair advantage; Economic points: treatment gets people back to work, but research is very expensive; Rules such as valid consent and ethics committees lower the risks; Conclusion: the benefits are greater if clear rules control how findings are used | D24
+## practice
+@5.practice 19-23
+@6.practice 8,10,20,25
+@edexcel/3.practice 18,20,21,26,27
+@edexcel/5.practice 22,23
+1 | Identify | Which one of these is an assumption of the biological approach?\nA. The tripartite personality\nB. Evolutionary influences\nC. The computer analogy\nD. The good life | B
+6 | Describe | Describe two assumptions of the biological approach. | Neurotransmitters: chemicals that carry messages across the synapse; too much or too little can change behaviour; for example, high dopamine is linked to schizophrenia; Localisation: each area of the brain has its own job; damage to one area affects a certain behaviour; for example, damage to Broca's area affects speech @@ D6
+4 | Explain | Priya smells burning at night. Her heart races and she runs downstairs before she has had time to think. Use one assumption of the biological approach to explain her behaviour. | Evolutionary influences: behaviour that helps survival is passed on; the fight or flight response got our ancestors away from danger; Priya's fast heart sends blood to her muscles; so she can escape quickly
+8 | Apply | Marcus, 16, has been in five fights this term. Apply knowledge of the biological approach to explain why he may be aggressive. | Low serotonin may make it harder to hold back; so Marcus acts on impulse; his prefrontal cortex is still developing at 16; so it controls the amygdala less well; in the past, fighting may have won resources or mates; so genes for aggression were passed on; higher testosterone in teenage boys may add to this @@ P8
+12 | Describe | Describe the methodology and procedures of Raine et al. (1997). | A quasi-experiment with matched pairs; the independent variable was being a murderer or not; the dependent variable was brain activity; 41 murderers pleading insanity, 39 men and 2 women; 41 controls of the same age and sex; six murderers with schizophrenia were matched with six controls with schizophrenia; nobody took medication for two weeks before; all practised a task that needs concentration for 10 minutes; a radioactive tracer was then injected; they did the task for another 32 minutes; a PET scan then took pictures of 10 slices of the brain @@ D12
+8 | Describe | Describe the findings and conclusions of Raine et al. (1997). | Less activity in the prefrontal cortex and parietal areas; less activity in the corpus callosum; differences between the left and right sides of the amygdala and hippocampus; more activity in the occipital areas; no difference on the task itself; murderers who plead insanity have different brain activity; this may make them more impulsive; it does not show that violence is caused by biology alone @@ D8
+4 | Explain | Explain two social implications of Raine et al. (1997). | Courts may see some murderers as less responsible; so sentences could change; people with brain differences may be seen as dangerous; so they could be treated unfairly before doing anything wrong
+4 | Evaluate | Evaluate the use of PET scans in Raine et al. (1997). | Strength: scans are objective, so results do not depend on what people say; and the method can be repeated; Weakness: a scan shows activity during one task; so it may not show the brain during violence
+6 | Evaluate | Evaluate the effectiveness of one biological therapy. | Antidepressants work better than a placebo in many trials; Cipriani's 2018 review of 21 drugs found that all of them did; but the difference was modest, above all in milder depression; drugs treat symptoms and not causes; so some people relapse when they stop; drugs with CBT often work better than either alone @@ D6
+6 | Evaluate | Evaluate the ethical issues in one biological therapy. | Side effects such as feeling sick or losing sleep; so doctors must weigh harm and benefit; a very ill patient may not be able to give valid consent; some patients feel pushed into taking drugs; but drugs can stop great suffering; and a patient can stop taking them, unlike psychosurgery @@ D6
+4 | Evaluate | Evaluate the use of psychosurgery. | Strength: it can help some people with severe OCD or depression when all else has failed; Weakness: it can't be undone; there are risks such as seizures; so it is used only as a last resort
+3 | Outline | Outline how drug therapy fits the assumptions of the biological approach. | The approach says that behaviour comes from neurotransmitters; drugs change the level or action of neurotransmitters; so behaviour should change too
+4 | Explain | Explain one strength and one weakness of the biological approach. | Strength: it uses scientific methods such as scans and drug trials; so findings can be checked; Weakness: it is reductionist; it may ignore how upbringing or society affects behaviour
+12 | Compare | Compare and contrast the biological approach and the psychodynamic approach. | Both are determinist: genes and brain chemistry, or unconscious drives; both have led to therapies; both say that some of behaviour is innate, such as the id; the biological approach uses scans and experiments, but the psychodynamic approach uses case studies; so the biological approach is more scientific; biological therapy changes the brain, but dream analysis looks for hidden causes; the psychodynamic approach gives a bigger role to childhood; the biological approach generalises, while the psychodynamic approach looks at individuals @@ C12
+4 | Compare | Compare the biological approach with the positive approach on free will. | The biological approach is determinist; it says that genes and brain chemistry control behaviour; the positive approach says that we have free will; so we can choose to build on our strengths
+4 | Explain | A company offers workers a brain scan to see who will cope with stress. Explain two ethical problems with this. | Workers may feel that they must agree; so consent is not free; results could be used to sack people; even though a scan can't say for sure how a person will behave
+4 | Explain | Explain one economic benefit and one economic cost of neuroscience. | Benefit: better drugs help people to go back to work; so less is spent on care and benefits; Cost: scanners and trials cost a great deal; that money could be spent on other treatments
+2 | Calculate | In a drug trial, 54 of 90 patients improved. Calculate the percentage that improved. Show your working. | 54 ÷ 90 = 0.6; 60%
+2 | Outline | Outline one social implication of drug therapy. | People may recover enough to work or study; which helps families and the economy
+3 | Explain | Explain why Raine et al. (1997) is a quasi-experiment. | The independent variable was whether people were murderers; this already existed; so people could not be put into groups at random
+4 | Evaluate | Evaluate the sample used by Raine et al. (1997). | Strength: 41 is large for a brain scan study; and each had a matched control; Weakness: all had pleaded insanity and only two were women; so it may not apply to most violent offenders
+4 | Explain | Explain how evolution could account for a baby's strong bond with its mother. | Human babies can't look after themselves; babies who stayed close to an adult were more likely to survive; so they passed on genes for this behaviour; today babies still cry when they are left
+2 | Outline | Outline one example of localisation of brain function from Raine et al. (1997). | The prefrontal cortex helps to control impulses; it was less active in the murderers
+4 | Explain | Explain how the biological approach has helped to reduce the blame placed on people with mental disorders. | It says that disorders have physical causes; such as low serotonin; so they are illnesses and not weakness; which may make people more willing to ask for help
+## cards
+What are the three assumptions of the biological approach (Eduqas)? ~~ Evolutionary influences, localisation of brain function, and neurotransmitters.
+How does an SSRI work? ~~ It stops serotonin from being taken back up, so more stays in the synapse.
+Raine et al. (1997): what was the sample? ~~ 41 murderers pleading insanity (39 men, 2 women) and 41 matched controls.
+Raine et al. (1997): what was the method? ~~ A quasi-experiment with matched pairs, using PET scans after a concentration task.
+Raine et al. (1997): name three areas with less activity in the murderers. ~~ The prefrontal cortex, the parietal areas and the corpus callosum.
+Raine et al. (1997): what can we NOT conclude? ~~ That brain differences cause violence, or that everyone with them is violent.
+Name two choices of biological therapy on the Eduqas course. ~~ Drug therapy or psychosurgery.
+What is the contemporary debate for the biological approach? ~~ The ethics of neuroscience.
+Give one benefit of neuroscience. ~~ Better diagnosis and treatment, such as finding tumours or making new drugs.
+Give one ethical cost of neuroscience. ~~ Scans could be used to label people as dangerous before they do anything.
+Give one strength of the biological approach. ~~ It is scientific: scans and drug trials give objective evidence.
+Give one weakness of the biological approach. ~~ It is reductionist and determinist, so it plays down upbringing and choice.
+What is psychosurgery? ~~ Surgery on the brain to change behaviour, used only as a last resort.
+When is a PET scan used, and what does it show? ~~ It shows how active each part of the brain is during a task. Raine used it with murderers.

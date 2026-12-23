@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.2 — Research Methods</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Research Methods</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 2, Sections A, B and C (Research methods)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Research methods run through all three sections of Component 2. You need to know the terms, write about investigations that <strong>you</strong> carried out, and plan or judge a study that you have never seen before.</p>
+
+<div class="exam-tip">The most common mistake is to mix up <strong>reliability</strong> (is it consistent?) and <strong>validity</strong> (does it measure what it should?).</div>
+
+<h2>1. Aims, hypotheses and variables</h2>
+
+<div class="definition">
+    An <strong>aim</strong> says what a study wants to find out. A <strong>hypothesis</strong> is a clear statement, which can be tested, about the relationship between variables.
+</div>
+
+<table>
+    <tr><th>Type</th><th>What it says</th><th>When to use it</th><th>Example</th></tr>
+    <tr><td>Directional (one-tailed)</td><td>Which way the difference will go</td><td>Past research points one way</td><td>People who drink 200 ml of coffee recall <strong>more</strong> words out of 20 than people who drink 200 ml of water</td></tr>
+    <tr><td>Non-directional (two-tailed)</td><td>That there will be a difference</td><td>No past research, or mixed results</td><td>There is a <strong>difference</strong> in the number of words out of 20 recalled by people who drink 200 ml of coffee and people who drink 200 ml of water</td></tr>
+    <tr><td>Null</td><td>No difference or relationship</td><td>Used in statistical testing</td><td>There is no difference in the number of words recalled</td></tr>
+</table>
+
+<ul>
+    <li><strong>Independent variable (IV):</strong> what the researcher changes, or what changes naturally.</li>
+    <li><strong>Dependent variable (DV):</strong> what is measured.</li>
+    <li><strong>Operationalised:</strong> defined so that it can be measured. "Memory" becomes "number of words recalled out of 20".</li>
+    <li><strong>Extraneous variables:</strong> anything else that might affect the DV. They should be controlled.</li>
+    <li><strong>Confounding variables:</strong> extraneous variables that change with the IV, so we can't tell which one caused the result.</li>
+</ul>
+
+<div class="exam-tip">To write a hypothesis for full marks, name <strong>both</strong> levels of the IV and give a <strong>measurable</strong> DV.</div>
+
+<p>An <strong>alternative</strong> (or experimental) hypothesis says that there will be a difference or a relationship. The <strong>null</strong> hypothesis says that there will not. In a correlation there is no IV or DV, only two <strong>co-variables</strong>.</p>
+
+<h2>2. Methodologies</h2>
+
+<table>
+    <tr><th>Method</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Experiment</td><td>Can show cause and effect</td><td>May be artificial</td></tr>
+    <tr><td>Quasi-experiment</td><td>Lets us study things such as age or illness</td><td>No random allocation</td></tr>
+    <tr><td>Participant observation</td><td>A close view from inside the group</td><td>The researcher may lose objectivity</td></tr>
+    <tr><td>Non-participant observation</td><td>More objective</td><td>May miss the meaning of behaviour</td></tr>
+    <tr><td>Content analysis</td><td>High validity, as the material is real</td><td>Choosing categories needs judgement</td></tr>
+    <tr><td>Structured interview</td><td>Easy to compare and repeat</td><td>Can't follow up a new point</td></tr>
+    <tr><td>Semi-structured interview</td><td>Some freedom to explore</td><td>Harder to compare</td></tr>
+    <tr><td>Questionnaire</td><td>Fast; large samples</td><td>People may not be honest</td></tr>
+    <tr><td>Correlation</td><td>A start when an experiment is not possible</td><td>No cause and effect</td></tr>
+    <tr><td>Case study</td><td>Rich detail</td><td>Can't generalise from one person</td></tr>
+    <tr><td>Brain scan</td><td>Objective</td><td>Costly; the task may be artificial</td></tr>
+    <tr><td>Longitudinal study</td><td>Shows real change in the same people</td><td>Slow; people drop out</td></tr>
+    <tr><td>Cross-sectional study</td><td>Quick</td><td>Age groups may differ in other ways</td></tr>
+</table>
+
+<h2>3. Location of research</h2>
+
+<table>
+    <tr><th>Where</th><th>Advantage</th><th>Disadvantage</th></tr>
+    <tr><td>Laboratory</td><td>High control; easy to repeat</td><td>Low ecological validity; demand characteristics</td></tr>
+    <tr><td>Field</td><td>Natural behaviour</td><td>Less control; consent is harder</td></tr>
+    <tr><td>Online</td><td>Cheap; people from many places</td><td>We can't check who answers or what else they are doing</td></tr>
+</table>
+
+<h2>4. Sampling</h2>
+
+<p>The <strong>target population</strong> is the group you want to know about. The <strong>sampling frame</strong> is the list that you choose from.</p>
+
+<table>
+    <tr><th>Technique</th><th>How</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Random</td><td>Everyone has an equal chance</td><td>No researcher bias</td><td>Needs a full list</td></tr>
+    <tr><td>Opportunity</td><td>Whoever is there</td><td>Quick</td><td>Often biased</td></tr>
+    <tr><td>Systematic</td><td>Every <em>n</em>th person on a list</td><td>Avoids researcher bias</td><td>The list may have a pattern</td></tr>
+    <tr><td>Stratified</td><td>Groups in the same proportions as the population, picked at random</td><td>Most representative</td><td>Takes a long time</td></tr>
+    <tr><td>Quota</td><td>A set number from each group, not at random</td><td>Quicker than stratified</td><td>The researcher picks who</td></tr>
+    <tr><td>Self-selected</td><td>People volunteer</td><td>Easy; people are willing</td><td>Volunteers may not be typical</td></tr>
+    <tr><td>Snowball</td><td>People find other people</td><td>Reaches hidden groups</td><td>People may be alike</td></tr>
+</table>
+
+<p>For observations, use <strong>event sampling</strong> (a tally each time a behaviour happens) or <strong>time sampling</strong> (record at set times, such as every 30 seconds).</p>
+
+<h2>5. Experimental designs</h2>
+
+<table>
+    <tr><th>Design</th><th>What happens</th><th>Strength</th><th>Weakness</th><th>How to deal with it</th></tr>
+    <tr><td>Independent groups</td><td>Different people in each condition</td><td>No order effects</td><td>Participant variables</td><td><strong>Random allocation</strong></td></tr>
+    <tr><td>Repeated measures</td><td>The same people in every condition</td><td>Controls participant variables; fewer people needed</td><td>Order effects such as practice, boredom and tiredness</td><td><strong>Counterbalancing</strong>: half do A then B, half do B then A</td></tr>
+    <tr><td>Matched pairs</td><td>People are paired on a relevant variable, one in each condition</td><td>Reduces both problems</td><td>Takes time; no perfect match</td><td>Choose the most relevant variables, or use twins</td></tr>
+</table>
+
+<h2>6. Levels of measurement</h2>
+
+<p><strong>Primary data</strong> is collected first-hand. <strong>Secondary data</strong> already exists. <strong>Quantitative</strong> data is numbers and <strong>qualitative</strong> data is words.</p>
+
+<table>
+    <tr><th>Level</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Nominal</td><td>Named groups that you count</td><td>How many people helped</td></tr>
+    <tr><td>Ordinal</td><td>Can be put in order</td><td>A rating out of 10</td></tr>
+    <tr><td>Interval</td><td>Equal units, but no true zero</td><td>Temperature in °C</td></tr>
+    <tr><td>Ratio</td><td>Equal units with a true zero</td><td>Time in seconds</td></tr>
+</table>
+
+<h3>Averages and spread</h3>
+
+<table>
+    <tr><th>Measure</th><th>How to find it</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Mean</td><td>Add and divide by how many</td><td>Uses every score</td><td>Distorted by extreme scores</td></tr>
+    <tr><td>Median</td><td>The middle score in order</td><td>Not affected by extremes</td><td>Ignores the exact values</td></tr>
+    <tr><td>Mode</td><td>The most common score</td><td>Works with categories</td><td>There may be several, or none</td></tr>
+    <tr><td>Range</td><td>Highest − lowest</td><td>Easy</td><td>Only uses two scores</td></tr>
+    <tr><td>Standard deviation</td><td>Average distance from the mean</td><td>Exact</td><td>Affected by extremes</td></tr>
+</table>
+
+<p><em>Worked example.</em> Scores: 3, 5, 5, 8, 9. Mean = 30 ÷ 5 = <strong>6</strong>. Median = <strong>5</strong>. Mode = <strong>5</strong>. Range = 9 − 3 = <strong>6</strong>.</p>
+
+<p>You will <strong>not</strong> be asked to calculate a standard deviation, but you must say what it shows. A <strong>small</strong> one means that scores are close to the mean. A <strong>large</strong> one means that they are spread out.</p>
+
+<p><strong>Percentages:</strong> part ÷ whole × 100. <strong>Percentage change:</strong> change ÷ original × 100.</p>
+
+<h3>Graphs</h3>
+
+<ul>
+    <li><strong>Bar chart:</strong> categories, with gaps between bars.</li>
+    <li><strong>Histogram:</strong> continuous data, with no gaps.</li>
+    <li><strong>Scattergram:</strong> two co-variables.</li>
+    <li>Every graph and table needs a clear title and labels.</li>
+</ul>
+
+<h3>Distributions</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 215" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Normal, positively skewed and negatively skewed distributions" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="dist" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<g transform="translate(20,8)"><path d="M8.0,120.0 L10.9,119.9 L13.7,119.9 L16.6,119.8 L19.5,119.7 L22.3,119.6 L25.2,119.3 L28.1,119.0 L30.9,118.5 L33.8,117.8 L36.7,116.9 L39.5,115.6 L42.4,114.0 L45.3,111.9 L48.1,109.2 L51.0,105.8 L53.9,101.8 L56.7,96.9 L59.6,91.3 L62.5,85.0 L65.3,78.0 L68.2,70.5 L71.1,62.6 L73.9,54.6 L76.8,46.8 L79.7,39.5 L82.5,33.0 L85.4,27.5 L88.3,23.4 L91.1,20.9 L94.0,20.0 L96.9,20.9 L99.7,23.4 L102.6,27.5 L105.5,33.0 L108.3,39.5 L111.2,46.8 L114.1,54.6 L116.9,62.6 L119.8,70.5 L122.7,78.0 L125.5,85.0 L128.4,91.3 L131.3,96.9 L134.1,101.8 L137.0,105.8 L139.9,109.2 L142.7,111.9 L145.6,114.0 L148.5,115.6 L151.3,116.9 L154.2,117.8 L157.1,118.5 L159.9,119.0 L162.8,119.3 L165.7,119.6 L168.5,119.7 L171.4,119.8 L174.3,119.9 L177.1,119.9 L180.0,120.0 L180,120 L8,120 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><line x1="94" y1="14" x2="94" y2="126" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="94" y="137" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mean, median, mode</text></g><text x="114" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Normal</text><g transform="translate(250,8)"><path d="M8.0,120.0 L10.9,112.9 L13.7,101.0 L16.6,87.8 L19.5,74.8 L22.3,62.8 L25.2,52.2 L28.1,43.2 L30.9,35.7 L33.8,29.9 L36.7,25.5 L39.5,22.5 L42.4,20.7 L45.3,20.0 L48.1,20.3 L51.0,21.4 L53.9,23.1 L56.7,25.4 L59.6,28.2 L62.5,31.3 L65.3,34.7 L68.2,38.3 L71.1,42.1 L73.9,45.9 L76.8,49.7 L79.7,53.5 L82.5,57.3 L85.4,61.0 L88.3,64.6 L91.1,68.1 L94.0,71.5 L96.9,74.7 L99.7,77.8 L102.6,80.7 L105.5,83.5 L108.3,86.1 L111.2,88.6 L114.1,90.9 L116.9,93.1 L119.8,95.2 L122.7,97.1 L125.5,98.9 L128.4,100.6 L131.3,102.1 L134.1,103.6 L137.0,104.9 L139.9,106.2 L142.7,107.3 L145.6,108.4 L148.5,109.4 L151.3,110.3 L154.2,111.1 L157.1,111.9 L159.9,112.6 L162.8,113.2 L165.7,113.8 L168.5,114.4 L171.4,114.9 L174.3,115.3 L177.1,115.7 L180.0,116.1 L180,120 L8,120 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><line x1="45.84" y1="14" x2="45.84" y2="126" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="45.84" y="137" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mode</text><line x1="59.6" y1="14" x2="59.6" y2="140" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="59.6" y="151" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Median</text><line x1="73.36" y1="14" x2="73.36" y2="154" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="73.36" y="165" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mean</text></g><text x="344" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Positive skew</text><g transform="translate(480,8)"><path d="M8.0,116.1 L10.9,115.7 L13.7,115.3 L16.6,114.9 L19.5,114.4 L22.3,113.8 L25.2,113.2 L28.1,112.6 L30.9,111.9 L33.8,111.1 L36.7,110.3 L39.5,109.4 L42.4,108.4 L45.3,107.3 L48.1,106.2 L51.0,104.9 L53.9,103.6 L56.7,102.1 L59.6,100.6 L62.5,98.9 L65.3,97.1 L68.2,95.2 L71.1,93.1 L73.9,90.9 L76.8,88.6 L79.7,86.1 L82.5,83.5 L85.4,80.7 L88.3,77.8 L91.1,74.7 L94.0,71.5 L96.9,68.1 L99.7,64.6 L102.6,61.0 L105.5,57.3 L108.3,53.5 L111.2,49.7 L114.1,45.9 L116.9,42.1 L119.8,38.3 L122.7,34.7 L125.5,31.3 L128.4,28.2 L131.3,25.4 L134.1,23.1 L137.0,21.4 L139.9,20.3 L142.7,20.0 L145.6,20.7 L148.5,22.5 L151.3,25.5 L154.2,29.9 L157.1,35.7 L159.9,43.2 L162.8,52.2 L165.7,62.8 L168.5,74.8 L171.4,87.8 L174.3,101.0 L177.1,112.9 L180.0,120.0 L180,120 L8,120 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><line x1="114.64" y1="14" x2="114.64" y2="126" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="114.64" y="137" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mean</text><line x1="128.39999999999998" y1="14" x2="128.39999999999998" y2="140" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="128.39999999999998" y="151" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Median</text><line x1="142.16" y1="14" x2="142.16" y2="154" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/><text x="142.16" y="165" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">Mode</text></g><text x="574" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Negative skew</text>
+</svg></div>
+
+<ul>
+    <li><strong>Normal:</strong> a bell shape. Mean, median and mode are the same.</li>
+    <li><strong>Positive skew:</strong> the tail is on the right. The <strong>mean is higher</strong> than the median. <em>Example:</em> a very hard test.</li>
+    <li><strong>Negative skew:</strong> the tail is on the left. The <strong>mean is lower</strong> than the median. <em>Example:</em> a very easy test.</li>
+</ul>
+
+<h2>7. Choosing a statistical test</h2>
+
+<p>You need to know five tests.</p>
+
+<table>
+    <tr><th></th><th>Repeated measures or matched pairs</th><th>Independent groups</th></tr>
+    <tr><td>Nominal data</td><td>Sign test</td><td>Chi-square</td></tr>
+    <tr><td>Ordinal data or above</td><td>Wilcoxon matched-pairs signed-ranks</td><td>Mann-Whitney U</td></tr>
+</table>
+
+<p>For a <strong>relationship</strong> between two co-variables, use <strong>Spearman's rank order correlation</strong>.</p>
+
+<p><strong>Is it significant?</strong> Compare the <strong>calculated value</strong> with the <strong>critical value</strong>.</p>
+
+<ul>
+    <li><strong>Chi-square</strong> and <strong>Spearman's:</strong> significant if the calculated value is equal to or <strong>more</strong> than the critical value.</li>
+    <li><strong>Sign test, Wilcoxon</strong> and <strong>Mann-Whitney:</strong> significant if it is equal to or <strong>less</strong>.</li>
+</ul>
+
+<div class="exam-tip">A memory trick: tests with an <strong>r</strong> in the name (chi-squa<strong>r</strong>e and Spea<strong>r</strong>man) need a g<strong>r</strong>eater value.</div>
+
+<div class="definition">
+    <strong>p &lt; 0.05</strong> means that there is less than a 5% chance of getting these results if the null hypothesis is true.
+</div>
+
+<ul>
+    <li><strong>Type I error:</strong> you say that there is an effect, but there isn't.</li>
+    <li><strong>Type II error:</strong> you say that there is no effect, but there is.</li>
+</ul>
+
+<div class="exam-tip">To justify a test, say why it fits <strong>your data</strong>: "I need a test of difference, the design is independent groups and the data is ordinal." Do not describe what the test does.</div>
+
+<h2>8. Reliability</h2>
+
+<table>
+    <tr><th></th><th>Meaning</th><th>How to check</th></tr>
+    <tr><td>Internal reliability</td><td>All parts of the test agree</td><td><strong>Split-half:</strong> compare two halves</td></tr>
+    <tr><td>External reliability</td><td>The result is the same at another time</td><td><strong>Test-retest:</strong> give the test again</td></tr>
+    <tr><td>Between observers</td><td>Two people record the same thing</td><td><strong>Inter-rater:</strong> compare their scores</td></tr>
+</table>
+
+<p>A correlation of about <strong>+0.8</strong> or more shows good reliability. To improve it, use a fixed procedure, clear categories and trained observers.</p>
+
+<h2>9. Validity</h2>
+
+<p><strong>Internal validity:</strong> did the IV cause the change? <strong>External validity:</strong> does it apply to other people, places and times?</p>
+
+<table>
+    <tr><th>Type</th><th>Question</th></tr>
+    <tr><td>Face</td><td>Does it look right?</td></tr>
+    <tr><td>Content</td><td>Does it cover the whole subject?</td></tr>
+    <tr><td>Construct</td><td>Does it really measure the idea?</td></tr>
+    <tr><td>Concurrent</td><td>Does it agree with a test that we trust?</td></tr>
+    <tr><td>Predictive</td><td>Does it predict later behaviour?</td></tr>
+</table>
+
+<table>
+    <tr><th>Threat</th><th>What to do</th></tr>
+    <tr><td><strong>Researcher bias</strong></td><td>A <strong>double-blind</strong> procedure; a second person scores</td></tr>
+    <tr><td><strong>Demand characteristics</strong> (people guess the aim)</td><td>A <strong>single-blind</strong> procedure; independent groups</td></tr>
+    <tr><td><strong>Social desirability</strong> (people want to look good)</td><td>Keep answers anonymous; include lie-scale items</td></tr>
+    <tr><td>Confounding variables</td><td>Standardise; allocate at random; counterbalance</td></tr>
+</table>
+
+<h2>10. Ethics</h2>
+
+<table>
+    <tr><th>Issue</th><th>How to manage it</th></tr>
+    <tr><td>Valid consent</td><td>Tell people enough to choose. Ask parents of children</td></tr>
+    <tr><td>Deception</td><td>Avoid it, or debrief fully at the end</td></tr>
+    <tr><td>Confidentiality</td><td>Use numbers in place of names</td></tr>
+    <tr><td>Risk of stress, anxiety, humiliation or pain</td><td>Stop if someone is upset. Offer support</td></tr>
+    <tr><td>Risk to values, relationships, status or privacy</td><td>Think ahead about who could be affected</td></tr>
+    <tr><td>Vulnerable people and children</td><td>Extra care, and consent from someone responsible</td></tr>
+    <tr><td>Animals</td><td>A licence, few animals and as little pain as possible</td></tr>
+</table>
+
+<p>An <strong>ethics committee</strong> checks a plan before it starts. Psychologists also follow <strong>guidelines</strong> from the British Psychological Society.</p>
+
+<div class="exam-tip">An <strong>issue</strong> is not the same as a way to <strong>manage</strong> it. "Debriefing" is not an issue. "Deception" is.</div>
+
+<h2>11. Peer review and reports</h2>
+
+<p><strong>Peer review</strong> means that other experts check research before it is published. It helps to stop poor or false work, but reviewers may be biased.</p>
+
+<table>
+    <tr><th>Section</th><th>What goes in it</th></tr>
+    <tr><td>Abstract</td><td>A short summary</td></tr>
+    <tr><td>Introduction</td><td>Past research, aim and hypotheses</td></tr>
+    <tr><td>Method</td><td>Design, sample, materials and procedure, so that others can repeat it</td></tr>
+    <tr><td>Results</td><td>Tables, graphs and the statistical test</td></tr>
+    <tr><td>Discussion</td><td>What it means, problems and ideas for next time</td></tr>
+    <tr><td>References and appendices</td><td>Sources and extra material</td></tr>
+</table>
+
+<h2>12. Your personal investigations</h2>
+
+<p>Eduqas sets <strong>two investigations</strong> for each exam year. You carry them out before the exam, and Section B asks about them.</p>
+
+<table>
+    <tr><th>Exam</th><th>Investigation 1</th><th>Investigation 2</th></tr>
+    <tr><td>Summer 2027</td><td>Content analysis of interviews with players after matches</td><td>Experiment on social facilitation</td></tr>
+    <tr><td>Summer 2028</td><td>Experiment on chunking and short-term memory</td><td>Questionnaire on the weather and mood</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Social facilitation</strong> is when people do better at a simple or well-practised task because others are watching.
+</div>
+
+<p>For each one, write down these points as you go. A log book helps.</p>
+
+<ul>
+    <li>The aim, and a <strong>directional or non-directional</strong> hypothesis with measurable variables</li>
+    <li>The sample, how you chose it and <strong>why</strong></li>
+    <li>How you kept it reliable and valid</li>
+    <li>Each ethical issue and how you managed it</li>
+    <li>The results: average, spread, graph and statistical test</li>
+    <li><strong>Two things you would change</strong>, and how each would help</li>
+</ul>
+
+<div class="exam-tip">In Section B, a general answer earns very little. Write "We asked 20 sixth formers in the common room", not "We used an opportunity sample because it is quick".</div>
+
+<h2>13. Model answer: 3 marks</h2>
+
+<p><strong>Question.</strong> A researcher wants to know if people solve puzzles faster when others are watching. State a directional alternative hypothesis.</p>
+
+<p><strong>Answer.</strong> People who solve a puzzle in front of five watchers will take less time, in seconds, than people who solve the same puzzle alone.</p>
+
+<p><strong>Why it scores well.</strong> It names both conditions, gives a direction ("less") and says how the result is measured.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What is the difference between stratified and quota sampling?</li>
+    <li>Which test fits ordinal data from two separate groups?</li>
+    <li>What does p &lt; 0.05 mean?</li>
+    <li>How could you check the reliability of a content analysis?</li>
+    <li>Name two threats to validity and one way to deal with each.</li>
+</ol>
+
+</div>
+</body>
+</html>

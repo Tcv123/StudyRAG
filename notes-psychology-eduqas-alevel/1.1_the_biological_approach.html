@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1 — The Biological Approach</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 The Biological Approach</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 1 (Past to Present)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 1 is a 2 hour 15 minute paper worth 100 marks. You answer every question. It covers <strong>five approaches</strong>, and you learn the same five things for each one.</p>
+
+<table>
+    <tr><th>For each approach</th><th>In this topic</th></tr>
+    <tr><td>Assumptions</td><td>Evolutionary influences, localisation of brain function, neurotransmitters</td></tr>
+    <tr><td>One therapy</td><td>Drug therapy <strong>or</strong> psychosurgery</td></tr>
+    <tr><td>Classic research</td><td>Raine et al. (1997)</td></tr>
+    <tr><td>Contemporary debate</td><td>The ethics of neuroscience</td></tr>
+    <tr><td>Evaluation</td><td>Strengths, weaknesses and a comparison with the other approaches</td></tr>
+</table>
+
+<h2>1. The three assumptions</h2>
+
+<p><strong>Evolutionary influences.</strong> Behaviour that helped our ancestors to survive and have children was passed on in genes. This is <strong>natural selection</strong>. <em>Example:</em> the fight or flight response got people away from danger, so we still have it.</p>
+
+<p><strong>Localisation of brain function.</strong> Different areas of the brain do different jobs. <em>Example:</em> Broca's area, usually on the left, is used to produce speech. Damage there makes speech slow and broken.</p>
+
+<p><strong>Neurotransmitters.</strong> These are chemicals that carry messages across the <strong>synapse</strong> from one neuron to the next. Too much or too little can change behaviour. <em>Example:</em> high dopamine is linked with schizophrenia.</p>
+
+<div class="exam-tip">A question may ask you to use an assumption to explain a behaviour, such as why someone is aggressive. Name the assumption, explain it, and then link each step to the person in the question.</div>
+
+<table>
+    <tr><th>Behaviour</th><th>An explanation from one assumption</th></tr>
+    <tr><td>Aggression</td><td>Low serotonin makes it harder to hold back an impulse</td></tr>
+    <tr><td>Fear of snakes</td><td>People who avoided snakes lived longer and passed this on</td></tr>
+    <tr><td>Loss of speech after a stroke</td><td>Damage to Broca's area</td></tr>
+</table>
+
+<h2>2. Synaptic transmission</h2>
+
+<p>Signals within a neuron are electrical. Signals <strong>between</strong> neurons are chemical. The gap is the <strong>synapse</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 640 330" style="width:100%;max-width:640px;height:auto" role="img" aria-label="A synapse: neurotransmitters cross the gap to receptors" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="synapse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<path d="M225,5 L225,55 C150,75 150,150 200,160 L380,160 C430,150 430,75 355,55 L355,5" fill="#ffedd5" stroke="#9a3412" stroke-width="2"/><circle cx="230" cy="100" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="224" cy="96" r="3.5" fill="#ea580c"/><circle cx="236" cy="96" r="3.5" fill="#ea580c"/><circle cx="230" cy="106" r="3.5" fill="#ea580c"/><circle cx="290" cy="80" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="284" cy="76" r="3.5" fill="#ea580c"/><circle cx="296" cy="76" r="3.5" fill="#ea580c"/><circle cx="290" cy="86" r="3.5" fill="#ea580c"/><circle cx="345" cy="105" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="339" cy="101" r="3.5" fill="#ea580c"/><circle cx="351" cy="101" r="3.5" fill="#ea580c"/><circle cx="345" cy="111" r="3.5" fill="#ea580c"/><circle cx="290" cy="128" r="17" fill="#fff" stroke="#9a3412" stroke-width="1.5"/><circle cx="284" cy="124" r="3.5" fill="#ea580c"/><circle cx="296" cy="124" r="3.5" fill="#ea580c"/><circle cx="290" cy="134" r="3.5" fill="#ea580c"/><circle cx="235" cy="178" r="3.5" fill="#ea580c"/><circle cx="262" cy="192" r="3.5" fill="#ea580c"/><circle cx="290" cy="180" r="3.5" fill="#ea580c"/><circle cx="318" cy="195" r="3.5" fill="#ea580c"/><circle cx="345" cy="180" r="3.5" fill="#ea580c"/><circle cx="250" cy="208" r="3.5" fill="#ea580c"/><circle cx="305" cy="212" r="3.5" fill="#ea580c"/><path d="M170,325 L170,240 L410,240 L410,325" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/><path d="M204,226 L204,244 L226,244 L226,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><path d="M254,226 L254,244 L276,244 L276,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><path d="M304,226 L304,244 L326,244 L326,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><path d="M354,226 L354,244 L376,244 L376,226" fill="none" stroke="#9a3412" stroke-width="3.5"/><line x1="290" y1="10" x2="290" y2="50" stroke="#9a3412" stroke-width="2" marker-end="url(#synapse)"/><line x1="290" y1="262" x2="290" y2="312" stroke="#9a3412" stroke-width="2" marker-end="url(#synapse)"/><line x1="362" y1="105" x2="445" y2="85" stroke="#6b7280" stroke-width="1"/><text x="450" y="89" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Vesicle</text><line x1="348" y1="180" x2="445" y2="175" stroke="#6b7280" stroke-width="1"/><text x="450" y="179" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Neurotransmitter</text><text x="450" y="207" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Synaptic gap</text><line x1="322" y1="206" x2="445" y2="203" stroke="#6b7280" stroke-width="1"/><line x1="378" y1="236" x2="445" y2="240" stroke="#6b7280" stroke-width="1"/><text x="450" y="244" text-anchor="start" font-size="13" font-weight="400" fill="#1f2937">Receptor</text><text x="160" y="40" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">Presynaptic</text><text x="160" y="57" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">neuron</text><text x="160" y="280" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">Postsynaptic</text><text x="160" y="297" text-anchor="end" font-size="13" font-weight="700" fill="#1f2937">neuron</text>
+</svg></div>
+
+<ol>
+    <li>The impulse reaches the terminal button of the <strong>presynaptic</strong> neuron.</li>
+    <li><strong>Vesicles</strong> release <strong>neurotransmitters</strong> into the synapse.</li>
+    <li>They diffuse across the gap and fit into <strong>receptors</strong> on the <strong>postsynaptic</strong> neuron, like a key in a lock.</li>
+    <li>The chemical signal is turned back into an electrical impulse.</li>
+    <li>What is left is broken down by enzymes or taken back up (<strong>reuptake</strong>).</li>
+</ol>
+
+<p>Signals go <strong>one way only</strong>, because vesicles are on one side and receptors are on the other.</p>
+
+<table>
+    <tr><th>Effect</th><th>What it does</th><th>Example</th></tr>
+    <tr><td>Excitation</td><td>Makes the next neuron more positive, so <strong>more</strong> likely to fire</td><td>Adrenaline</td></tr>
+    <tr><td>Inhibition</td><td>Makes the next neuron more negative, so <strong>less</strong> likely to fire</td><td>Serotonin</td></tr>
+</table>
+
+<p><strong>Summation.</strong> A neuron receives both kinds at once. They are added up. It fires only if the total is excitatory and reaches a <strong>threshold</strong>.</p>
+
+<h2>3. Therapy: drug therapy</h2>
+
+<p><strong>How it fits the approach.</strong> If behaviour comes from brain chemistry, then changing the chemistry should change behaviour.</p>
+
+<table>
+    <tr><th>Type</th><th>Used for</th><th>How it works</th></tr>
+    <tr><td>Antidepressants, such as SSRIs</td><td>Depression, OCD</td><td>Stop serotonin from being taken back up, so more stays in the synapse</td></tr>
+    <tr><td>Antipsychotics</td><td>Schizophrenia</td><td>Block dopamine receptors</td></tr>
+    <tr><td>Benzodiazepines</td><td>Severe anxiety, for a short time</td><td>Raise the calming effect of GABA</td></tr>
+</table>
+
+<p>A doctor chooses the drug and dose, checks for side effects and lowers the dose slowly at the end.</p>
+
+<p><strong>Is it effective?</strong></p>
+
+<ul>
+    <li><strong>Yes.</strong> Cipriani and others (2018) compared 21 antidepressants in over 500 trials. All of them did better than a <strong>placebo</strong>.</li>
+    <li><strong>But</strong> the difference was modest. Symptoms can come back when people stop, because the drug does not remove the cause.</li>
+</ul>
+
+<p><strong>Is it ethical?</strong></p>
+
+<ul>
+    <li><strong>Side effects</strong> include feeling sick, poor sleep and weight gain.</li>
+    <li><strong>Valid consent</strong> is hard if a person is very ill.</li>
+    <li>But drugs can end great suffering, and a patient can stop taking them.</li>
+</ul>
+
+<h2>4. The other choice: psychosurgery</h2>
+
+<p><strong>Psychosurgery</strong> is an operation on the brain to change behaviour. Early <strong>lobotomies</strong> harmed many people. Today operations are rare and precise. In a <strong>stereotactic cingulotomy</strong>, surgeons use scans to guide a probe and make tiny cuts in one area, for severe OCD or depression.</p>
+
+<ul>
+    <li><strong>Effective?</strong> Some patients improve when nothing else has worked, but not all.</li>
+    <li><strong>Ethical?</strong> It can't be undone. There is a risk of seizures. So it is a last resort.</li>
+</ul>
+
+<h2>5. Classic research: Raine et al. (1997)</h2>
+
+<p><strong>Aim.</strong> To see if people charged with murder who plead insanity have differences in the brain.</p>
+
+<p><strong>Procedure.</strong> 41 people (39 men, 2 women) were matched with 41 controls by age and sex. Six had schizophrenia, and they were matched with controls who also had it. They took no medication for two weeks. A radioactive tracer was injected. They then did a visual task for 32 minutes before a <strong>PET scan</strong>.</p>
+
+<p><strong>Findings.</strong> Compared with controls, the murderers had:</p>
+
+<ul>
+    <li>less activity in the <strong>prefrontal cortex</strong>, the parietal area and the <strong>corpus callosum</strong></li>
+    <li>less activity on the left and more on the right in the <strong>amygdala</strong> and thalamus</li>
+    <li>more activity in the occipital lobe.</li>
+</ul>
+
+<p>They did the task just as well.</p>
+
+<p><strong>Conclusion.</strong> There may be a biological link to violence in this group. The authors said that this does not mean that biology alone causes violence.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> Large for a scanning study, but only people who pleaded insanity.</li>
+    <li><strong>Reliability.</strong> PET scans and the task were standardised.</li>
+    <li><strong>Application.</strong> It may help in court or in treatment.</li>
+    <li><strong>Validity.</strong> The task had nothing to do with violence. Scans were done after the crime.</li>
+    <li><strong>Ethics.</strong> It is socially sensitive. It could suggest that people are born violent.</li>
+</ul>
+
+<p><strong>What to remember for judging this study.</strong> It is a <strong>quasi-experiment</strong>, because people were already murderers or not. It has two social implications: courts may see some people as less responsible, and people with brain differences may be feared before they do anything wrong.</p>
+
+<h2>6. Contemporary debate: the ethics of neuroscience</h2>
+
+<p><strong>Neuroscience</strong> is the study of the brain and nervous system. Does it do more good than harm?</p>
+
+<table>
+    <tr><th></th><th>Benefits</th><th>Costs</th></tr>
+    <tr><td>Health</td><td>Finds tumours; leads to new drugs</td><td>Scans may find problems that can't be treated</td></tr>
+    <tr><td>Crime</td><td>Could help people at risk before they offend</td><td>People may be judged on a scan and not on what they did</td></tr>
+    <tr><td>Business</td><td>Shows what people really like</td><td><strong>Neuromarketing</strong> may sway people without their knowledge</td></tr>
+    <tr><td>Thinking</td><td>Drugs can help people with memory loss</td><td>Healthy students who use them may gain an unfair advantage</td></tr>
+</table>
+
+<ul>
+    <li><strong>Social point.</strong> Findings can lower blame, because an illness is seen as physical. They can also create labels.</li>
+    <li><strong>Economic point.</strong> Treatment helps people back to work. But scanners and trials are very expensive.</li>
+</ul>
+
+<div class="exam-tip">The debate question can be worth 24 marks. Give both sides, use <strong>research</strong> and not only common sense, and finish with a clear conclusion that answers the statement.</div>
+
+<h2>7. Evaluating the approach</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Scientific: scans and drug trials give objective evidence</td><td>Reductionist: it plays down upbringing and culture</td></tr>
+    <tr><td>Useful: it has led to drugs that help millions of people</td><td>Determinist: it leaves little room for free will</td></tr>
+    <tr><td>Lowers blame for mental illness</td><td>A link between brain and behaviour does not prove cause</td></tr>
+</table>
+
+<p><strong>Compared with the others.</strong> It is on the <strong>nature</strong> side, while the behaviourist approach is on the <strong>nurture</strong> side. Like the psychodynamic approach, it is determinist. Unlike the positive approach, it looks mostly at what goes wrong.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Name the three assumptions and give an example of each.</li>
+    <li>How does an SSRI change what happens at a synapse?</li>
+    <li>Who were the two groups in Raine's study?</li>
+    <li>Why can't Raine's study show that brain differences cause murder?</li>
+    <li>Give one benefit and one cost of neuroscience.</li>
+</ol>
+
+</div>
+</body>
+</html>

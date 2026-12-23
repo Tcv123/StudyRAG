@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.1 — Classic Research: Milgram and Kohlberg</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Classic Research: Milgram and Kohlberg</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 2, Section A (Investigating Behaviour)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 2 is a 2 hour 15 minute paper worth 100 marks. You answer every question.</p>
+
+<table>
+    <tr><th>Section</th><th>What it tests</th></tr>
+    <tr><td>A</td><td>Principles of research, including the two classic studies</td></tr>
+    <tr><td>B</td><td>Your own personal investigations</td></tr>
+    <tr><td>C</td><td>Using research methods in a new situation</td></tr>
+</table>
+
+<p>This topic covers the two classic studies: <strong>Milgram (1963)</strong> from social psychology and <strong>Kohlberg (1968)</strong> from developmental psychology. Be ready to describe each study and to judge its methods, sample, ethics and social implications.</p>
+
+<h2>1. Milgram (1963): obedience</h2>
+
+<p><strong>Background.</strong> After the Second World War, some people said that Germans were more obedient than others. Milgram wanted to test how far ordinary Americans would obey an order to hurt someone.</p>
+
+<p><strong>Sample.</strong> 40 men aged 20 to 50 from the New Haven area. They answered an advert and were paid $4.50 for turning up.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>The study was at <strong>Yale University</strong>. People were told that it was about memory and punishment.</li>
+    <li>Each man was the "teacher". The "learner", Mr Wallace, was an actor in the next room.</li>
+    <li>The teacher read word pairs. For each mistake he had to give a shock, going up by 15 volts each time, to 450 volts. The shocks were fake.</li>
+    <li>At 300 volts the learner banged on the wall. After 315 volts he went silent.</li>
+    <li>If the teacher wanted to stop, the experimenter used four set <strong>prods</strong>, such as "Please continue."</li>
+</ol>
+
+<p><strong>Results.</strong> All 40 went to at least <strong>300 volts</strong>. 26 of them (<strong>65%</strong>) went to <strong>450 volts</strong>. People had guessed that under 3% would. Many sweated, shook or laughed nervously. Three had seizures.</p>
+
+<p><strong>Conclusions.</strong> Ordinary people will obey an authority even when it goes against their conscience. The setting, the scientific aim and the pressure of the moment all play a part.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Reliability.</strong> The prods and the learner's responses were the same each time, so it is easy to repeat.</li>
+    <li><strong>Validity.</strong> Giving shocks is not an everyday task. But the men's stress suggests that they believed it.</li>
+    <li><strong>Sample.</strong> All men from one area, so it is hard to generalise.</li>
+    <li><strong>Ethics.</strong> They were deceived and distressed, and the prods made it hard to leave. But they were debriefed and met the learner.</li>
+</ul>
+
+<p><strong>More detail for a "describe the procedures" question</strong></p>
+
+<ul>
+    <li>The advert offered <strong>$4.50</strong> for an hour. People were told that they would keep the money whatever happened.</li>
+    <li>The draw was <strong>fixed</strong>: both slips said "teacher".</li>
+    <li>The teacher read pairs of words. The learner had to remember which words went together.</li>
+    <li>Each wrong answer meant a shock that was <strong>15 volts</strong> higher.</li>
+    <li>The teacher was given a real shock of 45 volts, so that the machine seemed real.</li>
+    <li>Afterwards people were told the truth and met the learner. In a later questionnaire, <strong>84%</strong> said that they were glad they had taken part.</li>
+</ul>
+
+<p><strong>Was it ethical?</strong></p>
+
+<table>
+    <tr><th>Issue</th><th>The problem</th><th>In Milgram's defence</th></tr>
+    <tr><td>Deception</td><td>People thought that the shocks were real</td><td>It would not have worked without it</td></tr>
+    <tr><td>Valid consent</td><td>They agreed to a study of memory</td><td>They were told everything afterwards</td></tr>
+    <tr><td>Risk of stress</td><td>People shook and sweated. Three had seizures</td><td>He did not expect so many to go on</td></tr>
+    <tr><td>Right to withdraw</td><td>"You have no other choice" made it hard to leave</td><td>They could leave, and 14 stopped early</td></tr>
+</table>
+
+<div class="exam-tip">Do not say that Milgram broke the BPS guidelines. Detailed guidelines like today's did not exist in 1963.</div>
+
+<p><strong>Is it valid?</strong> Orne and Holland said that people guessed the shocks were fake. But their stress suggests that they believed it. <strong>Hofling (1966)</strong> found that 21 of 22 real nurses began to follow a doctor's unsafe order by telephone. <strong>Burger (2009)</strong> stopped at 150 volts and found similar obedience.</p>
+
+<h2>2. Kohlberg (1968): stages of moral development</h2>
+
+<p><strong>Background.</strong> Piaget said that children's ideas of right and wrong change with age. Kohlberg wanted to describe the stages.</p>
+
+<p><strong>Sample.</strong> <strong>75 American boys</strong>, aged 10 to 16 at the start. He followed them until they were 22 to 28. He also tested people in Canada, the UK, Mexico, Taiwan and Turkey.</p>
+
+<p><strong>Procedure.</strong> Every three years he gave them <strong>moral dilemmas</strong>. The best known is Heinz: should a man steal a drug to save his wife's life? What mattered was the <strong>reason</strong> and not the answer.</p>
+
+<table>
+    <tr><th>Level</th><th>Stage</th><th>Why should I be good?</th></tr>
+    <tr><td>Preconventional</td><td>1. Punishment and obedience</td><td>To stay out of trouble</td></tr>
+    <tr><td></td><td>2. Instrumental</td><td>To get something back</td></tr>
+    <tr><td>Conventional</td><td>3. Good boy, nice girl</td><td>So that people like me</td></tr>
+    <tr><td></td><td>4. Law and order</td><td>To do my duty and keep the rules</td></tr>
+    <tr><td>Postconventional</td><td>5. Social contract</td><td>Rules are agreements that help everyone, and can be changed</td></tr>
+    <tr><td></td><td>6. Universal principles</td><td>To follow my own idea of justice</td></tr>
+</table>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>Everyone went through the stages in the <strong>same order</strong>. Some stopped early.</li>
+    <li>Middle-class boys moved faster than working-class boys.</li>
+    <li>The same stages were found in other cultures, but at different speeds.</li>
+</ul>
+
+<p><strong>Conclusion.</strong> Moral development happens in a fixed, universal order.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Longitudinal.</strong> It follows the same boys, so we see real change. But it is slow.</li>
+    <li><strong>Sample.</strong> Only boys. Gilligan said that girls may think more about <strong>care</strong> and less about justice.</li>
+    <li><strong>Validity.</strong> What someone says about a story may not be what they would do.</li>
+</ul>
+
+<p><strong>More on methods and ethics</strong></p>
+
+<ul>
+    <li><strong>Scoring needs judgement.</strong> Two people may place an answer at different stages. A second scorer helps.</li>
+    <li><strong>Drop-out.</strong> Over 12 years, some boys may leave. Those who stay may be different.</li>
+    <li><strong>Children.</strong> Parents should give consent. Stories about death may worry a child.</li>
+    <li><strong>Social implications.</strong> Schools can use dilemmas to teach moral thinking. But if a culture scores lower, people may wrongly think that it is less moral.</li>
+</ul>
+
+<h2>3. Comparing the two studies</h2>
+
+<table>
+    <tr><th></th><th>Milgram</th><th>Kohlberg</th></tr>
+    <tr><td>Method</td><td>Controlled observation in a laboratory</td><td>Longitudinal interviews, with cross-cultural samples</td></tr>
+    <tr><td>Sample</td><td>40 American men</td><td>75 American boys, and groups in other countries</td></tr>
+    <tr><td>Data</td><td>Volts, so quantitative</td><td>Reasons, turned into stages</td></tr>
+    <tr><td>Shows</td><td>What people <strong>do</strong></td><td>What people <strong>say</strong> they should do</td></tr>
+    <tr><td>Main weakness</td><td>Ethics</td><td>Gender bias</td></tr>
+</table>
+
+<h2>4. Model answer: 6 marks</h2>
+
+<p><strong>Question.</strong> Analyse two weaknesses of the sample used by Milgram (1963).</p>
+
+<p><strong>Answer.</strong> All 40 participants were men. This is a weakness because women may respond differently to orders, so the results could not be applied to everyone at the time, although Milgram later found the same rate in women. The men were also volunteers who answered an advert. People who volunteer may be more helpful or more willing to follow instructions than others. So the sample may have made obedience look higher than it is in the whole population.</p>
+
+<p><strong>Why it scores well.</strong> It gives two clear points. Each one says what the problem is <strong>and</strong> how it could change the results.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What percentage of Milgram's participants went to 450 volts?</li>
+    <li>Give two controls that Milgram used.</li>
+    <li>What are Kohlberg's three levels?</li>
+    <li>Why is Kohlberg's work called gender biased?</li>
+    <li>Which study measured behaviour, and which measured reasoning?</li>
+</ol>
+
+</div>
+</body>
+</html>

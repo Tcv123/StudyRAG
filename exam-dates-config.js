@@ -73,6 +73,12 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Psychological Themes through Core Studies', date: '2027-05-25', time: 'AM', duration: '2h' },
     { paper: 'Component 3 — Applied Psychology', date: '2027-06-09', time: 'AM', duration: '2h' },
   ],
+  // Eduqas A290, from Eduqas's summer 2027 timetable.
+  'Psychology_Eduqas|alevel': [
+    { paper: 'Component 1 — Psychology: Past to Present', date: '2027-05-18', time: 'AM', duration: '2h 15m' },
+    { paper: 'Component 2 — Psychology: Investigating Behaviour', date: '2027-05-25', time: 'AM', duration: '2h 15m' },
+    { paper: 'Component 3 — Psychology: Implications in the Real World', date: '2027-06-09', time: 'AM', duration: '2h 15m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

@@ -1470,6 +1470,7 @@ const SUBJECT_NOTES_PAGE = {
   'English Language_Eduqas|gcse': 'subject-notes/english-language-eduqas-gcse-notes.html',
   'Psychology_Edexcel|alevel': 'subject-notes/psychology-edexcel-alevel-notes.html',
   'Psychology_OCR|alevel': 'subject-notes/psychology-ocr-alevel-notes.html',
+  'Psychology_Eduqas|alevel': 'subject-notes/psychology-eduqas-alevel-notes.html',
   'Politics_AQA|alevel': 'subject-notes/politics-aqa-alevel-notes.html',
   'Politics_Edexcel|alevel': 'subject-notes/politics-edexcel-alevel-notes.html',
   'Business Studies_Edexcel|alevel': 'subject-notes/business-edexcel-alevel-notes.html',
@@ -1939,9 +1940,8 @@ function updateStreakProgress() {
 
 
 /* Move a subject to the next choice in an option group and persist it.
-   Cycling rather than opening a dialog keeps this to one tap for the only
-   case that exists (a two-way choice); revisit if a group ever has more
-   than three choices. Progress against the route being left is NOT
+   Cycling keeps this to one tap where there are only a few choices; a
+   longer list is a drop-down that calls saveRoute directly. Progress against the route being left is NOT
    deleted — the topic ids differ between routes, so those rows simply
    stop being counted and reappear intact if the student switches back. */
 async function cycleRoute(subject, board, groupKey) {
@@ -1952,7 +1952,12 @@ async function cycleRoute(subject, board, groupKey) {
 
   const current = (row.options || {})[groupKey];
   const i = group.choices.findIndex(c => c.value === current);
-  const next = group.choices[(i + 1) % group.choices.length].value;
+  await saveRoute(subject, board, groupKey, group.choices[(i + 1) % group.choices.length].value);
+}
+
+async function saveRoute(subject, board, groupKey, next) {
+  const row = diagSubjectList.find(x => x.subject === subject && x.exam_board === board);
+  if (!row || !next) return;
 
   const options = Object.assign({}, row.options, { [groupKey]: next });
   const { error } = await supabaseClient
@@ -2020,6 +2025,14 @@ function showDiagSubjectCards() {
     const opts = s.options || {};
     return groups.map(g => {
       const chosen = g.choices.find(c => c.value === opts[g.key]);
+      if (g.choices.length > 6) {
+        return `<select class="diag-subj-route" style="max-width:100%;font:inherit;font-size:12px;color:inherit;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:5px 8px;"
+                   aria-label="${g.prompt}" onclick="event.stopPropagation()"
+                   onchange="saveRoute('${s.subject}','${s.exam_board}','${g.key}',this.value)">
+                   <option value="" disabled ${chosen ? '' : 'selected'}>Choose your ${g.label}</option>
+                   ${g.choices.map(c => `<option value="${c.value}" ${c === chosen ? 'selected' : ''}>${c.label}</option>`).join('')}
+                 </select>`;
+      }
       const text = chosen
         ? chosen.label
         : `<span style="opacity:.8">Choose your ${g.label.toLowerCase()}</span>`;

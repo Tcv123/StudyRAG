@@ -1,0 +1,50 @@
+# Component 2 Research methods
+## green
+@ocr/1.green 1,2,4,6-18,20
+What is quota sampling? | Choosing a set number of people from each group, not at random | Choosing every tenth name on a long list of people | Asking each person who takes part to find another one | Putting all of the names in a hat and pulling some out
+What is systematic sampling? | Choosing every nth person from a list | Choosing the first people that you meet | Choosing people who answer an advert | Choosing people whom you know well
+What is content analysis? | Counting themes in things such as adverts or interviews | Asking people what they think of an experiment | Checking that a questionnaire measures the right thing | Scanning the brain while a person reads a story
+## amber
+@ocr/1.amber 1-17,19,20
+What is the main difference between interval and ratio data? | Ratio data has a true zero, so 10 is twice as much as 5 | Ratio data puts people in order, but without equal gaps | Ratio data counts how many people are in each category | Ratio data can be used only when people rate themselves
+## red
+@ocr/1.red 1-7
+A researcher finds that rho = 0.52. The critical value for N = 20 at p ≤ 0.05 is 0.447. What should they conclude? | The result is significant, so the null hypothesis is rejected | The result is not significant, so the null hypothesis is accepted | The result is significant only if more than 20 people are tested | The result shows that one co-variable is the cause of the other
+A researcher compares how two separate groups rate their stress out of 10. Which test should be used? | Mann-Whitney U | Wilcoxon | Spearman's rank | Chi-square
+A study of sleep is put online and 500 people answer. What is the main problem with its validity? | We can't check who answered or if they told the truth | There are too few people to calculate a mean score | People feel less free to answer than they do face to face | The researcher's own behaviour may have changed the answers
+## w-green
+@ocr/1.w-green 1-4
+## w-amber
+@ocr/1.w-amber 1-3
+6 | Analyse two weaknesses of carrying out psychological research in the field. | There is less control over extraneous variables, such as noise or other people; so we can't be sure that the independent variable caused the result; people may not know that they are in a study; so they can't give consent or withdraw, and it is hard to debrief them | D6
+## w-red
+15 | A hospital wants to know if stroking a dog lowers the stress of patients who are waiting for an operation. Suggest how a psychologist could carry out an experiment to find out. | Alternative hypothesis: patients who stroke a dog for ten minutes will have lower stress scores than patients who sit quietly; a field experiment in the ward, so that behaviour is natural; independent groups, with 20 patients in each, placed at random, because one operation can't be repeated; an opportunity sample of patients who agree and have no allergy; stress measured by heart rate and by a scale from 1 to 10; the same nurse, room and time of day are used; mean or median scores are compared, and Mann-Whitney U is used because the groups are separate and the scale is ordinal; ethics: patients are ill, so consent must be clear and they can stop at any time; reliability is helped by a fixed script | R15
+12 | Describe how you dealt with ethical issues in an investigation that you carried out, and explain why each step was needed. | Valid consent: people read what they would do and signed a form, so they could choose; children's parents were asked too; Deception: people were told as much as possible without spoiling the study, and the full aim was given at the end; Confidentiality: numbers were used in place of names, so that nobody could be recognised; Risk of stress: questions were checked for anything upsetting, and people could miss one out; Right to withdraw: they could stop at any time and take back their data; the plan was approved by the teacher, as an ethics committee would do | D12
+## practice
+@ocr/1.practice 1-18,20-22,25-31
+4 | Explain | Explain the difference between a cross-sectional study and a longitudinal study. | A cross-sectional study tests people of different ages at one time; so it is quick; a longitudinal study follows the same people over time; so differences between people do not affect it
+4 | Explain | Explain one advantage and one disadvantage of online research. | Advantage: it reaches many people in many places at low cost; so samples can be large; Disadvantage: the researcher can't control where people are or who answers; so the data may not be valid
+3 | Describe | Describe how you would use event sampling to study helping in a playground. | Decide what counts as helping, such as picking up another child; watch for a set time; make a tally each time that it happens
+4 | Explain | Explain the difference between stratified sampling and quota sampling. | Both make sure that groups are included; in stratified sampling the numbers match the population and people are picked at random; in quota sampling the researcher picks anyone who fits; so quota sampling is quicker but more open to bias
+4 | Explain | Explain what is meant by concurrent validity and predictive validity. | Concurrent validity: a new test gives scores that agree with those of an established test taken at the same time; Predictive validity: scores on a test match later behaviour, such as an entrance test and later marks
+3 | State | A researcher wants to know if people run faster when others are watching. State a directional alternative hypothesis. | People who run 100 metres in front of an audience; will take less time in seconds; than people who run 100 metres alone
+4 | Suggest | A researcher counts how often players say "we" and how often they say "I" in interviews after matches they won and lost. Suggest how they could check that the counting is reliable. | A second person counts the same interviews on their own; both use the same list of words and rules; the two sets of counts are compared; a correlation of about +0.8 or more shows good inter-rater reliability
+4 | Explain | A study finds rho = −0.61 between screen time and hours of sleep. The critical value is 0.45. Explain what this shows. | There is a strong negative relationship; people with more screen time slept less; 0.61 is bigger than 0.45, so it is significant; but it does not show that screens cause less sleep
+2 | Explain | Explain what is meant by p < 0.05. | There is less than a 5% probability; that the results happened by chance if the null hypothesis is true
+3 | Explain | Explain one ethical issue in research with animals and how it can be managed. | Animals can feel pain and can't consent; so harm should be as small as possible; researchers need a licence and should use as few animals as they can
+4 | Explain | Explain one strength and one weakness of brain scans as a research method. | Strength: they give objective data about a living brain; so findings do not depend on what people say; Weakness: people lie still in a noisy machine; so the task may not be like real life
+2 | Convert | A probability is written as 0.01. Write this as a percentage and as a fraction. | 1%; 1/100
+## cards
+Name the seven ways of choosing participants on the Eduqas course. ~~ Random, opportunity, systematic, stratified, quota, self-selected and snowball.
+Which test: a difference, independent groups, at least ordinal data? ~~ Mann-Whitney U.
+Which test: a difference, repeated measures, at least ordinal data? ~~ Wilcoxon matched-pairs signed-ranks.
+Which test: a difference or association, nominal data, independent groups? ~~ Chi-square.
+Which test: a difference, repeated measures, nominal data? ~~ The sign test.
+Which test: a relationship between two co-variables, at least ordinal data? ~~ Spearman's rank order correlation.
+For which tests must the calculated value be EQUAL TO OR LESS THAN the critical value? ~~ Mann-Whitney U, Wilcoxon and the sign test.
+For which tests must the calculated value be EQUAL TO OR MORE THAN the critical value? ~~ Chi-square and Spearman's rank.
+What are the four levels of measurement? ~~ Nominal, ordinal, interval and ratio.
+What are the three locations for research on the Eduqas course? ~~ Laboratory, field and online.
+Name three ways to assess reliability. ~~ Inter-rater, test-retest and split-half.
+Name five types of validity you can assess. ~~ Concurrent, content, construct, face and predictive.
+Which two investigations are set for exams in summer 2027? ~~ A content analysis of post-match interviews and an experiment on social facilitation.

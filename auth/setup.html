@@ -484,6 +484,8 @@
     /* Route picker — shown only for specs declaring optionGroups. */
     .option-group  { margin-top: 10px; }
     .option-prompt { font-size: 12px; opacity: .75; margin-bottom: 6px; }
+    .option-select { width: 100%; max-width: 420px; padding: 9px 12px; font: inherit; font-size: 14px;
+                     color: var(--text); background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px; }
   </style>
 </head>
 <body class="booting">
@@ -950,6 +952,9 @@ function setBoard(name, board) {
    topics would render permanently untested. Saved to
    user_subjects.options as {"c3":"3A"}. */
 const subjectOptions = {};
+/* More choices than this and buttons become a wall, so show a drop-down
+   (Eduqas Psychology has 20: any three of six behaviours). */
+const ROUTE_PILLS_MAX = 6;
 
 function optionGroupsFor(name) {
   const board = subjectBoards[name];
@@ -993,6 +998,12 @@ function renderSelected() {
           ${optionGroupsFor(s.name).map(g => `
             <div class="option-group">
               <div class="option-prompt">${g.prompt}</div>
+              ${g.choices.length > ROUTE_PILLS_MAX ? `
+              <select class="option-select" aria-label="${g.prompt}"
+                      onchange="setOption('${s.name}','${g.key}',this.value)">
+                <option value="" disabled ${(subjectOptions[s.name] || {})[g.key] ? '' : 'selected'}>Choose from the list</option>
+                ${g.choices.map(c => `<option value="${c.value}" ${(subjectOptions[s.name] || {})[g.key] === c.value ? 'selected' : ''}>${c.label}</option>`).join('')}
+              </select>` : `
               <div class="board-pills" role="group" aria-label="${g.prompt}">
                 ${g.choices.map(c => `
                   <button type="button" class="board-pill ${(subjectOptions[s.name] || {})[g.key] === c.value ? 'active' : ''}"
@@ -1000,7 +1011,7 @@ function renderSelected() {
                        onclick="setOption('${s.name}','${g.key}','${c.value}')">
                     ${c.label}
                   </button>`).join('')}
-              </div>
+              </div>`}
             </div>`).join('')}
         </div>`).join('')}
     </div>`;

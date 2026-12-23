@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.3 — Bullying Behaviours</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Bullying Behaviours</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 3, Section A (choose three of 3.1 to 3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 3 is a 2 hour 15 minute paper worth 100 marks. In <strong>Section A</strong> you answer questions on <strong>three</strong> of six behaviours, for 25 marks each. In <strong>Section B</strong> you answer one question on a controversy, for 25 marks. You need this topic only if you are studying <strong>bullying behaviours</strong>.</p>
+
+<table>
+    <tr><th>Biological</th><th>Individual differences</th><th>Social psychological</th><th>Methods of modifying</th></tr>
+    <tr><td>Bullying genes</td><td>Cognitive biases</td><td>Cultural differences</td><td>CAPSLE</td></tr>
+    <tr><td>Evolved gender differences</td><td>Narcissistic personality</td><td>In-group and out-group</td><td>Olweus Bullying Prevention Programme</td></tr>
+    <tr><td>Hormones</td><td>Theory of mind</td><td>Moral disengagement</td><td></td></tr>
+</table>
+
+<div class="exam-tip">In Section A, one part is often for <strong>describing</strong> (AO1) and the other for <strong>evaluating</strong> (AO3). If a question asks for <strong>two</strong> explanations and you write about only one, your mark is limited to about half.</div>
+
+<h2>1. Characteristics</h2>
+
+<div class="definition">
+    <strong>Bullying</strong> is behaviour that is <strong>meant to hurt</strong>, is <strong>repeated</strong>, and uses a <strong>difference in power</strong>.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Example</th></tr>
+    <tr><td>Physical</td><td>Pushing, or taking someone's things</td></tr>
+    <tr><td>Verbal</td><td>Name-calling and threats</td></tr>
+    <tr><td>Relational</td><td>Leaving someone out, or spreading rumours</td></tr>
+    <tr><td>Cyber</td><td>Cruel messages or photos online</td></tr>
+</table>
+
+<p>People take different <strong>roles</strong>: ringleader, helper, victim, defender and bystander. Some are <strong>bully-victims</strong>, who are bullied and also bully others. Bullying also happens at work. Victims may become anxious, miss school and do less well.</p>
+
+<h2>2. Biological explanations</h2>
+
+<p><strong>Bullying genes.</strong> Ball and others (2008) studied over <strong>1,100 pairs of twins</strong> aged 10. Mothers and teachers reported on them. Genes explained about <strong>61%</strong> of the differences in being a bully. A child does not inherit bullying itself, but may inherit a <strong>temperament</strong>, such as being quick to act.</p>
+
+<p><strong>Evolved gender differences.</strong> Bullying may have brought <strong>status</strong>, food and mates. Males gained from showing strength, so boys use more <strong>physical</strong> bullying. Females had more to lose from injury, so girls may harm rivals through <strong>gossip</strong> and leaving them out.</p>
+
+<p><strong>Hormones.</strong> <strong>Testosterone</strong> is linked with seeking dominance, and it rises in puberty. Low <strong>cortisol</strong> is linked with less fear of punishment.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Large twin study.</strong> But identical twins may be treated more alike.</li>
+    <li><strong>Environment too.</strong> If genes explain about 61%, the rest comes from surroundings.</li>
+    <li><strong>Not a neat fit.</strong> Craig and others (2009) found that boys reported more of every type of bullying.</li>
+    <li><strong>Cause or effect?</strong> Gaining status can <strong>raise</strong> testosterone.</li>
+    <li><strong>Socially sensitive.</strong> Evolution may be used to excuse bullying as "natural".</li>
+</ul>
+
+<h2>3. Individual differences explanations</h2>
+
+<p><strong>Cognitive biases.</strong> Some bullies read an accident as an attack. This is <strong>hostile attribution bias</strong>. They feel that they are only fighting back. They may also play down the harm: "It was only a joke."</p>
+
+<p><strong>Narcissistic personality.</strong> A <strong>narcissist</strong> feels better than others, wants to be admired and lacks empathy. When someone challenges them, they feel threatened and hit back. Bullying also brings attention from followers.</p>
+
+<p><strong>Theory of mind.</strong> People once thought that bullies lacked social skill. Sutton and others (1999) tested <strong>193 children</strong> aged 7 to 10 with short stories about what people think and feel. <strong>Ringleaders</strong> did <strong>better</strong> than their followers and victims. They may know which words will hurt most and how to avoid being caught.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Challenges a myth.</strong> Teaching social skills alone may not stop a ringleader.</li>
+    <li><strong>Not all bullies.</strong> Sutton's finding may fit verbal and relational bullying better than physical bullying.</li>
+    <li><strong>Mixed picture.</strong> Some bullies have low self-esteem.</li>
+    <li><strong>Useful.</strong> Lessons can teach pupils to check what someone really meant.</li>
+</ul>
+
+<h2>4. Social psychological explanations</h2>
+
+<p><strong>Cultural differences.</strong> Craig and others (2009) surveyed over 200,000 pupils in <strong>40 countries</strong>. The share of boys involved in bullying, as bully or victim, ran from about <strong>9% in Sweden</strong> to <strong>45% in Lithuania</strong>. Cultures differ in how much they value competition, and in how they treat children.</p>
+
+<p><strong>In-group and out-group.</strong> <strong>Social identity theory</strong> (Tajfel) says that we sort people into "us" and "them". We feel good by seeing our group as better. A person who is different becomes a target, and joining in shows loyalty.</p>
+
+<p><strong>Moral disengagement.</strong> Bandura said that people switch off guilt with excuses.</p>
+
+<table>
+    <tr><th>Excuse</th><th>Example</th></tr>
+    <tr><td>Euphemistic labelling</td><td>"It's just banter."</td></tr>
+    <tr><td>Diffusion of responsibility</td><td>"We all did it."</td></tr>
+    <tr><td>Attribution of blame</td><td>"She asks for it."</td></tr>
+    <tr><td>Dehumanisation</td><td>Calling someone an animal</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Language.</strong> "Bullying" may mean different things in different countries.</li>
+    <li><strong>Support.</strong> Tajfel's boys favoured their own group even when groups were formed by chance.</li>
+    <li><strong>Correlation.</strong> Pupils may make up excuses <strong>after</strong> they bully.</li>
+    <li><strong>Useful.</strong> Schools can mix teams, set shared goals and challenge excuses.</li>
+</ul>
+
+<h2>5. Modifying: CAPSLE</h2>
+
+<p><strong>CAPSLE</strong> means <em>Creating a Peaceful School Learning Environment</em>. Twemlow and Fonagy created it. It comes from <strong>psychodynamic</strong> ideas. Bully, victim and <strong>bystander</strong> are linked, and the whole school needs to change.</p>
+
+<table>
+    <tr><th>Part</th><th>What happens</th></tr>
+    <tr><td>Positive climate campaign</td><td>Posters and talks change how people speak about power</td></tr>
+    <tr><td>Classroom management</td><td>Teachers look for causes, not only bad behaviour</td></tr>
+    <tr><td>Physical education</td><td>Role play and self-defence teach self-control</td></tr>
+    <tr><td>Mentors</td><td>Older pupils or adults help</td></tr>
+    <tr><td>Reflection</td><td>At the end of the day the class thinks about how it behaved</td></tr>
+</table>
+
+<ul>
+    <li><strong>Effective?</strong> Fonagy and others (2009) placed <strong>nine schools</strong> (1,345 children) at random in three groups. After two years, <strong>19.2%</strong> of children in CAPSLE schools were seen as victims, compared with <strong>26.1%</strong> in schools as usual.</li>
+    <li><strong>But</strong> there were only three schools in each group, and the testers had created the programme.</li>
+    <li><strong>Ethical.</strong> No child is singled out.</li>
+</ul>
+
+<h2>6. Modifying: the Olweus programme</h2>
+
+<p><strong>Dan Olweus</strong> began it in Norway in the 1980s. It aims for <strong>warm adults, firm limits and fair consequences</strong>.</p>
+
+<table>
+    <tr><th>Level</th><th>What happens</th></tr>
+    <tr><td>School</td><td>A survey, a committee, staff training, more supervision at break</td></tr>
+    <tr><td>Classroom</td><td>Rules on the wall and regular class meetings</td></tr>
+    <tr><td>Individual</td><td>Staff talk to the bully and the victim <strong>separately</strong>, and to parents</td></tr>
+    <tr><td>Community</td><td>Local groups spread the message</td></tr>
+</table>
+
+<ul>
+    <li><strong>Effective?</strong> In Bergen, about 2,500 pupils in 42 schools were followed. Bullying fell by about <strong>half</strong>.</li>
+    <li><strong>But</strong> Bauer and others (2007) found no overall effect in American schools.</li>
+    <li><strong>Ethical.</strong> A bully may be labelled, which could make things worse.</li>
+    <li><strong>Economic.</strong> Training and surveys cost money. But bullying is linked with later mental illness, so prevention may save money.</li>
+</ul>
+
+<h2>7. Model answer: 4 marks</h2>
+
+<p><strong>Question.</strong> A group of girls has made a chat called "No Maya". Maya has just joined from another school. Explain this using in-group and out-group.</p>
+
+<p><strong>Answer.</strong> The girls see themselves as the in-group and Maya, who is new, as the out-group. Social identity theory says that people feel better about themselves by seeing their own group as better than others. The chat makes the line between them and Maya clear. Each girl may also join in to show that she is loyal, so that she is not left out herself.</p>
+
+<p><strong>Why it scores well.</strong> It uses the terms and links each one to <strong>Maya</strong> and the chat.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What are the three parts of the definition of bullying?</li>
+    <li>What did Sutton find about ringleaders?</li>
+    <li>Give two kinds of moral disengagement.</li>
+    <li>What are the four levels of the Olweus programme?</li>
+    <li>Why does CAPSLE work with bystanders?</li>
+</ol>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+# Component 2 Classic research
+## green
+@ocr/2.1.green 1-6,20
+@1.green 10
+@ocr/2.3.green 9-13
+What did the learner in Milgram's study do at 300 volts? | He pounded on the wall | He left the building | He asked for more money | He gave the right answer
+What did Milgram's experimenter say when people wanted to stop? | A set of four fixed prods | Anything that he liked | A joke to calm them down | Nothing at all
+How many dilemmas did Kohlberg use in his interviews? | Nine | Two | Twenty | One
+Who faces the choice in the "Heinz" dilemma? | A man whose wife is dying | A girl who has lied to a friend | A boy who broke a window | A doctor who made a mistake
+What does "longitudinal" mean for Kohlberg's study? | He studied the same boys for years | He studied boys in many countries | He gave the boys very long tests | He studied boys of many ages once
+Which country did most of Kohlberg's boys come from? | The USA | Mexico | Turkey | Canada
+What is morality? | A sense of what is right and wrong | A way of testing how clever we are | A rule that is the same as the law | A feeling that we have only as adults
+## amber
+@ocr/2.1.amber 1-4
+@ocr/2.3.amber 12-16
+What did Milgram's participants think the study was about? | The effect of punishment on learning | How people obey orders from a leader | How well strangers work as a team | The effect of pain on the heart
+How did Milgram make sure that his participant was always the teacher? | The draw was fixed so that both slips said "teacher" | The learner always asked to be the one who got shocks | The experimenter chose the taller man to be the teacher | The participants had been told in advance what to choose
+How far apart were the levels on Milgram's shock generator? | 15 volts | 5 volts | 45 volts | 100 volts
+What happened to the learner after 315 volts? | He gave no more answers | He asked for a glass of water | He shouted that he was ill | He began to answer correctly
+How many of Milgram's participants had full seizures? | Three | None | Fourteen | Forty
+How much were Milgram's participants paid? | $4.50 for coming, whatever they did | $4.50 only if they went on to 450 volts | $100 at the end of the study | Nothing, because they were volunteers
+Why did Milgram say that the setting raised obedience? | Yale is a respected university | The room was hot and crowded | The study took place late at night | The learner sat in the same room
+How old were Kohlberg's boys at the start of the study? | 10 to 16 | 3 to 6 | 18 to 25 | 7 to 11
+How often were Kohlberg's boys interviewed again? | About every three years | About once every week | Once, when they were 40 | Every year on their birthday
+Which groups of boys did Kohlberg study outside the USA? | Taiwan, Mexico and Turkey among others | Only boys from Great Britain | France, Spain and Italy only | Japan, Australia and India only
+What did Kohlberg find about middle-class and working-class children? | Middle-class children moved through the stages faster | Working-class children missed out some of the stages | Middle-class children did the stages in a different order | Working-class children reached the last stage at about age 10
+## red
+@1.red 3
+@ocr/2.1.red 8
+@ocr/2.3.red 6,7
+Milgram had no control condition in his 1963 study. What does this mean? | It is a controlled observation and not a true experiment | It has no value to psychologists who study obedience | Its results can't be written as percentages | Its participants must have known the real aim
+Milgram's sample had men with many different jobs, aged 20 to 50. Which statement is the fairest? | It covers many backgrounds but leaves out women | It stands for everyone in the world equally well | It is no use because all of them were students | It is a random sample of the whole of the USA
+Kohlberg's boys were asked about a man who steals a drug. Why might this lower validity? | The boys had never faced a choice like that | The boys could not hear the story clearly | The story had only one possible right answer | The story was about a real person they knew
+Why is a longitudinal design a strength in Kohlberg's research? | The same boys are followed, so changes are not due to different people | It takes less time than testing several age groups at once | No boys will ever leave the study before it has finished | It means that the boys don't know that they are being studied
+Which finding would most weaken Kohlberg's claim about stages? | Many people go back to an earlier stage as they grow older | Children in Mexico and Taiwan give reasons like those in the USA | Older boys give more complex reasons than younger boys do | Few adults ever reach the highest stage of moral reasoning
+Burger (2009) stopped people at 150 volts and still found high obedience. What does this suggest? | Milgram's finding is not just a product of the 1960s | People today are far less likely to obey than in 1963 | Milgram's participants must have known that it was fake | Shocks of 150 volts are not dangerous to other people
+## w-green
+@ocr/2.1.w-green 2
+@ocr/2.3.w-green 3
+2 | Outline the aim of Kohlberg (1968). | To find out how moral reasoning develops as children get older; and whether the stages are the same in different cultures | 1 mark for each point.
+2 | Outline what is meant by a moral dilemma. | A story with a hard choice between two actions; each of which could be seen as right or wrong | 1 mark for each point.
+## w-amber
+@ocr/2.1.w-amber 3
+6 | Analyse two weaknesses of the sample used by Milgram (1963). | All 40 were men; so the results may not apply to women, although Milgram later found the same rate in women; they were volunteers who answered an advert; so they may be more willing to obey or more curious than others; all came from one part of the USA; so other cultures may differ | D6
+4 | Explain two controls used by Milgram (1963). | The learner's answers and sounds were on tape; so each participant heard the same thing; the experimenter used the same four prods in order; so any difference in obedience did not come from what he said | 1 mark for each control and 1 for explaining it.
+4 | Explain why Kohlberg's research has been called gender biased. | His main sample was all boys; but he used it to describe everyone; Gilligan said that girls think more about care than about justice; so girls could be scored too low | 1 mark for each point.
+## w-red
+12 | Discuss Milgram's (1963) use of the experimental method. | Milgram used a laboratory with standard prods, tapes and a shock generator; so others can repeat it; and obedience was measured as an exact voltage; but there was no independent variable in the first study, so it is closer to a controlled observation; the task was strange, so it may not show obedience in daily life; Orne and Holland said that people guessed the shocks were fake; but many sweated and shook, which suggests that they believed it; Hofling found obedience in a real hospital; so the method was controlled and useful, but its validity is still argued about | E12
+12 | Evaluate Kohlberg's (1968) research into moral development. | A long study of the same boys shows real change; he also tested other cultures, which supports universal stages; but dilemmas are made up, so what people say may not be what they do; the sample was all boys, so it is androcentric; interviews need interpretation, so scoring may be biased; justice is a Western value, so other cultures may be judged unfairly; it has been used in schools to improve moral thinking; overall it was important, but it describes how people reason and not how they behave | E12
+## practice
+@ocr/2.1.practice 2-6
+@ocr/2.3.practice 17-25
+@1.practice 15
+1 | Identify | Which one of these was the maximum shock in Milgram (1963)?\nA. 45 volts\nB. 300 volts\nC. 450 volts\nD. 600 volts | C
+12 | Describe | Describe the methodology and procedures of Milgram (1963). | A controlled observation in a laboratory at Yale University; 40 men aged 20 to 50 answered a newspaper advert; each was paid $4.50; a fixed draw made the participant the teacher; the learner was strapped to a chair in the next room; the teacher read word pairs and gave a shock for each wrong answer; shocks went up in steps of 15 volts to 450; the teacher had a real shock of 45 volts to make it believable; at 300 volts the learner pounded on the wall; after 315 he was silent; the experimenter used four prods if the teacher hesitated; afterwards everyone was told the truth and met the learner @@ D12
+4 | Explain | Explain two strengths of the methodology of Milgram (1963). | Standard prods and taped sounds; so it could be repeated and checked; obedience was measured in volts; so results could be compared easily and without opinion
+4 | Explain | Explain two ethical issues in Milgram (1963). | Deception: participants thought that the shocks were real; so they could not give valid consent; Risk of stress: many shook and sweated, and three had seizures; so they were not protected from harm
+4 | Explain | Explain how Milgram dealt with ethical issues after the study. | He told participants the truth and they met the learner unharmed; this lowered their stress; he sent a questionnaire later; 84% said that they were glad to have taken part
+4 | Explain | Explain why the right to withdraw is an issue in Milgram (1963). | Participants could leave and 14 did stop early; but the prods told them that they had no choice; so they may have felt that they could not leave
+3 | Outline | Outline three reasons that Milgram gave for the high level of obedience. | Yale is a respected place; the learner seemed to have volunteered; the experimenter seemed to know what he was doing
+4 | Explain | Explain one social implication of Milgram (1963). | It shows that ordinary people can harm others when told to; so organisations should teach staff to question orders; for example, nurses can be told how to report an unsafe order; this could save lives
+4 | Evaluate | Evaluate the generalisability of Milgram (1963). | Strength: the men had many different jobs and levels of education; and similar results were found in other countries; Weakness: there were no women; and all of them had volunteered
+2 | Calculate | In Milgram (1963), 14 of the 40 participants stopped before 450 volts. Calculate this as a percentage. Show your working. | 14 ÷ 40 = 0.35; 35%
+2 | Name | Name the measure of central tendency that you would use for the highest voltage each person gave, and say why. | The median; because many scores are bunched at 450 volts and the data is skewed
+2 | Outline | Outline the Heinz dilemma. | Heinz's wife is dying and he can't afford the only drug; should he steal it from the chemist?
+12 | Describe | Describe the methodology and procedures of Kohlberg (1968). | A longitudinal study over 12 years; 75 boys in Chicago, aged 10 to 16 at the start; they were interviewed again about every three years up to the age of 22 to 28; the interviews used made-up moral dilemmas; one asked if a man should steal a drug to save his wife; what mattered was the reason and not the choice; each answer was matched to one of six stages; each of about 25 moral ideas could be scored; he also used cross-sectional samples in other countries; these included Great Britain, Canada, Taiwan, Mexico and Turkey @@ D12
+4 | Explain | Explain one social implication of Kohlberg (1968). | It suggests that moral thinking can be taught; pupils can discuss dilemmas just above their own stage; so schools may help children to reason better; and this may cut bullying or crime
+4 | Explain | Explain two ethical issues in Kohlberg (1968). | Valid consent: the boys were young when it began; so parents should agree too; Risk to values: talking about death and stealing may worry a child; so the interviewer should check on them at the end
+4 | Explain | Explain one problem with using interviews to measure moral development. | The researcher has to decide which stage an answer fits; two people may disagree; so scores may not be reliable; a second scorer would help
+4 | Explain | Explain why drop-out could be a problem for Kohlberg (1968). | Boys had to stay in the study for 12 years; some may have moved away or lost interest; those who stayed may have been different; so the final sample may be biased
+4 | Compare | Compare the samples in Milgram (1963) and Kohlberg (1968). | Both were made up only of males; both began with people in the USA; Milgram had 40 adults, but Kohlberg had 75 boys; Kohlberg added other countries, so his work covers more cultures
+4 | Compare | Compare the methods used in Milgram (1963) and Kohlberg (1968). | Milgram watched what people did, but Kohlberg asked what they would do; so Milgram has less risk of people saying what sounds good; Milgram's study lasted about an hour, but Kohlberg's lasted years; so Kohlberg can show how people change
+4 | Explain | A student says, "I won't cheat, because the school would be unfair for everyone if we all cheated." Explain which of Kohlberg's stages this fits. | Stage 4, law and order; which is part of the conventional level; the student is thinking about rules and fairness for the whole school; and not about being caught
+4 | Explain | Explain why Milgram (1963) is still useful even though it broke ethical rules. | It showed a fact that experts did not expect; people had guessed that very few would go to 450 volts; it helps to explain harm done under orders; and it led to better rules for research
+2 | Suggest | Suggest one way that a researcher could study obedience today without causing so much stress. | Stop at a lower voltage, as Burger did at 150 volts; or ask people to imagine the scene and say what they would do
+3 | Explain | Explain why Milgram told participants that they would keep the money whatever happened. | So that they would not go on just for the pay; and so that they felt free to stop; which makes obedience a better explanation of the results
+6 | Assess | Assess the validity of Milgram (1963). | High control means that obedience was really measured; signs of stress suggest that people believed the shocks; later films of the study show the same; but some said that they had guessed; and giving shocks for wrong answers is not a normal task; Hofling's nurses obeyed in real life, which supports it @@ D6
+6 | Assess | Assess the reliability of Kohlberg (1968). | The same dilemmas were used each time; so others could repeat the study; interviews were scored with set descriptions of each stage; but judging reasons takes opinion; so two scorers may not agree; Kohlberg later made a stricter scoring system @@ D6
+## cards
+Milgram (1963): what was the sample? ~~ 40 men aged 20 to 50 with different jobs, found with a newspaper advert.
+Milgram (1963): what share went to 450 volts? ~~ 65% (26 of 40). All went to at least 300 volts.
+Milgram (1963): what were the four prods for? ~~ To keep participants going in the same way each time.
+What did people guess before Milgram's study? ~~ That very few people, about 1 to 3 in 100, would go to 450 volts.
+How did Milgram explain obedience? ~~ The setting and the experimenter seemed to have real authority.
+Milgram (1963): name three ethical issues. ~~ Deception, risk of stress and pressure not to withdraw.
+Milgram (1963): give one strength of the method. ~~ Standard prods and tapes, so it can be repeated.
+Kohlberg (1968): what was the sample? ~~ 75 boys in Chicago, aged 10 to 16 at the start, followed for 12 years.
+Kohlberg (1968): what are the three levels? ~~ Preconventional, conventional and postconventional.
+Kohlberg (1968): what are stages 1 and 2? ~~ Avoiding punishment, then doing what brings a reward.
+Kohlberg (1968): what are stages 3 and 4? ~~ Being seen as good, then keeping law and order.
+Kohlberg (1968): what are stages 5 and 6? ~~ Social contract, then universal moral principles.
+Kohlberg (1968): what did he find in other cultures? ~~ The same stages in the same order, though at different speeds.
+Kohlberg (1968): give one weakness. ~~ Only boys were in the main sample, and the dilemmas were made up.

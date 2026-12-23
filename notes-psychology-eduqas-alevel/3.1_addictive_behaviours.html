@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.1 — Addictive Behaviours</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Addictive Behaviours</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 3, Section A (choose three of 3.1 to 3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 3 is a 2 hour 15 minute paper worth 100 marks. In <strong>Section A</strong> you answer questions on <strong>three</strong> of six behaviours, for 25 marks each. In <strong>Section B</strong> you answer one question on a controversy, for 25 marks. You need this topic only if you are studying <strong>addictive behaviours</strong>.</p>
+
+<table>
+    <tr><th>Biological</th><th>Individual differences</th><th>Social psychological</th><th>Methods of modifying</th></tr>
+    <tr><td>Addiction genes</td><td>Cognitive biases</td><td>Co-morbidity</td><td>Agonist and antagonist substitution</td></tr>
+    <tr><td>Addiction as a brain disease</td><td>Field dependence</td><td>Peer pressure</td><td>Aversion therapy</td></tr>
+    <tr><td>The role of dopamine</td><td>Lang's addictive personality</td><td>The role of media</td><td></td></tr>
+</table>
+
+<div class="exam-tip">In Section A, one part is often for <strong>describing</strong> (AO1) and the other for <strong>evaluating</strong> (AO3). If a question asks for <strong>two</strong> explanations and you write about only one, your mark is limited to about half.</div>
+
+<h2>1. Describing addiction</h2>
+
+<table>
+    <tr><th>Feature</th><th>What it means</th><th>Example</th></tr>
+    <tr><td><strong>Physical dependence</strong></td><td>The body needs the substance to work normally. We know that it exists when withdrawal occurs</td><td>Shaking without alcohol</td></tr>
+    <tr><td><strong>Psychological dependence</strong></td><td>A compulsion to keep going because of the pleasure or relief</td><td>"I can't relax without a cigarette"</td></tr>
+    <tr><td><strong>Tolerance</strong></td><td>A larger dose is needed for the same effect</td><td>Needing six drinks and not two</td></tr>
+    <tr><td><strong>Withdrawal syndrome</strong></td><td>Symptoms when use stops. They are usually the opposite of the drug's effects</td><td>Anxiety and poor sleep after a calming drug</td></tr>
+</table>
+
+<p>Two other terms: <strong>behavioural tolerance</strong> is learning to adjust your actions to a drug, such as walking slowly when drunk. <strong>Cross-tolerance</strong> is when tolerance to one drug lowers the effect of another.</p>
+
+<div class="exam-tip">Withdrawal is the clearest sign of <strong>physical</strong> dependence. People can also be physically dependent on a prescribed drug without being addicted to it.</div>
+
+<h2>2. Biological explanations</h2>
+
+<p><strong>Addiction genes.</strong> Addiction runs in families. Twin and adoption studies suggest that about <strong>half</strong> of the risk is inherited. Genes may give a person fewer <strong>D2 dopamine receptors</strong>, so normal rewards feel weak. Others affect how fast a drug is broken down.</p>
+
+<p><strong>Addiction as a brain disease.</strong> Repeated drug use changes the brain. The reward pathway becomes less sensitive, and the <strong>prefrontal cortex</strong> controls impulses less well. So taking the drug changes from a <strong>choice</strong> to a <strong>compulsion</strong>.</p>
+
+<p><strong>The role of dopamine.</strong> Drugs and gambling raise dopamine in the <strong>reward pathway</strong>. This feels good, so the person repeats the behaviour. Over time receptors become less sensitive. More is needed (<strong>tolerance</strong>), and stopping feels bad (<strong>withdrawal</strong>).</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support for genes.</strong> Kendler and others (2012) found more addiction in adopted people whose <strong>biological</strong> parent had one.</li>
+    <li><strong>Not the full story.</strong> No gene leads to addiction in everyone. Many American soldiers used heroin in Vietnam, but most stopped at home (Robins and others). Setting matters.</li>
+    <li><strong>Less blame.</strong> Calling it a disease may help people to ask for help. But it may also make them feel that they can't recover.</li>
+    <li><strong>Reductionist.</strong> It leaves out friends, stress and thinking.</li>
+</ul>
+
+<h2>3. Individual differences explanations</h2>
+
+<p><strong>Cognitive biases.</strong> Addicted people think in biased ways. A gambler believes that a win is "due" after many losses (<strong>gambler's fallacy</strong>), or remembers the wins and forgets the losses.</p>
+
+<p><strong>Field dependence.</strong> <strong>Field-dependent</strong> people rely on what is around them and find it hard to pick out detail. <strong>Field-independent</strong> people rely on their own signals. Witkin's team found more field dependence in people with alcohol problems. So a pub or a friend with a drink may pull them more strongly.</p>
+
+<p><strong>Lang's addictive personality.</strong> Lang (1983) listed traits that make addiction more likely:</p>
+
+<ul>
+    <li>acting on <strong>impulse</strong> and seeking <strong>excitement</strong></li>
+    <li><strong>not conforming</strong> to society's values</li>
+    <li>feeling <strong>apart</strong> from others</li>
+    <li>feeling more <strong>stress</strong>, above all in teenage years.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Support for biases.</strong> Griffiths (1994) found that regular gamblers said more irrational things while playing.</li>
+    <li><strong>Self-report.</strong> People may not say what they really think.</li>
+    <li><strong>Cause or effect?</strong> Long-term drinking may change field dependence and personality. So traits may be a <strong>result</strong>.</li>
+    <li><strong>Useful.</strong> CBT can target biases.</li>
+</ul>
+
+<h2>4. Social psychological explanations</h2>
+
+<p><strong>Co-morbidity.</strong> Many people have an addiction <strong>and</strong> another disorder. Regier and others (1990) surveyed over 20,000 Americans: <strong>37%</strong> of people with an alcohol disorder also had a mental disorder. They may use the drug to cope.</p>
+
+<p><strong>Peer pressure.</strong> Young people copy friends to be accepted (<strong>normative social influence</strong>). They see friends enjoying a drug (<strong>vicarious reinforcement</strong>). They also think that others drink more than they really do.</p>
+
+<p><strong>The role of media.</strong> Films and adverts can make smoking and drinking look exciting. Waylen and others (2011) asked over 5,000 UK 15-year-olds. Those who had seen the <strong>most</strong> smoking in films were more likely to have tried it.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Which came first?</strong> Depression may lead to drinking, or drinking to depression.</li>
+    <li><strong>Choice of friends.</strong> Smokers may choose friends who already smoke.</li>
+    <li><strong>Correlation.</strong> Teenagers who like risk may watch more adult films <strong>and</strong> smoke more.</li>
+    <li><strong>Useful.</strong> <strong>Social norms</strong> campaigns tell students how much others really drink.</li>
+</ul>
+
+<h2>5. Modifying: agonist and antagonist substitution</h2>
+
+<div class="definition">
+    An <strong>agonist</strong> acts on the same receptors as the drug. An <strong>antagonist</strong> blocks them.
+</div>
+
+<table>
+    <tr><th></th><th>Agonist</th><th>Antagonist</th></tr>
+    <tr><td>Example</td><td><strong>Methadone</strong> for heroin; nicotine patches for smoking</td><td><strong>Naltrexone</strong> for heroin and alcohol</td></tr>
+    <tr><td>How it works</td><td>Stops withdrawal, with less of a high. The dose is lowered over time</td><td>The drug no longer gives a high</td></tr>
+    <tr><td>Strength</td><td>Steady life; less crime and fewer shared needles</td><td>Not addictive</td></tr>
+    <tr><td>Weakness</td><td>Methadone is itself addictive, and an overdose can kill</td><td>Works only if it is taken. Many people stop</td></tr>
+</table>
+
+<ul>
+    <li><strong>Effective.</strong> Stead and others (2012) reviewed 150 studies. Nicotine replacement made people up to 70% more likely to stop smoking.</li>
+    <li><strong>Ethical.</strong> People in withdrawal may agree to anything, so consent must be checked with care.</li>
+</ul>
+
+<h2>6. Modifying: aversion therapy</h2>
+
+<p>It uses <strong>classical conditioning</strong>. The habit is paired with something unpleasant.</p>
+
+<ol>
+    <li>The person takes a drug that causes sickness with alcohol.</li>
+    <li>They drink and feel ill. This is repeated.</li>
+    <li>Alcohol becomes a <strong>conditioned stimulus</strong> for sickness, so they avoid it.</li>
+</ol>
+
+<ul>
+    <li><strong>Effective?</strong> It can work at first. McConaghy and others (1983) compared electric shocks with <strong>covert sensitisation</strong> (imagining the bad effect) for gambling. The gentler method did better over time.</li>
+    <li><strong>Ethical?</strong> It causes discomfort. Many people drop out.</li>
+    <li><strong>Economic.</strong> It is short, so it is cheap. But relapse adds cost.</li>
+</ul>
+
+<h2>7. Model answer: 5 marks</h2>
+
+<p><strong>Question.</strong> Mr Lee drinks a bottle of wine each night and wants to stop. Explain how aversion therapy could be used with him.</p>
+
+<p><strong>Answer.</strong> Mr Lee would take a drug, such as disulfiram, that makes a person feel very sick if they drink. He would then drink wine, and would soon feel ill. This would be repeated several times. Through classical conditioning, he would learn to link wine with sickness, so wine becomes a conditioned stimulus. At home, the sight or smell of wine should make him feel sick, so he would avoid it.</p>
+
+<p><strong>Why it scores well.</strong> Every step is about <strong>Mr Lee</strong> and <strong>wine</strong>.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Name the three social psychological explanations.</li>
+    <li>What is the difference between an agonist and an antagonist?</li>
+    <li>What did Regier find about co-morbidity?</li>
+    <li>Why might personality be a result of addiction?</li>
+    <li>Give one ethical issue with aversion therapy.</li>
+</ol>
+
+</div>
+</body>
+</html>

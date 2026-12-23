@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — The Psychodynamic Approach</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 The Psychodynamic Approach</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 1 (Past to Present)</p>
+
+<h2>What this topic covers</h2>
+
+<table>
+    <tr><th>For each approach</th><th>In this topic</th></tr>
+    <tr><td>Assumptions</td><td>Childhood experiences, the unconscious mind, tripartite personality</td></tr>
+    <tr><td>One therapy</td><td>Dream analysis <strong>or</strong> psychodrama</td></tr>
+    <tr><td>Classic research</td><td>Bowlby (1944), 44 juvenile thieves</td></tr>
+    <tr><td>Contemporary debate</td><td>Should the mother be the primary caregiver of an infant?</td></tr>
+    <tr><td>Evaluation</td><td>Strengths, weaknesses and a comparison with the other approaches</td></tr>
+</table>
+
+<h2>1. The three assumptions</h2>
+
+<p><strong>Influence of childhood experiences.</strong> What happens in our early years shapes our adult personality. <em>Example:</em> problems at the oral stage may lead to smoking or biting nails.</p>
+
+<p><strong>The unconscious mind.</strong> Most of the mind is hidden, like the part of an iceberg below the water. It holds drives and painful memories, and they affect us without our knowing. <strong>Defence mechanisms</strong>, such as repression, keep them hidden.</p>
+
+<p><strong>Tripartite personality.</strong> Personality has three parts: the <strong>Id</strong>, the <strong>Ego</strong> and the <strong>Superego</strong>. If the Ego can't balance the other two, problems follow. <em>Example:</em> a very strong Superego may lead to guilt and anxiety.</p>
+
+<div class="exam-tip">When you use the tripartite personality to explain behaviour, write about <strong>all three parts</strong>. Many students explain only the Id and lose marks.</div>
+
+<h2>2. The psychodynamic approach</h2>
+
+<p>Freud said that much of our behaviour comes from the <strong>unconscious</strong>: the part of the mind that we are not aware of. It holds drives, instincts and painful memories. Below the surface of the conscious mind is the <strong>preconscious</strong>, which holds thoughts that we can bring to mind, for example through dreams or slips of the tongue.</p>
+
+<p><strong>Structure of personality</strong></p>
+
+<table>
+    <tr><th>Part</th><th>Principle</th><th>Develops</th><th>Role</th></tr>
+    <tr><td>Id</td><td>Pleasure</td><td>From birth</td><td>Selfish; wants its needs met at once</td></tr>
+    <tr><td>Ego</td><td>Reality</td><td>About two</td><td>Balances the Id and the Superego</td></tr>
+    <tr><td>Superego</td><td>Morality</td><td>About five, at the end of the phallic stage</td><td>Sense of right and wrong; causes guilt</td></tr>
+</table>
+
+<p><strong>Defence mechanisms</strong> are used by the Ego to protect us from anxiety. They work without our knowing, and they distort reality.</p>
+
+<ul>
+    <li><strong>Repression:</strong> forcing a painful memory out of the conscious mind.</li>
+    <li><strong>Denial:</strong> refusing to accept reality. <em>Example:</em> carrying on going to work after being made redundant.</li>
+    <li><strong>Displacement:</strong> moving feelings from their true source to a substitute. <em>Example:</em> slamming a door after a row with your boss.</li>
+</ul>
+
+<p><strong>Psychosexual stages.</strong> If a conflict is not resolved, the person can be <strong>fixated</strong> and carry behaviour into adult life.</p>
+
+<table>
+    <tr><th>Stage</th><th>Age</th><th>Focus</th><th>Possible result of fixation</th></tr>
+    <tr><td>Oral</td><td>0 to 1</td><td>Mouth</td><td>Smoking, biting nails, being critical</td></tr>
+    <tr><td>Anal</td><td>1 to 3</td><td>Anus, toilet training</td><td>Being too tidy, or too messy</td></tr>
+    <tr><td>Phallic</td><td>3 to 6</td><td>Genitals; Oedipus or Electra complex</td><td>Being reckless or vain</td></tr>
+    <tr><td>Latency</td><td>6 to puberty</td><td>Earlier conflicts are repressed</td><td>None</td></tr>
+    <tr><td>Genital</td><td>Puberty on</td><td>Sexual desire becomes conscious</td><td>Difficulty forming relationships</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Influence.</strong> Freud's <strong>psychoanalysis</strong> was the first talking treatment for mental disorders.</li>
+    <li><strong>Explanatory power.</strong> It draws attention to the effect of childhood on adult life.</li>
+    <li><strong>Untestable.</strong> Popper said that it is <strong>not falsifiable</strong>. Ideas such as the Id can't be shown to be wrong, so it is a pseudoscience.</li>
+    <li><strong>Case studies.</strong> The theory was built on a few people, such as Little Hans, and on Freud's own interpretations.</li>
+    <li><strong>Psychic determinism.</strong> Freud said that there are no accidents. Critics say that this leaves no free will.</li>
+</ul>
+
+<h2>3. Therapy: dream analysis</h2>
+
+<p>Freud called dreams the "royal road" to the unconscious. In sleep the Ego is off guard, so hidden wishes come out in disguise.</p>
+
+<div class="definition">
+    <strong>Manifest content</strong> is the dream that you remember. <strong>Latent content</strong> is its hidden meaning. <strong>Dreamwork</strong> turns the second into the first.
+</div>
+
+<table>
+    <tr><th>Dreamwork</th><th>What happens</th><th>Example</th></tr>
+    <tr><td>Condensation</td><td>Several ideas join in one image</td><td>One stranger looks like both your father and your boss</td></tr>
+    <tr><td>Displacement</td><td>A feeling moves to something safer</td><td>You shout at a dog, not at your sister</td></tr>
+    <tr><td>Representation</td><td>A thought becomes a picture</td><td>Feeling lost becomes a dark wood</td></tr>
+    <tr><td>Symbolism</td><td>An object stands for something hidden</td><td>A journey stands for death</td></tr>
+    <tr><td>Secondary elaboration</td><td>The mind joins the images into a story</td><td>A strange dream seems to make sense</td></tr>
+</table>
+
+<p><strong>What happens in therapy</strong></p>
+
+<ol>
+    <li>The client describes the dream.</li>
+    <li>The client uses <strong>free association</strong>: they say whatever each part brings to mind.</li>
+    <li>The therapist suggests what the latent content may be.</li>
+    <li>The client gains <strong>insight</strong>, which should lower anxiety.</li>
+</ol>
+
+<p><strong>Is it effective?</strong> Some clients feel better after gaining insight. But no one can check if an interpretation is right. The therapist may see what they expect. It does not suit people with psychosis.</p>
+
+<p><strong>Is it ethical?</strong> Painful memories may cause distress. The therapist has a lot of power and could suggest things that never happened (<strong>false memories</strong>). Training and a code of conduct lower the risk.</p>
+
+<h2>4. The other choice: psychodrama</h2>
+
+<p>Jacob Moreno created <strong>psychodrama</strong>. A client acts out a problem on a stage with a group. Others play people in the client's life. In <strong>role reversal</strong>, the client swaps parts to see another view. Acting brings hidden feelings out (<strong>catharsis</strong>). It can help in prisons and with trauma, but it can be upsetting and there is little strong evidence.</p>
+
+<h2>5. Classic research: Bowlby (1944)</h2>
+
+<p><em>"Forty-four juvenile thieves: their characters and home-lives"</em></p>
+
+<p><strong>Aim.</strong> To find out why some children steal, and if early separation from the mother plays a part.</p>
+
+<p><strong>Methodology.</strong> Case studies with a comparison group.</p>
+
+<p><strong>Sample.</strong> 44 young thieves (31 boys, 13 girls), aged 5 to 17, at the London Child Guidance Clinic. The <strong>control group</strong> was 44 children at the same clinic who had emotional problems but did not steal.</p>
+
+<p><strong>Procedures</strong></p>
+
+<ol>
+    <li>A psychologist gave each child an <strong>intelligence test</strong> and noted their mood.</li>
+    <li>A social worker asked the mother about the child's <strong>early life</strong>.</li>
+    <li>Bowlby, a psychiatrist, interviewed the child and the mother.</li>
+    <li>The team compared notes. Most children then came for weekly meetings over six months or more.</li>
+    <li>Bowlby put each child into a <strong>character type</strong>, such as "depressed" or "affectionless".</li>
+</ol>
+
+<div class="definition">
+    <strong>Affectionless</strong> children showed little warmth, shame or guilt.
+</div>
+
+<p><strong>Findings</strong></p>
+
+<table>
+    <tr><th></th><th>Thieves (44)</th><th>Controls (44)</th></tr>
+    <tr><td>Affectionless</td><td>14</td><td>0</td></tr>
+</table>
+
+<table>
+    <tr><th></th><th>Affectionless thieves (14)</th><th>Other thieves (30)</th><th>Controls (44)</th></tr>
+    <tr><td>Long early separation from mother</td><td>12</td><td>5</td><td>2</td></tr>
+</table>
+
+<p>Affectionless children were also more likely to steal in a serious way.</p>
+
+<p><strong>Conclusions.</strong> Early separation from the mother can lead to an affectionless character and stealing. Children should be helped early.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Detail.</strong> Three professionals studied each child.</li>
+    <li><strong>Control group.</strong> It showed that early separation was rare in children who did not steal.</li>
+    <li><strong>Bias.</strong> Bowlby did the interviews and made the diagnoses himself.</li>
+    <li><strong>Memory.</strong> Mothers were asked about events from years before.</li>
+    <li><strong>No cause.</strong> Poverty or conflict at home may explain both separation and stealing.</li>
+    <li><strong>Ethics.</strong> It is not clear that families knew about the research. First names and details were published.</li>
+    <li><strong>Social implications.</strong> Hospitals began to let parents stay with children. But working mothers may feel blamed.</li>
+</ul>
+
+<h2>6. Contemporary debate: the mother as primary caregiver</h2>
+
+<p>A <strong>primary caregiver</strong> does most of a child's care. Must it be the mother?</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Bowlby said that babies need one constant caregiver, usually the mother</td><td>Schaffer and Emerson (1964): by 18 months, most of 60 Glasgow babies had more than one attachment</td></tr>
+    <tr><td>12 of the 14 affectionless thieves had been separated from her</td><td>Field (1978): fathers who were the main caregiver smiled at and copied their babies much as mothers did</td></tr>
+    <tr><td>Breastfeeding and oxytocin may help mothers to bond</td><td>Children raised by two fathers or two mothers do as well as others</td></tr>
+</table>
+
+<ul>
+    <li><strong>Social point.</strong> Saying that it must be the mother can make women feel guilty and fathers feel left out.</li>
+    <li><strong>Economic point.</strong> Families lose a wage and employers lose staff. <strong>Shared Parental Leave</strong> in the UK lets parents split time off.</li>
+</ul>
+
+<p><strong>A fair conclusion.</strong> A baby needs warm, steady care. That matters more than who gives it.</p>
+
+<h2>7. Evaluating the approach</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>First to use talking as a treatment</td><td>Not falsifiable: we can't test the Id</td></tr>
+    <tr><td>Shows that childhood matters</td><td>Based on a few case studies</td></tr>
+    <tr><td>Looks at both nature (drives) and nurture (parents)</td><td>Determinist: it leaves little free will</td></tr>
+</table>
+
+<p><strong>Compared with the others.</strong> The behaviourist approach also says that early experience matters, but it studies only behaviour that can be seen. The cognitive approach looks at thoughts we can report, not hidden ones. The positive approach believes that goodness is real, while Freud saw kind acts as a cover for other wishes.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What are the three parts of the personality and what does each want?</li>
+    <li>What is the difference between manifest and latent content?</li>
+    <li>How many of the 14 affectionless thieves had long early separations?</li>
+    <li>Why was the control group important?</li>
+    <li>Give one piece of evidence that a father can be the main caregiver.</li>
+</ol>
+
+</div>
+</body>
+</html>

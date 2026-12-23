@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.5 — The Positive Approach</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 The Positive Approach</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 1 (Past to Present)</p>
+
+<h2>What this topic covers</h2>
+
+<table>
+    <tr><th>For each approach</th><th>In this topic</th></tr>
+    <tr><td>Assumptions</td><td>Free will, the authenticity of goodness and excellence, the good life</td></tr>
+    <tr><td>One therapy</td><td>Mindfulness <strong>or</strong> quality of life therapy</td></tr>
+    <tr><td>Classic research</td><td>Myers and Diener (1995), "Who is happy?"</td></tr>
+    <tr><td>Contemporary debate</td><td>The relevance of positive psychology in today's society</td></tr>
+    <tr><td>Evaluation</td><td>Strengths, weaknesses and a comparison with the other approaches</td></tr>
+</table>
+
+<h2>1. Where the approach came from</h2>
+
+<p>In 1998 <strong>Martin Seligman</strong> said that psychology had spent too long on illness. Being free of illness is not the same as being happy. The <strong>positive approach</strong> studies what helps people to live well. It grew out of <strong>humanistic psychology</strong>, but it uses more scientific methods.</p>
+
+<h2>2. The three assumptions</h2>
+
+<p><strong>Acknowledgement of free will.</strong> We can choose how we act and how we see the world. We are not controlled by genes or our past. So we can learn to be happier.</p>
+
+<p><strong>Authenticity of goodness and excellence.</strong> Good qualities, such as kindness and courage, are as <strong>real</strong> as bad ones. Everyone has <strong>signature strengths</strong>. Happiness that comes from using them is deeper than a "shortcut" such as chocolate or shopping.</p>
+
+<p><strong>Focus on the good life.</strong> Seligman described three lives.</p>
+
+<table>
+    <tr><th>Life</th><th>What it is about</th><th>Example</th></tr>
+    <tr><td>The <strong>pleasant</strong> life</td><td>Enjoying good feelings now</td><td>A meal with friends</td></tr>
+    <tr><td>The <strong>good</strong> life</td><td>Using your strengths in work, love and play</td><td>A teacher who loves to explain things</td></tr>
+    <tr><td>The <strong>meaningful</strong> life</td><td>Using your strengths for something bigger than yourself</td><td>Working for a charity</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Flow</strong> is being so absorbed in a task that you lose track of time. It happens when a task is hard but matches your skill.
+</div>
+
+<div class="exam-tip">To explain a behaviour, such as joining a choir, link it to a choice (free will), a strength (goodness) and one of the lives.</div>
+
+<h2>3. Therapy: mindfulness</h2>
+
+<div class="definition">
+    <strong>Mindfulness</strong> is paying attention to the present moment, without judging it.
+</div>
+
+<p><strong>How it fits the approach.</strong> We have free will, so we can choose where to put our attention. This helps us to enjoy the present.</p>
+
+<p><strong>What happens</strong></p>
+
+<ul>
+    <li><strong>Mindfulness-based stress reduction (MBSR)</strong> was created by <strong>Jon Kabat-Zinn</strong> in 1979. It is an 8-week group course.</li>
+    <li>People learn <strong>meditation</strong>: they focus on the breath or move their attention through the body.</li>
+    <li>When a thought comes, they <strong>notice</strong> it, do not judge it and return to the breath. They learn that "thoughts are not facts".</li>
+    <li>They use mindfulness in daily life, such as when they eat or walk.</li>
+    <li><strong>Mindfulness-based cognitive therapy (MBCT)</strong> adds ideas from CBT, to stop depression from coming back.</li>
+</ul>
+
+<p><strong>Is it effective?</strong></p>
+
+<ul>
+    <li>Teasdale and others (2000) studied 145 people who had recovered from depression. Among those with <strong>three or more</strong> past episodes, relapse was <strong>37%</strong> with MBCT and <strong>66%</strong> without it.</li>
+    <li>It did not help people who had only two episodes.</li>
+    <li>Some trials compare it with a <strong>waiting list</strong>. Extra attention could explain part of the gain.</li>
+</ul>
+
+<p><strong>Is it ethical?</strong> There are no drugs, and people stay in control. But sitting with painful thoughts can upset someone who has been through trauma, so teachers need training.</p>
+
+<h2>4. The other choice: quality of life therapy</h2>
+
+<p>Michael Frisch created <strong>quality of life therapy</strong> in 2006. It joins positive psychology with CBT. The client rates how <strong>satisfied</strong> they are with <strong>16 areas</strong> of life, such as health, friends and home, and how <strong>important</strong> each one is. They then use five paths, called <strong>CASIO</strong>.</p>
+
+<table>
+    <tr><th>Path</th><th>What the client can do</th></tr>
+    <tr><td><strong>C</strong>ircumstances</td><td>Change the situation</td></tr>
+    <tr><td><strong>A</strong>ttitude</td><td>See it in a new way</td></tr>
+    <tr><td><strong>S</strong>tandards</td><td>Aim for "good enough"</td></tr>
+    <tr><td><strong>I</strong>mportance</td><td>Decide what matters most</td></tr>
+    <tr><td><strong>O</strong>ther areas</td><td>Get satisfaction from another part of life</td></tr>
+</table>
+
+<p>It has helped people with long-term illness. But there are fewer trials than for mindfulness, and Frisch's own team ran many of them.</p>
+
+<h2>5. Classic research: Myers and Diener (1995)</h2>
+
+<p><em>"Who is happy?"</em></p>
+
+<p><strong>Aim.</strong> Far more had been written about sadness than about joy. They wanted to know who is happy and why.</p>
+
+<p><strong>Methodology.</strong> A <strong>literature review</strong>. They did not collect new data. They brought together surveys, interviews and correlations.</p>
+
+<p><strong>How happiness was measured</strong></p>
+
+<ul>
+    <li>A <strong>single question</strong>, such as "How satisfied are you with your life?"</li>
+    <li>A <strong>longer questionnaire</strong> with several items.</li>
+    <li><strong>Beepers:</strong> when a beeper sounded, people wrote down what they were doing and how they felt.</li>
+</ul>
+
+<div class="definition">
+    <strong>Subjective well-being</strong> means often feeling good, rarely feeling bad and being satisfied with life.
+</div>
+
+<p><strong>Findings: what matters little</strong></p>
+
+<table>
+    <tr><th>Factor</th><th>What they found</th></tr>
+    <tr><td>Age</td><td>No age is clearly happier. One survey covered about 170,000 people in 16 countries</td></tr>
+    <tr><td>Sex</td><td>About 80% of men and 80% of women were at least fairly satisfied</td></tr>
+    <tr><td>Money</td><td>It adds little once basic needs are met. 37% of the richest Americans were <strong>less</strong> happy than the average person</td></tr>
+</table>
+
+<p><strong>Findings: what matters more</strong></p>
+
+<table>
+    <tr><th>Factor</th><th>What they found</th></tr>
+    <tr><td>Culture</td><td>About 40% in the Netherlands said that they were very happy, but only 10% in Portugal</td></tr>
+    <tr><td>Traits</td><td>Self-esteem, a sense of control, optimism, and being outgoing</td></tr>
+    <tr><td>Relationships</td><td>39% of married people were very happy, compared with 24% of people who had never married</td></tr>
+    <tr><td>Work</td><td>Satisfying work gives purpose and flow</td></tr>
+    <tr><td>Faith</td><td>In North America and Europe, religious people reported more happiness</td></tr>
+</table>
+
+<p><strong>Conclusions.</strong> A theory of happiness needs three parts.</p>
+
+<ol>
+    <li><strong>Adaptation:</strong> good and bad events lose their effect, often in about three months.</li>
+    <li><strong>Cultural worldview:</strong> culture shapes how we see events.</li>
+    <li><strong>Values and goals:</strong> we are happier when we work towards goals that matter to us.</li>
+</ol>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Very large samples.</strong> Findings on age and sex are likely to hold widely.</li>
+    <li><strong>Secondary data.</strong> The authors could not control how well each study was done.</li>
+    <li><strong>Correlations.</strong> Being outgoing may cause happiness, or happiness may make us outgoing.</li>
+    <li><strong>Self-report.</strong> People may want to seem happy (<strong>social desirability</strong>).</li>
+    <li><strong>Culture.</strong> Many studies were Western, and "happy" may mean something else in other places.</li>
+    <li><strong>Ethics.</strong> Little risk of harm. But calling a nation unhappy could feed stereotypes.</li>
+</ul>
+
+<div class="exam-tip">It is a <strong>review</strong>, not an experiment or a new survey. Many students get this wrong.</div>
+
+<h2>6. Contemporary debate: is it relevant today?</h2>
+
+<table>
+    <tr><th>Relevant</th><th>Not so relevant</th></tr>
+    <tr><td>Resilience lessons cut signs of depression in some school trials</td><td>Effects in schools are often small</td></tr>
+    <tr><td>Seligman and others (2005): noting three good things a day raised happiness for up to six months</td><td>People in the study had chosen to visit a happiness website</td></tr>
+    <tr><td>Happier staff tend to be more productive</td><td>A firm may offer mindfulness in place of fair pay</td></tr>
+    <tr><td>The UK has measured national well-being since 2011</td><td>Telling people to be positive may <strong>blame</strong> those who are poor or ill</td></tr>
+    <tr><td>Exercises are cheap and can be done online</td><td>Many ideas came from humanistic psychology, so are they new?</td></tr>
+</table>
+
+<ul>
+    <li><strong>Economic point.</strong> If fewer people become ill, less is spent on treatment and less work is lost.</li>
+    <li><strong>Social point.</strong> It values strengths and kindness. But it reflects <strong>Western</strong> ideas about the individual.</li>
+</ul>
+
+<p><strong>A fair conclusion.</strong> It is useful with other approaches, not in place of them.</p>
+
+<h2>7. Evaluating the approach</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Looks at strengths, so it can help everyone</td><td>Much of the evidence is correlational</td></tr>
+    <tr><td>Aims to <strong>prevent</strong> problems</td><td>May ignore poverty, illness and unfairness</td></tr>
+    <tr><td>Free will gives people hope</td><td>Ideas such as "goodness" are hard to measure</td></tr>
+</table>
+
+<p><strong>Compared with the others.</strong> It is the only one of the five that starts from what goes <strong>right</strong>. It believes in free will, while the biological, psychodynamic and behaviourist approaches are determinist.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What are the three assumptions?</li>
+    <li>What is the difference between the good life and the meaningful life?</li>
+    <li>What did Myers and Diener find about money?</li>
+    <li>Who did MBCT help in Teasdale's study?</li>
+    <li>Give one reason why positive psychology may be less relevant to someone in poverty.</li>
+</ol>
+
+</div>
+</body>
+</html>

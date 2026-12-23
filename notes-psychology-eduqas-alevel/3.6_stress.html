@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.6 — Stress</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.6 Stress</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 3, Section A (choose three of 3.1 to 3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 3 is a 2 hour 15 minute paper worth 100 marks. In <strong>Section A</strong> you answer questions on <strong>three</strong> of six behaviours, for 25 marks each. In <strong>Section B</strong> you answer one question on a controversy, for 25 marks. You need this topic only if you are studying <strong>stress</strong>.</p>
+
+<table>
+    <tr><th>Biological</th><th>Individual differences</th><th>Social psychological</th><th>Methods of modifying</th></tr>
+    <tr><td>Adrenaline</td><td>Hardiness</td><td>Daily hassles</td><td>Beta blockers</td></tr>
+    <tr><td>Evolutionary adaptation</td><td>Self-efficacy</td><td>Life events</td><td>Stress inoculation training (SIT)</td></tr>
+    <tr><td>Stress genes</td><td>Type A and Type B personality</td><td>Locus of control</td><td></td></tr>
+</table>
+
+<div class="exam-tip">In Section A, one part is often for <strong>describing</strong> (AO1) and the other for <strong>evaluating</strong> (AO3). If a question asks for <strong>two</strong> explanations and you write about only one, your mark is limited to about half.</div>
+
+<h2>1. Characteristics</h2>
+
+<div class="definition">
+    <strong>Stress</strong> is what we feel when demands seem greater than our ability to cope. A <strong>stressor</strong> is anything that causes it.
+</div>
+
+<table>
+    <tr><th>Kind of sign</th><th>Examples</th></tr>
+    <tr><td>Physical</td><td>Fast heart, sweating, headaches</td></tr>
+    <tr><td>Emotional</td><td>Worry, anger, low mood</td></tr>
+    <tr><td>Cognitive</td><td>Poor concentration, thinking the worst</td></tr>
+    <tr><td>Behavioural</td><td>Poor sleep, eating more or less, drinking</td></tr>
+</table>
+
+<p>Short-term stress can help us to act. Long-term stress can harm the heart and the immune system.</p>
+
+<h2>2. Biological explanations</h2>
+
+<p><strong>Adrenaline.</strong> When we see a threat, the <strong>sympathetic nervous system</strong> is switched on. The <strong>adrenal medulla</strong> releases <strong>adrenaline</strong>. The heart beats faster, breathing speeds up and blood goes to the muscles. When the danger has passed, the <strong>parasympathetic</strong> branch calms the body.</p>
+
+<p><strong>Evolutionary adaptation.</strong> Our ancestors who reacted fast to danger lived longer and had more children, so the <strong>fight or flight</strong> response was passed on. It suited short dangers, such as a predator. Today's stressors, such as exams or debt, last longer and can't be fought or run from.</p>
+
+<p><strong>Stress genes.</strong> Some people inherit a stronger reaction. Caspi and others (2003) followed <strong>847 people</strong>. Those with a <strong>short</strong> version of a gene that affects <strong>serotonin</strong> were more likely to become depressed <strong>after stressful events</strong>.</p>
+
+<h3>Two systems</h3>
+
+<table>
+    <tr><th></th><th>Sympathomedullary pathway (SAM)</th><th>Hypothalamic pituitary-adrenal system (HPA)</th></tr>
+    <tr><td>Type of stress</td><td>Acute (short-term)</td><td>Chronic (long-term)</td></tr>
+    <tr><td>Speed</td><td>Immediate</td><td>Slower</td></tr>
+    <tr><td>Steps</td><td>Hypothalamus activates the sympathetic branch, which signals the <strong>adrenal medulla</strong></td><td>Hypothalamus releases <strong>CRF</strong>, the pituitary releases <strong>ACTH</strong>, and this signals the <strong>adrenal cortex</strong></td></tr>
+    <tr><td>Hormones</td><td>Adrenaline and noradrenaline</td><td>Cortisol</td></tr>
+    <tr><td>Effects</td><td>Faster heart rate and breathing, less digestion</td><td>Energy is released from stored glucose; the immune system is weakened</td></tr>
+    <tr><td>Ending</td><td>The parasympathetic branch calms the body</td><td>A <strong>feedback</strong> system: high cortisol tells the brain to stop</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Cortisol</strong> is the main hormone of long-term stress. It helps to give a steady supply of energy, but too much for too long lowers the immune system.
+</div>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Selye (1936) gave rats stressors such as cold, surgery and too much exercise. The same signs appeared after 6 to 48 hours.</li>
+    <li><strong>Not so general.</strong> Mason (1971) found that different stressors changed cortisol in monkeys in different ways: extreme cold raised it, extreme heat lowered it and exercise did not change it.</li>
+    <li><strong>Useful.</strong> People with <strong>Addison's disease</strong> can't make enough cortisol. They now know to take more when they are under stress.</li>
+    <li><strong>Male bias.</strong> Much of the work was on males. Taylor and others (2000) said that females may <strong>tend and befriend</strong>: protect their young and seek support.</li>
+    <li><strong>Thinking matters.</strong> Lazarus and others said that the response depends on how we judge (<strong>appraise</strong>) the stressor. Biology alone is not enough.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Objective.</strong> Hormones can be measured in blood or saliva.</li>
+    <li><strong>Not the same for all.</strong> Taylor and others (2000) said that women may "tend and befriend".</li>
+    <li><strong>Genes are uncertain.</strong> Some later studies did not repeat Caspi's finding.</li>
+    <li><strong>Reductionist.</strong> Two people can face the same event and feel very different. How we <strong>think</strong> about it matters.</li>
+</ul>
+
+<h2>3. Individual differences explanations</h2>
+
+<h3>Hardiness</h3>
+
+<p>Kobasa (1979) said that hardy people have the <strong>three Cs</strong>.</p>
+
+<ul>
+    <li><strong>Commitment:</strong> a sense of purpose; being fully involved.</li>
+    <li><strong>Challenge:</strong> seeing change as a chance to develop.</li>
+    <li><strong>Control:</strong> believing that they can affect what happens.</li>
+</ul>
+
+<p><strong>Kobasa</strong> studied managers with many life changes. Those who stayed well were higher in hardiness. <strong>Maddi (1987)</strong> studied workers at Illinois Bell Telephone during a year of job losses. Two-thirds had health problems. The other third thrived, and they scored highly on all three.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Real use.</strong> Bartone and others (2008) found that people who passed training for US special forces were higher in hardiness. It can be taught.</li>
+    <li><strong>Is it one thing?</strong> Hull and others (1987) said that control and commitment matter but challenge does not.</li>
+    <li><strong>It may just be low negative emotion.</strong> People who are rarely anxious may score as "hardy".</li>
+</ul>
+
+<p><strong>Self-efficacy.</strong> Bandura said that this is the belief that <strong>we can deal with a task</strong>. It grows from success, from seeing others succeed, and from praise. With high self-efficacy, an exam is a challenge. With low self-efficacy, it is a threat.</p>
+
+<ul>
+    <li><strong>Useful.</strong> It can be raised with small steps and support.</li>
+    <li><strong>But</strong> success may cause self-efficacy, and not the other way round.</li>
+</ul>
+
+<p><strong>Type A and Type B personality.</strong> Friedman and Rosenman described two types.</p>
+
+<table>
+    <tr><th>Type A</th><th>Type B</th></tr>
+    <tr><td>Competitive, impatient, hostile</td><td>Relaxed, patient, easy-going</td></tr>
+    <tr><td>Always in a rush</td><td>Can enjoy rest</td></tr>
+</table>
+
+<p>They followed over 3,000 men for more than eight years. Type A men had about <strong>twice</strong> as much heart disease.</p>
+
+<ul>
+    <li><strong>But</strong> the sample was only American men. Later work suggests that <strong>hostility</strong> is the part that matters. Few people fit neatly into one type.</li>
+</ul>
+
+<h2>4. Social psychological explanations</h2>
+
+<p><strong>Daily hassles.</strong> These are small, frequent irritations, such as traffic or losing your keys. They build up. <strong>Kanner and others (1981)</strong> followed 100 adults for nine months. Hassles predicted symptoms such as anxiety <strong>better</strong> than major life events did.</p>
+
+<p><strong>Life events.</strong> These are big, rare changes that need us to adjust, such as marriage, divorce or bereavement. Holmes and Rahe gave each one a score in the <strong>Social Readjustment Rating Scale</strong>. <strong>Rahe and others (1970)</strong> studied over 2,600 US sailors. Those with more life changes in six months had more illness at sea.</p>
+
+<h3>Evaluation of hassles and life events</h3>
+
+<ul>
+    <li><strong>Good and bad are mixed.</strong> Turner and Wheaton (1995) found that <strong>undesirable</strong> changes caused most of the stress.</li>
+    <li><strong>Memory.</strong> People have to recall many small things over a month, so answers may be wrong.</li>
+    <li><strong>They are linked.</strong> A life event such as a divorce also causes many new hassles.</li>
+    <li><strong>Correlation.</strong> The studies can't show that events <strong>cause</strong> illness. The same event may upset one person and please another.</li>
+</ul>
+
+<p><strong>Locus of control.</strong> Rotter (1966) said that people differ in who they think is in control.</p>
+
+<ul>
+    <li><strong>Internal:</strong> "What I do makes a difference." They try to solve the problem and feel less stress.</li>
+    <li><strong>External:</strong> "It's luck, or other people." They feel helpless and more stressed.</li>
+</ul>
+
+<p>This has support from many studies, but they are mostly <strong>correlations</strong>. An internal locus can also cause stress, if a person blames themselves for something that they can't change.</p>
+
+<h2>5. Modifying: beta blockers</h2>
+
+<p><strong>Beta blockers</strong>, such as propranolol, stop <strong>adrenaline</strong> from acting on <strong>beta receptors</strong> in the heart. The heart beats more slowly and less hard. Blood pressure and shaking fall.</p>
+
+<ul>
+    <li><strong>Effective.</strong> They act within an hour or two. They keep the mind clear, so they suit musicians and speakers.</li>
+    <li><strong>Limits.</strong> They do not change the <strong>cause</strong> of stress, or the worrying thoughts.</li>
+    <li><strong>Ethical.</strong> Side effects include tiredness and cold hands. They are not safe for people with asthma.</li>
+    <li><strong>Economic.</strong> They are cheap and need few appointments.</li>
+</ul>
+
+<h2>6. Modifying: stress inoculation training (SIT)</h2>
+
+<p>Meichenbaum's form of CBT works like a <strong>vaccine</strong>: small amounts of stress prepare you for more.</p>
+
+<table>
+    <tr><th>Phase</th><th>What happens</th></tr>
+    <tr><td>1. Conceptualisation</td><td>Learn what causes the stress and see it as a problem to solve</td></tr>
+    <tr><td>2. Skills acquisition and rehearsal</td><td>Learn to relax, plan and use <strong>coping statements</strong>, such as "One step at a time"</td></tr>
+    <tr><td>3. Application and follow-through</td><td>Practise in role play, then in real life</td></tr>
+</table>
+
+<ul>
+    <li><strong>Effective.</strong> Sheehy and Horan (2004) gave it to first-year law students. Their anxiety and stress fell. Saunders and others (1996) reviewed 37 studies and found less anxiety.</li>
+    <li><strong>Lasting.</strong> The skills can be used with new problems.</li>
+    <li><strong>Limits.</strong> It takes weeks and needs effort.</li>
+    <li><strong>Ethical.</strong> It may suggest that stress is the <strong>person's</strong> fault, when work is the real cause.</li>
+</ul>
+
+<div class="exam-tip">For "compare" questions on methods, use the case. Ask: is the stress <strong>short or long</strong>? Can the <strong>cause</strong> be changed? What does this person <strong>want</strong>?</div>
+
+<h2>7. Model answer: 5 marks</h2>
+
+<p><strong>Question.</strong> Musa plays the violin. His hands shake so much on stage that he can hardly play. Explain how one method of modifying stress could be used with him.</p>
+
+<p><strong>Answer.</strong> Musa could take a beta blocker about an hour before he plays. On stage, his body releases adrenaline, which makes his heart race and his hands shake. The drug stops adrenaline from acting on his heart, so it beats more slowly and he shakes less. His mind stays clear, so he can still play well. His doctor should first check that he does not have asthma.</p>
+
+<p><strong>Why it scores well.</strong> It explains how the drug works and why it suits a <strong>violinist</strong>.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Which gland releases adrenaline?</li>
+    <li>Why does the stress response fit modern life badly?</li>
+    <li>What are the three Cs of hardiness?</li>
+    <li>What is the difference between an internal and an external locus of control?</li>
+    <li>What are the three phases of SIT?</li>
+</ol>
+
+</div>
+</body>
+</html>

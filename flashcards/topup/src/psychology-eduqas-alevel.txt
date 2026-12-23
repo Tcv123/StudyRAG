@@ -1,0 +1,451 @@
+deck: Psychology|Eduqas|alevel
+# Eduqas A-level Psychology (A290).
+# Made by scripts/build-psychology-boards.js from scripts/psychology/boards/eduqas/.
+
+## 1.1
+What are the three assumptions of the biological approach (Eduqas)? ~~ Evolutionary influences, localisation of brain function, and neurotransmitters.
+How does an SSRI work? ~~ It stops serotonin from being taken back up, so more stays in the synapse.
+Raine et al. (1997): what was the sample? ~~ 41 murderers pleading insanity (39 men, 2 women) and 41 matched controls.
+Raine et al. (1997): what was the method? ~~ A quasi-experiment with matched pairs, using PET scans after a concentration task.
+Raine et al. (1997): name three areas with less activity in the murderers. ~~ The prefrontal cortex, the parietal areas and the corpus callosum.
+Raine et al. (1997): what can we NOT conclude? ~~ That brain differences cause violence, or that everyone with them is violent.
+Name two choices of biological therapy on the Eduqas course. ~~ Drug therapy or psychosurgery.
+What is the contemporary debate for the biological approach? ~~ The ethics of neuroscience.
+Give one benefit of neuroscience. ~~ Better diagnosis and treatment, such as finding tumours or making new drugs.
+Give one ethical cost of neuroscience. ~~ Scans could be used to label people as dangerous before they do anything.
+Give one strength of the biological approach. ~~ It is scientific: scans and drug trials give objective evidence.
+Give one weakness of the biological approach. ~~ It is reductionist and determinist, so it plays down upbringing and choice.
+What is psychosurgery? ~~ Surgery on the brain to change behaviour, used only as a last resort.
+When is a PET scan used, and what does it show? ~~ It shows how active each part of the brain is during a task. Raine used it with murderers.
+What is a synapse? ~~ The gap between two neurons.
+What are neurotransmitters? ~~ Chemicals that carry signals across a synapse.
+What does fMRI measure? ~~ Changes in blood oxygen and flow in the brain.
+What is a post-mortem examination? ~~ The study of a brain after death.
+What is meant by localisation of function? ~~ Different brain areas have different jobs.
+What is a genotype? ~~ The set of genes that a person has.
+What is a phenotype? ~~ The characteristics that result from genes and environment.
+What is dopamine? ~~ A neurotransmitter linked with pleasure and reward.
+What does a PET scan use? ~~ A small amount of radioactive tracer.
+Who did Raine et al. (1997) scan? ~~ People charged with murder who pleaded not guilty by reason of insanity.
+What does SSRI stand for? ~~ Selective serotonin reuptake inhibitor.
+What does "localisation of brain function" mean? ~~ Certain areas of the brain do certain jobs.
+What do most drug therapies for mental disorders change? ~~ The levels or action of neurotransmitters.
+What is neuroscience? ~~ The study of the brain and nervous system.
+How many murderers did Raine et al. (1997) scan? ~~ 41.
+Which kind of brain scan did Raine et al. (1997) use? ~~ PET.
+
+## 1.2
+What are the three assumptions of the psychodynamic approach (Eduqas)? ~~ Childhood experiences, the unconscious mind and the tripartite personality.
+What are the three parts of the personality? ~~ The Id (pleasure), the Ego (reality) and the Superego (morals).
+Name the five dreamwork processes. ~~ Condensation, displacement, representation, symbolism and secondary elaboration.
+What is the difference between manifest and latent content? ~~ Manifest is the dream we remember. Latent is its hidden meaning.
+Bowlby (1944): what was the sample? ~~ 44 young thieves (31 boys, 13 girls, aged 5 to 17) and 44 controls from the same clinic.
+Bowlby (1944): how many thieves were affectionless, and how many of these had early separation? ~~ 14 of 44. 12 of those 14 had long early separation.
+Bowlby (1944): how many of the other 30 thieves had early separation? ~~ 5.
+Bowlby (1944): give one weakness. ~~ He made the diagnoses himself and relied on mothers' memories.
+Bowlby (1944): give one social implication. ~~ Parents were allowed more time with children in hospital, but working mothers may feel guilty.
+What is the contemporary debate for the psychodynamic approach? ~~ Whether the mother should be the primary caregiver of an infant.
+Give one piece of evidence that mothers are not the only choice of caregiver. ~~ Field (1978): fathers who were the main caregiver acted much like mothers.
+Name two choices of psychodynamic therapy on the Eduqas course. ~~ Dream analysis or psychodrama.
+Give one weakness of dream analysis. ~~ Interpretations can't be tested, so we can't tell if they are right.
+What did Schaffer and Emerson find by 18 months? ~~ Most babies had attachments to more than one person.
+Who developed the psychodynamic approach? ~~ Freud.
+Which part of the personality works on the pleasure principle? ~~ The Id.
+Which part of the personality acts as a moral guide? ~~ The Superego.
+What is repression? ~~ Forcing an upsetting memory out of the conscious mind.
+Who proposed the monotropic theory of attachment? ~~ Bowlby.
+What does "monotropic" mean in Bowlby's theory? ~~ One attachment is more important than all the others.
+What is a critical period? ~~ A time in which attachment must form if it is to form at all.
+What is an internal working model? ~~ A mental picture of what relationships are like.
+What does maternal deprivation mean? ~~ Losing a mother's care for a long time in early life.
+What does "tripartite personality" mean? ~~ Personality has three parts.
+What did Freud call the "royal road to the unconscious"? ~~ Dreams.
+What happens in free association? ~~ The client says whatever comes to mind.
+How many young thieves did Bowlby study in 1944? ~~ 44.
+What is a "primary caregiver"? ~~ The person who does most of a child's care.
+What is psychodrama? ~~ A therapy in which people act out problems.
+What does Eros mean in Freud's theory? ~~ The life drive.
+
+## 1.3
+What are the three assumptions of the behaviourist approach (Eduqas)? ~~ Blank slate, behaviour learned through conditioning, and humans and animals learn in similar ways.
+Watson and Rayner (1920): what was the method? ~~ A controlled observation of one baby, Little Albert, tested before and after conditioning.
+Watson and Rayner (1920): how many times were the rat and noise paired before the main test? ~~ Seven times over a week.
+Watson and Rayner (1920): what did Albert's fear spread to? ~~ A rabbit, a dog, a fur coat, cotton wool and a mask.
+Watson and Rayner (1920): what is the main ethical issue? ~~ He was distressed, and the fear was not removed before he left.
+What are the steps in systematic desensitisation? ~~ Learn to relax, build an anxiety hierarchy, then face each step while calm.
+How does aversion therapy work? ~~ It pairs an unwanted behaviour with something unpleasant, so that the person avoids it.
+What is the contemporary debate for the behaviourist approach? ~~ Using conditioning techniques to control the behaviour of children.
+Lepper et al. (1973): what did they find? ~~ Children who were promised a reward for drawing later drew less in free time.
+Give one strength of the behaviourist approach. ~~ It is scientific: it studies behaviour that can be seen and measured.
+Give one weakness of the behaviourist approach. ~~ It plays down thoughts, emotions and genes.
+What is counter-conditioning? ~~ Learning a new response, such as calm, that replaces an old one, such as fear.
+What did Pavlov study? ~~ How dogs learned to salivate to a sound.
+What is operant conditioning? ~~ Learning through the consequences of behaviour.
+What is positive reinforcement? ~~ Receiving something pleasant for a behaviour.
+What is negative reinforcement? ~~ A behaviour is repeated because it avoids something unpleasant.
+What is a phobia? ~~ An extreme and irrational fear of an object or situation.
+What is an anxiety hierarchy? ~~ A list of feared situations in order from least to most frightening.
+Which therapy teaches relaxation and then moves up a hierarchy? ~~ Systematic desensitisation.
+What is an unconditioned stimulus (UCS)? ~~ Something that causes a response without any learning.
+What is extinction in classical conditioning? ~~ The conditioned response fades when the two stimuli are no longer paired.
+What is stimulus generalisation? ~~ Responding to things that are like the conditioned stimulus.
+What is shaping? ~~ Rewarding small steps towards the behaviour that you want.
+Who was conditioned to fear a white rat by Watson and Rayner? ~~ Little Albert.
+What is aversion therapy based on? ~~ Classical conditioning.
+What does "blank slate" mean? ~~ We are born with nothing learned.
+How old was Little Albert when the conditioning began? ~~ About 11 months.
+What sound was used to frighten Little Albert? ~~ A hammer hitting a steel bar.
+Which two therapies are named for the behaviourist approach? ~~ Aversion therapy and systematic desensitisation.
+What is a token economy? ~~ A system where good behaviour earns tokens to swap.
+
+## 1.4
+What is the computer analogy? ~~ The idea that the mind takes in information, processes it and gives an output.
+What is an irrational belief in REBT? ~~ A rigid belief that is not logical, such as "I must always win".
+What does "reconstructive memory" mean? ~~ We rebuild a memory each time, using what we saw and what we expect.
+What are the three assumptions of the cognitive approach (Eduqas)? ~~ The computer analogy, internal mental processes and schemas.
+Loftus and Palmer (1974): who took part? ~~ 45 students in experiment 1 and 150 students in experiment 2.
+Loftus and Palmer (1974): give the highest and lowest mean speeds. ~~ "Smashed" 40.8 mph and "contacted" 31.8 mph.
+Loftus and Palmer (1974): how many reported broken glass in each group? ~~ Smashed 16, hit 7, control 6 (out of 50 each).
+Loftus and Palmer (1974): what did they conclude? ~~ Information from after an event can change the memory of it.
+What is the contemporary debate for the cognitive approach? ~~ The reliability of eyewitness testimony.
+Yuille and Cutshall (1986): what did they find? ~~ Witnesses to a real shooting were accurate months later and resisted leading questions.
+Name two choices of cognitive therapy on the Eduqas course. ~~ Cognitive behavioural therapy (CBT) or rational emotive behaviour therapy (REBT).
+What are the main parts of CBT? ~~ Find faulty thoughts, look for evidence, test beliefs in real life, and do homework.
+Give one strength of the cognitive approach. ~~ It uses controlled experiments and has useful applications, such as CBT.
+Give one weakness of the cognitive approach. ~~ It compares people with machines, so it plays down emotion and genes.
+What is a schema? ~~ A mental framework of beliefs and expectations.
+What does the cognitive approach study? ~~ Internal mental processes.
+What was the aim of Loftus and Palmer (1974)? ~~ To see if the wording of a question changes memory.
+How many experiments were in Loftus and Palmer (1974)? ~~ Two.
+What did participants watch in Loftus and Palmer's study? ~~ Film clips of car crashes.
+Which verb led to the highest speed estimate in Loftus and Palmer's first experiment? ~~ Smashed.
+What is a leading question? ~~ A question whose wording suggests an answer.
+What is reconstructive memory? ~~ We rebuild a memory and may add new information.
+What type of experiment did Loftus and Palmer use? ~~ Laboratory.
+What is post-event discussion? ~~ Witnesses talking to each other about what they saw.
+What is the cognitive interview? ~~ A method for helping witnesses to recall more.
+What is the main aim of CBT for depression? ~~ To identify and challenge irrational thoughts.
+Who developed Rational Emotive Behaviour Therapy (REBT)? ~~ Albert Ellis.
+What does CBT stand for? ~~ Cognitive behavioural therapy.
+What is eyewitness testimony? ~~ A report by someone who saw a crime.
+What are "negative automatic thoughts"? ~~ Quick gloomy thoughts that pop into our mind.
+
+## 1.5
+What are the three assumptions of the positive approach (Eduqas)? ~~ Free will, the authenticity of goodness and excellence, and the good life.
+What are Seligman's three lives? ~~ The pleasant life, the good life and the meaningful life.
+Myers and Diener (1995): what was the method? ~~ A review of other research, mostly surveys, interviews and correlations.
+Myers and Diener (1995): what did they find about age and sex? ~~ Neither makes much difference to happiness.
+Myers and Diener (1995): what did they find about money? ~~ It adds little once basic needs are met.
+Myers and Diener (1995): name four traits of happy people. ~~ Self-esteem, a sense of personal control, optimism and being outgoing.
+Myers and Diener (1995): what three parts should a theory of happiness have? ~~ Adaptation, cultural worldview, and values and goals.
+Myers and Diener (1995): give one weakness. ~~ Most of the data is correlational and self-report, so we can't show cause.
+Name two choices of positive therapy on the Eduqas course. ~~ Mindfulness or quality of life therapy.
+What do the letters CASIO stand for in quality of life therapy? ~~ Circumstances, attitude, standards, importance and other areas (overall satisfaction).
+Teasdale et al. (2000): what did they find? ~~ Relapse fell from 66% to 37% in people with three or more episodes of depression.
+Give one strength of the positive approach. ~~ It builds strengths and aims to prevent problems, so it can help everyone.
+Give one weakness of the positive approach. ~~ It may ignore poverty and illness and blame people who are unhappy.
+Who is seen as the founder of positive psychology? ~~ Martin Seligman.
+What does positive psychology mainly study? ~~ What helps people to live well.
+What are "signature strengths"? ~~ A person's own strongest good qualities.
+Which life is about using our strengths in what we do? ~~ The good life.
+Which life is about serving something bigger than ourselves? ~~ The meaningful life.
+Which life is about enjoying positive feelings? ~~ The pleasant life.
+What is mindfulness? ~~ Paying attention to the present moment.
+What is "flow"? ~~ Being so absorbed that time seems to fly.
+What was the title of Myers and Diener's 1995 article? ~~ "Who is Happy?".
+What kind of article is Myers and Diener (1995)? ~~ A review of other research.
+What is "subjective well-being"? ~~ How happy and satisfied we feel with our own life.
+What is quality of life therapy meant to raise? ~~ Satisfaction with important areas of life.
+What does MBSR stand for? ~~ Mindfulness-based stress reduction.
+What is a "gratitude" exercise? ~~ Writing down good things that happened.
+Who developed mindfulness-based stress reduction? ~~ Jon Kabat-Zinn.
+Which approach did the positive approach grow out of? ~~ The humanistic approach.
+What is the contemporary debate for the positive approach? ~~ Its relevance in today's society.
+
+## 2.1
+Milgram (1963): what was the sample? ~~ 40 men aged 20 to 50 with different jobs, found with a newspaper advert.
+Milgram (1963): what share went to 450 volts? ~~ 65% (26 of 40). All went to at least 300 volts.
+Milgram (1963): what were the four prods for? ~~ To keep participants going in the same way each time.
+What did people guess before Milgram's study? ~~ That very few people, about 1 to 3 in 100, would go to 450 volts.
+How did Milgram explain obedience? ~~ The setting and the experimenter seemed to have real authority.
+Milgram (1963): name three ethical issues. ~~ Deception, risk of stress and pressure not to withdraw.
+Milgram (1963): give one strength of the method. ~~ Standard prods and tapes, so it can be repeated.
+Kohlberg (1968): what was the sample? ~~ 75 boys in Chicago, aged 10 to 16 at the start, followed for 12 years.
+Kohlberg (1968): what are the three levels? ~~ Preconventional, conventional and postconventional.
+Kohlberg (1968): what are stages 1 and 2? ~~ Avoiding punishment, then doing what brings a reward.
+Kohlberg (1968): what are stages 3 and 4? ~~ Being seen as good, then keeping law and order.
+Kohlberg (1968): what are stages 5 and 6? ~~ Social contract, then universal moral principles.
+Kohlberg (1968): what did he find in other cultures? ~~ The same stages in the same order, though at different speeds.
+Kohlberg (1968): give one weakness. ~~ Only boys were in the main sample, and the dilemmas were made up.
+What was the aim of Milgram (1963)? ~~ To see how far people would go in obeying an order to hurt someone.
+Who was the "learner" in Milgram's study? ~~ A confederate who pretended to be shocked.
+How many participants did Milgram use in his 1963 study? ~~ 40 men.
+What was the highest voltage on Milgram's shock generator? ~~ 450 volts.
+How did Milgram find his participants? ~~ They answered an advert.
+What is obedience? ~~ Following a direct order from an authority figure.
+How many boys were in Kohlberg's main sample? ~~ 75.
+How many levels of moral development did Kohlberg describe? ~~ Three.
+How many stages did Kohlberg describe? ~~ Six.
+What is a moral dilemma? ~~ A problem where two values clash and there is no easy answer.
+What did the learner in Milgram's study do at 300 volts? ~~ He pounded on the wall.
+What did Milgram's experimenter say when people wanted to stop? ~~ A set of four fixed prods.
+How many dilemmas did Kohlberg use in his interviews? ~~ Nine.
+Who faces the choice in the "Heinz" dilemma? ~~ A man whose wife is dying.
+What does "longitudinal" mean for Kohlberg's study? ~~ He studied the same boys for years.
+Which country did most of Kohlberg's boys come from? ~~ The USA.
+
+## 2.2
+Name the seven ways of choosing participants on the Eduqas course. ~~ Random, opportunity, systematic, stratified, quota, self-selected and snowball.
+Which test: a difference, independent groups, at least ordinal data? ~~ Mann-Whitney U.
+Which test: a difference, repeated measures, at least ordinal data? ~~ Wilcoxon matched-pairs signed-ranks.
+Which test: a difference or association, nominal data, independent groups? ~~ Chi-square.
+Which test: a difference, repeated measures, nominal data? ~~ The sign test.
+Which test: a relationship between two co-variables, at least ordinal data? ~~ Spearman's rank order correlation.
+For which tests must the calculated value be EQUAL TO OR LESS THAN the critical value? ~~ Mann-Whitney U, Wilcoxon and the sign test.
+For which tests must the calculated value be EQUAL TO OR MORE THAN the critical value? ~~ Chi-square and Spearman's rank.
+What are the four levels of measurement? ~~ Nominal, ordinal, interval and ratio.
+What are the three locations for research on the Eduqas course? ~~ Laboratory, field and online.
+Name three ways to assess reliability. ~~ Inter-rater, test-retest and split-half.
+Name five types of validity you can assess. ~~ Concurrent, content, construct, face and predictive.
+Which two investigations are set for exams in summer 2027? ~~ A content analysis of post-match interviews and an experiment on social facilitation.
+What is the independent variable? ~~ The variable that the researcher changes.
+What is the dependent variable? ~~ The variable that the researcher measures.
+What is operationalisation? ~~ Defining variables so that they can be measured.
+What is a laboratory experiment? ~~ An experiment carried out under controlled conditions.
+What is a field experiment? ~~ One in a natural setting where the researcher changes the variable.
+What is an opportunity sample? ~~ People who are available at the time.
+What is a covert observation? ~~ People do not know that they are being watched.
+What is an open question? ~~ One that people can answer in their own words.
+What does a correlation show? ~~ A relationship between two co-variables.
+What is the mode? ~~ The most common score.
+What is quantitative data? ~~ Data in the form of numbers.
+What is a pilot study? ~~ A small trial run before the main study.
+What does reliability mean? ~~ Consistency.
+What is snowball sampling? ~~ Participants pass the study on to other people they know.
+What is self-selected sampling? ~~ People choose to take part, for example by answering an advert.
+What is quota sampling? ~~ Choosing a set number of people from each group, not at random.
+What is systematic sampling? ~~ Choosing every nth person from a list.
+
+## 3.1
+Name the biological explanations of addiction (Eduqas). ~~ Addiction genes, addiction as a brain disease, and the role of dopamine.
+Name the individual differences explanations of addiction (Eduqas). ~~ Cognitive biases, field dependence and Lang's addictive personality.
+Name the social psychological explanations of addiction (Eduqas). ~~ Co-morbidity, peer pressure and the role of media.
+Name the two methods of modifying addiction (Eduqas). ~~ Agonist and antagonist substitution, and aversion therapy.
+What is the difference between an agonist and an antagonist? ~~ An agonist acts like the drug. An antagonist blocks it.
+Give an example of an agonist and of an antagonist. ~~ Methadone is an agonist. Naltrexone is an antagonist.
+What traits did Lang (1983) link with addiction? ~~ Acting on impulse, seeking excitement, rejecting social values and feeling more stress.
+Regier et al. (1990): what did they find? ~~ 37% of people with an alcohol disorder had another mental disorder.
+Waylen et al. (2011): what did they find? ~~ Teenagers who saw the most smoking in films were more likely to have tried it.
+Give one weakness of aversion therapy. ~~ The effect can fade outside the clinic, and it is unpleasant.
+What do the three letters C, T and W stand for in the signs of addiction? ~~ Craving, tolerance and withdrawal.
+What is the role of dopamine in addiction? ~~ Drugs raise it in the reward pathway. Over time the brain needs more of the drug for the same effect.
+What is addiction? ~~ A disorder in which someone keeps using a substance or doing something despite harm.
+What is physical dependence? ~~ The body needs the substance to avoid withdrawal.
+What is psychological dependence? ~~ A strong craving for the experience a substance or activity gives.
+What is tolerance? ~~ Needing more of a substance to get the same effect.
+What is withdrawal syndrome? ~~ Symptoms that appear when a substance is stopped or reduced.
+Which neurotransmitter gives the feeling of reward from nicotine? ~~ Dopamine.
+What is partial reinforcement? ~~ A reward is given only some of the time.
+What is variable reinforcement? ~~ The number of tries needed for a reward changes.
+What is a cognitive bias in gambling? ~~ A faulty way of thinking about chance.
+What is aversion therapy based on? ~~ Classical conditioning.
+Which addiction is a behavioural addiction and does not involve a substance? ~~ Gambling.
+What is methadone used for? ~~ Treating heroin addiction.
+What does "co-morbidity" mean? ~~ Having two or more disorders at once.
+What are the three groups of explanations in Component 3? ~~ Biological, individual differences and social psychological.
+What is peer pressure? ~~ Feeling pushed to act like people of your own age.
+What does an agonist do? ~~ It acts on a receptor in the same way as the drug.
+What does an antagonist do? ~~ It blocks a receptor so that the drug has no effect.
+What does it mean to call addiction a "brain disease"? ~~ Drugs change the brain, so choice becomes harder.
+
+## 3.2
+Name the biological explanations of autistic spectrum behaviours (Eduqas). ~~ Amygdala dysfunction, chloride ions at birth, and genetic predisposition.
+Name the individual differences explanations of autistic spectrum behaviours (Eduqas). ~~ Gender differences, lack of theory of mind, and weak central coherence.
+Name the social psychological explanations of autistic spectrum behaviours (Eduqas). ~~ Male behaviour, empathising-systemising theory and the refrigerator mother.
+Name the two methods of modifying autistic spectrum behaviours (Eduqas). ~~ PECS and Relationship Development Intervention (RDI).
+Baron-Cohen et al. (1985): what did they find? ~~ 80% of autistic children failed the false belief question. About 85% of the others passed.
+Folstein and Rutter (1977): what did they find? ~~ 36% of identical twins matched for autism, and no non-identical twins did.
+Shah and Frith (1983): what did they find? ~~ Autistic children were often better at finding hidden shapes.
+Tyzio et al. (2014): what did they find? ~~ In rodents with autism-like behaviour, chloride in brain cells did not fall at birth.
+What are the six phases of PECS? ~~ Swap, go further, choose, make a sentence, answer a question, and comment.
+Give one weakness of PECS. ~~ Reviews find little gain in speech, and skills may not carry over to new places.
+Give one weakness of the evidence for RDI. ~~ The main study had 16 children, no control group, and was run by its creators.
+Why was the refrigerator mother theory rejected? ~~ It rested on a few families, siblings are often not autistic, and it confused cause and effect.
+What is autism? ~~ A lifelong difference in how people communicate and see the world.
+Which two areas are used to diagnose autism in the DSM-5? ~~ Social communication, and repeated behaviour or narrow interests.
+What is theory of mind? ~~ Knowing that other people have their own thoughts.
+Which test is used to study theory of mind in children? ~~ The Sally-Anne test.
+What does weak central coherence mean? ~~ Seeing details but not the whole picture.
+What does PECS stand for? ~~ Picture Exchange Communication System.
+What does RDI stand for? ~~ Relationship Development Intervention.
+Who usually leads RDI at home? ~~ The child's parents.
+What was the "refrigerator mother" idea? ~~ Cold parenting causes autism.
+Who first described children with autism in 1943? ~~ Leo Kanner.
+What does "systemising" mean? ~~ Looking for rules and patterns in things.
+What does "empathising" mean? ~~ Working out and responding to how others feel.
+Which part of the brain is linked with reading emotion in faces? ~~ The amygdala.
+Which sex is diagnosed with autism more often? ~~ Males.
+What is a repeated movement, such as hand flapping, often called? ~~ Stimming.
+What are chloride ions? ~~ Tiny charged particles in and around brain cells.
+What does a sensory sensitivity mean? ~~ Sounds, lights or touch feel too strong or too weak.
+What does "concordance rate" mean in a twin study? ~~ How often both twins have the same trait.
+
+## 3.3
+What is the difference between a ringleader and a bystander? ~~ A ringleader starts the bullying. A bystander sees it happen.
+Name the biological explanations of bullying (Eduqas). ~~ Bullying genes, evolved gender differences and hormones.
+Name the individual differences explanations of bullying (Eduqas). ~~ Cognitive biases, narcissistic personality and theory of mind.
+Name the social psychological explanations of bullying (Eduqas). ~~ Cultural differences, in-group and out-group, and moral disengagement.
+Name the two methods of modifying bullying (Eduqas). ~~ CAPSLE and the Olweus programme.
+Ball et al. (2008): what did they find? ~~ In over 1,100 pairs of twins, genes explained about 61% of the differences in bullying.
+Sutton et al. (1999): what did they find? ~~ Ringleader bullies did better on theory of mind than their followers and victims.
+Craig et al. (2009): what did they find? ~~ Rates of bullying differed widely across 40 countries, and were low in Sweden.
+Fonagy et al. (2009): what did they find? ~~ CAPSLE schools had fewer children seen as victims (19.2%) than schools as usual (26.1%).
+What did Olweus find in Bergen? ~~ Bullying fell by about half after his programme.
+What are the four levels of the Olweus programme? ~~ School, classroom, individual and community.
+Who are the three roles in CAPSLE's view of bullying? ~~ The bully, the victim and the bystander.
+Name four kinds of moral disengagement. ~~ Soft labels, sharing blame, blaming the victim and seeing them as less than human.
+What are the three parts of most definitions of bullying? ~~ It is repeated, meant to hurt, and there is a power difference.
+What is cyberbullying? ~~ Bullying by phone or online.
+What is a bystander? ~~ Someone who sees bullying happen.
+What is narcissism? ~~ Feeling better than others and wanting to be admired.
+What is an in-group? ~~ A group that you feel you belong to.
+What is an out-group? ~~ People seen as not belonging to your group.
+What is moral disengagement? ~~ Finding reasons that make bad behaviour seem all right.
+Who developed the best-known bullying prevention programme in Norway? ~~ Dan Olweus.
+What does CAPSLE stand for? ~~ Creating a Peaceful School Learning Environment.
+What does CAPSLE try to change? ~~ The climate of the whole school.
+Which hormone is most often linked with dominance and aggression? ~~ Testosterone.
+What is hostile attribution bias? ~~ Reading an accident as an attack.
+What does a victim of bullying often feel? ~~ Anxious and alone.
+Which social theory explains in-groups and out-groups? ~~ Social identity theory.
+What is dehumanisation? ~~ Seeing someone as less than human.
+What is euphemistic labelling? ~~ Using a softer word to make harm sound better.
+What is a "bully-victim"? ~~ Someone who is bullied and also bullies others.
+
+## 3.4
+Name the biological explanations of criminal behaviour (Eduqas). ~~ The disinhibition hypothesis, inherited criminality and the role of the amygdala.
+Name the individual differences explanations of criminal behaviour (Eduqas). ~~ Eysenck's criminal personality, intelligence and psychopathic personality.
+Name the social psychological explanations of criminal behaviour (Eduqas). ~~ Differential association, gender socialisation and normalisation.
+Name the two methods of modifying criminal behaviour (Eduqas). ~~ Anger management and restorative justice.
+What are the three steps in anger management? ~~ Cognitive preparation, skill acquisition and application practice.
+Christiansen (1977): what did he find for male twins? ~~ A match for crime of 35% in identical twins and 13% in non-identical twins.
+Mednick et al. (1984): what did they find? ~~ Adopted men were more likely to have a conviction if their biological parents did.
+Shapland et al. (2008): what did they find about restorative justice? ~~ 85% of victims were satisfied and reoffending fell by about 14%.
+What two things are learned from others in Sutherland's theory? ~~ Attitudes towards crime and methods for crime.
+What does Hare's checklist measure? ~~ Psychopathy, with 20 items and a top score of 40.
+Give one weakness of inherited criminality. ~~ Identical twins do not always match, so the environment matters too.
+Give one weakness of differential association. ~~ It is hard to measure, and it does not explain crimes on impulse.
+What do genetic explanations say about offending? ~~ People may inherit genes that make crime more likely.
+Which part of the brain is linked with poor control of impulses in offenders? ~~ The prefrontal cortex.
+Which three dimensions make up Eysenck's criminal personality? ~~ Extraversion, neuroticism and psychoticism.
+Who proposed differential association theory? ~~ Sutherland.
+What does differential association theory say about crime? ~~ It is learned from other people.
+What does recidivism mean? ~~ Offending again.
+What is restorative justice? ~~ A process in which offender and victim may communicate to repair harm.
+What is the last stage of the six-stage model? ~~ Termination.
+What is a psychopath likely to lack? ~~ Empathy and guilt.
+Who made the checklist that is often used to assess psychopathy? ~~ Robert Hare.
+What is gender socialisation? ~~ Learning how boys and girls are expected to behave.
+What does "normalisation" of crime mean? ~~ Crime comes to be seen as an ordinary thing.
+What does anger management aim to do? ~~ Teach people to notice and control their anger.
+Who meets in restorative justice? ~~ The offender and the victim.
+What is the amygdala linked with? ~~ Emotion, such as fear and anger.
+What does "disinhibition" mean? ~~ A loss of the control that holds behaviour back.
+What is prosocial behaviour? ~~ Behaviour that helps other people.
+Which three-part programme did Novaco develop? ~~ Anger management.
+
+## 3.5
+What are positive and negative symptoms? ~~ Positive symptoms are added, such as hearing voices. Negative symptoms are losses, such as low drive.
+How common is schizophrenia? ~~ It affects about 1% of people.
+Name the biological explanations of schizophrenia (Eduqas). ~~ Cannabis influence, the dopamine hypothesis and enlarged ventricles.
+Name the individual differences explanations of schizophrenia (Eduqas). ~~ Thought disorder, the schizophrenogenic mother and sex differences.
+Name the social psychological explanations of schizophrenia (Eduqas). ~~ Cultural norms, dysfunctional families and expressed emotion.
+Name the two methods of modifying schizophrenia (Eduqas). ~~ Antipsychotic drugs and cognitive behavioural therapy (CBT).
+Andréasson et al. (1987): what did they find? ~~ Heavy cannabis users were about six times more likely to develop schizophrenia.
+Johnstone et al. (1976): what did they find? ~~ People with long-term schizophrenia had larger ventricles than controls.
+Butzlaff and Hooley (1998): what did they find? ~~ Relapse was about twice as likely in homes with high expressed emotion.
+How do typical and atypical antipsychotics differ? ~~ Typical drugs block dopamine. Atypical drugs also act on serotonin and may help negative symptoms.
+Leucht et al. (2012): what did they find? ~~ 27% on antipsychotics relapsed within a year, compared with 64% on a placebo.
+How do men and women differ in schizophrenia? ~~ Men tend to become ill earlier. Women have a second peak in middle age.
+Give one weakness of the dopamine hypothesis. ~~ Drugs block dopamine in hours, but symptoms take weeks to improve and do not improve in everyone.
+What is schizophrenia? ~~ A serious mental disorder in which contact with reality may be lost.
+What is a positive symptom? ~~ An experience that is added to normal experience.
+What is a negative symptom? ~~ A loss of normal ability or experience.
+What are hallucinations? ~~ Sensing things that are not there.
+What are delusions? ~~ False beliefs that are held strongly.
+What is speech poverty? ~~ A reduction in the amount and quality of speech.
+What is avolition? ~~ Loss of motivation to carry out everyday tasks.
+What is co-morbidity? ~~ Two or more conditions occurring together.
+Which neurotransmitter is most often linked to schizophrenia? ~~ Dopamine.
+What is the general population's risk of schizophrenia? ~~ About 1%.
+Which parenting style is linked to family dysfunction explanations? ~~ High expressed emotion.
+What are typical antipsychotics? ~~ The first generation of drugs for schizophrenia.
+What does CBT aim to do in schizophrenia? ~~ Help people to make sense of and challenge their symptoms.
+What is thought insertion? ~~ Believing that thoughts have been put into your mind.
+What are the ventricles in the brain? ~~ Spaces filled with fluid.
+What is a "schizophrenogenic mother" said to be? ~~ Cold, rejecting and controlling.
+What is expressed emotion? ~~ Criticism, hostility and too much concern from the family.
+
+## 3.6
+Name the biological explanations of stress (Eduqas). ~~ Adrenaline, evolutionary adaptation and stress genes.
+Name the individual differences explanations of stress (Eduqas). ~~ Hardiness, self-efficacy, and Type A and Type B personality.
+Name the social psychological explanations of stress (Eduqas). ~~ Daily hassles, life events and locus of control.
+Name the two methods of modifying stress (Eduqas). ~~ Beta blockers and stress inoculation training.
+How do beta blockers work? ~~ They stop adrenaline from acting on the heart, so it beats more slowly.
+What are the three phases of stress inoculation training? ~~ Conceptualisation, skills acquisition and application.
+Caspi et al. (2003): what did they find? ~~ People with a short version of a serotonin gene were more likely to be depressed after stressful events.
+Friedman and Rosenman: what did they find about Type A men? ~~ They had about twice as much heart disease as Type B men.
+What are the three parts of hardiness? ~~ Commitment, challenge and control.
+Kanner et al. (1981): what did they find? ~~ Daily hassles were better than life events at predicting psychological problems.
+Give one weakness of the life events scale. ~~ It gives everyone the same score for an event, although people react differently.
+Give one weakness of beta blockers for stress. ~~ They calm the body but do not deal with the cause.
+What is stress? ~~ A response when demands seem greater than our ability to cope.
+What is a stressor? ~~ Something that causes stress.
+What are the three stages of the general adaptation syndrome? ~~ Alarm, resistance, exhaustion.
+Which hormone is released in the hypothalamic pituitary-adrenal system? ~~ Cortisol.
+Which hormone is released by the sympathomedullary pathway? ~~ Adrenaline.
+Which system deals with sudden, short-term stress? ~~ The sympathomedullary pathway.
+What are life changes? ~~ Major events such as marriage or bereavement.
+What are daily hassles? ~~ Minor irritations of everyday life.
+What does SRRS stand for? ~~ Social Readjustment Ratings Scale.
+Which personality type is competitive, impatient and hostile? ~~ Type A.
+Which personality type is relaxed and easy-going? ~~ Type B.
+Which drugs are often used to reduce anxiety and stress quickly? ~~ Benzodiazepines.
+What is self-efficacy? ~~ Belief that you can deal with a task.
+What is an internal locus of control? ~~ Feeling that you control what happens to you.
+What is an external locus of control? ~~ Feeling that luck or others control what happens.
+What are the two methods of modifying stress on the Eduqas course? ~~ Beta blockers and stress inoculation training.
+Which gland releases adrenaline? ~~ Adrenal medulla.
+Who developed stress inoculation training? ~~ Donald Meichenbaum.
+
+## 3.7
+What are the five controversies (Eduqas)? ~~ Cultural bias, ethical costs, non-human animals, scientific status and sexism.
+How many marks is the controversy question worth? ~~ 25. You choose one question from two.
+What are the three main parts of the sexism controversy? ~~ Gender bias, heterosexism and the invisibility of women.
+Henrich et al. (2010): what did they find? ~~ 96% of samples in top psychology journals came from Western countries.
+What is the difference between alpha bias and beta bias? ~~ Alpha bias exaggerates differences between the sexes. Beta bias ignores them.
+What are the 3Rs? ~~ Replacement, reduction and refinement.
+What are the three sides of Bateson's cube? ~~ How much animals suffer, how good the research is, and how likely it is to help.
+Give one argument that psychology is a science. ~~ It tests hypotheses with controlled methods that others can repeat.
+Give one argument that psychology is not a science. ~~ It has no single paradigm, and some ideas can't be falsified.
+Give an example of heterosexism in psychology. ~~ Homosexuality was listed as a disorder in the DSM until 1973.
+Give one benefit and one cost of Milgram's research. ~~ It taught us about obedience, but it caused severe stress.
+What does "imposed etic" mean? ~~ Using a test from one culture in another as if it fits everyone.
+What is gender bias? ~~ Research that does not fairly represent men and women.
+What is androcentrism? ~~ Treating male behaviour as the normal standard.
+What is alpha bias? ~~ Exaggerating the differences between men and women.
+What is beta bias? ~~ Ignoring or playing down differences between men and women.
+What is ethnocentrism? ~~ Judging other cultures by the standards of your own.
+What is cultural relativism? ~~ The view that behaviour should be understood in its own culture.
+What is socially sensitive research? ~~ Research that may have consequences for the people it represents.
+What are the five controversies on the Eduqas course? ~~ Cultural bias, ethical costs, non-human animals, science and sexism.
+What is a cross-cultural study? ~~ A study that compares people from different cultures.
+What is heterosexism? ~~ Treating being straight as the normal way to be.
+What is speciesism? ~~ Treating other species as less important than humans.
+What is comparative psychology? ~~ Studying animals to understand behaviour, ours included.
+What is a cost-benefit analysis in ethics? ~~ Weighing the harm of a study against its value.
+What does an ethics committee do? ~~ Decides if a study may go ahead.
+What does the "R" of Reduction mean in animal research? ~~ Use as few animals as possible.
+What does the "R" of Replacement mean in animal research? ~~ Use another method in place of animals if possible.
+What does it mean if a theory is falsifiable? ~~ It can be tested and shown to be wrong.
+What does "objective" mean in science? ~~ Based on facts and not on opinion.

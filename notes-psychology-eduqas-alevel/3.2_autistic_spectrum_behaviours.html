@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.2 — Autistic Spectrum Behaviours</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Autistic Spectrum Behaviours</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 3, Section A (choose three of 3.1 to 3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 3 is a 2 hour 15 minute paper worth 100 marks. In <strong>Section A</strong> you answer questions on <strong>three</strong> of six behaviours, for 25 marks each. In <strong>Section B</strong> you answer one question on a controversy, for 25 marks. You need this topic only if you are studying <strong>autistic spectrum behaviours</strong>.</p>
+
+<table>
+    <tr><th>Biological</th><th>Individual differences</th><th>Social psychological</th><th>Methods of modifying</th></tr>
+    <tr><td>Amygdala dysfunction</td><td>Gender differences</td><td>Male behaviour</td><td>Picture Exchange Communication System (PECS)</td></tr>
+    <tr><td>Chloride ions at birth</td><td>Lack of theory of mind</td><td>Empathising-systemising theory</td><td>Relationship Development Intervention (RDI)</td></tr>
+    <tr><td>Genetic predisposition</td><td>Weak central coherence</td><td>Refrigerator mother</td><td></td></tr>
+</table>
+
+<div class="exam-tip">In Section A, one part is often for <strong>describing</strong> (AO1) and the other for <strong>evaluating</strong> (AO3). If a question asks for <strong>two</strong> explanations and you write about only one, your mark is limited to about half.</div>
+
+<h2>1. Characteristics</h2>
+
+<p><strong>Autism</strong> is a lifelong difference in how a person communicates and experiences the world. It is a <strong>spectrum</strong>, so autistic people differ a great deal. The DSM-5 looks at two areas.</p>
+
+<table>
+    <tr><th>Area</th><th>Examples</th></tr>
+    <tr><td><strong>Social communication</strong></td><td>Less eye contact; taking words literally; finding turn-taking in talk hard; finding it hard to make friends</td></tr>
+    <tr><td><strong>Repeated behaviour and narrow interests</strong></td><td>Hand flapping (<strong>stimming</strong>); strict routines; very strong interests; being more or less sensitive to sound, light or touch</td></tr>
+</table>
+
+<p>Signs begin in early childhood. About 1 in 100 people or more are autistic.</p>
+
+<div class="exam-tip">Use respectful words. Many people prefer "autistic person". Do not write "suffers from autism". The specification says "modifying behaviour", but many autistic people want <strong>support</strong> and not change. This is a strong evaluation point.</div>
+
+<h2>2. Biological explanations</h2>
+
+<p><strong>Amygdala dysfunction.</strong> The <strong>amygdala</strong> helps us to read emotion, above all in eyes. Baron-Cohen and others (1999) scanned autistic adults while they judged feelings from photographs of eyes. Their amygdala was <strong>less active</strong> than in controls. If social signals do not stand out, a person may look at faces less.</p>
+
+<p><strong>Chloride ions at birth.</strong> Before birth, brain cells have a lot of <strong>chloride</strong>, so the chemical <strong>GABA</strong> excites them. At birth, the hormone <strong>oxytocin</strong> helps chloride to fall, and GABA starts to <strong>calm</strong> the cells. Tyzio and others (2014) found that this fall did <strong>not</strong> happen in rats and mice with autism-like behaviour. Their cells stayed too active.</p>
+
+<p><strong>Genetic predisposition.</strong> Autism runs in families. Folstein and Rutter (1977) found that <strong>36%</strong> of identical twins matched, and <strong>0%</strong> of non-identical twins. Later, larger studies found an even bigger genetic part. <strong>Many</strong> genes are involved, not one.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Amygdala.</strong> Scans are objective. But samples are small, and studies disagree about its size.</li>
+    <li><strong>Chloride.</strong> Lowering chloride in the mother rodents led to more typical young, which suggests cause. But rodents are not people, and later large trials in children showed no clear benefit.</li>
+    <li><strong>Genes.</strong> Identical twins do not always match, so other things matter too. This work ended the blaming of parents.</li>
+</ul>
+
+<h2>3. Individual differences explanations</h2>
+
+<p><strong>Gender differences.</strong> About three or four males are diagnosed for each female. Females may need <strong>more</strong> genetic risk before they show traits (the <strong>female protective effect</strong>). But girls may also be missed, because they learn to <strong>mask</strong> and because tests were based on boys.</p>
+
+<p><strong>Lack of theory of mind.</strong></p>
+
+<div class="definition">
+    <strong>Theory of mind</strong> is knowing that other people have their own thoughts, which may be different from yours.
+</div>
+
+<p>Baron-Cohen, Leslie and Frith (1985) used the <strong>Sally-Anne test</strong>. Sally puts a marble in her basket and leaves. Anne moves it to her box. Where will Sally look?</p>
+
+<table>
+    <tr><th>Group</th><th>Passed</th></tr>
+    <tr><td>Autistic children (20)</td><td>20%</td></tr>
+    <tr><td>Children with Down syndrome (14)</td><td>86%</td></tr>
+    <tr><td>Other children (27)</td><td>85%</td></tr>
+</table>
+
+<p><strong>Weak central coherence.</strong> Frith said that most people pull details together to get the main point. Autistic people focus more on <strong>parts</strong>. Shah and Frith (1983) found that autistic children were often <strong>better</strong> at finding a small shape hidden in a picture. But they may miss the point of a story.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good control.</strong> The children with Down syndrome mostly passed, so failing was not due to lower intelligence.</li>
+    <li><strong>Not everyone.</strong> 20% of the autistic children passed. So it does not explain all autism.</li>
+    <li><strong>Artificial.</strong> Dolls do not have thoughts.</li>
+    <li><strong>Strengths too.</strong> Weak central coherence explains why some autistic people are very good at spotting detail.</li>
+</ul>
+
+<h2>4. Social psychological explanations</h2>
+
+<p><strong>Male behaviour.</strong> Baron-Cohen called autism an <strong>extreme</strong> form of the "male brain": strong on systems and weaker on empathy. Auyeung and others (2009) found more autistic traits in children who had had more <strong>testosterone</strong> before birth.</p>
+
+<p><strong>Empathising-systemising theory.</strong> People vary on two scales.</p>
+
+<ul>
+    <li><strong>Empathising:</strong> working out and responding to feelings.</li>
+    <li><strong>Systemising:</strong> looking for rules and patterns.</li>
+</ul>
+
+<p>Autistic people tend to be <strong>lower</strong> on the first and average or <strong>higher</strong> on the second. People are hard to predict, so social life is tiring. Trains or maths follow rules, so they are enjoyable.</p>
+
+<p><strong>Refrigerator mother.</strong> In the 1940s, <strong>Leo Kanner</strong> described some parents as cold. <strong>Bettelheim (1967)</strong> said that a lack of warmth made a child withdraw. Some children were taken from their homes.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Stereotypes.</strong> The first two may support old ideas about men and women. Many men are high in empathy.</li>
+    <li><strong>Double empathy.</strong> Milton (2012) said that misunderstanding goes <strong>both</strong> ways. Non-autistic people are also poor at reading autistic people.</li>
+    <li><strong>Refrigerator mother is rejected.</strong> It rested on a few families. Brothers and sisters are often not autistic. Parents' distance may be a <strong>reaction</strong>. It did great harm to mothers.</li>
+</ul>
+
+<h2>5. Modifying: PECS</h2>
+
+<p>Bondy and Frost created the <strong>Picture Exchange Communication System</strong> in 1985. It uses <strong>operant conditioning</strong>.</p>
+
+<table>
+    <tr><th>Phase</th><th>What the child learns</th></tr>
+    <tr><td>1</td><td>Swap one picture for an item</td></tr>
+    <tr><td>2</td><td>Go further to find the picture and the person</td></tr>
+    <tr><td>3</td><td>Choose the right picture from several</td></tr>
+    <tr><td>4</td><td>Make a sentence: "I want" + picture</td></tr>
+    <tr><td>5</td><td>Answer "What do you want?"</td></tr>
+    <tr><td>6</td><td>Comment: "I see...", "I hear..."</td></tr>
+</table>
+
+<ul>
+    <li><strong>Effective?</strong> Charlop-Christy and others (2002) found more speech in three boys. But Flippin and others (2010) reviewed the research and found small to moderate gains in communication and <strong>little or no gain in speech</strong>.</li>
+    <li><strong>Ethical?</strong> It gives a child a voice. But the child can't agree to it.</li>
+    <li><strong>Economic.</strong> Training and cards cost little.</li>
+</ul>
+
+<h2>6. Modifying: RDI</h2>
+
+<p><strong>Steven Gurstein</strong> created <strong>Relationship Development Intervention</strong>. It aims to build <strong>dynamic intelligence</strong>, which means flexible thinking and sharing with others.</p>
+
+<ol>
+    <li>A consultant trains the <strong>parents</strong> as guides.</li>
+    <li>They set small goals, such as "look to me when you are not sure".</li>
+    <li>They use everyday jobs, such as cooking. They slow down and use fewer words.</li>
+    <li>They film it and get advice.</li>
+</ol>
+
+<ul>
+    <li><strong>Effective?</strong> Gurstein and others (2007) followed 16 children and reported large gains. But there was <strong>no control group</strong>, and his own team ran the study.</li>
+    <li><strong>Ethical?</strong> It respects the bond between parent and child. But it takes many hours and can put pressure on parents.</li>
+</ul>
+
+<h2>7. Model answer: 5 marks</h2>
+
+<p><strong>Question.</strong> Mia, 5, screams when she is thirsty because she does not speak. Explain how PECS could be used to change her behaviour.</p>
+
+<p><strong>Answer.</strong> First, staff find out which drink Mia likes most. A helper guides her hand to give a picture of the drink to an adult, who gives her the drink at once. This is positive reinforcement, so she is likely to do it again. The helper slowly stops helping, until Mia hands over the picture on her own. In time she could make the sentence "I want juice". She should scream less, because the picture gets her the drink more quickly.</p>
+
+<p><strong>Why it scores well.</strong> It follows the phases and links each step to <strong>Mia</strong>.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What are the two areas used to diagnose autism?</li>
+    <li>What share of autistic children passed the Sally-Anne test?</li>
+    <li>What is weak central coherence?</li>
+    <li>Why was the refrigerator mother theory rejected?</li>
+    <li>What is the main weakness of the evidence for RDI?</li>
+</ol>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.5 — Schizophrenia</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5 Schizophrenia</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 3, Section A (choose three of 3.1 to 3.6)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 3 is a 2 hour 15 minute paper worth 100 marks. In <strong>Section A</strong> you answer questions on <strong>three</strong> of six behaviours, for 25 marks each. In <strong>Section B</strong> you answer one question on a controversy, for 25 marks. You need this topic only if you are studying <strong>schizophrenia</strong>.</p>
+
+<table>
+    <tr><th>Biological</th><th>Individual differences</th><th>Social psychological</th><th>Methods of modifying</th></tr>
+    <tr><td>Cannabis influence</td><td>Thought disorder</td><td>Cultural norms</td><td>Antipsychotic drugs</td></tr>
+    <tr><td>Dopamine hypothesis</td><td>Schizophrenogenic mother</td><td>Dysfunctional families</td><td>Cognitive behavioural therapy (CBT)</td></tr>
+    <tr><td>Enlarged ventricles</td><td>Sex differences</td><td>Expressed emotion</td><td></td></tr>
+</table>
+
+<div class="exam-tip">In Section A, one part is often for <strong>describing</strong> (AO1) and the other for <strong>evaluating</strong> (AO3). If a question asks for <strong>two</strong> explanations and you write about only one, your mark is limited to about half.</div>
+
+<h2>1. Schizophrenia: symptoms</h2>
+
+<p>Schizophrenia affects about 1% of people. It usually starts between the late teens and mid-thirties.</p>
+
+<table>
+    <tr><th>Symptom</th><th>Meaning</th></tr>
+    <tr><td>Thought insertion</td><td>Believing that someone has put thoughts into your mind</td></tr>
+    <tr><td>Hallucinations</td><td>Sensing things that are not there, such as voices</td></tr>
+    <tr><td>Delusions</td><td>Firm beliefs that are not true</td></tr>
+    <tr><td>Disordered thinking</td><td>Ideas jump about, so speech is hard to follow</td></tr>
+</table>
+
+<p>These are <strong>positive</strong> symptoms, because they are added to normal experience. <strong>Negative</strong> symptoms are losses, such as low motivation or little speech.</p>
+
+<h2>2. Biological explanations</h2>
+
+<p><strong>Cannabis influence.</strong> Cannabis contains <strong>THC</strong>, which raises dopamine activity. Andréasson and others (1987) followed over <strong>45,000 Swedish army recruits</strong> for 15 years. Those who had used it more than 50 times were about <strong>six times</strong> more likely to develop schizophrenia. Teenagers may be most at risk.</p>
+
+<p><strong>Enlarged ventricles.</strong> <strong>Ventricles</strong> are spaces in the brain filled with fluid. Johnstone and others (1976) found that they were <strong>larger</strong> in people with long-term schizophrenia. This suggests that there is less brain tissue around them. It is linked with negative symptoms.</p>
+
+<h3>Neural correlates: the dopamine hypothesis</h3>
+
+<div class="definition">
+    A <strong>neural correlate</strong> is a pattern of brain structure or activity that occurs with an experience and may be part of its cause.
+</div>
+
+<ul>
+    <li><strong>Original version:</strong> high dopamine activity (<strong>hyperdopaminergia</strong>) in the subcortex. Too many receptors on the path to Broca's area may cause speech problems and voices.</li>
+    <li><strong>Updated version</strong> (Davis and others, 1991): also low dopamine (<strong>hypodopaminergia</strong>) in the prefrontal cortex. This may explain negative symptoms and problems with thinking.</li>
+    <li>Howes and others (2017) linked both genes and early stress to these dopamine changes.</li>
+</ul>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Amphetamines raise dopamine and make symptoms worse. Antipsychotics lower it and reduce symptoms.</li>
+    <li><strong>Glutamate.</strong> McCutcheon and others (2020) found raised glutamate in the brains of people with schizophrenia. Dopamine is not the full story.</li>
+    <li><strong>Cause or effect?</strong> The brain differences may be caused by the disorder or by drugs.</li>
+</ul>
+
+<h3>Evaluation of cannabis and ventricles</h3>
+
+<ul>
+    <li><strong>Large study.</strong> The Swedish work followed people over time.</li>
+    <li><strong>Cause or effect?</strong> People may use cannabis to cope with early symptoms.</li>
+    <li><strong>Most users stay well.</strong> Cannabis may only <strong>trigger</strong> it in people who are already at risk.</li>
+    <li><strong>Ventricles are not a sure sign.</strong> Some people with schizophrenia have normal ventricles. People with bipolar disorder may have large ones. Drugs may also change the brain.</li>
+</ul>
+
+<h2>3. Individual differences explanations</h2>
+
+<p><strong>Thought disorder.</strong> People with schizophrenia process information in a different way. Frith said that they may not know that a thought is <strong>their own</strong>, so an inner voice seems to come from outside. They may also be poor at filtering, so speech becomes muddled.</p>
+
+<ul>
+    <li><strong>Support.</strong> Stirling and others (2006) found that people with schizophrenia took about twice as long as controls on the Stroop task.</li>
+    <li><strong>But</strong> it describes the symptoms more than it explains where they come from.</li>
+</ul>
+
+<p><strong>Schizophrenogenic mother.</strong> Fromm-Reichmann (1948) said that a <strong>cold, rejecting and controlling</strong> mother creates distrust, which grows into paranoid delusions.</p>
+
+<ul>
+    <li><strong>Rejected today.</strong> It was based on what patients said, with no control group. It blamed mothers and caused guilt.</li>
+</ul>
+
+<p><strong>Sex differences.</strong> Men are slightly more likely to be diagnosed and often become ill <strong>earlier</strong>, in their late teens or early twenties. Women tend to be later, with a second peak in middle age. <strong>Oestrogen</strong> may protect women until it falls.</p>
+
+<ul>
+    <li><strong>But</strong> women may be missed because they often cope better with work and friends (Cotton and others, 2009).</li>
+</ul>
+
+<h2>4. Social psychological explanations</h2>
+
+<p><strong>Cultural norms.</strong> What seems normal differs between cultures. In some, hearing the voice of a dead relative is accepted. A doctor from another culture may see it as a symptom. In Britain, people of African-Caribbean origin are several times more likely to be diagnosed.</p>
+
+<p><strong>Dysfunctional families.</strong> In the <strong>double-bind</strong> theory (Bateson and others), a child gets <strong>mixed messages</strong>, such as "Give me a hug" from a parent who then pulls away. The child can't get it right and comes to see the world as confusing.</p>
+
+<p><strong>Expressed emotion (EE).</strong> Families high in EE show <strong>criticism</strong>, <strong>hostility</strong> and <strong>too much concern</strong>. This stress can cause <strong>relapse</strong>. Butzlaff and Hooley (1998) reviewed 27 studies. Relapse was about <strong>twice</strong> as common in high-EE homes.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good evidence for EE.</strong> It led to family therapy that lowers relapse.</li>
+    <li><strong>Relapse, not cause.</strong> EE does not explain why someone first becomes ill.</li>
+    <li><strong>Direction.</strong> Caring for a very ill person is stressful, so symptoms may cause EE.</li>
+    <li><strong>Diathesis-stress.</strong> Families and cannabis may trigger illness in people with a genetic risk. This joins the explanations together.</li>
+</ul>
+
+<h2>5. Drug therapy</h2>
+
+<table>
+    <tr><th></th><th>Typical antipsychotics</th><th>Atypical antipsychotics</th></tr>
+    <tr><td>Since</td><td>1950s</td><td>1970s</td></tr>
+    <tr><td>Examples</td><td>Chlorpromazine</td><td>Clozapine, risperidone</td></tr>
+    <tr><td>How they work</td><td><strong>Block</strong> dopamine receptors (antagonists)</td><td>Block dopamine receptors and also act on serotonin and, for clozapine, glutamate</td></tr>
+    <tr><td>Help with</td><td>Positive symptoms; also calm people</td><td>Positive symptoms; clozapine can also improve mood and thinking</td></tr>
+    <tr><td>Side effects</td><td>Dizziness, stiff jaw, <strong>tardive dyskinesia</strong> (uncontrolled face movements), and rarely <strong>neuroleptic malignant syndrome</strong>, which can be fatal</td><td>Weight gain. Clozapine can cause <strong>agranulocytosis</strong>, a dangerous loss of white blood cells, so blood tests are needed</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Effective.</strong> Thornley and others (2003) reviewed 13 trials with 1,121 people. Chlorpromazine gave better functioning and fewer symptoms than a placebo. Meltzer (2012) found that clozapine worked in 30 to 50% of cases where typical drugs had failed.</li>
+    <li><strong>Questions about the evidence.</strong> Healy (2012) said that most studies are short and that some positive results were published more than once. Drugs also calm people, which may look like a cure.</li>
+    <li><strong>Side effects</strong> may lead people to stop.</li>
+    <li><strong>The theory behind it.</strong> The original hypothesis says that dopamine is too <strong>high</strong>. If it is too <strong>low</strong> in some areas, blocking it should not help. This questions the explanation.</li>
+    <li><strong>Ethics.</strong> Some believe that drugs are used to make patients easier for staff to manage.</li>
+</ul>
+
+<ul>
+    <li><strong>Relapse.</strong> Leucht and others (2012) reviewed 65 trials. <strong>27%</strong> of people on antipsychotics relapsed within a year, compared with <strong>64%</strong> on a placebo.</li>
+    <li><strong>Ethics.</strong> In the UK, some people can be treated without consent under the <strong>Mental Health Act</strong>.</li>
+</ul>
+
+<h2>6. Modifying: cognitive behavioural therapy (CBT)</h2>
+
+<p><strong>Aim.</strong> To help the person to make sense of voices and beliefs, and to cope with them.</p>
+
+<ol>
+    <li>The therapist builds trust and asks about the person's experience.</li>
+    <li>They look for links between <strong>events, thoughts, feelings</strong> and <strong>behaviour</strong>.</li>
+    <li>They <strong>test beliefs</strong>: "What makes you think that the neighbours are listening?"</li>
+    <li>They practise ways to <strong>cope</strong>, such as music, or telling the voice to go away.</li>
+</ol>
+
+<ul>
+    <li><strong>Effective?</strong> Jauhar and others (2014) reviewed 34 studies and found <strong>small</strong> effects on symptoms. Many people do better with CBT <strong>and</strong> drugs than with drugs alone.</li>
+    <li><strong>Ethical?</strong> There are no physical side effects. But the therapist must not mock or crush a belief.</li>
+    <li><strong>Economic.</strong> It costs more than drugs at first, but may save money if hospital stays fall.</li>
+</ul>
+
+<h2>7. Model answer: 4 marks</h2>
+
+<p><strong>Question.</strong> Joe, 19, has a grandfather with schizophrenia. He smokes cannabis each day and has begun to hear voices. Use one explanation of schizophrenia to explain what has happened.</p>
+
+<p><strong>Answer.</strong> Cannabis influence can explain this. Cannabis contains THC, which raises dopamine activity, and high dopamine is linked with hearing voices. Joe may already have some genetic risk, because his grandfather had schizophrenia. So his daily use may have triggered symptoms that might never have appeared.</p>
+
+<p><strong>Why it scores well.</strong> It explains <strong>how</strong> cannabis acts and uses two facts about <strong>Joe</strong>.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>What is the difference between a positive and a negative symptom?</li>
+    <li>What did Andréasson find?</li>
+    <li>Why is the schizophrenogenic mother idea rejected?</li>
+    <li>What are the three parts of expressed emotion?</li>
+    <li>Why might drugs and CBT work well together?</li>
+</ol>
+
+</div>
+</body>
+</html>

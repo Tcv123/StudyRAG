@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — The Cognitive Approach</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 The Cognitive Approach</h1>
+<p class="spec-ref">Eduqas A-level Psychology (A290) &mdash; Component 1 (Past to Present)</p>
+
+<h2>What this topic covers</h2>
+
+<table>
+    <tr><th>For each approach</th><th>In this topic</th></tr>
+    <tr><td>Assumptions</td><td>The computer analogy, internal mental processes, schemas</td></tr>
+    <tr><td>One therapy</td><td>CBT <strong>or</strong> REBT</td></tr>
+    <tr><td>Classic research</td><td>Loftus and Palmer (1974)</td></tr>
+    <tr><td>Contemporary debate</td><td>The reliability of eyewitness testimony</td></tr>
+    <tr><td>Evaluation</td><td>Strengths, weaknesses and a comparison with the other approaches</td></tr>
+</table>
+
+<h2>1. The three assumptions</h2>
+
+<p><strong>The computer analogy.</strong> The mind works like a computer: <strong>input</strong> from the senses, <strong>processing</strong>, then <strong>output</strong> as behaviour. The brain is the hardware and thinking is the software. <em>Example:</em> the multi-store model of memory.</p>
+
+<p><strong>Internal mental processes.</strong> We should study what goes on in the mind, such as perception, attention, memory and language. They work together. <em>Example:</em> you see a dog, attend to it, remember what a dog is and say its name.</p>
+
+<p><strong>Schemas.</strong> These are packets of ideas built from experience. They tell us what to expect and save time. <em>Example:</em> in a restaurant you know that you will order, eat and then pay. Schemas can also make us remember things that did not happen.</p>
+
+<h2>2. The cognitive approach</h2>
+
+<h3>Assumptions</h3>
+
+<ul>
+    <li><strong>Internal mental processes</strong> such as memory, perception and thinking can and should be studied scientifically.</li>
+    <li>They can't be seen, so we make <strong>inferences</strong>. We observe behaviour and work out what must be going on in the mind.</li>
+    <li><strong>Schemas</strong> guide how we process information.</li>
+    <li><strong>Models</strong> help us to explain and test how the mind works.</li>
+</ul>
+
+<div class="definition">
+    A <strong>schema</strong> is a package of beliefs and expectations built up from experience.
+</div>
+
+<p>Schemas let us process a lot of information quickly. They can also distort it. <strong>Bugelski and Alampay (1961)</strong> showed people an unclear picture that could be a rat or a man. People who had first seen animals saw a rat. People who had first seen faces saw a man.</p>
+
+<p><strong>Theoretical models</strong> describe steps, such as the multi-store model. <strong>Computer models</strong> compare the mind to a computer with input, storage and output.</p>
+
+<p><strong>Cognitive neuroscience</strong> is the study of how brain structures affect mental processes. In the 1860s, Broca linked damage in one area to loss of speech. Now fMRI and PET scans can show the brain at work. For example, scans have linked the parahippocampal gyrus to OCD.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Scientific.</strong> It uses controlled laboratory experiments that give reliable data.</li>
+    <li><strong>Real-life use.</strong> It has improved the treatment of depression and the way that witnesses are interviewed.</li>
+    <li><strong>Artificial tasks.</strong> Recalling word lists is not like everyday memory.</li>
+    <li><strong>Machine reductionism.</strong> People are not computers. Emotion affects how we think, for example when anxiety changes what a witness recalls.</li>
+    <li><strong>Soft determinism.</strong> It accepts that we are limited by what we know, but says that we can think before we act.</li>
+</ul>
+
+<h2>3. Therapy: cognitive behavioural therapy (CBT)</h2>
+
+<p><strong>How it fits the approach.</strong> Faulty thinking leads to bad feelings and unhelpful behaviour. Change the thoughts and the rest should follow.</p>
+
+<ol>
+    <li>Client and therapist agree on the problem and set goals.</li>
+    <li>The client keeps a <strong>thought diary</strong> to spot <strong>negative automatic thoughts</strong>, such as "Nobody likes me."</li>
+    <li>Together they look for <strong>evidence</strong> for and against each thought.</li>
+    <li>In a <strong>behavioural experiment</strong>, the client tests a belief in real life.</li>
+    <li><strong>Pleasant activity scheduling</strong> plans one enjoyable thing each day.</li>
+    <li><strong>Homework</strong> is set between sessions. Treatment lasts about 5 to 20 sessions.</li>
+</ol>
+
+<p><strong>Is it effective?</strong> March and others (2007) treated 327 depressed teenagers. After 36 weeks, 81% had improved with CBT, 81% with drugs and <strong>86% with both</strong>. But CBT needs effort, and it is less useful when life itself is the problem.</p>
+
+<p><strong>Is it ethical?</strong> Client and therapist work as partners, and there are no physical side effects. But a client may feel blamed for the way they think.</p>
+
+<h2>4. The other choice: REBT</h2>
+
+<p>Albert Ellis created <strong>rational emotive behaviour therapy</strong>. It uses the <strong>ABC</strong> model.</p>
+
+<table>
+    <tr><th>Letter</th><th>Means</th><th>Example</th></tr>
+    <tr><td>A</td><td>Activating event</td><td>You fail a test</td></tr>
+    <tr><td>B</td><td>Belief</td><td>"I must always do well" (irrational)</td></tr>
+    <tr><td>C</td><td>Consequence</td><td>You feel worthless</td></tr>
+    <tr><td>D</td><td>Dispute the belief</td><td>"Where is the proof that I must?"</td></tr>
+    <tr><td>E</td><td>New effect</td><td>You feel sad, but try again</td></tr>
+</table>
+
+<p>The therapist argues strongly with the belief. This can work well for anxiety, but some clients find it harsh.</p>
+
+<h2>5. Loftus and Palmer (1974): eyewitness testimony</h2>
+
+<p><strong>Background.</strong> Bartlett said that memory is <strong>reconstructive</strong>. We don't replay an event like a film. We rebuild it, and our beliefs can change it. Loftus and Palmer wanted to know if the words in a question could do the same.</p>
+
+<h3>Experiment 1</h3>
+
+<ul>
+    <li><strong>Sample.</strong> 45 students in five groups of nine.</li>
+    <li><strong>Procedure.</strong> They watched seven short films of car crashes. After each one they answered questions. The <strong>critical question</strong> was "About how fast were the cars going when they ___ each other?" Each group had a different verb.</li>
+</ul>
+
+<table>
+    <tr><th>Verb</th><th>Mean estimate (mph)</th></tr>
+    <tr><td>Smashed</td><td>40.5</td></tr>
+    <tr><td>Collided</td><td>39.3</td></tr>
+    <tr><td>Bumped</td><td>38.1</td></tr>
+    <tr><td>Hit</td><td>34.0</td></tr>
+    <tr><td>Contacted</td><td>31.8</td></tr>
+</table>
+
+<p>The people were poor at judging the real speed. The verb made a clear difference.</p>
+
+<p><strong>Two explanations</strong></p>
+
+<ol>
+    <li><strong>Response bias.</strong> The memory is the same, but the verb pushes people to give a higher or lower number.</li>
+    <li><strong>A change in memory.</strong> The verb makes people remember the crash as worse.</li>
+</ol>
+
+<h3>Experiment 2</h3>
+
+<p>This tested the second explanation. 150 students saw a one-minute film with a crash. One group was asked about speed with <strong>smashed</strong>, one with <strong>hit</strong>, and a <strong>control group</strong> was not asked. A week later all were asked, "Did you see any broken glass?" There was none.</p>
+
+<table>
+    <tr><th></th><th>Smashed</th><th>Hit</th><th>Control</th></tr>
+    <tr><td>Yes</td><td>16</td><td>7</td><td>6</td></tr>
+    <tr><td>No</td><td>34</td><td>43</td><td>44</td></tr>
+</table>
+
+<p><strong>Conclusion.</strong> Two kinds of information make up a memory: what we saw, and what we are told later. Over time they mix together. A <strong>leading question</strong> can add details that were never there.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Control</strong> was high, so the verb caused the difference.</li>
+    <li><strong>Ecological validity</strong> is low. Films do not cause the fear of a real crash.</li>
+    <li><strong>Sample.</strong> Only students, who may be less experienced drivers.</li>
+    <li><strong>Useful.</strong> Police and courts now know to avoid leading questions.</li>
+</ul>
+
+<p><strong>Social implications.</strong> Police are now trained to avoid leading questions, and courts warn juries that an honest witness can be wrong.</p>
+
+<h2>6. Contemporary debate: is eyewitness testimony reliable?</h2>
+
+<div class="definition">
+    <strong>Eyewitness testimony (EWT)</strong> is what someone who saw a crime says about it.
+</div>
+
+<table>
+    <tr><th>Not reliable</th><th>Reliable</th></tr>
+    <tr><td>Loftus and Palmer: one word changed answers</td><td>Yuille and Cutshall (1986): witnesses to a real shooting were accurate months later and resisted leading questions</td></tr>
+    <tr><td>Schemas fill in gaps with what we expect</td><td>The <strong>cognitive interview</strong> gets more correct details</td></tr>
+    <tr><td><strong>Weapon focus:</strong> a gun draws attention from the face</td><td>Open questions help children to be good witnesses</td></tr>
+    <tr><td><strong>Post-event discussion:</strong> witnesses pick up details from each other</td><td><strong>Flashbulb memories</strong> of shocking events can be clear and lasting</td></tr>
+</table>
+
+<ul>
+    <li><strong>Social point.</strong> A wrong verdict harms an innocent person and leaves the real criminal free. In the USA, many people later freed by DNA evidence had been identified by a witness.</li>
+    <li><strong>Economic point.</strong> Appeals and compensation cost a great deal. So do cases that fail because witnesses are ignored.</li>
+</ul>
+
+<p><strong>A fair conclusion.</strong> EWT is useful, but it should be backed up by other evidence.</p>
+
+<div class="exam-tip">If you name a theory, such as flashbulb memory, <strong>explain it</strong> as well. A name alone earns very little.</div>
+
+<h2>7. Evaluating the approach</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Scientific: controlled experiments show cause and effect</td><td>Artificial tasks may not show real thinking</td></tr>
+    <tr><td>Useful in therapy, teaching and police work</td><td>The computer analogy leaves out emotion</td></tr>
+    <tr><td><strong>Soft determinism:</strong> we can change how we think</td><td>It describes thinking but may not say where it comes from</td></tr>
+</table>
+
+<p><strong>Compared with the others.</strong> Like the behaviourist approach it uses experiments, but it studies the mind. Like the positive approach it gives people some control. Unlike the psychodynamic approach, it looks at thoughts that a person can report.</p>
+
+<h2>Check yourself</h2>
+
+<ol>
+    <li>Name the three assumptions.</li>
+    <li>What is a thought diary for?</li>
+    <li>How did "smashed" and "hit" differ in the second experiment?</li>
+    <li>Give one study that says EWT can be reliable.</li>
+    <li>Why is the cognitive approach called soft determinism?</li>
+</ol>
+
+</div>
+</body>
+</html>
