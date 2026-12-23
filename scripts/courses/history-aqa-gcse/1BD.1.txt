@@ -85,6 +85,7 @@ E16 | MacArthur's actions did more harm than good to the UN side. | Good: he hel
 E16 | The Korean War changed nothing. | Nothing: the border and both governments were much the same; Change: millions of dead, cities destroyed; China became a major power; US spending on arms rose; NATO was strengthened; Japan's economy grew; The USA took a bigger role in Asia, which led to Vietnam; Judgement: the map hardly changed, but the Cold War in Asia did
 D4 | problems faced by UN soldiers in Korea. | Winters were very cold, down to minus 30 degrees; They had to fight in mountains against much larger numbers of Chinese troops
 D4 | ways in which the USSR helped North Korea. | It supplied tanks, planes and guns; Soviet officers helped to plan the invasion
+D4 | reasons why China entered the Korean War. | UN troops were moving towards its border at the Yalu River; Mao wanted to protect a communist neighbour and to show that China was strong
 ## cards
 Compare Kim Il Sung and Syngman Rhee. ~~ Kim: communist, backed by the USSR. Rhee: against communism, backed by the USA. Both were harsh rulers.
 Give four stages of the war. ~~ North advances (June–September 1950), UN advances (September–October), China advances (to January 1951), stalemate (to 1953).

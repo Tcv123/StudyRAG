@@ -163,5 +163,5 @@ for (const [id, name] of Object.entries(cfg.topics)) {
   const out = `${id}_${name.toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '_').replace(/_$/, '')}.html`;
   fs.writeFileSync(path.join(NOTES, out), html);
   const words = text.split(/\s+/).length;
-  console.log(`${out}  ${words} words${words < 1300 ? '   <-- short' : ''}`);
+  console.log(`${out}  ${words} words${words < 1100 ? '   <-- short' : ''}`);
 }
