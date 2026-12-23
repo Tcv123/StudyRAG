@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 10.3 — War and Society: c1750–c2010</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>10.3 War and Society: c1750–c2010</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 2, thematic study: War and British Society, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1750 most British wars were fought far away by paid soldiers and sailors. In the twentieth century <strong>total war</strong> reached every home. Since 1945 people have feared nuclear war and terrorism.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1756–63</td><td>Seven Years War</td></tr>
+    <tr><td>1793–1815</td><td>Wars with France</td></tr>
+    <tr><td>1853–56</td><td>Crimean War</td></tr>
+    <tr><td>1899–1902</td><td>Boer War</td></tr>
+    <tr><td>1914–18</td><td>First World War</td></tr>
+    <tr><td>1939–45</td><td>Second World War</td></tr>
+    <tr><td>1947–91</td><td>Cold War</td></tr>
+    <tr><td>1969–94</td><td>IRA campaign</td></tr>
+    <tr><td>2003</td><td>Iraq War</td></tr>
+    <tr><td>7 July 2005</td><td>Bombs in London</td></tr>
+</table>
+
+<h2>1. Wars of trade and empire, 1750–1815</h2>
+
+<ul>
+    <li>In the <strong>Seven Years War</strong> Britain won Canada and power in India. But its <strong>debts</strong> nearly doubled, and new taxes angered the American colonies.</li>
+    <li>In the wars with <strong>France</strong> (1793–1815) the price of <strong>bread</strong> rose, <strong>income tax</strong> began in 1799, and <strong>press gangs</strong> took men for the navy. There were food riots, and the government arrested people who asked for reform.</li>
+</ul>
+
+<h2>2. Wars and newspapers, 1850–1902</h2>
+
+<h3>Impact on civilians</h3>
+
+<ul>
+    <li><strong>The Crimean War.</strong> William Howard <strong>Russell</strong> of <em>The Times</em> sent back reports by telegraph. <strong>Roger Fenton</strong> took photographs. People were shocked by the state of the army, and the government fell in 1855.</li>
+    <li><strong>The Boer War.</strong> Cheap newspapers brought the war to millions of people. Crowds celebrated the relief of <strong>Mafeking</strong> in 1900. Many volunteers were found to be <strong>unfit</strong>, and this led to worries about poverty.</li>
+</ul>
+
+<div class="exam-tip">In earlier periods people learned about war slowly, if at all. The press is one of the most important changes in this period.</div>
+
+<h3>The Boer War</h3>
+
+<p>Many volunteers were <strong>unfit</strong>, because of poor food and housing. This worried the government. It helped to bring in school meals and health checks for children after 1906.</p>
+
+<h2>3. Total war</h2>
+
+<h3>Impact on civilians</h3>
+
+<div class="definition">
+    <strong>Total war</strong> means that a whole country, its people and its industry take part.
+</div>
+
+<ul>
+    <li><strong>DORA</strong> (1914) let the government take over land, factories and news.</li>
+    <li><strong>Food</strong> was rationed from 1918 and again from 1940.</li>
+    <li><strong>Women</strong> worked in factories, on farms and in transport.</li>
+    <li><strong>Bombing</strong> killed about 60,000 civilians in the Second World War.</li>
+    <li><strong>Propaganda</strong> kept up morale. <strong>Censorship</strong> hid bad news.</li>
+    <li>After 1945 people feared nuclear war, and some joined protests.</li>
+</ul>
+
+<p><strong>The media.</strong> Television and the internet now bring war into homes at once. In February 2003 over a million people marched in London against war in Iraq.</p>
+
+<h3>Comparing the world wars</h3>
+
+<table>
+    <tr><th></th><th>First World War</th><th>Second World War</th></tr>
+    <tr><td><strong>Conscription</strong></td><td>From 1916, men only</td><td>From 1939, and unmarried women from 1941</td></tr>
+    <tr><td><strong>Bombing</strong></td><td>About 1,400 civilians killed</td><td>About 60,000 civilians killed, most of them in the <strong>Blitz</strong> and later raids</td></tr>
+    <tr><td><strong>Food</strong></td><td>Rationing in 1918</td><td>Rationing from 1940 to 1954</td></tr>
+    <tr><td><strong>Women</strong></td><td>Over 1.5 million more in work</td><td>Millions in factories, farms and the forces</td></tr>
+    <tr><td><strong>After the war</strong></td><td>Votes for some women</td><td><strong>NHS</strong> and welfare state</td></tr>
+</table>
+
+<h2>4. The Cold War</h2>
+
+<ul>
+    <li>Young men had to do <strong>National Service</strong> until 1960.</li>
+    <li>People were afraid of <strong>nuclear war</strong>. The government gave out advice on how to survive.</li>
+    <li><strong>CND</strong> marched against nuclear weapons from 1958. Women camped at <strong>Greenham Common</strong> in the 1980s.</li>
+</ul>
+
+<h2>5. Terrorism and recent wars</h2>
+
+<ul>
+    <li>The <strong>IRA</strong> wanted Northern Ireland to leave the UK. Over <strong>3,000</strong> people were killed in the conflict there. Bombs also killed people in Birmingham, Guildford and London.</li>
+    <li>Over a million people marched against the war in <strong>Iraq</strong> in 2003.</li>
+    <li>On <strong>7 July 2005</strong> four bombers killed 52 people in London. New laws gave the police more powers. Many Muslims faced suspicion.</li>
+</ul>
+
+<div class="exam-tip">War brought some <strong>good</strong> changes as well as harm: better nursing, school meals, votes for women and the NHS. Explain <strong>how</strong> war led to each one.</div>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"The Second World War had a greater impact on British society than any other war since 1750." How far do you agree? (24 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "Bombing, evacuation and rationing reached almost every home. The welfare state followed."</p>
+    <p>Disagree: "The First World War killed over twice as many British soldiers and led to votes for some women."</p>
+    <p>Judge: "The Second World War changed society more, because civilians were in the front line and expected a fairer country afterwards."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give one effect of each war from 1756 to 1902?</li>
+    <li>Can you explain what total war means?</li>
+    <li>Can you compare the two world wars?</li>
+    <li>Can you describe how the Cold War affected people?</li>
+    <li>Can you explain the effects of terrorism?</li>
+</ul>
+
+</div>
+</body>
+</html>

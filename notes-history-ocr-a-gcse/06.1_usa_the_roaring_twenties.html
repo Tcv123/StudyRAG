@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 06.1 — USA: The Roaring Twenties</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>06.1 USA: The Roaring Twenties</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 1, depth study option 06, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>In the 1920s the USA was the richest country in the world. But wealth was not shared fairly, and it was a time of fear and prejudice as well as jazz and cars.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1919–20</td><td>Red Scare and Palmer Raids</td></tr>
+    <tr><td>1920</td><td>Prohibition begins. Women can vote</td></tr>
+    <tr><td>1921</td><td>Sheppard-Towner Act. First immigration quotas</td></tr>
+    <tr><td>1924</td><td>Stricter quotas</td></tr>
+    <tr><td>1925</td><td>The Ku Klux Klan begins to lose support</td></tr>
+    <tr><td>1927</td><td>Sacco and Vanzetti are executed</td></tr>
+    <tr><td>October 1929</td><td>Wall Street Crash</td></tr>
+</table>
+
+<h2>1. The "Boom"</h2>
+
+<h3>Why did it happen?</h3>
+
+<table>
+    <tr><th>Cause</th><th>How it helped</th></tr>
+    <tr><td><strong>First World War</strong></td><td>US firms sold food, weapons and goods to Europe. Banks lent money</td></tr>
+    <tr><td><strong>Natural resources</strong></td><td>The USA had oil, coal, iron and good farmland</td></tr>
+    <tr><td><strong>Mass production</strong></td><td>Goods were made faster and more cheaply</td></tr>
+    <tr><td><strong>Credit</strong></td><td><strong>Hire purchase</strong> let people buy now and pay later</td></tr>
+    <tr><td><strong>Advertising</strong></td><td>Posters, magazines and radio made people want new goods</td></tr>
+    <tr><td><strong>Republican policies</strong></td><td>Low taxes, tariffs on foreign goods and little control of business</td></tr>
+    <tr><td><strong>Confidence</strong></td><td>People believed that things would keep getting better</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Laissez-faire</strong> means leaving business alone. President Coolidge said that "the chief business of the American people is business".
+</div>
+
+<h3>Henry Ford and the motor industry</h3>
+
+<p>Ford used a moving <strong>assembly line</strong> from 1913. Each worker did one job as the car moved past.</p>
+
+<ul>
+    <li>A Model T took about 12 hours to build before this, and about 90 minutes after it.</li>
+    <li>The price fell from $850 to under $300.</li>
+    <li>He paid $5 a day, about twice the normal wage, so his workers could buy cars too.</li>
+    <li>By 1929 there were about 23 million cars in the USA.</li>
+</ul>
+
+<p>The car industry used most of the country's rubber and glass and a lot of its steel. New roads, garages and suburbs created more jobs.</p>
+
+<div class="exam-tip">Show the <strong>links</strong>. Mass production made goods cheap, advertising made people want them, and credit let them buy.</div>
+
+<h3>The stock market</h3>
+
+<p>Ordinary people bought <strong>shares</strong>. Prices kept rising, so they seemed a safe way to get rich. Many bought "<strong>on the margin</strong>": they paid 10% and borrowed the rest. This worked only while prices went up.</p>
+
+<h3>Who missed out?</h3>
+
+<ul>
+    <li><strong>Farmers.</strong> They used machines and grew too much. Prices fell, and in 1924 about 600,000 lost their farms.</li>
+    <li><strong>Black Americans.</strong> Many worked for low pay on other people's land in the south.</li>
+    <li><strong>Workers in old industries</strong>, such as coal and textiles.</li>
+    <li><strong>Many immigrants</strong>, who had the lowest-paid jobs.</li>
+</ul>
+
+<p>About 60% of families earned less than they needed for a decent life.</p>
+
+<h3>Republican ideas</h3>
+
+<p>The Republicans believed in <strong>laissez-faire</strong>: the government should leave business alone. They also believed in <strong>rugged individualism</strong>: people should succeed by their own effort. They cut taxes and used <strong>tariffs</strong> to protect American firms.</p>
+
+<h2>2. Women</h2>
+
+<ul>
+    <li>From <strong>1920</strong> all women could vote in national elections, though many Black women in the South were stopped from doing so.</li>
+    <li>The <strong>Sheppard-Towner Act (1921)</strong> gave money for the health of mothers and babies. Politicians had wanted to please the new voters. Opponents said that it was like socialism, and the money ended in 1929.</li>
+    <li>More women had jobs in offices and shops, but they were paid less than men.</li>
+    <li><strong>Flappers</strong> cut their hair and smoked in public. Most women in the countryside did not live like this.</li>
+</ul>
+
+<h2>3. Prohibition</h2>
+
+<h3>Prohibition</h3>
+
+<p>From January 1920 it was illegal to make, sell or transport alcohol.</p>
+
+<p><strong>Why?</strong> Groups such as the <strong>Anti-Saloon League</strong> said that drink caused violence and poverty. Churches supported them. After the war many people disliked beer because brewers had German names.</p>
+
+<p><strong>Why did it fail?</strong></p>
+
+<ul>
+    <li>Millions of people still wanted to drink.</li>
+    <li>There were only a few thousand agents for the whole country.</li>
+    <li>Alcohol was smuggled from Canada and the Caribbean.</li>
+    <li>Police and judges took bribes.</li>
+</ul>
+
+<h3>Organised crime</h3>
+
+<p>Gangsters became rich by selling alcohol in <strong>speakeasies</strong>. <strong>Al Capone</strong> controlled much of Chicago and earned about $60 million a year. On <strong>St Valentine's Day 1929</strong> seven members of a rival gang were murdered. Prohibition ended in 1933.</p>
+
+<p><strong>Why did it fail?</strong> People still wanted to drink. There were too few agents, and many took bribes. It was ended in 1933.</p>
+
+<h2>4. Fear and prejudice</h2>
+
+<h3>The Red Scare</h3>
+
+<p>After the Russian Revolution of 1917 Americans feared communism. There were strikes in 1919 and bombs were sent to politicians. In the <strong>Palmer Raids</strong> thousands were arrested, often with no evidence.</p>
+
+<p><strong>Sacco and Vanzetti</strong> were Italian immigrants and anarchists. In 1921 they were found guilty of murder. The evidence was weak, and the judge disliked their beliefs. They were executed in 1927. The case shows how fear of immigrants and of radicals came together.</p>
+
+<h3>Immigration</h3>
+
+<p>Millions had come to the USA for a better life. By 1920 many Americans wanted to stop this. They feared for jobs, and they disliked Catholics, Jews and people from southern and eastern Europe.</p>
+
+<p>Laws in 1921 and 1924 set <strong>quotas</strong>. They let in more people from northern Europe and very few from elsewhere.</p>
+
+<h3>Black Americans</h3>
+
+<p>In the South <strong>Jim Crow</strong> laws kept Black people apart from whites. Most could not vote. <strong>Lynching</strong> (murder by a mob) went on. Many moved to northern cities, where they often found poor housing.</p>
+
+<h3>The Ku Klux Klan</h3>
+
+<p>The Klan believed that white Protestants were better than everyone else. It attacked Black Americans, Jews, Catholics and immigrants. It had several million members by the mid-1920s, including politicians and police. It lost support after 1925, when one of its leaders was found guilty of a brutal attack on a young woman who then died.</p>
+
+<h2>5. Fighting prejudice</h2>
+
+<table>
+    <tr><th>Group</th><th>Aim</th><th>Methods</th></tr>
+    <tr><td><strong>NAACP</strong></td><td>Equal rights in the USA</td><td>Court cases, campaigns against lynching</td></tr>
+    <tr><td><strong>UNIA</strong>, led by <strong>Marcus Garvey</strong></td><td>Black pride, and a nation of their own in Africa</td><td>Marches, a newspaper, Black businesses</td></tr>
+</table>
+
+<p><strong>How successful were they?</strong> Congress did not pass a law against lynching. Garvey was sent to prison for fraud and later sent back to Jamaica. But both groups gave people pride and experience.</p>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"The 1920s were a time of prosperity for the American people." How far do you agree? (18 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "Millions could buy cars and radios on hire purchase, and wages in industry rose."</p>
+    <p>Disagree: "About 60 per cent of families were near or below the poverty line. Farmers were hit by falling prices."</p>
+    <p>Judge: "It was a boom for the middle class in the cities, so it is wrong to speak of the American people as a whole."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four reasons for the boom?</li>
+    <li>Can you name three groups who did not share in it?</li>
+    <li>Can you explain why Prohibition was brought in and why it failed?</li>
+    <li>Can you describe the Red Scare and the case of Sacco and Vanzetti?</li>
+    <li>Can you compare the NAACP with the UNIA?</li>
+</ul>
+
+</div>
+</body>
+</html>

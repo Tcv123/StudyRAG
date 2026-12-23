@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 10.7 — Historic Environment: Kenilworth Castle and War</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>10.7 Historic Environment: Kenilworth Castle and War</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 3, historic environment: Castles, form and function (Kenilworth Castle), studied with War and British Society</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Kenilworth Castle</strong> in Warwickshire was a fortress, a palace and then a ruin. In the exam you use your knowledge of the site and two sources.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1120s</td><td>Geoffrey de Clinton begins the castle</td></tr>
+    <tr><td>1210–15</td><td>King John makes it much stronger</td></tr>
+    <tr><td>1266</td><td>The great siege</td></tr>
+    <tr><td>1327</td><td>Edward II gives up his crown</td></tr>
+    <tr><td>1370s–80s</td><td>John of Gaunt builds the great hall</td></tr>
+    <tr><td>1575</td><td>Elizabeth I's famous visit</td></tr>
+    <tr><td>1649–50</td><td>The castle is slighted</td></tr>
+    <tr><td>1821</td><td>Walter Scott's novel makes it famous</td></tr>
+</table>
+
+<h2>1. Location</h2>
+
+<ul>
+    <li>It is in the <strong>centre of England</strong>, near Warwick and Coventry.</li>
+    <li>It stands on a low <strong>sandstone</strong> hill. The stone could be used for building.</li>
+    <li>Streams were <strong>dammed</strong> to make a huge lake, the <strong>mere</strong>.</li>
+    <li>Henry I wanted his loyal servant <strong>de Clinton</strong> to watch the powerful <strong>Earl of Warwick</strong>.</li>
+</ul>
+
+<h2>2. Who built what?</h2>
+
+<table>
+    <tr><th>Owner</th><th>What did they add?</th><th>Why?</th></tr>
+    <tr><td><strong>Geoffrey de Clinton</strong>, 1120s</td><td>The huge stone <strong>keep</strong></td><td>Safety, and to show his new power</td></tr>
+    <tr><td><strong>King John</strong>, 1210–15</td><td>Outer <strong>wall</strong> with towers, and a larger dam and lake</td><td>He feared his barons</td></tr>
+    <tr><td><strong>John of Gaunt</strong>, 1360s–99</td><td><strong>Great hall</strong>, private rooms and kitchens</td><td>He was very rich and wanted to live like a king</td></tr>
+    <tr><td><strong>Henry V</strong>, about 1414</td><td>The <strong>Pleasance</strong>, a summer house across the lake</td><td>Rest and privacy</td></tr>
+    <tr><td><strong>Robert Dudley</strong>, 1563–88</td><td><strong>Leicester's Building</strong>, gatehouse and garden</td><td>To impress Elizabeth I</td></tr>
+</table>
+
+<div class="definition">
+    <strong>The big change:</strong> at first <strong>defence</strong> came first. Later <strong>comfort and display</strong> mattered more. Large windows look fine, but they are weak points in a war.
+</div>
+
+<h2>3. Key events</h2>
+
+<h3>The siege of 1266</h3>
+
+<p><strong>Simon de Montfort</strong> had been killed at Evesham in 1265. His followers held Kenilworth against <strong>Henry III</strong>.</p>
+
+<div class="answer">
+    <p>June 1266: the king's army surrounds the castle.</p>
+    <p>The lake stops tunnels on two sides. Attacks with stone-throwing machines and boats fail.</p>
+    <p>October: the <strong>Dictum of Kenilworth</strong> offers rebels the chance to buy back their land. Those inside refuse.</p>
+    <p>December: hunger and disease force them to give up after about <strong>six months</strong>.</p>
+</div>
+
+<h3>1327: a king loses his crown</h3>
+
+<p><strong>Edward II</strong> was held here by Henry of Lancaster. In January 1327 a group from Parliament made him agree to give up the throne to his son.</p>
+
+<h3>1575: Elizabeth's visit</h3>
+
+<p>The queen stayed for <strong>19 days</strong>. There were plays, music, hunting, bear fights, fireworks and a show on the lake. Dudley wanted to keep her favour and perhaps to marry her. The visit cost him a fortune.</p>
+
+<h3>1649–50: slighting</h3>
+
+<p>Parliament held the castle for most of the Civil War. After the war its men blew up one side of the <strong>keep</strong>, broke the outer wall and drained the <strong>mere</strong>. They did not want royalists to use it again. Colonel <strong>Hawkesworth</strong> turned the gatehouse into a home. After 1660 Charles II gave the castle to the <strong>Hyde</strong> family, who left it as a ruin.</p>
+
+<h2>4. Kenilworth and war</h2>
+
+<table>
+    <tr><th>War</th><th>What part did the castle play?</th><th>What does it leave behind?</th></tr>
+    <tr><td>Revolt against Henry II, 1173–74</td><td>The king put in soldiers</td><td>It stayed a royal castle</td></tr>
+    <tr><td>John and the barons, 1210–15</td><td>It was made much stronger. John had to hand it over after Magna Carta</td><td>The outer wall, towers and dam</td></tr>
+    <tr><td>The barons' war, 1264–66</td><td>De Montfort's base, and then the great siege</td><td>Stone balls from throwing machines</td></tr>
+    <tr><td>Civil War, 1642–49</td><td>Royalists left in 1642. Parliament held it to the end</td><td>The broken keep and the dry lake</td></tr>
+</table>
+
+<p>Between these wars there was a long time of peace. This is why Gaunt and Dudley could build for comfort.</p>
+
+<h2>5. What can the site tell us?</h2>
+
+<table>
+    <tr><th>It can show</th><th>It cannot show</th></tr>
+    <tr><td>How thick and strong the walls were</td><td>Why each owner built them</td></tr>
+    <tr><td>How the use of the castle changed</td><td>What people felt</td></tr>
+    <tr><td>Where the lake was</td><td>Furniture, food and wooden buildings</td></tr>
+    <tr><td>Damage from 1649–50</td><td>Much about servants and the poor</td></tr>
+</table>
+
+<div class="exam-tip">Always link a <strong>feature</strong> to a <strong>function</strong>. Do not just say "it has a lake". Say "the lake stopped the king's men from digging tunnels in 1266".</div>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why the siege of Kenilworth in 1266 lasted so long. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Reason one: "The mere protected the south and west. The king could not dig tunnels or bring machines close."</p>
+    <p>Reason two: "King John had built strong outer walls with towers, so attackers could not break in easily."</p>
+    <p>Reason three: "Those inside were well armed and had stores of food. They gave up only when they were starving."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say who built the keep, the outer wall, the great hall and the gatehouse?</li>
+    <li>Can you explain why the site was chosen?</li>
+    <li>Can you tell the story of the siege of 1266?</li>
+    <li>Can you explain why Dudley changed the castle?</li>
+    <li>Can you say what the ruins can and cannot tell us?</li>
+</ul>
+
+</div>
+</body>
+</html>

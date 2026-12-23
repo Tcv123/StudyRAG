@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 08.4 — Impact of Empire: The British Isles</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>08.4 Impact of Empire: The British Isles</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 3, British depth study: The Impact of Empire on Britain 1688–c1730, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1688 England, Scotland and Ireland were separate kingdoms with one ruler. By 1730 England had taken control of its neighbours, and this helped it to build an empire. But many people in Scotland and Ireland paid a high price.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1688–89</td><td>The Glorious Revolution</td></tr>
+    <tr><td>1690</td><td>Battle of the Boyne</td></tr>
+    <tr><td>1692</td><td>Massacre of Glencoe</td></tr>
+    <tr><td>1698–1700</td><td>The Darien scheme</td></tr>
+    <tr><td>1701</td><td>Act of Settlement</td></tr>
+    <tr><td>1707</td><td>Act of Union</td></tr>
+    <tr><td>1714</td><td>George I, the first Hanoverian king</td></tr>
+    <tr><td>1715</td><td>Jacobite rising</td></tr>
+</table>
+
+<h2>1. The Glorious Revolution, 1688–89</h2>
+
+<p><strong>James II</strong> was a <strong>Catholic</strong> in a mostly Protestant country. In 1688 he had a son. Leading politicians asked the Dutch Protestant <strong>William of Orange</strong>, husband of James's daughter <strong>Mary</strong>, to come with an army. James fled to France.</p>
+
+<ul>
+    <li><strong>William III and Mary II</strong> ruled together.</li>
+    <li>The <strong>Bill of Rights (1689)</strong> said that the monarch could not tax or keep an army in peacetime without Parliament.</li>
+    <li>The <strong>Act of Settlement (1701)</strong> banned Catholics from the throne.</li>
+</ul>
+
+<p>This is why <strong>George I</strong> of <strong>Hanover</strong> in Germany became king in <strong>1714</strong>, although over 50 Catholics had a closer claim.</p>
+
+<h2>2. Ireland, 1688–91</h2>
+
+<p>Most Irish people were Catholics. Protestants from England and Scotland had been given land there, mostly in <strong>Ulster</strong>.</p>
+
+<div class="answer">
+    <p>March 1689: James landed with French help.</p>
+    <p>April to July 1689: Protestants in <strong>Derry</strong> held out for 105 days.</p>
+    <p>July 1690: William won the <strong>Battle of the Boyne</strong>.</p>
+    <p>October 1691: the <strong>Treaty of Limerick</strong> ended the war and promised Catholics some rights.</p>
+</div>
+
+<h3>Results</h3>
+
+<p>The promises were broken. The <strong>Penal Laws</strong> stopped Catholics from sitting in Parliament, joining the army, buying land and running schools. By 1703 they held only about 14 per cent of the land.</p>
+
+<h2>3. Scotland</h2>
+
+<h3>Jacobites and Glencoe</h3>
+
+<div class="definition">
+    <strong>Jacobites</strong> were supporters of James II and his family. The name comes from Jacobus, the Latin for James.
+</div>
+
+<p>William told Highland chiefs to swear loyalty by 1 January <strong>1692</strong>. MacDonald of <strong>Glencoe</strong> was a few days late. Soldiers stayed with his people as guests. On 13 February they killed 38 of them. Others died in the snow.</p>
+
+<h3>The Darien scheme</h3>
+
+<p>In 1698 Scotland tried to set up its own colony at <strong>Darien</strong> in Panama. It failed because of fever, bad planning, Spanish attacks and a lack of help from England. About 2,000 people died, and Scotland lost about a quarter of its money.</p>
+
+<h3>The Act of Union, 1707</h3>
+
+<table>
+    <tr><th>Why did England want it?</th><th>Why did some Scots want it?</th></tr>
+    <tr><td>It feared that Scotland would choose a <strong>Catholic king</strong></td><td>They could <strong>trade</strong> with England's colonies</td></tr>
+    <tr><td>It was at <strong>war with France</strong></td><td>They were paid for losses at <strong>Darien</strong>, and some nobles were given money or posts</td></tr>
+</table>
+
+<p>Scotland lost its parliament but kept its <strong>Church</strong> and <strong>law</strong>. The new country was called <strong>Great Britain</strong>. Crowds rioted against the union.</p>
+
+<h3>The rising of 1715</h3>
+
+<p>The <strong>Earl of Mar</strong> led a rising for James Edward Stuart, the "<strong>Old Pretender</strong>". It failed because Mar was slow and France did not help. The government then built <strong>roads and forts</strong> in the Highlands.</p>
+
+<h2>4. Emigration to America</h2>
+
+<p>From about 1717 thousands of <strong>Ulster Scots</strong> went to the American colonies. Rents were high, harvests failed and Presbyterians had fewer rights than members of the Church of Ireland. Scots also went as settlers, servants and prisoners.</p>
+
+<div class="exam-tip">Ask how each event helped the empire. The union gave Britain Scottish soldiers and traders. Emigrants filled the American colonies.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why the Act of Union was passed in 1707. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Reason one: "England feared that Scotland would choose a Catholic Stuart after Anne. A union would stop this."</p>
+    <p>Reason two: "The Darien scheme had ruined many Scottish nobles. The money offered in 1707 made them more willing to vote for union."</p>
+    <p>Reason three: "Scottish merchants wanted to trade with English colonies."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why James II lost his throne?</li>
+    <li>Can you describe the war in Ireland and its results?</li>
+    <li>Can you explain what happened at Glencoe and Darien?</li>
+    <li>Can you give reasons for and against the Act of Union?</li>
+    <li>Can you explain why the rising of 1715 failed?</li>
+</ul>
+
+</div>
+</body>
+</html>

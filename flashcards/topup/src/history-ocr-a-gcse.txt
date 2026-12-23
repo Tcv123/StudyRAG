@@ -1,0 +1,1315 @@
+deck: History|OCR A|gcse
+# OCR A GCSE History (J410).
+# Made by scripts/build-course.js from scripts/courses/history-ocr-a-gcse/.
+
+## IR.1
+Put these in order: Locarno, Dawes Plan, Kellogg-Briand Pact, Washington Conference, Young Plan. ~~ Washington (1921–22), Dawes (1924), Locarno (1925), Kellogg-Briand (1928), Young (1929).
+Name one success and one failure of the League in the 1920s. ~~ Success: the Aaland Islands (1921). Failure: Corfu (1923) or Vilna (1920).
+Compare the crises in Manchuria and Abyssinia. ~~ In both a great power attacked and the League was too slow and weak. Abyssinia was worse, as sanctions were tried and failed.
+List Hitler's steps to war, 1935–39. ~~ Conscription, Rhineland, Anschluss, Sudetenland, Prague, Nazi-Soviet Pact, Poland.
+How does an "Outline" question differ from an "Explain" question? ~~ Outline (5 marks) wants a clear, ordered summary. Explain (10 marks) wants reasons or effects, developed and linked to the question.
+Who were the "Big Three" at the Paris Peace Conference? ~~ Wilson, Clemenceau and Lloyd George.
+Which clause of the treaty dealt with war guilt? ~~ Article 231.
+How many soldiers was Germany allowed to have? ~~ 100,000.
+Which area next to France was demilitarised? ~~ The Rhineland.
+What is collective security? ~~ Members act together to stop an attacker.
+Which country never joined the League? ~~ The USA.
+What did countries promise in the Kellogg-Briand Pact of 1928? ~~ Not to use war to settle disputes.
+Which country invaded Manchuria in 1931? ~~ Japan.
+Which country did Italy invade in October 1935? ~~ Abyssinia.
+What does "Lebensraum" mean? ~~ Living space.
+When did German troops enter the Rhineland? ~~ March 1936.
+What was the Anschluss of March 1938? ~~ The union of Germany and Austria.
+Which British Prime Minister is linked with appeasement? ~~ Neville Chamberlain.
+Which four countries signed the Munich Agreement? ~~ Britain, France, Germany and Italy.
+When was the Nazi-Soviet Pact signed? ~~ August 1939.
+What did the Dawes Plan of 1924 do? ~~ Lent Germany US money and made its payments easier.
+What did the Young Plan of 1929 do? ~~ Reduced the total that Germany had to pay.
+What does "internationalism" mean? ~~ Countries working together to solve problems.
+When did the Wall Street Crash take place? ~~ October 1929.
+Why was Clemenceau unhappy with the final treaty? ~~ The Rhineland was not taken away from Germany.
+Why did the loss of the Polish Corridor anger Germans? ~~ It cut East Prussia off from the rest of Germany.
+Why did Germans think that war guilt was unfair? ~~ They thought that other countries shared the blame.
+Why did Germans say that self-determination was not applied fairly? ~~ Millions of Germans now lived under foreign rule.
+What did the economist John Maynard Keynes say about reparations? ~~ They were too high and would harm all of Europe.
+What was the main problem caused by the USA not joining? ~~ Trade sanctions were much weaker.
+
+## IR.2
+Put these in order: Marshall Plan, Yalta, NATO, Potsdam, Berlin Blockade begins, Truman Doctrine. ~~ Yalta (Feb 1945), Potsdam (July 1945), Truman Doctrine (March 1947), Marshall Plan (June 1947), Blockade (June 1948), NATO (April 1949).
+What was the difference between the Truman Doctrine and the Marshall Plan? ~~ The Doctrine was a promise to help countries resist communism. The Plan was money to rebuild Europe.
+What was the difference between Cominform and Comecon? ~~ Cominform controlled communist parties. Comecon organised trade.
+Give three results of the Berlin Blockade. ~~ Two German states, the setting up of NATO, and a victory for US containment.
+Give three effects of the Berlin Wall. ~~ It ended the refugee crisis, split families, and gave the West a symbol to use against communism.
+What does the term "Cold War" mean? ~~ A state of tension without direct fighting.
+Who led the USSR in 1945? ~~ Stalin.
+Where did the Allied leaders meet in February 1945? ~~ Yalta.
+Where did the Allied leaders meet in July 1945? ~~ Potsdam.
+Who made the "Iron Curtain" speech in 1946? ~~ Winston Churchill.
+What was the Iron Curtain? ~~ The division between communist and non-communist Europe.
+What was the Truman Doctrine? ~~ A US promise to help countries that resisted communism.
+What did the Marshall Plan offer? ~~ Money to rebuild Europe.
+What was Cominform? ~~ An organisation to control communist parties.
+Who led communist Yugoslavia? ~~ Tito.
+When did the Berlin Blockade begin? ~~ June 1948.
+How did the West supply Berlin during the blockade? ~~ By air.
+Which two states were created in Germany in 1949? ~~ West Germany and East Germany.
+What does NATO stand for? ~~ North Atlantic Treaty Organisation.
+What was the Warsaw Pact? ~~ A military alliance of the USSR and its satellites.
+What did the Soviet Union control in a "satellite state"? ~~ Its government and policies.
+What was agreed about Germany at Yalta? ~~ It would be divided into zones and pay reparations.
+What did Stalin promise at Yalta about eastern Europe? ~~ That there would be free elections.
+Why did relations become worse at Potsdam? ~~ Truman was tougher than Roosevelt and had a new atom bomb.
+Why did Stalin want control of eastern Europe? ~~ To protect the USSR from another invasion.
+How did the communists take control in much of eastern Europe? ~~ They joined coalition governments, took key jobs and removed rivals.
+Which two countries did the Truman Doctrine first help? ~~ Greece and Turkey.
+What was the US policy of containment? ~~ Stopping communism from spreading further.
+Why did Marshall think that aid to Europe was important? ~~ Poverty and hunger made people more likely to turn to communism.
+How did Stalin react to the Marshall Plan? ~~ He stopped eastern European countries from taking part.
+
+## IR.3
+What did each side gain from the Cuban Missile Crisis? ~~ USA: missiles left Cuba. USSR: Cuba was safe from invasion, and US missiles left Turkey.
+What was agreed after the Cuban crisis in 1963? ~~ A hotline between the leaders and the Test Ban Treaty.
+Match the Presidents to their actions in Vietnam. ~~ Eisenhower: money for Diem. Kennedy: advisers. Johnson: bombing and combat troops. Nixon: Vietnamisation.
+Give one effect of each side's tactics in Vietnam. ~~ Vietcong: US soldiers were tired and afraid. USA: villagers turned against them.
+Name three results of the end of the Vietnam War. ~~ Vietnam was united under communism, Laos and Cambodia became communist, and the USA was less willing to send troops abroad.
+Who led the revolution in Cuba in 1959? ~~ Fidel Castro.
+Where is Cuba? ~~ About 90 miles from the USA.
+What was the Bay of Pigs? ~~ A failed invasion of Cuba in 1961.
+What did a U2 plane photograph in Cuba in October 1962? ~~ Soviet missile sites.
+What did Kennedy use to stop Soviet ships reaching Cuba? ~~ A naval blockade.
+Who led the communists in North Vietnam? ~~ Ho Chi Minh.
+Which agreement divided Vietnam in 1954? ~~ The Geneva Agreement.
+Who were the Vietcong? ~~ Communist fighters in South Vietnam.
+What was the Ho Chi Minh Trail? ~~ A supply route from the North to the South.
+What kind of war did the Vietcong fight? ~~ Guerrilla war.
+What happened in the Gulf of Tonkin in August 1964? ~~ US ships were said to have been attacked.
+Which President sent the first US combat troops to Vietnam in 1965? ~~ Lyndon Johnson.
+What was Operation Rolling Thunder? ~~ The bombing of North Vietnam from 1965.
+What was Agent Orange? ~~ A chemical used to destroy the jungle.
+What was the Tet Offensive? ~~ A surprise attack by communists on towns and cities in 1968.
+What was Vietnamisation? ~~ Training the South's army to take over the fighting from US troops.
+What happened at Kent State University in May 1970? ~~ Soldiers shot and killed four students.
+When was the Paris peace agreement signed? ~~ January 1973.
+Why did Cuba turn to the USSR? ~~ The USA stopped buying its sugar and became hostile.
+Why did the Bay of Pigs invasion fail? ~~ There was no popular rising, and Castro was ready.
+Why did Khrushchev put missiles in Cuba? ~~ To defend Cuba and to balance US missiles in Turkey.
+Why did Kennedy choose a blockade? ~~ It showed strength but gave Khrushchev time to back down.
+What did Khrushchev offer in his first letter on 26 October? ~~ To remove the missiles if the USA promised not to invade Cuba.
+What part of the deal over Cuba was kept secret? ~~ The USA would take its missiles out of Turkey.
+What was agreed in the Test Ban Treaty of 1963? ~~ No nuclear tests in the air, in space or under water.
+
+## IR.4
+Put four views of Chamberlain in order of time. ~~ 1938: praised for saving peace. 1940s–50s: blamed as weak. 1960s–80s: defended as realistic (revisionist). 1990s on: criticised again with new evidence (counter-revisionist).
+Why did revisionist views appear in the 1960s? ~~ Government papers were opened, more time had passed, and people were more willing to question old heroes.
+Give three arguments for appeasement. ~~ Britain was not ready for war, people wanted peace, and it gained time to rearm.
+Give three arguments against appeasement. ~~ It made Hitler bolder, betrayed the Czechs, and lost the chance to work with the USSR.
+What two things must you use in the 25-mark interpretation questions? ~~ Your own knowledge and other interpretations, with reasons why views have changed.
+What was appeasement? ~~ Giving in to some demands to avoid war.
+Which Prime Minister is at the centre of the debate about appeasement? ~~ Neville Chamberlain.
+What is a historical interpretation? ~~ A view of the past put forward at a later time.
+How did most British people react to the Munich Agreement in September 1938? ~~ With relief and cheering.
+Which politician spoke against Munich in 1938? ~~ Winston Churchill.
+What was the title of the famous book of July 1940 that attacked the appeasers? ~~ Guilty Men.
+What was happening when that book was published? ~~ Britain had just escaped from Dunkirk.
+Who wrote the book The Gathering Storm in 1948? ~~ Winston Churchill.
+What word is used for historians who challenge an accepted view? ~~ Revisionists.
+When did revisionist views of Chamberlain become common? ~~ In the 1960s.
+What new evidence could historians use from the late 1960s? ~~ Secret government papers.
+Which historian surprised people with a book about the origins of the war in 1961? ~~ A. J. P. Taylor.
+What is a counter-revisionist view of Chamberlain? ~~ One that criticises him again, but with new evidence.
+What did opponents say that Chamberlain should have done? ~~ Stood up to Hitler earlier with allies.
+Whom did critics say that Britain should have worked with against Hitler? ~~ The USSR.
+What did Chamberlain hope to avoid? ~~ Another world war.
+What did Britain do while it followed appeasement? ~~ It built up its armed forces.
+Which event of March 1939 made many people think that appeasement had failed? ~~ Hitler's troops entered Prague.
+Who replaced Chamberlain as Prime Minister in May 1940? ~~ Winston Churchill.
+What did British leaders in the Cold War want to avoid repeating? ~~ Giving in to a dictator.
+Why did many British people sympathise with Hitler's early demands? ~~ They thought that Versailles had been too harsh.
+Why did most people in Britain support appeasement in 1938? ~~ They remembered the First World War and feared bombing.
+Why were views of Chamberlain so harsh in 1940? ~~ Britain was in danger, and people wanted someone to blame.
+What did the authors of Guilty Men argue? ~~ Leaders had left Britain weak and had given in to Hitler.
+Why should we be careful with Churchill's account of the 1930s? ~~ He had opposed Chamberlain and wanted to show that he had been right.
+
+## IR.5
+Put five views of the Cold War in order. ~~ US orthodox (1940s–50s): USSR to blame. Soviet view: USA to blame. US revisionist (1960s): USA to blame. Post-revisionist (1970s–80s): both. After 1991: often more blame on Stalin.
+Why did US historians blame the USSR in the 1950s? ~~ Fear of communism, McCarthyism, and events such as the Berlin Blockade and Korea.
+Why did revisionists blame the USA in the 1960s? ~~ The Vietnam War made people doubt US leaders, and they looked at money, markets and the atom bomb.
+Why did post-revisionists blame both sides? ~~ Détente had eased tension, more US papers were open, and they saw fear and misunderstanding.
+What changed after 1991? ~~ The USSR had collapsed, and historians could use Soviet archives for the first time.
+What is the main question in this debate? ~~ Which side was to blame for the Cold War.
+Whom did most US historians blame in the late 1940s and 1950s? ~~ The USSR.
+What is this early US view called? ~~ The orthodox view.
+Whom did Soviet historians blame? ~~ The USA.
+What did revisionist historians in the USA argue? ~~ The USA was at least partly to blame.
+Which war made many Americans question their government? ~~ The Vietnam War.
+What does "post-revisionist" mean? ~~ Coming after the revisionists and blaming neither side alone.
+What opened to historians after the USSR collapsed in 1991? ~~ Soviet archives.
+What is an archive? ~~ A place where records are kept.
+Which US historian wrote We Now Know in 1997? ~~ John Lewis Gaddis.
+Which US historian wrote The Tragedy of American Diplomacy in 1959? ~~ William Appleman Williams.
+Who led the campaign against communists in the USA in the early 1950s? ~~ Joseph McCarthy.
+What could happen to Americans in the early 1950s who seemed to support communism? ~~ They could lose their jobs.
+Who controlled what Soviet historians could write? ~~ The Communist Party.
+What did US writers say that Stalin wanted? ~~ To spread communism over the world.
+What did Soviet writers say that the USA wanted? ~~ To control the world through its money.
+Which weapon did some revisionists say was used to frighten Stalin? ~~ The atom bomb.
+What is détente? ~~ A relaxing of tension between East and West.
+Why did Stalin want control of eastern Europe? ~~ To protect the USSR from another invasion.
+What was the US policy of containment? ~~ Stopping communism from spreading further.
+How did Stalin react to the Marshall Plan? ~~ He stopped eastern European countries from taking part.
+Why did most US historians blame the USSR in the 1950s? ~~ They shared the fears of the time and saw Stalin break his promises.
+How did McCarthyism affect US writing about the Cold War? ~~ It made it risky to criticise the government.
+Which evidence did orthodox historians stress? ~~ Stalin did not allow free elections in eastern Europe.
+Why did Soviet historians always blame the USA? ~~ The government decided what they could publish.
+
+## 01.1
+Put these in order: Great Leap Forward, land reform, Hundred Flowers, first Five Year Plan. ~~ Land reform (1950), first Five Year Plan (1953), Hundred Flowers (1956–57), Great Leap Forward (1958).
+How did farming change step by step? ~~ Land reform, mutual aid teams, cooperatives, then communes in 1958.
+Give four reasons for the failure of the Great Leap Forward. ~~ Poor steel, bad farming ideas, false figures and fear of telling Mao the truth.
+What was the Dazhai Commune used to show? ~~ That peasants could raise harvests by hard work alone. The claims were later shown to be false.
+Give three ways in which the Marriage Law changed family life. ~~ It banned arranged marriages and child brides, and it allowed divorce.
+What were cadres? ~~ Party workers who carried out its policies.
+Which campaign of 1951 was aimed at corrupt officials? ~~ The Three Antis.
+Which campaign of 1952 was aimed at business people? ~~ The Five Antis.
+What did the Hundred Flowers campaign invite people to do? ~~ Criticise the party and offer ideas.
+Which campaign followed the Hundred Flowers? ~~ The Anti-Rightist campaign.
+What was "thought reform"? ~~ Making people accept communist ideas.
+What did the Agrarian Reform Law of 1950 do? ~~ Took land from landlords and gave it to peasants.
+What were "speak bitterness" meetings? ~~ Meetings where peasants accused their landlords.
+What was a commune? ~~ A very large group of households that farmed and lived together.
+When did the first Five-Year Plan begin? ~~ 1953.
+Which country helped China with its first Five-Year Plan? ~~ The USSR.
+What were backyard furnaces used for? ~~ Making steel.
+Which marshal criticised the Great Leap Forward in 1959? ~~ Peng Dehuai.
+Which two leaders brought in reforms after the famine? ~~ Liu Shaoqi and Deng Xiaoping.
+What did the Marriage Law of 1950 ban? ~~ Arranged marriages and child marriage.
+What was Pinyin? ~~ A way of writing Chinese in Western letters.
+Which slogan did Mao use about women? ~~ Women hold up half the sky.
+What right did women gain in 1950 that they had rarely had before? ~~ To ask for a divorce.
+What was special about the village of Dazhai? ~~ It was held up as a model of what peasants could do by hard work.
+How did mass campaigns help the party? ~~ They involved ordinary people in finding and shaming its enemies.
+What happened to people accused in the Three and Five Antis campaigns? ~~ They were shamed in public, fined or sent to labour camps.
+Why did Mao start the Hundred Flowers campaign? ~~ He may have wanted ideas, or he may have wanted to find his critics.
+Why did Mao end the Hundred Flowers campaign so quickly? ~~ The criticism was much stronger than he had expected.
+What happened to those who were labelled as "Rightists"? ~~ Up to half a million or more lost jobs or were sent to work in the country.
+How did the Anti-Rightist campaign affect intellectuals? ~~ They became afraid to speak their minds.
+
+## 01.2
+What were the "four olds"? ~~ Old ideas, old culture, old customs and old habits.
+Give three reasons for the Cultural Revolution. ~~ Mao wanted to win back power, remove "capitalist roaders" and keep the revolution alive in the young.
+Give four groups who suffered in the Cultural Revolution. ~~ Teachers and intellectuals, party leaders, religious people such as Tibetans, and young people sent away.
+How did the Cultural Revolution affect Tibet? ~~ Most monasteries were destroyed, monks were attacked and Tibetan customs were discouraged.
+Who gained and who lost power in 1966–71? ~~ Gained: Lin Biao, Jiang Qing and the PLA. Lost: Liu Shaoqi and Deng Xiaoping.
+Who were the Red Guards? ~~ Young people who supported Mao.
+What was the Little Red Book? ~~ A book of Mao's sayings.
+Who was Mao's wife, who led attacks on old culture? ~~ Jiang Qing.
+Which head of state was removed in the Cultural Revolution and died in prison in 1969? ~~ Liu Shaoqi.
+Who was named as Mao's successor in 1969? ~~ Lin Biao.
+How did Lin Biao die in 1971? ~~ In a plane crash in Mongolia.
+What was "Up to the mountains and down to the villages"? ~~ A campaign that sent city youths to the countryside.
+Which Prime Minister died in January 1976? ~~ Zhou Enlai.
+What did Mao do in July 1966 to show that he was fit and strong? ~~ He swam in the Yangtze River.
+What was a struggle session? ~~ A meeting where a person was accused and humiliated.
+What happened to schools and universities in 1966? ~~ Most of them were closed.
+Which group did Mao use to bring back order in 1967–68? ~~ The PLA.
+Which religion was most important in Tibet? ~~ Buddhism.
+Who fled from Tibet to India in 1959? ~~ The Dalai Lama.
+What was the "cult of Mao"? ~~ Worship of Mao as if he were a god.
+What did posters in homes and offices usually show? ~~ Mao.
+Who was the leader of the Dazhai village? ~~ Chen Yonggui.
+What was an "intellectual" in Mao's China? ~~ An educated person such as a teacher or writer.
+Why did Mao start the Cultural Revolution? ~~ He wanted to win back power and stop China from moving towards capitalism.
+Why did Mao want to remove Liu and Deng? ~~ Their reforms had made them popular and went against his ideas.
+Why did many young people become Red Guards? ~~ They loved Mao, disliked strict teachers and wanted excitement.
+How did Lin Biao help Mao? ~~ He used the PLA to spread Mao's ideas and support him.
+What did the Red Guards do? ~~ They attacked teachers and officials and destroyed old books and buildings.
+Why did Mao end the Red Guard movement in 1968? ~~ Rival groups were fighting each other, and China was in chaos.
+What was the effect of the Cultural Revolution on education? ~~ A generation missed years of schooling.
+
+## 01.3
+Name the Four Modernisations. ~~ Agriculture, industry, defence, and science and technology.
+Name the Gang of Four. ~~ Jiang Qing, Zhang Chunqiao, Yao Wenyuan and Wang Hongwen.
+Why did Wei Jingsheng go to prison? ~~ He asked for a "fifth modernisation", democracy, and called Deng a dictator.
+Give two economic and two social changes under Deng. ~~ Economic: family farming and Special Economic Zones. Social: exams returned, and the One Child policy.
+What stayed the same after Mao's death? ~~ The Communist Party kept control, and opponents were still punished.
+When did Mao die? ~~ 9 September 1976.
+Who took over from Mao in 1976? ~~ Hua Guofeng.
+How many people were in the "Gang" arrested in October 1976? ~~ Four.
+Who became China's most powerful leader by the end of 1978? ~~ Deng Xiaoping.
+How many modernisations were in Deng's plan? ~~ Four.
+What did people do at the Democracy Wall? ~~ They put up posters with their opinions.
+Who wrote a poster that asked for a "fifth modernisation"? ~~ Wei Jingsheng.
+What was the "fifth modernisation"? ~~ Democracy.
+What was the One Child policy meant to do? ~~ Slow the growth of the population.
+When was the One Child policy brought in across China? ~~ 1979–80.
+What were Special Economic Zones? ~~ Areas where foreign companies could invest.
+Which was one of the first Special Economic Zones? ~~ Shenzhen.
+What was the household responsibility system? ~~ Families farmed a piece of land and could sell what was left over.
+Which exam was brought back in 1977? ~~ The university entrance exam.
+Who was put on trial on television in 1980–81? ~~ The Gang of Four.
+What did Deng say about getting rich? ~~ That it was good to let some people become rich first.
+What happened in Tiananmen Square in April 1976? ~~ People mourned Zhou and protested against the Gang of Four.
+Why were the Gang of Four arrested? ~~ Hua and the army feared that they would seize power.
+How did the Cultural Revolution end? ~~ It died away after Mao's death and the arrest of the Gang of Four.
+What did Deng mean by "It does not matter if a cat is black or white, as long as it catches mice"? ~~ Results matter more than strict communist ideas.
+Why did Hua Guofeng lose power to Deng Xiaoping? ~~ Deng had more support in the party and the army and had better ideas for the economy.
+What were the "two whatevers"? ~~ Hua's promise to follow whatever Mao had decided and said.
+What were the aims of the Four Modernisations? ~~ To improve agriculture, industry, defence, and science and technology.
+How did farming change after 1978? ~~ Communes were broken up, and families could sell extra crops.
+What was the effect of Deng's reforms on farming? ~~ Food production and incomes in the countryside rose quickly.
+
+## 02.1
+Put these in order: Enabling Act, Night of the Long Knives, Reichstag Fire, Hitler becomes Chancellor, Hindenburg dies. ~~ Chancellor (January 1933), Reichstag Fire (February 1933), Enabling Act (March 1933), Long Knives (June 1934), Hindenburg dies (August 1934).
+Give two strengths and two weaknesses of Weimar in 1925–28. ~~ Strengths: economic recovery and respect abroad. Weaknesses: US loans and unstable coalitions.
+Give four reasons for the growth of Nazi support. ~~ The Depression, weak governments, fear of communism, and propaganda with Hitler's speeches.
+Which groups did Hitler deal with in 1933–34? ~~ Communists, trade unions, other parties, local governments, the SA, and the army, which he won over.
+Who made the deal that brought Hitler to power, and why? ~~ Franz von Papen. He wanted to return to power and thought that he could control Hitler.
+What happened in New York in October 1929? ~~ The Wall Street Crash.
+What did the letters SA stand for in English? ~~ Storm Troopers.
+What colour shirts did the SA wear? ~~ Brown.
+Who was President of Germany from 1925 to 1934? ~~ Paul von Hindenburg.
+Who persuaded Hindenburg to make Hitler Chancellor? ~~ Franz von Papen.
+Which building burned down on 27 February 1933? ~~ The Reichstag.
+Who was found guilty of starting the Reichstag Fire? ~~ Marinus van der Lubbe.
+What did the Enabling Act allow Hitler to do? ~~ Make laws without the Reichstag.
+What happened to trade unions in May 1933? ~~ They were banned.
+What replaced trade unions? ~~ The German Labour Front.
+Who was the leader of the SA in 1934? ~~ Ernst Röhm.
+When did Hindenburg die? ~~ August 1934.
+What did the army do after Hindenburg's death? ~~ Swore an oath of loyalty to Hitler.
+What was the Twenty-Five Point Programme? ~~ The aims of the Nazi Party.
+What was the book that Hitler wrote in prison called? ~~ Mein Kampf.
+How many seats did the Nazis win in the Reichstag in May 1928? ~~ 12.
+What was the Weimar Republic? ~~ The democratic government of Germany after 1919.
+Why did the Wall Street Crash hit Germany so hard? ~~ American banks asked for their loans back.
+Why did Brüning become known as the "Hunger Chancellor"? ~~ He cut wages and unemployment benefit.
+How did Brüning's government pass laws from 1930? ~~ By presidential decree under Article 48.
+Why did support for the Communists rise after 1929? ~~ They promised work and power for the workers.
+Why did many business owners support the Nazis? ~~ They feared a communist takeover.
+How did the SA help the Nazis to win support? ~~ It looked disciplined and broke up rivals' meetings.
+Which promise was aimed at farmers? ~~ Higher prices for their produce.
+Why did Papen want Hitler as Chancellor in 1933? ~~ He thought that he could control him.
+
+## 02.2
+Name five parts of the Nazi terror state. ~~ The SS, the Gestapo, the SD, the courts and the concentration camps.
+Give three winners and three losers from Nazi economic policy. ~~ Winners: the unemployed, big business, many farmers. Losers: Jews, women with careers, small shopkeepers.
+Put these in order: Kristallnacht, Nuremberg Laws, boycott of Jewish shops. ~~ Boycott (April 1933), Nuremberg Laws (1935), Kristallnacht (November 1938).
+What did the Nazis want from young people? ~~ Boys to be soldiers, girls to be mothers, and all to be loyal to Hitler.
+Name four groups persecuted besides Jews. ~~ Roma, disabled people, gay men and Jehovah's Witnesses.
+What was autarky? ~~ Making Germany self-sufficient.
+What was built by the National Labour Service and other workers in the 1930s? ~~ Autobahns (motorways).
+What did conscription mean from 1935? ~~ Young men had to serve in the armed forces.
+Which organisation arranged cheap holidays and trips for workers? ~~ Strength through Joy.
+Who took charge of the Four Year Plan in 1936? ~~ Hermann Göring.
+What were the "three Ks" for women? ~~ Children, kitchen, church.
+What was awarded to mothers of large families? ~~ The Mother's Cross.
+Which group did boys aged 14 to 18 join? ~~ The Hitler Youth.
+Which group did girls aged 14 to 18 join? ~~ The League of German Maidens.
+Which school subject was changed to teach ideas about race? ~~ Biology.
+What was the agreement of 1933 between Hitler and the Pope called? ~~ The Concordat.
+Which pastor set up the Confessing Church? ~~ Martin Niemöller.
+What did the Nuremberg Laws of 1935 do? ~~ Took German citizenship from Jews.
+What happened on Kristallnacht in November 1938? ~~ Jewish shops and synagogues were attacked.
+Who led the SS? ~~ Heinrich Himmler.
+What was the Gestapo? ~~ The secret police.
+What was the "invisible unemployment"? ~~ People out of work who were not counted.
+What did the Nazis call people whom they thought were inferior? ~~ Untermenschen.
+What does "eugenics" mean? ~~ The false idea that a race can be improved by controlling who has children.
+What was the "National Community" (Volksgemeinschaft)? ~~ The Nazi idea of a united people of "pure" Germans.
+Why did official unemployment figures fall so quickly after 1933? ~~ Jews and many married women were not counted.
+Why did rearmament create jobs? ~~ Factories needed workers to make weapons.
+How did the Nazis encourage couples to have more children? ~~ They gave marriage loans, reduced with each child.
+Why did Nazi policy on women's work change after 1937? ~~ Workers were needed for rearmament and war.
+What was the main aim of Nazi education? ~~ To make loyal Nazis, soldiers and mothers.
+
+## 02.3
+Put these in order: Stalingrad, invasion of the USSR, Wannsee Conference, July Plot, fall of France. ~~ France (1940), USSR (1941), Wannsee (January 1942), Stalingrad (ended early 1943), July Plot (1944).
+How did the murder of Jews develop? ~~ Ghettos (from 1939–40), shootings by killing squads (1941), then death camps (1942).
+Name three groups or people who opposed the Nazis during the war. ~~ The White Rose, Stauffenberg and other officers, and the Edelweiss Pirates.
+Give three methods and three weaknesses of de-Nazification. ~~ Methods: trials, forms, education. Weaknesses: people lied, experts were needed, and the Cold War took over.
+Compare East and West Germany in 1955. ~~ West: democracy, NATO, "economic miracle". East: one party, Warsaw Pact, secure jobs but shortages.
+What was the "Final Solution"? ~~ The plan to murder all the Jews of Europe.
+Who placed the bomb in the July 1944 plot? ~~ Claus von Stauffenberg.
+Which group of Munich students handed out anti-Nazi leaflets? ~~ The White Rose.
+How did most Germans react when war began in September 1939? ~~ They were worried and not excited.
+Which country did Germany defeat in June 1940? ~~ France.
+Which country did Germany invade in June 1941? ~~ The USSR.
+What does "total war" mean? ~~ The whole country and all its people are used for the war.
+Which city was badly bombed in February 1945? ~~ Dresden.
+What was a ghetto in Nazi-occupied Poland? ~~ A walled area where Jews were forced to live.
+What was Auschwitz? ~~ A camp where over a million people were murdered.
+When did Germany surrender in the Second World War? ~~ May 1945.
+What did Hitler do on 30 April 1945? ~~ He killed himself.
+What was de-Nazification? ~~ Removing Nazis and Nazi ideas from German life.
+Who became the first Chancellor of West Germany in 1949? ~~ Konrad Adenauer.
+Who led the Communists in East Germany in the early 1950s? ~~ Walter Ulbricht.
+What was the "economic miracle"? ~~ The rapid growth of West Germany's economy.
+What was the Stasi? ~~ The secret police of East Germany.
+What happened in East Germany on 17 June 1953? ~~ Workers rose up and were crushed by Soviet tanks.
+How did the war affect food supplies in Germany from 1939? ~~ Food was rationed from the start.
+Why did Germany use foreign workers during the war? ~~ There was a labour shortage as men were at the front.
+What did "total war" mean in Germany from 1943? ~~ Everything was directed to the war effort.
+What did Cardinal Galen speak out against in 1941? ~~ The killing of people with disabilities.
+What were the Einsatzgruppen? ~~ Killing squads that followed the army into the USSR.
+What did the Edelweiss Pirates do? ~~ Mocked and attacked the Hitler Youth.
+What happened after the July 1944 plot failed? ~~ Thousands were arrested and many were killed.
+
+## 05.1
+Put these in order: Rivonia Trial ends, Sharpeville, Freedom Charter, Umkhonto we Sizwe founded. ~~ Freedom Charter (1955), Sharpeville (March 1960), Umkhonto we Sizwe (1961), Rivonia Trial ends (June 1964).
+Name three apartheid laws and what they did. ~~ Population Registration Act: put people in racial groups. Group Areas Act: decided where they lived. Pass laws: controlled movement.
+Compare the ANC and the PAC. ~~ ANC: a country for all races, worked with others. PAC: Africans should lead alone.
+Give three effects of Sharpeville. ~~ The ANC and PAC were banned, resistance turned to violence, and other countries criticised South Africa.
+Why did the government win in the 1960s? ~~ It had harsh laws, strong police, white support and a growing economy, and the resistance leaders were in prison.
+What does the word "apartheid" mean? ~~ Separateness.
+Which party brought in apartheid in 1948? ~~ The National Party.
+Which group ran the government of South Africa in 1960? ~~ White Afrikaners.
+Who was Prime Minister of South Africa from 1958 to 1966? ~~ Hendrik Verwoerd.
+What was a pass book? ~~ A document that Black people had to carry.
+What does ANC stand for? ~~ African National Congress.
+What does PAC stand for? ~~ Pan Africanist Congress.
+Where did police shoot protesters on 21 March 1960? ~~ Sharpeville.
+How many people were killed at Sharpeville? ~~ 69.
+What were the protesters at Sharpeville against? ~~ The pass laws.
+What was a Bantustan? ~~ An area of land set aside for one Black "nation".
+What was the Freedom Charter of 1955? ~~ A list of aims for a fair South Africa.
+What was Umkhonto we Sizwe? ~~ The armed wing of the ANC.
+What does "Umkhonto we Sizwe" mean? ~~ Spear of the Nation.
+Who was the first leader of Umkhonto we Sizwe? ~~ Nelson Mandela.
+What was Poqo linked to? ~~ The PAC.
+What sentence was Nelson Mandela given in 1964? ~~ Life in prison.
+Where was Mandela sent after his trial? ~~ Robben Island.
+What did the Population Registration Act of 1950 do? ~~ It placed every person in a racial group.
+What did the Group Areas Act do? ~~ It said where each racial group could live.
+What was the aim of Bantu Education? ~~ To prepare Black children only for low-paid work.
+What did "separate development" claim to offer Black people? ~~ Their own nations, where they could rule themselves.
+What was the real effect of the Bantustans? ~~ Black people lost rights in the rest of the country and were kept on poor land.
+How much land was set aside for the Bantustans? ~~ About 13 per cent, although most people were Black.
+Why did many white people support apartheid? ~~ It gave them better jobs, homes and schools and eased their fears.
+
+## 05.2
+Put these in order: Biko dies, Durban strikes, SASO founded, Soweto uprising. ~~ SASO (1968–69), Durban strikes (1973), Soweto (June 1976), Biko dies (September 1977).
+Give three causes of the Soweto uprising. ~~ Lessons in Afrikaans, poor schools, and the confidence that came from Black Consciousness.
+Give three results of the Soweto uprising. ~~ Hundreds died, thousands joined the ANC abroad, and world opinion turned against the government.
+Name four kinds of resistance in the 1970s. ~~ Students, trade unions, women's groups and the ANC in exile.
+What two sides did "total strategy" have? ~~ Force by the army and police, and small reforms to win support.
+Who was the best-known leader of Black Consciousness? ~~ Steve Biko.
+What does SASO stand for? ~~ South African Students' Organisation.
+What was the main idea of Black Consciousness? ~~ Black people should be proud and lead their own struggle.
+What was Soweto? ~~ A large Black township near Johannesburg.
+Which language did the government want to use in Black schools in 1976? ~~ Afrikaans.
+Who was the 12- or 13-year-old boy whose photograph shocked the world in 1976? ~~ Hector Pieterson.
+How did Steve Biko die in 1977? ~~ From injuries that he received while held by the police.
+Who was Prime Minister of South Africa from 1966 to 1978? ~~ John Vorster.
+Who took over as Prime Minister in 1978? ~~ P. W. Botha.
+Where did many young people go after the Soweto uprising? ~~ Abroad to join the ANC.
+Who led the ANC in exile in the 1970s? ~~ Oliver Tambo.
+What was the international Anti-Apartheid Movement? ~~ A campaign in other countries to end apartheid.
+Which sports event of 1970 was cancelled after protests in Britain? ~~ A cricket tour by South Africa.
+What kind of ban did the United Nations make compulsory in 1977? ~~ A ban on selling weapons to South Africa.
+What is a trade union? ~~ A group of workers who act together.
+Which women's group protested against forced moves and pass laws? ~~ The Black Sash.
+What is a boycott? ~~ Refusing to buy from or deal with someone.
+Which colony next to South Africa became independent in 1975? ~~ Mozambique.
+Why did Steve Biko and others leave the mixed students' union in 1968–69? ~~ They felt that white students took the lead and spoke for them.
+What did Biko mean when he said that the mind of the oppressed is a powerful weapon? ~~ People who believe that they are inferior are easier to control.
+How did Black Consciousness help communities? ~~ It set up clinics, schools and other self-help projects.
+Why did workers in Durban go on strike in 1973? ~~ Wages were too low to live on, and prices were rising.
+What was the result of the Durban strikes? ~~ Many workers won pay rises, and Black unions began to grow.
+Why did students in Soweto object to Afrikaans? ~~ It was seen as the language of the people who oppressed them.
+What other problems made students in Soweto angry? ~~ Overcrowded classes, poor schools and little hope of a good job.
+
+## 05.3
+Put these in order: Mandela released, UDF set up, free elections, State of Emergency across the country, Boipatong. ~~ UDF (1983), State of Emergency (1985–86), Mandela released (February 1990), Boipatong (1992), elections (April 1994).
+Give five reasons for the end of apartheid. ~~ Mass resistance, sanctions, the cost of war in Angola, the end of the Cold War, and the leadership of Mandela and de Klerk.
+Match four people with their roles: Buthelezi, Ramaphosa, Tutu, Slovo. ~~ Buthelezi: Inkatha. Ramaphosa: miners' union and ANC talks. Tutu: church leader. Slovo: Communist Party.
+What did de Klerk announce on 2 February 1990? ~~ The ANC, PAC and SACP were no longer banned, and Mandela would be freed.
+What changed and what did not change in 1994? ~~ Changed: everyone could vote, and Mandela became President. Not changed: great inequality of wealth.
+Who led South Africa for most of the 1980s? ~~ P. W. Botha.
+Who became President of South Africa in 1989? ~~ F. W. de Klerk.
+What does UDF stand for? ~~ United Democratic Front.
+When was the UDF set up? ~~ 1983.
+What are sanctions? ~~ Bans on trade or money to put pressure on a country.
+What was Inkatha? ~~ A Zulu movement led by Chief Buthelezi.
+Who led Inkatha? ~~ Mangosuthu Buthelezi.
+Which church leader won the Nobel Peace Prize in 1984? ~~ Desmond Tutu.
+Who was left out of the new parliament set up by the constitution of 1983? ~~ Black South Africans.
+What did the government declare in 1985 and 1986? ~~ A state of emergency.
+Where did South African forces fail to win a decisive battle in 1987–88? ~~ Cuito Cuanavale in Angola.
+How long had Mandela been in prison? ~~ 27 years.
+Which trade union leader helped to negotiate for the ANC? ~~ Cyril Ramaphosa.
+What was CODESA? ~~ Talks about a new South Africa.
+When were the first free elections held in South Africa? ~~ April 1994.
+Who became President of South Africa in May 1994? ~~ Nelson Mandela.
+What does SACP stand for? ~~ South African Communist Party.
+Who shared the Nobel Peace Prize in 1993? ~~ Mandela and de Klerk.
+Why did many people oppose the constitution of 1983? ~~ It gave Coloured and Indian people a small share of power and left Black people out.
+What did the UDF do? ~~ It joined hundreds of local groups in protest against apartheid.
+What did "making the townships ungovernable" mean? ~~ Refusing to pay rent, boycotting schools and driving out officials.
+What happened under the State of Emergency? ~~ Thousands were held without trial, and reporting was limited.
+How did economic sanctions affect South Africa in the 1980s? ~~ Banks stopped lending, companies left and growth slowed.
+Why did Margaret Thatcher oppose full sanctions? ~~ She said that they would harm Black workers and British trade.
+Why did fighting break out between Inkatha and supporters of the ANC? ~~ They competed for power and support, mainly in Natal and near Johannesburg.
+
+## 06.1
+Who gained and who lost in the boom? ~~ Gained: car makers, builders, the city middle class. Lost: farmers, coal and cotton workers, most Black Americans.
+Give two reasons for Prohibition and two reasons why it failed. ~~ Reasons: campaigners and fears about drink. Failure: people still wanted alcohol, and officials were bribed.
+Compare the NAACP with the UNIA. ~~ NAACP: equal rights through the courts. UNIA: Black pride and "Back to Africa" under Marcus Garvey.
+What did the immigration laws of 1921 and 1924 do? ~~ They set quotas that favoured people from northern Europe. The 1924 law stopped nearly all from Asia.
+What was the Sheppard-Towner Act of 1921? ~~ A law that gave money for the health of mothers and babies. It ended in 1929.
+What is an economic boom? ~~ A time when business and spending grow quickly.
+Which car did Henry Ford make on an assembly line? ~~ The Model T.
+What is hire purchase? ~~ Buying goods and paying for them in instalments.
+What is mass production? ~~ Making large numbers of the same product cheaply.
+Which party was in power in the USA for most of the 1920s? ~~ The Republicans.
+What does "laissez-faire" mean? ~~ The government leaves business alone.
+What were flappers? ~~ Young women with a new and freer style of life.
+What was Prohibition? ~~ A ban on making and selling alcohol.
+What was a speakeasy? ~~ A secret bar that sold alcohol.
+Who was the most famous gangster in Chicago? ~~ Al Capone.
+Which music became very popular in the 1920s? ~~ Jazz.
+What did KKK stand for? ~~ Ku Klux Klan.
+What was the Red Scare? ~~ A fear of communism in the USA.
+Who were Sacco and Vanzetti? ~~ Italian anarchists who were executed for murder.
+What were the "Jim Crow" laws? ~~ Laws that kept Black and white people apart.
+When did American women gain the vote in national elections? ~~ 1920.
+What did the NAACP do in the 1920s? ~~ It fought lynching and discrimination, mostly through the courts.
+Who led the UNIA, which told Black people to be proud of Africa? ~~ Marcus Garvey.
+Who ordered the raids on suspected communists in 1919–20? ~~ A. Mitchell Palmer.
+How did the assembly line help Ford? ~~ Cars were made faster and so could be sold more cheaply.
+How did the car industry help other industries? ~~ It created demand for steel, rubber, glass, oil and roads.
+How did the First World War help the US economy? ~~ US firms sold goods to the Allies and took over markets.
+How did tariffs help American industry? ~~ They made foreign goods more expensive.
+What did low taxes under the Republicans encourage? ~~ People and firms spent and invested more.
+How did advertising help the boom? ~~ It persuaded people to want new goods.
+
+## 06.2
+Match five agencies with their work: CCC, AAA, TVA, NRA, WPA. ~~ CCC: young men in the countryside. AAA: farm prices. TVA: dams. NRA: fair wages and prices. WPA: public projects.
+Give two laws of the Second New Deal. ~~ Social Security Act (pensions and insurance) and Wagner Act (union rights).
+Name four critics of the New Deal. ~~ Republicans and business, the Supreme Court, Huey Long, and Father Coughlin.
+What did the New Deal do well and badly? ~~ Well: relief, banks, pensions and hope. Badly: it did not end unemployment, and it helped some groups little.
+What finally ended the Depression in the USA? ~~ Production for the Second World War.
+When did the Wall Street Crash happen? ~~ October 1929.
+Who was President when the crash happened? ~~ Herbert Hoover.
+Who became President in March 1933? ~~ Franklin D. Roosevelt.
+What was the New Deal? ~~ Roosevelt's plan to end the Depression.
+What were Hoovervilles? ~~ Shanty towns built by homeless people.
+What was the Dust Bowl? ~~ An area of the Midwest ruined by drought and wind.
+Who were "Okies"? ~~ Farmers who left Oklahoma to look for work in California.
+What were the three aims of the New Deal? ~~ Relief, recovery and reform.
+What did Roosevelt call his talks on the radio? ~~ Fireside chats.
+What were the "Hundred Days"? ~~ The first months of 1933, when Roosevelt passed many new laws.
+What did TVA stand for? ~~ Tennessee Valley Authority.
+What did the CCC do? ~~ Gave young men work in the countryside.
+What did the Social Security Act of 1935 set up? ~~ Pensions and help for the unemployed.
+Which court ruled that parts of the New Deal were against the constitution? ~~ The Supreme Court.
+Which politician wanted to "Share Our Wealth"? ~~ Huey Long.
+What did the AAA do? ~~ Paid farmers to grow less.
+What was the WPA? ~~ An agency that gave millions of people work on public projects.
+What does "bank run" mean? ~~ Many people try to take out their money at once.
+Who did the Farm Security Administration try to help? ~~ Poor farmers and migrant workers.
+Why did the Wall Street Crash happen? ~~ People lost confidence and rushed to sell overpriced shares.
+Why did many banks fail after the crash? ~~ They had lent money for shares, and people could not pay it back.
+How did overproduction help to cause the Depression? ~~ Factories made more than people could buy, so workers were sacked.
+How did the Depression affect farmers? ~~ Prices fell so low that many could not pay their debts.
+How did many businessmen react at the start of the Depression? ~~ They cut wages and jobs to save money.
+What did Hoover believe about help for the poor? ~~ People should rely on their own efforts and on local charity.
+
+## 06.3
+How did the war end the Depression? ~~ The government spent huge sums on weapons, so unemployment fell from about 14 per cent (1940) to about 1 per cent (1944).
+Compare Executive Orders 8802, 9066 and 9981. ~~ 8802 (1941): no racial discrimination in defence jobs. 9066 (1942): led to internment. 9981 (1948): ended segregation in the forces.
+Give three effects of the war on families. ~~ Rationing, shortage of homes, and more divorces after 1945.
+Give three ways in which the war helped the civil rights movement. ~~ New jobs, growth of the NAACP and CORE, and the confidence of Black soldiers.
+Give two ways in which the government's power grew. ~~ It controlled wages and prices, and it directed industry through the War Production Board.
+When did the USA enter the Second World War? ~~ December 1941.
+What event brought the USA into the Second World War? ~~ The Japanese attack on Pearl Harbor.
+What was Lend Lease? ~~ A plan to supply weapons and goods to the Allies.
+Who was "Rosie the Riveter"? ~~ A symbol of women in war factories.
+What does "mobilisation" mean? ~~ Getting people and industry ready for war.
+What did the government do with many goods during the war? ~~ It rationed them.
+What did families do in "victory gardens"? ~~ They grew their own food.
+What were war bonds? ~~ Loans that people made to the government.
+Who was sent to internment camps in 1942? ~~ People of Japanese origin on the West Coast.
+Which city had a serious race riot in June 1943? ~~ Detroit.
+What did Executive Order 8802 of 1941 ban? ~~ Racial discrimination in defence jobs.
+Who planned a march on Washington in 1941 to demand jobs for Black workers? ~~ A. Philip Randolph.
+Which President ended segregation in the armed forces in 1948? ~~ Harry Truman.
+Who were the Tuskegee Airmen? ~~ Black pilots who fought in the war.
+What was the OPA in charge of? ~~ Prices and rationing.
+What happened to the divorce rate at the end of the war? ~~ It rose.
+What was there a shortage of near war factories? ~~ Housing.
+What was the GI Bill of 1944? ~~ A law that helped soldiers with college, homes and jobs.
+Who was President when the USA joined the war in 1941? ~~ Franklin D. Roosevelt.
+How did the Second World War end the Depression? ~~ War orders created millions of jobs in factories.
+How did the war affect women in the USA? ~~ Millions took jobs in factories, including making planes and ships.
+What was the "Double V" campaign? ~~ Black Americans wanted victory over fascism abroad and racism at home.
+Why did many Americans want to stay out of the war before December 1941? ~~ They remembered the First World War and felt that Europe's quarrels were not theirs.
+How did Pearl Harbor change public opinion? ~~ It united almost everyone behind the war.
+How did the government pay for the war? ~~ Through higher taxes and war bonds.
+
+## 07.1
+Give four reasons for the Red Scare after 1945. ~~ The Soviet bomb, communist China, the Korean War, and spy cases such as Hiss and the Rosenbergs.
+What did HUAC and the FBI do? ~~ HUAC questioned people in public. The FBI, under J. Edgar Hoover, used informers, phone taps and secret files.
+Why did McCarthy rise and fall? ~~ Rise: fear, newspapers and politics. Fall: no proof, and the army hearings on television in 1954.
+How were American values promoted? ~~ Through films, schools, comics and the Freedom Train.
+Compare discrimination in the South and in the North around 1950. ~~ South: segregation by law and few votes. North: no such laws, but poor housing and worse jobs.
+Who became President in 1953? ~~ Dwight Eisenhower.
+Which senator led the hunt for communists in the early 1950s? ~~ Joseph McCarthy.
+What were "Jim Crow" laws? ~~ Laws that kept Black and white people apart.
+What does NAACP stand for? ~~ National Association for the Advancement of Colored People.
+What does CORE stand for? ~~ Congress of Racial Equality.
+What was the Ku Klux Klan? ~~ A violent group that believed in white supremacy.
+What were White Citizens' Councils? ~~ Groups of white people who organised to keep segregation.
+What were Dixiecrats? ~~ Democrats from the South who opposed civil rights.
+What was a poll tax used for in the South? ~~ To stop poor Black people from voting.
+What was a literacy test? ~~ A reading test used to stop Black people from voting.
+What was the Red Scare? ~~ A time of great fear of communism.
+Who was the head of the FBI in the Red Scare? ~~ J. Edgar Hoover.
+Who were executed in 1953 after a famous spy trial? ~~ Julius and Ethel Rosenberg.
+What does HUAC stand for? ~~ House Un-American Activities Committee.
+What were the "Hollywood Ten"? ~~ Writers and directors who would not answer HUAC's questions.
+What was a blacklist? ~~ A list of people who were not to be given work.
+Which country tested its first atom bomb in 1949? ~~ The USSR.
+Which country became communist in 1949? ~~ China.
+Which President set up loyalty checks for government workers in 1947? ~~ Harry Truman.
+Who was a government official accused of spying in 1948? ~~ Alger Hiss.
+Why did fear of communism grow after 1945? ~~ The USSR had the atom bomb, China was communist and spies were found.
+How did McCarthy become powerful? ~~ He claimed to have lists of communists in government.
+Why did McCarthy lose support in 1954? ~~ People saw him bully army witnesses on television.
+How did McCarthyism affect people's lives? ~~ Some lost their jobs because they were suspected of being communists.
+Why did Black Americans have so little political power in the South? ~~ Tests, taxes and violence stopped most of them from voting.
+
+## 07.2
+Put these in order: Selma, Brown, Little Rock, Greensboro, Montgomery, Birmingham. ~~ Brown 1954, Montgomery 1955–56, Little Rock 1957, Greensboro 1960, Birmingham 1963, Selma 1965.
+What did the NAACP, SCLC and SNCC each do best? ~~ NAACP: court cases. SCLC: large peaceful protests with King. SNCC: student action and voter registration.
+What did the Acts of 1964 and 1965 do? ~~ 1964: banned segregation in public places and discrimination in jobs. 1965: ended reading tests for voters.
+Give three ways in which people opposed civil rights. ~~ Violence by the Klan, White Citizens' Councils, and governors who blocked schools.
+Why was television important for civil rights? ~~ It showed violence against peaceful people, which won support for new laws.
+Which 1954 court case said that segregated schools were illegal? ~~ Brown v Board of Education.
+Who refused to give up her seat on a bus in Montgomery in 1955? ~~ Rosa Parks.
+Who gave the "I have a dream" speech? ~~ Martin Luther King.
+Where did troops protect nine Black students in 1957? ~~ Little Rock.
+What was a sit-in? ~~ A protest in which people sat in places closed to them.
+Which law of 1964 banned segregation in public places? ~~ The Civil Rights Act.
+Which state governor tried to stop nine Black students from entering Central High School? ~~ Orval Faubus.
+Who was the 14-year-old boy murdered in Mississippi in 1955? ~~ Emmett Till.
+What does SCLC stand for? ~~ Southern Christian Leadership Conference.
+Which lawyer argued the Brown case for the NAACP? ~~ Thurgood Marshall.
+Where did four students begin a famous sit-in in February 1960? ~~ Greensboro.
+What did the Freedom Riders test in 1961? ~~ Whether bus stations between states were still segregated.
+Where was a Freedom Riders' bus burned in May 1961? ~~ Anniston.
+Who was the first Black student at the University of Mississippi in 1962? ~~ James Meredith.
+Who was the police chief in Birmingham, Alabama, in 1963? ~~ Eugene "Bull" Connor.
+What does SNCC stand for? ~~ Student Nonviolent Coordinating Committee.
+What was Freedom Summer in 1964? ~~ A campaign to register Black voters in Mississippi.
+What did the Voting Rights Act of 1965 end? ~~ Literacy tests for voting.
+What was the result of the Montgomery Bus Boycott? ~~ Segregation on the city's buses was ended by a court ruling.
+Why were the events in Birmingham, Alabama, in 1963 important? ~~ TV pictures of police dogs and fire hoses shocked people.
+Why did Eisenhower send troops to Little Rock? ~~ The state governor had tried to stop Black students from going to school.
+What did the Voting Rights Act of 1965 do? ~~ It banned tests that had been used to stop Black people from voting.
+What did the Supreme Court decide in Brown v Topeka in 1954? ~~ Separate schools could never be equal, so segregation in them was illegal.
+Why did many schools stay segregated after the Brown decision? ~~ No date was set, and Southern states resisted.
+Why did the Little Rock crisis matter? ~~ The President used federal troops to make a state obey the law.
+
+## 07.3
+Compare King with Malcolm X. ~~ King: integration and peaceful protest. Malcolm X: Black pride and self-defence, and he was first linked with the Nation of Islam.
+Name four parts of the Great Society. ~~ Medicare, Medicaid, Head Start and money for schools in poor areas.
+Match the group with the protest: Chicano farm workers, Native Americans, gay Americans. ~~ Grape boycott, Alcatraz (1969), and Stonewall (1969).
+Give four steps forward for women, 1963 to 1973. ~~ Equal Pay Act, Civil Rights Act 1964, NOW (1966), and Roe v Wade (1973).
+What did Nixon promise about welfare? ~~ A basic income for poor families (the Family Assistance Plan). The Senate blocked it.
+Which leader was linked with the Nation of Islam? ~~ Malcolm X.
+What did Johnson call his plans to fight poverty? ~~ The Great Society.
+Who wrote The Feminine Mystique? ~~ Betty Friedan.
+What does NOW stand for? ~~ National Organization for Women.
+Who first made the slogan "Black Power" famous in 1966? ~~ Stokely Carmichael.
+What did two US athletes do at the Mexico Olympics in 1968? ~~ They raised a fist in a black glove.
+Who started the Black Panther Party in 1966? ~~ Huey Newton and Bobby Seale.
+Which President resigned in 1974? ~~ Richard Nixon.
+What happened at the Stonewall Inn in New York in June 1969? ~~ Gay people fought back against a police raid.
+Who led a union for Mexican American farm workers? ~~ Cesar Chavez.
+What food did people refuse to buy to support farm workers in California? ~~ Grapes.
+What does "Chicano" mean? ~~ A Mexican American.
+Which island did Native American protesters take over in 1969? ~~ Alcatraz.
+What does AIM stand for? ~~ American Indian Movement.
+Which war did many students protest against in the 1960s? ~~ The Vietnam War.
+What happened at Kent State University in May 1970? ~~ Four students were shot dead by soldiers.
+What was Medicaid? ~~ Health care for poor people.
+What was Head Start? ~~ A programme that helped poor children before they began school.
+Which law of 1963 said that men and women should be paid the same for the same work? ~~ The Equal Pay Act.
+How did the ideas of Malcolm X differ from those of King? ~~ He said that Black people should defend themselves and not wait for white help.
+What did "Black Power" mean to its supporters? ~~ Pride in being Black and control of their own communities.
+Who were the Black Panthers? ~~ A group that carried guns for self-defence and ran food programmes.
+What was part of Johnson's Great Society? ~~ Medicare, which paid for health care for older people.
+Why did the Great Society not achieve all of its aims? ~~ The Vietnam War took money and attention away from it.
+What did the Equal Pay Act of 1963 say? ~~ Women should be paid the same as men for the same work.
+
+## 08.1
+Who came to England between 1000 and 1500, and why? ~~ Normans (power), Jews (to lend money), Flemish weavers (work), Italians and the Hansa (banking and trade).
+Tell the story of England's medieval Jews in three steps. ~~ Invited after 1066, attacked in 1189–90 and taxed heavily, expelled in 1290.
+How did people resist the Normans? ~~ Risings in the North and at Ely under Hereward. William answered with castles and the Harrying of the North.
+What was the alien subsidy of 1440? ~~ A tax on people born abroad. Its records show where they lived and worked.
+Give one reason for welcome and one for hostility. ~~ Welcome: money and skills. Hostility: fear for jobs, debt and religion.
+What was the Danelaw? ~~ The part of England where Danish laws and customs were followed.
+What was the capital of Viking England? ~~ York (Jorvik).
+What was Danegeld? ~~ Money that was paid to the Vikings to go away.
+Who became king of England in 1016? ~~ Cnut.
+Who won the Battle of Hastings in 1066? ~~ William of Normandy.
+Which language did the Normans bring to England? ~~ French.
+Which king first invited Jews to settle in England? ~~ William I.
+What is usury? ~~ Lending money and charging interest.
+Which goods did England sell most to the Low Countries in the Middle Ages? ~~ Raw wool.
+What were people from the Low Countries, such as Flanders, best known for making? ~~ Cloth.
+What did the word "alien" mean in medieval England? ~~ A person from another country.
+Which bankers from northern Italy lent money to English kings after 1290? ~~ The Lombards.
+What was the Steelyard in London? ~~ The base of the Hansa merchants.
+Which people lived in England before the Vikings and the Normans? ~~ Anglo-Saxons.
+Who led English resistance to the Normans from the Isle of Ely? ~~ Hereward the Wake.
+What was the Harrying of the North? ~~ William's destruction of land and homes in the North in 1069–70.
+Which German merchants had their own trading base in London? ~~ The Hansa.
+What do finds from Jorvik (York) show about the Vikings? ~~ They were also craftsmen and traders.
+How did Cnut make his rule in England secure? ~~ He married Emma, kept English laws and worked with the Church.
+How did the Normans change who owned land in England? ~~ Most English lords were replaced by Normans.
+Why did many people in England become closer to France after 1066? ~~ The king and lords had land in both countries.
+Why did the first Norman kings want Jews to come to England? ~~ They could lend money for castles and churches.
+Why could Christians not usually do the same work as Jewish money-lenders? ~~ The Church said that charging interest was a sin.
+Why did kings protect the Jews at first? ~~ They could tax them heavily and borrow from them.
+Why did attacks on Jews increase in 1189 and 1190? ~~ Crusades raised religious hatred, and some people owed them money.
+
+## 08.2
+Match the group with the reason: Huguenots, Irish, lascars, Eastern European Jews. ~~ Religion, famine and work, trade with India, and attacks in Russia.
+Compare the Huguenots with the Palatines. ~~ Huguenots had skills and money and were mostly accepted. Palatines were poor farmers, and most were sent away.
+Who were John Blanke, Olaudah Equiano and William Cuffay? ~~ A Tudor trumpeter, a writer against the slave trade, and a leader of the Chartists.
+Give three dates in the story of Jews in Britain. ~~ 1656 allowed back, 1858 first MP, 1881 arrivals from Eastern Europe begin to grow.
+What did the Naturalisation Act of 1870 do? ~~ It made it easier to become British, usually after five years in the country.
+Who were the Huguenots? ~~ French Protestants.
+Which skill are the Huguenots best known for? ~~ Silk weaving.
+Which area of London did many Huguenots move to? ~~ Spitalfields.
+Which event in 1572 caused many Huguenots to flee from France? ~~ The St Bartholomew's Day Massacre.
+Which law, ended in 1685, had protected French Protestants? ~~ The Edict of Nantes.
+Who allowed Jews to live in England again in 1656? ~~ Oliver Cromwell.
+What was John Blanke's job at the court of Henry VIII? ~~ Trumpeter.
+What was the riot of apprentices against foreigners in London in 1517 called? ~~ Evil May Day.
+What were ayahs? ~~ Indian nannies who came with British families.
+Which port became home to the largest number of Irish migrants in the 1840s? ~~ Liverpool.
+What was a "navvy"? ~~ A labourer who built canals and railways.
+What does "pogrom" mean? ~~ An organised attack on Jewish people.
+Who wrote a famous life story about being enslaved and winning his freedom, published in 1789? ~~ Olaudah Equiano.
+What were lascars? ~~ Sailors from India and other parts of Asia.
+Who became the first Jewish MP to take his seat, in 1858? ~~ Lionel de Rothschild.
+Who became an MP in 1892 and spoke up for India? ~~ Dadabhai Naoroji.
+Who were the Palatines? ~~ Poor German Protestants who came in 1709.
+Which son of a formerly enslaved man became a leader of the Chartists in London? ~~ William Cuffay.
+How did the Huguenots help the English economy? ~~ They brought skills in silk, paper, clocks and banking.
+Why did many Huguenots choose England after 1685? ~~ It was Protestant and close, and the king offered them help.
+What part did Huguenots play in finance? ~~ They put money into the Bank of England in 1694.
+How did the growth of trading companies affect migration? ~~ Ships brought sailors and servants from Africa and India.
+What was life like for most Africans in Tudor England? ~~ They lived and worked among other people, often as servants or craftsmen.
+Why did Oliver Cromwell want Jews to return? ~~ He hoped that they would bring trade, and some Christians hoped to convert them.
+Why did Evil May Day happen in 1517? ~~ Young workers in London blamed foreigners for lack of work.
+
+## 08.3
+Put these laws in order and say what each did: Commonwealth Immigrants Act, Aliens Act, British Nationality Act (first), Race Relations Act (first). ~~ 1905 Aliens Act: limits. 1948: right to enter. 1962: limits on the Commonwealth. 1965: ban on discrimination in public places.
+Name four groups of refugees after 1900. ~~ Belgians (1914), Jews (1930s), Poles (after 1939–45) and Ugandan Asians (1972).
+Give three actions against racism. ~~ Bristol Bus Boycott (1963), Anti-Nazi League (1977), and the campaign for Stephen Lawrence (from 1993).
+Why did EU migration grow after 2004? ~~ Ten countries joined, their citizens could work in Britain, and wages were higher.
+What did the British Nationality Act of 1981 change? ~~ Birth in Britain no longer made every child British. A parent had to be British or settled.
+What was the name of the ship that brought people from the Caribbean in June 1948? ~~ Empire Windrush.
+What does "Commonwealth" mean? ~~ A group of countries that were mostly once in the British Empire.
+Which leader forced Asians out of Uganda in 1972? ~~ Idi Amin.
+What did the British Nationality Act of 1948 do? ~~ It gave people in the empire and Commonwealth the right to live in Britain.
+Which new organisation employed many Caribbean nurses after 1948? ~~ The National Health Service.
+What is a refugee? ~~ A person who has to leave their country to be safe.
+What was the first modern law that limited migration to Britain? ~~ The Aliens Act, 1905.
+Which refugees came to Britain in large numbers in 1914? ~~ Belgians.
+What was the Kindertransport? ~~ The rescue of about 10,000 children from Nazi rule.
+What does "internment" mean? ~~ Holding people in camps during a war.
+What did the Race Relations Act of 1965 ban? ~~ Racial discrimination in public places.
+What was the name of Enoch Powell's famous speech of 1968 against immigration? ~~ Rivers of Blood.
+What was the British Brothers' League of 1901? ~~ A group that wanted to stop Jewish migration.
+Which treaty made people in EU countries "citizens of the European Union" from 1993? ~~ The Maastricht Treaty.
+Which part of Cardiff was home to sailors from many countries? ~~ Butetown (Tiger Bay).
+Whose murder in 1993 led to a report on racism in the police? ~~ Stephen Lawrence.
+What does "multicultural" mean? ~~ With people of many cultures living together.
+Why did people come from the Caribbean to Britain after 1948? ~~ There were jobs in Britain and few at home.
+What problems did many Caribbean migrants face in the 1950s? ~~ Racism in housing and jobs.
+How did the Commonwealth Immigrants Act of 1962 change policy? ~~ It limited who could come by using work vouchers.
+What did the Race Relations Act of 1965 do? ~~ It made some types of racial discrimination illegal.
+How did Ugandan Asians affect Britain? ~~ Many started businesses, for example in Leicester.
+How did the end of the Cold War affect migration? ~~ People from eastern Europe could travel and work in the West more easily.
+What did freedom of movement in the EU mean? ~~ Citizens of member states could live and work in any of them.
+What good effect did EU migrants have on the British economy? ~~ They filled jobs in farming, building and health care.
+
+## 08.4
+What were the results of the Glorious Revolution? ~~ William and Mary ruled, the Bill of Rights limited the monarch, and there was war in Ireland and with France.
+Put these in order: Union, Boyne, Mar's rising, Glencoe, Darien. ~~ Boyne 1690, Glencoe 1692, Darien 1698–1700, Union 1707, rising 1715.
+Give two English and two Scottish reasons for the Union. ~~ English: safety and the Protestant crown. Scottish: trade and money after Darien.
+What were the Penal Laws? ~~ Laws that stopped Catholics in Ireland from holding power, buying land and running schools.
+Why did people go to America from Ulster and Scotland? ~~ High rents, bad harvests, unfair laws on religion, and the hope of land.
+Who became king and queen after James II fled in 1688? ~~ William III and Mary II.
+What was the change of ruler in 1688–89 called? ~~ The Glorious Revolution.
+Which religion did James II follow? ~~ Catholicism.
+What was a Jacobite? ~~ A supporter of James II and his family.
+Where were members of the MacDonald clan killed in February 1692? ~~ Glencoe.
+Where did Scotland try to set up a colony in 1698? ~~ Darien, in Panama.
+What was the new country of 1707 called? ~~ Great Britain.
+Which German state did George I come from? ~~ Hanover.
+Who led the Jacobite rising of 1715 in Scotland? ~~ The Earl of Mar.
+What was the son of James II known as? ~~ The Old Pretender.
+What was a plantation in Ireland? ~~ Land given to Protestant settlers from England and Scotland.
+What did the Penal Laws in Ireland limit? ~~ The rights of Catholics.
+Where did many Ulster Scots move to after about 1717? ~~ The American colonies.
+Which Scottish parliament vote ended Scotland's own parliament? ~~ The vote for the Act of Union.
+Which monarch ruled from 1702 to 1714? ~~ Queen Anne.
+What was the Bill of Rights of 1689? ~~ A law that limited the power of the monarch.
+Why was James II replaced in 1688? ~~ He was a Catholic who had a son, and people feared Catholic rule for good.
+Why did many Irish Catholics support James II? ~~ They hoped to win back land and rights.
+Why did the French king help James II? ~~ He was at war with William III and wanted him to be busy in Ireland.
+What was agreed in the Treaty of Limerick in 1691? ~~ The war in Ireland ended, and Catholics were promised some rights.
+How was the Treaty of Limerick broken? ~~ Parliament passed laws that took rights away from Catholics.
+Why did soldiers kill the MacDonalds at Glencoe? ~~ Their chief was late to swear loyalty to William III, and leaders wanted to make an example.
+Why did Glencoe shock people? ~~ The soldiers had been guests of the people whom they killed.
+Why did the Darien colony fail? ~~ Disease, hunger, attacks by Spain and no help from England.
+What was the effect of the Darien failure on Scotland? ~~ It lost about a quarter or more of the money in the country.
+
+## 08.5
+What did the Bank of England do from 1694? ~~ It lent money to the government at a fixed rate, which paid for the navy and for wars.
+Why does 1698 matter in the history of the slave trade? ~~ The Royal African Company lost its monopoly, so merchants from Bristol and elsewhere joined in and the trade grew.
+Name three British gains at Utrecht in 1713. ~~ Gibraltar and Minorca, land in Canada, and the Asiento (the right to sell slaves to Spanish colonies).
+Tell the story of the South Sea Bubble in three steps. ~~ Shares rose to about 1,000 pounds, crashed in autumn 1720, and Walpole took charge.
+Which goods came from each area: Caribbean, North America, India? ~~ Sugar and rum, tobacco and timber, cotton cloth and spices.
+What was the main crop grown in Barbados by 1660? ~~ Sugar.
+What was the main crop of the colony at Jamestown? ~~ Tobacco.
+What was the triangular trade? ~~ Trade between Europe, Africa and the Americas.
+What was the Middle Passage? ~~ The voyage of enslaved Africans across the Atlantic.
+Why did William III need a bank to lend him money? ~~ To pay for war with France.
+What did the East India Company trade in? ~~ Cloth, spices and tea from Asia.
+Which Indian city grew from a trading post that the East India Company set up in 1690? ~~ Kolkata (Calcutta).
+What is a monopoly? ~~ When only one company is allowed to do a trade.
+Which company lost its monopoly of the slave trade in 1698? ~~ The Royal African Company.
+Which treaty of 1713 ended a long war with France and Spain? ~~ Utrecht.
+What was the Asiento? ~~ The right to sell enslaved Africans to Spanish colonies.
+Which two places did Britain gain from Spain in 1713? ~~ Gibraltar and Minorca.
+What was the "South Sea Bubble"? ~~ A rush to buy shares in 1720 that ended in a crash.
+Who took charge after the crash of 1720 and became the leading minister? ~~ Robert Walpole.
+What is a share? ~~ A small part of a company that people can buy.
+What was the national debt? ~~ Money that the government owed.
+What did the Navigation Acts say? ~~ Trade with the colonies had to use English ships.
+Which crop made Barbados and Jamaica valuable? ~~ Sugar.
+Which metal goods were traded for enslaved people in Africa? ~~ Guns, pots and bars of iron.
+Why did planters in the Caribbean turn to enslaved Africans? ~~ Sugar needed many workers, and there were not enough servants.
+How was an enslaved person different from an indentured servant? ~~ An enslaved person was property for life.
+How did Britain profit from the slave trade? ~~ Ports such as Bristol and Liverpool grew rich, and it paid for industry.
+Why was the Bank of England set up in 1694? ~~ To raise a loan of 1.2 million pounds for the government's war with France.
+Why were people willing to lend money to the Bank of England? ~~ They were paid 8 per cent interest, and Parliament promised that they would be paid.
+How did the Bank help the growth of the empire? ~~ It let Britain borrow cheaply to pay for a strong navy and long wars.
+
+## 08.6
+Name five goods that empire and trade brought to British homes. ~~ Sugar, tobacco, tea, coffee or chocolate, and cotton cloth.
+Why did coffee houses matter? ~~ Men met there for business, news and politics. Lloyd's insurance began in one.
+How did people resist slavery? ~~ Revolts, running away, slow work and free maroon communities. Some Quakers also spoke against it.
+How did slavery lead to racist ideas? ~~ Traders and planters said falsely that Africans were inferior, to excuse a trade that made money.
+Compare Whigs and Tories. ~~ Whigs: Hanoverian king, trade, rights for other Protestants. Tories: Church of England, landowners, strong monarch.
+What was a coffee house? ~~ A place where men met to drink, read news and do business.
+Which hot drink from Asia became popular in Britain in this period? ~~ Tea.
+Which drink made from cocoa beans came from the Americas? ~~ Chocolate.
+What does "consumer goods" mean? ~~ Things that people buy for themselves and their homes.
+Where did the insurance market Lloyd's begin? ~~ In a coffee house.
+What was the first daily newspaper in England, begun in 1702? ~~ The Daily Courant.
+Which two political parties argued in this period? ~~ Whigs and Tories.
+Which town was one of the leading slave ports by the 1730s? ~~ Bristol.
+Who was a rich slave trader who gave money to schools in Bristol? ~~ Edward Colston.
+What was a maroon? ~~ A person who had escaped from slavery and lived in a free community.
+Which religious group was the first to speak out against slavery? ~~ Quakers.
+Where did Quakers write an early protest against slavery in 1688? ~~ Germantown, in Pennsylvania.
+What does "racial hierarchy" mean? ~~ The false idea that some races are better than others.
+What did some rich people have in their paintings to show their wealth? ~~ A Black servant.
+What did African servants in some London houses have to wear? ~~ A metal collar.
+What was smoked in clay pipes? ~~ Tobacco.
+What did a sugar tax or tea tax lead to? ~~ Smuggling.
+What was a slave revolt? ~~ When enslaved people rose up against their owners.
+Which law of 1689 allowed Protestants outside the Church of England to worship freely? ~~ The Toleration Act.
+What was life like for most Africans in Tudor England? ~~ They lived and worked among other people, often as servants or craftsmen.
+Why were coffee houses important to business? ~~ Merchants shared news, bought shares and arranged insurance there.
+Why did coffee houses worry some governments? ~~ People read newspapers and talked about politics there.
+Why were coffee houses called "penny universities"? ~~ For a penny a man could hear news and ideas.
+Who was usually not welcome as a customer in coffee houses? ~~ Women.
+How did trade with the empire change the homes of better-off people? ~~ They bought china, cotton curtains, tea tables and sugar bowls.
+
+## 08.7
+Name the three main migrant groups in Spitalfields and their dates. ~~ Huguenots (from the 1680s), Eastern European Jews (from the 1880s) and Bangladeshis (above all from the 1970s).
+What is the story of 59 Brick Lane? ~~ French church (1743), Methodist chapel, synagogue (1898) and mosque (1976).
+Why did migrants choose Spitalfields? ~~ It was near the docks, rents were low, there was work with cloth, and others from their group lived there.
+What physical evidence remains? ~~ Weavers' houses with large attic windows, the soup kitchen, 59 Brick Lane, and street names and signs.
+Which event in 1978 brought the Bangladeshi community together? ~~ The murder of Altab Ali, which led to a march of thousands and action against the National Front.
+Who were the Huguenots? ~~ French Protestants.
+Which skill are the Huguenots best known for? ~~ Silk weaving.
+Which area of London did many Huguenots move to? ~~ Spitalfields.
+Which law, ended in 1685, had protected French Protestants? ~~ The Edict of Nantes.
+What does "pogrom" mean? ~~ An organised attack on Jewish people.
+What was "sweated labour"? ~~ Long hours for low pay in poor conditions.
+What was the Jews' Free School in the East End? ~~ A school that helped children to learn English and a trade.
+What was a workshop job that many Jewish migrants did? ~~ Making clothes.
+Where is Spitalfields? ~~ Just east of the City of London.
+How did Spitalfields get its name? ~~ From fields that belonged to a medieval hospital.
+What kind of windows did many weavers' houses have at the top? ~~ Large windows to let in light.
+Which community was the largest in the area from the 1970s? ~~ Bangladeshi.
+Which street in Spitalfields is famous for its curry restaurants? ~~ Brick Lane.
+Which building has been a Huguenot church, a chapel, a synagogue and a mosque? ~~ The building at 59 Brick Lane.
+Which young man was murdered by racists near Brick Lane in 1978? ~~ Altab Ali.
+Which language did most Jewish migrants from Eastern Europe speak? ~~ Yiddish.
+Which work did Huguenots, Jews and Bangladeshis all do in Spitalfields? ~~ Making cloth or clothes.
+Which large church was built in Spitalfields between 1714 and 1729? ~~ Christ Church.
+What was a tenement? ~~ A building with many small flats.
+Which paper of 1888 to 1903 used coloured maps to show poverty in London? ~~ Charles Booth's survey.
+How did the Huguenots help the English economy? ~~ They brought skills in silk, paper, clocks and banking.
+How did some English workers react to Huguenots? ~~ They feared that they would lose work or wages.
+Why did many Huguenots choose England after 1685? ~~ It was Protestant and close, and the king offered them help.
+What part did Huguenots play in finance? ~~ They put money into the Bank of England in 1694.
+Why did Jewish migrants settle close together in the East End? ~~ It was near the docks, rents were low and there were synagogues.
+
+## 09.1
+Put these in order: Magna Carta, Bosworth, de Montfort's Parliament, Hastings, removal of Richard II, Model Parliament. ~~ 1066 Hastings, 1215 Magna Carta, 1265 de Montfort, 1295 Model Parliament, 1399 Richard II, 1485 Bosworth.
+How did William I control England? ~~ Castles, land given for loyalty, Norman Church leaders and the Domesday Book.
+Why did Parliament grow? ~~ Kings needed taxes for war, and it was easier to collect taxes that people had agreed to.
+Which three things did kings need from nobles? ~~ Soldiers, money and control of their local area.
+What did the Wars of the Roses show? ~~ A weak king could lose his crown, but people still wanted a monarchy.
+Which king agreed to Magna Carta? ~~ John.
+Where did King John meet the barons to agree Magna Carta? ~~ Runnymede.
+What does Magna Carta mean? ~~ Great Charter.
+Who were the barons? ~~ Powerful landowners.
+Who led the barons against Henry III? ~~ Simon de Montfort.
+What were the Provisions of Oxford? ~~ Rules of 1258 that made the king share power with a council.
+What was new about the Parliament of 1265? ~~ Burgesses from towns were invited.
+What was the Witan? ~~ A council of leading men who advised Anglo-Saxon kings.
+Which king won the Battle of Hastings in 1066? ~~ William I.
+What did William I build to control the country? ~~ Castles.
+What was the Domesday Book of 1086? ~~ A survey of land and wealth.
+Which king called the "Model Parliament" of 1295? ~~ Edward I.
+Which king was removed from the throne in 1399? ~~ Richard II.
+Who took the throne from Richard II? ~~ Henry Bolingbroke, who became Henry IV.
+Which two families fought in the Wars of the Roses? ~~ Lancaster and York.
+What was a sheriff? ~~ The king's officer in a shire.
+Why did the barons rebel against King John? ~~ He raised heavy taxes and lost wars in France.
+How did John's quarrel with the Pope make him weaker? ~~ Church services were stopped and he was cut off from the Church.
+What did Clause 39 of Magna Carta promise? ~~ No free man would be imprisoned without a lawful judgement.
+What was Magna Carta's Clause 61? ~~ A council of 25 barons could force the king to keep his promises.
+What happened soon after Magna Carta was agreed? ~~ John got the Pope to cancel it and civil war began.
+Why did the barons turn against Henry III by 1258? ~~ He gave power to foreign relatives and asked for money for wars abroad.
+Why did de Montfort call burgesses to Parliament in 1265? ~~ He needed more support because many barons had left him.
+Why was de Montfort's Parliament important in the long term? ~~ It was a step towards a House of Commons.
+What happened to the monarchy after de Montfort's death? ~~ Henry III got his power back, but later kings still called Parliaments.
+
+## 09.2
+Put these in order: Restoration, Act of Supremacy, Bill of Rights, execution of Charles I, Walpole comes to power. ~~ 1534, 1649, 1660, 1689, 1721.
+Give four causes of the Civil War. ~~ Divine Right, rule without Parliament, taxes such as Ship Money, and religion.
+What did the Bill of Rights say? ~~ No taxes and no peacetime army without Parliament, free elections and free speech in Parliament.
+Why did William III need Parliament every year? ~~ It gave him money for only a year at a time, and he was at war with France.
+How did government change after 1714? ~~ Ministers with support in the Commons, such as Walpole, did more of the work of ruling.
+Which king closed the monasteries? ~~ Henry VIII.
+What was the Divine Right of Kings? ~~ The belief that God gave kings their power.
+Which king was defeated in the English Civil War? ~~ Charles I.
+What were the supporters of Parliament called? ~~ Roundheads.
+What were the supporters of the king called? ~~ Cavaliers.
+What was the New Model Army? ~~ Parliament's well-trained army, formed in 1645.
+Which battle in 1645 was a great victory for the New Model Army? ~~ Naseby.
+What happened to Charles I in January 1649? ~~ He was executed.
+What title did Oliver Cromwell take in 1653? ~~ Lord Protector.
+What was the Commonwealth? ~~ The republic that ruled after the king was executed.
+Which Act of 1534 made Henry VIII head of the Church in England? ~~ The Act of Supremacy.
+Which queen argued with Parliament about her marriage? ~~ Elizabeth I.
+Who became king again in 1660? ~~ Charles II.
+What was the return of the king in 1660 called? ~~ The Restoration.
+Which Catholic king fled in 1688? ~~ James II.
+What did the Bill of Rights of 1689 limit? ~~ The power of the monarch.
+Which two parties grew up in the late seventeenth century? ~~ Whigs and Tories.
+Who is often called the first Prime Minister? ~~ Robert Walpole.
+What did the Triennial Act of 1694 say? ~~ There must be an election at least every three years.
+Why did Charles I rule without Parliament from 1629 to 1640? ~~ It had refused him money and criticised his policies.
+Why was Ship Money unpopular? ~~ Charles collected it from inland areas in peacetime without Parliament.
+Why did William Laud's changes worry Puritans? ~~ They made churches look Catholic.
+Why did Charles have to recall Parliament in 1640? ~~ He needed money to fight the Scots.
+What did Charles do in January 1642 that shocked Parliament? ~~ He tried to arrest five members of Parliament.
+Why was Charles I put on trial? ~~ He had started a second war and could not be trusted.
+
+## 09.3
+What did each Reform Act do: 1832, 1867, 1884, 1918, 1928? ~~ 1832: middle-class men. 1867: many working men in towns. 1884: men in the counties. 1918: men over 21, some women over 30. 1928: equal vote at 21.
+Give three effects of the world wars on power. ~~ More state control, votes for women in 1918, and the welfare state after 1945.
+How did Thatcher change Britain? ~~ She sold state industries, weakened unions, defeated the miners and sold council houses.
+What is devolution? ~~ Power given to parliaments or assemblies in Scotland, Wales and Northern Ireland (1998–99).
+Name four protest movements since 1800. ~~ Chartists, suffragettes, the General Strike and CND.
+What was a rotten borough? ~~ A place with very few voters that still chose MPs.
+What happened at Peterloo in 1819? ~~ Soldiers charged a peaceful meeting in Manchester.
+What did the Chartists want? ~~ The right to vote and other political reforms.
+How many demands were in the People's Charter? ~~ Six.
+What did the suffragists and suffragettes want? ~~ Votes for women.
+Who founded the WSPU (the suffragettes) in 1903? ~~ Emmeline Pankhurst.
+What was the motto of the WSPU? ~~ Deeds not words.
+Which women gained the vote in 1918? ~~ Women over 30 who met a property rule.
+Which organisation called the General Strike? ~~ The TUC.
+What does "democracy" mean? ~~ Rule by the people, usually through elections.
+Which party did the trade unions help to set up in 1900? ~~ The Labour Party.
+Which law of 1872 let people vote in private? ~~ The Secret Ballot Act.
+Who became the first woman Prime Minister in 1979? ~~ Margaret Thatcher.
+What did CND want to end? ~~ Nuclear weapons.
+Which two parties formed a coalition government in 2010? ~~ Conservatives and Liberal Democrats.
+Which country voted against leaving the UK in 2014? ~~ Scotland.
+Why did industrial towns want the voting system to change? ~~ Large cities such as Manchester had no MPs of their own.
+Why did the government agree to reform in 1832? ~~ It was afraid of revolution after riots in cities such as Bristol.
+Who gained most from the 1832 Reform Act? ~~ Middle-class men with property.
+Which reason best explains why Chartism failed in the short term? ~~ It was divided over methods, and the economy improved.
+How did the methods of suffragists and suffragettes differ? ~~ Suffragists used peaceful persuasion, while suffragettes broke the law.
+Why did some people say that suffragette violence harmed the cause? ~~ It let opponents say that women were not fit to vote.
+How did the First World War help women to win the vote? ~~ Women's war work changed attitudes and weakened old arguments.
+Why were women over 30 chosen in 1918, and not women over 21? ~~ MPs did not want women to be the majority of voters.
+What was the main cause of the General Strike? ~~ Mine owners wanted to cut wages and make miners work longer.
+
+## 09.4
+What did the Church do for ordinary people in the 1520s? ~~ Services, holy days, help for the poor and sick, and prayers for the dead.
+Give four criticisms of the Church. ~~ Too rich, poorly educated or absent priests, fees and tithes, and unfair Church courts.
+Compare the Lollards with the Lutherans. ~~ Lollards followed Wyclif and were mostly craftsmen. Lutherans followed Luther's books from the 1520s. Both put the Bible first.
+Put these in order: Act of Supremacy, Reformation Parliament meets, Submission of the Clergy, More executed. ~~ 1529 Parliament, 1532 Submission, 1534 Supremacy, 1535 More.
+Give three reasons for the break with Rome. ~~ Henry wanted a son and a new wife, the Pope refused, and Henry gained power and money.
+Who was Henry's first wife? ~~ Catherine of Aragon.
+What does "annulment" mean? ~~ A ruling that a marriage was never valid.
+Which cardinal was sent by the Pope to hear the case about the marriage? ~~ Campeggio.
+Where was the court that heard the case about the marriage in 1529? ~~ Blackfriars.
+What did the Act of Supremacy of 1534 do? ~~ Made Henry head of the Church of England.
+What did the Act of Succession of 1534 say? ~~ Anne Boleyn's children would inherit the throne.
+Which bishop was executed in 1535 for refusing to accept Henry's changes? ~~ John Fisher.
+Which former Lord Chancellor was executed in July 1535? ~~ Sir Thomas More.
+Who became Archbishop of Canterbury in 1533? ~~ Thomas Cranmer.
+Which Christian ideas were started in Germany by Martin Luther? ~~ Protestant ideas.
+What was a parish? ~~ The area served by one church and its priest.
+What was a tithe? ~~ A tenth of what people produced, paid to the Church.
+Who was the head of the Catholic Church? ~~ The Pope.
+What was purgatory believed to be? ~~ A place where souls suffered before heaven.
+What was a pilgrimage? ~~ A journey to a holy place.
+Who were the Lollards? ~~ Followers of John Wyclif who wanted the Bible in English.
+Who translated the New Testament into English in the 1520s? ~~ William Tyndale.
+What was an indulgence? ~~ A paper that was said to cut time in purgatory.
+What does "anticlericalism" mean? ~~ Dislike of the power or behaviour of priests.
+Why did Henry want an annulment? ~~ He had no son and wanted to marry Anne Boleyn.
+Which argument from the Bible did Henry use? ~~ A man should not marry his brother's wife.
+Why did the Pope not grant the annulment? ~~ He was under the control of Charles V, Catherine's nephew.
+What happened at the hearing in 1529? ~~ Campeggio ended it without a decision.
+Why did Henry break with Rome? ~~ The Pope would not annul his marriage, and Henry wanted full power.
+What did the Act in Restraint of Appeals of 1533 do? ~~ Stopped people from taking cases to the Pope.
+
+## 09.5
+What happened in 1535, 1536, 1539 and 1540? ~~ 1535: survey and visits. 1536: smaller houses closed. 1539: Act for the larger ones. 1540: the last one closed.
+Why did Henry close the monasteries? ~~ Money, power over the Church, links with Rome, and reports of bad living.
+Compare the Lincolnshire Rising with the Pilgrimage of Grace. ~~ Both were in autumn 1536 and wanted to protect the Church. Lincolnshire ended in two weeks. The Pilgrimage was larger, better led and lasted months.
+Who gained and who lost from the closing of the monasteries? ~~ Gained: the king, nobles, gentry. Lost: monks, nuns, servants, the poor and the sick.
+Who was Robert Aske? ~~ A lawyer who led the Pilgrimage of Grace. He trusted Henry's promises and was hanged at York in 1537.
+Who led the Pilgrimage of Grace? ~~ Robert Aske.
+Which minister did the pilgrims blame? ~~ Thomas Cromwell.
+What was the Valor Ecclesiasticus of 1535? ~~ A survey of the wealth of the Church.
+What does "dissolution" mean here? ~~ The closing of the monasteries.
+What did Cromwell's commissioners do in 1535? ~~ Visited monasteries and reported on them.
+Which banner did the pilgrims of 1536 carry? ~~ The Five Wounds of Christ.
+Where did a rising begin just before the Pilgrimage of Grace, in October 1536? ~~ Louth in Lincolnshire.
+Who led the king's army against the pilgrims? ~~ The Duke of Norfolk.
+Who was the chief minister who planned the closing of the monasteries? ~~ Thomas Cromwell.
+What was a monk? ~~ A man who lived a religious life in a monastery.
+What was a nun? ~~ A woman who lived a religious life in a convent.
+Which monasteries were closed by the Act of 1536? ~~ The smaller ones.
+What was the second Suppression Act of 1539 about? ~~ The larger monasteries.
+What did people do with many old monastery buildings? ~~ Took the stone and lead.
+What was the head of a large monastery called? ~~ An abbot.
+Which abbot was hanged on Glastonbury Tor in 1539? ~~ Richard Whiting.
+Who gave out food and money to the poor before 1536? ~~ Monasteries.
+What was the religious cause of the Pilgrimage of Grace? ~~ People were angry about the closing of small monasteries.
+What was an economic cause of the Pilgrimage of Grace? ~~ New taxes were asked for in a time of bad harvests.
+How did Henry VIII deal with the Pilgrimage of Grace at first? ~~ He made promises to gain time.
+What gave Henry an excuse to break his promises to the pilgrims? ~~ A new small rising in early 1537.
+What was the main result of the Pilgrimage of Grace? ~~ About 200 people were executed and larger monasteries were closed too.
+Why did Henry want to close the monasteries? ~~ He wanted their wealth, and some monks were still loyal to the Pope.
+What did the commissioners' reports claim? ~~ Many monks were lazy and broke their vows.
+Which monasteries were closed first, in 1536? ~~ Smaller ones with an income of under £200 a year.
+
+## 09.6
+Compare Henry VIII and Edward VI on religion. ~~ Henry: no Pope and no monasteries, but Catholic beliefs. Edward: Protestant beliefs, English services, no images.
+Name four changes that people saw in their church by 1550. ~~ White walls, no statues, an English Bible and prayer book, and a table in place of the altar.
+What was the Prayer Book Rebellion? ~~ A rising in Devon and Cornwall in 1549 against the English service. About 3,000 or more rebels were killed.
+What was a chantry, and why was it closed? ~~ A place where priests prayed for the dead. Protestants did not believe in purgatory, and the Crown wanted the money.
+How did the government enforce change? ~~ Orders, visits, reports by churchwardens, fines and, in 1549, an army.
+What had to be placed in every church from 1538? ~~ An English Bible.
+What title did Cromwell have in the Church from 1535? ~~ Vicegerent.
+Who became king in 1547 at the age of nine? ~~ Edward VI.
+Who ruled for Edward VI until 1549 as Lord Protector? ~~ The Duke of Somerset.
+Who took power from Somerset in 1549–50? ~~ The Earl of Warwick, John Dudley.
+Who wrote most of the Book of Common Prayer? ~~ Thomas Cranmer.
+Where did the Prayer Book Rebellion of 1549 take place? ~~ Devon and Cornwall.
+Which city did the rebels of 1549 surround? ~~ Exeter.
+What was the Great Bible of 1539? ~~ An official Bible in English for churches.
+What was a chantry? ~~ A place where priests were paid to pray for the dead.
+What was done to many wall paintings in churches under Edward VI? ~~ They were covered with white paint.
+What replaced many stone altars around 1550? ~~ A wooden table.
+What were priests allowed to do from 1549? ~~ Marry.
+What does "iconoclasm" mean? ~~ The breaking of religious images.
+Which Act of 1539 kept many Catholic beliefs? ~~ The Act of Six Articles.
+What did churchwardens look after? ~~ The money and goods of the parish church.
+What did the "royal arms" in churches show? ~~ That the king was head of the Church.
+Which rebellion of 1549 in Norfolk was mainly about land? ~~ Kett's Rebellion.
+How did the Church stay partly Catholic under Henry? ~~ The Act of Six Articles of 1539 kept many Catholic beliefs.
+What did the Ten Articles of 1536 and the injunctions try to do? ~~ Limit practices such as the worship of images and pilgrimages.
+How did the Reformation change churches? ~~ Some shrines and statues were destroyed.
+What did the royal orders of 1538 tell priests to do? ~~ Provide an English Bible and keep a record of baptisms, weddings and burials.
+Why did Henry VIII limit who could read the Bible in 1543? ~~ He feared that ordinary people would argue about religion.
+Why did changes slow down after 1539? ~~ Henry disliked radical ideas and wanted to look Catholic to other rulers.
+Why did religious change speed up after 1547? ~~ Edward and his advisers, such as Somerset and Cranmer, were Protestants.
+
+## 09.7
+Name six owners of Kenilworth in order. ~~ Geoffrey de Clinton, King John, Simon de Montfort, John of Gaunt, Robert Dudley and the Hydes.
+What happened in 1266, 1327, 1575 and 1649–50? ~~ Great siege, Edward II gives up the crown, Elizabeth's visit, and the slighting.
+What did each builder add: de Clinton, John, Gaunt, Dudley? ~~ Keep, outer wall and larger lake, great hall, and Leicester's Building with gatehouse and garden.
+Why was the mere so useful? ~~ It stopped tunnels and machines, gave fish, and was a beautiful setting for shows.
+What can the ruins not tell us? ~~ People's feelings and reasons, and what furniture, roofs and wooden buildings were like.
+Who began to build the castle in the 1120s? ~~ Geoffrey de Clinton.
+Which king did Geoffrey de Clinton serve? ~~ Henry I.
+What is the keep? ~~ The strong main tower.
+What was the mere? ~~ A huge shallow lake that protected the castle.
+Which king spent large sums on the castle between 1210 and 1215? ~~ John.
+Which rebel leader was given the castle by Henry III? ~~ Simon de Montfort.
+Which king was forced to give up his crown at Kenilworth in 1327? ~~ Edward II.
+Who built the great hall in the late fourteenth century? ~~ John of Gaunt.
+Which king built the "Pleasance", a summer house by the lake? ~~ Henry V.
+What does "slighting" mean? ~~ Damaging a castle so that it cannot be used in war.
+When was the castle slighted? ~~ 1649–50.
+What happened to the mere in 1649–50? ~~ It was drained.
+Which family was given the castle after the Restoration? ~~ Hyde.
+Who looks after the castle today? ~~ English Heritage.
+Why did Henry I want Geoffrey de Clinton to have a castle here? ~~ To balance the power of the Earl of Warwick nearby.
+Why was the site good for a castle? ~~ It was on a low sandstone hill with streams that could be dammed.
+Why did Henry II take over the castle in the 1170s? ~~ He needed a strong base during a rebellion by his sons.
+What did King John add to the castle? ~~ A stone outer wall with towers and a larger dam for the mere.
+What was the purpose of the dam at Kenilworth? ~~ It held back water to make the lake, and people crossed it to reach the castle.
+Why was Kenilworth held by rebels in 1266? ~~ Followers of Simon de Montfort went on fighting after his death at Evesham.
+Why was the castle so hard to capture in 1266? ~~ The lake kept attackers away on two sides and made tunnels impossible.
+Why did the rebels give up in December 1266? ~~ They were starving and ill.
+What was the Dictum of Kenilworth? ~~ Terms that let rebels buy back their land.
+How did John of Gaunt change the castle? ~~ He turned it into a grand palace with a great hall and state rooms.
+Why did John of Gaunt build in such a grand style? ~~ He was one of the richest men in Europe and claimed to be king of Castile.
+
+## 10.1
+Name four periods of war between c790 and c1500. ~~ Viking attacks, the Norman Conquest, civil war under Stephen, and the Hundred Years War.
+How did the feudal system work for war? ~~ The king gave land to barons, barons gave land to knights, and both gave military service in return.
+How did war change Parliament? ~~ Kings needed taxes, so they called it more often and had to listen to it.
+What was the Harrying of the North? ~~ In 1069–70 William I burned homes and food. Many thousands died of hunger.
+Give two ways in which people gained from war and two in which they lost. ~~ Gained: pay and work. Lost: taxes and the destruction of homes.
+Where did the Vikings come from? ~~ Scandinavia.
+Which monastery did the Vikings attack in 793? ~~ Lindisfarne.
+What was the Danelaw? ~~ The part of England where Danish laws and customs were followed.
+Which king of Wessex defeated the Vikings in 878? ~~ Alfred.
+What was a burh? ~~ A fortified town.
+What was Danegeld? ~~ Money that was paid to the Vikings to go away.
+Who became king of England in 1016? ~~ Cnut.
+Which weapon could an English archer shoot up to about twelve times a minute? ~~ The longbow.
+Which king led the English at Agincourt? ~~ Henry V.
+What was a trebuchet? ~~ A machine that threw large stones.
+What did statutes tell all men to practise from the thirteenth century onwards? ~~ Archery.
+What was scutage? ~~ Money paid by a knight to avoid fighting.
+What was the fyrd? ~~ An army of ordinary Anglo-Saxon men.
+Who were housecarls? ~~ Trained soldiers who guarded an Anglo-Saxon king or lord.
+What did William I do in the North in 1069–70? ~~ He burned homes and crops.
+What was the civil war between Stephen and Matilda known as? ~~ The Anarchy.
+Which war between England and France lasted from 1337 to 1453? ~~ The Hundred Years War.
+Which two families fought each other in the Wars of the Roses? ~~ Lancaster and York.
+Why did the Vikings first attack monasteries? ~~ They held treasure and had few defenders.
+Why did some Vikings settle in England and not only raid it? ~~ They wanted good farmland, which was short at home.
+What was agreed after the Battle of Edington? ~~ Guthrum became a Christian and kept to the east of England.
+Which reforms helped Alfred to defend Wessex? ~~ Burhs, a new army system and ships.
+What caused the return of Danish attacks after 1002? ~~ Aethelred ordered the killing of Danes in England.
+What claim led to the Hundred Years' War? ~~ Edward III said that he should be King of France.
+How did the way of raising an army change by c1400? ~~ Kings used contracts to pay lords to bring trained men.
+
+## 10.2
+Name four conflicts between 1500 and 1750 that affected people in Britain. ~~ Border raids, war with Spain, the Civil Wars (1642–51) and the Jacobite risings (1715 and 1745).
+What did the Civil Wars do to each nation? ~~ England: about 4 per cent or more died. Scotland: more. Ireland: perhaps a fifth died, and Catholics lost land.
+Who were the Clubmen? ~~ Villagers in 1645 who armed themselves to protect their homes from both armies.
+What happened to the Highlands after Culloden? ~~ Executions, no weapons or tartan, and chiefs lost their power.
+How did war change taxes? ~~ The excise began in 1643 and a regular land tax in the 1690s, to pay for armies and the navy.
+Which two sides fought at Naseby? ~~ Royalists and Parliament.
+What was the name of the army set up by Parliament in 1645? ~~ The New Model Army.
+What was a standing army? ~~ A permanent army that is kept in peacetime.
+What were the Trained Bands? ~~ Local men who were given some military training.
+What was impressment? ~~ Forcing men to join the army or navy.
+What does "billeting" mean? ~~ Making people house soldiers.
+What did soldiers in the New Model Army receive that many earlier soldiers did not? ~~ Regular pay and uniform training.
+What was a privateer? ~~ A sailor with permission to attack enemy ships.
+Which country sent the Armada in 1588? ~~ Spain.
+Who was queen when the Armada came? ~~ Elizabeth I.
+What were people called who raided farms on both sides of the Scottish border? ~~ Border reivers.
+Which three nations took part in the wars of 1639 to 1651? ~~ England, Scotland and Ireland.
+Who led Parliament's army in Ireland in 1649? ~~ Oliver Cromwell.
+Who led the Jacobite rising of 1745? ~~ Charles Edward Stuart ("Bonnie Prince Charlie").
+What was a clan? ~~ A group of families in the Highlands who followed a chief.
+What was banned in the Highlands after 1746? ~~ Highland dress and weapons.
+Why did Elizabeth I support privateers? ~~ They brought her money and weakened Spain.
+Which event made life for clans in the Highlands harder after 1746? ~~ The defeat of the Jacobites at Culloden.
+Why did people distrust a standing army? ~~ They feared that a ruler could use it against them.
+Why did Parliament set up the New Model Army? ~~ Its earlier armies were tied to local areas and badly organised.
+How did the Civil War affect civilians? ~~ Homes and crops were taken or destroyed, and taxes were high.
+Why did many civilians suffer from armies on both sides? ~~ Soldiers took food, animals and beds, often without payment.
+Why did sieges cause great suffering? ~~ People inside a town ran out of food and caught diseases.
+How were soldiers recruited in the sixteenth century? ~~ Counties had to supply men through the militia.
+How did larger armies affect government? ~~ It needed more taxes and more officials to pay and supply them.
+
+## 10.3
+Give one effect on society of each: Seven Years War, Crimean War, Boer War. ~~ Debts and new taxes, better nursing and news reports, and welfare reforms after unfit volunteers.
+What is total war? ~~ A war in which the whole country takes part, with conscription, rationing, war work and danger to civilians.
+How did the Second World War lead to the welfare state? ~~ Shared danger, state planning and the Beveridge Report led to the NHS in 1948.
+How did the Cold War affect Britain? ~~ Fear of nuclear war, National Service until 1960, American bases and CND protests.
+Name two sources of terrorism that have affected Britain. ~~ The IRA (1969 to the 1990s) and Islamist extremists (such as 7 July 2005).
+Who reported on the Crimean War for The Times? ~~ William Howard Russell.
+What does "conscription" mean? ~~ Forcing men by law to join the armed forces.
+Which war was fought in South Africa from 1899 to 1902? ~~ The Boer War.
+What does "Home Front" mean? ~~ The part played by civilians in wartime.
+What does DORA stand for? ~~ Defence of the Realm Act.
+What was rationing? ~~ Limiting how much food and goods each person could have.
+What does "propaganda" mean? ~~ Information used to influence what people think.
+What was National Service? ~~ A period of compulsory service in the forces after the Second World War.
+What was a conscientious objector? ~~ A person who refused to fight for reasons of belief.
+Which country did Britain gain from France in the Seven Years War? ~~ Canada.
+What was the "press gang"? ~~ Men who forced others to join the navy.
+Who improved the care of soldiers in the Crimean War? ~~ Florence Nightingale.
+What was the Blitz? ~~ The German bombing of British cities in 1940–41.
+What does CND stand for? ~~ Campaign for Nuclear Disarmament.
+Which group carried out bombings in Britain and Northern Ireland between 1969 and the 1990s? ~~ The IRA.
+How did newspaper reports from the Crimea affect people in Britain? ~~ They were shocked by the state of the army and demanded reform.
+Why could news reach London faster in the Crimean War than in earlier wars? ~~ The telegraph could send messages quickly.
+Why did the government begin to worry about recruits in the Boer War? ~~ Many men who volunteered were not fit enough.
+How did ordinary people react to the relief of Mafeking in 1900? ~~ Huge crowds celebrated in the streets.
+Why was conscription needed in 1916? ~~ Volunteers were no longer enough to replace losses.
+How did the role of women change during the world wars? ~~ Many took over jobs in factories, on farms and in transport.
+How did governments use censorship? ~~ They stopped news that might harm morale or help the enemy.
+How were conscientious objectors treated differently in 1939 compared with 1916? ~~ Tribunals were fairer, and fewer people were sent to prison.
+Why did the government spend so much on Civil Defence in 1939? ~~ It expected heavy bombing of cities.
+What does it mean to say that both world wars were "total war"? ~~ The whole country, its people and its industry took part.
+
+## 10.4
+Give five complaints about the Personal Rule. ~~ No Parliament, Ship Money, Laud's changes, harsh courts such as the Star Chamber, and Strafford's rule in Ireland.
+How did Scotland and Ireland help to cause the Civil War? ~~ The Scottish war forced Charles to call Parliament. The Irish rebellion made people ask who should control the army.
+What did the Long Parliament do in 1641? ~~ It executed Strafford, ended Ship Money and the Star Chamber, and passed the Triennial Act.
+Put these in order: Nineteen Propositions, Five Members, Grand Remonstrance, Militia Ordinance. ~~ Remonstrance (Nov 1641), Five Members (Jan 1642), Militia Ordinance (March), Propositions (June).
+Why did Charles gain supporters by 1642? ~~ Some thought that Pym went too far, and they wanted to protect the Church and order.
+What was the Divine Right of Kings? ~~ The belief that God gave kings their power.
+What were the supporters of Parliament called? ~~ Roundheads.
+What were the supporters of the king called? ~~ Cavaliers.
+What was the Personal Rule? ~~ The years when Charles I ruled without Parliament.
+What was Ship Money? ~~ A tax that Charles took from all counties for the navy.
+Who refused to pay Ship Money and was taken to court? ~~ John Hampden.
+Who was Archbishop of Canterbury from 1633? ~~ William Laud.
+Which kingdom rebelled in 1637–38 over a new prayer book? ~~ Scotland.
+Which kingdom rebelled in October 1641? ~~ Ireland.
+Who was the Earl of Strafford? ~~ Thomas Wentworth, who ruled Ireland for Charles.
+What happened to Strafford in May 1641? ~~ He was executed.
+Who led the critics of the king in the House of Commons? ~~ John Pym.
+What was the Parliament that first met in November 1640 called? ~~ The Long Parliament.
+What was the name of Charles I's Catholic wife? ~~ Henrietta Maria.
+How many members of the Commons did Charles try to arrest in January 1642? ~~ Five.
+What was the Star Chamber? ~~ A royal court with no jury.
+Where did Charles raise his standard in August 1642? ~~ Nottingham.
+What were the Nineteen Propositions of June 1642? ~~ Demands by Parliament for control over the king's power.
+Why did Charles I rule without Parliament from 1629 to 1640? ~~ It had refused him money and criticised his policies.
+Why was Ship Money unpopular? ~~ Charles collected it from inland areas in peacetime without Parliament.
+Why did William Laud's changes worry Puritans? ~~ They made churches look Catholic.
+Why did Charles have to recall Parliament in 1640? ~~ He needed money to fight the Scots.
+What did Charles do in January 1642 that shocked Parliament? ~~ He tried to arrest five members of Parliament.
+Why did Puritans dislike Laud's rules? ~~ He moved altars to the east end behind rails and liked pictures and music, which seemed Catholic.
+What happened to Prynne, Burton and Bastwick in 1637? ~~ Their ears were cut off for attacking the bishops.
+
+## 10.5
+Compare Presbyterians with Independents. ~~ Presbyterians: one national Church without bishops. Independents: freedom for each Protestant group. The army mostly supported the second.
+Name four radical groups and one aim of each. ~~ Levellers: more votes. Diggers: shared land. Quakers: equality before God. Baptists: adult baptism.
+Why did talks with the king fail? ~~ He played groups off against each other, escaped, and made a secret deal with the Scots.
+Put these in order: execution, Putney, Naseby, Pride's Purge, Engagement. ~~ Naseby June 1645, Putney October 1647, Engagement December 1647, Purge December 1648, execution January 1649.
+Why was the king executed? ~~ He had caused a second war, the army did not trust him, and Pride's Purge left only his strongest enemies in Parliament.
+Which king was defeated in the English Civil War? ~~ Charles I.
+What was the New Model Army? ~~ Parliament's well-trained army, formed in 1645.
+Which battle in 1645 was a great victory for the New Model Army? ~~ Naseby.
+What happened to Charles I in January 1649? ~~ He was executed.
+What did the Levellers want? ~~ More men to have the vote.
+What did the Diggers believe? ~~ Land should be shared by everyone.
+Who bought Charles from the Scots in 1647? ~~ Parliament.
+Who led the Levellers? ~~ John Lilburne.
+Who led the Diggers? ~~ Gerrard Winstanley.
+Where did soldiers debate about votes in October 1647? ~~ Putney.
+What were the Quakers known for? ~~ Refusing to take off their hats to men of higher rank.
+What was Pride's Purge of December 1648? ~~ Soldiers kept many members out of Parliament.
+What was the Parliament that was left after Pride's Purge called? ~~ The Rump.
+Who was the president of the court that tried Charles I? ~~ John Bradshaw.
+What was abolished in 1649 with the monarchy? ~~ The House of Lords.
+What is a republic? ~~ A country without a king or queen.
+What did Presbyterians want? ~~ A national Church without bishops.
+Why was the New Model Army successful? ~~ It was trained, regularly paid and promoted men for ability.
+Why was Charles I put on trial? ~~ He had started a second war and could not be trusted.
+Why was the trial of Charles I so important? ~~ It was the first time that a king had been tried by his own people.
+Why did Parliament win the First Civil War? ~~ It had London, more money, the navy, Scottish help and the New Model Army.
+What did the Newcastle Propositions of July 1646 ask Charles to do? ~~ Accept a Presbyterian Church and let Parliament control the army for 20 years.
+How did Charles react to the Newcastle Propositions? ~~ He delayed, as he hoped that his enemies would quarrel.
+Why was the army angry with Parliament in 1647? ~~ It was owed pay, and Parliament planned to send men to Ireland or dismiss them.
+What did Independents want? ~~ Freedom for Protestant groups to worship in their own way.
+
+## 10.6
+Name the governments of England from 1649 to 1660. ~~ Rump (1649–53), Barebones (1653), Protectorate of Oliver (1653–58) and Richard (1658–59), Rump and army (1659–60), then Charles II.
+Compare the Instrument of Government with the Humble Petition and Advice. ~~ Instrument (1653): written by the army, made Cromwell Protector. Petition (1657): written by Parliament, offered him the crown.
+Who were the Major-Generals? ~~ Officers who ruled about ten districts in 1655–57. They kept order, enforced Puritan rules and taxed royalists.
+Why did the republic fall? ~~ Cromwell died, Richard was weak, generals quarrelled, taxes were high, and Monck allowed free elections.
+What did Charles II promise at Breda? ~~ A pardon, religious freedom, army pay, and that Parliament would settle disputes over land.
+What title did Oliver Cromwell take in 1653? ~~ Lord Protector.
+What was the Commonwealth? ~~ The republic that ruled after the king was executed.
+What was the Declaration of Breda? ~~ Charles's promises before he became king.
+Which general helped to bring back the king? ~~ George Monck.
+What was the assembly of 1653 that followed the Rump called? ~~ The Barebones Parliament.
+What was the Instrument of Government of 1653? ~~ A written set of rules for how England should be ruled.
+What did the Humble Petition and Advice of 1657 offer Cromwell? ~~ The crown.
+What did Cromwell do about the offer of the crown? ~~ He refused it.
+Who became Lord Protector after Oliver Cromwell? ~~ His son Richard.
+What was Richard Cromwell's nickname? ~~ Tumbledown Dick.
+Where did Charles hide after the battle of 1651, in a famous story? ~~ In an oak tree.
+Which festival did Puritan governments try to stop? ~~ Christmas.
+Which people were allowed to live openly in England again from 1656? ~~ Jews.
+What happened to Cromwell's body after 1660? ~~ It was dug up and hanged.
+What was the Rump Parliament? ~~ The MPs who were left after the army had removed the others.
+Why did many people come to dislike Cromwell's rule? ~~ Major-generals enforced strict rules and closed alehouses.
+Why did many people want the king back in 1660? ~~ They were tired of army rule, high taxes and strict laws.
+What did Charles promise in the Declaration of Breda? ~~ A pardon for most enemies, some religious freedom and pay for the army.
+How did Charles treat those who had signed his father's death warrant? ~~ A small number were executed, but most other enemies were pardoned.
+Why did Cromwell close the Rump in April 1653? ~~ It was slow to make reforms and to call new elections.
+What did Cromwell do when he closed the Rump? ~~ He came with soldiers and told the members that they had sat too long.
+Why was the Barebones Parliament nicknamed after a man called Praise-God Barbon? ~~ People made fun of its very religious members.
+Why did the Barebones Parliament fail? ~~ Moderate members feared the radicals and gave power back to Cromwell.
+How did the Instrument of Government limit Cromwell? ~~ He had to rule with a council and a Parliament that met every three years.
+What problem did Cromwell have with his Parliaments? ~~ They argued about his power and about religious freedom.
+
+## 10.7
+What happened in 1266, 1327, 1575 and 1649–50? ~~ Great siege, Edward II gives up the crown, Elizabeth's visit, and the slighting.
+What did each builder add: de Clinton, John, Gaunt, Dudley? ~~ Keep, outer wall and larger lake, great hall, and Leicester's Building with gatehouse and garden.
+Why was the mere so useful? ~~ It stopped tunnels and machines, gave fish, and was a beautiful setting for shows.
+What can the ruins not tell us? ~~ People's feelings and reasons, and what furniture, roofs and wooden buildings were like.
+How did war leave its mark on Kenilworth? ~~ Thick keep, outer wall and lake for defence. The missing side of the keep and the dry lake show the slighting of 1649–50.
+Who began to build the castle in the 1120s? ~~ Geoffrey de Clinton.
+Which king did Geoffrey de Clinton serve? ~~ Henry I.
+What is the keep? ~~ The strong main tower.
+What was the mere? ~~ A huge shallow lake that protected the castle.
+Which king spent large sums on the castle between 1210 and 1215? ~~ John.
+Which rebel leader was given the castle by Henry III? ~~ Simon de Montfort.
+Which king was forced to give up his crown at Kenilworth in 1327? ~~ Edward II.
+Who built the great hall in the late fourteenth century? ~~ John of Gaunt.
+Which king built the "Pleasance", a summer house by the lake? ~~ Henry V.
+What does "slighting" mean? ~~ Damaging a castle so that it cannot be used in war.
+When was the castle slighted? ~~ 1649–50.
+What happened to the mere in 1649–50? ~~ It was drained.
+Which family was given the castle after the Restoration? ~~ Hyde.
+Who looks after the castle today? ~~ English Heritage.
+Why did Henry I want Geoffrey de Clinton to have a castle here? ~~ To balance the power of the Earl of Warwick nearby.
+Why was the site good for a castle? ~~ It was on a low sandstone hill with streams that could be dammed.
+Why did Henry II take over the castle in the 1170s? ~~ He needed a strong base during a rebellion by his sons.
+What did King John add to the castle? ~~ A stone outer wall with towers and a larger dam for the mere.
+What was the purpose of the dam at Kenilworth? ~~ It held back water to make the lake, and people crossed it to reach the castle.
+Why was Kenilworth held by rebels in 1266? ~~ Followers of Simon de Montfort went on fighting after his death at Evesham.
+Why was the castle so hard to capture in 1266? ~~ The lake kept attackers away on two sides and made tunnels impossible.
+Why did the rebels give up in December 1266? ~~ They were starving and ill.
+What was the Dictum of Kenilworth? ~~ Terms that let rebels buy back their land.
+How did John of Gaunt change the castle? ~~ He turned it into a grand palace with a great hall and state rooms.
+Why did John of Gaunt build in such a grand style? ~~ He was one of the richest men in Europe and claimed to be king of Castile.

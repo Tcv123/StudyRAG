@@ -110,8 +110,8 @@ const SPECS = [
    * Foundation and higher are separate codes (01–03 / 04–06 for Maths) on
    * the same sitting.
    *
-   * 'OCR' Geography could be A (J383) or B (J384), and History A (J410) or
-   * B (J411) — the site does not say which. OCR sits both specs of each in
+   * 'OCR' Geography could be A (J383) or B (J384) —
+   * the site does not say which. OCR sits both specs of each in
    * the same three slots, so each paper lists both and the agreement check
    * proves they still share a slot; the year they stop, the subject goes to
    * review instead of showing one spec's date to the other's students. */
@@ -132,9 +132,12 @@ const SPECS = [
                                              ['Paper 2 — The World Around Us (A) / People and Society (B)', 'J383/02', 'J384/02'],
                                              ['Paper 3 — Geographical Skills (A) / Geographical Exploration (B)', 'J383/03', 'J384/03']]),
   /* OCR prints History's options as one range per sitting ("J410/01-07"). */
-  ocr('History',             'OCR', 'gcse', [['Period Study (A) / History Around Us (B)', 'J410/01-07', 'J411/21'],
-                                             ['Thematic Study (A) / British History (B)', 'J410/08-10', 'J411/11-19'],
-                                             ['British Depth Study (A) / World History (B)', 'J410/11-13', 'J411/31-39']]),
+  ocr('History',             'OCR A', 'gcse', [['Paper 1 — International Relations and Non-British Depth Study', 'J410/01-07'],
+                                               ['Paper 2 — Thematic Study', 'J410/08-10'],
+                                               ['Paper 3 — British Depth Study and Historic Environment', 'J410/11-13']]),
+  ocr('History',             'OCR B', 'gcse', [['History Around Us', 'J411/21'],
+                                               ['British History', 'J411/11-19'],
+                                               ['World History', 'J411/31-39']]),
 
   /* ── Eduqas ──
    * GCSE Geography is spec B (C112) — the notes in notes-geography-eduqas-gcse

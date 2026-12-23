@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 09.4 — English Reformation: The Break with Rome</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>09.4 English Reformation: The Break with Rome</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 3, British depth study: The English Reformation c1520–c1550, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1520 England was a <strong>Catholic</strong> country. By 1535 the king and not the Pope was head of the Church. But most people had not asked for this change.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1517</td><td>Martin Luther attacks the sale of indulgences</td></tr>
+    <tr><td>1521</td><td>Henry VIII writes against Luther</td></tr>
+    <tr><td>1526</td><td>Tyndale's New Testament in English</td></tr>
+    <tr><td>1527</td><td>Henry asks the Pope to end his marriage</td></tr>
+    <tr><td>1529</td><td>The Reformation Parliament meets</td></tr>
+    <tr><td>1532</td><td>Submission of the Clergy</td></tr>
+    <tr><td>1533</td><td>Henry marries Anne Boleyn</td></tr>
+    <tr><td>1534</td><td>Act of Supremacy</td></tr>
+    <tr><td>1535</td><td>More and Fisher are executed</td></tr>
+</table>
+
+<h2>1. The Church in the 1520s</h2>
+
+<h3>What did it mean to people?</h3>
+
+<ul>
+    <li>Everyone belonged to a <strong>parish</strong>. The church marked birth, marriage and death.</li>
+    <li>Services were in <strong>Latin</strong>. Wall paintings and plays told Bible stories.</li>
+    <li>People believed in <strong>purgatory</strong>, where souls suffered before heaven. <strong>Masses</strong> and prayers helped them to leave it.</li>
+    <li>They prayed to <strong>saints</strong> and went on <strong>pilgrimages</strong> to places such as Canterbury and Walsingham.</li>
+    <li>Holy days gave them rest and feasts.</li>
+</ul>
+
+<h3>Its wealth and power</h3>
+
+<p>The Church owned between a quarter and a third of the land. People paid <strong>tithes</strong>, a tenth of what they produced. Monasteries prayed, helped the poor and gave work. Churchmen such as <strong>Cardinal Wolsey</strong> ran the government.</p>
+
+<h3>Critics</h3>
+
+<table>
+    <tr><th>Complaint</th><th>Example</th></tr>
+    <tr><td>Too rich</td><td>Wolsey's palace at Hampton Court</td></tr>
+    <tr><td>Absent or badly educated priests</td><td>Some men held several posts at once</td></tr>
+    <tr><td>Fees</td><td><strong>Richard Hunne</strong> argued over a burial fee and was found dead in a Church prison</td></tr>
+    <tr><td>Not following the Bible</td><td><strong>Lollards</strong> wanted the Bible in English</td></tr>
+</table>
+
+<p>In 1529 <strong>Simon Fish</strong> wrote that monks and priests took money from the poor.</p>
+
+<div class="exam-tip">Do not exaggerate. Many people still gave money to their church in their wills. Complaints did not mean that they wanted a new religion.</div>
+
+<h3>Martin Luther</h3>
+
+<p>Luther taught that people are saved by <strong>faith alone</strong> and that the <strong>Bible</strong> matters more than the Pope. His books came to England through ports. A few scholars and merchants liked them, but Henry VIII and Wolsey burned them.</p>
+
+<h2>2. The break with Rome</h2>
+
+<h3>Why did Henry want to end his marriage?</h3>
+
+<ul>
+    <li><strong>No son.</strong> Only Mary, born in 1516, had lived.</li>
+    <li><strong>Religion.</strong> Catherine had been married to his brother Arthur. The Bible seemed to say that this was wrong.</li>
+    <li><strong>Love.</strong> He wanted to marry <strong>Anne Boleyn</strong>.</li>
+</ul>
+
+<div class="definition">
+    An <strong>annulment</strong> is a ruling that a marriage was never legal.
+</div>
+
+<h3>Why did the Pope refuse?</h3>
+
+<p>In 1527 the army of <strong>Charles V</strong> took Rome. Charles was Catherine's nephew, so the Pope did not dare to help Henry.</p>
+
+<h3>The Reformation Parliament, 1529–36</h3>
+
+<div class="answer">
+    <p>1529: Parliament attacks Church fees.</p>
+    <p>1532: in the <strong>Submission of the Clergy</strong> the Church lets the king control its laws.</p>
+    <p>1533: the <strong>Act in Restraint of Appeals</strong> stops people from taking cases to Rome. Archbishop <strong>Cranmer</strong> ends Henry's marriage to Catherine.</p>
+    <p>1534: the <strong>Act of Supremacy</strong> makes Henry head of the Church in England.</p>
+    <p>1534: people must swear an <strong>oath</strong>. It is treason to speak against the king's title.</p>
+</div>
+
+<h2>3. Opposition to change</h2>
+
+<table>
+    <tr><th>Who?</th><th>What did they do?</th><th>What happened?</th></tr>
+    <tr><td><strong>Elizabeth Barton</strong>, the "Nun of Kent"</td><td>Said that Henry would die if he married Anne</td><td>Hanged, 1534</td></tr>
+    <tr><td><strong>John Fisher</strong>, Bishop of Rochester</td><td>Defended Catherine and refused the oath</td><td>Beheaded, June 1535</td></tr>
+    <tr><td><strong>Sir Thomas More</strong>, former Chancellor</td><td>Refused the oath and stayed silent about his reasons</td><td>Beheaded, July 1535</td></tr>
+</table>
+
+<p><strong>Why was there not more opposition?</strong> The laws were harsh, Cromwell had informers, and change came in small steps. For most people church services felt the same.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why some people criticised the Church in the 1520s. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Reason one: "The Church was very rich. People paid tithes while leaders such as Wolsey lived in palaces."</p>
+    <p>Reason two: "Some priests were badly educated or did not live in their parish, so people felt that they were not served well."</p>
+    <p>Reason three: "Lollards and Lutherans said that its teaching about purgatory was not in the Bible."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe what the Church did for ordinary people?</li>
+    <li>Can you give four criticisms of it?</li>
+    <li>Can you explain what Luther taught?</li>
+    <li>Can you explain why Henry wanted an annulment and why the Pope refused?</li>
+    <li>Can you put the laws of 1532 to 1534 in order?</li>
+</ul>
+
+</div>
+</body>
+</html>

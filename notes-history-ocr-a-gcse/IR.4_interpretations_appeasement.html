@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A IR.4 — Interpretations: Appeasement</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>IR.4 Interpretations: Appeasement</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 1, period study, historical controversy one</p>
+
+<h2>What this topic covers</h2>
+
+<p>Was <strong>Neville Chamberlain</strong> wrong to give in to Hitler? People have argued about this since 1938. You need to know <strong>how</strong> views have changed and <strong>why</strong>. This is tested by two questions worth <strong>25 marks each</strong>, so it is worth learning well.</p>
+
+<table>
+    <tr><th>When?</th><th>Main view</th><th>Name</th></tr>
+    <tr><td>1938</td><td>He saved the peace</td><td><strong>Popular view</strong></td></tr>
+    <tr><td>1940s to 1960s</td><td>He was weak and foolish</td><td><strong>Orthodox view</strong></td></tr>
+    <tr><td>1960s to 1980s</td><td>He had little choice</td><td><strong>Revisionist view</strong></td></tr>
+    <tr><td>1990s onwards</td><td>It was hard, but he still chose badly</td><td><strong>Counter-revisionist view</strong></td></tr>
+</table>
+
+<div class="definition">
+    An <strong>interpretation</strong> is a view of the past that someone puts forward later. A <strong>revisionist</strong> is a historian who challenges the accepted view.
+</div>
+
+<h2>1. The facts that they argue about</h2>
+
+<p><strong>Appeasement</strong> meant giving Hitler some of what he wanted in order to avoid war. Its high point was the <strong>Munich Agreement</strong> of September 1938, when Germany was given the Sudetenland.</p>
+
+<table>
+    <tr><th>Arguments for appeasement</th><th>Arguments against</th></tr>
+    <tr><td>Britain was <strong>not ready</strong> for war</td><td>Germany was not ready for a long war either</td></tr>
+    <tr><td>Most people <strong>wanted peace</strong></td><td>Giving in made Hitler <strong>bolder</strong></td></tr>
+    <tr><td>The Treaty of Versailles seemed <strong>unfair</strong></td><td>It <strong>betrayed</strong> Czechoslovakia, which had a strong army</td></tr>
+    <tr><td>It <strong>gained time</strong> to build fighters and radar</td><td>Germany used the time too, and took Czech weapons</td></tr>
+    <tr><td>France was weak, and the USA would not help</td><td>The USSR could have been an <strong>ally</strong></td></tr>
+</table>
+
+<h2>2. How views have changed</h2>
+
+<h3>1. The popular view, 1938</h3>
+
+<p>Crowds cheered when Chamberlain came back from Munich. People remembered the First World War and feared bombing. A few, such as <strong>Churchill</strong>, called it a defeat.</p>
+
+<p><strong>Why this view?</strong> Nobody knew yet what would happen next.</p>
+
+<h3>2. The orthodox view, 1940 to the 1960s</h3>
+
+<p>In July <strong>1940</strong> three journalists wrote <em><strong>Guilty Men</strong></em>. They said that the appeasers had left Britain weak. In <strong>1948</strong> Churchill wrote <em>The Gathering Storm</em>. He argued that Hitler could have been stopped early.</p>
+
+<p><strong>Why this view?</strong></p>
+
+<ul>
+    <li>In 1940 Britain was in danger of defeat, and people wanted someone to <strong>blame</strong>.</li>
+    <li>Churchill was a <strong>hero</strong>, and he wanted to show that he had been right.</li>
+    <li>In the <strong>Cold War</strong> leaders used Munich as a warning not to give in to Stalin.</li>
+</ul>
+
+<h3>3. The revisionist view, 1960s to 1980s</h3>
+
+<p>These historians said that Chamberlain faced huge problems: a weak economy, a large empire to defend and few allies. In 1961 <strong>A. J. P. Taylor</strong> argued that Hitler had taken chances and had no fixed plan. In 1989 <strong>John Charmley</strong> defended Chamberlain strongly.</p>
+
+<p><strong>Why this view?</strong></p>
+
+<ul>
+    <li><strong>Government papers</strong> were opened from the late 1960s. They showed that military chiefs had advised against war.</li>
+    <li>More time had passed, so feelings were less strong.</li>
+    <li>In the 1960s people were more ready to <strong>question</strong> leaders and old heroes. The <strong>Vietnam War</strong> made some doubt that fighting is always the right answer.</li>
+</ul>
+
+<h3>4. The counter-revisionist view, 1990s onwards</h3>
+
+<p>Historians such as <strong>R. A. C. Parker</strong> (1993) agreed that Chamberlain's position was hard. But they said that he had <strong>other choices</strong>, such as an alliance with France and the USSR, and that he trusted Hitler too much.</p>
+
+<p><strong>Why this view?</strong></p>
+
+<ul>
+    <li>Historians had studied the same papers for longer and saw what he had <strong>ignored</strong>.</li>
+    <li><strong>Soviet archives</strong> were opened after 1991.</li>
+</ul>
+
+<div class="exam-tip">Do not say that one view is "biased" and stop there. Explain <strong>when</strong> it was written, <strong>what evidence</strong> the writer had and <strong>what was going on</strong> at the time.</div>
+
+<h2>3. Exam practice</h2>
+
+<h3>Question 3: Is this a fair comment? (25 marks)</h3>
+
+<div class="answer">
+    <p>Say what the interpretation argues.</p>
+    <p><strong>Fair:</strong> give evidence that supports it, and name a group of historians who would agree.</p>
+    <p><strong>Unfair:</strong> give evidence against it, and name a group who would disagree.</p>
+    <p><strong>Judge:</strong> how fair is it overall, and why?</p>
+</div>
+
+<h3>Question 4: Why have not all historians agreed? (20 marks, plus 5 for spelling and grammar)</h3>
+
+<div class="answer">
+    <p>Say which view the interpretation matches.</p>
+    <p>Take <strong>two other</strong> views. Explain what each says and <strong>why</strong> it was different.</p>
+    <p>Link each one to its time and to its evidence.</p>
+</div>
+
+<p><strong>Worked example.</strong> Interpretation: <em>"The appeasers were cowards who handed Europe to Hitler."</em> "Not all historians have agreed. Revisionists in the late 1960s had seen government papers. These showed that Britain's generals had said in 1938 that the country was not ready for war. So they saw Chamberlain as a realist and not as a coward."</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put the four views in order, with a date for each?</li>
+    <li>Can you name a writer for three of them?</li>
+    <li>Can you give two reasons why each view appeared?</li>
+    <li>Can you give three arguments on each side of the debate?</li>
+    <li>Can you explain how the Cold War affected views of Munich?</li>
+</ul>
+
+</div>
+</body>
+</html>

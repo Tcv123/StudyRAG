@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 09.6 — English Reformation: The Parishes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>09.6 English Reformation: The Parishes</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 3, British depth study: The English Reformation c1520–c1550, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>The break with Rome did not change much for villagers at first. The real shock came when their <strong>own church</strong> changed. This was slow under Henry VIII and fast under his son <strong>Edward VI</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1536</td><td>Ten Articles. Fewer holy days</td></tr>
+    <tr><td>1538</td><td>Orders for an English Bible and a register in each church. Shrines are removed</td></tr>
+    <tr><td>1539</td><td>The Great Bible. Act of Six Articles</td></tr>
+    <tr><td>1547</td><td>Edward VI becomes king. Chantries are closed</td></tr>
+    <tr><td>1548</td><td>All images must go</td></tr>
+    <tr><td>1549</td><td>Book of Common Prayer. Prayer Book Rebellion</td></tr>
+    <tr><td>1550</td><td>Altars are replaced by tables</td></tr>
+</table>
+
+<h2>1. Henry VIII: two steps forward, one step back</h2>
+
+<table>
+    <tr><th>Changes</th><th>What stayed Catholic?</th></tr>
+    <tr><td>Shrines and relics were removed</td><td>The <strong>mass</strong></td></tr>
+    <tr><td>Each church had to have an <strong>English Bible</strong></td><td>Priests could not marry</td></tr>
+    <tr><td>Priests had to preach against the Pope</td><td>Services were still in <strong>Latin</strong></td></tr>
+</table>
+
+<p>In <strong>1539</strong> the <strong>Act of Six Articles</strong> defended Catholic beliefs. Henry did not like Protestant ideas about the mass, and he feared an attack by France and Spain. In 1543 he banned most ordinary people from reading the Bible themselves.</p>
+
+<h2>2. Edward VI: a Protestant king</h2>
+
+<p>Edward was nine years old. His uncle, the <strong>Duke of Somerset</strong>, ruled for him as <strong>Lord Protector</strong> until 1549. <strong>John Dudley</strong> then took over. Archbishop <strong>Cranmer</strong> planned the changes.</p>
+
+<ul>
+    <li><strong>Images</strong> were taken away or broken. Walls were painted white.</li>
+    <li><strong>Chantries</strong> were closed. Protestants did not believe in <strong>purgatory</strong>, so prayers for the dead had no use.</li>
+    <li>The <strong>Book of Common Prayer (1549)</strong> gave everyone services in <strong>English</strong>.</li>
+    <li>Priests could <strong>marry</strong>.</li>
+    <li>People were given both the <strong>bread and the wine</strong>.</li>
+    <li>Wooden <strong>tables</strong> replaced stone altars in 1550.</li>
+</ul>
+
+<div class="definition">
+    <strong>Iconoclasm</strong> means the breaking of religious images.
+</div>
+
+<h3>What did people see and hear?</h3>
+
+<table>
+    <tr><th>In 1534</th><th>In 1550</th></tr>
+    <tr><td>Bright paintings and statues</td><td>White walls and Bible texts</td></tr>
+    <tr><td>Latin</td><td>English</td></tr>
+    <tr><td>Candles, processions and saints' days</td><td>Few of these</td></tr>
+    <tr><td>An altar at the east end</td><td>A table</td></tr>
+    <tr><td>Prayers for the dead</td><td>Longer sermons</td></tr>
+</table>
+
+<h2>3. How was change enforced?</h2>
+
+<ul>
+    <li><strong>Visitors</strong> came with lists of questions.</li>
+    <li><strong>Churchwardens</strong> had to report what had been done.</li>
+    <li>Parishes could be fined, and priests could lose their posts.</li>
+</ul>
+
+<p>Their <strong>accounts</strong> show that most parishes obeyed quite quickly. But some people hid statues, robes and candlesticks.</p>
+
+<h2>4. The Prayer Book Rebellion, 1549</h2>
+
+<div class="answer">
+    <p>9 June: the new English service is used for the first time.</p>
+    <p>10 June: people at <strong>Sampford Courtenay</strong> in Devon make their priest say the old mass.</p>
+    <p>July: thousands from Devon and Cornwall surround <strong>Exeter</strong> for five weeks.</p>
+    <p>August: <strong>Lord Russell</strong> defeats them with an army that includes foreign soldiers. About 3,000 or more are killed.</p>
+</div>
+
+<p><strong>Why did they rebel?</strong> They wanted the old service, images and prayers for the dead. They said that the new service was like "a Christmas game". Many Cornish people did not speak English. They also disliked a new <strong>tax on sheep</strong> and did not trust the gentry.</p>
+
+<div class="exam-tip">In the same summer <strong>Kett's Rebellion</strong> broke out in Norfolk. That was mainly about <strong>land</strong>, not religion. Do not mix them up.</div>
+
+<h2>5. How far was England Protestant by 1550?</h2>
+
+<p>The law was Protestant. London and the south-east had many supporters. But many people in the country still loved the old ways and hoped that they would come back.</p>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain how religious policy changed under Edward VI. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Change one: "Henry had kept the Latin mass. In 1549 Edward's government ordered services in English."</p>
+    <p>Change two: "Henry had allowed ordinary images. From 1548 all of them had to go."</p>
+    <p>Explain why: "Edward had Protestant teachers, and Somerset and Cranmer wanted reform. So the changes were about belief and not only about power."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare Henry's changes with Edward's?</li>
+    <li>Can you describe how a parish church looked in 1534 and in 1550?</li>
+    <li>Can you explain why the chantries were closed?</li>
+    <li>Can you explain the causes and results of the Prayer Book Rebellion?</li>
+    <li>Can you say how change was enforced?</li>
+</ul>
+
+</div>
+</body>
+</html>

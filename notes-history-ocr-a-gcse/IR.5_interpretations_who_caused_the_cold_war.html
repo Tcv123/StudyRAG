@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A IR.5 — Interpretations: Who Caused the Cold War?</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>IR.5 Interpretations: Who Caused the Cold War?</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 1, period study, historical controversy two</p>
+
+<h2>What this topic covers</h2>
+
+<p>Who started the Cold War: the USA, the USSR or both? The answer has changed several times. You need to know <strong>how</strong> and <strong>why</strong>. Questions 3 and 4 on the paper are worth 25 marks each, and they can be about this topic or about appeasement.</p>
+
+<table>
+    <tr><th>When?</th><th>Who?</th><th>Who was to blame?</th></tr>
+    <tr><td>Late 1940s to early 1960s</td><td>US <strong>orthodox</strong> historians</td><td>The <strong>USSR</strong></td></tr>
+    <tr><td>1940s to 1980s</td><td><strong>Soviet</strong> historians</td><td>The <strong>USA</strong></td></tr>
+    <tr><td>1960s to early 1970s</td><td>US <strong>revisionists</strong></td><td>Mostly the <strong>USA</strong></td></tr>
+    <tr><td>1970s and 1980s</td><td><strong>Post-revisionists</strong></td><td><strong>Both</strong> sides</td></tr>
+    <tr><td>After 1991</td><td><strong>New Cold War historians</strong></td><td>Often <strong>Stalin</strong> more, but with new evidence</td></tr>
+</table>
+
+<h2>1. The facts that they argue about</h2>
+
+<table>
+    <tr><th>Points against the USSR</th><th>Points against the USA</th></tr>
+    <tr><td>Stalin broke his promise of <strong>free elections</strong></td><td>The USA used the <strong>atom bomb</strong> and kept its secret</td></tr>
+    <tr><td>Communists took over eastern Europe</td><td>The <strong>Marshall Plan</strong> won markets for US goods</td></tr>
+    <tr><td><strong>Berlin</strong> was blockaded</td><td>The <strong>Truman Doctrine</strong> spoke of two opposite worlds</td></tr>
+    <tr><td>Cominform controlled other parties</td><td><strong>NATO</strong> and US bases were close to the USSR</td></tr>
+</table>
+
+<p><strong>In defence of Stalin:</strong> Russia had been invaded twice through Poland, and over 20 million Soviet people had died in the war.</p>
+
+<p><strong>In defence of the USA:</strong> Countries chose to take Marshall aid. Europe was poor and afraid.</p>
+
+<h2>2. How views have changed</h2>
+
+<h3>1. The US orthodox view</h3>
+
+<p>Writers such as <strong>Thomas Bailey</strong> said that Stalin wanted to spread communism and that the USA only defended freedom.</p>
+
+<p><strong>Why?</strong> It was a time of fear: Berlin, the Soviet atom bomb and the Korean War. In the early 1950s <strong>McCarthyism</strong> meant that people who criticised the government could lose their jobs. Historians could not see any Soviet papers.</p>
+
+<h3>2. The Soviet view</h3>
+
+<p>Soviet writers said that the USA wanted to control the world with its money.</p>
+
+<p><strong>Why?</strong> The <strong>Communist Party</strong> decided what could be printed. This view hardly changed until the late 1980s.</p>
+
+<h3>3. The US revisionist view</h3>
+
+<p><strong>William Appleman Williams</strong> (1959) said that the USA wanted markets for its goods. <strong>Gar Alperovitz</strong> (1965) said that the atom bomb was used partly to frighten Stalin.</p>
+
+<p><strong>Why?</strong> In the 1960s the <strong>Vietnam War</strong> made many Americans doubt their leaders. If the government had lied about Vietnam, had it also been wrong in 1945?</p>
+
+<h3>4. The post-revisionist view</h3>
+
+<p><strong>John Lewis Gaddis</strong> (1972) and others said that both sides were to blame. Each <strong>misunderstood</strong> the other. A step taken for defence looked like an attack.</p>
+
+<p><strong>Why?</strong> This was the time of <strong>détente</strong>, when relations were better. More US papers had been opened.</p>
+
+<h3>5. After the Cold War</h3>
+
+<p>In <strong>1991</strong> the USSR collapsed and its <strong>archives</strong> began to open. In <em>We Now Know</em> (1997) <strong>Gaddis</strong> put more blame on Stalin. Others, such as <strong>Vojtech Mastny</strong>, showed how insecure Stalin felt.</p>
+
+<p><strong>Why?</strong> There was new evidence from the Soviet side. The Cold War was over, so it could be seen as a whole. But many papers are still closed.</p>
+
+<div class="exam-tip">Notice that <strong>Gaddis changed his mind</strong> as new evidence came out. This is an excellent example for Question 4.</div>
+
+<h2>3. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Interpretation B: "The USA wanted markets, not freedom." Explain why not all historians and commentators have agreed with this interpretation. (20 marks, plus 5 for spelling and grammar)</em></p>
+
+<div class="answer">
+    <p>Name the view: "This is a revisionist view, of a kind that became popular in the USA in the 1960s."</p>
+    <p>First other view: "Orthodox historians in the 1950s blamed Stalin. They were writing in a time of fear, and McCarthyism made it risky to blame the USA."</p>
+    <p>Second other view: "Post-revisionists in the 1970s blamed both sides. Relations were better during détente, so it was easier to see that each side had been afraid."</p>
+    <p>Third, if you have time: "After 1991 Soviet papers showed how suspicious Stalin was, so some historians moved the blame back to him."</p>
+</div>
+
+<p>For <strong>"Is this a fair comment?"</strong>, weigh the evidence on both sides as well, and finish with your own judgement.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name five views and give a date for each?</li>
+    <li>Can you explain how McCarthyism, Vietnam and détente changed what people wrote?</li>
+    <li>Can you give three facts against the USSR and three against the USA?</li>
+    <li>Can you explain why the opening of the Soviet archives mattered?</li>
+    <li>Can you say how and why Gaddis changed his mind?</li>
+</ul>
+
+</div>
+</body>
+</html>

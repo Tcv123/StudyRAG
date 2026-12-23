@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 08.7 — Historic Environment: Spitalfields</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>08.7 Historic Environment: Spitalfields</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 3, historic environment: Urban environments, patterns of migration (Spitalfields)</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Spitalfields</strong> lies just east of the City of London. For over 300 years people from other countries have made their first home there. In the exam you use your knowledge of the site and two sources.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1685</td><td>Huguenots lose their rights in France</td></tr>
+    <tr><td>1714–29</td><td>Christ Church is built</td></tr>
+    <tr><td>1743</td><td>A French church opens in Brick Lane</td></tr>
+    <tr><td>1760s</td><td>Weavers riot over pay</td></tr>
+    <tr><td>1826</td><td>Foreign silk is allowed in</td></tr>
+    <tr><td>1881</td><td>Attacks on Jews in Russia</td></tr>
+    <tr><td>1898</td><td>The church in Brick Lane becomes a synagogue</td></tr>
+    <tr><td>1902</td><td>The Jewish soup kitchen opens</td></tr>
+    <tr><td>1976</td><td>The synagogue becomes a mosque</td></tr>
+    <tr><td>1978</td><td>Altab Ali is murdered</td></tr>
+</table>
+
+<h2>1. Why did migrants settle there?</h2>
+
+<ul>
+    <li>It was near the <strong>docks</strong>, where ships arrived.</li>
+    <li>It was <strong>outside the City</strong>, so guild rules were weak.</li>
+    <li>Rents were <strong>low</strong>.</li>
+    <li>There was work with <strong>cloth</strong>.</li>
+    <li>Each group could find people who spoke its <strong>language</strong> and shared its <strong>religion</strong>.</li>
+</ul>
+
+<p>The name comes from the fields of a medieval hospital, <strong>St Mary Spital</strong>.</p>
+
+<h2>2. The Huguenots</h2>
+
+<p>Thousands came after <strong>1685</strong>. They made patterned <strong>silk</strong>. Rich masters built tall houses in streets such as <strong>Fournier Street</strong>. Large <strong>attic windows</strong> gave light for the looms. There were at least nine French churches in the area by 1700.</p>
+
+<p><strong>How were they received?</strong> They were Protestants who had suffered, so many people gave money. But some English weavers said that they took work.</p>
+
+<p><strong>What happened to the trade?</strong> Wages fell in the 1760s, and there were riots. From <strong>1826</strong> cheap foreign silk could be sold. By 1850 most weavers were very poor.</p>
+
+<h2>3. Irish migrants</h2>
+
+<p>Irish people came as weavers and labourers from the 1730s, and more came after the famine. They were poor and mostly Catholic. In 1736 crowds attacked them because they worked for lower pay.</p>
+
+<h2>4. Jewish migrants</h2>
+
+<h2>5. Case study 2: Jewish migrants in the East End of London</h2>
+
+<ul>
+    <li>They settled around Whitechapel and Spitalfields, where Huguenots had lived before them.</li>
+    <li><strong>Work:</strong> tailoring, shoes and furniture.</li>
+    <li><strong>Community:</strong> synagogues, kosher shops, Yiddish theatre, the <strong>Jews' Free School</strong> and a soup kitchen.</li>
+    <li><strong>Hostility:</strong> they were blamed for low pay and high rents. By 1900 some people wanted a law to limit migration.</li>
+</ul>
+
+<div class="exam-tip">Spitalfields shows change over time. A chapel in Brick Lane was built by Huguenots, became a synagogue and is now a mosque.</div>
+
+<h2>6. The Bangladeshi community</h2>
+
+<ul>
+    <li>Sailors from <strong>Sylhet</strong> had come on British ships for many years.</li>
+    <li>More men came to work in the 1950s and 1960s. Families followed in the <strong>1970s</strong>, after the war of 1971.</li>
+    <li>They worked in clothes workshops and opened <strong>restaurants</strong> in Brick Lane.</li>
+    <li>They faced poor housing and racist attacks. On 4 May <strong>1978 Altab Ali</strong>, a young clothes worker, was murdered. About 7,000 people marched to Downing Street behind his coffin.</li>
+    <li>Protesters stopped the <strong>National Front</strong> from selling its paper in Brick Lane.</li>
+</ul>
+
+<p>Since the 1990s richer people have moved in. Rents have gone up, and some families have had to leave.</p>
+
+<h2>7. What can we see today?</h2>
+
+<table>
+    <tr><th>Evidence</th><th>What does it show?</th><th>What does it not show?</th></tr>
+    <tr><td><strong>Weavers' houses</strong> in Fournier Street and Princelet Street</td><td>Light for looms, and the wealth of some masters</td><td>The homes of poor weavers</td></tr>
+    <tr><td><strong>59 Brick Lane</strong>: French church, chapel, synagogue, mosque</td><td>Which groups lived there, and how important faith was</td><td>Why they came, and how they felt</td></tr>
+    <tr><td><strong>Christ Church</strong></td><td>The Church of England wanted to be strong in an area with many French chapels</td><td>What local people thought</td></tr>
+    <tr><td><strong>Soup kitchen</strong>, Brune Street, 1902</td><td>Poverty, and help within the Jewish community</td><td>How it felt to use it</td></tr>
+    <tr><td><strong>Street names and Bengali signs</strong></td><td>Huguenot and Bangladeshi influence</td><td>How people were treated</td></tr>
+    <tr><td><strong>Altab Ali Park</strong></td><td>The fight against racism</td><td>The rest of daily life</td></tr>
+</table>
+
+<div class="exam-tip">Always say what a site <strong>can</strong> and <strong>cannot</strong> tell us. Then say which other source would help, such as the census, a church record or an interview.</div>
+
+<h2>8. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Which source is more useful to a historian studying the experience of migrants in Spitalfields? (10 marks)</em></p>
+
+<div class="answer">
+    <p>Say what each source shows. Use a detail.</p>
+    <p>Say who made it, when and why, and how this affects its use.</p>
+    <p>Add knowledge of the site. "The attic windows in Fournier Street support the drawing of the weaver at his loom."</p>
+    <p>Decide. "The interview is more useful for experience, because a building cannot tell us how people felt."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why three groups chose Spitalfields?</li>
+    <li>Can you compare how Huguenots, Jews and Bangladeshis were received?</li>
+    <li>Can you tell the story of 59 Brick Lane?</li>
+    <li>Can you name five pieces of physical evidence?</li>
+    <li>Can you say what buildings cannot tell us?</li>
+</ul>
+
+</div>
+</body>
+</html>

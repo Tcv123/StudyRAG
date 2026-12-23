@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 08.1 — Migration: c1000–c1500</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>08.1 Migration: c1000–c1500</h1>
+<p class="spec-ref">OCR A GCSE History (J410) &mdash; Component 2, thematic study: Migration to Britain, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>People from other lands have always come to Britain. This part looks at who came between about 1000 and 1500, how they were treated and what they changed.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1016–35</td><td>Cnut of Denmark is king of England</td></tr>
+    <tr><td>1066</td><td>The Normans conquer England</td></tr>
+    <tr><td>1069–70</td><td>Harrying of the North</td></tr>
+    <tr><td>1190</td><td>Jews are attacked in York</td></tr>
+    <tr><td>1290</td><td>Edward I expels all Jews</td></tr>
+    <tr><td>1330s</td><td>Edward III invites Flemish weavers</td></tr>
+    <tr><td>1381</td><td>Flemings are killed in the Peasants' Revolt</td></tr>
+    <tr><td>1440</td><td>A tax on "aliens"</td></tr>
+</table>
+
+<h2>1. A mixed country before 1066</h2>
+
+<p>England was already a mixed country. <strong>Britons</strong> had lived there before the Romans. <strong>Anglo-Saxons</strong> came from the fifth century. <strong>Vikings</strong> raided from 793 and then settled in the north and east, in the area called the <strong>Danelaw</strong>. <strong>York (Jorvik)</strong> was a busy trading city. From <strong>1016 to 1035</strong> a Danish king, <strong>Cnut</strong>, ruled England.</p>
+
+<h2>2. The Norman Conquest</h2>
+
+<h3>The Normans</h3>
+
+<ul>
+    <li>They came as conquerors. About 200 barons took the land of English nobles.</li>
+    <li><strong>Impact:</strong> castles, stone cathedrals, French words, and a new ruling class.</li>
+</ul>
+
+<h3>Resistance</h3>
+
+<ul>
+    <li>In <strong>1069</strong> rebels in the North took York with Danish help. William answered with the <strong>Harrying of the North</strong>. He burned homes, crops and animals, and many thousands of people starved.</li>
+    <li><strong>Hereward the Wake</strong> fought from the Isle of Ely until 1071.</li>
+    <li>William built <strong>castles</strong> to control the people.</li>
+</ul>
+
+<div class="exam-tip">Only about 10,000 to 20,000 Normans came. Their effect was huge because they came as <strong>rulers</strong>.</div>
+
+<h2>3. Jews in medieval England</h2>
+
+<h3>The Jews</h3>
+
+<p>The Church did not let Christians charge interest (<strong>usury</strong>). Jews could, so they became money-lenders. Their loans paid for castles and cathedrals. The king protected them, and he taxed them heavily.</p>
+
+<p><strong>Hostility grew.</strong> People owed them money. False stories were spread about them. Crusades made religious hatred worse. In <strong>1190</strong> about 150 Jews died at Clifford's Tower in York. From 1218 they had to wear a badge. A law of <strong>1275</strong> banned them from lending. By then the king had taken most of their wealth, and Italian bankers could lend to him. In <strong>1290</strong> Edward I expelled all of them, perhaps 3,000 people.</p>
+
+<h2>4. Workers and traders from abroad</h2>
+
+<h3>Weavers from the Low Countries</h3>
+
+<p>England sold raw wool to Flanders, where it was made into cloth. <strong>Edward III</strong> wanted cloth to be made in England. He gave <strong>letters of protection</strong> to craftsmen from 1331. Weavers settled in places such as London, York and Norwich. Cloth became England's main export.</p>
+
+<p><strong>Hostility.</strong> English workers feared for their trade. In 1381 rebels killed many Flemish people in London.</p>
+
+<h3>Bankers and merchants</h3>
+
+<p><strong>Lombard</strong> bankers from Italy settled in Lombard Street in London. <strong>Hansa</strong> merchants from German ports had their own base, the <strong>Steelyard</strong>, and special trading rights.</p>
+
+<div class="definition">
+    <strong>Alien</strong> was the word for a person from another country. From 1440 aliens paid a special tax.
+</div>
+
+<h3>"Resident aliens"</h3>
+
+<p>In <strong>1440</strong> the government taxed people who had been born abroad. The records list many thousands of people from France, the Low Countries, Scotland, Ireland, Italy and even Iceland. They were servants, brewers, shoemakers and farm workers, and they lived in villages as well as towns.</p>
+
+<div class="definition">
+    An <strong>alien</strong> was a person from another country.
+</div>
+
+<h2>5. How were migrants treated?</h2>
+
+<table>
+    <tr><th>Reasons for welcome</th><th>Reasons for hostility</th></tr>
+    <tr><td>Kings needed <strong>money</strong></td><td>People <strong>owed them money</strong></td></tr>
+    <tr><td>They had <strong>skills</strong></td><td>Fear for <strong>jobs</strong></td></tr>
+    <tr><td>They brought <strong>trade</strong></td><td><strong>Religion</strong></td></tr>
+    <tr><td>Kings could tax them</td><td><strong>War</strong> with other countries</td></tr>
+</table>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why Jews were expelled from England in 1290. (8 marks)</em></p>
+
+<div class="answer">
+    <p>Reason one: "Edward I had taxed them so heavily that they were of little more use to him. Italian bankers could lend him money instead."</p>
+    <p>Reason two: "There was religious hatred. False stories were told about them, so an expulsion was popular."</p>
+    <p>Link: "Parliament offered Edward a large tax. This made him act in 1290."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say who lived in England before 1066?</li>
+    <li>Can you explain how people resisted the Normans?</li>
+    <li>Can you tell the story of England's Jews from 1066 to 1290?</li>
+    <li>Can you explain why Flemish weavers came?</li>
+    <li>Can you give reasons for both welcome and hostility?</li>
+</ul>
+
+</div>
+</body>
+</html>
