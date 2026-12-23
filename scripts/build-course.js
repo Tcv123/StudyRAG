@@ -108,7 +108,9 @@ Object.entries(cfg.topics).forEach(([id, name], topicIndex) => {
     return { q, marks: +marks, command, markScheme: split(points).join('\n') + (level ? `\n\n${cfg.levels[level]}` : '') };
   }) };
   const own = (src.cards || []).map(c => { need(c, 2); return c; });
-  const fill = src.green.concat(src.amber).filter(c => /^(What|Who|Which|Why|How|When|Where)/.test(c[0]) && !/of these|which one/i.test(c[0])).map(c => [c[0], `${c[1]}.`]);
+  const rows = src.green.concat(src.amber).filter(c => !/of these|which one/i.test(c[0]));
+  const opens = re => rows.filter(c => re.test(c[0])).map(c => [c[0], `${c[1]}.`]);
+  const fill = opens(/^(What|Who|Which|Why|How|When|Where)/).concat(opens(/^In .*?, (what|who|which|why|how|when|where)/));
   const fronts = new Set();
   const cards = own.concat(fill).filter(c => { const k = c[0].toLowerCase(); return !fronts.has(k) && fronts.add(k); }).slice(0, 30);
   deck += `\n## ${id}\n${cards.map(c => c.join(' ~~ ')).join('\n')}\n`;

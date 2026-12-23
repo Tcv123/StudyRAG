@@ -144,6 +144,11 @@ module.exports = function board({ name, code, use, clusters, papers }) {
     if (!lv[key]) { const e = B.end[k]; lv[key] = L(m, m === 8 ? 4 : B.bands(), e ? e(t.kind) : ''); if (m === 8) lv[key] = levels(['7 to 8', '5 to 6', '3 to 4', '1 to 2'], ['explores and compares the methods of both poets and their effects.', 'clear comparison of methods.', 'some links between the poems.', 'simple comments on one or both poems.']); }
     const moment = s => { const [a, q] = s.split(' :: '); return `Read again ${a}.${q ? `\n${q}` : ''}`; };
     const author = t.kind === 'stories' ? { ...t, author: 'the writer' } : t;
+    if (t.kind === 'stories' && k !== 'Q') {
+      const at = p[0].split(', ')[0];
+      const ask = k === 'S' ? `How do the writers present ${text}?` : `Read again ${p[0]}.\n\nHow do writers present ${p[1]} in ${at.match(/['‘].*?['’](?=$|,|\s)/) ? at.match(/['‘].*['’]/)[0] : at} and in one other story from Telling Tales?`;
+      return [m, names[k], `${ask}\nWrite about:\n• some of the ideas about this in the two stories\n• how the writers present these ideas.`, points, key];
+    }
     const q = { E: () => B.E(author, moment(p[0]), p[1]), S: () => B.S(author, text), P: () => B.P(p[0], p[1]), C: () => B.C(p[0], p[1]), U: () => B.U(p[0], p[1]), V: () => B.V(p[0], p[1], p[2]) }[k]();
     return [m, names[k], q, points, key];
   }
