@@ -9,7 +9,16 @@
  *   ## short         sentences for flashcards and short translations
  *   ## photo role1 role2 aloud ask card w50 w90 w90b w150   speaking and writing tasks with model answers
  *   ## gap-<l> best-<l>   grammar rows for one language
- * <lang>/<KEY>.txt + <lang>/notes/<KEY>.md   grammar and exam skills topics (the usual course format).
+ * <lang>/<KEY>.txt + <lang>/notes/<KEY>.md   grammar topics, one language each:
+ *   ## green amber red   "question | right | wrong | wrong | wrong"
+ *   ## rules (20 flashcards)  ## tr (28 sentences "English | language", also flashcards)
+ *   ## forms (30)  ## fix (15 "wrong | right")  ## change (10 after "= instruction")  ## explain (4)
+ *   ## long (2 "English | language")  ## in (2 "language | English")  ## write (1 "task | model")
+ * exam/<KEY>.txt + exam/notes/<KEY>.md   exam skills, all three languages side by side:
+ *   ## green amber red rules  shared rows, then ## green-<l> ... for one language;  ## tr  28 rows
+ *   ## w-green w-amber w-red practice   blocks: "> kind | marks | command | level key" then
+ *                    "en ..." "fr ..." "es ..." "de ...", "- bullet", "* question | answer"
+ *   {A||B} means A for AQA and B for Edexcel;  {NAME} and {BOARD} are filled in.
  *   [[say: ...]] in a question, or "@say text" on its own line in notes, becomes a recording.
  *
  * Every recording is our own script read by a computer voice (scripts/make-audio.py).
@@ -64,6 +73,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
     RA: `Level guide. Listen to the model, read the text aloud and compare. Give more marks if a ${NAME} speaker would understand every sentence, and fewer if several sounds are wrong. You cannot record your voice here, so be honest.`,
     PC: `Level guide.\nTop: a lot of clear detail about both photos.\nMiddle: several clear sentences.\nLow: a few words or one or two short sentences.`,
     SP: `Level guide.\nTop: a full answer with a reason or an extra detail and mostly correct verbs.\nMiddle: a clear, short answer.\nLow: one or two words, or an answer that is hard to understand.`,
+    GW: `Level guide.\nTop: the task is complete and the grammar from this topic is used correctly almost every time.\nMiddle: the message is clear and the grammar is right about half of the time.\nLow: a few correct words or phrases.`,
     DI: `Level guide. Give marks for words that are complete and correct, and for spellings that would sound right when read aloud. Check endings and accents.`,
   };
   const M = AQA
@@ -165,26 +175,104 @@ module.exports = function language({ lang, board, code, topics, colours }) {
       '## Check yourself', '', '- Can you say ten key words without looking?', '- Can you give two opinions, each with a reason?', '- Can you say something about the past and something about the future?', '- Can you answer the four speaking questions?'].join('\n');
   }
 
-  /* Grammar and exam skills topics: the usual file, with [[say: ...]] turned into recordings. */
-  function plainNotes(key) {
-    return fs.readFileSync(path.join(__dirname, lang, 'notes', `${key}.md`), 'utf8')
-      .replace(/^@say (.*)$/gm, (m, t) => listen(t, 'Hear it'))
-      .replace(/\[(AQA|Edexcel): (.*?)\]\]/gs, (m, b, t) => (b === board ? t : ''));
-  }
+  /* Grammar topics: one compact file for each language. */
+  const boardText = t => t.replace(/\{([^{}]*?)\|\|([^{}]*?)\}/gs, (m, x, y) => (AQA ? x : y)).replace(/\{NAME\}/g, NAME).replace(/\{BOARD\}/g, board);
   const voiced = c => { const m = c[0].match(/^\[\[say: (.*?)\]\] ?/); if (m) { c[0] = c[0].slice(m[0].length); c.audio = say(m[1]); } return c; };
+  const cells = (sec, size) => sec.rows.map(r => { const c = r.split(' | '); if (size && c.length !== size) throw new Error(`${sec.at}: want ${size} parts: ${r}`); c.at = `${sec.at} ${r.slice(0, 50)}`; return c; });
+  const need = (sec, name, n) => { if (!sec || sec.rows.length !== n) throw new Error(`${name}: want ${n} rows, got ${sec ? sec.rows.length : 'none'}`); };
+  const chunk = (list, n) => list.reduce((o, x, i) => { if (i % n === 0) o.push([]); o[o.length - 1].push(x); return o; }, []);
+  const numbered = list => list.map((x, i) => `${i + 1}. ${x}`).join('\n');
+  const inTwo = tr => [0, 2, 4, 6].map(k => [4, `Translate these sentences into ${NAME}.\na) ${tr[k][0]}\nb) ${tr[k + 1][0]}`,
+    `a) ${tr[k][1]}; b) ${tr[k + 1][1]}`, '2 marks for each sentence: 1 for the meaning and 1 for correct words and grammar.']);
+  const dictation = (rows, tier) => [String(M.dict[tier === 'Higher' ? 1 : 0]), 'Dictation', `Listen to the recording and write down the ${rows.length} sentences that you hear in ${NAME}. Each sentence is read twice. (${tier})`, `${numbered(rows)} @@ DI`, say(rows.join(' / '), 'dictation')];
+  const withAudio = c => { const out = c.slice(0, 4); if (c[4]) out.audio = c[4]; return out; };
+
+  function grammar(key) {
+    const G = parse(path.join(__dirname, lang, `${key}.txt`));
+    Object.entries({ green: 20, amber: 20, red: 10, rules: 20, tr: 28, forms: 30, fix: 15, explain: 4, long: 2, in: 2, write: 1 }).forEach(([k, n]) => need(G[k], `${lang} ${key} ${k}`, n));
+    const tr = cells(G.tr, 2);
+    const change = [];
+    G.change.rows.forEach(r => { if (r.startsWith('= ')) change.push({ how: r.slice(2), rows: [] }); else change[change.length - 1].rows.push(r.split(' | ')); });
+    if (change.length !== 2 || change.some(c => c.rows.length !== 5)) throw new Error(`${lang} ${key} change: want 2 sets of 5`);
+    const five = (list, command, q) => [String(list.length), command, `${q}\n${numbered(list.map(c => c[0]))}`, list.map((c, i) => `${i + 1}. ${c[1]} (1)`).join('\n')];
+    const practice = [
+      ...chunk(cells(G.forms, 2), 5).map(x => five(x, 'Fill the gaps', `Write the missing word or words. Use the clue in brackets.`)),
+      ...chunk(cells(G.fix, 2), 5).map(x => five(x, 'Correct the mistakes', `There is one grammar mistake in each sentence. Write the correct sentence.`)),
+      ...change.map(x => five(x.rows, 'Change the sentences', x.how)),
+      ...chunk(tr.slice(8), 5).map(x => five(x, `Translate into ${NAME}`, `Translate these sentences into ${NAME}.`)),
+      ...cells(G.in, 2).map((c, i) => ['10', 'Translate into English', `Passage:\n${c[0]}\n\nTranslate the text into English. (${i ? 'Higher' : 'Foundation'})`, `Model answer: ${c[1]} @@ TR`]),
+      dictation(tr.slice(0, 4).map(c => c[1]), 'Foundation'), dictation(tr.slice(24).map(c => c[1]), 'Higher'),
+      ...cells(G.write, 2).map(c => ['10', 'Write', `Write in ${NAME}. ${c[0]}`, `Model answer: ${c[1]} @@ GW`]),
+    ].map(withAudio);
+    return {
+      green: cells(G.green, 5).map(voiced), amber: cells(G.amber, 5).map(voiced), red: cells(G.red, 5).map(voiced),
+      'w-green': inTwo(tr), 'w-amber': cells(G.explain).map(c => [4, c[0], c.slice(1).join('; '), `1 mark for each correct point. Give a ${NAME} example to show what you mean.`]),
+      'w-red': cells(G.long, 2).map(c => [10, `Translate this passage into ${NAME}. (Higher)\n${c[0]}`, c[1], 'TW']),
+      practice, cards: [...cells(G.rules, 2), ...tr.map(c => [`Say in ${NAME}: ${c[0]}`, c[1]])],
+    };
+  }
+
+  /* Exam skills topics: shared advice, with sentences and tasks in all three languages. */
+  function exam(key) {
+    const E = parse(path.join(__dirname, 'exam', `${key}.txt`));
+    const both = name => [...(E[name] ? cells(E[name]) : []), ...(E[`${name}-${lang}`] ? cells(E[`${name}-${lang}`]) : [])].map(c => { const o = c.map(boardText); o.at = c.at; return o; });
+    need(E.tr, `${key} tr`, 28);
+    const tr = cells(E.tr, 4).map(c => [c[0], c[col]]);
+    const blocks = name => {
+      const out = [];
+      (E[name] ? E[name].rows : []).map(boardText).forEach(r => {
+        if (r.startsWith('> ')) { const [kind, marks, command, level] = r.slice(2).split(' | '); out.push({ kind, marks, command, level, en: '', text: '', bullets: [], open: [] }); return; }
+        const b = out[out.length - 1];
+        if (r.startsWith('en ')) b.en = r.slice(3);
+        else if (r.startsWith(`${lang} `)) b.text = r.slice(3);
+        else if (r.startsWith('- ')) b.bullets.push(`• ${r.slice(2)}`);
+        else if (r.startsWith('* ')) b.open.push(r.slice(2).split(' | '));
+        else if (!/^(fr|es|de) /.test(r)) throw new Error(`${key} ${name}: ${r}`);
+      });
+      return out.map(b => {
+        const level = b.level ? ` @@ ${b.level}` : '';
+        const ask = numbered(b.open.map(c => c[0])), ans = b.open.map((c, i) => `${i + 1}. ${c[1]} (1)`).join('\n');
+        const list = b.bullets.length ? `\n${b.bullets.join('\n')}` : '';
+        if (b.kind === 'dict') return [b.marks, b.command, `Listen to the recording and write down the sentences that you hear in ${NAME}. Each sentence is read twice.${b.en ? ` ${b.en}` : ''}`, `${numbered(parts(b.text))} @@ DI`, say(b.text, 'dictation')];
+        if (b.kind === 'listen') return [b.marks, b.command, `Listen to the recording and answer in English.\n${ask}`, `${ans}\nNote: what you heard was: ${b.text}`, say(b.text)];
+        if (b.kind === 'read') return [b.marks, b.command, `Passage:\n${b.text}\n\n${b.en || 'Read the text and answer in English.'}\n${ask}`, ans];
+        if (b.kind === 'in') return [b.marks, b.command, `Passage:\n${b.text}\n\nTranslate the text into English.`, `Model answer: ${b.en} @@ TR`];
+        if (b.kind === 'out') return [b.marks, b.command, `Translate into ${NAME}.\n${b.en}`, `Model answer: ${b.text} @@ TW`];
+        if (b.kind === 'aloud') return [b.marks, b.command, `Passage:\n${b.text}\n\nSpeaking: read this text aloud first. Then play the recording and compare. ${b.en}`, `Check the ends of words, the vowels and any letters that are silent. Practise each hard word three times. @@ RA`, say(b.text)];
+        if (b.kind === 'say') return [b.marks, b.command, `${b.en}${list}`, `${numbered(parts(b.text))}${level}`];
+        if (b.kind === 'write') return [b.marks, b.command, `${b.en}${list}`, `Model answer: ${b.text}${level}`];
+        if (b.kind === 'plain') return [b.marks, b.command, `${b.en}${list}`, ans];
+        throw new Error(`${key}: unknown kind ${b.kind}`);
+      });
+    };
+    // The same blocks can be ordinary written questions: marks | question | model; points | how to mark.
+    const written = name => blocks(name).map(c => {
+      if (c[4]) throw new Error(`${key} ${name}: no recordings in written questions`);
+      const [body, lv] = c[3].replace(/^Model answer: /, '').split(' @@ ');
+      const lines = body.split('\n').map(x => x.replace(/^\d+\. /, '').replace(/ \(1\)$/, ''));
+      return [Number(c[0]), c[2], lv && lines.length === 1 ? body : lines.join('; '), lv || '1 mark for each correct point.'];
+    });
+    const practice = [...blocks('practice'), ...(E.dictations ? chunk(tr.slice(0, 4 * Number(E.dictations.rows[0])), 4).map((x, i) => dictation(x.map(c => c[1]), i % 2 ? 'Higher' : 'Foundation')) : [])];
+    return { green: both('green').map(voiced), amber: both('amber').map(voiced), red: both('red').map(voiced), 'w-green': written('w-green'), 'w-amber': written('w-amber'), 'w-red': written('w-red'), practice: practice.map(withAudio), cards: [...both('rules'), ...tr.map(c => [`Say in ${NAME}: ${c[0]}`, c[1]])] };
+  }
+
+  function plainNotes(key) {
+    const G = key[0] === 'G';
+    let t = fs.readFileSync(path.join(__dirname, G ? lang : 'exam', 'notes', `${key}.md`), 'utf8');
+    // "fr| text" lines are kept for that language only.
+    t = t.split('\n').filter(l => !/^(fr|es|de)\| /.test(l) || l.startsWith(`${lang}| `)).map(l => l.replace(/^(fr|es|de)\| /, '')).join('\n');
+    return boardText(t).replace(/^@say (.*)$/gm, (m, x) => listen(x, 'Hear it'));
+  }
 
   const info = {};
   Object.entries(topics).forEach(([id, [key, name]]) => { info[id] = { key, name, theme: /^S/.test(key) }; });
   return {
     subject: NAME, board, level: 'gcse', levelName: 'GCSE', code, colours, levels, practiceCount: 20, cardCount: 48,
     topics: Object.fromEntries(Object.entries(info).map(([id, t]) => [id, t.name])),
-    source: (id, read) => {
+    source: id => {
       const { key, theme: t } = info[id];
       if (t) return theme(key).src;
-      const src = read(path.join(__dirname, lang, `${key}.txt`));
-      const out = {};
-      Object.entries(src).forEach(([k, rows]) => { out[k] = rows.map(r => { const c = r.map(s => s.replace(/\{board\}/g, board)); c.at = r.at; return k === 'practice' ? spoken(c) : voiced(c); }); });
-      return out;
+      return key[0] === 'G' ? grammar(key) : exam(key);
     },
     noteSource: id => (info[id].theme ? themeNotes(info[id].key) : plainNotes(info[id].key)),
     paper: () => 'used in all four papers: listening, speaking, reading and writing',
@@ -196,5 +284,4 @@ module.exports = function language({ lang, board, code, topics, colours }) {
       console.log(`${Object.keys(clips).length} recordings, ${missing.length} still to make`);
     },
   };
-  function spoken(c) { const m = c[2].match(/^\[\[say: (.*?)\]\] ?/); if (m) { c[2] = c[2].slice(m[0].length); c.audio = say(m[1]); } return c; }
 };
