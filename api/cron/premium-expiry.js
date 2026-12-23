@@ -247,12 +247,12 @@ function expiryHtml(firstName, endsOn, pricingUrl, siteUrl, unsubUrl) {
 
         <p style="margin:0 0 16px 0;font-size:16px;line-height:1.6;color:#445F85;">
           <strong style="color:#0B1E3F;">Nothing disappears.</strong> Your notes, diagnostics,
-          RAG tracking, practice questions, streaks and medals all stay free, exactly as they are.
+          RAG tracking, practice questions, predicted grades, streaks and medals all stay free, exactly as they are.
         </p>
 
         <p style="margin:0 0 24px 0;font-size:16px;line-height:1.6;color:#445F85;">
-          What stops is the Premium part: unlimited practice questions, AI marking on your
-          written answers, the full past&#8209;paper archive, predicted grades and offline PDF notes.
+          What stops is the Premium part: AI feedback on your written answers, past papers with
+          mark schemes and model answers, flashcards, the revision timetable and your test history.
           If you want to keep those, Pro is &pound;9.99 a month, or &pound;100 for the year.
           No payment is taken unless you choose to subscribe.
         </p>
@@ -293,12 +293,12 @@ function expiryText(firstName, endsOn, pricingUrl, unsubUrl) {
     `months. That ends on ${endsOn}.`,
     '',
     'Nothing disappears. Your notes, diagnostics, RAG tracking, practice questions,',
-    'streaks and medals all stay free, exactly as they are.',
+    'predicted grades, streaks and medals all stay free, exactly as they are.',
     '',
-    'What stops is the Premium part: unlimited practice questions, AI marking on',
-    'your written answers, the full past-paper archive, predicted grades and offline',
-    'PDF notes. If you want to keep those, Pro is GBP 9.99 a month, or GBP 100 for',
-    'the year. No payment is taken unless you choose to subscribe.',
+    'What stops is the Premium part: AI feedback on your written answers, past',
+    'papers with mark schemes and model answers, flashcards, the revision timetable',
+    'and your test history. If you want to keep those, Pro is GBP 9.99 a month, or',
+    'GBP 100 for the year. No payment is taken unless you choose to subscribe.',
     '',
     `Keep Premium: ${pricingUrl}`,
     '',
