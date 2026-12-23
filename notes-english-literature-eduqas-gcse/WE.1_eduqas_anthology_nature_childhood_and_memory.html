@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas WE.1 — Eduqas Anthology: Nature, Childhood and Memory</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>WE.1 Eduqas Anthology: Nature, Childhood and Memory</h1>
+<p class="spec-ref">Eduqas GCSE English Literature (C720) &mdash; Component 1, Section B: the poetry anthology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Five poems about <strong>nature, childhood and memory</strong> from the Eduqas anthology for exams from <strong>2027</strong>.</p>
+
+<div class="exam-tip">In the exam one poem is printed for you. You write about it, and then you <strong>compare</strong> it with another poem that you choose. You need to know all fifteen poems well.</div>
+
+<h2>1. The Schoolboy, by William Blake (1789)</h2>
+
+<p>A boy loves <strong>summer mornings</strong>, birds and open air. School takes his joy away. He asks how a <strong>bird</strong> can sing in a <strong>cage</strong>.</p>
+
+<table>
+    <tr><th>Quotation</th><th>What to say</th></tr>
+    <tr><td>"I love to rise in a summer morn,"</td><td>Simple and happy, in a child's voice</td></tr>
+    <tr><td>"O! it drives all joy away;"</td><td>"drives" sounds like force</td></tr>
+    <tr><td>"How can the bird that is born for joy,"</td><td>The bird is the child, who is made to be free</td></tr>
+</table>
+
+<ul>
+    <li><strong>Structure:</strong> joy comes first, then school, then questions for adults.</li>
+    <li><strong>Context:</strong> Blake was a <strong>Romantic</strong> poet. He thought that children were born free and that strict schools harmed them.</li>
+</ul>
+
+<h2>2. I Wandered Lonely as a Cloud, by William Wordsworth (1807, longer version 1815)</h2>
+
+<p>A lonely man sees a crowd of <strong>daffodils</strong> by a lake. Later the <strong>memory</strong> makes him happy.</p>
+
+<table>
+    <tr><th>Quotation</th><th>What to say</th></tr>
+    <tr><td>"A host, of golden daffodils;"</td><td>"host" is a great crowd, and "golden" suggests treasure</td></tr>
+    <tr><td>"Ten thousand saw I at a glance,"</td><td>Exaggeration shows his wonder</td></tr>
+    <tr><td>"They flash upon that inward eye"</td><td>Memory is sudden and bright</td></tr>
+</table>
+
+<ul>
+    <li><strong>Form:</strong> four regular verses with a steady beat, like a dance.</li>
+    <li><strong>Context:</strong> a <strong>Romantic</strong> poem. Nature heals the mind. Wordsworth lived in the Lake District.</li>
+</ul>
+
+<h2>3. I Shall Return, by Claude McKay (1920)</h2>
+
+<p>The speaker promises to go back to the land of his childhood, which is <strong>Jamaica</strong>. He remembers fires, streams, dances and music.</p>
+
+<table>
+    <tr><th>Quotation</th><th>What to say</th></tr>
+    <tr><td>"I shall return again; I shall return"</td><td>Repeated like a promise, or as if he must convince himself</td></tr>
+    <tr><td>"At golden noon the forest fires burn,"</td><td>Rich colour and heat</td></tr>
+    <tr><td>"To ease my mind of long, long years"</td><td>The slow words show how long he has suffered</td></tr>
+</table>
+
+<ul>
+    <li><strong>Form:</strong> a <strong>sonnet</strong>, which is often used for love. Here the love is for a place.</li>
+    <li><strong>Context:</strong> McKay was born in Jamaica and moved to the United States, where he met <strong>racism</strong>.</li>
+</ul>
+
+<h2>4. Blackberry Picking, by Seamus Heaney (1966)</h2>
+
+<p>Children pick ripe berries with great <strong>greed</strong>. The berries are stored, and then they <strong>rot</strong>. This happens every year.</p>
+
+<ul>
+    <li><strong>Senses:</strong> taste, colour and touch make the start rich.</li>
+    <li><strong>Blood and wine:</strong> the pleasure has something violent in it.</li>
+    <li><strong>Two verses:</strong> first desire, then decay.</li>
+    <li><strong>Meaning:</strong> a child learns that good things do not last.</li>
+    <li><strong>Context:</strong> Heaney grew up on a farm in Northern Ireland.</li>
+</ul>
+
+<p><strong>Find it:</strong> the first taste, the state of the children's hands, and the last line.</p>
+
+<h2>5. Catrin, by Gillian Clarke (1978)</h2>
+
+<p>A mother remembers the <strong>birth</strong> of her daughter and a later <strong>argument</strong>, when the girl wants to skate in the dark.</p>
+
+<ul>
+    <li><strong>Red rope:</strong> the cord at birth, and the bond of love that also pulls tight.</li>
+    <li><strong>White room:</strong> plain and tense.</li>
+    <li><strong>Two parts:</strong> hospital in the past, then the older child now.</li>
+    <li><strong>Context:</strong> Clarke is a Welsh poet, and Catrin is her own daughter.</li>
+</ul>
+
+<p><strong>Find it:</strong> the words about the rope, the words about being two people, and Catrin's request.</p>
+
+<h2>6. Good pairs</h2>
+
+<ul>
+    <li><strong>The Schoolboy</strong> and <strong>Blackberry Picking</strong>: childhood joy that is spoiled.</li>
+    <li><strong>I Wandered Lonely as a Cloud</strong> and <strong>I Shall Return</strong>: memories that heal.</li>
+    <li><strong>Catrin</strong> and <strong>Kamikaze</strong>: parents and children.</li>
+</ul>
+
+<h2>7. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does Blake present childhood in 'The Schoolboy'?</em></p>
+
+<div class="answer">
+    <p>Point: "Blake shows childhood as naturally free and happy."</p>
+    <p>Evidence: "The boy says, 'I love to rise in a summer morn.'"</p>
+    <p>Method: "The simple words sound like a real child."</p>
+    <p>Context: "Blake was a Romantic poet who believed that strict schools harmed children."</p>
+    <p>Link: "The bird 'born for joy' should not be in a cage, and neither should a child."</p>
+</div>
+
+<div class="exam-tip">A comparison needs both poems in the <strong>same paragraph</strong>. Use words such as "both", "however" and "in contrast".</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what happens in each poem?</li>
+    <li>Can you give two quotations for Blake, Wordsworth and McKay?</li>
+    <li>Can you explain the red rope in 'Catrin'?</li>
+    <li>Can you explain why the berries rot?</li>
+    <li>Can you choose a partner for each poem and say why?</li>
+</ul>
+
+</div>
+</body>
+</html>

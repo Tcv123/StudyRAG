@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas SM.2 — Silas Marner: Themes, Context and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>SM.2 Silas Marner: Themes, Context and Language</h1>
+<p class="spec-ref">Eduqas GCSE English Literature (C720) &mdash; Component 2, Section B: 19th-century prose</p>
+
+<h2>What this topic covers</h2>
+
+<p>This page is about the <strong>ideas</strong> in Silas Marner, its <strong>context</strong> and its <strong>language</strong>.</p>
+
+<h2>1. Context</h2>
+
+<table>
+    <tr><th>Fact</th><th>How does it help?</th></tr>
+    <tr><td><strong>George Eliot</strong></td><td>The pen name of <strong>Mary Ann Evans</strong> (1819–1880). She grew up in the Midlands countryside</td></tr>
+    <tr><td><strong>Written in 1861, set earlier</strong></td><td>She looks back to a world before railways and large factories</td></tr>
+    <tr><td><strong>Industry</strong></td><td>Weavers who worked at home lost their trade to factories. Lantern Yard is replaced by a <strong>factory</strong></td></tr>
+    <tr><td><strong>Religion</strong></td><td>Small, strict groups met in chapels. Eliot had left the church but still valued <strong>kindness</strong> and duty</td></tr>
+    <tr><td><strong>Class</strong></td><td>Landowners such as the Squire had great power. Many poor families had very little help</td></tr>
+</table>
+
+<h2>2. Themes</h2>
+
+<ul>
+    <li><strong>Love against money</strong>: gold keeps his thoughts "<strong>in an ever-repeated circle</strong>", but Eppie leads him on.</li>
+    <li><strong>Parents</strong>: care matters more than blood.</li>
+    <li><strong>Community</strong>: people need each other.</li>
+    <li><strong>Faith</strong>: Dolly's simple trust is better than the drawing of lots.</li>
+    <li><strong>Choice and consequence</strong>: "<strong>When a man turns a blessing from his door, it falls to them as take it in.</strong>"</li>
+</ul>
+
+<h2>3. Symbols</h2>
+
+<table>
+    <tr><th>Symbol</th><th>What does it suggest?</th></tr>
+    <tr><td><strong>Gold</strong></td><td>Dead wealth, and then living love in Eppie's <strong>hair</strong></td></tr>
+    <tr><td><strong>Loom</strong></td><td>Work without meaning</td></tr>
+    <tr><td><strong>Hearth</strong></td><td>Home. The gold goes from it, and the child comes to it</td></tr>
+    <tr><td><strong>Door</strong></td><td>Being closed or open to people</td></tr>
+    <tr><td><strong>Garden</strong></td><td>Growth and family</td></tr>
+</table>
+
+<h2>4. Language</h2>
+
+<ul>
+    <li><strong>The narrator</strong> knows everything and speaks to us: "<strong>Our consciousness rarely registers the beginning of a growth within us</strong>".</li>
+    <li><strong>Similes</strong> from nature: the <strong>spider</strong>.</li>
+    <li><strong>Dialect</strong>: Dolly's word "<strong>trusten</strong>" sounds simple but is wise.</li>
+    <li><strong>Irony</strong>: Eliot gently laughs at the Squire's pride and the talk in the Rainbow.</li>
+</ul>
+
+<h2>5. Structure</h2>
+
+<div class="answer">
+    <p><strong>Two parts</strong>, with sixteen years between them.</p>
+    <p><strong>Two plots</strong>, Silas's and Godfrey's, which meet through Eppie.</p>
+    <p><strong>Fairy tale</strong> shape: a miser, a theft, a golden child and a fair ending.</p>
+    <p><strong>Realism</strong>: people have mixed feelings and ordinary work.</p>
+</div>
+
+<div class="exam-tip">The question on this novel gives you an <strong>extract</strong>. Practise finding short quotations in it quickly.</div>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does Eliot explore the theme of money?</em></p>
+
+<div class="answer">
+    <p>Point: "Gold takes the place of people in Silas's life."</p>
+    <p>Evidence: "Work helps 'to bridge over the loveless chasms of his life'."</p>
+    <p>Method: "The word 'chasms' makes his loneliness seem deep and dangerous."</p>
+    <p>Elsewhere: "Later he feels 'soft warm curls' where he expected hard coins."</p>
+    <p>Context: "Eliot wrote when factories and money were changing English life."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what gold and the hearth mean?</li>
+    <li>Can you explain how Eliot's life links with the novel?</li>
+    <li>Can you explain how the two plots are alike and different?</li>
+    <li>Can you say what the narrator's voice adds?</li>
+    <li>Can you explain two views of religion in the novel?</li>
+</ul>
+
+</div>
+</body>
+</html>

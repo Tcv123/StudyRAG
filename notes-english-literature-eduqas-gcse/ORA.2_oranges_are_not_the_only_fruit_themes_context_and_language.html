@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas ORA.2 — Oranges Are Not the Only Fruit: Themes, Context and Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>ORA.2 Oranges Are Not the Only Fruit: Themes, Context and Language</h1>
+<p class="spec-ref">Eduqas GCSE English Literature (C720) &mdash; Component 2, Section A: post-1914 prose or drama</p>
+
+<h2>What this topic covers</h2>
+
+<p>The main <strong>themes</strong> of the novel, and the <strong>methods</strong> that Jeanette Winterson uses.</p>
+
+<h2>1. Themes</h2>
+
+<table>
+    <tr><th>Theme</th><th>What to say</th></tr>
+    <tr><td><strong>Being yourself</strong></td><td>Jeanette will not give up who she is, even when she loses her home</td></tr>
+    <tr><td><strong>Religion</strong></td><td>The church gives songs, friends and purpose. It also gives fear and punishment</td></tr>
+    <tr><td><strong>Love</strong></td><td>Jeanette sees her love for women as good. The church calls it evil</td></tr>
+    <tr><td><strong>Mothers and daughters</strong></td><td>There is love, but it is mixed with control</td></tr>
+    <tr><td><strong>Men and power</strong></td><td>The pastors make the rules, and many women support them</td></tr>
+    <tr><td><strong>Stories and truth</strong></td><td>People change stories to suit themselves. The mother does it with Jane Eyre</td></tr>
+</table>
+
+<div class="exam-tip">The title is a big clue. The mother says that oranges are the <strong>only</strong> fruit. The novel says that there are <strong>other ways to live</strong>.</div>
+
+<h2>2. Structure: the Bible chapters</h2>
+
+<table>
+    <tr><th>Chapter</th><th>In the Bible</th><th>In the novel</th></tr>
+    <tr><td><strong>Genesis</strong></td><td>Beginnings</td><td>Adoption and childhood</td></tr>
+    <tr><td><strong>Exodus</strong></td><td>Leaving Egypt</td><td>Leaving home for school</td></tr>
+    <tr><td><strong>Leviticus</strong></td><td>Laws</td><td>The rules of the church</td></tr>
+    <tr><td><strong>Numbers</strong></td><td>Wandering</td><td>Confusion about men and love</td></tr>
+    <tr><td><strong>Deuteronomy</strong></td><td>The law again</td><td>Thoughts about history</td></tr>
+    <tr><td><strong>Joshua</strong></td><td>Walls fall</td><td>The church attacks, and she resists</td></tr>
+    <tr><td><strong>Judges</strong></td><td>Leaders and judgement</td><td>She is judged and sent away</td></tr>
+    <tr><td><strong>Ruth</strong></td><td>Loyal women</td><td>Friends, and a visit home</td></tr>
+</table>
+
+<h2>3. The tales inside the story</h2>
+
+<ul>
+    <li><strong>The perfect woman:</strong> a prince looks for perfection and destroys it. It answers the pastor's sermon.</li>
+    <li><strong>Winnet Stonejar:</strong> a girl is adopted by a <strong>sorcerer</strong> and sent away. A <strong>thread</strong> still ties her to him.</li>
+    <li><strong>Sir Perceval:</strong> a knight leaves the Round Table and misses it. This is like Jeanette's feelings about <strong>home</strong>.</li>
+</ul>
+
+<div class="answer">
+    <p>Say what a tale <strong>shows</strong> about Jeanette. Do not just retell it.</p>
+</div>
+
+<h2>4. Other methods</h2>
+
+<ul>
+    <li><strong>First person:</strong> we are close to Jeanette, and we often see more than she does as a child.</li>
+    <li><strong>Dry humour:</strong> strange things are told calmly.</li>
+    <li><strong>Symbols:</strong> oranges, the demon, walls, the thread.</li>
+    <li><strong>Mix of real and magic:</strong> a demon can appear beside a cup of tea.</li>
+    <li><strong>Same name:</strong> the writer and the character are both called Jeanette, so we wonder what is true.</li>
+</ul>
+
+<h2>5. Useful background</h2>
+
+<ul>
+    <li>The novel came out in <strong>1985</strong> and won a prize for first novels.</li>
+    <li>Winterson was adopted and brought up in a Pentecostal family in <strong>Accrington</strong>, Lancashire. The novel uses parts of her life, but it is <strong>fiction</strong>.</li>
+</ul>
+
+<div class="exam-tip">Eduqas gives <strong>no marks for context</strong> on this text. Use background only if it helps you to explain an idea.</div>
+
+<h2>6. Find it</h2>
+
+<ul>
+    <li>Two moments when the mother offers oranges.</li>
+    <li>The words about how people treat history.</li>
+    <li>The raven's advice to Winnet.</li>
+    <li>The description of the thread.</li>
+</ul>
+
+<h2>7. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How does Winterson present religion in the novel?</em></p>
+
+<div class="answer">
+    <p>Point: "Winterson shows that the church is both a family and a prison."</p>
+    <p>Good side: "The songs and meetings give the young Jeanette friends and a purpose."</p>
+    <p>Bad side: "The same people say that she has a demon and lock her away."</p>
+    <p>Method: "The Bible chapter names show that religion shapes even the way she tells her life."</p>
+    <p>Judgement: "She misses God after she leaves, so the novel attacks the use of power and not faith itself."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain five themes with a moment for each?</li>
+    <li>Can you explain the title?</li>
+    <li>Can you link three chapters to the Bible?</li>
+    <li>Can you explain Winnet's story?</li>
+    <li>Can you give an example of dry humour and its effect?</li>
+</ul>
+
+</div>
+</body>
+</html>

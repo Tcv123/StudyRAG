@@ -151,6 +151,11 @@ const EXAM_DATES = {
     { paper: 'Paper 1 — Exploring Modern and Literary Heritage Texts', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Exploring Poetry and Shakespeare', date: '2027-05-19', time: 'AM', duration: '2h' },
   ],
+  // Eduqas GCSE English Literature C720, from Eduqas's final June 2027 timetable.
+  'English Literature_Eduqas|gcse': [
+    { paper: 'Component 1 — Shakespeare and Poetry', date: '2027-05-12', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Post-1914 Prose/Drama, 19th-century Prose and Unseen Poetry', date: '2027-05-19', time: 'AM', duration: '2h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

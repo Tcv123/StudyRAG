@@ -29,7 +29,7 @@ Iago and Brabantio use ugly words about Othello's colour. The Duke praises him, 
 - **Emilia** says of men: "They are all but stomachs and we all but food."
 - **Bianca** is used by Cassio.
 
-All three are called **whores** by men, and none of them deserves it.
+All three are **insulted** by men as if they were immoral, and none of them deserves it.
 
 ## Language and structure
 
