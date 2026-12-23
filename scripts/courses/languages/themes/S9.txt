@@ -1,0 +1,292 @@
+# The environment and where people live
+## about
+Describe your home, town and region, and talk about problems that affect the planet and what we can do.
+## vocab
+> At home
+house | la maison | la casa | das Haus
+flat | l'appartement | el piso | die Wohnung
+kitchen | la cuisine | la cocina | die Küche
+bathroom | la salle de bains | el cuarto de baño | das Badezimmer
+garden | le jardin | el jardín | der Garten
+> In town
+shop | le magasin | la tienda | das Geschäft
+market | le marché | el mercado | der Markt
+library | la bibliothèque | la biblioteca | die Bibliothek
+park | le parc | el parque | der Park
+town centre | le centre-ville | el centro de la ciudad | die Stadtmitte
+> Places
+town | la ville | la ciudad | die Stadt
+village | le village | el pueblo | das Dorf
+countryside | la campagne | el campo | das Land
+neighbourhood | le quartier | el barrio | das Viertel
+building | le bâtiment | el edificio | das Gebäude
+> Problems
+rubbish | les déchets | la basura | der Müll
+noise | le bruit | el ruido | der Lärm
+traffic | la circulation | el tráfico | der Verkehr
+air pollution | la pollution de l'air | la contaminación del aire | die Luftverschmutzung
+homeless person | le sans-abri | la persona sin hogar | der Obdachlose
+> The planet
+environment | l'environnement | el medio ambiente | die Umwelt
+climate change | le changement climatique | el cambio climático | der Klimawandel
+earth | la terre | la tierra | die Erde
+tree | l'arbre | el árbol | der Baum
+animal | l'animal | el animal | das Tier
+> Actions
+to recycle | recycler | reciclar | recyceln
+to save (water) | économiser | ahorrar | sparen
+to throw away | jeter | tirar | wegwerfen
+to reduce | réduire | reducir | reduzieren
+to pollute | polluer | contaminar | verschmutzen
+> Materials and energy
+plastic | le plastique | el plástico | das Plastik
+glass | le verre | el vidrio | das Glas
+bottle | la bouteille | la botella | die Flasche
+energy | l'énergie | la energía | die Energie
+electricity | l'électricité | la electricidad | der Strom
+> Describing places
+clean | propre | limpio | sauber
+dirty | sale | sucio | schmutzig
+quiet | calme | tranquilo | ruhig
+modern | moderne | moderno | modern
+industrial | industriel | industrial | industriell
+## L1
+fr J'habite dans un petit appartement au centre-ville. Il y a deux chambres, une cuisine et un salon. Je partage ma chambre avec mon frère, ce qui est parfois difficile. J'aime mon quartier parce qu'il y a une piscine et beaucoup de magasins. Mais la nuit, il y a trop de bruit.
+es Vivo en un piso pequeño en el centro de la ciudad. Hay dos dormitorios, una cocina y un salón. Comparto mi habitación con mi hermano, lo que a veces es difícil. Me gusta mi barrio porque hay una piscina y muchas tiendas. Pero por la noche hay demasiado ruido.
+de Ich wohne in einer kleinen Wohnung in der Stadtmitte. Es gibt zwei Schlafzimmer, eine Küche und ein Wohnzimmer. Ich teile mein Zimmer mit meinem Bruder, was manchmal schwierig ist. Ich mag mein Viertel, weil es ein Schwimmbad und viele Geschäfte gibt. Aber in der Nacht gibt es zu viel Lärm.
+? Why does the speaker like the area? | There is a pool and lots of shops | It is quiet at night | It has a large park | It is near the school
+? What is the problem at night? | Too much noise | Too little light | Too many cars parked | Cold rooms
+* Where is the flat? | in the town centre
+* How many bedrooms are there? | two
+* With whom does the speaker share a room? | his / her brother
+* What is sometimes difficult? | sharing a room
+## L2
+fr Dans mon village, il n'y avait pas de bus après dix-huit heures. Mes amis et moi avons écrit une lettre au maire. Nous avons aussi demandé aux habitants de signer. En deux semaines, nous avons reçu quatre cents signatures. Maintenant, il y a un bus électrique jusqu'à vingt-deux heures ! La prochaine étape : une piste cyclable.
+es En mi pueblo no había autobuses después de las seis de la tarde. Mis amigos y yo escribimos una carta al alcalde. También pedimos a los habitantes que firmaran. En dos semanas recibimos cuatrocientas firmas. ¡Ahora hay un autobús eléctrico hasta las diez de la noche! El próximo paso: un carril bici.
+de In meinem Dorf gab es nach achtzehn Uhr keine Busse. Meine Freunde und ich haben dem Bürgermeister einen Brief geschrieben. Wir haben auch die Einwohner gebeten zu unterschreiben. In zwei Wochen haben wir vierhundert Unterschriften bekommen. Jetzt gibt es bis zweiundzwanzig Uhr einen Elektrobus! Der nächste Schritt: ein Radweg.
+? What was the problem? | There were no buses in the evening | The buses were too expensive | The buses were dirty | There was no bus stop
+? What do the friends want next? | A cycle path | A new school | A cinema | A cheaper bus
+* To whom did they write? | the mayor
+* How many signatures did they receive? | 400
+* How long did it take? | two weeks
+* Until what time does the bus run now? | 10 p.m.
+## L3
+fr Je travaille comme bénévole au bord de la mer. Chaque samedi, nous ramassons les déchets sur la plage. La semaine dernière, nous avons trouvé plus de mille bouteilles en plastique et même une vieille télévision. Les visiteurs pensent que quelqu'un d'autre va nettoyer. Si chacun remportait ses déchets, nous n'aurions plus besoin de venir. Nous allons bientôt parler dans des écoles, car les enfants peuvent convaincre leurs parents.
+es Trabajo como voluntaria en la costa. Cada sábado recogemos la basura de la playa. La semana pasada encontramos más de mil botellas de plástico e incluso una televisión vieja. Los visitantes piensan que otra persona va a limpiar. Si cada uno se llevara su basura, ya no tendríamos que venir. Pronto vamos a hablar en escuelas, porque los niños pueden convencer a sus padres.
+de Ich arbeite freiwillig am Meer. Jeden Samstag sammeln wir den Müll am Strand. Letzte Woche haben wir mehr als tausend Plastikflaschen und sogar einen alten Fernseher gefunden. Die Besucher denken, dass jemand anders sauber macht. Wenn jeder seinen Müll mitnehmen würde, müssten wir nicht mehr kommen. Bald werden wir in Schulen sprechen, denn Kinder können ihre Eltern überzeugen.
+? What does the speaker say about visitors? | They think that someone else will clean up | They always help to clean | They come too early | They bring their own bags
+? Why will the group speak in schools? | Children can persuade their parents | Schools produce too much waste | Teachers asked for help | Children visit the beach alone
+* When does the group collect rubbish? | (every) Saturday
+* How many plastic bottles did they find? | more than 1,000
+* What surprising object did they find? | an old television
+* What should each visitor do? | take their rubbish away
+## R1
+fr À louer : maison à la campagne, trois chambres, grand jardin, à dix minutes à pied de la gare. La cuisine est neuve. Il n'y a pas de garage. Animaux acceptés. Libre à partir du premier septembre. Appelez Madame Petit après dix-sept heures.
+es Se alquila: casa en el campo, tres dormitorios, jardín grande, a diez minutos a pie de la estación. La cocina es nueva. No hay garaje. Se aceptan animales. Libre a partir del uno de septiembre. Llame a la señora Pérez después de las cinco de la tarde.
+de Zu vermieten: Haus auf dem Land, drei Schlafzimmer, großer Garten, zehn Minuten zu Fuß vom Bahnhof. Die Küche ist neu. Es gibt keine Garage. Tiere sind erlaubt. Frei ab dem ersten September. Rufen Sie Frau Klein nach siebzehn Uhr an.
+? What does the house not have? | A garage | A garden | A kitchen | A bathroom
+? Where is the house? | In the countryside | In the town centre | By the sea | Beside the station
+? When can you call? | After 5 p.m. | Before 5 p.m. | After 7 p.m. | In the morning
+* How many bedrooms are there? | three
+* How far is the station? | ten minutes (on foot)
+* What is new? | the kitchen
+* From which date is it free? | 1 September
+## R2
+fr Mon école est devenue plus verte. D'abord, nous avons installé des poubelles pour le papier, le verre et le plastique. Puis nous avons planté trente arbres derrière le gymnase. À la cantine, on ne sert plus de viande le lundi. Certains élèves se plaignent, mais moi, je trouve les plats végétariens délicieux. L'année prochaine, nous voulons produire notre propre électricité.
+es Mi escuela es ahora más verde. Primero pusimos cubos de basura para el papel, el vidrio y el plástico. Luego plantamos treinta árboles detrás del gimnasio. En el comedor ya no se sirve carne los lunes. Algunos alumnos se quejan, pero a mí los platos vegetarianos me parecen deliciosos. El año que viene queremos producir nuestra propia electricidad.
+de Meine Schule ist grüner geworden. Zuerst haben wir Mülleimer für Papier, Glas und Plastik aufgestellt. Dann haben wir dreißig Bäume hinter der Sporthalle gepflanzt. In der Kantine gibt es montags kein Fleisch mehr. Manche Schüler beschweren sich, aber ich finde die vegetarischen Gerichte lecker. Nächstes Jahr wollen wir unseren eigenen Strom produzieren.
+? What do some students complain about? | No meat on Mondays | The new bins | The price of lunch | Planting trees
+? Where were the trees planted? | Behind the sports hall | In front of the canteen | Beside the road | In the town park
+? What does the writer think of the vegetarian food? | It is delicious | It is too expensive | It is boring | It is cold
+* Name one material that can be recycled at school. | paper / glass / plastic
+* How many trees did they plant? | thirty
+* On which day is no meat served? | Monday
+* What does the school want to produce next year? | its own electricity
+## R3
+fr La ville de Mirande était autrefois grise et bruyante. Il y a cinq ans, la mairie a interdit les voitures dans le centre. Les commerçants avaient peur de perdre des clients, mais le contraire s'est produit : les ventes ont augmenté de quinze pour cent. L'air est plus propre et les enfants jouent dehors. Pourtant, les personnes âgées qui habitent loin du centre trouvent les transports en commun trop rares. La ville a promis d'acheter dix nouveaux bus.
+es La ciudad de Miranda era antes gris y ruidosa. Hace cinco años, el ayuntamiento prohibió los coches en el centro. Los comerciantes tenían miedo de perder clientes, pero ocurrió lo contrario: las ventas subieron un quince por ciento. El aire está más limpio y los niños juegan en la calle. Sin embargo, las personas mayores que viven lejos del centro piensan que hay poco transporte público. La ciudad ha prometido comprar diez autobuses nuevos.
+de Die Stadt Mirand war früher grau und laut. Vor fünf Jahren hat das Rathaus Autos in der Stadtmitte verboten. Die Geschäftsleute hatten Angst, Kunden zu verlieren, aber das Gegenteil ist passiert: Die Verkäufe sind um fünfzehn Prozent gestiegen. Die Luft ist sauberer und die Kinder spielen draußen. Aber ältere Menschen, die weit weg vom Zentrum wohnen, finden, dass es zu wenige Busse und Bahnen gibt. Die Stadt hat versprochen, zehn neue Busse zu kaufen.
+? What did the shopkeepers expect? | To lose customers | To earn more money | To move away | To sell more cars
+? What really happened? | Sales went up | Sales went down | Shops closed | Prices fell
+? What do some older people complain about? | There is too little public transport | The centre is too noisy | The shops are too expensive | Children play in the street
+* When were cars banned? | five years ago
+* By how much did sales rise? | 15%
+* Give one other advantage of the change. | cleaner air / children play outside
+* What has the town promised? | (to buy) ten new buses
+## D1
+fr Mon jardin est petit. / Il y a trop de voitures. / Nous recyclons le verre. / Ma ville est très calme.
+es Mi jardín es pequeño. / Hay demasiados coches. / Reciclamos el vidrio. / Mi ciudad es muy tranquila.
+de Mein Garten ist klein. / Es gibt zu viele Autos. / Wir recyceln Glas. / Meine Stadt ist sehr ruhig.
+## D2
+fr Il faut protéger les animaux. / On a construit une nouvelle bibliothèque. / Je voudrais habiter à la campagne. / Les plages sont pleines de plastique.
+es Hay que proteger a los animales. / Han construido una biblioteca nueva. / Me gustaría vivir en el campo. / Las playas están llenas de plástico.
+de Man muss die Tiere schützen. / Man hat eine neue Bibliothek gebaut. / Ich möchte auf dem Land wohnen. / Die Strände sind voll mit Plastik.
+## in1
+en My town is quite big. There is a castle and a modern library. I often go to the market with my grandfather. Last month I planted a tree. I am going to use less plastic.
+fr Ma ville est assez grande. Il y a un château et une bibliothèque moderne. Je vais souvent au marché avec mon grand-père. Le mois dernier, j'ai planté un arbre. Je vais utiliser moins de plastique.
+es Mi ciudad es bastante grande. Hay un castillo y una biblioteca moderna. Voy a menudo al mercado con mi abuelo. El mes pasado planté un árbol. Voy a usar menos plástico.
+de Meine Stadt ist ziemlich groß. Es gibt ein Schloss und eine moderne Bibliothek. Ich gehe oft mit meinem Opa auf den Markt. Letzten Monat habe ich einen Baum gepflanzt. Ich werde weniger Plastik benutzen.
+## in2
+en When my mother was young, there were fields where the factory is now. She used to swim in the river, which has become too dirty. The town council has just decided to clean the water. If we all worked together, the fish would come back.
+fr Quand ma mère était jeune, il y avait des champs là où se trouve l'usine maintenant. Elle nageait dans la rivière, qui est devenue trop sale. La mairie vient de décider de nettoyer l'eau. Si nous travaillions tous ensemble, les poissons reviendraient.
+es Cuando mi madre era joven, había campos donde ahora está la fábrica. Nadaba en el río, que se ha vuelto demasiado sucio. El ayuntamiento acaba de decidir limpiar el agua. Si todos trabajáramos juntos, los peces volverían.
+de Als meine Mutter jung war, gab es Felder, wo jetzt die Fabrik ist. Sie ist oft im Fluss geschwommen, der zu schmutzig geworden ist. Das Rathaus hat gerade entschieden, das Wasser zu reinigen. Wenn wir alle zusammenarbeiten würden, würden die Fische zurückkommen.
+## out1
+en I live in a village. My house is old. There is a small park. We recycle paper. Yesterday I walked to school.
+fr J'habite dans un village. Ma maison est vieille. Il y a un petit parc. Nous recyclons le papier. Hier, je suis allé au collège à pied.
+es Vivo en un pueblo. Mi casa es vieja. Hay un parque pequeño. Reciclamos el papel. Ayer fui al instituto a pie.
+de Ich wohne in einem Dorf. Mein Haus ist alt. Es gibt einen kleinen Park. Wir recyceln Papier. Gestern bin ich zu Fuß zur Schule gegangen.
+## out2
+en My town is beautiful, but there is too much traffic. Last week we collected rubbish in the park. Next year I am going to go to school by bike because it is better for the environment.
+fr Ma ville est belle, mais il y a trop de circulation. La semaine dernière, nous avons ramassé des déchets dans le parc. L'année prochaine, je vais aller au collège à vélo parce que c'est mieux pour l'environnement.
+es Mi ciudad es bonita, pero hay demasiado tráfico. La semana pasada recogimos basura en el parque. El año que viene voy a ir al instituto en bici porque es mejor para el medio ambiente.
+de Meine Stadt ist schön, aber es gibt zu viel Verkehr. Letzte Woche haben wir im Park Müll gesammelt. Nächstes Jahr werde ich mit dem Rad zur Schule fahren, weil es besser für die Umwelt ist.
+## out3
+en Climate change is a problem that affects everyone. We have already lost many forests, and the summers are becoming hotter. If governments acted more quickly, our children would have a better future.
+fr Le changement climatique est un problème qui touche tout le monde. Nous avons déjà perdu beaucoup de forêts et les étés deviennent plus chauds. Si les gouvernements agissaient plus vite, nos enfants auraient un meilleur avenir.
+es El cambio climático es un problema que afecta a todo el mundo. Ya hemos perdido muchos bosques y los veranos son cada vez más calurosos. Si los gobiernos actuaran más rápido, nuestros hijos tendrían un futuro mejor.
+de Der Klimawandel ist ein Problem, das alle betrifft. Wir haben schon viele Wälder verloren und die Sommer werden heißer. Wenn die Regierungen schneller handeln würden, hätten unsere Kinder eine bessere Zukunft.
+## short
+There is a lot to do in my town. | Il y a beaucoup de choses à faire dans ma ville. | Hay mucho que hacer en mi ciudad. | In meiner Stadt kann man viel machen.
+I live near the station. | J'habite près de la gare. | Vivo cerca de la estación. | Ich wohne in der Nähe vom Bahnhof.
+We must protect the planet. | Il faut protéger la planète. | Hay que proteger el planeta. | Wir müssen den Planeten schützen.
+I recycle all my bottles. | Je recycle toutes mes bouteilles. | Reciclo todas mis botellas. | Ich recycle alle meine Flaschen.
+My bedroom is bigger than the kitchen. | Ma chambre est plus grande que la cuisine. | Mi habitación es más grande que la cocina. | Mein Zimmer ist größer als die Küche.
+There used to be a cinema here. | Il y avait un cinéma ici. | Antes había un cine aquí. | Früher gab es hier ein Kino.
+I would like to live by the sea. | Je voudrais habiter au bord de la mer. | Me gustaría vivir en la costa. | Ich möchte am Meer wohnen.
+Yesterday we planted flowers. | Hier, nous avons planté des fleurs. | Ayer plantamos flores. | Gestern haben wir Blumen gepflanzt.
+## photo
+en A street in a town. There are many cars. A woman is riding a bike. There are trees.
+fr Il y a une rue. / Il y a beaucoup de voitures. / Une femme fait du vélo. / Il y a des arbres. / C'est une grande ville.
+es Hay una calle. / Hay muchos coches. / Una mujer monta en bici. / Hay árboles. / Es una ciudad grande.
+de Es gibt eine Straße. / Es gibt viele Autos. / Eine Frau fährt Rad. / Es gibt Bäume. / Es ist eine große Stadt.
+## role1
+en You are talking to a friend about where you live.
+- Say where you live.
+- Describe your house (one detail).
+- Say what there is in your town.
+- Give one opinion about your area.
+- Ask your friend a question about their home.
+fr J'habite dans une petite ville. / Ma maison a trois chambres. / Il y a un parc et un cinéma. / J'aime mon quartier parce qu'il est calme. / Est-ce que tu as un jardin ?
+es Vivo en una ciudad pequeña. / Mi casa tiene tres dormitorios. / Hay un parque y un cine. / Me gusta mi barrio porque es tranquilo. / ¿Tienes jardín?
+de Ich wohne in einer kleinen Stadt. / Mein Haus hat drei Schlafzimmer. / Es gibt einen Park und ein Kino. / Ich mag mein Viertel, weil es ruhig ist. / Hast du einen Garten?
+## role2
+en You are talking to a reporter about the environment.
+- Say what the biggest problem in your area is.
+- Say what you do at home for the environment.
+- Say what you did last week.
+- Say what the town should do.
+- Ask the reporter a question about transport.
+fr Le plus grand problème est la circulation. / Je recycle le papier et j'économise l'eau. / La semaine dernière, je suis allé au collège à pied. / La ville devrait construire des pistes cyclables. / Comment allez-vous au travail ?
+es El mayor problema es el tráfico. / Reciclo el papel y ahorro agua. / La semana pasada fui al instituto a pie. / La ciudad debería construir carriles bici. / ¿Cómo va usted al trabajo?
+de Das größte Problem ist der Verkehr. / Ich recycle Papier und spare Wasser. / Letzte Woche bin ich zu Fuß zur Schule gegangen. / Die Stadt sollte Radwege bauen. / Wie kommen Sie zur Arbeit?
+## aloud
+fr Ma grand-mère habite près d'une forêt. Elle connaît tous les oiseaux. Autrefois, la rivière était propre. Maintenant, on y trouve des sacs en plastique. Nous voulons changer cette situation.
+es Mi abuela vive cerca de un bosque. Conoce todos los pájaros. Antes, el río estaba limpio. Ahora se encuentran bolsas de plástico en él. Queremos cambiar esta situación.
+de Meine Oma wohnt in der Nähe von einem Wald. Sie kennt alle Vögel. Früher war der Fluss sauber. Jetzt findet man dort Plastiktüten. Wir möchten diese Situation ändern.
+## ask
+- Describe the area where you live.
+fr Décris la région où tu habites. ~ J'habite dans une ville industrielle au nord. Il y a beaucoup de magasins, mais pas assez d'arbres.
+es Describe la región donde vives. ~ Vivo en una ciudad industrial en el norte. Hay muchas tiendas, pero no hay suficientes árboles.
+de Beschreib die Gegend, wo du wohnst. ~ Ich wohne in einer Industriestadt im Norden. Es gibt viele Geschäfte, aber nicht genug Bäume.
+- What have you done recently to help the environment?
+fr Qu'est-ce que tu as fait récemment pour aider l'environnement ? ~ Le week-end dernier, j'ai ramassé des déchets avec mon club et j'ai pris le bus au lieu de la voiture.
+es ¿Qué has hecho recientemente para ayudar al medio ambiente? ~ El fin de semana pasado recogí basura con mi club y cogí el autobús en vez del coche.
+de Was hast du in letzter Zeit für die Umwelt gemacht? ~ Letztes Wochenende habe ich mit meinem Club Müll gesammelt und bin mit dem Bus statt mit dem Auto gefahren.
+- Do you prefer the town or the countryside?
+fr Est-ce que tu préfères la ville ou la campagne ? ~ Je préfère la ville parce qu'il y a plus de choses à faire, même si la campagne est plus calme.
+es ¿Prefieres la ciudad o el campo? ~ Prefiero la ciudad porque hay más cosas que hacer, aunque el campo es más tranquilo.
+de Magst du lieber die Stadt oder das Land? ~ Ich mag lieber die Stadt, weil man mehr machen kann, obwohl es auf dem Land ruhiger ist.
+- Where would you like to live in the future?
+fr Où voudrais-tu habiter à l'avenir ? ~ Je voudrais habiter dans une maison moderne au bord de la mer, avec des panneaux solaires.
+es ¿Dónde te gustaría vivir en el futuro? ~ Me gustaría vivir en una casa moderna en la costa, con paneles solares.
+de Wo möchtest du in der Zukunft wohnen? ~ Ich möchte in einem modernen Haus am Meer wohnen, mit Solaranlage.
+## card
+en Photo 1: cars and lorries are standing in heavy traffic. Photo 2: young people are planting trees in a park.
+fr Sur la première photo, il y a beaucoup de voitures et de camions. Le ciel est gris et je pense que l'air est très pollué. Les conducteurs ont l'air stressés. Sur la deuxième photo, des jeunes plantent des arbres dans un parc. Ils portent des gants et ils travaillent ensemble. C'est une bonne idée parce que les arbres nettoient l'air.
+es En la primera foto hay muchos coches y camiones. El cielo está gris y creo que el aire está muy contaminado. Los conductores parecen estresados. En la segunda foto, unos jóvenes plantan árboles en un parque. Llevan guantes y trabajan juntos. Es una buena idea porque los árboles limpian el aire.
+de Auf dem ersten Foto gibt es viele Autos und Lastwagen. Der Himmel ist grau und ich glaube, dass die Luft sehr schmutzig ist. Die Fahrer sehen gestresst aus. Auf dem zweiten Foto pflanzen junge Leute Bäume in einem Park. Sie tragen Handschuhe und arbeiten zusammen. Das ist eine gute Idee, weil Bäume die Luft reinigen.
+## w50
+en You are writing to a friend about where you live.
+- where you live
+- your house or flat
+- your bedroom
+- what there is to do in your area
+- your opinion of the area
+fr J'habite dans un village près de la mer. Ma maison est petite mais confortable. Dans ma chambre, il y a un lit, un bureau et beaucoup de livres. Dans le village, on peut nager et faire des promenades. J'aime habiter ici parce que c'est tranquille.
+es Vivo en un pueblo cerca del mar. Mi casa es pequeña pero cómoda. En mi habitación hay una cama, un escritorio y muchos libros. En el pueblo se puede nadar y dar paseos. Me gusta vivir aquí porque es tranquilo.
+de Ich wohne in einem Dorf in der Nähe vom Meer. Mein Haus ist klein, aber bequem. In meinem Zimmer gibt es ein Bett, einen Schreibtisch und viele Bücher. Im Dorf kann man schwimmen und spazieren gehen. Ich wohne gern hier, weil es ruhig ist.
+## w90
+en You are writing a blog about your town and the environment.
+- the good and bad points of your town
+- something that you did to help your area
+- how you would improve your town
+fr Ma ville est vivante et il y a toujours quelque chose à faire. J'aime surtout le vieux marché et la bibliothèque. Malheureusement, les rues sont souvent sales et il y a trop de voitures. Le mois dernier, j'ai organisé une journée de nettoyage avec ma classe. Nous avons rempli vingt sacs de déchets et un journaliste a pris notre photo. Si j'étais maire, je planterais des arbres dans chaque rue et les bus seraient gratuits. Je créerais aussi un centre pour les jeunes, car beaucoup d'adolescents s'ennuient le soir.
+es Mi ciudad es animada y siempre hay algo que hacer. Me gustan sobre todo el mercado antiguo y la biblioteca. Por desgracia, las calles suelen estar sucias y hay demasiados coches. El mes pasado organicé un día de limpieza con mi clase. Llenamos veinte bolsas de basura y un periodista nos sacó una foto. Si fuera alcalde, plantaría árboles en cada calle y los autobuses serían gratuitos. También crearía un centro para jóvenes, porque muchos adolescentes se aburren por la tarde.
+de Meine Stadt ist lebendig und man kann immer etwas machen. Ich mag vor allem den alten Markt und die Bibliothek. Leider sind die Straßen oft schmutzig und es gibt zu viele Autos. Letzten Monat habe ich mit meiner Klasse einen Putztag organisiert. Wir haben zwanzig Säcke mit Müll gefüllt und ein Journalist hat ein Foto von uns gemacht. Wenn ich Bürgermeister wäre, würde ich in jeder Straße Bäume pflanzen und die Busse wären kostenlos. Ich würde auch ein Jugendzentrum bauen, weil vielen Jugendlichen am Abend langweilig ist.
+## w90b
+en You are writing an email to the town council about a local problem.
+- the problem
+- what happened because of the problem
+- what the council should do
+fr Madame, Monsieur, Je vous écris parce que je suis inquiet pour notre parc. Il y a des bouteilles cassées partout et les poubelles sont toujours pleines. C'est dangereux pour les enfants et les animaux. La semaine dernière, mon chien s'est blessé à la patte. Nous avons dû aller chez le vétérinaire et cela a coûté cent livres. J'étais vraiment en colère. À mon avis, vous devriez installer plus de poubelles et mettre des lumières près de l'entrée. Les élèves de mon collège aideraient avec plaisir. J'espère que vous me répondrez bientôt. Cordialement
+es Estimados señores: Les escribo porque estoy preocupado por nuestro parque. Hay botellas rotas por todas partes y los cubos de basura siempre están llenos. Es peligroso para los niños y los animales. La semana pasada, mi perro se hizo daño en la pata. Tuvimos que ir al veterinario y costó cien libras. Estaba muy enfadado. En mi opinión, deberían poner más cubos de basura y luces cerca de la entrada. Los alumnos de mi instituto ayudarían con mucho gusto. Espero que me respondan pronto. Un cordial saludo
+de Sehr geehrte Damen und Herren, ich schreibe Ihnen, weil ich mir Sorgen um unseren Park mache. Überall liegen kaputte Flaschen und die Mülleimer sind immer voll. Das ist gefährlich für Kinder und Tiere. Letzte Woche hat sich mein Hund an der Pfote verletzt. Wir mussten zum Tierarzt gehen und das hat hundert Pfund gekostet. Ich war wirklich wütend. Meiner Meinung nach sollten Sie mehr Mülleimer aufstellen und Lampen am Eingang installieren. Die Schüler aus meiner Schule würden gern helfen. Ich hoffe, dass Sie mir bald antworten. Mit freundlichen Grüßen
+## w150
+en You are writing an article about the environment.
+- the most serious environmental problems
+- how your family has changed its way of life
+fr À mon avis, le changement climatique est le problème le plus grave de notre époque. Les étés sont plus chauds, les forêts brûlent et certaines îles risquent de disparaître. De plus, nous produisons trop de déchets, surtout du plastique, qui tue les animaux dans les océans. Les gouvernements doivent agir, mais chacun de nous a aussi une responsabilité. Il y a un an, ma famille a décidé de vivre autrement. Nous avons vendu une de nos voitures et acheté deux vélos. Au début, mon père se plaignait quand il pleuvait, mais maintenant il est en meilleure forme. Nous avons aussi arrêté d'acheter des vêtements neufs tous les mois et nous mangeons moins de viande. Le plus difficile, c'était de renoncer à l'avion pour les vacances. Pourtant, notre voyage en train était une véritable aventure. Si tout le monde faisait de petits efforts, le résultat serait énorme.
+es En mi opinión, el cambio climático es el problema más grave de nuestra época. Los veranos son más calurosos, los bosques se queman y algunas islas pueden desaparecer. Además, producimos demasiada basura, sobre todo plástico, que mata a los animales en los océanos. Los gobiernos tienen que actuar, pero cada uno de nosotros también tiene una responsabilidad. Hace un año, mi familia decidió vivir de otra manera. Vendimos uno de nuestros coches y compramos dos bicicletas. Al principio, mi padre se quejaba cuando llovía, pero ahora está en mejor forma. También dejamos de comprar ropa nueva todos los meses y comemos menos carne. Lo más difícil fue renunciar al avión para las vacaciones. Sin embargo, nuestro viaje en tren fue una verdadera aventura. Si todos hiciéramos pequeños esfuerzos, el resultado sería enorme.
+de Meiner Meinung nach ist der Klimawandel das größte Problem unserer Zeit. Die Sommer sind heißer, die Wälder brennen und manche Inseln könnten verschwinden. Außerdem produzieren wir zu viel Müll, vor allem Plastik, das die Tiere in den Ozeanen tötet. Die Regierungen müssen handeln, aber jeder von uns hat auch eine Verantwortung. Vor einem Jahr hat meine Familie entschieden, anders zu leben. Wir haben eines von unseren Autos verkauft und zwei Fahrräder gekauft. Am Anfang hat sich mein Vater beschwert, wenn es geregnet hat, aber jetzt ist er fitter. Wir kaufen auch nicht mehr jeden Monat neue Kleidung und essen weniger Fleisch. Am schwierigsten war es, in den Ferien nicht zu fliegen. Trotzdem war unsere Reise mit dem Zug ein echtes Abenteuer. Wenn alle ein bisschen helfen würden, wäre das Ergebnis riesig.
+## gap-fr
+J'habite ___ un village. (in) | dans | sur | à | en
+Il n'y a pas ___ cinéma ici. (a / any) | de | un | le | du
+Ma ville est plus calme ___ Londres. (than) | que | de | comme | qui
+Nous ___ le papier. (recycle) | recyclons | recyclez | recyclent | recycle
+Il y a trop ___ bruit. (of) | de | du | des | le
+Ma chambre est ___ petite. (too) | trop | très de | beaucoup | tant
+Avant, il y ___ une usine ici. (used to be) | avait | a | aura | était
+On devrait ___ moins d'eau. (use) | utiliser | utilise | utilisé | utilisons
+C'est la ___ maison de la rue. (old) | vieille | vieux | vieil | ancien
+J'ai ___ un arbre. (planted) | planté | planter | plante | plantais
+## best-fr
+We have lived here for ten years. | Nous habitons ici depuis dix ans. | Nous avons habité ici depuis dix ans. | Nous habitons ici pour dix ans. | Nous habitions ici il y a dix ans.
+The river was cleaned by volunteers. | La rivière a été nettoyée par des bénévoles. | La rivière a nettoyé par des bénévoles. | La rivière est nettoyer par des bénévoles. | La rivière a été nettoyé avec des bénévoles.
+You must not throw away food. | Il ne faut pas jeter la nourriture. | Il faut ne pas jette la nourriture. | Il ne faut pas jeté la nourriture. | Il ne pas faut jeter la nourriture.
+The town where I was born is small. | La ville où je suis né est petite. | La ville où j'ai né est petite. | La ville que je suis né est petite. | La ville qui je suis né est petit.
+If I were rich, I would buy a big house. | Si j'étais riche, j'achèterais une grande maison. | Si je serais riche, j'achèterais une grande maison. | Si j'étais riche, j'achetais une grande maison. | Si je suis riche, j'achèterais un grand maison.
+## gap-es
+Vivo ___ un pueblo. (in) | en | a | de | por
+No ___ cine aquí. (there is) | hay | es | está | tiene
+Mi ciudad es más tranquila ___ Londres. (than) | que | de | como | cual
+Nosotros ___ el papel. (recycle) | reciclamos | reciclan | recicláis | reciclar
+Hay ___ ruido. (too much) | demasiado | demasiada | muy | demasiados
+Mi habitación ___ al lado del baño. (is) | está | es | son | hay
+Antes ___ una fábrica aquí. (there used to be) | había | hay | habrá | era
+Deberíamos ___ menos agua. (use) | usar | usamos | usado | usando
+Es una casa muy ___. (old) | vieja | viejo | viejos | mayores
+Ayer ___ un árbol. (I planted) | planté | planto | plantó | plantar
+## best-es
+We have lived here for ten years. | Vivimos aquí desde hace diez años. | Vivimos aquí hace diez años desde. | Vivimos aquí para diez años. | Vivíamos aquí desde diez años.
+The river was cleaned by volunteers. | El río fue limpiado por voluntarios. | El río limpió por voluntarios. | El río estuvo limpiar por voluntarios. | El río es limpiado de voluntarios.
+You must not throw away food. | No hay que tirar la comida. | No hay tirar la comida. | Hay que no tira la comida. | No hay que tirado la comida.
+The town where I was born is small. | La ciudad donde nací es pequeña. | La ciudad donde nací está pequeño. | La ciudad cual nací es pequeña. | La ciudad donde nació es pequeña yo.
+If I were rich, I would buy a big house. | Si fuera rico, compraría una casa grande. | Si sería rico, compraría una casa grande. | Si soy rico, compraba una casa grande. | Si fuera rico, compro un casa grande.
+## gap-de
+Ich wohne in ___ Dorf. (a) | einem | ein | einen | einer
+Es gibt hier ___ Kino. (no) | kein | keine | nicht | keinen
+Meine Stadt ist ruhiger ___ London. (than) | als | wie | dass | denn
+Wir ___ Papier. (recycle) | recyceln | recycelt | recycle | recycelst
+Es gibt zu ___ Lärm. (much) | viel | viele | vielen | sehr
+Mein Zimmer ist ___ klein. (too) | zu | zum | viel | mehr
+Früher ___ es hier eine Fabrik. (was / there used to be) | gab | gibt | war | gegeben
+Wir sollten weniger Wasser ___. (use) | benutzen | benutzt | benutze | zu benutzen
+Das ist ein ___ Haus. (old) | altes | alter | alte | alt
+Ich ___ einen Baum gepflanzt. (have) | habe | bin | hat | war
+## best-de
+We have lived here for ten years. | Wir wohnen seit zehn Jahren hier. | Wir haben für zehn Jahre hier wohnen. | Wir wohnen vor zehn Jahren hier. | Wir wohnen seit zehn Jahre hier.
+The river was cleaned by volunteers. | Der Fluss wurde von Freiwilligen gereinigt. | Der Fluss hat von Freiwilligen gereinigt. | Der Fluss wurde bei Freiwilligen reinigen. | Der Fluss war Freiwilligen gereinigt von.
+You must not throw away food. | Man darf Essen nicht wegwerfen. | Man darf nicht wegwerfen Essen. | Man darf Essen nicht werfen weg. | Man muss Essen nicht wegzuwerfen.
+The town where I was born is small. | Die Stadt, in der ich geboren bin, ist klein. | Die Stadt, in die ich geboren bin, ist klein. | Die Stadt, wo bin ich geboren, ist klein. | Die Stadt, das ich geboren bin, ist klein.
+If I were rich, I would buy a big house. | Wenn ich reich wäre, würde ich ein großes Haus kaufen. | Wenn ich reich würde, wäre ich ein großes Haus kaufen. | Wenn ich wäre reich, ich würde ein großes Haus kaufen. | Wenn ich reich bin, würde ich kaufen ein großes Haus.
