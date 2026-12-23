@@ -134,9 +134,7 @@ create trigger trg_guard_class_plan
   for each row
   execute function public.guard_class_plan();
 
--- Trigger functions are never called directly, but keep them off the API.
-revoke all on function public.guard_profile_counters() from public, anon, authenticated;
-revoke all on function public.guard_class_plan()       from public, anon, authenticated;
+-- (Trigger functions cannot be called through the API, so no grants here.)
 
 
 -- ── Check (read-only) ─────────────────────────────────────────────────
