@@ -1,0 +1,73 @@
+# Y113.7: Britain's position in the world, 1951 to 1997
+## green
+@history-aqa-alevel/2S.1.green 8,9,11,16,19
+@history-aqa-alevel/2S.2.green 16
+@history-aqa-alevel/2S.3.green 7
+@history-aqa-alevel/2S.4.green 6,18,19
+@history-aqa-alevel/2S.5.green 12
+In which year did Britain first test an atomic bomb? | 1952 | 1945 | 1957 | 1962
+Which missile did Britain buy from the USA after the Nassau meeting of 1962? | Polaris | Trident | Blue Streak | Cruise
+In which colony was there a Mau Mau rising in the 1950s? | Kenya | Ghana | Malaya | Cyprus
+Which colony was handed back to China in July 1997? | Hong Kong | Singapore | Malaya | Burma
+Which country's general ran Argentina during the Falklands War? | Galtieri | Pinochet | Franco | Perón
+Which two countries joined Britain in the secret plan over Suez? | France and Israel | Egypt and Syria | The USA and Canada | Jordan and Iraq
+What right does Britain have as a permanent member of the UN Security Council? | It can use a veto | It can choose the Secretary-General | It can fine other members | It can command all UN troops
+In which war of 1950 to 1953 did British troops fight as part of a UN force? | The Korean War | The Vietnam War | The Suez War | The Gulf War
+Which country was Britain at odds with over sanctions in the 1980s because of apartheid? | South Africa | Australia | Canada | Kenya
+## amber
+@history-aqa-alevel/2S.1.amber 10,11,12,13,14,15
+@history-aqa-alevel/2S.2.amber 15,16,17
+@history-aqa-alevel/2S.3.amber 10
+@history-aqa-alevel/2S.4.amber 5,18
+@history-aqa-alevel/2S.5.amber 6
+Why did Britain build its own hydrogen bomb by 1957? | To keep a place at the top table and influence the USA | To replace the American bases that had closed in 1950 | To use it in the war against the rebels in Malaya | To sell it to other members of the Commonwealth
+What did Skybolt's cancellation in 1962 reveal? | Britain relied on American technology for its nuclear force | Britain had the most advanced rockets of any Western power | Britain had been selling secrets about its bombs to France | Britain had decided to give up all of its nuclear weapons
+Why did Thatcher get on well with Gorbachev? | She thought that he was a man with whom she could do business | He had promised her that the USSR would join the EEC | She had supported the Soviet invasion of Afghanistan | He had agreed to give Britain a share of Soviet oil
+What was the Suez veto episode at the UN in 1956? | Britain and France used the veto to block a call to stop fighting | The USSR used the veto to protect Israel from an attack by Egypt | The USA used the veto to support the British landing at Port Said | Egypt used the veto to stop British ships from using the canal
+Why did the Commonwealth matter less to Britain by the 1970s? | Trade had moved to Europe, and members disagreed over Africa | Most members had joined the Warsaw Pact or the Arab League | The queen had given up her place as its head after Rhodesia | Britain had been asked to leave because it joined the EEC
+What did Britain do in the Gulf War of 1991? | It sent the second-largest Western force to help free Kuwait | It refused to take part because of the cost of the campaign | It led the UN force while the USA gave only money and arms | It fought on the side of Iraq to protect its supplies of oil
+How did Britain respond to American requests for help in the Korean War? | It sent troops and spent much more on defence | It refused and left the UN for a short time | It sent money but would not send any soldiers | It offered to let China have Hong Kong in return
+## red
+@history-aqa-alevel/2S.1.red 4
+@history-aqa-alevel/2S.2.red 7
+@history-aqa-alevel/2S.4.red 7
+@history-aqa-alevel/2S.5.red 9
+Which best explains the speed of decolonisation after 1957? | Nationalism, cost and Suez made holding on seem pointless | The colonies had all been captured by the USSR or China | The UN had ordered Britain to leave within three years | British voters had chosen it in a special referendum
+How "special" was the relationship with the USA from 1951 to 1997? | Close on defence, but it depended on leaders and was never equal | Equal in every way, as each country could veto the other's plans | Hostile for most of the time, as the two never fought together | Of no importance, as Britain worked only with France and Germany
+Dean Acheson said in 1962 that Britain had "lost an empire and has not yet found a role". How fair was this? | Fair in part, as Britain was unsure whether to look to Europe or the USA | Unfair, as Britain still ruled most of Africa and all of India at that time | Fair in full, as Britain had no army, no allies and no nuclear weapons | Unfair, as Britain had already joined the Common Market as a leader
+Did nuclear weapons make Britain a great power? | They gave it status, but it depended on American missiles | They made it equal to the USA and the USSR until the 1990s | They had no effect, as no other country knew that it had them | They made it weaker, as it had to leave the Security Council
+Which was the greater turning point, Suez or joining the EEC? | Suez exposed weakness, but 1973 changed trade, law and direction | Suez, as Britain gave up its empire on the day after the ceasefire | Joining the EEC, as Britain then left NATO and the Commonwealth | Neither, as British foreign policy was the same in 1951 and in 1997
+How far did the Falklands War restore British power? | It restored confidence but did not change Britain's real size | It gave Britain a new empire in the South Atlantic | It proved that Britain no longer needed the help of the USA | It made Britain leave Europe and look to South America
+## w-green
+@history-aqa-alevel/2S.1.w-green 3
+O4 | colonies that became independent between 1957 and 1964. | Ghana; Nigeria; Cyprus; Jamaica; Uganda; Kenya
+O4 | reasons why Britain wanted nuclear weapons. | Status; Soviet threat; Influence on the USA; Cheaper than large armies
+@history-aqa-alevel/2S.2.practice 6
+## w-amber
+@history-aqa-alevel/2S.1.w-amber 3
+@history-aqa-alevel/2S.3.w-amber 2
+P10 | Explain why the Suez campaign failed. | US pressure on the pound; UN; Soviet threats; Divided opinion; Plot exposed
+P10 | Explain why Britain fought for the Falkland Islands in 1982. | Islanders' wishes; Law; Honour; Thatcher's position; Belief that it could be done
+## w-red
+@history-aqa-alevel/2S.1.practice 13
+E25 | The relationship with the USA was the most important part of British foreign policy in the years 1951 to 1997. | For: NATO, nuclear, Gulf; Against: Suez, Vietnam, Europe, decolonisation; Judgement
+## practice
+@history-aqa-alevel/2S.1.practice 6,10
+@history-aqa-alevel/2S.4.practice 6
+@history-aqa-alevel/2S.5.practice 6
+O4 | arguments used against joining the EEC. | Loss of control; Commonwealth trade; Food prices; Distrust of France and Germany
+O4 | British actions at the United Nations. | Korea; Veto in 1956; Sanctions on Rhodesia; Falklands resolution; Gulf
+O4 | reasons for tension between Britain and the USSR. | Korea; Hungary; Spies; Afghanistan; Nuclear missiles
+P10 | Explain why Britain kept close to the USA after Suez. | Nuclear missiles; NATO; Money; Shared fear of the USSR; Macmillan and Kennedy
+P10 | Explain why the Commonwealth changed between 1951 and 1997. | New members; Race and South Africa; Immigration; Trade with Europe
+P10 | Explain why Britain took part in the Gulf War of 1991. | Kuwait; UN; Oil; Alliance; International law
+@history-aqa-alevel/2S.2.practice 9
+E25 | The Suez Crisis changed little in Britain's position in the world. | For: decline already under way, US ties mended; Against: decolonisation, status, Europe; Judgement
+E25 | Britain managed the end of its empire well. | For: mostly peaceful, Commonwealth; Against: Kenya, Cyprus, Rhodesia, Aden; Judgement
+E25 | Britain was an awkward partner in Europe from the start. | For: late entry, 1975, rebate, Maastricht; Against: Heath, Single European Act, trade; Judgement
+E25 | Nuclear weapons were a waste of money for Britain. | For: cost, US control; Against: status, deterrence, seat at talks; Judgement
+E25 | Margaret Thatcher did more than any other Prime Minister to raise Britain's standing in the world. | For: Falklands, Reagan, Gorbachev; Against: Europe, South Africa, Macmillan, Heath; Judgement
+E25 | Britain was no longer a great power by 1964. | For: Suez, empire, economy; Against: bomb, UN, bases east of Suez; Judgement
+E25 | Economic weakness was the main reason for the decline of British influence in the years 1951 to 1997. | For: pound in 1956, 1967, defence cuts; Against: nationalism, superpowers, choices; Judgement
+E25 | Britain gained more from Europe than from the Commonwealth in the years 1951 to 1997. | For: trade, investment, voice; Against: cost, quarrels, ties of people; Judgement
+E25 | Britain reacted effectively to international crises in the years 1951 to 1997. | For: Korea, Falklands, Gulf; Against: Suez, Rhodesia; Judgement

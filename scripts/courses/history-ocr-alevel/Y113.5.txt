@@ -1,0 +1,30 @@
+# Y113.5: Labour and Conservative governments, 1964 to 1979, from AQA 2S.2 and 2S.3
+## green
+@history-aqa-alevel/2S.2.green 1,3,5,6,18,20
+@history-aqa-alevel/2S.3.green 1,3,4,5,6,8,11,12,13,14,15,20
+Who was Employment Secretary and wrote "In Place of Strife"? | Barbara Castle | Roy Jenkins | Denis Healey | Tony Benn
+Who was Labour's Chancellor from 1974 to 1979? | Denis Healey | James Callaghan | Anthony Barber | Roy Jenkins
+## amber
+@history-aqa-alevel/2S.2.amber 1,2,3,4,5,6,7,20
+@history-aqa-alevel/2S.3.amber 1-8,14,15,16,20
+## red
+@history-aqa-alevel/2S.2.red 2,5,6
+@history-aqa-alevel/2S.3.red 1,2,4,5,7,8,10
+## w-green
+@history-aqa-alevel/2S.2.w-green 2,4
+@history-aqa-alevel/2S.3.w-green 1,2
+## w-amber
+@history-aqa-alevel/2S.2.w-amber 1,3
+@history-aqa-alevel/2S.3.w-amber 1,4
+## w-red
+@history-aqa-alevel/2S.2.w-red 1
+@history-aqa-alevel/2S.3.w-red 1
+## practice
+@history-aqa-alevel/2S.2.practice 1,2,8,13,15
+@history-aqa-alevel/2S.3.practice 1,5,8,9,11,12,13,15,18
+O6 | Prime Ministers and Chancellors of the years 1964 to 1979. | Wilson; Heath; Callaghan; Jenkins; Barber; Healey
+P10 | Explain why Heath won the election of 1970. | Prices; Devaluation; Strikes; Complacent campaign; Women voters
+E25 | Harold Wilson was a more successful Prime Minister than Edward Heath. | For: elections, social reform, EEC vote; Against: devaluation, drift, Heath's entry to the EEC; Judgement
+E25 | Divisions inside the Labour Party were its greatest weakness in the years 1964 to 1979. | For: In Place of Strife, Europe, IMF cuts; Against: economy, unions, small majorities; Judgement
+E25 | British governments in the years 1964 to 1979 were beaten by the economy. | For: pound, oil, inflation, IMF; Against: choices, unions, politics; Judgement
+E25 | Heath's industrial policy was the main reason for his defeat in February 1974. | For: Act of 1971, miners, three-day week; Against: oil, prices, election timing; Judgement

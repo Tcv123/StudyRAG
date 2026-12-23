@@ -1,0 +1,40 @@
+# Y113.4: Conservative domination, 1951 to 1964, mostly from AQA 2S.1
+## green
+@history-aqa-alevel/2S.1.green 1-7,10,12,13,14,15,17,18,20
+Who was the civil servant whose arrest for spying embarrassed Macmillan in 1962? | John Vassall | Kim Philby | Guy Burgess | George Blake
+Which former diplomat fled to Moscow in January 1963? | Kim Philby | John Vassall | Klaus Fuchs | Stephen Ward
+Which duchess was at the centre of a famous divorce case in 1963? | The Duchess of Argyll | The Duchess of Devonshire | The Duchess of Kent | The Duchess of Bedford
+Who was Chancellor from 1951 to 1955? | Rab Butler | Peter Thorneycroft | Selwyn Lloyd | Reginald Maudling
+What was NHS prescription charging in 1952 an example of? | A small change to Labour's welfare state | The end of free doctors for all patients | A rule brought in by the trade unions | A plan drawn up by the Common Market
+## amber
+@history-aqa-alevel/2S.1.amber 1-9,16-20
+Why did all three senior Treasury ministers resign in January 1958? | Macmillan would not accept the spending cuts that they wanted | Macmillan wanted to join the Common Market against their advice | Macmillan had refused to give a pay rise to workers in the mines | Macmillan had sent troops to Suez without asking the Treasury
+What was the NEDC, set up in 1962? | A body where government, employers and unions planned growth | A council that chose which immigrants could settle in Britain | A committee that decided the content of television programmes | A new party that was formed by former members of Labour
+What was the Robbins Report of 1963 about? | More places at universities | Fewer trains on small lines | Higher pay for coal miners | Safer roads for motor traffic
+Why did the choice of Home as leader in 1963 cause anger? | He came out of private talks and not from a vote | He had been the choice of the Labour Party | He was the youngest leader for a century | He had lost his seat at the election before
+What did Gaitskell try and fail to change in 1960? | Clause Four, on public ownership | The name of the Labour Party | The age at which people could vote | The link between Labour and the EEC
+Which group was led by Aneurin Bevan in the 1950s? | The Labour left | The Tory wets | The Liberal peers | The trade union right
+## red
+@history-aqa-alevel/2S.1.red 1,2,3,5,6,7,8,9
+Which mattered more in the defeat of 1964, scandal or the economy? | The economy, as the pay pause and trade gap had already cost support | Scandal, as the economy had been growing strongly without problems | Neither, as Labour won only because of a change in the voting age | Scandal, as Macmillan had been sent to prison before the election
+How far did Labour cause its own defeats in the 1950s? | Its quarrels helped, but rising living standards mattered more | Completely, as it had promised to end the NHS and pensions | Not at all, as it was fully united behind Bevan and his ideas | Completely, as it did not put up any candidates in the south
+## w-green
+@history-aqa-alevel/2S.1.w-green 1,2,4
+@history-aqa-alevel/2S.1.practice 1
+## w-amber
+@history-aqa-alevel/2S.1.w-amber 1,2,4
+@history-aqa-alevel/2S.1.practice 8
+## w-red
+@history-aqa-alevel/2S.1.w-red 1
+@history-aqa-alevel/2S.1.practice 15
+## practice
+@history-aqa-alevel/2S.1.practice 2,3,4,5,7,9,11,12,14,16,17
+P10 | Explain why the Conservatives lost the election of 1964. | Trade gap; Pay pause; Scandals; Home; Wilson; Time for a change
+P10 | Explain why the Labour Party was divided in the years 1951 to 1964. | Bevan; Nuclear weapons; Clause Four; Europe; Gaitskell
+E25 | Education and housing were the greatest successes of Conservative governments in the years 1951 to 1964. | For: 300,000 homes a year, new universities; Against: eleven-plus, slums, affluence, end of rationing; Judgement
+E25 | Scandal brought down the Conservatives in 1964. | For: Profumo, Vassall, Philby; Against: economy, Home, Labour revival; Judgement
+E25 | Labour's weakness was the main reason for Conservative domination in the years 1951 to 1964. | For: Bevanites, Clause Four; Against: affluence, leaders, consensus; Judgement
+E25 | Churchill and Eden achieved little as peacetime Prime Ministers. | For: age, Suez; Against: housing, end of rationing, election of 1955; Judgement
+E25 | Conservative economic policy failed in the years 1951 to 1964. | For: stop-go, slower growth than rivals; Against: full jobs, wages, homes; Judgement
+E25 | Social tension increased in Britain between 1951 and 1964. | For: Notting Hill, youth, class; Against: jobs, homes, broad agreement; Judgement
+E25 | Class was as important in 1964 as it had been in 1951. | For: schools, Establishment; Against: consumer goods, satire, mobility; Judgement

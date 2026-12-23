@@ -19,4 +19,10 @@ module.exports = Object.fromEntries([
   line('Y1072', 'queen, Council and Parliament', [['1558', 'Cecil made', 'Secretary'], ['1562', 'Smallpox'], ['1576', 'Wentworth', 'in the Tower'], ['1581', 'Anjou match', 'ends'], ['1601', 'Golden Speech']]),
   line('Y1073', 'money, trade and the poor', [['1560–61', 'Recoinage'], ['1563', 'Statute of', 'Artificers'], ['1572', 'Vagrancy Act'], ['1600', 'East India', 'Company'], ['1601', 'Poor Law']]),
   line('Y1074', 'the last years', [['1588', 'Armada'], ['1594–97', 'Bad harvests'], ['1598', 'Yellow Ford'], ['1601', 'Essex rebels;', 'Kinsale'], ['1603', 'James I']]),
+  line('Y1131', 'Churchill, 1929 to 1940', [['1931', 'Breaks with', 'Baldwin on India'], ['1936', 'Abdication'], ['1938', 'Munich'], ['Sept 1939', 'Admiralty'], ['May 1940', 'Prime Minister']]),
+  line('Y1132', 'Churchill at war', [['May 1940', 'Decision to', 'fight on'], ['1941', 'Greece'], ['1942', 'Singapore;', 'El Alamein'], ['1944', 'D-Day'], ['July 1945', 'Election lost']]),
+  line('Y1133', 'Churchill and the world', [['Aug 1941', 'Atlantic', 'Charter'], ['Oct 1944', 'Percentages'], ['Feb 1945', 'Yalta'], ['Mar 1946', 'Fulton'], ['Sept 1946', 'Zurich']]),
+  line('Y1135', 'Britain, 1964 to 1979', [['1964', 'Wilson'], ['1967', 'Devaluation'], ['1970', 'Heath'], ['1974', 'Three-day', 'week; Wilson'], ['1976', 'IMF loan'], ['1979', 'Labour loses']]),
+  line('Y1136', 'Britain, 1979 to 1997', [['1979', 'Thatcher'], ['1984–85', 'Miners’', 'strike'], ['1990', 'Poll tax;', 'Major'], ['1992', 'Black', 'Wednesday'], ['1997', 'Blair']]),
+  line('Y1137', 'Britain and the world', [['1956', 'Suez'], ['1960', 'Wind of', 'change'], ['1973', 'EEC'], ['1982', 'Falklands'], ['1991', 'Gulf War'], ['1997', 'Hong Kong']]),
 ]);
