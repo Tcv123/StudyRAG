@@ -54,7 +54,7 @@ It has been called **science fiction**, **dystopia**, a school story, a love sto
 | **Ishiguro** | A metaphor for how **all** of us face death |
 | **M. John Harrison** (2005) | It is about why we do not **explode** in the face of our own short lives |
 | **Margaret Atwood** (2005) | A thoughtful, crafty and disquieting look at the effects of **dehumanisation** |
-| **Louis Menand** (2005) | Interested less in the science than in what it is to be **quasi-human** |
+| **Louis Menand** (2005) | Ishiguro only **seems** to be a realist; he is closer to someone impersonating one |
 | **Critics who follow Foucault** | Power works here through **care**, not force |
 
 ## Comparing it
