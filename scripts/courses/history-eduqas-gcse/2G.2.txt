@@ -1,0 +1,38 @@
+# Warfare, c1500–c1700
+## green
+@history-edexcel-gcse/12.2.green 1-20
+## amber
+@history-edexcel-gcse/12.2.amber 1-20
+## red
+@history-edexcel-gcse/12.2.red 1-10
+## w-green
+Z4 | A picture of 1415 shows men in full steel armour. ~ A picture of 1645 shows a soldier with a metal helmet, a breastplate and a leather coat. ~ A photograph of 2005 shows a soldier with a helmet and a padded vest. ~ how soldiers were protected | Similarity: B and C both wear a helmet and protect only part of the body; Difference: A is covered in metal from head to foot; Difference: C uses modern material and not metal plate
+Z4 | A picture of 1340 shows sailors who jump from one ship to another with swords. ~ A picture of 1588 shows English ships that fire at Spanish ships. ~ A photograph of 1916 shows huge steel battleships. ~ war at sea | Similarity: B and C both fire guns from a distance; Difference: A is fought hand to hand; Difference: C has ships of steel with engines
+D5 | the New Model Army | Set up by Parliament in 1645; About 22,000 men; Led by Fairfax, with Cromwell in charge of cavalry; Regular pay; Strict discipline; Promotion by skill; Red coats; Prayer; Won at Naseby
+D5 | the defeat of the Spanish Armada in 1588 | About 130 ships; English ships were faster with longer-range guns; Fire ships at Calais; Battle of Gravelines; Storms round Scotland; About half of the ships were lost; It made the navy a source of pride
+## w-amber
+B6 | From a letter by Oliver Cromwell after a battle, 1644: "God made them as stubble to our swords." ~ From a Royalist newsbook, 1644: "The rebels ran like sheep before our brave prince." ~ the battles of the Civil War | Source D is by a leader who was there; He is proud and gives God the credit; Source E is propaganda; Parliament in fact won at Marston Moor; Judgement: D is more reliable on the result, though both are one-sided
+B6 | From a claim for damages by a widow, 1646: "Taken by soldiers: two cows, all my bread, and my late husband's boots." ~ From a painting of 1880 called "And when did you last see your father?" ~ the effects of the Civil War on civilians | Source D is from the time and is an official claim; She may have asked for more than she lost; Source E is imagined, over 200 years later; Judgement: D is far more reliable
+@history-edexcel-gcse/12.2.w-amber 1,3
+## w-red
+C16 | the weapons used in war have changed from c500 to the present day | Medieval: swords, spears, lances, longbows; First cannon; Early modern: muskets and pikes; Bayonet by 1700; Industrial: rifles; Better artillery; Maxim gun in 1884; Modern: tanks, planes, gas, atom bomb, missiles and drones; Continuity: infantry still hold ground; Judgement: gunpowder began the change, but industry after 1850 made killing on a huge scale possible
+C16 | the effects of war on civilians have changed from c500 to the present day | Medieval: raids and burned crops; Taxes; Early modern: Civil War, sieges, free quarter and split families; Industrial: most wars were abroad; Newspapers; Taxes on income; Modern: bombing, rationing, evacuation, conscription and women's work; Terror attacks; Continuity: taxes and grief in all wars; Judgement: total war after 1914 touched everyone
+## practice
+Z4 | A picture of 1314 shows men with long spears in a tight circle. ~ A picture of 1642 shows blocks of men with pikes. ~ A picture of 1815 shows men in a square with bayonets. ~ how infantry stopped cavalry | Similarity: all use long sharp points held close together; Difference: C uses bayonets on guns; Difference: B is mixed with men who fire muskets
+Z4 | A picture of 1200 shows a siege tower against a wall. ~ A picture of 1645 shows cannon that fire at a town. ~ A photograph of 1941 shows bombers over a city. ~ attacks on towns | Similarity: B and C both destroy buildings from a distance; Difference: A tries to get men over the wall; Difference: C comes from the air
+Z4 | A poster of 1645 calls men to the New Model Army. ~ A poster of 1914 shows Kitchener with the words "Your country needs you". ~ A web page of 2020 says "Find where you belong". ~ recruitment | Similarity: A and B both ask men to join in time of war; Difference: C speaks to women as well as men; Difference: C stresses friendship and a career
+Z4 | A picture of 1346 shows a king in armour among his men. ~ A picture of 1645 shows a general on a horse with a telescope. ~ A photograph of 1916 shows a general in a large house with maps. ~ leaders in war | Similarity: A and B are both on the battlefield; Difference: C is far from the fighting; Difference: A is a king, but C is a professional soldier
+B6 | From the drill book of 1607: "32 postures for the use of the pike." ~ From a captain's letter, 1639: "They have never held a gun, and shoot at the tents for sport." ~ the training of soldiers before the Civil War | Source D shows what should have been taught; Source E shows what men were really like; The captain may exaggerate; Judgement: E is more reliable on real skill
+B6 | From a speech put into Queen Elizabeth's mouth in a letter written in the 1620s: "I have the heart and stomach of a king." ~ From the report of an English captain, August 1588: "Our men die daily of sickness and have had no pay." ~ the Armada | Source D was written down over 30 years later; The words may have been changed; Source E is from the time and is not flattering; Judgement: E is more reliable
+B6 | From the parish register of a village near Naseby, 1645: "Buried here many soldiers, their names unknown." ~ From a Parliament pamphlet, June 1645: "Killed of theirs, 5,000. Of ours, not a hundred." ~ the Battle of Naseby | Source D is a plain record; Source E is propaganda, and its figures are not to be trusted; Judgement: D is more reliable, though it gives few facts
+B6 | From a petition of 1697: "A standing army is the ruin of free peoples." ~ From the army list of 1697: "Regiments of foot: 69." ~ fears of a standing army | Source D is strong opinion; It is reliable for attitudes; Source E is official; It shows size but not feeling; Judgement: D is more reliable on what critics thought
+D5 | the use of pikemen and musketeers | Pikes were about 16 feet long; They protected musketeers from cavalry; Matchlock muskets were slow; Men fired in ranks; Two musketeers to each pikeman by 1642; The bayonet ended the need for pikes by about 1700
+D5 | the growth of the navy in the years c1500 to c1700 | Henry VIII built the Mary Rose and dockyards; Hawkins built faster ships; Armada in 1588; Cromwell's fleet fought the Dutch; Pepys helped to organise the navy; Dockyards at Chatham and Portsmouth
+D5 | the roles of women in the Civil War | Defended houses, such as Brilliana Harley at Brampton Bryan; Nurses; Carried messages; Followed the armies; Ran farms and shops; A few dressed as men; Sent petitions to Parliament
+@history-ocr-a-gcse/10.2.w-green 3
+@history-ocr-a-gcse/10.2.practice 7,8
+@history-edexcel-gcse/12.2.practice 8,9,11,12
+@history-edexcel-gcse/12.2.w-amber 4
+C16 | naval warfare has changed from c500 to the present day | Medieval: longships; Ships as transport; Boarding; Early modern: guns; Armada; Dockyards; Industrial: Nelson and Trafalgar in 1805; Steam, iron and shells; Modern: Dreadnought in 1906; Submarines; Aircraft carriers; Falklands in 1982; Nuclear submarines; Continuity: the need to protect an island and its trade; Judgement: the greatest change was from wood and sail to steel and steam in the nineteenth century
+## cards
+@history-edexcel-gcse/12.2.cards 1-5

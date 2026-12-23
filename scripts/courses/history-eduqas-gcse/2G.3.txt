@@ -1,0 +1,38 @@
+# Warfare, c1700–c1900
+## green
+@history-edexcel-gcse/12.3.green 1-20
+## amber
+@history-edexcel-gcse/12.3.amber 1-20
+## red
+@history-edexcel-gcse/12.3.red 1-10
+## w-green
+Z4 | A picture of 1645 shows a surgeon's tent with a wounded man on a table. ~ A picture of 1855 shows nurses in a long, tidy ward. ~ A photograph of 2010 shows a helicopter that picks up a wounded soldier. ~ care of the wounded | Similarity: A and C are both near the battlefield; Difference: B has trained nurses; Difference: C moves the wounded quickly by air
+Z4 | A picture of 1450 shows a man who reads out news of a battle in a market. ~ A photograph of 1855 shows empty cannonballs in a valley in the Crimea. ~ A photograph of 1968 shows a family who watch a war on television. ~ how people learned about war | Similarity: B and C both let people at home see the war; Difference: A is by word of mouth; Difference: C is live or nearly live, but B took weeks to arrive
+D5 | the Battle of Waterloo, 1815 | 18 June 1815; Wellington against Napoleon; British squares held off French cavalry; Wet ground delayed the French; Prussians under Blücher arrived; About 50,000 dead and wounded; It ended Napoleon's rule
+D5 | the ways in which industry changed warfare in the nineteenth century | Railways moved troops; Steamships; Telegraph; Rifles with longer range; Factories made weapons all alike; Machine guns such as the Maxim; Iron ships
+## w-amber
+B6 | From a poem by Tennyson, 1854: "Theirs not to reason why, theirs but to do and die." ~ From a report by W. H. Russell in The Times, November 1854: "They swept proudly past, glittering in the morning sun. At 11.35 not a British soldier was left in front of the guns." ~ the Charge of the Light Brigade | Source D is a poem by a man who was not there; It honours the soldiers; Source E is by a reporter who watched; He uses colour, but gives times and facts; Judgement: E is more reliable
+B6 | From a recruiting sergeant's poster, 1812: "Roast beef, fine clothes and two guineas for all brave lads." ~ From the letters of Private Wheeler, 1812: "We had no bread for two days, and slept in the rain." ~ the life of a soldier | Source D wants men to join, so it makes promises; Source E is private and by a man who was there; Judgement: E is far more reliable
+@history-edexcel-gcse/12.3.w-amber 1,4
+## w-red
+C16 | the tactics used in battle have changed from c500 to the present day | Medieval: shield wall; Cavalry charge; Longbows and foot soldiers together; Sieges; Early modern: pike and shot; Cavalry on the sides; Industrial: lines, columns and squares; Trenches by the 1850s; Modern: trench war; Blitzkrieg; Air power; Precision bombs; Guerrilla and counter-terror; Continuity: use of ground and surprise; Judgement: guns with longer range forced armies to spread out and hide
+C16 | the reporting of war has changed from c500 to the present day | Medieval: chronicles and songs; Word of mouth; Early modern: pamphlets and newsbooks in the Civil War; Industrial: Russell in the Crimea; Fenton's photographs; Telegraph; Popular press in the Boer War; Modern: posters, newsreels and radio; Censorship; Television; Internet and phones; Continuity: governments try to control the story; Judgement: 1854 was a turning point, as reports now changed what governments did
+## practice
+Z4 | A picture of 1200 shows a lord with his knights at a feast. ~ A picture of 1800 shows an officer whose father has paid for his post. ~ A photograph of 1990 shows a woman officer at a passing-out parade. ~ who became officers | Similarity: A and B both depend on wealth and family; Difference: C is chosen for ability; Difference: C is a woman
+Z4 | A picture of 1588 shows wooden ships with sails. ~ A photograph of 1860 shows HMS Warrior, a ship of iron with sails and an engine. ~ A photograph of 1970 shows a nuclear submarine. ~ ships in war | Similarity: A and B both have sails; Difference: B is made of iron; Difference: C can hide under the water
+Z4 | A picture of 1746 shows Highlanders with swords who charge at lines of men with muskets. ~ A photograph of 1900 shows Boers with rifles behind rocks. ~ A photograph of 2006 shows a soldier who looks for bombs hidden in a road. ~ fighting against a stronger army | Similarity: B and C both show weaker forces that hide; Difference: A attacks in the open; Difference: C uses hidden bombs and not guns
+Z4 | A photograph of 1885 shows soldiers in bright red coats. ~ A photograph of 1902 shows soldiers in brown khaki. ~ A photograph of 2010 shows soldiers in a spotted pattern. ~ uniforms | Similarity: B and C both help men to hide; Difference: A is easy to see; Difference: C is made for one kind of ground
+B6 | From a private's memoir, printed in 1840: "I was the last to leave the field, and killed six Frenchmen myself." ~ From the official returns of his regiment, June 1815: "Killed 34. Wounded 175. Missing 6." ~ Waterloo | Source D was written 25 years later to sell; He may boast; Source E is an official count made at the time; Judgement: E is more reliable on losses, and D on the experience of battle
+B6 | From a letter by Lord Raglan's officer, 1854: "The staff all knew that the order was not clear." ~ From a speech by Lord Cardigan, 1855: "I did my duty. The blame is not mine." ~ blame for the Charge of the Light Brigade | Source D is by someone who was there but may protect himself; Source E is by a man who might be blamed; Judgement: D is slightly more reliable; A historian needs more accounts
+B6 | From the Daily Mail, May 1900: "Mafeking is saved! London goes wild with joy." ~ From a report by Emily Hobhouse, 1901: "The children lie on the ground, too weak to brush off the flies." ~ the Boer War | Source D is reliable on the joy at home; It is patriotic; Source E is by a woman who visited the camps; She wanted to help, but other reports agreed; Judgement: E is more reliable on the war itself
+B6 | From a song of about 1797: "Come all you bold sailors, there's gold for each man." ~ From the list of demands by sailors at Spithead, 1797: "We ask for better food and a rise in pay, which has been the same since 1653." ~ life in the navy | Source D is to win recruits; Source E is a real demand by sailors; They had a reason to complain, but the pay fact can be checked; Judgement: E is more reliable
+D5 | the Boer War, 1899 to 1902 | Britain against two Boer republics in South Africa; Boers used guerrilla tactics and modern rifles; Sieges such as Mafeking; Farms burned; Camps where about 28,000 Boers died; About a third or more of volunteers were unfit; Led to reforms
+D5 | the reforms of the army in the nineteenth century | Edward Cardwell from 1868; Officers could no longer buy their posts from 1871; Shorter service; Regiments linked to counties; Flogging ended by 1881; Better barracks and hospitals after Crimea
+D5 | the role of the navy in the years c1700 to c1900 | Protected trade and the empire; Press gangs; Nelson won at Trafalgar in 1805; Stopped slave ships after 1807; Changed to steam and iron; Largest navy in the world
+@history-ocr-a-gcse/10.3.w-green 3
+@history-ocr-a-gcse/10.3.practice 7
+@history-ocr-a-gcse/10.3.w-amber 1
+@history-edexcel-gcse/12.3.practice 8-10,13,14
+C16 | the treatment of wounded and sick soldiers has changed from c500 to the present day | Medieval: little care; Monks and barber surgeons; Early modern: Paré; Parliament gave pensions and opened hospitals; Industrial: Nightingale and Mary Seacole; Anaesthetics; Lister; Modern: X-rays; Blood banks; Plastic surgery; Helicopters; Care for mental wounds; Continuity: infection was the main killer until the 1900s; Judgement: the greatest change came after 1854
+## cards
+@history-edexcel-gcse/12.3.cards 1-5

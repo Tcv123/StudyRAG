@@ -1,0 +1,37 @@
+# Warfare, c1900 to the present day
+## green
+@history-edexcel-gcse/12.4.green 1-20
+## amber
+@history-edexcel-gcse/12.4.amber 1-20
+## red
+@history-edexcel-gcse/12.4.red 1-10
+## w-green
+Z4 | A picture of 1645 shows a woman who defends a house with a musket. ~ A photograph of 1943 shows women who build a bomber. ~ A photograph of 2015 shows a woman pilot in a fighter plane. ~ women in war | Similarity: A and C both show women who take part in fighting; Difference: B works in a factory and does not fight; Difference: C is paid and trained as part of the forces
+Z4 | A picture of 1300 shows men who throw stones from a machine at a castle. ~ A photograph of 1916 shows heavy guns that fire at trenches. ~ A photograph of 2003 shows a missile that is launched from a ship. ~ long-range weapons | Similarity: all attack from a distance; Difference: C can be guided to one target; Difference: A has no explosives
+D5 | trench warfare in the First World War | From the end of 1914; Two lines from the sea to Switzerland; Mud, rats and lice; Barbed wire and machine guns; Attacks over the top; Gas from 1915; Tanks from 1916; Few gains for huge losses
+D5 | the ways in which the government prepared people for total war in 1939 | Conscription; Gas masks; Evacuation; Blackout; Shelters; Rationing from January 1940; Ministry of Information; Identity cards
+## w-amber
+B6 | From a film shown in cinemas in August 1916: soldiers wave and smile as they march to the Somme. ~ From the diary of a private, 1 July 1916: "Out of 700 we were 90 at roll call." ~ the Battle of the Somme | Source D was made to keep up spirits; Some scenes were staged; It did also show the dead; Source E is private and written on the day; Judgement: E is more reliable on losses in his battalion
+B6 | From a government statement, September 2002: "Iraq could use such weapons within 45 minutes." ~ From the report of the Chilcot Inquiry, 2016: "The judgements were presented with a certainty that was not justified." ~ the reasons for the Iraq War | Source D was made to win support for war; Source E is by an independent inquiry that saw thousands of papers; Judgement: E is far more reliable
+@history-edexcel-gcse/12.4.w-amber 2,3
+## w-red
+C16 | the role of women in war has changed from c500 to the present day | Medieval: ran estates; Defended castles; Followed armies; Early modern: Civil War sieges; Nurses and messengers; Industrial: army wives; Nightingale and Seacole; Modern: Flora Sandes fought for Serbia; Dorothy Lawrence dressed as a man in 1915; Factories and forces; Sarah Bushbye won the Military Cross in 2007; All roles open since 2018; Continuity: care and supply; Judgement: the greatest change came after 1914
+C16 | technology has changed warfare from c500 to the present day | Medieval: stirrups, longbow and castles; Early modern: gunpowder; Muskets; Printing of drill books; Industrial: railways, rifles, steam and telegraph; Modern: planes, tanks, radar, atom bomb, computers and drones; Continuity: men are still needed on the ground; Judgement: slow until 1800, and very fast after 1850
+## practice
+Z4 | A picture of 1066 shows men on foot with axes. ~ A photograph of 1940 shows German tanks and planes that attack together. ~ A photograph of 2011 shows a drone in the sky. ~ methods of attack | Similarity: B and C both use the air; Difference: A is hand to hand; Difference: in C the pilot is far away and safe
+Z4 | A picture of 1346 shows archers who practise in a village. ~ A photograph of 1916 shows men who wait outside a court to say why they will not fight. ~ A photograph of 1955 shows young men on National Service. ~ duty to fight | Similarity: A and C both show men who have to train by law; Difference: B shows men who refuse; Difference: A is only on Sundays, but C is for two years
+Z4 | A picture of 1805 shows Nelson on the deck of a wooden ship. ~ A photograph of 1942 shows a ship hit by a torpedo in the Atlantic. ~ A photograph of 1982 shows planes on an aircraft carrier. ~ war at sea | Similarity: B and C both show steel ships; Difference: B is attacked from under the water; Difference: C uses planes, but A uses cannon at close range
+Z4 | A photograph of 1915 shows a Zeppelin over London. ~ A photograph of 1945 shows a cloud over Hiroshima. ~ A photograph of 1984 shows women with banners against missiles. ~ fear of attack from the air | Similarity: A and B both show weapons that hit civilians; Difference: B destroyed a whole city with one bomb; Difference: C shows people who protest and are not under attack
+B6 | From a letter by a soldier, 1917, with lines blacked out by an army censor. ~ From an interview with the same man, 1978: "I told my mother that I was well. I was up to my waist in water." ~ life in the trenches | Source D is from the time but was censored; Source E is a memory 60 years later, but he is free to speak; Judgement: E is more reliable on conditions, though memory can change
+B6 | From a leaflet of 1980: "Protect and Survive: whitewash your windows and stay in an inner room." ~ From a report by doctors, 1983: "No health service could cope with even one bomb on a city." ~ the threat of nuclear war | Source D was made by the government to calm people; Source E is by experts; They were worried and wanted disarmament, but used evidence; Judgement: E is more reliable on the effects
+B6 | From the citation for Sarah Bushbye's Military Cross, 2007: "She ran through heavy ground fire to reach a wounded soldier." ~ From a newspaper headline, 2007: "Battle girl, 24, is top of the medals!" ~ women in modern war | Source D is official and based on witnesses; Source E is short and made to catch the eye; Judgement: D is more reliable
+B6 | From a British newsreel of 1940: "London can take it! The people are as cheerful as ever." ~ From a Mass Observation report, 1940: "People were crying, and many left the city each night." ~ the Blitz | Source D is propaganda for the British and Americans; Source E is by observers who wrote what they saw; It was not for the public; Judgement: E is more reliable
+D5 | the Blitz of 1940 to 1941 | September 1940 to May 1941; London bombed for 57 nights in a row; Coventry, Liverpool and Swansea; Over 40,000 killed; Shelters and Underground; Firefighters and wardens; Aimed at docks, factories and morale
+D5 | the Cold War threat to Britain | Nuclear weapons after 1945; USA had bases here; Britain's own bomb in 1952; Four-minute warning; Bunkers; CND marches from 1958; Women's camp at Greenham Common from 1981
+D5 | the work of three women in war | Flora Sandes, a nurse, fought as a soldier in the Serbian army; Dorothy Lawrence dressed as a man to reach the front in 1915; Sarah Bushbye, a medic, won the Military Cross in Iraq in 2007
+@history-ocr-a-gcse/10.3.w-green 4
+@history-ocr-a-gcse/10.3.practice 8-10
+@history-edexcel-gcse/12.4.practice 8-10,14
+C16 | public opinion about war has changed from c500 to the present day | Medieval: war as glory for knights; The Church blessed crusades; Early modern: religion and split loyalties; Clubmen; Industrial: pride in empire; Anger over the Crimea; Joy at Mafeking; Modern: "over by Christmas" in 1914; Peace movement; CND; Marches against the Iraq War in 2003; Continuity: patriotism in each era; Judgement: the losses of 1914 to 1918 did most to change ideas about glory
+## cards
+@history-edexcel-gcse/12.4.cards 1-5

@@ -1,0 +1,39 @@
+# Warfare, c500–c1500
+## green
+@history-edexcel-gcse/12.1.green 1-20
+## amber
+@history-edexcel-gcse/12.1.amber 1-20
+## red
+@history-edexcel-gcse/12.1.red 1-10
+## w-green
+Z4 | A picture of about 1070 shows knights on horses who charge at men with shields. ~ A picture of 1645 shows cavalry with swords and pistols. ~ A photograph of 1917 shows a tank that crosses a trench. ~ weapons and ways of attack | Similarity: A and B both use horses; Difference: B has guns, but A has lances and swords; Difference: C uses a machine and not animals
+Z4 | A picture of 1300 shows a village that burns while soldiers take the cattle. ~ A picture of 1644 shows soldiers who carry goods out of a house. ~ A photograph of 1940 shows a street in London after an air raid. ~ the effects of war on civilians | Similarity: A and B both show soldiers who take people's property; Difference: C is damage from the air; Similarity: all show ordinary people who lose homes or goods
+D5 | the ways in which armies were raised in medieval England | Saxon fyrd of free men; House-carls who fought full time; Feudal system after 1066; Knights served 40 days; Scutage money paid instead; Contracts called indentures by the 1300s; Paid archers
+D5 | the use of castles in medieval warfare | Motte and bailey after 1066; Stone keeps; Edward I's castles in Wales with rings of walls; Controlled the land; Sieges with towers, ladders and trebuchets; Starving people out; Cannon made them weaker by 1500
+## w-amber
+B6 | From the Bayeux Tapestry, made in the 1070s: the words "Here King Harold is killed" above a man with an arrow. ~ From a chronicle by a Norman priest who served William, about 1077: "The English were defeated for their king's false oath." ~ the Battle of Hastings | Source D was made soon after for a Norman lord; The picture shows weapons and dress; It has a Norman view; Source E is by a man close to William who wanted to defend him; Judgement: D is more reliable on how people fought; Neither is neutral
+B6 | From a French chronicle of 1415: "The mud was so deep that the men in armour could not lift their feet." ~ From Shakespeare's play Henry V, 1599: "We few, we happy few, we band of brothers." ~ the Battle of Agincourt | Source D was written at the time by the losing side; It had to explain the defeat; Mud is also in English accounts; Source E is a play written 184 years later; Judgement: D is far more reliable
+@history-edexcel-gcse/12.1.w-amber 1,3
+## w-red
+C16 | the causes of war have changed from c500 to the present day | Medieval: land and power; Vikings; Norman Conquest; Crusades for religion; Claims to the French throne; Early modern: religion and power; Armada; Civil War over king and Parliament; Industrial: trade and empire; Napoleon; Crimea; Modern: rivalry of nations; Ideas such as fascism and communism; Resources; Terrorism; Continuity: power and land; Judgement: religion became less important than nations and ideas, but the wish for power lasted
+C16 | the recruitment of soldiers has changed from c500 to the present day | Medieval: fyrd; Feudal service; Indentures and pay; Early modern: trained bands; New Model Army in 1645; Standing army after 1660; Industrial: volunteers for the "King's shilling"; Press gangs for the navy; Cardwell's reforms; Modern: conscription in 1916 and 1939; National Service to 1960; Professional volunteers; Women in all roles since 2018; Continuity: pay and patriotism; Judgement: from duty to a lord to a paid career
+## practice
+Z4 | A picture of 1190 shows knights with crosses on their coats. ~ A picture of 1588 shows ships with priests on board. ~ A poster of 1942 shows a factory worker with the words "Beat Fascism". ~ reasons for fighting | Similarity: A and B both have a religious cause; Difference: C is about a political idea; Difference: A shows a land war, but B is at sea
+Z4 | A picture of 1346 shows archers with longbows. ~ A picture of 1815 shows lines of men with muskets. ~ A photograph of 2003 shows a soldier who looks at a screen. ~ weapons | Similarity: A and B both need many men who fire together; Difference: C uses computers; Difference: B uses gunpowder, but A does not
+Z4 | A picture of 890 shows a long wooden ship with oars. ~ A picture of 1805 shows a warship with three rows of guns. ~ A photograph of 1982 shows a warship with missiles. ~ ships in war | Similarity: B and C both attack from a distance; Difference: A is for landing men and not for firing guns; Difference: C is made of metal
+Z4 | A picture of 1100 shows a boy who practises with a wooden sword. ~ A picture of 1600 shows how to hold a pike in steps. ~ A photograph of 1915 shows men who stab sacks with bayonets. ~ training for war | Similarity: B and C both show drill for large numbers of men; Difference: A is for the sons of rich families only; Difference: C uses a modern rifle with a bayonet
+B6 | From an English chronicle of 1298: "We killed a hundred thousand Scots at Falkirk." ~ From the pay lists of Edward I's army, 1298: "Foot soldiers paid in July: 25,700." ~ the size of medieval armies | Source D is a boast, and the number is impossible; Source E is an official record made to pay men; Some may have left before the battle; Judgement: E is far more reliable
+B6 | From the Anglo-Saxon Chronicle, 793: "Heathen men destroyed God's church at Lindisfarne." ~ From finds by archaeologists of Viking combs, scales and coins in York. ~ the Vikings in Britain | Source D is by monks who were victims; It leaves out trade; Source E is physical evidence; It shows peaceful life and trade as well; Judgement: E is more reliable on daily life, and D on fear of the raids
+B6 | From a book of advice for knights, about 1350: "A knight shall protect the weak and spare a man who yields." ~ From an account of the raid of 1346 in France: "They burned the town of Caen and spared no one." ~ how knights behaved | Source D shows an ideal; Source E shows what took place; It may be exaggerated by the French; Judgement: E is more reliable on real behaviour
+B6 | From a letter by an archer's wife, written for her by a priest, 1416: "He came home with a purse of coins and a fever." ~ From a song about Agincourt, 1415: "Our king went forth to Normandy with grace and might of chivalry." ~ the experience of ordinary soldiers | Source D is private and personal; It is one case; Source E was made to praise the king; Judgement: D is more reliable on ordinary men
+D5 | the experience of ordinary people during medieval wars | Taxes; Food and animals taken; Scottish raids in the north; French raids on the south coast; Villages burned; Men away from farms; Some made money from selling weapons or food
+D5 | the Battle of Hastings, 1066 | 14 October; Harold had marched from Stamford Bridge; Shield wall on a hill; Norman knights, archers and infantry; Pretended to run away; Harold was killed; William became king
+D5 | medieval naval warfare | Viking longships carried raiders; Alfred built ships; Ships were used to carry troops; Fights were like land battles, with men who climbed aboard; Battle of Sluys in 1340; No permanent navy
+@history-ocr-a-gcse/10.1.w-green 3
+@history-ocr-a-gcse/10.1.w-amber 2
+@history-ocr-a-gcse/10.1.practice 7
+@history-edexcel-gcse/12.1.practice 8,10-12
+@history-edexcel-gcse/12.1.w-amber 4
+C16 | the training of soldiers has changed from c500 to the present day | Medieval: knights trained from boyhood; Archers practised on Sundays by law; Early modern: drill with pike and musket; New Model Army; Industrial: strict drill at Waterloo; Sandhurst; Ending of flogging in 1881; Modern: basic training; Specialists; Simulators; Continuity: discipline; Judgement: from skill of a few to training for all
+## cards
+@history-edexcel-gcse/12.1.cards 1-5
