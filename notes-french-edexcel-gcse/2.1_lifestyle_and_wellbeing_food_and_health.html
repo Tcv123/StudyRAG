@@ -38,6 +38,9 @@
 }
     .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
     </style>
 </head>
 <body>
@@ -181,8 +184,8 @@
 
 <p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/c831351f3519.mp3"></audio></p>
 
-<div class="answer">
-    <p>Quand j'étais plus jeune, je mangeais trop de sucre et j'étais souvent malade. Il y a un an, j'ai décidé de changer mon mode de vie. Maintenant, je dors mieux et j'ai plus d'énergie. Si tu veux être en bonne santé, tu devrais bien manger et éviter le stress.</p>
+<div class="definition">
+    Quand j'étais plus jeune, je mangeais trop de sucre et j'étais souvent malade. Il y a un an, j'ai décidé de changer mon mode de vie. Maintenant, je dors mieux et j'ai plus d'énergie. Si tu veux être en bonne santé, tu devrais bien manger et éviter le stress.
 </div>
 
 <p><strong>In English:</strong> When I was younger, I ate too much sugar and I was often ill. A year ago I decided to change my lifestyle. Now I sleep better and I have more energy. If you want to be healthy, you should eat well and avoid stress.</p>

@@ -329,10 +329,12 @@
       const msBtn = p.msUrl
         ? `<a class="mini-btn" href="${esc(p.msUrl)}" target="_blank" rel="noopener" title="Mark scheme">MS</a>`
         : `<span class="mini-btn muted" title="${esc(p.msNote || 'Not publicly available')}">MS</span>`;
+      const audioBtn = p.audioUrl
+        ? ` <a class="mini-btn" href="${esc(p.audioUrl)}" target="_blank" rel="noopener" title="The exam board's own recording">🎧 Audio</a>` : '';
       return `
         <div class="paper-row" id="paper-${esc(p.id)}">
           <span class="pr-name">${esc(p.paperName)} <span class="code">${esc(p.paperCode || '')}</span>${hasQbq(p) ? ' <span class="qbq-badge" title="Can be worked through question by question on-screen">📝 Question by question</span>' : ''}</span>
-          <span class="pr-actions">${attemptBtn} ${qpBtn} ${msBtn}</span>
+          <span class="pr-actions">${attemptBtn} ${qpBtn} ${msBtn}${audioBtn}</span>
         </div>`;
     };
 

@@ -874,7 +874,7 @@
       const area = document.getElementById('modeArea');
       const durStr = `${Math.floor(paper.durationMins/60)}h${paper.durationMins%60 ? ' ' + (paper.durationMins%60) + 'm' : ''}`;
       const msStepAction = paper.msUrl
-        ? `<a class="step-link" href="${esc(paper.msUrl)}" target="_blank" rel="noopener">Open mark scheme PDF →</a>`
+        ? `<a class="step-link" href="${esc(paper.msUrl)}" target="_blank" rel="noopener">Open mark scheme PDF →</a>${paper.transcriptUrl ? `<br><a class="step-link" href="${esc(paper.transcriptUrl)}" target="_blank" rel="noopener">Open transcript of the recording →</a>` : ''}`
         : `<span class="step-link muted" title="${esc(paper.msNote || 'Mark scheme not publicly available.')}">MS unavailable</span>`;
       area.innerHTML = `
         <div class="panel">
@@ -890,7 +890,7 @@
               <div class="step-desc">Print it, or open it on a second screen.</div>
               <div class="step-action">
                 ${paper.qpUrl
-                  ? `<a class="step-link" href="${esc(paper.qpUrl)}" target="_blank" rel="noopener">Open question paper PDF →</a>${paper.insertUrl ? `<br><a class="step-link" href="${esc(paper.insertUrl)}" target="_blank" rel="noopener">Open insert / resource booklet →</a>` : ''}`
+                  ? `<a class="step-link" href="${esc(paper.qpUrl)}" target="_blank" rel="noopener">Open question paper PDF →</a>${paper.insertUrl ? `<br><a class="step-link" href="${esc(paper.insertUrl)}" target="_blank" rel="noopener">Open insert / resource booklet →</a>` : ''}${paper.audioUrl ? `<br><a class="step-link" href="${esc(paper.audioUrl)}" target="_blank" rel="noopener">🎧 Open the ${esc(paper.board)} recording${/\.zip$/.test(paper.audioUrl) ? ' (zip file)' : ''} →</a>` : ''}`
                   : `<span class="step-link muted" title="${esc(paper.qpNote || 'Question paper not publicly available.')}">QP unavailable</span>`}
               </div>
             </div>

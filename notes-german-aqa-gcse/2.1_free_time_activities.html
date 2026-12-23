@@ -38,6 +38,9 @@
 }
     .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
     </style>
 </head>
 <body>
@@ -181,8 +184,8 @@
 
 <p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/0c5d49b043a1.mp3"></audio></p>
 
-<div class="answer">
-    <p>Ich habe Musik immer geliebt. Als ich klein war, habe ich im Garten gesungen. Vor zwei Jahren bin ich einer Band beigetreten und letzten Monat haben wir unser erstes Konzert gegeben. Es waren nicht viele Leute da, aber es war spannend. Eines Tages möchte ich meine eigenen Lieder schreiben.</p>
+<div class="definition">
+    Ich habe Musik immer geliebt. Als ich klein war, habe ich im Garten gesungen. Vor zwei Jahren bin ich einer Band beigetreten und letzten Monat haben wir unser erstes Konzert gegeben. Es waren nicht viele Leute da, aber es war spannend. Eines Tages möchte ich meine eigenen Lieder schreiben.
 </div>
 
 <p><strong>In English:</strong> I have always loved music. When I was little, I used to sing in the garden. Two years ago I joined a band and we gave our first concert last month. There were not many people, but it was exciting. One day I would like to write my own songs.</p>

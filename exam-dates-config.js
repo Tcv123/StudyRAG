@@ -162,6 +162,42 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
     { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
   ],
+  // AQA GCSE French 8652, from AQA's final June 2027 timetable. Speaking tests are held at school in April and May.
+  'French_AQA|gcse': [
+    { paper: 'Listening', date: '2027-05-26', time: 'AM', duration: '35m F / 45m H' },
+    { paper: 'Reading', date: '2027-05-26', time: 'AM', duration: '45m F / 1h H' },
+    { paper: 'Writing', date: '2027-06-08', time: 'PM', duration: '1h 10m F / 1h 15m H' },
+  ],
+  // Edexcel GCSE French 1FR1, from Pearson's final June 2027 timetable. Speaking tests are held at school in April and May.
+  'French_Edexcel|gcse': [
+    { paper: 'Paper 2 — Listening', date: '2027-05-26', time: 'AM', duration: '45m F / 1h H' },
+    { paper: 'Paper 3 — Reading', date: '2027-06-08', time: 'PM', duration: '45m F / 1h H' },
+    { paper: 'Paper 4 — Writing', date: '2027-06-14', time: 'PM', duration: '1h 15m F / 1h 20m H' },
+  ],
+  // AQA GCSE Spanish 8692, from AQA's final June 2027 timetable. Speaking tests are held at school in April and May.
+  'Spanish_AQA|gcse': [
+    { paper: 'Listening', date: '2027-06-09', time: 'AM', duration: '35m F / 45m H' },
+    { paper: 'Reading', date: '2027-06-09', time: 'AM', duration: '45m F / 1h H' },
+    { paper: 'Writing', date: '2027-06-16', time: 'PM', duration: '1h 10m F / 1h 15m H' },
+  ],
+  // Edexcel GCSE Spanish 1SP1, from Pearson's final June 2027 timetable. Speaking tests are held at school in April and May.
+  'Spanish_Edexcel|gcse': [
+    { paper: 'Paper 2 — Listening', date: '2027-06-09', time: 'AM', duration: '45m F / 1h H' },
+    { paper: 'Paper 3 — Reading', date: '2027-06-16', time: 'PM', duration: '45m F / 1h H' },
+    { paper: 'Paper 4 — Writing', date: '2027-06-17', time: 'PM', duration: '1h 15m F / 1h 20m H' },
+  ],
+  // AQA GCSE German 8662, from AQA's final June 2027 timetable. Speaking tests are held at school in April and May.
+  'German_AQA|gcse': [
+    { paper: 'Listening', date: '2027-05-10', time: 'PM', duration: '35m F / 45m H' },
+    { paper: 'Reading', date: '2027-05-10', time: 'PM', duration: '45m F / 1h H' },
+    { paper: 'Writing', date: '2027-05-18', time: 'PM', duration: '1h 10m F / 1h 15m H' },
+  ],
+  // Edexcel GCSE German 1GN1, from Pearson's final June 2027 timetable. Speaking tests are held at school in April and May.
+  'German_Edexcel|gcse': [
+    { paper: 'Paper 2 — Listening', date: '2027-05-10', time: 'PM', duration: '45m F / 1h H' },
+    { paper: 'Paper 3 — Reading', date: '2027-05-18', time: 'PM', duration: '45m F / 1h H' },
+    { paper: 'Paper 4 — Writing', date: '2027-05-20', time: 'PM', duration: '1h 15m F / 1h 20m H' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

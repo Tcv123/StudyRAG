@@ -38,6 +38,9 @@
 }
     .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
     </style>
 </head>
 <body>
@@ -181,8 +184,8 @@
 
 <p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/es/9d68fe60ec97.mp3"></audio></p>
 
-<div class="answer">
-    <p>Cuando llegamos al aeropuerto, mi padre notó que había olvidado su pasaporte. Tuvimos que volver a casa en taxi y perdimos el avión. El próximo vuelo era por la noche, así que esperamos siete horas. Si viajara otra vez con mi familia, comprobaría todo dos veces.</p>
+<div class="definition">
+    Cuando llegamos al aeropuerto, mi padre notó que había olvidado su pasaporte. Tuvimos que volver a casa en taxi y perdimos el avión. El próximo vuelo era por la noche, así que esperamos siete horas. Si viajara otra vez con mi familia, comprobaría todo dos veces.
 </div>
 
 <p><strong>In English:</strong> When we arrived at the airport, my father noticed that he had forgotten his passport. We had to take a taxi home and we missed the plane. The next flight was in the evening, so we waited for seven hours. If I travelled again with my family, I would check everything twice.</p>

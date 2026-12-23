@@ -38,6 +38,9 @@
 }
     .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
     </style>
 </head>
 <body>
@@ -181,8 +184,8 @@
 
 <p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/aca09ffc15ac.mp3"></audio></p>
 
-<div class="answer">
-    <p>Quand ma mère était jeune, il y avait des champs là où se trouve l'usine maintenant. Elle nageait dans la rivière, qui est devenue trop sale. La mairie vient de décider de nettoyer l'eau. Si nous travaillions tous ensemble, les poissons reviendraient.</p>
+<div class="definition">
+    Quand ma mère était jeune, il y avait des champs là où se trouve l'usine maintenant. Elle nageait dans la rivière, qui est devenue trop sale. La mairie vient de décider de nettoyer l'eau. Si nous travaillions tous ensemble, les poissons reviendraient.
 </div>
 
 <p><strong>In English:</strong> When my mother was young, there were fields where the factory is now. She used to swim in the river, which has become too dirty. The town council has just decided to clean the water. If we all worked together, the fish would come back.</p>

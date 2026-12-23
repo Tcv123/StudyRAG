@@ -38,6 +38,9 @@
 }
     .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
     </style>
 </head>
 <body>
@@ -181,8 +184,8 @@
 
 <p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/3f33c732e47a.mp3"></audio></p>
 
-<div class="answer">
-    <p>Früher dachte ich, dass berühmte Leute ein leichtes Leben haben. Dann habe ich ein Interview mit einer Schauspielerin gelesen, die wegen Stress monatelang krank gewesen war. Jetzt glaube ich, dass Geld nicht glücklich macht. Wenn ich reich wäre, würde ich die Hälfte meines Geldes Menschen geben, die in Armut leben.</p>
+<div class="definition">
+    Früher dachte ich, dass berühmte Leute ein leichtes Leben haben. Dann habe ich ein Interview mit einer Schauspielerin gelesen, die wegen Stress monatelang krank gewesen war. Jetzt glaube ich, dass Geld nicht glücklich macht. Wenn ich reich wäre, würde ich die Hälfte meines Geldes Menschen geben, die in Armut leben.
 </div>
 
 <p><strong>In English:</strong> I used to think that famous people had an easy life. Then I read an interview with an actress who had been ill for months because of stress. Now I believe that money does not bring happiness. If I were rich, I would give half of my money to people who live in poverty.</p>

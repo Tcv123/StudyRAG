@@ -38,6 +38,9 @@
 }
     .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
     </style>
 </head>
 <body>
@@ -181,8 +184,8 @@
 
 <p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/fr/83ad171cee17.mp3"></audio></p>
 
-<div class="answer">
-    <p>Mes grands-parents ont acheté leur premier ordinateur l'année dernière. Avant, ils avaient toujours eu peur de la technologie. Maintenant, ils nous appellent tous les dimanches et nous envoient des photos amusantes. S'ils n'avaient pas appris à l'utiliser, nous les verrions seulement deux fois par an.</p>
+<div class="definition">
+    Mes grands-parents ont acheté leur premier ordinateur l'année dernière. Avant, ils avaient toujours eu peur de la technologie. Maintenant, ils nous appellent tous les dimanches et nous envoient des photos amusantes. S'ils n'avaient pas appris à l'utiliser, nous les verrions seulement deux fois par an.
 </div>
 
 <p><strong>In English:</strong> My grandparents bought their first computer last year. Before that, they had always been afraid of technology. Now they call us every Sunday and send us funny photos. If they had not learned to use it, we would see them only twice a year.</p>

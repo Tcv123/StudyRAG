@@ -38,6 +38,9 @@
 }
     .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
         .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 600; color: #374151; }
+        .listen audio { height: 38px; min-width: 240px; }
+        @media print { .listen { display: none; } }
     </style>
 </head>
 <body>
@@ -181,8 +184,8 @@
 
 <p class="listen"><span>Hear this text</span> <audio controls preload="none" src="../audio/de/8fbdb3027aa9.mp3"></audio></p>
 
-<div class="answer">
-    <p>Letzten Sommer habe ich im Geschäft meines Onkels gearbeitet. Ich habe gelernt, mit Kunden zu sprechen, und genug Geld verdient, um einen Computer zu kaufen. Nach meinen Prüfungen möchte ich weiter lernen. Meine Mutter denkt, dass ich Rechtsanwalt werden sollte, aber ich arbeite lieber draußen.</p>
+<div class="definition">
+    Letzten Sommer habe ich im Geschäft meines Onkels gearbeitet. Ich habe gelernt, mit Kunden zu sprechen, und genug Geld verdient, um einen Computer zu kaufen. Nach meinen Prüfungen möchte ich weiter lernen. Meine Mutter denkt, dass ich Rechtsanwalt werden sollte, aber ich arbeite lieber draußen.
 </div>
 
 <p><strong>In English:</strong> Last summer I worked in my uncle's shop. I learned to talk to customers and I earned enough money to buy a computer. After my exams, I would like to continue my studies. My mother thinks that I should become a lawyer, but I prefer to work outside.</p>

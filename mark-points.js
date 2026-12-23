@@ -16,7 +16,7 @@
 
   // Lines that guide the marker and earn nothing themselves.
   const GUIDANCE = /^[\s•\-–*]*(allow|accept|do not|don't|reject|ignore|note|notes|for reference|credit|max|maximum|award|or\b|ecf|if |also |the second mark|any (one|two|three|four|five|six)|indicative|context|condone|method|answer|working|example|e\.g\.|level \d|\d+\s*(–|-|to)\s*\d+ marks?|ao\d)/i;
-  const LEVELS = /\blevel [1-5]\b|\bindicative content\b|\bband [1-6]\b|\blevels? of response\b/i;
+  const LEVELS = /\blevel guide\b|\blevel [1-5]\b|\bindicative content\b|\bband [1-6]\b|\blevels? of response\b/i;
   const PREFIX = /^[\s•\-–*]*(?:\([a-z]+\)\s*)*(?:\(?([MABCEG])([1-9])\b\)?|(\d) marks?\s*(?::|for\b|-|–))/;
 
   // Splits a line after every "(1)" or "✓", so each earns its own box.

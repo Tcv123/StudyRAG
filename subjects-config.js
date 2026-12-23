@@ -53,9 +53,10 @@
     // Only Edexcel (9BS0) is built. Add a board here when its content exists,
     // or students can pick a board whose diagnostics and notes are empty.
     'Business Studies':    ['Edexcel'],
-    'French':              ['AQA', 'Edexcel', 'Eduqas'],
-    'German':              ['AQA', 'Edexcel', 'Eduqas'],
-    'Spanish':             ['AQA', 'Edexcel', 'Eduqas'],
+    // Eduqas does not offer GCSE French, German or Spanish in England.
+    'French':              ['AQA', 'Edexcel'],
+    'German':              ['AQA', 'Edexcel'],
+    'Spanish':             ['AQA', 'Edexcel'],
   };
 
   // Subject names where the plain "Edexcel" board entry is not offered at
@@ -89,12 +90,9 @@
 
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
-  // Computer Science, English Language, English Literature, History.
-  const comingSoonGcse = [
-    'French',
-    'German',
-    'Spanish',
-  ];
+  // Computer Science, English Language, English Literature, History,
+  // French, German, Spanish.
+  const comingSoonGcse = [];
 
   // Despite the name (kept for existing callers), this checks the list for
   // whichever level is passed: A-Level/AS or GCSE.

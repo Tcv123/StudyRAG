@@ -278,7 +278,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
       return key[0] === 'G' ? grammar(key) : exam(key);
     },
     noteSource: id => (info[id].theme ? themeNotes(info[id].key) : plainNotes(info[id].key)),
-    paper: () => 'used in all four papers: listening, speaking, reading and writing',
+    paper: id => ({ E1: AQA ? 'Paper 1, Listening' : 'Paper 2, Listening', E2: AQA ? 'Paper 2, Speaking' : 'Paper 1, Speaking', E3: 'Paper 3, Reading', E4: 'Paper 4, Writing' }[info[id].key] || 'used in all four papers: listening, speaking, reading and writing'),
     done: () => {
       const file = path.join(__dirname, `clips-${lang}.json`);
       const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};

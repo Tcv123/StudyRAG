@@ -1,21 +1,28 @@
 #!/usr/bin/env python3
 """Makes the listening recordings for the GCSE language courses.
 
-  python3 scripts/make-audio.py <fr|es|de> <folder with the voice models> [shard/shards]
+  python3 scripts/make-audio.py <fr|es|de> <folder with the voice models>
 
 Reads scripts/courses/languages/clips-<lang>.json (written by build-course.js) and makes every
-missing audio/<lang>/<id>.mp3. Ids come from the text, so a changed text gets a new recording.
+missing audio/<lang>/<id>.mp3. Run it more than once at a time to use more of the computer. Ids come from the text, so a changed text gets a new recording.
 Needs: pip install sherpa-onnx==1.12.26 sherpa-onnx-core==1.12.26 soundfile numpy, and ffmpeg.
 (2.0.4 skips words.) Voices, all openly licensed: French Kokoro ff_siwis, Spanish Kokoro ef_dora
 and em_alex, German Piper thorsten-high. If the Whisper model is in the folder too, each recording
 is written out again by it and the match (0 to 1) is printed, so that bad ones can be found.
 """
-import difflib, json, os, re, subprocess, sys, unicodedata, zlib
+import difflib
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import unicodedata
+import zlib
 import numpy as np
 import sherpa_onnx as s
 
 lang, models = sys.argv[1], sys.argv[2].rstrip('/') + '/'
-shard, shards = map(int, (sys.argv[3] if len(sys.argv) > 3 else '0/1').split('/'))
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 clips = json.load(open(f'{root}/scripts/courses/languages/clips-{lang}.json'))
 out = f'{root}/audio/{lang}/'
@@ -55,9 +62,15 @@ def speak(t, sid, speed=0.95):
 
 
 plain = lambda t: re.sub(r'[^a-z0-9 ]', '', unicodedata.normalize('NFD', t.lower().replace('ß', 'ss').replace('-', ' ').replace("'", ' ').replace('’', ' '))).split()
-for i, (name, c) in enumerate(sorted(clips.items())):
+claims = tempfile.gettempdir() + f'/make-audio-{lang}/'
+os.makedirs(claims, exist_ok=True)
+for name, c in sorted(clips.items()):
     mp3 = f'{out}{name}.mp3'
-    if i % shards != shard or os.path.exists(mp3):
+    if os.path.exists(mp3):
+        continue
+    try:
+        os.close(os.open(claims + name, os.O_CREAT | os.O_EXCL))  # another copy may be making it
+    except FileExistsError:
         continue
     sid = voice(c['text'])
     parts = c['text'].split(' / ')
