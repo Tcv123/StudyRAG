@@ -1,0 +1,34 @@
+# The emergence of communist dictatorship, 1917-41
+## green
+@history-aqa-gcse/1AC.2.green 10,11,12,13,15,16,17,19
+@history-aqa-alevel/2N.2.green 11,12,20
+@history-aqa-gcse/1AC.3.green 2,5,7,10,11,12,14
+@history-aqa-alevel/2N.4.green 15,19
+## amber
+@history-aqa-alevel/2N.2.amber 1,2,5,9,11,13,14
+@history-aqa-alevel/2N.3.amber 3,9,16
+@history-aqa-alevel/2N.4.amber 1,5,6,9,16,18
+@history-aqa-alevel/2N.5.amber 3,4,8,11
+## red
+@history-aqa-alevel/2N.2.red 1,3,4,6
+@history-aqa-alevel/2N.3.red 1
+@history-aqa-alevel/2N.4.red 1,4
+@history-aqa-alevel/2N.5.red 1,3,8
+## w-green
+@history-aqa-alevel/2N.2.w-green 2,3
+@history-aqa-alevel/2N.4.w-green 1
+@history-aqa-alevel/2N.5.w-green 4
+## w-amber
+@history-aqa-alevel/2N.2.w-amber 1,2
+@history-aqa-alevel/2N.4.w-amber 1
+@history-aqa-alevel/2N.5.w-amber 2
+## w-red
+E25 | Stalin's rule was a continuation of Lenin's in the years 1917 to 1941. | For: one party, secret police, camps, ban on factions, grain seizures; Against: scale of terror, use against the party, cult, collectivisation instead of the NEP; Judgement
+X30 | the economic policies of the Soviet government in the years 1918 to 1941. ~ Soviet economic policy was a series of emergencies. War Communism, the NEP and the Five-Year Plans were each a hurried answer to a crisis, and none was part of a master plan. ~ From first to last the aim was the same: to end private ownership. The NEP was a pause for breath, and in 1928 Stalin simply took up again the road that Lenin had opened in 1918. ~ The peasants were the losers in every phase. Their grain fed the Red Army, their taxes paid for recovery and their famine paid for the steelworks. | A: convincing on Civil War, Kronstadt and the grain crisis; underrates ideology; B: supported by the Left's dislike of the NEP; but Lenin may have seen the NEP as long-term; C: strong on requisitioning and 1932 to 1933; the NEP years were better for them; Judge each
+## practice
+@history-aqa-alevel/2N.2.practice 1,6,8,12,13,16
+@history-aqa-alevel/2N.3.practice 8,15,18
+@history-aqa-alevel/2N.4.practice 6,8,12,14,16
+@history-aqa-alevel/2N.5.practice 6,8,12,17
+X30 | the nature of Stalin's dictatorship before 1941. ~ Stalin's was a total dictatorship. He decided who lived and died, what was painted and what was sung, and no one from Politburo to village dared to disagree. ~ Behind the slogans lay disorder. Orders were ignored, figures were invented and local bosses ruled as they pleased. Terror was the sign of a weak state, not a strong one. ~ The dictatorship lasted because many people gained from it. A peasant's son who became an engineer did not see a tyrant. He saw a future. | A: lists, trials and culture support it; exaggerates reach; B: denunciation, quotas passed and false figures support it; but the centre could start and stop terror; C: social mobility and literacy support it; ignores fear and famine; Judge each
+X30 | the reasons for Stalin's rise to power. ~ Stalin won because he had the files. The man who chose the officials chose the congress, and the congress chose the leader. ~ Stalin won because his rivals lost. They laughed at him, quarrelled with one another and woke up too late. ~ Stalin won because he said what the party wanted to hear. Socialism in one country and rapid industry gave tired members pride and purpose. | A: General Secretary, 1925 Congress; Zinoviev also had a base; B: Testament, funeral, late alliance; does not explain what Stalin did well; C: Lenin Enrolment, dislike of the NEP; he changed policy to suit; Judge each

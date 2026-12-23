@@ -1,0 +1,59 @@
+# The Stalinist dictatorship and reaction, 1941-64
+## green
+@history-aqa-alevel/2N.6.green 1,3,4,5,9,11,12,13,15,16
+Who gave the "Secret Speech" in 1956? | Khrushchev | Malenkov | Beria | Bulganin
+What does "de-Stalinisation" mean? | Moving away from Stalin's methods and cult | Moving Stalin's old officials to better posts | Building new statues of Stalin in each city | Making all children study Stalin's writings
+Who was arrested in June 1953 and later shot? | Beria | Molotov | Malenkov | Zhukov
+What was the Virgin Lands scheme? | Ploughing unused land in Kazakhstan and Siberia | Giving farms in Ukraine back to the former owners | Planting forests along the borders of the USSR | Building new cities in the far north
+Which crop was Khrushchev famous for promoting? | Maize | Rice | Cotton | Barley
+Who became the first person in space in 1961? | Yuri Gagarin | Neil Armstrong | Alexei Leonov | John Glenn
+What was the "Thaw"? | A time of looser cultural control after 1953 | The end of winter in the siege of Leningrad | A peace treaty with Germany signed in 1955 | The melting of ice that opened new sea routes
+Who took over as party leader when Khrushchev fell? | Brezhnev | Kosygin | Suslov | Andropov
+In which year did Khrushchev fall from power? | 1964 | 1956 | 1961 | 1968
+Which writer published "One Day in the Life of Ivan Denisovich"? | Solzhenitsyn | Pasternak | Sholokhov | Akhmatova
+## amber
+@history-aqa-alevel/2N.6.amber 1,4,5,11,13,14,17,19
+Why did the other leaders turn on Beria in 1953? | They feared that he would use the police to take power | They wanted him to lead the party in place of Stalin | They were angry that he had freed no prisoners at all | They believed that he had started the war with Finland
+How did Khrushchev defeat Malenkov by 1955? | He used his control of the party to win support | He had him shot after a secret trial by the army | He won a free election held across the USSR | He sent him to the USA as the new ambassador
+What did the Secret Speech criticise? | Stalin's cult and his crimes against the party | Lenin's decision to bring in the New Economic Policy | The way in which the war was won in 1945 | Collectivisation and the Five-Year Plans as a whole
+What was the effect of the Secret Speech in Eastern Europe? | It helped to set off unrest in Poland and Hungary | It ended Soviet control over East Germany at once | It led all of the parties to support Khrushchev | It had no effect, as it was never heard of there
+What was the "Anti-Party Group" of 1957? | Senior leaders who tried to remove Khrushchev | Writers who wanted to end one-party rule | Generals who wanted a new war with the West | Workers who went on strike in Novocherkassk
+Why did the Virgin Lands scheme fade after early success? | Soil erosion and poor planning cut the harvests | Peasants refused to leave the cities to work there | The land was given back to private owners in 1956 | The USA stopped the sale of grain to the USSR
+What changed in housing under Khrushchev? | Millions of small, cheap flats were built | Private builders took over from the state | All flats were sold to the people in them | House building stopped to pay for the space race
+What happened at Novocherkassk in 1962? | Troops shot workers who protested over prices | Farmers took over the collective farms by force | Students began the first legal opposition party | Sailors mutinied and sank their own ship
+How did Khrushchev treat the Church? | He closed thousands of churches in a new campaign | He gave it the right to run schools once more | He left it alone, as Stalin had done in the war | He made the Patriarch a member of the government
+Why was the Gulag cut back after 1953? | Risings and poor output made it a burden | All prisoners had served their full terms | The USA had made this a condition of trade | The camps had been destroyed in the war
+What did splitting the party into farming and industrial sections in 1962 do? | It angered the officials who had backed him | It doubled the output of the collective farms | It ended the power of the local secretaries | It won him new friends in the Politburo
+Why was Khrushchev removed in October 1964? | Colleagues blamed him for failed schemes and rash behaviour | He was too ill to work and had asked to be allowed to retire | He had lost a war with China over the border in Siberia | He had planned to end one-party rule and hold free elections
+## red
+@history-aqa-alevel/2N.6.red 1,3,9,10
+Which best describes de-Stalinisation? | A real change in methods inside an unchanged one-party system | A full break that ended the leading role of the Communist Party | A change of words alone, as mass terror went on as before | A return to Lenin's NEP, with private farms and factories
+Which is the best evidence of real change after 1953? | Leaders who lost power were dismissed and not shot | The party still controlled all of the newspapers | Troops were used against workers in 1962 | Boris Pasternak could not collect his Nobel Prize
+Which is the best judgement on Khrushchev's farming policy? | Output rose at first, but the USSR still had to buy grain abroad | It failed from the start, as output fell in every year after 1953 | It solved the food problem, so the USSR became a major exporter | It made no difference, as he left farming to local officials
+Why did the Secret Speech attack Stalin but not the system? | Khrushchev and others had shared in it and relied on it | Khrushchev did not know about collectivisation or famine | Stalin's supporters had written the speech for him | The system had already been abolished before 1956
+How did Khrushchev's own style help to cause his fall? | He made changes quickly without the support of his colleagues | He refused to make any decision without a vote by the people | He stayed out of public view, so that he had no supporters | He relied on terror, so that his colleagues feared for their lives
+Which statement about living standards by 1964 is best supported? | Better than in 1953, but well below the promises made | Worse than in 1953, as housing and wages had both fallen | Equal to those of the USA, as Khrushchev had promised | Unchanged since 1953, as all money had gone on arms
+## w-green
+@history-aqa-alevel/2N.6.w-green 2,3
+O4 | criticisms of Stalin in the Secret Speech. | Cult of personality; Killing of loyal party members; Mistakes in 1941; Broke Lenin's rules of collective leadership
+O6 | policies of Khrushchev at home. | Virgin Lands; Housing programme; Release of prisoners; Decentralised economic councils; Consumer goods; Campaign against religion
+## w-amber
+@history-aqa-alevel/2N.6.w-amber 1,3
+P10 | Explain why Khrushchev won the struggle for power after Stalin's death. | Party First Secretary; Joined others against Beria; Took over Malenkov's ideas when it suited; Zhukov's support in 1957
+P10 | Explain why Khrushchev fell from power in 1964. | Farm failures and grain imports; Cuban crisis and quarrel with China; Party split angered officials; Rude and rash style; Careful plot by Brezhnev and others
+## w-red
+E25 | De-Stalinisation brought real change to the USSR in the years 1953 to 1964. | For: end of mass terror, Gulag cut, Thaw, housing; Against: one party, censorship, Novocherkassk, Hungary, religion; Judgement
+X30 | Khrushchev's rule in the USSR. ~ Khrushchev was the first Soviet leader to rule without mass terror. He opened the camps, told part of the truth about Stalin and gave ordinary families a front door of their own. ~ He was a gambler who never waited to see how the cards fell. Maize in the wrong soil, a party cut in half and missiles in Cuba: his colleagues had simply had enough. ~ Little of importance changed. The same party, the same plan and the same police ruled in 1964 as in 1953, with only the fear turned down. | A: strong on prisoners and housing; ignores his own past and Novocherkassk; B: fits farming, 1962 reform and the fall; underrates successes; C: right on structures; but turning down fear was a major change; Judge each
+## practice
+@history-aqa-alevel/2N.6.practice 1,5,6,8,12,14,15,17
+O4 | successes of Khrushchev's economic policy. | Higher grain harvests in the mid-1950s; Housing; Space programme; More consumer goods and pensions
+O4 | failures of Khrushchev's economic policy. | Virgin Lands erosion; Maize; Seven-Year Plan targets missed; Price rises in 1962
+O4 | signs of the Thaw in culture. | Solzhenitsyn published in 1962; Foreign visitors and the 1957 youth festival; Fewer writers arrested; Western films and music
+O6 | opponents that Khrushchev faced between 1953 and 1964. | Beria; Malenkov; Molotov and the Anti-Party Group; Party officials after 1962; Army leaders angry at cuts; Protesting workers
+P10 | Explain why Khrushchev made the Secret Speech in 1956. | To break with terror; To weaken rivals close to Stalin; To answer returning prisoners; To renew faith in Lenin's party
+P10 | Explain why the Virgin Lands scheme was launched. | Food shortages; Quick results; Volunteers' enthusiasm; Boosted his standing against Malenkov
+E25 | The economic problems of the USSR were not solved in the years 1945 to 1964. | For: farming, consumer goods, planning faults; Against: heavy industry, housing, space, growth rates; Judgement
+E25 | Khrushchev's own mistakes were the main reason for his fall in 1964. | For: schemes, style, party split; Against: vested interests, foreign events, ambitious colleagues; Judgement
+E25 | The Soviet people had more freedom in 1964 than in 1941. | For: end of mass terror, Thaw, passports for more people, legal reform; Against: censorship, one party, religion; Judgement
+X30 | the impact of the war on Stalin's dictatorship. ~ The war gave Stalin what terror could not: love. After 1945 he ruled as the saviour of the nation and had no need to fear anyone. ~ Victory made Stalin more afraid, not less. He saw a rival in every general and a spy in every returning soldier. ~ The war hardly changed the system. The plans, the camps and the party were all in place in 1939, and all were in place in 1953. | A: cult and prestige support it; "no need to fear" is wrong, given Zhukov and Leningrad; B: filtration of prisoners, Zhukov, Doctors' Plot; C: continuity is clear; but superpower role and war memory were new; Judge each
+X30 | de-Stalinisation. ~ The Secret Speech was an act of courage that began the long end of the Soviet system. ~ The Secret Speech was a weapon in a struggle for power, aimed at men who had stood closer to Stalin. ~ De-Stalinisation came from necessity. The camps no longer paid, the farms could not feed the towns, and terror had frightened even the rulers. | A: later leaders such as Gorbachev were shaped by it; hindsight; B: Molotov and Malenkov were damaged; but it carried risk for him as well; C: supported by changes under Beria and Malenkov in 1953; Judge each
