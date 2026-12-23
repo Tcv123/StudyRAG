@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.2.5 — Beliefs in Society</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2.5 Beliefs in Society</h1>
+<p class="spec-ref">AQA A-level Sociology (7192) &mdash; Paper 2, Section B option (spec section 3.2.5)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of four options in Section B of Paper 2. You need to know: <strong>ideology, science and religion</strong>; religion and <strong>social change or stability</strong>; types of <strong>religious organisation</strong>; how <strong>social groups</strong> differ in belief; and the <strong>significance</strong> of religion today, including secularisation and globalisation.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Is religion a force for stability or change?" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_beliefs" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Functionalist</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Stability that</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">helps everyone</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Marxist</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Stability that helps</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the ruling class</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Feminist</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Stability that</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">helps men</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Weber</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Ideas can</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">cause change</text>
+</svg></div>
+
+<h2>1. What is religion?</h2>
+
+<table>
+    <tr><th>Definition</th><th>Meaning</th><th>Problem</th></tr>
+    <tr><td><strong>Substantive</strong></td><td>Belief in a supernatural power (Weber)</td><td>Leaves out faiths with no god, such as some forms of Buddhism</td></tr>
+    <tr><td><strong>Functional</strong></td><td>What it does, such as uniting people (Durkheim)</td><td>So broad that football could count</td></tr>
+    <tr><td><strong>Constructionist</strong></td><td>What people themselves call religion</td><td>Hard to generalise</td></tr>
+</table>
+
+<h2>2. Theories of religion</h2>
+
+<h3>Functionalism</h3>
+
+<ul>
+    <li><strong>Durkheim</strong> (1915) studied the <strong>Arunta</strong> people of Australia. Each clan had a sacred <strong>totem</strong>. The clan was worshipping itself. Shared rituals strengthen the <strong>collective conscience</strong>, which is the shared values that make cooperation possible. The <strong>sacred</strong> is set apart. The <strong>profane</strong> is ordinary.</li>
+    <li><strong>Malinowski</strong> (1954) said that religion helps people with emotional stress. <strong>Trobriand</strong> islanders used ritual for dangerous ocean fishing but not in the safe lagoon.</li>
+    <li><strong>Parsons</strong> said that it helps with events beyond our control and answers "ultimate" questions about meaning.</li>
+    <li><strong>Bellah</strong> (1970) described <strong>civil religion</strong> in the USA: faith in the nation, with the flag and pledge as sacred symbols.</li>
+</ul>
+
+<p><em>Limit:</em> religion can divide people, as in wars between faiths.</p>
+
+<h3>Marxism</h3>
+
+<p><strong>Marx</strong> called religion "the opium of the people". It dulls the pain of exploitation and is part of <strong>ruling-class ideology</strong>. It promises a better life after death and makes inequality seem ordained by God.</p>
+
+<p><em>Limit:</em> <strong>Abercrombie, Hill and Turner</strong> say that the peasants of pre-capitalist society were not greatly affected by it. Religion can also inspire protest.</p>
+
+<h3>Feminism</h3>
+
+<p>Many religions are <strong>patriarchal</strong> in their organisation, places, texts and laws. But:</p>
+
+<ul>
+    <li><strong>Armstrong</strong> (1993) says that early religions often had goddesses.</li>
+    <li><strong>El Saadawi</strong> says that patriarchal readings, not religion itself, are to blame.</li>
+    <li><strong>Woodhead</strong> describes <strong>religious feminism</strong>. Some Muslim women wear the hijab to enter work and education on their own terms.</li>
+</ul>
+
+<h2>3. Religion and social change</h2>
+
+<h3>Religion as a cause of change: Weber</h3>
+
+<p>In <em>The Protestant Ethic and the Spirit of Capitalism</em> (1905), <strong>Weber</strong> argued that <strong>Calvinism</strong> helped modern capitalism to begin.</p>
+
+<ul>
+    <li><strong>Predestination:</strong> God had already chosen who was saved. This caused anxiety.</li>
+    <li><strong>Asceticism:</strong> no luxury or idleness.</li>
+    <li>A <strong>calling:</strong> hard work was a way to glorify God.</li>
+</ul>
+
+<p>Calvinists worked hard and reinvested their money. Success seemed to be a sign of salvation. Weber said that this was only one cause. Others were also needed.</p>
+
+<p><em>Limits:</em> <strong>Kautsky</strong> says that capitalism came first. <strong>Tawney</strong> says that technology mattered more.</p>
+
+<h3>Religion and protest</h3>
+
+<ul>
+    <li><strong>Civil rights in the USA.</strong> <strong>Bruce</strong> says that Black churches gave a meeting place, moral support and shared beliefs that shamed white Christians.</li>
+    <li><strong>The New Christian Right</strong> has campaigned against abortion and gay rights, with less success.</li>
+    <li><strong>Liberation theology.</strong> From the 1960s, some Catholic priests in Latin America sided with the poor.</li>
+    <li><strong>Millenarian movements</strong> expect change to come from a supernatural power. <strong>Worsley</strong> studied cargo cults in Melanesia.</li>
+</ul>
+
+<p><strong>Bloch</strong> says that religion has a <strong>dual character</strong>. It can support inequality or inspire hope for a better world.</p>
+
+<h2>4. Religious organisations</h2>
+
+<table>
+    <tr><th></th><th>Church</th><th>Denomination</th><th>Sect</th><th>Cult</th></tr>
+    <tr><td>Size</td><td>Large</td><td>Large</td><td>Small</td><td>Small, loose</td></tr>
+    <tr><td>Attitude to society</td><td>Accepts it</td><td>Accepts it</td><td>Hostile</td><td>Mostly tolerant</td></tr>
+    <tr><td>Commitment</td><td>Low</td><td>Medium</td><td>High</td><td>Low</td></tr>
+    <tr><td>Claim to truth</td><td>Only one</td><td>One of many</td><td>Only one</td><td>One of many</td></tr>
+</table>
+
+<p><strong>Roy Wallis</strong> (1984) sorted <strong>new religious movements</strong> (NRMs).</p>
+
+<ul>
+    <li><strong>World-rejecting:</strong> cut off from society, such as the Moonies.</li>
+    <li><strong>World-accommodating:</strong> focus on spiritual matters, such as neo-Pentecostals.</li>
+    <li><strong>World-affirming:</strong> promise success in this world, such as Scientology.</li>
+</ul>
+
+<p><strong>Why do sects grow?</strong></p>
+
+<ul>
+    <li><strong>Marginality.</strong> Weber says that outsiders find a <strong>theodicy of disprivilege</strong>, which explains their suffering.</li>
+    <li><strong>Relative deprivation.</strong> Even middle-class people may feel that they lack meaning.</li>
+    <li><strong>Social change.</strong> Wilson says that rapid change causes anomie.</li>
+</ul>
+
+<p><strong>What happens to them?</strong> <strong>Niebuhr</strong> says that they die out or become <strong>denominations</strong> within a generation, as children lack their parents' zeal. <strong>Wilson</strong> says that some, such as the Amish, last as <strong>established sects</strong>.</p>
+
+<p><strong>New Age</strong> beliefs include crystals, astrology and healing. <strong>Heelas</strong> says that they share <strong>self-spirituality</strong> (look inside yourself) and <strong>detraditionalisation</strong> (trust experience, not authority).</p>
+
+<h2>5. Religion and social groups</h2>
+
+<table>
+    <tr><th>Group</th><th>Pattern</th><th>Explanations</th></tr>
+    <tr><td><strong>Gender</strong></td><td>Women are more likely to believe and attend</td><td>Less willing to take risks (Miller and Hoffman); socialisation; caring roles</td></tr>
+    <tr><td><strong>Ethnicity</strong></td><td>Black and Asian groups are more likely to say that religion is important</td><td><strong>Cultural defence</strong> (Bruce); <strong>cultural transition</strong> (Herberg); countries of origin</td></tr>
+    <tr><td><strong>Age</strong></td><td>Older people attend more</td><td>Ageing effect; <strong>generational effect</strong>; more women live to old age</td></tr>
+    <tr><td><strong>Class</strong></td><td>The poor may join sects</td><td>Deprivation; theodicy</td></tr>
+</table>
+
+<p><strong>Voas and Crockett</strong> (2005) found that each generation is about half as religious as its parents.</p>
+
+<p><strong>Brown</strong> says that women have been leaving church since the 1960s as traditional ideas of femininity have faded.</p>
+
+<h2>6. Secularisation</h2>
+
+<div class="definition">
+    <strong>Wilson</strong> (1966) defined <strong>secularisation</strong> as the process by which religious beliefs, practices and institutions lose social significance.
+</div>
+
+<h3>Evidence in Britain</h3>
+
+<ul>
+    <li>Attendance on Sunday has fallen from about 40% in 1851 to around 5% or less.</li>
+    <li>Fewer than half of people in England and Wales called themselves Christian in the <strong>2021 census</strong> (46.2%).</li>
+    <li>Most weddings are not religious. The Church has less power over law and schools.</li>
+</ul>
+
+<h3>Explanations</h3>
+
+<ul>
+    <li><strong>Rationalisation.</strong> Weber's <strong>disenchantment</strong>. <strong>Bruce</strong> adds a <strong>technological worldview</strong>.</li>
+    <li><strong>Structural differentiation.</strong> Parsons says that the state has taken over education and welfare.</li>
+    <li><strong>Diversity.</strong> <strong>Berger</strong> said that the <strong>sacred canopy</strong> has gone. With many faiths, none seems certain. He later changed his mind.</li>
+    <li><strong>Industrialisation</strong> broke up communities.</li>
+</ul>
+
+<h3>Arguments against</h3>
+
+<ul>
+    <li><strong>Davie:</strong> <strong>believing without belonging</strong> and <strong>vicarious religion</strong>, in which a few practise on behalf of the many.</li>
+    <li><strong>Hervieu-Léger:</strong> <strong>cultural amnesia</strong> has weakened tradition, but we are now <strong>spiritual shoppers</strong>.</li>
+    <li><strong>Lyon:</strong> religion has moved into the sphere of consumption and online.</li>
+    <li><strong>Religious market theory.</strong> <strong>Stark and Bainbridge</strong> say that people always need religion as a <strong>compensator</strong>. Competition improves supply, as in the USA. <em>Limit:</em> <strong>Norris and Inglehart</strong> show that some countries with one main church are very religious.</li>
+    <li><strong>Existential security.</strong> <strong>Norris and Inglehart</strong> say that the need for religion depends on how safe people feel. Poor countries, and unequal ones such as the USA, are more religious.</li>
+</ul>
+
+<p><strong>The Kendal Project</strong> (<strong>Heelas and Woodhead</strong>, 2005) found that 7.9% of people attended church and 1.6% took part in spiritual activities in a week. The "holistic milieu" was growing but could not replace what churches had lost.</p>
+
+<h2>7. Religion in a global context</h2>
+
+<ul>
+    <li><strong>Economic growth.</strong> <strong>Nanda</strong> (2008) says that Hinduism has helped to legitimise the new wealth of India's middle class.</li>
+    <li><strong>Pentecostalism</strong> has grown fast in Latin America and Africa. <strong>Lehmann</strong> says that it adapts to local beliefs.</li>
+    <li><strong>Fundamentalism.</strong> <strong>Giddens</strong> sees it as a reaction to globalisation. It rejects dialogue but uses modern technology.</li>
+    <li><strong>A clash of civilisations?</strong> <strong>Huntington</strong> (1993) said that conflict now follows religious lines. <em>Limit:</em> <strong>Armstrong</strong> points to the politics of the West in the Middle East, and there are deep divisions within each faith.</li>
+</ul>
+
+<h2>8. Ideology, science and religion</h2>
+
+<ul>
+    <li><strong>Popper:</strong> science is an <strong>open</strong> belief system. Claims can be tested and <strong>falsified</strong>.</li>
+    <li><strong>Merton:</strong> science has norms: <strong>communism, universalism, disinterestedness, organised scepticism</strong> (CUDOS).</li>
+    <li><strong>Evans-Pritchard</strong> showed that <strong>Azande</strong> witchcraft beliefs protect themselves from challenge. They are a <strong>closed</strong> system.</li>
+    <li><strong>Polanyi</strong> and <strong>Kuhn</strong> say that science can be closed too, because scientists work within a paradigm.</li>
+    <li><strong>Knorr-Cetina:</strong> scientific facts are <strong>socially constructed</strong> in the laboratory.</li>
+    <li><strong>Mannheim</strong> separated <strong>ideological</strong> thought, which justifies things as they are, from <strong>utopian</strong> thought, which seeks change.</li>
+</ul>
+
+<div class="exam-tip">For secularisation, always ask: by which <strong>definition</strong>, by which <strong>measure</strong> and <strong>where</strong>? Your conclusion can turn on this.</div>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Outline and explain two ways in which religion may be a force for change" (10 marks).</em></p>
+
+<div class="answer">
+    <p>One way is by giving a movement the resources it needs. In the American civil rights movement, Black churches led by ministers such as Martin Luther King offered meeting places, funds and leaders. Bruce says that they also took the moral high ground by pointing out that white Christians preached "love thy neighbour" but supported segregation. This shows that religious belief can challenge inequality. It does not only support it, as many Marxists claim.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what Durkheim learned from the totem?</li>
+    <li>Can you put Weber's argument about Calvinism in four steps?</li>
+    <li>Can you compare a church, a sect and a cult?</li>
+    <li>Can you give two pieces of evidence for secularisation and two arguments against?</li>
+    <li>Can you explain whether science is an open or a closed belief system?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1.2 — Methods in Context</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1.2 Methods in Context</h1>
+<p class="spec-ref">AQA A-level Sociology (7192) &mdash; Paper 1, one 20-mark question (spec section 3.1.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Methods in Context</strong> (MiC) is one 20-mark question on Paper 1. It names a <strong>research method</strong> and an <strong>issue in education</strong>. You judge how well that method would work for studying that issue. Learn the methods themselves in 3.1.3A. This page is about fitting them to schools.</p>
+
+<div class="exam-tip">The key word is <strong>context</strong>. "Questionnaires are cheap" could be said about any study. "Questionnaires are cheap, and a school can hand them to a whole year group in tutor time" is about education.</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three things to link in a Methods in Context answer" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_mic" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">The method</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">its strengths</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">and limitations</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">The people</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">pupils, teachers</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">or parents</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">The issue</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">sensitive, hidden or</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">against the rules?</text>
+</svg></div>
+
+<h2>1. What makes schools different</h2>
+
+<p>A school is a small, controlled place with clear roles. This gives you good points for almost any question.</p>
+
+<table>
+    <tr><th>Feature of schools</th><th>Helps research</th><th>Makes it harder</th></tr>
+    <tr><td>Attendance is the law</td><td>A large sample in one place</td><td>Pupils can't easily refuse, so is consent real?</td></tr>
+    <tr><td>Heads control entry</td><td>Permission opens every door</td><td>They may say no or offer only the best classes</td></tr>
+    <tr><td>Fixed timetable</td><td>Easy to plan</td><td>Little free time, and none near exams</td></tr>
+    <tr><td>Schools collect data</td><td>Registers, results and reports exist</td><td>Data may be shaped to look good</td></tr>
+    <tr><td>Safeguarding</td><td>Protects children</td><td>DBS checks and rules take time</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>gatekeeper</strong> is a person who can allow or refuse access to a group. In a school, this is usually the head teacher.
+</div>
+
+<h2>2. The people you may study</h2>
+
+<h3>Pupils</h3>
+
+<ul>
+    <li><strong>Power.</strong> Adults have authority over pupils. They may see a researcher as a "teacher in disguise" and say what they think is wanted.</li>
+    <li><strong>Ability.</strong> Young children have a smaller vocabulary and a shorter attention span. <strong>Malcolm Hill</strong> (2005) also notes that they may be more open to suggestion, so leading questions are a danger.</li>
+    <li><strong>Vulnerability.</strong> Consent from parents may be needed. Questions must not upset them. If a child reveals harm, the researcher can't keep it secret.</li>
+    <li><strong>Peers.</strong> In groups, pupils may show off or stay silent.</li>
+</ul>
+
+<p><em>To reduce the problems:</em> use simple words, open questions and an informal place. <strong>Greene and Hogan</strong> (2005) advise interviewers not to interrupt and to accept long pauses.</p>
+
+<h3>Teachers</h3>
+
+<ul>
+    <li>They are used to being <strong>observed</strong> by inspectors, so they may put on a performance.</li>
+    <li>They may fear for their <strong>careers</strong>, so they avoid criticising the school or admitting to racist or class-based views.</li>
+    <li>They are <strong>busy</strong>, so long interviews are unwelcome.</li>
+    <li>As professionals, they often support research, which can help.</li>
+</ul>
+
+<h3>Parents</h3>
+
+<ul>
+    <li>They are not all in one place, so they are hard to reach.</li>
+    <li>They want to seem good parents, so they may overstate their interest (<strong>social desirability</strong>).</li>
+    <li>Those who are <strong>least involved</strong> are the least likely to reply. This bias matters most for studies of class.</li>
+</ul>
+
+<h3>Classrooms</h3>
+
+<p>A classroom is a "bounded" space with one teacher and about 30 pupils. It is easy to watch but hard to hide in. An adult can't pass as a pupil, so covert work means taking a role such as teaching assistant.</p>
+
+<h2>3. Matching methods to education</h2>
+
+<table>
+    <tr><th>Method</th><th>Works well for</th><th>Watch out for</th></tr>
+    <tr><td>Questionnaires</td><td>Patterns in large groups, such as reading habits</td><td>Poor literacy; forms that never come back from home</td></tr>
+    <tr><td>Structured interviews</td><td>Comparing groups of parents or pupils</td><td>Fixed questions miss what matters to them</td></tr>
+    <tr><td>Unstructured interviews</td><td>Sensitive topics, such as truancy or racism</td><td>The power gap; time; small samples</td></tr>
+    <tr><td>Group interviews</td><td>Pupils who lack confidence; peer culture</td><td>Peer pressure; one voice may dominate</td></tr>
+    <tr><td>Structured observation</td><td>Counting praise, questions or punishment</td><td>Records actions, not meanings</td></tr>
+    <tr><td>Participant observation</td><td>Subcultures, as in Willis's study</td><td>The adult stands out; ethics of seeing rule-breaking</td></tr>
+    <tr><td>Field experiments</td><td>Cause and effect, such as teachers' expectations</td><td>Deception; harm to some pupils</td></tr>
+    <tr><td>Official statistics</td><td>Gaps by gender, ethnicity or FSM</td><td>Schools may manipulate them; FSM is a rough guide to class</td></tr>
+    <tr><td>Documents</td><td>Hidden messages in textbooks; reports that label</td><td>Written for a certain audience; may be private</td></tr>
+</table>
+
+<h3>Three studies to use as evidence</h3>
+
+<ul>
+    <li><strong>Rosenthal and Jacobson</strong> (1968): a field experiment. It could test cause, but it deceived teachers, and pupils who were not picked may have lost out.</li>
+    <li><strong>Willis</strong> (1977): observation and group interviews. It gave deep insight, but only 12 boys were studied, and they may have shown off.</li>
+    <li><strong>Gewirtz</strong> and others (1995): interviews and documents on school choice. Combining methods gave a fuller picture.</li>
+</ul>
+
+<h2>4. How to answer</h2>
+
+<p>The Item usually has two parts: some information about the <strong>issue</strong>, and some about the <strong>method</strong>. Both contain hints.</p>
+
+<ol>
+    <li><strong>Underline</strong> clues in the Item about the people and the topic.</li>
+    <li>Ask what is special about <strong>this issue</strong>. Is it sensitive? Hidden? Against the rules?</li>
+    <li>Ask what is special about the <strong>people</strong>. Pupils, teachers and parents bring different problems.</li>
+    <li>Take a feature of the method and link it to one of these.</li>
+    <li>Cover <strong>strengths and limitations</strong>, using practical, ethical and theoretical points.</li>
+    <li>End with a short <strong>judgement</strong>, perhaps with a better method or a combination.</li>
+</ol>
+
+<h3>Three levels of point</h3>
+
+<table>
+    <tr><th>Level</th><th>Example, for interviews on labelling</th></tr>
+    <tr><td>About the method only</td><td>Interviews give detailed data</td></tr>
+    <tr><td>About education</td><td>Interviews with teachers can be held at school</td></tr>
+    <tr><td>About <strong>this issue</strong></td><td>Teachers may not admit that they label pupils by class, since it would look unprofessional, so interviews may lack validity</td></tr>
+</table>
+
+<p>The third kind gains the most marks.</p>
+
+<p><strong>Worked example.</strong> <em>Part of an answer on using questionnaires to investigate parents' attitudes to education.</em></p>
+
+<div class="answer">
+    <p>A strength is that questionnaires could be sent home through the school, so the researcher could reach hundreds of parents of different classes at little cost. This would allow comparisons between middle-class and working-class parents. However, those who work long hours or who had bad experiences of school may not send them back. The sample would then be mostly middle class. The researcher might conclude that parents are more interested in education than they are, and would learn least about the very group that most interests sociologists.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Writing an essay about the <strong>issue</strong>, such as why boys underachieve, without discussing how to research it.</li>
+    <li>Writing about the <strong>method</strong> with no mention of schools.</li>
+    <li>Saying that "pupils lie". Explain <strong>why</strong> these pupils might not be truthful with this researcher.</li>
+    <li>Forgetting the Item.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three features of schools that affect research?</li>
+    <li>Can you explain why pupils' answers to adults may lack validity?</li>
+    <li>Can you say why the parents who matter most to a study may be missing from it?</li>
+    <li>Can you turn a general point about observation into one about teacher labelling?</li>
+    <li>Can you plan an answer with practical, ethical and theoretical points on both sides?</li>
+</ul>
+
+</div>
+</body>
+</html>

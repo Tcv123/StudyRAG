@@ -19,7 +19,7 @@ const essay = ['sound, detailed knowledge from several sources, applied closely 
 const ten = ['8 to 10', '4 to 7', '1 to 3'];
 const names = { O4: 'Outline', O6: 'Outline', T10: 'Analyse', X10: 'Outline and explain', E30: 'Evaluate', V20: 'Evaluate', M20: 'Evaluate' };
 const item = s => s + '\n(The Item was written for this question.)\n';
-function practice(c) {
+function practice(c, id) {
   const [code, text, points] = c;
   if (c.length !== 3 || !names[code]) return c;
   const [a, b] = text.split(' ~ ');
@@ -28,11 +28,11 @@ function practice(c) {
     E30: () => `Item B: ${item(a)}Applying material from Item B and your knowledge, evaluate ${b}`,
     V20: () => `Item: ${item(a)}Applying material from the Item and your knowledge, evaluate ${b}`,
     M20: () => `Item: ${item(a)}Applying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using ${b}` }[code]();
-  return [code.replace(/\D/g, ''), names[code], q, `${points} @@ ${code}`];
+  return [code.replace(/\D/g, ''), names[code], q, code[0] === 'O' && !/^3\.[13]\.1/.test(id) ? `${points}; ${({ O4: 'Total 4', O6: 'Total 6' })[code]}; This is a recall check: the real paper has no short questions on this topic` : `${points} @@ ${code}`];
 }
-function written(c) {
+function written(c, id) {
   if (c.length !== 3 || !names[c[0]]) return c;
-  const [marks, , q] = practice(c);
+  const [marks, , q] = practice(c, id);
   return [marks, q, c[2], c[0]];
 }
 module.exports = {

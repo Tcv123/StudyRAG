@@ -503,6 +503,1119 @@ const SOCIOLOGY_AQA_ALEVEL_PRACTICE = {
     "markScheme": "Tripartite system\nComprehensives\n1988 and marketisation\nNew Labour's mix\nCoalition and later governments: academies, free schools, cuts and the Pupil Premium\nMarxist, New Right and social democratic views\nMiddle-class capital\nExternal inequality\nConclusion comparing periods\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
    }
   ]
+ },
+ "3.1.2": {
+  "name": "Methods in Context",
+  "questions": [
+   {
+    "q": "Item: Investigating pupil subcultures. Members of anti-school groups gain status by breaking rules. They may not trust adults. Participant observation lets a researcher spend time with them.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using participant observation to investigate anti-school subcultures.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Insight into meanings, as in Willis's study\nTrust built over months\nOvert role means that pupils may show off or hide things\nAdult can't pass as a pupil, so covert work is hard\nRisk of witnessing rule-breaking and what to report\nSmall sample\nTime and access through the head, whose approval may make pupils suspicious\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating the effect of marketisation. Schools publish results, exclusions and attendance. The government brings these together each year.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using official statistics to investigate differences between schools.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Free, large scale and comparable\nShow trends since league tables began\nPositivists see them as reliable\nSchools may manipulate exclusions, attendance or exam entry to look good\nDefinitions change, for example of a \"good\" pass\nFSM is a crude measure of class\nNo information about why\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating gender and subject choice. Pupils choose their options at a time when they care about how friends see them. Group interviews let several pupils talk together.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using group interviews to investigate why boys and girls choose different subjects.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Pupils may feel safer with friends\nResearcher sees peer pressure in action\nRich detail\nPeer pressure may stop a boy admitting that he likes dance\nOne voice may dominate\nHard to keep things confidential\nHard to analyse\nSchools can provide groups easily\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating teachers' expectations. A teacher may treat pupils in line with what they expect from them. A field experiment lets the researcher change those expectations.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using field experiments to investigate the effect of teachers' expectations on pupils.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Real classroom, so natural setting\nCan test cause and effect, as Rosenthal and Jacobson did\nEthics: deceiving teachers and possible harm to pupils who get less attention\nHard to control other variables such as home background\nHard to repeat exactly\nSchools unlikely to agree\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating bullying. Pupils who are bullied may be ashamed or afraid. A questionnaire can be filled in without giving a name.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using self-completion questionnaires to investigate pupils' experiences of bullying.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Anonymity may bring honest answers\nLarge sample across year groups\nFilled in in class, so high response\nClosed questions set the researcher's own meaning of bullying\nOthers may look at answers\nLiteracy\nSupport needed for upset pupils\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating the curriculum. School textbooks may show some groups more than others. Content analysis counts how often each group appears and in what role.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using documents to investigate ethnocentrism in schools.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Textbooks are easy to get hold of\nNumbers can be compared over time\nNo effect on the people studied\nDoes not show how pupils or teachers understand the content\nCategories depend on the researcher\nHidden curriculum may not be written down\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating pupils from ethnic minorities. Some feel that teachers treat them unfairly. The ethnicity of an interviewer may affect what they say.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using structured interviews to investigate the experiences of ethnic minority pupils.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Reliable and quick\nCan compare groups\nInterviewer can explain words to pupils whose first language is not English\nFixed questions may miss important experiences\nInterviewer's ethnicity and status affect answers\nPupils may fear that teachers will find out\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating life in the classroom. Some researchers sit at the back of a lesson and write down what seems important. They do not take part.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using unstructured non-participant observation to investigate interaction between teachers and pupils.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Natural setting\nFlexible, so the unexpected can be noted\nLess involved than participant observation\nPresence changes behaviour\nObserver's own interpretation\nCan't ask what actions mean\nHard to repeat\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating selection by schools. Head teachers decide which pupils to accept. They know that covert selection is against the rules.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using interviews to investigate how schools select pupils.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Heads have knowledge that nobody else has\nCan ask for details and examples\nHeads are busy and hard to reach\nThey will present the school in the best light\nFew would admit to covert selection\nCould be checked against intake figures\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Item: Investigating achievement over time. Some studies follow the same pupils for many years, using surveys at different ages.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge of research methods, evaluate the strengths and limitations of using longitudinal studies to investigate class differences in achievement.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Shows when gaps begin and how they grow\nSame pupils, so changes are real\nDouglas followed children born in 1946\nCostly and slow\nPupils drop out as families move, often the poorest\nPupils may act differently because they are studied\nJudgement\n\nLevel 5 (17 to 20 marks): accurate knowledge of the method, applied to the particular topic in education named in the question. Strengths and limitations are evaluated.\nLevel 4 (13 to 16): the method is applied to researching education, and some points are about the topic in the question.\nLevel 3 (9 to 12): the method is linked to education in a general way.\nLevel 2 (5 to 8): mostly about the method in general, with little link to education.\nLevel 1 (1 to 4): one or two basic points about research."
+   },
+   {
+    "q": "Outline two reasons why pupils may not tell the truth in interviews.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They may see the interviewer as a teacher (1), so they say what they think is wanted (1)\nThey may want to impress friends (1), so they exaggerate bad behaviour (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two reasons why a head teacher may agree to research.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The findings may help to solve a problem (1), such as poor attendance (1)\nIt may give the school a good image (1), showing that it is open to new ideas (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two problems of using personal documents to study education.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pupils may not agree to share them (1), as diaries are private (1)\nThey may not be typical (1), as only some pupils keep a diary (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two advantages of using group interviews with pupils.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pupils may feel more confident with friends (1), so they say more (1)\nIdeas from one pupil can prompt others (1), which gives more detail (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three factors that a researcher should think about before observing a lesson.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Consent (1): from the school, the teacher and parents (1)\nWhere to sit (1), so as not to disturb the lesson (1)\nHow to record what happens (1), such as on a schedule or in notes afterwards (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three reasons why parents may be difficult to research.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "They are spread out and at work (1), so they are hard to contact (1)\nSome have had bad experiences of school (1), so they refuse (1)\nThey want to seem good parents (1), so they may not be truthful (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline and explain two reasons why researchers may study schools by observation.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Validity: they can see what happens and not only what people say\nTeachers may claim to treat pupils equally but act differently\nSetting: classrooms are small and have regular activities\nBut the observer's presence may change behaviour, as in a lesson put on for show\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ethical problems of researching education.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Consent: pupils may feel that they can't refuse when a school has agreed\nParents must also be asked\nHarm: a study may label or upset pupils\nConfidentiality may have to be broken if a child is at risk\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which teachers' position may affect research on them.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Career: they may avoid criticism of the school or hide racist or class-based views\nInterviews may give an official answer\nWorkload: they have little free time, so response rates may be low\nShort questionnaires may suit them better\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two strengths of using secondary sources to study education.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Statistics: large samples and yearly data show patterns by gender, ethnicity and FSM\nCheap and quick\nDocuments: school reports and policies show what the school says officially\nThey are not changed by the presence of a researcher\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   }
+  ]
+ },
+ "3.1.3A": {
+  "name": "Research Methods",
+  "questions": [
+   {
+    "q": "Outline two reasons for carrying out a pilot study.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "To check that questions are clear (1), so that misleading ones can be changed (1)\nTo train interviewers (1), so that the main study runs smoothly (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two disadvantages of covert observation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is unethical (1), as people have not given consent (1)\nIt is hard to take notes openly (1), so the researcher must rely on memory (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two types of document that sociologists use.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Personal documents (1), such as diaries and letters (1)\nPublic documents (1), such as government reports (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two problems with using group interviews.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Peer pressure (1) may lead people to agree with others (1)\nOne or two people may dominate (1), so others are not heard (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two reasons why a sample may not be representative.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The sampling frame may leave people out (1), such as those with no fixed address (1)\nSome people may refuse to take part (1), and they may differ from those who agree (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three factors that influence a sociologist's choice of topic.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Their theoretical view (1), as a feminist may choose domestic violence (1)\nFunding (1), as the body that pays may want certain topics (1)\nSociety's values (1), as concerns such as inequality change over time (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline and explain two theoretical reasons why interpretivists prefer qualitative methods.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Meanings: people act on the basis of meanings, so sociologists must see the world as they do\nUnstructured interviews allow this\nGrounded theory: ideas grow from the data, as Glaser and Strauss argue\nFixed questions decide in advance what matters\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two problems with using unstructured interviews.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Practical: they take a long time to carry out and to write up, so samples are small\nInterviewers need training\nTheoretical: positivists say that they are not reliable, as each one is different\nInterviewer bias and social desirability may reduce validity\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ethical issues that sociologists need to consider.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Informed consent and deception: covert studies such as Humphreys' break this rule\nSome defend them if there is no other way\nHarm and confidentiality: people could lose jobs or be arrested if named\nExtra care is needed with vulnerable groups\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which sociologists can use documents.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "To study meanings: Thomas and Znaniecki used 764 letters to study Polish migrants' experience\nTo study patterns: content analysis counts, for example, how women are shown in the media\nScott's four tests should be applied\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two differences between overt and covert participant observation.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Validity: covert avoids the Hawthorne effect, while overt may change behaviour\nBut a covert observer can't ask naive questions\nEthics and practice: overt allows consent and open notes\nCovert is hard to enter and to maintain, and dangerous if discovered\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two advantages of using structured interviews.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Reliability: the same questions are asked in the same order, so the study can be repeated\nInterviewers can be trained quickly\nRepresentativeness: Young and Willmott interviewed 933 people\nResponse rates are better than for postal questionnaires\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two uses of the comparative method in sociology.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "It avoids artificial settings: the researcher compares two real groups that differ in one main way\nDurkheim compared suicide in Catholic and Protestant areas\nIt has no ethical problems and can study the past\nBut the sociologist has less control over the variables, so cause is less certain\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two practical problems with participant observation.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Getting in: contact depends on skills, chance and personal characteristics\nStaying in: the researcher must keep up the role without going native\nIt is stressful and can take years\nGetting out may be hard, both emotionally and because of loyalty\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Participant observation lets the sociologist share the life of a group. Some value the insight that this gives. Others doubt whether the findings can be trusted.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of participant observation in sociological research.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Insight, validity, flexibility\nStudies such as Whyte, Venkatesh and Patrick\nPractical and ethical problems\nPositivists: not representative, not reliable, biased\nStructural critics: it ignores wider forces\nOvert or covert\nCompare with interviews\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Interviews range from fixed lists of questions to open conversations. Each type gives a different kind of data.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the strengths and limitations of interviews in sociological research.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Structured: reliable, larger samples, but fixed\nUnstructured: rapport, depth, sensitive topics such as Dobash and Dobash on domestic violence\nFeminist view: Oakley\nInterviewer bias, status gaps, social desirability\nGroup interviews\nPositivist and interpretivist views\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: A chemist can control conditions in a laboratory. A sociologist studies people who know that they are being watched and who live in a complex society.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of experiments in sociological research.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Laboratory: control, reliability, but artificial and small scale\nField experiments: Rosenhan, Rosenthal and Jacobson, Brown and Gay on job applications\nEthics\nHawthorne effect\nInterpretivists: free will can't be explained by cause and effect\nComparative method as a substitute\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Letters, diaries and government papers can show how people live and think. They are not written for sociologists, however.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of documents in sociological research.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Personal and public\nInterpretivists: rich and authentic, as in Thomas and Znaniecki\nOnly source for the past\nScott's tests\nPositivists: unreliable, unless content analysis is used\nTuchman on content analysis\nInterpretation by the researcher\nPractical: cheap but may be hard to obtain\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Sociologists do not choose methods freely. Money, time, ethics and theory all play a part.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that theoretical factors are the most important influence on the choice of research method.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Positivists and interpretivists prefer different kinds of data\nFeminists and action theorists\nPractical: time, funding, access, personal skills\nEthical: harm and consent can rule out a method\nTopic: some groups can't be surveyed\nTriangulation shows that many researchers mix approaches\nConclusion on how factors interact\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Outline and explain two reasons why some data on society may lack validity.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "People may not tell the truth: they lie, forget or say what looks good\nThis affects interviews and questionnaires\nData may be constructed: police and coroners decide what counts\nSo a crime or suicide rate may say more about officials than about behaviour\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   }
+  ]
+ },
+ "3.1.3B": {
+  "name": "Sociological Theory",
+  "questions": [
+   {
+    "q": "Outline two criticisms of functionalism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It ignores conflict (1), such as that between classes or genders (1)\nIt sees people as passive (1), as if they were puppets of the system (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two features of Weber's view of sociology.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It should study structure and also the meanings of action (1), as both are needed for a full account (1)\nHe used verstehen (1), which means seeing the world as the actor does (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ideas used by Goffman.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Front and back stage (1): we act for an audience in some places and relax in others (1)\nRole distance (1): there is a gap between our real self and the role we play (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of labelling theory as an approach.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It fails to explain where labels come from (1), as it ignores power (1)\nIt is deterministic (1), as people seem unable to escape a label (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two reasons why some say that sociology is a science.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It can use objective methods (1), such as statistics, to find patterns (1)\nIt can look for unseen causes (1), as realists say that natural sciences do (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three ways in which sociologists' values may influence their research.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Choice of topic (1), as they study what they see as important (1)\nChoice of method (1), as feminists may prefer open interviews (1)\nInterpretation of results (1), as the same data may be read in different ways (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline and explain two criticisms of Marxist theory.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Economic determinism: it reduces everything to class and the economy\nWeber said that ideas, status and party also matter\nPredictions: revolution has not come in advanced capitalist countries\nLiving standards rose, and the middle class grew instead of shrinking\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two strengths of social action theories.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Meaning: they show how people understand the world and so create society\nLabelling theory shows real effects of definitions\nFree will: they correct the image of people as puppets\nBut they say little about large-scale structures\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two differences between structural and action theories.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Level: structural theories are macro and start with society\nAction theories are micro and start with face-to-face interaction\nDeterminism or choice: structural theories see behaviour as shaped from outside\nAction theories see actors as creative\nGiddens tries to join the two\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which humanistic and structural Marxists differ.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Gramsci: ideas matter, and workers need a counter-hegemony led by organic intellectuals\nPeople can change society\nAlthusser: structures decide history, and people are products of them\nChange comes when contradictions in the levels of society come together\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two features of late modernity, according to Giddens and Beck.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Reflexivity: tradition no longer guides us, so we keep reviewing our choices\nRisk: threats are now made by people, such as climate change\nWe calculate risks and lose trust in experts\nUnlike postmodernists, they think that knowledge can improve society\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which sociologists have seen the relationship between sociology and social policy.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Functionalists and social democrats: sociology provides evidence to help the state to solve problems\nTownsend's work on poverty is an example\nMarxists: policy serves capitalism, so sociology should criticise it\nFeminists see some policies as reinforcing patriarchy\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two arguments in favour of value freedom in sociology.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Trust: if data is collected objectively, others can rely on it\nDurkheim thought that sociologists could be neutral scientists\nProfessional: neutrality avoids sociology being used for politics\nCritics reply that all research starts from a point of view\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Functionalists see society as a system of parts that work together. They say that shared values keep it stable. Others see a world of conflict and change.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of functionalist theory in understanding society.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Organic analogy\nParsons: AGIL, socialisation, social control, evolution\nMerton's criticisms from within: dysfunctions, functional alternatives\nNeofunctionalists\nConflict critics: Marxists and feminists\nAction critics: Wrong on over-socialisation\nPostmodern critics\nLogical critique: teleology\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Marx saw history as a story of class struggle. Some later Marxists changed his ideas to explain why revolution had not happened.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of Marxist theory in understanding society today.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Historical materialism, exploitation, polarisation, alienation, ideology\nGramsci on hegemony\nAlthusser on structures\nCriticism: Weber, economic determinism, growth of the middle class, end of communist states\nStrength: global inequality, financial crises\nFeminists: ignores patriarchy\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Feminists agree that society is unequal between men and women. They disagree about the causes and about what should be done.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of feminist theories in understanding society.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Liberal, radical, Marxist, dual systems, difference feminism\nWalby on patriarchy and capitalism\nDifference feminism: white, Western, middle-class bias\nPoststructuralist feminism: Butler\nSuccesses: laws and research\nCriticism: Somerville on radical feminism\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Some sociologists focus on how people make sense of the world. They say that society is nothing more than people acting together.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of social action theories in understanding society.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Weber, Mead, Blumer, labelling, Goffman, phenomenology, ethnomethodology\nGiddens on structuration\nStrengths: meanings and free will\nCriticism: ignores structure, power, wider patterns, and Craib calls ethnomethodology trivial\nCompare with functionalism and Marxism\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Positivists want sociology to follow the methods of the natural sciences. Others say that people can't be studied in this way. There is also debate about what science is really like.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that sociology should be seen as a science.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Comte, Durkheim's Suicide\nInterpretivists: Weber, Mead, Douglas, Atkinson\nPopper: falsification\nKuhn: paradigms\nRealism: open and closed systems\nPostmodernists and feminists reject science as a model\nConclusion depends on the definition of science\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Governments sometimes use sociological research when they make decisions. At other times they ignore it. Sociologists disagree about how close the two should be.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that sociology should be used to shape social policy.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Worsley: social and sociological problems\nFactors: electoral popularity, cost, interest groups, ideology, globalisation\nFunctionalist and social democratic support\nMarxists: policy hides exploitation\nFeminists: influence on law\nNew Right: less state, stronger families\nPostmodernists: no certain knowledge to offer\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Outline and explain two problems with postmodernist theory.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Power: Philo and Miller say that it ignores inequality, since poor people can't simply choose an identity by shopping\nLogic: it claims that no theory is true, which must apply to itself\nHarvey adds that if all views are equal, there is no basis for improving society\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   }
+  ]
+ },
+ "3.2.2": {
+  "name": "Families and Households",
+  "questions": [
+   {
+    "q": "Outline two types of family diversity, according to the Rapoports.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cultural diversity (1), such as more lone-parent families among Black Caribbean groups (1)\nLife-stage diversity (1), such as newlyweds and retired couples (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of Marxist views of the family.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They ignore the benefits that families bring (1), such as support and love (1)\nThey ignore gender (1), as feminists say that men gain from the family too (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two effects of an ageing population.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "More need for health and social care (1), which raises public spending (1)\nA higher dependency ratio (1), as fewer workers support more pensioners (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which childhood is socially constructed.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It differs between cultures (1), as Punch found that children in rural Bolivia take on work at five (1)\nIt differs over time (1), as Ariès argued that there was no idea of childhood in the Middle Ages (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two policies that may have affected families.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Shared parental leave (1), which lets fathers take part in early care (1)\nThe Marriage (Same Sex Couples) Act (1), which gave same-sex couples equal rights to marry (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three reasons for the fall in the death rate since 1900.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Better nutrition (1), which raised resistance to disease, as McKeown argued (1)\nPublic health measures (1), such as clean water and sewage systems (1)\nMedical improvements (1), such as vaccines and antibiotics (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: Before industry grew, many families worked together on the land. When factories opened, people needed to move for work and the state began to provide schools and hospitals.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the family has been affected by social and economic change.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Move for work\": Parsons says that the nuclear family is geographically mobile\nSocial mobility too, since grown children set up homes of their own\n\"State began to provide\": loss of functions, leaving two irreducible ones\nAnalysis: Anderson found that early industrial life strengthened kin ties, and Laslett that nuclear families came first\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Some women say that they feel responsible for how all the family members feel, as well as for cooking and cleaning. Many also have paid jobs.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the family may be unequal for women.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"How family members feel\": emotion work, Hochschild, and the triple shift\n\"Have paid jobs\": dual burden, Ferri and Smith\nDecision-making and money may also be unequal\nRadical feminists: men as an enemy\nAnalysis: Sullivan and Gershuny found a trend to equality\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: More couples live together before or without marriage. The number of first marriages has fallen a great deal since the 1970s.\n(The Item was written for this question.)\nApplying material from Item A, analyse two reasons for changes in patterns of marriage.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Live together before or without marriage\": less stigma, secularisation, and risk after divorce\n\"First marriages has fallen\": women's careers and economic freedom\nFear of divorce\nAnalysis: Coast found that most cohabiting couples expected to marry, so it may be a stage and not a rejection\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: A government gives tax help to married couples. In another country, both parents have an equal claim to paid leave, and nurseries are cheap.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which social policy may shape family life.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Tax help to married couples\": favours the conventional family, as the New Right want\n\"Equal claim to paid leave\": Drew's familistic and individualistic gender regimes\nSweden as an example\nDonzelot: policing of the family by professionals\nAnalysis: feminists say that policy often assumes a male breadwinner\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two reasons for changes in the rate of divorce.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Law: equal grounds, wider grounds, cheaper costs\nThe no-fault law of 2022 makes blame unnecessary\nAttitudes and expectations: less stigma, secularisation\nFletcher: people expect more from marriage and so leave if it fails\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two criticisms of functionalist views of the family.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Conflict: feminists say that it ignores the oppression of women and domestic violence\nMarxists say that it serves capitalism\nDiversity: it assumes that the nuclear family is universal\nOther institutions can perform the same functions, and Smart stresses people's own meanings\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which the position of children may be unequal.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Between children: class, gender and ethnicity\nHillman found that boys have more freedom to go out, and poor children have worse health\nBetween adults and children: age patriarchy, as Gittins calls it\nAdults control children's space, time, bodies and money\nChildren may resist by acting up or acting down\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two effects of the ageing population on society.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Families: more one-person pensioner households and beanpole families\nGrandparents give childcare but may need care too\nEconomy and age: rising cost of pensions\nMarxists such as Phillipson say that the old are seen as useless to capitalism\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which same-sex relationships may affect ideas about the family.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Chosen families: Weeks says that friendship acts as kinship\nLaw now recognises partnerships\nEquality: Dunne found that lesbian couples shared housework more equally\nThis suggests that gender scripts create inequality, not nature\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Young and Willmott believed that family life is becoming more equal. Feminists disagree. They look at housework, money and violence.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that roles and power in couples are now equal.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "March of progress: symmetrical family\nOakley\nBoulton on responsibility\nGershuny\nEmotion work: Duncombe and Marsden\nMaterial and cultural explanations\nMoney: Pahl and Vogler, Kan\nDecisions: Edgell\nDomestic violence: Dobash, Wilkinson on stress\nPersonal life: Smart on meanings of money\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Some say that childhood today is safer and happier than in the past. Others say that it is under threat or that children are controlled too much.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate sociological views of changes in childhood.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Social construction: Ariès, Punch, Holmes\nMarch of progress: Shorter, laws\nConflict: Firestone and Holt\nInequality among children\nPostman, Palmer: disappearance or toxic\nJenks: not disappearing but changing\nSociology of childhood: Mayall on child as actor\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Since 1900 the birth rate and death rate have both fallen, and people live longer. Migration has also changed the population.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the effects of demographic change on families and households since 1900.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Birth rate: smaller, dual-earner families, more childless couples\nDeath rate: Tranter, McKeown and critics\nAgeing: beanpole, dependency\nMigration: diversity, hybrid identities\nPolicy responses\nMarxist and postmodern views of ageing\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: The New Right argue that state benefits have weakened the family. Feminists say that many policies help to keep women dependent on men.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the impact of social policy on the family.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Functionalist: Fletcher, march of progress\nDonzelot\nNew Right: Almond, Murray on perverse incentives\nConservative, New Labour and Coalition policies\nFeminist: Land, tax and childcare\nGender regimes: Drew\nNeoliberal cuts\nPolicies in China and Romania as comparison\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.2.5": {
+  "name": "Beliefs in Society",
+  "questions": [
+   {
+    "q": "Outline two types of new religious movement, according to Wallis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "World-rejecting (1), such as the Moonies, who cut contact with society (1)\nWorld-affirming (1), such as Scientology, which offers success in this world (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of functionalist views of religion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "They ignore religious conflict (1), such as that between Protestants and Catholics (1)\nThey ignore inequality (1), as religion can support patriarchy (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two features of civil religion in the USA.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "National symbols (1), such as the flag and the pledge of allegiance (1)\nBelief in \"the American way of life\" (1), which unites people of different faiths (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which religion may oppress women.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Places (1), as women may be seated apart or kept from some areas (1)\nReligious laws (1), such as rules on divorce or dress that favour men (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which science differs from religion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Science is open to testing (1), so theories can be proved false (1)\nReligion rests on faith (1), so its claims can't be tested by experiment (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three reasons for the decline in church attendance in the UK.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Rationalisation (1): people look for scientific explanations (1)\nSocial differentiation (1): the state has taken over schools and welfare (1)\nDiversity (1): with so many beliefs, none seems certainly true (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: Priests in some poor countries have helped people to fight for land and education. In other places, church leaders have supported those in power.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which religion may relate to social change.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Fight for land\": liberation theology in Latin America from the 1960s\nBase communities taught literacy and raised awareness\n\"Supported those in power\": religion as ideology that legitimises inequality\nDivine right of kings\nAnalysis: Maduro says that religion has relative autonomy, but the Pope opposed liberation theology in the 1980s\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Older people are more often seen in church than the young. Among the few young people who do attend, many belong to minority ethnic churches or faiths.\n(The Item was written for this question.)\nApplying material from Item A, analyse two patterns of religious participation by age and ethnicity.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Older people\": the ageing effect, or the generational effect\nVoas and Crockett favour the second\n\"Minority ethnic churches\": cultural defence and transition\nYoung Muslims show high rates of practice, as Voas and Crockett found\nAnalysis: secularisation will continue unless belief is passed on, but migration slows it\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Some spiritual groups offer courses to improve health or gain success at work. People can take what they want and move on.\n(The Item was written for this question.)\nApplying material from Item A, analyse two reasons for the growth of New Age beliefs.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Improve health or gain success\": world-affirming and consumer culture\nHeelas on self-spirituality\n\"Take what they want\": Drane links this to postmodern loss of faith in experts\nBruce says that it suits individualism in modern society\nAnalysis: Heelas says that it both rejects and reflects modern life\nSmall numbers\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Some believers read holy texts as literally true and reject modern ideas about family and gender. They often use the latest technology to spread their message.\n(The Item was written for this question.)\nApplying material from Item A, analyse two reasons for the growth of religious fundamentalism.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Reject modern ideas\": response to the uncertainty of globalisation, according to Giddens\nBruce: monotheism and a threat from outside or within\n\"Latest technology\": it is modern as well as traditional\nAnalysis: Haynes says that the failure of local elites to deliver matters more than globalisation in the Middle East\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two differences between churches and sects.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Relationship with society: churches accept the wider world and are often linked to the state\nSects are hostile\nMembership: churches are open to all and place few demands\nSects are exclusive and need commitment, often with a charismatic leader\nBruce adds that churches once claimed a monopoly of truth\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two reasons for gender differences in religious belief and practice.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Risk: Miller and Hoffman say that women are more averse to risk and so avoid the risk of not believing\nSocialisation and roles: women care for children and the sick, so they face birth and death more closely\nPaid work: Brown says that women have been leaving church since the 1960s\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which religion may support capitalism, according to Marxists.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Ideology: it hides exploitation and makes inequality seem God-given\nLenin called it \"spiritual gin\"\nAlienation: it dulls the pain of exploitation, as opium does\nSo workers do not seek the real cause\nCritics say that it does not work on everyone, as Abercrombie argued of peasants\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which postmodern society may have changed religion.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Choice: people shop for beliefs, as Hervieu-Léger says\nPilgrims and converts\nMedia and disembedding: Lyon describes religion online and \"televangelists\"\nHelland compares religion online with online religion\nBruce replies that picking and choosing shows weak faith\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two arguments that science is a belief system like any other.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Closed systems: Evans-Pritchard on Azande witchcraft shows how beliefs protect themselves\nPolanyi says that scientists do the same with contrary evidence\nKuhn's paradigms\nSocial construction: Knorr-Cetina and Woolgar say that facts are made by scientists agreeing\nCritics point to science's practical success\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Weber argued that religious ideas helped to create modern capitalism. Marx saw religion as a product of the economy.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of Weber's ideas in understanding religion and social change.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Protestant ethic: calling, predestination, asceticism\nOther factors were needed\nComparison with Hinduism and Confucianism\nKautsky: capitalism came first\nTawney: technology\nCalvinists were shut out of politics\nTheodicies and types of organisation\nCompared with Marx\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: New religious movements attract attention out of all proportion to their size. Some last, but many disappear.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate sociological explanations of sects and new religious movements.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Typologies: Troeltsch, Niebuhr, Wallis, Stark and Bainbridge\nGrowth: marginality, relative deprivation, social change\nDynamics: Niebuhr, Stark and Bainbridge's cycle, Wilson on conversionist and adventist\nCriticism of Wallis\nBarker\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: In the USA, religion seems strong, and churches compete for members. In much of Europe, attendance is low.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that religious pluralism leads to religious growth.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Stark and Bainbridge: compensators, cycle, historical variation, supply\nNorris and Inglehart: against, as Catholic countries with a near monopoly are religious\nBruce: diversity weakens faith\nUS attendance claims exaggerated: Hadaway\nState regulation\nBeckford\nExistential security as an alternative\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Religious beliefs are often said to serve the interests of men. Many religious organisations are led by men, but most of those who attend are women.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate feminist views of the role of religion.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Patriarchy: organisations, places, texts, laws\nArmstrong: early religions had goddesses\nEl Saadawi\nDe Beauvoir\nWoodhead: religious feminism, hijab\nPentecostal gender paradox: Brusco\nCriticism: Muslim women's own accounts\nChanges: women bishops since 2014 law\nFunctionalist view\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.3.1A": {
+  "name": "Crime: Theories and Social Control",
+  "questions": [
+   {
+    "q": "Outline two differences between crime and deviance.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Crime breaks a law (1), so it can lead to formal punishment such as prison (1)\nDeviance breaks a norm (1), so it may lead only to disapproval, for example for jumping a queue (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two agencies of formal social control.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The police (1), who enforce the law and arrest offenders (1)\nThe courts (1), which decide guilt and pass sentence (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of strain theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It takes official statistics at face value (1), so it over-represents working-class crime (1)\nIt explains only crime for money (1), not vandalism or violence (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two types of deviant subculture, according to Cloward and Ohlin.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Conflict (1), where gangs fight over territory in unstable areas (1)\nRetreatist (1), where \"double failures\" turn to drug use (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of right realism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It ignores wider causes such as poverty (1), which limit people's choices (1)\nIt focuses on petty street crime (1) and ignores corporate crime, which may cost more (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline three bonds that keep people from committing crime, according to Hirschi.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Attachment (1) to parents and teachers, whose opinions matter (1)\nCommitment (1) to a job or education that could be lost (1)\nInvolvement (1) in activities that leave no time for crime (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three techniques that delinquents use to neutralise guilt, according to Matza.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Denial of responsibility (1), such as \"I was drunk\" (1)\nDenial of injury (1), such as \"they can afford it\" (1)\nCondemning the condemners (1), such as \"the police are worse\" (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three ways in which capitalism may cause crime, according to Marxists.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Poverty (1) means that crime may be the only way to survive (1)\nAdvertising (1) creates wants that people can't afford (1)\nCompetition (1) pushes firms to break laws to make a profit (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three aspects of a fully social theory of deviance.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Wider origins (1), such as inequality under capitalism (1)\nThe act itself and its meaning (1), such as rebellion (1)\nThe effects of labelling (1) on the person's later behaviour (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Item A: Society teaches everyone to want money and success. Yet the legal ways to reach these are not open to all.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the structure of society may cause crime.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Teaches everyone to want\": Merton's American Dream puts more stress on goals than on means\n\"Not open to all\": blocked opportunities lead to innovation\nMarxists agree about blocked chances but blame capitalism\nAnalysis: Merton assumes a value consensus, and rich people also commit crime\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Right realists say that offenders are not forced to steal. They look at what they could gain and at the chance of being caught. Some also have parents who did not teach them right from wrong.\n(The Item was written for this question.)\nApplying material from Item A, analyse two causes of crime, according to right realists.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"What they could gain\": rational choice theory, Clarke\nFelson's motivated offender, suitable target and no capable guardian\n\"Did not teach them\": Murray on the underclass and lone parents\nAnalysis: rational choice and poor socialisation pull in different directions, since one stresses free will\nIt does not fit violent, impulsive crime\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: A government may pass a law after a campaign by people with influence. Some groups are more likely than others to be stopped by the police for breaking it.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which crime can be seen as socially constructed.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Campaign by people with influence\": Becker on the Marijuana Tax Act of 1937 and moral entrepreneurs\nAn act becomes a crime only when a law is made\n\"More likely to be stopped\": typifications and selective enforcement\nAnalysis: realists reply that harm to victims is real, whatever the label\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two ways in which functionalists see crime as normal.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Not everyone is socialised equally well: in modern society there are many subcultures with different values\nSo some deviance is certain\nIt performs functions: it unites people against the offender and warns society of problems\nA. K. Cohen said that truancy may show a fault in schools\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which neo-Marxists differ from traditional Marxists on crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Free will: Taylor, Walton and Young reject determinism and see some crime as a conscious choice to resist\nTraditional Marxists say that workers are driven to crime by poverty\nMeaning and labelling: neo-Marxists take in societal reaction\nCritics say that they romanticise offenders as Robin Hoods\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two effects that labelling may have on crime rates.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "It may increase them: exclusion pushes people into crime, as Young found with hippy drug users\nTriplett linked harsher labels for young offenders with more offending\nIt may reduce them: reintegrative shaming keeps offenders in the community\nBraithwaite found lower crime rates where this is used\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two reasons why sociologists disagree about the causes of working-class crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Statistics: functionalists and realists accept that working-class crime is higher, while labelling theorists say that this reflects policing\nStructure or choice: Marxists and strain theorists blame society, while right realists blame the person and family\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item B: Durkheim saw crime as a normal part of society. Merton said that it results from blocked chances. Others say that these theories accept the official picture of crime too easily.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the usefulness of functionalist and strain theories in understanding crime and deviance.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Durkheim: inevitability and functions, but how much crime is right?\nMerton's five adaptations\nSubcultural strain: Cohen, Cloward and Ohlin\nRecent strain: Messner and Rosenfeld on the American Dream\nCriticism: working-class bias, value consensus, ignores the powerful\nLabelling and Marxist views\nMatza\nLeft realists build on it\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Realists say that sociologists should take crime seriously and find ways to reduce it. Left and right realists explain crime very differently.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the usefulness of realist approaches to crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Right: biology, socialisation, rational choice\nControl and punishment\nLeft: relative deprivation, marginalisation, subculture\nYoung on late modernity and the exclusive society\nPolicing and equality\nInfluence on policy: New Labour's \"tough on the causes of crime\"\nCriticism: ignore corporate crime\nLeft realism can't explain why most deprived people do not offend\nInteractionist view of statistics\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Some theories explain crime by the way that society is organised. Others look at how people interact, or at the choices of individuals.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the view that crime and deviance are caused by the structure of society.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Functionalism, strain and subcultures\nMarxism\nNeo-Marxism\nFeminism on patriarchy\nAgainst: labelling theory on interaction\nRight realism on choice and family\nPostmodernists: individualism and thrill, as Katz and Lyng say\nLeft realism mixes structure and culture\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Many young people who offend do so with others. Sociologists disagree about whether they have different values from the rest of society.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate subcultural explanations of crime and deviance.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Cohen, Cloward and Ohlin, Miller\nMatza on drift\nNeo-Marxist: Birmingham CCCS and resistance through style\nLeft realists\nBourgois and Venkatesh on gangs and the illegal economy\nFeminist critique: girls ignored\nLabelling: gangs may be a police label\nPostmodern: Maffesoli's neo-tribes are looser\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.3.1B": {
+  "name": "Crime: Class, Gender and Ethnicity",
+  "questions": [
+   {
+    "q": "Outline two problems with using police statistics to measure crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Not all crime is reported (1), so the figures miss the dark figure (1)\nPolice may choose not to record a crime (1), for example to meet targets (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of the chivalry thesis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Self-report studies show that men do commit more serious offences (1), so the gap is not only due to leniency (1)\nWomen who break gender norms may be punished more harshly (1), as in cases of poor mothers (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two reasons why people may not see corporate crime as a real crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is complex and hard to understand (1), so the media rarely cover it (1)\nOffenders seem respectable (1), so they do not fit the image of a criminal (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ways in which the police may show racism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Stereotyping (1), such as seeing young Black men as suspects (1)\nFailing to take racist attacks seriously (1), as in the Stephen Lawrence case (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of the liberation thesis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Women's crime began to rise before the women's movement of the 1960s (1), so it can't be the cause (1)\nMost female offenders are working class (1) and least affected by liberation (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline three crimes that companies may commit.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Against consumers (1), such as selling unsafe goods (1)\nAgainst employees (1), such as breaking safety laws (1)\nAgainst the environment (1), such as illegal pollution (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three reasons why ethnic minority groups may be over-represented in prison.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Police stop them more often (1), so more are caught (1)\nSome courts may give harsher sentences (1), for example through stereotypes in reports (1)\nPoverty and exclusion (1) may lead some to offend (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three ways in which men may show masculinity through crime.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Violence (1) to gain a reputation for toughness (1)\nDomestic abuse (1) to show power over women (1)\nRisky crimes such as car theft (1) to win respect from friends (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three reasons why women may be treated more leniently by the justice system.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "They may show remorse (1), so police give a caution (1)\nCourts may want to keep mothers with their children (1), so they avoid prison (1)\nMale officers may see women as less dangerous (1), as in the chivalry thesis (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Item A: Some offenders are company directors who wear suits and give to charity. They rarely appear in court, even when their decisions have cost lives.\n(The Item was written for this question.)\nApplying material from Item A, analyse two reasons why corporate crime is under-represented in crime statistics.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Wear suits and give to charity\": trust and high status hide offending\nCarrabine on abuse of trust\n\"Rarely appear in court\": de-labelling and fines in place of prosecution\nUnder-policing and few staff to investigate\nSlapper and Tombs: weak enforcement encourages more\nAnalysis: Marxists see selective enforcement, but some corporate offenders are now prosecuted\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Working-class women may be offered rewards for keeping to the rules, such as a wage or a happy family. Some never receive these rewards.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which class may help to explain crime by women.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"A wage\": Carlen's class deal, where work brings a decent standard of living\n\"A happy family\": the gender deal, where conforming brings family life\nIf both fail, women have little to lose\nBased on Hirschi's control theory\nAnalysis: only 39 women, mostly serious offenders, so it may not be typical\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Old heavy industries gave some men a respected identity. Many of these jobs have gone, while clubs and bars have opened at night.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which changes in society may affect crime by men.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Respected identity\": loss of traditional work may cause a crisis of masculinity\nMesserschmidt says that men then use other resources\n\"Clubs and bars\": Winlow found that bouncers' work gave both pay and the chance to show violence\nBodily capital became important\nAnalysis: links globalisation, class and gender, but most unemployed men do not turn to violence\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two ways in which the criminal justice system may discriminate against ethnic minority groups.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Policing: stop and search rates are much higher for Black people\nCanteen culture supports stereotypes\nCourts and prisons: Hood found that Black men were more likely to be given custody\nThe Lammy Review (2017) reported bias and a lack of trust, which affects pleas and sentences\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two reasons why working-class crime appears higher than middle-class crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Real difference: strain, marginalisation and poverty cause more street crime\nConstructed: Chambliss's \"saints\" and \"roughnecks\" shows how middle-class boys escaped labels\nWhite-collar crime is hidden\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two strengths and limitations of victim surveys as a measure of crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Strength: they uncover unreported crime and use the same questions each year, so trends are reliable\nLimitation: they leave out crimes without a clear victim, such as drug use, and crimes against business\nPeople may forget or not wish to say\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which feminists have changed the study of crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "They made women visible: earlier theories were about men and called themselves general\nHeidensohn and Carlen explained both conformity and offending\nThey showed women as victims: work on domestic abuse and rape challenged the police and courts\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item B: Street crime by the poor fills the courts. Yet some sociologists say that crimes by the powerful cause more harm.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate sociological explanations of the relationship between social class and crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Functionalism, strain, subculture\nLabelling\nMarxism: criminogenic capitalism and selective enforcement\nRealists\nCorporate crime: Sutherland, Tombs, Reiman\nExplanations: strain, differential association, labelling, capitalism\nVictim surveys show that the poor are often victims\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Neo-Marxists claim that the idea of the Black criminal was created to divide the working class. Left realists say that rising crime was real and hurt poor communities most.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the view that ethnic differences in crime are a social construction.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Gilroy, Hall, moral panic\nLabelling: Phillips and Bowling, canteen culture\nSelf-report data\nMacpherson\nAgainst: Lea and Young, victim reports, most crime is intra-ethnic\nCritics of Gilroy: first-generation migrants were law-abiding\nFitzGerald\nConclusion: both real differences and construction\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Some feminists say that women are controlled so tightly that they have little chance to break the law. Others say that women now commit more crime because they have more freedom.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate feminist explanations of women's crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Heidensohn: home, public, work\nCarlen: deals\nAdler: liberation thesis\nSmart: women offenders treated as doubly deviant\nCriticism: deterministic, sample size, class\nWalklate: they shift from crime to conformity\nNon-feminist: Parsons, Pollak\nStatistics on rising arrests: net widening\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Messerschmidt says that men use crime to prove that they are men. This depends on what other resources they have.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the view that masculinity is the main cause of crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Hegemonic and subordinated masculinities\nWhite middle-class, white working-class and Black lower-class youth\nWinlow on bodily capital\nCriticism: description or explanation, not all men offend, over-worked concept\nAlternatives: strain, marginalisation, control, labelling\nFemale offenders\nCorporate crime as masculine too\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.3.1C": {
+  "name": "Crime: Globalisation, Media, Green and State Crime",
+  "questions": [
+   {
+    "q": "Outline two reasons why crime is newsworthy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It breaks the ordinary (1), so it is seen as unusual and dramatic (1)\nIt involves people (1), so readers can feel for victims (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two types of cybercrime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cyber-trespass (1), such as hacking or spreading viruses (1)\nCyber-deception and theft (1), such as phishing for bank details (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two examples of secondary green crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "State violence against protest groups (1), such as the French attack on the ship Rainbow Warrior (1)\nIllegal dumping of toxic waste (1) by organised crime, often because legal disposal is costly (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two groups that have been the subject of a moral panic.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mods and rockers in the 1960s (1), who were shown as violent gangs (1)\nAsylum seekers (1), who have been shown as a threat to jobs and services (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ways in which the internet may help to control crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Surveillance (1), as online activity can be tracked (1)\nPolice can appeal for information (1), so the public can help (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline three ways in which organised crime has become global.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Trafficking of people (1) from poor to rich countries (1)\nThe drugs trade (1), with crops grown in countries such as Colombia for buyers in the West (1)\nMoney laundering (1), as profits move through several countries' banks (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three stages of a moral panic.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "An event is reported by the media in an exaggerated way (1), creating a folk devil (1)\nMoral entrepreneurs demand action (1), such as tougher laws (1)\nPolice react and make more arrests (1), which seems to prove the problem (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three techniques that states use to justify their crimes.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Denial of the victim (1), such as \"they are terrorists\" (1)\nDenial of responsibility (1), such as \"I was only obeying orders\" (1)\nAppeal to higher loyalty (1), such as \"it was to protect the nation\" (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three ways in which companies may harm the environment.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Polluting rivers (1), which damages water supplies (1)\nClearing forests (1), which destroys habitats and adds to climate change (1)\nSending electronic waste abroad (1), where it poisons workers and soil (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Item A: Some harm to the environment is allowed by law. Traditional criminologists do not study it. Others say that they should look at any act that damages the planet.\n(The Item was written for this question.)\nApplying material from Item A, analyse two approaches to the study of green crime.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Allowed by law\": the traditional view has a clear legal definition but accepts the state's rules\n\"Any act that damages\": White's green criminology, or zemiology, studies harm\nIt can compare harms across borders\nAnthropocentric and ecocentric views\nAnalysis: harm is a moral judgement, so green criminology may lack objectivity\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: News reports of street attacks are common, although such crimes are rare. Heavy users of the media often say that they are afraid to go out.\n(The Item was written for this question.)\nApplying material from Item A, analyse two effects that the media may have on people's views of crime.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Common, although rare\": news values and the dramatic fallacy\nFelson\n\"Afraid to go out\": Gerbner's cultivation idea\nSchlesinger and Tumber found that tabloid readers and heavy TV viewers were more afraid\nAnalysis: correlation is not cause, since people who are afraid may stay in and watch more TV\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Soldiers in a war may be told that the enemy are not really human. Acts that would normally be wrong become part of the daily routine.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which sociologists explain crimes by the state.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Not really human\": dehumanisation, so usual morals do not apply\n\"Part of the daily routine\": routinisation allows people to act without thinking\nKelman and Hamilton\nCohen on the culture of denial\nAnalysis: Bauman stresses modern organisation, but in Rwanda ordinary neighbours used simple weapons\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two ways in which green crime is linked to globalisation.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "One world: pollution crosses borders, as with Chernobyl or carbon emissions\nBeck's global risk society\nOne economy: firms move dirty work to places with weak laws\nWorkers and local people in poorer countries suffer most\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two problems with defining state crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Domestic law: states can make their own acts legal, as Nazi Germany did\nHuman rights: this gives a universal standard, but people disagree about which rights count\nCohen says that some violations are not clearly crimes, though they are wrong\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two reasons why moral panics may take place.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Functionalist view: a response to anomie at times of change, which strengthens shared values\nNeo-Marxist view: it distracts from a crisis of capitalism, as in Hall's work on mugging\nBoundary crisis: Cohen linked mods and rockers to new wealth and youth culture after the war\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which new media may lead to crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "New kinds: hacking, phishing and identity theft use networks across the world\nWall's four types\nNew ways to commit old crimes: harassment, fraud and hate speech reach more victims\nPolicing is hard because of scale, borders and low priority\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item B: Young people, migrants and others have at times been described as a threat. Some sociologists say that the reaction does more harm than the behaviour.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the usefulness of the concept of moral panic in understanding crime and the media.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Cohen: exaggeration, prediction, symbolisation\nAmplification\nLinks with labelling\nFunctionalist and neo-Marxist readings\nExamples\nCriticism: proportion, left realists on real fears, McRobbie and Thornton on multi-mediated worlds\nLate modern audiences used to shock\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Governments make laws but may also break them. Some of the worst crimes in history were organised by states.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate sociological explanations of state crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Definitions: Green and Ward, zemiology, human rights\nScale and power\nTypes: McLaughlin\nState-corporate crime\nExplanations: authoritarian personality (Adorno), crimes of obedience, modernity (Bauman), culture of denial (Cohen)\nMarxist view\nProblems of research\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Rivers, forests and the air are damaged every day by human activity. Some of this is against the law, but much is not.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the usefulness of green criminology in understanding crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Traditional and green definitions\nWhite\nSouth's primary and secondary crimes\nBeck\nGlobal examples such as Bhopal\nMarxist: capitalism puts profit first, Snider on weak laws\nEnvironmental discrimination\nCriticism: too broad, value-laden\nStrength: takes in crimes of the powerful\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Large companies and criminal networks now work in many countries at once. National police forces find it hard to keep up.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the impact of globalisation on patterns of crime and on its control.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "New opportunities and risks\nTaylor\nTrafficking, drugs, cybercrime\nGlenny\nFindlay and Hobbs on local links\nControl: international policing, border surveillance, transnational agreements\nConflicts between national laws\nCritics on data\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.3.1D": {
+  "name": "Crime: Control, Prevention and Victims",
+  "questions": [
+   {
+    "q": "Outline two types of displacement of crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Spatial (1): the offender goes to another place (1)\nTemporal (1): the offender waits for another time (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two reasons why victims may be blamed for a crime.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The victim's lifestyle is seen as risky (1), such as walking alone at night (1)\nStereotypes (1), such as ideas about how rape victims dress (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two criticisms of zero tolerance policing.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It can lead to harassment of minority groups (1), which damages trust (1)\nIt may only move disorder to another area (1), so the cause is not dealt with (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two problems with using prison as a punishment.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "High reoffending (1), as contacts with other criminals teach new skills (1)\nLoss of job and family ties (1), which makes it harder to go straight (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline two ways in which people are under surveillance today.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "CCTV in streets and shops (1), which records movements (1)\nData from phones and online accounts (1), which shows contacts and interests (1)\n\nFor each of the two: 1 mark for identifying it and 1 more for explaining it. Total 4."
+   },
+   {
+    "q": "Outline three ways in which left realists would reduce crime.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Democratic policing (1), so that local people trust the police and give information (1)\nTackling inequality (1), such as through jobs with a decent wage (1)\nMulti-agency work (1), so that schools, councils and others work together (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three factors that affect a person's risk of being a victim.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Class (1), as the poorest face more crime (1)\nAge (1), as young people are at more risk of assault (1)\nEthnicity (1), as minority groups face hate crime (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three ways in which punishment may reduce crime.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Deterrence (1), as people fear the results (1)\nIncapacitation (1), as a prisoner can't burgle homes (1)\nRehabilitation (1), as skills and treatment give another path (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Outline three ways in which the state may fail victims.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Police may not take a report seriously (1), as with some domestic abuse (1)\nCourt questioning may be distressing (1), as in rape trials (1)\nIt may not recognise harm (1), as with some workplace deaths (1)\n\nFor each of the three: 1 mark for identifying it and 1 more for explaining it. Total 6."
+   },
+   {
+    "q": "Item A: In the past, criminals were punished in public. Today they are locked away and watched. Some sociologists say that we are now all watched in similar ways.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the control of behaviour has changed over time.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"In public\": Foucault's sovereign power controlled the body through displays of force\n\"Locked away and watched\": disciplinary power and the panopticon lead to self-surveillance\n\"We are all watched\": the carceral archipelago spreads to schools and work\nAnalysis: Foucault exaggerates control, since Goffman shows that inmates resist\nCCTV may not change behaviour much\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Wilson and Kelling say that a broken window that is not repaired sends a message that no one cares. More serious crime then follows.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the environment may affect crime.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"No one cares\": no formal or informal control, so respectable people move out\nEnvironmental improvement: repair at once\n\"More serious crime follows\": the police should act on small disorder\nNew York's Clean Car Program\nAnalysis: more officers, a stronger economy and less crack cocaine may explain the fall in crime\nIt may criminalise the homeless\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Some victims are given sympathy by the press. Others, such as sex workers or homeless men, are said to have brought trouble on themselves.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the label of \"victim\" is socially constructed.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Given sympathy\": Christie's ideal victim\nMedia focus on the weak and blameless\n\"Brought trouble on themselves\": victim blaming, as in victim precipitation\nTombs and Whyte: employers' crimes are explained as the fault of careless workers\nAnalysis: critical victimology shows power, but may ignore choices that victims make\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two ways in which surveillance has changed in recent years.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Technology: Haggerty and Ericson write of surveillant assemblages that join data, such as CCTV and face recognition\nPrediction: Feeley and Simon say that risk groups are managed, not reformed\nLyon calls this social sorting\nIt can become a self-fulfilling prophecy\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two functions of prison in modern society.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Control and reform of offenders: rehabilitation programmes and skills\nBut high reoffending suggests limited success\nIdeology: Reiman says that prisons full of the poor hide crimes of the rich\nMarxists see it as part of the repressive state apparatus\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two impacts of being a victim of crime.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Personal: fear, health effects and loss\nRepeat victims make up a small share of people but suffer a large share of crime\nSocial: hate crimes create waves of harm through a community\nFear may control women's lives\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two reasons why the most vulnerable people may be most likely to be victims.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Structure: poor people live in areas with more crime, and minority groups face racism\nPower: the state may fail to protect them\nTombs and Whyte call this the \"hierarchy of victimisation\", where the powerless are most likely to suffer but least likely to have it recognised\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item B: Some sociologists look at which people are most often victims and why. Others ask who has the power to decide who is a victim.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate sociological explanations of victimisation.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Positivist: Hans von Hentig, Wolfgang\nCritical: Mawby and Walklate, Tombs and Whyte\nPatterns by class, age, ethnicity, gender\nRepeat victims\nFeminist: patriarchy, domestic abuse\nImpact and fear\nSecondary victimisation\nCriticism: victim blaming, ignoring choice\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Cameras, databases and tracking by phone are part of daily life. Foucault argued that being watched makes people control themselves.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the view that surveillance is an effective way of controlling crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Foucault\nPanopticon\nCCTV evidence: Gill and Loveday on burglars and robbers, displacement\nNorris: works in car parks\nSynopticon: Mathiesen\nActuarial justice\nLabelling: Norris and Armstrong\nFeminist: male gaze\nMarxists: the powerful are watched less\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Right realists say that the police and prisons can cut crime. Left realists say that society must become fairer. Marxists say that the system protects the rich.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the view that the criminal justice system works in the interests of the powerful.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Marxist: selective enforcement, ideology\nHall\nFeminist and ethnic bias\nFunctionalist: serves all by keeping order\nRight realist: protects the weak from crime\nLeft realist: can be reformed\nSome prosecutions of the powerful\nGarland on politics and control\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item B: Policies that make crime harder to commit are popular and quick. Critics say that they do nothing about why people offend.\n(The Item was written for this question.)\nApplying material from Item B and your knowledge, evaluate the view that situational crime prevention is the best way to reduce crime.",
+    "marks": 30,
+    "command": "Evaluate",
+    "markScheme": "Clarke: rational choice\nExamples: Felson\nDisplacement: evidence mixed\nCosts and gated communities\nSocial prevention: Perry\nZero tolerance\nWhite-collar crime\nLeft realists\nCultural criminology: thrill offenders are not rational\nConclusion\n\nLevel 5 (25 to 30 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (19 to 24): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (13 to 18): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (7 to 12): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 6): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
  }
 };
 

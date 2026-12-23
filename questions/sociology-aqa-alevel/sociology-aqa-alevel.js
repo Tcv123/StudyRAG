@@ -2039,6 +2039,4587 @@ const SOCIOLOGY_AQA_ALEVEL_QUESTIONS = {
     "answer": 2
    }
   ]
+ },
+ "3.1.2": {
+  "name": "Methods in Context",
+  "green": [
+   {
+    "q": "What does \"Methods in Context\" ask you to do?",
+    "options": [
+     "Apply a research method to an issue in education",
+     "Compare schools in two or more countries",
+     "Write a full plan for your own experiment",
+     "Describe the history of a research method"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which paper has the Methods in Context question?",
+    "options": [
+     "Paper 2",
+     "Paper 3",
+     "All three papers",
+     "Paper 1"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many marks is the Methods in Context question worth?",
+    "options": [
+     "10",
+     "30",
+     "20",
+     "4"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"gatekeeper\"?",
+    "options": [
+     "A person who takes notes during a group interview",
+     "A person who can allow or refuse access to a group",
+     "A pupil who refuses to take part in any research",
+     "A sociologist who checks the work of another one"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is a likely gatekeeper for research in a school?",
+    "options": [
+     "The head teacher",
+     "The school cook",
+     "The Ofsted inspector",
+     "The exam marker"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a DBS check for?",
+    "options": [
+     "To see if a pupil can read a questionnaire",
+     "To see if a sample is large enough to use",
+     "To see if a school has good exam results",
+     "To see if someone is suitable to work with children"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"informed consent\"?",
+    "options": [
+     "Being told about the study after it has been finished",
+     "Agreeing to answer every question that is asked",
+     "Agreeing to take part after being told about the study",
+     "Being paid by a researcher to take part in a study"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who usually has to give consent for research with young children, besides the child?",
+    "options": [
+     "The local newspaper",
+     "A parent or guardian",
+     "The exam board",
+     "An older pupil"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What may cause a teacher to put on a performance in a lesson?",
+    "options": [
+     "Having an observer in the classroom",
+     "Teaching a class that they know well",
+     "Working in a school with a small staff",
+     "Using a textbook that is out of date"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the Hawthorne effect?",
+    "options": [
+     "People forget what they did in the distant past",
+     "People agree with every statement on a form",
+     "People refuse to answer personal questions",
+     "People change what they do because they are studied"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of these is an official statistic on education?",
+    "options": [
+     "A pupil's diary about a school trip",
+     "A teacher's private notes about a class",
+     "The number of pupils excluded each year",
+     "A group interview with parents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of these is a personal document?",
+    "options": [
+     "A national league table",
+     "A pupil's diary",
+     "An Ofsted report",
+     "A school's register"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"sampling frame\" for research on teachers likely to be?",
+    "options": [
+     "A list of staff in the school",
+     "A picture of the staffroom",
+     "A timetable for one class",
+     "A set of interview questions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is a school a \"closed\" setting?",
+    "options": [
+     "It is closed to pupils in the evenings and at weekends",
+     "It has no links with the world outside the school gates",
+     "It is a building that has very few doors and windows",
+     "Entry is controlled and outsiders need permission"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"vulnerability\" in research with pupils?",
+    "options": [
+     "Being more likely to win an argument with an adult",
+     "Being less likely to tell the truth than an adult is",
+     "Being more at risk of harm because of age and lack of power",
+     "Being unable to understand any kind of question"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What makes it hard to use written questionnaires with some young pupils?",
+    "options": [
+     "Their lessons are always too long",
+     "Their reading skills may be limited",
+     "Their classrooms are always too noisy",
+     "Their parents are always present"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which method involves watching lessons and recording events on a set form?",
+    "options": [
+     "Structured observation",
+     "Unstructured interviews",
+     "Content analysis",
+     "A longitudinal survey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"field experiment\"?",
+    "options": [
+     "An experiment in a laboratory with special equipment",
+     "An experiment that takes place on a farm or sports pitch",
+     "An experiment that uses only numbers from the past",
+     "An experiment in a real setting, such as a classroom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which famous field experiment was about teachers' expectations?",
+    "options": [
+     "Learning to Labour",
+     "Hightown Grammar",
+     "Pygmalion in the Classroom",
+     "The Milgram study"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is meant by \"confidentiality\"?",
+    "options": [
+     "Being confident when you ask a question",
+     "Keeping people's identities and details private",
+     "Showing results to all the staff first",
+     "Asking pupils to keep the study a secret"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why might pupils see an adult interviewer as a \"teacher in disguise\"?",
+    "options": [
+     "Adults usually hold authority over pupils in school",
+     "Interviewers always have to wear the school uniform",
+     "Interviewers are always former teachers at the school",
+     "Adults in schools are never allowed to ask questions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How could that affect the validity of pupils' answers?",
+    "options": [
+     "They may give answers that are longer than they need to be",
+     "They may give the same answers on the following day",
+     "They may give answers that can't be turned into numbers",
+     "They may give the answers that they think adults want"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which method may suit pupils who lack confidence on their own?",
+    "options": [
+     "Postal questionnaires",
+     "Laboratory experiments",
+     "Group interviews",
+     "Official statistics"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Greene and Hogan suggest for interviewing young people?",
+    "options": [
+     "Use closed questions and move on after a short pause",
+     "Use open questions and don't interrupt long pauses",
+     "Use leading questions so that they understand the point",
+     "Use written questions and mark the spelling afterwards"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might teachers act differently when a researcher observes a lesson?",
+    "options": [
+     "They may think that they are being judged",
+     "They may not know that anyone is there",
+     "They may have no interest in the pupils",
+     "They may be paid more by the researcher"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might a head teacher refuse access to a researcher?",
+    "options": [
+     "The research may improve the school's results in league tables",
+     "The research may be shorter than the school had asked it to be",
+     "The research may use only statistics that are already published",
+     "The research may take up lesson time or harm the school's image"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why can school statistics on truancy lack validity?",
+    "options": [
+     "Schools do not have to keep any record of absence",
+     "Pupils fill in the registers instead of teachers",
+     "Schools may record absence so as to look better",
+     "Truancy is always recorded twice in each lesson"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why are official statistics on exam results useful for studying class?",
+    "options": [
+     "They explain in detail how pupils feel about their class",
+     "They cover large numbers and allow comparison over time",
+     "They record each parent's job and attitude to education",
+     "They are collected by interviewing pupils in their homes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the main problem with using FSM data to study class and achievement?",
+    "options": [
+     "It gives only a rough measure of social class",
+     "It is secret and can never be used in research",
+     "It includes only pupils in fee-paying schools",
+     "It tells us nothing about income at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might parents of truants be hard to survey by questionnaire?",
+    "options": [
+     "They may return more forms than they were sent",
+     "They may be too interested in school to be typical",
+     "They may already have answered the same questions",
+     "They may not return forms sent out by the school"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which method would give most insight into an anti-school subculture?",
+    "options": [
+     "Official statistics",
+     "A postal questionnaire",
+     "Participant observation",
+     "A laboratory experiment"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What problem would an adult face in covert participant observation of pupils?",
+    "options": [
+     "They could not hear what the pupils were saying in class",
+     "They could not pass as a pupil because of their age",
+     "They could not find any pupils who broke the school rules",
+     "They could not use the results without the pupils' names"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is it hard to study racism among teachers by interview?",
+    "options": [
+     "Teachers may hide views that could harm their careers",
+     "Teachers may not have met any pupils from other groups",
+     "Teachers may not be allowed to speak to other adults",
+     "Teachers may be too young to understand the questions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which of these is a practical advantage of doing research in schools?",
+    "options": [
+     "Pupils can leave at any time, so only keen ones take part",
+     "Pupils have no timetable, so they are free all of the day",
+     "Pupils can sign their own consent, so parents are not told",
+     "Pupils must attend, so there is a large sample in one place"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Hill say that young children are harder to interview?",
+    "options": [
+     "They have more developed language and longer attention spans",
+     "They always refuse to speak when a parent is in the room",
+     "They have less developed language and shorter attention spans",
+     "They always speak at length about things that do not matter"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a possible ethical problem with Rosenthal and Jacobson's study?",
+    "options": [
+     "Pupils who were \"spurters\" may have been moved to a new school",
+     "Pupils who were not \"spurters\" may have received less attention",
+     "Teachers were asked to give pupils an exam that was too hard",
+     "Teachers were told that the results had been picked at random"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might personal documents help in the study of pupils' identities?",
+    "options": [
+     "They can show feelings in the pupils' own words",
+     "They can be collected from every pupil in the country",
+     "They can be turned into numbers with no loss of meaning",
+     "They can be checked against official statistics on identity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which feature of classrooms makes them easy to observe?",
+    "options": [
+     "They are large, open spaces with no set activity",
+     "They are private places that no adult can enter",
+     "They are the same in every school in the country",
+     "They are small, bounded spaces with clear roles"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might research in the staffroom be difficult?",
+    "options": [
+     "Teachers may talk too openly for notes to be taken",
+     "Pupils may be present and stop the teachers talking",
+     "Teachers may distrust an outsider in a private space",
+     "Pupils may complain that they have not been asked"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What can a researcher do to reduce the power gap with pupils?",
+    "options": [
+     "Wear a suit and meet in the head teacher's office",
+     "Use an informal style and meet somewhere relaxed",
+     "Ask a teacher to sit in and check all the answers",
+     "Ask questions in the style of an oral exam at school"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which plan best fits a study of why boys misbehave in lessons?",
+    "options": [
+     "Observe lessons, then ask the boys about what they did",
+     "Collect national exam results for boys and for girls",
+     "Send a questionnaire to boys' parents through the post",
+     "Set up a laboratory in which boys do reading tests"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which weakness of structured observation matters most for studying labelling?",
+    "options": [
+     "It records what teachers mean but not what they do",
+     "It takes place in classrooms, where labels are never used",
+     "It can only be used when there is no teacher in the room",
+     "It records what teachers do but not what they mean by it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A pupil hands out a researcher's forms to classmates. Which new problem may this cause?",
+    "options": [
+     "Answers may be too detailed for a researcher to be able to use",
+     "Answers may come only from teachers and not from any pupils",
+     "Answers may be influenced by friends or not kept private",
+     "Answers may take many years to be collected and to be counted"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which answer would gain most marks in Methods in Context?",
+    "options": [
+     "One that lists every strength of the method in general terms",
+     "One that links a feature of the method to the group or topic",
+     "One that explains the topic in full but not how to research it",
+     "One that describes several other methods and not the one named"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might questionnaires be a poor choice for studying parents' attitudes to school?",
+    "options": [
+     "Parents who are least involved are least likely to reply",
+     "Parents who are least involved are most likely to reply",
+     "Parents' attitudes do not vary from one family to another",
+     "Parents' attitudes are already recorded in official data"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which claim about researching pupils is the most balanced?",
+    "options": [
+     "They are all alike, so any one method will suit every age group",
+     "They are too young to be asked, so only adults should be studied",
+     "They are always honest, so interviews with them need no checking",
+     "They are not all alike, so age and background affect the method"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might marketisation affect research in schools?",
+    "options": [
+     "Schools may ask researchers to publish details of their problems",
+     "Schools may have no reason to care about what researchers write",
+     "Schools may hide problems that could damage their reputation",
+     "Schools may stop collecting any figures on pupils and results"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might two observers in the same class record different things?",
+    "options": [
+     "They may be given two different school timetables to use",
+     "They may interpret the same behaviour in different ways",
+     "They may watch pupils who are absent from the classroom",
+     "They may have sampled two different schools by accident"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A researcher uses past school reports to study labelling. What is the best criticism?",
+    "options": [
+     "Teachers write reports for parents, so they may soften their views",
+     "Teachers write reports in numbers, so they show no opinions at all",
+     "Reports are written by pupils, so they do not show teachers' views",
+     "Reports are always destroyed, so there is nothing left to be studied"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which combination would best check the validity of teachers' claims about fairness?",
+    "options": [
+     "Interviews with teachers and a second set of interviews",
+     "Questionnaires to teachers and a list of their qualifications",
+     "Questionnaires to teachers and figures on their rates of pay",
+     "Interviews with teachers and observation of their lessons"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "3.1.3A": {
+  "name": "Research Methods",
+  "green": [
+   {
+    "q": "What is \"primary data\"?",
+    "options": [
+     "Data from primary schools only",
+     "Data that the sociologist collects",
+     "Data that others have already collected",
+     "Data that is the most important in a study"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"secondary data\"?",
+    "options": [
+     "Data that already exists and was collected by others",
+     "Data that is collected in a second visit to a school",
+     "Data that has been collected twice to check for mistakes",
+     "Data that comes from secondary schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"quantitative data\"?",
+    "options": [
+     "Information in the form of words",
+     "Information about a single person",
+     "Information that is kept secret",
+     "Information in the form of numbers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"qualitative data\"?",
+    "options": [
+     "Information of high quality, usually in numbers",
+     "Information about large groups, usually in tables",
+     "Information about meanings and feelings, usually in words",
+     "Information from the government, usually in reports"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"reliability\" mean?",
+    "options": [
+     "If published, the study would be trusted by all",
+     "If repeated, the method would give the same result",
+     "The result gives a true picture of what is studied",
+     "The people studied are typical of a wider group"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"validity\" mean?",
+    "options": [
+     "The method gives a true picture of what is studied",
+     "The method can be repeated by another researcher",
+     "The method follows all of the ethical guidelines",
+     "The method uses a large sample of people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"representativeness\" mean?",
+    "options": [
+     "Those studied have been elected by the wider group",
+     "Those studied can speak on behalf of the researcher",
+     "Those studied have all given their written consent",
+     "Those studied are a typical cross-section of the group"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"pilot study\"?",
+    "options": [
+     "The last stage of a long research project",
+     "A study of people who work in aircraft",
+     "A small trial run before the main research",
+     "A study that is led by two researchers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"random sample\"?",
+    "options": [
+     "One made up of the first people that the researcher meets",
+     "One in which every person has an equal chance of being picked",
+     "One in which every tenth person on a list is picked",
+     "One made up of people who offer to take part"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"snowball sample\"?",
+    "options": [
+     "One contact leads to others in the same group",
+     "Every tenth name on a list is chosen",
+     "People are chosen in winter months only",
+     "A sample that loses people as time goes by"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"stratified random sampling\"?",
+    "options": [
+     "Asking people to volunteer, then choosing the best of them",
+     "Picking the first people to arrive, then dividing them up",
+     "Asking one person to name another person to be interviewed",
+     "Dividing people into groups, then picking at random in proportion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"closed-ended\" question?",
+    "options": [
+     "One that is asked behind closed doors",
+     "One that can be answered in any way",
+     "One with a set choice of answers",
+     "One that the person refuses to answer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"comparative method\"?",
+    "options": [
+     "An interview that compares two people in the same room",
+     "A thought experiment that compares two similar groups",
+     "A survey that compares prices in several countries",
+     "An experiment in which two scientists compete"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an \"unstructured interview\"?",
+    "options": [
+     "A guided conversation with open questions",
+     "A set of questions read out in a fixed order",
+     "A questionnaire that is filled in at home",
+     "A telephone call with a list of closed questions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"overt\" observation?",
+    "options": [
+     "The people do not know that they are being studied",
+     "The researcher records everything with a hidden camera",
+     "The researcher watches from outside the building",
+     "The people know that they are being studied"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"covert\" observation?",
+    "options": [
+     "The researcher takes no part in the group's activity",
+     "The researcher has the full agreement of the group",
+     "The researcher's identity is hidden from the group",
+     "The researcher uses a fixed schedule of behaviour"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"going native\" mean?",
+    "options": [
+     "Moving back to the country where you were born",
+     "Becoming so involved that you stop observing",
+     "Asking local people to carry out the research",
+     "Refusing to take part in the group's activities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What are \"official statistics\"?",
+    "options": [
+     "Numerical data collected by government or official bodies",
+     "Numerical data collected by a sociologist's own survey",
+     "Written records of a person's private life and thoughts",
+     "Written reports by journalists on social problems"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"content analysis\"?",
+    "options": [
+     "A way of checking that a person is content with a study",
+     "A way of choosing which people to put into a sample",
+     "A way of storing interview tapes on a computer",
+     "A way of studying media or documents, often by counting"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"triangulation\"?",
+    "options": [
+     "Interviewing people in groups of three",
+     "Drawing results on a three-sided graph",
+     "Using two or more methods to check findings",
+     "Choosing three people from each group"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why do positivists like questionnaires?",
+    "options": [
+     "They give deep insight into people's meanings",
+     "They give reliable data that can show patterns",
+     "They let people talk about whatever they want",
+     "They let the researcher become part of a group"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do interpretivists prefer unstructured interviews?",
+    "options": [
+     "People can explain meanings in their own words",
+     "People are asked the same questions in the same order",
+     "Answers can be counted and compared across groups",
+     "Answers are not affected by the interviewer at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which problem do postal questionnaires often have?",
+    "options": [
+     "Too much rapport",
+     "Too much detail",
+     "A high cost per person",
+     "A low response rate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"interviewer bias\"?",
+    "options": [
+     "The interviewer writes down every word that is said",
+     "The interviewer is trained to ask questions neutrally",
+     "The interviewer influences the answers that are given",
+     "The interviewer chooses a sample from a complete list"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"social desirability\" lead people to do?",
+    "options": [
+     "Give answers that they do not understand",
+     "Give answers that make them look good",
+     "Refuse to answer anything about society",
+     "Ask the interviewer questions in return"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which experiment did Rosenhan carry out to study psychiatric hospitals?",
+    "options": [
+     "\"Pseudopatients\" said that they heard voices",
+     "Doctors were asked to fill in a questionnaire",
+     "Patients were given a drug and then observed",
+     "Nurses were interviewed about their patients"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why are laboratory experiments rare in sociology?",
+    "options": [
+     "Laboratory experiments can never be repeated by others",
+     "Laboratory experiments give only words and not numbers",
+     "Society never changes, so there is nothing to be tested",
+     "Society is too complex to be controlled in a laboratory"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which study of suicide used the comparative method?",
+    "options": [
+     "Goffman's",
+     "Venkatesh's",
+     "Durkheim's",
+     "Humphreys'"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What ethical problem does covert observation raise?",
+    "options": [
+     "People know too much about the study",
+     "People can't give informed consent",
+     "People are always paid to take part",
+     "People can check what has been written"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Humphreys' \"Tearoom Trade\" cause concern?",
+    "options": [
+     "He observed men secretly and traced them later",
+     "He paid men to break the law and then reported them",
+     "He published the names of all the men he had met",
+     "He asked men to fill in forms that were too long"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a strength of covert participant observation?",
+    "options": [
+     "People have all agreed to be studied",
+     "It is easy to take notes at any time",
+     "It is easy to repeat the study exactly",
+     "People are more likely to behave naturally"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Venkatesh get to know a gang in Chicago?",
+    "options": [
+     "He answered an advertisement in a local newspaper",
+     "He was introduced by the police who worked there",
+     "He met the leader by chance while doing a survey",
+     "He had been a member of the gang since childhood"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"getting in, staying in and getting out\" describe?",
+    "options": [
+     "The steps in filling in a questionnaire",
+     "The stages of participant observation",
+     "The parts of a laboratory experiment",
+     "The ways to select a random sample"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do interactionists say about crime statistics?",
+    "options": [
+     "They are socially constructed by police decisions",
+     "They are a full and true record of all crime",
+     "They are collected by sociologists in the field",
+     "They are of no interest to any sociologist"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"hard\" statistic?",
+    "options": [
+     "One that is difficult for a reader to understand",
+     "One that only very few people have ever seen",
+     "One that depends on opinions, such as happiness",
+     "One that is not easily changed, such as births"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Marxists say about official statistics?",
+    "options": [
+     "They serve the interests of working people",
+     "They are a neutral record of social facts",
+     "They serve the interests of the ruling class",
+     "They are too expensive for a state to collect"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of Scott's tests asks whether a document is what it claims to be?",
+    "options": [
+     "Credibility",
+     "Authenticity",
+     "Representativeness",
+     "Meaning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of Scott's tests asks whether the author was sincere?",
+    "options": [
+     "Credibility",
+     "Authenticity",
+     "Representativeness",
+     "Meaning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"longitudinal study\"?",
+    "options": [
+     "One that covers a very wide area of the country",
+     "One that uses a questionnaire with many pages",
+     "One that looks at events from the distant past",
+     "One that follows the same people over a long period"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"case study\"?",
+    "options": [
+     "A study of cases that have come to court",
+     "A study of many countries at the same time",
+     "A detailed study of one person, group or event",
+     "A study that uses only closed-ended questions"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "A study can be repeated with the same results, but it misses what people really mean. How would you describe it?",
+    "options": [
+     "Valid but not reliable",
+     "Reliable but not valid",
+     "Both valid and reliable",
+     "Neither valid nor reliable"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might a positivist reject participant observation?",
+    "options": [
+     "It relies on one observer and can't be repeated exactly",
+     "It uses too many people and gives too many numbers",
+     "It gives a true picture but only of whole societies",
+     "It keeps the observer too far away from the group"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which choice shows that theory shapes method?",
+    "options": [
+     "A student picks a survey because it is quick",
+     "A team picks a small town because it is nearby",
+     "A government pays for research on housing costs",
+     "An interpretivist picks diaries to study grief"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which factor best explains why Barker used several methods to study the Moonies?",
+    "options": [
+     "Each method gave exactly the same kind of data",
+     "Each method could be used without any consent",
+     "Each method made up for weaknesses in the others",
+     "Each method took the same amount of time to use"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A researcher on domestic violence builds trust over long talks with women. Which argument supports this?",
+    "options": [
+     "Durkheim's view that people's reasons are not of interest",
+     "Oakley's view that a close relationship gives better data",
+     "Popper's view that a theory must be open to being proved false",
+     "Weber's view that values must be kept out of data collection"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does a large sample not guarantee a representative one?",
+    "options": [
+     "The people in it may all be of a similar type",
+     "The people in it may all give different answers",
+     "The researcher may have to pay for more staff",
+     "The researcher may need a longer sampling frame"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Atkinson argue about suicide statistics?",
+    "options": [
+     "They show the real rate, but not the reasons for it",
+     "They show that coroners always agree with each other",
+     "They show that suicide has the same causes everywhere",
+     "They show how coroners label deaths, not the real rate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best defence of using covert methods?",
+    "options": [
+     "Some groups like to be deceived by a researcher",
+     "It is always quicker than sending out questionnaires",
+     "Some closed groups could never be studied openly",
+     "It never puts the researcher in any kind of danger"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is the choice of topic never purely theoretical?",
+    "options": [
+     "Sociologists have no theories about the topics they study",
+     "Funding, access and society's concerns also shape it",
+     "Every topic has only one method that can be used with it",
+     "Governments choose the topic of every sociological study"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the main reason that triangulation might fail to settle a question?",
+    "options": [
+     "Different methods may give results that conflict",
+     "Different methods can never be used on one topic",
+     "The methods will always share the same weakness",
+     "The methods will always produce identical results"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "3.1.3B": {
+  "name": "Sociological Theory",
+  "green": [
+   {
+    "q": "Which type of theory sees society as based on agreement?",
+    "options": [
+     "Conflict theory",
+     "Labelling theory",
+     "Consensus theory",
+     "Feminist theory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do structural theories look at first?",
+    "options": [
+     "Individuals and how they give meaning to acts",
+     "Society as a whole and how it shapes people",
+     "Small groups and how they talk to each other",
+     "The past and how it is written down"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do social action theories look at first?",
+    "options": [
+     "How people create society through their actions",
+     "How the economy shapes everything else in society",
+     "How the parts of society fit together as a system",
+     "How laws are passed and then put into effect"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"organic analogy\"?",
+    "options": [
+     "Comparing society to a machine",
+     "Comparing society to a drama",
+     "Comparing society to a market",
+     "Comparing society to a living body"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the best-known functionalist to write about system needs?",
+    "options": [
+     "Karl Marx",
+     "Max Weber",
+     "Talcott Parsons",
+     "Erving Goffman"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Marx call those who own the means of production?",
+    "options": [
+     "The proletariat",
+     "The bourgeoisie",
+     "The intelligentsia",
+     "The meritocracy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"false consciousness\"?",
+    "options": [
+     "Not seeing that you are being exploited",
+     "Pretending to be ill to avoid work",
+     "Telling a lie without feeling guilty",
+     "Remembering an event that never happened"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gramsci call the rule of ideas by the ruling class?",
+    "options": [
+     "Anomie",
+     "Verstehen",
+     "Falsification",
+     "Hegemony"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"patriarchy\"?",
+    "options": [
+     "A society in which the state owns the factories",
+     "A society in which older people make decisions",
+     "A society in which men hold power over women",
+     "A society in which women hold the power in families"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which feminists seek change through laws and policies?",
+    "options": [
+     "Radical feminists",
+     "Liberal feminists",
+     "Marxist feminists",
+     "Separatist feminists"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which sociologist compared social life to a play?",
+    "options": [
+     "Erving Goffman",
+     "Harold Garfinkel",
+     "George Herbert Mead",
+     "Alfred Schutz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"metanarrative\"?",
+    "options": [
+     "A short story that is told by one person",
+     "A study that combines many other studies",
+     "A theory that applies only to small groups",
+     "A big story that claims to explain everything"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"globalisation\" in debates about modernity?",
+    "options": [
+     "The growing size of the world's cities",
+     "The growing power of local customs",
+     "The growing links between societies",
+     "The growing age of the population"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wrote about \"risk society\"?",
+    "options": [
+     "Jean Baudrillard",
+     "Ulrich Beck",
+     "David Harvey",
+     "Talcott Parsons"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"objectivity\" mean?",
+    "options": [
+     "Being free of personal bias",
+     "Having a clear personal opinion",
+     "Studying objects and not people",
+     "Disagreeing with other sociologists"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which philosopher said that science must be able to be proved false?",
+    "options": [
+     "Thomas Kuhn",
+     "Auguste Comte",
+     "Michel Foucault",
+     "Karl Popper"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Kuhn call a shared set of ideas that guides a science?",
+    "options": [
+     "A pilot",
+     "A metaphor",
+     "A paradigm",
+     "A sanction"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"social problem\"?",
+    "options": [
+     "A question that sociologists have not yet answered",
+     "A situation that people see as harmful and want changed",
+     "A mistake made in the design of a social survey",
+     "A disagreement between two sociological theories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"social policy\"?",
+    "options": [
+     "Government action to deal with social issues",
+     "A set of rules for how friends should behave",
+     "The rules that sociologists follow in research",
+     "An insurance plan bought by a family"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Durkheim call the things outside us that shape our behaviour?",
+    "options": [
+     "Social roles",
+     "Social problems",
+     "Social contracts",
+     "Social facts"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Merton mean by \"latent functions\"?",
+    "options": [
+     "Results that are planned and known",
+     "Results that do harm to society",
+     "Results that are not intended",
+     "Results that take place at once"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are Parsons' four system needs?",
+    "options": [
+     "Attention, goal attainment, interest, loyalty",
+     "Adaptation, goal attainment, integration, latency",
+     "Adaptation, group conflict, ideology, latency",
+     "Authority, government, integration, labour"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which criticism did Merton make of Parsons?",
+    "options": [
+     "Not every part of society is necessary or useful",
+     "Every part of society is in conflict with others",
+     "Society is made only by face-to-face interaction",
+     "Society can be explained only by the economy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"economic determinism\" as a criticism of Marx?",
+    "options": [
+     "The idea that he did not pay enough attention to work",
+     "The idea that he thought that wages would rise for ever",
+     "The idea that he believed that people were always free",
+     "The idea that he explained too much by the economy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Althusser differ from Gramsci?",
+    "options": [
+     "He stresses ideas and choice, while Gramsci stresses structures",
+     "He stresses gender, while Gramsci stresses religion and the family",
+     "He stresses structures, while Gramsci stresses ideas and choice",
+     "He stresses religion and the family, while Gramsci stresses gender"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do dual systems feminists do?",
+    "options": [
+     "Combine ideas about religion and patriarchy",
+     "Combine ideas about capitalism and patriarchy",
+     "Argue that men and women are now fully equal",
+     "Argue that women should live apart from men"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"intersectionality\" stress?",
+    "options": [
+     "Class, ethnicity and gender combine to shape women's lives",
+     "All women share one experience that is the same everywhere",
+     "Men and women have the same interests in most societies",
+     "Laws alone can bring full equality between the sexes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Weber mean by \"traditional action\"?",
+    "options": [
+     "Choosing the best way to reach a goal",
+     "Acting out of strong feeling or anger",
+     "Acting to serve a religious belief",
+     "Doing something by habit or custom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is Mead's \"taking the role of the other\"?",
+    "options": [
+     "Doing the job of a person who is absent",
+     "Copying a famous person's way of speaking",
+     "Seeing ourselves as other people see us",
+     "Swapping jobs with someone to learn a skill"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is Goffman's \"impression management\"?",
+    "options": [
+     "Controlling the workers in a company",
+     "Controlling how we appear to others",
+     "Checking what people think of a study",
+     "Changing the opinions of voters"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Garfinkel's breaching experiments do?",
+    "options": [
+     "Broke everyday rules to show how people make order",
+     "Broke the law to show how the police label people",
+     "Changed workplaces to show how workers feel",
+     "Changed lessons to show how pupils learn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Giddens' \"structuration\"?",
+    "options": [
+     "Structure always decides how people act",
+     "Action takes place without any structure",
+     "Structure and action never affect each other",
+     "Structure and action depend on each other"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is Baudrillard's \"hyper-reality\"?",
+    "options": [
+     "Reality is so clear that images are not needed",
+     "Science has shown us the one true reality",
+     "Signs and images seem more real than reality",
+     "People agree about what is real and what is not"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do late modernists differ from postmodernists?",
+    "options": [
+     "They say that we can no longer explain or improve society",
+     "They say that we can still explain and improve society",
+     "They say that nothing in society has changed since 1800",
+     "They say that globalisation has had no effect on society"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Popper mean by \"the fallacy of induction\"?",
+    "options": [
+     "A theory can't be proved true just by adding examples",
+     "A theory can be proved true just by adding more examples",
+     "A theory is only a guess, so evidence has no value for it",
+     "A theory is only useful if most scientists believe in it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Kuhn say happens in a scientific revolution?",
+    "options": [
+     "All scientists start to agree at last",
+     "One experiment is repeated many times",
+     "Religion takes the place of science",
+     "One paradigm is replaced by another"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Weber say about values in research?",
+    "options": [
+     "They guide the collection of data but not the choice of topic",
+     "They must be kept out of every one of the stages of research",
+     "They guide the choice of topic but not the collection of data",
+     "They must be allowed to shape every one of the results found"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which side did Becker say that sociologists should take?",
+    "options": [
+     "The side of the state",
+     "The side of the underdog",
+     "The side of the experts",
+     "The side of the police"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"committed sociology\"?",
+    "options": [
+     "Research that openly takes a moral or political side",
+     "Research that must be finished by a certain date",
+     "Research that is paid for by a government office",
+     "Research that claims to have no values at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do Marxists see most social policy?",
+    "options": [
+     "It helps to end capitalism and give workers more power",
+     "It helps every group in society by the same amount",
+     "It helps individuals to solve their private troubles",
+     "It helps to keep capitalism running and workers quiet"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which question would best divide structural and action theorists?",
+    "options": [
+     "Is society changing slowly, or is it changing quickly?",
+     "Are statistics cheap to use, or are they expensive?",
+     "Do people shape society, or does society shape people?",
+     "Is class more important than ethnicity or gender is?"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why can postmodernism be accused of contradicting itself?",
+    "options": [
+     "It says that every theory is true, but gives no examples of any",
+     "It says that no theory is true, but claims to be true itself",
+     "It says that society has changed, but uses evidence from history",
+     "It says that culture is important, but writes about the media"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Keat and Urry describe \"open systems\". Why does this help the case for sociology as science?",
+    "options": [
+     "Some sciences also can't control every variable",
+     "All sciences can control every variable",
+     "Sociology can control more than physics can",
+     "Sociology has no variables that need control"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why would Kuhn say that sociology is pre-paradigmatic?",
+    "options": [
+     "Its members all share one set of ideas",
+     "It has never collected any evidence",
+     "It uses mathematics in most studies",
+     "Its members do not agree on basic ideas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which argument would an interpretivist use against Durkheim's study of suicide?",
+    "options": [
+     "It ignores the differences between countries and religions",
+     "It uses too few cases to show any kind of pattern at all",
+     "It ignores the meanings of the act for those involved",
+     "It uses too many interviews with friends and with families"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Gouldner attacked \"value-free\" sociology. What was his main point?",
+    "options": [
+     "Being neutral is the only way in which to serve the public well",
+     "Hiding behind neutrality avoids responsibility for how work is used",
+     "Values can be removed if a sociologist is paid by the state",
+     "Values are needed only by those who write about religion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A thinker says that all accounts of society are equally valid. What is this view called?",
+    "options": [
+     "Relativism",
+     "Positivism",
+     "Functionalism",
+     "Determinism"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which criticism of functionalism is about logic, not politics?",
+    "options": [
+     "It supports those in power, not those who are poor",
+     "It ignores conflict between social classes and sexes",
+     "It treats people as puppets with no choices to make",
+     "It explains things by their effects, not by their causes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why does the realist view of science matter for Marxism?",
+    "options": [
+     "It accepts only things that can be seen as being real at all",
+     "It says that structures are only words that sociologists invent",
+     "It accepts unseen structures as real if their effects can be seen",
+     "It says that science should never be used to study the economy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What best explains why governments often ignore sociological research?",
+    "options": [
+     "It is always written in a form that nobody is able to read",
+     "It may clash with their beliefs, budgets or need for votes",
+     "It is never about problems that voters are concerned about",
+     "It can only be used by governments in other countries"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "3.2.2": {
+  "name": "Families and Households",
+  "green": [
+   {
+    "q": "What is a \"household\"?",
+    "options": [
+     "One person or a group who live together",
+     "A group of people who are related by blood",
+     "A married couple and their own children",
+     "A person who rents a house from a council"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"nuclear family\"?",
+    "options": [
+     "Three generations who live in one house",
+     "One parent who lives with their children",
+     "Two adults who live together without children",
+     "Two parents and their dependent children"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an \"extended family\"?",
+    "options": [
+     "A family that has more than four children in the home",
+     "A family in which both of the parents have full-time jobs",
+     "A family that includes kin beyond parents and children",
+     "A family that is made up of friends and not of relatives"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"reconstituted family\"?",
+    "options": [
+     "A family that has moved to a new country",
+     "A stepfamily formed by a new partnership",
+     "A family in which grandparents raise children",
+     "A family in which one parent works abroad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"cohabitation\" mean?",
+    "options": [
+     "Living together as a couple without being married",
+     "Living in the same street as members of your family",
+     "Living apart while still being in a relationship",
+     "Living with friends in a shared house or flat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which functionalist said that the family has four essential functions?",
+    "options": [
+     "Friedrich Engels",
+     "Ann Oakley",
+     "Carol Smart",
+     "G. P. Murdock"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are Murdock's four functions of the family?",
+    "options": [
+     "Sexual, religious, economic, political",
+     "Medical, reproductive, legal, educational",
+     "Sexual, reproductive, economic, educational",
+     "Social, religious, financial, political"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two functions did Parsons call \"irreducible\"?",
+    "options": [
+     "Primary education and looking after elderly relatives",
+     "Primary socialisation and stabilising adult personalities",
+     "Producing goods and passing on property to children",
+     "Providing health care and paying for schools"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"symmetrical family\"?",
+    "options": [
+     "One in which roles are more equal and similar",
+     "One in which there are equal numbers of boys and girls",
+     "One in which both sets of grandparents help",
+     "One in which the parents are the same age"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are \"segregated conjugal roles\"?",
+    "options": [
+     "Sharing of tasks and leisure between husband and wife",
+     "Living in separate homes during the working week",
+     "Agreeing not to talk about money in the home",
+     "Clear separation between husband's and wife's tasks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"dual burden\"?",
+    "options": [
+     "Two jobs in two different offices",
+     "Caring for two children under five",
+     "Paid work plus unpaid housework",
+     "Paying for a home and a car at once"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the \"triple shift\" add to the dual burden?",
+    "options": [
+     "Night work",
+     "Emotional work",
+     "School work",
+     "Voluntary work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"birth rate\"?",
+    "options": [
+     "Live births per thousand people per year",
+     "Births per hundred women in their lifetime",
+     "Children born to married couples each year",
+     "Babies who survive their first year of life"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"total fertility rate\"?",
+    "options": [
+     "The number of births per thousand people each year",
+     "The number of women who are able to have children",
+     "The average age at which women have a first child",
+     "The average number of children women will have"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"net migration\"?",
+    "options": [
+     "The total number of people who enter and leave",
+     "The number of people who move within a country",
+     "The difference between immigration and emigration",
+     "The number of people who return home each year"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"life expectancy\" mean?",
+    "options": [
+     "How many years a person can expect to be in work",
+     "How long a person can expect to live on average",
+     "How many people reach the age of 65 each year",
+     "How long the oldest person in a country has lived"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"dependency ratio\"?",
+    "options": [
+     "The size of the non-working population compared with the working one",
+     "The number of children compared with the number of parents at home",
+     "The amount of housework done by men compared with that of women",
+     "The number of divorces compared with the number of marriages"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which law made divorce possible after \"irretrievable breakdown\"?",
+    "options": [
+     "The Equal Pay Act 1970",
+     "The Children Act 1989",
+     "The Marriage Act 1753",
+     "The Divorce Reform Act 1969"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year did same-sex marriage become legal in England and Wales?",
+    "options": [
+     "2004 (after a 2003 Act)",
+     "1997 (after a 1996 Act)",
+     "2014 (after a 2013 Act)",
+     "2020 (after a 2019 Act)"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"beanpole family\"?",
+    "options": [
+     "A family that is short and wide, with many people in one generation",
+     "A family that is long and thin, with few people in each generation",
+     "A family in which all of the members are unusually tall and thin",
+     "A family that lives in the country and grows its own food"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Parsons say that industrial society needed?",
+    "options": [
+     "A mobile workforce, which suits the nuclear family",
+     "A settled workforce, which suits the extended family",
+     "A large workforce, which suits families with many children",
+     "A skilled workforce, which suits families who own farms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which evidence challenges Parsons' view of the pre-industrial family?",
+    "options": [
+     "Laslett found that most English households were extended",
+     "Anderson found no extended families in Preston in 1851",
+     "Anderson found that all families in Preston were nuclear",
+     "Laslett found that most English households were nuclear"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Engels explain the monogamous nuclear family?",
+    "options": [
+     "Women needed to be sure that husbands were at home",
+     "The Church needed children to become priests",
+     "Men needed to be sure that heirs were their own",
+     "The state needed smaller houses to be built"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What ideological function did Zaretsky say that the family performs?",
+    "options": [
+     "It teaches children how to overthrow capitalism",
+     "It seems to be a haven from work under capitalism",
+     "It lets workers share the profits of capitalism",
+     "It shows workers that capitalism is unfair to them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do Marxists see the family and consumption?",
+    "options": [
+     "Advertisers target families and use children's \"pester power\"",
+     "Families stop buying goods when they have young children",
+     "Families make most of the goods that they need at home",
+     "Advertisers avoid families because they have little money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do Marxist feminists such as Ansley say about wives?",
+    "options": [
+     "They are \"breadwinners\" who control the workers' pay",
+     "They are \"gatekeepers\" who limit how long men work",
+     "They are \"partners\" who share power with their men",
+     "They are \"takers of shit\" who absorb workers' anger"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does radical feminist Germaine Greer suggest?",
+    "options": [
+     "A return to the male breadwinner",
+     "Longer working hours for women",
+     "All-female \"matrilocal\" households",
+     "A tax on couples without children"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is Smart's \"personal life perspective\" known for?",
+    "options": [
+     "Seeing only married couples with children as a true family",
+     "Seeing friends, pets and even the dead as part of family life",
+     "Seeing the family as a tool for producing obedient workers",
+     "Seeing blood ties as more important than any other bond"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Oakley criticise in Young and Willmott's work?",
+    "options": [
+     "\"Helping\" once a week is not evidence of equality",
+     "\"Helping\" every day proves that roles are now equal",
+     "Men in their sample did more housework than women",
+     "Women in their sample had no wish to have paid work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gershuny argue about women in paid work?",
+    "options": [
+     "Couples share housework less equally when the wife works full time",
+     "Women who work do more housework than those who stay at home",
+     "Women who work pay for all the housework to be done by others",
+     "Couples share housework more equally when the wife works full time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Pahl and Vogler find about money in couples?",
+    "options": [
+     "Pooling is rare, because most couples now keep money separate",
+     "Women now control the money in almost all working couples",
+     "Pooling is common, but men usually make the major decisions",
+     "Couples with more money have fewer arguments about spending"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Dobash and Dobash conclude about domestic violence?",
+    "options": [
+     "It is often set off when a woman feels that her authority is challenged",
+     "It is often set off when a man feels that his authority is challenged",
+     "It happens because of illness and has no link with power in marriage",
+     "It happens at random and has the same risk for men and for women"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Ariès argue about childhood in the Middle Ages?",
+    "options": [
+     "It did not exist as a separate stage of life",
+     "It was longer and happier than childhood now",
+     "It lasted until marriage for boys and girls",
+     "It was protected by laws on work and school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"march of progress\" view of childhood?",
+    "options": [
+     "Children's lives have steadily got worse over time",
+     "Children have always been treated in the same way",
+     "Children should return to work at an early age",
+     "Children's lives have steadily improved over time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Postman say was causing childhood to disappear?",
+    "options": [
+     "School, which keeps children away from adults",
+     "Books, which teach children to read too early",
+     "Television, which shows children the adult world",
+     "Work, which takes children out of the home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Palmer mean by \"toxic childhood\"?",
+    "options": [
+     "Pollution has made more children physically ill",
+     "Rapid change has harmed children's development",
+     "Parents have become too strict with children",
+     "Schools have taught children about chemicals"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which reason best explains the long-term fall in the birth rate?",
+    "options": [
+     "Changes in the position of women",
+     "A rise in the infant mortality rate",
+     "A fall in the cost of raising a child",
+     "A ban on having more than two children"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Tranter say caused most of the fall in the death rate up to 1970?",
+    "options": [
+     "Fewer deaths from heart disease and cancer",
+     "Fewer deaths from accidents on the roads",
+     "Fewer deaths of soldiers in times of war",
+     "Fewer deaths from infectious diseases"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Giddens mean by a \"pure relationship\"?",
+    "options": [
+     "One that lasts for life because it has been blessed by a church",
+     "One in which the partners do not have a sexual relationship",
+     "One that lasts only as long as both partners' needs are met",
+     "One in which the partners have never been married before"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Beck call the new, less stable family?",
+    "options": [
+     "The patriarchal family",
+     "The negotiated family",
+     "The beanpole family",
+     "The extended family"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Divorce has risen, but most divorced people marry again. Which view does this support?",
+    "options": [
+     "People reject a bad marriage, not marriage itself",
+     "People reject marriage itself, not a bad marriage",
+     "People marry only in order to gain a tax advantage",
+     "People divorce only because the law now forces them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument would the New Right use against cohabitation?",
+    "options": [
+     "It is more stable, so marriage is not needed",
+     "It costs the state less than marriage does",
+     "It gives women more power than they should have",
+     "It is less stable, so children may suffer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why does Chester say that the extent of family diversity has been exaggerated?",
+    "options": [
+     "Most people never live in a nuclear family at any time in life",
+     "Most lone-parent families were created by choice, not by divorce",
+     "Most people are part of a nuclear family for some of their life",
+     "Most households today are made up of three or more generations"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which criticism do Marxists and feminists share of functionalist theory?",
+    "options": [
+     "It ignores the need for children to be socialised",
+     "It ignores exploitation and who really gains",
+     "It pays too much attention to conflict in families",
+     "It pays too much attention to choice and to identity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "May says that Giddens and Beck have a view of the individual that fits only some people. Whom does she mean?",
+    "options": [
+     "White, middle-class men",
+     "Older working-class women",
+     "Young migrants with children",
+     "Parents on low incomes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "An ageing population may be a problem for the state. How would a postmodernist or Hunt challenge this?",
+    "options": [
+     "Older people should leave their jobs as early as possible",
+     "Older people are always poor and depend on their children",
+     "Older people will become a smaller share of the population",
+     "Older people can choose active lifestyles and are a market"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the \"material\" explanation of the unequal division of labour predict?",
+    "options": [
+     "It will become more equal as values change between generations",
+     "It will stay unequal because housework is part of being a woman",
+     "It will become more equal as women earn as much as men",
+     "It will stay unequal because men are not able to do housework"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which finding best supports the \"cultural\" explanation of the division of labour?",
+    "options": [
+     "Women who earn more than their partners pay for others to do housework",
+     "Younger men do more housework than their fathers, whatever they earn",
+     "Every extra £10,000 that a woman earns cuts her housework by two hours",
+     "Couples on lower incomes have fewer machines that save time at home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Carol Smart says that individuals make choices within a web of relationships. Which theory is she criticising?",
+    "options": [
+     "The individualisation thesis",
+     "The warm bath theory",
+     "The march of progress view",
+     "The march of capitalism"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How can a policy be based on an \"ideology of the family\"?",
+    "options": [
+     "It may treat every type of family in the same way as the others",
+     "It may be written by people who do not have families of their own",
+     "It may be based on research into how all people live in reality",
+     "It may assume that one type of family is normal and favour it"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "3.2.5": {
+  "name": "Beliefs in Society",
+  "green": [
+   {
+    "q": "What is a \"substantive\" definition of religion?",
+    "options": [
+     "One that says what religion does for society",
+     "One that says how each person sees their faith",
+     "One that says how religions begin and end",
+     "One that says what religion is, such as belief in God"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"functional\" definition of religion?",
+    "options": [
+     "One based on belief in a supernatural being",
+     "One based on the number of people in a church",
+     "One based on what religion does for people or society",
+     "One based on the history of a religious building"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"sacred\", according to Durkheim?",
+    "options": [
+     "Things that are ordinary and everyday",
+     "Things set apart that inspire awe",
+     "Things that have been proved by science",
+     "Things that belong to the church"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Durkheim call ordinary, everyday things?",
+    "options": [
+     "Profane",
+     "Sacred",
+     "Secular",
+     "Totemic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Marx call religion?",
+    "options": [
+     "The iron cage of the people",
+     "The sacred canopy",
+     "The spiritual marketplace",
+     "The opium of the people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"secularisation\"?",
+    "options": [
+     "The growth of religion's importance in society",
+     "The spread of one religion to other countries",
+     "The decline of religion's importance in society",
+     "The joining together of several churches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"fundamentalism\"?",
+    "options": [
+     "A loss of faith caused by learning about the natural sciences",
+     "A return to what are seen as the basic, literal truths of a faith",
+     "A mix of ideas that are taken from many different religions",
+     "A wish to change religious teaching so as to fit modern life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"theodicy\"?",
+    "options": [
+     "A religious explanation of suffering",
+     "A religious building for prayer",
+     "A song that is used in worship",
+     "A person who studies the Bible"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"church\" in Troeltsch's sense?",
+    "options": [
+     "A small and strict group that is hostile to society",
+     "A loose group with no fixed set of beliefs",
+     "A group of friends who meet online to pray",
+     "A large organisation with a professional clergy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"sect\"?",
+    "options": [
+     "A large organisation that is linked with the state",
+     "A loose set of customers who buy spiritual goods",
+     "A small exclusive group that demands real commitment",
+     "A country in which there is only one legal faith"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"cult\"?",
+    "options": [
+     "A large group with a long history and set beliefs",
+     "A loose group based on shared interests or experiences",
+     "A strict group that broke away from a church",
+     "A government office that deals with religion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"New Age\" refer to?",
+    "options": [
+     "Beliefs and practices such as astrology and healing",
+     "A new branch of science that began in the 1990s",
+     "A church that was founded by Henry VIII",
+     "A law that gave people the freedom to worship"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which concept describes a Protestant idea that God has already chosen who will be saved?",
+    "options": [
+     "Reincarnation",
+     "Secularisation",
+     "Rationalisation",
+     "Predestination"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who linked Calvinism with the rise of capitalism?",
+    "options": [
+     "Karl Marx",
+     "Émile Durkheim",
+     "Max Weber",
+     "Grace Davie"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"charismatic leader\"?",
+    "options": [
+     "One who has been elected by a church council",
+     "One who attracts followers by personal magnetism",
+     "One who inherits a position from a parent",
+     "One who is paid by the state to lead prayers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which gender is more likely to attend church in the UK?",
+    "options": [
+     "Women",
+     "Men",
+     "Neither, as it is equal",
+     "It is not known"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"believing without belonging\" mean?",
+    "options": [
+     "Going to church without holding any beliefs",
+     "Belonging to two religions at the same time",
+     "Believing in science and rejecting religion",
+     "Holding religious beliefs without going to church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whose phrase is \"believing without belonging\"?",
+    "options": [
+     "Steve Bruce",
+     "Bryan Wilson",
+     "Grace Davie",
+     "Peter Berger"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Merton call science's set of norms?",
+    "options": [
+     "The AGIL norms",
+     "The CUDOS norms",
+     "The CAGE norms",
+     "The NICE norms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an \"ideology\"?",
+    "options": [
+     "A set of ideas that may serve a group's interests",
+     "A test that is used to prove a theory false",
+     "A place that is used for worship",
+     "A ritual that marks a stage in life"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Durkheim conclude from the Arunta clan's worship of a totem?",
+    "options": [
+     "They were really worshipping their ancestors' wealth",
+     "They were too simple to understand science",
+     "They were trying to control the weather",
+     "They were really worshipping society itself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When do people turn to religion, according to Malinowski?",
+    "options": [
+     "When an event is minor, controllable and quite relaxing",
+     "When an event is planned, expected and well understood",
+     "When an event is important, uncontrollable and stressful",
+     "When an event is distant, historical and soon forgotten"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Malinowski find in the Trobriand Islands?",
+    "options": [
+     "Rituals were used for safe fishing in the lagoon",
+     "Rituals were used for dangerous ocean fishing",
+     "Rituals were used for both kinds of fishing",
+     "Rituals were used for neither kind of fishing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Bellah mean by \"civil religion\"?",
+    "options": [
+     "Shared loyalty to the nation, shown through symbols and rituals",
+     "A polite discussion between members of different religious groups",
+     "A law that forces all citizens to take part in weekly worship",
+     "A church in which the priests are paid as civil servants"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How might religion hide oppression, according to Marxists?",
+    "options": [
+     "It promises higher wages for workers who go on strike",
+     "It teaches that all people should have equal incomes",
+     "It teaches that rulers can be removed by the people",
+     "It promises rewards in heaven for suffering on earth"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which feminist said that Islam is not itself the cause of women's oppression, but later patriarchal readings of it are?",
+    "options": [
+     "Linda Woodhead",
+     "Simone de Beauvoir",
+     "Nawal El Saadawi",
+     "Karen Armstrong"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Woodhead mean by \"religious feminism\"?",
+    "options": [
+     "Women reject all religion because it is always patriarchal",
+     "Women use religion to gain greater freedom and respect",
+     "Women take the place of men in every religious organisation",
+     "Women set up new religions that men are not able to join"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Weber say that Calvinists worked so hard?",
+    "options": [
+     "Success seemed a sign that they were saved",
+     "Success would let them retire at an early age",
+     "Hard work was a punishment ordered by priests",
+     "Hard work would earn them forgiveness for sins"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which movement shows religion acting as a force for change in the USA?",
+    "options": [
+     "The New Christian Right led by business owners",
+     "The temperance movement led by brewers",
+     "The labour movement led by atheists",
+     "The civil rights movement led by Martin Luther King"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Bloch mean by the \"dual character\" of religion?",
+    "options": [
+     "It has male and female gods in equal numbers",
+     "It is practised at home as well as in a church",
+     "It can inspire protest as well as hold people back",
+     "It uses both words and music in its services"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is liberation theology?",
+    "options": [
+     "A movement of Protestant priests in the USA who sided with business",
+     "A movement of Catholic priests in Latin America who sided with the poor",
+     "A movement of Muslim scholars in Iran who opposed the use of oil wealth",
+     "A movement of Hindu leaders in India who wanted to end all religion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which three types of new religious movement did Wallis describe?",
+    "options": [
+     "World-rejecting, world-accommodating, world-affirming",
+     "World-rejecting, world-ignoring, world-destroying",
+     "World-building, world-accommodating, world-escaping",
+     "World-leading, world-following, world-affirming"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Niebuhr say about sects?",
+    "options": [
+     "They grow into churches with state support within a year",
+     "They never change their beliefs or their way of life",
+     "They always join together to form a much larger sect",
+     "They die out or become denominations within a generation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which measure did Wilson use to show secularisation?",
+    "options": [
+     "Rising numbers of people who read about religion online",
+     "Falling numbers of people who say that they are happy",
+     "Falling church attendance and fewer church weddings",
+     "Rising sales of books on healing and astrology"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Weber mean by \"disenchantment\"?",
+    "options": [
+     "People lose interest in their work because of low pay",
+     "Rational thinking replaces magical and religious thinking",
+     "Followers lose faith in a leader who has lied to them",
+     "People feel sad when an old church is closed down"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Bruce mean by the \"technological worldview\"?",
+    "options": [
+     "We look for natural causes when things go wrong",
+     "We look for supernatural causes when things go wrong",
+     "We believe that machines have spirits of their own",
+     "We believe that God speaks to us through machines"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"religious market theory\" claim?",
+    "options": [
+     "Competition between churches leads to less religion",
+     "Religion grows where one church has a monopoly",
+     "Religion falls where churches advertise themselves",
+     "Competition between churches leads to more religion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Norris and Inglehart mean by \"existential security\"?",
+    "options": [
+     "Feeling sure that God exists and is good",
+     "Feeling protected by a strong police force",
+     "Feeling safe that basic needs will be met",
+     "Feeling that a church will always be open"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do young people attend church less, according to Voas and Crockett?",
+    "options": [
+     "Each young person becomes less religious as they grow old",
+     "Each new generation is less religious than the one before",
+     "Churches have raised the age at which people may join in",
+     "Schools have banned pupils from attending on weekdays"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might religion be strong among ethnic minority groups?",
+    "options": [
+     "It gives support and a sense of identity in a new country",
+     "It is a legal condition for people who enter the country",
+     "It is cheaper for migrants than other leisure activities",
+     "It is weaker in the countries from which migrants come"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which example is the biggest problem for Durkheim's theory of religion?",
+    "options": [
+     "Rituals that bring a village together",
+     "Sacred objects that stand for a clan",
+     "Songs that express shared beliefs",
+     "Religious conflict within one society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Weber's work differ from Marx's view of religion?",
+    "options": [
+     "Religious ideas can never affect the economy",
+     "Religion exists only because of private property",
+     "Religious ideas can help to cause economic change",
+     "Religion is a distraction from class struggle"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the main criticism of using past church attendance to prove secularisation?",
+    "options": [
+     "We can be sure that nobody in the past ever missed a service",
+     "We can't be sure that the past was a \"golden age\" of faith",
+     "Records in the past show only people who did not attend",
+     "Attendance in the past was lower than it is at present"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Heelas and Woodhead studied Kendal. What did their findings show?",
+    "options": [
+     "Spirituality grew, but not enough to make up for church decline",
+     "Spirituality grew by more than enough to make up for church decline",
+     "Spirituality and church attendance both grew at the same rate",
+     "Spirituality and church attendance were both unchanged in Kendal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument best defends religious market theory against Bruce?",
+    "options": [
+     "Some countries with one church, like Poland, are quite religious",
+     "Many people in Europe never go to any kind of religious service",
+     "Many people in Europe have religious needs that never change",
+     "Some countries with many churches, like the USA, are quite religious"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does fundamentalism relate to globalisation, in Giddens' view?",
+    "options": [
+     "It is a cause of the spread of free trade and tourism",
+     "It is a survival from the past, untouched by modern media",
+     "It is a reaction that offers certainty in an uncertain world",
+     "It is a sign that all religions are becoming the same"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Huntington describes a \"clash of civilisations\". What is the strongest criticism?",
+    "options": [
+     "It ignores differences between any two religions",
+     "It ignores deep divisions within each religion",
+     "It pays too much attention to economic causes of war",
+     "It pays too much attention to the lives of the poor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which view of science would Popper share least with Knorr-Cetina?",
+    "options": [
+     "Science discovers facts by testing theories",
+     "Science is an activity carried out by people",
+     "Science often takes place in a laboratory",
+     "Science has changed how we see the world"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Polanyi says that belief systems protect themselves. Which idea shows this?",
+    "options": [
+     "Contradictions are tested until the belief is dropped",
+     "Contradictions are published so that others can check",
+     "Contradictions are welcomed because they lead to change",
+     "Contradictions are explained away one at a time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Lyotard sees science as one more metanarrative. What does this imply?",
+    "options": [
+     "It is the only path to the truth",
+     "It is slowly turning into a religion",
+     "It has no special claim to truth",
+     "It can be used only by scientists"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "3.3.1A": {
+  "name": "Crime: Theories and Social Control",
+  "green": [
+   {
+    "q": "What is \"crime\"?",
+    "options": [
+     "Behaviour that breaks any social norm",
+     "Behaviour that most people would dislike",
+     "Behaviour that harms the person who does it",
+     "Behaviour that breaks the law"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"deviance\"?",
+    "options": [
+     "Behaviour that always leads to a prison term",
+     "Behaviour that is approved of by most people",
+     "Behaviour that breaks the norms of a group",
+     "Behaviour that is copied from one's parents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"social control\"?",
+    "options": [
+     "The ways in which people choose their own friends",
+     "The ways in which society makes people follow its rules",
+     "The ways in which companies set the prices of goods",
+     "The ways in which voters choose a new government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is an example of formal social control?",
+    "options": [
+     "The police",
+     "A friend's frown",
+     "Gossip",
+     "A parent's praise"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"anomie\"?",
+    "options": [
+     "A state of complete agreement",
+     "A fear of large crowds",
+     "A love of rules",
+     "A state of normlessness"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which functionalist said that crime is normal and has positive functions?",
+    "options": [
+     "Robert Merton",
+     "Travis Hirschi",
+     "Émile Durkheim",
+     "Albert Cohen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does strain theory say causes deviance?",
+    "options": [
+     "A gap between the old and the young in a family",
+     "A gap between goals and the means to reach them",
+     "A lack of police officers in the poorest areas",
+     "A lack of laws to tell people what is wrong"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who developed strain theory?",
+    "options": [
+     "Robert Merton",
+     "Howard Becker",
+     "Jock Young",
+     "Stanley Cohen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"status frustration\"?",
+    "options": [
+     "Anger at having to wait a long time in a queue",
+     "Boredom caused by having too much free time",
+     "Worry about losing a job that is well paid",
+     "Anger at failing to gain respect from society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote about three types of deviant subculture?",
+    "options": [
+     "Clarke and Felson",
+     "Lea and Young",
+     "Cloward and Ohlin",
+     "Wilson and Kelling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who said that deviance is a label, not a quality of the act?",
+    "options": [
+     "Émile Durkheim",
+     "Howard Becker",
+     "William Chambliss",
+     "Ernest van den Haag"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"moral entrepreneur\"?",
+    "options": [
+     "Someone who campaigns to change the law",
+     "Someone who sells goods that are stolen",
+     "Someone who runs a business for charity",
+     "Someone who studies right and wrong"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"master status\"?",
+    "options": [
+     "The highest-paid job in a company",
+     "The first job that a person ever has",
+     "A title that is passed on at birth",
+     "A label that overrides all the others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"primary deviance\"?",
+    "options": [
+     "The most serious crimes that people commit",
+     "Crimes that are committed by young children",
+     "Acts that have not been publicly labelled",
+     "Acts that result from being labelled"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"secondary deviance\"?",
+    "options": [
+     "Deviance that is seen as less serious",
+     "Deviance that results from being labelled",
+     "Deviance carried out by two people",
+     "Deviance that has never been noticed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"criminogenic\" mean?",
+    "options": [
+     "By its very nature causing crime",
+     "By its very nature preventing crime",
+     "Passed on through a person's genes",
+     "Known only to people in prison"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which approach says that crime is taken seriously because it harms the working class?",
+    "options": [
+     "Critical criminology",
+     "Right realism",
+     "Functionalism",
+     "Left realism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which approach says that people choose crime when the rewards outweigh the risks?",
+    "options": [
+     "Left realism",
+     "Marxism",
+     "Right realism",
+     "Labelling theory"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which three factors do Lea and Young say cause crime?",
+    "options": [
+     "Biology, socialisation and choice",
+     "Relative deprivation, subculture and marginalisation",
+     "Anomie, ritualism and retreatism",
+     "Poverty, peer pressure and prison"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"relative deprivation\"?",
+    "options": [
+     "Feeling poor compared with others",
+     "Having too little food to survive",
+     "Being cut off from one's relatives",
+     "Losing one's job without warning"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How does crime strengthen society, according to Durkheim?",
+    "options": [
+     "Public punishment frightens offenders into finding a job",
+     "Crime gives people money that they would not have had",
+     "Crime gives the police more power over the public",
+     "Public punishment reminds people of the shared rules"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Kingsley Davis say about prostitution?",
+    "options": [
+     "It shows that a society has lost all of its values",
+     "It should be punished more severely than theft",
+     "It releases tension without threatening the family",
+     "It is caused by a strain between goals and means"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In Merton's theory, who is an \"innovator\"?",
+    "options": [
+     "A person who gives up on the goal but follows the rules",
+     "A person who accepts the goal but uses illegal means",
+     "A person who rejects both the goal and the means",
+     "A person who wants to replace society's goals and means"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In Merton's theory, who is a \"ritualist\"?",
+    "options": [
+     "A clerk who follows rules but has given up on success",
+     "A thief who wants to become rich by breaking the law",
+     "A drug user who has dropped out of society",
+     "A rebel who wants to create a new kind of society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Cohen's theory differ from Merton's?",
+    "options": [
+     "He explains crime by individuals who want money",
+     "He explains only crime by the rich and powerful",
+     "He explains why most people never commit crime",
+     "He explains group crime that brings no money"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In Cohen's subculture, how do boys gain status?",
+    "options": [
+     "By working harder than their teachers expect",
+     "By earning more money than their parents do",
+     "By turning mainstream values upside down",
+     "By helping the police to prevent crime"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which subculture forms where there is an adult criminal network?",
+    "options": [
+     "Conflict",
+     "Criminal",
+     "Retreatist",
+     "Ritualist"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Cicourel find about juvenile justice?",
+    "options": [
+     "Officers' ideas of a typical delinquent shaped who was charged",
+     "Officers treated all young people in just the same way",
+     "Officers' decisions were based only on the evidence available",
+     "Officers were stricter with middle-class than working-class youth"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Stanley Cohen's study of mods and rockers show?",
+    "options": [
+     "Reaction by the media and police always reduces deviance",
+     "Young people at seaside towns were not breaking any rules",
+     "Young people were copying crimes that they had seen in films",
+     "Reaction by the media and police can increase deviance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"deviancy amplification\"?",
+    "options": [
+     "Attempts to control deviance lead to less of it",
+     "Deviance is spread by loud music and large crowds",
+     "Attempts to control deviance lead to more of it",
+     "Deviance is made to look smaller than it really is"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Braithwaite's \"reintegrative shaming\" work?",
+    "options": [
+     "It labels the person as bad but not the act",
+     "It labels the act as bad but not the person",
+     "It labels both the person and the act as bad",
+     "It avoids any kind of label or disapproval"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do traditional Marxists explain working-class crime?",
+    "options": [
+     "Capitalism creates poverty, greed and frustration",
+     "Working-class families fail to teach self-control",
+     "Working-class people are born with criminal genes",
+     "Police officers have too little power to stop it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Chambliss find about law in colonial East Africa?",
+    "options": [
+     "Taxes were collected only from rich British settlers",
+     "Laws were made to protect local farmers and their land",
+     "Laws were voted for by local people at public meetings",
+     "Taxes forced local people to work on British plantations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Marxists mean by \"selective enforcement\"?",
+    "options": [
+     "The law is applied more to the powerful than to the poor",
+     "The police choose their officers from the middle class",
+     "The law is applied more to the poor than to the powerful",
+     "The courts choose which lawyers can defend the poor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the aim of a \"fully social theory of deviance\"?",
+    "options": [
+     "To combine functionalism and biology",
+     "To combine Marxism and labelling theory",
+     "To replace all theories with statistics",
+     "To show that crime has no causes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Snider say about governments and corporate crime?",
+    "options": [
+     "They are slow to pass laws that threaten business profits",
+     "They are quick to pass laws that threaten business profits",
+     "They have made corporate crime impossible to commit",
+     "They punish companies more than individual offenders"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Herrnstein and Murray see as the main cause of crime?",
+    "options": [
+     "Low wages",
+     "Unfair laws",
+     "Media reports",
+     "Low intelligence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whom does Murray blame for crime?",
+    "options": [
+     "A ruling class with too much power",
+     "A police force with too few officers",
+     "An underclass with poor socialisation",
+     "A middle class with too much money"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Clarke's rational choice theory say about crime?",
+    "options": [
+     "Offenders act without thinking of any results",
+     "Offenders weigh up rewards, risks and costs",
+     "Offenders have no choice, because they are poor",
+     "Offenders are labelled by those with power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"marginalisation\" mean in left realism?",
+    "options": [
+     "Having no clear goals and no group to stand up for you",
+     "Having too many clear goals and too many groups to join",
+     "Being near the edge of a town with good transport links",
+     "Being given too much attention by political parties"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the main weakness of using Durkheim to explain crime?",
+    "options": [
+     "He shows why some people commit crime but not what it does",
+     "He looks only at individuals and not at society as a whole",
+     "He looks only at crimes that are carried out by the state",
+     "He shows what crime does but not why some people commit it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Matza says that delinquents \"drift\". Which idea does this challenge?",
+    "options": [
+     "That offenders share some values with other people",
+     "That offenders often make excuses for what they do",
+     "That offenders are strongly committed to a subculture",
+     "That offenders usually stop as they grow older"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which question does labelling theory leave unanswered?",
+    "options": [
+     "How the police use their power on the street",
+     "Why people commit the first deviant act",
+     "Why the same act is not always seen as deviant",
+     "How a label can change a person's self-image"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which statement would left and right realists both accept?",
+    "options": [
+     "Street crime is a real problem that needs practical solutions",
+     "Street crime is mostly a panic that has been created by the media",
+     "Capitalism has to be replaced before crime can ever fall",
+     "Crime is caused by biology more than by any social factor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does functionalist strain theory link with left realism?",
+    "options": [
+     "Both say that the police create most crime by labelling the poor",
+     "Both say that crime has the function of holding society together",
+     "Both say that the poor choose crime because they lack self-control",
+     "Both say that people want things that they can't get by legal means"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why do critical criminologists dislike left realism?",
+    "options": [
+     "It rejects the official view that street crime is the main problem",
+     "It pays too much attention to crimes of the state and of business",
+     "It accepts the official view that street crime is the main problem",
+     "It pays too little attention to the victims of street crime"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A bank worker steals large sums although they are well paid. Which theory struggles most with this?",
+    "options": [
+     "Gordon's Marxist theory",
+     "Merton's strain theory",
+     "Hirschi's control theory",
+     "Clarke's rational choice theory"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What would Hirschi ask instead of \"Why do people commit crime?\"",
+    "options": [
+     "Why do most people not commit crime?",
+     "Why do the police label some people?",
+     "Why does capitalism cause crime?",
+     "Why does crime help society?"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which finding best supports the idea of selective enforcement?",
+    "options": [
+     "Street crime is more common in cities than in the countryside",
+     "Young men are more often convicted than older women",
+     "Burglary rates fell when home security became better",
+     "Benefit fraud is prosecuted more readily than tax evasion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A label sometimes leads a person to change for the better. Which criticism of labelling theory does this support?",
+    "options": [
+     "It pays too little attention to the police and courts",
+     "It denies that there are any victims of crime at all",
+     "It is too deterministic about the effects of a label",
+     "It relies too heavily on official crime statistics"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "3.3.1B": {
+  "name": "Crime: Class, Gender and Ethnicity",
+  "green": [
+   {
+    "q": "What are \"official crime statistics\" based on?",
+    "options": [
+     "Crimes recorded by the police and convictions",
+     "Crimes that people say they have committed",
+     "Crimes reported in newspapers and on television",
+     "Crimes that sociologists have seen for themselves"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"victim survey\"?",
+    "options": [
+     "Asking people about crimes they have committed",
+     "Asking the police about crimes they have solved",
+     "Asking judges about the sentences they have passed",
+     "Asking people about crimes they have suffered"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"self-report study\"?",
+    "options": [
+     "Asking people about crimes they have suffered",
+     "Asking people to report crimes to the police",
+     "Asking people about crimes they have committed",
+     "Asking people to write reports about their area"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"dark figure\" of crime?",
+    "options": [
+     "Crime that is committed during the night",
+     "Crime that is not reported or recorded",
+     "Crime that involves members of a gang",
+     "Crime that is shown in horror films"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which gender commits most recorded crime?",
+    "options": [
+     "Men",
+     "Women",
+     "Neither, as it is equal",
+     "It depends on the year"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"chivalry thesis\"?",
+    "options": [
+     "The justice system is more severe with women",
+     "Women commit crime in order to protect men",
+     "Men commit crime in order to protect women",
+     "The justice system is more lenient to women"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who first wrote about women's crime being \"masked\"?",
+    "options": [
+     "Frances Heidensohn",
+     "Pat Carlen",
+     "Otto Pollak",
+     "Freda Adler"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"liberation thesis\"?",
+    "options": [
+     "As women become freer, they stop committing crime",
+     "As women become freer, their crime becomes more like men's",
+     "As prisoners are set free, crime by women goes up",
+     "As laws become fairer, men commit fewer crimes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who put forward the liberation thesis?",
+    "options": [
+     "Freda Adler",
+     "Pat Carlen",
+     "Sandra Walklate",
+     "Carol Smart"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Heidensohn say best explains women's conformity?",
+    "options": [
+     "Women's natural kindness",
+     "Women's higher intelligence",
+     "A lack of laws aimed at women",
+     "Patriarchal control over women"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"hegemonic masculinity\"?",
+    "options": [
+     "The rule of the state by a group of men",
+     "The view that men and women are the same",
+     "The dominant ideal of being a \"real man\"",
+     "The belief that crime is always masculine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who linked masculinity with crime?",
+    "options": [
+     "Paul Gilroy",
+     "James Messerschmidt",
+     "Edwin Sutherland",
+     "Ernest Mandel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group is over-represented in prison in England and Wales?",
+    "options": [
+     "Black people",
+     "White people",
+     "Women",
+     "People over 60"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"racial profiling\"?",
+    "options": [
+     "Drawing a picture of a suspect from memory",
+     "Counting how many people live in each area",
+     "Writing a report on a police officer's career",
+     "Picking people out because of their ethnicity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Macpherson Report (1999) find in the Metropolitan Police?",
+    "options": [
+     "A lack of money",
+     "Too many officers",
+     "Institutional racism",
+     "High levels of theft"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whose murder led to the Macpherson Report?",
+    "options": [
+     "Damilola Taylor",
+     "Stephen Lawrence",
+     "James Bulger",
+     "Rodney King"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"stop and search\"?",
+    "options": [
+     "A police power to search people they suspect",
+     "A customs power to open letters from abroad",
+     "A right of shops to check customers' bags",
+     "A right of teachers to look in school lockers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"white-collar crime\"?",
+    "options": [
+     "Crime against people who work in an office",
+     "Crime by members of the police or army",
+     "Crime against people of one ethnic group",
+     "Crime by people of high status in their work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who first wrote about white-collar crime?",
+    "options": [
+     "Edwin Lemert",
+     "Stuart Hall",
+     "Edwin Sutherland",
+     "Jock Young"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"corporate crime\"?",
+    "options": [
+     "Crime by a worker to steal from a company",
+     "Crime by a company to benefit the company",
+     "Crime by a gang that calls itself a company",
+     "Crime by a customer against a small shop"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why do victim surveys find more crime than police records do?",
+    "options": [
+     "Many victims do not report crimes to the police",
+     "Many victims report the same crime several times",
+     "Many crimes have no victims who can be asked",
+     "Many police records include crimes from abroad"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which problem do self-report studies have?",
+    "options": [
+     "People may be asked about crimes against them",
+     "People may be arrested before they can reply",
+     "People may be too honest about serious crimes",
+     "People may hide or exaggerate their offending"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do functionalists explain class differences in crime?",
+    "options": [
+     "Some groups are watched more closely by the police",
+     "Some groups are exploited by the ruling class",
+     "Some groups are not well socialised into shared values",
+     "Some groups are given longer sentences by judges"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do labelling theorists say about class and crime statistics?",
+    "options": [
+     "They show who is truly most likely to offend",
+     "They show whom the police choose to target",
+     "They show which laws are hardest to enforce",
+     "They show how poverty forces people to steal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Carlen find about the 39 working-class women she interviewed?",
+    "options": [
+     "Most had not gained the rewards of family or work",
+     "Most had gained good jobs but still wanted more money",
+     "Most had been persuaded to commit crime by a husband",
+     "Most had committed crimes because of mental illness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two \"deals\" keep women conforming, according to Carlen?",
+    "options": [
+     "The school deal and the work deal",
+     "The money deal and the marriage deal",
+     "The crime deal and the prison deal",
+     "The class deal and the gender deal"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Farrington and Morris find in a study of magistrates' courts?",
+    "options": [
+     "Women were given far more lenient sentences",
+     "Women were never sent to prison for theft",
+     "Women were not given more lenient sentences",
+     "Women were always defended by better lawyers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do feminists such as Heidensohn say about how courts judge women?",
+    "options": [
+     "Women who break gender norms are treated more leniently",
+     "Women who break gender norms are treated more harshly",
+     "All women are treated more leniently because of chivalry",
+     "All women are treated in the same way as men by courts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Parsons explain gender differences in crime?",
+    "options": [
+     "Boys lack a male role model at home and rebel",
+     "Girls lack a female role model at home and rebel",
+     "Boys are given stricter rules than girls at home",
+     "Girls are born with less energy than boys have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which kind of control limits women in public, according to Heidensohn?",
+    "options": [
+     "Laws that ban women from public places at night",
+     "Rules that women must be paid the same as men",
+     "Signs that warn women about traffic and accidents",
+     "Fear of male violence and of being called names"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Westwood describe the change in some women's identities?",
+    "options": [
+     "Some women gain status by staying at home with children",
+     "Some women lose status by earning more than men can",
+     "Some women gain status by taking on male ways of acting",
+     "Some women lose status by obeying the law too closely"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Winlow's study of bouncers in Sunderland show?",
+    "options": [
+     "Violence is only used by men who have no job of any kind",
+     "Violence can be a way to earn money and show masculinity",
+     "Work in clubs has made men less violent than in the past",
+     "Work in factories gave men a reason to become bouncers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Hall and others explain the \"mugging\" panic of the 1970s?",
+    "options": [
+     "It drew attention away from a crisis in capitalism",
+     "It showed that street crime had really doubled in a year",
+     "It was caused by films that made robbery look exciting",
+     "It proved that the police had lost control of the streets"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gilroy call the idea that Black people are more criminal?",
+    "options": [
+     "A fact that is shown by all statistics",
+     "A result of poor schools in the cities",
+     "A theory that needs far more evidence",
+     "A myth based on racist stereotypes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do Lea and Young explain ethnic differences in crime?",
+    "options": [
+     "Racism has no effect, so differences must be due to culture",
+     "The police invent all of the crimes that they record",
+     "Racism leads to marginalisation and relative deprivation",
+     "Ethnic minorities have no wish to be part of society"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do self-report studies suggest about ethnicity and offending?",
+    "options": [
+     "Asian people have much higher rates than all others",
+     "White and Black people have similar rates of offending",
+     "Black people have much higher rates than white people",
+     "White people have no offending that they will admit to"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which explanation of stop and search points to who is on the street?",
+    "options": [
+     "Demographic factors",
+     "Police racism",
+     "Ethnic differences in offending",
+     "Media reporting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"low discretion\" mean in stop and search?",
+    "options": [
+     "Police act on their own feelings about a person",
+     "Police act only when a senior officer is with them",
+     "Police act without having to keep any record",
+     "Police act on information about a specific offence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is corporate crime often invisible?",
+    "options": [
+     "The harm is done in one place and is seen by everyone",
+     "The media report it more often than they do street crime",
+     "The harm is spread out and victims may not know of it",
+     "The police spend most of their time on investigating it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Carson find about 200 firms in south-east England?",
+    "options": [
+     "None had broken safety laws in the time he studied",
+     "All had broken safety laws, but few were prosecuted",
+     "All had broken safety laws, and most were prosecuted",
+     "Few had broken safety laws, but all were prosecuted"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Black people are far more likely than white people to be stopped, but self-report studies show similar offending. What does this suggest?",
+    "options": [
+     "Policing may explain part of the gap in the statistics",
+     "Offending must explain the whole gap in the statistics",
+     "Self-report studies must be measuring crimes by the police",
+     "Stop and search has no effect at all on who is convicted"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do left realists reject the idea that racism alone explains the figures?",
+    "options": [
+     "Most crimes are found by the police, not reported by the public",
+     "Most police officers come from the same areas as offenders",
+     "Most victims are not able to describe the person who did it",
+     "Most crimes are reported by the public, not found by the police"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Phillips and Bowling say that stereotyping leads to over-policing. What might be a result?",
+    "options": [
+     "People gain trust and are more willing to help the police",
+     "People move away from cities and report crime in villages",
+     "People lose trust and are less willing to help the police",
+     "People stop breaking the law because they are being watched"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best criticism of Messerschmidt's theory?",
+    "options": [
+     "It may explain why most men obey the law without describing male offenders",
+     "It may describe male offenders without explaining why most men obey the law",
+     "It says nothing about how men in different positions show their masculinity",
+     "It says that men and women commit crime for exactly the same set of reasons"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence weakens the liberation thesis?",
+    "options": [
+     "Most female offenders are poor and not \"liberated\"",
+     "Most female offenders have high-paid careers",
+     "Women's crime began to rise only after men's fell",
+     "Women now make up about half of all prisoners"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Steffensmeier and Schwartz's work challenge the rise in girls' violence?",
+    "options": [
+     "Policing stayed the same, while victim surveys showed a rise",
+     "Girls admitted to more violence, but the police ignored it",
+     "Girls were arrested less often, but surveys showed more crime",
+     "Policing changed, while victim surveys showed no rise"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Marxists say is wrong with the class pattern in official statistics?",
+    "options": [
+     "It leaves out much crime by the poor",
+     "It counts each corporate crime twice",
+     "It leaves out much crime by the powerful",
+     "It counts only crimes against property"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might a \"de-labelling\" of corporate crime take place?",
+    "options": [
+     "Offences are treated as far worse than any street crime",
+     "Offences are treated as technical breaches, not as crimes",
+     "Companies are given labels that they find hard to remove",
+     "Companies are named in the press more than any gang is"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which conclusion about women and the justice system fits the evidence best?",
+    "options": [
+     "Treatment depends on the offence and on how far a woman fits gender norms",
+     "Treatment is always lenient, whatever the offence or the woman's behaviour",
+     "Treatment is always harsh, whatever the offence or the woman's behaviour",
+     "Treatment depends only on the offence, so gender plays no part whatever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which method would best test whether the courts are biased by ethnicity?",
+    "options": [
+     "Compare the number of prisoners in two countries",
+     "Ask judges if they have ever been biased in court",
+     "Ask the public if they trust the courts to be fair",
+     "Compare sentences for similar offences and records"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "3.3.1C": {
+  "name": "Crime: Globalisation, Media, Green and State Crime",
+  "green": [
+   {
+    "q": "What is \"transnational organised crime\"?",
+    "options": [
+     "Crime by tourists while they are on holiday",
+     "Crime by groups that works across borders",
+     "Crime by one person in several towns",
+     "Crime by workers in the transport industry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these is an example of global crime?",
+    "options": [
+     "Trafficking people between countries",
+     "Dropping litter in a local park",
+     "Stealing from a village shop",
+     "Vandalising a bus shelter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"green crime\"?",
+    "options": [
+     "Crime by environmental protesters",
+     "Crime that takes place on farms",
+     "Crime by people who are jealous",
+     "Crime against the environment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"state crime\"?",
+    "options": [
+     "Crimes against the government by its citizens",
+     "Crimes that happen only in one state of the USA",
+     "Illegal or harmful acts by or for governments",
+     "Crimes that every state in the world has banned"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are \"human rights\"?",
+    "options": [
+     "Freedoms given only to a country's citizens",
+     "Basic freedoms that all people should have",
+     "Privileges that people earn through good work",
+     "Rules that apply only to people in wartime"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"genocide\"?",
+    "options": [
+     "Acts intended to destroy a national, ethnic or religious group",
+     "Acts intended to change the climate of a whole region",
+     "The killing of a head of state by a foreign agent",
+     "The punishment of a criminal by death in public"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"moral panic\"?",
+    "options": [
+     "A sudden fear felt by a person who has done wrong",
+     "A quarrel between churches about a moral question",
+     "A rush by shoppers to buy goods before they run out",
+     "An exaggerated reaction to a group seen as a threat"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"folk devil\"?",
+    "options": [
+     "A character from an old children's story",
+     "A politician who is admired by the media",
+     "A group blamed as a threat to society's values",
+     "A victim of a crime who is seen as innocent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who studied the moral panic about mods and rockers?",
+    "options": [
+     "Stuart Hall",
+     "Stanley Cohen",
+     "Ulrich Beck",
+     "Howard Becker"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which decade were the clashes between mods and rockers?",
+    "options": [
+     "The 1960s",
+     "The 1930s",
+     "The 1980s",
+     "The 2000s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are \"news values\"?",
+    "options": [
+     "The price that newspapers charge for advertising",
+     "The moral rules that journalists have to follow",
+     "The political beliefs of a newspaper's readers",
+     "Ideas about what makes a story worth reporting"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"cybercrime\"?",
+    "options": [
+     "Crime that is committed by robots",
+     "Crime in science fiction films",
+     "Crime that uses computers and networks",
+     "Crime against electricity companies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of these is a form of cybercrime?",
+    "options": [
+     "Fly-tipping",
+     "Identity theft online",
+     "Shoplifting",
+     "Drink-driving"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"dramatic fallacy\"?",
+    "options": [
+     "The media over-represent violent and dramatic crime",
+     "The media never report violent or dramatic crime",
+     "Actors are more likely than others to commit crime",
+     "People enjoy watching crime dramas with their friends"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"global risk consciousness\"?",
+    "options": [
+     "Growing awareness of how to travel safely",
+     "A list of dangerous jobs in every country",
+     "A company's insurance against world events",
+     "Growing awareness of dangers that cross borders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an \"anthropocentric\" view of the environment?",
+    "options": [
+     "Humans and nature are equally important",
+     "Animals are more important than humans",
+     "Humans can use nature for their own benefit",
+     "Plants have the same rights as people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is an \"ecocentric\" view?",
+    "options": [
+     "The economy should come before nature",
+     "Harm to the environment also hurts humans",
+     "Only laws can say what harm is",
+     "Animals exist to serve human needs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Beck call harms made by people, such as climate change?",
+    "options": [
+     "Manufactured risks",
+     "Natural risks",
+     "Personal risks",
+     "Traditional risks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are \"secondary green crimes\"?",
+    "options": [
+     "Crimes that harm forests more than they harm rivers",
+     "Crimes that take place after the first one is reported",
+     "Crimes that are committed by young people at school",
+     "Crimes from breaking rules meant to prevent disasters"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"techniques of neutralisation\" in state crime about?",
+    "options": [
+     "How states make chemical weapons safe",
+     "How states stay out of other countries' wars",
+     "How states excuse or justify what they do",
+     "How states destroy evidence of theft"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How does globalisation create new demand and supply for crime?",
+    "options": [
+     "Rich countries supply drugs and labour that poor countries want",
+     "Rich countries want drugs and labour that poor countries supply",
+     "Poor countries stop trading with rich ones, so crime falls",
+     "Rich countries stop trading with poor ones, so crime falls"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Castells say about the global criminal economy?",
+    "options": [
+     "It is worth over £1 trillion a year",
+     "It is worth less than £1 million a year",
+     "It has fallen since the internet began",
+     "It exists only in the poorest countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Taylor say that globalisation leads to crime?",
+    "options": [
+     "Free markets create equality, security and fewer chances for the rich",
+     "Governments have taken over the economy and so ended competition",
+     "Governments have closed their borders and so ended all of world trade",
+     "Free markets create inequality, insecurity and new chances for the rich"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"glocal\" mean in Hobbs and Dunningham's work?",
+    "options": [
+     "Crime is global and has no local links",
+     "Crime is the same in every part of the world",
+     "Crime is local but has global links",
+     "Crime is found only in very large cities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Glenny call \"McMafia\"?",
+    "options": [
+     "Criminal groups that steal food from restaurants and supermarkets",
+     "Criminal groups that sell their brand and methods like a franchise",
+     "Police groups that work together across the borders of Europe",
+     "Families that have controlled one Italian village for centuries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Glenny link the rise of McMafia to?",
+    "options": [
+     "The fall of communism and sale of Russia's state industries",
+     "The rise of communism and end of private business in Russia",
+     "The end of the Second World War and rebuilding of Europe",
+     "The growth of tourism and cheap flights in the 1960s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do green criminologists differ from traditional criminologists?",
+    "options": [
+     "They study only acts that are banned by criminal law",
+     "They study crimes by the poor, not by companies",
+     "They study crimes only in the countryside",
+     "They study harm, even if no law has been broken"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of these is a primary green crime, according to South?",
+    "options": [
+     "Bribing an official",
+     "Dumping toxic waste",
+     "Deforestation",
+     "Attacking protesters"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do Western firms dump waste in poorer countries?",
+    "options": [
+     "It is safer and the rules are stricter",
+     "It is cheaper and the rules are weaker",
+     "They are paid by those countries to do so",
+     "They are not allowed to keep it at home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"environmental discrimination\"?",
+    "options": [
+     "Poorer groups suffer most from pollution",
+     "Animals suffer more than plants from pollution",
+     "Wealthy groups are blamed for all pollution",
+     "Countries refuse to share weather information"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did McLaughlin group state crimes?",
+    "options": [
+     "Primary, secondary, public and private",
+     "Local, national, regional and global",
+     "Violent, financial, sexual and online",
+     "Political, security, economic, and social and cultural"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a problem with defining state crime by a country's own law?",
+    "options": [
+     "States have no laws, so none of their acts can be called wrong",
+     "States always follow their laws, so they can't commit crimes",
+     "States make the laws, so they can avoid calling acts criminal",
+     "States share the same laws, so there is nothing to compare"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Herman and Schwendinger say that sociologists should defend?",
+    "options": [
+     "The state's laws, even where people are harmed",
+     "Human rights, even where no law is broken",
+     "The state's right to use force on its own citizens",
+     "Human laws, but only in democratic countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"crime of obedience\"?",
+    "options": [
+     "A wrong act done because of orders from authority",
+     "A wrong act done because of a wish for adventure",
+     "A lawful act that is punished by a harsh government",
+     "A refusal to obey an order that breaks the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which three features produce crimes of obedience, according to Kelman and Hamilton?",
+    "options": [
+     "Authorisation, organisation and globalisation",
+     "Socialisation, routinisation and rationalisation",
+     "Legalisation, normalisation and dehumanisation",
+     "Authorisation, routinisation and dehumanisation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are Cohen's three stages in a state's \"spiral of denial\"?",
+    "options": [
+     "It's justified; it was an accident; we're sorry",
+     "It was somebody else; it was legal; it's over now",
+     "It didn't happen; it's something else; it's justified",
+     "It's a secret; it's a mistake; it won't happen again"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Williams and Dickinson find about newspapers?",
+    "options": [
+     "They gave far less space to violent crime than its real share",
+     "They gave far more space to violent crime than its real share",
+     "They gave the same space to violent crime as its real share",
+     "They gave no space at all to crimes that involved violence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which news value explains why a crime against a celebrity is reported?",
+    "options": [
+     "Personalisation and higher status",
+     "Simplification and continuity",
+     "Predictability and lower status",
+     "Distance and complexity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How might the media cause crime through relative deprivation?",
+    "options": [
+     "By showing the police catching offenders",
+     "By showing news about other countries only",
+     "By showing how hard it is to escape from prison",
+     "By showing goods that some people can't afford"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are Wall's four types of cybercrime?",
+    "options": [
+     "Hacking, shopping, gaming, bullying",
+     "Political, economic, social, cultural",
+     "Trespass, deception and theft, pornography, violence",
+     "Fraud, forgery, bribery, blackmail"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why is a moral panic about \"folk devils\" less likely today, according to McRobbie and Thornton?",
+    "options": [
+     "There are fewer media, fewer views and more shock",
+     "There are more media, more views and less shock",
+     "People now trust every news story that they read",
+     "People no longer hear any news about young people"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which criticism is made of the idea of moral panics?",
+    "options": [
+     "It assumes that the reaction is out of proportion, but who decides?",
+     "It assumes that the reaction is too weak, but who can prove that?",
+     "It explains only panics that were started by the government",
+     "It explains why panics last for ever, but not how they begin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do left realists see fear of crime and the media?",
+    "options": [
+     "Fear is created only by the media and has no real basis",
+     "Fear is felt only by those who do not watch the news",
+     "Fear is greatest among those who are least at risk",
+     "Fear partly reflects real risk for people in poor areas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is it hard to police global crime?",
+    "options": [
+     "Laws and police forces are the same everywhere",
+     "Criminals rarely use the internet or cross borders",
+     "Laws and police forces stop at national borders",
+     "Criminals have no contact with others outside their area"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a weakness of green criminology?",
+    "options": [
+     "With strict legal limits, it leaves out harm by big companies",
+     "Without legal limits, it is hard to say what counts as crime",
+     "It ignores the environment and focuses only on street crime",
+     "It relies on the police to collect data on every kind of harm"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How could a Marxist explain why dumping waste abroad is seldom punished?",
+    "options": [
+     "Powerful states and firms shape laws in their own interests",
+     "Poorer countries do not mind having waste on their land",
+     "Waste dumping does no harm to people or to the environment",
+     "Workers in rich countries have asked for it to be allowed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which example shows both state crime and corporate crime?",
+    "options": [
+     "A thief steals a government car and sells it to another person",
+     "A company pays a fine for sending its tax return in late",
+     "A state agrees to clean up a river that a farmer has polluted",
+     "A government gives contracts to a firm that abuses prisoners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Milgram's findings are often used to explain state crime. What do they suggest?",
+    "options": [
+     "Only people with a mental illness will harm others if told to do so",
+     "People will never harm others, whatever an authority tells them",
+     "Ordinary people may harm others when an authority tells them to",
+     "People harm others only if they are paid a large sum to do so"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Bauman linked the Holocaust to modern society. What was his argument?",
+    "options": [
+     "Tradition and superstition made mass murder possible",
+     "Bureaucracy and technology made mass murder possible",
+     "A lack of organisation made mass murder possible",
+     "A lack of obedience made mass murder possible"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might media effects studies not prove that violent media cause crime?",
+    "options": [
+     "Laboratory studies are artificial and people read media in different ways",
+     "Laboratory studies are natural and people read media in the same way",
+     "There has never been any violence in films, on television or in games",
+     "Everyone who watches violent media has later been convicted of a crime"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "3.3.1D": {
+  "name": "Crime: Control, Prevention and Victims",
+  "green": [
+   {
+    "q": "What does \"situational crime prevention\" aim to do?",
+    "options": [
+     "Remove the causes of poverty",
+     "Change offenders' beliefs",
+     "Reduce the opportunities for crime",
+     "Increase the length of sentences"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"target hardening\"?",
+    "options": [
+     "Making prison life harder, for example with less free time",
+     "Making it harder to commit a crime, for example with locks",
+     "Teaching children to be tougher when they are bullied",
+     "Setting the police higher targets for making arrests"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"displacement\"?",
+    "options": [
+     "Crime moves to another time, place or target",
+     "Crime stops because the area has changed",
+     "Offenders are moved to a different prison",
+     "Victims are moved to a safer home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote the article \"Broken Windows\"?",
+    "options": [
+     "Lea and Young",
+     "Clarke and Mayhew",
+     "Rusche and Kirchheimer",
+     "Wilson and Kelling"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"zero tolerance\" policing?",
+    "options": [
+     "Ignoring small crimes to focus on serious ones",
+     "Allowing no complaints against police officers",
+     "Acting against even the smallest signs of disorder",
+     "Using no force of any kind in making an arrest"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"criminal justice system\"?",
+    "options": [
+     "Parliament, ministers and the civil service",
+     "Police, courts, prisons and related agencies",
+     "Schools, hospitals and social workers",
+     "Newspapers, television and social media"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"deterrence\" mean?",
+    "options": [
+     "Putting people off crime through fear of punishment",
+     "Changing offenders so that they no longer offend",
+     "Locking offenders up so that they cannot offend",
+     "Making offenders pay for the harm they have done"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"rehabilitation\" mean?",
+    "options": [
+     "Punishing offenders because they deserve to suffer",
+     "Moving offenders to a prison that is further away",
+     "Making victims feel safe in their homes again",
+     "Reforming offenders so that they do not offend again"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"incapacitation\" mean?",
+    "options": [
+     "Teaching an offender the skills for a new job",
+     "Giving an offender a warning but no sentence",
+     "Removing an offender's ability to offend again",
+     "Asking an offender to say sorry to the victim"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"retribution\" mean?",
+    "options": [
+     "Paying victims for what they have lost",
+     "Punishing offenders because they deserve it",
+     "Persuading offenders to change their ways",
+     "Preventing offenders from finding a target"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Foucault call the modern form of power based on surveillance?",
+    "options": [
+     "Disciplinary power",
+     "Sovereign power",
+     "Economic power",
+     "Charismatic power"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"panopticon\"?",
+    "options": [
+     "A tool that measures how much crime there is",
+     "A court in which every member of the public can sit",
+     "A camera that records the speed of passing cars",
+     "A prison design that lets guards see every cell"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"surveillance\"?",
+    "options": [
+     "Asking people about crimes that they have suffered",
+     "Helping people who have been victims of crime",
+     "Watching people in order to control behaviour",
+     "Hiding information from the general public"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"victimology\"?",
+    "options": [
+     "The study of how prisons work",
+     "The study of victims of crime",
+     "The study of how courts reach a verdict",
+     "The study of offenders' families"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which age group is most at risk of violent crime?",
+    "options": [
+     "Young people",
+     "People over 75",
+     "People in their fifties",
+     "Babies and toddlers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"repeat victimisation\"?",
+    "options": [
+     "Reporting a crime a second time",
+     "Committing the same crime again",
+     "Being accused of a crime twice",
+     "Being a victim more than once"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"restorative justice\"?",
+    "options": [
+     "Returning stolen goods to the shops they came from",
+     "Sending offenders back to the country they came from",
+     "Bringing offenders and victims together to repair harm",
+     "Rebuilding areas that have been damaged by crime"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"recidivism\" mean?",
+    "options": [
+     "Refusing to give evidence in court",
+     "Going back to crime after punishment",
+     "Being found not guilty by a jury",
+     "Asking for a shorter sentence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is CCTV used for?",
+    "options": [
+     "Watching public places by camera",
+     "Counting votes in an election",
+     "Teaching prisoners new skills",
+     "Recording phone calls at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which type of sentence is served outside prison?",
+    "options": [
+     "A life sentence",
+     "A custodial sentence",
+     "A remand sentence",
+     "A community sentence"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "How do Marxists explain imprisonment under capitalism?",
+    "options": [
+     "Loss of time is a kinder way to treat the poor",
+     "Prison trains people for the best-paid jobs",
+     "Loss of time fits a society where time is money",
+     "Prison removes the rich and helps the poor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Durkheim link punishment with solidarity in traditional society?",
+    "options": [
+     "Mild punishment repairs the damage between people",
+     "Severe punishment expresses collective anger",
+     "Severe punishment is used only to save money",
+     "Mild punishment is used to win new members"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"restitutive justice\"?",
+    "options": [
+     "Restoring things to how they were, for example by compensation",
+     "Taking revenge, for example by punishing people in public",
+     "Removing a person from society, for example by a life sentence",
+     "Ignoring small offences, for example by dropping charges"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Felson's example of the Port Authority Bus Terminal show?",
+    "options": [
+     "Changing the design of a place always increases deviance",
+     "More police officers are the only way to reduce deviance",
+     "Making a place larger is the best way to reduce deviance",
+     "Changing the design of a place can reduce deviance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which finding supported situational prevention in the case of gas suicides?",
+    "options": [
+     "Changing to less toxic gas moved all suicides to other methods",
+     "Raising the price of gas cut suicides among the elderly only",
+     "Changing to less toxic gas cut suicides with little displacement",
+     "Raising the price of gas had no effect on the number of suicides"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Perry pre-school project find?",
+    "options": [
+     "Those in the programme had more arrests by age 40",
+     "Those in the programme had fewer arrests by age 40",
+     "Those in the programme had the same arrests by age 40",
+     "Those in the programme had left school by the age of 14"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which approach does the Perry project illustrate?",
+    "options": [
+     "Social and community crime prevention",
+     "Situational crime prevention",
+     "Environmental crime prevention",
+     "Zero tolerance policing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do critics doubt that zero tolerance cut crime in New York?",
+    "options": [
+     "Crime rose in every city that tried to use it",
+     "New York had no police at the time it was used",
+     "New York had very little crime before it was used",
+     "Crime also fell in cities that did not use it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Foucault say that disciplinary power works?",
+    "options": [
+     "People are controlled by public displays of pain",
+     "People are controlled only by laws made by a king",
+     "People learn to watch and control themselves",
+     "People are left alone unless they break the law"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Mathiesen mean by the \"synopticon\"?",
+    "options": [
+     "The few watch the many, and nobody can watch the few",
+     "The many watch the few, as well as the few watching the many",
+     "Nobody watches anyone, because all people control themselves",
+     "Machines watch people, but no person ever sees the results"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do Feeley and Simon mean by \"actuarial justice\"?",
+    "options": [
+     "Predicting risk by using groups' statistics",
+     "Predicting risk by looking into offenders' eyes",
+     "Giving each offender a sentence that they choose",
+     "Giving each victim a payment from the state"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"labelling\" by CCTV operators, as found by Norris and Armstrong?",
+    "options": [
+     "They watch elderly white women more than others",
+     "They watch every person for the same length of time",
+     "They watch only people who have asked for help",
+     "They watch young Black men far more than others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Garland call the high rate of imprisonment in the USA?",
+    "options": [
+     "Restorative justice",
+     "Penal welfarism",
+     "Mass incarceration",
+     "Transcarceration"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"transcarceration\"?",
+    "options": [
+     "Moving people from prison back to family life for good",
+     "Moving people between care, prison and hospital through life",
+     "Moving prisoners between countries to serve their time",
+     "Moving prisons from the city out to the countryside"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which approach to victims focuses on patterns and on what victims do?",
+    "options": [
+     "Positivist victimology",
+     "Critical victimology",
+     "Radical feminism",
+     "Labelling theory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Wolfgang call homicides that began with the victim's own act?",
+    "options": [
+     "Victim displacement",
+     "Secondary victimisation",
+     "Indirect victimisation",
+     "Victim precipitation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does critical victimology stress?",
+    "options": [
+     "Personal faults and the victim's power to refuse the label",
+     "Biological factors and the doctor's power to treat the victim",
+     "Structural factors and the state's power to apply the label",
+     "Random chance and the victim's bad luck on a certain day"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"secondary victimisation\"?",
+    "options": [
+     "A second crime committed by the same person",
+     "Further harm caused by the justice system",
+     "Harm to a victim's family and friends",
+     "The least serious type of harm to a victim"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Christie describe as the \"ideal victim\"?",
+    "options": [
+     "Weak, innocent and blameless",
+     "Strong, wealthy and famous",
+     "Young, male and often in fights",
+     "Poor, homeless and often drunk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why are the poorest people more likely to be victims?",
+    "options": [
+     "They own more goods that are worth stealing",
+     "They have better security than wealthy people",
+     "They report fewer crimes than wealthy people",
+     "Crime rates are often highest in deprived areas"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which criticism of situational prevention would a Marxist be most likely to make?",
+    "options": [
+     "It focuses on corporate crime and ignores petty street crime",
+     "It assumes that offenders act without thinking about the risks",
+     "It focuses on petty street crime and ignores corporate crime",
+     "It assumes that offenders do not mind being caught in the act"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What would left realists add to target hardening?",
+    "options": [
+     "Policies that increase the powers of the police and courts",
+     "Policies that tackle inequality and involve the community",
+     "Policies that send more young offenders to prison for longer",
+     "Policies that remove welfare from families of offenders"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The prison population has risen while recorded crime has fallen. Why is this not proof that prison works?",
+    "options": [
+     "Other changes, such as security, may have reduced crime",
+     "Crime falls only when the police stop recording offences",
+     "Prisons hold only those who have never committed a crime",
+     "Most crimes are committed by people who are in prison"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the clearest link between surveillance and labelling theory?",
+    "options": [
+     "Watching everyone equally leads to fewer people being labelled",
+     "Watching nobody at all leads to a rise in recorded crime",
+     "Watching only the powerful leads to more corporate convictions",
+     "Watching certain groups more leads to more of them being caught"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might community sentences fail to cut the prison population?",
+    "options": [
+     "They may narrow the net by letting serious offenders go",
+     "They may cost far more than keeping a person in prison",
+     "They may widen the net by drawing in minor offenders",
+     "They may be banned by the courts in most countries"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which argument shows the limits of the positivist view of victims?",
+    "options": [
+     "It can seem to blame the state for what happened to victims",
+     "It can seem to blame victims for what happened to them",
+     "It says nothing about the patterns in who becomes a victim",
+     "It says that all victims were chosen because of their wealth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the idea of the \"safety of the many watching the few\" affect the powerful?",
+    "options": [
+     "Politicians' wrongdoing can be recorded and shared by the public",
+     "Politicians can no longer be recorded because of privacy laws",
+     "Politicians have more power because nobody can see their acts",
+     "Politicians now choose which acts may be filmed by the public"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might women report greater fear of crime but have lower rates of violence by strangers?",
+    "options": [
+     "Domestic and sexual violence is over-recorded",
+     "Women are not asked about crime in surveys",
+     "Women are more often attacked by strangers",
+     "Domestic and sexual violence is under-recorded"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which shift does Garland describe in the control of crime since the 1970s?",
+    "options": [
+     "From a culture of control to penal welfarism",
+     "From mass imprisonment to the closing of prisons",
+     "From penal welfarism to a culture of control",
+     "From public punishment to the use of the panopticon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a key problem in deciding whether rehabilitation works?",
+    "options": [
+     "Reoffending is never recorded once a sentence is over",
+     "Reoffending is known only if a person is caught again",
+     "People who are rehabilitated always tell the police",
+     "People who are rehabilitated are never given a job"
+    ],
+    "answer": 1
+   }
+  ]
  }
 };
 

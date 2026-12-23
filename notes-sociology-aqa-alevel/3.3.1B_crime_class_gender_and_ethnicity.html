@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.3.1B — Crime: Class, Gender and Ethnicity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3.1B Crime: Class, Gender and Ethnicity</h1>
+<p class="spec-ref">AQA A-level Sociology (7192) &mdash; Paper 3, Crime and Deviance (spec section 3.3.1, second bullet)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how crime is spread across <strong>social class</strong>, <strong>gender</strong> and <strong>ethnicity</strong>, including recent patterns and trends, and to explain the differences. First you need to know how crime is measured, because the figures themselves are in dispute.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How an event becomes a recorded crime" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_measure" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">It happens</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Many crimes are</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">never noticed</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Reported</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Only some victims</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">tell the police</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#soc_measure)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Recorded</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Police decide</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">what to log</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#soc_measure)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Solved</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Only a few lead</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to a conviction</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#soc_measure)"/>
+</svg></div>
+
+<h2>1. Measuring crime</h2>
+
+<table>
+    <tr><th>Source</th><th>What it is</th><th>Problems</th></tr>
+    <tr><td><strong>Police recorded crime</strong></td><td>Crimes reported to and recorded by the police</td><td>Misses unreported crime. Shaped by police decisions</td></tr>
+    <tr><td><strong>Victim surveys</strong>, such as the Crime Survey for England and Wales</td><td>Asks a large sample about crimes that they have suffered</td><td>Leaves out crimes with no clear victim. People may forget</td></tr>
+    <tr><td><strong>Self-report studies</strong></td><td>Asks people what they have done</td><td>People may hide or exaggerate. Often about young people and minor crimes</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>dark figure</strong> of crime is all the crime that is not reported or not recorded.
+</div>
+
+<p><strong>Trends.</strong> The Crime Survey shows that most common crimes, such as burglary and vehicle theft, rose until the mid-1990s and have fallen a great deal since then. Fraud and online crime have become a large share of all crime.</p>
+
+<h2>2. Social class and crime</h2>
+
+<p>Official figures show most convicted offenders to be working class.</p>
+
+<table>
+    <tr><th>Explanation</th><th>What it says</th></tr>
+    <tr><td><strong>Functionalist and strain</strong></td><td>Blocked opportunities and lower-class subcultures lead to more crime</td></tr>
+    <tr><td><strong>Marxist</strong></td><td>Capitalism causes crime in all classes. The law targets the poor</td></tr>
+    <tr><td><strong>Labelling</strong></td><td>The figures show who is policed. Chambliss's "saints" (middle-class boys) escaped the labels given to the "roughnecks"</td></tr>
+    <tr><td><strong>Realist</strong></td><td>The difference is real. Right: underclass. Left: relative deprivation</td></tr>
+</table>
+
+<h3>White-collar and corporate crime</h3>
+
+<p><strong>Sutherland</strong> (1949) used "white-collar crime" for crimes by people of high status in the course of their work. Today, we separate two types.</p>
+
+<ul>
+    <li><strong>Occupational crime</strong> is for the person's own gain, often against the employer.</li>
+    <li><strong>Corporate crime</strong> is for the benefit of the company, such as breaking safety laws, false accounting, tax evasion or pollution.</li>
+</ul>
+
+<p><strong>Tombs</strong> (2013) says that it does great harm: physical, environmental and economic. One example is the Deepwater Horizon oil spill in 2010.</p>
+
+<p><strong>Why is it invisible?</strong></p>
+
+<ul>
+    <li>The media give little coverage and use soft words, such as "accident".</li>
+    <li>Few staff are given to investigate it.</li>
+    <li>It is complex.</li>
+    <li>It is <strong>de-labelled</strong>: treated as a civil matter and punished with a fine.</li>
+    <li>Victims may not know that they are victims.</li>
+</ul>
+
+<p><strong>Carson</strong> (1970) studied 200 firms in south-east England. All had broken safety laws at least once, but only 1.5% of cases were prosecuted.</p>
+
+<p><strong>Explanations:</strong> strain (firms "innovate" to reach profit goals), <strong>differential association</strong> (Sutherland: people learn crime from others at work), labelling (firms can avoid labels) and Marxism (capitalism puts profit first).</p>
+
+<h2>3. Gender and crime</h2>
+
+<p>About three quarters or more of convicted offenders are men. Men are more likely to commit serious, violent and repeat offences.</p>
+
+<h3>Do the statistics hide women's crime?</h3>
+
+<ul>
+    <li><strong>Yes: the chivalry thesis.</strong> <strong>Pollak</strong> (1950) said that men in the system are socialised to protect women. Women are more likely to be cautioned.</li>
+    <li><strong>No.</strong> <strong>Farrington and Morris</strong> (1983) looked at 408 theft cases and found no leniency once the seriousness of the offence was taken into account. Self-report studies also show that men offend more.</li>
+    <li><strong>It depends.</strong> <strong>Heidensohn</strong> says that courts punish women who break gender norms, such as mothers seen as "bad". This is a <strong>double standard</strong>.</li>
+</ul>
+
+<h3>Why do women commit less crime?</h3>
+
+<ul>
+    <li><strong>Sex role theory.</strong> <strong>Parsons</strong> said that girls have a role model at home, while boys reject feminine behaviour and may turn to "masculine" delinquency. <em>Limit:</em> <strong>Walklate</strong> says that this rests on biological ideas about women.</li>
+    <li><strong>Control theory.</strong> <strong>Heidensohn</strong> (1985) says that patriarchal society controls women.</li>
+</ul>
+
+<table>
+    <tr><th>Place</th><th>How</th></tr>
+    <tr><td><strong>At home</strong></td><td>Housework, childcare, less freedom for daughters, domestic abuse</td></tr>
+    <tr><td><strong>In public</strong></td><td>Fear of attack, and of being called names</td></tr>
+    <tr><td><strong>At work</strong></td><td>Male managers, harassment, the glass ceiling</td></tr>
+</table>
+
+<ul>
+    <li><strong>Class and gender deals.</strong> <strong>Carlen</strong> (1988) interviewed 39 working-class women aged 15 to 46 who had been convicted. Women conform if they get rewards from work (the <strong>class deal</strong>) and family (the <strong>gender deal</strong>). Many of these women had neither. <em>Limit:</em> a small and serious sample.</li>
+    <li><strong>The liberation thesis.</strong> <strong>Adler</strong> (1975) says that as women gain equality, they gain the chances and confidence to offend. <em>Limit:</em> most women offenders are working class and least "liberated". Women's crime was rising before the women's movement.</li>
+</ul>
+
+<h3>Are women becoming more violent?</h3>
+
+<p>Arrests of girls for violence rose in several countries. <strong>Steffensmeier and Schwartz</strong> say that victim surveys did not show this. The justice system was <strong>widening the net</strong> by arresting for less serious acts.</p>
+
+<h3>Why do men commit more crime?</h3>
+
+<p><strong>Messerschmidt</strong> (1993) says that masculinity is something that men have to keep achieving. Crime can be a <strong>resource</strong> for this. <strong>Hegemonic</strong> masculinity is the ideal of paid work, power over women and toughness. Men with fewer resources may use crime.</p>
+
+<p><strong>Winlow</strong> (2001) studied bouncers in Sunderland. Heavy industry had gone, and the night-time economy offered pay and a chance to show violence. Men used <strong>bodily capital</strong>, such as muscles, to keep their reputation.</p>
+
+<p><em>Limit:</em> why do most men not use crime? Is masculinity a cause, or only a description?</p>
+
+<h2>4. Ethnicity and crime</h2>
+
+<p>Black people are over-represented at each stage of the criminal justice system. They are around 4% of the population of England and Wales but about 12% of prisoners. They are several times more likely than white people to be stopped and searched. <strong>Self-report studies</strong> find that Black and white people have similar rates of offending, with Asian people lower.</p>
+
+<div class="exam-tip">These figures change from year to year. Check the latest Ministry of Justice report, <em>Ethnicity and the Criminal Justice System</em>, before you quote one.</div>
+
+<h3>Racism in the system?</h3>
+
+<ul>
+    <li><strong>Phillips and Bowling</strong> (2012) say that oppressive policing has led to over-policing and under-protection.</li>
+    <li>The <strong>Macpherson Report</strong> (1999), after the murder of <strong>Stephen Lawrence</strong>, found <strong>institutional racism</strong> in the Metropolitan Police.</li>
+    <li>The <strong>Lammy Review</strong> (2017) found that some groups were treated worse and trusted the system less, which affects how they plead.</li>
+</ul>
+
+<p><strong>Three explanations of stop and search</strong></p>
+
+<ul>
+    <li><strong>Police racism:</strong> stereotypes and canteen culture.</li>
+    <li><strong>Differences in offending:</strong> some searches are <strong>low discretion</strong>, based on information. <strong>High discretion</strong> searches leave more room for stereotypes.</li>
+    <li><strong>Demographic factors:</strong> minority groups tend to be younger, poorer and more urban, so they are more likely to be on the street.</li>
+</ul>
+
+<h3>Left realists: real differences</h3>
+
+<p><strong>Lea and Young</strong> say that statistics show real differences. Racism and poor job chances lead to <strong>marginalisation</strong> and <strong>relative deprivation</strong>. Some young men form subcultures and turn to crime. They note that over 90% of crimes known to the police are reported by the public, so police racism can't explain it all.</p>
+
+<h3>Neo-Marxists: a construction</h3>
+
+<ul>
+    <li><strong>Gilroy</strong> (1982) calls Black criminality a <strong>myth</strong>. Crime by minorities can be a form of political resistance, linked to struggles against colonial rule.</li>
+    <li><strong>Hall</strong> and others (1978) studied <strong>mugging</strong> in the 1970s. Capitalism was in crisis. A moral panic about a "Black mugger" divided the working class and won support for tougher control.</li>
+</ul>
+
+<p><em>Limits:</em> left realists say that first-generation migrants were law-abiding, so crime was not brought from colonial struggles. Critics say that Hall does not show that a crisis leads to a panic.</p>
+
+<h3>Other explanations</h3>
+
+<ul>
+    <li><strong>Neighbourhood:</strong> <strong>FitzGerald</strong> and others (2003) found that street robbery was highest in very poor areas next to wealth.</li>
+    <li><strong>Getting caught:</strong> <strong>Sharp and Budd</strong> (2005) say that some groups are more likely to be caught, because victims can identify them in robbery or because they have been in trouble at school.</li>
+</ul>
+
+<h3>Ethnicity and victims</h3>
+
+<p>People from minority groups face a higher risk of some crimes, including <strong>hate crime</strong>. The effects are felt by whole communities. Many feel under-protected and over-controlled.</p>
+
+<h2>5. Class, gender and ethnicity together</h2>
+
+<p>Most prisoners are poor young men with few qualifications, and Black men are over-represented among them. <strong>Intersectionality</strong> asks how these positions work together. A middle-class white woman and a working-class Black man face very different chances of being stopped, charged and jailed.</p>
+
+<p><strong>Worked example.</strong> <em>Outline two reasons why women may commit less crime than men. (4 marks)</em></p>
+
+<div class="answer">
+    <p>One reason is control at home. Women do most housework and childcare, so they have less time and opportunity to offend.</p>
+    <p>Another is fear in public. The risk of attack may keep women at home at night, when some crimes are more likely to happen.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare police figures, victim surveys and self-report studies?</li>
+    <li>Can you give three reasons why corporate crime is under-recorded?</li>
+    <li>Can you argue for and against the chivalry thesis?</li>
+    <li>Can you explain Carlen's class deal and gender deal?</li>
+    <li>Can you compare left realist and neo-Marxist views of ethnicity and crime?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -129,3 +129,291 @@ What did Gewirtz say about "semi-skilled choosers"? ~~ They were ambitious but l
 How does formula funding increase inequality between schools? ~~ Popular schools gain pupils and money, while others lose both.
 What did New Labour mean by "personalised learning" and Education Action Zones? ~~ Help aimed at pupils and areas in need.
 What is the "New Labour paradox", according to Benn? ~~ It tackled inequality but kept marketisation.
+
+## 3.1.2
+What does "Methods in Context" ask you to do? ~~ Apply a research method to an issue in education.
+Which paper has the Methods in Context question? ~~ Paper 1.
+How many marks is the Methods in Context question worth? ~~ 20.
+What is a "gatekeeper"? ~~ A person who can allow or refuse access to a group.
+Who is a likely gatekeeper for research in a school? ~~ The head teacher.
+What is a DBS check for? ~~ To see if someone is suitable to work with children.
+What is "informed consent"? ~~ Agreeing to take part after being told about the study.
+Who usually has to give consent for research with young children, besides the child? ~~ A parent or guardian.
+What may cause a teacher to put on a performance in a lesson? ~~ Having an observer in the classroom.
+What is the Hawthorne effect? ~~ People change what they do because they are studied.
+What is a "sampling frame" for research on teachers likely to be? ~~ A list of staff in the school.
+Why is a school a "closed" setting? ~~ Entry is controlled and outsiders need permission.
+What is "vulnerability" in research with pupils? ~~ Being more at risk of harm because of age and lack of power.
+What makes it hard to use written questionnaires with some young pupils? ~~ Their reading skills may be limited.
+Which method involves watching lessons and recording events on a set form? ~~ Structured observation.
+What is a "field experiment"? ~~ An experiment in a real setting, such as a classroom.
+Which famous field experiment was about teachers' expectations? ~~ Pygmalion in the Classroom.
+What is meant by "confidentiality"? ~~ Keeping people's identities and details private.
+Why might pupils see an adult interviewer as a "teacher in disguise"? ~~ Adults usually hold authority over pupils in school.
+How could that affect the validity of pupils' answers? ~~ They may give the answers that they think adults want.
+Which method may suit pupils who lack confidence on their own? ~~ Group interviews.
+What did Greene and Hogan suggest for interviewing young people? ~~ Use open questions and don't interrupt long pauses.
+Why might teachers act differently when a researcher observes a lesson? ~~ They may think that they are being judged.
+Why might a head teacher refuse access to a researcher? ~~ The research may take up lesson time or harm the school's image.
+Why can school statistics on truancy lack validity? ~~ Schools may record absence so as to look better.
+Why are official statistics on exam results useful for studying class? ~~ They cover large numbers and allow comparison over time.
+What is the main problem with using FSM data to study class and achievement? ~~ It gives only a rough measure of social class.
+Why might parents of truants be hard to survey by questionnaire? ~~ They may not return forms sent out by the school.
+Which method would give most insight into an anti-school subculture? ~~ Participant observation.
+What problem would an adult face in covert participant observation of pupils? ~~ They could not pass as a pupil because of their age.
+
+## 3.1.3A
+What is "primary data"? ~~ Data that the sociologist collects.
+What is "secondary data"? ~~ Data that already exists and was collected by others.
+What is "quantitative data"? ~~ Information in the form of numbers.
+What is "qualitative data"? ~~ Information about meanings and feelings, usually in words.
+What does "reliability" mean? ~~ If repeated, the method would give the same result.
+What does "validity" mean? ~~ The method gives a true picture of what is studied.
+What does "representativeness" mean? ~~ Those studied are a typical cross-section of the group.
+What is a "pilot study"? ~~ A small trial run before the main research.
+What is a "random sample"? ~~ One in which every person has an equal chance of being picked.
+What is a "snowball sample"? ~~ One contact leads to others in the same group.
+What is "stratified random sampling"? ~~ Dividing people into groups, then picking at random in proportion.
+What is a "closed-ended" question? ~~ One with a set choice of answers.
+What is the "comparative method"? ~~ A thought experiment that compares two similar groups.
+What is an "unstructured interview"? ~~ A guided conversation with open questions.
+What is "overt" observation? ~~ The people know that they are being studied.
+What is "covert" observation? ~~ The researcher's identity is hidden from the group.
+What does "going native" mean? ~~ Becoming so involved that you stop observing.
+What are "official statistics"? ~~ Numerical data collected by government or official bodies.
+What is "content analysis"? ~~ A way of studying media or documents, often by counting.
+What is "triangulation"? ~~ Using two or more methods to check findings.
+Why do positivists like questionnaires? ~~ They give reliable data that can show patterns.
+Why do interpretivists prefer unstructured interviews? ~~ People can explain meanings in their own words.
+Which problem do postal questionnaires often have? ~~ A low response rate.
+What is "interviewer bias"? ~~ The interviewer influences the answers that are given.
+What does "social desirability" lead people to do? ~~ Give answers that make them look good.
+Which experiment did Rosenhan carry out to study psychiatric hospitals? ~~ "Pseudopatients" said that they heard voices.
+Why are laboratory experiments rare in sociology? ~~ Society is too complex to be controlled in a laboratory.
+Which study of suicide used the comparative method? ~~ Durkheim's.
+What ethical problem does covert observation raise? ~~ People can't give informed consent.
+Why did Humphreys' "Tearoom Trade" cause concern? ~~ He observed men secretly and traced them later.
+
+## 3.1.3B
+Which type of theory sees society as based on agreement? ~~ Consensus theory.
+What do structural theories look at first? ~~ Society as a whole and how it shapes people.
+What do social action theories look at first? ~~ How people create society through their actions.
+What is the "organic analogy"? ~~ Comparing society to a living body.
+Who was the best-known functionalist to write about system needs? ~~ Talcott Parsons.
+What did Marx call those who own the means of production? ~~ The bourgeoisie.
+What is "false consciousness"? ~~ Not seeing that you are being exploited.
+What did Gramsci call the rule of ideas by the ruling class? ~~ Hegemony.
+What is "patriarchy"? ~~ A society in which men hold power over women.
+Which feminists seek change through laws and policies? ~~ Liberal feminists.
+Which sociologist compared social life to a play? ~~ Erving Goffman.
+What is a "metanarrative"? ~~ A big story that claims to explain everything.
+What is "globalisation" in debates about modernity? ~~ The growing links between societies.
+Who wrote about "risk society"? ~~ Ulrich Beck.
+What does "objectivity" mean? ~~ Being free of personal bias.
+Which philosopher said that science must be able to be proved false? ~~ Karl Popper.
+What did Kuhn call a shared set of ideas that guides a science? ~~ A paradigm.
+What is a "social problem"? ~~ A situation that people see as harmful and want changed.
+What is "social policy"? ~~ Government action to deal with social issues.
+What did Durkheim call the things outside us that shape our behaviour? ~~ Social facts.
+What did Merton mean by "latent functions"? ~~ Results that are not intended.
+What are Parsons' four system needs? ~~ Adaptation, goal attainment, integration, latency.
+Which criticism did Merton make of Parsons? ~~ Not every part of society is necessary or useful.
+What is "economic determinism" as a criticism of Marx? ~~ The idea that he explained too much by the economy.
+How does Althusser differ from Gramsci? ~~ He stresses structures, while Gramsci stresses ideas and choice.
+What do dual systems feminists do? ~~ Combine ideas about capitalism and patriarchy.
+What does "intersectionality" stress? ~~ Class, ethnicity and gender combine to shape women's lives.
+What did Weber mean by "traditional action"? ~~ Doing something by habit or custom.
+What is Mead's "taking the role of the other"? ~~ Seeing ourselves as other people see us.
+What is Goffman's "impression management"? ~~ Controlling how we appear to others.
+
+## 3.2.2
+What is a "household"? ~~ One person or a group who live together.
+What is a "nuclear family"? ~~ Two parents and their dependent children.
+What is an "extended family"? ~~ A family that includes kin beyond parents and children.
+What is a "reconstituted family"? ~~ A stepfamily formed by a new partnership.
+What does "cohabitation" mean? ~~ Living together as a couple without being married.
+Which functionalist said that the family has four essential functions? ~~ G. P. Murdock.
+What are Murdock's four functions of the family? ~~ Sexual, reproductive, economic, educational.
+Which two functions did Parsons call "irreducible"? ~~ Primary socialisation and stabilising adult personalities.
+What is a "symmetrical family"? ~~ One in which roles are more equal and similar.
+What are "segregated conjugal roles"? ~~ Clear separation between husband's and wife's tasks.
+What is the "dual burden"? ~~ Paid work plus unpaid housework.
+What does the "triple shift" add to the dual burden? ~~ Emotional work.
+What is the "birth rate"? ~~ Live births per thousand people per year.
+What is the "total fertility rate"? ~~ The average number of children women will have.
+What is "net migration"? ~~ The difference between immigration and emigration.
+What does "life expectancy" mean? ~~ How long a person can expect to live on average.
+What is the "dependency ratio"? ~~ The size of the non-working population compared with the working one.
+Which law made divorce possible after "irretrievable breakdown"? ~~ The Divorce Reform Act 1969.
+What is a "beanpole family"? ~~ A family that is long and thin, with few people in each generation.
+What did Parsons say that industrial society needed? ~~ A mobile workforce, which suits the nuclear family.
+Which evidence challenges Parsons' view of the pre-industrial family? ~~ Laslett found that most English households were nuclear.
+How did Engels explain the monogamous nuclear family? ~~ Men needed to be sure that heirs were their own.
+What ideological function did Zaretsky say that the family performs? ~~ It seems to be a haven from work under capitalism.
+How do Marxists see the family and consumption? ~~ Advertisers target families and use children's "pester power".
+What do Marxist feminists such as Ansley say about wives? ~~ They are "takers of shit" who absorb workers' anger.
+What does radical feminist Germaine Greer suggest? ~~ All-female "matrilocal" households.
+What is Smart's "personal life perspective" known for? ~~ Seeing friends, pets and even the dead as part of family life.
+What did Oakley criticise in Young and Willmott's work? ~~ "Helping" once a week is not evidence of equality.
+What did Gershuny argue about women in paid work? ~~ Couples share housework more equally when the wife works full time.
+What did Pahl and Vogler find about money in couples? ~~ Pooling is common, but men usually make the major decisions.
+
+## 3.2.5
+What is a "substantive" definition of religion? ~~ One that says what religion is, such as belief in God.
+What is a "functional" definition of religion? ~~ One based on what religion does for people or society.
+What is the "sacred", according to Durkheim? ~~ Things set apart that inspire awe.
+What did Durkheim call ordinary, everyday things? ~~ Profane.
+What did Marx call religion? ~~ The opium of the people.
+What is "secularisation"? ~~ The decline of religion's importance in society.
+What is "fundamentalism"? ~~ A return to what are seen as the basic, literal truths of a faith.
+What is a "theodicy"? ~~ A religious explanation of suffering.
+What is a "church" in Troeltsch's sense? ~~ A large organisation with a professional clergy.
+What is a "sect"? ~~ A small exclusive group that demands real commitment.
+What is a "cult"? ~~ A loose group based on shared interests or experiences.
+What does "New Age" refer to? ~~ Beliefs and practices such as astrology and healing.
+Which concept describes a Protestant idea that God has already chosen who will be saved? ~~ Predestination.
+Who linked Calvinism with the rise of capitalism? ~~ Max Weber.
+What is a "charismatic leader"? ~~ One who attracts followers by personal magnetism.
+Which gender is more likely to attend church in the UK? ~~ Women.
+What does "believing without belonging" mean? ~~ Holding religious beliefs without going to church.
+Whose phrase is "believing without belonging"? ~~ Grace Davie.
+What does Merton call science's set of norms? ~~ The CUDOS norms.
+What is an "ideology"? ~~ A set of ideas that may serve a group's interests.
+What did Durkheim conclude from the Arunta clan's worship of a totem? ~~ They were really worshipping society itself.
+When do people turn to religion, according to Malinowski? ~~ When an event is important, uncontrollable and stressful.
+What did Malinowski find in the Trobriand Islands? ~~ Rituals were used for dangerous ocean fishing.
+What does Bellah mean by "civil religion"? ~~ Shared loyalty to the nation, shown through symbols and rituals.
+How might religion hide oppression, according to Marxists? ~~ It promises rewards in heaven for suffering on earth.
+Which feminist said that Islam is not itself the cause of women's oppression, but later patriarchal readings of it are? ~~ Nawal El Saadawi.
+What does Woodhead mean by "religious feminism"? ~~ Women use religion to gain greater freedom and respect.
+Why did Weber say that Calvinists worked so hard? ~~ Success seemed a sign that they were saved.
+Which movement shows religion acting as a force for change in the USA? ~~ The civil rights movement led by Martin Luther King.
+What does Bloch mean by the "dual character" of religion? ~~ It can inspire protest as well as hold people back.
+
+## 3.3.1A
+What is "crime"? ~~ Behaviour that breaks the law.
+What is "deviance"? ~~ Behaviour that breaks the norms of a group.
+What is "social control"? ~~ The ways in which society makes people follow its rules.
+Which is an example of formal social control? ~~ The police.
+What is "anomie"? ~~ A state of normlessness.
+Which functionalist said that crime is normal and has positive functions? ~~ Émile Durkheim.
+What does strain theory say causes deviance? ~~ A gap between goals and the means to reach them.
+Who developed strain theory? ~~ Robert Merton.
+What is "status frustration"? ~~ Anger at failing to gain respect from society.
+Who wrote about three types of deviant subculture? ~~ Cloward and Ohlin.
+Who said that deviance is a label, not a quality of the act? ~~ Howard Becker.
+What is a "moral entrepreneur"? ~~ Someone who campaigns to change the law.
+What is a "master status"? ~~ A label that overrides all the others.
+What is "primary deviance"? ~~ Acts that have not been publicly labelled.
+What is "secondary deviance"? ~~ Deviance that results from being labelled.
+What does "criminogenic" mean? ~~ By its very nature causing crime.
+Which approach says that crime is taken seriously because it harms the working class? ~~ Left realism.
+Which approach says that people choose crime when the rewards outweigh the risks? ~~ Right realism.
+Which three factors do Lea and Young say cause crime? ~~ Relative deprivation, subculture and marginalisation.
+What is "relative deprivation"? ~~ Feeling poor compared with others.
+How does crime strengthen society, according to Durkheim? ~~ Public punishment reminds people of the shared rules.
+What did Kingsley Davis say about prostitution? ~~ It releases tension without threatening the family.
+How does Cohen's theory differ from Merton's? ~~ He explains group crime that brings no money.
+Which subculture forms where there is an adult criminal network? ~~ Criminal.
+What did Cicourel find about juvenile justice? ~~ Officers' ideas of a typical delinquent shaped who was charged.
+What did Stanley Cohen's study of mods and rockers show? ~~ Reaction by the media and police can increase deviance.
+What is "deviancy amplification"? ~~ Attempts to control deviance lead to more of it.
+How does Braithwaite's "reintegrative shaming" work? ~~ It labels the act as bad but not the person.
+How do traditional Marxists explain working-class crime? ~~ Capitalism creates poverty, greed and frustration.
+What did Chambliss find about law in colonial East Africa? ~~ Taxes forced local people to work on British plantations.
+
+## 3.3.1B
+What are "official crime statistics" based on? ~~ Crimes recorded by the police and convictions.
+What is a "victim survey"? ~~ Asking people about crimes they have suffered.
+What is a "self-report study"? ~~ Asking people about crimes they have committed.
+What is the "dark figure" of crime? ~~ Crime that is not reported or recorded.
+Which gender commits most recorded crime? ~~ Men.
+What is the "chivalry thesis"? ~~ The justice system is more lenient to women.
+Who first wrote about women's crime being "masked"? ~~ Otto Pollak.
+What is the "liberation thesis"? ~~ As women become freer, their crime becomes more like men's.
+Who put forward the liberation thesis? ~~ Freda Adler.
+What did Heidensohn say best explains women's conformity? ~~ Patriarchal control over women.
+What is "hegemonic masculinity"? ~~ The dominant ideal of being a "real man".
+Who linked masculinity with crime? ~~ James Messerschmidt.
+Which group is over-represented in prison in England and Wales? ~~ Black people.
+What is "racial profiling"? ~~ Picking people out because of their ethnicity.
+What did the Macpherson Report (1999) find in the Metropolitan Police? ~~ Institutional racism.
+Whose murder led to the Macpherson Report? ~~ Stephen Lawrence.
+What is "stop and search"? ~~ A police power to search people they suspect.
+What is "white-collar crime"? ~~ Crime by people of high status in their work.
+Who first wrote about white-collar crime? ~~ Edwin Sutherland.
+What is "corporate crime"? ~~ Crime by a company to benefit the company.
+Why do victim surveys find more crime than police records do? ~~ Many victims do not report crimes to the police.
+Which problem do self-report studies have? ~~ People may hide or exaggerate their offending.
+How do functionalists explain class differences in crime? ~~ Some groups are not well socialised into shared values.
+What do labelling theorists say about class and crime statistics? ~~ They show whom the police choose to target.
+What did Carlen find about the 39 working-class women she interviewed? ~~ Most had not gained the rewards of family or work.
+Which two "deals" keep women conforming, according to Carlen? ~~ The class deal and the gender deal.
+What did Farrington and Morris find in a study of magistrates' courts? ~~ Women were not given more lenient sentences.
+What do feminists such as Heidensohn say about how courts judge women? ~~ Women who break gender norms are treated more harshly.
+How does Parsons explain gender differences in crime? ~~ Boys lack a male role model at home and rebel.
+Which kind of control limits women in public, according to Heidensohn? ~~ Fear of male violence and of being called names.
+
+## 3.3.1C
+What is "transnational organised crime"? ~~ Crime by groups that works across borders.
+What is "green crime"? ~~ Crime against the environment.
+What is "state crime"? ~~ Illegal or harmful acts by or for governments.
+What are "human rights"? ~~ Basic freedoms that all people should have.
+What is "genocide"? ~~ Acts intended to destroy a national, ethnic or religious group.
+What is a "moral panic"? ~~ An exaggerated reaction to a group seen as a threat.
+What is a "folk devil"? ~~ A group blamed as a threat to society's values.
+Who studied the moral panic about mods and rockers? ~~ Stanley Cohen.
+What are "news values"? ~~ Ideas about what makes a story worth reporting.
+What is "cybercrime"? ~~ Crime that uses computers and networks.
+What is the "dramatic fallacy"? ~~ The media over-represent violent and dramatic crime.
+What is "global risk consciousness"? ~~ Growing awareness of dangers that cross borders.
+What is an "anthropocentric" view of the environment? ~~ Humans can use nature for their own benefit.
+What is an "ecocentric" view? ~~ Harm to the environment also hurts humans.
+What does Beck call harms made by people, such as climate change? ~~ Manufactured risks.
+What are "secondary green crimes"? ~~ Crimes from breaking rules meant to prevent disasters.
+What is "techniques of neutralisation" in state crime about? ~~ How states excuse or justify what they do.
+How does globalisation create new demand and supply for crime? ~~ Rich countries want drugs and labour that poor countries supply.
+What does Castells say about the global criminal economy? ~~ It is worth over £1 trillion a year.
+How does Taylor say that globalisation leads to crime? ~~ Free markets create inequality, insecurity and new chances for the rich.
+What does "glocal" mean in Hobbs and Dunningham's work? ~~ Crime is local but has global links.
+What does Glenny call "McMafia"? ~~ Criminal groups that sell their brand and methods like a franchise.
+What did Glenny link the rise of McMafia to? ~~ The fall of communism and sale of Russia's state industries.
+How do green criminologists differ from traditional criminologists? ~~ They study harm, even if no law has been broken.
+Why do Western firms dump waste in poorer countries? ~~ It is cheaper and the rules are weaker.
+What is "environmental discrimination"? ~~ Poorer groups suffer most from pollution.
+How did McLaughlin group state crimes? ~~ Political, security, economic, and social and cultural.
+What is a problem with defining state crime by a country's own law? ~~ States make the laws, so they can avoid calling acts criminal.
+What did Herman and Schwendinger say that sociologists should defend? ~~ Human rights, even where no law is broken.
+What is a "crime of obedience"? ~~ A wrong act done because of orders from authority.
+
+## 3.3.1D
+What does "situational crime prevention" aim to do? ~~ Reduce the opportunities for crime.
+What is "target hardening"? ~~ Making it harder to commit a crime, for example with locks.
+What is "displacement"? ~~ Crime moves to another time, place or target.
+Who wrote the article "Broken Windows"? ~~ Wilson and Kelling.
+What is "zero tolerance" policing? ~~ Acting against even the smallest signs of disorder.
+What is the "criminal justice system"? ~~ Police, courts, prisons and related agencies.
+What does "deterrence" mean? ~~ Putting people off crime through fear of punishment.
+What does "rehabilitation" mean? ~~ Reforming offenders so that they do not offend again.
+What does "incapacitation" mean? ~~ Removing an offender's ability to offend again.
+What does "retribution" mean? ~~ Punishing offenders because they deserve it.
+What did Foucault call the modern form of power based on surveillance? ~~ Disciplinary power.
+What is the "panopticon"? ~~ A prison design that lets guards see every cell.
+What is "surveillance"? ~~ Watching people in order to control behaviour.
+What is "victimology"? ~~ The study of victims of crime.
+Which age group is most at risk of violent crime? ~~ Young people.
+What is "repeat victimisation"? ~~ Being a victim more than once.
+What is "restorative justice"? ~~ Bringing offenders and victims together to repair harm.
+What does "recidivism" mean? ~~ Going back to crime after punishment.
+What is CCTV used for? ~~ Watching public places by camera.
+Which type of sentence is served outside prison? ~~ A community sentence.
+How do Marxists explain imprisonment under capitalism? ~~ Loss of time fits a society where time is money.
+How did Durkheim link punishment with solidarity in traditional society? ~~ Severe punishment expresses collective anger.
+What is "restitutive justice"? ~~ Restoring things to how they were, for example by compensation.
+What did Felson's example of the Port Authority Bus Terminal show? ~~ Changing the design of a place can reduce deviance.
+Which finding supported situational prevention in the case of gas suicides? ~~ Changing to less toxic gas cut suicides with little displacement.
+What did the Perry pre-school project find? ~~ Those in the programme had fewer arrests by age 40.
+Which approach does the Perry project illustrate? ~~ Social and community crime prevention.
+Why do critics doubt that zero tolerance cut crime in New York? ~~ Crime also fell in cities that did not use it.
+How does Foucault say that disciplinary power works? ~~ People learn to watch and control themselves.
+What does Mathiesen mean by the "synopticon"? ~~ The many watch the few, as well as the few watching the many.

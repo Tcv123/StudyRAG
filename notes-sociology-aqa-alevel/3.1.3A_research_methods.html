@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.1.3A — Research Methods</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1.3A Research Methods</h1>
+<p class="spec-ref">AQA A-level Sociology (7192) &mdash; Papers 1 and 3, Theory and Methods (spec sections 3.1.3 and 3.3.2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Theory and Methods is worth 10 marks on Paper 1 and 30 marks on Paper 3. AQA sets the same content for both. This page covers <strong>how sociologists do research</strong>. The theory half is in 3.1.3B. You also use these methods in Methods in Context (3.1.2).</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three kinds of factor in choosing a method" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_pet" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Practical</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Time, money, access,</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">skills</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Ethical</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Consent, harm,</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">privacy, deception</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Theoretical</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Reliability, validity,</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">representativeness</text>
+</svg></div>
+
+<h2>1. Key terms</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Ask yourself</th></tr>
+    <tr><td><strong>Reliability</strong></td><td>Repeating the method would give the same results</td><td>Could someone copy it?</td></tr>
+    <tr><td><strong>Validity</strong></td><td>It gives a true picture of what is studied</td><td>Is this what really happens?</td></tr>
+    <tr><td><strong>Representativeness</strong></td><td>Those studied are typical of a wider group</td><td>Can we generalise?</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Primary data</strong> is collected by the sociologist. <strong>Secondary data</strong> already exists, such as official statistics or diaries.
+</div>
+
+<div class="definition">
+    <strong>Quantitative data</strong> is numerical. <strong>Qualitative data</strong> is about meanings and feelings, usually in words.
+</div>
+
+<h2>2. Choosing a method: P, E and T</h2>
+
+<ul>
+    <li><strong>Practical:</strong> time, money, funding, access, the researcher's own skills and characteristics.</li>
+    <li><strong>Ethical:</strong> informed consent, confidentiality, no harm, extra care with vulnerable groups, and avoiding deception.</li>
+    <li><strong>Theoretical:</strong> what you think society is like and what counts as good evidence.</li>
+</ul>
+
+<table>
+    <tr><th></th><th>Positivists</th><th>Interpretivists</th></tr>
+    <tr><td>Aim</td><td>Find patterns and causes, as in natural science</td><td>Understand the meanings behind actions</td></tr>
+    <tr><td>Prefer</td><td>Quantitative data</td><td>Qualitative data</td></tr>
+    <tr><td>Value most</td><td>Reliability and representativeness</td><td>Validity</td></tr>
+    <tr><td>Typical methods</td><td>Questionnaires, structured interviews, official statistics</td><td>Participant observation, unstructured interviews, personal documents</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Verstehen</strong> is a German word used by Weber. It means understanding by putting yourself in someone else's place.
+</div>
+
+<h3>Choosing a topic</h3>
+
+<p>The choice depends on the sociologist's own views, on society's concerns at the time, on <strong>funding</strong> and on practical limits.</p>
+
+<h2>3. The stages of research</h2>
+
+<ol>
+    <li><strong>Hypothesis or aim.</strong> A hypothesis is a statement that can be tested. Interpretivists often prefer a broad aim.</li>
+    <li><strong>Operationalising.</strong> Turn an idea into something that can be measured. "Class" might become "parents' jobs".</li>
+    <li><strong>Pilot study.</strong> A small trial run to find problems.</li>
+    <li><strong>Sampling.</strong> Choose who to study.</li>
+</ol>
+
+<h3>Sampling</h3>
+
+<table>
+    <tr><th>Type</th><th>How it works</th></tr>
+    <tr><td>Random</td><td>Everyone on the <strong>sampling frame</strong> (the list) has an equal chance</td></tr>
+    <tr><td>Systematic</td><td>Every <em>n</em>th person on the list</td></tr>
+    <tr><td>Stratified random</td><td>Divide the list into groups, then pick at random in proportion</td></tr>
+    <tr><td>Quota</td><td>Researchers find set numbers of each type</td></tr>
+    <tr><td>Snowball</td><td>One contact leads to the next. Used for hidden groups</td></tr>
+    <tr><td>Opportunity</td><td>Whoever is easiest to reach</td></tr>
+</table>
+
+<h2>4. Experiments</h2>
+
+<ul>
+    <li><strong>Laboratory experiments</strong> give control and reliability, but society can't be put in a laboratory. They are artificial, and people may change because they are watched. This is the <strong>Hawthorne effect</strong>.</li>
+    <li><strong>Field experiments</strong> take place in a natural setting. <strong>Rosenhan</strong> (1973) sent eight "pseudopatients" to hospitals saying that they heard voices. They were admitted and treated as mentally ill. <strong>Brown and Gay</strong> (1985) sent actors from different ethnic groups to apply for jobs, to test for discrimination. There is less control, and people are often deceived.</li>
+    <li><strong>The comparative method</strong> is a thought experiment. The researcher compares two similar groups that differ in one main way. <strong>Durkheim</strong> used it to study suicide.</li>
+</ul>
+
+<h2>5. Questionnaires</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Limitations</th></tr>
+    <tr><td>Quick and cheap over a wide area</td><td>Low response. <strong>Hite</strong> (1991) sent out 100,000 and got back 4.5%</td></tr>
+    <tr><td>Reliable: the same questions for all</td><td>Fixed: no chance to explore new ideas</td></tr>
+    <tr><td>Large samples, so they can be representative</td><td>Those who reply may not be typical</td></tr>
+    <tr><td>Closed answers are easy to turn into numbers</td><td>The researcher decides what matters</td></tr>
+    <tr><td>Few ethical problems, as people can refuse</td><td>People may lie, forget or misunderstand</td></tr>
+</table>
+
+<p><strong>Schofield</strong> (1965) asked teenagers about their sexual behaviour. One girl, asked "Are you a virgin?", replied "No, not yet". It shows how questions may be misread.</p>
+
+<h2>6. Interviews</h2>
+
+<ul>
+    <li><strong>Structured:</strong> the same questions, in the same order and tone. They are reliable and quick to train for, and they get a better response than post. They share many limits with questionnaires.</li>
+    <li><strong>Semi-structured:</strong> a set list, but the interviewer can ask for more.</li>
+    <li><strong>Unstructured:</strong> a guided conversation. They build <strong>rapport</strong>, let people explain and suit sensitive topics. They are slow, need training and use small samples. <strong>Dobash and Dobash</strong> used them to study domestic violence.</li>
+    <li><strong>Group:</strong> people prompt each other, but they may follow the crowd.</li>
+</ul>
+
+<p><strong>Ann Oakley</strong> (1981) argued that a feminist approach to interviews should be open and equal. The researcher should be ready to share and to answer questions as well.</p>
+
+<h3>Problems for all interviews</h3>
+
+<ul>
+    <li><strong>Interviewer bias:</strong> the way in which a question is asked may suggest an answer.</li>
+    <li><strong>Status differences:</strong> gender, class, age or ethnicity may affect honesty.</li>
+    <li><strong>Social desirability:</strong> people want to look good.</li>
+</ul>
+
+<h2>7. Observation</h2>
+
+<table>
+    <tr><th></th><th>Overt</th><th>Covert</th></tr>
+    <tr><td>Ethics</td><td>Consent is possible</td><td>Deceives people</td></tr>
+    <tr><td>Validity</td><td>Risk of the Hawthorne effect</td><td>People act naturally</td></tr>
+    <tr><td>Practice</td><td>Can ask questions and take notes</td><td>Hard to get in, and dangerous if found out</td></tr>
+</table>
+
+<ul>
+    <li><strong>Participant observation</strong> means joining in. The stages are <strong>getting in, staying in and getting out</strong>. The danger is <strong>going native</strong>: becoming too involved to stay objective.</li>
+    <li><strong>Non-participant observation</strong> means watching without joining in.</li>
+    <li><strong>Structured observation</strong> uses a fixed schedule and gives numbers.</li>
+</ul>
+
+<p><strong>Examples</strong></p>
+
+<ul>
+    <li><strong>Whyte</strong> (1955) studied an Italian-American street gang with the help of its leader, Doc.</li>
+    <li><strong>Venkatesh</strong> (2008) got to know a Chicago gang after going there to do a survey.</li>
+    <li><strong>Humphreys</strong> (1970) watched men who met for sex in public toilets. He traced them by their car numbers and visited them later in disguise. This is a well-known ethical failure.</li>
+</ul>
+
+<p><em>For:</em> insight, validity, flexibility. <em>Against:</em> small samples, not reliable, risk of bias. <strong>Structural</strong> sociologists add that it ignores wider forces, such as the class structure, that people may not notice.</p>
+
+<h2>8. Official statistics</h2>
+
+<table>
+    <tr><th>View</th><th>What they are</th></tr>
+    <tr><td><strong>Positivist</strong></td><td>Reliable social facts, which show patterns</td></tr>
+    <tr><td><strong>Interactionist</strong></td><td><strong>Socially constructed.</strong> <strong>Atkinson</strong> says that suicide figures tell us how coroners label deaths</td></tr>
+    <tr><td><strong>Marxist</strong></td><td>Part of ruling-class ideology. Changing how unemployment is defined can hide it</td></tr>
+    <tr><td><strong>Feminist</strong></td><td>May be built on sexist ideas, such as ignoring unpaid housework</td></tr>
+</table>
+
+<p>"<strong>Hard</strong>" statistics, such as births, are more valid than "<strong>soft</strong>" ones, such as truancy or crime, which depend on decisions by officials.</p>
+
+<h2>9. Documents</h2>
+
+<p><strong>Thomas and Znaniecki</strong> (1919) used letters, newspapers and records to study how Polish migrants experienced the move to America.</p>
+
+<p><strong>John Scott</strong> (1990) gives four tests.</p>
+
+<ul>
+    <li><strong>Authenticity:</strong> is it genuine?</li>
+    <li><strong>Credibility:</strong> was the author sincere and accurate?</li>
+    <li><strong>Representativeness:</strong> is it typical?</li>
+    <li><strong>Meaning:</strong> can we understand it as the author meant it?</li>
+</ul>
+
+<p><strong>Content analysis</strong> counts features of media or texts, such as the number of women in lead roles. <strong>Thematic analysis</strong> looks for deeper meanings.</p>
+
+<h2>10. Combining methods</h2>
+
+<div class="definition">
+    <strong>Triangulation</strong> means using two or more methods or sources to check findings.
+</div>
+
+<p><strong>Eileen Barker</strong> (1984) studied the Unification Church ("the Moonies") with observation, interviews and questionnaires. Each method made up for limits in the others. It costs more time and money, and the results may conflict.</p>
+
+<div class="exam-tip">For a 20-mark question on a method, organise the answer by practical, ethical and theoretical points, and bring in positivists and interpretivists under theory.</div>
+
+<p><strong>Worked example.</strong> <em>Start of an answer to "Outline and explain two problems with covert participant observation" (10 marks).</em></p>
+
+<div class="answer">
+    <p>One problem is ethical. Covert observation means that people can't give informed consent, because they do not know that they are being studied. Humphreys, for example, deceived the men he watched and then traced them at home. If they had been identified, they could have lost their jobs or families. The guidelines of the British Sociological Association say that deception should be avoided unless there is no other way to get the data.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between reliability and validity, with an example?</li>
+    <li>Can you say which methods positivists and interpretivists prefer, and why?</li>
+    <li>Can you give practical, ethical and theoretical points about questionnaires?</li>
+    <li>Can you explain why some sociologists say that statistics are "socially constructed"?</li>
+    <li>Can you name Scott's four tests for documents?</li>
+</ul>
+
+</div>
+</body>
+</html>
