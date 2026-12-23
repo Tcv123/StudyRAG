@@ -156,6 +156,12 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Shakespeare and Poetry', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Component 2 — Post-1914 Prose/Drama, 19th-century Prose and Unseen Poetry', date: '2027-05-19', time: 'AM', duration: '2h 30m' },
   ],
+  // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
+  'History_Edexcel|alevel': [
+    { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
