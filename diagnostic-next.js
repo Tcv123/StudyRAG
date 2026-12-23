@@ -59,6 +59,10 @@
     return best;
   }
 
+  // "Describe the four stages of…": a checklist line says what to know and
+  // explains nothing.
+  const CHECKLIST = /^\W*(describe|explain|state|calculate|interpret|recall|define|evaluate|compare|discuss|identify|outline|analyse|assess|know|understand|be able to|use|apply|draw|sketch|list|name|give|solve|find|write|recognise|suggest)\b(?! (of|is|are|was|means)\b)/i;
+
   // Paragraph-sized pieces of a notes page, in order.
   function notesBlocks(doc) {
     const out = [];
@@ -67,7 +71,7 @@
       const text = (el.tagName === 'TR'
         ? [...el.children].map(c => c.textContent.trim().replace(/\.$/, '')).filter(Boolean).join(' — ')
         : el.textContent).replace(/\s+/g, ' ').trim();
-      if (text.length >= 40 && text.length <= 700) out.push(text);
+      if (text.length >= 40 && text.length <= 700 && !CHECKLIST.test(text)) out.push(text);
     });
     return out;
   }
