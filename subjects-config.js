@@ -46,7 +46,7 @@
     'English Language':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'English Literature':  ['AQA', 'Edexcel'],
     // Add a board here only when its content is built.
-    'History':             ['AQA', 'Edexcel', 'OCR A', 'OCR B', 'Eduqas'],
+    'History':             ['AQA', 'Edexcel', 'OCR', 'OCR A', 'OCR B', 'Eduqas'],
     // Add a board here only when its content is built.
     'Psychology':          ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
@@ -67,7 +67,7 @@
   // "Edexcel IGCSE" is the International GCSE Biology (4BI1) spec — GCSE-level only.
   const gcseOnlyBoards = {
     'Biology': ['Edexcel IGCSE'],
-    // At A-level only AQA is built so far; Eduqas has no A-level History.
+    // At A-level only AQA and OCR are built so far; Eduqas has no A-level History.
     'History': ['Edexcel', 'OCR A', 'OCR B', 'Eduqas'],
   };
 
@@ -77,6 +77,8 @@
   const alevelOnlyBoards = {
     'Biology':     ['Edexcel A', 'Edexcel B'],
     'Mathematics': ['OCR B'],
+    // A-level History is one OCR course (H505); at GCSE it is OCR A and OCR B.
+    'History':     ['OCR'],
   };
 
   // Subjects that are visible at A-Level / AS but not yet ready — render

@@ -140,6 +140,12 @@ const EXAM_DATES = {
     { paper: 'Paper 1 — Shakespeare and Post-1914 Literature', date: '2027-05-12', time: 'AM', duration: '1h 45m' },
     { paper: 'Paper 2 — 19th-century Novel and Poetry since 1789', date: '2027-05-19', time: 'AM', duration: '2h 15m' },
   ],
+  // OCR H505, from OCR's final June 2027 timetable.
+  'History_OCR|alevel': [
+    { paper: 'Unit 3 — Thematic Study and Historical Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
+    { paper: 'Unit 1 — British Period Study and Enquiry', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Unit 2 — Non-British Period Study', date: '2027-06-14', time: 'AM', duration: '1h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

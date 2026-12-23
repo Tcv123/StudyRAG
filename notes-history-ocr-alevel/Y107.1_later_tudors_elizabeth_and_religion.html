@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR Y107.1 — Later Tudors: Elizabeth and Religion</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>Y107.1 Later Tudors: Elizabeth and Religion</h1>
+<p class="spec-ref">OCR A-level History (H505) &mdash; Unit Y107, Period Study, Key Topic 1</p>
+
+<h2>What this topic is about</h2>
+
+<p>Elizabeth became queen of a country that had changed its religion three times in twelve years. She wanted a Church that most people could live with, and she wanted no more changes. This topic covers her settlement and the challenges to it from Catholics and Puritans.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Timeline: Elizabeth and religion" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="hist_Y1071" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#92400e"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="67.6" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1559</text><text x="67.6" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Settlement</text><rect x="151.2" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="208.79999999999998" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1570</text><text x="208.79999999999998" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Papal bull</text><line x1="127.19999999999999" y1="55.5" x2="148.2" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1071)"/><rect x="292.4" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1577</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Grindal</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">suspended</text><line x1="268.4" y1="55.5" x2="289.4" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1071)"/><rect x="433.59999999999997" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1580</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Jesuits</text><text x="491.2" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">arrive</text><line x1="409.59999999999997" y1="55.5" x2="430.59999999999997" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1071)"/><rect x="574.8" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="632.4" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1583</text><text x="632.4" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Whitgift’s</text><text x="632.4" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">articles</text><line x1="550.8" y1="55.5" x2="571.8" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1071)"/>
+</svg></div>
+
+<h2>1. The settlement of religion</h2>
+
+<div class="definition">
+    <strong>Protestants</strong> did not accept the Pope and wanted services in their own language. <strong>Catholics</strong> saw the Pope as head of the Church and held Mass in Latin.
+</div>
+
+<p>The north and west were mostly Catholic. London and the south-east were more Protestant. Elizabeth wanted a middle way.</p>
+
+<table>
+    <tr><th>Part of the settlement</th><th>What it said</th></tr>
+    <tr><td><strong>Act of Supremacy</strong>, 1559</td><td>Elizabeth was <strong>Supreme Governor</strong>. All clergy had to swear an oath to her</td></tr>
+    <tr><td><strong>Act of Uniformity</strong>, 1559</td><td>One Prayer Book in English. A fine of a shilling for missing church</td></tr>
+    <tr><td><strong>Royal Injunctions</strong>, 1559</td><td>Rules for churches, such as an English Bible in each one and special clothes for priests</td></tr>
+</table>
+
+<h3>The role and work of the Church</h3>
+
+<p>The parish church was the centre of village life. Clergy led services, passed on the government's messages and helped people in trouble. About <strong>8,000 of 10,000</strong> clergy took the oath. <strong>Visitations</strong> by bishops checked that rules were kept. Church courts dealt with matters such as marriage and wills.</p>
+
+<div class="exam-tip">Supremacy is about <strong>who</strong> is in charge. Uniformity is about <strong>how</strong> people worship.</div>
+
+<h3>Whose settlement was it?</h3>
+
+<p>Older historians, such as <strong>J. E. Neale</strong>, thought that Puritans in the Commons had pushed the queen further than she wished. <strong>Norman Jones</strong> and others have shown that the real opposition came from Catholic bishops in the House of Lords. The Act of Uniformity passed there by only three votes. The settlement was close to what Elizabeth wanted from the start.</p>
+
+<h2>2. The Catholic challenge</h2>
+
+<p>At first there was little trouble. Fines were low, and local JPs often looked away. The queen hoped that the old faith would die out with its priests. Four events changed this.</p>
+
+<ol>
+    <li><strong>1568:</strong> Mary, Queen of Scots fled to England. Catholics now had a possible queen.</li>
+    <li><strong>1569:</strong> the <strong>Northern Rebellion</strong>. The earls of Northumberland and Westmorland held a Mass in Durham Cathedral, but few joined them. Several hundred ordinary men were hanged.</li>
+    <li><strong>1570:</strong> the Pope <strong>excommunicated</strong> Elizabeth and told Catholics not to obey her.</li>
+    <li><strong>1574 and 1580:</strong> priests trained at <strong>Douai</strong> began to arrive, and then the first <strong>Jesuits</strong>, Edmund <strong>Campion</strong> and Robert <strong>Persons</strong>.</li>
+</ol>
+
+<p>Laws grew harsher as the danger grew.</p>
+
+<table>
+    <tr><th>Year</th><th>Law</th></tr>
+    <tr><td>1571</td><td>Treason to bring in papal bulls or to call the queen a heretic</td></tr>
+    <tr><td>1581</td><td>Fines for missing church raised to 20 pounds a month. Treason to convert people away from obedience</td></tr>
+    <tr><td>1585</td><td>Priests trained abroad could be executed simply for being in England</td></tr>
+    <tr><td>1593</td><td>Recusants could not travel more than five miles from home</td></tr>
+</table>
+
+<p>Between 1577 and 1603 almost 200 Catholics were executed, most of them priests. The government said that they died for treason and not for their faith. Yet most Catholics were loyal. In 1588, when the Armada came, there was no rising.</p>
+
+<h2>3. The Puritan challenge</h2>
+
+<div class="definition">
+    <strong>Puritans</strong> were Protestants who thought that the settlement had stopped halfway. Most stayed in the Church and tried to change it.
+</div>
+
+<ul>
+    <li><strong>1560s: the Vestments quarrel.</strong> Some ministers refused to wear the clothing that the queen ordered. Archbishop <strong>Parker</strong> removed those who would not obey.</li>
+    <li><strong>1570s: Presbyterian ideas.</strong> Thomas <strong>Cartwright</strong> said that the Bible had no place for bishops. John <strong>Field</strong> attacked the Prayer Book in print.</li>
+    <li><strong>1576 to 1577: prophesyings.</strong> Elizabeth ordered Archbishop <strong>Grindal</strong> to stop these preaching meetings. He refused, and she suspended him.</li>
+    <li><strong>1583: Whitgift.</strong> The new archbishop made all clergy accept <strong>Three Articles</strong>. Some 300 were suspended at first.</li>
+    <li><strong>1587: Cope's Bill and Book</strong> would have replaced the Prayer Book. Cope went to the Tower.</li>
+    <li><strong>1588 to 1589:</strong> the <strong>Marprelate Tracts</strong> mocked the bishops and turned many moderate people away.</li>
+</ul>
+
+<p>By 1590 Puritan protectors such as Leicester and Walsingham were dead or dying. An act of 1593 threatened exile for those who left the Church, and the leading Separatists were hanged. The movement was quiet by 1603, but many ministers still hoped for change under James.</p>
+
+<h2>4. Arguments to know</h2>
+
+<ul>
+    <li><strong>Catholics or Puritans?</strong> Catholics had foreign backing, so the danger to the queen's life was greater. Puritans were in the Church, the Commons and the Council, so the danger to the settlement was greater.</li>
+    <li><strong>How severe was she?</strong> She punished actions more readily than beliefs. But a priest had no safe choice after 1585.</li>
+    <li><strong>Did it work?</strong> By 1603 most people had known no other Church.</li>
+</ul>
+
+<div class="answer">
+    <p>The settlement succeeded mainly because it lasted. In 1559 few people loved it: bishops resigned and Puritans called it half-finished. But Elizabeth refused every change for forty-four years. Old priests died, children learned the English prayers, and war with Spain made Protestantism seem patriotic. Time did what laws could not have done alone, and her stubborn refusal to move gave it the chance.</p>
+</div>
+
+<div class="exam-tip">"Threat" can mean threat to the queen, to the Church or to order. Say which you mean, and your judgement will be much clearer.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what each side disliked about the settlement?</li>
+    <li>Can you explain why 1570 made life harder for Catholics?</li>
+    <li>Can you name three kinds of Puritan and what they wanted?</li>
+</ul>
+
+</div>
+</body>
+</html>

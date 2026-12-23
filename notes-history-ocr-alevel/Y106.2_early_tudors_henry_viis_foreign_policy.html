@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR Y106.2 — Early Tudors: Henry VII’s Foreign Policy</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>Y106.2 Early Tudors: Henry VII’s Foreign Policy</h1>
+<p class="spec-ref">OCR A-level History (H505) &mdash; Unit Y106, Period Study, Key Topic 2</p>
+
+<h2>What this topic is about</h2>
+
+<p>Henry VII ruled a small and fairly poor kingdom. France had perhaps five times as many people. He could not hope to conquer much, so he used treaties, marriages and trade to make his family safe. This topic asks how well he did it.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Timeline: Henry VII and Europe" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="hist_Y1062" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#92400e"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="67.6" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1489</text><text x="67.6" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Medina</text><text x="67.6" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">del Campo</text><rect x="151.2" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="208.79999999999998" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1492</text><text x="208.79999999999998" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Etaples</text><line x1="127.19999999999999" y1="55.5" x2="148.2" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1062)"/><rect x="292.4" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1496</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Magnus</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Intercursus</text><line x1="268.4" y1="55.5" x2="289.4" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1062)"/><rect x="433.59999999999997" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1503</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Scottish</text><text x="491.2" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">marriage</text><line x1="409.59999999999997" y1="55.5" x2="430.59999999999997" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1062)"/><rect x="574.8" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="632.4" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1506</text><text x="632.4" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Philip in</text><text x="632.4" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">England</text><line x1="550.8" y1="55.5" x2="571.8" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1062)"/>
+</svg></div>
+
+<h2>1. What did Henry want?</h2>
+
+<ol>
+    <li><strong>Recognition.</strong> Other rulers had to accept that the Tudors were the lawful royal family.</li>
+    <li><strong>Security.</strong> Pretenders were dangerous only if a foreign ruler gave them money, men and shelter.</li>
+    <li><strong>Peace.</strong> War was costly, and taxes for war caused risings in 1489 and 1497.</li>
+    <li><strong>Trade.</strong> Customs duties brought in a large part of his income.</li>
+</ol>
+
+<p>When these clashed, security came first.</p>
+
+<h2>2. France and Brittany</h2>
+
+<p>Brittany was an independent duchy, and its ports faced the south coast of England. When France tried to take it over, Henry promised help in the <strong>Treaty of Redon</strong> (1489). It did little good. In 1491 the Duchess Anne married Charles VIII, and Brittany was lost.</p>
+
+<p>France then welcomed Perkin Warbeck. In October 1492 Henry crossed to France with about 26,000 men and besieged Boulogne. It was late in the year for a campaign, which suggests that he wanted a bargain. Charles VIII wished to invade Italy, so he paid. In the <strong>Treaty of Etaples</strong> (November 1492) he promised a pension of about 5,000 pounds a year and no more help for rebels.</p>
+
+<div class="definition">
+    A <strong>pretender</strong> is a person who claims a throne that another holds.
+</div>
+
+<h2>3. Spain</h2>
+
+<p>Spain was newly united under Ferdinand and Isabella. In the <strong>Treaty of Medina del Campo</strong> (1489) they agreed that their daughter <strong>Catherine of Aragon</strong> would marry <strong>Arthur</strong>. This was a great success: one of the leading royal families of Europe had accepted the Tudors. The wedding took place in November 1501. Five months later Arthur was dead.</p>
+
+<h2>4. Burgundy and trade</h2>
+
+<p>England's cloth was sold at <strong>Antwerp</strong>, in the lands of Burgundy. <strong>Margaret of Burgundy</strong>, sister of Edward IV, helped both pretenders. In 1493 Henry stopped the cloth trade. This hurt English merchants, and there was a riot in London, but it showed how much Warbeck mattered. Trade was restored in the <strong>Magnus Intercursus</strong> (1496).</p>
+
+<p>In 1506 a storm drove <strong>Philip of Burgundy</strong> onto the English coast. Henry entertained him well and gained two things: the return of the Earl of <strong>Suffolk</strong>, and a trade treaty so one-sided that the Flemish called it the <strong>Malus Intercursus</strong>. It was never fully put into force.</p>
+
+<h3>Other steps for trade</h3>
+
+<ul>
+    <li><strong>Navigation Acts</strong> (1485 and 1489) said that certain goods must come in English ships.</li>
+    <li>A treaty with <strong>Florence</strong> (1490) helped the sale of wool in Italy.</li>
+    <li>The <strong>Hanseatic League</strong> kept its special rights in London, because Henry did not want it to help the Yorkists.</li>
+    <li>John <strong>Cabot</strong> was given permission, and later a small pension, for his voyage of 1497.</li>
+</ul>
+
+<h2>5. Scotland and Ireland</h2>
+
+<p>James IV of Scotland gave Warbeck shelter and a noble wife, and raided England in 1496. War taxes then set off the Cornish rising. Both kings saw that peace was cheaper. The <strong>Truce of Ayton</strong> (1497) became a full treaty in 1502, and James married <strong>Margaret Tudor</strong> in 1503. A hundred years later their great-grandson became King of England.</p>
+
+<p>In Ireland the <strong>Earl of Kildare</strong> had supported Simnel. Henry sent Sir Edward <strong>Poynings</strong> in 1494. <strong>Poynings' Law</strong> said that the Irish Parliament could meet and pass laws only with the king's agreement. But direct rule cost too much, and Kildare was given back his post in 1496.</p>
+
+<h2>6. After 1502</h2>
+
+<table>
+    <tr><th>Loss</th><th>Effect</th></tr>
+    <tr><td><strong>Arthur</strong>, 1502</td><td>One heir left; the link with Spain in doubt</td></tr>
+    <tr><td><strong>Queen Elizabeth</strong>, 1503</td><td>Henry looked for a second wife and found none</td></tr>
+    <tr><td><strong>Isabella of Castile</strong>, 1504</td><td>Spain divided. Henry backed Philip against Ferdinand</td></tr>
+    <tr><td><strong>Philip</strong>, 1506</td><td>Ferdinand came back to power, and Henry had backed the wrong man</td></tr>
+</table>
+
+<p>By 1508 the powers of Europe had formed the <strong>League of Cambrai</strong> without him.</p>
+
+<h2>7. How were decisions made?</h2>
+
+<p>Foreign policy belonged to the king. Henry read the letters of his ambassadors himself, and he used merchants, churchmen and spies to find out what other rulers were planning. Parliament was needed only when he wanted money for war. This let him change course quickly, and he often dealt with two rival powers at once.</p>
+
+<p>He also used <strong>display</strong>. The wedding of Arthur and Catherine, the welcome given to Philip in 1506 and the building of Richmond Palace all told foreign visitors that the Tudors were rich and here to stay.</p>
+
+<h2>8. Arguments to know</h2>
+
+<ul>
+    <li><strong>A success?</strong> The dynasty was accepted, pretenders lost their protectors, and he never fought a long war.</li>
+    <li><strong>A failure?</strong> Brittany was lost, trade was harmed in 1493 to 1496, and he had few friends at the end.</li>
+    <li><strong>Skill or luck?</strong> France turned to Italy and Spain wanted an ally at just the right time. But he saw these chances and used them.</li>
+</ul>
+
+<div class="answer">
+    <p>The Treaty of Etaples shows Henry at his best. He had no real hope of saving Brittany, and he knew that a long war would bring taxes and revolt at home. By landing an army late in the year he put pressure on Charles VIII at the lowest cost. He came home with a pension and with Warbeck driven out of France. It was not glorious, but it gave him what he needed most: safety.</p>
+</div>
+
+<div class="exam-tip">Do not treat trade and security as separate lists. The best answers show them pulling in different directions, as in 1493.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name one treaty with each of France, Spain, Burgundy and Scotland and say what Henry gained?</li>
+    <li>Can you explain why Henry harmed his own cloth trade?</li>
+    <li>Can you show how the deaths of 1502 to 1506 changed his position?</li>
+</ul>
+
+</div>
+</body>
+</html>

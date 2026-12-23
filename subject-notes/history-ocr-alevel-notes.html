@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR History Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js" integrity="sha384-Rj26LVGvoeRVR6+mwQmFfcR3QOBEwT+ZmuCWpuiqeTzJpCs0ER4ITAWGb4Hiy3Ok" crossorigin="anonymous"></script>
+  <script src="../level-config.js"></script>
+  <script src="../supabase-config.js"></script>
+  <script src="../study-tracker.js"></script>
+  <script src="../nav-gating.js"></script>
+  <script src="../admin-nav.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #EAF2FC;
+      --surface: #FFFFFF;
+      --surface2: #F0F6FD;
+      --border: #B8D0E8;
+      --border-hover: #2563EB;
+      --text: #0B1E3F;
+      --muted: #445F85;
+      --muted2: #7891B0;
+      --accent: #2563EB;
+      --accent-dark: #1D4ED8;
+      --accent-dim: rgba(37,99,235,0.1);
+      --accent-glow: rgba(37,99,235,0.2);
+      --font-display: 'DM Serif Display', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --sidebar-w: 240px;
+      --topics-w: 300px;
+    }
+
+    html, body { height: 100%; background: var(--bg); color: var(--text); font-family: var(--font-body); font-size: 15px; -webkit-font-smoothing: antialiased; }
+
+    .app { display: flex; height: 100vh; overflow: hidden; }
+
+    .sidebar {
+      width: var(--sidebar-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      padding: 24px 0; flex-shrink: 0;
+      box-shadow: 2px 0 16px rgba(37,99,235,0.08);
+      overflow-y: auto;
+    }
+    .sidebar::-webkit-scrollbar { width: 4px; }
+    .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .sidebar-logo {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 20px 24px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .logo-img { width: 24px; height: 24px; display: inline-block; vertical-align: middle; flex-shrink: 0; }
+    .logo-text { font-family: var(--font-display); font-size: 18px; }
+
+    .nav-section { padding: 0 12px; margin-bottom: 8px; }
+    .nav-label { font-size: 10px; font-weight: 600; color: var(--muted2); text-transform: uppercase; letter-spacing: 0.1em; padding: 0 8px; margin-bottom: 4px; }
+    .nav-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 10px; border-radius: 8px; font-size: 14px; color: var(--muted);
+      cursor: pointer; transition: all 0.15s; text-decoration: none;
+      border: none; background: none; width: 100%; text-align: left; font-family: var(--font-body);
+    }
+    .nav-item:hover { background: var(--surface2); color: var(--text); }
+    .nav-item.active { background: var(--accent-dim); color: var(--accent-dark); font-weight: 500; }
+    .nav-icon { width: 18px; text-align: center; font-size: 15px; flex-shrink: 0; }
+
+    .sidebar-bottom { margin-top: auto; padding: 16px 12px 0; border-top: 1px solid var(--border); }
+    .user-chip { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 10px; background: var(--surface2); border: 1px solid var(--border); }
+    .avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-dim); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: var(--accent-dark); flex-shrink: 0; }
+    .user-info { flex: 1; min-width: 0; }
+    .user-name  { font-size: 13px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .user-email { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .logout-btn { background: none; border: none; color: var(--muted); cursor: pointer; padding: 4px; border-radius: 6px; font-size: 14px; transition: color 0.15s; flex-shrink: 0; }
+    .logout-btn:hover { color: #DC2626; }
+
+    /* ── SIGN-OUT CONFIRM MODAL ── */
+    .signout-overlay { position: fixed; inset: 0; background: rgba(11,30,63,0.45); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; z-index: 1000; }
+    .signout-overlay.active { display: flex; }
+    .signout-modal { background: var(--surface, #fff); border: 1px solid var(--border, #B8D0E8); border-radius: 16px; padding: 28px; width: 90%; max-width: 400px; box-shadow: 0 20px 60px rgba(11,30,63,0.25); text-align: center; animation: signoutPop 0.22s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes signoutPop { from { opacity: 0; transform: scale(0.94) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+    .signout-icon { width: 52px; height: 52px; border-radius: 50%; background: var(--red-bg, rgba(220,38,38,0.07)); border: 1px solid var(--red-border, rgba(220,38,38,0.18)); display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--red-text, #B91C1C); margin: 0 auto 14px; }
+    .signout-title { font-family: var(--font-display, 'DM Serif Display', serif); font-size: 22px; color: var(--text, #0B1E3F); margin-bottom: 6px; }
+    .signout-msg { font-size: 14px; color: var(--muted, #445F85); margin-bottom: 22px; line-height: 1.5; }
+    .signout-actions { display: flex; gap: 10px; }
+    .signout-btn { flex: 1; padding: 11px 16px; border-radius: 10px; font-size: 14px; font-weight: 500; font-family: var(--font-body, 'DM Sans', sans-serif); cursor: pointer; transition: all 0.15s; border: 1px solid transparent; }
+    .signout-btn.cancel { background: var(--surface2, #F0F6FD); color: var(--text, #0B1E3F); border-color: var(--border, #B8D0E8); }
+    .signout-btn.cancel:hover { background: var(--surface3, #DBE8F6); border-color: var(--border-hover, #2563EB); }
+    .signout-btn.confirm { background: var(--red, #DC2626); color: #fff; }
+    .signout-btn.confirm:hover { background: var(--red-text, #B91C1C); }
+
+
+    .topics-panel {
+      width: var(--topics-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      flex-shrink: 0; overflow: hidden;
+    }
+
+    .topics-header {
+      padding: 28px 22px 20px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .topics-subject { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+    .topics-title { font-family: var(--font-display); font-size: 21px; letter-spacing: -0.01em; }
+    .topics-board {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 10px; padding: 4px 12px; border-radius: 20px;
+      background: var(--accent-dim); border: 1px solid rgba(37,99,235,0.25);
+      font-size: 11px; font-weight: 600; color: var(--accent-dark);
+    }
+
+    .topics-body { flex: 1; overflow-y: auto; padding: 14px; }
+    .topics-body::-webkit-scrollbar { width: 4px; }
+    .topics-body::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .paper-label {
+      font-size: 10px; font-weight: 600; color: var(--muted2);
+      text-transform: uppercase; letter-spacing: 0.1em;
+      padding: 10px 10px 6px; margin-top: 10px;
+    }
+    .paper-label:first-child { margin-top: 0; }
+
+    .topic-btn {
+      display: flex; flex-direction: column;
+      width: 100%; padding: 12px 14px;
+      border: 1px solid transparent; border-radius: 12px;
+      background: none; cursor: pointer; text-align: left;
+      font-family: var(--font-body); transition: all 0.15s;
+      margin-bottom: 6px;
+    }
+    .topic-btn:hover { background: var(--surface2); border-color: var(--border); }
+    .topic-btn.active { background: var(--accent-dim); border-color: rgba(37,99,235,0.3); }
+
+    .topic-main { display: flex; align-items: center; gap: 12px; width: 100%; }
+
+    .topic-num {
+      width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0;
+      background: var(--surface2); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 700; color: var(--muted);
+    }
+    .topic-btn.active .topic-num { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .topic-info { flex: 1; min-width: 0; }
+    .topic-name { font-size: 13.5px; font-weight: 500; color: var(--text); line-height: 1.4; }
+    .topic-btn.active .topic-name { color: var(--accent-dark); font-weight: 600; }
+    .topic-sub  { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .rag-dot {
+      width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0;
+      background: var(--border); transition: background 0.3s;
+    }
+    .rag-dot.green { background: #22C55E; box-shadow: 0 0 6px rgba(34,197,94,0.4); }
+    .rag-dot.amber { background: #F59E0B; box-shadow: 0 0 6px rgba(245,158,11,0.4); }
+    .rag-dot.red   { background: #EF4444; box-shadow: 0 0 6px rgba(239,68,68,0.4); }
+
+    .viewer { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+
+    .viewer-header {
+      padding: 20px 32px; border-bottom: 1px solid var(--border);
+      background: var(--surface); display: flex; align-items: center; justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .viewer-title { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.01em; }
+    .viewer-sub   { font-size: 13px; color: var(--muted); margin-top: 3px; }
+    .viewer-actions { display: flex; gap: 8px; }
+    .viewer-btn {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 8px;
+      font-size: 13px; font-weight: 500; cursor: pointer;
+      text-decoration: none; transition: all 0.15s;
+      border: 1px solid var(--border); background: var(--surface2); color: var(--muted);
+      font-family: var(--font-body);
+    }
+    .viewer-btn:hover { border-color: var(--border-hover); color: var(--text); }
+    .viewer-btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #fff; border-color: var(--accent);
+      box-shadow: 0 2px 8px var(--accent-glow);
+    }
+    .viewer-btn.primary:hover { filter: brightness(1.05); }
+
+    .pdf-frame { flex: 1; border: none; display: block; }
+
+    .empty-state {
+      flex: 1; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 14px; padding: 48px; text-align: center;
+    }
+    .empty-icon { font-size: 52px; opacity: 0.5; }
+    .empty-title { font-family: var(--font-display); font-size: 22px; color: var(--text); }
+    .empty-sub { font-size: 14px; color: var(--muted); line-height: 1.6; max-width: 320px; }
+  
+    .mobile-menu-btn {
+      display: none; width: 36px; height: 36px; border-radius: 10px;
+      background: var(--surface); border: 1px solid var(--border);
+      align-items: center; justify-content: center; cursor: pointer;
+      font-size: 18px;
+    }
+    .mobile-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.3); z-index: 99; }
+    .mobile-overlay.active { display: block; }
+    @media (max-width: 768px) {
+      .mobile-menu-btn { display: flex; }
+      .sidebar { position: fixed; transform: translateX(-100%); transition: transform 0.3s ease; z-index: 100; top: 0; left: 0; bottom: 0; }
+      .sidebar.open { transform: translateX(0); }
+      .main { margin-left: 0 !important; padding: 16px 14px !important; }
+    }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  </style>
+  <script src="../notes-mobile.js" defer></script>
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="../Dashboard.html" class="sidebar-logo" style="text-decoration:none;color:inherit;cursor:pointer;">
+      <img src="../favicon.svg" alt="RAG Learning" class="logo-img" />
+      <div class="logo-text">RAG Learning</div>
+    </a>
+
+    <div class="nav-section">
+      <div class="nav-label">Menu</div>
+      <a class="nav-item" href="../Dashboard.html"><span class="nav-icon">⊞</span> Dashboard</a>
+      <a class="nav-item" href="../breakdown.html"><span class="nav-icon">📊</span> Breakdown</a>
+      <a class="nav-item active" href="../notes.html"><span class="nav-icon">📄</span> Notes</a>
+      <a class="nav-item" href="../Dashboard.html#diagnostic"><span class="nav-icon">◎</span> Diagnostic</a>
+      <a class="nav-item" href="../medals.html"><span class="nav-icon">🏅</span> Medals</a>
+      <a class="nav-item" href="../practice.html"><span class="nav-icon">✦</span> Practice questions</a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Premium</div>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📆</span> Revision timetable <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🃏</span> Flashcards <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📜</span> Test history <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🤖</span> AI feedback <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📄</span> Past papers <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📋</span> Mark schemes <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Account</div>
+      <a class="nav-item" href="../auth/setup.html"><span class="nav-icon">✏️</span> Edit subjects</a>
+      <a class="nav-item" href="../settings.html"><span class="nav-icon">⚙</span> Settings</a>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="user-chip">
+        <div class="avatar" id="avatarInitials" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">?</div>
+        <div class="user-info" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">
+          <div class="user-name"  id="sidebarName">Loading…</div>
+        </div>
+        <button class="logout-btn" onclick="confirmSignOut()" title="Sign out">⏻</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Topics panel -->
+  <div class="topics-panel">
+    <div class="topics-header">
+      <div class="topics-subject">History</div>
+      <div class="topics-title">Revision Notes</div>
+      <div class="topics-board">📜 OCR · A-level</div>
+    </div>
+
+    <div class="topics-body">
+
+      <div class="paper-label">Unit 1: England 1485–1558: the Early Tudors (Y106)</div>
+
+      <button class="topic-btn" id="topicBtn-Y106.1" onclick="openTopic(this, 'Y106.1', 'Early Tudors: Henry VII’s Government', '../notes-history-ocr-alevel/Y106.1_early_tudors_henry_viis_government.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y106.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Early Tudors: Henry VII’s Government</div>
+            <div class="topic-sub">Bosworth, pretenders, nobles, finance</div>
+          </div>
+          <span class="rag-dot" id="rag-Y106.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y106.2" onclick="openTopic(this, 'Y106.2', 'Early Tudors: Henry VII’s Foreign Policy', '../notes-history-ocr-alevel/Y106.2_early_tudors_henry_viis_foreign_policy.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y106.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Early Tudors: Henry VII’s Foreign Policy</div>
+            <div class="topic-sub">Marriages, trade, Burgundy, Scotland</div>
+          </div>
+          <span class="rag-dot" id="rag-Y106.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y106.3" onclick="openTopic(this, 'Y106.3', 'Early Tudors: Henry VIII and Wolsey', '../notes-history-ocr-alevel/Y106.3_early_tudors_henry_viii_and_wolsey.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y106.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Early Tudors: Henry VIII and Wolsey</div>
+            <div class="topic-sub">The young king, Wolsey, the annulment</div>
+          </div>
+          <span class="rag-dot" id="rag-Y106.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y106.4" onclick="openTopic(this, 'Y106.4', 'Early Tudors: Henry VIII after 1529', '../notes-history-ocr-alevel/Y106.4_early_tudors_henry_viii_after_1529.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y106.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Early Tudors: Henry VIII after 1529</div>
+            <div class="topic-sub">The break with Rome, Cromwell, the last years</div>
+          </div>
+          <span class="rag-dot" id="rag-Y106.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 1: England 1547–1603: the Later Tudors (Y107)</div>
+
+      <button class="topic-btn" id="topicBtn-Y107.1" onclick="openTopic(this, 'Y107.1', 'Later Tudors: Elizabeth and Religion', '../notes-history-ocr-alevel/Y107.1_later_tudors_elizabeth_and_religion.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y107.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Later Tudors: Elizabeth and Religion</div>
+            <div class="topic-sub">The Settlement, Puritans, Catholics</div>
+          </div>
+          <span class="rag-dot" id="rag-Y107.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y107.2" onclick="openTopic(this, 'Y107.2', 'Later Tudors: Monarchy, Government and Parliament', '../notes-history-ocr-alevel/Y107.2_later_tudors_monarchy_government_and_parliament.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y107.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Later Tudors: Monarchy, Government and Parliament</div>
+            <div class="topic-sub">Court, Council, Parliament, succession</div>
+          </div>
+          <span class="rag-dot" id="rag-Y107.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y107.3" onclick="openTopic(this, 'Y107.3', 'Later Tudors: Finance, Trade and Social Policy', '../notes-history-ocr-alevel/Y107.3_later_tudors_finance_trade_and_social_policy.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y107.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Later Tudors: Finance, Trade and Social Policy</div>
+            <div class="topic-sub">Taxes, trade, exploration, the poor</div>
+          </div>
+          <span class="rag-dot" id="rag-Y107.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y107.4" onclick="openTopic(this, 'Y107.4', 'Later Tudors: The Later Years, 1588–1603', '../notes-history-ocr-alevel/Y107.4_later_tudors_the_later_years_1588_1603.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y107.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Later Tudors: The Later Years, 1588–1603</div>
+            <div class="topic-sub">War, Ireland, Essex, monopolies</div>
+          </div>
+          <span class="rag-dot" id="rag-Y107.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 1: Mid Tudor Crises 1547–1558 (enquiry for Y106 and Y107)</div>
+
+      <button class="topic-btn" id="topicBtn-EQ.1" onclick="openTopic(this, 'EQ.1', 'Mid Tudor Crises: The Stability of the Monarchy', '../notes-history-ocr-alevel/EQ.1_mid_tudor_crises_the_stability_of_the_monarchy.html')">
+        <div class="topic-main">
+          <div class="topic-num">EQ.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Mid Tudor Crises: The Stability of the Monarchy</div>
+            <div class="topic-sub">Enquiry: Edward, Jane Grey, Mary, faction</div>
+          </div>
+          <span class="rag-dot" id="rag-EQ.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-EQ.2" onclick="openTopic(this, 'EQ.2', 'Mid Tudor Crises: Religious Changes', '../notes-history-ocr-alevel/EQ.2_mid_tudor_crises_religious_changes.html')">
+        <div class="topic-main">
+          <div class="topic-num">EQ.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Mid Tudor Crises: Religious Changes</div>
+            <div class="topic-sub">Enquiry: Protestant and Catholic change</div>
+          </div>
+          <span class="rag-dot" id="rag-EQ.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-EQ.3" onclick="openTopic(this, 'EQ.3', 'Mid Tudor Crises: Rebellion and Unrest', '../notes-history-ocr-alevel/EQ.3_mid_tudor_crises_rebellion_and_unrest.html')">
+        <div class="topic-main">
+          <div class="topic-num">EQ.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Mid Tudor Crises: Rebellion and Unrest</div>
+            <div class="topic-sub">Enquiry: 1549, Wyatt, social problems</div>
+          </div>
+          <span class="rag-dot" id="rag-EQ.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 1: Britain 1930–1997 (Y113)</div>
+
+      <button class="topic-btn" id="topicBtn-Y113.1" onclick="openTopic(this, 'Y113.1', 'Britain 1930–1997: Churchill’s View of Events, 1929–40', '../notes-history-ocr-alevel/Y113.1_britain_1930_1997_churchills_view_of_events_1929_40.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y113.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain 1930–1997: Churchill’s View of Events, 1929–40</div>
+            <div class="topic-sub">Enquiry: India, Abdication, appeasement, 1940</div>
+          </div>
+          <span class="rag-dot" id="rag-Y113.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y113.2" onclick="openTopic(this, 'Y113.2', 'Britain 1930–1997: Churchill as Wartime Prime Minister', '../notes-history-ocr-alevel/Y113.2_britain_1930_1997_churchill_as_wartime_prime_minister.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y113.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain 1930–1997: Churchill as Wartime Prime Minister</div>
+            <div class="topic-sub">Enquiry: 1940, generals, strategy, 1945</div>
+          </div>
+          <span class="rag-dot" id="rag-Y113.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y113.3" onclick="openTopic(this, 'Y113.3', 'Britain 1930–1997: Churchill and International Diplomacy, 1939–51', '../notes-history-ocr-alevel/Y113.3_britain_1930_1997_churchill_and_international_diplomacy_1939_51.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y113.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain 1930–1997: Churchill and International Diplomacy, 1939–51</div>
+            <div class="topic-sub">Enquiry: Roosevelt, Stalin, Fulton, Europe</div>
+          </div>
+          <span class="rag-dot" id="rag-Y113.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y113.4" onclick="openTopic(this, 'Y113.4', 'Britain 1930–1997: Conservative Domination, 1951–64', '../notes-history-ocr-alevel/Y113.4_britain_1930_1997_conservative_domination_1951_64.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y113.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain 1930–1997: Conservative Domination, 1951–64</div>
+            <div class="topic-sub">Affluence, Suez, scandals, Labour splits</div>
+          </div>
+          <span class="rag-dot" id="rag-Y113.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y113.5" onclick="openTopic(this, 'Y113.5', 'Britain 1930–1997: Labour and Conservative Governments, 1964–79', '../notes-history-ocr-alevel/Y113.5_britain_1930_1997_labour_and_conservative_governments_1964_79.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y113.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain 1930–1997: Labour and Conservative Governments, 1964–79</div>
+            <div class="topic-sub">Wilson, Heath, Callaghan, the unions</div>
+          </div>
+          <span class="rag-dot" id="rag-Y113.5"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y113.6" onclick="openTopic(this, 'Y113.6', 'Britain 1930–1997: Thatcher and the End of Consensus, 1979–97', '../notes-history-ocr-alevel/Y113.6_britain_1930_1997_thatcher_and_the_end_of_consensus_1979_97.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y113.6</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain 1930–1997: Thatcher and the End of Consensus, 1979–97</div>
+            <div class="topic-sub">Thatcherism, miners, poll tax, Major, 1997</div>
+          </div>
+          <span class="rag-dot" id="rag-Y113.6"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y113.7" onclick="openTopic(this, 'Y113.7', 'Britain 1930–1997: Britain’s Position in the World, 1951–97', '../notes-history-ocr-alevel/Y113.7_britain_1930_1997_britains_position_in_the_world_1951_97.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y113.7</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain 1930–1997: Britain’s Position in the World, 1951–97</div>
+            <div class="topic-sub">USA, Europe, empire, nuclear weapons, Falklands</div>
+          </div>
+          <span class="rag-dot" id="rag-Y113.7"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 2: Russia 1894–1941 (Y219)</div>
+
+      <button class="topic-btn" id="topicBtn-Y219.1" onclick="openTopic(this, 'Y219.1', 'Russia: The Rule of Nicholas II', '../notes-history-ocr-alevel/Y219.1_russia_the_rule_of_nicholas_ii.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y219.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia: The Rule of Nicholas II</div>
+            <div class="topic-sub">1905, the Dumas, Stolypin, the war</div>
+          </div>
+          <span class="rag-dot" id="rag-Y219.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y219.2" onclick="openTopic(this, 'Y219.2', 'Russia: The 1917 Revolutions', '../notes-history-ocr-alevel/Y219.2_russia_the_1917_revolutions.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y219.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia: The 1917 Revolutions</div>
+            <div class="topic-sub">February, the Provisional Government, October</div>
+          </div>
+          <span class="rag-dot" id="rag-Y219.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y219.3" onclick="openTopic(this, 'Y219.3', 'Russia: The Civil War and Lenin', '../notes-history-ocr-alevel/Y219.3_russia_the_civil_war_and_lenin.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y219.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia: The Civil War and Lenin</div>
+            <div class="topic-sub">Reds and Whites, War Communism, NEP</div>
+          </div>
+          <span class="rag-dot" id="rag-Y219.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y219.4" onclick="openTopic(this, 'Y219.4', 'Russia: The Rule of Stalin', '../notes-history-ocr-alevel/Y219.4_russia_the_rule_of_stalin.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y219.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia: The Rule of Stalin</div>
+            <div class="topic-sub">Power struggle, collectives, plans, terror</div>
+          </div>
+          <span class="rag-dot" id="rag-Y219.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 2: Democracy and Dictatorships in Germany 1919–1963 (Y221)</div>
+
+      <button class="topic-btn" id="topicBtn-Y221.1" onclick="openTopic(this, 'Y221.1', 'Germany: The Weimar Republic, 1919–33', '../notes-history-ocr-alevel/Y221.1_germany_the_weimar_republic_1919_33.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y221.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Germany: The Weimar Republic, 1919–33</div>
+            <div class="topic-sub">Versailles, crises, recovery, Hitler’s rise</div>
+          </div>
+          <span class="rag-dot" id="rag-Y221.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y221.2" onclick="openTopic(this, 'Y221.2', 'Germany: The Nazi Dictatorship, 1933–39', '../notes-history-ocr-alevel/Y221.2_germany_the_nazi_dictatorship_1933_39.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y221.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Germany: The Nazi Dictatorship, 1933–39</div>
+            <div class="topic-sub">Terror, propaganda, economy, society</div>
+          </div>
+          <span class="rag-dot" id="rag-Y221.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y221.3" onclick="openTopic(this, 'Y221.3', 'Germany: War and Defeat, 1939–49', '../notes-history-ocr-alevel/Y221.3_germany_war_and_defeat_1939_49.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y221.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Germany: War and Defeat, 1939–49</div>
+            <div class="topic-sub">Home front, Holocaust, occupation, Berlin</div>
+          </div>
+          <span class="rag-dot" id="rag-Y221.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y221.4" onclick="openTopic(this, 'Y221.4', 'Germany: Divided Germany, 1949–63', '../notes-history-ocr-alevel/Y221.4_germany_divided_germany_1949_63.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y221.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Germany: Divided Germany, 1949–63</div>
+            <div class="topic-sub">Adenauer, the GDR, the Berlin Wall</div>
+          </div>
+          <span class="rag-dot" id="rag-Y221.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 2: The Cold War in Europe 1941–1995 (Y223)</div>
+
+      <button class="topic-btn" id="topicBtn-Y223.1" onclick="openTopic(this, 'Y223.1', 'Cold War in Europe: Origins to 1945', '../notes-history-ocr-alevel/Y223.1_cold_war_in_europe_origins_to_1945.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y223.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Cold War in Europe: Origins to 1945</div>
+            <div class="topic-sub">The wartime alliance, Yalta, Potsdam</div>
+          </div>
+          <span class="rag-dot" id="rag-Y223.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y223.2" onclick="openTopic(this, 'Y223.2', 'Cold War in Europe: Development, 1946–55', '../notes-history-ocr-alevel/Y223.2_cold_war_in_europe_development_1946_55.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y223.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Cold War in Europe: Development, 1946–55</div>
+            <div class="topic-sub">Iron Curtain, Berlin, NATO, Warsaw Pact</div>
+          </div>
+          <span class="rag-dot" id="rag-Y223.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y223.3" onclick="openTopic(this, 'Y223.3', 'Cold War in Europe: The Cold War, 1956–84', '../notes-history-ocr-alevel/Y223.3_cold_war_in_europe_the_cold_war_1956_84.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y223.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Cold War in Europe: The Cold War, 1956–84</div>
+            <div class="topic-sub">Hungary, Berlin Wall, Prague, détente</div>
+          </div>
+          <span class="rag-dot" id="rag-Y223.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y223.4" onclick="openTopic(this, 'Y223.4', 'Cold War in Europe: The End, 1984–95', '../notes-history-ocr-alevel/Y223.4_cold_war_in_europe_the_end_1984_95.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y223.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Cold War in Europe: The End, 1984–95</div>
+            <div class="topic-sub">Gorbachev, 1989, the USSR, Yugoslavia</div>
+          </div>
+          <span class="rag-dot" id="rag-Y223.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 3: Rebellion and Disorder under the Tudors 1485–1603 (Y306)</div>
+
+      <button class="topic-btn" id="topicBtn-Y306.1" onclick="openTopic(this, 'Y306.1', 'Tudor Rebellions: Causes', '../notes-history-ocr-alevel/Y306.1_tudor_rebellions_causes.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y306.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Tudor Rebellions: Causes</div>
+            <div class="topic-sub">Dynasty, religion, tax, faction, Ireland</div>
+          </div>
+          <span class="rag-dot" id="rag-Y306.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y306.2" onclick="openTopic(this, 'Y306.2', 'Tudor Rebellions: Frequency and Nature', '../notes-history-ocr-alevel/Y306.2_tudor_rebellions_frequency_and_nature.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y306.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Tudor Rebellions: Frequency and Nature</div>
+            <div class="topic-sub">Size, leaders, aims, organisation, regions</div>
+          </div>
+          <span class="rag-dot" id="rag-Y306.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y306.3" onclick="openTopic(this, 'Y306.3', 'Tudor Rebellions: Impact on Government', '../notes-history-ocr-alevel/Y306.3_tudor_rebellions_impact_on_government.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y306.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Tudor Rebellions: Impact on Government</div>
+            <div class="topic-sub">Reactions, punishment, changes in policy</div>
+          </div>
+          <span class="rag-dot" id="rag-Y306.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y306.4" onclick="openTopic(this, 'Y306.4', 'Tudor Rebellions: Maintaining Stability', '../notes-history-ocr-alevel/Y306.4_tudor_rebellions_maintaining_stability.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y306.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Tudor Rebellions: Maintaining Stability</div>
+            <div class="topic-sub">Nobles, gentry, JPs, the Church, the poor</div>
+          </div>
+          <span class="rag-dot" id="rag-Y306.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y306.5" onclick="openTopic(this, 'Y306.5', 'Tudor Rebellions: Depth Study: Pilgrimage of Grace', '../notes-history-ocr-alevel/Y306.5_tudor_rebellions_depth_study_pilgrimage_of_grace.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y306.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Tudor Rebellions: Depth Study: Pilgrimage of Grace</div>
+            <div class="topic-sub">1536: causes, Aske, Doncaster, debate</div>
+          </div>
+          <span class="rag-dot" id="rag-Y306.5"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y306.6" onclick="openTopic(this, 'Y306.6', 'Tudor Rebellions: Depth Study: Western Rebellion', '../notes-history-ocr-alevel/Y306.6_tudor_rebellions_depth_study_western_rebellion.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y306.6</div>
+          <div class="topic-info">
+            <div class="topic-name">Tudor Rebellions: Depth Study: Western Rebellion</div>
+            <div class="topic-sub">1549: Prayer Book, Exeter, debate</div>
+          </div>
+          <span class="rag-dot" id="rag-Y306.6"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y306.7" onclick="openTopic(this, 'Y306.7', 'Tudor Rebellions: Depth Study: Tyrone’s Rebellion', '../notes-history-ocr-alevel/Y306.7_tudor_rebellions_depth_study_tyrones_rebellion.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y306.7</div>
+          <div class="topic-info">
+            <div class="topic-name">Tudor Rebellions: Depth Study: Tyrone’s Rebellion</div>
+            <div class="topic-sub">1594–1603: Yellow Ford, Kinsale, debate</div>
+          </div>
+          <span class="rag-dot" id="rag-Y306.7"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 3: Russia and its Rulers 1855–1964 (Y318)</div>
+
+      <button class="topic-btn" id="topicBtn-Y318.1" onclick="openTopic(this, 'Y318.1', 'Russia and its Rulers: The Nature of Government', '../notes-history-ocr-alevel/Y318.1_russia_and_its_rulers_the_nature_of_government.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y318.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia and its Rulers: The Nature of Government</div>
+            <div class="topic-sub">Autocracy, party rule, repression, reform</div>
+          </div>
+          <span class="rag-dot" id="rag-Y318.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y318.2" onclick="openTopic(this, 'Y318.2', 'Russia and its Rulers: Economy and Society', '../notes-history-ocr-alevel/Y318.2_russia_and_its_rulers_economy_and_society.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y318.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia and its Rulers: Economy and Society</div>
+            <div class="topic-sub">Peasants, workers, industry, society</div>
+          </div>
+          <span class="rag-dot" id="rag-Y318.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y318.3" onclick="openTopic(this, 'Y318.3', 'Russia and its Rulers: War and Revolution', '../notes-history-ocr-alevel/Y318.3_russia_and_its_rulers_war_and_revolution.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y318.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia and its Rulers: War and Revolution</div>
+            <div class="topic-sub">Crimea to the Cold War, 1905 and 1917</div>
+          </div>
+          <span class="rag-dot" id="rag-Y318.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y318.4" onclick="openTopic(this, 'Y318.4', 'Russia and its Rulers: Empire and Nationalities', '../notes-history-ocr-alevel/Y318.4_russia_and_its_rulers_empire_and_nationalities.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y318.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia and its Rulers: Empire and Nationalities</div>
+            <div class="topic-sub">Poland, Russification, satellite states</div>
+          </div>
+          <span class="rag-dot" id="rag-Y318.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y318.5" onclick="openTopic(this, 'Y318.5', 'Russia and its Rulers: Depth Study: Alexander II', '../notes-history-ocr-alevel/Y318.5_russia_and_its_rulers_depth_study_alexander_ii.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y318.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia and its Rulers: Depth Study: Alexander II</div>
+            <div class="topic-sub">Emancipation and the Great Reforms</div>
+          </div>
+          <span class="rag-dot" id="rag-Y318.5"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y318.6" onclick="openTopic(this, 'Y318.6', 'Russia and its Rulers: Depth Study: Provisional Government', '../notes-history-ocr-alevel/Y318.6_russia_and_its_rulers_depth_study_provisional_government.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y318.6</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia and its Rulers: Depth Study: Provisional Government</div>
+            <div class="topic-sub">1917: war, land, Kornilov, October</div>
+          </div>
+          <span class="rag-dot" id="rag-Y318.6"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y318.7" onclick="openTopic(this, 'Y318.7', 'Russia and its Rulers: Depth Study: Khrushchev', '../notes-history-ocr-alevel/Y318.7_russia_and_its_rulers_depth_study_khrushchev.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y318.7</div>
+          <div class="topic-info">
+            <div class="topic-name">Russia and its Rulers: Depth Study: Khrushchev</div>
+            <div class="topic-sub">De-Stalinisation, economy, fall in 1964</div>
+          </div>
+          <span class="rag-dot" id="rag-Y318.7"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Unit 3: Civil Rights in the USA 1865–1992 (Y319)</div>
+
+      <button class="topic-btn" id="topicBtn-Y319.1" onclick="openTopic(this, 'Y319.1', 'Civil Rights in the USA: African Americans', '../notes-history-ocr-alevel/Y319.1_civil_rights_in_the_usa_african_americans.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y319.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Civil Rights in the USA: African Americans</div>
+            <div class="topic-sub">Reconstruction to 1992</div>
+          </div>
+          <span class="rag-dot" id="rag-Y319.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y319.2" onclick="openTopic(this, 'Y319.2', 'Civil Rights in the USA: Trade Unions and Workers', '../notes-history-ocr-alevel/Y319.2_civil_rights_in_the_usa_trade_unions_and_workers.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y319.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Civil Rights in the USA: Trade Unions and Workers</div>
+            <div class="topic-sub">Strikes, the Wagner Act, decline</div>
+          </div>
+          <span class="rag-dot" id="rag-Y319.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y319.3" onclick="openTopic(this, 'Y319.3', 'Civil Rights in the USA: Native Americans', '../notes-history-ocr-alevel/Y319.3_civil_rights_in_the_usa_native_americans.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y319.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Civil Rights in the USA: Native Americans</div>
+            <div class="topic-sub">Reservations, Dawes, Red Power</div>
+          </div>
+          <span class="rag-dot" id="rag-Y319.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y319.4" onclick="openTopic(this, 'Y319.4', 'Civil Rights in the USA: Women', '../notes-history-ocr-alevel/Y319.4_civil_rights_in_the_usa_women.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y319.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Civil Rights in the USA: Women</div>
+            <div class="topic-sub">The vote, work, Roe v Wade, the ERA</div>
+          </div>
+          <span class="rag-dot" id="rag-Y319.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y319.5" onclick="openTopic(this, 'Y319.5', 'Civil Rights in the USA: Depth Study: Gilded Age', '../notes-history-ocr-alevel/Y319.5_civil_rights_in_the_usa_depth_study_gilded_age.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y319.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Civil Rights in the USA: Depth Study: Gilded Age</div>
+            <div class="topic-sub">Four groups, c1875–c1895</div>
+          </div>
+          <span class="rag-dot" id="rag-Y319.5"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y319.6" onclick="openTopic(this, 'Y319.6', 'Civil Rights in the USA: Depth Study: New Deal', '../notes-history-ocr-alevel/Y319.6_civil_rights_in_the_usa_depth_study_new_deal.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y319.6</div>
+          <div class="topic-info">
+            <div class="topic-name">Civil Rights in the USA: Depth Study: New Deal</div>
+            <div class="topic-sub">Four groups and Roosevelt</div>
+          </div>
+          <span class="rag-dot" id="rag-Y319.6"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-Y319.7" onclick="openTopic(this, 'Y319.7', 'Civil Rights in the USA: Depth Study: Black Power', '../notes-history-ocr-alevel/Y319.7_civil_rights_in_the_usa_depth_study_black_power.html')">
+        <div class="topic-main">
+          <div class="topic-num">Y319.7</div>
+          <div class="topic-info">
+            <div class="topic-name">Civil Rights in the USA: Depth Study: Black Power</div>
+            <div class="topic-sub">Malcolm X, the Panthers, the debate</div>
+          </div>
+          <span class="rag-dot" id="rag-Y319.7"></span>
+        </div>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- PDF Viewer -->
+  <div class="viewer" id="viewer">
+
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">📄</div>
+      <div class="empty-title">Select a topic</div>
+      <div class="empty-sub">Choose a topic from the list on the left to open your revision notes.</div>
+    </div>
+
+    <div id="viewerContent" style="display:none; flex:1; flex-direction:column; overflow:hidden;">
+      <div class="viewer-header">
+        <div>
+          <div class="viewer-title" id="viewerTitle">Topic</div>
+          <div class="viewer-sub" id="viewerSub">OCR A-level History</div>
+        </div>
+        <div class="viewer-actions">
+          <a id="downloadBtn" href="#" download class="viewer-btn">⬇ Download PDF</a>
+          <a id="openBtn" href="#" target="_blank" class="viewer-btn primary">↗ Open full screen</a>
+        </div>
+      </div>
+      <iframe id="pdfFrame" class="pdf-frame" src=""></iframe>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+(async () => {
+  const { data: { user } } = await supabaseClient.auth.getUser();
+  if (!user) { window.location = '../auth/login.html'; return; }
+
+  const { data: profile } = await supabaseClient
+    .from('profiles').select('first_name, last_name, avatar_url').eq('id', user.id).single();
+  const first = profile?.first_name || '';
+  const last  = profile?.last_name  || '';
+  document.getElementById('sidebarName').textContent    = `${first} ${last}`.trim() || user.email;
+  queueMicrotask(() => { if (profile?.avatar_url) { const _av = document.getElementById('avatarInitials'), _img = document.createElement('img'); _img.src = profile.avatar_url; _img.alt = ''; _img.style.cssText = 'width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;'; _av.replaceChildren(_img); } });
+  document.getElementById('avatarInitials').textContent = ((first[0]||'')+(last[0]||'')).toUpperCase() || '?';
+
+  const { data: rows } = await supabaseClient
+    .from('topic_progress')
+    .select('topic, rag_status')
+    .eq('user_id', user.id).eq('subject', 'History').eq('exam_board', 'OCR');
+
+  if (rows) {
+    rows.forEach(row => {
+      const dot = document.getElementById(`rag-${row.topic}`);
+      if (dot) dot.className = `rag-dot ${row.rag_status}`;
+    });
+  }
+})();
+
+function confirmSignOut(){document.getElementById('signoutOverlay').classList.add('active');}
+function cancelSignOut(){document.getElementById('signoutOverlay').classList.remove('active');}
+async function logout() {
+  await supabaseClient.auth.signOut();
+  window.location = '../auth/login.html';
+}
+
+function openTopic(btn, num, name, path) {
+  document.querySelectorAll('.topic-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+
+  document.getElementById('emptyState').style.display = 'none';
+  document.getElementById('viewerContent').style.display = 'flex';
+
+  document.getElementById('viewerTitle').textContent = `${num} — ${name}`;
+  document.getElementById('viewerSub').textContent   = 'OCR A-level History';
+
+  document.getElementById('pdfFrame').src     = path;
+  document.getElementById('downloadBtn').href = path.replace(/.html$/, '.pdf');
+  document.getElementById('openBtn').href     = path;
+}
+</script>
+<div class="mobile-overlay" onclick="document.querySelector('.sidebar').classList.remove('open');this.classList.remove('active');"></div>
+
+<!-- ── SIGN-OUT CONFIRM MODAL ── -->
+<div class="signout-overlay" id="signoutOverlay" onclick="if(event.target===this)cancelSignOut()">
+  <div class="signout-modal" role="dialog" aria-modal="true" aria-labelledby="signoutTitle">
+    <div class="signout-icon">&#x23FB;</div>
+    <div class="signout-title" id="signoutTitle">Sign out?</div>
+    <div class="signout-msg">Are you sure you want to sign out? You'll need to log back in to access your notes, diagnostics and practice.</div>
+    <div class="signout-actions">
+      <button class="signout-btn cancel" onclick="cancelSignOut()">Cancel</button>
+      <button class="signout-btn confirm" onclick="logout()">Sign out</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

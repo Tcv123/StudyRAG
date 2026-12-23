@@ -163,6 +163,10 @@ test('OCR reader takes an option range as one code', () => {
     [[38, 'J410/01-07'], [108, 'Period study with non-British depth study'], [535, '1 h 45 min each'], [630, 'Thu'], [724, '20 May am']]
   ])], 2027);
   check('read', rows[0]?.code === 'J410/01-07' && rows[0].weekday === 'thu', JSON.stringify(rows));
+  const hist = READERS.OCR([page([
+    [[38, 'Y101-Y113'], [108, 'British period study and enquiry (unit group 1)'], [535, '1 h 30 min'], [630, 'Wed'], [724, '26 May am']]
+  ])], 2027);
+  check('A-level History unit range read', hist[0]?.code === 'Y101-Y113' && hist[0].session === 'AM', JSON.stringify(hist));
 });
 
 test('Eduqas reader rejoins a code split into fragments', () => {

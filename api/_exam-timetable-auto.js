@@ -89,6 +89,8 @@ const SPECS = [
   /* ── OCR A-level ── */
   ocr('Psychology',          'OCR', 'alevel', [['Component 1 — Research Methods', 'H567/01'], ['Component 2 — Psychological Themes through Core Studies', 'H567/02'], ['Component 3 — Applied Psychology', 'H567/03']]),
   ocr('Sociology',           'OCR', 'alevel', [['Component 1 — Socialisation, Culture and Identity', 'H580/01'], ['Component 2 — Researching and Understanding Social Inequalities', 'H580/02'], ['Component 3 — Debates in Contemporary Society', 'H580/03']]),
+  /* OCR prints A-level History's units as one range per sitting. */
+  ocr('History',             'OCR', 'alevel', [['Unit 1 — British Period Study and Enquiry', 'Y101-Y113'], ['Unit 2 — Non-British Period Study', 'Y201-Y224'], ['Unit 3 — Thematic Study and Historical Interpretations', 'Y301-Y321']]),
   ocr('Biology',             'OCR A', 'alevel', [['Paper 1 — Biological Processes', 'H420/01'], ['Paper 2 — Biological Diversity', 'H420/02'], ['Paper 3 — Unified Biology', 'H420/03']]),
   ocr('Biology',             'OCR B', 'alevel', [['Paper 1 — Fundamentals of Biology', 'H422/01'], ['Paper 2 — Scientific Literacy', 'H422/02'], ['Paper 3 — Practical Skills', 'H422/03']]),
   ocr('Chemistry',           'OCR A', 'alevel', [['Paper 1 — Periodic Table & Energy', 'H432/01'], ['Paper 2 — Synthesis & Analytical', 'H432/02'], ['Paper 3 — Unified Chemistry', 'H432/03']]),
@@ -336,7 +338,7 @@ function readOcr(pages, year) {
   for (const { lines } of pages) {
     for (const { cells } of lines) {
       const code = cells[0].s;
-      if (!/^([A-Z]\d{3}\/\d{2}(-\d{2})?|Y\d{3})$/.test(code)) continue;
+      if (!/^([A-Z]\d{3}\/\d{2}(-\d{2})?|Y\d{3}(-Y\d{3})?)$/.test(code)) continue;
       const text = cells.map(c => c.s).join(' ');
 
       const m = text.match(/\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s+(\d{1,2})\s+(May|June)\s+(am|pm)\s*$/i);

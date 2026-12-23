@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR Y106.3 — Early Tudors: Henry VIII and Wolsey</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>Y106.3 Early Tudors: Henry VIII and Wolsey</h1>
+<p class="spec-ref">OCR A-level History (H505) &mdash; Unit Y106, Period Study, Key Topic 3</p>
+
+<h2>What this topic is about</h2>
+
+<p>Henry VIII was 17, strong, clever and hungry for fame. For fifteen years his chief minister was <strong>Thomas Wolsey</strong>, the son of an Ipswich butcher. This topic asks what the two men achieved, who was in charge, and why Wolsey fell.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Timeline: Henry VIII and Wolsey" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="hist_Y1063" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#92400e"/></marker></defs>
+<rect x="10" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="67.6" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1513</text><text x="67.6" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">France and</text><text x="67.6" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Flodden</text><rect x="151.2" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="208.79999999999998" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1515</text><text x="208.79999999999998" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Wolsey</text><text x="208.79999999999998" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Chancellor</text><line x1="127.19999999999999" y1="55.5" x2="148.2" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1063)"/><rect x="292.4" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1518</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Treaty of</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">London</text><line x1="268.4" y1="55.5" x2="289.4" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1063)"/><rect x="433.59999999999997" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="491.2" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1525</text><text x="491.2" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Amicable</text><text x="491.2" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Grant</text><line x1="409.59999999999997" y1="55.5" x2="430.59999999999997" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1063)"/><rect x="574.8" y="10" width="115.2" height="91" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><text x="632.4" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1529</text><text x="632.4" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Wolsey falls</text><line x1="550.8" y1="55.5" x2="571.8" y2="55.5" stroke="#92400e" stroke-width="2" marker-end="url(#hist_Y1063)"/>
+</svg></div>
+
+<h2>1. The young king and Wolsey, 1509 to 1529</h2>
+
+<p>Henry was 17, athletic and hungry for glory. He married <strong>Catherine of Aragon</strong>, his brother's widow, and executed his father's hated ministers, Empson and Dudley.</p>
+
+<h3>War and diplomacy</h3>
+
+<ul>
+    <li>In 1513 he took Thérouanne and Tournai in France, while an English army killed James IV of Scotland at <strong>Flodden</strong>.</li>
+    <li>In 1518 the <strong>Treaty of London</strong> made him look like the peacemaker of Europe. In 1520 he met Francis I at the <strong>Field of the Cloth of Gold</strong>.</li>
+    <li>War with France from 1522 brought nothing. When Charles V captured Francis in 1525, Henry gained no land.</li>
+</ul>
+
+<h3>Thomas Wolsey</h3>
+
+<p>Wolsey, a butcher's son from Ipswich, became Archbishop of York (1514), Lord Chancellor and Cardinal (1515) and papal legate (1518).</p>
+
+<ul>
+    <li><strong>Justice:</strong> he made <strong>Star Chamber</strong> much busier, and poor people used his courts.</li>
+    <li><strong>Finance:</strong> he brought in a fairer tax, the subsidy. But the <strong>Amicable Grant</strong> of 1525 met such resistance that the king had to drop it.</li>
+    <li><strong>Church:</strong> he held several bishoprics at once and carried out little reform.</li>
+    <li><strong>Government:</strong> the Eltham Ordinances of 1526 planned to reform the household, partly to weaken his rivals.</li>
+</ul>
+
+<p>He fell in 1529 because he could not get the king an annulment.</p>
+
+<h2>2. Wolsey at home</h2>
+
+<table>
+    <tr><th>Area</th><th>What he did</th><th>Limits</th></tr>
+    <tr><td><strong>Justice</strong></td><td>Heard hundreds of cases in <strong>Star Chamber</strong>. Helped poorer people through the Court of Requests</td><td>He used the courts against personal enemies, and cases piled up</td></tr>
+    <tr><td><strong>Money</strong></td><td>The <strong>subsidy</strong> taxed people on what they really had, and raised far more than older taxes</td><td>War cost even more. Forced loans were not paid back</td></tr>
+    <tr><td><strong>Enclosure</strong></td><td>Inquiries in 1517 to 1518, and court cases against landlords</td><td>He dropped them in 1523 to win support for taxes</td></tr>
+    <tr><td><strong>Government</strong></td><td>The <strong>Eltham Ordinances</strong> (1526) planned to cut waste at court</td><td>They were hardly used. They mostly helped him to keep rivals away from the king</td></tr>
+    <tr><td><strong>The Church</strong></td><td>Closed about thirty small houses to pay for colleges at Oxford and Ipswich</td><td>He held several posts at once, rarely visited them and had children</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>Amicable Grant</strong> (1525) was a demand for money without the consent of Parliament. In Suffolk about 10,000 people gathered in protest. Henry said that he had known nothing about it, and the demand was dropped.
+</div>
+
+<h2>3. Wolsey abroad</h2>
+
+<p>Henry wanted honour. Wolsey had to win it with an income much smaller than that of the French king.</p>
+
+<ul>
+    <li><strong>1518:</strong> the <strong>Treaty of London</strong> bound more than twenty states to keep the peace. For a moment England was at the centre of Europe.</li>
+    <li><strong>1520:</strong> Henry met Francis I at the <strong>Field of the Cloth of Gold</strong>. It was splendid and changed little.</li>
+    <li><strong>1522 to 1525:</strong> war with France as the ally of Charles V. When Charles captured Francis at <strong>Pavia</strong>, he would not share the prize.</li>
+    <li><strong>1526 to 1528:</strong> Wolsey turned to France, but Charles was now too strong. A break in trade with the Low Countries put cloth workers out of a job.</li>
+    <li><strong>1529:</strong> France and the Emperor made peace at <strong>Cambrai</strong> and hardly thought of England.</li>
+</ul>
+
+<h2>4. The King's Great Matter</h2>
+
+<p>By 1527 Catherine of Aragon was past 40 and had one living child, <strong>Mary</strong>. Henry had come to believe that God was punishing him for marrying his brother's widow. He was also in love with <strong>Anne Boleyn</strong>.</p>
+
+<p>Wolsey needed the Pope to end the marriage. But in 1527 troops of Charles V, Catherine's nephew, had taken Rome. The Pope sent Cardinal <strong>Campeggio</strong> with orders to delay. The court at <strong>Blackfriars</strong> opened in June 1529 and was stopped in July without an answer.</p>
+
+<h3>Why did Wolsey fall?</h3>
+
+<ol>
+    <li>He had failed to get what the king wanted most.</li>
+    <li>The Boleyns and nobles such as Norfolk were ready to push him out.</li>
+    <li>He had no party of his own. His power came only from Henry.</li>
+    <li>His foreign policy had just collapsed.</li>
+</ol>
+
+<p>He lost the post of Chancellor in October 1529. He was arrested a year later and died on the way to London.</p>
+
+<h2>5. Arguments to know</h2>
+
+<ul>
+    <li><strong>Who ruled?</strong> Wolsey looked after the detail, and visitors thought that he was king. But the great decisions, on war and on the marriage, followed Henry's wishes.</li>
+    <li><strong>Did he waste his power?</strong> He had more control over the English Church than anyone before him, and he reformed little.</li>
+    <li><strong>Peacemaker or glory-seeker?</strong> Some see him as a man who wanted peace. Others say that he followed the king, or that he hoped to be Pope. The evidence fits the king's honour best.</li>
+</ul>
+
+<div class="answer">
+    <p>Wolsey was more successful as a judge than as a diplomat. In Star Chamber he made it possible to win a case against a powerful man, and that idea lasted. Abroad he had one great success in 1518, and it had gone within four years. England was simply too poor to hold the balance between France and the Emperor. The failure was real, but it was as much the fault of Henry's ambitions as of the minister who tried to serve them.</p>
+</div>
+
+<div class="exam-tip">If a question gives the dates 1509 to 1529, do not forget the first five years. The war of 1512 to 1514 came before Wolsey was chief minister and helped to make him so.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two successes and two failures of Wolsey at home?</li>
+    <li>Can you explain why the Treaty of London did not last?</li>
+    <li>Can you explain why the Pope could not give Henry what he wanted?</li>
+</ul>
+
+</div>
+</body>
+</html>
