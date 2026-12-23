@@ -1,0 +1,46 @@
+# Nazi policy, terror and the road to war
+## green
+@history-edexcel-gcse/31.4.green 2,5,6,8,10,11,12
+@history-edexcel-gcse/31.3.green 16,18,14
+@history-aqa-gcse/1BB.3.green 2,5,8,11,12,13,15,18,19,20
+## amber
+@history-edexcel-gcse/31.4.amber 1,3,4,5,14,20
+@history-edexcel-gcse/31.3.amber 10,12,16
+@history-aqa-gcse/1BB.3.amber 5,6,8,9,10,12,14-18
+## red
+@history-edexcel-gcse/31.4.red 1,2,7
+@history-edexcel-gcse/31.3.red 5,6
+@history-aqa-gcse/1BB.3.red 1,2,4,6,7
+## w-green
+T5 | A page from a Nazi school timetable for girls, 1935: German, history, race study, cooking, sport, needlework. ~ how the Nazis used education | Race science taught that Aryans were superior; History praised Germany; Girls were trained to be mothers; More PE; Teachers had to join a Nazi league; Hitler Youth and League of German Girls after school
+T5 | From a sign on a park bench, 1938: "Not for Jews". ~ the persecution of the Jews in the 1930s | Boycott of April 1933; Lost government jobs; Nuremberg Laws of 1935; Kept out of public places; Kristallnacht in November 1938; Many tried to leave Germany; Businesses were taken
+P8 | A Nazi poster of 1936 shows a family gathered round a small radio. The words say: "All Germany hears the Führer". ~ | Purpose: to sell cheap radios and spread Hitler's speeches; Goebbels controlled what was broadcast; It suggests that everyone supports him; By 1939 about 70 per cent of homes had one; It was part of propaganda in daily life
+P8 | From a speech by Neville Chamberlain on the radio, 27 September 1938: "How horrible it is that we should be digging trenches because of a quarrel in a far-away country." ~ | Purpose: to prepare people for a peaceful deal; He wanted to avoid war over Czechoslovakia; People remembered 1914 to 1918; He makes the country seem unimportant; Two days later he went to Munich
+## w-amber
+N10 | the Nazis kept control mainly by terror ~ "Fear of the camp was in every kitchen." (a man who left Germany in 1937) ~ "The Gestapo had few men. It was ordinary people who filled its files." (a historian of the police state) | Interpretation 1 supports the view; Written by someone who had to flee; SS, Gestapo and camps; Interpretation 2 does not fully; Informers; Knowledge: jobs and propaganda also won support; Why they differ: personal memory against study of police records; Judgement: terror mattered, but it needed help from the public
+@history-edexcel-gcse/31.3.w-amber 4
+@history-edexcel-gcse/31.4.w-amber 4
+@history-ocr-a-gcse/02.2.w-red 1
+## w-red
+V16 | Hitler's foreign policy was the only cause of war in 1939. | Agree: tore up Versailles; Rhineland, Austria and Czechoslovakia; Wanted Lebensraum; Invaded Poland; Disagree: appeasement let him go on; Nazi-Soviet Pact; Weak League of Nations; Anger at Versailles; Why views differ: British writers in 1940 blamed Chamberlain, but others put the blame on Hitler alone; Judgement: he wanted war, though others made it easier for him
+@history-ocr-a-gcse/02.2.w-red 2
+## practice
+T5 | A photograph of 1935 shows hundreds of men with spades on their shoulders, marching to build a road. ~ how the Nazis dealt with unemployment | National Labour Service; Autobahns; Conscription from 1935; Rearmament; Women and Jews were left out of the figures; Fell from 6 million to under half a million by 1939
+T5 | A bronze cross with blue edges and a swastika in the centre. ~ Nazi policy towards women | Mother's Cross for four or more children; Marriage loans; Three Ks: children, kitchen, church; Women lost professional jobs; After 1937 many went back to work as men were needed for the army
+T5 | From a jazz fan's song of 1938: "Long hair, loud music, and no marching for us." ~ young people who opposed the Nazis | Swing Youth liked American music; Edelweiss Pirates mocked and beat up the Hitler Youth; Mostly in cities; It was often about freedom and not politics; Some were arrested
+T5 | A photograph of 7 March 1936 shows German troops on horses crossing a bridge over the Rhine. ~ the Rhineland in 1936 | Versailles had banned troops there; Only a small force; Orders to turn back if France acted; Britain and France did nothing; Hitler became more popular and more daring
+P8 | A picture book for German children, 1936, shows a Jewish man as a fox. ~ | Purpose: to teach children to hate Jews; Foxes are seen as sly; Used in homes and schools; It fits with race study and the Nuremberg Laws; Learning it young made hatred seem normal
+P8 | A Strength through Joy poster of 1938 shows a small car on an open road. The words say: "Five marks a week you must save". ~ | Purpose: to get workers to save for a car; It makes the Nazis look generous; It kept workers happy after trade unions were banned; No worker ever got a car, as the factory turned to war work
+P8 | A Soviet cartoon of 1938 shows Britain and France as policemen, pointing Hitler towards the east. ~ | Purpose: to criticise the Munich Agreement; It says that the West wanted Hitler to attack the USSR; Stalin had not been invited; It helps to explain the Nazi-Soviet Pact; It ignores the wish for peace in Britain
+N10 | life improved for most Germans in the years 1933 to 1939 ~ "I had work, a holiday and a radio. What else did I know?" (a factory worker, speaking in 1970) ~ "Hours went up, unions were gone and wages hardly moved." (an economic historian) | Interpretation 1 supports it; One person's memory, long after; Interpretation 2 does not; Knowledge: many had jobs again, but Jews and opponents suffered; Why they differ: memory against figures; Judgement: better than 1932 for many, but at a heavy price
+N10 | appeasement was a mistake ~ "Each time he was fed, he grew hungrier." (a British politician, 1940) ~ "It bought a year in which Britain built its fighters and radar." (a military historian) | Interpretation 1 supports it; Written when Britain was in danger; Interpretation 2 does not; Knowledge: Britain was not ready in 1938; Why they differ: anger at the time against a later study; Judgement: it gained time, but also gave Hitler Czech weapons and courage
+N10 | German young people were loyal to Hitler ~ "We sang, we marched, we believed." (a former Hitler Youth member) ~ "By 1938 many were bored and stayed away." (a report by the SPD in exile) | Interpretation 1 supports it; Interpretation 2 does not; Membership was made compulsory in 1936 and 1939; Why they differ: one was a member, and the SPD hoped for signs of opposition; Judgement: many were loyal, but not all
+@history-edexcel-gcse/31.3.practice 4,5
+@history-edexcel-gcse/31.4.practice 5,6
+@history-ocr-b-gcse/LN.2.practice 14,16,17
+@history-ocr-b-gcse/LN.1.practice 17
+@history-aqa-gcse/1BB.3.practice 11,12
+## cards
+@history-edexcel-gcse/31.4.cards 1-3
+How did the Nazis control people? ~~ The SS, the Gestapo and camps; Nazi courts and judges; and Goebbels's control of radio, film, books and newspapers.
+List Hitler's steps to war. ~~ Rhineland (1936), Austria (March 1938), Sudetenland (October 1938), the rest of the Czech lands (March 1939), Nazi-Soviet Pact (August 1939), Poland (1 September 1939).

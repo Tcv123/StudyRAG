@@ -1,0 +1,43 @@
+# The end of Weimar and Nazi control
+## green
+@history-edexcel-gcse/31.2.green 1,2,3,5,6,7,8,14,18
+@history-edexcel-gcse/31.3.green 1,3-11,15
+## amber
+@history-edexcel-gcse/31.2.amber 1-13
+@history-edexcel-gcse/31.3.amber 1-3,5-8
+## red
+@history-edexcel-gcse/31.2.red 1-6
+@history-edexcel-gcse/31.3.red 1-3,7
+## w-green
+T5 | A photograph of 1931 shows a long line of men outside a job centre in Hanover. On the wall someone has painted: "Vote Hitler". ~ the effects of the Depression on Germany | Wall Street Crash of October 1929; American loans called back; Six million unemployed by 1932; Benefits cut by Brüning; Hunger and homelessness; Votes for Nazis and Communists grew
+T5 | A photograph of 28 February 1933 shows a great building in Berlin with its dome burned out. ~ the Reichstag Fire | Van der Lubbe, a Dutch communist, was found there; Hitler blamed the Communists; Emergency decree ended basic rights; Thousands of Communists were arrested; Just before the election of 5 March; It helped him to pass the Enabling Act
+P8 | A Nazi poster of 1932 shows a crowd of grey, tired faces. The words say: "Our last hope: Hitler". ~ | Purpose: to win votes from the unemployed; Made for the elections of 1932; It offers no policy, only a leader; Six million were out of work; It worked well, as the Nazis won 230 seats in July
+P8 | From a speech by Hitler to the Reichstag, 13 July 1934: "In this hour I was responsible for the fate of the German people." ~ | Purpose: to excuse the Night of the Long Knives; Röhm and many others had been killed without trial; He claims to have saved Germany from a revolt; He wanted to please the army; It made murder by the state look legal
+## w-amber
+N10 | Hitler came to power because of the Depression ~ "Without the unemployed there would have been no Führer." (an economic historian) ~ "He was lifted into power by a few vain old men who thought that they could control him." (a political historian) | Interpretation 1 supports the view; Nazi seats went from 12 in 1928 to 230 in July 1932; Interpretation 2 does not; Papen and Hindenburg; Nazi vote had fallen in November 1932; Why they differ: one looks at the voters, and the other at the deals; Judgement: the Depression made him powerful, but the deal made him Chancellor
+@history-edexcel-gcse/31.2.w-amber 4
+@history-edexcel-gcse/31.2.practice 5
+@history-ocr-a-gcse/02.1.w-red 2
+## w-red
+@history-ocr-a-gcse/02.1.w-red 1
+V16 | The Night of the Long Knives was the most important step in making Hitler a dictator. | Agree: removed Röhm and rivals; Won over the army; Showed that he could kill without a trial; Disagree: Enabling Act; Reichstag Fire decree; Ban on parties in July 1933; Death of Hindenburg; Why views differ: some stress laws and others stress violence; Judgement: the Enabling Act came first and mattered more, but the killings made him safe
+## practice
+T5 | A drawing of the trial of a man with a small moustache, Munich, February 1924. ~ the effects of the Munich Putsch | Hitler was tried for treason; He used the court to make speeches; Five years, of which he served under a year; Wrote Mein Kampf; Decided to win power by votes; The party was banned for a time
+T5 | From a law of March 1933: "Laws may be passed by the government as well as by the Reichstag." ~ the Enabling Act | Hitler could pass laws without the Reichstag for four years; Needed two thirds of the votes; Communists were kept out; The Centre Party was won over; Only the SPD voted against; It ended democracy
+T5 | From the words of an oath, August 1934: "I will give unconditional obedience to the Führer of the German Reich." ~ how Hitler became Führer | Hindenburg died on 2 August 1934; Hitler joined the posts of Chancellor and president; The army swore loyalty to him in person; A public vote gave about 90 per cent support; No one could now remove him legally
+T5 | An election chart: Nazi seats, 1928: 12. 1930: 107. July 1932: 230. November 1932: 196. ~ support for the Nazis | Small in the good years; Grew with unemployment; Fear of communism; Goebbels and propaganda; Hitler's speeches and flights; SA parades; It fell in November 1932 as some voters gave up on him
+P8 | A Nazi poster for farmers, 1932, shows a farmer pulling out weeds with the faces of bankers. ~ | Purpose: to win votes in the countryside; Farmers were in debt; It blames bankers, and often Jews; It promises to help; The Nazis made different posters for each group
+P8 | A cartoon by an SPD supporter, 1932, shows a rich man slipping banknotes into Hitler's raised hand. ~ | Purpose: to warn workers against Hitler; It says that he was paid by big business; Some business owners did give money; It mocks the Nazi salute; It wanted workers to stay with the left
+P8 | A Nazi postcard of 1933 shows Hitler bowing to Hindenburg, who is in uniform. ~ | Purpose: to make Hitler look respectful; It links him with a war hero; Aimed at conservatives and the army; Taken at Potsdam on 21 March 1933, just before the Enabling Act; It hid what he was about to do
+N10 | the Weimar politicians were to blame for Hitler's success ~ "They ruled by decree and taught Germans to live without a parliament." (a German historian) ~ "No government could have dealt with six million unemployed." (a British economist) | Interpretation 1 supports it; Brüning used Article 48; Interpretation 2 does not; Knowledge: cuts to benefits made things worse; Why they differ: politics against economics; Judgement: they made mistakes, but the crisis was huge
+N10 | the Munich Putsch was a failure ~ "Sixteen dead Nazis, and a leader who ran away." (a newspaper of 1923) ~ "It made him famous and taught him how to win." (a biographer of Hitler) | Interpretation 1 supports it; It was written straight after the event; Interpretation 2 does not; The writer knows what came later; Knowledge: the trial and Mein Kampf; Judgement: a failure in 1923, but useful to him in the long run
+N10 | Hitler took power legally in the years 1933 and 1934 ~ "Each step had a law, a vote and a signature." (a lawyer) ~ "Behind every vote stood a man in a brown shirt." (a former member of the SPD) | Interpretation 1 supports it; Appointed by Hindenburg; Interpretation 2 does not; Threats at the vote on the Enabling Act; Arrests; Why they differ: one looks at the papers, and the other lived through the fear; Judgement: legal on paper, but forced in fact
+@history-edexcel-gcse/31.2.practice 4,6
+@history-edexcel-gcse/31.3.practice 6
+M11 | From an SPD speech in the Reichstag, 23 March 1933: "You can take our lives and our freedom, but not our honour." ~ From a Nazi newspaper, 24 March 1933: "The day of parties is over. The people have won." ~ the passing of the Enabling Act | Source C shows brave opposition; It was spoken with SA men in the hall; Source D shows the Nazi view; It is propaganda, and claims that all agree; Knowledge: 444 for and 94 against; Judgement: C is more reliable on the mood in the hall, and D on what the Nazis wanted people to believe
+@history-ocr-a-gcse/02.1.practice 17,19,20
+@history-ocr-b-gcse/LN.1.practice 16,19
+V16 | Hindenburg was the man most to blame for Hitler becoming Chancellor. | Agree: he appointed him; Used Article 48 and weakened the Reichstag; Trusted Papen; Disagree: millions had voted Nazi; Papen made the plan; The left was divided; Depression; Why views differ: a single decision or long-term causes; Judgement: he made the final choice, but others had left him few options
+## cards
+@history-edexcel-gcse/31.2.cards 1-3
+@history-edexcel-gcse/31.3.cards 1-2
