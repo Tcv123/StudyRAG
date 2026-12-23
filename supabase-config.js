@@ -467,3 +467,44 @@ const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
     // been used by more than one account, which the legacy migration needs.
   });
 })();
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Pro-only files
+//
+// Model answers (model-answers-*.js), the AI-feedback question banks
+// (questions/**/*-ai-feedback.js) and each past paper's questions + mark
+// schemes (papers-data/*.json) are Pro content. The build moves them under
+// /pro/ (scripts/build-cloudflare.js), and functions/pro/[[path]].js serves
+// them only to a signed-in Pro user or an admin. Until 2026-12-23 they were
+// ordinary public files: the pages hid them, but anyone could download them.
+//
+// A <script src> cannot carry the session token, so these helpers fetch with
+// it and run the script text in place.
+// ─────────────────────────────────────────────────────────────────────────────
+window.proFetch = async function (url, opts) {
+  opts = opts || {};
+  const { data } = await supabaseClient.auth.getSession();
+  const token = data && data.session && data.session.access_token;
+  const headers = Object.assign({}, opts.headers || {});
+  if (token) headers.Authorization = 'Bearer ' + token;
+  return fetch(url, Object.assign({}, opts, { headers }));
+};
+
+const proScriptLoads = {};
+window.loadProScript = function (src) {
+  const url = '/pro/' + String(src).replace(/^\.?\//, '');
+  if (!proScriptLoads[url]) {
+    proScriptLoads[url] = window.proFetch(url)
+      .then(r => {
+        if (!r.ok) throw new Error(r.status + ' fetching ' + url);
+        return r.text();
+      })
+      .then(code => {
+        const s = document.createElement('script');
+        s.textContent = code + '\n//# sourceURL=' + location.origin + url;
+        document.head.appendChild(s);
+      })
+      .catch(err => { delete proScriptLoads[url]; throw err; });
+  }
+  return proScriptLoads[url];
+};

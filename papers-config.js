@@ -49017,7 +49017,8 @@ window.loadPaperDetails = function (papers) {
     if (!paper || !paper.details) return null;
     const id = paper.id;
     if (!paperDetailRequests[id]) {
-      paperDetailRequests[id] = fetch(paper.details)
+      // Pro-only (served from /pro/papers-data/): send the session token.
+      paperDetailRequests[id] = (window.proFetch || fetch)(paper.details)
         .then(r => {
           if (!r.ok) throw new Error(`${r.status} fetching ${paper.details}`);
           return r.json();

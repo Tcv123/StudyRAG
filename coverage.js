@@ -198,7 +198,12 @@
   // leaves its part out: no papers shows the columns red, and a missing side
   // file only drops the Maths / Further Maths mark schemes it holds.
   function runScript(file) {
-    return fetch(file, { cache: 'no-store' })
+    // Model answers are Pro-only files under /pro/ (see loadProScript in
+    // supabase-config.js); the admin's session token lets them through.
+    var req = /^model-answers-/.test(file)
+      ? window.proFetch('/pro/' + file, { cache: 'no-store' })
+      : fetch(file, { cache: 'no-store' });
+    return req
       .then(function (r) { return r.text(); })
       .then(function (src) { var w = {}; new Function('window', src)(w); return w; })
       .catch(function () { return {}; });

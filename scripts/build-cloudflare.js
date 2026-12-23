@@ -63,6 +63,39 @@ for (const file of files) {
 
 console.log(`build-cloudflare: copied ${copied} files to dist/`);
 
+/* Pro-only files move under dist/pro/, which functions/pro/[[path]].js serves
+ * only to a signed-in Pro user or an admin. Patterns, not a list, so a new
+ * course's answers are covered without anyone remembering to add them. Pages
+ * load them with window.loadProScript (supabase-config.js). */
+const PRO_FILES = [
+  /^model-answers-[^/]+\.js$/,            // past-paper model answers
+  /^questions\/.+-ai-feedback\.js$/,      // AI-feedback essay banks (with model answers)
+];
+let moved = 0;
+for (const file of files) {
+  if (!PRO_FILES.some(re => re.test(file))) continue;
+  const src = path.join(OUT, file);
+  if (!fs.existsSync(src)) continue;
+  const dest = path.join(OUT, 'pro', file);
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  fs.renameSync(src, dest);
+  moved++;
+}
+console.log(`build-cloudflare: moved ${moved} Pro-only files to dist/pro/`);
+
 splitPapersConfig(OUT);
 // Last: it hashes files as they will ship, including the split papers-config.js.
 fingerprintAssets(OUT);
+
+// Fail the build rather than ship a Pro file outside pro/ (for instance if a
+// page ever puts one in a <script src> and fingerprinting copies it to static/).
+const leaked = [];
+(function walk(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    const rel = path.relative(OUT, p).split(path.sep).join('/');
+    if (e.isDirectory()) { if (rel !== 'pro') walk(p); continue; }
+    if (/(^|\/)model-answers-[^/]+\.js$|-ai-feedback\.js$/.test(rel) || /^papers-data\//.test(rel)) leaked.push(rel);
+  }
+})(OUT);
+if (leaked.length) throw new Error(`build-cloudflare: Pro-only files outside dist/pro/: ${leaked.slice(0, 5).join(', ')}`);

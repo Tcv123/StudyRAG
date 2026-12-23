@@ -16,7 +16,9 @@ const path = require('path');
 const vm = require('vm');
 
 const DETAIL_FIELDS = ['questions', 'markSchemes'];
-const DATA_DIR = 'papers-data';
+// Under pro/: questions and mark schemes are Pro content, and
+// functions/pro/[[path]].js serves pro/ to Pro users only.
+const DATA_DIR = 'pro/papers-data';
 // Everything from here to the end of the file is helpers, kept verbatim.
 const HELPERS_MARKER = '\n// Flatten every direct paper';
 
@@ -49,7 +51,7 @@ function splitPapersConfig(outDir) {
         const hash = crypto.createHash('sha256').update(json).digest('hex').slice(0, 10);
         const rel = `${DATA_DIR}/${paper.id}.${hash}.json`;
         fs.writeFileSync(path.join(outDir, rel), json);
-        paper.details = rel;
+        paper.details = '/' + rel; // absolute: pages in sub-folders load it too
         paper.partCount = partCount;
         split++;
       }
