@@ -139,3 +139,16 @@ What is a density-independent factor? ~~ A factor whose effect doesn't depend on
 What is intraspecific competition? ~~ Competition between members of the same species for resources.
 What is the Lincoln index? ~~ The population estimate from mark–recapture: N = (number marked first × total caught second) ÷ number marked in second sample.
 What is conservation? ~~ The protection and management of species and habitats to maintain biodiversity.
+
+## CP
+In CP1, how do you find the initial rate from a graph of product against time? ~~ Draw a tangent to the curve at time 0 and calculate its gradient. The units are the amount of product per unit of time.
+In CP3, how do you calculate the mitotic index? ~~ Number of cells in mitosis ÷ total number of cells counted. Count several fields of view to get a more reliable value.
+In CP5, why is the colorimeter set to zero with distilled water? ~~ Water contains no pigment, so it is the blank. Any absorbance recorded afterwards is caused by the betalain that leaked out of the beetroot.
+In CP6, what has happened to the cells if a potato cylinder loses mass? ~~ The solution has a lower water potential than the cells, so water has left them by osmosis. The cells may be plasmolysed.
+In CP8, why does a potometer not measure transpiration exactly? ~~ It measures water uptake. A little of the water taken up is used in photosynthesis or to keep cells turgid, so uptake is slightly more than the water lost.
+In CP9, what is the job of soda lime or potassium hydroxide? ~~ It absorbs the carbon dioxide given out in respiration. The volume of gas then falls only because oxygen is being used.
+In CP10, what is the difference between an absorption spectrum and an action spectrum? ~~ Absorption spectrum: how much light of each wavelength a pigment absorbs. Action spectrum: the rate of photosynthesis at each wavelength. They have a similar shape.
+In CP11, how do you calculate an Rf value, and why is it useful? ~~ Rf = distance moved by the pigment ÷ distance moved by the solvent front. It is compared with known values for the same solvent to identify the pigment.
+In CP12, what is the difference between a total count and a viable count? ~~ Total count: all cells, living and dead (e.g. using a haemocytometer or turbidity). Viable count: only living cells, found by counting the colonies that grow after dilution plating.
+In CP14, why does gibberellin lead to clear areas on starch agar? ~~ Gibberellin causes cells in the aleurone layer to make amylase. The amylase diffuses into the agar and digests the starch, so iodine does not turn those areas blue-black.
+In CP15, how do you estimate a population using mark-release-recapture? ~~ N = (number marked in the first sample × total number in the second sample) ÷ number of marked animals in the second sample. It assumes marked animals mix fully and that there are few births, deaths or movements in or out.

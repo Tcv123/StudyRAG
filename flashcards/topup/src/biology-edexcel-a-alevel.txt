@@ -143,3 +143,14 @@ How does a drug like L-DOPA treat Parkinson's disease? ~~ It is converted to dop
 What is depression linked to? ~~ Low levels of serotonin. SSRIs block serotonin reuptake, increasing its level at synapses.
 What is the Human Genome Project's role in developing drugs? ~~ It helps identify target genes and proteins, and personalised medicine based on genotype (pharmacogenomics).
 How are GM organisms used to produce drugs? ~~ Genes for human proteins are inserted into microorganisms, plants or animals, which produce the proteins (e.g. insulin by bacteria).
+
+## CP
+In CP1, why are Daphnia suitable for studying heart rate? ~~ They are transparent, so the heart can be seen beating under a microscope without dissection. They are also small, easy to keep and have a simple nervous system.
+In CP2, how do you calculate the vitamin C content of a juice from one standard? ~~ Mass of vitamin C in the standard needed to decolourise 1 cm³ of DCPIP ÷ volume of juice needed to decolourise 1 cm³ of DCPIP. This gives the mass of vitamin C per cm³ of juice.
+In CP3, why is the beetroot rinsed before it goes into the tubes? ~~ Cutting breaks open cells and releases betalain pigment. Rinsing removes it, so the colour measured comes only from pigment that leaked through membranes during the experiment.
+In CP4, why is the initial rate measured? ~~ At the start the substrate concentration is known and has not yet fallen. Later, substrate is used up, so the rate drops for a reason that is not being tested.
+In CP9, why is a disc soaked in ethanol alone included? ~~ It is a control. It shows whether the ethanol used to make the extract has any effect on the bacteria, so clear zones can be put down to the plant extract.
+In CP10, when should you use a transect and when should you use random quadrats? ~~ Transect: when conditions change across the area, to see how species change along the gradient. Random quadrats: when the area is fairly uniform, or to compare two areas without bias.
+In CP11, what does DCPIP do in the Hill reaction? ~~ It accepts electrons from the light-dependent reactions and is reduced, changing from blue to colourless. The faster it loses its colour, the faster the light-dependent reactions.
+In CP14, why does DNA move towards the positive electrode? ~~ The phosphate groups in DNA are negatively charged. Short fragments pass through the pores of the gel more easily, so they travel further in the same time.
+In CP16, what does the control tube with glass beads show? ~~ The beads do not respire, so any movement of the liquid is caused by changes in temperature or pressure. Subtract this movement from the reading for the seeds.

@@ -101,3 +101,20 @@ What is the role of hedgerows in biodiversity? ~~ They provide habitats and food
 What is the effect of monoculture on biodiversity? ~~ Growing one crop over large areas reduces habitat and species diversity and increases pest outbreaks.
 What are the ethical issues of GM crops? ~~ Concerns over biodiversity, cross-pollination with wild plants, farmers' dependence on seed companies, and consumer choice.
 What is sustainable fishing? ~~ Using quotas, larger mesh sizes and no-fishing zones to keep fish stocks at a level that allows populations to recover.
+
+## PA
+How do you calibrate an eyepiece graticule? ~~ Line it up with a stage micrometer and count how many graticule divisions match a known length. Length of one division = known length ÷ number of divisions. Repeat for each objective lens.
+What are the rules for a biological drawing? ~~ Use a sharp pencil and clear, continuous lines. Do not shade. Keep the proportions correct, use ruled label lines that do not cross, and add a title and a magnification or scale.
+How does a haemocytometer give the number of cells in a known volume? ~~ Count the cells in several squares of the grid and find the mean. Divide by the volume above one square, then multiply by the dilution factor.
+In a dissection, why does the left ventricle have a thicker wall than the right? ~~ It pumps blood at higher pressure around the whole body. The right ventricle only pumps blood to the lungs.
+Why must quadrats be placed at random coordinates? ~~ To avoid bias in choosing where to sample, so the sample represents the whole area and statistical tests are valid.
+In chromatography, why is the start line drawn in pencil? ~~ Pencil does not dissolve in the solvent. Ink would dissolve, move up the paper and mix with the pigments.
+How do you find the initial rate of an enzyme reaction? ~~ Plot product formed against time, draw a tangent to the curve at time 0 and calculate its gradient.
+Why is a buffer used when investigating the effect of temperature on an enzyme? ~~ It keeps the pH constant. A change in pH would also change the rate, so the results would not show the effect of temperature alone.
+In the osmosis practical, why are the cylinders blotted before weighing? ~~ To remove surface water, which would add to the mass even though it is not inside the cells.
+When investigating light intensity with pondweed, why put a heat shield or tank of water by the lamp? ~~ The lamp also gives out heat. The shield keeps the temperature constant, so any change in rate is caused by light intensity.
+What does the control tube in a respirometer experiment show? ~~ It holds glass beads or dead organisms that do not respire. Any movement of the liquid is caused by temperature or pressure changes, and is subtracted from the result.
+Give three steps of aseptic technique and the reason for each. ~~ Flame the loop to kill microorganisms on it. Work near a lit Bunsen so rising air carries microbes away. Lift the lid of the dish only slightly to stop microbes falling in.
+Why does DNA move towards the positive electrode in gel electrophoresis? ~~ Its phosphate groups are negatively charged. Shorter fragments pass through the gel more easily, so they travel further.
+How do you calculate cardiac output, and how does exercise affect it? ~~ Cardiac output = stroke volume × heart rate. It rises in exercise because both stroke volume and heart rate increase.
+Which statistical test do you use for a difference between means, a correlation and frequencies? ~~ Difference between two means: Student's t-test. Correlation: Spearman's rank. Frequencies in categories: chi-squared.

@@ -323,10 +323,18 @@ async function load() {
 
   // System card counts per topic
   const cardCounts = {};
-  const { data: rows } = await supabaseClient
-    .from('flashcards').select('topic_id')
-    .eq('subject', SUBJECT).eq('exam_board', BOARD).eq('level', dbLevel);
-  (rows || []).forEach(r => { cardCounts[r.topic_id] = (cardCounts[r.topic_id] || 0) + 1; });
+  // Supabase returns at most 1000 rows a request, and the bigger courses have
+  // more cards than that, so read them a page at a time.
+  const PAGE = 1000;
+  for (let from = 0; ; from += PAGE) {
+    const { data: rows, error } = await supabaseClient
+      .from('flashcards').select('topic_id')
+      .eq('subject', SUBJECT).eq('exam_board', BOARD).eq('level', dbLevel)
+      .order('id').range(from, from + PAGE - 1);
+    if (error) { console.error(error); break; }
+    (rows || []).forEach(r => { cardCounts[r.topic_id] = (cardCounts[r.topic_id] || 0) + 1; });
+    if (!rows || rows.length < PAGE) break;
+  }
 
   // Due today counts per topic (system cards only — user decks shown separately)
   const today = new Date().toISOString().slice(0, 10);

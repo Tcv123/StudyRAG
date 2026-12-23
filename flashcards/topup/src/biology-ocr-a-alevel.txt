@@ -100,3 +100,20 @@ What is reproductive cloning in animals? ~~ Somatic cell nuclear transfer: a nuc
 What is biotechnology? ~~ The use of living organisms or their parts in industrial processes, e.g. brewing, baking, penicillin and enzyme production.
 What is sustainable management? ~~ Using resources in a way that meets current needs without preventing future generations from meeting theirs, e.g. coppicing or fishing quotas.
 What is the Galapagos Islands example of human impact? ~~ Introduced species (goats, rats) and tourism have threatened native species; conservation projects remove invasive species and protect habitats.
+
+## PAG
+In PAG1, how do you calibrate an eyepiece graticule? ~~ Line it up with a stage micrometer and count how many graticule divisions match a known length. Length of one division = known length ÷ number of divisions. Repeat for each objective lens.
+What are the rules for a biological drawing? ~~ Use a sharp pencil and clear, continuous lines. Do not shade. Keep the proportions correct, use ruled label lines that do not cross, and add a title and a magnification or scale.
+In PAG2, how can you tell the left ventricle from the right ventricle in a heart dissection? ~~ The left ventricle has a much thicker muscular wall, because it pumps blood at higher pressure around the whole body.
+In PAG3, when is a belt transect better than random quadrats? ~~ When conditions change across the habitat, such as up a rocky shore. It shows how the species change along the gradient.
+In PAG4, how do you find the initial rate of an enzyme reaction? ~~ Plot product formed against time, draw a tangent to the curve at time 0 and calculate its gradient.
+In PAG4, why must the enzyme and substrate reach the test temperature before mixing? ~~ If they are mixed first, the reaction starts at the wrong temperature. Warming them separately means the whole reaction takes place at the temperature being tested.
+How do you use a potometer to measure water uptake? ~~ Cut the shoot under water, fit it with no air gaps and seal the joints. Let in one air bubble and time how far it moves. Volume taken up = πr² × distance moved.
+Why does a potometer only estimate the rate of transpiration? ~~ It measures water uptake. A small amount of that water is used in photosynthesis or to keep cells turgid, so it does not all leave the leaves.
+How does gel electrophoresis separate DNA fragments? ~~ DNA has a negative charge from its phosphate groups, so it moves towards the positive electrode. Shorter fragments move through the gel faster and travel further.
+In PAG7, why are plates incubated at 25 °C or below in schools? ~~ To reduce the risk of growing bacteria that are harmful to humans, which grow best at about 37 °C.
+In PAG8, why is percentage change in mass used for potato cylinders? ~~ The cylinders have different starting masses, so percentage change lets you compare them fairly.
+In PAG9, how can the Benedict's test be made semi-quantitative? ~~ Use the same volumes, excess Benedict's solution and the same heating time, then compare the colours (green, yellow, orange, brick red) with known concentrations. For a numerical value, filter and use a colorimeter.
+In PAG10, what are the advantages of using a data logger? ~~ It takes readings very often or over a long time, avoids errors in reading a scale or reacting, and can plot the results as they are collected.
+How could you investigate phototropism in shoots? ~~ Grow seedlings with light from one side, with even light and in the dark. Keep temperature and water the same. After a set time measure the angle of bending and the growth of each shoot.
+Which statistical test do you use for a difference between means, a correlation and frequencies? ~~ Difference between two means: Student's t-test. Correlation: Spearman's rank. Frequencies in categories: chi-squared.

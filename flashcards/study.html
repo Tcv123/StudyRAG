@@ -334,7 +334,10 @@ function renderCardText(text) {
       .replace(/<\s*iframe[\s\S]*?<\/\s*iframe\s*>/gi, '')
       .replace(/\son\w+\s*=\s*"[^"]*"/gi, '')
       .replace(/\son\w+\s*=\s*'[^']*'/gi, '')
-      .replace(/javascript\s*:/gi, '');
+      .replace(/javascript\s*:/gi, '')
+      // A "<" that isn't one of the tags our cards use is part of the text,
+      // e.g. ½m<c²> or a BNF rule <expr>. Left alone, the browser hides it.
+      .replace(/<(?!\/?(?:svg|g|defs|marker|path|line|rect|circle|ellipse|polyline|polygon|text|tspan|br|b|i|em|strong|sub|sup|div|span|code)(?=[\s>\/]))/gi, '&lt;');
   }
   return escapeHtml(text);
 }

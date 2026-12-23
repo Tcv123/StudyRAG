@@ -7,6 +7,7 @@
    card contents live in Supabase (flashcards table), not here.
 ═══════════════════════════════════════════════════════════════════ */
 (function () {
+  // cardsOnly: a topic with flashcards but no questions, so AI Feedback leaves it out.
   const FLASHCARDS_TOPICS = {
     // ── Business Studies ────────────────────────────────────────────
     'Business Studies|Edexcel|alevel': [
@@ -776,6 +777,7 @@
       { num: 'T6', name: 'Organisms Respond to Changes' },
       { num: 'T7', name: 'Genetics, Populations & Evolution' },
       { num: 'T8', name: 'Control of Gene Expression' },
+      { num: 'RP', name: 'Required Practicals', cardsOnly: true },
     ],
     'Biology|Edexcel A': [
       { num: 'S1', name: 'Lifestyle, Health and Risk' },
@@ -786,6 +788,7 @@
       { num: 'S6', name: 'Immunity, Infection and Forensics' },
       { num: 'S7', name: 'Run for Your Life' },
       { num: 'S8', name: 'Grey Matter' },
+      { num: 'CP', name: 'Core Practicals', cardsOnly: true },
     ],
     'Biology|Edexcel B': [
       { num: '1', name: 'Biological Molecules' },
@@ -798,6 +801,7 @@
       { num: '8', name: 'Origins of Genetic Variation' },
       { num: '9', name: 'Control Systems' },
       { num: '10', name: 'Ecosystems' },
+      { num: 'CP', name: 'Core Practicals', cardsOnly: true },
     ],
     'Biology|OCR A': [
       { num: 'M1', name: 'Development of Practical Skills' },
@@ -806,6 +810,7 @@
       { num: 'M4', name: 'Biodiversity, Evolution and Disease' },
       { num: 'M5', name: 'Communication, Homeostasis and Energy' },
       { num: 'M6', name: 'Genetics, Evolution and Ecosystems' },
+      { num: 'PAG', name: 'Practical Activity Groups', cardsOnly: true },
     ],
     'Biology|OCR B': [
       { num: 'B1', name: 'Development of Practical Skills' },
@@ -814,6 +819,7 @@
       { num: 'B4', name: 'Energy, Reproduction and Populations' },
       { num: 'B5', name: 'Genetics, Control and Homeostasis' },
       { num: 'B6', name: 'Biotechnology, Ecosystems and Human Impact' },
+      { num: 'PA', name: 'Practical Activities', cardsOnly: true },
     ],
     'Biology|AQA|gcse': [
       { num: '4.1', name: 'Cell Biology' },
