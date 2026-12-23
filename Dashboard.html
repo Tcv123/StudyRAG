@@ -2116,7 +2116,7 @@ function showDiagTopics(key) {
     const ragLabel = rag ? rag.charAt(0).toUpperCase() + rag.slice(1) : 'Not tested';
     return `
       <a class="diag-topic" href="${diagData.page}?topic=${t.id}">
-        <div class="diag-num">${t.id}</div>
+        <div class="diag-num">${t.code || t.id}</div>
         <div class="diag-info">
           <div class="diag-name">${t.name}</div>
           <div class="diag-sub">${t.sub} · ${ragLabel}</div>

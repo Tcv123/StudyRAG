@@ -1294,13 +1294,18 @@
       label: 'Physics — OCR A (GCSE J249 Gateway)',
       emoji: '⚛️',
       page: 'diagnostics/physics-ocr-a-gcse-diagnostic.html',
+      /* The specification has eight topics. The site first had six, so four ids
+         here do not match the specification number. Saved progress uses the id,
+         so the ids stay, and `code` is the number that students see. */
       topics: [
-        { id: 'P1', name: 'Matter',                      sub: 'Particle model, density, changes of state, pressure' },
-        { id: 'P2', name: 'Forces',                      sub: 'Newton\'s laws, motion, momentum, moments, stopping distance' },
-        { id: 'P3', name: 'Electricity and Magnetism',   sub: 'Static, circuits, mains, power, electromagnets, motor effect' },
-        { id: 'P4', name: 'Waves and Radioactivity',     sub: 'Transverse/longitudinal, EM spectrum, atomic model, decay, half-life' },
-        { id: 'P5', name: 'Energy',                      sub: 'Stores, transfers, efficiency, power, resources, Hooke\'s law' },
-        { id: 'P6', name: 'Global Challenges',           sub: 'Induction, generators, transformers, Solar System, stars, red-shift' },
+        { id: 'P1', name: 'Matter', sub: 'Particle model, atomic model, changes of state, pressure' },
+        { id: 'P2', name: 'Forces', sub: 'Motion, Newton\'s laws, momentum, springs, moments' },
+        { id: 'P3', name: 'Electricity', sub: 'Static, circuits, resistance, power' },
+        { id: 'P3B', code: 'P4', name: 'Magnetism and Magnetic Fields', sub: 'Magnets, electromagnets, motors, induction, transformers' },
+        { id: 'P4', code: 'P5', name: 'Waves in Matter', sub: 'Wave speed, sound, EM spectrum, refraction, lenses, colour' },
+        { id: 'P4B', code: 'P6', name: 'Radioactivity', sub: 'Isotopes, decay equations, half-life, hazards, fission, fusion' },
+        { id: 'P5', code: 'P7', name: 'Energy', sub: 'Stores, transfers, efficiency, power, insulation' },
+        { id: 'P6', code: 'P8', name: 'Global Challenges', sub: 'Stopping distance, energy resources, National Grid, space' },
       ],
     },
     'Physics_OCR B': {

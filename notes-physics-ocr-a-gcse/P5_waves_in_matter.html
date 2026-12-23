@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR A GCSE P5 — Waves in Matter</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 820px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .equation { background: #f0fdf4; border: 1px solid #86efac; padding: 14px 18px; margin: 14px 0; border-radius: 8px; font-family: 'Times New Roman', serif; font-size: 1.05rem; text-align: center; }
+        .case-study { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .case-study::before { content: "Worked Example: "; font-weight: 700; color: #b91c1c; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .case-study, .equation { break-inside: avoid; } h2 { break-after: avoid; } svg { break-inside: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>P5 — Waves in Matter</h1>
+<p class="spec-ref">OCR GCSE Physics A (J249) &mdash; Gateway Science · Papers 2 (Foundation) and 4 (Higher)</p>
+
+<h2>P5.1 Wave Basics</h2>
+
+<div class="definition">
+    A <strong>wave</strong> transfers <strong>energy</strong> (and information) from one place to another <em>without</em> transferring matter. The particles of the medium only oscillate about a fixed position — they don't travel with the wave.
+</div>
+
+<h3>Transverse vs Longitudinal Waves</h3>
+
+<!-- Waves diagram -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Transverse vs Longitudinal Waves</text>
+  <!-- Transverse -->
+  <text x="100" y="55" font-size="12" font-weight="bold" fill="#1e40af">Transverse (e.g. light, EM, ripples)</text>
+  <line x1="60" y1="110" x2="640" y2="110" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4,3"/>
+  <path d="M 60 110 Q 115 60 170 110 Q 225 160 280 110 Q 335 60 390 110 Q 445 160 500 110 Q 555 60 610 110" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- Labels -->
+  <line x1="115" y1="62" x2="115" y2="110" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="120" y="80" font-size="10" fill="#dc2626">Amplitude</text>
+  <!-- Wavelength -->
+  <line x1="115" y1="175" x2="225" y2="175" stroke="#16a34a" stroke-width="1.5" marker-start="url(#aw1)" marker-end="url(#aw1)"/>
+  <defs><marker id="aw1" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#16a34a"/></marker></defs>
+  <text x="170" y="193" text-anchor="middle" font-size="10" fill="#16a34a">Wavelength (λ)</text>
+  <text x="640" y="85" text-anchor="end" font-size="9" fill="#6b7280">↕ oscillation perpendicular to travel</text>
+
+  <!-- Longitudinal -->
+  <text x="100" y="225" font-size="12" font-weight="bold" fill="#1e40af">Longitudinal (e.g. sound)</text>
+  <g fill="#2563eb">
+    <rect x="70" y="240" width="4" height="40"/>
+    <rect x="78" y="240" width="4" height="40"/>
+    <rect x="86" y="240" width="4" height="40"/>
+    <!-- compression -->
+    <rect x="106" y="240" width="4" height="40"/>
+    <rect x="110" y="240" width="4" height="40"/>
+    <rect x="114" y="240" width="4" height="40"/>
+    <rect x="118" y="240" width="4" height="40"/>
+    <!-- rarefaction -->
+    <rect x="150" y="240" width="4" height="40"/>
+    <rect x="170" y="240" width="4" height="40"/>
+    <rect x="190" y="240" width="4" height="40"/>
+    <!-- compression -->
+    <rect x="220" y="240" width="4" height="40"/>
+    <rect x="224" y="240" width="4" height="40"/>
+    <rect x="228" y="240" width="4" height="40"/>
+    <rect x="232" y="240" width="4" height="40"/>
+    <rect x="260" y="240" width="4" height="40"/>
+    <rect x="280" y="240" width="4" height="40"/>
+    <rect x="300" y="240" width="4" height="40"/>
+    <rect x="330" y="240" width="4" height="40"/>
+    <rect x="334" y="240" width="4" height="40"/>
+    <rect x="338" y="240" width="4" height="40"/>
+    <rect x="342" y="240" width="4" height="40"/>
+  </g>
+  <text x="115" y="295" text-anchor="middle" font-size="9" fill="#dc2626">Compression</text>
+  <text x="170" y="295" text-anchor="middle" font-size="9" fill="#2563eb">Rarefaction</text>
+  <text x="500" y="265" font-size="9" fill="#6b7280">↔ oscillation parallel to travel</text>
+</svg>
+
+<table>
+    <tr><th>Type</th><th>Oscillation direction</th><th>Examples</th></tr>
+    <tr><td><strong>Transverse</strong></td><td>Perpendicular to energy transfer</td><td>Light, all EM waves, water ripples, string vibrations, S-waves in earthquakes</td></tr>
+    <tr><td><strong>Longitudinal</strong></td><td>Parallel to energy transfer (compressions and rarefactions)</td><td>Sound, P-waves in earthquakes, ultrasound</td></tr>
+</table>
+
+<h3>Wave Quantities</h3>
+
+<ul>
+    <li><strong>Wavelength (λ)</strong> — distance between two equivalent points (e.g. crest to crest). Unit: m.</li>
+    <li><strong>Amplitude (A)</strong> — maximum displacement from the rest position. Unit: m. Bigger amplitude = more energy.</li>
+    <li><strong>Frequency (f)</strong> — number of complete waves passing a point per second. Unit: hertz (Hz).</li>
+    <li><strong>Period (T)</strong> — time for one complete wave to pass. T = 1 / f. Unit: s.</li>
+</ul>
+
+<div class="equation">
+    <strong>v = f × λ</strong>&nbsp; (m/s) = (Hz) × (m) &mdash; the wave equation<br>
+    <strong>T = 1 / f</strong>&nbsp; (s)
+</div>
+
+<div class="case-study">
+    A sound wave has frequency 500 Hz and wavelength 0.66 m. Speed?<br>
+    v = f × λ = 500 × 0.66 = <strong>330 m/s</strong> (speed of sound in air at room temperature).
+</div>
+
+<h3>The Wave Moves, the Matter Does Not</h3>
+
+<p>A cork on a pond goes up and down as ripples pass, but it does not move along with them. So the wave travels, and the water stays where it is.</p>
+<p>In the same way, dust in front of a loudspeaker moves backwards and forwards about one place. The air does not travel to your ear.</p>
+
+<h3>Measuring the Speed of Waves</h3>
+
+<table>
+    <tr><th>Wave</th><th>Method</th></tr>
+    <tr><td>Ripples on water</td><td>Use a ripple tank with a lamp. Count the waves that pass a point in 10 s to find the frequency. Measure across 10 waves on a photo and divide by 10 to find the wavelength. Then use v = f × λ.</td></tr>
+    <tr><td>Sound in air</td><td>Stand 100 m from a tall wall and clap. Time the echo, and use speed = 200 m ÷ time. Or put two microphones a known distance apart, and use a data logger to time the sound.</td></tr>
+</table>
+
+<div class="exam-tip">
+    In an echo question, the sound goes <strong>there and back</strong>. Halve the distance, or halve the time.
+</div>
+
+
+<h2>P5.2 Sound and Ultrasound</h2>
+
+<p>Sound waves are <strong>longitudinal</strong> and need a medium (solid, liquid, gas) — they cannot travel through a vacuum. In air at room temperature, sound travels at about <strong>330 m/s</strong>; faster in liquids (~1500 m/s in water); fastest in solids (5000 m/s in steel).</p>
+
+<h3>Hearing Range</h3>
+
+<ul>
+    <li>Humans hear roughly <strong>20 Hz – 20 000 Hz (20 kHz)</strong>.</li>
+    <li><strong>Ultrasound</strong> = above 20 kHz. Used for pre-natal scanning, cleaning jewellery, echo-location, non-destructive testing (finding cracks in metal).</li>
+    <li><strong>Infrasound</strong> = below 20 Hz. Used for monitoring earthquakes, volcanoes, whale calls.</li>
+</ul>
+
+<h3>Ultrasound Imaging</h3>
+
+<!-- Ultrasound -->
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Ultrasound Imaging (partial reflection at boundaries)</text>
+  <!-- Transducer -->
+  <rect x="40" y="95" width="60" height="30" fill="#1e40af"/>
+  <text x="70" y="113" text-anchor="middle" font-size="10" fill="#fff">Probe</text>
+  <!-- Tissue -->
+  <rect x="100" y="50" width="540" height="140" fill="#fecaca" opacity="0.4" stroke="#b91c1c" stroke-width="1"/>
+  <!-- Boundary 1 -->
+  <line x1="250" y1="50" x2="250" y2="190" stroke="#1e3a5f" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="250" y="45" text-anchor="middle" font-size="9" fill="#1e3a5f">Boundary 1</text>
+  <!-- Boundary 2 -->
+  <line x1="450" y1="50" x2="450" y2="190" stroke="#1e3a5f" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="450" y="45" text-anchor="middle" font-size="9" fill="#1e3a5f">Boundary 2</text>
+  <!-- Outgoing pulse -->
+  <path d="M 100 110 L 250 110" stroke="#dc2626" stroke-width="2" marker-end="url(#au)"/>
+  <defs><marker id="au" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#dc2626"/></marker></defs>
+  <!-- Partial reflection 1 -->
+  <path d="M 250 110 L 110 130" stroke="#2563eb" stroke-width="1.5" marker-end="url(#au2)"/>
+  <defs><marker id="au2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#2563eb"/></marker></defs>
+  <!-- Continuing pulse -->
+  <path d="M 250 110 L 450 110" stroke="#dc2626" stroke-width="2" marker-end="url(#au)"/>
+  <!-- Partial reflection 2 -->
+  <path d="M 450 110 L 105 150" stroke="#16a34a" stroke-width="1.5" marker-end="url(#au3)"/>
+  <defs><marker id="au3" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#16a34a"/></marker></defs>
+  <text x="350" y="215" text-anchor="middle" font-size="10" font-style="italic" fill="#6b7280">Echo delay → depth of each boundary. Combined echoes build the image.</text>
+</svg>
+
+<p>Ultrasound pulses partially reflect at <strong>each boundary</strong> between different tissues. By timing the echoes and using <strong>d = v × t</strong> (halved — there and back), the depth of each boundary is found. Safer than X-rays for pregnancy scans because it is <em>non-ionising</em>.</p>
+
+<h3>Sound at a Boundary</h3>
+
+<p>When sound goes from air into water, it speeds up. The <strong>frequency stays the same</strong>, so the <strong>wavelength gets longer</strong>.</p>
+<p>At a boundary, sound can be reflected (an echo), absorbed or transmitted. Soft materials such as curtains absorb sound well. Hard walls reflect it.</p>
+
+<h3>How We Hear</h3>
+
+<ol>
+    <li>Sound waves reach the eardrum and make it vibrate.</li>
+    <li>Small bones pass on the vibration to the inner ear.</li>
+    <li>The inner ear turns it into electrical signals for the brain.</li>
+</ol>
+
+<p>Each part of the ear can only vibrate well over a <strong>limited range</strong> of frequencies. This is why we cannot hear sounds below 20 Hz or above 20 000 Hz. The top limit falls as people get older.</p>
+
+
+<h2>P5.3 The Electromagnetic (EM) Spectrum</h2>
+
+<div class="definition">
+    The <strong>electromagnetic spectrum</strong> is a continuous range of transverse waves that all travel at the <strong>same speed</strong> in a vacuum &mdash; <strong>3 × 10⁸ m/s (the speed of light)</strong>. They differ only in wavelength and frequency.
+</div>
+
+<!-- EM spectrum -->
+<svg viewBox="0 0 700 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">The Electromagnetic Spectrum</text>
+  <!-- Spectrum bar -->
+  <defs>
+    <linearGradient id="em" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="14%" stop-color="#dc2626"/>
+      <stop offset="28%" stop-color="#ea580c"/>
+      <stop offset="42%" stop-color="#ef4444"/>
+      <stop offset="56%" stop-color="#84cc16"/>
+      <stop offset="70%" stop-color="#3b82f6"/>
+      <stop offset="85%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="100" width="620" height="40" fill="url(#em)"/>
+  <!-- Labels -->
+  <g font-size="9" fill="#111827" text-anchor="middle">
+    <text x="85" y="160">Radio</text>
+    <text x="175" y="160">Micro</text>
+    <text x="265" y="160">IR</text>
+    <text x="355" y="160">Visible</text>
+    <text x="445" y="160">UV</text>
+    <text x="535" y="160">X-rays</text>
+    <text x="625" y="160">Gamma</text>
+  </g>
+  <!-- Top labels -->
+  <text x="40" y="85" text-anchor="start" font-size="10" fill="#374151">Long λ · Low f · Low E</text>
+  <text x="660" y="85" text-anchor="end" font-size="10" fill="#374151">Short λ · High f · High E</text>
+  <!-- Wavelength scale -->
+  <g font-size="9" fill="#6b7280" text-anchor="middle">
+    <text x="85" y="180">10³ m</text>
+    <text x="175" y="180">10⁻² m</text>
+    <text x="265" y="180">10⁻⁵ m</text>
+    <text x="355" y="180">10⁻⁷ m</text>
+    <text x="445" y="180">10⁻⁸ m</text>
+    <text x="535" y="180">10⁻¹⁰ m</text>
+    <text x="625" y="180">10⁻¹² m</text>
+  </g>
+  <!-- Frequency arrow -->
+  <line x1="40" y1="205" x2="660" y2="205" stroke="#374151" stroke-width="1.2" marker-end="url(#afr)"/>
+  <defs><marker id="afr" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#374151"/></marker></defs>
+  <text x="350" y="220" text-anchor="middle" font-size="11" font-style="italic" fill="#374151">Frequency increases →&nbsp;&nbsp; Energy increases →</text>
+  <text x="350" y="255" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e40af">Memory: Radio Microwave IR Visible UV X-ray Gamma  ("Raging Martians Invaded Venus Using X-ray Guns")</text>
+</svg>
+
+<h3>Uses and Dangers of EM Waves</h3>
+
+<table>
+    <tr><th>Wave</th><th>Uses</th><th>Dangers</th></tr>
+    <tr><td><strong>Radio</strong></td><td>Broadcasting (radio, TV), communications</td><td>Very low energy — negligible hazard</td></tr>
+    <tr><td><strong>Microwave</strong></td><td>Cooking food (absorbed by water); satellite communications, phone signals</td><td>Can heat body tissues internally at high doses</td></tr>
+    <tr><td><strong>Infrared</strong></td><td>Electric heaters, TV remotes, thermal imaging, fibre-optic links</td><td>Burns from high-intensity IR (causes skin/retina damage)</td></tr>
+    <tr><td><strong>Visible light</strong></td><td>Seeing, cameras, photography, fibre-optic communications</td><td>Intense light can damage retina</td></tr>
+    <tr><td><strong>Ultraviolet</strong></td><td>Fluorescent lamps, tanning, security marks, sterilisation</td><td>Sunburn, skin cancer, eye damage</td></tr>
+    <tr><td><strong>X-rays</strong></td><td>Medical imaging of bones, airport security, industrial inspection</td><td>Ionising — causes mutations, cancer. Dose must be controlled.</td></tr>
+    <tr><td><strong>Gamma</strong></td><td>Sterilising medical instruments, cancer treatment (radiotherapy), tracers</td><td>Most ionising — strong cancer risk. Shielding required (lead).</td></tr>
+</table>
+
+<div class="exam-tip">Dangers increase with <strong>frequency</strong>. UV, X-rays and gamma rays are <strong>ionising</strong> — they carry enough energy per photon to knock electrons out of atoms, which damages DNA and can cause cancer.</div>
+
+<h3>Absorbed / Reflected / Transmitted</h3>
+
+<p>When an EM wave hits a material, it can be <strong>reflected</strong>, <strong>absorbed</strong>, or <strong>transmitted</strong>. Which happens depends on the material and the wave's frequency:</p>
+<ul>
+    <li>A black surface absorbs visible light &amp; IR — that's why it gets hot in the sun.</li>
+    <li>A silver surface reflects IR — hence foil survival blankets reflect body heat back.</li>
+    <li>Glass transmits visible light but absorbs UV and IR — so a greenhouse warms up.</li>
+</ul>
+
+<h3>Radio Waves and Circuits</h3>
+
+<p>An alternating current in an aerial makes radio waves. When these waves reach another aerial, they are absorbed and make an alternating current in it. This current has the <strong>same frequency</strong> as the wave, so it can carry the sound or the picture.</p>
+
+<h3>Why Wavelength Matters</h3>
+
+<p>Each material treats each wavelength in its own way. X-rays pass through skin and muscle, but bone absorbs them, so doctors can see a broken bone. Our eyes can only detect <strong>visible light</strong>, which is a very small part of the spectrum.</p>
+
+
+<h2>P5.4 Reflection and Refraction</h2>
+
+<h3>Reflection</h3>
+
+<!-- Reflection diagram -->
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Law of Reflection</text>
+  <!-- Mirror surface -->
+  <line x1="150" y1="180" x2="550" y2="180" stroke="#1f2937" stroke-width="2.5"/>
+  <g stroke="#374151" stroke-width="1">
+    <line x1="160" y1="180" x2="150" y2="195"/><line x1="180" y1="180" x2="170" y2="195"/>
+    <line x1="200" y1="180" x2="190" y2="195"/><line x1="220" y1="180" x2="210" y2="195"/>
+    <line x1="240" y1="180" x2="230" y2="195"/><line x1="260" y1="180" x2="250" y2="195"/>
+    <line x1="280" y1="180" x2="270" y2="195"/><line x1="300" y1="180" x2="290" y2="195"/>
+    <line x1="320" y1="180" x2="310" y2="195"/><line x1="340" y1="180" x2="330" y2="195"/>
+    <line x1="360" y1="180" x2="350" y2="195"/><line x1="380" y1="180" x2="370" y2="195"/>
+    <line x1="400" y1="180" x2="390" y2="195"/><line x1="420" y1="180" x2="410" y2="195"/>
+    <line x1="440" y1="180" x2="430" y2="195"/><line x1="460" y1="180" x2="450" y2="195"/>
+    <line x1="480" y1="180" x2="470" y2="195"/><line x1="500" y1="180" x2="490" y2="195"/>
+    <line x1="520" y1="180" x2="510" y2="195"/><line x1="540" y1="180" x2="530" y2="195"/>
+  </g>
+  <!-- Normal -->
+  <line x1="350" y1="180" x2="350" y2="50" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5,4"/>
+  <text x="360" y="60" font-size="10" fill="#6b7280">Normal</text>
+  <!-- Incident ray -->
+  <line x1="200" y1="60" x2="350" y2="180" stroke="#dc2626" stroke-width="2" marker-end="url(#ari)"/>
+  <defs><marker id="ari" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#dc2626"/></marker></defs>
+  <text x="260" y="110" font-size="10" fill="#dc2626">Incident ray</text>
+  <!-- Reflected ray -->
+  <line x1="350" y1="180" x2="500" y2="60" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <defs><marker id="arr" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker></defs>
+  <text x="440" y="110" font-size="10" fill="#2563eb">Reflected ray</text>
+  <!-- Angles -->
+  <path d="M 340 170 A 20 20 0 0 1 330 155" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="325" y="155" font-size="11" fill="#7c3aed" font-weight="bold">i</text>
+  <path d="M 360 170 A 20 20 0 0 0 370 155" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="372" y="155" font-size="11" fill="#7c3aed" font-weight="bold">r</text>
+  <text x="350" y="220" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e40af">Angle of incidence = Angle of reflection</text>
+</svg>
+
+<ul>
+    <li><strong>Specular reflection</strong> — from a smooth surface (mirror). Parallel rays stay parallel; clear image.</li>
+    <li><strong>Diffuse reflection</strong> — from a rough surface (paper, wall). Rays scatter in many directions; no image.</li>
+</ul>
+
+<h3>Refraction</h3>
+
+<p>When a wave crosses a boundary between materials of different densities, its <strong>speed changes</strong>. If the wave hits the boundary at an angle, it also changes direction — this is refraction. Wavelength changes but <strong>frequency stays the same</strong>.</p>
+
+<!-- Refraction diagram -->
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Refraction through a glass block" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+<text x="320" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Refraction through a glass block</text>
+<rect x="170" y="120" width="300" height="130" rx="0" fill="#e0f2fe" stroke="#2563eb" stroke-width="2"/>
+<line x1="270" y1="65" x2="270" y2="185" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="333" y1="190" x2="333" y2="310" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="200" y1="40" x2="232.4" y2="76.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="237,82 233.7,71.5 227,77.4" fill="#dc2626"/>
+<line x1="230" y1="74" x2="270" y2="120" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="270" y1="120" x2="333" y2="250" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="270" y1="120" x2="299.9" y2="181.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="303,188 302.7,177 294.6,180.9" fill="#dc2626"/>
+<line x1="333" y1="250" x2="398.4" y2="324.7" stroke="#dc2626" stroke-width="2.5"/><polygon points="403,330 399.8,319.5 393,325.4" fill="#dc2626"/>
+<text x="190" y="62" text-anchor="end" font-size="14" fill="#1f2937">incident ray</text>
+<text x="310" y="175" text-anchor="start" font-size="12" fill="#1f2937">refracted ray</text>
+<text x="415" y="315" text-anchor="start" font-size="14" fill="#1f2937">emergent ray</text>
+<text x="278" y="78" text-anchor="start" font-size="12" fill="#6b7280">normal</text>
+<text x="325" y="305" text-anchor="end" font-size="12" fill="#6b7280">normal</text>
+<text x="185" y="235" text-anchor="start" font-size="14" fill="#1e40af">glass</text>
+<text x="185" y="108" text-anchor="start" font-size="14" fill="#1e40af">air</text>
+<text x="480" y="150" text-anchor="start" font-size="12" fill="#1f2937">Slows down going in:</text>
+<text x="480" y="166" text-anchor="start" font-size="12" fill="#1f2937">bends towards the normal</text>
+<text x="480" y="215" text-anchor="start" font-size="12" fill="#1f2937">Speeds up coming out:</text>
+<text x="480" y="231" text-anchor="start" font-size="12" fill="#1f2937">bends away from the normal</text>
+</svg>
+
+<div class="exam-tip">When learning refraction directions: <strong>SLOWER = TOWARDS normal</strong>. A light ray entering a denser medium slows down and bends towards the normal; leaving it speeds up and bends away.</div>
+
+<p>Different wavelengths of light slow down by different amounts in glass. This is why a prism splits white light into colours.</p>
+
+
+<h2>P5.5 Lenses and Colour</h2>
+
+<p>This section is for Physics only, not Combined Science.</p>
+
+<h3>Lenses</h3>
+
+<table>
+  <tr><th><strong>Lens</strong></th><th>Effect on parallel rays</th><th>Image</th></tr>
+  <tr><td>Convex</td><td>Brings them together at the principal focus</td><td>Real and inverted for a distant object; virtual, upright and magnified for an object inside the focal length</td></tr>
+  <tr><td>Concave</td><td>Spreads them out, as if from the principal focus</td><td>Always virtual, upright and smaller</td></tr>
+</table>
+<p>Short sight is corrected with a concave lens and long sight with a convex lens.</p>
+
+
+<svg viewBox="0 0 660 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Convex lens, object further away than F: real image" style="width:100%;max-width:660px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ph5b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ph5d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ph5r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ph5g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ph5o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ph5k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ph5s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Convex lens, object further away than F: real image</text>
+<line x1="20" y1="150" x2="640" y2="150" stroke="#6b7280" stroke-width="1" stroke-dasharray="6 4"/><path d="M320,50 Q344,150 320,250 Q296,150 320,50 z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><line x1="110" y1="150" x2="110" y2="80" stroke="#1a1a2e" stroke-width="4" marker-end="url(#ph5k)"/><text x="110" y="169" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">object</text><circle cx="230" cy="150" r="4" fill="#b45309"/><text x="230" y="169" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">F</text><circle cx="410" cy="150" r="4" fill="#b45309"/><text x="410" y="169" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">F</text><line x1="110" y1="80" x2="225.5" y2="80" stroke="#dc2626" stroke-width="2" marker-end="url(#ph5r)"/><line x1="225.5" y1="80" x2="320" y2="80" stroke="#dc2626" stroke-width="2"/><line x1="320" y1="80" x2="383" y2="129" stroke="#dc2626" stroke-width="2" marker-end="url(#ph5r)"/><line x1="383" y1="129" x2="477.5" y2="202.5" stroke="#dc2626" stroke-width="2"/><line x1="110" y1="80" x2="215" y2="115" stroke="#15803d" stroke-width="2" marker-end="url(#ph5g)"/><line x1="215" y1="115" x2="320" y2="150" stroke="#15803d" stroke-width="2"/><line x1="320" y1="150" x2="398.75" y2="176.25" stroke="#15803d" stroke-width="2" marker-end="url(#ph5g)"/><line x1="398.75" y1="176.25" x2="477.5" y2="202.5" stroke="#15803d" stroke-width="2"/><line x1="477.5" y1="150" x2="477.5" y2="202.5" stroke="#1a1a2e" stroke-width="4" marker-end="url(#ph5k)"/><text x="491.5" y="190" font-size="13" fill="#1a1a2e" text-anchor="start" font-weight="bold">image: real, inverted</text><text x="330" y="270" font-size="13" fill="#1a1a2e" text-anchor="middle">The rays really meet, so the image can be shown on a screen</text>
+</svg>
+
+
+
+<svg viewBox="0 0 660 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Convex lens, object closer than F: virtual image" style="width:100%;max-width:660px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ph6b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ph6d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ph6r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ph6g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ph6o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ph6k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ph6s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Convex lens, object closer than F: virtual image</text>
+<line x1="20" y1="215" x2="640" y2="215" stroke="#6b7280" stroke-width="1" stroke-dasharray="6 4"/><path d="M360,130 Q384,215 360,300 Q336,215 360,130 z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><line x1="280" y1="215" x2="280" y2="160" stroke="#1a1a2e" stroke-width="4" marker-end="url(#ph6k)"/><text x="280" y="234" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">object</text><circle cx="220" cy="215" r="4" fill="#b45309"/><text x="220" y="234" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">F</text><circle cx="500" cy="215" r="4" fill="#b45309"/><text x="500" y="234" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">F</text><line x1="280" y1="160" x2="324" y2="160" stroke="#dc2626" stroke-width="2" marker-end="url(#ph6r)"/><line x1="324" y1="160" x2="360" y2="160" stroke="#dc2626" stroke-width="2"/><line x1="360" y1="160" x2="470" y2="203.21428571428572" stroke="#dc2626" stroke-width="2" marker-end="url(#ph6r)"/><line x1="470" y1="203.21428571428572" x2="560" y2="238.57142857142856" stroke="#dc2626" stroke-width="2"/><line x1="280" y1="160" x2="441.2" y2="270.825" stroke="#15803d" stroke-width="2" marker-end="url(#ph6g)"/><line x1="441.2" y1="270.825" x2="540" y2="338.75" stroke="#15803d" stroke-width="2"/><line x1="360" y1="160" x2="173.33333333333334" y2="86.66666666666669" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><line x1="280" y1="160" x2="173.33333333333334" y2="86.66666666666669" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4"/><line x1="173.33333333333334" y1="215" x2="173.33333333333334" y2="86.7" stroke="#b45309" stroke-width="4" marker-end="url(#ph6o)"/><text x="161.33333333333334" y="155" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">image: virtual,</text><text x="161.33333333333334" y="172" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">upright, magnified</text>
+</svg>
+
+
+
+<svg viewBox="0 0 660 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Concave lens: virtual image" style="width:100%;max-width:660px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ph7b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ph7d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ph7r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ph7g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ph7o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ph7k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ph7s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="330" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Concave lens: virtual image</text>
+<line x1="20" y1="150" x2="640" y2="150" stroke="#6b7280" stroke-width="1" stroke-dasharray="6 4"/><path d="M326,55 L354,55 Q341,150 354,245 L326,245 Q339,150 326,55 z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><line x1="140" y1="150" x2="140" y2="75" stroke="#1a1a2e" stroke-width="4" marker-end="url(#ph7k)"/><text x="140" y="169" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">object</text><circle cx="220" cy="150" r="4" fill="#b45309"/><text x="220" y="169" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">F</text><circle cx="460" cy="150" r="4" fill="#b45309"/><text x="460" y="169" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">F</text><line x1="140" y1="75" x2="250" y2="75" stroke="#dc2626" stroke-width="2" marker-end="url(#ph7r)"/><line x1="250" y1="75" x2="340" y2="75" stroke="#dc2626" stroke-width="2"/><line x1="340" y1="75" x2="373" y2="54.375" stroke="#dc2626" stroke-width="2" marker-end="url(#ph7r)"/><line x1="373" y1="54.375" x2="400" y2="37.5" stroke="#dc2626" stroke-width="2"/><line x1="340" y1="75" x2="220" y2="150" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><line x1="140" y1="75" x2="440" y2="187.5" stroke="#15803d" stroke-width="2" marker-end="url(#ph7g)"/><line x1="440" y1="187.5" x2="540" y2="225" stroke="#15803d" stroke-width="2"/><line x1="265" y1="150" x2="265" y2="121.9" stroke="#b45309" stroke-width="4" marker-end="url(#ph7o)"/><text x="271" y="169" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">image</text><text x="330" y="268" font-size="13" fill="#1a1a2e" text-anchor="middle">The image is always virtual, upright and smaller than the object</text>
+</svg>
+
+
+<p>To draw a ray diagram, draw two rays from the top of the object:</p>
+
+<ul>
+    <li>one goes <strong>parallel</strong> to the axis, and the lens then sends it through the focus (or away from it, for a concave lens)</li>
+    <li>one goes <strong>straight through the centre</strong> of the lens.</li>
+</ul>
+
+<p>The top of the image is where the two rays meet.</p>
+
+<h3>Colour</h3>
+
+<p>A red object reflects red light and absorbs the other colours. In green light it looks black. A red filter lets red light through and absorbs the rest.</p>
+
+<table>
+    <tr><th>Object</th><th>In white light</th><th>In red light</th><th>In blue light</th></tr>
+    <tr><td>White</td><td>White</td><td>Red</td><td>Blue</td></tr>
+    <tr><td>Red</td><td>Red</td><td>Red</td><td>Black</td></tr>
+    <tr><td>Blue</td><td>Blue</td><td>Black</td><td>Blue</td></tr>
+    <tr><td>Black</td><td>Black</td><td>Black</td><td>Black</td></tr>
+</table>
+
+
+<h2>Quick Summary — Key Equations and Ideas for P5</h2>
+
+<table>
+    <tr><th>Quantity</th><th>Equation</th><th>Units</th></tr>
+    <tr><td>Wave equation</td><td>v = f λ</td><td>m/s</td></tr>
+    <tr><td>Period</td><td>T = 1 / f</td><td>s</td></tr>
+    <tr><td>Distance from echo</td><td>d = v t / 2</td><td>m</td></tr>
+    <tr><td>Speed of light in a vacuum</td><td>c = 3 × 10⁸ m/s</td><td>m/s</td></tr>
+    <tr><td>Law of reflection</td><td>angle of incidence = angle of reflection</td><td>°</td></tr>
+</table>
+
+</div>
+</body>
+</html>

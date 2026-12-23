@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR A GCSE P6 — Radioactivity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 820px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        .equation { background: #f0fdf4; border: 1px solid #86efac; padding: 14px 18px; margin: 14px 0; border-radius: 8px; font-family: 'Times New Roman', serif; font-size: 1.05rem; text-align: center; }
+        .case-study { background: #fef2f2; border-left: 4px solid #dc2626; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .case-study::before { content: "Worked Example: "; font-weight: 700; color: #b91c1c; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .case-study, .equation { break-inside: avoid; } h2 { break-after: avoid; } svg { break-inside: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
+
+<h1>P6 — Radioactivity</h1>
+<p class="spec-ref">OCR GCSE Physics A (J249) &mdash; Gateway Science · Papers 2 (Foundation) and 4 (Higher)</p>
+
+<h2>P6.1 Atoms, Isotopes and Ions</h2>
+
+<h3>Inside the Atom</h3>
+
+<!-- Atom structure diagram -->
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Atomic Structure — Lithium (Li-7)</text>
+  <!-- Nucleus -->
+  <circle cx="350" cy="130" r="30" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="340" cy="125" r="8" fill="#dc2626"/>
+  <text x="340" y="129" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">p</text>
+  <circle cx="360" cy="125" r="8" fill="#dc2626"/>
+  <text x="360" y="129" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">p</text>
+  <circle cx="350" cy="140" r="8" fill="#dc2626"/>
+  <text x="350" y="144" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">p</text>
+  <circle cx="335" cy="140" r="8" fill="#9ca3af"/>
+  <text x="335" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <circle cx="365" cy="140" r="8" fill="#9ca3af"/>
+  <text x="365" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <circle cx="350" cy="120" r="8" fill="#9ca3af"/>
+  <text x="350" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <circle cx="345" cy="150" r="8" fill="#9ca3af"/>
+  <text x="345" y="154" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <!-- Inner shell (2e-) -->
+  <circle cx="350" cy="130" r="70" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <circle cx="420" cy="130" r="6" fill="#2563eb"/>
+  <text x="420" y="134" text-anchor="middle" font-size="10" fill="#fff">e</text>
+  <circle cx="280" cy="130" r="6" fill="#2563eb"/>
+  <text x="280" y="134" text-anchor="middle" font-size="10" fill="#fff">e</text>
+  <!-- Outer shell (1e-) -->
+  <circle cx="350" cy="130" r="105" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <circle cx="350" cy="25" r="6" fill="#2563eb"/>
+  <text x="350" y="29" text-anchor="middle" font-size="10" fill="#fff" transform="translate(0 4)">e</text>
+  <!-- Labels -->
+  <text x="80" y="120" font-size="11" fill="#b91c1c" font-weight="bold">Nucleus</text>
+  <text x="80" y="135" font-size="10" fill="#374151">3 protons (p⁺)</text>
+  <text x="80" y="150" font-size="10" fill="#374151">4 neutrons (n⁰)</text>
+  <text x="500" y="120" font-size="11" fill="#2563eb" font-weight="bold">Electrons</text>
+  <text x="500" y="135" font-size="10" fill="#374151">3 e⁻ in shells</text>
+  <text x="500" y="150" font-size="10" fill="#374151">(2 in first, 1 in second)</text>
+</svg>
+
+<table>
+    <tr><th>Particle</th><th>Charge (relative)</th><th>Mass (relative)</th><th>Location</th></tr>
+    <tr><td>Proton (p⁺)</td><td>+1</td><td>1</td><td>Nucleus</td></tr>
+    <tr><td>Neutron (n⁰)</td><td>0</td><td>1</td><td>Nucleus</td></tr>
+    <tr><td>Electron (e⁻)</td><td>−1</td><td>1/1836 (≈ 0)</td><td>Shells around nucleus</td></tr>
+</table>
+
+<ul>
+    <li><strong>Atomic (proton) number Z</strong> — number of protons. Defines the element.</li>
+    <li><strong>Mass number A</strong> — protons + neutrons.</li>
+    <li><strong>Isotopes</strong> — atoms of the same element (same Z) but different numbers of neutrons (different A). Example: carbon-12 and carbon-14.</li>
+</ul>
+
+<p>Size scale: atom ≈ 10⁻¹⁰ m; nucleus ≈ 10⁻¹⁴ m. The nucleus is about <strong>10 000 times smaller</strong> than the atom, yet contains >99.9% of the mass.</p>
+
+<h3>Electrons, Energy Levels and Ions</h3>
+
+<p>Electrons stay in fixed energy levels around the nucleus.</p>
+
+<ul>
+    <li>An electron that <strong>absorbs</strong> radiation moves to a <strong>higher</strong> level, further from the nucleus.</li>
+    <li>When it falls back to a <strong>lower</strong> level, it <strong>emits</strong> radiation.</li>
+    <li>If an outer electron gets enough energy, it leaves the atom. The atom becomes a <strong>positive ion</strong>.</li>
+</ul>
+
+<p>Changes of the electrons can give out radio waves up to X-rays. Changes in the <strong>nucleus</strong> give out gamma rays.</p>
+
+
+<h2>P6.2 Radioactive Decay</h2>
+
+<div class="definition">
+    An unstable nucleus can lose energy and become more stable by emitting <strong>radiation</strong>. This is <strong>radioactive decay</strong>, and it is a <strong>random process</strong> — we cannot predict when any particular atom will decay.
+</div>
+
+<h3>Types of Nuclear Radiation</h3>
+
+<table>
+    <tr><th>Type</th><th>What is it</th><th>Charge</th><th>Ionising power</th><th>Range in air</th><th>Stopped by</th></tr>
+    <tr><td><strong>α (alpha)</strong></td><td>Helium nucleus (2 p, 2 n)</td><td>+2</td><td>Very high</td><td>A few cm</td><td>Paper, skin</td></tr>
+    <tr><td><strong>β (beta)</strong></td><td>High-speed electron from nucleus</td><td>−1</td><td>Medium</td><td>~1 m</td><td>Few mm aluminium</td></tr>
+    <tr><td><strong>γ (gamma)</strong></td><td>High-energy EM wave (photon)</td><td>0</td><td>Low</td><td>Hundreds of m</td><td>Thick lead / concrete</td></tr>
+    <tr><td><strong>n (neutron)</strong></td><td>Neutron emitted from nucleus</td><td>0</td><td>Low direct; induces activity</td><td>Long</td><td>Water / hydrogen-rich shielding</td></tr>
+</table>
+
+<!-- Penetration of radiation -->
+<svg viewBox="0 0 700 210" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Penetration of α, β and γ</text>
+  <!-- Source -->
+  <rect x="30" y="110" width="40" height="30" fill="#374151"/>
+  <text x="50" y="130" text-anchor="middle" font-size="10" fill="#fff">Src</text>
+  <!-- Paper -->
+  <rect x="155" y="60" width="6" height="100" fill="#fcd34d" stroke="#92400e"/>
+  <text x="158" y="50" text-anchor="middle" font-size="10" fill="#92400e">Paper</text>
+  <!-- Aluminium -->
+  <rect x="340" y="60" width="20" height="100" fill="#9ca3af" stroke="#374151"/>
+  <text x="350" y="50" text-anchor="middle" font-size="10" fill="#374151">Al (few mm)</text>
+  <!-- Lead -->
+  <rect x="540" y="60" width="50" height="100" fill="#4b5563" stroke="#111827"/>
+  <text x="565" y="50" text-anchor="middle" font-size="10" fill="#111827">Lead (thick)</text>
+  <!-- Alpha stopped by paper -->
+  <line x1="70" y1="120" x2="155" y2="120" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ak)"/>
+  <text x="75" y="112" font-size="10" fill="#dc2626">α</text>
+  <!-- Beta passes paper, stopped by Al -->
+  <line x1="70" y1="130" x2="340" y2="130" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ak)"/>
+  <text x="75" y="145" font-size="10" fill="#16a34a">β</text>
+  <!-- Gamma passes through most, stopped by thick lead -->
+  <line x1="70" y1="140" x2="540" y2="140" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ak)"/>
+  <text x="75" y="160" font-size="10" fill="#7c3aed">γ</text>
+  <defs><marker id="ak" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#000"/></marker></defs>
+  <!-- Continued path through lead? -->
+</svg>
+
+<h3>Nuclear Equations</h3>
+
+<p>In a decay equation: the mass number (top) and atomic number (bottom) must <strong>balance</strong> on both sides.</p>
+
+<div class="equation">
+    α decay: <sup>A</sup><sub>Z</sub>X → <sup>A−4</sup><sub>Z−2</sub>Y + <sup>4</sup><sub>2</sub>He<br>
+    Example: <sup>238</sup><sub>92</sub>U → <sup>234</sup><sub>90</sub>Th + <sup>4</sup><sub>2</sub>He
+</div>
+
+<div class="equation">
+    β⁻ decay: a neutron turns into a proton + electron. <sup>A</sup><sub>Z</sub>X → <sup>A</sup><sub>Z+1</sub>Y + <sup>0</sup><sub>−1</sub>e<br>
+    Example: <sup>14</sup><sub>6</sub>C → <sup>14</sup><sub>7</sub>N + <sup>0</sup><sub>−1</sub>e
+</div>
+
+<p>Gamma emission is different — a γ ray carries off excess <em>energy</em> without changing proton or neutron count.</p>
+
+<h3>How Each Type Changes the Nucleus</h3>
+
+<table>
+    <tr><th>Emission</th><th>Mass number</th><th>Atomic number</th></tr>
+    <tr><td>Alpha</td><td>Falls by 4</td><td>Falls by 2</td></tr>
+    <tr><td>Beta</td><td>No change</td><td>Rises by 1</td></tr>
+    <tr><td>Gamma</td><td>No change</td><td>No change</td></tr>
+    <tr><td>Neutron</td><td>Falls by 1</td><td>No change</td></tr>
+</table>
+
+
+<h2>P6.3 Half-life</h2>
+
+<h3>Half-Life</h3>
+
+<div class="definition">
+    The <strong>half-life</strong> is the average time taken for the number of undecayed nuclei (or the activity) of a radioactive sample to halve. It is constant for any given isotope.
+</div>
+
+<!-- Half-life decay curve -->
+<svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Radioactive Decay — Half-Life Curve</text>
+  <line x1="80" y1="240" x2="660" y2="240" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="80" y1="240" x2="80" y2="50" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="370" y="265" text-anchor="middle" font-size="12" fill="#374151">Time (number of half-lives)</text>
+  <text x="32" y="140" font-size="12" fill="#374151" transform="rotate(-90 32 140)">Nuclei remaining</text>
+  <!-- Curve -->
+  <path d="M 80 60 Q 120 100 200 140 Q 280 175 360 200 Q 440 220 560 232 L 640 236" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- 100% line -->
+  <line x1="75" y1="60" x2="200" y2="60" stroke="#9ca3af" stroke-dasharray="4,3"/>
+  <text x="65" y="65" text-anchor="end" font-size="10" fill="#374151">100%</text>
+  <line x1="75" y1="140" x2="200" y2="140" stroke="#9ca3af" stroke-dasharray="4,3"/>
+  <text x="65" y="145" text-anchor="end" font-size="10" fill="#374151">50%</text>
+  <line x1="75" y1="190" x2="280" y2="190" stroke="#9ca3af" stroke-dasharray="4,3"/>
+  <text x="65" y="195" text-anchor="end" font-size="10" fill="#374151">25%</text>
+  <line x1="75" y1="215" x2="360" y2="215" stroke="#9ca3af" stroke-dasharray="4,3"/>
+  <text x="65" y="220" text-anchor="end" font-size="10" fill="#374151">12.5%</text>
+  <!-- Half-life markers -->
+  <line x1="200" y1="240" x2="200" y2="140" stroke="#dc2626" stroke-dasharray="3,3"/>
+  <text x="200" y="255" text-anchor="middle" font-size="10" fill="#dc2626">1t½</text>
+  <line x1="280" y1="240" x2="280" y2="190" stroke="#dc2626" stroke-dasharray="3,3"/>
+  <text x="280" y="255" text-anchor="middle" font-size="10" fill="#dc2626">2t½</text>
+  <line x1="360" y1="240" x2="360" y2="215" stroke="#dc2626" stroke-dasharray="3,3"/>
+  <text x="360" y="255" text-anchor="middle" font-size="10" fill="#dc2626">3t½</text>
+</svg>
+
+<div class="case-study">
+    A sample has an activity of 800 Bq and a half-life of 15 minutes. What will its activity be after 1 hour?<br>
+    1 hour = 4 × 15 minutes = 4 half-lives.<br>
+    800 → 400 → 200 → 100 → <strong>50 Bq</strong>.
+</div>
+
+<p>You may need to give the fall as a <strong>ratio</strong>. After 3 half-lives, the activity is ½ × ½ × ½ = ⅛ of the first value. So the ratio of the final activity to the first activity is 1 : 8.</p>
+
+<div class="exam-tip">
+    Take away the background count <strong>before</strong> you find a half-life from count rates.
+</div>
+
+
+<h2>P6.4 Hazards of Radiation</h2>
+
+<h3>Irradiation vs Contamination</h3>
+
+<table>
+    <tr><th></th><th>Irradiation</th><th>Contamination</th></tr>
+    <tr><td>What happens</td><td>Object is exposed to radiation from an external source</td><td>Radioactive material gets onto / into the object</td></tr>
+    <tr><td>Continued hazard?</td><td>Stops when source removed / shielded</td><td>Continues as long as contamination remains</td></tr>
+    <tr><td>Example</td><td>X-ray at the hospital</td><td>Radioactive dust after a nuclear accident</td></tr>
+    <tr><td>Protection</td><td>Distance, shielding, time</td><td>Clean clothing, gloves, masks, decontamination</td></tr>
+</table>
+
+<h3>Why Radiation Is Dangerous</h3>
+
+<p>Nuclear radiation can knock electrons out of atoms in living cells. This can kill cells, or change the DNA and cause cancer.</p>
+
+<table>
+    <tr><th>Source</th><th>Outside the body</th><th>Inside the body</th></tr>
+    <tr><td>Alpha</td><td>Low hazard: skin stops it</td><td>Very high hazard: it ionises strongly in a small space</td></tr>
+    <tr><td>Beta</td><td>Can go through skin</td><td>High hazard</td></tr>
+    <tr><td>Gamma</td><td>Can reach all organs</td><td>Lower hazard: most of it passes out of the body</td></tr>
+</table>
+
+<h3>Half-life and Hazard</h3>
+
+<p>A source with a <strong>short</strong> half-life is very active at first, but it soon becomes safe. A source with a <strong>long</strong> half-life stays radioactive for many years, so it must be stored safely for a long time. Doctors choose a tracer with a half-life of a few hours. This is long enough to take the image, but short enough to protect the patient.</p>
+
+<h3>Background Radiation</h3>
+
+<p>We are all exposed to low-level <strong>background radiation</strong> from natural and artificial sources.</p>
+
+<!-- Background pie chart -->
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Typical Sources of UK Background Radiation</text>
+  <!-- pie -->
+  <g transform="translate(230,130)">
+    <!-- Radon 50% -->
+    <path d="M 0 0 L 0 -90 A 90 90 0 0 1 0 90 Z" fill="#dc2626"/>
+    <!-- Medical 14% -->
+    <path d="M 0 0 L 0 90 A 90 90 0 0 1 -52 74 Z" fill="#2563eb"/>
+    <!-- Gamma from ground 14% -->
+    <path d="M 0 0 L -52 74 A 90 90 0 0 1 -89 -14 Z" fill="#16a34a"/>
+    <!-- Internal (food) 12% -->
+    <path d="M 0 0 L -89 -14 A 90 90 0 0 1 -45 -78 Z" fill="#f59e0b"/>
+    <!-- Cosmic 10% -->
+    <path d="M 0 0 L -45 -78 A 90 90 0 0 1 0 -90 Z" fill="#7c3aed"/>
+  </g>
+  <!-- Labels -->
+  <g font-size="10" fill="#111827">
+    <rect x="400" y="50" width="12" height="12" fill="#dc2626"/>
+    <text x="420" y="60">Radon gas from rocks (~50%)</text>
+    <rect x="400" y="72" width="12" height="12" fill="#2563eb"/>
+    <text x="420" y="82">Medical (X-rays, scans) (~14%)</text>
+    <rect x="400" y="94" width="12" height="12" fill="#16a34a"/>
+    <text x="420" y="104">Gamma from rocks &amp; soil (~14%)</text>
+    <rect x="400" y="116" width="12" height="12" fill="#f59e0b"/>
+    <text x="420" y="126">Food, water, inside body (~12%)</text>
+    <rect x="400" y="138" width="12" height="12" fill="#7c3aed"/>
+    <text x="420" y="148">Cosmic rays from space (~10%)</text>
+    <text x="400" y="175" font-size="9" fill="#6b7280" font-style="italic">Plus &lt; 1% from nuclear industry / weapons fallout.</text>
+  </g>
+</svg>
+
+
+<h2>P6.5 Uses of Radiation</h2>
+
+<h3>Uses of Radioactivity</h3>
+
+<ul>
+    <li><strong>Medical tracers</strong> — short-half-life γ-emitters (e.g. Tc-99m) injected and tracked to image organs.</li>
+    <li><strong>Radiotherapy</strong> — high-dose γ or X-rays aimed at tumour cells.</li>
+    <li><strong>Sterilising medical equipment</strong> and food — γ rays kill microbes without physical contact.</li>
+    <li><strong>Smoke alarms</strong> — small α source ionises air; smoke disrupts the current, triggering alarm.</li>
+    <li><strong>Industrial thickness control</strong> — β source + detector give consistent paper/metal thickness.</li>
+    <li><strong>Radiocarbon dating</strong> — C-14 ratio in organic material tells you how long ago it died.</li>
+</ul>
+
+
+<h2>P6.6 Nuclear Fission and Fusion</h2>
+
+<h3>Comparing Fission and Fusion</h3>
+
+<!-- Fission and fusion -->
+<svg viewBox="0 0 700 210" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Nuclear Fission vs Fusion</text>
+  <!-- Fission -->
+  <text x="175" y="55" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Fission (splitting)</text>
+  <circle cx="60" cy="120" r="6" fill="#9ca3af"/>
+  <text x="60" y="146" text-anchor="middle" font-size="9" fill="#374151">neutron</text>
+  <circle cx="150" cy="120" r="28" fill="#dc2626"/>
+  <text x="150" y="125" text-anchor="middle" font-size="10" fill="#fff" font-weight="bold">U-235</text>
+  <line x1="75" y1="120" x2="120" y2="120" stroke="#374151" stroke-width="1.5" marker-end="url(#ak2)"/>
+  <defs><marker id="ak2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#374151"/></marker></defs>
+  <!-- Products -->
+  <circle cx="240" cy="85" r="16" fill="#2563eb"/>
+  <text x="240" y="90" text-anchor="middle" font-size="9" fill="#fff">Ba</text>
+  <circle cx="240" cy="155" r="18" fill="#16a34a"/>
+  <text x="240" y="160" text-anchor="middle" font-size="9" fill="#fff">Kr</text>
+  <circle cx="280" cy="110" r="5" fill="#9ca3af"/>
+  <circle cx="285" cy="125" r="5" fill="#9ca3af"/>
+  <circle cx="285" cy="140" r="5" fill="#9ca3af"/>
+  <text x="300" y="125" font-size="9" fill="#374151">3 neutrons + energy</text>
+  <!-- Fusion -->
+  <text x="520" y="55" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e40af">Fusion (joining)</text>
+  <circle cx="430" cy="95" r="14" fill="#dc2626"/>
+  <text x="430" y="99" text-anchor="middle" font-size="9" fill="#fff">H</text>
+  <circle cx="430" cy="145" r="14" fill="#dc2626"/>
+  <text x="430" y="149" text-anchor="middle" font-size="9" fill="#fff">H</text>
+  <line x1="450" y1="95" x2="495" y2="115" stroke="#374151" stroke-width="1.5" marker-end="url(#ak2)"/>
+  <line x1="450" y1="145" x2="495" y2="125" stroke="#374151" stroke-width="1.5" marker-end="url(#ak2)"/>
+  <circle cx="520" cy="120" r="20" fill="#7c3aed"/>
+  <text x="520" y="125" text-anchor="middle" font-size="9" fill="#fff">He</text>
+  <circle cx="570" cy="110" r="5" fill="#9ca3af"/>
+  <text x="590" y="115" font-size="9" fill="#374151">neutron + HUGE energy</text>
+</svg>
+
+<table>
+    <tr><th></th><th>Fission</th><th>Fusion</th></tr>
+    <tr><td>Process</td><td>A heavy nucleus (U-235, Pu-239) splits into two smaller nuclei + neutrons + energy</td><td>Two light nuclei (H isotopes) join to make a heavier nucleus + neutron + energy</td></tr>
+    <tr><td>Conditions</td><td>A slow neutron absorbed by fissile nucleus</td><td>Extremely high temperature &amp; pressure (fuses hydrogen in stars)</td></tr>
+    <tr><td>Chain reaction</td><td>Yes — neutrons from each split trigger more splits</td><td>No (on Earth; stars sustain it via gravity)</td></tr>
+    <tr><td>Current use</td><td>Nuclear power stations, nuclear weapons</td><td>In stars; experimental reactors (ITER, JET). Still research-stage on Earth.</td></tr>
+    <tr><td>Waste</td><td>Long-lived radioactive fission products</td><td>Helium (stable, harmless)</td></tr>
+</table>
+
+<h3>A Chain Reaction</h3>
+
+<ol>
+    <li>A uranium-235 nucleus absorbs a slow neutron and becomes unstable.</li>
+    <li>It splits into two smaller nuclei. It also gives out 2 or 3 neutrons, gamma rays and energy.</li>
+    <li>These neutrons hit more uranium nuclei, and the process goes on.</li>
+</ol>
+
+<p>In a reactor, <strong>control rods</strong> absorb some of the neutrons, so the reaction stays steady.</p>
+
+
+<h2>Quick Summary — Key Equations and Ideas for P6</h2>
+
+<table>
+    <tr><th>Quantity</th><th>Equation</th><th>Units</th></tr>
+    <tr><td>α decay</td><td>A → A−4, Z → Z−2</td><td>—</td></tr>
+    <tr><td>β⁻ decay</td><td>A same, Z → Z+1</td><td>—</td></tr>
+    <tr><td>γ decay</td><td>A and Z unchanged</td><td>—</td></tr>
+    <tr><td>After n half-lives</td><td>activity = first activity ÷ 2ⁿ</td><td>Bq</td></tr>
+</table>
+
+</div>
+</body>
+</html>

@@ -179,6 +179,8 @@ WITH cfg(subject, exam_board, level, topic_id) AS (VALUES
   ('Physics', 'OCR A', 'gcse', 'P3'),
   ('Physics', 'OCR A', 'gcse', 'P4'),
   ('Physics', 'OCR A', 'gcse', 'P5'),
+  ('Physics', 'OCR A', 'gcse', 'P3B'),
+  ('Physics', 'OCR A', 'gcse', 'P4B'),
   ('Physics', 'OCR A', 'gcse', 'P6'),
   ('Physics', 'OCR B', 'alevel', 'B1'),
   ('Physics', 'OCR B', 'alevel', 'B2'),

@@ -410,7 +410,7 @@ const DIAG_PAGE = {
   'Physics|AQA':                  { url: 'diagnostics/physics-aqa-diagnostic.html',      total: 9,  first: '3.1' },
   'Combined Science|AQA|gcse':    { url: 'diagnostics/combined-science-aqa-gcse-diagnostic.html', total: 24, first: '4.1' },
   'Physics|AQA|gcse':             { url: 'diagnostics/physics-aqa-gcse-diagnostic.html', total: 8,  first: '4.1' },
-  'Physics|OCR A|gcse':           { url: 'diagnostics/physics-ocr-a-gcse-diagnostic.html', total: 6,  first: 'P1'  },
+  'Physics|OCR A|gcse':           { url: 'diagnostics/physics-ocr-a-gcse-diagnostic.html', total: 8,  first: 'P1'  },
   'Physics|OCR A':                { url: 'diagnostics/physics-ocr-a-diagnostic.html',    total: 6,  first: 'M1'  },
   'Physics|OCR B':                { url: 'diagnostics/physics-ocr-b-diagnostic.html',    total: 6,  first: 'B1'  },
   'Physics|OCR B|gcse':           { url: 'diagnostics/physics-ocr-b-gcse-diagnostic.html', total: 6,  first: 'P1'  },
@@ -963,10 +963,12 @@ const NOTES_AVAILABLE = {
     topics: [
       { num: 'P1', name: 'Matter' },
       { num: 'P2', name: 'Forces' },
-      { num: 'P3', name: 'Electricity and Magnetism' },
-      { num: 'P4', name: 'Waves and Radioactivity' },
-      { num: 'P5', name: 'Energy' },
-      { num: 'P6', name: 'Global Challenges' },
+      { num: 'P3', name: 'Electricity' },
+      { num: 'P3B', code: 'P4', name: 'Magnetism and Magnetic Fields' },
+      { num: 'P4', code: 'P5', name: 'Waves in Matter' },
+      { num: 'P4B', code: 'P6', name: 'Radioactivity' },
+      { num: 'P5', code: 'P7', name: 'Energy' },
+      { num: 'P6', code: 'P8', name: 'Global Challenges' },
     ]
   },
   'Physics|OCR B': {
@@ -1880,7 +1882,7 @@ async function load() {
         <div class="card-topics">
           ${preview.map(t => `
             <div class="card-topic-row">
-              <span class="card-topic-num">${t.num}</span>
+              <span class="card-topic-num">${t.code || t.num}</span>
               <span>${t.name}</span>
             </div>`).join('')}
           ${topics.length > 3 ? `<div class="card-topic-row" style="color:var(--accent-dark);font-weight:500;">+ ${topics.length - 3} more topics</div>` : ''}

@@ -1261,17 +1261,19 @@ const SUBJECT_TOPICS = {
   },
   'Physics_OCR A|gcse': {
     sections: [
-      { label: 'OCR A GCSE (J249) — Paper 1', topics: [
-        { id: 'P1', name: 'Matter',                      sub: 'Particle model, density, changes of state, pressure' },
-        { id: 'P3', name: 'Electricity and Magnetism',   sub: 'Static, circuits, mains, power, electromagnets, motor effect' },
-        { id: 'P4', name: 'Waves and Radioactivity',     sub: 'Transverse/longitudinal, EM spectrum, atomic model, decay, half-life' },
+      { label: 'OCR A GCSE (J249) — Papers 1 and 3', topics: [
+        { id: 'P1', name: 'Matter', sub: 'Particle model, atomic model, changes of state, pressure' },
+        { id: 'P2', name: 'Forces', sub: 'Motion, Newton\'s laws, momentum, springs, moments' },
+        { id: 'P3', name: 'Electricity', sub: 'Static, circuits, resistance, power' },
+        { id: 'P3B', code: 'P4', name: 'Magnetism and Magnetic Fields', sub: 'Magnets, electromagnets, motors, induction, transformers' },
       ]},
-      { label: 'OCR A GCSE (J249) — Paper 2', topics: [
-        { id: 'P2', name: 'Forces',                      sub: 'Newton\'s laws, motion, momentum, moments, stopping distance' },
-        { id: 'P5', name: 'Energy',                      sub: 'Stores, transfers, efficiency, power, resources, Hooke\'s law' },
-        { id: 'P6', name: 'Global Challenges',           sub: 'Induction, generators, transformers, Solar System, stars, red-shift' },
+      { label: 'OCR A GCSE (J249) — Papers 2 and 4', topics: [
+        { id: 'P4', code: 'P5', name: 'Waves in Matter', sub: 'Wave speed, sound, EM spectrum, refraction, lenses, colour' },
+        { id: 'P4B', code: 'P6', name: 'Radioactivity', sub: 'Isotopes, decay equations, half-life, hazards, fission, fusion' },
+        { id: 'P5', code: 'P7', name: 'Energy', sub: 'Stores, transfers, efficiency, power, insulation' },
+        { id: 'P6', code: 'P8', name: 'Global Challenges', sub: 'Stopping distance, energy resources, National Grid, space' },
       ]},
-    ]
+    ],
   },
   'Physics_Edexcel|gcse': {
     sections: [
@@ -2429,7 +2431,7 @@ const DIAG_PAGE = {
   'Physics_AQA':                  { url: 'diagnostics/physics-aqa-diagnostic.html',           total: 9,  first: '3.1' },
   'Combined Science_AQA|gcse':    { url: 'diagnostics/combined-science-aqa-gcse-diagnostic.html', total: 24, first: '4.1' },
   'Physics_AQA|gcse':             { url: 'diagnostics/physics-aqa-gcse-diagnostic.html',      total: 8,  first: '4.1' },
-  'Physics_OCR A|gcse':           { url: 'diagnostics/physics-ocr-a-gcse-diagnostic.html',    total: 6,  first: 'P1'  },
+  'Physics_OCR A|gcse':           { url: 'diagnostics/physics-ocr-a-gcse-diagnostic.html',    total: 8,  first: 'P1'  },
   'Physics_OCR A':                { url: 'diagnostics/physics-ocr-a-diagnostic.html',    total: 6,  first: 'M1'  },
   'Physics_OCR B':                { url: 'diagnostics/physics-ocr-b-diagnostic.html',    total: 6,  first: 'B1'  },
   'Physics_OCR B|gcse':           { url: 'diagnostics/physics-ocr-b-gcse-diagnostic.html', total: 6,  first: 'P1'  },
@@ -2631,7 +2633,7 @@ async function selectSubject(key) {
       html += `
         <button class="topic-btn" id="topicBtn-${t.id}" onclick="selectTopic('${t.id}', this)">
           <div class="topic-main">
-            <div class="topic-num">${t.id}</div>
+            <div class="topic-num">${t.code || t.id}</div>
             <div class="topic-info">
               <div class="topic-name">${t.name}</div>
               <div class="topic-sub">${t.sub}</div>
@@ -2686,13 +2688,15 @@ function selectTopic(topicKey, btn) {
   document.querySelectorAll('.topic-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   activeTopic = topicKey;
+  // Some topics show the specification number, not the saved id
+  const topicCode = btn.querySelector('.topic-num')?.textContent.trim() || topicKey;
 
   const data = getPracticeData(topicKey);
   if (!data) { showEmpty('No questions available for this topic yet.'); return; }
 
   const total = data.questions ? data.questions.length : 0;
 
-  document.getElementById('contentTitle').textContent = `${topicKey} — ${data.name}`;
+  document.getElementById('contentTitle').textContent = `${topicCode} — ${data.name}`;
   document.getElementById('contentSub').textContent = 'Choose how many questions';
   document.getElementById('headerActions').innerHTML = '';
 
@@ -2701,7 +2705,7 @@ function selectTopic(topicKey, btn) {
       <div class="mode-card">
         <h2>Exam Practice</h2>
         <p style="color:var(--muted);font-size:13.5px;line-height:1.7;max-width:520px;margin:0 auto 20px;">Practice answering written exam-style questions. Questions use command words (State, Describe, Explain, Compare, Discuss) with detailed mark schemes so you can self-assess your answers.</p>
-        <p>Written exam-style questions for <strong>${topicKey} — ${data.name}</strong><br>
+        <p>Written exam-style questions for <strong>${topicCode} — ${data.name}</strong><br>
         <span style="font-size:12px;color:var(--muted2);">${total} questions available</span></p>
         <div class="mode-grid">
           ${buildModes(data.questions).map(m => `

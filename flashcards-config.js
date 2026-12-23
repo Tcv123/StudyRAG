@@ -409,10 +409,12 @@
     'Physics|OCR A|gcse': [
       { num: 'P1', name: 'Matter' },
       { num: 'P2', name: 'Forces' },
-      { num: 'P3', name: 'Electricity and Magnetism' },
-      { num: 'P4', name: 'Waves and Radioactivity' },
-      { num: 'P5', name: 'Energy' },
-      { num: 'P6', name: 'Global Challenges' },
+      { num: 'P3', name: 'Electricity' },
+      { num: 'P3B', code: 'P4', name: 'Magnetism and Magnetic Fields' },
+      { num: 'P4', code: 'P5', name: 'Waves in Matter' },
+      { num: 'P4B', code: 'P6', name: 'Radioactivity' },
+      { num: 'P5', code: 'P7', name: 'Energy' },
+      { num: 'P6', code: 'P8', name: 'Global Challenges' },
     ],
     'Physics|OCR B': [
       { num: 'B1', name: 'Development of Practical Skills' },

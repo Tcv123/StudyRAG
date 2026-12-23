@@ -926,7 +926,7 @@ function renderTopics() {
     group.topics.forEach(t => {
       html += `
         <a class="topic-card" href="${t.page}?topic=${t.id}">
-          <div class="topic-num ${t.rag}">${t.id}</div>
+          <div class="topic-num ${t.rag}">${t.code || t.id}</div>
           <div class="topic-info">
             <div class="topic-name">${t.name}</div>
             <div class="topic-sub">${t.sub}</div>

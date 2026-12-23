@@ -44,7 +44,7 @@
 <div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning</a></div>
 
 <h1>P1 — Matter</h1>
-<p class="spec-ref">OCR GCSE Physics A (J249) &mdash; Gateway Science · Paper 1</p>
+<p class="spec-ref">OCR GCSE Physics A (J249) &mdash; Gateway Science · Papers 1 (Foundation) and 3 (Higher)</p>
 
 <h2>P1.1 The Particle Model</h2>
 
@@ -111,7 +111,113 @@
 
 <div class="exam-tip">A common trap: gases <em>fill</em> their container, they do not just "take its shape". Because there are almost no intermolecular forces between gas particles, they spread out to occupy all the space available to them.</div>
 
-<h2>P1.2 Changes of State</h2>
+
+<h2>P1.2 The Atomic Model</h2>
+
+<h3>History of the Atom</h3>
+
+<table>
+    <tr><th>Model</th><th>Who</th><th>Key idea</th></tr>
+    <tr><td>Solid-sphere</td><td>Dalton (1803)</td><td>Atoms are tiny indestructible solid spheres, one type per element.</td></tr>
+    <tr><td>Plum pudding</td><td>Thomson (1897)</td><td>Positively-charged "pudding" with electrons ("plums") embedded in it.</td></tr>
+    <tr><td>Nuclear</td><td>Rutherford (1911)</td><td><em>Gold-foil experiment</em>: most α-particles passed straight through, a few deflected. Most of the atom is <strong>empty space</strong>; mass is concentrated in a tiny, positive <strong>nucleus</strong>.</td></tr>
+    <tr><td>Planetary</td><td>Bohr (1913)</td><td>Electrons orbit the nucleus at fixed energy levels (shells).</td></tr>
+    <tr><td>Nuclear (with neutrons)</td><td>Chadwick (1932)</td><td>Discovered the neutron — explained why atoms were heavier than their proton count suggested.</td></tr>
+</table>
+
+<!-- Rutherford gold foil -->
+<svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Rutherford's Gold-Foil Experiment</text>
+  <!-- Gold foil -->
+  <line x1="350" y1="60" x2="350" y2="180" stroke="#eab308" stroke-width="6"/>
+  <text x="350" y="195" text-anchor="middle" font-size="10" fill="#92400e">Gold foil</text>
+  <!-- Alpha source -->
+  <circle cx="120" cy="120" r="18" fill="#6b7280"/>
+  <text x="120" y="124" text-anchor="middle" font-size="10" fill="#fff">α src</text>
+  <!-- Paths -->
+  <!-- most pass through -->
+  <line x1="140" y1="115" x2="550" y2="110" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ag1)"/>
+  <line x1="140" y1="125" x2="550" y2="125" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ag1)"/>
+  <line x1="140" y1="135" x2="550" y2="140" stroke="#2563eb" stroke-width="1.5" marker-end="url(#ag1)"/>
+  <defs><marker id="ag1" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#2563eb"/></marker></defs>
+  <!-- few deflected -->
+  <path d="M 140 120 L 350 120 L 550 60" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#ag2)"/>
+  <defs><marker id="ag2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#dc2626"/></marker></defs>
+  <!-- one back -->
+  <path d="M 140 140 L 350 140 L 200 180" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#ag2)"/>
+  <text x="560" y="95" font-size="10" fill="#2563eb">Most: pass through</text>
+  <text x="560" y="65" font-size="10" fill="#dc2626">Some deflect</text>
+  <text x="180" y="180" font-size="10" fill="#dc2626">Few bounce back</text>
+</svg>
+
+<p>Conclusions from Rutherford's experiment: atoms are <strong>mostly empty space</strong>; they have a <strong>small, dense, positively-charged nucleus</strong>; electrons orbit that nucleus.</p>
+
+<h3>Atomic Structure</h3>
+
+<!-- Atom structure diagram -->
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e40af">Atomic Structure — Lithium (Li-7)</text>
+  <!-- Nucleus -->
+  <circle cx="350" cy="130" r="30" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="340" cy="125" r="8" fill="#dc2626"/>
+  <text x="340" y="129" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">p</text>
+  <circle cx="360" cy="125" r="8" fill="#dc2626"/>
+  <text x="360" y="129" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">p</text>
+  <circle cx="350" cy="140" r="8" fill="#dc2626"/>
+  <text x="350" y="144" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">p</text>
+  <circle cx="335" cy="140" r="8" fill="#9ca3af"/>
+  <text x="335" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <circle cx="365" cy="140" r="8" fill="#9ca3af"/>
+  <text x="365" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <circle cx="350" cy="120" r="8" fill="#9ca3af"/>
+  <text x="350" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <circle cx="345" cy="150" r="8" fill="#9ca3af"/>
+  <text x="345" y="154" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">n</text>
+  <!-- Inner shell (2e-) -->
+  <circle cx="350" cy="130" r="70" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <circle cx="420" cy="130" r="6" fill="#2563eb"/>
+  <text x="420" y="134" text-anchor="middle" font-size="10" fill="#fff">e</text>
+  <circle cx="280" cy="130" r="6" fill="#2563eb"/>
+  <text x="280" y="134" text-anchor="middle" font-size="10" fill="#fff">e</text>
+  <!-- Outer shell (1e-) -->
+  <circle cx="350" cy="130" r="105" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <circle cx="350" cy="25" r="6" fill="#2563eb"/>
+  <text x="350" y="29" text-anchor="middle" font-size="10" fill="#fff" transform="translate(0 4)">e</text>
+  <!-- Labels -->
+  <text x="80" y="120" font-size="11" fill="#b91c1c" font-weight="bold">Nucleus</text>
+  <text x="80" y="135" font-size="10" fill="#374151">3 protons (p⁺)</text>
+  <text x="80" y="150" font-size="10" fill="#374151">4 neutrons (n⁰)</text>
+  <text x="500" y="120" font-size="11" fill="#2563eb" font-weight="bold">Electrons</text>
+  <text x="500" y="135" font-size="10" fill="#374151">3 e⁻ in shells</text>
+  <text x="500" y="150" font-size="10" fill="#374151">(2 in first, 1 in second)</text>
+</svg>
+
+<table>
+    <tr><th>Particle</th><th>Charge (relative)</th><th>Mass (relative)</th><th>Location</th></tr>
+    <tr><td>Proton (p⁺)</td><td>+1</td><td>1</td><td>Nucleus</td></tr>
+    <tr><td>Neutron (n⁰)</td><td>0</td><td>1</td><td>Nucleus</td></tr>
+    <tr><td>Electron (e⁻)</td><td>−1</td><td>1/1836 (≈ 0)</td><td>Shells around nucleus</td></tr>
+</table>
+
+<ul>
+    <li><strong>Atomic (proton) number Z</strong> — number of protons. Defines the element.</li>
+    <li><strong>Mass number A</strong> — protons + neutrons.</li>
+    <li><strong>Isotopes</strong> — atoms of the same element (same Z) but different numbers of neutrons (different A). Example: carbon-12 and carbon-14.</li>
+</ul>
+
+<p>Size scale: atom ≈ 10⁻¹⁰ m; nucleus ≈ 10⁻¹⁴ m. The nucleus is about <strong>10 000 times smaller</strong> than the atom, yet contains >99.9% of the mass.</p>
+
+<h3>How the Model Changes</h3>
+
+<p>Scientists change a model when new evidence does not fit the old one. Other scientists repeat the experiment first, so that they can trust the result.</p>
+<p>Thomson found the electron, so the solid-sphere model could not be right. Geiger and Marsden fired alpha particles at gold foil for Rutherford. A few particles bounced back, and the plum pudding model could not explain this. Bohr then showed that electrons can only have certain fixed energy levels.</p>
+
+<div class="exam-tip">
+    Atoms and small molecules are about 10⁻¹⁰ m across. Learn this number.
+</div>
+
+
+<h2>P1.3 Changes of State</h2>
 
 <p>A <strong>change of state</strong> is a physical change &mdash; the chemical composition does not alter, so the change is <strong>reversible</strong>. Energy must be transferred to or from the substance to break or form the forces between particles.</p>
 
@@ -240,7 +346,8 @@
 
 <div class="exam-tip">If a question mixes warming <em>and</em> a change of state (e.g. ice at −10 °C → steam at 110 °C), split it into stages and use c for temperature-change stages and L for change-of-state stages. Add the answers together.</div>
 
-<h2>P1.3 Density</h2>
+
+<h2>P1.4 Density</h2>
 
 <div class="definition">
     <strong>Density (ρ)</strong> is the mass per unit volume of a substance. It tells you how "heavy" a given volume of a material is.
@@ -263,6 +370,7 @@
 </table>
 
 <h3>Measuring Density</h3>
+
 <p>The method depends on whether the object is regular, irregular, or a liquid:</p>
 <ul>
     <li><strong>Regular solid</strong> (cube, cylinder): measure mass with a balance. Calculate volume from dimensions with a ruler / vernier calliper (V = l × w × h for a cuboid, V = πr²h for a cylinder).</li>
@@ -310,7 +418,8 @@
 
 <div class="exam-tip">Water is unusual &mdash; its solid form (ice) is <em>less</em> dense than its liquid form, so ice floats. This is because water molecules form an open hexagonal lattice when they freeze.</div>
 
-<h2>P1.4 Pressure</h2>
+
+<h2>P1.5 Pressure</h2>
 
 <div class="definition">
     <strong>Pressure</strong> is force per unit area &mdash; how much force is pushing on a given area. Unit: pascal (Pa) = 1 N/m².
@@ -452,7 +561,9 @@
 Check units carefully: volume in m³ not cm³, density in kg/m³ not g/cm³.
 </div>
 
-<h2>Quick Summary — Key Equations for P1</h2>
+
+<h2>Quick Summary — Key Equations and Ideas for P1</h2>
+
 <table>
     <tr><th>Quantity</th><th>Equation</th><th>Units</th></tr>
     <tr><td>Density</td><td>ρ = m / V</td><td>kg/m³</td></tr>

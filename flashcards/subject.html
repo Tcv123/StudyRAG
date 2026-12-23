@@ -367,7 +367,7 @@ async function load() {
     const href = `study.html?subject=${encodeURIComponent(SUBJECT)}&board=${encodeURIComponent(BOARD)}&topic=${encodeURIComponent(t.num)}`;
     return `<a class="topic-card" href="${href}">
       <div class="topic-card-top">
-        <span class="topic-num">${t.num}</span>
+        <span class="topic-num">${t.code || t.num}</span>
         <span class="topic-name">${t.name}</span>
       </div>
       <div class="topic-meta">
@@ -429,7 +429,7 @@ async function load() {
   // Populate topic dropdown for the deck modal
   const sel = document.getElementById('deckTopic');
   sel.innerHTML = `<option value="">— spans the whole subject —</option>` +
-    topics.map(t => `<option value="${t.num}">${t.num} · ${escapeHtml(t.name)}</option>`).join('');
+    topics.map(t => `<option value="${t.num}">${t.code || t.num} · ${escapeHtml(t.name)}</option>`).join('');
 
   // Render palette
   const palette = window.FLASHCARDS_PALETTE || [{ name: 'White', hex: '#FFFFFF' }];

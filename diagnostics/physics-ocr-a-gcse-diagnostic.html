@@ -539,6 +539,8 @@ const RAG = {
 ═══════════════════════════════════════ */
 const params   = new URLSearchParams(location.search);
 const topicKey = params.get('topic') || '';
+/* Saved progress uses the id. Students see the specification number. */
+const topicCode = { P3B: 'P4', P4: 'P5', P4B: 'P6', P5: 'P7', P6: 'P8' }[topicKey] || topicKey;
 const wrapper  = document.getElementById('cardWrapper');
 
 let user      = null;
@@ -560,8 +562,8 @@ async function init() {
 
   if (!mcqData) { showError(`Topic "${topicKey}" not found.`); return; }
 
-  document.title = `RAG Learning — Diagnostic ${topicKey}`;
-  document.getElementById('topicBadge').textContent = `${topicKey} — ${mcqData.name}`;
+  document.title = `RAG Learning — Diagnostic ${topicCode}`;
+  document.getElementById('topicBadge').textContent = `${topicCode} — ${mcqData.name}`;
 
   // Persist questions across refresh so the same set reappears
   const storeKey = `diag_physics_ocr_a_gcse_${topicKey}`;
@@ -574,7 +576,7 @@ async function init() {
     sessionStorage.setItem(storeKey, JSON.stringify(questions));
   }
   if (!questions || !questions.length) {
-    showError(`Questions for "${topicKey} — ${mcqData.name}" aren't available yet. Try another topic or come back later.`);
+    showError(`Questions for "${topicCode} — ${mcqData.name}" aren't available yet. Try another topic or come back later.`);
     return;
   }
   renderIntro(mcqData.name);
@@ -584,7 +586,7 @@ function renderIntro(topicName) {
   wrapper.innerHTML = `
     <div class="question-card" style="text-align:center;padding:48px 40px;">
       <div style="font-size:48px;margin-bottom:20px;">◎</div>
-      <div style="font-family:var(--font-display);font-size:24px;margin-bottom:8px;">${topicKey} — ${topicName}</div>
+      <div style="font-family:var(--font-display);font-size:24px;margin-bottom:8px;">${topicCode} — ${topicName}</div>
       <p style="color:var(--muted);font-size:15px;line-height:1.7;max-width:440px;margin:0 auto 28px;">
         This diagnostic has <strong>5 questions</strong> to test your understanding of this topic.
       </p>
@@ -827,7 +829,7 @@ async function renderResult() {
     <div class="result-card">
       <div class="result-glow ${rag}">${content.emoji}</div>
       <div class="result-rag-label ${rag}">${content.label}</div>
-      <div class="result-topic">${topicKey} — ${topicData.name}</div>
+      <div class="result-topic">${topicCode} — ${topicData.name}</div>
       <p class="result-desc">${content.desc}</p>
       <div class="result-breakdown">${chips}</div>
       <div class="saving-row" id="savingRow">

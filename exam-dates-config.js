@@ -259,8 +259,8 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Topics 1, 8–15', date: '2026-06-05', time: 'PM', duration: '1h 45m' },
   ],
   'Physics_OCR A|gcse': [
-    { paper: 'Paper 1 — Physics Topics P1, P3, P4', date: '2026-05-22', time: 'AM', duration: '1h 45m' },
-    { paper: 'Paper 2 — Physics Topics P2, P5, P6', date: '2026-06-05', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 1 — Physics Topics P1–P4', date: '2026-05-22', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Physics Topics P5–P8', date: '2026-06-05', time: 'PM', duration: '1h 45m' },
   ],
   'Physics_OCR A': [
     { paper: 'Paper 1 — Modelling Physics', date: '2026-05-20', time: 'PM', duration: '2h 15m' },

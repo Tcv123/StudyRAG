@@ -1,5 +1,6 @@
 deck: Physics|OCR A|gcse
 # Shared GCSE physics content drawn from the Edexcel GCSE deck, mapped to this board's topics.
+# P3B is specification topic P4 (Magnetism) and P4B is topic P6 (Radioactivity): see topics-config.js.
 
 ## P1
 What is density? ~~ Mass per unit volume: ρ = m/V.
@@ -84,6 +85,20 @@ What charge does an object get if it gains electrons? ~~ Negative.
 What charge does an object get if it loses electrons? ~~ Positive.
 Why can only electrons move when objects are charged? ~~ Protons are fixed in the nucleus; electrons are on the outside and can be transferred.
 What happens when two like charges are brought together? ~~ They repel.
+What is an electric field? ~~ The space around a charged object where another charge feels a force.
+Which way do electric field lines point? ~~ From positive to negative.
+What two things does a circuit need for a current to flow? ~~ A source of potential difference and a closed circuit.
+How is an ammeter connected? ~~ In series with the component.
+How is a voltmeter connected? ~~ In parallel with the component.
+What is the total resistance of two resistors in series? ~~ Add them: R = R₁ + R₂.
+What happens to the total resistance if you add a resistor in parallel? ~~ It falls, because there is one more path for the current.
+Why does the I–V graph of a filament lamp curve? ~~ The filament gets hotter as the current rises, so its resistance rises.
+What does a diode do? ~~ It lets current flow in one direction only.
+What happens to the resistance of a thermistor when it gets hotter? ~~ It falls.
+What happens to the resistance of an LDR in bright light? ~~ It falls.
+Give two equations for electrical power. ~~ P = V × I and P = I² × R.
+
+## P3B
 What is a magnetic field? ~~ A region where a magnetic material or magnet experiences a force.
 What is the direction of a magnetic field line? ~~ From the north pole to the south pole.
 What happens when like magnetic poles are brought together? ~~ They repel.
@@ -96,6 +111,24 @@ What is electromagnetic induction? ~~ Generating a potential difference in a con
 How can the induced potential difference be increased? ~~ Moving the magnet or wire faster, using a stronger magnet, or using more turns on the coil.
 When is a current induced? ~~ When the conductor is part of a complete circuit.
 What is the generator effect? ~~ Producing electricity by electromagnetic induction.
+How can you test for a permanent magnet? ~~ Look for repulsion. Only two magnets can repel.
+Where is the field of a bar magnet strongest? ~~ At the poles, where the field lines are closest together.
+How does a dipping compass show that the Earth is magnetic? ~~ It points straight down near the poles and is level near the equator, like the field of a bar magnet.
+What shape is the magnetic field around a straight wire? ~~ Circles around the wire.
+What two things make the field around a wire stronger? ~~ A larger current, or being closer to the wire.
+What is a solenoid? ~~ A long coil of wire. Its field is strong and even inside the coil.
+How can you make an electromagnet stronger? ~~ Use a larger current, more turns or an iron core.
+What is the motor effect? ~~ A wire with a current in a magnetic field feels a force.
+What is the equation for the force on a wire in a magnetic field? ~~ F = B × I × l.
+What do the fingers show in Fleming's left-hand rule? ~~ First finger: field. Second finger: current. Thumb: movement (force).
+What does the split-ring commutator do in a d.c. motor? ~~ It reverses the current every half turn, so the coil keeps turning the same way.
+What does an alternator make? ~~ Alternating current.
+What does a dynamo make? ~~ Direct current.
+What does an induced current always do? ~~ It opposes the change that made it.
+What is the transformer equation for turns? ~~ Vp ÷ Vs = Np ÷ Ns.
+Why does a transformer need alternating current? ~~ The magnetic field must keep changing to induce a potential difference in the secondary coil.
+How does a moving-coil microphone work? ~~ Sound moves a coil in a magnetic field, and this induces a changing potential difference.
+How does a loudspeaker work? ~~ An alternating current in a coil in a magnetic field makes a force that moves the cone in and out.
 
 ## P4
 What is a wave? ~~ A disturbance that transfers energy from one place to another without transferring matter.
@@ -113,6 +146,23 @@ What are the uses of radio waves? ~~ Broadcasting TV and radio, and communicatio
 What are the uses of microwaves? ~~ Cooking, satellite communications and mobile phones.
 What are the uses of infrared? ~~ Heating, thermal imaging, remote controls and optical fibres.
 What are the uses of visible light? ~~ Seeing, photography and fibre optic communication.
+How do we know that water does not travel with a ripple? ~~ A floating object moves up and down, but it does not move along with the wave.
+A wave has a frequency of 5 Hz and a wavelength of 2 m. What is its speed? ~~ 5 × 2 = 10 m/s.
+What happens to sound when it goes from air into water? ~~ It speeds up. The frequency stays the same, so the wavelength gets longer.
+What range of frequencies can people hear? ~~ About 20 Hz to 20 000 Hz.
+What is ultrasound? ~~ Sound with a frequency above 20 000 Hz.
+How does an ultrasound scan make an image? ~~ Part of each pulse is reflected at each boundary. The time for the echo gives the depth.
+What is the law of reflection? ~~ The angle of incidence equals the angle of reflection.
+Why does light refract when it enters glass? ~~ It slows down, so it changes direction towards the normal.
+What does a convex lens do to parallel rays? ~~ It brings them together at the principal focus.
+What kind of image does a concave lens make? ~~ A virtual image that is upright and smaller.
+Why does a red object look red in white light? ~~ It reflects red light and absorbs the other colours.
+What colour does a red object look in green light? ~~ Black, because there is no red light for it to reflect.
+Which electromagnetic waves are ionising? ~~ Ultraviolet (high frequency), X-rays and gamma rays.
+How are radio waves made? ~~ By an alternating current in an aerial.
+How do X-rays show a broken bone? ~~ Bone absorbs them, but they pass through skin and muscle.
+
+## P4B
 What is the structure of an atom? ~~ A small, dense, positively charged nucleus containing protons and neutrons, surrounded by electrons.
 What are the relative charges of protons, neutrons and electrons? ~~ Proton +1, neutron 0, electron −1.
 What are the relative masses of protons, neutrons and electrons? ~~ Proton 1, neutron 1, electron about 1/1840.
@@ -128,6 +178,21 @@ What is the penetrating power of alpha, beta and gamma? ~~ Alpha is stopped by p
 What is the ionising power of alpha, beta and gamma? ~~ Alpha is highly ionising, beta moderately, gamma weakly.
 What happens in alpha decay? ~~ The mass number decreases by 4 and the atomic number decreases by 2.
 What happens in beta-minus decay? ~~ The mass number stays the same and the atomic number increases by 1.
+What happens to an electron that absorbs radiation? ~~ It moves to a higher energy level, further from the nucleus.
+How does an atom become a positive ion? ~~ It loses one or more outer electrons.
+What happens in gamma emission? ~~ The nucleus loses energy. The mass number and the atomic number do not change.
+What happens when a nucleus emits a neutron? ~~ The mass number falls by 1. The atomic number does not change.
+What is half-life? ~~ The time for half of the unstable nuclei in a sample to decay, or for the activity to halve.
+A source has an activity of 800 Bq. What is it after 3 half-lives? ~~ 800 → 400 → 200 → 100 Bq.
+What is irradiation? ~~ An object is exposed to radiation from a source outside it. It does not become radioactive.
+What is contamination? ~~ Radioactive material gets onto or into an object.
+Which type of radiation is most dangerous inside the body? ~~ Alpha, because it ionises strongly in a small space.
+Why does a medical tracer have a short half-life? ~~ It soon stops being radioactive, so the patient gets a small dose.
+Why are gamma rays used to sterilise equipment? ~~ They kill microbes and pass through the sealed packet.
+What is nuclear fission? ~~ A large unstable nucleus splits into two smaller nuclei, and gives out neutrons and energy.
+What is a chain reaction? ~~ Neutrons from one fission cause more nuclei to split, and this goes on.
+What is nuclear fusion? ~~ Two light nuclei join to make a heavier nucleus. Some mass becomes energy.
+Why does fusion need a very high temperature? ~~ Nuclei are positive and repel each other, so they must move very fast to join.
 
 ## P5
 Name the energy stores. ~~ Kinetic, gravitational potential, elastic potential, thermal, chemical, magnetic, electrostatic and nuclear.

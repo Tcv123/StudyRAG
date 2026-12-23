@@ -354,7 +354,7 @@ async function load() {
       <div class="card-topics">
         ${preview.map(t => `
           <div class="card-topic-row">
-            <span class="card-topic-num">${t.num}</span>
+            <span class="card-topic-num">${t.code || t.num}</span>
             <span>${t.name}</span>
           </div>`).join('')}
         ${topics.length > 3 ? `<div class="card-topic-row" style="color:var(--accent-dark);font-weight:500;">+ ${topics.length - 3} more topics</div>` : ''}
