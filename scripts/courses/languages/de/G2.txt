@@ -1,0 +1,177 @@
+# The present tense and word order
+## green
+What does “ich spiele” mean? | I play | he plays | we play | they played
+What is the right ending: du spiel___? | st | t | e | en
+What is the right ending: er spiel___? | t | st | e | en
+What is the right ending: wir spiel___? | en | t | st | et
+How do you say “I am”? | ich bin | ich habe | ich werde | ich ist
+How do you say “I have”? | ich habe | ich bin | ich hat | ich mache
+How do you say “she has”? | sie hat | sie habt | sie haben | sie ist
+How do you say “we are”? | wir sind | wir seid | wir haben | wir werden
+What does “er fährt” mean? | he goes / he drives | he falls | he asks | he finds
+What does “du siehst” mean? | you see | you sit | you say | you are
+What does “ich kann” mean? | I can | I must | I know him | I want
+What does “ich muss” mean? | I must | I can | I like | I want
+What does “ich will” mean? | I want | I will | I would | I may
+What does “ich darf nicht” mean? | I am not allowed to | I do not want to | I cannot swim | I do not need to
+What does “es gibt” mean? | there is / there are | he gives it | it goes | it is good
+What does “sie” with a capital S (“Sie”) mean in the middle of a sentence? | you (formal) | she | they | it
+How do you say “he reads”? | er liest | er lest | er lese | er lesen
+How do you say “I get up”? | ich stehe auf | ich aufstehe | ich stehe an | ich auf stehe
+Where does the verb go in a normal German sentence? | second | first | third | last
+What does “weil” mean? | because | while | although | when
+## amber
+Choose the right form: Meine Eltern ___ in Köln. (arbeiten) | arbeiten | arbeitet | arbeite | arbeitest
+Choose the right form: Du ___ sehr schnell. (laufen) | läufst | laufst | läuft | laufen
+Choose the right form: Er ___ einen Apfel. (essen) | isst | esst | essen | isse
+Choose the right form: Sie ___ ein Buch. (lesen, she) | liest | lest | lesen | lese
+Choose the right form: ___ du mir helfen? (können) | Kannst | Kann | Könnt | Könnst
+Choose the right form: Wir ___ jetzt gehen. (müssen) | müssen | muss | musst | müsst
+Choose the right form: Ihr ___ laut. (sein) | seid | sind | bist | ist
+Choose the right form: Er ___ Arzt werden. (wollen) | will | wollt | willt | wolle
+Choose the right sentence for “I get up at seven o'clock”. | Ich stehe um sieben Uhr auf. | Ich aufstehe um sieben Uhr. | Ich stehe auf um sieben Uhr auf. | Um sieben Uhr ich stehe auf.
+Choose the right sentence for “Today I am playing tennis”. | Heute spiele ich Tennis. | Heute ich spiele Tennis. | Heute Tennis ich spiele. | Ich heute spiele Tennis.
+Choose the right sentence for “I can swim well”. | Ich kann gut schwimmen. | Ich kann schwimmen gut. | Ich kann gut schwimme. | Ich gut kann schwimmen.
+Choose the right ending: Ich mag Musik, weil sie … | toll ist | ist toll | toll sind | toll sein
+Choose the right ending: Ich glaube, dass er … | nett ist | ist nett | nett bist | nett sein
+Choose the right word: Ich ___ mich um acht Uhr. (get washed) | wasche | wäscht | waschen | wäschst
+Choose the right word: Er freut ___. | sich | mich | ihn | er
+Which sentence is in the right order? | Ich fahre morgen mit dem Bus nach Bonn. | Ich fahre nach Bonn mit dem Bus morgen. | Ich morgen fahre mit dem Bus nach Bonn. | Ich fahre mit dem Bus morgen nach Bonn.
+Which sentence means “I like this film”? | Mir gefällt dieser Film. | Ich gefalle dieser Film. | Mich gefällt diesen Film. | Mir gefallen dieser Film.
+Which sentence means “We have to do homework”? | Wir müssen Hausaufgaben machen. | Wir müssen machen Hausaufgaben. | Wir haben Hausaufgaben machen. | Wir muss Hausaufgaben machen.
+Which sentence means “She is watching TV”? | Sie sieht fern. | Sie fernsieht. | Sie seht fern. | Sie sieht Fern an.
+Which sentence means “I am hungry”? | Ich habe Hunger. | Ich bin Hunger. | Ich habe hungrig. | Ich mache Hunger.
+## red
+Which is correct for “I have been learning German for five years”? | Ich lerne seit fünf Jahren Deutsch. | Ich habe für fünf Jahre Deutsch gelernt seit. | Ich lerne vor fünf Jahren Deutsch. | Ich lerne seit fünf Jahre Deutsch.
+Which is correct for “When it rains, I stay at home”? | Wenn es regnet, bleibe ich zu Hause. | Wenn es regnet, ich bleibe zu Hause. | Wenn regnet es, bleibe ich zu Hause. | Wenn es regnet, bleibe ich nach Hause.
+Which is correct for “Close the window!” (to one friend)? | Mach das Fenster zu! | Zumach das Fenster! | Machst das Fenster zu! | Mach zu du das Fenster!
+Which is correct for “Come in, please!” (formal)? | Kommen Sie bitte herein! | Komm Sie bitte herein! | Bitte Sie kommen herein! | Kommt Sie bitte herein!
+Which is correct for “I go to the gym to keep fit”? | Ich gehe ins Fitnessstudio, um fit zu bleiben. | Ich gehe ins Fitnessstudio, um fit bleiben. | Ich gehe ins Fitnessstudio, für fit zu bleiben. | Ich gehe ins Fitnessstudio, um zu bleiben fit.
+Which is correct for “He says that he has no time”? | Er sagt, dass er keine Zeit hat. | Er sagt, dass er hat keine Zeit. | Er sagt, dass hat er keine Zeit. | Er sagt, dass er keine Zeit haben.
+Which is correct for “Although he is tired, he is working”? | Obwohl er müde ist, arbeitet er. | Obwohl er ist müde, arbeitet er. | Obwohl er müde ist, er arbeitet. | Obwohl ist er müde, arbeitet er.
+Which is correct for “I try to eat healthily”? | Ich versuche, gesund zu essen. | Ich versuche gesund essen. | Ich versuche, zu gesund essen. | Ich versuche, gesund esse.
+Which is correct for “You do not have to come”? | Du musst nicht kommen. | Du darfst nicht kommen. | Du musst nicht kommst. | Du nicht musst kommen.
+Which is correct for “I am interested in history”? | Ich interessiere mich für Geschichte. | Ich bin interessant in Geschichte. | Ich interessiere für Geschichte. | Ich interessiere mich in Geschichte.
+## rules
+What are the present tense endings? | ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en
+Say the present of sein. | ich bin, du bist, er ist, wir sind, ihr seid, sie sind
+Say the present of haben. | ich habe, du hast, er hat, wir haben, ihr habt, sie haben
+Say the present of werden. | ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden
+What do some strong verbs do with du and er? | They change the vowel: fahren → du fährst, er fährt
+Give three verbs that change e to ie or i. | sehen → er sieht, lesen → er liest, essen → er isst
+Name the six modal verbs. | können (can), müssen (must), wollen (want), dürfen (may), sollen (should), mögen (like)
+What happens to the second verb after a modal verb? | It is an infinitive at the end: Ich kann gut schwimmen.
+Say können with ich, du, er and wir. | ich kann, du kannst, er kann, wir können
+Say müssen with ich, du, er and wir. | ich muss, du musst, er muss, wir müssen
+What is a separable verb? | The first part goes to the end: aufstehen → Ich stehe um sieben Uhr auf.
+Name five separable verbs. | aufstehen, fernsehen, anrufen, einkaufen, ankommen
+Where does the verb go in a main sentence? | Always second: Am Montag spiele ich Tennis.
+In what order do time, manner and place go? | Time, manner, place: Ich fahre heute mit dem Bus nach Bonn.
+What do weil, dass, wenn and obwohl do to the verb? | They send it to the end: …, weil es Spaß macht.
+Which joining words do not change the word order? | und, aber, oder, denn, sondern
+How do you say “have been doing” with seit? | Present tense + seit + dative: Ich lerne seit fünf Jahren Deutsch.
+How do you say “in order to”? | um … zu + infinitive: um fit zu bleiben
+How do you give orders in German? | du: Komm! ihr: Kommt! Sie: Kommen Sie!
+What are the reflexive pronouns? | mich, dich, sich, uns, euch, sich: ich wasche mich
+## tr
+I speak German. | Ich spreche Deutsch.
+We live in London. | Wir wohnen in London.
+She is very tired. | Sie ist sehr müde.
+They play football. | Sie spielen Fußball.
+I have two brothers. | Ich habe zwei Brüder.
+He goes to school by bus. | Er fährt mit dem Bus zur Schule.
+We do our homework. | Wir machen unsere Hausaufgaben.
+You eat too much sugar. | Du isst zu viel Zucker.
+I get up at seven o'clock. | Ich stehe um sieben Uhr auf.
+My friends are called Tom and Ines. | Meine Freunde heißen Tom und Ines.
+She wants to be a doctor. | Sie will Ärztin werden.
+I can come tomorrow. | Ich kann morgen kommen.
+You must work hard. | Du musst viel arbeiten.
+School finishes at three o'clock. | Die Schule endet um drei Uhr.
+I like maths because it is easy. | Ich mag Mathe, weil es leicht ist.
+They drink coffee. | Sie trinken Kaffee.
+He reads a lot of books. | Er liest viele Bücher.
+Do you know the answer? | Weißt du die Antwort?
+She is thirsty. | Sie hat Durst.
+It is hot today. | Heute ist es heiß.
+I have lived here for ten years. | Ich wohne seit zehn Jahren hier.
+We are not allowed to eat here. | Wir dürfen hier nicht essen.
+On Saturday we go to the cinema. | Am Samstag gehen wir ins Kino.
+My parents are watching TV. | Meine Eltern sehen fern.
+I think that he is right. | Ich denke, dass er recht hat.
+When I have time, I play guitar. | Wenn ich Zeit habe, spiele ich Gitarre.
+They come from Austria. | Sie kommen aus Österreich.
+I am looking forward to the weekend. | Ich freue mich auf das Wochenende.
+## forms
+Ich ___ Musik. (hören) | höre
+Wir ___ Tennis. (spielen) | spielen
+Ihr ___ zu viel. (reden) | redet
+Mein Bruder ___ Medizin. (studieren) | studiert
+Du ___ gut. (singen) | singst
+Ich ___ froh. (sein) | bin
+Du ___ Glück. (haben) | hast
+Er ___ müde. (werden) | wird
+Ihr ___ Hunger. (haben) | habt
+Du ___ mein Freund. (sein) | bist
+Er ___ gern Rad. (fahren) | fährt
+Sie ___ Deutsch. (sprechen, she) | spricht
+Du ___ einen Film. (sehen) | siehst
+Er ___ mir ein Buch. (geben) | gibt
+Du ___ Pizza. (nehmen) | nimmst
+Ich ___ nicht kommen. (können) | kann
+Wir ___ gehen. (müssen) | müssen
+Du ___ hier nicht rauchen. (dürfen) | darfst
+Er ___ schlafen. (wollen) | will
+Ihr ___ leise sein. (sollen) | sollt
+Ich sehe jeden Abend ___. (fernsehen) | fern
+Der Zug kommt um neun Uhr ___. (ankommen) | an
+Wann stehst du ___? (aufstehen) | auf
+Ich kaufe am Samstag ___. (einkaufen) | ein
+Er ruft seine Oma ___. (anrufen) | an
+Ich wasche ___. (reflexive) | mich
+Freust du ___? (reflexive) | dich
+Wir treffen ___ im Park. (reflexive) | uns
+Ich bleibe zu Hause, ___ ich krank bin. (because) | weil
+Ich lerne viel, ___ gute Noten zu bekommen. (in order to) | um
+## fix
+Ich bin fünfzehn Jahre. (old) | Ich bin fünfzehn Jahre alt.
+Er spielen Tennis. | Er spielt Tennis.
+Heute ich gehe ins Kino. | Heute gehe ich ins Kino.
+Ich kann schwimme. | Ich kann schwimmen.
+Sie fahrt nach Bonn. | Sie fährt nach Bonn.
+Ich aufstehe um acht Uhr. | Ich stehe um acht Uhr auf.
+Ich mag Kunst, weil es ist toll. | Ich mag Kunst, weil es toll ist.
+Wir muss gehen. | Wir müssen gehen.
+Du seid nett. | Du bist nett.
+Ich habe müde. | Ich bin müde.
+Er will spielen Fußball. | Er will Fußball spielen.
+Du lest gern. | Du liest gern.
+Ich denke, dass er ist krank. | Ich denke, dass er krank ist.
+Ich fahre nach Berlin morgen. | Ich fahre morgen nach Berlin.
+Ich wohne hier seit zwei Jahre. | Ich wohne seit zwei Jahren hier.
+## change
+= Rewrite each sentence with “er” in place of “ich”.
+Ich arbeite viel. | Er arbeitet viel.
+Ich fahre nach Hamburg. | Er fährt nach Hamburg.
+Ich bin müde. | Er ist müde.
+Ich esse einen Apfel. | Er isst einen Apfel.
+Ich kann gut kochen. | Er kann gut kochen.
+= Start each sentence with the words in brackets.
+Ich gehe schwimmen. (Am Samstag) | Am Samstag gehe ich schwimmen.
+Wir essen Pizza. (Heute) | Heute essen wir Pizza.
+Er spielt Gitarre. (Nach der Schule) | Nach der Schule spielt er Gitarre.
+Ich stehe spät auf. (Am Wochenende) | Am Wochenende stehe ich spät auf.
+Sie muss arbeiten. (Morgen) | Morgen muss sie arbeiten.
+## explain
+Explain how to form the present tense of a regular German verb. | take the infinitive and remove -en | add -e for ich and -st for du | add -t for er, sie, es and ihr | add -en for wir, sie and Sie
+Explain where the verb goes in a German sentence. | in a main sentence it is the second idea | if you start with a time phrase, the subject goes after the verb | after a modal verb the second verb goes to the end | after weil or dass the verb goes to the end
+Explain what a separable verb is. | it has two parts, such as aufstehen | in a main sentence the first part goes to the end | an example is ich stehe früh auf | after a modal verb it stays together at the end (ich muss aufstehen)
+Explain how modal verbs work. | they include können, müssen and wollen | ich and er have the same form (ich kann, er kann) | they are followed by an infinitive | the infinitive goes at the end of the sentence
+## long
+On school days I get up at half past six because my bus leaves early. I do not have time to eat, so I buy a sandwich at the station. My sister, who is lazier than me, gets up at eight o'clock and walks to school. We have lived in this village for three years. | An Schultagen stehe ich um halb sieben auf, weil mein Bus früh abfährt. Ich habe keine Zeit zu essen, also kaufe ich am Bahnhof ein Brot. Meine Schwester, die fauler ist als ich, steht um acht Uhr auf und geht zu Fuß zur Schule. Wir wohnen seit drei Jahren in diesem Dorf.
+My grandparents want to buy a small house in Germany. They are learning the language, although they are afraid of making mistakes. My grandmother is reading a novel for children at the moment and my grandfather tries to talk to the neighbours every day. | Meine Großeltern wollen ein kleines Haus in Deutschland kaufen. Sie lernen die Sprache, obwohl sie Angst haben, Fehler zu machen. Meine Oma liest im Moment einen Roman für Kinder und mein Opa versucht, jeden Tag mit den Nachbarn zu sprechen.
+## in
+Ich heiße Hugo und bin sechzehn Jahre alt. Ich wohne mit meinem Vater in Leipzig. Am Morgen frühstücken wir zusammen. Nach der Schule mache ich Judo. Am Wochenende kommen meine Freunde zu mir. | My name is Hugo and I am sixteen years old. I live in Leipzig with my father. In the morning we have breakfast together. After school I do judo. At the weekend my friends come to my house.
+Meine Cousine lernt seit zwei Jahren Englisch und muss bald eine wichtige Prüfung machen. Sie will im Ausland arbeiten, weil ihr in ihrer kleinen Stadt langweilig ist. Ihre Eltern sind nicht froh, aber sie wissen, dass sie frei sein will. | My cousin has been learning English for two years and soon has to take an important exam. She wants to work abroad because she is bored in her small town. Her parents are not happy, but they know that she wants to be free.
+## write
+Describe a normal day in your life. Write about 50 words. Use at least eight different verbs in the present tense. | Ich stehe um sieben Uhr auf und dusche. Dann esse ich Müsli und gehe zu Fuß zur Schule. Der Unterricht beginnt um neun Uhr. Am Nachmittag mache ich Hausaufgaben und spiele mit meinem Bruder. Um sieben Uhr essen wir zusammen. Danach lese ich ein bisschen und gehe um zehn Uhr ins Bett.

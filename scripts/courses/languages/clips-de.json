@@ -718,5 +718,49 @@
  "669f8d12d311": {
   "kind": "text",
   "text": "Ich möchte in einem modernen Haus am Meer wohnen, mit Solaranlage."
+ },
+ "c8da2415076d": {
+  "kind": "dictation",
+  "text": "Das Haus ist weiß. / Mein Bruder ist klein. / Ich habe eine rote Tasche. / Die Mädchen sind groß."
+ },
+ "ce0ee7d36614": {
+  "kind": "dictation",
+  "text": "Er spielt besser als sein Bruder. / Meine Oma wohnt in einem alten Haus. / Diese Übungen sind leicht. / Nach der Schule gehe ich in den Park."
+ },
+ "32067ef63302": {
+  "kind": "dictation",
+  "text": "Ich spreche Deutsch. / Wir wohnen in London. / Sie ist sehr müde. / Sie spielen Fußball."
+ },
+ "cffc761f62b1": {
+  "kind": "dictation",
+  "text": "Ich denke, dass er recht hat. / Wenn ich Zeit habe, spiele ich Gitarre. / Sie kommen aus Österreich. / Ich freue mich auf das Wochenende."
+ },
+ "ee3a905a326e": {
+  "kind": "dictation",
+  "text": "Gestern habe ich einen Film gesehen. / Sie ist nach Frankreich gefahren. / Wir haben im Restaurant gegessen. / Es war sehr interessant."
+ },
+ "730df9dc538f": {
+  "kind": "dictation",
+  "text": "Sie konnte nicht kommen. / Ich hatte meine Tasche vergessen. / Er ist vom Rad gefallen. / Wir haben den ganzen Abend getanzt und gesungen."
+ },
+ "4d6b68f630d4": {
+  "kind": "text",
+  "text": "der Tisch, die Lampe, das Buch, die Bücher"
+ },
+ "3416faa099f5": {
+  "kind": "text",
+  "text": "ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen"
+ },
+ "09ca7d9d1c6c": {
+  "kind": "text",
+  "text": "ich bin, du bist, er ist, wir sind. ich habe, du hast, er hat."
+ },
+ "bc1741584669": {
+  "kind": "text",
+  "text": "Gestern habe ich mit Freunden Fußball gespielt."
+ },
+ "f1ab53bb8e12": {
+  "kind": "text",
+  "text": "ich bin gegangen, ich bin gefahren, ich bin geblieben"
  }
 }

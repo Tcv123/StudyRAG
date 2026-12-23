@@ -1,0 +1,177 @@
+# Nouns, articles, cases and adjectives
+## green
+Which word goes before “Mann” to mean “the man”? | der | die | das | den
+Which word goes before “Frau” to mean “the woman”? | die | der | das | dem
+Which word goes before “Kind” to mean “the child”? | das | der | die | den
+Which word means “the” for all plural nouns (as the subject)? | die | der | das | den
+Which word means “a” before the feminine noun “Katze”? | eine | ein | einen | einem
+Which word means “a” before the neuter noun “Haus”? | ein | eine | einen | einer
+What is special about how German nouns are written? | They start with a capital letter | They end with a full stop | They always end in -e | They are never plural
+What is the plural of “das Buch”? | die Bücher | die Buchs | die Buche | die Büchern
+What is the plural of “der Hund”? | die Hunde | die Hunds | die Hunder | die Hünde
+What is the plural of “das Auto”? | die Autos | die Auten | die Äuto | die Autoe
+What is the plural of “die Schwester”? | die Schwestern | die Schwesters | die Schwester | die Schwestere
+What does “mein Vater” mean? | my father | his father | your father | our father
+What does “unsere Schule” mean? | our school | your school | their school | my school
+How do you say “my mother”? | meine Mutter | mein Mutter | meinen Mutter | meinem Mutter
+How do you say “his sister”? | seine Schwester | sein Schwester | ihre Schwester | deine Schwester
+How do you say “her brother”? | ihr Bruder | ihre Bruder | sein Bruder | euer Bruder
+What does “kein” mean? | no, not a | small | one | never
+What does “dieser” mean? | this | which | every | that over there
+What does “größer” mean? | bigger | big | biggest | as big
+What does “am besten” mean? | best | better | good | well
+## amber
+Choose the right word: Ich habe ___ Hund. (a) | einen | ein | eine | einem
+Choose the right word: Ich sehe ___ Mann. (the) | den | der | dem | das
+Choose the right word: Ich kaufe ___ Buch. (the) | das | den | der | dem
+Choose the right word: Ich fahre mit ___ Bus. (the) | dem | den | der | das
+Choose the right word: Ich wohne bei ___ Tante. (my) | meiner | meine | meinem | meinen
+Choose the right word: Das Geschenk ist für ___ Bruder. (my) | meinen | mein | meinem | meine
+Choose the right word: Ich helfe ___ Mutter. (my) | meiner | meine | meinen | meinem
+Choose the right word: Wir haben ___ Garten. (no) | keinen | kein | keine | keinem
+Choose the right word: Nach ___ Schule spiele ich. (the) | der | die | den | das
+Choose the right phrase for “a red car” (Das ist …). | ein rotes Auto | ein rote Auto | ein roter Auto | eine rotes Auto
+Choose the right phrase for “a big dog” (Das ist …). | ein großer Hund | ein großes Hund | ein große Hund | einen großer Hund
+Choose the right phrase for “a small town” (Das ist …). | eine kleine Stadt | eine kleiner Stadt | ein kleine Stadt | eine klein Stadt
+Choose the right phrase for “the new teacher” (Das ist …). | der neue Lehrer | der neuer Lehrer | der neuen Lehrer | die neue Lehrer
+Choose the right phrase for “the old houses” (Das sind …). | die alten Häuser | die alte Häuser | die alter Häuser | die altes Häuser
+Which sentence means “Paul is taller than Luca”? | Paul ist größer als Luca. | Paul ist kleiner als Luca. | Paul ist so groß wie Luca. | Paul ist größer wie Luca.
+Which sentence means “She is as old as me”? | Sie ist so alt wie ich. | Sie ist älter als ich. | Sie ist so alt als ich. | Sie ist alt wie mich.
+Which word means “better”? | besser | guter | bester | mehr gut
+Which word means “more”? | mehr | viel | sehr | am meisten
+Which sentence is right? | Das Auto ist rot. | Das Auto ist rotes. | Das Auto ist rote. | Das Auto ist roter.
+Which sentence means “I like playing tennis”? | Ich spiele gern Tennis. | Ich gern spiele Tennis. | Ich mag spiele Tennis. | Ich spiele Tennis gut.
+## red
+Which is correct for “I go into the park”? | Ich gehe in den Park. | Ich gehe in dem Park. | Ich gehe in der Park. | Ich gehe in das Park.
+Which is correct for “I am in the park”? | Ich bin im Park. | Ich bin in den Park. | Ich bin in der Park. | Ich bin ins Park.
+Which is correct for “We went to the cinema”? | Wir sind ins Kino gegangen. | Wir sind im Kino gegangen. | Wir sind in der Kino gegangen. | Wir sind zu Kino gegangen.
+Which is correct for “the best film of the year”? | der beste Film des Jahres | der besser Film des Jahres | der beste Film das Jahr | der beste Film dem Jahr
+Which is correct for “I have a younger brother”? | Ich habe einen jüngeren Bruder. | Ich habe ein jünger Bruder. | Ich habe einen jüngerer Bruder. | Ich habe einen junger Bruder.
+Which is correct for “I play with my friends”? | Ich spiele mit meinen Freunden. | Ich spiele mit meine Freunde. | Ich spiele mit meinen Freunde. | Ich spiele mit meiner Freunden.
+Which is correct for “She gives the child a book”? | Sie gibt dem Kind ein Buch. | Sie gibt das Kind ein Buch. | Sie gibt dem Kind einen Buch. | Sie gibt den Kind ein Buch.
+Which is correct for “something good”? | etwas Gutes | etwas gut | etwas gute | etwas Guter
+Which is correct for “because of the weather”? | wegen des Wetters | wegen das Wetter | wegen der Wetters | wegen den Wetter
+Which is correct for “I prefer drinking tea”? | Ich trinke lieber Tee. | Ich trinke Tee mehr gern. | Ich trinke besser Tee. | Ich lieber trinke Tee.
+## rules
+How do you say “the” in German? | der (masculine), die (feminine), das (neuter), die (plural)
+How do you say “a” in German? | ein (masculine), eine (feminine), ein (neuter)
+What are the four cases in German? | nominative (subject), accusative (direct object), dative (to or for someone), genitive (of)
+Which article changes in the accusative? | Only the masculine: der → den, ein → einen
+What are the dative forms of “the”? | dem (masculine), der (feminine), dem (neuter), den (plural, with -n on the noun)
+What are the dative forms of “a”? | einem (masculine), einer (feminine), einem (neuter)
+Which prepositions always take the accusative? | für, durch, gegen, ohne, um
+Which prepositions always take the dative? | aus, bei, mit, nach, seit, von, zu
+Which prepositions can take either case? | in, an, auf, über, unter, vor, hinter, neben, zwischen: accusative for movement to a place, dative for position
+What do im, ins, am, zum and zur stand for? | in dem, in das, an dem, zu dem, zu der
+Which words change in the same way as ein? | kein, mein, dein, sein, ihr, unser, euer, Ihr
+How do you say my, your, his, her? | mein, dein, sein, ihr
+How do you say our, your (plural), their, your (formal)? | unser, euer, ihr, Ihr
+When does an adjective have an ending? | In front of a noun (ein alter Mann), but not after sein (Der Mann ist alt)
+What are the adjective endings after der, die, das (subject)? | -e: der alte Mann, die alte Frau, das alte Haus; plural -en: die alten Häuser
+What are the adjective endings after ein, eine, ein (subject)? | -er, -e, -es: ein alter Mann, eine alte Frau, ein altes Haus
+How do you compare two things? | Add -er and use als: kleiner als. For “as … as” use so … wie.
+How do you say “the most …”? | der / die / das …-ste before a noun, or am …-sten: am schönsten
+What are the comparatives of gut, viel and gern? | besser, mehr, lieber (and am besten, am meisten, am liebsten)
+How do you say that you like doing something? | verb + gern: Ich lese gern.
+## tr
+The house is white. | Das Haus ist weiß.
+My brother is small. | Mein Bruder ist klein.
+I have a red bag. | Ich habe eine rote Tasche.
+The girls are tall. | Die Mädchen sind groß.
+We have two cats. | Wir haben zwei Katzen.
+Her father is nice. | Ihr Vater ist nett.
+This book is interesting. | Dieses Buch ist interessant.
+I eat bread and cheese. | Ich esse Brot und Käse.
+I have a dog. | Ich habe einen Hund.
+It is a beautiful day. | Es ist ein schöner Tag.
+He has long hair. | Er hat lange Haare.
+There is no swimming pool. | Es gibt kein Schwimmbad.
+I do not have a sister. | Ich habe keine Schwester.
+Their car is new. | Ihr Auto ist neu.
+She is older than me. | Sie ist älter als ich.
+The film is not as funny as the book. | Der Film ist nicht so lustig wie das Buch.
+I go by bus. | Ich fahre mit dem Bus.
+The present is for my mother. | Das Geschenk ist für meine Mutter.
+We live in a small town. | Wir wohnen in einer kleinen Stadt.
+I like drinking water. | Ich trinke gern Wasser.
+Berlin is the biggest city in Germany. | Berlin ist die größte Stadt in Deutschland.
+Your shoes are dirty. | Deine Schuhe sind schmutzig.
+I have too much homework. | Ich habe zu viele Hausaufgaben.
+All my friends are here. | Alle meine Freunde sind hier.
+He plays better than his brother. | Er spielt besser als sein Bruder.
+My grandmother lives in an old house. | Meine Oma wohnt in einem alten Haus.
+These exercises are easy. | Diese Übungen sind leicht.
+After school I go to the park. | Nach der Schule gehe ich in den Park.
+## forms
+___ Tisch ist alt. (the) | Der
+___ Mädchen ist nett. (the) | Das
+___ Kinder spielen. (the) | Die
+Ich habe ___ Schwester. (a) | eine
+Er hat ___ Bruder. (a) | einen
+Ich esse ___ Apfel. (an) | einen
+Wir kaufen ___ Haus. (the) | das
+Sie sucht ___ Schlüssel. (the, one key) | den
+Ich habe ___ Zeit. (no) | keine
+Er hat ___ Computer. (no) | keinen
+Ich fahre mit ___ Zug. (the) | dem
+Sie kommt aus ___ Schweiz. (the) | der
+Ich gehe zu ___ Freund. (my) | meinem
+Das ist für ___ Tante. (my) | meine
+Er spricht mit ___ Eltern. (his) | seinen
+Wir gehen ohne ___ Lehrer. (our) | unseren
+Seit ___ Jahr lerne ich Deutsch. (a) | einem
+Ich gehe durch ___ Stadt. (the) | die
+Nach ___ Film essen wir. (the) | dem
+Sie wohnt bei ___ Oma. (her) | ihrer
+ein ___ Buch (interessant) | interessantes
+der ___ Mann (alt) | alte
+eine ___ Stadt (modern) | moderne
+die ___ Schuhe (schwarz) | schwarzen
+ein ___ Freund (gut) | guter
+Mein Bruder ist ___ als ich. (jung) | jünger
+Das Buch ist ___ als der Film. (gut) | besser
+Heute ist es ___ als gestern. (kalt) | kälter
+Er ist so groß ___ sein Vater. (as) | wie
+Ich spiele ___ Fußball. (like playing) | gern
+## fix
+Ich habe ein Hund. | Ich habe einen Hund.
+Meine Bruder ist nett. | Mein Bruder ist nett.
+Das buch ist gut. | Das Buch ist gut.
+Ich fahre mit der Bus. | Ich fahre mit dem Bus.
+Das Haus ist großes. | Das Haus ist groß.
+Er ist älter wie ich. | Er ist älter als ich.
+Ich habe nicht Geschwister. | Ich habe keine Geschwister.
+Das ist ein rote Auto. | Das ist ein rotes Auto.
+Das Geschenk ist für mein Vater. | Das Geschenk ist für meinen Vater.
+Ich spiele mit meine Freunde. | Ich spiele mit meinen Freunden.
+Die Kind ist klein. | Das Kind ist klein.
+Der Film ist mehr gut als das Buch. | Der Film ist besser als das Buch.
+Ich gehe in der Park. | Ich gehe in den Park.
+Ich gern lese Bücher. | Ich lese gern Bücher.
+Ich bin in die Schule. | Ich bin in der Schule.
+## change
+= Make the words in each sentence plural.
+Der Hund ist klein. | Die Hunde sind klein.
+Das Buch ist alt. | Die Bücher sind alt.
+Mein Freund ist nett. | Meine Freunde sind nett.
+Das Haus ist teuer. | Die Häuser sind teuer.
+Die Katze ist schwarz. | Die Katzen sind schwarz.
+= Start each sentence with “Ich habe” in place of “Das ist”.
+Das ist ein Bruder. | Ich habe einen Bruder.
+Das ist eine Uhr. | Ich habe eine Uhr.
+Das ist ein Fahrrad. | Ich habe ein Fahrrad.
+Das ist mein Schlüssel. | Ich habe meinen Schlüssel.
+Das ist ein neuer Computer. | Ich habe einen neuen Computer.
+## explain
+Explain what happens to “der” and “ein” in the accusative. | the accusative is used for the direct object | der changes to den | ein changes to einen (ich habe einen Hund) | feminine, neuter and plural forms do not change
+Explain how mit, nach, bei and zu change the words after them. | they always take the dative | der and das change to dem | die changes to der for feminine nouns | plural die changes to den and the noun adds -n (mit den Kindern)
+Explain when German adjectives have endings. | they have no ending after sein (Das Haus ist alt) | they have an ending in front of a noun | the ending depends on gender and case | it also depends on whether der or ein comes first (der alte Mann, ein alter Mann)
+Explain how to compare people and things in German. | add -er to the adjective | use als for “than” | many short words add an umlaut (alt, älter) | use so … wie for “as … as”
+## long
+My best friend is called Marie. She is taller than me and she has short brown hair. She lives in a beautiful old house with her two brothers and their black dog. She is the funniest person in our class, but she is not very patient. | Meine beste Freundin heißt Marie. Sie ist größer als ich und hat kurze braune Haare. Sie wohnt mit ihren zwei Brüdern und ihrem schwarzen Hund in einem schönen alten Haus. Sie ist die lustigste Person in unserer Klasse, aber sie ist nicht sehr geduldig.
+This new restaurant is better than the old café. There are always fresh vegetables and good desserts. The young waiter is as friendly as his boss. However, the drinks are too expensive and there is not enough space. | Dieses neue Restaurant ist besser als das alte Café. Es gibt immer frisches Gemüse und gute Nachspeisen. Der junge Kellner ist so freundlich wie seine Chefin. Aber die Getränke sind zu teuer und es gibt nicht genug Platz.
+## in
+Meine Stadt ist klein, aber sehr schön. Es gibt eine alte Kirche und interessante Geschäfte. Meine Eltern mögen den Markt, weil das Gemüse gut ist. Unser Haus ist neben dem Park. | My town is small but very beautiful. There is an old church and there are interesting shops. My parents like the market because the vegetables are good. Our house is next to the park.
+Diese neuen Schuhe sind die bequemsten von allen. Sie sind billiger als die Schuhe von meinem Bruder und die Farbe ist besser. Leider hat meine Schwester die gleichen, also denken alle unsere Freunde, dass wir unsere Kleidung zusammen kaufen. | These new shoes are the most comfortable of all. They are cheaper than my brother's shoes and the colour is better. Unfortunately, my sister has the same ones, so all our friends think that we buy our clothes together.
+## write
+Describe two people that you know. Write about 50 words. Use at least six adjectives and one comparison. | Meine Tante ist eine intelligente und aktive Frau. Sie hat graue Haare und trägt eine große rote Brille. Ihr Mann ist ruhiger als sie, aber er ist sehr nett. Sie haben ein kleines weißes Haus und zwei alte Hunde. Meine Tante ist die freundlichste Person in meiner Familie.
