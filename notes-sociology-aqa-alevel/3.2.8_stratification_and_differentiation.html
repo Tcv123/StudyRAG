@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.2.8 — Stratification and Differentiation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2.8 Stratification and Differentiation</h1>
+<p class="spec-ref">AQA A-level Sociology (7192) &mdash; Paper 2, Section B option (spec section 3.2.8)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of four options in Section B of Paper 2. You need to know: stratification by <strong>class, gender, ethnicity and age</strong>; <strong>life chances</strong>, including by disability; problems of <strong>defining and measuring class</strong>; <strong>changes</strong> in inequality and the class structure, including globalisation; and <strong>social mobility</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Four ways to describe social mobility" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="soc_mobility" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Intergenerational</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Compared with</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">parents</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Intragenerational</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Within one</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">person’s life</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Absolute</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">How many people</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">move in total</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Relative</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Chances of one class</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">against another</text>
+</svg></div>
+
+<h2>1. Key terms</h2>
+
+<div class="definition">
+    <strong>Stratification</strong> means that society is arranged in unequal layers. <strong>Differentiation</strong> means that people are seen as different, for example by age or gender.
+</div>
+
+<div class="definition">
+    <strong>Life chances</strong> (Weber) are the chances of getting things that society values, such as good health, education and housing.
+</div>
+
+<table>
+    <tr><th>System</th><th>Based on</th><th>Open or closed?</th></tr>
+    <tr><td>Slavery</td><td>Ownership of people</td><td>Closed</td></tr>
+    <tr><td>Caste</td><td>Birth and religion</td><td>Closed</td></tr>
+    <tr><td>Feudal estates</td><td>Land and birth</td><td>Mostly closed</td></tr>
+    <tr><td>Social class</td><td>Economic position</td><td>More open</td></tr>
+</table>
+
+<h2>2. Theories</h2>
+
+<h3>Functionalism</h3>
+
+<ul>
+    <li><strong>Parsons:</strong> stratification comes from a shared value system. People are ranked by how well they meet its standards.</li>
+    <li><strong>Davis and Moore</strong> (1945): some roles are more important and need rare talent and training. High rewards attract the most able people.</li>
+</ul>
+
+<p><strong>Tumin's criticism:</strong> how do we measure importance? Talent is wasted when the poor are blocked. Inequality causes hostility, not unity.</p>
+
+<h3>New Right</h3>
+
+<p><strong>Saunders</strong> (1990) says that inequality is acceptable if there is <strong>equality of opportunity</strong>. Rewards give people a reason to work hard and take risks.</p>
+
+<h3>Marxism</h3>
+
+<p>Class is about <strong>ownership of the means of production</strong>. The bourgeoisie exploit the proletariat. Marx expected the classes to <strong>polarise</strong>, and workers to change from a <strong>class in itself</strong> to a <strong>class for itself</strong>.</p>
+
+<ul>
+    <li><strong>Braverman</strong> (1974): <strong>deskilling</strong> makes office workers more like the working class (<strong>proletarianisation</strong>).</li>
+    <li><strong>Wright:</strong> managers are in a <strong>contradictory class location</strong>. They control workers but are also employees.</li>
+</ul>
+
+<h3>Weber</h3>
+
+<p>Power has three sources.</p>
+
+<ul>
+    <li><strong>Class:</strong> position in the market, including skills.</li>
+    <li><strong>Status:</strong> honour or prestige.</li>
+    <li><strong>Party:</strong> groups that seek influence.</li>
+</ul>
+
+<p><strong>Parkin</strong> develops Weber's idea of <strong>social closure</strong>: groups keep others out to protect their rewards.</p>
+
+<h3>Feminism</h3>
+
+<ul>
+    <li><strong>Radical:</strong> patriarchy is the first and most basic inequality.</li>
+    <li><strong>Marxist:</strong> women are unpaid workers and a <strong>reserve army of labour</strong>.</li>
+    <li><strong>Dual systems:</strong> <strong>Walby</strong> (1990) names six structures of patriarchy: paid work, household production, culture, sexuality, violence and the state. She says that Britain has moved from <strong>private</strong> to <strong>public</strong> patriarchy.</li>
+    <li><strong>Black feminism:</strong> <strong>Crenshaw's</strong> <strong>intersectionality</strong> says that gender, ethnicity and class combine.</li>
+</ul>
+
+<h3>Postmodernism</h3>
+
+<p><strong>Pakulski and Waters</strong> (1996) say that class is dead. People choose their identity through <strong>consumption</strong> and lifestyle. <em>Limit:</em> choice depends on money, and class still affects how long we live.</p>
+
+<h2>3. Defining and measuring class</h2>
+
+<table>
+    <tr><th>Scale</th><th>Based on</th><th>Strengths and problems</th></tr>
+    <tr><td><strong>Registrar General</strong> (to 2000)</td><td>Skill level of jobs</td><td>Simple. Left out people without jobs. Took a family's class from the husband</td></tr>
+    <tr><td><strong>NS-SEC</strong> (from 2001)</td><td>Employment relations and market position</td><td>Covers the unemployed and women's own jobs. Can't show the very rich</td></tr>
+    <tr><td><strong>Great British Class Survey</strong> (<strong>Savage</strong>, 2013)</td><td>Economic, social and cultural capital</td><td>Seven classes, from an elite to a <strong>precariat</strong>. First sample was self-selected and too middle class</td></tr>
+</table>
+
+<ul>
+    <li><strong>Objective</strong> class is measured by a researcher. <strong>Subjective</strong> class is what people think they are.</li>
+    <li><strong>Gender and class.</strong> <strong>Goldthorpe</strong> used the man's job. <strong>Heath and Britten</strong> pointed to <strong>cross-class families</strong>. <strong>Stanworth</strong> said that women should be classified in their own right.</li>
+</ul>
+
+<h2>4. Dimensions of inequality in the UK</h2>
+
+<p><strong>Class.</strong> Wealth is far more unequal than income. The richest tenth of households own around half of all wealth. Class affects health: <strong>Marmot</strong> (2010) describes a <strong>social gradient</strong>, in which each step down brings worse health.</p>
+
+<p><strong>Gender.</strong> The pay gap has narrowed but remains. Women are more likely to work part time, in the "five Cs": caring, cleaning, catering, clerical and cashiering.</p>
+
+<table>
+    <tr><th>Explanation</th><th>Idea</th></tr>
+    <tr><td><strong>Dual labour market</strong> (<strong>Barron and Norris</strong>)</td><td>Women are more often in the insecure <strong>secondary</strong> market</td></tr>
+    <tr><td><strong>Preference theory</strong> (<strong>Hakim</strong>)</td><td>Women have different preferences: home-centred, work-centred or adaptive</td></tr>
+    <tr><td><strong>Vertical segregation</strong></td><td>The glass ceiling</td></tr>
+</table>
+
+<p><strong>Ethnicity.</strong> Unemployment is higher for some groups, such as Black, Pakistani and Bangladeshi people. Indian and Chinese people do better on average.</p>
+
+<ul>
+    <li><strong>Patterson</strong> (1965): the immigrant-host model. Conflict is temporary.</li>
+    <li><strong>Rex and Tomlinson</strong> (1979): an ethnic <strong>underclass</strong>.</li>
+    <li><strong>Castles and Kosack</strong> (1973): migrants are a cheap reserve army, and racism divides workers.</li>
+    <li><strong>Discrimination tests</strong> send matched applications with different names. They keep finding that those with minority names get fewer replies.</li>
+</ul>
+
+<p><strong>Age.</strong> Status changes over life. The young may be paid less, and the old may live in poverty. <strong>Phillipson</strong> (Marxist) says that old people lose status because capitalism no longer needs them.</p>
+
+<p><strong>Disability.</strong> The <strong>medical model</strong> says that the impairment is the problem. The <strong>social model</strong> (<strong>Oliver</strong>) says that society's barriers are. Disabled people have lower rates of employment and higher costs.</p>
+
+<h2>5. Changes in the class structure</h2>
+
+<ul>
+    <li><strong>Upper class.</strong> <strong>Scott</strong> says that a small capitalist class still exists, linked by wealth, schools and business.</li>
+    <li><strong>Middle class.</strong> It has grown and split into professionals, managers and routine office workers.</li>
+    <li><strong>Working class.</strong> Manual jobs have declined. In the 1960s, <strong>Goldthorpe and Lockwood</strong> tested <strong>embourgeoisement</strong> among well-paid car workers in Luton. They found a <strong>privatised instrumentalism</strong>, not middle-class values.</li>
+    <li><strong>Underclass.</strong> <strong>Murray</strong> blames culture and benefits. Others blame a lack of jobs.</li>
+    <li><strong>Precariat.</strong> <strong>Standing</strong> (2011) uses this for people with insecure work.</li>
+</ul>
+
+<h3>Globalisation</h3>
+
+<ul>
+    <li><strong>Sklair</strong> (2000) says that a <strong>transnational capitalist class</strong> runs global firms and shares interests across borders.</li>
+    <li>Factories have moved to low-wage countries, so some workers in rich ones have lost secure jobs.</li>
+    <li>Governments find it harder to tax wealth that can move.</li>
+</ul>
+
+<h2>6. Social mobility</h2>
+
+<div class="definition">
+    <strong>Intergenerational</strong> mobility compares a person with their parents. <strong>Intragenerational</strong> mobility is within one person's life. <strong>Absolute</strong> mobility is the total amount. <strong>Relative</strong> mobility compares the chances of different classes.
+</div>
+
+<table>
+    <tr><th>Study</th><th>Finding</th></tr>
+    <tr><td><strong>Glass</strong> (1954)</td><td>Mostly short-range. The elite recruited from itself</td></tr>
+    <tr><td><strong>Goldthorpe</strong>, Oxford study (1980)</td><td>Much more upward mobility, because professional jobs grew. Relative chances stayed at about <strong>1:2:4</strong></td></tr>
+    <tr><td><strong>Saunders</strong> (1996)</td><td>Ability and effort explain most of the pattern</td></tr>
+    <tr><td><strong>Savage and Egerton</strong> (1997)</td><td>Of equally able men, those from higher classes still did better</td></tr>
+    <tr><td><strong>Blanden</strong> and others (2004)</td><td>Income mobility was lower for those born in 1970 than in 1958</td></tr>
+</table>
+
+<p><strong>Problems of measurement:</strong> women were left out; jobs change in status; the very rich and the unemployed are missed; results depend on the ages compared.</p>
+
+<div class="exam-tip">Always say which kind of mobility you mean. "Mobility has risen" is true of absolute mobility in the 20th century, but not clearly of relative mobility.</div>
+
+<p><strong>Worked example.</strong> <em>One paragraph for "Outline and explain two problems of measuring social class" (10 marks).</em></p>
+
+<div class="answer">
+    <p>One problem is that most scales use occupation. This leaves out people who have no paid work, such as full-time carers, students or the retired. It also hides the very rich, whose position comes from property and not from a job. A company owner living on dividends and a manager on a salary could be placed in the same group, although their wealth and power are quite different. Marxists say that such scales therefore hide the most important division in society, between owners and workers.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain Davis and Moore's theory and Tumin's reply?</li>
+    <li>Can you compare Marx and Weber on class?</li>
+    <li>Can you give one strength and one weakness of the NS-SEC?</li>
+    <li>Can you explain the 1:2:4 rule?</li>
+    <li>Can you say how globalisation may affect both the top and the bottom of society?</li>
+</ul>
+
+</div>
+</body>
+</html>

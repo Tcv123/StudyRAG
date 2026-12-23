@@ -226,6 +226,38 @@ What did Weber mean by "traditional action"? ~~ Doing something by habit or cust
 What is Mead's "taking the role of the other"? ~~ Seeing ourselves as other people see us.
 What is Goffman's "impression management"? ~~ Controlling how we appear to others.
 
+## 3.2.1
+What is "culture"? ~~ The shared way of life of a group or society.
+What are "norms"? ~~ Rules about how to behave in a situation.
+What are "values"? ~~ General beliefs about what is right and worthwhile.
+What is a "role"? ~~ The behaviour expected of a person in a position.
+What is "socialisation"? ~~ Learning the culture of the society that we live in.
+What is "primary socialisation"? ~~ Early learning, mainly in the family.
+What is "folk culture"? ~~ Traditional culture passed down in local communities.
+What is "high culture"? ~~ Culture seen as superior, such as opera and ballet.
+What is "mass culture"? ~~ Standardised products made by companies for large audiences.
+What is a "subculture"? ~~ A smaller group with some of its own norms and values.
+What is "global culture"? ~~ Cultural products and ideas shared across the world.
+What is "identity"? ~~ How we see ourselves and how others see us.
+What is a "hybrid identity"? ~~ One that mixes two or more cultures.
+What is "ethnicity"? ~~ Shared culture, such as language, history or religion.
+What is "gender"? ~~ Social and cultural ideas about being male or female.
+What is a "nation"? ~~ A group with a sense of shared history and identity.
+What is "conspicuous consumption"? ~~ Buying goods to show off wealth and status.
+What did Mead mean by the "me"? ~~ The part of the self that sees itself as others do.
+What does "stigma" mean? ~~ A mark of disgrace that spoils a person's identity.
+What do feral children show about human behaviour? ~~ Much of it has to be learned from other people.
+How do functionalists see socialisation? ~~ It passes on shared values and keeps society stable.
+How do Marxists see socialisation? ~~ It passes on ideology that supports capitalism.
+What did Adorno and the Frankfurt School say about mass culture? ~~ It makes people passive and creates false needs.
+What do postmodernists say about high and popular culture? ~~ The line between them has become blurred.
+How did Oakley say that parents socialise gender? ~~ Manipulation, canalisation, verbal appellation and different activities.
+What does "canalisation" mean in Oakley's work? ~~ Guiding children towards certain toys and objects.
+What did Goffman mean by "mortification of the self"? ~~ An institution strips away a person's old identity.
+Which writer called national groups "imagined communities"? ~~ Benedict Anderson.
+Why are nations "imagined", in this view? ~~ Members feel a bond with people whom they will never meet.
+What did Hall say about cultural identity in a global age? ~~ It is fragmented and always in the process of change.
+
 ## 3.2.2
 What is a "household"? ~~ One person or a group who live together.
 What is a "nuclear family"? ~~ Two parents and their dependent children.
@@ -258,6 +290,70 @@ What did Oakley criticise in Young and Willmott's work? ~~ "Helping" once a week
 What did Gershuny argue about women in paid work? ~~ Couples share housework more equally when the wife works full time.
 What did Pahl and Vogler find about money in couples? ~~ Pooling is common, but men usually make the major decisions.
 
+## 3.2.3
+What does the "biomedical model" see as the cause of illness? ~~ A physical fault in the body.
+What does the "social model" of health stress? ~~ Social and environmental causes of illness.
+What is "morbidity"? ~~ The amount of illness in a population.
+What is "mortality"? ~~ The number of deaths in a population.
+What is "infant mortality"? ~~ Deaths of babies in their first year.
+What does "epidemiology" study? ~~ Patterns of disease in populations.
+What is the "sick role"? ~~ Rights and duties of a person who is ill.
+Who described the sick role? ~~ Talcott Parsons.
+What is the "inverse care law"? ~~ Those who need care most tend to get the least.
+Who wrote about the inverse care law in 1971? ~~ Julian Tudor Hart.
+What does "iatrogenesis" mean? ~~ Illness caused by medicine or doctors.
+Who wrote about iatrogenesis? ~~ Ivan Illich.
+What is "medicalisation"? ~~ Treating normal life events as medical problems.
+What is an "impairment"? ~~ A loss or limit in how the body or mind works.
+What does the social model say causes disability? ~~ Barriers and attitudes in society.
+Which report of 1980 showed class inequalities in health? ~~ The Black Report.
+Which gender lives longer on average in the UK? ~~ Women.
+When was the National Health Service founded? ~~ 1948.
+What is "the artefact explanation" of health inequality? ~~ The gap is created by how class and health are measured.
+What did Szasz call mental illness? ~~ A myth.
+Which explanation says that smoking and diet cause class differences in health? ~~ Cultural or behavioural.
+Which explanation says that low income, work and housing cause class differences? ~~ Material or structural.
+What does the "social selection" explanation claim? ~~ Poor health causes people to move down the class scale.
+What did Marmot's Whitehall studies of civil servants find? ~~ Health got worse at each step down the job ladder.
+What is meant by the "social gradient" in health? ~~ Each class has worse health than the one above it.
+How does Wilkinson explain poor health in rich but unequal countries? ~~ Inequality causes stress and weakens social bonds.
+Why might women report more illness than men but live longer? ~~ They are more likely to visit a doctor.
+How may masculinity affect men's health? ~~ Men may take risks and put off seeing a doctor.
+What did Nazroo argue about ethnicity and health? ~~ Socio-economic inequality explains much of the difference.
+How might racism affect health? ~~ By causing stress and unequal treatment.
+
+## 3.2.4
+What is "absolute poverty"? ~~ Lacking the basics needed to survive.
+What is "relative poverty"? ~~ Being poor compared with others in your society.
+What is the UK government's usual measure of relative low income? ~~ Below 60% of median household income.
+Who first set out a "minimum subsistence" poverty line in York? ~~ Seebohm Rowntree.
+Who developed the "deprivation index"? ~~ Peter Townsend.
+What is the "culture of poverty"? ~~ Values passed on that keep people poor.
+Who developed the idea of a culture of poverty? ~~ Oscar Lewis.
+What is a "universal benefit"? ~~ One given to all in a group, whatever their income.
+What is a "means-tested benefit"? ~~ One given only to those with a low income.
+What is the "voluntary sector"? ~~ Charities and other non-profit groups.
+What is the "informal sector" of welfare? ~~ Help from family, friends and neighbours.
+What is "welfare pluralism"? ~~ A mix of state, private, voluntary and informal provision.
+Which report of 1942 led to the welfare state? ~~ The Beveridge Report.
+What is the "labour process"? ~~ The way in which work is organised and controlled.
+What is the "division of labour"? ~~ Splitting work into separate tasks.
+What is "Taylorism"? ~~ Scientific management that breaks work into simple tasks.
+What is "Fordism"? ~~ Mass production of standard goods on an assembly line.
+What is "deskilling"? ~~ Taking the skill and control out of a job.
+What is "alienation"? ~~ A feeling of being cut off from one's work and self.
+What does "worklessness" mean? ~~ Not being in paid work.
+What did Rowntree mean by "secondary poverty"? ~~ Having enough income but spending some of it on other things.
+Why did Townsend think that poverty should be seen as relative? ~~ People need enough to take part in the normal life of society.
+Which criticism did Piachaud make of Townsend's index? ~~ Some items may show taste and not poverty.
+What did Mack and Lansley's "consensual" approach do? ~~ Asked the public which items are necessities.
+How does Murray explain poverty? ~~ Welfare creates a dependent underclass.
+How do Marxists explain poverty? ~~ It results from low wages and the needs of capitalism.
+What did Gans say about the functions of poverty? ~~ The poor do dirty and dangerous jobs cheaply.
+What is the "poverty trap"? ~~ People lose benefits as they earn, so they gain little.
+Which group is at a higher risk of poverty? ~~ Lone-parent families.
+Which view argues for universal benefits and redistribution? ~~ Social democratic.
+
 ## 3.2.5
 What is a "substantive" definition of religion? ~~ One that says what religion is, such as belief in God.
 What is a "functional" definition of religion? ~~ One based on what religion does for people or society.
@@ -289,6 +385,102 @@ What does Woodhead mean by "religious feminism"? ~~ Women use religion to gain g
 Why did Weber say that Calvinists worked so hard? ~~ Success seemed a sign that they were saved.
 Which movement shows religion acting as a force for change in the USA? ~~ The civil rights movement led by Martin Luther King.
 What does Bloch mean by the "dual character" of religion? ~~ It can inspire protest as well as hold people back.
+
+## 3.2.6
+What is "development"? ~~ Social and economic change that improves people's lives.
+What does "GNI per person" measure? ~~ Average income in a country.
+What does the Human Development Index combine? ~~ Income, education and life expectancy.
+What is "colonialism"? ~~ Control of one country by another.
+What is "neo-colonialism"? ~~ Control of poorer countries by economic means.
+What is a "transnational corporation"? ~~ A company that works in many countries.
+What does "NGO" stand for? ~~ Non-governmental organisation.
+What is "bilateral aid"? ~~ Aid given by one country directly to another.
+What is "multilateral aid"? ~~ Aid given through an international body.
+What is "tied aid"? ~~ Aid that must be spent on goods from the donor.
+What is "fair trade"? ~~ Trade that gives producers a better, stable price.
+What is "urbanisation"? ~~ A growing share of people living in towns and cities.
+What is "industrialisation"? ~~ A shift from farming to manufacturing.
+What does "sustainable development" mean? ~~ Meeting today's needs without harming the future.
+Which theory says that poor countries should follow the West's path? ~~ Modernisation theory.
+Which theory says that rich countries keep poor countries poor? ~~ Dependency theory.
+Who wrote about the "development of underdevelopment"? ~~ André Gunder Frank.
+Who developed world-systems theory? ~~ Immanuel Wallerstein.
+What is the "demographic transition"? ~~ A change from high to low birth and death rates.
+What are Rostow's five stages? ~~ Traditional, preconditions, take-off, drive to maturity, high mass consumption.
+Which stage of Rostow's model needs investment to start growth that feeds itself? ~~ Take-off.
+What did Parsons see as barriers to development? ~~ Traditional values, such as fatalism and ascription.
+What did Frank mean by "metropolis" and "satellite"? ~~ Rich core countries and the poor ones they exploit.
+Which policy do neoliberals favour for development? ~~ Free markets, privatisation and less state spending.
+What were "structural adjustment programmes"? ~~ Loans that required market reforms and cuts in spending.
+How did Hayter describe aid? ~~ A form of imperialism that serves the donor.
+What did Moyo argue about aid to Africa? ~~ It has led to dependency and corruption.
+What does Sachs argue about aid? ~~ Enough well-targeted aid can break the poverty trap.
+How can TNCs harm poorer countries? ~~ By paying low wages and taking profits out.
+What did Fröbel and others mean by the "new international division of labour"? ~~ Manufacturing moved to developing countries with cheap labour.
+
+## 3.2.7
+What are the "new media"? ~~ Digital and interactive media, such as social networks.
+What is "convergence"? ~~ Different kinds of media available on one device.
+What is "interactivity"? ~~ Users can respond to and create content.
+What is the "digital divide"? ~~ Unequal access to digital technology.
+What is "vertical integration"? ~~ One company owns every stage of making and selling media.
+What is "horizontal integration"? ~~ One company owns several outlets of the same kind of media.
+What is a "media conglomerate"? ~~ A large company that owns many kinds of media.
+What is "agenda setting"? ~~ Deciding which topics people think about.
+What is "gatekeeping" in the media? ~~ Choosing which stories are let through and which are not.
+What does "norm setting" mean? ~~ Encouraging some behaviour and discouraging other behaviour.
+What is a "stereotype"? ~~ A fixed, oversimplified image of a group.
+What is "symbolic annihilation"? ~~ Leaving a group out, or showing it in a trivial way.
+Who used "symbolic annihilation" to describe how women are shown? ~~ Gaye Tuchman.
+What is the hypodermic syringe model? ~~ Media messages directly affect a passive audience.
+What is the two-step flow model? ~~ Opinion leaders pass on and shape media messages.
+Which model asks what people do with the media? ~~ Uses and gratifications.
+What is "public service broadcasting"? ~~ Broadcasting paid for by the public and meant to serve all.
+How is the BBC mainly paid for? ~~ The television licence fee.
+What is "popular culture"? ~~ Culture enjoyed by large numbers of ordinary people.
+What is "cultural imperialism"? ~~ One society's culture dominating others through the media.
+What do Marxists of the manipulative (instrumental) kind say about owners? ~~ They directly control content to spread ruling-class ideas.
+What do pluralists say decides media content? ~~ What audiences want to buy.
+How do neo-Marxists (hegemonic) explain bias in the media? ~~ Journalists share a white, male, middle-class view of the world.
+What did Curran and Seaton say about ownership in Britain? ~~ A few "press barons" and companies have owned most papers.
+What did Bagdikian show about US media? ~~ Ownership has become concentrated in fewer companies.
+What do "neophiliacs" think about the new media? ~~ They give people more choice and voice.
+What do "cultural pessimists" think about the new media? ~~ Old companies dominate them, and they spread poor-quality content.
+What did Galtung and Ruge write about? ~~ News values.
+Why does "personalisation" make a story more newsworthy? ~~ People relate to stories about individuals.
+What did the Glasgow University Media Group argue about news? ~~ Language and images favour the views of the powerful.
+
+## 3.2.8
+What is "social stratification"? ~~ Society arranged in unequal layers.
+What is a "caste" system? ~~ A closed system based on birth and religion.
+What is "social mobility"? ~~ Movement up or down between social classes.
+What is "intergenerational" mobility? ~~ Movement between a parent's class and their child's.
+What is "intragenerational" mobility? ~~ Movement within one person's own lifetime.
+What are "life chances"? ~~ Opportunities for things that society values, such as health.
+What is "wealth"? ~~ The value of what a person owns, such as property.
+What is "income"? ~~ A flow of money, such as wages.
+What does NS-SEC stand for? ~~ National Statistics Socio-economic Classification.
+Who sorted people into "party", "class" and "status"? ~~ Max Weber.
+What did Weber mean by "status"? ~~ Social honour or prestige.
+What is "the glass ceiling"? ~~ An unseen barrier that stops women reaching top jobs.
+What is the "gender pay gap"? ~~ The difference between men's and women's average pay.
+What is "ageism"? ~~ Prejudice or discrimination based on age.
+What is an "underclass"? ~~ A group at the bottom, cut off from the rest of society.
+What is the "bourgeoisie" in Marx's theory? ~~ The class that owns the means of production.
+What is "embourgeoisement"? ~~ Workers taking on middle-class lifestyles and values.
+What is "proletarianisation"? ~~ Office workers becoming more like the working class.
+What is the "transnational capitalist class"? ~~ A global elite whose interests go beyond one country.
+What does the social model say disables people? ~~ Barriers in society.
+Why did Davis and Moore see stratification as necessary? ~~ It makes sure that the most able people fill the most important roles.
+Which criticism did Tumin make of Davis and Moore? ~~ Stratification may waste talent by blocking the poor.
+How did Weber's idea of class differ from Marx's? ~~ He saw market position, skills and qualifications as important.
+What is an advantage of the NS-SEC over the older Registrar General's scale? ~~ It is based on employment relations and covers the unemployed.
+What is the main problem with using occupation to measure class? ~~ It leaves out those without jobs and ignores inherited wealth.
+What did the Great British Class Survey (Savage, 2013) add to occupation? ~~ Social and cultural capital.
+How many classes did the Great British Class Survey describe? ~~ Seven.
+What did Goldthorpe and Lockwood's Luton study find? ~~ Affluent workers had not become middle class.
+What did the Oxford Mobility Study (Goldthorpe, 1980) find? ~~ Much upward mobility, but unequal relative chances.
+What is the "1:2:4 rule of relative hope"? ~~ Middle-class boys had about four times the chance of working-class boys.
 
 ## 3.3.1A
 What is "crime"? ~~ Behaviour that breaks the law.

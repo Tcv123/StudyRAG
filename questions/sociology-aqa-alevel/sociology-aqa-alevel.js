@@ -3567,6 +3567,515 @@ const SOCIOLOGY_AQA_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "3.2.1": {
+  "name": "Culture and Identity",
+  "green": [
+   {
+    "q": "What is \"culture\"?",
+    "options": [
+     "The amount of money that a society has",
+     "The physical traits that people inherit",
+     "The land on which a group of people live",
+     "The shared way of life of a group or society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are \"norms\"?",
+    "options": [
+     "Beliefs about what is important in life",
+     "Positions that people hold in society",
+     "Rules about how to behave in a situation",
+     "Rewards for doing well at school or work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are \"values\"?",
+    "options": [
+     "Exact rules for how to act in one situation",
+     "General beliefs about what is right and worthwhile",
+     "Prices that are placed on goods and services",
+     "Laws that have been passed by a parliament"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"role\"?",
+    "options": [
+     "The behaviour expected of a person in a position",
+     "The rank that a person holds from their birth",
+     "The feelings that a person hides from other people",
+     "The clothes that a person wears for a special event"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"socialisation\"?",
+    "options": [
+     "Spending free time with a group of close friends",
+     "Changing the laws of a country by popular vote",
+     "Being placed in a class according to income",
+     "Learning the culture of the society that we live in"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"primary socialisation\"?",
+    "options": [
+     "Learning that takes place in primary school",
+     "Learning a second language as an adult",
+     "Early learning, mainly in the family",
+     "Learning the rules of a new workplace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"folk culture\"?",
+    "options": [
+     "Culture made by large companies for profit",
+     "Traditional culture passed down in local communities",
+     "Culture enjoyed by the wealthy in theatres",
+     "Culture spread across the world by the internet"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"high culture\"?",
+    "options": [
+     "Culture seen as superior, such as opera and ballet",
+     "Culture enjoyed by most people, such as pop music",
+     "Culture that is found in mountain villages",
+     "Culture that is made by and for young people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"mass culture\"?",
+    "options": [
+     "Handmade products made by local people for their own use",
+     "Classical works that are studied by experts at university",
+     "Religious services that are attended by most of the people",
+     "Standardised products made by companies for large audiences"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"subculture\"?",
+    "options": [
+     "A culture that lies below the surface of the earth",
+     "A culture that has completely died out over time",
+     "A smaller group with some of its own norms and values",
+     "A group of nations that share the same language"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"global culture\"?",
+    "options": [
+     "A culture found on one large island only",
+     "Cultural products and ideas shared across the world",
+     "The study of maps and of the world's oceans",
+     "A set of laws that all countries have to obey"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"identity\"?",
+    "options": [
+     "How we see ourselves and how others see us",
+     "The physical features that are shown on a passport",
+     "The set of skills that we need for a job",
+     "The number of people who live in our household"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"hybrid identity\"?",
+    "options": [
+     "One that is fixed and never changes",
+     "One that is hidden from other people",
+     "One that belongs to a whole country",
+     "One that mixes two or more cultures"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"ethnicity\"?",
+    "options": [
+     "Shared physical features, such as height and hair",
+     "Shared place of work, such as an office or factory",
+     "Shared culture, such as language, history or religion",
+     "Shared age, such as being a teenager or a pensioner"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"gender\"?",
+    "options": [
+     "The biological differences between males and females",
+     "Social and cultural ideas about being male or female",
+     "A person's sexual attraction to other people",
+     "The number of men and women in a population"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"nation\"?",
+    "options": [
+     "A group with a sense of shared history and identity",
+     "A building in which the government holds its meetings",
+     "A group of countries that trade with one another",
+     "An army that defends the borders of a country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"conspicuous consumption\"?",
+    "options": [
+     "Buying only goods that are needed to survive",
+     "Buying goods in secret so that nobody finds out",
+     "Buying goods that have been made by hand",
+     "Buying goods to show off wealth and status"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which of these is an agency of secondary socialisation?",
+    "options": [
+     "The womb",
+     "The birth certificate",
+     "The mass media",
+     "The weather"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Mead mean by the \"me\"?",
+    "options": [
+     "The part of the self that acts on impulse",
+     "The part of the self that sees itself as others do",
+     "The part of the self that we are born with",
+     "The part of the self that sleeps and dreams"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"stigma\" mean?",
+    "options": [
+     "A mark of disgrace that spoils a person's identity",
+     "A sign of honour that is given to a brave person",
+     "A symbol that is worn by members of a faith",
+     "A mark that is given for work done in school"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What do feral children show about human behaviour?",
+    "options": [
+     "Most of it is present at birth in all humans",
+     "It develops at the same speed without any contact",
+     "It is the same as the behaviour of wild animals",
+     "Much of it has to be learned from other people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do functionalists see socialisation?",
+    "options": [
+     "It spreads ruling-class ideas and keeps workers quiet",
+     "It teaches girls and boys that they are unequal",
+     "It passes on shared values and keeps society stable",
+     "It has little effect, as people create their own values"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do Marxists see socialisation?",
+    "options": [
+     "It passes on values that benefit every class",
+     "It passes on ideology that supports capitalism",
+     "It frees the working class from false beliefs",
+     "It teaches people how to share their wealth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Adorno and the Frankfurt School say about mass culture?",
+    "options": [
+     "It makes people passive and creates false needs",
+     "It makes people creative and meets real needs",
+     "It has a higher value than classical music and art",
+     "It gives workers the ideas for a revolution"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do postmodernists say about high and popular culture?",
+    "options": [
+     "The line between them has become clearer",
+     "High culture has replaced popular culture",
+     "Popular culture has never really existed",
+     "The line between them has become blurred"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Oakley say that parents socialise gender?",
+    "options": [
+     "Punishment, reward, isolation and the use of different schools",
+     "Language, religion, nationality and the choice of a child's friends",
+     "Manipulation, canalisation, verbal appellation and different activities",
+     "Imitation, competition, deception and the control of a child's money"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"canalisation\" mean in Oakley's work?",
+    "options": [
+     "Dressing children in different colours of clothes",
+     "Guiding children towards certain toys and objects",
+     "Praising children with different sorts of words",
+     "Giving children different kinds of work at home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Goffman mean by \"mortification of the self\"?",
+    "options": [
+     "An institution strips away a person's old identity",
+     "A person becomes embarrassed in front of a friend",
+     "A person chooses to change their name and style",
+     "An actor finds it hard to stop playing a part"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which writer called national groups \"imagined communities\"?",
+    "options": [
+     "Stuart Hall",
+     "Anthony Giddens",
+     "Pierre Bourdieu",
+     "Benedict Anderson"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why are nations \"imagined\", in this view?",
+    "options": [
+     "Members have made up a past that has no basis in any fact",
+     "Members live in a country that does not appear on any map",
+     "Members feel a bond with people whom they will never meet",
+     "Members are told what to think by artists and by writers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Hall say about cultural identity in a global age?",
+    "options": [
+     "It is fixed at birth and stays the same for life",
+     "It is fragmented and always in the process of change",
+     "It is the same for all of the people in one country",
+     "It is of no importance to people who have migrated"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Bourdieu link with class identity?",
+    "options": [
+     "Taste in food, music and leisure",
+     "The colour of a person's eyes",
+     "The place where a person was born",
+     "The number of a person's siblings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Savage find about how people talk about class in Manchester?",
+    "options": [
+     "They were proud of class and quick to claim it for themselves",
+     "They had never heard of class before the interview took place",
+     "They thought that everyone in the city belonged to one class",
+     "They were aware of class but unwilling to claim it for themselves"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Gilroy's idea of the \"Black Atlantic\" describe?",
+    "options": [
+     "A shipping company that was owned by Black business people",
+     "A political party that began in the ports of West Africa",
+     "A shared Black culture formed across several continents",
+     "A style of dress that was worn only in the Caribbean"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Back find among young people on two London estates?",
+    "options": [
+     "Strict separation between young people of each culture",
+     "New mixed identities that borrowed from several cultures",
+     "No interest in the music or language of other groups",
+     "A single identity based on support for a football team"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do Clarke and Critcher see leisure?",
+    "options": [
+     "It is shaped by capitalism and by class",
+     "It is a free choice with no outside influence",
+     "It has nothing to do with buying and selling",
+     "It is the same for people of every social class"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"postmodern identity\" mean, according to Bradley?",
+    "options": [
+     "Identity has become more fixed and people have only one",
+     "Identity is now decided by the government of each nation",
+     "Identity is now based on nothing but a person's job",
+     "Identity has become more fluid and people have several"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Shakespeare say about disabled people's identity?",
+    "options": [
+     "They are always proud to be seen as different",
+     "They do not think of themselves as having any identity",
+     "They may be socialised to see themselves as victims",
+     "They have the same treatment as non-disabled people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"compulsory heterosexuality\" mean, as used by Rich?",
+    "options": [
+     "The law requires every adult to have married by a certain age",
+     "Society treats being straight as the only normal way to be",
+     "Being straight is a matter of biology for all human beings",
+     "People are free to choose any sexual identity they want"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"ideology of ageism\" likely to do to older people?",
+    "options": [
+     "Give them a stigmatised identity",
+     "Give them more respect at work",
+     "Give them a younger appearance",
+     "Give them a higher income"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which argument best supports the view that the self is socially constructed?",
+    "options": [
+     "People have the same personality from the day they are born",
+     "People inherit most of their habits from their grandparents",
+     "People act in the same way whoever they are with",
+     "People see themselves through how others react to them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How would a structuralist criticise the interactionist view of identity?",
+    "options": [
+     "It ignores how people negotiate their meaning face to face",
+     "It gives too much weight to the economy and to the state",
+     "It ignores how class and power limit the choices we have",
+     "It gives too little freedom to people to choose who they are"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which example best shows cultural hybridity?",
+    "options": [
+     "An orchestra plays a symphony just as it was first written",
+     "British bhangra mixes Punjabi folk with Western dance music",
+     "A restaurant chain sells the same meal in every single country",
+     "A village holds a festival in the same way as in the past"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might \"false needs\" be a patronising idea?",
+    "options": [
+     "It assumes that ordinary people can't judge what they want",
+     "It assumes that ordinary people never buy anything new",
+     "It assumes that companies have no influence on what we buy",
+     "It assumes that workers have more money than they need"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which statement would both Bauman and a Marxist accept, though for different reasons?",
+    "options": [
+     "Consumption gives everyone an equal choice",
+     "Production no longer has any effect on people",
+     "Production is the only source of social identity",
+     "Consumption shapes identity in modern society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Jenkins define identity as social?",
+    "options": [
+     "It is formed only by internal definitions that others can't see",
+     "It is formed only by external definitions given by the powerful",
+     "It is formed by the meeting of internal and external definitions",
+     "It is formed by genes and then confirmed by a doctor or parent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A young person speaks one way at home and another way at school. Which concept fits best?",
+    "options": [
+     "Mortification of the self",
+     "Code switching between identities",
+     "Primary deviance",
+     "Cultural imperialism"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence weakens the claim that work no longer shapes identity?",
+    "options": [
+     "People often introduce themselves by saying what job they do",
+     "People often spend more on leisure than their parents did",
+     "People change their jobs more often than they did in the past",
+     "People retire at different ages and take up new hobbies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which criticism could be made of Anderson's idea when applied to Britain?",
+    "options": [
+     "Everybody in Britain agrees about what being British really means",
+     "Britain is so small that all of its people have met one another",
+     "Britain has no symbols, sport or history that its people all share",
+     "Different nations and groups in Britain may imagine it in different ways"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the best evaluation of the claim that global culture is destroying local culture?",
+    "options": [
+     "It is certain, as people always copy global products exactly",
+     "It is false, as global products are never sold outside the West",
+     "It depends, as people often adapt global products to local life",
+     "It can't be tested, as nobody knows what people used to buy"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "3.2.2": {
   "name": "Families and Households",
   "green": [
@@ -4076,6 +4585,1024 @@ const SOCIOLOGY_AQA_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "3.2.3": {
+  "name": "Health",
+  "green": [
+   {
+    "q": "What does the \"biomedical model\" see as the cause of illness?",
+    "options": [
+     "An unfair society",
+     "A physical fault in the body",
+     "A person's bad luck",
+     "A lack of faith"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the \"social model\" of health stress?",
+    "options": [
+     "Social and environmental causes of illness",
+     "Faults in single organs of the body",
+     "The skill of the doctor in surgery",
+     "The effect of new drugs on disease"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"morbidity\"?",
+    "options": [
+     "The number of deaths in a population",
+     "A strong interest in death",
+     "The number of hospitals in a country",
+     "The amount of illness in a population"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"mortality\"?",
+    "options": [
+     "The amount of illness in a population",
+     "The number of births in a population",
+     "The number of deaths in a population",
+     "The moral standards of a population"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"infant mortality\"?",
+    "options": [
+     "Deaths of children before they start school",
+     "Deaths of babies in their first year",
+     "Deaths of mothers when they give birth",
+     "Illnesses that affect only young children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"epidemiology\" study?",
+    "options": [
+     "Patterns of disease in populations",
+     "The structure of the skin",
+     "The history of medical schools",
+     "The prices of medicines"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"sick role\"?",
+    "options": [
+     "An actor's part as a patient in a play",
+     "A job in a hospital with sick people",
+     "A label for people who pretend to be ill",
+     "Rights and duties of a person who is ill"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who described the sick role?",
+    "options": [
+     "Ivan Illich",
+     "Erving Goffman",
+     "Talcott Parsons",
+     "Karl Marx"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"inverse care law\"?",
+    "options": [
+     "Those who need care least tend to pay the most",
+     "Those who need care most tend to get the least",
+     "Care gets worse as hospitals become larger",
+     "Care is best for those who live in poor areas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who wrote about the inverse care law in 1971?",
+    "options": [
+     "Julian Tudor Hart",
+     "Aneurin Bevan",
+     "Thomas McKeown",
+     "Nikolas Rose"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"iatrogenesis\" mean?",
+    "options": [
+     "Illness caused by genes in the family",
+     "The birth of a baby in a hospital",
+     "The discovery of a new disease",
+     "Illness caused by medicine or doctors"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote about iatrogenesis?",
+    "options": [
+     "Talcott Parsons",
+     "Ann Oakley",
+     "Ivan Illich",
+     "Thomas Szasz"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"medicalisation\"?",
+    "options": [
+     "Training people to become doctors or nurses",
+     "Treating normal life events as medical problems",
+     "Giving free medicines to people in poverty",
+     "Replacing doctors with machines and computers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an \"impairment\"?",
+    "options": [
+     "A loss or limit in how the body or mind works",
+     "A barrier in society that shuts people out",
+     "A drug that improves how the body or mind works",
+     "A building with no lift or ramp for wheelchairs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the social model say causes disability?",
+    "options": [
+     "Damage to the body or mind",
+     "A wish to avoid paid work",
+     "Poor choices about diet",
+     "Barriers and attitudes in society"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which report of 1980 showed class inequalities in health?",
+    "options": [
+     "The Macpherson Report",
+     "The Beveridge Report",
+     "The Black Report",
+     "The Lammy Review"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which gender lives longer on average in the UK?",
+    "options": [
+     "Men",
+     "Women",
+     "There is no difference",
+     "It changes every year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the National Health Service founded?",
+    "options": [
+     "1948",
+     "1908",
+     "1968",
+     "1988"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"the artefact explanation\" of health inequality?",
+    "options": [
+     "The gap is created by bad diets and lack of exercise",
+     "The gap is created by poor housing and low income",
+     "The gap is created by the healthy moving up in class",
+     "The gap is created by how class and health are measured"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Szasz call mental illness?",
+    "options": [
+     "A gift",
+     "A gene",
+     "A myth",
+     "A crime"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Which explanation says that smoking and diet cause class differences in health?",
+    "options": [
+     "Material or structural",
+     "Cultural or behavioural",
+     "Artefact",
+     "Social selection"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which explanation says that low income, work and housing cause class differences?",
+    "options": [
+     "Material or structural",
+     "Cultural or behavioural",
+     "Artefact",
+     "Social selection"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the \"social selection\" explanation claim?",
+    "options": [
+     "Low class causes people to fall into poor health",
+     "Doctors select middle-class patients for treatment",
+     "The way in which we measure class creates the gap",
+     "Poor health causes people to move down the class scale"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Marmot's Whitehall studies of civil servants find?",
+    "options": [
+     "Health got better at each step down the job ladder",
+     "Health was the same at every step of the job ladder",
+     "Health got worse at each step down the job ladder",
+     "Health was poor only at the very top of the ladder"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is meant by the \"social gradient\" in health?",
+    "options": [
+     "Only the very poorest have worse health than others",
+     "Each class has worse health than the one above it",
+     "Health improves as people grow older in every class",
+     "Health is better for people who live on high ground"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Wilkinson explain poor health in rich but unequal countries?",
+    "options": [
+     "Inequality causes stress and weakens social bonds",
+     "Equality causes stress and weakens social bonds",
+     "High incomes lead people to eat unhealthy food",
+     "High taxes leave no money to pay for hospitals"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might women report more illness than men but live longer?",
+    "options": [
+     "They are more likely to work in mines",
+     "They are less likely to live to old age",
+     "They are less likely to care for others",
+     "They are more likely to visit a doctor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may masculinity affect men's health?",
+    "options": [
+     "Men may avoid risks and see a doctor very often",
+     "Men may eat a healthier diet than women do",
+     "Men may take risks and put off seeing a doctor",
+     "Men may have fewer accidents at work and on roads"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Nazroo argue about ethnicity and health?",
+    "options": [
+     "Genes explain nearly all of the difference between groups",
+     "Socio-economic inequality explains much of the difference",
+     "Culture explains nearly all of the difference between groups",
+     "There are no real differences between ethnic groups"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might racism affect health?",
+    "options": [
+     "By causing stress and unequal treatment",
+     "By improving access to private hospitals",
+     "By reducing the number of health workers",
+     "By raising the income of minority groups"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the \"north-south divide\" in health describe?",
+    "options": [
+     "People in the south of England die earlier on average",
+     "Hospitals in the north have more doctors for each patient",
+     "Hospitals in the south have fewer patients who are old",
+     "People in the north of England die earlier on average"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Cartwright and O'Brien find about doctors and class?",
+    "options": [
+     "Working-class patients had longer consultations",
+     "All patients had consultations of the same length",
+     "Middle-class patients had longer consultations",
+     "Middle-class patients asked fewer questions of doctors"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do Marxists such as Navarro see medicine?",
+    "options": [
+     "It serves the needs of patients whatever their social class",
+     "It keeps workers fit for work and makes profit for capitalists",
+     "It gives workers the power to challenge their employers",
+     "It is run by doctors in order to protect traditional healers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do functionalists say about the power of doctors?",
+    "options": [
+     "Their high status is earned by serving society",
+     "Their high status is gained by shutting out rivals",
+     "Their high status is a result of male control",
+     "Their high status is given to them by drug companies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do Weberians say about the medical profession?",
+    "options": [
+     "It has no special interest in its own rewards",
+     "It lets anyone practise in order to widen choice",
+     "It is controlled by the patients that it treats",
+     "It uses social closure to protect its own rewards"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Oakley show about childbirth?",
+    "options": [
+     "Female midwives took control of it from doctors",
+     "It became safer only when it moved to the home",
+     "Male doctors took control of it from women",
+     "It has never been treated as a medical event"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Rosenhan's study suggest about psychiatric diagnosis?",
+    "options": [
+     "Staff quickly noticed that the patients were pretending",
+     "Once a person was labelled, normal acts seemed ill",
+     "Labels were removed as soon as people acted normally",
+     "Diagnosis was based on blood tests and brain scans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do Brown and Harris explain depression among working-class women?",
+    "options": [
+     "Life events combined with vulnerability factors",
+     "A single gene passed from mothers to daughters",
+     "Labels given to them by their family doctors",
+     "A chemical fault with no link to their lives"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Conrad mean by \"deviant\" behaviour being medicalised?",
+    "options": [
+     "Actions once seen as illness are now seen as bad",
+     "Doctors have started to break the rules more often",
+     "Patients have started to ignore what doctors say",
+     "Actions once seen as bad are now seen as illness"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"disease mongering\"?",
+    "options": [
+     "Hospitals spread infection through poor standards",
+     "Newspapers invent new diseases to frighten readers",
+     "Drug companies widen what counts as illness to sell more",
+     "Patients pretend to be ill to avoid going to work"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Two groups smoke the same amount, but the poorer group has worse health. Which explanation does this support?",
+    "options": [
+     "Behaviour alone explains all of the difference",
+     "Material factors add to the effect of behaviour",
+     "Smoking has no effect on a person's health",
+     "Social selection moves smokers into higher classes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might official figures on illness lack validity?",
+    "options": [
+     "They count people who go to a doctor, not all who are ill",
+     "They count all who are ill, not just those who see a doctor",
+     "They count deaths and leave out all of the people who recover",
+     "They count hospital beds and leave out visits to a clinic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best criticism of the social selection explanation?",
+    "options": [
+     "Most ill people move up the class scale over time",
+     "Most people never change their social class at all",
+     "Most illnesses have no effect on a person's work",
+     "Most class differences exist before people fall ill"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the idea of \"lay referral\" challenge the biomedical model?",
+    "options": [
+     "People's bodies always show clear signs of any illness",
+     "Doctors decide who is ill, with no input from patients",
+     "People's social networks help decide if they are ill",
+     "Doctors refer patients only to other medical experts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the main limit of Illich's argument about medicine?",
+    "options": [
+     "It plays down the harmful side-effects of treatment",
+     "It plays down the real benefits of modern medicine",
+     "It gives too much credit to vaccines and antibiotics",
+     "It gives too much credit to doctors' clinical skills"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Postmodernists say that people now shop for health. What inequality might this hide?",
+    "options": [
+     "Only some can afford private or alternative care",
+     "All people have the same amount of money for care",
+     "Nobody uses alternative medicine except the poor",
+     "Everyone has the same knowledge of what is available"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How would a structural sociologist criticise labelling theory on mental illness?",
+    "options": [
+     "It ignores the reactions of other people to odd behaviour",
+     "It pays too much attention to poverty and to bad housing",
+     "It pays too much attention to genes and brain chemistry",
+     "It ignores the social conditions that cause real distress"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which evidence supports a social cause of mental illness, not only bias in diagnosis?",
+    "options": [
+     "Rates of diagnosis differ from one doctor to another",
+     "Rates of diagnosis change when new labels are invented",
+     "Rates of distress rise with debt and unemployment",
+     "Rates of distress are the same in every income group"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How may globalisation spread Western ideas of mental illness?",
+    "options": [
+     "Local healers are given control of all hospitals",
+     "Drug firms and manuals export one set of labels",
+     "Each country has stopped using foreign medicines",
+     "Doctors are no longer able to work in other countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which statement about the NHS and inequality is most accurate?",
+    "options": [
+     "Free care has reduced but not ended unequal access",
+     "Free care has ended all differences in access",
+     "Free care has made the health of the poor worse",
+     "Free care has had no effect on anyone's health"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "3.2.4": {
+  "name": "Work, Poverty and Welfare",
+  "green": [
+   {
+    "q": "What is \"absolute poverty\"?",
+    "options": [
+     "Having less than most people in society",
+     "Having no savings left at the end of a month",
+     "Lacking the basics needed to survive",
+     "Owing money to a bank or to a shop"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"relative poverty\"?",
+    "options": [
+     "Being poor because your relatives are also poor",
+     "Being poor compared with others in your society",
+     "Lacking the food and water needed to stay alive",
+     "Living in poverty for only a short time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the UK government's usual measure of relative low income?",
+    "options": [
+     "Below 60% of median household income",
+     "Below 10% of the average house price",
+     "Below £1 a day for each person",
+     "Below the pay of a government minister"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who first set out a \"minimum subsistence\" poverty line in York?",
+    "options": [
+     "Peter Townsend",
+     "Charles Murray",
+     "Oscar Lewis",
+     "Seebohm Rowntree"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who developed the \"deprivation index\"?",
+    "options": [
+     "Seebohm Rowntree",
+     "Harry Braverman",
+     "Peter Townsend",
+     "Robert Blauner"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"culture of poverty\"?",
+    "options": [
+     "Art and music made by people who are poor",
+     "Values passed on that keep people poor",
+     "Help that is given by neighbours to the poor",
+     "Laws that stop people from leaving poverty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who developed the idea of a culture of poverty?",
+    "options": [
+     "Oscar Lewis",
+     "Peter Townsend",
+     "Frank Field",
+     "William Beveridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"universal benefit\"?",
+    "options": [
+     "One given only to those who pass a test of income",
+     "One that is paid by every country in the world",
+     "One that can be spent on anything in a shop",
+     "One given to all in a group, whatever their income"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a \"means-tested benefit\"?",
+    "options": [
+     "One given to all children under the age of 16",
+     "One given to people who pass a written exam",
+     "One given only to those with a low income",
+     "One given to workers with the longest service"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"voluntary sector\"?",
+    "options": [
+     "Private companies that aim to make a profit",
+     "Charities and other non-profit groups",
+     "Government departments and local councils",
+     "Family members who look after one another"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"informal sector\" of welfare?",
+    "options": [
+     "Help from family, friends and neighbours",
+     "Help from large and well-known charities",
+     "Help from private companies for a fee",
+     "Help from the state through benefits"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"welfare pluralism\"?",
+    "options": [
+     "A system in which the state alone provides all welfare",
+     "A vote in which people choose how much tax to pay",
+     "A group of countries that share the cost of welfare",
+     "A mix of state, private, voluntary and informal provision"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which report of 1942 led to the welfare state?",
+    "options": [
+     "The Black Report",
+     "The Macpherson Report",
+     "The Beveridge Report",
+     "The Leitch Report"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"labour process\"?",
+    "options": [
+     "The steps by which a law passes through parliament",
+     "The way in which work is organised and controlled",
+     "The training that is needed to become a midwife",
+     "The history of the Labour Party in Britain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"division of labour\"?",
+    "options": [
+     "Splitting work into separate tasks",
+     "Sharing profits between all the workers",
+     "Dividing a company into two new firms",
+     "Separating workers by age and gender only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"Taylorism\"?",
+    "options": [
+     "Management that lets workers plan their own day",
+     "A system in which workers own the factory",
+     "A trade union that was led by a man named Taylor",
+     "Scientific management that breaks work into simple tasks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"Fordism\"?",
+    "options": [
+     "Small-batch production of goods made to order",
+     "Making goods by hand in the worker's own home",
+     "Mass production of standard goods on an assembly line",
+     "Selling goods only to people in one's own country"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"deskilling\"?",
+    "options": [
+     "Giving workers new skills through training",
+     "Taking the skill and control out of a job",
+     "Sacking workers who have the most skills",
+     "Hiring people who have no qualifications"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"alienation\"?",
+    "options": [
+     "A feeling of being cut off from one's work and self",
+     "A feeling of pride in making a finished product",
+     "Moving to another country in order to find work",
+     "Being replaced at work by a robot or computer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"worklessness\" mean?",
+    "options": [
+     "Doing work that is unpaid",
+     "Working without any breaks",
+     "Having a job with no purpose",
+     "Not being in paid work"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Rowntree mean by \"secondary poverty\"?",
+    "options": [
+     "Having too little income to buy even the basics of life",
+     "Being poor for the second time after a period of wealth",
+     "Having enough income but spending some of it on other things",
+     "Being poor because of the poverty of one's parents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Townsend think that poverty should be seen as relative?",
+    "options": [
+     "People need only enough food to keep their body working",
+     "People need enough to take part in the normal life of society",
+     "People have the same basic needs in every time and place",
+     "People should be free to decide for themselves if they are poor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which criticism did Piachaud make of Townsend's index?",
+    "options": [
+     "Some items may show taste and not poverty",
+     "Some items were too expensive for anyone to buy",
+     "The items were chosen by people living in poverty",
+     "The index left out food and all social activities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Mack and Lansley's \"consensual\" approach do?",
+    "options": [
+     "Asked experts to agree on a level of income",
+     "Asked the poor to keep a diary of their spending",
+     "Asked governments to agree on a world standard",
+     "Asked the public which items are necessities"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Murray explain poverty?",
+    "options": [
+     "Capitalism needs a reserve army of labour",
+     "The rich have shut the poor out of good jobs",
+     "Welfare creates a dependent underclass",
+     "Women do most of the unpaid work at home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do Marxists explain poverty?",
+    "options": [
+     "It results from laziness and dependence on the state",
+     "It results from low wages and the needs of capitalism",
+     "It results from bad luck that could happen to anyone",
+     "It results from a lack of charities in poorer areas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Gans say about the functions of poverty?",
+    "options": [
+     "The poor do dirty and dangerous jobs cheaply",
+     "The poor buy the most expensive goods",
+     "The poor help to raise the wages of others",
+     "The poor have the most time for education"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"poverty trap\"?",
+    "options": [
+     "People borrow money and can never pay the interest",
+     "People live in areas where there is no public transport",
+     "People inherit debts that were owed by their parents",
+     "People lose benefits as they earn, so they gain little"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which group is at a higher risk of poverty?",
+    "options": [
+     "Couples with two full-time jobs",
+     "Married pensioners who own a home",
+     "Lone-parent families",
+     "Single people in professional jobs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which view argues for universal benefits and redistribution?",
+    "options": [
+     "New Right",
+     "Social democratic",
+     "Neoliberal",
+     "Libertarian"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Esping-Andersen compare?",
+    "options": [
+     "Types of welfare regime in different countries",
+     "Types of factory work in different industries",
+     "Types of leisure activity in different classes",
+     "Types of poverty line in different centuries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country is a good example of Esping-Andersen's \"social democratic\" regime?",
+    "options": [
+     "The USA",
+     "Germany",
+     "Australia",
+     "Sweden"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Blauner say about technology and alienation?",
+    "options": [
+     "It is lowest on assembly lines and highest in automated plants",
+     "It is the same in every industry, whatever the machines used",
+     "It is highest on assembly lines and lower in automated plants",
+     "It has no link with the kind of machinery that is used at work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Braverman say about managers and technology?",
+    "options": [
+     "They use it to give workers more freedom",
+     "They use it to deskill and control workers",
+     "They use it only when workers ask for it",
+     "They use it to raise the pay of the unskilled"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Friedman criticise Braverman?",
+    "options": [
+     "Managers may give \"responsible autonomy\" to some workers",
+     "Managers never think about how to control their workers",
+     "Workers have always welcomed the use of new technology",
+     "Workers have more skills because machines do less"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Atkinson's \"flexible firm\" have?",
+    "options": [
+     "A secure periphery and no core workers at all",
+     "Only workers who have been there for many years",
+     "Only workers who have the same hours and pay",
+     "A secure core and an insecure periphery of workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Goldthorpe and Lockwood mean by an \"instrumental\" attitude to work?",
+    "options": [
+     "Seeing work mainly as a source of friendship",
+     "Seeing work mainly as a way to serve the public",
+     "Seeing work mainly as a way to earn money",
+     "Seeing work mainly as a chance to be creative"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Jahoda say that people lose when unemployed, besides income?",
+    "options": [
+     "Friends, family, health, religion and the right to vote",
+     "Time structure, social contact, purpose, status and activity",
+     "Skills, qualifications, training, promotion and holidays",
+     "Freedom, privacy, leisure, sleep and time with children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do \"McJobs\" describe?",
+    "options": [
+     "Low-paid, low-skill, routine service jobs",
+     "High-paid, high-skill jobs in new technology",
+     "Jobs in farming that depend on the seasons",
+     "Jobs that are done only by Scottish workers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How has globalisation affected manufacturing work in the UK?",
+    "options": [
+     "Much of it has moved back from countries with lower wages",
+     "It has grown faster than any kind of service work",
+     "It has not been affected by changes in other countries",
+     "Much of it has moved to countries with lower wages"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "A country gets richer, and the incomes of rich and poor double. What happens to relative poverty?",
+    "options": [
+     "It falls by half, as the poor now have twice as much money",
+     "It doubles, as the rich now have much more than the poor",
+     "It stays the same, as the gap in proportion has not changed",
+     "It disappears, as no one is now below the old poverty line"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the strongest evidence against the culture of poverty theory?",
+    "options": [
+     "Most people in poverty have never had any contact with work",
+     "Most people in poverty want work and move in and out of it",
+     "Most people in poverty say that they do not wish to have a job",
+     "Most people in poverty live in the same area as their parents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Most working-age adults in poverty in the UK live in a household where someone works. Which view does this challenge?",
+    "options": [
+     "That poverty is caused by unwillingness to work",
+     "That poverty is caused by low wages and high rents",
+     "That poverty is caused by the way that society is organised",
+     "That poverty is caused by insecure and part-time jobs"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might a definition of poverty be political?",
+    "options": [
+     "It decides how much each person in the country can earn",
+     "It has to be voted on by all adults in a general election",
+     "It has to be the same for every political party and country",
+     "It decides how many people count as poor and who should act"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which reply could a social democrat give to Murray?",
+    "options": [
+     "Benefits are too high, and jobs are easy to find everywhere",
+     "Benefits should be ended so that people have to find work",
+     "Benefits are too low to be attractive, and jobs are lacking",
+     "Benefits have no effect on the lives of those who get them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does feminist theory add to other explanations of poverty?",
+    "options": [
+     "It shows how women choose to be poor so as to care for others",
+     "It shows how unpaid care and unequal sharing leave women poorer",
+     "It shows that poverty is found only in families headed by men",
+     "It shows that income is always shared equally inside the home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which criticism of Blauner is made by Marxists?",
+    "options": [
+     "Alienation comes from ownership, not from the type of machine",
+     "Alienation comes from the type of machine, not from ownership",
+     "Alienation is only a feeling and can't be found in factories",
+     "Alienation is highest among managers and owners of factories"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Gallie found that many workers reported rising skill levels. What does this suggest?",
+    "options": [
+     "Deskilling has happened in every type of job",
+     "Workers do not know how to use computers",
+     "Workers have fewer qualifications than before",
+     "Deskilling has not happened in all jobs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Zero-hours contracts can be seen as freedom or as exploitation. What does the answer depend on?",
+    "options": [
+     "Whether the worker likes the uniform and place of work",
+     "Whether the job is in a town or in the countryside",
+     "Whether the worker really has a choice and other income",
+     "Whether the job was advertised in a newspaper or online"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Bauman describes the poor as \"flawed consumers\". What does he mean?",
+    "options": [
+     "They are praised for refusing to buy goods they do not need",
+     "They are judged for failing to take part in consumer society",
+     "They buy goods that break soon after they have been bought",
+     "They spend more of their income on luxuries than the rich do"
+    ],
+    "answer": 1
+   }
+  ]
+ },
  "3.2.5": {
   "name": "Beliefs in Society",
   "green": [
@@ -4582,6 +6109,1533 @@ const SOCIOLOGY_AQA_ALEVEL_QUESTIONS = {
      "It can be used only by scientists"
     ],
     "answer": 2
+   }
+  ]
+ },
+ "3.2.6": {
+  "name": "Global Development",
+  "green": [
+   {
+    "q": "What is \"development\"?",
+    "options": [
+     "Social and economic change that improves people's lives",
+     "A rise in the number of people who live in a country",
+     "The spread of one country's borders by means of war",
+     "The building of new houses on the edge of a town"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"GNI per person\" measure?",
+    "options": [
+     "The number of people in a country",
+     "The amount of land in a country",
+     "The level of happiness in a country",
+     "Average income in a country"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the Human Development Index combine?",
+    "options": [
+     "Income, crime and religious belief",
+     "Education, land area and climate",
+     "Income, education and life expectancy",
+     "Life expectancy, trade and army size"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"colonialism\"?",
+    "options": [
+     "Trade between two equal countries",
+     "Control of one country by another",
+     "The movement of people to the cities",
+     "The sharing of land between farmers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"neo-colonialism\"?",
+    "options": [
+     "Control of poorer countries by economic means",
+     "The setting up of new towns in empty areas",
+     "A return to rule by kings and by queens",
+     "A way of building in the style of the past"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"transnational corporation\"?",
+    "options": [
+     "A company that is owned by a government",
+     "A company that sells only to its own country",
+     "A company that runs trains and buses",
+     "A company that works in many countries"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"NGO\" stand for?",
+    "options": [
+     "New global order",
+     "National growth office",
+     "Non-governmental organisation",
+     "Nations' general organisation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of these is an NGO?",
+    "options": [
+     "The World Bank",
+     "Oxfam",
+     "Nestlé",
+     "The Treasury"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"bilateral aid\"?",
+    "options": [
+     "Aid given by one country directly to another",
+     "Aid given by a group through an agency",
+     "Aid collected by a charity from the public",
+     "Aid that has to be paid back in two parts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"multilateral aid\"?",
+    "options": [
+     "Aid given from one country to another",
+     "Aid that is given many times each year",
+     "Aid that is given only in the form of food",
+     "Aid given through an international body"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"tied aid\"?",
+    "options": [
+     "Aid that is given with no conditions of any kind",
+     "Aid that is wrapped and sent in large packages",
+     "Aid that must be spent on goods from the donor",
+     "Aid that is given equally by two countries"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"fair trade\"?",
+    "options": [
+     "Trade with no taxes or limits between countries",
+     "Trade that gives producers a better, stable price",
+     "Trade that takes place at a yearly market",
+     "Trade in which goods are swapped, not sold"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"urbanisation\"?",
+    "options": [
+     "A growing share of people living in towns and cities",
+     "A fall in the number of people who live in cities",
+     "A plan to give every village clean running water",
+     "A law that stops people from building on farms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"industrialisation\"?",
+    "options": [
+     "A shift from manufacturing to farming",
+     "A shift from cities to the countryside",
+     "A shift from trade to charity",
+     "A shift from farming to manufacturing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"sustainable development\" mean?",
+    "options": [
+     "Growing as fast as possible whatever the cost",
+     "Keeping a country just as it was in the past",
+     "Meeting today's needs without harming the future",
+     "Giving aid for ever to the poorest countries"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which theory says that poor countries should follow the West's path?",
+    "options": [
+     "Dependency theory",
+     "Modernisation theory",
+     "World-systems theory",
+     "Post-development theory"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which theory says that rich countries keep poor countries poor?",
+    "options": [
+     "Dependency theory",
+     "Modernisation theory",
+     "Neoliberalism",
+     "Functionalism"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who wrote about the \"development of underdevelopment\"?",
+    "options": [
+     "Walt Rostow",
+     "Talcott Parsons",
+     "Milton Friedman",
+     "André Gunder Frank"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who developed world-systems theory?",
+    "options": [
+     "Walt Rostow",
+     "Peter Bauer",
+     "Immanuel Wallerstein",
+     "Anthony Giddens"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"demographic transition\"?",
+    "options": [
+     "A change from low to high birth and death rates",
+     "A change from high to low birth and death rates",
+     "A movement of people from one region to another",
+     "A movement from a young to a middle-aged leader"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What are Rostow's five stages?",
+    "options": [
+     "Traditional, preconditions, take-off, drive to maturity, high mass consumption",
+     "Traditional, colonial, industrial, urban, global",
+     "Preconditions, revolution, take-off, decline, recovery",
+     "Farming, mining, trade, manufacturing, services"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which stage of Rostow's model needs investment to start growth that feeds itself?",
+    "options": [
+     "Traditional society",
+     "High mass consumption",
+     "Drive to maturity",
+     "Take-off"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Parsons see as barriers to development?",
+    "options": [
+     "Modern values, such as achievement and individualism",
+     "High levels of education among women and the young",
+     "Traditional values, such as fatalism and ascription",
+     "High levels of trade with countries in the West"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Frank mean by \"metropolis\" and \"satellite\"?",
+    "options": [
+     "Large cities and the space technology that they use",
+     "Rich core countries and the poor ones they exploit",
+     "Capital cities and the small villages close to them",
+     "Trade unions and the workers who belong to them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In world-systems theory, what is the \"semi-periphery\"?",
+    "options": [
+     "Countries between the core and the periphery",
+     "The poorest countries in the whole world",
+     "The outer edge of a large industrial city",
+     "Countries that do not trade with any others"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which policy do neoliberals favour for development?",
+    "options": [
+     "High taxes, public ownership and more state control",
+     "Closed borders, high tariffs and local production",
+     "More loans with no conditions and higher state wages",
+     "Free markets, privatisation and less state spending"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were \"structural adjustment programmes\"?",
+    "options": [
+     "Plans to rebuild homes after an earthquake or a flood",
+     "Projects in which engineers repaired roads and bridges",
+     "Loans that required market reforms and cuts in spending",
+     "Grants that countries could spend in whatever way they chose"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Hayter describe aid?",
+    "options": [
+     "A free gift that serves only the receiver",
+     "A form of imperialism that serves the donor",
+     "A waste of time that has no effect at all",
+     "A loan that is always paid back in full"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Moyo argue about aid to Africa?",
+    "options": [
+     "It has led to dependency and corruption",
+     "It has led to growth and good government",
+     "It has been far too small to have any effect",
+     "It has been given only to the richest countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Sachs argue about aid?",
+    "options": [
+     "Aid of any kind will always make poverty much worse",
+     "Aid should be replaced by loans at high interest",
+     "Aid should be given only after a war has ended",
+     "Enough well-targeted aid can break the poverty trap"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How can TNCs harm poorer countries?",
+    "options": [
+     "By paying high wages and leaving profits behind",
+     "By obeying strict laws on safety and pollution",
+     "By paying low wages and taking profits out",
+     "By training too many local people as managers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Fröbel and others mean by the \"new international division of labour\"?",
+    "options": [
+     "Farming moved from developing countries to rich ones",
+     "Manufacturing moved to developing countries with cheap labour",
+     "Workers in rich and poor countries were paid the same",
+     "Services were shared out equally among all countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Boserup show about women and development?",
+    "options": [
+     "Development plans often ignored women's work in farming",
+     "Development plans were mostly written by women farmers",
+     "Women did very little of the farming in most of Africa",
+     "Women gained more than men did from new farm machinery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Malthus claim about population?",
+    "options": [
+     "It grows more slowly than food supply",
+     "It stays the same in every generation",
+     "It falls when people have more food",
+     "It grows faster than food supply"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How would Boserup or Adamson answer Malthus?",
+    "options": [
+     "High birth rates cause poverty, and nothing else does",
+     "Birth rates have no link with poverty or with food",
+     "Poverty causes high birth rates, not the other way round",
+     "Food supply is fixed and can never be made to grow"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"comparative advantage\" mean in trade?",
+    "options": [
+     "Countries gain by making every product that they need at home",
+     "Countries gain by making what they produce most efficiently",
+     "Countries lose if they sell goods to richer trading partners",
+     "Countries lose if they specialise in only a few products"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the problem with relying on one cash crop?",
+    "options": [
+     "A fall in the world price can ruin the economy",
+     "A rise in the world price can ruin the economy",
+     "The crop can never be sold to other countries",
+     "The crop can be eaten only by local people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Escobar's \"post-development\" view claim?",
+    "options": [
+     "Development is a natural process found everywhere",
+     "Development has been a success in every country",
+     "Development needs far more money from the West",
+     "Development is a Western idea imposed on others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may war affect development?",
+    "options": [
+     "It always leads to faster economic growth",
+     "It has no effect on people who do not fight",
+     "It destroys schools, health care and trade",
+     "It increases the number of jobs in tourism"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Collier mean by the \"bottom billion\"?",
+    "options": [
+     "People who live in the lowest-lying areas of land",
+     "People in countries stuck in traps such as conflict",
+     "People who are at the bottom of every rich society",
+     "People who earn over a billion dollars in total"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "South Korea grew quickly with a strong state that guided industry. Which two theories does this challenge?",
+    "options": [
+     "Neoliberalism, and the idea that dependency can't be escaped",
+     "Neoliberalism, and the idea that states can help with growth",
+     "Dependency theory, and the idea that aid has never been useful",
+     "World-systems theory, and the idea that countries can move up"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the main weakness of Rostow's model?",
+    "options": [
+     "It assumes many paths and ignores economic growth",
+     "It blames the West and ignores values within a country",
+     "It looks at culture only and ignores money and industry",
+     "It assumes one path and ignores colonial exploitation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might high GNI per person hide poor development?",
+    "options": [
+     "Income may be shared equally, with good health and schools",
+     "Prices may be low, so people can afford more than it shows",
+     "Income may be held by a few, with poor health and schools",
+     "Numbers may be too small, so that people seem to be poorer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which criticism could be made of both modernisation and dependency theory?",
+    "options": [
+     "They treat developing countries as active and all different",
+     "They treat developing countries as passive and all alike",
+     "They ignore the influence that rich countries have had",
+     "They ignore the economy and look only at people's beliefs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might a neo-Marxist view the work of NGOs?",
+    "options": [
+     "They ease suffering but leave the unequal system in place",
+     "They end the unequal system but ignore people's suffering",
+     "They are controlled by the poor and threaten rich nations",
+     "They have more money and power than governments or firms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Fair trade helps some farmers. What limit would a dependency theorist point to?",
+    "options": [
+     "Poor countries now control the price of goods in rich ones",
+     "Rich countries have stopped buying from farmers in the South",
+     "Rich countries now pay the same price for all of their goods",
+     "Poor countries still depend on selling raw goods to the rich"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the \"resource curse\" describe?",
+    "options": [
+     "Countries with no oil or minerals always have slow growth and conflict",
+     "Countries that share resources with others soon become much poorer",
+     "Countries rich in oil or minerals may have slow growth and conflict",
+     "Countries that protect resources can never build factories or roads"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do ecologists question whether all countries can reach \"high mass consumption\"?",
+    "options": [
+     "People in poor countries do not want more goods",
+     "The planet does not have the resources for it",
+     "The cost of transport would be far too low",
+     "The number of factories is limited by world law"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which evidence best supports investment in girls' education?",
+    "options": [
+     "It is linked with lower birth rates and healthier children",
+     "It is linked with higher birth rates and less healthy children",
+     "It has been shown to have no effect beyond the school itself",
+     "It has been shown to reduce the number of jobs that men have"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the rise of China suggest about world-systems theory?",
+    "options": [
+     "Countries can never move between zones, as Wallerstein said",
+     "The core no longer has any need for the periphery at all",
+     "The periphery has become larger than at any time before",
+     "Countries can move between zones, as Wallerstein allowed"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "3.2.7": {
+  "name": "The Media",
+  "green": [
+   {
+    "q": "What are the \"new media\"?",
+    "options": [
+     "Newspapers and magazines that were set up last year",
+     "Digital and interactive media, such as social networks",
+     "Television channels that show only news programmes",
+     "Films that are based on books that are still popular"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"convergence\"?",
+    "options": [
+     "Different kinds of media available on one device",
+     "Many people meeting in one place to watch a film",
+     "Two newspapers taking the same view on an issue",
+     "A company that sells only one kind of product"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"interactivity\"?",
+    "options": [
+     "Users can only watch or listen to content",
+     "Actors work closely with one another on a set",
+     "Newspapers agree to share their stories",
+     "Users can respond to and create content"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"digital divide\"?",
+    "options": [
+     "The split between AM and FM radio",
+     "A gap between two political parties online",
+     "Unequal access to digital technology",
+     "A screen that shows two pictures at once"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"vertical integration\"?",
+    "options": [
+     "One company owns many newspapers that compete",
+     "One company owns every stage of making and selling media",
+     "Two companies share the cost of making one film",
+     "A company employs people of every social class"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"horizontal integration\"?",
+    "options": [
+     "One company owns several outlets of the same kind of media",
+     "One company owns every stage from making to selling",
+     "One company sells media products in only one country",
+     "One company sells products that have no link with media"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"media conglomerate\"?",
+    "options": [
+     "A group of journalists who write for one paper",
+     "A law that limits what the media can publish",
+     "A meeting where editors choose the day's news",
+     "A large company that owns many kinds of media"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"agenda setting\"?",
+    "options": [
+     "Writing a list of guests for a television show",
+     "Setting the price of an advertisement",
+     "Deciding which topics people think about",
+     "Choosing the times at which programmes are shown"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"gatekeeping\" in the media?",
+    "options": [
+     "Charging people a fee to read stories on a website",
+     "Choosing which stories are let through and which are not",
+     "Keeping photographers away from famous people's homes",
+     "Making sure that only adults can watch some films"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"norm setting\" mean?",
+    "options": [
+     "Encouraging some behaviour and discouraging other behaviour",
+     "Making every news story the same length and style",
+     "Deciding on the wages of people in the media industry",
+     "Measuring how many people watch an average programme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a \"stereotype\"?",
+    "options": [
+     "A type of printer used for newspapers",
+     "A sound system used in cinemas",
+     "A person who is typical in every way",
+     "A fixed, oversimplified image of a group"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"symbolic annihilation\"?",
+    "options": [
+     "Ending a television series with the hero's death",
+     "Destroying statues and symbols after a war",
+     "Leaving a group out, or showing it in a trivial way",
+     "Showing a group in a wide range of realistic roles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who used \"symbolic annihilation\" to describe how women are shown?",
+    "options": [
+     "Marjorie Ferguson",
+     "Gaye Tuchman",
+     "Laura Mulvey",
+     "Angela McRobbie"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the hypodermic syringe model?",
+    "options": [
+     "Media messages directly affect a passive audience",
+     "Media messages are discussed with opinion leaders first",
+     "Audiences use the media to meet their own needs",
+     "Audiences read media messages in different ways"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the two-step flow model?",
+    "options": [
+     "Media messages affect people directly and at once",
+     "People watch a programme twice before they react",
+     "News goes from television first and then to papers",
+     "Opinion leaders pass on and shape media messages"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which model asks what people do with the media?",
+    "options": [
+     "Hypodermic syringe",
+     "Cultural effects",
+     "Uses and gratifications",
+     "Two-step flow"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"public service broadcasting\"?",
+    "options": [
+     "Broadcasting paid for by advertising and meant to make a profit",
+     "Broadcasting paid for by the public and meant to serve all",
+     "Broadcasting made by members of the public on their phones",
+     "Broadcasting shown in public places such as stations"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is the BBC mainly paid for?",
+    "options": [
+     "The television licence fee",
+     "Advertising between shows",
+     "Donations from its viewers",
+     "Money from newspapers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"popular culture\"?",
+    "options": [
+     "Culture enjoyed only by a small, wealthy group",
+     "Culture from the distant past that few know",
+     "Culture that is taught in universities only",
+     "Culture enjoyed by large numbers of ordinary people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"cultural imperialism\"?",
+    "options": [
+     "One society's army taking control of another by force",
+     "A ruler who pays for new museums and concert halls",
+     "One society's culture dominating others through the media",
+     "A love of old buildings from the days of empire"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What do Marxists of the manipulative (instrumental) kind say about owners?",
+    "options": [
+     "They leave all of the content to editors and to audiences",
+     "They directly control content to spread ruling-class ideas",
+     "They have no real power, because the state owns the media",
+     "They produce only what audiences have said that they want"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do pluralists say decides media content?",
+    "options": [
+     "What audiences want to buy",
+     "What owners tell editors to print",
+     "What the government orders",
+     "What the police allow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do neo-Marxists (hegemonic) explain bias in the media?",
+    "options": [
+     "Journalists are ordered by owners to write every single word",
+     "Journalists are paid by political parties to change their views",
+     "Journalists have no training and so make a lot of mistakes",
+     "Journalists share a white, male, middle-class view of the world"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Curran and Seaton say about ownership in Britain?",
+    "options": [
+     "Ownership has been spread evenly across thousands of small firms",
+     "Ownership has always been in the hands of journalists",
+     "A few \"press barons\" and companies have owned most papers",
+     "The state has owned most of the newspapers since 1945"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Bagdikian show about US media?",
+    "options": [
+     "Ownership has become spread across many more companies",
+     "Ownership has become concentrated in fewer companies",
+     "Ownership has passed from companies to the government",
+     "Ownership has moved from the USA to firms in Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do \"neophiliacs\" think about the new media?",
+    "options": [
+     "They give people more choice and voice",
+     "They give people less choice and voice",
+     "They will soon be replaced by print",
+     "They have had no effect on society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do \"cultural pessimists\" think about the new media?",
+    "options": [
+     "New companies have ended the power of the older media firms",
+     "They have made democracy stronger and politics more honest",
+     "They have made audiences better informed than ever before",
+     "Old companies dominate them, and they spread poor-quality content"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Galtung and Ruge write about?",
+    "options": [
+     "Media ownership",
+     "The male gaze",
+     "News values",
+     "Cyberbullying"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does \"personalisation\" make a story more newsworthy?",
+    "options": [
+     "People prefer stories about large organisations",
+     "People relate to stories about individuals",
+     "People trust stories that contain statistics",
+     "People avoid stories that have pictures"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Glasgow University Media Group argue about news?",
+    "options": [
+     "Language and images favour the views of the powerful",
+     "Language and images favour the views of trade unions",
+     "News is a neutral record of what has happened in the world",
+     "News is based only on what most viewers want to see"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"churnalism\", as Davies describes it?",
+    "options": [
+     "Writing the same story again to win a prize",
+     "Reporting on events in churches and temples",
+     "Refusing to print stories about celebrities",
+     "Using press releases without checking them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Mulvey mean by the \"male gaze\" in film?",
+    "options": [
+     "The camera shows men as objects for women to look at",
+     "Most people who go to the cinema are men",
+     "The camera shows women as objects for men to look at",
+     "Most film stars look straight into the camera"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Jhally say of women in music videos?",
+    "options": [
+     "They are shown mainly as strong leaders",
+     "They are shown to appeal to men's fantasies",
+     "They are shown as less attractive than men",
+     "They are shown only in videos made by women"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How has the working class often been shown, according to Newman?",
+    "options": [
+     "As a problem, or in a narrow range of roles",
+     "As powerful, with a wide range of roles",
+     "As the group that owns most of the wealth",
+     "As the group that is best at managing money"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did van Dijk describe news stories about ethnic minorities?",
+    "options": [
+     "They link minorities with success, wealth and power",
+     "They show minorities in the same way as the majority",
+     "They show minorities as the main source of news",
+     "They link minorities with crime, threat and problems"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Barnes describe images of disabled people?",
+    "options": [
+     "As powerful, wealthy, wise or kind",
+     "As ordinary people in everyday life",
+     "As pitiable, evil, brave or a burden",
+     "As the main heroes in most films"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Hall mean by an \"oppositional reading\"?",
+    "options": [
+     "The audience accepts the message in full",
+     "The audience rejects the message",
+     "The audience accepts part of the message",
+     "The audience does not understand the message"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Morley find when he studied viewers of the programme Nationwide?",
+    "options": [
+     "Groups read the programme in different ways",
+     "Groups all read the programme in the same way",
+     "Viewers did not remember the programme",
+     "Viewers believed all that they had seen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Bandura's Bobo doll experiment suggest?",
+    "options": [
+     "Children never copy violence that they see",
+     "Adults copy violence more than children do",
+     "Toys make children less violent over time",
+     "Children may copy violence that they see"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do Flew and others say about globalisation and popular culture?",
+    "options": [
+     "New media have cut countries off from each other",
+     "New media have ended the culture of consumption",
+     "New media spread a shared culture across the world",
+     "New media have made local culture impossible"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the best pluralist reply to Marxists on ownership?",
+    "options": [
+     "Owners need no audiences, so they can say what they want to say",
+     "Owners need audiences, so they must give people what they want",
+     "Owners are all wealthy men, so they share the same political views",
+     "Owners are often in court, so they have no time to control content"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which fact best supports the Marxist view of ownership?",
+    "options": [
+     "A few companies control most of the national press in Britain",
+     "Many people now read the news on a phone or on a computer",
+     "Newspapers have fewer readers than they had twenty years ago",
+     "Journalists are trained to separate fact and opinion in news"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might \"citizen journalism\" change news values?",
+    "options": [
+     "Ordinary people can stop the media from publishing events",
+     "Journalists are no longer allowed to report from other countries",
+     "Journalists now have to pay ordinary people for each story",
+     "Ordinary people can publish events that the media ignore"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which criticism of effects research do Gauntlett and others make?",
+    "options": [
+     "Laboratory settings show too clearly how people behave in real life",
+     "Children are never affected by what they see around them",
+     "Laboratory settings do not show how people behave in real life",
+     "Children in the studies were older than they said they were"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the cultural effects model differ from the hypodermic model?",
+    "options": [
+     "It sees effects as instant and the same for all",
+     "It sees effects as slow and built up over time",
+     "It sees no effects at all on any kind of audience",
+     "It sees audiences as having control over owners"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What would a postmodernist such as Strinati say about media today?",
+    "options": [
+     "The line between media images and reality has become blurred",
+     "The line between media images and reality is now much clearer",
+     "The media only reflect what already exists in the real world",
+     "The media have less influence now than at any time in the past"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument challenges the idea of cultural imperialism?",
+    "options": [
+     "Local audiences accept global products without any change",
+     "Western companies own most of the world's film studios",
+     "Western brands are found in almost every country",
+     "Local audiences adapt global products to their own culture"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Gill says that women in adverts are now shown as active and choosing. Why does she still see a problem?",
+    "options": [
+     "Their power is based on having a good education",
+     "They are now shown less often than before",
+     "Their power is still based on being attractive",
+     "They are now shown only in jobs in politics"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which point best shows the limits of the digital revolution for democracy?",
+    "options": [
+     "Governments and companies have no way to see what users do",
+     "Governments and companies can track and shape what users see",
+     "Users can read news from many different countries",
+     "Users can sign petitions and organise protests"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might a neo-Marxist explain positive images of the royal family and the wealthy?",
+    "options": [
+     "They make inequality seem natural and even attractive",
+     "They make inequality seem unfair and in need of change",
+     "They are demanded by the audiences who pay for papers",
+     "They are the result of random choices made by editors"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "3.2.8": {
+  "name": "Stratification and Differentiation",
+  "green": [
+   {
+    "q": "What is \"social stratification\"?",
+    "options": [
+     "Society in which everyone is equal",
+     "Society with no contact between groups",
+     "Society arranged in unequal layers",
+     "Society that is ruled by religious leaders"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a \"caste\" system?",
+    "options": [
+     "An open system based on income and jobs",
+     "A closed system based on birth and religion",
+     "A closed system based on age and strength",
+     "An open system based on elections"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"social mobility\"?",
+    "options": [
+     "Movement up or down between social classes",
+     "Movement of people from towns to the country",
+     "Movement of workers from one firm to another",
+     "Movement of goods between countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"intergenerational\" mobility?",
+    "options": [
+     "Movement within one person's working life",
+     "Movement between one country and another",
+     "Movement between two jobs at the same level",
+     "Movement between a parent's class and their child's"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"intragenerational\" mobility?",
+    "options": [
+     "Movement between a parent's class and their child's",
+     "Movement by a whole class at the same time",
+     "Movement within one person's own lifetime",
+     "Movement between towns within one year"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are \"life chances\"?",
+    "options": [
+     "Chances to win money in a lottery",
+     "Opportunities for things that society values, such as health",
+     "The number of years that a person has lived",
+     "Decisions about how to spend free time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is \"wealth\"?",
+    "options": [
+     "The value of what a person owns, such as property",
+     "The amount that a person earns each month",
+     "The amount that a person pays in taxes",
+     "The value of the benefits that a person gets"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"income\"?",
+    "options": [
+     "The total value of a person's property",
+     "A sum that is left in a person's will",
+     "The price of a person's house",
+     "A flow of money, such as wages"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does NS-SEC stand for?",
+    "options": [
+     "National Survey of Social and Economic Change",
+     "New System for Sorting Employers and Companies",
+     "National Statistics Socio-economic Classification",
+     "National Standards for Safety and Equal Conditions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who sorted people into \"party\", \"class\" and \"status\"?",
+    "options": [
+     "Karl Marx",
+     "Max Weber",
+     "Kingsley Davis",
+     "John Goldthorpe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Weber mean by \"status\"?",
+    "options": [
+     "Social honour or prestige",
+     "Ownership of a factory",
+     "Membership of a political party",
+     "The amount of wealth inherited"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is \"the glass ceiling\"?",
+    "options": [
+     "A rule that stops women from working at night",
+     "A limit on how much money a company can earn",
+     "A roof design used in modern office buildings",
+     "An unseen barrier that stops women reaching top jobs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the \"gender pay gap\"?",
+    "options": [
+     "The difference between what men and women spend",
+     "The time that women take off work to have a child",
+     "The difference between men's and women's average pay",
+     "The fall in pay when a worker reaches retirement"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"ageism\"?",
+    "options": [
+     "The scientific study of how people grow old",
+     "Prejudice or discrimination based on age",
+     "The belief that wisdom comes with old age",
+     "The rise in the number of older people"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is an \"underclass\"?",
+    "options": [
+     "A group at the bottom, cut off from the rest of society",
+     "A group of pupils who have been put in the lowest set",
+     "A group of workers who work below ground in mines",
+     "A group that owns wealth but has no paid work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the \"bourgeoisie\" in Marx's theory?",
+    "options": [
+     "The class that sells its labour for a wage",
+     "The class that lives only on state benefits",
+     "The class that works in offices and shops",
+     "The class that owns the means of production"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is \"embourgeoisement\"?",
+    "options": [
+     "The middle class taking on working-class lifestyles",
+     "The rich losing their money in an economic crash",
+     "Workers taking on middle-class lifestyles and values",
+     "The poor being pushed out of cities by high rents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is \"proletarianisation\"?",
+    "options": [
+     "Factory workers becoming more like the middle class",
+     "Office workers becoming more like the working class",
+     "Workers becoming the owners of their own factories",
+     "Workers moving from the countryside to the towns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the \"transnational capitalist class\"?",
+    "options": [
+     "A global elite whose interests go beyond one country",
+     "Workers who travel between countries to find jobs",
+     "Politicians who represent their country abroad",
+     "Shopkeepers who sell goods from other countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the social model say disables people?",
+    "options": [
+     "Their own bodies",
+     "Their lack of effort",
+     "Medical treatment",
+     "Barriers in society"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Davis and Moore see stratification as necessary?",
+    "options": [
+     "It makes sure that every person has the same rewards for their work",
+     "It gives the ruling class a way to exploit those who work for them",
+     "It makes sure that the most able people fill the most important roles",
+     "It gives people a reason to join together and to change society"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which criticism did Tumin make of Davis and Moore?",
+    "options": [
+     "Stratification rewards talent wherever it is found",
+     "Stratification may waste talent by blocking the poor",
+     "Stratification makes everyone feel equally valued",
+     "Stratification exists only in very small societies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Weber's idea of class differ from Marx's?",
+    "options": [
+     "He saw market position, skills and qualifications as important",
+     "He saw only the ownership of property as being important",
+     "He saw class as having no effect on what people could buy",
+     "He saw class as disappearing in every modern society"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an advantage of the NS-SEC over the older Registrar General's scale?",
+    "options": [
+     "It is based on wealth and covers the richest owners of property",
+     "It is based only on how much skill a manual job needs",
+     "It is based on what people think their own class is",
+     "It is based on employment relations and covers the unemployed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the main problem with using occupation to measure class?",
+    "options": [
+     "It includes those without jobs and counts inherited wealth twice",
+     "It is impossible to find out what job most people do",
+     "It leaves out those without jobs and ignores inherited wealth",
+     "It has no link at all with income, health or education"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Great British Class Survey (Savage, 2013) add to occupation?",
+    "options": [
+     "Age and religion",
+     "Social and cultural capital",
+     "Height and health",
+     "Region and accent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many classes did the Great British Class Survey describe?",
+    "options": [
+     "Seven",
+     "Two",
+     "Three",
+     "Five"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Goldthorpe and Lockwood's Luton study find?",
+    "options": [
+     "Affluent workers had become fully middle class",
+     "Affluent workers had joined the ruling class",
+     "Affluent workers earned less than office clerks",
+     "Affluent workers had not become middle class"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Oxford Mobility Study (Goldthorpe, 1980) find?",
+    "options": [
+     "No upward mobility, but equal relative chances",
+     "Much downward mobility and equal relative chances",
+     "Much upward mobility, but unequal relative chances",
+     "No mobility of any kind and unequal relative chances"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the \"1:2:4 rule of relative hope\"?",
+    "options": [
+     "Working-class boys had about four times the chance of middle-class boys",
+     "Middle-class boys had about four times the chance of working-class boys",
+     "Four out of ten working-class boys reached the highest class of all",
+     "One out of four middle-class boys fell into the lowest class of all"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Saunders say explains most of social mobility?",
+    "options": [
+     "Merit, based on ability and effort",
+     "Luck, based on being in the right place",
+     "Class, based on inherited wealth",
+     "Education, based on type of school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Goldthorpe's early work on mobility attract criticism from feminists?",
+    "options": [
+     "It left out men",
+     "It used only interviews with women",
+     "It said that women were more mobile",
+     "It left out women"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Heath and Britten point out about \"cross-class\" families?",
+    "options": [
+     "A wife's job is always of the same class as her husband's",
+     "A wife's job has no effect on the family's income",
+     "A wife's job may be of a higher class than her husband's",
+     "A wife's job is less important than her children's jobs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do Barron and Norris mean by the \"dual labour market\"?",
+    "options": [
+     "Jobs in factories and jobs on farms or in forests",
+     "Secure, well-paid jobs and insecure, badly paid ones",
+     "Jobs done by day and jobs done during the night",
+     "Work for a wage and work for a family business"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which sociologist listed six structures of patriarchy, including paid work and violence?",
+    "options": [
+     "Sylvia Walby",
+     "Catherine Hakim",
+     "Shulamith Firestone",
+     "Christine Delphy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Hakim's \"preference theory\"?",
+    "options": [
+     "Women are forced by law to stay out of work",
+     "Employers prefer to hire women for most jobs",
+     "Men prefer to stay at home if they are paid",
+     "Women choose different balances of work and home"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do Marxists such as Castles and Kosack see migrant workers?",
+    "options": [
+     "As a group of employers who exploit the working class",
+     "As the most highly paid part of the working class",
+     "As a reserve army of labour that divides the working class",
+     "As workers who have taken control of the trade unions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the medical model say about disability?",
+    "options": [
+     "Society's barriers are the problem",
+     "The person's impairment is the problem",
+     "Low income is the problem",
+     "The media's images are the problem"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Sklair say about the transnational capitalist class?",
+    "options": [
+     "It promotes global consumerism and its own interests",
+     "It promotes national culture and local interests",
+     "It promotes higher taxes on the largest companies",
+     "It promotes equal pay in every part of the world"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Pakulski and Waters claim in 1996?",
+    "options": [
+     "Class is stronger, as status and lifestyle matter less",
+     "Class is hidden, as people refuse to say what they earn",
+     "Class is global, as all workers now earn the same wage",
+     "Class is dead, as status and lifestyle matter more"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Absolute mobility rises while relative mobility stays the same. What does this mean?",
+    "options": [
+     "More people move up, and class background no longer has any effect",
+     "Fewer people move up, and class background matters more than before",
+     "More people move up, but class background matters as much as before",
+     "Fewer people move up, but class background no longer has any effect"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What best explains the high upward mobility of the mid-twentieth century?",
+    "options": [
+     "A fall in the number of professional and managerial jobs",
+     "Growth in the number of professional and managerial jobs",
+     "A rise in the number of people who inherited property",
+     "A fall in the number of people who stayed on at school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Saunders says that class differences in ability explain much of the pattern. How would Savage and Egerton reply?",
+    "options": [
+     "Pupils of equal ability still had unequal chances",
+     "Pupils of equal ability always had equal chances",
+     "Ability can't be measured in people from any class",
+     "Ability has the same effect in every social class"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument shows that class still matters, against Pakulski and Waters?",
+    "options": [
+     "Class no longer affects how most people choose to vote",
+     "People now build identities through what they consume",
+     "People rarely talk about class in their everyday life",
+     "Class still affects health, education and length of life"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might intersectionality be useful for the study of life chances?",
+    "options": [
+     "It shows that class is always more important than other divisions",
+     "It shows that ethnicity and gender have the same effect on all",
+     "It shows how class, gender and ethnicity combine for one person",
+     "It shows that each division should be studied on its own"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best criticism of Davis and Moore from the evidence on wealth?",
+    "options": [
+     "Many of the richest had the best exam results",
+     "Many of the richest inherited their position",
+     "Many of the poorest have never had a job",
+     "Many of the poorest have rich parents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which finding would challenge Hakim's preference theory?",
+    "options": [
+     "Many mothers want full-time work but can't find affordable childcare",
+     "Many mothers want part-time work and are happy with their hours",
+     "Many women without children work full time in professional jobs",
+     "Many women with children have partners who earn a high wage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a weakness of the \"underclass\" theory of Murray?",
+    "options": [
+     "It blames the lack of jobs and not the culture of the poor",
+     "It ignores lone parents and people who live on benefits",
+     "It ignores the part that welfare payments may have to play",
+     "It blames the culture of the poor and not the lack of jobs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Braverman's argument about deskilling relate to class?",
+    "options": [
+     "Manual workers gain control over work and become more like managers",
+     "Managers lose their jobs and become part of the poorest group",
+     "Office workers lose control over work and become more like manual workers",
+     "Skilled workers leave their firms and become small employers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How might globalisation increase inequality within rich countries?",
+    "options": [
+     "Low-skilled jobs come from abroad while returns to capital fall",
+     "Low-skilled jobs move abroad while returns to capital rise",
+     "High-skilled jobs move to the poor and wages become equal",
+     "High-skilled jobs disappear and all wages fall together"
+    ],
+    "answer": 1
    }
   ]
  },

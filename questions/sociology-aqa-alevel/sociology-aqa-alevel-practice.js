@@ -879,6 +879,131 @@ const SOCIOLOGY_AQA_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "3.2.1": {
+  "name": "Culture and Identity",
+  "questions": [
+   {
+    "q": "Outline two types of social control used in socialisation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Rewards (1), such as praise for good manners (1)\nPunishments (1), such as being told off or left out (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which the peer group may shape identity.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pressure to conform (1), such as wearing the same style of clothes (1)\nShared interests (1), such as music, that give a sense of belonging (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two features of folk culture.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It is local (1), as it belongs to a particular community (1)\nIt is passed on by word of mouth (1), as with songs and stories (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which work may affect identity.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It gives status (1), as some jobs carry more respect (1)\nIt gives a social group (1), as workmates share experiences (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which disability may affect how a person is seen by others.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It may become a master status (1), so people see only the impairment (1)\nPeople may show pity (1), which treats the person as dependent (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three ways in which the media may shape identity.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Role models (1), as people copy celebrities (1)\nRepresentation (1), as stereotypes affect how groups see themselves (1)\nBrands and adverts (1), as they link goods with a certain lifestyle (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: A new baby can't speak or follow rules. By the age of five, most children know how to behave in many situations and see themselves as a boy or a girl.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which primary socialisation shapes a child.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Follow rules\": learning norms by imitation and by rewards and punishments\nParsons on internalising values\n\"As a boy or a girl\": Oakley on canalisation and other processes\nAnalysis: children are not passive, and nature may play a part, but feral children show the need for contact\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Many young people in Britain have parents or grandparents who were born abroad. At home they may follow one set of customs, while with friends they follow another.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which migration may affect identity.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"One set of customs\": cultural transmission in the family\nGhuman on respect for parents' values\n\"With friends they follow another\": code switching, and hybrid identities (Back, Butler)\nAnalysis: some feel torn between two cultures, others are at ease\nRacism may strengthen ethnic identity\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Going to an art gallery may impress some people. Knowing a lot about reality television may not. Schools teach some kinds of culture but not others.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which culture may be linked to power.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"May impress some people\": Bourdieu on cultural capital and distinction\nHigh culture is defined by those with power\n\"Schools teach some kinds\": legitimate culture\nReproduces inequality\nAnalysis: postmodernists say that the line has blurred, and middle-class people are now \"cultural omnivores\"\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: People in one town flew the flag for the World Cup. Some said that it showed pride. Others felt that it shut them out.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which national identity may unite or divide people.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Showed pride\": Durkheim-style solidarity through ritual and symbols\nAnderson's imagined community\n\"Shut them out\": ethnic view of the nation against a civic one\nGilroy on ideas of Britishness that ignore Black people\nAnalysis: devolution and globalisation have made national identity more complex\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two differences between functionalist and Marxist views of culture.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Functionalist: culture is a shared set of values, the \"social glue\"\nSocialisation creates consensus\nMarxist: dominant culture reflects the ruling class\nIt hides exploitation and so prevents change\nWilliams adds that there are also residual and emergent cultures\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which gender identities have changed.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Femininity: more women define themselves by career as well as family\nSharpe's studies\nJackson on \"ladettes\"\nMasculinity: decline of industrial jobs and new images of men\nConnell on several masculinities, though hegemonic masculinity remains strong\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which age may be seen as socially constructed.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Differences between societies: old age brings respect in some cultures but low status in others\nTurnbull and others found different treatment\nChanges over time: youth as a stage grew with longer schooling and consumer goods after 1945\nThird-age and fourth-age ideas show that later life is being redefined\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which sexuality may be linked with identity.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Construction: McIntosh wrote of the homosexual role as a social creation\nWeeks shows that sexual identities have changed over time\nPolitics and culture: shared experience of stigma can create community and pride\nBut some people do not see sexuality as central to who they are\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which individuals may manage a stigmatised identity.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Concealing: Goffman's \"discreditable\" people may hide information, such as a past conviction\nThis causes worry about being found out\nResisting: collective action, such as the disabled people's movement, rejects the label\nImpression management depends on the audience\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Functionalists believe that children learn shared values that hold society together. Others ask whose values these are.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate sociological explanations of the role of socialisation.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Functionalist: Durkheim, Parsons\nMarxist: Althusser, Bowles and Gintis\nFeminist: Oakley, McRobbie\nInteractionist: Mead, Cooley, Handel\nPostmodern: media and choice\nWrong: over-socialised view\nNature and nurture\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Some say that the world is becoming one culture. Others say that there is more variety than ever.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the impact of globalisation on culture and identity.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Homogenisation: Ritzer, cultural imperialism\nHall: three possible effects on identity\nHybridity\nResistance: revival of local or religious identity\nGlocalisation\nTransnational identities\nConsumption\nMarxist critique\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Class was once a clear source of identity. Some say that it has been replaced by gender, ethnicity, age or lifestyle.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that social class is no longer an important source of identity.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Traditional working-class and middle-class identities\nDecline of industry\nPostmodern: Pakulski and Waters, Clark and Lipset\nSavage's ambivalence\nBourdieu\nSkeggs on respectability among working-class women\nMarshall found class was the most common identity in the 1980s\nIntersection\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Goffman saw everyday life as a performance. Other sociologists look at the wider structures that shape who we can be.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of interactionist views of the self and identity.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Mead: I and me\nCooley: looking-glass self\nGoffman: presentation of self, stigma\nJenkins\nStrength: active, detailed\nCriticism: ignores structure and power\nCompare Marxist and feminist views\nLate modern: Giddens\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Children are given different toys, clothes and jobs from an early age. Yet ideas about men and women have changed a great deal.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that gender identities are socially constructed.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Mead on New Guinea societies\nOakley\nConnell\nButler on performance\nStatham: parents who try to avoid stereotypes find it hard\nMedia and peers\nBiological arguments\nChange over time\nClass and ethnicity\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
  "3.2.2": {
   "name": "Families and Households",
   "questions": [
@@ -995,6 +1120,256 @@ const SOCIOLOGY_AQA_ALEVEL_PRACTICE = {
     "marks": 20,
     "command": "Evaluate",
     "markScheme": "Functionalist: Fletcher, march of progress\nDonzelot\nNew Right: Almond, Murray on perverse incentives\nConservative, New Labour and Coalition policies\nFeminist: Land, tax and childcare\nGender regimes: Drew\nNeoliberal cuts\nPolicies in China and Romania as comparison\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Some sociologists study how the family fits the economy. Others start from what family means to the people in it.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of the personal life perspective in understanding families today.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Smart: meanings, relationships beyond blood and marriage\nFictive kin, friends, same-sex chosen families, pets\nNordqvist and Smart on donor-conceived children\nStrength: bottom-up, avoids assuming that family is always good or bad\nCriticism: too broad, ignores what is special about blood and marriage ties\nCompared with functionalism, Marxism and feminism\nLink with individualisation and connectedness\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.2.3": {
+  "name": "Health",
+  "questions": [
+   {
+    "q": "Outline two types of iatrogenesis, according to Illich.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Clinical (1), such as side-effects of drugs or infection in hospital (1)\nSocial (1), as people come to depend on medicine for everyday problems (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which disability may be seen as socially constructed.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Buildings without ramps (1) turn an impairment into a disability (1)\nAttitudes (1), such as assuming that a person can't work (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of the biomedical model.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It ignores social causes (1), such as poverty (1)\nIt treats the body as a machine (1), and so ignores the patient's own experience (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two reasons why some ethnic groups may have poorer health.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Poverty (1), as some groups are more likely to live in poor housing (1)\nRacism (1), which may cause stress or poorer treatment (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which the body is socially constructed.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ideas of beauty change (1), as ideal size differs over time and place (1)\nPeople alter their bodies (1), for example by tattoos or cosmetic surgery (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three reasons why some illness is not reported to a doctor.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "People may see the symptoms as normal (1), such as tiredness (1)\nThey may not have time (1), for example because of work (1)\nThey may use other help (1), such as family advice or alternative medicine (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: Low-paid workers often have little control over their work. They may also live in areas with few cheap shops selling fresh food.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which material factors may affect health.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Little control\": Marmot's Whitehall studies link low control with heart disease\nStress affects the body\n\"Few cheap shops\": food deserts and cost of a healthy diet\nBehaviour is shaped by conditions\nAnalysis: the cultural view says that people choose, but choice is limited\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Women are more likely than men to be treated for depression. Men are less likely to ask for help, and more of them die by suicide.\n(The Item was written for this question.)\nApplying material from Item A, analyse two reasons for gender differences in mental health.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Treated for depression\": women's roles, triple shift and low pay cause stress\nDoctors may also stereotype women\n\"Less likely to ask for help\": masculinity and silence\nSo men's illness is under-recorded\nAnalysis: figures may show help-seeking more than real rates\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: A large drug company sells the same pills in a hundred countries. It pays for research and advertises new conditions that its products can treat.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the health industry has become globalised.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Sells in a hundred countries\": transnational firms\nLaw on disease mongering\n\"Pays for research\": may shape what is studied and published, as Goldacre says\nPoor countries' diseases get less attention\nAnalysis: global trade also spreads real cures, such as vaccines\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: In some cultures a bad cough is seen as normal. Elsewhere it is a reason to see a doctor. People also differ in how much pain they will put up with.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which health and illness are socially constructed.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Seen as normal\": lay definitions vary by place, class and age, as Blaxter found\n\"How much pain\": Zborowski found cultural differences in responses to pain\nIllness behaviour\nAnalysis: disease has a physical basis, but what we do about it is social\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two reasons for regional differences in health.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Deprivation: areas that lost heavy industry have more poverty and long-term illness\nDorling links place and death rates\nServices and environment: unequal spread of doctors and hospitals\nPollution\nBut richer and poorer people within a region also differ\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two differences between functionalist and Marxist views of health.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Functionalist: illness is deviance that threatens society, so the sick role controls it\nDoctors act for all\nMarxist: illness is caused by capitalism through work and poverty\nHealth care keeps workers fit and hides the cause\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two criticisms of the idea of the sick role.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "It does not fit all illness: long-term conditions have no quick recovery\nSome illnesses are blamed on the patient\nIt ignores conflict: not all can take time off work\nWomen may be denied the role because they have to care for others\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which feminists have criticised medicine.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Control over women's bodies: childbirth and menopause have been medicalised by a male profession\nOakley\nInequality at work: men have held top posts, while nursing was seen as women's work\nResearch has often used male bodies as the norm\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which postmodern or late modern society may have changed health.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Choice: patients act as consumers and use complementary medicine\nLoss of trust in experts, and information online\nFocus on the body as a project: Shilling\nRisk: people monitor their own health\nBut access depends on income\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Disabled people are more likely to be poor and out of work. Some see this as a result of their bodies. Others say that society is at fault.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate sociological views of disability.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Medical model\nSocial model: Oliver, Barnes\nMarxist: Finkelstein on industrial capitalism\nInteractionist: Goffman on stigma, Scott on learned helplessness\nShakespeare on limits of the social model\nMedia representation\nLaws: Equality Act 2010\nIntersection\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Rates of mental illness are not the same for all social groups. Some say that this is because of how people live. Others say that it is because of who gets labelled.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate explanations of the social distribution of mental illness.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Class: Pickett and Wilkinson, Link and Phelan\nGender: Brown and Harris, Busfield\nEthnicity: high rates of sectioning for Black men, Nazroo and Virdee\nStructural and labelling: Scheff, Goffman, Rosenhan, Szasz\nBiomedical\nFoucault: power of psychiatry\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Women visit the doctor more than men and live longer. Ethnic groups also differ in the illnesses that they face.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the relative importance of gender and ethnicity in explaining health chances.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Gender: work, risk, roles, biology\nGraham on smoking as coping\nAnnandale on narrowing gap\nEthnicity: genetics (sickle cell), culture, racism, material (Nazroo)\nCOVID-19 deaths by ethnicity\nClass cuts across both\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Some people live near the best hospitals and can pay for private treatment. Others wait for months.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate sociological explanations of inequalities in the provision of and access to health care.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Inverse care law\nPostcode differences\nFunding\nPrivate care\nDemand: health beliefs, time, transport, language\nCultural capital\nMarxist view of business\nNew Right: markets and choice\nEthnicity and gender\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Medicine has explained many diseases. Yet most of the fall in deaths took place before modern drugs were found.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of the biomedical model in understanding health and illness.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Features\nSuccess: vaccines, surgery\nMcKeown\nIllich\nSocial model\nLay views\nComplementary medicine\nFeminist and disability critiques\nSocial construction and critics who say disease is real\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.2.4": {
+  "name": "Work, Poverty and Welfare",
+  "questions": [
+   {
+    "q": "Outline two causes of unemployment.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Structural change (1), as heavy industries decline (1)\nNew technology (1), as machines replace workers (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two features of Fordism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "The assembly line (1), where each worker repeats one task (1)\nMass production of standard goods (1), which makes them cheap (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of the New Right view of welfare.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It blames the victim (1), although there may be no jobs (1)\nMost people do not stay on benefits for long (1), so there is little evidence of a permanent dependency culture (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two effects of unemployment on individuals.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of income (1), which can lead to debt (1)\nLoss of status and routine (1), which can harm mental health (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which wealth is unequally distributed.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "By class (1), as the richest tenth own around half of household wealth (1)\nBy age (1), as older people are more likely to own a home and a pension (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three types of welfare provider in the UK.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "The state (1), such as the NHS and Universal Credit (1)\nThe private sector (1), such as fee-charging care homes (1)\nThe voluntary sector (1), such as Shelter, which helps homeless people (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: A mother goes without meals so that her children can eat. She works part time, because she looks after them on her own.\n(The Item was written for this question.)\nApplying material from Item A, analyse two reasons why women are more likely than men to be in poverty.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Goes without\": women act as \"poverty managers\"\nUnequal sharing in the home, so statistics by household hide it\n\"Works part time\": low pay, motherhood penalty and lower pensions\nLone parenthood\nAnalysis: feminists blame patriarchy, while Marxists point to low wages\nHakim stresses preference\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: A company keeps a small group of skilled staff on good contracts. It hires others for a few weeks at a time when it is busy.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which work has become more flexible.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Skilled staff on good contracts\": the core, with functional flexibility\n\"A few weeks at a time\": the periphery, with numerical flexibility\nAtkinson\nGains for employers\nAnalysis: Pollert says that this is not new and that it hides exploitation\nThe periphery is often women, migrants and the young\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: The state once provided most services for people in need. Now charities run food banks, and private firms are paid to run care homes and job schemes.\n(The Item was written for this question.)\nApplying material from Item A, analyse two changes in who provides welfare.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Charities run food banks\": growth of the voluntary sector\nMay fill gaps left by cuts\n\"Private firms are paid\": New Right ideas of choice and efficiency\nLe Grand on quasi-markets\nAnalysis: critics say that quality is uneven and that profit comes first\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: One worker says, \"I only do it for the money.\" Another says that her job is who she is.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which people's attitudes to work may differ.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Only for the money\": instrumental attitude, Goldthorpe and Lockwood\nAlienation\n\"Who she is\": professional identity and job satisfaction\nAttitudes vary by class and type of job\nAnalysis: Marxists say that attitudes reflect conditions, not free choice\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two reasons for changes in the distribution of income since the 1970s.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Economy: decline of industry, growth of finance and low-paid services\nWeaker trade unions\nPolicy: lower top rates of tax and changes to benefits\nHills showed how taxes and benefits reduce inequality, but by less at some times than others\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which different ethnic groups may experience poverty.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Higher risk: Bangladeshi, Pakistani and Black households have higher rates of low income\nDiscrimination and type of work explain part of this\nFamily and place: larger families and living in areas with few jobs\nBut Indian households do better on average, so groups should not be treated as one\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which globalisation may affect work.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Movement of jobs: transnational corporations shift production to low-wage countries, the new international division of labour\nInsecurity for workers in richer ones\nMovement of people: migrants fill gaps in care and farming\nDigital platforms link workers across the world with little protection\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two differences between social democratic and New Right views of welfare.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Aim: social democrats want to reduce inequality through universal benefits paid for by tax\nThe New Right want a small safety net\nEffect: social democrats say that welfare builds solidarity\nThe New Right say that it creates dependency and high taxes\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which leisure may be linked to work.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Parker: extension, neutrality and opposition patterns\nFor example, miners' leisure as an escape\nCriticism: Parker ignores women, whose leisure is limited by housework\nClarke and Critcher say that class and capitalism shape leisure\nPostmodernists see free choice\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: The welfare state was set up to end want. Some say that it has made life fairer. Others say that it has failed the poor.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that the welfare state has reduced poverty and inequality.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Beveridge\nUniversal and means-tested\nSocial democratic: Titmuss\nEvidence: pensions, NHS, tax credits\nLe Grand: middle class gain most\nMarxist: \"ransom\" to buy off workers, Ginsburg\nFeminist: assumes dependent wife\nNew Right: dependency\nRecent reform: Universal Credit, cuts\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Townsend said that people are poor if they can't take part in normal life. Others say that real poverty hardly exists in the UK today.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of relative definitions of poverty.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Absolute: Rowntree, subsistence, strengths and limits\nRelative: Townsend\nConsensual: Mack and Lansley\nLow-income lines\nPiachaud\nNew Right critique: measures inequality\nSocial exclusion\nPolitical use\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: For some people, a job gives meaning to life. For others, it is dull and insecure. Some have no job at all.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the significance of work and worklessness for people's lives and life chances.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Work: income, identity, community, health\nAlienation: Marx, Blauner\nUnemployment: Jahoda, health and relationships\nWorklessness and underclass debate: Shildrick and MacDonald found little evidence of generations who never worked\nChanging work\nLeisure\nGlobalisation\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Marx thought that workers under capitalism were bound to be unhappy. Blauner said that this depends on the kind of technology that they use.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate sociological explanations of job satisfaction and alienation.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Marx's four aspects\nBlauner's powerlessness, meaninglessness, isolation, self-estrangement\nFour industries\nCriticism\nGoldthorpe and Lockwood: orientations brought to work\nHuman relations: Mayo\nBraverman\nService work: Hochschild on emotional labour\nGig work\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
    }
   ]
  },
@@ -1114,6 +1489,381 @@ const SOCIOLOGY_AQA_ALEVEL_PRACTICE = {
     "marks": 20,
     "command": "Evaluate",
     "markScheme": "Patriarchy: organisations, places, texts, laws\nArmstrong: early religions had goddesses\nEl Saadawi\nDe Beauvoir\nWoodhead: religious feminism, hijab\nPentecostal gender paradox: Brusco\nCriticism: Muslim women's own accounts\nChanges: women bishops since 2014 law\nFunctionalist view\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Science has led to modern medicine and technology. Some thinkers say that it is very different from religion. Others say that both are ways of believing.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that science is fundamentally different from religion as a belief system.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Popper: open system and falsification\nMerton: CUDOS\nClosed systems: Evans-Pritchard, Polanyi\nKuhn's paradigms\nKnorr-Cetina and Woolgar: social construction\nMarxist and feminist views of science as serving interests\nLyotard: metanarrative\nSuccess of science in the real world\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.2.6": {
+  "name": "Global Development",
+  "questions": [
+   {
+    "q": "Outline two features of traditional societies, according to modernisation theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ascribed status (1), so position depends on birth (1)\nFatalism (1), so people accept their situation and do not try to change it (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two effects of colonialism on colonised countries.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of resources (1), as raw materials were taken to the coloniser (1)\nBorders drawn by outsiders (1), which later led to conflict (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two problems caused by rapid urban growth.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Shanty towns (1) with no clean water or sewers (1)\nLack of jobs (1), so many work in the informal economy (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two reasons why birth rates may be high in some developing countries.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Children work and care for parents in old age (1), so they are an economic asset (1)\nHigh infant mortality (1) means that parents have more children in case some die (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of dependency theory.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Some former colonies, such as Singapore, have become rich (1), so dependency can be escaped (1)\nIt ignores internal causes (1), such as corruption (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three ways in which globalisation has linked societies.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Economic (1), through trade and transnational companies (1)\nPolitical (1), through bodies such as the United Nations (1)\nCultural (1), through media and brands (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: A clothing company closes its factory in Europe and opens one in Asia. Wages there are lower and there are few safety rules. Many of the workers are young women.\n(The Item was written for this question.)\nApplying material from Item A, analyse two effects of transnational corporations on developing countries.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Wages are lower\": exploitation, as profits leave the country\nBut wages may be higher than in local jobs\n\"Few safety rules\": risks such as the Rana Plaza collapse in 2013\nRace to the bottom\n\"Young women\": new income but double exploitation (Elson and Pearson)\nAnalysis: neoliberals see a first step to growth, while dependency theorists see neo-colonialism\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: In one country the average income is high, but few girls go to school. In another, incomes are lower, but most people can read and live long lives.\n(The Item was written for this question.)\nApplying material from Item A, analyse two problems with measuring development by income alone.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Few girls go to school\": averages hide inequality by gender or class\n\"Live long lives\": social indicators such as HDI give a broader view\nSen sees development as freedom\nAnalysis: any index reflects values about what matters, and some data is unreliable\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: A war ends, but schools have been destroyed and many adults have fled. Farmers can't use fields that contain mines.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which conflict may affect development.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Schools have been destroyed\": loss of human capital for a generation\n\"Fields that contain mines\": loss of food and income\nCollier's conflict trap: poverty raises the risk of war\nDuffield on links between security and aid\nAnalysis: some states have rebuilt with help, so effects are not permanent\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Coffee farmers get only a small part of the price that shoppers pay. World prices can fall suddenly. Some farmers have joined groups that agree a minimum price.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which trade may affect development.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"A small part of the price\": unequal terms of trade, power of TNCs\nDependency theory\n\"Agree a minimum price\": fair trade gives security and money for schools\nAnalysis: neoliberals say that this distorts markets and that free trade has cut poverty in Asia\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two ways in which neoliberal ideas have influenced development.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Policy: free trade, privatisation and cuts became conditions for loans in the 1980s (the Washington Consensus)\nEffects: critics say that health and schooling were cut and debt grew\nSupporters point to growth in India and China after opening to trade, though the state kept a strong role in China\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which health and demographic change are linked to development.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Health: infectious disease, unsafe water and lack of doctors lower life expectancy and output\nBiomedical and social models of aid\nPopulation: as countries develop, death rates fall first and birth rates later\nEducation of women speeds this up\nModernisation theorists see population growth as a barrier, others as a result of poverty\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two differences between dependency theory and world-systems theory.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Unit: dependency theory looks at links between metropolis and satellite\nWorld-systems theory looks at one capitalist system\nMovement: Frank saw little chance to escape without a break\nWallerstein allows countries to move through the semi-periphery, as China has\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two role of education in development.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Economic: skills raise productivity, as modernisation theorists say\nIt can spread modern values\nSocial: literacy helps people to know their rights and improves health\nCritics say that colonial-style schooling serves an elite and may lead the skilled to leave (brain drain)\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which globalisation may increase or reduce global inequality.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Increase: TNCs and rich countries set the rules\nGains go to the top 1%\nReduce: millions in Asia have left extreme poverty through trade\nHeld and McGrew compare globalist and sceptic views\nThe result differs by region, as much of sub-Saharan Africa has gained less\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Frank said that poor countries were made poor by contact with rich ones. Others say that this contact is their best chance to grow.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of dependency theory in explaining global inequality.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Colonial history: slavery, raw materials\nNeo-colonialism: trade, aid, TNCs\nSolutions: isolation (Cuba), socialist revolution, associate development (Cardoso)\nCriticism: NICs, internal factors, vague\nWarren: capitalism brings progress\nWorld-systems\nModernisation\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Every year, rich countries give billions in aid. Some say that it saves lives. Others say that it does harm.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that aid is an effective means of development.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Types of aid\nFor: Sachs, vaccines, Riddell\nAgainst from the right: Bauer, Moyo\nAgainst from the left: Hayter\nTied aid, politics\nDebt relief\nNGOs\nTrade not aid\nChina as donor\nConclusion depends on type and use\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: The world has become more connected through trade, travel and technology. Sociologists disagree about who gains.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that globalisation benefits developing countries.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Hyperglobalists or neoliberals\nPessimists: cultural imperialism, exploitation\nTransformationalists\nEconomic, political and cultural effects\nTNCs\nMigration and money sent home\nGlobal movements\nEvidence on poverty\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Factories and cities have grown quickly in many countries. This has brought jobs but also pollution and slums.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the impact of industrialisation and urbanisation on developing countries.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Modernisation: cities as centres of change\nExport-led growth: NICs\nImport substitution\nDependent urbanisation\nShanty towns: problem or solution\nEnvironment\nGender\nFamily change\nPost-development view\nSustainable goals\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.2.7": {
+  "name": "The Media",
+  "questions": [
+   {
+    "q": "Outline two reasons for the digital divide.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Age (1), as many older people did not grow up with digital technology (1)\nClass (1), as some families can't afford devices or a fast connection (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two features of public service broadcasting.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It must serve the whole nation (1), including minority groups (1)\nIt aims to inform and educate as well as entertain (1), not only to make a profit (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which young people may be shown in the media.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "As a problem (1), for example in stories about gangs (1)\nAs consumers (1), who are targeted with fashion and music (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two uses of the media, according to the uses and gratifications model.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Diversion (1), as people escape from their daily routine (1)\nPersonal identity (1), as people compare their own lives with those of characters (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of the pluralist view of the media.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Audiences can choose only from what is offered (1), and a few owners decide this (1)\nOwners have often interfered (1), for example by choosing editors who share their views (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three ways in which the media may represent disability.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "As a figure of pity (1), for example in charity appeals (1)\nAs a villain (1), with a physical difference used to suggest evil (1)\nAs the \"supercripple\" (1), who is praised for ordinary or heroic acts (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: In the past, families watched the same few channels at the same time. Now people watch what they like on their own devices and can post their own videos.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which new media differ from traditional media.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Watch what they like\": choice and demassification of the audience\nContent is personalised\n\"Post their own videos\": interactivity and user-generated content\nCitizen journalism\nAnalysis: cultural pessimists say that much content is trivial and that a few firms still dominate\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: One newspaper group owns several titles, a television channel and a book publisher. It uses each one to advertise the others.\n(The Item was written for this question.)\nApplying material from Item A, analyse two effects of the concentration of media ownership.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Owns several titles\": horizontal integration reduces the range of views\n\"Advertise the others\": synergy and cross-promotion increase profit\nSmaller firms can't compete\nAnalysis: Marxists see a threat to democracy, while pluralists say that there are still many outlets\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: News stories about some groups often focus on crime or conflict. Members of these groups are rarely asked to speak.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which the media may represent ethnic minorities.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Crime or conflict\": Black people linked with crime (Akinti), Muslims with terrorism (Poole)\nMoral panics\n\"Rarely asked to speak\": few minority journalists\nSeen through white eyes, as Hall says\nAnalysis: more varied representation now in drama and minority-owned media, though tokenism may remain\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Girls and boys see thousands of images of ideal bodies. Some try to copy them. Others laugh at them or share their own pictures.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which audiences may respond to media images.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Try to copy them\": hypodermic or cultural effects, as with links to eating disorders (Orbach)\n\"Laugh at them\": active audience, oppositional reading\nSelective filter model: Klapper\nAnalysis: effects depend on age, class and peers\nSocial media may increase pressure\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two reasons why new media may increase democracy.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Access and voice: people can publish, organise and hold power to account, as in the Arab Spring\nSeaton and Itzoe on the internet as a public sphere\nChoice: more sources outside the main media\nBut governments can censor or track users and false news may spread\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which gender is represented in the media.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Women: narrow roles, the male gaze and the beauty myth (Wolf)\nFerguson on the cult of femininity in magazines\nMen: strength, power and authority\nEasthope says that films spread an ideal of competitive masculinity\nGauntlett sees more diverse images now\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two reasons why news may be biased.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Social background of journalists: a consensus view that sees strikes or protest as a problem\nFiske: news is a cultural construction\nSources and economics: reliance on official sources, press releases and advertisers\nEdwards and Cromwell on self-censorship\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which old age may be represented in the media.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Negative: as grumpy, dependent or a burden\nLee and others found that older people were under-represented in adverts, though some were shown in positive roles\nGender: older women are less visible than older men\nThe growing \"grey pound\" may bring more positive images\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which sexuality may be represented in the media.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Stereotypes: gay men shown as camp or as a source of comedy\nCowan found that lesbian, gay and bisexual people were shown very little in programmes for young people\nChange: more regular characters and equal treatment in dramas\nGill notes that images are often \"de-sexed\" so as not to offend\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Some say that the internet has given everyone a voice. Others say that it is controlled by the same kinds of company as before.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that the new media have changed society for the better.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Neophiliacs: choice, e-commerce, democracy, social life\nCultural pessimists: concentration (Curran), poor quality (Harvey), surveillance, harm to children\nDigital divide by class, age, region, and global\nPostmodernists: identity\nMarxists: commercialisation, Cornford and Robins\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Images of women in the media have changed. Yet some feminists say that the old messages remain in a new form.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that the media continue to represent gender in a stereotyped way.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Liberal, Marxist and radical feminism\nTuchman, Ferguson, Mulvey, Wolf\nWomen's sport\nChange: Gauntlett, Inness on tough girls\nBacklash and post-feminism: Gill, Whannel on men\nMen: metrosexual, Rutherford\nPluralists: reflect demand\nNew media: selfies and trolling\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Journalists say that they report facts. Sociologists have studied how stories are chosen and told, and by whom.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that news is socially constructed.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Practical: time, space, cost\nNews values: Galtung and Ruge\nGatekeeping: Tuchman, White\nIdeology: GUMG, Hall on the hierarchy of credibility\nMoral panics\nOwners\nChurnalism\nPluralists: professional ethics, competition\nCitizen journalism and hyper-reality\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: American films and brands are known all over the world. Local cultures also send music and stories across borders.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the impact of globalisation on the media and popular culture.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Global village: McLuhan\nCultural imperialism: Fenton, Putnam on civic life\nMarxist: global capitalism, false needs (Marcuse)\nMcDonaldisation: Ritzer\nPluralist: more choice (Tomlinson, Compaine)\nPostmodern: hybridity, identity\nGlocalisation\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Members of minority groups may see few people like themselves on screen. When they do, the image may be negative.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate sociological explanations of media representations of ethnicity.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Van Dijk\nHall: inferential racism\nCottle\nPoole and Philo on Muslims and migrants\nAbsence and tokenism\nNeo-Marxist: divides the working class\nPluralist: reflects the majority's interests\nChanges: more diversity, minority media\nNew media\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   }
+  ]
+ },
+ "3.2.8": {
+  "name": "Stratification and Differentiation",
+  "questions": [
+   {
+    "q": "Outline two types of feminist explanation of gender inequality.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Radical (1), which sees patriarchy as the cause (1)\nMarxist (1), which sees women as a reserve army of labour (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two criticisms of Marx's theory of class.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "It does not fit the growth of the middle class (1), as he predicted only two main classes (1)\nIt reduces inequality to the economy (1) and gives less weight to gender and ethnicity (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two features of the underclass, according to Murray.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "High rates of lone parenthood (1), which he links to poor socialisation (1)\nDependence on benefits (1), as people have no wish to work (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which disability may affect life chances.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Employment (1), as disabled people are less likely to have a job (1)\nCost of living (1), as they may need to pay for extra care or equipment (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline two ways in which age may lead to inequality.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Young workers may be paid less (1), as the minimum wage is lower for them (1)\nOlder workers may face ageism (1), so they find it hard to get a new job (1)\nTotal 4\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Outline three barriers to upward social mobility.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Poorer schooling (1), so fewer qualifications (1)\nLack of social contacts (1), as many jobs are found through networks (1)\nCosts (1), such as unpaid internships that only some can afford (1)\nTotal 6\nThis is a recall check: the real paper has no short questions on this topic"
+   },
+   {
+    "q": "Item A: Some women work part time while their children are young. Employers may pass over women for promotion because they expect them to have children.\n(The Item was written for this question.)\nApplying material from Item A, analyse two reasons for gender inequality at work.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Work part time\": motherhood penalty and lower pay\nHakim sees choice, but others see lack of childcare\n\"Pass over women\": discrimination and stereotypes\nVertical segregation and the glass ceiling\nAnalysis: laws have helped, and the pay gap has narrowed, but has not closed\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Wealth is even less equally shared than income. It can be passed on when people die, and it brings power as well as comfort.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which wealth may keep inequality going.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Passed on\": inheritance reproduces class position without merit\n\"Brings power\": links with politics, media and elite schools\nMarxist view of a ruling class\nAnalysis: Saunders says that wealth rewards risk and trickles down\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: Manual jobs in mines and factories have gone. Many people now work in shops, call centres and delivery, often without fixed hours.\n(The Item was written for this question.)\nApplying material from Item A, analyse two changes in the class structure.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Mines and factories have gone\": decline of the traditional working class and its communities\n\"Without fixed hours\": precariat, Standing\nBraverman on deskilling\nAnalysis: Lockwood and Goldthorpe found that affluent workers did not become middle class, so change may be more in jobs than in class relations\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Item A: People with the same qualifications do not always have the same success. Names, accents and addresses can affect how an employer sees them.\n(The Item was written for this question.)\nApplying material from Item A, analyse two ways in which life chances may be affected by social background.",
+    "marks": 10,
+    "command": "Analyse",
+    "markScheme": "\"Names\": ethnicity and discrimination tests\n\"Accents\": class and cultural capital\nFriedman and Laurison on the class pay gap\nSocial closure\nAnalysis: intersectionality, since effects combine\nLaws ban some discrimination but not by class\n\nLevel 3 (8 to 10 marks): two points taken from the Item, each developed with good knowledge and some analysis or evaluation.\nLevel 2 (4 to 7): one or two points linked to the Item, with some explanation but limited analysis.\nLevel 1 (1 to 3): basic points with little use of the Item."
+   },
+   {
+    "q": "Outline and explain two differences between Marxist and Weberian views of stratification.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Basis: Marx sees ownership as the root of class\nWeber adds market position, status and party\nChange: Marx expects polarisation and revolution\nWeber sees many groups with different interests, so revolution is unlikely\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two ways in which social class may affect life chances.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Health and length of life: people in poorer areas die several years earlier\nMarmot on the social gradient\nEducation and work: private schooling and networks lead to elite jobs\nThe Sutton Trust shows over-representation of the privately educated in top professions\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two problems with studies of social mobility.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Women were left out: Goldthorpe used men's jobs, and Abbott and Payne found that women are often downwardly mobile\nOccupation: job titles change in status over time\nIt misses the very rich and those with no job\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two explanations of disability inequality.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Social model: Oliver says that barriers and attitudes exclude people\nBuildings, transport and jobs are designed for others\nMaterial and Marxist view: industrial capitalism treated those who could not work at speed as a burden\nCritics say that impairment itself also matters, as Shakespeare argues\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Outline and explain two changes in the position of the working class.",
+    "marks": 10,
+    "command": "Outline and explain",
+    "markScheme": "Fragmentation: skill levels and types of work differ more\nCrompton on the service economy\nAffluence and values: Zweig's embourgeoisement idea was tested in Luton\nWorkers had an instrumental, not a middle-class, outlook\n\nLevel 3 (8 to 10 marks): two clearly separate points, each explained in detail with relevant concepts, studies or examples and some analysis.\nLevel 2 (4 to 7): one or two points with some explanation, but not fully developed.\nLevel 1 (1 to 3): basic points with little explanation.\nThere is no Item, and separate evaluation is not needed."
+   },
+   {
+    "q": "Item: Marx saw two great classes in conflict. Weber thought that there were more groups and more kinds of power.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the usefulness of Marxist and Weberian explanations of stratification.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Marx: ownership, exploitation, class in itself and for itself\nNeo-Marxists: Wright's contradictory class locations\nWeber: class, status, party\nParkin: closure\nCriticism: both neglect gender\nFunctionalist alternative\nPostmodern\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Women have made progress in education and at work. Yet they still earn less on average and own less wealth.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate feminist explanations of gender inequality.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Liberal: sex-role socialisation, law\nRadical: Firestone, Millett\nMarxist: Beechey, Benston\nDual systems: Walby, private to public patriarchy\nBlack feminism: intersectionality\nNon-feminist: Hakim, human capital\nBarron and Norris\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: A child from a poor home may go on to become a doctor or a director. How often this happens is a matter of debate.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that Britain is a meritocracy.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Functionalists\nSaunders\nMobility studies: Glass, Goldthorpe, later studies such as Blanden on falling income mobility\nSocial Mobility Commission\nElite self-recruitment\nWomen and ethnic minorities\nAbsolute and relative\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Members of some ethnic groups are over-represented in low-paid work, while others do better than average.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate explanations of ethnic inequalities in life chances.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Discrimination: tests\nFunctionalist: Patterson's immigrant-host model\nWeberian: Rex and Tomlinson\nMarxist: Castles and Kosack, Miles on racialised class fractions\nDifferences between groups\nClass and gender\nModood on changing patterns\nCulture\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
+   },
+   {
+    "q": "Item: Some companies are richer than whole countries. A small group of people own a large share of the world's wealth.\n(The Item was written for this question.)\nApplying material from the Item and your knowledge, evaluate the view that a transnational capitalist class now dominates society.",
+    "marks": 20,
+    "command": "Evaluate",
+    "markScheme": "Sklair\nRobinson and Harris\nEvidence on wealth: global top 1%\nLinks with states and media\nCriticism: national ruling classes remain, states still act\nWeberian: elites are divided\nResistance and regulation\nEffects on workers\nConclusion\n\nLevel 5 (17 to 20 marks): sound, detailed knowledge from several sources, applied closely to the question and the Item. Evaluation is explicit and leads to a clear conclusion.\nLevel 4 (13 to 16): accurate, broad or deep knowledge, though not complete. Most of it is applied to the question, with some explicit evaluation.\nLevel 3 (9 to 12): mostly accurate knowledge with limited range or depth. The Item is used in a simple way, and evaluation is brief.\nLevel 2 (5 to 8): a few relevant points with little understanding and very little evaluation.\nLevel 1 (1 to 4): one or two undeveloped points, with serious errors or little that answers the question."
    }
   ]
  },
