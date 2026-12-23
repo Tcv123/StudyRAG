@@ -943,14 +943,16 @@
   const photoBtn = document.getElementById('photoBtn');
   if (!isPro) photoBtn.style.display = 'none';
   let photoKey = null;
+  let photoUnsure = { key: null, words: [] }; // words the reader was not sure of, for marking
   photoBtn.addEventListener('click', () => { photoKey = activeDraftKey; });
   PhotoAnswer.attach(photoBtn, {
     subject: () => state.subject,
-    onText: (text) => {
+    onText: (text, unsure) => {
       // The student moved to another question while the photo was being read.
       if (photoKey !== activeDraftKey) return;
       answerInput.value = [answerInput.value === markedText ? '' : answerInput.value.trim(), text].filter(Boolean).join('\n');
       answerInput.dispatchEvent(new Event('input'));
+      photoUnsure = { key: photoKey, words: [...(photoUnsure.key === photoKey ? photoUnsure.words : []), ...unsure] };
       markBtn.click();
     },
   });
@@ -1256,6 +1258,7 @@
           board:         state.board,
           level:         userLevel,
           topicName:     currentQuestion._topicName || state.topic,
+          unsure:        photoUnsure.key === activeDraftKey ? photoUnsure.words.filter(w => text.includes(w)) : undefined,
         }),
       });
 

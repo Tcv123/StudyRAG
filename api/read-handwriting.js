@@ -2,20 +2,17 @@
  * Reads one photo of a student's handwritten answer and returns the text, which
  * the page then sends to marking like a typed answer. Used by photo-answer.js.
  *
- * The photo is passed to the AI service and nowhere else: nothing here
+ * The photo is passed to Cloudflare's AI models and nowhere else: nothing here
  * stores or logs it, or the text read from it.
  *
  * Pro only. A read uses one of the day's AI requests.
  */
-const Groq = require('groq-sdk');
 const { createClient } = require('@supabase/supabase-js');
-const { classifyGroqError } = require('./_groq');
 const { consumeAiCall, quotaExceeded } = require('./_ai-quota');
-const { UNREADABLE, languageOf, buildReadRequest, cleanReading, turnNeeded } = require('./_handwriting');
+const { UNREADABLE, languageOf, turnNeeded, readHandwriting } = require('./_handwriting');
 
 const MAX_PHOTO_CHARS = 4_000_000;    // about 3 MB; the page sends well under 1 MB
 
-let groq = null;
 let supabaseAdmin = null;
 
 // Only a photo sent in the request itself. A web address is refused, so this
@@ -28,12 +25,11 @@ module.exports = async function handler(req, res) {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'method_not_allowed' });
   }
-  if (!process.env.GROQ_API_KEY || !process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) {
+  if (!req.ai || !process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) {
     return res.status(502).json({ error: 'not_configured' });
   }
 
   try {
-    if (!groq) groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
     if (!supabaseAdmin) {
       supabaseAdmin = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY,
         { auth: { persistSession: false, autoRefreshToken: false } });
@@ -56,32 +52,34 @@ module.exports = async function handler(req, res) {
     const isPro = tier !== 'free' && ['active', 'trialing'].includes(status) && (!exp || exp > new Date());
     if (!isPro) return res.status(403).json({ error: 'pro_required' });
 
-    const { photo, subject } = req.body || {};
+    // `sheet` is the photo at all four turns, sent the first time only.
+    const { photo, sheet, subject } = req.body || {};
     if (!photo) return res.status(400).json({ error: 'missing_photo' });
-    if (!isPhoto(photo)) return res.status(400).json({ error: 'invalid_photo' });
+    if (!isPhoto(photo) || (sheet && !isPhoto(sheet))) return res.status(400).json({ error: 'invalid_photo' });
 
     if (!(await consumeAiCall(supabaseAdmin, user.id))) return quotaExceeded(res);
 
-    const completion = await groq.chat.completions.create(buildReadRequest(photo, { language: languageOf(subject) }));
-    const choice = completion.choices?.[0];
-    const text = cleanReading(choice?.message?.content);
-    if (!text) return res.status(422).json({ error: 'no_handwriting' });
+    const run = (model, request) => req.ai.run(model, request);
     // Sideways or upside down: the page turns it and sends it again.
-    const turn = turnNeeded(text);
+    const turn = sheet ? await turnNeeded(run, sheet) : 0;
     if (turn) return res.status(200).json({ turn });
-    if (choice.finish_reason === 'length') return res.status(422).json({ error: 'answer_too_long' });
+    const { text, unsure } = await readHandwriting(run, photo, { language: languageOf(subject) });
+    if (!text) return res.status(422).json({ error: 'no_handwriting' });
 
     // Marking a page that was mostly guesswork would cost the student marks
     // for a bad photo, so ask for a better one instead.
     const words = text.split(/\s+/).length;
     const unread = text.split(UNREADABLE).length - 1;
     if (unread > 2 && unread / words > 0.1) return res.status(422).json({ error: 'photo_unclear' });
+    if (words > 8 && unsure.length / words > 0.4) return res.status(422).json({ error: 'photo_unclear' });
 
-    return res.status(200).json({ text, unread });
+    return res.status(200).json({ text, unread, unsure });
   } catch (err) {
-    // The message only: an SDK error can carry the request, photo included.
-    console.error('read-handwriting error:', err?.status, String(err?.message || err).slice(0, 300));
-    const { code, body } = classifyGroqError(err);
-    return res.status(code).json({ error: body.error });
+    // The message only: an error can carry the request, photo included.
+    const msg = String(err?.message || err).slice(0, 300);
+    console.error('read-handwriting error:', msg);
+    if (/too long/.test(msg)) return res.status(422).json({ error: 'answer_too_long' });
+    if (/429|rate|capacity|neurons|limit/i.test(msg)) return res.status(429).json({ error: 'rate_limited' });
+    return res.status(502).json({ error: 'read_failed' });
   }
 };

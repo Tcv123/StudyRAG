@@ -16,6 +16,7 @@ const Groq = require('groq-sdk');
 const { createClient } = require('@supabase/supabase-js');
 const { createCompletion, classifyGroqError } = require('./_groq');
 const { consumeAiCall, quotaExceeded } = require('./_ai-quota');
+const { photoNote } = require('./_handwriting');
 
 let groq = null;
 let supabaseAdmin = null;
@@ -183,7 +184,7 @@ module.exports = async function handler(req, res) {
       messages: [
         { role: 'system', content: buildSystemPrompt({ subject: subject || 'Computer Science', board: board || 'OCR', paperCode, level, msType: markScheme.type,
             gridNames: [...new Set((markScheme.levels || []).map(l => l.grid).filter(Boolean))] }) },
-        { role: 'user',   content: buildUserPrompt({ partCode, question, marks, studentAnswer, markScheme, preamble, scenario }) },
+        { role: 'user',   content: buildUserPrompt({ partCode, question, marks, studentAnswer, markScheme, preamble, scenario }) + photoNote(body.unsure) },
       ],
       response_format: { type: 'json_object' },
       temperature: 0.1,

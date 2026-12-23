@@ -6,6 +6,10 @@ compatibility_date = "2025-09-01"
 # Buffer, crypto and process.env for the api/ handlers and their npm packages.
 compatibility_flags = ["nodejs_compat"]
 
+# Cloudflare's AI models: api/_handwriting.js reads photos of answers with them.
+[ai]
+binding = "AI"
+
 # Plain (non-secret) settings for the /api functions. Secret keys are set in
 # the Pages dashboard under Settings -> Variables and secrets, never here:
 # this repo is public.

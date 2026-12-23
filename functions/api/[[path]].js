@@ -57,6 +57,7 @@ export async function onRequest(context) {
     const mod = load();
     const handler = typeof mod === 'function' ? mod : mod.default;
     const req = await toNodeRequest(request, mod.config?.api?.bodyParser === false);
+    req.ai = env.AI; // Cloudflare's AI models, used by read-handwriting
     await handler(req, res);
   } catch (err) {
     console.error(`[api/${route}] unhandled error:`, err);

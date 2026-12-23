@@ -18,6 +18,7 @@ const { createCompletion, classifyGroqError } = require('./_groq');
 const {
   consumeAiCall, quotaExceeded, freeMarkingsLeft, consumeFreeMarking, refundFreeMarking,
 } = require('./_ai-quota');
+const { photoNote } = require('./_handwriting');
 const { bandsFor, rubricRules, renderBands } = require('./_mark-bands');
 
 // Lazy client init — keeps env-var/SDK errors *inside* the handler so we get
@@ -178,7 +179,7 @@ module.exports = async function handler(req, res) {
           subject: subject || 'this subject', board: board || 'this board', level,
           marks, question, rawSubject: subject, rawBoard: board,
         }) },
-        { role: 'user',   content: buildUserPrompt({ question, marks, command, modelAnswer, studentAnswer, topicName }) },
+        { role: 'user',   content: buildUserPrompt({ question, marks, command, modelAnswer, studentAnswer, topicName }) + photoNote(body.unsure) },
       ],
       response_format: { type: 'json_object' },
       temperature: 0.3,

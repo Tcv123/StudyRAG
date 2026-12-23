@@ -1898,7 +1898,8 @@ builtins.input = __qbq_input
             PhotoAnswer.attach(document.getElementById('photoBtn'), {
               subject: () => paper.subject,
               // Saved to this part even if the student has moved on to another.
-              onText: (text) => {
+              onText: (text, unsure) => {
+                attempt.responses[idx].unsure = [...(attempt.responses[idx].unsure || []), ...unsure];
                 ta.value = [(attempt.responses[idx].answer || '').trim(), text].filter(Boolean).join('\n');
                 ta.dispatchEvent(new Event('input'));
               },
@@ -1960,6 +1961,7 @@ builtins.input = __qbq_input
                     scenario:      part.scenario || '',
                     marks:         part.marks,
                     studentAnswer: response.answer || '',
+                    unsure:        (response.unsure || []).filter(w => (response.answer || '').includes(w)),
                     markScheme:    part.markScheme,
                     subject:       paper.subject,
                     board:         paper.board,

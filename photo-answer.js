@@ -2,7 +2,8 @@
  *
  * PhotoAnswer.attach(button, { subject, onText, onBusy }) turns a button into
  * a photo picker. The photos are shrunk in the browser, read by
- * /api/read-handwriting, and onText gets the text. They are never stored. */
+ * /api/read-handwriting, and onText gets the text and the words the reader was
+ * not sure of, which go to marking with the answer. They are never stored. */
 (function () {
   const MAX_PHOTOS = 3;
   const MAX_SIDE = 2000;
@@ -25,17 +26,44 @@
     img.src = src;
   });
 
-  async function turnPhoto(photo, degrees) {
-    const img = await loadPhoto(photo);
-    const canvas = document.createElement('canvas');
-    const sideways = degrees % 180 !== 0;
-    canvas.width = sideways ? img.height : img.width;
-    canvas.height = sideways ? img.width : img.height;
-    const ctx = canvas.getContext('2d');
-    ctx.translate(canvas.width / 2, canvas.height / 2);
+  function drawTurned(ctx, img, degrees, x, y) {
+    ctx.save();
+    ctx.translate(x, y);
     ctx.rotate(degrees * Math.PI / 180);
     ctx.drawImage(img, -img.width / 2, -img.height / 2);
+    ctx.restore();
+  }
+
+  function newCanvas(width, height) {
+    const canvas = document.createElement('canvas');
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(0, 0, width, height);
+    ctx.imageSmoothingQuality = 'high';
+    return [canvas, ctx];
+  }
+
+  async function turnPhoto(photo, degrees) {
+    const img = await loadPhoto(photo);
+    const sideways = degrees % 180 !== 0;
+    const [canvas, ctx] = newCanvas(sideways ? img.height : img.width, sideways ? img.width : img.height);
+    drawTurned(ctx, img, degrees, canvas.width / 2, canvas.height / 2);
     return canvas.toDataURL('image/jpeg', 0.9);
+  }
+
+  // One picture of the middle of the photo at all four turns, so the server can
+  // tell which is upright. The middle, so the writing is big enough to judge.
+  async function turnSheet(photo) {
+    const img = await loadPhoto(photo);
+    const CELL = 640, SIDE = 620;
+    const part = Math.min(img.width, img.height);
+    const [middle, m] = newCanvas(SIDE, SIDE);
+    m.drawImage(img, (img.width - part) / 2, (img.height - part) / 2, part, part, 0, 0, SIDE, SIDE);
+    const [canvas, ctx] = newCanvas(CELL * 2, CELL * 2);
+    [0, 90, 180, 270].forEach((deg, i) => drawTurned(ctx, middle, deg, CELL * (i % 2 + 0.5), CELL * ((i >> 1) + 0.5)));
+    return canvas.toDataURL('image/jpeg', 0.85);
   }
 
   async function shrink(file) {
@@ -46,13 +74,7 @@
       throw new Error("We couldn't open that file. Use a JPG or PNG photo.");
     }
     const scale = Math.min(1, MAX_SIDE / Math.max(bitmap.width, bitmap.height));
-    const canvas = document.createElement('canvas');
-    canvas.width = Math.round(bitmap.width * scale);
-    canvas.height = Math.round(bitmap.height * scale);
-    const ctx = canvas.getContext('2d');
-    ctx.fillStyle = '#fff';
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-    ctx.imageSmoothingQuality = 'high';
+    const [canvas, ctx] = newCanvas(Math.round(bitmap.width * scale), Math.round(bitmap.height * scale));
     ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
     bitmap.close();
     // Redrawing also drops the location and other details a phone saves in a photo.
@@ -65,13 +87,10 @@
     const resp = await fetch('/api/read-handwriting', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${session.access_token}` },
-      body: JSON.stringify({ photo, subject }),
+      body: JSON.stringify({ photo, subject, sheet: turned ? undefined : await turnSheet(photo) }),
     });
     const data = await resp.json().catch(() => ({}));
-    if (resp.ok && data.turn) {
-      if (turned) throw new Error(MESSAGES.photo_unclear);
-      return readPhoto(await turnPhoto(photo, data.turn), subject, true);
-    }
+    if (resp.ok && data.turn && !turned) return readPhoto(await turnPhoto(photo, data.turn), subject, true);
     if (resp.ok && data.text) return data;
     if (data.error === 'daily_limit_reached') throw new Error(data.message);
     throw new Error(MESSAGES[data.error] || "We couldn't read that photo right now. Try again in a minute, or type your answer.");
@@ -82,7 +101,7 @@
     if (files.length > MAX_PHOTOS) throw new Error(MESSAGES.too_many_photos);
     const pages = [];
     for (const f of files) pages.push(await readPhoto(await shrink(f), subject, false));
-    return { text: pages.map(p => p.text).join('\n'), unread: pages.reduce((n, p) => n + p.unread, 0) };
+    return { text: pages.map(p => p.text).join('\n'), unread: pages.reduce((n, p) => n + p.unread, 0), unsure: pages.flatMap(p => p.unsure || []) };
   }
 
   function attach(button, { subject, onText }) {
@@ -113,9 +132,9 @@
       button.textContent = '📷 Reading your writing…';
       say('');
       try {
-        const { text, unread } = await read(files, subject());
+        const { text, unread, unsure } = await read(files, subject());
         say(unread ? `Your writing is in the box above. ${unread === 1 ? 'One word' : `${unread} words`} couldn't be read and won't count against you.` : 'Your writing is in the box above.');
-        onText(text);
+        onText(text, unsure);
       } catch (err) {
         say(err.message, true);
       } finally {
