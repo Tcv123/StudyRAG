@@ -15,7 +15,9 @@
 const Groq = require('groq-sdk');
 const { createClient } = require('@supabase/supabase-js');
 const { createCompletion, classifyGroqError } = require('./_groq');
-const { consumeAiCall, quotaExceeded } = require('./_ai-quota');
+const {
+  consumeAiCall, quotaExceeded, freeMarkingsLeft, consumeFreeMarking, refundFreeMarking,
+} = require('./_ai-quota');
 const { bandsFor, rubricRules, renderBands } = require('./_mark-bands');
 
 // Lazy client init — keeps env-var/SDK errors *inside* the handler so we get
@@ -98,6 +100,9 @@ module.exports = async function handler(req, res) {
   const initErr = initClients();
   if (initErr) return res.status(initErr.code).json(initErr.body);
 
+  // Set once a free marking has been taken, so a failure can give it back.
+  let refund = async () => {};
+
   try {
     // ---- Auth ----
     const authHeader = req.headers.authorization || '';
@@ -129,10 +134,14 @@ module.exports = async function handler(req, res) {
     const status = profile?.subscription_status || 'active';
     const exp = profile?.subscription_expires_at ? new Date(profile.subscription_expires_at) : null;
     const isPro = tier !== 'free' && ['active', 'trialing'].includes(status) && (!exp || exp > new Date());
-    if (!isPro) return res.status(403).json({ error: 'pro_required' });
+
+    const body = req.body || {};
+    // The page asks how many free markings are left before it shows the form.
+    if (body.freeCheck === true) {
+      return res.status(200).json({ freeLeft: isPro ? null : await freeMarkingsLeft(supabaseAdmin, user.id) });
+    }
 
     // ---- Validate body ----
-    const body = req.body || {};
     const { question, marks, modelAnswer, studentAnswer } = body;
     // These go into the system prompt: short labels only. Cut, not rejected,
     // so an unusually long topic name never stops a student being marked.
@@ -153,7 +162,12 @@ module.exports = async function handler(req, res) {
     if (question.length > 10000) return res.status(413).json({ error: 'question_too_long' });
 
     // ---- Call Groq ----
-    if (!(await consumeAiCall(supabaseAdmin, user.id))) return quotaExceeded(res);
+    if (isPro) {
+      if (!(await consumeAiCall(supabaseAdmin, user.id))) return quotaExceeded(res);
+    } else {
+      if (!(await consumeFreeMarking(supabaseAdmin, user.id))) return res.status(403).json({ error: 'pro_required', freeLeft: 0 });
+      refund = () => refundFreeMarking(supabaseAdmin, user.id);
+    }
 
     const completion = await createCompletion(groq, {
       messages: [
@@ -170,6 +184,7 @@ module.exports = async function handler(req, res) {
 
     const text = completion.choices?.[0]?.message?.content || '';
     if (!text.trim()) {
+      await refund();
       return res.status(502).json({ error: 'no_output', message: 'Groq returned an empty response.' });
     }
 
@@ -178,6 +193,7 @@ module.exports = async function handler(req, res) {
       feedback = JSON.parse(text);
     } catch (e) {
       console.error('mark-essay: failed to parse Groq JSON', text.slice(0, 500));
+      await refund();
       return res.status(502).json({ error: 'parse_failed', message: 'Groq returned malformed JSON.' });
     }
 
@@ -187,9 +203,11 @@ module.exports = async function handler(req, res) {
     }
     feedback.total = marks;
 
-    return res.status(200).json({ feedback, usage: completion.usage });
+    const freeLeft = isPro ? null : await freeMarkingsLeft(supabaseAdmin, user.id);
+    return res.status(200).json({ feedback, usage: completion.usage, freeLeft });
   } catch (err) {
     console.error('mark-essay error:', err);
+    await refund();
     const { code, body } = classifyGroqError(err);
     return res.status(code).json(body);
   }

@@ -9,6 +9,8 @@
  * note with a "← Topics" button to go back (the same idea as the Topics
  * button on practice.html). A "☰" button opens the sidebar, which had no
  * way to be opened on these pages.
+ *
+ * It also opens the topic named in ?topic= (see the end of init).
  */
 (function () {
   'use strict';
@@ -88,6 +90,14 @@
       if (name) title.textContent = name.textContent.trim();
       window.scrollTo(0, 0);
     });
+
+    // subject-notes/x-notes.html?topic=3.1.2 opens that topic's note.
+    var wanted = new URLSearchParams(location.search).get('topic');
+    var target = wanted && document.getElementById('topicBtn-' + wanted);
+    if (target) {
+      target.click();
+      target.scrollIntoView({ block: 'center' });
+    }
   }
 
   if (document.readyState === 'loading') {
