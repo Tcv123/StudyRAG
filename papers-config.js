@@ -49932,6 +49932,31 @@ window.SUBJECTS = [
   {
     name: 'English Literature', icon: '📖',
     boards: [
+      // ── OCR GCSE English Literature J352. Print-only: links to OCR's own files, no transcribed questions.
+      // 2021 and 2022 are left out because the papers were split differently in those years.
+      { board: 'OCR', specCode: 'J352', level: 'gcse',
+        officialPageUrl: 'https://www.ocr.org.uk/qualifications/gcse/english-literature-j352-from-2015/assessment/',
+        papers: [
+          { id: 'englit-ocr-j352-2025-p1', year: 'June 2025', paperName: 'Paper 1 — Exploring Modern and Literary Heritage Texts', paperCode: 'J352/01', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://www.ocr.org.uk/Images/753564-question-paper-exploring-modern-and-literary-heritage-texts.pdf',
+            msUrl: 'https://www.ocr.org.uk/Images/753566-mark-scheme-exploring-modern-and-literary-heritage-texts.pdf' },
+          { id: 'englit-ocr-j352-2025-p2', year: 'June 2025', paperName: 'Paper 2 — Exploring Poetry and Shakespeare', paperCode: 'J352/02', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://www.ocr.org.uk/Images/753565-question-paper-exploring-poetry-and-shakespeare.pdf',
+            msUrl: 'https://www.ocr.org.uk/Images/753567-mark-scheme-exploring-poetry-and-shakespeare.pdf' },
+          { id: 'englit-ocr-j352-2024-p1', year: 'June 2024', paperName: 'Paper 1 — Exploring Modern and Literary Heritage Texts', paperCode: 'J352/01', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://www.ocr.org.uk/Images/727830-question-paper-exploring-modern-and-literary-heritage-texts.pdf',
+            msUrl: 'https://www.ocr.org.uk/Images/727832-mark-scheme-exploring-modern-and-literary-heritage-texts.pdf' },
+          { id: 'englit-ocr-j352-2024-p2', year: 'June 2024', paperName: 'Paper 2 — Exploring Poetry and Shakespeare', paperCode: 'J352/02', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://www.ocr.org.uk/Images/727831-question-paper-exploring-poetry-and-shakespeare.pdf',
+            msUrl: 'https://www.ocr.org.uk/Images/727833-mark-scheme-exploring-poetry-and-shakespeare.pdf' },
+          { id: 'englit-ocr-j352-2023-p1', year: 'June 2023', paperName: 'Paper 1 — Exploring Modern and Literary Heritage Texts', paperCode: 'J352/01', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://www.ocr.org.uk/Images/705069-question-paper-exploring-modern-and-literary-heritage-texts.pdf',
+            msUrl: 'https://www.ocr.org.uk/Images/705075-mark-scheme-exploring-modern-and-literary-heritage-texts.pdf' },
+          { id: 'englit-ocr-j352-2023-p2', year: 'June 2023', paperName: 'Paper 2 — Exploring Poetry and Shakespeare', paperCode: 'J352/02', totalMarks: 80, durationMins: 120, printOnly: true, verified: '2026-12-23',
+            qpUrl: 'https://www.ocr.org.uk/Images/705070-question-paper-exploring-poetry-and-shakespeare.pdf',
+            msUrl: 'https://www.ocr.org.uk/Images/705076-mark-scheme-exploring-poetry-and-shakespeare.pdf' },
+        ],
+      },
       // ── Edexcel GCSE English Literature 1ET0. Print-only: links to Pearson's own files, no transcribed questions.
       { board: 'Edexcel', specCode: '1ET0', level: 'gcse',
         officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-gcses/english-literature-2015.html',

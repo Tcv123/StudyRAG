@@ -1,0 +1,1347 @@
+deck: English Literature|OCR|gcse
+# OCR GCSE English Literature (J352).
+# Made by scripts/build-course.js from scripts/courses/english-literature-ocr-gcse/.
+
+## AM.1
+Who are the main characters? ~~ Meena, her parents, Nanima, baby Sunil, Anita and Tracey Rutter, Sam Lowbridge and Robert.
+What is the main change in Meena? ~~ She goes from copying Anita and telling lies to being proud of who she is and telling the truth.
+What breaks the friendship with Anita? ~~ Anita boasts that she went with Sam on a racist attack on an Indian man.
+Who is Harinder Singh? ~~ The Indian owner of the Big House, who has lived hidden in the village for years with his French wife, Mireille.
+How does the novel end? ~~ Tracey survives the pond, Meena tells the truth, passes her exam, and moves away.
+Who tells the story? ~~ Meena Kumar.
+Where does Meena live? ~~ Tollington.
+How old is Meena when the story begins? ~~ Nine.
+Which older girl does Meena admire? ~~ Anita.
+Who is Tracey? ~~ Anita's younger sister.
+Who owns the village shop? ~~ Mr Ormerod.
+What do we learn that Meena often does? ~~ Tells lies.
+Who is Nanima? ~~ Meena's grandmother.
+Where does Nanima come from? ~~ India.
+What is Meena's baby brother called? ~~ Sunil.
+Who is Sam Lowbridge? ~~ A teenage boy who leads a gang.
+What does Meena lose near the Big House? ~~ Her mother's necklace.
+What do Meena and Anita steal from the shop? ~~ A charity tin.
+How does Meena break her leg? ~~ She falls from a horse.
+Who is Robert? ~~ A sick boy whom Meena meets in hospital.
+Who runs away from home and leaves her daughters? ~~ Deirdre.
+Who nearly drowns in the pond? ~~ Tracey.
+Who lives in the Big House? ~~ An Indian man and his French wife.
+Which exam does Meena work for? ~~ The eleven-plus.
+What happens to Meena's family at the end? ~~ They move away from the village.
+Why does Meena admire Anita so much at first? ~~ Anita is bold, free and seems to belong.
+How does Anita treat her friends? ~~ She sets them against each other to stay in charge.
+What does the lie about the sweets show about Meena? ~~ She enjoys making things up and tests what she can get away with.
+How do Meena's parents feel about Tollington? ~~ They like the countryside but miss family and hide hurtful events.
+Why is Meena upset by the car driver's insult? ~~ It is racist, and her mother is hurt by it too.
+
+## AM.2
+What does it mean that Meena is between two cultures? ~~ She feels too Indian for the village and too English for her family.
+What is the historical background? ~~ Partition in 1947, migration to Britain in the 1960s, and racism after Enoch Powell's speech in 1968.
+What does the Big House stand for? ~~ A hidden history: an Indian man has lived in the village all along.
+How does Syal use humour? ~~ It makes us like Meena, and then the racism is more shocking.
+What does the motorway stand for? ~~ Change. The old village will disappear, as Meena's childhood does.
+Who wrote Anita and Me? ~~ Meera Syal.
+When was the novel published? ~~ 1996.
+What had most men in Tollington once done for work? ~~ Mining.
+Which festival does Meena's family celebrate in the autumn? ~~ Diwali.
+What was Partition in 1947? ~~ The division of India and Pakistan.
+Which politician's 1968 speech attacked immigration? ~~ Enoch Powell.
+What is a "coming-of-age" novel? ~~ A story about growing up.
+What is a first-person narrator? ~~ A character who tells the story as "I".
+What is a semi-autobiographical novel? ~~ One that is partly based on the writer's life.
+What does "assimilate" mean? ~~ To become like the people around you.
+What is a simile? ~~ A comparison using "like" or "as".
+Which language does Meena hear at home? ~~ Punjabi.
+What kind of school is a grammar school? ~~ One for pupils who pass an entrance exam.
+What does the new motorway bring? ~~ Change and the end of old village life.
+What does the statue in the Big House garden show? ~~ The Hindu god Ganesha.
+What is dialect in the novel? ~~ Black Country speech.
+What does "nostalgia" mean? ~~ A longing for the past.
+What is an outsider? ~~ A person who does not feel part of a group.
+How does Meena feel caught between two cultures? ~~ She feels too Indian for the village and too English for her family.
+What does Syal show through the friendly villagers? ~~ People can be kind and still hold unfair ideas.
+How does Syal use humour to present racism? ~~ Comedy draws us in and then makes the hate more shocking.
+Why does Meena wish that she had stories from India? ~~ They would give her a place in history that school does not give.
+What does the history taught at Meena's school leave out? ~~ The Indian side of the British Empire.
+How does the setting change as Meena grows up? ~~ The village loses its old life as she loses her innocence.
+What does Diwali beside the fair show? ~~ Meena pulled between home and the exciting world of Anita.
+
+## NLG.1
+Name the three main places and times. ~~ Hailsham (childhood), the Cottages (young adults) and the recovery centres (carers and donors).
+Who are the three main characters? ~~ Kathy, who cares and remembers; Ruth, who controls and pretends; and Tommy, who is honest and hopeful.
+What is a deferral? ~~ A few years without donations for couples in love. It turns out to be only a rumour.
+Why did Madame collect the art? ~~ To show the public that clones had souls and should be treated better.
+How does the novel end? ~~ Ruth and Tommy have died. Kathy stands by a field in Norfolk and then drives away.
+Who tells the story? ~~ Kathy H..
+What is Kathy's job? ~~ A carer.
+What is Hailsham? ~~ A school.
+What are the students at Hailsham? ~~ Clones.
+What does "completing" mean in the novel? ~~ Dying.
+What is Tommy known for as a boy? ~~ His angry outbursts.
+Who is Kathy's bossy best friend? ~~ Ruth.
+Who tells the students plainly about their future? ~~ Miss Lucy.
+Who takes the best art away from Hailsham? ~~ Madame.
+What does Kathy lose at Hailsham? ~~ A music tape.
+Where do Kathy, Ruth and Tommy live after Hailsham? ~~ The Cottages.
+Which place do the students call a lost corner? ~~ Norfolk.
+Who are the older couple at the Cottages? ~~ Chrissie and Rodney.
+What is a "possible"? ~~ The person from whom a clone was copied.
+What does Tommy draw at the Cottages? ~~ Imaginary animals.
+What do the friends visit with Ruth when she is weak? ~~ A boat on a marsh.
+What do Kathy and Tommy ask Madame for? ~~ A deferral.
+Who dies first? ~~ Ruth.
+Where is Kathy at the very end? ~~ At a field in Norfolk.
+How does Tommy change after talking to Miss Lucy? ~~ He becomes calmer and is teased less.
+Why do the other boys tease Tommy? ~~ His art is poor, and he is easy to upset.
+How does Ruth control other people? ~~ She pretends to know secrets and be special.
+What does the pencil case show about Ruth? ~~ She wants people to believe that a guardian prefers her.
+Why does Madame shudder when the students surround her? ~~ She is afraid of them, as some people are of spiders.
+What does Kathy do while she listens to the song? ~~ She dances with a pillow as if it were a baby.
+
+## NLG.2
+What is a dystopia? ~~ An imagined society that is unjust or frightening. Here people are made for their organs.
+Why does Ishiguro use soft words such as "donation" and "complete"? ~~ They hide cruelty and show how people learn to accept it.
+What are the two meanings of the dance? ~~ Kathy imagines a baby. Madame sees a girl holding on to a kinder world.
+What does Norfolk stand for? ~~ Hope that lost things and people may be found again.
+Which real event was in people's minds when the novel was written? ~~ The cloning of Dolly the sheep in 1996.
+Who wrote Never Let Me Go? ~~ Kazuo Ishiguro.
+When was the novel published? ~~ 2005.
+When is the story set? ~~ The late 1990s.
+What kind of society does the novel show? ~~ A dystopia.
+Which animal was cloned in Scotland in 1996? ~~ A sheep.
+What does "to clone" mean? ~~ To make an exact copy.
+What is the title of the novel also the title of? ~~ A song.
+What do students use to buy things at the Sales? ~~ Tokens.
+What does "guardian" usually mean? ~~ Someone who protects.
+How is the story told? ~~ Through Kathy's memories.
+What is a euphemism? ~~ A softer word for something unpleasant.
+Which word is used in place of "die"? ~~ Complete.
+How many parts does the novel have? ~~ Three.
+What does the boat on the marsh look like? ~~ Old and broken.
+Which big question does the novel ask? ~~ What makes us human?.
+What is the special collection of student art called? ~~ The Gallery.
+What does Kathy often do as she drives? ~~ Remember the past.
+What does nostalgia mean? ~~ Longing for the past.
+Why is the novel set in the recent past and not the future? ~~ It makes the world seem close to our own.
+How does Ishiguro reveal the truth? ~~ Slowly, through hints and strange words.
+Why do words such as "donation" matter? ~~ They sound kind and hide violence.
+What does the title suggest? ~~ A wish to hold on to people, love and life.
+What does Kathy think that the song is about? ~~ A woman and the baby whom she thought she could not have.
+What did Madame see in Kathy's dance? ~~ A girl who holds on to a kinder world that is disappearing.
+What does the old boat suggest? ~~ Freedom that will never be used.
+
+## AF.1
+Put the main events in order. ~~ Old Major's speech, the Rebellion, the Cowshed battle, Snowball chased out, windmill, killings, second battle, Boxer sold, pigs walk on two legs.
+What are Boxer's two mottoes? ~~ That he will work harder, and that Napoleon is always right.
+How does Napoleon control the farm? ~~ Dogs, fear, killings, Squealer's lies, changed rules and the blame put on Snowball.
+How do the pigs break the Commandments? ~~ They sleep in beds, drink alcohol, kill animals, wear clothes and walk on two legs.
+What happens to Boxer? ~~ He works until he falls ill. The pigs sell him to be killed and buy whisky.
+Who owns Manor Farm at the start? ~~ Mr Jones.
+Which old pig tells the animals about his dream? ~~ Old Major.
+What song does Old Major teach the animals? ~~ Beasts of England.
+Which two pigs become the leaders? ~~ Napoleon and Snowball.
+What is the farm called after the Rebellion? ~~ Animal Farm.
+What is painted on the barn wall? ~~ The Seven Commandments.
+What kind of animal is Boxer? ~~ A cart-horse.
+Who speaks for the pigs and explains their actions? ~~ Squealer.
+What does Snowball plan to build? ~~ A windmill.
+How is Snowball driven off the farm? ~~ Napoleon's dogs chase him away.
+Which horse leaves because she misses sugar and ribbons? ~~ Mollie.
+What kind of animal is Benjamin? ~~ A donkey.
+Who tells stories about Sugarcandy Mountain? ~~ Moses the raven.
+What do the sheep often shout? ~~ A short slogan about legs.
+What happens to the first windmill? ~~ It falls down in a storm.
+Who blows up the second windmill? ~~ Frederick and his men.
+What is Boxer's favourite answer to every problem? ~~ To work harder.
+Where is Boxer taken when he is ill? ~~ To the horse slaughterer.
+What do the pigs learn to do at the end? ~~ Walk on two legs.
+Who do the pigs play cards with in the last scene? ~~ Human farmers.
+Why do the animals rebel? ~~ They are hungry, and Jones has not looked after them.
+What do the pigs do with the milk and apples? ~~ They keep them for themselves and say it is for all.
+Why does Napoleon take the puppies away? ~~ He trains them secretly to be his guards.
+How do Snowball and Napoleon differ? ~~ Snowball has ideas and speaks well, and Napoleon plans in silence.
+What does Napoleon do soon after Snowball has gone? ~~ He ends the Sunday meetings where animals could vote.
+
+## AF.2
+Match the characters to history. ~~ Jones: the Tsar. Old Major: Marx and Lenin. Napoleon: Stalin. Snowball: Trotsky. Squealer: propaganda. Boxer: the workers. Dogs: secret police.
+What is Orwell's message? ~~ Power corrupts, and people lose their freedom when they do not question their leaders.
+How do the pigs use language to control others? ~~ Slogans, songs, false figures, changed rules, hard words and the fear of Jones.
+Why is it called a fable and an allegory? ~~ It uses animals to teach a moral, and its events stand for the Russian Revolution and Stalin's rule.
+What is the effect of the circular ending? ~~ The pigs are like the men, and the farm is Manor Farm again. The Rebellion has failed.
+Who wrote Animal Farm? ~~ George Orwell.
+When was the book published? ~~ 1945.
+Which country's history is the book about? ~~ Russia.
+What is an allegory? ~~ A story with a hidden second meaning.
+What is a fable? ~~ A short story with animals and a moral.
+Who does Napoleon stand for? ~~ Stalin.
+Who does Snowball stand for? ~~ Trotsky.
+Who does Mr Jones stand for? ~~ Tsar Nicholas II.
+Whose ideas does Old Major represent? ~~ Marx and Lenin.
+What is communism? ~~ The idea that all people share property and are equal.
+What is propaganda? ~~ Information used to control what people think.
+What is satire? ~~ Writing that mocks people or ideas to criticise them.
+What does "corrupt" mean? ~~ Dishonest because of power or money.
+What are the dogs like in real history? ~~ The secret police.
+What does the windmill stand for? ~~ Plans to make the country modern.
+What does "comrade" mean? ~~ A friend and equal in a cause.
+Which word describes a ruler with total control? ~~ Tyrant.
+What is irony? ~~ When words or events mean the opposite of what they seem.
+What is a slogan? ~~ A short phrase that is easy to repeat.
+Why did Orwell write about animals and not people? ~~ It makes a complex history clear and lets us see it afresh.
+Why did several publishers refuse the book at first? ~~ The USSR was Britain's ally in the war.
+What does the change to the last Commandment show? ~~ Equality has been turned into nonsense.
+How does Squealer use questions? ~~ He makes disagreement sound like a wish for Jones to return.
+What does the sheep's repeated slogan do? ~~ It drowns out anyone who wants to object.
+How is language linked to power in the book? ~~ Those who can read and speak well control those who cannot.
+
+## AIC.1
+How did each character harm Eva? ~~ Birling sacked her. Sheila had her dismissed. Gerald left her. Mrs Birling refused her help. Eric made her pregnant and stole.
+Who changes, and who does not? ~~ Sheila and Eric accept the blame. Mr and Mrs Birling do not. Gerald seems to change, but then looks for a way out.
+What does the Inspector want the Birlings to learn? ~~ That everyone is responsible for other people.
+Why is Eva never seen? ~~ She can stand for all working people who are treated badly.
+What is the twist at the end? ~~ The family thinks that it was a hoax. Then the phone rings: a girl has just died, and an inspector is on his way.
+What are the Birlings celebrating at the start? ~~ Sheila and Gerald's engagement.
+Who interrupts the evening? ~~ Inspector Goole.
+What news does the Inspector bring? ~~ A young woman has died.
+What is the young woman's first name in the play? ~~ Eva.
+What was Mr Birling's business? ~~ A factory.
+Why did Mr Birling sack Eva? ~~ She was one of the leaders of a strike.
+Where did Eva work next? ~~ Milwards, a clothes shop.
+Who had her dismissed from the shop? ~~ Sheila.
+What new name did Eva use at the Palace Bar? ~~ Daisy Renton.
+Who gave Daisy a place to live and became her lover? ~~ Gerald.
+Who refused to help her at a charity? ~~ Mrs Birling.
+Who was the father of Eva's child? ~~ Eric.
+What did Eric steal to help her? ~~ Money from his father's office.
+What does Sheila give back to Gerald? ~~ The engagement ring.
+Who is Edna? ~~ The maid.
+Who finds out that there is no Inspector Goole in the police? ~~ Gerald.
+Which two characters are most changed at the end? ~~ Sheila and Eric.
+What happens in the last moments of the play? ~~ The telephone rings with news of a death.
+How many acts does the play have? ~~ Three.
+What does Mr Birling want most of all? ~~ A higher place in society and more money.
+How does Mr Birling try to impress the Inspector? ~~ He mentions his important friends and positions.
+Why was Sheila angry in the shop? ~~ She was jealous and thought that Eva had laughed at her.
+How does Sheila react when she learns what she has done? ~~ She is ashamed and accepts the blame.
+What is Gerald's attitude at the end? ~~ He looks for proof that the family can relax.
+What makes Mrs Birling's words in Act 2 a trap for herself? ~~ She blames the father, not knowing that he is her son.
+
+## AIC.2
+Why is the play set in 1912 but written in 1945? ~~ The audience knows that war is coming and that Birling is wrong. Priestley wants people not to go back to the selfish ways of 1912.
+What is the main theme? ~~ Social responsibility: we should all look after each other.
+How does the lighting change? ~~ It is pink and cosy at first, and it becomes brighter and harder when the Inspector arrives.
+What does dramatic irony do in Act 1? ~~ Birling says that there will be no war and that the Titanic cannot sink. We know that he is wrong, so we do not trust him.
+What is the effect of the ending? ~~ The telephone call makes the story begin again. The older Birlings must face what they would not learn.
+Who wrote An Inspector Calls? ~~ J. B. Priestley.
+When was the play written? ~~ 1945.
+When is the play set? ~~ 1912.
+Which ship does Mr Birling praise? ~~ The Titanic.
+Which war began two years after the play is set? ~~ The First World War.
+What is socialism? ~~ The idea that wealth and care should be shared.
+What is capitalism? ~~ A system in which businesses are run for profit.
+What does "social responsibility" mean? ~~ A duty to care for others in society.
+What is dramatic irony? ~~ The audience knows more than a character does.
+What does "omniscient" mean? ~~ Knowing everything.
+What does a cliffhanger do? ~~ It ends a scene at an exciting moment.
+What could most women not do in 1912? ~~ Vote in general elections.
+What is a strike? ~~ When workers refuse to work until something changes.
+What did the government set up after 1945 to help people? ~~ The welfare state.
+Which word is the Inspector's name close to? ~~ Ghoul.
+What are stage directions? ~~ Notes that tell actors and directors what to do.
+What colour is the lighting before the Inspector arrives? ~~ Pink and intimate.
+What is a moral? ~~ A lesson about right and wrong.
+What does "hypocrisy" mean? ~~ Pretending to be better than you are.
+Why did Priestley set the play in 1912? ~~ The audience knew what came next, so Birling's hopes seem foolish.
+What did Priestley want his 1945 audience to do? ~~ Build a fairer society and not go back to old ways.
+How does the lighting support the meaning? ~~ It becomes brighter and harder, as if the truth is exposed.
+What is the effect of keeping the play in one room and one evening? ~~ The pressure builds, and no one can escape.
+How does Priestley present Birling's view of society? ~~ People should look after themselves and their families.
+What is the purpose of the Inspector's use of "we"? ~~ It includes the audience in the message.
+
+## DNA.1
+What is Phil's plan? ~~ They will invent a stranger, put a stranger's DNA on Adam's jumper and have Brian say that a man attacked him.
+Why does the plan fail? ~~ Cathy finds a real postman who fits the made-up description, so an innocent man is arrested.
+What happens to Adam? ~~ He falls down a shaft, survives in a hedge, and is killed by Cathy on Phil's orders.
+How do the main characters end? ~~ Leah leaves, Phil is silent, John Tate has found God, Brian has broken down and Cathy rules by fear.
+How are Phil and John Tate different as leaders? ~~ John Tate threatens and panics. Phil is quiet and has a plan, so the group obeys him.
+Who does the group believe that they have killed? ~~ Adam.
+Which pair bring the news and gossip in the street scenes? ~~ Mark and Jan.
+Who talks and talks to Phil? ~~ Leah.
+What does Phil do while Leah talks? ~~ He eats.
+Who makes the plan to cover up the death? ~~ Phil.
+Who seems to be the leader at the start? ~~ John Tate.
+Which word does John Tate ban? ~~ Dead.
+What was Adam made to walk across? ~~ A grille over a shaft.
+What were the others throwing at Adam? ~~ Stones.
+Who is told to say that a man harmed them in the woods? ~~ Brian.
+What job is the man in Phil's invented story based on? ~~ A postman.
+Whose job is it to get DNA on to Adam's jumper? ~~ Cathy.
+Who wants to become a dentist? ~~ Danny.
+What has gone wrong when the group meets again? ~~ A man has been arrested.
+Who finds that Adam is alive? ~~ Cathy and Brian.
+Where has Adam been living? ~~ In a hedge.
+What does Phil tell Cathy to do to Adam? ~~ Kill him.
+What does Cathy use to kill Adam? ~~ A plastic bag.
+What does Leah do at the end? ~~ She leaves the school.
+Who talks to Phil in the last field scene? ~~ Richard.
+Why was Adam doing dangerous things for the group? ~~ He wanted to be accepted and would do whatever they asked.
+How do Mark and Jan tell the story of what happened to Adam? ~~ They make excuses and try to sound less guilty.
+How does John Tate try to control the group? ~~ He uses threats and tries to force people to choose sides.
+What does Phil's plan show about him? ~~ He is calm, detailed and cold.
+Why does the plan go wrong? ~~ Cathy finds a real man who matches the made-up description.
+
+## DNA.2
+What two meanings does the title have? ~~ DNA is the evidence on the jumper, and it is also what makes us human.
+How is the play built? ~~ Four parts. Each moves from a street to a field to a wood, and the last one ends in the field.
+What question do chimps and bonobos raise? ~~ Are people violent by nature, or can they feel for others?
+How does Kelly use off-stage violence? ~~ Characters only tell us about it, so we see their excuses and imagine the horror.
+What is the main moral question? ~~ Is it ever right to harm one person for the good of the group?
+Who wrote DNA? ~~ Dennis Kelly.
+When was it first performed? ~~ In the 2000s.
+How many main parts is the play divided into? ~~ Four.
+Which three places does the play use? ~~ A street, a field and a wood.
+What does DNA hold? ~~ The information that makes each living thing.
+What is peer pressure? ~~ Being pushed by friends to act in a certain way.
+What is a monologue? ~~ A long speech by one character.
+What is a scapegoat? ~~ Someone who is blamed for others' faults.
+What is a moral question? ~~ A question about right and wrong.
+What does a "pause" or "beat" in a script tell an actor to do? ~~ Stop for a moment.
+What does "cyclical structure" mean? ~~ The end is like the beginning.
+What is a bystander? ~~ A person who watches but does not help.
+Which animals does Leah compare people with? ~~ Chimps and bonobos.
+What does "utilitarian" thinking value most? ~~ The good of the largest number.
+What is black humour? ~~ Jokes about dark or serious things.
+Why do Mark and Jan often speak at the same time as others? ~~ The dialogue overlaps.
+What sort of language do the characters use? ~~ Everyday modern speech.
+What is the setting of Leah and Phil's scenes? ~~ A field.
+What does "in medias res" mean? ~~ Starting in the middle of the action.
+What does the title suggest? ~~ Both the evidence in the crime and what makes us human.
+How does Kelly explore the good of the group? ~~ One person is sacrificed so that the rest feel safe.
+How does Kelly create natural-sounding speech? ~~ Short lines, repeats and unfinished sentences.
+Why does Leah talk about bonobos and chimps? ~~ To ask whether people are kind or cruel by nature.
+What does Phil's constant eating show at first? ~~ He is calm and not touched by what is happening.
+What is the effect of starting each part with Mark and Jan? ~~ We learn news in pieces and feel shock and suspense.
+
+## LT.1
+Who are the five characters on stage? ~~ Enid, her daughters Del and Viv, the obeah woman Mai, and Brod, a family friend.
+Why does Del leave home? ~~ She has lost her job, stayed out and hidden her pregnancy, and Enid slaps her in an argument.
+What happens to Enid in the middle of the play? ~~ Her mother dies in Jamaica, and guilt and tiredness overcome her.
+What does Del gain from living with Mai? ~~ Help with reading, a skill, trust, and a sense of where she comes from.
+How does the play end? ~~ Del reads Enid's palm, and mother and daughter begin to heal.
+Who are Enid's daughters? ~~ Del and Viv.
+What is Mai? ~~ An obeah woman.
+Where does the play take place? ~~ London.
+Which country does Enid come from? ~~ Jamaica.
+What work does Enid do? ~~ She is a hospital cleaner.
+Who is Brod? ~~ A family friend.
+Which daughter does well at school? ~~ Viv.
+What does Enid want Viv to do? ~~ Go to university.
+What is Del's secret? ~~ She is pregnant.
+Whose visit is Enid preparing for in Scene Two? ~~ The pastor's.
+What does Enid do when Del is rude to her in Scene Two? ~~ She slaps her.
+What news comes by telephone? ~~ Enid's mother has died.
+Where does Del live after she leaves home? ~~ With Mai.
+What does Mai find out about Del's reading? ~~ She is dyslexic.
+What does Viv walk out of? ~~ An exam.
+Who sends Viv back to finish her exams? ~~ Del.
+What does Brod enjoy too much? ~~ Drinking.
+What does Mai give to Del before the end? ~~ Her notebook.
+What does Del do for Enid in the last scene? ~~ She reads her palm.
+What did Enid's husband do when he was angry? ~~ He hit her.
+Why does Enid visit Mai in Scene One? ~~ She is worried about her mother and about Del.
+How does Del behave at Mai's at first? ~~ She mocks her and refuses to believe in her powers.
+Why does Enid clean the room and hide things before the pastor comes? ~~ She wants to look respectable.
+Why does Brod feel bitter about Britain? ~~ He had to pay to become a citizen of a place that he thought was his.
+How are Del and Viv different at the start? ~~ Del rebels, while Viv studies and tries to keep the peace.
+
+## LT.2
+What does the title mean? ~~ Saying goodbye. The play is full of partings, such as Enid's mother who would not say goodbye.
+Why does Enid hide Mai from her church? ~~ She wants to be respectable, and obeah was looked down on under British rule.
+How does the play show racism? ~~ Through its effects: Brod's papers, Del's school and job, and Enid's husband.
+What does Viv's walk-out show? ~~ She wants an education that includes her own history.
+What brings healing at the end? ~~ Truth, listening and touch.
+Who wrote Leave Taking? ~~ Winsome Pinnock.
+When was the play first performed? ~~ 1987.
+Where were the writer's parents from? ~~ Jamaica.
+What is obeah? ~~ A Caribbean tradition of healing and spirits.
+What does "leave-taking" mean? ~~ Saying goodbye.
+Who are the Windrush generation? ~~ People who came from the Caribbean between 1948 and 1971.
+What did many people call Britain in the colonies? ~~ The mother country.
+What does "migrant" mean? ~~ A person who moves to live in another place.
+What is patois? ~~ A form of language spoken in Jamaica.
+What is dyslexia? ~~ A difficulty with reading and spelling.
+How many scenes does the play have? ~~ Eight.
+What is "heritage"? ~~ What is passed down from earlier generations.
+What does the notebook stand for? ~~ Knowledge passed on between women.
+What does Enid's church give her? ~~ Respect and support.
+What is first-generation migrant? ~~ A person who moved to a new country.
+What is symbolism? ~~ Using an object to stand for an idea.
+What is a stage direction? ~~ An instruction in the script.
+What does "generation gap" mean? ~~ Differences between older and younger people.
+Which people's experience is at the centre of the play? ~~ Black British women.
+What does Enid's gift of savings show? ~~ Her sacrifice for her daughters.
+Why is the title a good one? ~~ The play is full of partings, both spoken and unspoken.
+How does Pinnock show two cultures? ~~ Characters move between Jamaican and London ways of speaking.
+Why does Enid go to both church and Mai? ~~ She needs help from two parts of her life and heritage.
+How does Mai's flat work as a setting? ~~ It is a place where hidden truths can be spoken.
+What do the different homes on stage suggest? ~~ Enid's is kept neat for others, while Mai's is messy but honest.
+
+## GE.1
+What are the main stages of Pip's life? ~~ Childhood at the forge, life as a rich young man in London, and then loss, forgiveness and honest work.
+Who gives Pip his money, and why? ~~ Magwitch, the convict. He wants to thank the boy who brought him food.
+Who are Estella's parents? ~~ Magwitch and Molly, who is Jaggers's housekeeper. Jaggers gave the child to Miss Havisham.
+What does Miss Havisham want, and what does she regret? ~~ She wants revenge on men through Estella. She regrets the pain that she has caused to Estella and Pip.
+How does Pip make up for his faults? ~~ He stands by Magwitch, helps Herbert in secret and asks Joe and Biddy to forgive him.
+Who tells the story of Great Expectations? ~~ Pip.
+Where does Pip meet the convict? ~~ In a churchyard.
+What does Pip bring for the convict? ~~ Food and a file.
+What is Joe's job? ~~ Blacksmith.
+Who brings Pip up "by hand"? ~~ His sister, Mrs Joe.
+What is the name of Miss Havisham's house? ~~ Satis House.
+What does Miss Havisham always wear? ~~ Her old wedding dress.
+When have the clocks stopped at Miss Havisham's house? ~~ Twenty minutes to nine.
+Who is Estella? ~~ Miss Havisham's adopted daughter.
+What is Mr Jaggers? ~~ A lawyer.
+What are Pip's "great expectations"? ~~ Money and life as a gentleman.
+Who becomes Pip's friend and shares rooms with him in London? ~~ Herbert Pocket.
+Who is Pip's secret benefactor? ~~ Magwitch.
+Where did Magwitch make his money? ~~ Australia.
+Who attacks Mrs Joe? ~~ Orlick.
+Whom does Estella marry first? ~~ Bentley Drummle.
+How is Miss Havisham badly hurt? ~~ Her dress catches fire.
+Who left Miss Havisham on her wedding day? ~~ Compeyson.
+Who are Estella's real parents? ~~ Magwitch and Molly.
+Whom does Biddy marry? ~~ Joe.
+Why does Pip help the convict at first? ~~ He is terrified by the man's threats.
+How does Joe treat Pip as a child? ~~ As a friend, with patience and love.
+What does the visit to Satis House change in Pip? ~~ He becomes ashamed of his home and his hands.
+What does Estella say that hurts Pip? ~~ He is coarse and common.
+Why has Miss Havisham brought up Estella to be cold? ~~ To take revenge on men.
+
+## GE.2
+What is Dickens's message about being a gentleman? ~~ A good heart matters more than money, manners or birth. Joe is the true gentleman.
+What are the main settings, and what do they mean? ~~ Marshes: fear and mystery. Forge: home and honest work. Satis House: decay. London: crime and money.
+How does Dickens's life link to the novel? ~~ His father was in prison for debt, and he worked in a factory at twelve. He knew poverty and shame.
+How does the novel show that justice was unfair? ~~ Compeyson gets a lighter sentence than Magwitch because he looks and sounds like a gentleman.
+What kind of novel is it? ~~ A bildungsroman, told in the first person by an older Pip who sees his own mistakes.
+Who wrote Great Expectations? ~~ Charles Dickens.
+When was the novel first published? ~~ 1860 to 1861.
+How did readers first get the story? ~~ In weekly parts in a magazine.
+Who was queen when the novel was written? ~~ Victoria.
+What is a bildungsroman? ~~ A story about a person growing up.
+What was transportation? ~~ Sending convicts to live in another land.
+What was Newgate? ~~ A prison.
+What is a benefactor? ~~ Someone who gives money or help.
+What is social class? ~~ A person's rank in society.
+What does the forge stand for? ~~ Home, honest work and warmth.
+What does Satis House stand for? ~~ Wealth that has decayed.
+What often hangs over the marshes in the novel? ~~ Mist.
+What does the name "Estella" mean? ~~ Star.
+What does "Satis" mean? ~~ Enough.
+What is a snob? ~~ Someone who looks down on people of lower class.
+What does "gentleman" mean to young Pip? ~~ A man with money, manners and education.
+What is first-person narration? ~~ A character tells the story as "I".
+Where did Dickens work as a child? ~~ In a blacking factory.
+Why was Dickens's father sent to prison? ~~ He was in debt.
+What is foreshadowing? ~~ A hint of what is to come later.
+What does Pip learn about being a gentleman? ~~ It depends on character and not on money.
+How does Dickens use Joe and Drummle to question class? ~~ The poor man is noble, and the rich man is a brute.
+How do hands show class in the novel? ~~ Pip is ashamed of his rough hands after Satis House.
+What is the effect of the mist on the marshes? ~~ It suggests confusion and things that are hidden.
+How is London presented when Pip arrives? ~~ As dirty, ugly and close to crime.
+
+## PP.1
+What are the main events between Elizabeth and Darcy? ~~ Insult at a ball, a refused proposal, his letter, Pemberley, his secret help for Lydia, and a second proposal.
+What does the letter reveal? ~~ Darcy did part Bingley and Jane. Wickham lied and had tried to run off with Georgiana for money.
+What is the entail? ~~ A legal rule that Longbourn must pass to a male heir, Mr Collins, and not to the daughters.
+Which marriages does Austen compare? ~~ Elizabeth and Darcy, Jane and Bingley, Charlotte and Mr Collins, Lydia and Wickham, and Mr and Mrs Bennet.
+How do Elizabeth and Darcy each change? ~~ She learns not to trust first impressions. He learns to be humble and to respect others.
+Who is the main character of Pride and Prejudice? ~~ Elizabeth Bennet.
+How many Bennet sisters are there? ~~ Five.
+What does Mrs Bennet want most? ~~ To see her daughters married.
+Who rents Netherfield Park? ~~ Mr Bingley.
+Whom does Mr Bingley love? ~~ Jane.
+What does Darcy say about Elizabeth at the first ball? ~~ She is only "tolerable".
+Who will inherit the Bennets' home, Longbourn? ~~ Mr Collins.
+What is Mr Collins's job? ~~ Clergyman.
+Who is Mr Collins's patron? ~~ Lady Catherine de Bourgh.
+Whom does Mr Collins marry? ~~ Charlotte Lucas.
+What is Mr Wickham? ~~ A soldier.
+Who runs away with Wickham? ~~ Lydia.
+What is Darcy's great house called? ~~ Pemberley.
+Who is Georgiana? ~~ Darcy's sister.
+Where does Darcy first propose? ~~ At Hunsford, in Kent.
+What does Elizabeth do when Darcy first proposes? ~~ She refuses him.
+What does Darcy give Elizabeth the day after his first proposal? ~~ A letter.
+Who pays Wickham to marry Lydia? ~~ Darcy.
+Who are Elizabeth's sensible aunt and uncle? ~~ The Gardiners.
+Why does Mrs Bennet worry about the future? ~~ The house will go to a male relative when Mr Bennet dies.
+How does Mr Bennet behave towards his family? ~~ He is witty but hides in his library and neglects his duty.
+Why does Elizabeth dislike Darcy at first? ~~ He seems proud and has insulted her.
+How does Wickham make Elizabeth think worse of Darcy? ~~ He says that Darcy cheated him of a living.
+Why does Elizabeth refuse Mr Collins? ~~ She does not love or respect him.
+Why does Charlotte marry Mr Collins? ~~ She wants a safe home of her own.
+
+## PP.2
+What are the main themes of Pride and Prejudice? ~~ Marriage, class, money, pride, prejudice, reputation, and the position of women.
+Why did marriage matter so much to women in 1813? ~~ They could rarely earn a living or inherit land, so marriage gave them safety.
+What is irony, and where does Austen use it first? ~~ Saying one thing and meaning another. The first sentence is ironic: it is families who want the rich man.
+What was the novel's first title, and why does it fit? ~~ First Impressions. Elizabeth and Darcy both judge too quickly.
+What does Pemberley stand for? ~~ Darcy's true character: natural, tasteful and responsible.
+Who wrote Pride and Prejudice? ~~ Jane Austen.
+When was the novel published? ~~ 1813.
+What is the name for this period in history? ~~ The Regency.
+What did the writer first call the novel? ~~ First Impressions.
+How was the writer named on the first edition? ~~ "By the Author of Sense and Sensibility".
+What is the novel's opening sentence about? ~~ A rich single man who must want a wife.
+What is irony? ~~ Saying one thing but meaning another.
+What is satire? ~~ Making fun of people to criticise them.
+What does "prejudice" mean? ~~ Judging before you know the facts.
+What does "pride" mean here? ~~ Thinking too highly of yourself.
+What was a dowry? ~~ Money that a bride brought to a marriage.
+What was "trade" seen as by the upper classes? ~~ A lower way to get money.
+What was the landed gentry? ~~ People who owned land and did not need to work.
+What does "reputation" mean? ~~ What others think of a person.
+What does "elope" mean? ~~ Run away together to marry or live as a couple.
+What often happens at balls in the novel? ~~ People meet possible husbands and wives.
+What is free indirect style? ~~ The narrator slips into a character's thoughts.
+What are used often in the plot to give news? ~~ Letters.
+Which war was going on when the novel came out? ~~ War with Napoleon.
+What do the soldiers in Meryton bring to the plot? ~~ Excitement and danger for Lydia.
+Why is the opening sentence ironic? ~~ It is really mothers and daughters who want the rich man.
+What choices did women of this class have? ~~ Marriage, dependence on relatives or work as a governess.
+How does the novel link money with marriage? ~~ Incomes are named as if they were part of a person's character.
+How does Austen criticise class prejudice? ~~ Some high-ranking people are rude, and some in trade are well mannered.
+What do the Gardiners show? ~~ People in trade can have better manners than the rich.
+
+## WW.1
+Put the main events in order. ~~ Cylinder lands, Heat-Ray, tripods, flight from London, trapped with the curate, artilleryman's plan, dead London, Martians killed by bacteria, reunion.
+Who is the narrator? ~~ An unnamed writer from Woking who is interested in science and ideas.
+Why does the narrator hit the curate? ~~ To stop his shouting, because the Martians are close and would find them.
+What is wrong with the artilleryman's plan? ~~ He dreams of saving mankind but is lazy, and he would leave weak people behind.
+How does the war end? ~~ The Martians die from bacteria, because their bodies have no defence against them.
+Where do the invaders come from? ~~ Mars.
+Who tells most of the story? ~~ An unnamed writer.
+What is Ogilvy's interest? ~~ Astronomy.
+What do the people carry to show that they come in peace? ~~ A white flag.
+Which weapon kills the peace group? ~~ The Heat-Ray.
+Where does the narrator take his wife to be safe? ~~ Leatherhead.
+Which soldier does the narrator meet? ~~ An artilleryman.
+What are the Martian fighting-machines like? ~~ Giant metal tripods.
+What is the Black Smoke? ~~ A poisonous gas.
+What is the job of the narrator's brother? ~~ He is studying medicine.
+What is the Thunder Child? ~~ A warship.
+Who is trapped with the narrator in a ruined house? ~~ A curate.
+What do the Martians feed on? ~~ Human blood.
+What is the red weed? ~~ A Martian plant.
+Where does the narrator meet the artilleryman for the second time? ~~ Putney Hill.
+What cry does the narrator hear in empty London? ~~ "Ulla, ulla".
+What kills the Martians? ~~ Bacteria.
+Whom does the narrator find when he gets home? ~~ His wife.
+How do people react when the first cylinder lands? ~~ They are curious and treat it like a day out.
+Why does the peace group go to the pit? ~~ They want to show that humans are intelligent.
+Why do the Martians move slowly at first? ~~ The pull of the earth is stronger than on Mars.
+What shows that the narrator is too sure of his safety early on? ~~ He compares his calm words to those of a dodo.
+What happens at Weybridge and Shepperton? ~~ A shell destroys one tripod, and the river boils.
+How is the curate shown when the narrator first meets him? ~~ As weak and unable to understand what has happened.
+Whom does the narrator's brother help on the road? ~~ Mrs Elphinstone and Miss Elphinstone.
+
+## WW.2
+What is imperialism and how does it link to the novel? ~~ Taking over other lands. The Martians do to Britain what European empires did to others.
+How does Darwin link to the novel? ~~ Species compete to survive, and humans may not always be at the top.
+Why do bacteria matter so much? ~~ The smallest living things defeat the greatest minds, so human pride is mocked.
+What is complacency in the novel? ~~ People feel so sure of their safety that they ignore the danger.
+Name three of Wells's methods. ~~ Scientific detail, real places and animal comparisons. He also uses foreshadowing and irony.
+Who wrote The War of the Worlds? ~~ H. G. Wells.
+When was it published as a book? ~~ 1898.
+What kind of story is it? ~~ Science fiction.
+Which subject did Wells study? ~~ Biology.
+Which scientist's ideas influenced Wells? ~~ Charles Darwin.
+Which empire was very powerful when Wells wrote? ~~ The British Empire.
+Which people does the narrator say were destroyed by Europeans? ~~ The Tasmanians.
+What does "imperialism" mean? ~~ Taking control of other countries.
+What are humans compared with at the start of the novel? ~~ Tiny creatures under a microscope.
+Which tiny living things save the earth? ~~ Bacteria.
+What is the word for a character who tells the story as "I"? ~~ A first-person narrator.
+What colour is the Martian plant? ~~ Red.
+What covers the empty streets of London after the attack? ~~ Black powder.
+What does the Church fail to give the curate? ~~ Strength.
+Which animals does the artilleryman compare people with? ~~ Ants.
+What do the Martians not have? ~~ Pity.
+What does "complacency" mean? ~~ Feeling too sure that all is well.
+What do we call a hint about later events? ~~ Foreshadowing.
+Which planet may the Martians have reached by the end? ~~ Venus.
+Why does Wells mention the Tasmanians in the first chapter? ~~ He asks readers to see the Martians' cruelty as like their own.
+How are the Martians like the British Empire? ~~ They use better weapons to take land from weaker people.
+What is the effect of real place names? ~~ The invasion seems possible and close to home.
+How does Wells show that people are too confident? ~~ They go on with normal life after the first deaths.
+What does the novel suggest about evolution? ~~ Humans may not always be the strongest creatures.
+What do the Martians' bodies suggest about the future? ~~ Beings may become all brain and lose their feelings.
+
+## JH.1
+Put the main events in order. ~~ Trampled girl, will, Carew's murder, false letter, Lanyon's death, the window, the last night, Lanyon's letter, Jekyll's statement.
+Who are the four main men? ~~ Utterson (lawyer), Jekyll (doctor with a secret), Lanyon (doctor and old friend) and Hyde (Jekyll's evil side).
+Why did Jekyll create Hyde? ~~ He wanted to enjoy his secret pleasures without guilt or harm to his good name.
+How does Hyde change? ~~ He grows larger and stronger, and in the end he comes without the potion.
+How does the story end? ~~ Hyde's body is found. Jekyll's letter explains that the two men were one.
+Who is Mr Utterson? ~~ A lawyer and friend of Jekyll.
+What does Hyde do to a young girl in Chapter 1? ~~ He tramples over her in the street.
+Who tells Utterson the story of the door? ~~ Mr Enfield.
+What does Hyde give the girl's family? ~~ A cheque signed by Jekyll.
+What is unusual about Jekyll's will? ~~ It leaves everything to Hyde.
+Who is Poole? ~~ Jekyll's butler.
+Who is murdered in "The Carew Murder Case"? ~~ Sir Danvers Carew.
+What weapon does Hyde use to kill Carew? ~~ A heavy cane.
+Who sees the murder from a window? ~~ A maid.
+Who notices that Hyde's and Jekyll's handwriting are alike? ~~ Mr Guest.
+What happens to Dr Lanyon after he sees the truth? ~~ He becomes ill and dies.
+Where do Utterson and Enfield last see Jekyll? ~~ At a window.
+Who comes to Utterson for help on "The Last Night"? ~~ Poole.
+What do Utterson and Poole break down? ~~ The door of the cabinet.
+Whose body do they find? ~~ Hyde's.
+How does Jekyll turn into Hyde? ~~ He drinks a potion.
+Who writes the last chapter? ~~ Henry Jekyll.
+What is Hyde like in size compared with Jekyll? ~~ Smaller.
+Where does Hyde have rooms? ~~ Soho.
+Why does Utterson first worry about Hyde? ~~ He thinks that Hyde is blackmailing Jekyll.
+Why did Lanyon and Jekyll fall out? ~~ Lanyon thought that Jekyll's science was wrong.
+How do people react when they see Hyde? ~~ They feel hatred and sense something wrong.
+Why did Jekyll want to separate his two sides? ~~ He wished to enjoy his pleasures without shame.
+What goes wrong for Jekyll over time? ~~ He begins to turn into Hyde without the potion.
+Why can Jekyll not make the potion again? ~~ One of the first salts was impure.
+
+## JH.2
+What is the main idea of the novel? ~~ Duality: every person has good and evil sides, and they cannot be safely parted.
+How does Darwin help us to understand Hyde? ~~ Hyde is "ape-like". Victorians feared that people came from animals and could go back to being like them.
+What do the two doors of the house stand for? ~~ The grand front is Jekyll's public side, and the dirty back door is his secret side.
+What do fog and night do in the novel? ~~ They hide the truth, create fear and show the dark side of the city.
+Why is reputation important? ~~ Victorian gentlemen feared scandal, so they kept secrets. This let Hyde go on.
+Who wrote the novel? ~~ Robert Louis Stevenson.
+What does "duality" mean? ~~ Having two different sides.
+Who wrote about evolution in 1859? ~~ Charles Darwin.
+What did the idea of evolution make some Victorians fear? ~~ That people had come from animals.
+What is a gothic story? ~~ One with fear, mystery and dark places.
+What often fills the London streets in the novel? ~~ Fog.
+What does "reputation" mean? ~~ What other people think of you.
+What is Jekyll's job? ~~ Doctor and scientist.
+What does the back door of Jekyll's house look like? ~~ Old, dirty and uncared for.
+What does Hyde's name suggest? ~~ Something hidden.
+Which animal is Hyde compared to? ~~ An ape.
+What is a simile? ~~ A comparison that uses "like" or "as".
+What is symbolism? ~~ Using an object to stand for an idea.
+What kind of science does Lanyon believe in? ~~ Science that is safe and accepted.
+Which part of London has a bad name in the novel? ~~ Soho.
+What are the last two chapters? ~~ Written statements.
+What did respectable Victorians want to avoid? ~~ Scandal.
+What time of day are many of the worst events? ~~ Night.
+What is foreshadowing? ~~ A hint of what will happen later.
+Why does Stevenson use fog so often? ~~ It hides the truth and makes the city threatening.
+What does the house with two doors stand for? ~~ Jekyll's respectable side and his hidden side.
+How does the novel reflect Victorian fears about evolution? ~~ Hyde is like an earlier, animal form of man.
+What does Jekyll mean by "man is not truly one, but truly two"? ~~ Every person has both good and evil in them.
+Why would religious readers find Jekyll's work shocking? ~~ He tries to change what God has made.
+How does Stevenson create tension in "The Last Night"? ~~ Wind, darkness and a strange voice behind a door.
+
+## JE.1
+What are the five main places in Jane's life? ~~ Gateshead (childhood), Lowood (school), Thornfield (Rochester), Moor House (the Rivers family) and Ferndean (marriage).
+Why does Jane leave Rochester? ~~ He is already married to Bertha Mason, and Jane will not give up her self-respect.
+Who are the two men who propose to Jane, and what does each offer? ~~ Rochester offers passion but hides the truth. St John offers duty without love.
+How do Helen and Jane differ? ~~ Helen accepts injustice and forgives. Jane fights back.
+What makes the final marriage equal? ~~ Jane has her own money and family. Rochester is humbled and depends on her.
+Who tells the story of Jane Eyre? ~~ Jane herself.
+Where does Jane live at the start? ~~ Gateshead Hall.
+Who is Jane's cruel aunt? ~~ Mrs Reed.
+Which cousin hits Jane with a book? ~~ John Reed.
+Where is Jane locked up as a punishment? ~~ The red-room.
+Which school is Jane sent to? ~~ Lowood.
+Who is in charge of the school's money? ~~ Mr Brocklehurst.
+Who is Jane's gentle friend at school? ~~ Helen Burns.
+What does Helen Burns die of? ~~ Consumption.
+What job does Jane take at Thornfield? ~~ Governess.
+Who is Jane's pupil at Thornfield? ~~ Adèle.
+Who is the master of Thornfield? ~~ Mr Rochester.
+How do Jane and Rochester first meet? ~~ He falls from his horse.
+What does Jane save Rochester from one night? ~~ A fire in his bed.
+Whom does it seem that Rochester will marry? ~~ Blanche Ingram.
+What stops Jane's wedding? ~~ Rochester already has a wife.
+Who is hidden in the attic at Thornfield? ~~ Bertha Mason.
+Who takes Jane in when she is starving? ~~ The Rivers family.
+What does Jane inherit from her uncle? ~~ Money.
+What has happened to Rochester when Jane returns? ~~ He is blind and has lost a hand.
+How do the Reeds treat Jane? ~~ As an unwanted outsider who depends on them.
+What does Jane do that surprises Mrs Reed? ~~ She tells her that she is cruel and that she hates her.
+How is Lowood shown to be unfair? ~~ Girls are cold and hungry while Brocklehurst's family wear fine clothes.
+What does Helen teach Jane? ~~ To bear injustice with patience and forgiveness.
+Who is Miss Temple? ~~ A kind teacher who becomes a model for Jane.
+
+## JE.2
+What are the main themes of Jane Eyre? ~~ Independence, love and morality, class, religion, the place of women, and the Gothic.
+How did Brontë's life shape the novel? ~~ She lost two sisters after a harsh school, worked as a governess and had to use a man's name to publish.
+What do fire and ice mean? ~~ Fire is passion and anger. Ice and cold are a lack of love, as at Gateshead, Lowood and with St John.
+What makes the novel Gothic? ~~ The red-room, a dark house, strange laughter, night attacks, a secret in the attic and a mysterious voice.
+What did the law say about married women in 1847? ~~ A wife's money and property became her husband's. Divorce was almost impossible.
+Who wrote Jane Eyre? ~~ Charlotte Brontë.
+When was the novel published? ~~ 1847.
+What name did the writer use at first? ~~ Currer Bell.
+What part of England was the writer from? ~~ Yorkshire.
+What did the writer's father do? ~~ He was a clergyman.
+What job had the writer done, like Jane? ~~ Governess.
+What is a governess? ~~ A woman who taught children in a private home.
+What is Gothic writing? ~~ Stories of mystery, fear and dark old houses.
+What is a bildungsroman? ~~ A novel about growing up.
+What does "conscience" mean? ~~ An inner sense of right and wrong.
+What is a mistress, in the sense that Jane refuses to be? ~~ A lover who is not a man's wife.
+What does fire often stand for in the novel? ~~ Passion.
+What does ice or cold often stand for in the novel? ~~ Lack of love.
+What splits the chestnut tree? ~~ Lightning.
+What does the red-room suggest? ~~ Fear and imprisonment.
+What was a charity school? ~~ A school for poor children paid for by gifts.
+Which island did Bertha come from? ~~ Jamaica.
+What does "social class" mean? ~~ A person's rank in society.
+What did a wife's property become in law at that time? ~~ Her husband's.
+What does "Resurgam", on Helen's grave, mean? ~~ I shall rise again.
+Why was a governess's place in a house difficult? ~~ She was educated but was neither family nor servant.
+Why did the Brontë sisters use pen names? ~~ Women writers were not taken as seriously as men.
+Which events in Brontë's own life lie behind Lowood? ~~ Two of her sisters fell ill at a harsh school and died.
+How does the novel show religion? ~~ It sets true, loving faith against cruel or cold religion.
+How are the red-room and the attic linked? ~~ Both are places where angry females are shut away.
+
+## ACC.1
+What happens in each stave? ~~ One: Marley's Ghost. Two: Christmas Past. Three: Christmas Present. Four: Christmas Yet to Come. Five: Scrooge is changed.
+What does each ghost teach Scrooge? ~~ Past: regret. Present: pity for others. Yet to Come: fear of dying unloved.
+Who are the Cratchits? ~~ The poor but loving family of Bob, Scrooge's clerk. Tiny Tim is the sick youngest son.
+Name three ways that Scrooge shows he has changed. ~~ He sends a turkey, gives money to the poor, goes to Fred's dinner and raises Bob's pay.
+What is Marley's message? ~~ "Mankind was my business." People should care for others while they are alive.
+What is Scrooge's first name? ~~ Ebenezer.
+Who was Scrooge's business partner? ~~ Jacob Marley.
+Who is Scrooge's clerk? ~~ Bob Cratchit.
+Who invites Scrooge to Christmas dinner? ~~ His nephew Fred.
+What do the two gentlemen ask Scrooge for? ~~ Money for the poor.
+How many ghosts visit Scrooge in all? ~~ Four.
+What does Marley's ghost drag with him? ~~ A heavy chain.
+Which ghost comes first after Marley? ~~ Christmas Past.
+Who was Scrooge's kind old employer? ~~ Fezziwig.
+What was the name of Scrooge's sister? ~~ Fan.
+Who ended her engagement to Scrooge? ~~ Belle.
+Which of Bob's children is ill and uses a crutch? ~~ Tiny Tim.
+Who does the Ghost of Christmas Present hide under his robe? ~~ Two children.
+What are the two children called? ~~ Ignorance and Want.
+What does the last ghost do when Scrooge speaks to it? ~~ It stays silent and points.
+Whose name does Scrooge read on the gravestone? ~~ His own.
+What does Scrooge send to the Cratchits? ~~ A large turkey.
+What does Scrooge do to Bob's pay at the end? ~~ He raises it.
+What does Scrooge become to Tiny Tim? ~~ Like a second father.
+How does Dickens show Scrooge's meanness in the office? ~~ Bob has only one small coal for his fire.
+How is Fred different from Scrooge? ~~ He is cheerful and thinks that Christmas makes people kinder.
+Why does Marley's ghost come to Scrooge? ~~ To warn him to change before it is too late.
+What is Marley's chain made of? ~~ Cash-boxes, keys and account books.
+What do we learn from the scene in the school? ~~ Scrooge was a lonely child who was left behind.
+Why does Fezziwig matter to the story? ~~ He shows that an employer can make workers happy.
+
+## ACC.2
+What is the message of A Christmas Carol? ~~ People, above all the rich, must take care of others. Anyone can change.
+Who are Ignorance and Want? ~~ Two starving children who stand for the lack of education and the poverty that society allows.
+How does Dickens's life link to the story? ~~ His father went to a debtors' prison, and Dickens worked in a factory at the age of 12, so he knew poverty.
+What do cold and warmth stand for? ~~ Cold: Scrooge's lack of feeling. Fire and light: kindness, truth and joy.
+Why is it told in "staves"? ~~ A stave is part of a song. The book is like a carol, to be shared with others.
+Who wrote A Christmas Carol? ~~ Charles Dickens.
+What does Dickens call the parts of the story? ~~ Staves.
+What is a stave usually linked with? ~~ Music.
+What was the workhouse? ~~ A harsh place where the very poor lived and worked.
+Which law of 1834 made life harder for the poor? ~~ The Poor Law Amendment Act.
+What does "redemption" mean? ~~ Being saved from sin or error.
+What kind of story has ghosts and spirits in it? ~~ Supernatural.
+Where did Dickens's father go when he owed money? ~~ A debtors' prison.
+Where did Dickens work as a child? ~~ In a blacking factory.
+What does Scrooge's cold stand for? ~~ His lack of feeling.
+What is a miser? ~~ A person who hates to spend money.
+What does "charity" mean? ~~ Help given to people in need.
+What is personification? ~~ Giving human qualities to a thing.
+What do fire and light often stand for? ~~ Warmth, kindness and hope.
+What was the Industrial Revolution? ~~ A time when factories and cities grew.
+What does "social responsibility" mean? ~~ A duty to care for others.
+Who is the narrator like? ~~ A friendly storyteller who talks to us.
+What does the word "Want" mean in the name of the child? ~~ Poverty and need.
+Which season do we often link with Scrooge at the start? ~~ Winter.
+What did Dickens hope the book would do? ~~ Make better-off readers help the poor.
+What does "Are there no prisons?" show about Scrooge? ~~ He thinks that the poor should be locked away or ignored.
+Who was Thomas Malthus? ~~ A writer who thought there were too many people to feed.
+Why is Ignorance more dangerous than Want? ~~ Lack of education leads to the ruin of society.
+Why does Dickens use the weather in Stave One? ~~ Fog and cold match Scrooge's heart.
+What is the effect of lists of food in Stave Three? ~~ They show plenty and joy, and make want seem worse.
+
+## RJ.1
+Put the main events in order. ~~ Street fight, feast, balcony, wedding, Mercutio and Tybalt die, exile, Juliet's potion, the tomb.
+How does Juliet change? ~~ She begins as an obedient girl of thirteen and becomes brave enough to defy her family and face death.
+Who are the peacemakers and the fighters? ~~ Benvolio, the Prince and Friar Laurence want peace. Tybalt wants to fight, and Mercutio enjoys a quarrel.
+Why does the friar's plan fail? ~~ Friar John is shut in a house because of plague and cannot take the letter to Romeo.
+How do Capulet's feelings change? ~~ In Act 1 he wants Juliet to agree. In Act 3 he rages when she will not obey.
+What are the two families called? ~~ Montague and Capulet.
+Who does Romeo love at the start of the play? ~~ Rosaline.
+Where do Romeo and Juliet first meet? ~~ At the Capulets' feast.
+Who recognises Romeo's voice at the feast? ~~ Tybalt.
+Who wants to marry Juliet? ~~ Paris.
+Who marries Romeo and Juliet? ~~ Friar Laurence.
+Who carries messages for Juliet? ~~ The Nurse.
+Who kills Mercutio? ~~ Tybalt.
+Who does Romeo kill in revenge? ~~ Tybalt.
+How does the Prince punish Romeo? ~~ He banishes him from Verona.
+Where does Romeo go when he leaves Verona? ~~ Mantua.
+What does Friar Laurence give to Juliet? ~~ A potion that makes her seem dead.
+How long will the potion last? ~~ Forty-two hours.
+Who fails to deliver the friar's letter? ~~ Friar John.
+Who tells Romeo that Juliet is dead? ~~ Balthasar.
+Where does Romeo buy poison? ~~ From a poor apothecary.
+Who does Romeo kill at the tomb? ~~ Paris.
+How does Juliet die? ~~ She stabs herself with Romeo's dagger.
+What do the two fathers do at the end? ~~ They make peace.
+What does the Prologue tell the audience? ~~ The lovers will die, and this will end the quarrel.
+What is Romeo like when we first meet him? ~~ Sad and in love with the idea of love.
+How does Capulet treat Paris in Act 1? ~~ He asks him to wait and to win Juliet's heart.
+How does Capulet treat Juliet in Act 3 Scene 5? ~~ He threatens to throw her out if she disobeys.
+Why does Romeo refuse to fight Tybalt at first? ~~ Tybalt is now his relative by marriage.
+What does Mercutio mean by "A plague o' both your houses"? ~~ He blames both families for his death.
+
+## RJ.2
+Name five themes. ~~ Love, conflict, fate, family and honour, and youth and age.
+What does the Prologue do? ~~ It is a sonnet that tells us that "star-cross'd lovers" will die and that this will end the feud.
+How are light and dark used? ~~ Romeo sees Juliet as light. Night protects the lovers, and day brings danger.
+What was expected of rich daughters at the time? ~~ They obeyed their fathers, who arranged their marriages.
+Give two examples of oxymorons and their effect. ~~ "Loving hate" and "cold fire". They show confused feelings and a world split by love and hate.
+Who was on the throne of England when the play was first performed? ~~ Elizabeth I.
+What is the poem of 14 lines that opens the play called? ~~ A sonnet.
+What does "feud" mean? ~~ A long quarrel between families.
+What does "star-cross'd" mean? ~~ Unlucky because of the stars.
+What is an oxymoron? ~~ Two opposite words put together.
+What is foreshadowing? ~~ Hints of what will happen later.
+Which words are an example of an oxymoron? ~~ "cold fire".
+What does Romeo often compare Juliet to? ~~ Light.
+Who usually chose a rich girl's husband in Shakespeare's time? ~~ Her father.
+What was the main religion in Verona in the play? ~~ Catholic Christianity.
+What type of play is Romeo and Juliet? ~~ A tragedy.
+What is a pun? ~~ A joke that plays on words.
+What is a prologue? ~~ A speech that introduces a play.
+What did many Elizabethans believe about fate? ~~ That it was written in the stars.
+What is courtly love? ~~ A style in which a man worships a lady from afar.
+What do characters often speak in when they are servants or are joking? ~~ Prose.
+What did honour mean to young men such as Tybalt? ~~ Defending the family name.
+Why does Shakespeare tell us the ending in the Prologue? ~~ We watch how it happens with a sense of fate.
+What does "Here's much to do with hate, but more with love" suggest? ~~ Love and hate are closely linked in the play.
+What is the effect of the shared sonnet in Act 1 Scene 5? ~~ It shows harmony and links love with religion.
+Why are light and dark images reversed in the play? ~~ Night is safe for the lovers, and day brings danger.
+What does the religious language of "saints" and "pilgrims" suggest? ~~ Their love is pure and holy.
+How does the speed of the plot affect the play? ~~ It makes the tragedy feel like a rush that no one can stop.
+How does Shakespeare show the effects of the feud on ordinary life? ~~ Servants and citizens are drawn into street fights.
+Why would Juliet's disobedience shock many in the first audience? ~~ Daughters were expected to obey their fathers.
+
+## MV.1
+What is the bond? ~~ Shylock lends 3,000 ducats for three months. If Antonio cannot pay, Shylock may cut a pound of his flesh.
+What are the three caskets, and what is inside them? ~~ Gold holds a skull, silver a picture of a fool, and lead Portia's portrait.
+How does Portia defeat Shylock? ~~ She says that he may take flesh but not one drop of blood, and that he has plotted against a citizen's life.
+What does Shylock lose? ~~ His daughter, his wife's ring, his money, his revenge and his religion.
+What is the ring plot? ~~ Portia and Nerissa, disguised as lawyers, get back the rings that their husbands had sworn never to give away.
+Who is the merchant of the title? ~~ Antonio.
+Why does Bassanio need money? ~~ To visit and win Portia.
+Who lends the money? ~~ Shylock.
+How much money is borrowed? ~~ Three thousand ducats.
+What will Antonio lose if he cannot pay? ~~ A pound of flesh.
+Where does Portia live? ~~ Belmont.
+How will Portia's husband be chosen? ~~ By a test with three caskets.
+What are the three caskets made of? ~~ Gold, silver and lead.
+Which casket holds Portia's picture? ~~ Lead.
+Who chooses the gold casket? ~~ The Prince of Morocco.
+Who is Shylock's daughter? ~~ Jessica.
+Whom does Jessica run away with? ~~ Lorenzo.
+Who is Nerissa? ~~ Portia's waiting-woman.
+Who marries Nerissa? ~~ Gratiano.
+What happens to Antonio's ships? ~~ They are said to be lost.
+What does Portia dress up as? ~~ A lawyer.
+What must Shylock not spill when he cuts the flesh? ~~ Blood.
+What must Shylock become at the end of the trial? ~~ A Christian.
+What do Portia and Nerissa ask for after the trial? ~~ The rings that they gave their husbands.
+Who is Launcelot Gobbo? ~~ A comic servant.
+How do we know that Antonio is a loyal friend? ~~ He risks his own body to help Bassanio.
+What is Antonio's mood at the start of the play? ~~ He is sad and does not know why.
+How has Antonio treated Shylock in the past? ~~ He has spat on him and called him a dog.
+Why does Shylock hate Antonio? ~~ Antonio insults him and lends money without interest.
+What does Shylock call the bond when he suggests it? ~~ A merry sport.
+
+## MV.2
+What are the main themes of The Merchant of Venice? ~~ Mercy and justice, prejudice, appearance and reality, love and friendship, and money.
+How were Jewish people treated at the time? ~~ They were banned from England from 1290, kept in a Ghetto in Venice, and limited to a few jobs, such as moneylending.
+What are the two key speeches? ~~ Shylock's "Hath not a Jew eyes?" on shared humanity, and Portia's "The quality of mercy".
+How do Venice and Belmont differ? ~~ Venice is about trade, law and hate. Belmont is about love, music and wealth.
+Why do people disagree about the play? ~~ It is a comedy, but Shylock is treated cruelly, and we cannot tell for certain what Shakespeare thought of this.
+When was The Merchant of Venice written? ~~ About 1596 to 1598.
+Who was queen when the play was written? ~~ Elizabeth I.
+What was Venice famous for? ~~ Trade and wealth.
+What is usury? ~~ Lending money and charging interest.
+What is mercy? ~~ Choosing not to punish someone.
+What is prejudice? ~~ Judging people unfairly because of a group they belong to.
+What is anti-Semitism? ~~ Hatred of Jewish people.
+What does a casket mean in this play? ~~ A small chest.
+What is a ducat? ~~ A gold coin.
+What does "bond" mean in the loan? ~~ A legal agreement.
+What kind of play is it usually called? ~~ A comedy.
+What does Belmont stand for? ~~ Love, music and beauty.
+What does Venice stand for in the play? ~~ Business and law.
+Who played women's parts in Shakespeare's theatre? ~~ Boys.
+What is dramatic irony? ~~ We know something that a character does not.
+What is a pun? ~~ A joke that uses two meanings of a word.
+What does the word "gentile" mean? ~~ A person who is not Jewish.
+What does "justice" mean? ~~ Fair treatment under the law.
+What is a soliloquy? ~~ A speech by one character alone on stage.
+What does "quality of mercy" describe? ~~ What true mercy is like.
+Why did many Jewish people work as moneylenders? ~~ Laws kept them out of most other jobs.
+How were Jewish people treated in England before Shakespeare's time? ~~ They had been forced to leave the country in 1290.
+What happened to Jewish people in the real city of Venice? ~~ They had to live in a separate area called the Ghetto.
+What event in 1594 had increased hatred of Jewish people in London? ~~ The execution of Doctor Lopez, the Queen's physician.
+Why did many Christians dislike usury? ~~ They thought that it was a sin to make money from lending.
+
+## MAC.1
+What are the three things that the Witches tell Macbeth in Act 1? ~~ He will be Thane of Glamis, Thane of Cawdor and king.
+How does Macbeth change? ~~ From a brave, loyal soldier with a conscience to a tyrant who kills without thinking, and then to a man in despair.
+How does Lady Macbeth change? ~~ From a strong planner who says "unsex me here" to a broken woman who walks in her sleep and dies.
+Name the main murders in order. ~~ Duncan (and his guards), Banquo, Macduff's wife and children, and then Young Siward in battle.
+How do the Witches' promises in Act 4 come true? ~~ Soldiers carry branches from Birnam Wood, and Macduff was cut from his mother's body, so he was not "born" in the usual way.
+Who does Macbeth meet on the heath at the start of the play? ~~ Three witches.
+Who is with Macbeth when he first meets the Witches? ~~ Banquo.
+Which title does Duncan give Macbeth as a reward? ~~ Thane of Cawdor.
+Who is King of Scotland at the start of the play? ~~ Duncan.
+Who does Duncan name as his heir? ~~ Malcolm.
+How does Lady Macbeth first hear about the Witches? ~~ In a letter from Macbeth.
+Where is Duncan murdered? ~~ In Macbeth's castle.
+What does Macbeth see before he kills Duncan? ~~ A dagger in the air.
+Who puts the daggers back beside the guards? ~~ Lady Macbeth.
+Who finds Duncan's body? ~~ Macduff.
+Where does Malcolm go after the murder? ~~ England.
+Who escapes when Banquo is killed? ~~ Fleance.
+Whose ghost comes to Macbeth's feast? ~~ Banquo's.
+Who is killed at Macduff's castle? ~~ His wife and children.
+What does Lady Macbeth do in her sleep in Act 5? ~~ She walks and tries to wash her hands.
+What do Malcolm's soldiers carry to hide their number? ~~ Branches from Birnam Wood.
+Who kills Macbeth? ~~ Macduff.
+Who becomes king at the end? ~~ Malcolm.
+Why can Macduff kill Macbeth? ~~ He was not born in the usual way.
+Which brief comic scene follows the murder of Duncan? ~~ The Porter at the gate.
+Why does Macbeth first decide not to kill Duncan? ~~ Duncan is his king, his relative and his guest.
+How does Lady Macbeth make her husband change his mind? ~~ She says that he is a coward and not a man.
+Why does Lady Macbeth not kill Duncan herself? ~~ He looked like her father as he slept.
+Why does Macbeth have Banquo killed? ~~ He fears that Banquo's children will be kings.
+How does Macbeth treat his wife when he plans Banquo's murder? ~~ He does not tell her what he is going to do.
+
+## MAC.2
+Name five themes of Macbeth. ~~ Ambition, guilt, the supernatural, kingship, and appearance and reality.
+Why did the play suit King James I? ~~ He was Scottish, wrote about witches, survived the Gunpowder Plot and was said to come from Banquo's family.
+What was the divine right of kings? ~~ The belief that God chose the king, so killing him was a crime against God.
+What do blood, sleep and darkness stand for? ~~ Blood: guilt. Sleep: peace of mind. Darkness: evil and secrets.
+How do the Witches' speech patterns differ from others'? ~~ They use short rhyming lines with a strong beat, which sound like spells.
+Which king was on the throne when Shakespeare wrote Macbeth? ~~ James I.
+What is ambition? ~~ A strong wish to succeed or gain power.
+What did many people believe about kings? ~~ That God had chosen them.
+What is the crime of killing a king called? ~~ Regicide.
+What did King James write a book about? ~~ Witchcraft.
+Which plot of 1605 made people fear the killing of a king? ~~ The Gunpowder Plot.
+What is a soliloquy? ~~ A speech in which a character alone tells their thoughts.
+What is an aside? ~~ A short comment that only the audience is meant to hear.
+What is blank verse? ~~ Lines with a regular beat but no rhyme.
+What does the blood in the play most often stand for? ~~ Guilt.
+What does sleep stand for in the play? ~~ Peace of mind.
+Which words from the Witches show that things are not as they seem? ~~ "Fair is foul, and foul is fair".
+What is dramatic irony? ~~ The audience knows something that a character does not.
+What kind of play is Macbeth? ~~ A tragedy.
+How do the Witches usually speak? ~~ In short rhyming lines.
+What is a tyrant? ~~ A cruel ruler who has total power.
+What strange thing happens in nature on the night of the murder? ~~ An owl kills a falcon.
+What is a motif? ~~ An image or idea that comes back again and again.
+Why would the play have pleased King James? ~~ It shows that killing a rightful king leads to disaster.
+Why is Banquo shown as a noble character? ~~ King James's family was said to come from him.
+What does "Fair is foul, and foul is fair" introduce? ~~ The idea that good and evil are hard to tell apart.
+What does the "great chain of being" help to explain? ~~ Why the murder of a king seems to upset all of nature.
+What does the image of clothes that do not fit suggest? ~~ Macbeth does not deserve to be king.
+How does Shakespeare link Lady Macbeth with the supernatural? ~~ She calls on spirits to fill her with cruelty.
+Why does so much of the play take place in darkness? ~~ Darkness hides evil and creates fear.
+
+## MA.1
+What are the two main love stories? ~~ Claudio and Hero, who are torn apart by a lie, and Beatrice and Benedick, who are tricked into admitting their love.
+What is Don John's plot? ~~ Borachio meets Margaret at Hero's window at night, so that Claudio thinks that Hero is unfaithful.
+Who finds out the truth, and how? ~~ The foolish Watch, led by Dogberry, overhear Borachio boast of what he did.
+How do Hero and Beatrice differ? ~~ Hero is quiet and obeys. Beatrice is witty and says what she thinks.
+What does "Kill Claudio" test? ~~ Whether Benedick puts his love for Beatrice before loyalty to his soldier friends.
+Where is the play set? ~~ Messina.
+Who is the Governor of Messina? ~~ Leonato.
+Who is Leonato's daughter? ~~ Hero.
+Who is Beatrice? ~~ Leonato's niece.
+Who leads the soldiers who come to Messina? ~~ Don Pedro.
+Who falls in love with Hero at once? ~~ Claudio.
+Who has a "merry war" of words with Beatrice? ~~ Benedick.
+Who is Don Pedro's bad brother? ~~ Don John.
+Who helps Don John with his plan? ~~ Borachio.
+Which waiting-woman is mistaken for Hero at the window? ~~ Margaret.
+What event is held in Act 2, where people wear masks? ~~ A dance.
+How are Beatrice and Benedick tricked? ~~ They overhear that the other loves them.
+What does Claudio do at the wedding? ~~ He shames Hero in public.
+What does Hero do when she is accused? ~~ She faints.
+Who suggests that they should pretend that Hero is dead? ~~ Friar Francis.
+What does Beatrice ask Benedick to do? ~~ Kill Claudio.
+Who is Dogberry? ~~ The constable of the Watch.
+What do the men of the Watch overhear? ~~ Borachio telling of the plot.
+Whom does Claudio marry at the end? ~~ Hero, who he thought was dead.
+How does the play end? ~~ With a dance.
+How do Beatrice and Benedick behave at first? ~~ They insult each other and say that they will never marry.
+What hint is there that Beatrice has been hurt before? ~~ She says that Benedick once won her heart with false dice.
+How does Claudio win Hero? ~~ Don Pedro speaks to her for him while wearing a mask.
+What does Don John's first trick show about Claudio? ~~ He quickly believes that his friend has betrayed him.
+Why does Don John want to spoil the marriage? ~~ He is bitter and enjoys harming those whom his brother likes.
+
+## MA.2
+What does the title mean? ~~ A great fuss about something that never happened. "Nothing" also sounded like "noting", which means watching or overhearing.
+What are the main themes? ~~ Deception, honour, love, gender and the power of words.
+Why is Hero's reputation so important? ~~ A woman's good name decided whether she could marry, and shame fell on her whole family.
+What is the difference between the two kinds of tricks? ~~ Friends trick Beatrice and Benedick into love. Don John tricks Claudio into hate.
+How does Dogberry use language? ~~ He uses malapropisms: wrong words that sound like the right ones.
+When was the play written? ~~ About 1598 to 1599.
+What kind of play is Much Ado About Nothing? ~~ A comedy.
+What does "much ado" mean? ~~ A lot of fuss.
+How was "nothing" said in Shakespeare's time? ~~ Much like "noting".
+What does "noting" mean? ~~ Noticing, watching or overhearing.
+What is honour? ~~ Good name and respect.
+What is patriarchy? ~~ A society controlled by men.
+What is a cuckold? ~~ A husband whose wife is unfaithful.
+What sign was a joke about a cuckold? ~~ Horns.
+What is a malapropism? ~~ Using a wrong word that sounds like the right one.
+What is wit? ~~ Quick, clever and funny use of words.
+What is slander? ~~ False words that damage a person's name.
+What does "deception" mean? ~~ Making people believe what is not true.
+What does "chastity" mean? ~~ Sexual purity.
+What is a masked ball? ~~ A dance where faces are covered.
+What is dramatic irony? ~~ The audience knows what a character does not.
+What event ends many of Shakespeare's comedies? ~~ A wedding.
+Which image is often used for the talk between Beatrice and Benedick? ~~ War.
+How does the title fit the plot? ~~ Great trouble grows from something that never happened.
+How are "good" and "bad" deception different in the play? ~~ One brings lovers together, and the other tears them apart.
+Why was a woman's reputation so important? ~~ Without it she could not marry well and shamed her family.
+What does Claudio's public rejection show about honour? ~~ Men's honour depended on the behaviour of women.
+What are all the jokes about horns really about? ~~ Men's fear of being betrayed by their wives.
+How does the war at the start link to the rest of the play? ~~ Fighting with swords gives way to fighting with words.
+What does the mask scene suggest? ~~ People are not always what they seem.
+
+## OL.1
+Why is the lover away in 'A Song'? ~~ He has gone to sea to find money for her, although she wants only his love.
+What does the speaker of 'Bright Star' want? ~~ To be as steady as a star, but close to his lover for ever.
+What is the main idea of 'Now'? ~~ One perfect moment of love can feel like eternity.
+Which lasts longer in 'Love and Friendship'? ~~ Friendship. Like holly, it stays green in winter.
+What is a sonnet? ~~ A poem of 14 lines, often about love. 'Bright Star' is one.
+Who wrote 'A Song'? ~~ Helen Maria Williams.
+What did the lover give the speaker of 'A Song'? ~~ All his heart.
+Why does the lover leave in 'A Song'? ~~ To find wealth for her.
+Where has the lover gone in 'A Song'? ~~ Across the sea.
+Who wrote 'Bright Star'? ~~ John Keats.
+What does the speaker of 'Bright Star' want to be like? ~~ A star.
+Where does the speaker of 'Bright Star' want to rest his head? ~~ On his lover's breast.
+What form is 'Bright Star'? ~~ A sonnet.
+Who wrote 'Now'? ~~ Robert Browning.
+What does the speaker of 'Now' ask for? ~~ One moment.
+How many lines does 'Now' have? ~~ 14.
+Who wrote 'Love and Friendship'? ~~ Emily Brontë.
+What is love compared with in 'Love and Friendship'? ~~ A wild rose.
+What is friendship compared with in 'Love and Friendship'? ~~ A holly tree.
+Which plant stays green in winter in 'Love and Friendship'? ~~ Holly.
+Which two people were in love with each other in real life? ~~ Robert Browning and Elizabeth Barrett.
+What does the last word of 'Bright Star' describe? ~~ Dying.
+How does the speaker of 'A Song' feel about the storm? ~~ Afraid for her lover.
+Which poem gives advice to choose friendship? ~~ 'Love and Friendship'.
+What does the speaker of 'A Song' value most? ~~ Love that is shared, even if they are poor.
+How is the lover's journey ironic in 'A Song'? ~~ He seeks riches for her, but she wants only him.
+What does the storm show in 'A Song'? ~~ The real danger and also her troubled feelings.
+How does the simple verse form suit 'A Song'? ~~ It sounds honest, like a folk song.
+What does the speaker of 'Bright Star' like about the star? ~~ It is steady and does not change.
+What does the speaker of 'Bright Star' not like about the star? ~~ It is alone and only watches.
+
+## OL.2
+What must you do in 'Love After Love'? ~~ Welcome and love your own self again after a relationship has ended.
+What is the twist in 'I Wouldn't Thank You for a Valentine'? ~~ After refusing every romantic gift, the speaker would still melt if her lover arrived.
+Why is 'In Paris With You' not a normal love poem? ~~ The speaker has been hurt, avoids the word love and prefers a poor hotel room to the sights.
+What is the secret in 'Warming Her Pearls'? ~~ The maid loves her mistress, who does not know.
+What is the speaker's problem in 'Dusting the Phone'? ~~ She cannot do anything but wait for a call that does not come.
+Who wrote 'Love After Love'? ~~ Derek Walcott.
+Whom does the reader welcome in 'Love After Love'? ~~ Himself or herself.
+Where are the love letters kept in 'Love After Love'? ~~ On a bookshelf.
+Who wrote 'I Wouldn't Thank You for a Valentine'? ~~ Liz Lochhead.
+What does the speaker of 'I Wouldn't Thank You for a Valentine' say that she does not want? ~~ Usual romantic gifts.
+Who wrote 'In Paris With You'? ~~ James Fenton.
+What does the speaker of 'In Paris With You' not want to talk about? ~~ Love.
+Where do the people stay in 'In Paris With You'? ~~ In a poor hotel.
+Who wrote 'Warming Her Pearls'? ~~ Carol Ann Duffy.
+Who is the speaker of 'Warming Her Pearls'? ~~ A maid.
+What does the maid do with the pearls? ~~ She wears them to warm them.
+Who wrote 'Dusting the Phone'? ~~ Jackie Kay.
+What is the speaker of 'Dusting the Phone' waiting for? ~~ A call from a lover.
+Who wrote 'Flirtation'? ~~ Rita Dove.
+Which fruit is in 'Flirtation'? ~~ An orange.
+What is the start of a relationship like in 'Flirtation'? ~~ Playful and full of pleasure.
+Which poem is set in France? ~~ 'In Paris With You'.
+Which poem is about learning to love yourself again? ~~ 'Love After Love'.
+What is the "love after love" in Walcott's poem? ~~ Love for yourself after a relationship has ended.
+How does Walcott use the idea of a meal in 'Love After Love'? ~~ You welcome yourself like a guest and enjoy life.
+What tone does 'Love After Love' have? ~~ Gentle, calm and sure.
+What does taking down the photographs suggest in 'Love After Love'? ~~ The past can be looked at and then let go.
+How does Lochhead make fun of Valentine's Day? ~~ She lists silly gifts and refuses them all.
+What changes at the end of 'I Wouldn't Thank You for a Valentine'? ~~ She shows that she would be happy to see her lover.
+How does Scottish speech affect 'I Wouldn't Thank You for a Valentine'? ~~ It makes the voice sound real, lively and funny.
+
+## OL.3
+How does the mother change in 'Morning Song'? ~~ She feels unsure at first, but she listens, gets up at one cry and enjoys the baby's voice.
+What is the mood of 'Poem for my Love'? ~~ Calm wonder. The speaker is amazed to find peace with the person she loves.
+What does 'Lullaby' imagine? ~~ That dead parents, who are apart, wake, find each other and dance.
+What are the two meanings of 'The Perseverance'? ~~ The name of the pub where the father drinks, and patience in love.
+What does 'Looking at Your Hands' link together? ~~ Friendship and politics. The speaker stands with working people who want change.
+Who wrote 'Morning Song'? ~~ Sylvia Plath.
+Who is the poem 'Morning Song' about? ~~ A new baby.
+What sound is heard in 'Morning Song'? ~~ A baby's cry.
+What wakes the mother in 'Morning Song'? ~~ One cry.
+Who wrote 'Poem for my Love'? ~~ June Jordan.
+How does the speaker of 'Poem for my Love' feel? ~~ Peaceful and amazed.
+Who wrote 'Lullaby'? ~~ Fatimah Asghar.
+What has happened to the parents in 'Lullaby'? ~~ They have died.
+What do the parents do in the imagined story in 'Lullaby'? ~~ They dance.
+Who wrote 'The Perseverance'? ~~ Raymond Antrobus.
+What is The Perseverance? ~~ A pub.
+Who wrote 'Looking at Your Hands'? ~~ Martin Carter.
+Which part of the body is important in Carter's poem? ~~ Hands.
+What does the speaker of 'Looking at Your Hands' say that he will not do? ~~ Be silent.
+Which poem is about waiting outside a pub? ~~ 'The Perseverance'.
+What is a lullaby? ~~ A song to help a child to sleep.
+How does the mother feel towards her baby at first in 'Morning Song'? ~~ Unsure and a little distant.
+What does the watch image suggest in 'Morning Song'? ~~ The baby's life has been started and time is moving.
+How does the baby seem like a museum object in 'Morning Song'? ~~ People look at it in wonder but do not know what to do.
+What do the last lines of 'Morning Song' suggest? ~~ The baby has its own voice, and love is growing.
+How is love surprising in 'Poem for my Love'? ~~ The speaker can hardly believe that this peace is real.
+How does nature add to 'Poem for my Love'? ~~ Stars, dark and night make their love part of a larger world.
+Why does it matter that 'Poem for my Love' opens like a question? ~~ It shows wonder at how they came to be together.
+How does Asghar make death gentle in 'Lullaby'? ~~ She imagines the parents meeting and dancing under the earth.
+How does the relationship between the sisters matter in 'Lullaby'? ~~ Stories passed between them give comfort.
+
+## OC.1
+What is the lesson of 'Envy'? ~~ Everyone has a talent, so do not waste time wishing to be someone else.
+What happens in 'Boat Stealing'? ~~ A boy takes a boat at night, is frightened by a huge cliff and returns it. He is troubled for days.
+What happens to the army in 'The Destruction of Sennacherib'? ~~ The Angel of Death kills it in one night.
+What does the light cause in Dickinson's poem? ~~ A feeling of despair that leaves no mark on the outside.
+What does Harper believe about songs? ~~ That they can comfort people and help to bring peace.
+Who wrote 'Envy'? ~~ Mary Lamb.
+What plant does the speaker of 'Envy' describe? ~~ A rose-tree.
+What does the imagined tree in 'Envy' want? ~~ To be different from what it is.
+Who wrote 'Boat Stealing'? ~~ William Wordsworth.
+What does the boy in 'Boat Stealing' take? ~~ A small boat.
+What frightens the boy in 'Boat Stealing'? ~~ A huge cliff.
+Who wrote 'The Destruction of Sennacherib'? ~~ Lord Byron.
+Who kills the army in 'The Destruction of Sennacherib'? ~~ The Angel of Death.
+Which animal is the Assyrian army compared with? ~~ A wolf.
+Who wrote 'There's a certain Slant of light'? ~~ Emily Dickinson.
+What time of day is it in Dickinson's poem? ~~ Afternoon.
+Who wrote 'Songs for the People'? ~~ Frances E. W. Harper.
+What does the speaker of 'Songs for the People' want to make? ~~ Songs.
+What does the speaker of 'Songs for the People' hope will end? ~~ War and crime.
+Which poem has a story from the Bible? ~~ 'The Destruction of Sennacherib'.
+Which poem is about a conflict with nature and guilt? ~~ 'Boat Stealing'.
+What do all people have in 'Envy'? ~~ Some talent.
+What is conflict inside a person's mind called? ~~ Inner conflict.
+What does the rose-tree stand for in 'Envy'? ~~ A person who does not see his or her own gifts.
+Why is it foolish for the rose-tree to complain in 'Envy'? ~~ It already has beautiful flowers of its own.
+What lesson does the last verse of 'Envy' give? ~~ Look after your own talents, and you will find something rare.
+How does the tone of 'Envy' suit its subject? ~~ It is simple and gentle, like a lesson for children.
+How does the boy feel when he first takes the boat in 'Boat Stealing'? ~~ Excited, but also guilty.
+How does the cliff seem to change in 'Boat Stealing'? ~~ It seems to rise up and follow him.
+What effect does the event have on the boy after 'Boat Stealing'? ~~ Dark and strange thoughts trouble him for days.
+
+## OC.2
+What do the soldiers find in 'Vergissmeinnicht'? ~~ The body of a German soldier and a photograph signed by his girlfriend.
+Who asks the questions in 'What Were They Like?'? ~~ Someone, perhaps an official, who knows nothing about the people whom war destroyed.
+Which event does 'Lament' respond to? ~~ The Gulf War of 1991, with its burning oil and polluted sea.
+What is the speaker guilty of in 'We Lived Happily during the War'? ~~ Living in comfort and not doing enough while other people suffered.
+What does Papa-T recite? ~~ Tennyson's 'The Charge of the Light Brigade', in his own Guyanese voice.
+Who wrote 'Vergissmeinnicht'? ~~ Keith Douglas.
+What does "Vergissmeinnicht" mean? ~~ Forget me not.
+What is found beside the dead soldier in 'Vergissmeinnicht'? ~~ A photograph.
+Who wrote 'What Were They Like?'? ~~ Denise Levertov.
+Which country is 'What Were They Like?' about? ~~ Vietnam.
+What form does 'What Were They Like?' take? ~~ Questions and answers.
+Who wrote 'Lament'? ~~ Gillian Clarke.
+Which animal is at the start of 'Lament'? ~~ A turtle.
+What has polluted the sea in 'Lament'? ~~ Oil.
+Which word begins many lines in 'Lament'? ~~ For.
+What is a lament? ~~ A song or poem of sorrow.
+Who wrote 'We Lived Happily during the War'? ~~ Ilya Kaminsky.
+What does the speaker of 'We Lived Happily during the War' ask for? ~~ Forgiveness.
+Where was Ilya Kaminsky born? ~~ Odesa.
+Who wrote 'Papa-T'? ~~ Fred D'Aguiar.
+Who is Papa-T? ~~ The speaker's grandfather.
+What does Papa-T do? ~~ He recites a poem.
+Which famous poem does Papa-T recite? ~~ The Charge of the Light Brigade.
+What have the soldiers come back to in 'Vergissmeinnicht'? ~~ A place where they fought three weeks earlier.
+What contrast is central to 'Vergissmeinnicht'? ~~ A loving photograph and a rotting body.
+What happens when the soldier dies in 'Vergissmeinnicht'? ~~ His girlfriend is wounded too, through grief.
+How does the speaker of 'Vergissmeinnicht' look at the dead man? ~~ With cold satisfaction and also with pity.
+How do the two halves of 'What Were They Like?' work? ~~ Six simple questions are followed by six painful answers.
+What do the questions sound like in 'What Were They Like?'? ~~ A visitor or official who treats people like museum objects.
+Why is light important in 'What Were They Like?'? ~~ Lanterns and light hearts have been turned to stone or darkness.
+
+## OC.3
+What is the irony of 'Flag'? ~~ A flag is only cloth, but people kill and die for it.
+What does the woman remove in 'Honour Killing'? ~~ Everything that others have put on her: country, faith, marriage and even her skin.
+What does the mother regret in 'Partition'? ~~ That at nineteen she was too scared to help the refugees at the station.
+What is reversed in 'Colonization in Reverse'? ~~ Jamaicans move to England, as the English once moved to Jamaica.
+What is the star image in 'Thirteen'? ~~ Children were told that they were stars, but the image turns to dying stars and darkness.
+Who wrote 'Flag'? ~~ John Agard.
+What is a flag made of in Agard's poem? ~~ A piece of cloth.
+How do the verses of 'Flag' begin? ~~ With a question.
+Who wrote 'Honour Killing'? ~~ Imtiaz Dharker.
+What does the woman take off first in 'Honour Killing'? ~~ A coat.
+What colour is the coat in 'Honour Killing'? ~~ Black.
+Who wrote 'Partition'? ~~ Sujata Bhatt.
+Which country was divided in 1947? ~~ India.
+How old was the mother in 'Partition' in 1947? ~~ Nineteen.
+Where were the crying people in 'Partition'? ~~ At a railway station.
+Who wrote 'Colonization in Reverse'? ~~ Louise Bennett.
+Where are the people going in 'Colonization in Reverse'? ~~ To England.
+Who wrote 'Thirteen'? ~~ Caleb Femi.
+Who stops the boy in 'Thirteen'? ~~ A police officer.
+How old is the boy in Femi's poem? ~~ Thirteen.
+What does the officer say that the boy looks like? ~~ A suspect in a crime.
+What were the children told that they were at primary school in 'Thirteen'? ~~ Stars.
+What language style does Louise Bennett use? ~~ Jamaican Creole.
+What does the woman in 'Honour Killing' make at the end? ~~ A new identity.
+How do the answers in 'Flag' create irony? ~~ They call the flag only cloth but show its deadly power.
+What can a flag do to people in Agard's poem? ~~ Make them brave, proud and ready to kill.
+What does the last verse of 'Flag' warn about? ~~ A flag can stop people from listening to their conscience.
+What does the coat stand for in 'Honour Killing'? ~~ The rules and expectations of her country.
+What does the woman remove after her clothes in 'Honour Killing'? ~~ Things that seem part of her body, such as skin.
+What does "a new geography" suggest in 'Honour Killing'? ~~ She will map out her own life and identity.
+
+## OY.1
+What is 'Holy Thursday' about? ~~ Thousands of poor children walk to St Paul's Cathedral and sing.
+Why does the speaker cry in 'The Bluebell'? ~~ A single flower reminds her of a happy childhood that cannot return.
+What does the boy in 'Midnight on the Great Western' have with him? ~~ A ticket in his hat and a key on a string.
+What does the title 'Out, Out —' refer to? ~~ Macbeth's speech, in which life is like a brief candle.
+What links these four older poems? ~~ They show that childhood is innocent but can easily be lost or harmed.
+Who wrote 'Holy Thursday'? ~~ William Blake.
+Where do the children go in 'Holy Thursday'? ~~ St Paul's Cathedral.
+What are the children compared with in 'Holy Thursday'? ~~ Flowers.
+Who walks in front of the children in 'Holy Thursday'? ~~ Beadles.
+What do the children do in the cathedral? ~~ Sing.
+Who wrote 'The Bluebell'? ~~ Anne Brontë.
+How many bluebells does the speaker notice on the bank in 'The Bluebell'? ~~ One.
+What does the flower remind the speaker of in 'The Bluebell'? ~~ Her childhood.
+What does the speaker of 'The Bluebell' do when she sees the flower? ~~ Cries.
+Who wrote 'Midnight on the Great Western'? ~~ Thomas Hardy.
+Where is the boy in 'Midnight on the Great Western'? ~~ On a train.
+Where does the boy keep his ticket? ~~ In his hat.
+What hangs on a string round the boy's neck? ~~ A key.
+Who wrote 'Out, Out —'? ~~ Robert Frost.
+What injures the boy in 'Out, Out —'? ~~ A saw.
+Which part of his body does the boy hurt in 'Out, Out —'? ~~ His hand.
+Who calls the boy to supper in 'Out, Out —'? ~~ His sister.
+What happens to the boy at the end of 'Out, Out —'? ~~ He dies.
+Which poem has its title from Shakespeare's Macbeth? ~~ 'Out, Out —'.
+Who are the children in 'Holy Thursday'? ~~ Poor children from charity schools.
+How do the colours in 'Holy Thursday' affect the scene? ~~ They make the children seem bright and full of life.
+What does "lambs" suggest about the children in 'Holy Thursday'? ~~ They are innocent, and it links them with Jesus.
+How does the singing change our view of the children in 'Holy Thursday'? ~~ They seem powerful, like wind and thunder.
+What does the last line of 'Holy Thursday' tell readers to feel? ~~ Pity for the poor.
+What kind of life has the speaker of 'The Bluebell' had as an adult? ~~ Hard work for others, with little thanks.
+
+## OY.2
+Who speaks in 'Baby Song' and what does it want? ~~ A new baby, who wants to go back to the warm, dark womb.
+What is special about the shape of 'You're'? ~~ It has two verses of nine lines, like the nine months of pregnancy.
+How does the speaker describe her first weeks in 'My First Weeks'? ~~ As a paradise of milk, warmth, sleep and waiting.
+What two moments are joined in 'Prayer'? ~~ The speaker's own birth and his mother's death.
+What is the balance in 'Equilibrium'? ~~ A baby brother is given a name while the grandfather loses his memory.
+Who wrote 'Baby Song'? ~~ Thom Gunn.
+Who speaks in 'Baby Song'? ~~ A new baby.
+Where does the baby in 'Baby Song' want to be? ~~ Back in the womb.
+Who wrote 'You're'? ~~ Sylvia Plath.
+Who is "you" in 'You're'? ~~ A baby that is not yet born.
+What does 'You're' mostly contain? ~~ Images that describe the baby.
+Who wrote 'My First Weeks'? ~~ Sharon Olds.
+What does the speaker of 'My First Weeks' describe? ~~ Her life as a new baby.
+What does the baby in 'My First Weeks' have to wait for? ~~ Milk.
+Who wrote 'Love'? ~~ Kate Clanchy.
+Whom does the speaker of 'Love' meet? ~~ Her new son.
+Who wrote 'Prayer'? ~~ Zaffar Kunial.
+Whose death is in 'Prayer'? ~~ The speaker's mother.
+Who wrote 'Equilibrium'? ~~ Theresa Lola.
+What illness does the grandfather have in 'Equilibrium'? ~~ Alzheimer's.
+Which event brings the family together in 'Equilibrium'? ~~ A naming ceremony.
+Whose birth is remembered in 'Equilibrium'? ~~ The speaker's brother.
+What does the word "equilibrium" mean? ~~ Balance.
+Which poem is about a mother learning to know her son? ~~ 'Love'.
+Which two poems join birth and death? ~~ 'Prayer' and 'Equilibrium'.
+How does the baby see birth in 'Baby Song'? ~~ As being thrown out of a warm, safe place.
+How does the bouncy rhyme affect 'Baby Song'? ~~ It sounds like a nursery rhyme but tells of anger and loss.
+What does the end of 'Baby Song' suggest? ~~ The baby will get used to life and forget the womb.
+What is the mood of 'You're'? ~~ Playful, excited and loving.
+How do the images in 'You're' describe an unborn baby? ~~ They are strange, funny and full of movement or growth.
+
+## OY.3
+What two actions are contrasted in 'Cold Knap Lake'? ~~ The mother saves the girl, but the girl's parents beat her for nearly drowning.
+What is dangerous in 'Venus's-flytraps'? ~~ The train tracks, the hungry flowers and the secrets of adults.
+What is a pantoum? ~~ A poem in four-line verses in which lines are repeated. 'Happy Birthday Moon' is one.
+Whom does 'Tea With Our Grandmothers' remember? ~~ The speaker's Somali grandmother and her friend's Welsh grandmother.
+What does the student decide in 'Theme for English B'? ~~ That he and his teacher are part of each other and can learn from each other.
+Who wrote 'Cold Knap Lake'? ~~ Gillian Clarke.
+What happens to the girl in 'Cold Knap Lake'? ~~ She is pulled from the water.
+Who saves the girl in 'Cold Knap Lake'? ~~ The speaker's mother.
+Which birds are in 'Cold Knap Lake'? ~~ Swans.
+Who wrote 'Venus's-flytraps'? ~~ Yusef Komunyakaa.
+How old is the child in 'Venus's-flytraps'? ~~ Five.
+What is a Venus flytrap? ~~ A plant that eats insects.
+Who wrote 'Happy Birthday Moon'? ~~ Raymond Antrobus.
+Who reads to the child in 'Happy Birthday Moon'? ~~ His father.
+What disability does the poet Raymond Antrobus write about? ~~ Deafness.
+Who wrote 'Tea With Our Grandmothers'? ~~ Warsan Shire.
+What has happened to the grandmothers in Shire's poem? ~~ They have died.
+Who wrote 'Theme for English B'? ~~ Langston Hughes.
+What does the teacher ask for in 'Theme for English B'? ~~ One page of writing.
+How old is the student in 'Theme for English B'? ~~ Twenty-two.
+Where does the student in 'Theme for English B' live? ~~ Harlem.
+What is special about the student in his class? ~~ He is the only Black student.
+Which poem takes place by a lake in Wales? ~~ 'Cold Knap Lake'.
+How does the mother seem in 'Cold Knap Lake'? ~~ Like a heroine who gives her own breath.
+What shocks the speaker at the girl's home in 'Cold Knap Lake'? ~~ She is beaten for nearly drowning.
+What does the speaker of 'Cold Knap Lake' begin to doubt? ~~ Whether her memory is true.
+What do the muddy water and shadows suggest in 'Cold Knap Lake'? ~~ Memory is unclear, and things lie hidden in it.
+How does the child in 'Venus's-flytraps' see the flowers? ~~ As beautiful but also hungry and dangerous.
+What does the child in 'Venus's-flytraps' know too much about? ~~ Adult secrets and family trouble.
+What hurtful word does the mother use in 'Venus's-flytraps'? ~~ She calls the child a mistake.
+
+## UN.1
+What steps should you follow with an unseen poem? ~~ Read it twice, find the main idea, look for a turn, choose three or four short quotations, and then write.
+What should each paragraph do? ~~ Make a point about the idea, give a short quotation, name the method and explain its effect.
+What should you look for in structure? ~~ How it starts and ends, any change or turn, line lengths, verses, repetition and pauses.
+Which words help you to compare? ~~ Same: likewise, both, similarly. Different: whereas, however, by contrast.
+What should you avoid in an unseen answer? ~~ Retelling the poem, listing methods without effects, and guessing about the poet's life.
+What does "unseen" mean in the exam? ~~ You have not studied the poem before.
+What should you do first with an unseen poem? ~~ Read it all, more than once.
+What can the title of a poem do? ~~ Give a clue to its subject or idea.
+What is a metaphor? ~~ Saying that one thing is another.
+What is a simile? ~~ A comparison that uses "like" or "as".
+Which technique is used in "The kettle screams"? ~~ Personification.
+Which technique is used in "a tank of tired fish", said of people on a bus? ~~ Metaphor.
+What is alliteration? ~~ Words close together that begin with the same sound.
+What is onomatopoeia? ~~ A word that sounds like what it means.
+What is enjambment? ~~ A sentence that runs on to the next line.
+What is caesura? ~~ A pause in the middle of a line.
+What is free verse? ~~ Verse with no regular rhyme or rhythm.
+What is a rhyming couplet? ~~ Two lines together that rhyme.
+What is the speaker of a poem? ~~ The voice that we hear in it.
+What is the tone of a poem? ~~ The feeling or attitude in its voice.
+What is imagery? ~~ Words that make pictures or appeal to the senses.
+What does "structure" mean? ~~ How a poem is organised from start to finish.
+What is a stanza? ~~ A group of lines, like a paragraph.
+What is repetition? ~~ Using a word or phrase more than once.
+What makes the best plan for an unseen answer? ~~ Work out the main idea, and then choose methods that show it.
+What does "lit up like a tank of tired fish" suggest about bus passengers? ~~ They are on show, silent and separate.
+What does "The sea has gone out like a guest who could not find the words to stay" suggest? ~~ An awkward parting that was full of feeling.
+What does "It is wide. It is not on the map" suggest about "the gap" in a train poem? ~~ People are cut off from each other.
+What do very short sentences such as "Push. The doors gulp." do? ~~ They make the scene feel rushed and crowded.
+How would you write about the word "coughed" for a machine that eats a tree? ~~ It gives the machine an ugly, living sound.

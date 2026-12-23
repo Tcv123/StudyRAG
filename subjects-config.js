@@ -44,7 +44,7 @@
     'Geography':           ['AQA', 'Edexcel', 'Eduqas', 'OCR'],
     'Politics':            ['AQA', 'Edexcel'],
     'English Language':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
-    'English Literature':  ['AQA', 'Edexcel'],
+    'English Literature':  ['AQA', 'Edexcel', 'OCR'],
     // Add a board here only when its content is built.
     'History':             ['AQA', 'Edexcel', 'OCR', 'OCR A', 'OCR B', 'Eduqas'],
     // Add a board here only when its content is built.
