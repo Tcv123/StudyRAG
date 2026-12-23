@@ -1,0 +1,292 @@
+# Travel and tourism
+## about
+Talk about holidays, book rooms and tickets, solve travel problems and describe a trip that you went on.
+## vocab
+> Holidays
+holidays | les vacances | las vacaciones | die Ferien
+beach | la plage | la playa | der Strand
+sea | la mer | el mar | das Meer
+mountain | la montagne | la montaña | der Berg
+abroad | à l'étranger | en el extranjero | im Ausland
+> Transport
+plane | l'avion | el avión | das Flugzeug
+train | le train | el tren | der Zug
+boat | le bateau | el barco | das Schiff
+car | la voiture | el coche | das Auto
+station | la gare | la estación | der Bahnhof
+> Places to stay
+hotel | l'hôtel | el hotel | das Hotel
+campsite | le camping | el camping | der Campingplatz
+room | la chambre | la habitación | das Zimmer
+key | la clé | la llave | der Schlüssel
+to book | réserver | reservar | reservieren
+> Tickets and luggage
+ticket | le billet | el billete | die Fahrkarte
+suitcase | la valise | la maleta | der Koffer
+passport | le passeport | el pasaporte | der Reisepass
+return journey | le retour | la vuelta | die Rückfahrt
+delay | le retard | el retraso | die Verspätung
+> Weather
+it is sunny | il y a du soleil | hace sol | es ist sonnig
+it is cold | il fait froid | hace frío | es ist kalt
+it is hot | il fait chaud | hace calor | es ist heiß
+it is raining | il pleut | llueve | es regnet
+wind | le vent | el viento | der Wind
+> Sightseeing
+castle | le château | el castillo | das Schloss
+museum | le musée | el museo | das Museum
+to visit | visiter | visitar | besichtigen
+tourist | le touriste | el turista | der Tourist
+souvenir | le souvenir | el recuerdo | das Andenken
+> At the restaurant
+menu | la carte | la carta | die Speisekarte
+bill | l'addition | la cuenta | die Rechnung
+waiter | le serveur | el camarero | der Kellner
+dish | le plat | el plato | das Gericht
+to order | commander | pedir | bestellen
+> Directions
+on the left | à gauche | a la izquierda | links
+on the right | à droite | a la derecha | rechts
+straight on | tout droit | todo recto | geradeaus
+near | près | cerca | in der Nähe
+map | la carte | el mapa | die Karte
+## L1
+fr Bonjour, je voudrais réserver une chambre pour deux personnes, du trois au huit juillet. Nous voudrions une chambre avec une vue sur la mer. Est-ce que le petit déjeuner est compris ? Nous arriverons en train vers vingt heures. J'ai aussi un petit chien. C'est possible ?
+es Buenos días, quisiera reservar una habitación para dos personas, del tres al ocho de julio. Nos gustaría una habitación con vistas al mar. ¿Está incluido el desayuno? Llegaremos en tren sobre las ocho de la tarde. También tengo un perro pequeño. ¿Es posible?
+de Guten Tag, ich möchte ein Zimmer für zwei Personen reservieren, vom dritten bis zum achten Juli. Wir möchten ein Zimmer mit Blick aufs Meer. Ist das Frühstück inklusive? Wir kommen gegen zwanzig Uhr mit dem Zug an. Ich habe auch einen kleinen Hund. Ist das möglich?
+? What kind of room does the speaker want? | A room with a sea view | A room with a balcony | A room near the lift | A room with four beds
+? How will they arrive? | By train at about 8 p.m. | By car at about 8 p.m. | By train at about 10 p.m. | By plane in the morning
+* How many people is the room for? | two
+* What are the dates? | 3 to 8 July
+* What does the speaker ask about? | whether breakfast is included
+* What animal does the speaker have? | a (small) dog
+## L2
+fr L'été dernier, je suis allé dans les montagnes avec ma classe. Nous avons dormi dans des tentes et nous avons fait de longues promenades. Il a fait beau, sauf le jeudi : il a plu toute la journée. Le meilleur moment, c'était quand nous avons vu un château très ancien. L'année prochaine, je préférerais aller à la mer.
+es El verano pasado fui a las montañas con mi clase. Dormimos en tiendas y dimos largos paseos. Hizo buen tiempo, excepto el jueves: llovió todo el día. El mejor momento fue cuando vimos un castillo muy antiguo. El año que viene preferiría ir al mar.
+de Letzten Sommer bin ich mit meiner Klasse in die Berge gefahren. Wir haben in Zelten geschlafen und lange Spaziergänge gemacht. Das Wetter war schön, außer am Donnerstag: Es hat den ganzen Tag geregnet. Der beste Moment war, als wir ein sehr altes Schloss gesehen haben. Nächstes Jahr würde ich lieber ans Meer fahren.
+? Who did the speaker travel with? | His class | His family | His best friend | A sports club
+? What was the best moment? | Seeing an old castle | Sleeping in a tent | Walking in the rain | Swimming in the sea
+* Where did they sleep? | in tents
+* What was the weather like on Thursday? | it rained (all day)
+* What activity did they do? | (long) walks
+* Where would he prefer to go next year? | the sea / seaside
+## L3
+fr Attention, s'il vous plaît. À cause du vent, le bateau de dix heures ne partira pas. Les passagers peuvent prendre le bateau de quinze heures sans payer de supplément. Si vous préférez annuler votre voyage, nous vous rembourserons au bureau près de l'entrée. Le café du port offre une boisson chaude à toutes les personnes qui ont un billet. Nous sommes désolés pour ce problème.
+es Atención, por favor. A causa del viento, el barco de las diez no saldrá. Los pasajeros pueden coger el barco de las tres de la tarde sin pagar más. Si prefieren cancelar su viaje, les devolveremos el dinero en la oficina cerca de la entrada. La cafetería del puerto ofrece una bebida caliente a todas las personas que tengan un billete. Sentimos este problema.
+de Achtung, bitte. Wegen des Windes fährt das Schiff um zehn Uhr nicht. Die Passagiere können das Schiff um fünfzehn Uhr nehmen, ohne mehr zu bezahlen. Wenn Sie Ihre Reise lieber absagen möchten, bekommen Sie Ihr Geld im Büro neben dem Eingang zurück. Das Café am Hafen gibt allen Personen mit einer Fahrkarte ein heißes Getränk. Dieses Problem tut uns leid.
+? Why is the ten o'clock boat not leaving? | Because of the wind | Because of a strike | Because of an accident | Because of the rain
+? What can passengers do without paying more? | Take the 3 p.m. boat | Take the train | Stay in a hotel | Travel tomorrow
+* Where can people get their money back? | (at) the office near the entrance
+* What does the café offer? | a hot drink
+* Who can have it? | anyone / people with a ticket
+* At what time does the later boat leave? | 3 p.m.
+## R1
+fr Camping du Lac. Ouvert d'avril à septembre. Deux piscines, un restaurant et un petit magasin. On peut louer des vélos à l'accueil. Les chiens ne sont pas admis. Le village est à deux kilomètres. Réservez avant la fin de mars et payez dix pour cent de moins.
+es Camping del Lago. Abierto de abril a septiembre. Dos piscinas, un restaurante y una tienda pequeña. Se pueden alquilar bicicletas en la recepción. No se admiten perros. El pueblo está a dos kilómetros. Reserve antes de finales de marzo y pague un diez por ciento menos.
+de Campingplatz am See. Geöffnet von April bis September. Zwei Schwimmbäder, ein Restaurant und ein kleines Geschäft. An der Rezeption kann man Fahrräder leihen. Hunde sind nicht erlaubt. Das Dorf ist zwei Kilometer entfernt. Buchen Sie vor Ende März und zahlen Sie zehn Prozent weniger.
+? What is not allowed? | Dogs | Bikes | Music | Cars
+? What can you hire? | Bikes | Boats | Tents | Cars
+? How can you save money? | By booking before the end of March | By staying ten nights | By coming in September | By paying in cash
+* In which months does the campsite open and close? | April (to) September
+* How many swimming pools are there? | two
+* How far away is the village? | two kilometres
+* How much will you save? | ten per cent
+## R2
+fr Chère Emma, nous sommes en Italie depuis cinq jours. L'hôtel est propre, mais ma chambre est très petite et le lit est dur. Hier, on a volé le sac de ma mère au marché. Heureusement, son passeport était à l'hôtel. Demain, nous allons visiter une île en bateau. J'espère qu'il fera moins chaud ! Bises, Alex
+es Querida Emma: Llevamos cinco días en Italia. El hotel está limpio, pero mi habitación es muy pequeña y la cama es dura. Ayer robaron el bolso de mi madre en el mercado. Por suerte, su pasaporte estaba en el hotel. Mañana vamos a visitar una isla en barco. ¡Espero que haga menos calor! Besos, Alex
+de Liebe Emma, wir sind seit fünf Tagen in Italien. Das Hotel ist sauber, aber mein Zimmer ist sehr klein und das Bett ist hart. Gestern hat jemand auf dem Markt die Tasche meiner Mutter gestohlen. Zum Glück war ihr Reisepass im Hotel. Morgen werden wir mit dem Schiff eine Insel besuchen. Ich hoffe, dass es nicht mehr so heiß ist! Liebe Grüße, Alex
+? What does Alex like about the hotel? | It is clean | It is cheap | It is large | It is quiet
+? What happened at the market? | Someone stole a bag | Alex lost a passport | They bought a bag | Alex got lost
+? What are they doing tomorrow? | Visiting an island | Going home | Going to the market | Changing hotel
+* How long have they been in Italy? | five days
+* Give one problem with the room. | small / hard bed
+* Where was the passport? | at the hotel
+* What does Alex hope? | that it will be less hot
+## R3
+fr Venise, Barcelone, Dubrovnik : ces villes attirent des millions de visiteurs, mais leurs habitants ne sont pas toujours contents. Les loyers augmentent et les jeunes doivent quitter le centre. Certaines villes demandent maintenant aux touristes de payer pour entrer. D'autres limitent le nombre de grands bateaux. Les experts conseillent de voyager hors saison, de rester plus longtemps au même endroit et d'acheter des produits locaux.
+es Venecia, Barcelona, Dubrovnik: estas ciudades atraen a millones de visitantes, pero sus habitantes no siempre están contentos. Los alquileres suben y los jóvenes tienen que dejar el centro. Algunas ciudades piden ahora a los turistas que paguen por entrar. Otras limitan el número de barcos grandes. Los expertos aconsejan viajar fuera de temporada, quedarse más tiempo en el mismo lugar y comprar productos locales.
+de Venedig, Barcelona, Dubrovnik: Diese Städte ziehen Millionen Besucher an, aber ihre Einwohner sind nicht immer zufrieden. Die Mieten steigen und junge Leute müssen das Zentrum verlassen. Manche Städte verlangen jetzt, dass Touristen für den Besuch bezahlen. Andere begrenzen die Zahl der großen Schiffe. Experten raten, außerhalb der Saison zu reisen, länger am selben Ort zu bleiben und lokale Produkte zu kaufen.
+? Why must young people leave the centre? | Rents are going up | There are no jobs | The schools are closing | The buses are full
+? What do some cities do? | They charge visitors to enter | They close their museums | They build bigger hotels | They stop all flights
+? When do experts say that people should travel? | Outside the busy season | Only in summer | At weekends | During school holidays
+* What does the article say about the residents? | they are not always happy
+* What do some cities limit? | the number of large boats / ships
+* What should visitors buy? | local products
+* How long should visitors stay in one place? | longer
+## D1
+fr Le train part à neuf heures. / J'ai perdu ma valise. / Il fait chaud en été. / Le musée est fermé lundi.
+es El tren sale a las nueve. / Perdí mi maleta. / Hace calor en verano. / El museo está cerrado el lunes.
+de Der Zug fährt um neun Uhr ab. / Ich habe meinen Koffer verloren. / Im Sommer ist es heiß. / Das Museum ist am Montag geschlossen.
+## D2
+fr Nous voulons une chambre calme. / La plage était propre et belle. / Je vais voyager en Afrique. / Tournez à gauche après le pont.
+es Queremos una habitación tranquila. / La playa era limpia y bonita. / Voy a viajar a África. / Gire a la izquierda después del puente.
+de Wir wollen ein ruhiges Zimmer. / Der Strand war sauber und schön. / Ich werde nach Afrika reisen. / Gehen Sie nach der Brücke links.
+## in1
+en We always go to Spain in summer. The weather is good and the people are friendly. We travel by plane. Last year I swam every day. Next year I would like to visit Greece.
+fr Nous allons toujours en Espagne en été. Il fait beau et les gens sont sympathiques. Nous voyageons en avion. L'année dernière, j'ai nagé tous les jours. L'année prochaine, je voudrais visiter la Grèce.
+es Siempre vamos a España en verano. Hace buen tiempo y la gente es simpática. Viajamos en avión. El año pasado nadé todos los días. El año que viene me gustaría visitar Grecia.
+de Wir fahren im Sommer immer nach Spanien. Das Wetter ist gut und die Leute sind freundlich. Wir reisen mit dem Flugzeug. Letztes Jahr bin ich jeden Tag geschwommen. Nächstes Jahr möchte ich Griechenland besuchen.
+## in2
+en When we arrived at the airport, my father noticed that he had forgotten his passport. We had to take a taxi home and we missed the plane. The next flight was in the evening, so we waited for seven hours. If I travelled again with my family, I would check everything twice.
+fr Quand nous sommes arrivés à l'aéroport, mon père a remarqué qu'il avait oublié son passeport. Nous avons dû rentrer à la maison en taxi et nous avons raté l'avion. Le prochain vol était le soir, alors nous avons attendu sept heures. Si je voyageais encore avec ma famille, je vérifierais tout deux fois.
+es Cuando llegamos al aeropuerto, mi padre notó que había olvidado su pasaporte. Tuvimos que volver a casa en taxi y perdimos el avión. El próximo vuelo era por la noche, así que esperamos siete horas. Si viajara otra vez con mi familia, comprobaría todo dos veces.
+de Als wir am Flughafen ankamen, hat mein Vater bemerkt, dass er seinen Reisepass vergessen hatte. Wir mussten mit dem Taxi nach Hause fahren und haben das Flugzeug verpasst. Der nächste Flug war am Abend, also haben wir sieben Stunden gewartet. Wenn ich noch einmal mit meiner Familie reisen würde, würde ich alles zweimal prüfen.
+## out1
+en I like the sea. We stay in a small hotel. The room is clean. It is sunny. Last summer I visited a museum.
+fr J'aime la mer. Nous restons dans un petit hôtel. La chambre est propre. Il y a du soleil. L'été dernier, j'ai visité un musée.
+es Me gusta el mar. Nos quedamos en un hotel pequeño. La habitación está limpia. Hace sol. El verano pasado visité un museo.
+de Ich mag das Meer. Wir wohnen in einem kleinen Hotel. Das Zimmer ist sauber. Es ist sonnig. Letzten Sommer habe ich ein Museum besucht.
+## out2
+en I prefer travelling by train because it is comfortable. Last year I went to France with my brother and we ate good food. Next summer I am going to work on a campsite near the beach.
+fr Je préfère voyager en train parce que c'est confortable. L'année dernière, je suis allé en France avec mon frère et nous avons mangé de bons plats. L'été prochain, je vais travailler dans un camping près de la plage.
+es Prefiero viajar en tren porque es cómodo. El año pasado fui a Francia con mi hermano y comimos buena comida. El verano que viene voy a trabajar en un camping cerca de la playa.
+de Ich reise lieber mit dem Zug, weil es bequem ist. Letztes Jahr bin ich mit meinem Bruder nach Frankreich gefahren und wir haben gutes Essen gegessen. Nächsten Sommer werde ich auf einem Campingplatz in der Nähe vom Strand arbeiten.
+## out3
+en Travelling helps us to understand other cultures. When I was in Morocco, I learned a lot from the family with whom I stayed. However, if everyone travelled less by plane, the planet would be cleaner.
+fr Voyager nous aide à comprendre d'autres cultures. Quand j'étais au Maroc, j'ai beaucoup appris de la famille chez qui je logeais. Cependant, si tout le monde voyageait moins en avion, la planète serait plus propre.
+es Viajar nos ayuda a entender otras culturas. Cuando estaba en Marruecos, aprendí mucho de la familia con la que me alojaba. Sin embargo, si todo el mundo viajara menos en avión, el planeta estaría más limpio.
+de Reisen hilft uns, andere Kulturen zu verstehen. Als ich in Marokko war, habe ich viel von der Familie gelernt, bei der ich gewohnt habe. Aber wenn alle weniger mit dem Flugzeug reisen würden, wäre der Planet sauberer.
+## short
+I would like a room with a shower. | Je voudrais une chambre avec une douche. | Quisiera una habitación con ducha. | Ich möchte ein Zimmer mit Dusche.
+The train is late. | Le train est en retard. | El tren lleva retraso. | Der Zug hat Verspätung.
+Where is the station, please? | Où est la gare, s'il vous plaît ? | ¿Dónde está la estación, por favor? | Wo ist der Bahnhof, bitte?
+We spent two weeks in Spain. | Nous avons passé deux semaines en Espagne. | Pasamos dos semanas en España. | Wir haben zwei Wochen in Spanien verbracht.
+The bill, please. | L'addition, s'il vous plaît. | La cuenta, por favor. | Die Rechnung, bitte.
+I went to the beach every day. | Je suis allé à la plage tous les jours. | Fui a la playa todos los días. | Ich bin jeden Tag zum Strand gegangen.
+It was windy yesterday. | Il y avait du vent hier. | Ayer hacía viento. | Gestern war es windig.
+I am going to travel by boat. | Je vais voyager en bateau. | Voy a viajar en barco. | Ich werde mit dem Schiff fahren.
+## photo
+en Two people are walking on a beach. They have big bags. The sea is blue and the weather is good.
+fr Il y a deux personnes. / Elles sont à la plage. / Elles ont de grands sacs. / La mer est bleue. / Il fait beau.
+es Hay dos personas. / Están en la playa. / Tienen bolsas grandes. / El mar es azul. / Hace buen tiempo.
+de Es gibt zwei Personen. / Sie sind am Strand. / Sie haben große Taschen. / Das Meer ist blau. / Das Wetter ist gut.
+## role1
+en You are at a hotel reception.
+- Say that you want a room.
+- Say how many nights you are staying.
+- Say how you travelled.
+- Give one opinion about the town.
+- Ask a question about breakfast.
+fr Je voudrais une chambre pour deux personnes. / Je reste trois nuits. / J'ai voyagé en train. / La ville est très belle. / À quelle heure est le petit déjeuner ?
+es Quisiera una habitación para dos personas. / Me quedo tres noches. / He viajado en tren. / La ciudad es muy bonita. / ¿A qué hora es el desayuno?
+de Ich möchte ein Zimmer für zwei Personen. / Ich bleibe drei Nächte. / Ich bin mit dem Zug gefahren. / Die Stadt ist sehr schön. / Wann gibt es Frühstück?
+## role2
+en You are at a tourist office in a town that you are visiting.
+- Say when you arrived.
+- Say two things that you want to do.
+- Say what you did yesterday.
+- Give your opinion of the hotel and a reason.
+- Ask how to get to the castle.
+fr Je suis arrivé lundi. / Je voudrais visiter le musée et faire du vélo. / Hier, j'ai mangé dans un bon restaurant. / J'aime l'hôtel parce qu'il est calme. / Pour aller au château, s'il vous plaît ?
+es Llegué el lunes. / Me gustaría visitar el museo y montar en bici. / Ayer comí en un buen restaurante. / Me gusta el hotel porque es tranquilo. / ¿Cómo se va al castillo, por favor?
+de Ich bin am Montag angekommen. / Ich möchte das Museum besuchen und Rad fahren. / Gestern habe ich in einem guten Restaurant gegessen. / Ich mag das Hotel, weil es ruhig ist. / Wie komme ich zum Schloss, bitte?
+## aloud
+fr Mes voisins partent en vacances demain. Ils vont prendre l'avion pour le Sénégal. Leur fille a peur de voler. Son frère a mis dix livres dans sa valise. Ils rentreront dans quinze jours.
+es Mis vecinos se van de vacaciones mañana. Van a coger el avión a Perú. Su hija tiene miedo a volar. Su hermano ha puesto diez libros en su maleta. Volverán dentro de quince días.
+de Meine Nachbarn fahren morgen in den Urlaub. Sie fliegen mit dem Flugzeug nach Österreich. Ihre Tochter hat Angst vor dem Fliegen. Ihr Bruder hat zehn Bücher in seinen Koffer gelegt. In zwei Wochen kommen sie zurück.
+## ask
+- Where do you usually go on holiday?
+fr Où vas-tu en vacances d'habitude ? ~ D'habitude, je vais au bord de la mer avec ma famille parce que nous adorons nager.
+es ¿Adónde vas de vacaciones normalmente? ~ Normalmente voy a la costa con mi familia porque nos encanta nadar.
+de Wohin fährst du normalerweise in den Ferien? ~ Normalerweise fahre ich mit meiner Familie ans Meer, weil wir sehr gern schwimmen.
+- What did you do during your last holiday?
+fr Qu'est-ce que tu as fait pendant tes dernières vacances ? ~ Je suis allé au pays de Galles et j'ai fait du camping. Il a plu, mais c'était amusant.
+es ¿Qué hiciste durante tus últimas vacaciones? ~ Fui a Gales e hice camping. Llovió, pero fue divertido.
+de Was hast du in deinen letzten Ferien gemacht? ~ Ich bin nach Wales gefahren und habe gezeltet. Es hat geregnet, aber es hat Spaß gemacht.
+- How do you prefer to travel, and why?
+fr Comment préfères-tu voyager et pourquoi ? ~ Je préfère le train parce que je peux lire et c'est mieux pour la planète que l'avion.
+es ¿Cómo prefieres viajar y por qué? ~ Prefiero el tren porque puedo leer y es mejor para el planeta que el avión.
+de Wie reist du am liebsten und warum? ~ Ich fahre am liebsten mit dem Zug, weil ich lesen kann und er besser für den Planeten ist als das Flugzeug.
+- Describe your ideal holiday.
+fr Décris tes vacances idéales. ~ Mes vacances idéales seraient au Canada. Je ferais du ski et je dormirais dans une petite maison en bois.
+es Describe tus vacaciones ideales. ~ Mis vacaciones ideales serían en Argentina. Vería las montañas y dormiría en una casa pequeña de madera.
+de Beschreib deine idealen Ferien. ~ Meine idealen Ferien wären in der Schweiz. Ich würde Ski fahren und in einem kleinen Haus aus Holz schlafen.
+## card
+en Photo 1: a family is waiting in an airport with suitcases. Photo 2: tourists are taking photos of an old castle.
+fr Sur la première photo, il y a une famille à l'aéroport. Les parents ont trois valises et les enfants sont assis. Ils ont l'air fatigués. Sur la deuxième photo, des touristes prennent des photos d'un vieux château. Il fait beau. Je pense qu'ils sont en vacances parce qu'ils portent des lunettes de soleil.
+es En la primera foto hay una familia en el aeropuerto. Los padres tienen tres maletas y los niños están sentados. Parecen cansados. En la segunda foto, unos turistas sacan fotos de un castillo antiguo. Hace buen tiempo. Creo que están de vacaciones porque llevan gafas de sol.
+de Auf dem ersten Foto ist eine Familie am Flughafen. Die Eltern haben drei Koffer und die Kinder sitzen. Sie sehen müde aus. Auf dem zweiten Foto machen Touristen Fotos von einem alten Schloss. Das Wetter ist schön. Ich glaube, dass sie im Urlaub sind, weil sie Sonnenbrillen tragen.
+## w50
+en You are on holiday and are writing to a friend.
+- where you are
+- the weather
+- the hotel
+- the food
+- what you do every day
+fr Je suis en Grèce avec mes parents. Il fait très chaud et il n'y a pas de nuages. Notre hôtel est moderne et il a une grande piscine. J'adore la nourriture, surtout le poisson et les salades. Tous les jours, je nage dans la mer et je joue au volley.
+es Estoy en Grecia con mis padres. Hace mucho calor y no hay nubes. Nuestro hotel es moderno y tiene una piscina grande. Me encanta la comida, sobre todo el pescado y las ensaladas. Todos los días nado en el mar y juego al voleibol.
+de Ich bin mit meinen Eltern in Griechenland. Es ist sehr heiß und es gibt keine Wolken. Unser Hotel ist modern und hat ein großes Schwimmbad. Ich liebe das Essen, besonders den Fisch und die Salate. Jeden Tag schwimme ich im Meer und spiele Volleyball.
+## w90
+en You are writing a blog about holidays.
+- what you like to do on holiday
+- a problem that you had on a trip
+- where you will go next
+fr En vacances, j'aime découvrir de nouveaux endroits et goûter des plats différents. Je ne reste jamais longtemps à la plage parce que je trouve cela ennuyeux. L'année dernière, nous sommes allés en Irlande. Notre voiture est tombée en panne au milieu de la campagne et il n'y avait pas de réseau. Heureusement, un fermier nous a aidés et sa femme nous a donné du thé. En août, je vais aller en Belgique avec mon club de musique. Nous donnerons trois concerts et nous visiterons Bruxelles. J'espère que le bus ne tombera pas en panne !
+es En vacaciones me gusta descubrir lugares nuevos y probar platos diferentes. Nunca me quedo mucho tiempo en la playa porque me parece aburrido. El año pasado fuimos a Irlanda. Nuestro coche se averió en medio del campo y no había cobertura. Por suerte, un granjero nos ayudó y su mujer nos dio té. En agosto voy a ir a Portugal con mi club de música. Daremos tres conciertos y visitaremos Lisboa. ¡Espero que el autobús no se averíe!
+de In den Ferien entdecke ich gern neue Orte und probiere andere Gerichte. Ich bleibe nie lange am Strand, weil ich das langweilig finde. Letztes Jahr sind wir nach Irland gefahren. Unser Auto hatte mitten auf dem Land eine Panne und es gab kein Handynetz. Zum Glück hat uns ein Bauer geholfen und seine Frau hat uns Tee gegeben. Im August werde ich mit meiner Musikgruppe nach Österreich fahren. Wir werden drei Konzerte geben und Wien besuchen. Ich hoffe, dass der Bus keine Panne hat!
+## w90b
+en You are writing an email to a hotel after a stay.
+- what you liked about the hotel
+- what went wrong during your stay
+- what you would like the hotel to do
+fr Madame, Monsieur, Je vous écris au sujet de notre séjour dans votre hôtel. Le jardin était magnifique et les serveurs étaient très gentils. De plus, le petit déjeuner était délicieux. Cependant, nous avons eu plusieurs problèmes. La douche ne marchait pas et nous n'avons pas pu dormir à cause du bruit dans la rue. J'ai parlé à la réception, mais personne n'est venu. Je voudrais recevoir une partie de notre argent. Je vous conseille aussi de réparer les douches avant l'été. Nous reviendrons peut-être si tout est en ordre. Cordialement
+es Estimados señores: Les escribo sobre nuestra estancia en su hotel. El jardín era magnífico y los camareros fueron muy amables. Además, el desayuno estaba delicioso. Sin embargo, tuvimos varios problemas. La ducha no funcionaba y no pudimos dormir a causa del ruido de la calle. Hablé con la recepción, pero no vino nadie. Me gustaría recibir una parte de nuestro dinero. También les aconsejo reparar las duchas antes del verano. Quizás volveremos si todo está en orden. Un cordial saludo
+de Sehr geehrte Damen und Herren, ich schreibe Ihnen über unseren Aufenthalt in Ihrem Hotel. Der Garten war wunderschön und die Kellner waren sehr nett. Außerdem war das Frühstück lecker. Aber wir hatten mehrere Probleme. Die Dusche hat nicht funktioniert und wir konnten wegen des Lärms auf der Straße nicht schlafen. Ich habe mit der Rezeption gesprochen, aber niemand ist gekommen. Ich möchte einen Teil von unserem Geld zurückbekommen. Sie sollten auch die Duschen vor dem Sommer reparieren. Vielleicht kommen wir wieder, wenn alles in Ordnung ist. Mit freundlichen Grüßen
+## w150
+en You are writing an article about tourism.
+- the advantages and disadvantages of tourism
+- a trip that taught you something
+fr Le tourisme crée des emplois dans les hôtels, les restaurants et les musées. Sans les visiteurs, beaucoup de petites villes seraient plus pauvres. De plus, voyager nous permet de rencontrer des gens différents. Malheureusement, il y a aussi des inconvénients. Les avions polluent, les plages sont souvent sales après l'été et les habitants ne trouvent plus de logements. Je pense que nous devrions voyager moins loin, mais plus longtemps. Il y a deux ans, j'ai passé dix jours dans une ferme en France avec ma tante. Au début, je n'étais pas contente parce qu'il n'y avait ni piscine ni Internet. Pourtant, c'étaient mes meilleures vacances. Le matin, j'aidais la fermière à donner à manger aux animaux et, l'après-midi, je nageais dans la rivière. J'ai parlé français tous les jours, même si je faisais beaucoup d'erreurs. Ce voyage m'a appris qu'on n'a pas besoin de dépenser beaucoup pour être heureux.
+es El turismo crea empleo en los hoteles, los restaurantes y los museos. Sin los visitantes, muchos pueblos serían más pobres. Además, viajar nos permite conocer a gente diferente. Por desgracia, también hay desventajas. Los aviones contaminan, las playas suelen estar sucias después del verano y los habitantes ya no encuentran vivienda. Creo que deberíamos viajar menos lejos, pero durante más tiempo. Hace dos años pasé diez días en una granja en España con mi tía. Al principio no estaba contenta porque no había ni piscina ni internet. Sin embargo, fueron mis mejores vacaciones. Por la mañana ayudaba a la granjera a dar de comer a los animales y por la tarde nadaba en el río. Hablé español todos los días, aunque cometía muchos errores. Este viaje me enseñó que no hace falta gastar mucho para ser feliz.
+de Der Tourismus schafft Arbeitsplätze in Hotels, Restaurants und Museen. Ohne Besucher wären viele kleine Städte ärmer. Außerdem lernen wir beim Reisen andere Menschen kennen. Leider gibt es auch Nachteile. Flugzeuge verschmutzen die Luft, die Strände sind nach dem Sommer oft schmutzig und die Einwohner finden keine Wohnungen mehr. Ich finde, wir sollten nicht so weit reisen, aber länger bleiben. Vor zwei Jahren habe ich mit meiner Tante zehn Tage auf einem Bauernhof in Deutschland verbracht. Am Anfang war ich nicht zufrieden, weil es weder ein Schwimmbad noch Internet gab. Trotzdem waren das meine besten Ferien. Am Morgen habe ich der Bäuerin geholfen, die Tiere zu füttern, und am Nachmittag bin ich im Fluss geschwommen. Ich habe jeden Tag Deutsch gesprochen, obwohl ich viele Fehler gemacht habe. Diese Reise hat mir gezeigt, dass man nicht viel ausgeben muss, um glücklich zu sein.
+## gap-fr
+Nous allons ___ Espagne en juillet. (to) | en | au | à | aux
+Je suis ___ en train. (travelled / left) | parti | parlé | partir | pars
+Je ___ une chambre, s'il vous plaît. (would like) | voudrais | veux que | voulais | voudrait
+L'hôtel est ___ de la gare. (near) | près | loin | proche | après
+Il a ___ toute la journée. (rained) | plu | pleut | pleuvoir | plus
+La plage était très ___. (beautiful) | belle | beau | bel | beaux
+Nous sommes ___ à midi. (arrived) | arrivés | arriver | arrivé | arrivons
+Le train est parti ___ retard. (late) | en | à | de | avec
+Tournez ___ droite. (to the) | à | en | au | sur
+Je n'ai ___ visité l'Italie. (never) | jamais | rien | personne | plus de
+## best-fr
+We have been here since Monday. | Nous sommes ici depuis lundi. | Nous avons été ici depuis lundi. | Nous étions ici pendant lundi. | Nous sommes ici pour lundi.
+I had lost my passport. | J'avais perdu mon passeport. | J'ai perdais mon passeport. | J'avais perdre mon passeport. | J'étais perdu mon passeport.
+The hotel where we stayed was clean. | L'hôtel où nous sommes restés était propre. | L'hôtel qui nous sommes restés était propre. | L'hôtel que nous avons resté était propre. | L'hôtel où nous restons était propres.
+You must buy a ticket before getting on the train. | Il faut acheter un billet avant de monter dans le train. | Il faut acheter un billet avant monter dans le train. | Il faut achète un billet avant de monter dans le train. | Il faut acheter un billet avant montant le train.
+I would go there again. | J'y retournerais. | Je retournerais là en. | J'en retournerais. | Je y retournerai.
+## gap-es
+En julio vamos ___ España. (to) | a | en | al | de
+El verano pasado ___ a Francia. (I went) | fui | voy | iba a | fue
+___ una habitación, por favor. (I would like) | Quisiera | Quiero que | Quería ser | Quise
+El hotel está ___ de la estación. (near) | cerca | lejos | cercano | después
+Ayer ___ todo el día. (it rained) | llovió | llueve | llover | llovía a
+Las playas son muy ___. (beautiful) | bonitas | bonita | bonitos | bien
+___ a mediodía. (we arrived) | Llegamos | Llegan | Llegué | Llegar
+El tren salió ___ retraso. (late) | con | en | a | de
+Gire a la ___. (right) | derecha | derecho | recto | derechas
+No he visitado ___ Italia. (never) | nunca | nada | nadie | ningún
+## best-es
+We have been here since Monday. | Estamos aquí desde el lunes. | Hemos sido aquí desde el lunes. | Somos aquí desde el lunes. | Estamos aquí hace el lunes.
+I had lost my passport. | Había perdido mi pasaporte. | Tenía perdido mi pasaporte. | Había perder mi pasaporte. | Era perdido mi pasaporte.
+The hotel where we stayed was clean. | El hotel donde nos quedamos estaba limpio. | El hotel que quedamos era limpia. | El hotel cual nos quedamos estaba limpio. | El hotel donde quedábamos ser limpio.
+You must buy a ticket before getting on the train. | Hay que comprar un billete antes de subir al tren. | Hay que comprar un billete antes subir al tren. | Hay que compra un billete antes de subir al tren. | Hay comprar un billete antes de subiendo al tren.
+It is hot today. | Hoy hace calor. | Hoy es calor. | Hoy está calor. | Hoy tiene calor.
+## gap-de
+Im Juli fahren wir ___ Spanien. (to) | nach | zu | in | bei
+Ich ___ mit dem Zug gefahren. (have) | bin | habe | war | ist
+Ich ___ ein Zimmer reservieren. (would like to) | möchte | mochte | möchten | mag
+Wir fahren mit ___ Bus. (the) | dem | der | den | das
+Es hat den ganzen Tag ___. (rained) | geregnet | regnet | regnen | gerennt
+Der Strand war sehr ___. (beautiful) | schön | schöne | schöner | schönen
+Wir ___ um zwölf Uhr angekommen. (have) | sind | haben | waren | sein
+Der Zug hatte zehn Minuten ___. (delay) | Verspätung | spät | später | Verspätet
+Gehen Sie nach ___. (right) | rechts | recht | richtig | die Rechte
+Ich war noch ___ in Italien. (never) | nie | nichts | niemand | nicht mehr
+## best-de
+We have been here since Monday. | Wir sind seit Montag hier. | Wir haben seit Montag hier gewesen. | Wir waren für Montag hier. | Wir sind hier von Montag gewesen seit.
+I had lost my passport. | Ich hatte meinen Reisepass verloren. | Ich war meinen Reisepass verloren. | Ich hatte mein Reisepass verlieren. | Ich hatte verloren meinen Reisepass.
+The hotel where we stayed was clean. | Das Hotel, in dem wir gewohnt haben, war sauber. | Das Hotel, in das wir gewohnt haben, war sauber. | Das Hotel, wo wir haben gewohnt, war sauber. | Das Hotel, der wir gewohnt haben, war sauber.
+You must buy a ticket before you get on the train. | Man muss eine Fahrkarte kaufen, bevor man einsteigt. | Man muss kaufen eine Fahrkarte, bevor man einsteigt. | Man muss eine Fahrkarte kaufen, bevor man steigt ein. | Man muss eine Fahrkarte zu kaufen, bevor man einsteigt.
+We go to the seaside in summer. | Im Sommer fahren wir ans Meer. | Im Sommer wir fahren ans Meer. | Im Sommer fahren wir am Meer. | Im Sommer gehen wir zu Meer.
