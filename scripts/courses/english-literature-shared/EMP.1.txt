@@ -61,12 +61,12 @@ Q | the moment when Rani is sent out of Lord Oakham's house ~ injustice | He is 
 E | the first scenes on the ship ~ Rani as hopeful | Sixteen; Songs; Dreams of London; Hari; Teaches; Dock; Oakham; Later work for Naoroji; Many ayahs really left
 E | the scene where Lady Sarah complains about Abdul ~ prejudice at court | Polite words, cruel ideas; Rank; Jealous; Queen defends him; Titles; Letters burned; Naoroji insulted; Empire and race
 E | the scene where the Queen has her Urdu lesson ~ the relationship between Victoria and Abdul | Teacher and pupil change places; Letters; Laughs; Widow; Gifts; Court; Death; Power still hers; Real friendship recorded in history
-E | the scene where Hari returns ~ Hari as faithful | Thirteen years; Search; China; Injured or tired; Writes now; Rani proud; Asha; Lascars' protests; Hope
+E | the scene where Hari returns ~ Hari as faithful | Thirteen years; Search; Tired; Older; Writes now; Rani proud; Asha; Lascars' protests; Hope
 ## w-red
 S | Rani as a strong character | Teacher; Abandoned; Runs away; Oakham; Baby; Firoza; Secretary; Speaks up; Chooses Hari; Women and empire; True history of ayahs
 S | the way that Abdul Karim's position rises and falls | Gift; Table servant; Munshi; Titles; Jealousy; Illness or gossip; Queen's death; Fire; Sent home; Power of the crown
 ## practice
-Q | the moment when Rani and Firoza talk on the ship ~ friendship between women | Older and younger; Warnings; Humour; Shared work; Later help
+Q | the moment when Rani and Firoza talk together ~ friendship between women | Older and younger; Warnings; Humour; Shared work; Later help
 Q | the moment when Hari is beaten or ordered about ~ cruelty at sea | Orders; Insults; Body language; Rani sees; Anger grows
 Q | the moment when Abdul is first given to the Queen ~ people as gifts | Jubilee; Tray; Costume; Silent; Treated like an object; Later voice
 Q | the moment when Rani runs from the boarding house ~ misunderstanding | Fear; Other women; Hari's plans; Quick exit; Dramatic irony
@@ -78,7 +78,7 @@ E | the scene at Lascar Sally's ~ life for the poor in London | Noise; Drink; So
 E | the scene in the Ayahs' Home ~ community | Stories; Food; Jobs; Firoza; Rani learns; Many abandoned; Solidarity
 E | the scene where Rani works for Naoroji ~ education and independence | Writing; Ideas; Respect; Politics; Earlier teaching; Speaks; New women
 E | the scene where Gandhi and Naoroji are on board ~ hopes for India | Shy student; Older leader; Clothes; Law; Future known to us; Independence
-E | the scene where the Queen is near death ~ loyalty | Alone; Abdul prays; Court waits; Tender; Change of power; Quick cruelty
+E | the scene where the Queen is near death ~ loyalty | Weak; Abdul stays loyal; Court waits; Tender; Change of power; Quick cruelty
 E | the scene where Hari speaks about life at sea ~ injustice at work | Pay; Hunger; Heat; Death; Protest; Reads; Changed man
 S | Queen Victoria | Lonely; Curious; Power; Widow; Urdu; Defends; Empress
 S | Hari | Lascar; Learns; Love; Leaves; Protests; Returns; Dignity
