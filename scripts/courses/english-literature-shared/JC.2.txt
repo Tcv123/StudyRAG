@@ -78,7 +78,7 @@ E | Act 3 Scene 3, where the mob attack Cinna the poet :: "Tear him for his bad 
 E | Act 1 Scene 1, the opening ~ divisions in Rome | Holiday; Tribunes; Trades; Pompey; Class; Statues; Fear of Caesar; Crowd is important from the start
 E | Act 4 Scene 3, where Brutus accuses Cassius :: "Did not great Julius bleed for justice' sake?" ~ corruption | Question; Bribes; High motive forgotten; Brutus needs money too; Friendship; Triumvirs also corrupt
 E | Act 5 Scene 1, where both sides exchange insults ~ conflict | Words before blows; "Honey" words of Antony; Flatterers; Octavius draws his sword; Birthday; Ravens; Farewell
-E | Act 5 Scene 5, the last scene :: "Caesar, now be still; I kill'd thee not with half so good a will." ~ justice and revenge | Rhyme; Ghost can rest; Same sword; Honour of suicide; Antony; Octavius ends; Order returns, but whose?
+E | Act 5 Scene 5, the last scene :: "Caesar, now be still; I kill'd not thee with half so good a will." ~ justice and revenge | Rhyme; Ghost can rest; Same sword; Honour of suicide; Antony; Octavius ends; Order returns, but whose?
 E | Act 2 Scene 2, where Decius explains the dream :: "This dream is all amiss interpreted" ~ interpretation and deception | Same image, two meanings; Flattery; Crown; Caesar's pride; Cicero's warning; Signs; Irony of blood
 S | fate and free will | Ides; Stars; Dream; Letter; Birthday; Ghost; Choices; Mistakes; Elizabethan beliefs
 S | honour | Brutus; Portia; Antony's irony; Suicide; Battle; Tribute; Roman ideals
