@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.1 — Issues in Mental Health</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Issues in Mental Health</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 3, Section A (compulsory)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 3 is a 2-hour paper worth 105 marks. <strong>Everyone</strong> answers Section A on mental health, for <strong>35 marks</strong>. You then answer on <strong>two</strong> options for 35 marks each.</p>
+
+<p>There are three topics. Each one has some background, one key study and an application.</p>
+
+<table>
+    <tr><th>Topic</th><th>Key research</th><th>Application</th></tr>
+    <tr><td>The history of mental health</td><td>Rosenhan (1973)</td><td>Features of an affective, a psychotic and an anxiety disorder</td></tr>
+    <tr><td>The medical model</td><td>Gottesman et al. (2010)</td><td>A biological treatment of one disorder</td></tr>
+    <tr><td>Alternatives to the medical model</td><td>Szasz (2011)</td><td>A non-biological treatment of one disorder</td></tr>
+</table>
+
+<h2>1. How views have changed</h2>
+
+<table>
+    <tr><th>When</th><th>What people thought</th><th>Treatment</th></tr>
+    <tr><td>Prehistoric times and Middle Ages</td><td>Evil spirits or punishment by a god</td><td>A hole in the skull, prayer, exorcism</td></tr>
+    <tr><td>Ancient Greece (Hippocrates)</td><td>Four body fluids, or <strong>humours</strong>, out of balance</td><td>Bleeding, diet, rest</td></tr>
+    <tr><td>1700s to 1800s</td><td>People need kind care</td><td>Pinel took chains off patients</td></tr>
+    <tr><td>About 1900</td><td>Conflicts in the mind (Freud)</td><td>Talking therapy</td></tr>
+    <tr><td>Today</td><td>Mostly the <strong>medical model</strong></td><td>Drugs, often with therapy</td></tr>
+</table>
+
+<h2>2. Definitions of abnormality</h2>
+
+<table>
+    <tr><th>Definition</th><th>Someone is abnormal if</th><th>Example</th><th>Main strength</th><th>Main weakness</th></tr>
+    <tr><td>Statistical infrequency</td><td>Their characteristic is rare</td><td>About 2% of people have an IQ below 70</td><td>Objective, with a clear cut-off</td><td>Rare can be good, such as a high IQ</td></tr>
+    <tr><td>Deviation from social norms</td><td>They break a society's unwritten rules</td><td>Antisocial personality disorder</td><td>Used in real diagnosis</td><td>Norms change with time and place</td></tr>
+    <tr><td>Failure to function adequately</td><td>They can't cope with everyday life</td><td>Not washing, eating or keeping a job</td><td>Takes account of the person's own distress</td><td>Some people choose an unusual life</td></tr>
+    <tr><td>Deviation from ideal mental health</td><td>They lack features of good mental health</td><td>Very low self-esteem</td><td>Broad and positive</td><td>Almost nobody meets every criterion</td></tr>
+</table>
+
+<h3>More detail</h3>
+
+<p><strong>Statistical infrequency.</strong> Many characteristics follow a <strong>normal distribution</strong>. Most people are near the middle, and few are at the ends. It is useful, because intellectual disability is partly diagnosed with IQ. But a label may do more harm than good to someone who is happy and coping.</p>
+
+<p><strong>Deviation from social norms.</strong> Norms are specific to a culture. Homosexuality was once seen as a mental disorder in Britain. This shows how the definition can be used to control people. Hearing voices is accepted in some cultures and a sign of illness in others.</p>
+
+<p><strong>Failure to function adequately.</strong> Rosenhan and Seligman (1989) listed signs, such as severe distress, being a danger to yourself or others, and breaking rules about personal space. Around 25% of people in Britain have a mental health problem in any year, and this definition picks out those who need help. But it can be hard to tell this from a choice. Someone who lives off the grid is not ill.</p>
+
+<p><strong>Deviation from ideal mental health.</strong> Jahoda (1958) described good mental health: no distress, a rational and accurate view of ourselves, self-actualisation, coping with stress, a realistic view of the world, good self-esteem, independence, and being able to work, love and enjoy leisure. These ideas are <strong>culture-bound</strong>, because independence matters less in collectivist cultures.</p>
+
+<div class="exam-tip">If a question asks for a definition, do not just give an example. State the rule first, then the example.</div>
+
+<h2>3. Categorising disorders</h2>
+
+<p>Two manuals list disorders and their signs. The <strong>DSM-5</strong> is from the American Psychiatric Association. The <strong>ICD</strong> is from the World Health Organization. They help doctors to use the same labels, so diagnosis should be more <strong>reliable</strong>. But a manual can't make sure that a diagnosis is <strong>valid</strong>.</p>
+
+<h2>4. Key research: Rosenhan (1973)</h2>
+
+<p><strong>Aim.</strong> To see if psychiatrists can tell the sane from the insane.</p>
+
+<p><strong>Study 1</strong></p>
+
+<ol>
+    <li>Eight healthy people (<strong>pseudopatients</strong>) phoned hospitals and said that they heard voices saying "empty", "hollow" and "thud".</li>
+    <li>They got into <strong>12 hospitals</strong> in five American states.</li>
+    <li>Once inside, they behaved normally and took notes.</li>
+</ol>
+
+<p><strong>Results.</strong> All were admitted, nearly all with a label of schizophrenia. They stayed for <strong>7 to 52 days</strong> (average <strong>19</strong>). Staff saw normal acts, such as writing, as signs of illness. 35 of 118 real patients guessed the truth. They were given about 2,100 pills in total. Most staff ignored their questions.</p>
+
+<p><strong>Study 2.</strong> A hospital was told that fakes would come. Staff were sure that <strong>41 of 193</strong> patients were fake. Rosenhan had sent <strong>none</strong>.</p>
+
+<p><strong>Conclusion.</strong> Labels are powerful and "sticky". Diagnosis at that time was not reliable or valid.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Ecological validity</strong> is high. Staff did not know.</li>
+    <li><strong>Range.</strong> Old and new hospitals in different states.</li>
+    <li><strong>Bias.</strong> The pseudopatients expected poor treatment.</li>
+    <li><strong>Ethics.</strong> Staff were deceived. But names were kept secret.</li>
+    <li><strong>Old.</strong> It used the DSM-II. The manual has been improved since then.</li>
+</ul>
+
+<h2>5. Three disorders to know</h2>
+
+<table>
+    <tr><th>Type</th><th>Example</th><th>Features</th></tr>
+    <tr><td><strong>Affective</strong> (mood)</td><td>Depression</td><td>Low mood, loss of interest, tiredness, poor sleep, feeling worthless, for at least two weeks</td></tr>
+    <tr><td><strong>Psychotic</strong></td><td>Schizophrenia</td><td>Hallucinations, delusions, muddled speech, lack of drive</td></tr>
+    <tr><td><strong>Anxiety</strong></td><td>Specific phobia</td><td>Strong fear, panic, avoiding the object, for six months or more</td></tr>
+</table>
+
+<div class="exam-tip">The question may ask for one <strong>type</strong>, such as "an affective disorder". Learn which example goes with which type.</div>
+
+<h2>6. The medical model</h2>
+
+<p>It says that mental illness has a <strong>physical</strong> cause, like any other illness.</p>
+
+<table>
+    <tr><th>Explanation</th><th>Example</th></tr>
+    <tr><td><strong>Biochemical</strong></td><td>Low <strong>serotonin</strong> in depression. High <strong>dopamine</strong> activity in schizophrenia</td></tr>
+    <tr><td><strong>Genetic</strong></td><td>Disorders run in families. Many genes may each add a little risk</td></tr>
+    <tr><td><strong>Brain abnormality</strong></td><td>Larger <strong>ventricles</strong> in some people with schizophrenia</td></tr>
+</table>
+
+<h2>7. Key research: Gottesman et al. (2010)</h2>
+
+<p><strong>Aim.</strong> To find the risk of severe disorders in people whose parents were <strong>both</strong> ill.</p>
+
+<p><strong>Method.</strong> They used Danish records of about <strong>2.7 million</strong> people born from 1968 to 1997, up to age 52. This is <strong>secondary data</strong>.</p>
+
+<table>
+    <tr><th>Parents admitted</th><th>Schizophrenia in children</th><th>Bipolar disorder in children</th></tr>
+    <tr><td>Both</td><td>27.3%</td><td>24.9%</td></tr>
+    <tr><td>One</td><td>7.0%</td><td>4.4%</td></tr>
+    <tr><td>Neither</td><td>0.86%</td><td>0.48%</td></tr>
+</table>
+
+<p><strong>Conclusion.</strong> Having two ill parents greatly raises the risk. This supports a genetic explanation, and it could help with <strong>genetic counselling</strong>.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Huge, representative sample</strong> of one country.</li>
+    <li><strong>Reliable records.</strong> But people who never went to hospital were missed.</li>
+    <li><strong>Nature or nurture?</strong> Ill parents also change the home. And most of these children did not become ill.</li>
+    <li><strong>Socially sensitive.</strong> It might make people afraid to have children.</li>
+</ul>
+
+<h2>8. Application: a biological treatment</h2>
+
+<p><strong>Depression: SSRIs.</strong> After a neuron releases serotonin, some is taken back up. An <strong>SSRI</strong> blocks this. More serotonin stays in the synapse and mood may lift after some weeks. Examples are fluoxetine and sertraline.</p>
+
+<p><strong>Schizophrenia: antipsychotics.</strong> These block dopamine receptors and reduce voices and delusions.</p>
+
+<ul>
+    <li><strong>For:</strong> cheap, quick to give and easy to take.</li>
+    <li><strong>Against:</strong> side effects, and they treat symptoms and not causes.</li>
+</ul>
+
+<h2>9. Alternatives to the medical model</h2>
+
+<table>
+    <tr><th>Explanation</th><th>Main idea</th><th>Example</th></tr>
+    <tr><td><strong>Behaviourist</strong></td><td>Illness is learned</td><td>A phobia starts with classical conditioning and is kept going by avoidance</td></tr>
+    <tr><td><strong>Cognitive</strong></td><td>Illness comes from faulty thinking</td><td>Beck's negative triad in depression</td></tr>
+    <tr><td><strong>Psychodynamic</strong></td><td>Illness comes from unconscious conflict</td><td>Little Hans's phobia</td></tr>
+    <tr><td><strong>Humanistic</strong></td><td>Illness comes from blocks to personal growth</td><td>A gap between who you are and who you want to be</td></tr>
+</table>
+
+<p>OCR asks for the behaviourist and cognitive ones, plus <strong>one</strong> more. A third choice is <strong>cognitive neuroscience</strong>, which links thinking to brain activity.</p>
+
+<h2>10. Key research: Szasz (2011)</h2>
+
+<p>This is an <strong>essay</strong> and not an experiment. Szasz looked back 50 years after his book <em>The Myth of Mental Illness</em>.</p>
+
+<ul>
+    <li>An illness is a problem in the <strong>body</strong>. If no damage can be shown, it is not an illness.</li>
+    <li>What we call mental illness is really <strong>problems in living</strong>.</li>
+    <li>Labels let the state <strong>control</strong> people. Nobody should be treated by <strong>force</strong> if they have broken no law.</li>
+    <li>People should be <strong>responsible</strong> for what they do.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>For.</strong> It defends freedom and warns us about labels. Rosenhan's study fits with it.</li>
+    <li><strong>Against.</strong> There is growing evidence of genes and brain differences. People in great distress may not be able to ask for help.</li>
+    <li><strong>Not evidence.</strong> It is one person's opinion.</li>
+</ul>
+
+<h2>11. Application: a non-biological treatment</h2>
+
+<p><strong>Systematic desensitisation for a phobia</strong></p>
+
+<ol>
+    <li>Learn to relax.</li>
+    <li>List your fears from the least to the most scary (an <strong>anxiety hierarchy</strong>).</li>
+    <li>Move up the list one step at a time while you stay calm.</li>
+</ol>
+
+<p><strong>CBT for depression.</strong> The therapist helps the person to find negative thoughts, test them against evidence and plan activities.</p>
+
+<ul>
+    <li><strong>For:</strong> no side effects, and it teaches skills that last.</li>
+    <li><strong>Against:</strong> it takes time and effort, and waiting lists are long.</li>
+</ul>
+
+<h2>12. Model answer: 5 marks</h2>
+
+<p><strong>Question.</strong> Suggest how one mental illness could be treated without drugs.</p>
+
+<div class="definition">
+    A person with a phobia of lifts could have systematic desensitisation. The therapist would first teach slow breathing. Together they would list steps, from looking at a photograph of a lift to riding alone to the top floor. The person would stay at each step until calm. In this way they learn to link lifts with being relaxed, and the old fear fades.
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name three historical views of mental illness.</li>
+    <li>What happened in Rosenhan's second study?</li>
+    <li>What was the risk of schizophrenia with two ill parents?</li>
+    <li>What did Szasz mean by "problems in living"?</li>
+    <li>How do SSRIs work?</li>
+</ul>
+
+</div>
+</body>
+</html>

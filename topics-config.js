@@ -1602,6 +1602,43 @@
         { id: '9.3', name: 'Issues and Debates', sub: 'The 11 issues, also on Paper 1' },
       ],
     },
+    'Psychology_OCR|alevel': {
+      label: 'Psychology — OCR (A-level)',
+      emoji: '🧠',
+      page: 'diagnostics/psychology-ocr-alevel-diagnostic.html',
+      examinedTotal: 10,
+      /* A student sits two of the four Component 3 options, so 10 of these 12
+         can be examined. A choice here is a pair, so it names what it hides. */
+      optionGroups: [
+        {
+          key: 'c3',
+          label: 'Component 3 options',
+          prompt: 'Which two Component 3 options are you studying?',
+          choices: [
+            { value: '23', label: 'Child and criminal', hides: ['3.4', '3.5'] },
+            { value: '24', label: 'Child and environmental', hides: ['3.3', '3.5'] },
+            { value: '25', label: 'Child and sport and exercise', hides: ['3.3', '3.4'] },
+            { value: '34', label: 'Criminal and environmental', hides: ['3.2', '3.5'] },
+            { value: '35', label: 'Criminal and sport and exercise', hides: ['3.2', '3.4'] },
+            { value: '45', label: 'Environmental and sport and exercise', hides: ['3.2', '3.3'] },
+          ],
+        },
+      ],
+      topics: [
+        { id: '1', name: 'Research Methods', sub: 'Experiments, observations, self-report, correlations, statistics, reports' },
+        { id: '2.1', name: 'Social Core Studies', sub: 'Milgram, Bocchiaro, Piliavin, Levine' },
+        { id: '2.2', name: 'Cognitive Core Studies', sub: 'Loftus and Palmer, Grant, Moray, Simons and Chabris' },
+        { id: '2.3', name: 'Developmental Core Studies', sub: 'Bandura, Chaney, Kohlberg, Lee' },
+        { id: '2.4', name: 'Biological Core Studies', sub: 'Sperry, Casey, Blakemore and Cooper, Maguire' },
+        { id: '2.5', name: 'Individual Differences Core Studies', sub: 'Freud, Baron-Cohen, Gould, Hancock' },
+        { id: '2.6', name: 'Areas, Perspectives and Debates', sub: 'The five areas, two perspectives, eight debates, practical applications' },
+        { id: '3.1', name: 'Issues in Mental Health', sub: 'Rosenhan, Gottesman, Szasz, the medical model and its alternatives' },
+        { id: '3.2', name: 'Child Psychology', sub: 'Intelligence, brain development, attachment, adverts — option, choose two of 3.2 to 3.5' },
+        { id: '3.3', name: 'Criminal Psychology', sub: 'Causes of crime, evidence, juries, prison — option, choose two of 3.2 to 3.5' },
+        { id: '3.4', name: 'Environmental Psychology', sub: 'Noise, shift work, recycling, buildings — option, choose two of 3.2 to 3.5' },
+        { id: '3.5', name: 'Sport and Exercise Psychology', sub: 'Arousal, motivation, teams, audiences — option, choose two of 3.2 to 3.5' },
+      ],
+    },
     'Politics_AQA|alevel': {
       label: 'Politics — AQA',
       emoji: '🏛️',

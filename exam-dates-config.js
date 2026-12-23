@@ -67,6 +67,12 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Applications of Psychology', date: '2027-05-25', time: 'AM', duration: '2h 15m' },
     { paper: 'Paper 3 — Psychological Skills', date: '2027-06-09', time: 'AM', duration: '2h' },
   ],
+  // OCR H567, from OCR's June 2027 final exam timetable. H567 is last assessed in June 2028.
+  'Psychology_OCR|alevel': [
+    { paper: 'Component 1 — Research Methods', date: '2027-05-18', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Psychological Themes through Core Studies', date: '2027-05-25', time: 'AM', duration: '2h' },
+    { paper: 'Component 3 — Applied Psychology', date: '2027-06-09', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

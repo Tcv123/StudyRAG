@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.2 — Child Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Child Psychology</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 3, Section B (option: Child psychology)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of four <strong>options</strong>. You answer on two of them, for 35 marks each. The option has <strong>six topics</strong>. Each one has background, a key study and an application.</p>
+
+<table>
+    <tr><th>Topic</th><th>Type</th><th>Key research</th></tr>
+    <tr><td>Intelligence</td><td>Biological</td><td>Van Leeuwen et al. (2008)</td></tr>
+    <tr><td>Brain development before adulthood</td><td>Biological</td><td>Barkley-Levenson and Galván (2014)</td></tr>
+    <tr><td>Perceptual development</td><td>Cognitive</td><td>Gibson and Walk (1960)</td></tr>
+    <tr><td>Cognitive development and education</td><td>Cognitive</td><td>Wood et al. (1976)</td></tr>
+    <tr><td>Attachment</td><td>Social</td><td>Ainsworth and Bell (1970)</td></tr>
+    <tr><td>Advertising and children</td><td>Social</td><td>Johnson and Young (2002)</td></tr>
+</table>
+
+<p><strong>The question has three parts</strong></p>
+
+<table>
+    <tr><th>Part</th><th>Marks</th><th>What it asks</th></tr>
+    <tr><td>(a)</td><td>10</td><td>Explain how the key research can be used to understand something</td></tr>
+    <tr><td>(b)</td><td>15</td><td>Assess an issue or debate, such as ethics, validity or nature and nurture, across child psychology</td></tr>
+    <tr><td>(c)</td><td>10</td><td>Use psychology to help with a new situation</td></tr>
+</table>
+
+<h2>1. Intelligence</h2>
+
+<p><strong>Background.</strong> Intelligence is the ability to learn, solve problems and adapt. Some psychologists, such as Spearman, say that there is one general ability, called <strong>g</strong>. Biological factors include genes, brain size and health before birth.</p>
+
+<p><strong>Key research: Van Leeuwen et al. (2008)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To find how far genes explain differences in IQ, and if partners choose each other for similar IQ.</li>
+    <li><strong>Sample.</strong> 112 families from the Netherlands Twin Register, with <strong>nine-year-old twins</strong>, an older or younger brother or sister, and parents.</li>
+    <li><strong>Procedure.</strong> Children did <strong>Raven's Standard Progressive Matrices</strong>, a test of patterns. Parents did a harder version. The scores of relatives were compared.</li>
+    <li><strong>Results.</strong> Genes explained <strong>67%</strong> of the differences. Partners' IQs were linked (0.33), which is called <strong>assortative mating</strong>. The environment mattered more for children with a low genetic score.</li>
+    <li><strong>Conclusion.</strong> Differences in IQ are mostly genetic in this group, but the environment plays a part.</li>
+</ul>
+
+<div class="exam-tip">67% does <strong>not</strong> mean that 67% of your IQ comes from genes. It is about <strong>differences between people</strong> in a group.</div>
+
+<p><strong>Application: testing intelligence.</strong> The <strong>Wechsler</strong> test for children (WISC) has parts on language, memory, speed and puzzles. <strong>Raven's matrices</strong> use only patterns, so they need less language and are fairer across cultures.</p>
+
+<h2>2. Brain development before adulthood</h2>
+
+<p><strong>Background.</strong> The brain keeps changing until the mid-twenties. Reward areas mature early. The <strong>prefrontal cortex</strong>, which helps us to plan and hold back, matures late. This gap may explain why teenagers take <strong>risks</strong>.</p>
+
+<p><strong>Key research: Barkley-Levenson and Galván (2014)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if the teenage brain values rewards more than the adult brain.</li>
+    <li><strong>Sample.</strong> 22 teenagers (13 to 17) and 19 adults (25 to 30).</li>
+    <li><strong>Procedure.</strong> In an <strong>fMRI</strong> scanner, they chose whether to accept gambles with a 50% chance of a win or a loss of $5 to $20. One was paid out for real.</li>
+    <li><strong>Results.</strong> Both groups accepted more as the <strong>expected value</strong> rose. Teenagers were affected more. Their <strong>ventral striatum</strong>, a reward area, was more active as value rose. This was true even when they made the same choices as adults.</li>
+    <li><strong>Conclusion.</strong> Rewards feel more valuable to teenagers. This is part of normal development.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Brain scans are objective, and real money makes choices count. But the sample is small, and a gamble in a scanner is not like a real danger.</p>
+
+<p><strong>Application: reducing risk.</strong> Graduated driving rules limit friends in the car or driving at night. Rewards for safe behaviour use the teenage brain's interest in rewards.</p>
+
+<h2>3. Perceptual development</h2>
+
+<p><strong>Background.</strong> <strong>Perception</strong> is making sense of what we sense. Are we born with it or do we learn it? Psychologists test babies by watching where they look or go, and test animals that can walk soon after birth.</p>
+
+<p><strong>Key research: Gibson and Walk (1960)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if depth perception is innate.</li>
+    <li><strong>The visual cliff.</strong> A glass table with a check pattern. On the <strong>shallow</strong> side the pattern is just under the glass. On the <strong>deep</strong> side it is far below.</li>
+    <li><strong>Sample.</strong> 36 babies (6 to 14 months) and young animals.</li>
+    <li><strong>Results.</strong> 27 babies moved off the central board. All went to the shallow side at least once. Only <strong>3</strong> crossed the deep side, even when their mother called. Chicks, lambs and kids <strong>never</strong> went to the deep side, from their first day.</li>
+    <li><strong>Conclusion.</strong> Animals can judge depth as soon as they can move. In babies we can't be sure, because they could have learned it by six months.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> It is well controlled and safe. But babies have to crawl to be tested. Being near a drop may have upset them.</p>
+
+<p><strong>Application: play.</strong> Hanging toys help babies to reach and judge distance. Soft steps and tunnels help those who can crawl. Games of hide and seek with objects help them to use depth.</p>
+
+<h3>The four stages</h3>
+
+<table>
+    <tr><th>Stage</th><th>Age</th><th>Main features</th></tr>
+    <tr><td>Sensorimotor</td><td>0 to 2</td><td>Learns through senses and movement. <strong>Object permanence</strong> develops at about 8 months</td></tr>
+    <tr><td>Pre-operational</td><td>2 to 7</td><td>Uses language, but reasoning has gaps: no <strong>conservation</strong>, <strong>egocentrism</strong>, no <strong>class inclusion</strong></td></tr>
+    <tr><td>Concrete operational</td><td>7 to 11</td><td>Reasons logically about real objects. Can conserve</td></tr>
+    <tr><td>Formal operational</td><td>11+</td><td>Reasons about abstract ideas and forms, such as "All yellow cats have two heads. I have a yellow cat. How many heads does it have?"</td></tr>
+</table>
+
+<h2>4. Vygotsky's theory</h2>
+
+<p>Vygotsky agreed that children are active learners. But he said that learning is <strong>social</strong>. It happens first <strong>between</strong> people and then <strong>inside</strong> the child. Children pick up the mental tools of their <strong>culture</strong>, most of all language.</p>
+
+<div class="definition">
+    The <strong>zone of proximal development (ZPD)</strong> is the gap between what a child can do alone and what they can do with help from someone who knows more.
+</div>
+
+<div class="definition">
+    <strong>Scaffolding</strong> is the help that takes a child through the ZPD. It is reduced as they improve.
+</div>
+
+<p>Wood, Bruner and Ross (1976) named features of good scaffolding, such as keeping the child interested, breaking the task into steps, pointing out what matters and showing how to do it. Wood and Middleton (1975) described levels of help:</p>
+
+<table>
+    <tr><th>Level</th><th>Type of help</th><th>Example (drawing)</th></tr>
+    <tr><td>5</td><td>Demonstration</td><td>The mother draws with a crayon</td></tr>
+    <tr><td>4</td><td>Preparation</td><td>She helps the child to hold the crayon</td></tr>
+    <tr><td>3</td><td>Showing materials</td><td>She points to the crayons</td></tr>
+    <tr><td>2</td><td>Specific instructions</td><td>"How about the green one?"</td></tr>
+    <tr><td>1</td><td>General prompts</td><td>"Now draw something else"</td></tr>
+</table>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support for the ZPD.</strong> Roazzi and Bryant (1998) asked children aged 4 to 5 to guess how many sweets were in a box. Those who worked with an older child did better than those alone.</li>
+    <li><strong>Support for scaffolding.</strong> Conner and Cross (2003) followed 45 children from 16 to 54 months. Mothers gave less and less direct help as the children grew.</li>
+    <li><strong>Used in schools.</strong> Group work, <strong>peer tutoring</strong> and teaching assistants are based on it. Van Keer and Verhaeghe (2005) found that 7-year-olds tutored by 10-year-olds, as well as taught in class, improved their reading more than those with only class teaching.</li>
+    <li><strong>Not everywhere.</strong> Liu and Matthews (2005) noted that in China, classes of up to 50 learn very well in lectures with little scaffolding.</li>
+    <li><strong>Individual learning.</strong> If learning were just taken in from others, children in the same group would learn the same things. Howe found that they did not.</li>
+</ul>
+
+<h3>Comparing Piaget and Vygotsky</h3>
+
+<table>
+    <tr><th></th><th>Piaget</th><th>Vygotsky</th></tr>
+    <tr><td>How children learn</td><td>By exploring</td><td>From others</td></tr>
+    <tr><td>Role of the teacher</td><td>Sets up activities</td><td>Guides and scaffolds</td></tr>
+    <tr><td>Culture</td><td>Less important; stages are universal</td><td>Very important</td></tr>
+    <tr><td>Language</td><td>Follows thinking</td><td>Shapes thinking</td></tr>
+    <tr><td>Stages</td><td>Yes</td><td>No</td></tr>
+</table>
+
+<h2>5. Key research: Wood et al. (1976)</h2>
+
+<ul>
+    <li><strong>Aim.</strong> To see how a tutor helps children to do a task that is too hard for them alone.</li>
+    <li><strong>Sample.</strong> 30 children aged 3, 4 and 5, with ten of each age.</li>
+    <li><strong>Procedure.</strong> Each child tried to build a <strong>pyramid</strong> from 21 wooden blocks. One tutor <strong>told</strong> them what to do first, and <strong>showed</strong> them only if they were stuck.</li>
+    <li><strong>Results.</strong> Three-year-olds often ignored the tutor and needed to be shown. Four-year-olds needed to be told. Five-year-olds worked mostly alone and used the tutor to check.</li>
+    <li><strong>Conclusion.</strong> Good help changes with the child. This is <strong>scaffolding</strong>.</li>
+</ul>
+
+<p><strong>Six jobs of a tutor:</strong> get the child interested, make the task simpler, keep them on track, point out what matters, control frustration, and show how it is done.</p>
+
+<p><strong>Evaluation.</strong> It is useful for teachers and parents. But there was only one tutor and one task.</p>
+
+<p><strong>Application: revision.</strong> Break work into small steps, use a worked example and then try one alone. Test yourself often, because recalling facts strengthens memory.</p>
+
+<h2>6. The development of attachment</h2>
+
+<p><strong>Background.</strong> Bowlby said that babies are born ready to attach, because it keeps them safe. A first bond makes an <strong>internal working model</strong> for later relationships. If there is no bond, a child may find it hard to trust others.</p>
+
+<p><strong>Key research: Ainsworth and Bell (1970)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see how babies balance <strong>exploring</strong> with staying close to their mother.</li>
+    <li><strong>Sample.</strong> 56 white, middle-class American babies aged about one year.</li>
+    <li><strong>Procedure.</strong> The <strong>Strange Situation</strong>: eight short parts in a set order. The mother and a stranger came and went while observers watched through a one-way mirror.</li>
+    <li><strong>Results.</strong> Babies explored most with their mother in the room. They explored less when a stranger came in, and much less when she left. When she returned, they wanted to be close. Some also pushed her away.</li>
+    <li><strong>Conclusion.</strong> Babies use the mother as a <strong>safe base</strong>. Fear turns attachment on and exploring off.</li>
+</ul>
+
+<h2>7. Ainsworth's Strange Situation</h2>
+
+<p>The <strong>Strange Situation</strong> (1970) is a controlled observation of how secure a baby is. It takes place in a room with a two-way mirror. In a series of three-minute episodes, a caregiver and baby play, a stranger comes in, and the caregiver leaves and returns. Observers look at five things: seeking closeness, exploration with a secure base, stranger anxiety, separation anxiety and reunion behaviour.</p>
+
+<table>
+    <tr><th>Type</th><th>Exploration</th><th>When the caregiver leaves</th><th>At reunion</th><th>Share in Britain</th></tr>
+    <tr><td>Secure (B)</td><td>Explores and returns to the caregiver</td><td>Moderate anxiety</td><td>Easily comforted</td><td>About 60 to 75%</td></tr>
+    <tr><td>Insecure-avoidant (A)</td><td>Explores freely and does not return</td><td>Little reaction</td><td>Does not seek comfort</td><td>About 20 to 25%</td></tr>
+    <tr><td>Insecure-resistant (C)</td><td>Explores little and stays close</td><td>Great distress</td><td>Seeks comfort but also resists it</td><td>About 3%</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Good reliability.</strong> Bick and others (2012) found that trained observers agreed 94% of the time.</li>
+    <li><strong>Predicts later behaviour.</strong> Secure babies tend to do better at school and in relationships.</li>
+    <li><strong>May be culture-bound.</strong> Takahashi (1986) found that Japanese babies became so upset that the test often had to stop. They were rarely apart from their mothers, so they were not used to it.</li>
+    <li><strong>May measure temperament.</strong> Kagan suggested that anxiety shows a baby's inborn personality and not the attachment.</li>
+    <li><strong>A type is missing.</strong> Main and Solomon (1986) found a <strong>disorganised</strong> type, a mix of avoidant and resistant, often linked to neglect or abuse.</li>
+</ul>
+
+<p><strong>Application: attachment-friendly places.</strong> A nursery can give each child a <strong>key person</strong>, let parents stay for the first days, and keep a toy from home close by.</p>
+
+<h2>8. Advertising and children</h2>
+
+<p><strong>Background.</strong> Young children may not know that an advert wants to sell something. Adverts use <strong>models</strong> that children copy. They can also teach <strong>stereotypes</strong>, such as "dolls are for girls".</p>
+
+<p><strong>Key research: Johnson and Young (2002)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if adverts for toys use different language for boys and girls.</li>
+    <li><strong>Sample.</strong> 478 adverts shown with cartoons in 1996, 1997 and 1999. 188 were for toys.</li>
+    <li><strong>Results</strong></li>
+</ul>
+
+<table>
+    <tr><th></th><th>Adverts for boys</th><th>Adverts for girls</th></tr>
+    <tr><td>Voice-over</td><td>Male in all</td><td>Female in most (89%)</td></tr>
+    <tr><td>Verbs of competing and destroying</td><td>118</td><td>7</td></tr>
+    <tr><td>Verbs of feeling and caring</td><td>0</td><td>64</td></tr>
+    <tr><td>Use of the word "power"</td><td>In 21% of adverts</td><td>Once</td></tr>
+</table>
+
+<ul>
+    <li><strong>Conclusion.</strong> Adverts make the differences between boys and girls seem bigger than they are.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Clear counts that others can check. But it does not show what children learned. The adverts are old and American.</p>
+
+<p><strong>Application: less impact.</strong> Teach children how adverts work. Limit adverts before and during children's programmes. Show boys and girls with the same toys.</p>
+
+<h2>9. Ideas for the 15-mark question</h2>
+
+<table>
+    <tr><th>Issue</th><th>Points to use</th></tr>
+    <tr><td>Ethics</td><td>Parents consent for children. Ainsworth's babies cried. Gibson's glass was safe</td></tr>
+    <tr><td>Nature and nurture</td><td>Van Leeuwen: genes. Wood: help from others. Gibson: both are possible</td></tr>
+    <tr><td>Validity</td><td>Scanner and laboratory tasks are artificial. Johnson and Young used real adverts</td></tr>
+    <tr><td>Usefulness</td><td>Better teaching, safer driving, kinder hospitals</td></tr>
+    <tr><td>Ethnocentrism</td><td>Dutch families, American babies, American adverts</td></tr>
+</table>
+
+<div class="exam-tip">Part (b) gives 13 of its 15 marks for <strong>evaluation</strong>. Do not describe the studies at length. Make a point, give the evidence, say why it matters, and finish with a judgement.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What did Van Leeuwen et al. find about genes and IQ?</li>
+    <li>Why are teenagers more likely to take risks?</li>
+    <li>What happened on the deep side of the visual cliff?</li>
+    <li>Name four jobs of a tutor.</li>
+    <li>What did Johnson and Young find about voices in adverts?</li>
+</ul>
+
+</div>
+</body>
+</html>

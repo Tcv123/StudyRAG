@@ -1,0 +1,387 @@
+deck: Psychology|OCR|alevel
+# OCR A-level Psychology (H567).
+# Made by scripts/build-psychology-boards.js from scripts/psychology/boards/ocr/.
+
+## 1
+What is a quasi-experiment? ~~ A study that compares groups that already exist, such as taxi drivers and other people.
+What are the three experimental designs? ~~ Repeated measures, independent measures and matched participants.
+What are the four sampling techniques for OCR? ~~ Random, snowball, opportunity and self-selected.
+What is a semantic differential scale? ~~ A line between two opposite words, such as calm and anxious. People mark where they are.
+Which test is used for repeated measures and ordinal data? ~~ Wilcoxon Signed Ranks.
+Which test is used for independent measures and ordinal data? ~~ Mann-Whitney U.
+Which test is used for independent measures and nominal data? ~~ Chi-square.
+Which test is used for repeated measures and nominal data? ~~ The binomial sign test.
+Which test is used for a correlation with ordinal data? ~~ Spearman's rho.
+What is a Type 1 error? ~~ Saying that there is an effect when there isn't.
+What is a Type 2 error? ~~ Saying that there is no effect when there is.
+What are the four BPS principles? ~~ Respect, competence, responsibility and integrity.
+What is concurrent validity? ~~ A new test gives similar results to a trusted test taken at the same time.
+What is falsification? ~~ A scientific idea must be able to be tested and proved wrong.
+What is the independent variable? ~~ The variable that the researcher changes.
+What is the dependent variable? ~~ The variable that the researcher measures.
+What is an extraneous variable? ~~ Any other variable that could affect the results if it is not controlled.
+What is operationalisation? ~~ Defining variables so that they can be measured.
+What is a directional hypothesis? ~~ It says which way the results will go.
+What is a laboratory experiment? ~~ An experiment carried out under controlled conditions.
+What is a field experiment? ~~ One in a natural setting where the researcher changes the variable.
+What is an opportunity sample? ~~ People who are available at the time.
+What is a covert observation? ~~ People do not know that they are being watched.
+What is an open question? ~~ One that people can answer in their own words.
+What does a correlation show? ~~ A relationship between two co-variables.
+What is the mode? ~~ The most common score.
+What is quantitative data? ~~ Data in the form of numbers.
+What is a pilot study? ~~ A small trial run before the main study.
+What does reliability mean? ~~ Consistency.
+What is snowball sampling? ~~ Participants pass the study on to other people they know.
+
+## 2.1
+Milgram (1963): what was the sample? ~~ 40 American men aged 20 to 50 who answered an advert.
+Milgram (1963): what were the results? ~~ All went to 300 volts and 65% went to 450 volts.
+Bocchiaro (2012): what was the sample? ~~ 149 students at VU University in Amsterdam (96 women and 53 men).
+Bocchiaro (2012): what were the results? ~~ 76.5% obeyed, 14.1% disobeyed and 9.4% blew the whistle.
+Bocchiaro (2012): what did the comparison group predict? ~~ Only 3.6% said they would obey, and 64.5% said they would blow the whistle.
+Piliavin (1969): what was the procedure? ~~ A man with a cane or who seemed drunk fell over on a New York subway train. Two observers noted who helped.
+Piliavin (1969): what were the results? ~~ The cane victim was helped on 62 of 65 trials and the drunk victim on 19 of 38.
+Piliavin (1969): what was the explanation? ~~ The cost-reward model: we feel aroused, then weigh up the costs and rewards of helping.
+Levine (2001): what was the method? ~~ Three helping tests in 23 cities: a dropped pen, a hurt leg and a blind person at a crossing.
+Levine (2001): what were the results? ~~ Rio helped most (93%), Kuala Lumpur least (40%). Richer cities helped less.
+What is simpatia? ~~ A Latin American value of being friendly and helpful. These countries helped more in Levine's study.
+What are the four prods in Milgram's study for? ~~ To keep participants going when they wanted to stop, for example "Please continue."
+What is a classic study and a contemporary study? ~~ The classic study is the older one in a pair. The contemporary one shows what has changed since.
+What does the social area assume? ~~ Other people and the situation affect how we behave.
+How is a controlled observation different from an experiment? ~~ It has no independent variable that the researcher changes.
+What was the aim of Milgram (1963)? ~~ To see how far people would go in obeying an order to hurt someone.
+Who was the "learner" in Milgram's study? ~~ A confederate who pretended to be shocked.
+How many participants did Milgram use in his 1963 study? ~~ 40 men.
+What was the highest voltage on Milgram's shock generator? ~~ 450 volts.
+What are the two key themes in the social area? ~~ Responses to people in authority and to people in need.
+What were Bocchiaro's participants asked to write? ~~ A statement to persuade friends to join a harmful study.
+What is a whistleblower? ~~ Someone who reports wrongdoing to a higher authority.
+What kind of study did Bocchiaro's participants think they were promoting? ~~ A study of sensory deprivation.
+What were the two types of victim in Piliavin's study? ~~ A person with a cane and a person who seemed drunk.
+What does "diffusion of responsibility" mean? ~~ People feel less need to help when others are present.
+Which city was the most helpful in Levine's study? ~~ Rio de Janeiro.
+Which city was the least helpful in Levine's study? ~~ Kuala Lumpur.
+What does the social area say affects behaviour most? ~~ Other people and the situation.
+What type of experiment was Piliavin's study? ~~ A field experiment.
+How did Milgram find his participants? ~~ They answered an advert.
+
+## 2.2
+Loftus and Palmer (1974), experiment 1: what were the results? ~~ "Smashed" 40.5 mph, "collided" 39.3, "bumped" 38.1, "hit" 34.0 and "contacted" 31.8.
+Loftus and Palmer (1974), experiment 2: what were the results? ~~ 16 of 50 "smashed", 7 of 50 "hit" and 6 of 50 control said that they saw broken glass.
+Loftus and Palmer (1974): what were the samples? ~~ 45 students in experiment 1 and 150 in experiment 2.
+Loftus and Palmer (1974): what is the conclusion? ~~ Information we get after an event can become part of our memory of it.
+Grant (1998): what was the sample? ~~ 39 people aged 17 to 56, recruited by eight students.
+Grant (1998): what were the four conditions? ~~ Silent or noisy study, with a silent or noisy test.
+Grant (1998): what were the results? ~~ Scores were better when study and test conditions matched.
+Moray (1959): what did experiment 1 show? ~~ People remembered almost nothing from the rejected ear, even after 35 repeats.
+Moray (1959): what did experiment 2 show? ~~ Instructions were noticed 20 of 39 times with the person's name, and 4 of 36 times without.
+Moray (1959): what did experiment 3 show? ~~ Being told to listen for numbers made no clear difference to how many were noticed.
+Simons and Chabris (1999): what was the sample? ~~ 192 people, mostly students, after some were left out.
+Simons and Chabris (1999): what were the results? ~~ 54% noticed: 67% in the opaque film and 42% in the transparent film.
+Which unexpected event was noticed more, the umbrella woman or the gorilla? ~~ The umbrella woman: 65%, and 44% for the gorilla.
+What are the two key themes in the cognitive area? ~~ Memory and attention.
+What was the aim of Loftus and Palmer (1974)? ~~ To see if the wording of a question changes memory.
+How many experiments were in Loftus and Palmer (1974)? ~~ Two.
+What did participants watch in Loftus and Palmer's study? ~~ Film clips of car crashes.
+Which verb led to the highest speed estimate in Loftus and Palmer's first experiment? ~~ Smashed.
+What is a leading question? ~~ A question whose wording suggests an answer.
+What is reconstructive memory? ~~ We rebuild a memory and may add new information.
+What is context-dependent memory? ~~ Recall is better when the setting matches the one where you learned.
+What did participants study in Grant et al. (1998)? ~~ An article about psychoimmunology.
+What kind of background noise did Grant use? ~~ A recording of a cafeteria.
+What is selective attention? ~~ Focusing on one thing and ignoring others.
+What is dichotic listening? ~~ Hearing different messages in each ear.
+What does "shadowing" mean in Moray's study? ~~ Repeating a message out loud as you hear it.
+What is the "cocktail party effect"? ~~ Noticing your own name in a message you are not attending to.
+What is inattentional blindness? ~~ Failing to see something obvious because you are attending elsewhere.
+What did viewers count in Simons and Chabris (1999)? ~~ Passes of a basketball.
+What were the two unexpected events in Simons and Chabris's study? ~~ A woman with an umbrella and a gorilla.
+
+## 2.3
+Bandura (1961): what was the sample? ~~ 72 children (36 boys and 36 girls) aged about 3 to 6 from Stanford University's nursery.
+Bandura (1961): what were the results? ~~ Children who saw the aggressive model copied it. Boys copied more physical aggression, mostly from the male model.
+Bandura (1961): how were the children matched? ~~ On how aggressive they already were, as rated by people who knew them.
+Chaney (2004): what was the sample? ~~ 32 Australian children with asthma, aged 1½ to 6.
+Chaney (2004): what were the results? ~~ Medicated the day before: 81% with the Funhaler and 59% with the normal spacer. Four or more breaths: 80% and 50%.
+Kohlberg (1968): what was the method? ~~ He gave 75 boys moral dilemmas every three years for 12 years.
+Kohlberg: what is the preconventional level? ~~ Stage 1, avoiding punishment. Stage 2, getting something in return.
+Kohlberg: what is the conventional level? ~~ Stage 3, pleasing others. Stage 4, law and order.
+Kohlberg: what is the postconventional level? ~~ Stage 5, rules as agreements. Stage 6, your own principles.
+Lee (1997): what was the sample? ~~ 120 Chinese and 108 Canadian children, aged 7, 9 and 11.
+Lee (1997): what was the main difference? ~~ As they got older, Chinese children rated lying about a good deed more positively. Canadian children still rated it negatively.
+Lee (1997): what was the same in both groups? ~~ Both rated lying about a bad deed very negatively.
+What are the two key themes in the developmental area? ~~ External influences on behaviour, and moral development.
+What was the aim of Bandura et al. (1961)? ~~ To see if children copy aggression from adults.
+How many children took part in Bandura et al. (1961)? ~~ 72.
+What toy did the model attack in Bandura's study? ~~ A Bobo doll.
+What was the Funhaler in Chaney et al. (2004)? ~~ An asthma spacer with toys attached.
+What condition did the children in Chaney et al. have? ~~ Asthma.
+Which idea is the Funhaler based on? ~~ Operant conditioning.
+What toys were in the Funhaler? ~~ A spinning disk and a whistle.
+How many boys were in Kohlberg's main sample? ~~ 75.
+How many levels of moral development did Kohlberg describe? ~~ Three.
+How many stages did Kohlberg describe? ~~ Six.
+What is a moral dilemma? ~~ A problem where two values clash and there is no easy answer.
+Which two countries did Lee et al. (1997) compare? ~~ China and Canada.
+What did children do in Lee et al. (1997)? ~~ Rated how good or naughty deeds and statements were.
+What is a prosocial behaviour? ~~ One that helps others.
+What does the developmental area study? ~~ How people change as they grow, through genes and experience.
+What is a longitudinal study? ~~ One that follows the same people over time.
+What is a cross-sectional study? ~~ One that compares different age groups at one time.
+
+## 2.4
+Sperry (1968): what was the sample? ~~ 11 people whose corpus callosum had been cut to treat severe epilepsy.
+Sperry (1968): what happened with pictures in the left visual field? ~~ People said that they saw nothing, but could pick out the object with the left hand.
+Sperry (1968): what is the conclusion? ~~ The hemispheres have different jobs, and a split brain acts like two minds.
+Casey (2011): what was the sample? ~~ 59 adults in their mid-40s who were tested for delay of gratification at age 4. 27 were scanned.
+Casey (2011): what were the results? ~~ Low delayers made more mistakes with happy faces. High delayers used the inferior frontal gyrus more.
+Blakemore and Cooper (1970): what was the procedure? ~~ Kittens lived in the dark, apart from five hours a day in a cylinder with only vertical or horizontal stripes.
+Blakemore and Cooper (1970): what were the results? ~~ The kittens ignored lines they had never seen, and had no brain cells that responded to them.
+Maguire (2000): what was the sample? ~~ 16 right-handed male London taxi drivers and 50 controls.
+Maguire (2000): what were the results? ~~ Drivers had a larger posterior hippocampus. Controls had a larger anterior hippocampus.
+Maguire (2000): what did the correlation show? ~~ The longer someone had been a taxi driver, the larger the right posterior hippocampus.
+What is a visual field? ~~ The part of what you see on the left or right of a central point. Each one goes to the opposite hemisphere.
+What are the two key themes in the biological area? ~~ Regions of the brain, and brain plasticity.
+What had been cut in Sperry's split-brain patients? ~~ The corpus callosum.
+Why had Sperry's patients had this operation? ~~ To treat severe epilepsy.
+How many split-brain patients did Sperry study? ~~ 11.
+Which hemisphere receives what we see in the left visual field? ~~ The right.
+What is delay of gratification? ~~ Waiting for a bigger reward later.
+What did children do in the first test that led to Casey's study? ~~ Chose between one treat now and two later.
+What kind of brain scan did Casey et al. (2011) use? ~~ fMRI.
+Which animals did Blakemore and Cooper (1970) study? ~~ Kittens.
+What did the kittens see in Blakemore and Cooper's study? ~~ Only vertical or only horizontal stripes.
+What is brain plasticity? ~~ The brain's ability to change with experience.
+Who did Maguire et al. (2000) study? ~~ London taxi drivers.
+Which part of the brain did Maguire et al. look at most? ~~ The hippocampus.
+What is the hippocampus used for? ~~ Memory for places and routes.
+What is "The Knowledge"? ~~ The training that London taxi drivers do to learn the streets.
+What type of scan did Maguire et al. use? ~~ MRI.
+What does the biological area say causes behaviour? ~~ Genes, hormones and the brain.
+What is localisation of function? ~~ The idea that brain areas have their own jobs.
+What type of experiment was Sperry's study? ~~ A quasi-experiment.
+
+## 2.5
+Freud (1909): what was Hans afraid of, and why? ~~ Horses. Freud said that they stood for his father and a fear of castration.
+Freud (1909): how was the data collected? ~~ Hans's father sent Freud letters about what Hans said, did and dreamed.
+What is the Oedipus complex? ~~ In the phallic stage, a boy desires his mother and sees his father as a rival.
+Baron-Cohen (1997): what was the sample? ~~ 16 adults with autism or Asperger syndrome, 50 normal adults and 10 with Tourette syndrome.
+Baron-Cohen (1997): what were the Eyes Task scores? ~~ Autism group 16.3, normal group 20.3 and Tourette group 20.4, out of 25.
+Baron-Cohen (1997): why were there control tasks? ~~ To show that low scores were not due to trouble with seeing faces or basic emotions.
+Gould (1982): what did he argue? ~~ Yerkes' army IQ tests were culturally biased and badly run, so the results were not valid.
+Gould (1982): what were Army Alpha and Beta? ~~ Alpha was a written test. Beta was a picture test for men who could not read.
+Hancock (2011): what was the sample? ~~ 52 men in Canadian prisons for murder: 14 psychopaths and 38 others.
+Hancock (2011): what did psychopaths' language show? ~~ More "because", more about food and money, less about family, more past tense, and more "um" and "uh".
+What is the PCL-R? ~~ The Psychopathy Checklist, Revised. It has 20 items, each scored 0, 1 or 2.
+What are the two main ways of measuring differences in the core studies? ~~ IQ tests, in Gould (1982), and analysis of language, in Hancock et al. (2011).
+What are the two key themes in the individual differences area? ~~ Understanding disorders, and measuring differences.
+What was Little Hans afraid of? ~~ Horses.
+Who told Freud most of what Hans said and did? ~~ His father.
+What type of study was Freud (1909)? ~~ A case study.
+What is theory of mind? ~~ Understanding that other people have their own thoughts and feelings.
+Who did Baron-Cohen et al. (1997) study? ~~ Adults with autism or Asperger syndrome.
+What is the name of the main test in Baron-Cohen et al.? ~~ The Eyes Task.
+What did people look at in the Eyes Task? ~~ Photographs of the area around the eyes.
+Which disorder did Baron-Cohen's second comparison group have? ~~ Tourette syndrome.
+What was Gould (1982) about? ~~ Bias in early tests of intelligence.
+Who were the tests in Gould's article given to? ~~ Army recruits in the USA.
+Who made the army tests that Gould wrote about? ~~ Yerkes.
+Which test was for recruits who could not read? ~~ Army Beta.
+Who did Hancock et al. (2011) study? ~~ Men in prison for murder.
+What is a psychopath likely to lack? ~~ Guilt and concern for others.
+What did Hancock et al. analyse? ~~ The words that the men used to describe their crimes.
+What does the individual differences area focus on? ~~ How people differ from one another.
+What is a case study? ~~ A detailed study of one person or a small group.
+
+## 2.6
+What are the five areas of psychology? ~~ Social, cognitive, developmental, biological and individual differences.
+What are the two perspectives? ~~ Behaviourist and psychodynamic.
+What are the eight debates? ~~ Nature or nurture, free will or determinism, reductionism or holism, individual or situational, usefulness, ethics, socially sensitive research, and psychology as a science.
+Which studies support situational explanations? ~~ Milgram, Bocchiaro, Piliavin and Levine.
+Which studies support individual explanations? ~~ Hancock, Baron-Cohen, Freud and Casey.
+Which studies support nurture? ~~ Bandura, Chaney, Blakemore and Cooper, and Lee.
+Which study shows a behaviourist idea used in health? ~~ Chaney et al. (2004), the Funhaler.
+Which studies are good evidence for psychology as a science? ~~ Maguire, Casey, Loftus and Palmer, and Moray.
+Which studies are socially sensitive? ~~ Gould, Hancock, Baron-Cohen and Milgram.
+What are the four parts of a Section C answer? ~~ Name the issue, link one piece of research, suggest what to do, and evaluate your suggestion.
+How is the 20-mark debate question marked? ~~ 4 marks for naming four points, and 16 for discussing them with evidence.
+What is free will? ~~ The idea that we can choose what we do.
+What is determinism? ~~ The idea that behaviour is caused by things we can't control.
+What does hard determinism claim? ~~ All behaviour has a cause and free will does not exist.
+What does soft determinism claim? ~~ Behaviour has causes but we still have some choice.
+What is meant by "nature" in the nature-nurture debate? ~~ Inherited influences on behaviour.
+What is meant by "nurture"? ~~ The influence of the environment.
+What does the interactionist approach say? ~~ Nature and nurture work together.
+What is holism? ~~ Looking at the person as a whole.
+What is reductionism? ~~ Explaining behaviour by breaking it into simpler parts.
+What is socially sensitive research? ~~ Research that may have consequences for the people it represents.
+What do behaviourists study? ~~ Behaviour that can be observed.
+What is operant conditioning? ~~ Learning through the consequences of behaviour.
+What is negative reinforcement? ~~ A behaviour is repeated because it avoids something unpleasant.
+Who developed the psychodynamic approach? ~~ Freud.
+Which part of the personality works on the pleasure principle? ~~ The Id.
+Which part of the personality acts as a moral guide? ~~ The Superego.
+What is repression? ~~ Forcing an upsetting memory out of the conscious mind.
+What is a situational explanation of behaviour? ~~ Behaviour is due to the setting or the people nearby.
+What is an individual explanation of behaviour? ~~ Behaviour is due to the person's own qualities.
+
+## 3.1
+What are three historical views of mental illness? ~~ Evil spirits, an imbalance of body fluids (humours), and causes in the mind.
+What are four ways to define abnormality? ~~ Statistical infrequency, breaking social norms, failure to function adequately, and lack of ideal mental health.
+Rosenhan (1973): what was the procedure of study 1? ~~ Eight healthy people said that they heard "empty", "hollow" and "thud", and got into 12 hospitals.
+Rosenhan (1973): what were the results of study 1? ~~ All were admitted. They stayed for 19 days on average. No staff found them out.
+Rosenhan (1973): what happened in study 2? ~~ A hospital told to expect fakes was sure that 41 of 193 patients were fake. None had been sent.
+Gottesman (2010): what was the sample? ~~ Records of about 2.7 million people born in Denmark.
+Gottesman (2010): what were the results for schizophrenia? ~~ 27.3% with two ill parents, 7% with one and 0.86% with none.
+Gottesman (2010): what were the results for bipolar disorder? ~~ 24.9% with two ill parents, 4.4% with one and 0.48% with none.
+Szasz (2011): what are his main points? ~~ Mental illness is a myth. People have problems in living, and should not be treated by force.
+What are the three medical explanations of mental illness? ~~ Biochemical, genetic and brain abnormality.
+What is an affective disorder? ~~ A disorder of mood, such as depression.
+What is a psychotic disorder? ~~ A disorder in which the person loses touch with reality, such as schizophrenia.
+What is statistical infrequency? ~~ Defining something as abnormal because it is rare.
+What is meant by deviation from social norms? ~~ Behaving in a way that breaks a society's unwritten rules.
+What is meant by failure to function adequately? ~~ Being unable to cope with everyday life.
+Who listed the features of ideal mental health? ~~ Jahoda.
+What is a phobia? ~~ An extreme and irrational fear of an object or situation.
+What are obsessions? ~~ Unwanted thoughts that keep coming back.
+What are compulsions? ~~ Repeated actions that a person feels driven to do.
+What are the two processes in the two-process model? ~~ Classical and operant conditioning.
+Which therapy teaches relaxation and then moves up a hierarchy? ~~ Systematic desensitisation.
+What is schizophrenia? ~~ A serious mental disorder in which contact with reality may be lost.
+What is a positive symptom? ~~ An experience that is added to normal experience.
+What is a negative symptom? ~~ A loss of normal ability or experience.
+What are hallucinations? ~~ Sensing things that are not there.
+What are delusions? ~~ False beliefs that are held strongly.
+Which neurotransmitter is most often linked to schizophrenia? ~~ Dopamine.
+What are DSM and ICD? ~~ Systems for classifying disorders.
+What does it mean if a diagnosis is reliable? ~~ Different clinicians give the same diagnosis.
+What did Rosenhan (1973) want to find out? ~~ If psychiatrists can tell sane people from insane people.
+
+## 3.2
+Van Leeuwen (2008): what was the sample? ~~ 112 Dutch families with nine-year-old twins, a brother or sister, and parents.
+Van Leeuwen (2008): what were the results? ~~ 67% of differences in IQ were due to genes. Partners' IQs were linked at 0.33.
+Barkley-Levenson and Galván (2014): what was the method? ~~ Teenagers and adults chose whether to accept 50:50 gambles in an fMRI scanner.
+Barkley-Levenson and Galván (2014): what were the results? ~~ Teenagers' ventral striatum reacted more as the value of the gamble rose.
+Gibson and Walk (1960): what was the sample? ~~ 36 babies aged 6 to 14 months, and young animals.
+Gibson and Walk (1960): what were the results? ~~ 27 babies moved to the shallow side. Only 3 went to the deep side.
+Wood et al. (1976): what was the sample and task? ~~ 30 children aged 3 to 5 built a pyramid from 21 blocks with a tutor.
+Wood et al. (1976): what are the six jobs of a tutor? ~~ Get interest, simplify, keep on track, point out key parts, control frustration, and demonstrate.
+Ainsworth and Bell (1970): what was the sample? ~~ 56 white, middle-class American babies aged about one year.
+Ainsworth and Bell (1970): what were the results? ~~ Babies explored less when a stranger came or their mother left, and wanted to be close when she returned.
+Johnson and Young (2002): what was the sample? ~~ 478 adverts from children's cartoon programmes in 1996, 1997 and 1999.
+Johnson and Young (2002): what were the results? ~~ Boys' adverts had only male voices and more verbs of competing. Girls' adverts had more verbs of feeling.
+What is attachment? ~~ A close two-way emotional bond between two people.
+Who designed the Strange Situation? ~~ Ainsworth.
+What was the Strange Situation designed to measure? ~~ The quality of a baby's attachment.
+Which attachment type is shown by a baby who is upset when the caregiver leaves but easily comforted on their return? ~~ Secure.
+Which attachment type is shown by a baby who does not seem to mind when the caregiver leaves or returns? ~~ Insecure-avoidant.
+Which attachment type is shown by a baby who is very upset by separation and resists comfort on reunion? ~~ Insecure-resistant.
+What is a schema in Piaget's theory? ~~ A mental structure that holds knowledge about something.
+What is object permanence? ~~ Knowing that an object still exists when it can't be seen.
+What is conservation? ~~ Knowing that quantity stays the same when appearance changes.
+What is egocentrism? ~~ Seeing the world only from your own point of view.
+Which is the first of Piaget's stages? ~~ Sensorimotor.
+What did Vygotsky think was most important for learning? ~~ Social interaction with more able people.
+What is the zone of proximal development? ~~ The gap between what a child can do alone and with help.
+What is scaffolding? ~~ Help from an expert that is reduced as the learner improves.
+What did Van Leeuwen et al. (2008) study? ~~ The part that genes play in intelligence.
+Which test did the children take in Van Leeuwen et al.? ~~ Raven's matrices.
+What is the visual cliff used to test? ~~ Depth perception.
+Who studied tutoring with a wooden pyramid? ~~ Wood, Bruner and Ross.
+
+## 3.3
+Raine et al. (1997): what were the sample and method? ~~ 41 people charged with murder and 41 matched controls had PET scans.
+Raine et al. (1997): what were the results? ~~ Less activity in the prefrontal cortex and corpus callosum, and unbalanced activity in the amygdala.
+Hall and Player (2008): what were the sample and method? ~~ 70 fingerprint experts compared an unclear print after reading about a murder or a forgery.
+Hall and Player (2008): what were the results? ~~ 52% felt affected by the murder report and 6% by the forgery, but decisions did not differ.
+Memon and Higham (1999): what did they review? ~~ How well the cognitive interview works, what to compare it with, and how well police are trained.
+Dixon et al. (2002): what were the results? ~~ A suspect with a Birmingham accent was rated more guilty than one with a standard accent.
+Wilson and Kelling (1982): what is their main idea? ~~ Small signs of disorder, such as a broken window, invite more serious crime.
+Haney et al. (1973): what was the sample? ~~ 24 healthy male students, chosen from 75 and put into roles by chance.
+Haney et al. (1973): what were the results? ~~ Guards became cruel and prisoners became passive. It was stopped after 6 days.
+What are the four main parts of the cognitive interview? ~~ Report everything, go back to the context, change the order, and change perspective.
+What is story order in court? ~~ Giving evidence in the order that things happened. Juries find it easier to follow and believe.
+What do genetic explanations say about offending? ~~ People may inherit genes that make crime more likely.
+Which part of the brain is linked with poor control of impulses in offenders? ~~ The prefrontal cortex.
+Who proposed differential association theory? ~~ Sutherland.
+What does differential association theory say about crime? ~~ It is learned from other people.
+What is custodial sentencing? ~~ Being held in a prison or similar place.
+What does recidivism mean? ~~ Offending again.
+What is restorative justice? ~~ A process in which offender and victim may communicate to repair harm.
+What is a leading question? ~~ One whose wording suggests a certain answer.
+What is post-event discussion? ~~ Witnesses talking to each other about what they saw.
+What is the cognitive interview? ~~ A method for helping witnesses to recall more.
+What is the XYY pattern? ~~ A man has an extra Y chromosome.
+What is a mock jury? ~~ A group of people who act as a jury in a study.
+What did Raine et al. (1997) study? ~~ Brain activity in people who had killed.
+What did Hall and Player (2008) study? ~~ If emotion affects fingerprint experts.
+Which interview did Memon and Higham (1999) review? ~~ The cognitive interview.
+What did Dixon et al. (2002) change between groups? ~~ The suspect's accent, race and type of crime.
+What is the broken windows idea? ~~ Small signs of disorder lead to more serious crime.
+What is zero tolerance policing? ~~ Acting on every crime, even small ones.
+What is confirmation bias? ~~ Noticing evidence that fits with what you already believe.
+
+## 3.4
+Black and Black (2007): what was the sample? ~~ 704 people who returned a survey, from near Sydney Airport and from a quiet area.
+Black and Black (2007): what were the results? ~~ People near the airport had 2.61 times the odds of long-term noise stress, which was linked to high blood pressure.
+Czeisler et al. (1982): what was the sample? ~~ 85 men on rotating shifts and 68 on steady shifts at a minerals plant in Utah.
+Czeisler et al. (1982): what were the results? ~~ Workers were happier when shifts moved forwards and changed every 21 days.
+Lord (1994): what was the sample? ~~ 140 households in one American city, with 20 in each of seven groups.
+Lord (1994): what were the results? ~~ Positive messages gave better attitudes. A negative message from someone they knew raised recycling the most.
+Drews and Doig (2014): what were the results? ~~ Nurses with a display of shapes and trends were faster and more accurate, with less mental effort.
+Ulrich (1984): what were the results? ~~ Patients who saw trees left after 7.96 days, compared with 8.70, and took fewer strong painkillers.
+Wells (2000): what was the sample? ~~ 338 office workers from 20 companies in California.
+Wells (2000): what were the results? ~~ Women had more personal items than men. Personal items were linked to job satisfaction and well-being.
+What is a phase delay? ~~ Moving sleep or work to a later time. It is easier than moving it earlier.
+What is stress? ~~ A response when demands seem greater than our ability to cope.
+What is a stressor? ~~ Something that causes stress.
+What are the three stages of the general adaptation syndrome? ~~ Alarm, resistance, exhaustion.
+Which hormone is released in the hypothalamic pituitary-adrenal system? ~~ Cortisol.
+Which hormone is released by the sympathomedullary pathway? ~~ Adrenaline.
+Which system deals with sudden, short-term stress? ~~ The sympathomedullary pathway.
+Which drugs are often used to reduce anxiety and stress quickly? ~~ Benzodiazepines.
+What did Black and Black (2007) study? ~~ The effect of aircraft noise on health.
+What did Czeisler et al. (1982) study? ~~ Workers on rotating shifts.
+What did Lord (1994) study? ~~ How messages affect recycling.
+Who took part in Drews and Doig (2014)? ~~ Intensive care nurses.
+What did the patients with a good view see in Ulrich (1984)? ~~ Trees.
+What did Wells (2000) study? ~~ Personal items in offices.
+What is a circadian rhythm? ~~ A body cycle that lasts for about 24 hours.
+What is jet lag? ~~ Tiredness when your body clock does not match local time.
+What is ergonomics? ~~ Designing things to fit the people who use them.
+What is cognitive overload? ~~ Having more information than you can deal with.
+What is personal space? ~~ The area around your body that you want to keep others out of.
+What is territory? ~~ An area that a person or group sees as theirs.
+
+## 3.5
+What is the catastrophe model? ~~ When worry is high and arousal goes past a point, performance drops suddenly.
+Fazey and Hardy (1988): what did they criticise? ~~ The inverted-U theory, because it ignores worry and predicts a smooth fall.
+Lewis et al. (2014): what was the sample? ~~ 22 people with Parkinson's and 15 controls, aged 50 to 80.
+Lewis et al. (2014): what were the results? ~~ Mood improved after one class and after ten weeks of dance. Anger fell the most clearly.
+Munroe-Chandler et al. (2008): what was the sample? ~~ 122 soccer players aged 11 to 14.
+Munroe-Chandler et al. (2008): what were the results? ~~ Imagining being in control predicted confidence and self-efficacy.
+Kroll and Crenshaw (1970): what was the sample? ~~ 387 athletes: football players, wrestlers, gymnasts and karate competitors.
+Kroll and Crenshaw (1970): what were the results? ~~ Football players and wrestlers were alike. Gymnasts and karate competitors were different.
+Smith et al. (1979): what was the sample? ~~ 31 boys' baseball coaches and 325 of their players.
+Smith et al. (1979): what were the results? ~~ Trained coaches praised more, and their players had higher self-esteem and more enjoyment.
+Zajonc et al. (1969): what were the results? ~~ With others there, cockroaches were faster on a runway but slower in a maze.
+What does CSAI-2 measure? ~~ Worry, bodily anxiety and self-confidence before a competition.
+What is arousal in sport? ~~ How alert and ready for action the body is.
+What does the inverted-U theory say? ~~ Performance is best at a medium level of arousal.
+What is cognitive anxiety? ~~ Worry and negative thoughts.
+What is somatic anxiety? ~~ Physical signs of nerves, such as a fast heartbeat.
+What did Fazey and Hardy (1988) put forward? ~~ The catastrophe model.
+What exercise did Lewis et al. (2014) study? ~~ Social dancing.
+Which condition did some people in Lewis et al. have? ~~ Parkinson's disease.
+What is self-efficacy? ~~ The belief that you can do a particular task.
+What is imagery in sport? ~~ Picturing yourself doing a skill in your mind.
+Which sport did the children play in Munroe-Chandler et al. (2008)? ~~ Soccer.
+What does an extravert enjoy? ~~ Being with people and having excitement.
+Which personality test did Kroll and Crenshaw (1970) use? ~~ Cattell's 16PF.
+What did Smith et al. (1979) train coaches to do? ~~ Give more praise and encouragement.
+What is a team? ~~ A group that works together towards a shared goal.
+What is social facilitation? ~~ Performing better because other people are there.
+Which animals did Zajonc et al. (1969) use? ~~ Cockroaches.
+What is the home advantage? ~~ Teams tend to win more often at their own ground.
+What is intrinsic motivation? ~~ Taking part because you enjoy it.

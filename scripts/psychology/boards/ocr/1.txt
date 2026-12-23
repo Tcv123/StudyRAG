@@ -1,0 +1,48 @@
+# Component 1 Research methods
+## green
+@7.green 1-7,9-17,20
+What is snowball sampling? | Participants pass the study on to other people they know | Every person in the population has an equal chance of being picked | The researcher asks whoever is nearby at the time | The researcher picks one case to study in depth
+What is a Likert scale? | A rating of how far you agree with a statement | A line between two opposite words | A list of behaviours to tick when you see them | A graph with two co-variables
+What is self-selected sampling? | People choose to take part, for example by answering an advert | The researcher chooses people who seem the most suitable | Names are pulled from a hat | Each participant brings in a friend
+## amber
+@7.amber 1,3,5-17,19,20
+A questionnaire has a line from "calm" to "anxious" and people mark where they are. What is this? | A semantic differential scale | A Likert scale | An open question | A coding frame
+Half of a test's questions are compared with the other half to see if the scores agree. What is this? | Split-half reliability | Test-retest reliability | Inter-rater reliability | Construct validity
+A new anxiety test gives similar results to an established one taken at the same time. What does it have? | Concurrent validity | Population validity | Split-half reliability | Ecological validity
+## red
+@7.red 1-4,6-8
+@edexcel/9.1.red 6-8
+## w-green
+@7.w-green 1-4
+## w-amber
+@7.w-amber 1,2,4
+4 | A student collects a questionnaire about sleep from the first 20 people to enter the school library. Name the sampling technique, and explain one weakness of it for this study. | Opportunity sampling; It uses people who are there at the time; People in a library may be more hard-working or have different sleep habits from other students; So the results may not represent the whole school | 1 mark for the name and 1 for a clear definition. Up to 2 for a weakness linked to this study.
+## w-red
+15 | Explain how you would carry out a self-report study into how much sleep teenagers get and how happy they feel. You must refer to: the type of self-report; at least one open and one closed question; the sampling technique; how you would deal with one ethical issue. Justify each decision and refer to practical work you have done. | Use a questionnaire, because it reaches many teenagers quickly and people may be more honest than face to face; A closed question gives numbers, such as "How many hours did you sleep last night? Under 6, 6 to 8, over 8"; An open question gives detail, such as "Describe how your sleep affects your mood"; Use self-selected sampling with a poster in school, because willing people are likely to finish it, though they may care more about sleep than others; Mood is personal, so keep names off the forms and let people skip questions, which protects confidentiality; Link to your own practical, for example "In my questionnaire on phone use, people left out open questions, so I would only use two" | R15
+12 | Discuss the use of observation as a research method in psychology. Use examples from research. | Naturalistic observation shows real behaviour, so ecological validity is high; Piliavin's observers recorded helping on a real subway train; But there is little control, so the cause of the behaviour is unclear; Controlled observation is easier to repeat, as in Bandura's playroom; Covert observation reduces demand characteristics but people can't give consent; Observer bias can be reduced with clear behavioural categories and two observers | 5 to 6 marks for knowledge of types of observation and 6 for balanced evaluation that is supported by examples.
+## practice
+@7.practice 1-6,9,11-20,23-25,27,28,30,31,33-38,40
+2 | Write | Write a null hypothesis for a study of whether chewing gum affects scores on a memory test out of 20. | There will be no significant difference in the score out of 20 (1); between people who chew gum and people who do not (1)
+4 | Explain | Explain how a snowball sample could be used to study people who play a rare musical instrument, and give one weakness. | Find one or two players and ask them to take part (1); then ask them to pass the study on to other players they know (1); The sample may be made up of friends who are alike (1); so it may not represent all players of the instrument (1)
+3 | Outline | Outline the difference between a Likert scale and a semantic differential scale. | A Likert scale asks how far someone agrees with a statement (1); A semantic differential scale asks people to mark a point between two opposite words (1); A clear example of either (1)
+4 | Explain | Explain how split-half reliability could be used to check a questionnaire about confidence. | Divide the questions into two halves, such as odd and even numbers (1); Work out each person's score on each half (1); Correlate the two sets of scores (1); A strong positive correlation shows that the questionnaire is consistent (1)
+4 | Explain | Explain what is meant by the terms falsification and replicability, and why each matters in science. | Falsification means that an idea can be tested and shown to be wrong (1); so weak theories can be dropped (1); Replicability means that a study can be repeated in the same way (1); so we can check that a result was not a one-off (1)
+3 | Outline | Outline what the BPS means by respect, responsibility and integrity. | Respect covers consent, the right to withdraw and confidentiality (1); Responsibility covers protection from harm and debriefing (1); Integrity covers honesty, such as avoiding deception (1)
+2 | Explain | Explain why researchers include a reference list at the end of a report. | It gives credit to the people whose work was used (1); Readers can find the original sources and check them (1)
+5 | Discuss | A psychologist asks 12 people to keep a diary of their moods for a week. Discuss the reliability and validity of the data. | People write in their own words, so entries differ in style and are hard to compare, which lowers reliability; Giving a set scale each day would improve this; Writing at the time avoids mistakes of memory, which helps validity; But people may leave out moods that embarrass them, which is social desirability bias; Only 12 people took part, so population validity is low
+4 | Give | Give two reasons for using a Wilcoxon Signed Ranks test in a study that compares the same people's stress ratings before and after a holiday. | The same people are in both conditions, so it is repeated measures (1), and the scores are related (1); Ratings are ordinal data (1), and the study looks for a difference (1)
+## cards
+What is a quasi-experiment? ~~ A study that compares groups that already exist, such as taxi drivers and other people.
+What are the three experimental designs? ~~ Repeated measures, independent measures and matched participants.
+What are the four sampling techniques for OCR? ~~ Random, snowball, opportunity and self-selected.
+What is a semantic differential scale? ~~ A line between two opposite words, such as calm and anxious. People mark where they are.
+Which test is used for repeated measures and ordinal data? ~~ Wilcoxon Signed Ranks.
+Which test is used for independent measures and ordinal data? ~~ Mann-Whitney U.
+Which test is used for independent measures and nominal data? ~~ Chi-square.
+Which test is used for repeated measures and nominal data? ~~ The binomial sign test.
+Which test is used for a correlation with ordinal data? ~~ Spearman's rho.
+What is a Type 1 error? ~~ Saying that there is an effect when there isn't.
+What is a Type 2 error? ~~ Saying that there is no effect when there is.
+What are the four BPS principles? ~~ Respect, competence, responsibility and integrity.
+What is concurrent validity? ~~ A new test gives similar results to a trusted test taken at the same time.
+What is falsification? ~~ A scientific idea must be able to be tested and proved wrong.

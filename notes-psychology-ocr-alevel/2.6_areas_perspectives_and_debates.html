@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.6 — Areas, Perspectives and Debates</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 Areas, Perspectives and Debates</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 2, Sections B and C</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Section B</strong> (35 marks) asks about areas, perspectives and debates. <strong>Section C</strong> (35 marks) gives you an article, blog or diary, and asks you to use psychology to explain it and to suggest what to do. Section A, on the core studies, is also worth 35 marks.</p>
+
+<h2>1. The five areas</h2>
+
+<table>
+    <tr><th>Area</th><th>Main idea</th><th>Core studies</th></tr>
+    <tr><td>Social</td><td>Other people and the situation affect us</td><td>Milgram, Bocchiaro, Piliavin, Levine</td></tr>
+    <tr><td>Cognitive</td><td>The mind processes information</td><td>Loftus and Palmer, Grant, Moray, Simons and Chabris</td></tr>
+    <tr><td>Developmental</td><td>People change with age and experience</td><td>Bandura, Chaney, Kohlberg, Lee</td></tr>
+    <tr><td>Biological</td><td>Behaviour has physical causes</td><td>Sperry, Casey, Blakemore and Cooper, Maguire</td></tr>
+    <tr><td>Individual differences</td><td>People differ, and this can be measured</td><td>Freud, Baron-Cohen, Gould, Hancock</td></tr>
+</table>
+
+<table>
+    <tr><th>Area</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td>Social</td><td>Useful for real problems, such as speaking up at work</td><td>Hard to control and often unethical</td></tr>
+    <tr><td>Cognitive</td><td>Good control and clear uses</td><td>Artificial tasks</td></tr>
+    <tr><td>Developmental</td><td>Useful for schools and health</td><td>Problems with studying children</td></tr>
+    <tr><td>Biological</td><td>Objective and scientific</td><td>Reductionist, small samples</td></tr>
+    <tr><td>Individual differences</td><td>Helps people with disorders</td><td>Labels can do harm</td></tr>
+</table>
+
+<h2>2. The behaviourist perspective</h2>
+
+<ul>
+    <li>Behaviour is <strong>learned</strong> from the environment. We are born as a "blank slate".</li>
+    <li><strong>Classical conditioning:</strong> we link two things that happen together.</li>
+    <li><strong>Operant conditioning:</strong> we repeat what is rewarded and avoid what is punished.</li>
+    <li><strong>Social learning:</strong> we copy models.</li>
+    <li>Only behaviour that we can <strong>see</strong> should be studied.</li>
+</ul>
+
+<p><strong>Studies:</strong> Chaney (rewards), Bandura (models).</p>
+
+<p><strong>Strengths.</strong> Scientific and useful, for example in schools and therapy. <strong>Weaknesses.</strong> It ignores thinking and biology. It suggests that we have no free will.</p>
+
+<h2>3. The psychodynamic perspective</h2>
+
+<ul>
+    <li>The <strong>unconscious</strong> mind drives much of what we do.</li>
+    <li><strong>Early childhood</strong> shapes the adult.</li>
+    <li>The mind has three parts: the <strong>id</strong> (wants), the <strong>ego</strong> (reality) and the <strong>superego</strong> (morals).</li>
+    <li><strong>Defence mechanisms</strong>, such as repression, protect us from painful thoughts.</li>
+</ul>
+
+<p><strong>Studies:</strong> Freud (Hans).</p>
+
+<p><strong>Strengths.</strong> It looks at the whole person and led to talking therapies. <strong>Weaknesses.</strong> It is hard to test, and it is based on case studies.</p>
+
+<h3>Comparing the two</h3>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both are determinist</td><td>What we can see, and what is hidden</td></tr>
+    <tr><td>Both say that the past matters</td><td>Experiments, and case studies</td></tr>
+    <tr><td>Both say that nurture is important</td><td>Freud adds inborn drives</td></tr>
+</table>
+
+<h2>4. The debates at a glance</h2>
+
+<table>
+    <tr><th>Debate</th><th>Side 1</th><th>Side 2</th></tr>
+    <tr><td>Nature or nurture</td><td>Born with it: Sperry, Hancock</td><td>Learned: Bandura, Chaney, Lee</td></tr>
+    <tr><td>Free will or determinism</td><td>We choose: the 9.4% who blew the whistle in Bocchiaro</td><td>It is caused: Blakemore and Cooper, Freud</td></tr>
+    <tr><td>Reductionism or holism</td><td>One simple cause: Maguire, Moray</td><td>The whole person: Freud, Kohlberg</td></tr>
+    <tr><td>Individual or situational</td><td>The person: Hancock, Baron-Cohen</td><td>The setting: Milgram, Levine</td></tr>
+</table>
+
+<div class="exam-tip"><strong>Interactionism</strong> means that both sides work together. It is often the best conclusion. For example, Casey's adults differed from early childhood (nature), but the type of cue also mattered (situation).</div>
+
+<h2>5. Free will and determinism</h2>
+
+<div class="definition">
+    <strong>Free will</strong> is the idea that we choose what we do. <strong>Determinism</strong> is the idea that behaviour is caused by forces that we can't control.
+</div>
+
+<table>
+    <tr><th>Position</th><th>What it says</th><th>Example</th></tr>
+    <tr><td>Hard determinism</td><td>Every behaviour has a cause, and free will is an illusion</td><td>Skinner's view of conditioning</td></tr>
+    <tr><td>Soft determinism</td><td>Behaviour has causes, but we still have some choice</td><td>The cognitive approach: we can think before we act</td></tr>
+    <tr><td>Biological determinism</td><td>Genes, hormones and the brain are in control</td><td>Genes in OCD</td></tr>
+    <tr><td>Environmental determinism</td><td>Conditioning is in control</td><td>Phobias are learned</td></tr>
+    <tr><td>Psychic determinism</td><td>Unconscious conflicts are in control</td><td>Freud's slips of the tongue</td></tr>
+    <tr><td>Free will</td><td>We are free to choose</td><td>Humanistic psychology</td></tr>
+</table>
+
+<p><strong>The scientific emphasis on causal explanations.</strong> Science assumes that every event has a cause. In an experiment, the researcher changes the IV and controls everything else to find the cause of the DV. This lets us predict and control behaviour, and it fits determinism.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>For free will: it is good for us.</strong> Roberts and others (2000) found that teenagers who believed strongly in fate were more at risk of depression.</li>
+    <li><strong>Against free will: brain evidence.</strong> Libet and others (1983) asked people to move their wrist whenever they liked. Brain activity began about half a second <strong>before</strong> they said that they had decided. However, this may only show that it takes time for a decision to become conscious.</li>
+    <li><strong>For determinism: it is useful.</strong> It has led to treatments, such as antipsychotic drugs.</li>
+    <li><strong>Against determinism: the law.</strong> Courts hold people responsible for what they do.</li>
+    <li><strong>It can't be proved wrong.</strong> Hard determinism says that there is always a cause, even if it has not been found.</li>
+</ul>
+
+<h2>6. Holism and reductionism</h2>
+
+<div class="definition">
+    <strong>Holism</strong> looks at the whole person. <strong>Reductionism</strong> breaks behaviour into smaller parts.
+</div>
+
+<p><strong>Levels of explanation.</strong> The same behaviour can be explained at different levels, from broad to narrow. For OCD:</p>
+
+<table>
+    <tr><th>Level</th><th>Explanation</th></tr>
+    <tr><td>Social and cultural</td><td>It disrupts relationships, and others see it as odd</td></tr>
+    <tr><td>Psychological</td><td>Obsessive thoughts and anxiety</td></tr>
+    <tr><td>Physical</td><td>Movements such as washing hands</td></tr>
+    <tr><td>Environmental or behavioural</td><td>Learned through conditioning</td></tr>
+    <tr><td>Physiological</td><td>Unusual activity in the frontal lobes</td></tr>
+    <tr><td>Neurochemical</td><td>Low serotonin</td></tr>
+</table>
+
+<ul>
+    <li><strong>Biological reductionism:</strong> genes, brain structures or chemicals. <em>Example:</em> OCD is due to low serotonin.</li>
+    <li><strong>Environmental (stimulus-response) reductionism:</strong> simple links that are learned. <em>Example:</em> attachment is due to food being linked with the mother.</li>
+</ul>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>For reductionism: scientific.</strong> Variables can be defined and tested, as in the Strange Situation's behavioural categories.</li>
+    <li><strong>For reductionism: useful.</strong> It has led to drugs for serious disorders.</li>
+    <li><strong>Against reductionism: loses meaning.</strong> The act of pointing a finger is the same movement in every setting, but it may mean different things. Biology alone can't tell us which.</li>
+    <li><strong>For holism: some behaviour exists only in groups.</strong> Conformity and prison behaviour can't be understood by studying one person.</li>
+    <li><strong>Against holism: hard to use.</strong> If depression has ten causes, which should a therapist treat first?</li>
+</ul>
+
+<h2>7. Usefulness, ethics and socially sensitive research</h2>
+
+<p><strong>Usefulness.</strong> Ask: can we use it, on whom, and does it work outside the study?</p>
+
+<table>
+    <tr><th>Very useful</th><th>Less useful</th></tr>
+    <tr><td>Chaney: a better inhaler</td><td>Moray: far from daily life</td></tr>
+    <tr><td>Loftus and Palmer: police questions</td><td>Freud: one child</td></tr>
+    <tr><td>Grant: how to revise</td><td>Blakemore and Cooper: kittens, though it helped eye doctors</td></tr>
+</table>
+
+<p><strong>Ethics.</strong> Use the four BPS principles: respect, competence, responsibility and integrity.</p>
+
+<ul>
+    <li><strong>For bending a rule:</strong> Milgram had to deceive, or the study would not work.</li>
+    <li><strong>Against:</strong> people can be harmed and may stop trusting psychologists.</li>
+</ul>
+
+<div class="definition">
+    <strong>Socially sensitive research</strong> could harm a group of people through how the results are used, not only the people who took part.
+</div>
+
+<p>Gould shows the danger: Yerkes' tests were used to keep people out of the USA. But avoiding a topic can be harmful too, because false beliefs are never challenged.</p>
+
+<h2>8. Is psychology a science?</h2>
+
+<table>
+    <tr><th>Feature of science</th><th>Study that has it</th><th>Study that lacks it</th></tr>
+    <tr><td>Control and cause and effect</td><td>Loftus and Palmer</td><td>Piliavin</td></tr>
+    <tr><td>Objective data</td><td>Maguire</td><td>Freud</td></tr>
+    <tr><td>Can be repeated</td><td>Moray</td><td>Freud</td></tr>
+    <tr><td>Falsifiable</td><td>Grant</td><td>Freud</td></tr>
+</table>
+
+<p><strong>Conclusion:</strong> some areas are more scientific than others. Biological and cognitive work is closest to the natural sciences.</p>
+
+<h2>9. How to answer the 20-mark question</h2>
+
+<p>You have to name four points and discuss each one. 4 marks are for the points and 16 for the discussion.</p>
+
+<ol>
+    <li><strong>Name</strong> the point: "One ethical consideration is deception."</li>
+    <li><strong>Evidence:</strong> "Milgram told people that the shocks were real."</li>
+    <li><strong>Discuss:</strong> "This was needed, or they would have acted differently. But they could not give informed consent."</li>
+    <li><strong>Judge:</strong> "It was justified only because they were debriefed."</li>
+</ol>
+
+<p>Use <strong>different studies</strong> for the four points. Finish with a conclusion that answers the question.</p>
+
+<div class="exam-tip">Spend about 23 minutes on 20 marks. Section B should take 40 minutes in all.</div>
+
+<h2>10. How to answer Section C</h2>
+
+<table>
+    <tr><th>Part</th><th>Marks</th><th>What to do</th></tr>
+    <tr><td>Issue</td><td>about 5</td><td>Name one psychological issue. Quote or mention the article</td></tr>
+    <tr><td>Research</td><td>about 8</td><td>Outline one study or theory. Say how it links to the article</td></tr>
+    <tr><td>Suggestion</td><td>about 8</td><td>Say what to do, step by step. Base it on psychology</td></tr>
+    <tr><td>Evaluation</td><td>about 14</td><td>Strengths and weaknesses of <strong>your</strong> suggestion</td></tr>
+</table>
+
+<p><strong>For the evaluation</strong>, use the debates: Is it practical? Is it ethical? Will it last? Would it work for everyone? Is it reductionist?</p>
+
+<p><strong>Example.</strong> "One strength of using a reward chart is that Chaney found that rewards raised use of medicine from 59% to 81%. One weakness is that the children in the article are 14, and Chaney's were under 7. Teenagers may not care about stickers. So the reward should be something that they choose."</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name the five areas and one study from each.</li>
+    <li>What is the difference between an individual and a situational explanation?</li>
+    <li>Which study is good evidence for nurture?</li>
+    <li>What makes research socially sensitive?</li>
+    <li>What are the four parts of Section C?</li>
+</ul>
+
+</div>
+</body>
+</html>

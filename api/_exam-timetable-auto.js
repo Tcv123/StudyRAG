@@ -84,6 +84,7 @@ const SPECS = [
   aqa('Spanish',             'AQA', 'gcse', [['Listening', '8692/LF', '8692/LH'], ['Reading', '8692/RF', '8692/RH'], ['Writing', '8692/WF', '8692/WH']]),
 
   /* ── OCR A-level ── */
+  ocr('Psychology',          'OCR', 'alevel', [['Component 1 — Research Methods', 'H567/01'], ['Component 2 — Psychological Themes through Core Studies', 'H567/02'], ['Component 3 — Applied Psychology', 'H567/03']]),
   ocr('Biology',             'OCR A', 'alevel', [['Paper 1 — Biological Processes', 'H420/01'], ['Paper 2 — Biological Diversity', 'H420/02'], ['Paper 3 — Unified Biology', 'H420/03']]),
   ocr('Biology',             'OCR B', 'alevel', [['Paper 1 — Fundamentals of Biology', 'H422/01'], ['Paper 2 — Scientific Literacy', 'H422/02'], ['Paper 3 — Practical Skills', 'H422/03']]),
   ocr('Chemistry',           'OCR A', 'alevel', [['Paper 1 — Periodic Table & Energy', 'H432/01'], ['Paper 2 — Synthesis & Analytical', 'H432/02'], ['Paper 3 — Unified Chemistry', 'H432/03']]),

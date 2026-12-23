@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.2 — Cognitive Core Studies</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Cognitive Core Studies</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 2, Section A (Cognitive area)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>cognitive area</strong> says that behaviour depends on how the mind handles information. It looks at processes such as memory and attention.</p>
+
+<table>
+    <tr><th>Key theme</th><th>Classic</th><th>Contemporary</th></tr>
+    <tr><td>Memory</td><td>Loftus and Palmer (1974)</td><td>Grant et al. (1998)</td></tr>
+    <tr><td>Attention</td><td>Moray (1959)</td><td>Simons and Chabris (1999)</td></tr>
+</table>
+
+<h2>1. Loftus and Palmer (1974): eyewitness testimony</h2>
+
+<p><strong>Background.</strong> Bartlett said that memory is <strong>reconstructive</strong>. We don't replay an event like a film. We rebuild it, and our beliefs can change it. Loftus and Palmer wanted to know if the words in a question could do the same.</p>
+
+<h3>Experiment 1</h3>
+
+<ul>
+    <li><strong>Sample.</strong> 45 students in five groups of nine.</li>
+    <li><strong>Procedure.</strong> They watched seven short films of car crashes. After each one they answered questions. The <strong>critical question</strong> was "About how fast were the cars going when they ___ each other?" Each group had a different verb.</li>
+</ul>
+
+<table>
+    <tr><th>Verb</th><th>Mean estimate (mph)</th></tr>
+    <tr><td>Smashed</td><td>40.5</td></tr>
+    <tr><td>Collided</td><td>39.3</td></tr>
+    <tr><td>Bumped</td><td>38.1</td></tr>
+    <tr><td>Hit</td><td>34.0</td></tr>
+    <tr><td>Contacted</td><td>31.8</td></tr>
+</table>
+
+<p>The people were poor at judging the real speed. The verb made a clear difference.</p>
+
+<p><strong>Two explanations</strong></p>
+
+<ol>
+    <li><strong>Response bias.</strong> The memory is the same, but the verb pushes people to give a higher or lower number.</li>
+    <li><strong>A change in memory.</strong> The verb makes people remember the crash as worse.</li>
+</ol>
+
+<h3>Experiment 2</h3>
+
+<p>This tested the second explanation. 150 students saw a one-minute film with a crash. One group was asked about speed with <strong>smashed</strong>, one with <strong>hit</strong>, and a <strong>control group</strong> was not asked. A week later all were asked, "Did you see any broken glass?" There was none.</p>
+
+<table>
+    <tr><th></th><th>Smashed</th><th>Hit</th><th>Control</th></tr>
+    <tr><td>Yes</td><td>16</td><td>7</td><td>6</td></tr>
+    <tr><td>No</td><td>34</td><td>43</td><td>44</td></tr>
+</table>
+
+<p><strong>Conclusion.</strong> Two kinds of information make up a memory: what we saw, and what we are told later. Over time they mix together. A <strong>leading question</strong> can add details that were never there.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Control</strong> was high, so the verb caused the difference.</li>
+    <li><strong>Ecological validity</strong> is low. Films do not cause the fear of a real crash.</li>
+    <li><strong>Sample.</strong> Only students, who may be less experienced drivers.</li>
+    <li><strong>Useful.</strong> Police and courts now know to avoid leading questions.</li>
+</ul>
+
+<h2>2. Grant et al. (1998): context-dependent memory</h2>
+
+<p><strong>Background.</strong> Godden and Baddeley found that divers recalled words best in the place where they learned them. Grant tested this with material like that used in schools: does it help if the <strong>noise</strong> is the same when you study and when you are tested?</p>
+
+<p><strong>Sample.</strong> Eight students each recruited five people they knew. The results of <strong>39 people</strong>, aged 17 to 56, were used.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>Each person read a two-page article on psychoimmunology once. They could underline it.</li>
+    <li>They read in <strong>silence</strong> or with <strong>cafeteria noise</strong> through headphones. Everyone wore headphones.</li>
+    <li>After a break of about two minutes, they took a <strong>short-answer test</strong> and then a <strong>multiple-choice test</strong>, in silence or with noise.</li>
+</ol>
+
+<p><strong>Results.</strong> People scored higher on both tests when the conditions <strong>matched</strong>.</p>
+
+<table>
+    <tr><th>Mean score</th><th>Matched: silent, silent</th><th>Matched: noisy, noisy</th><th>Mismatched: silent, noisy</th><th>Mismatched: noisy, silent</th></tr>
+    <tr><td>Short answer (out of 10)</td><td>6.7</td><td>6.2</td><td>4.6</td><td>5.4</td></tr>
+    <tr><td>Multiple choice (out of 16)</td><td>14.3</td><td>14.3</td><td>12.7</td><td>12.7</td></tr>
+</table>
+
+<p>Noise alone made no clear difference.</p>
+
+<p><strong>Conclusion.</strong> There are context effects for meaningful material. Exams are silent, so students should <strong>study in silence</strong>.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Control.</strong> Everyone wore headphones, and the short-answer test was always first, so that the other test gave no clues.</li>
+    <li><strong>Ecological validity</strong> is quite good. Reading an article and taking a test is what students do.</li>
+    <li><strong>Sample.</strong> A wider age range than most studies, but small and made up of friends of the researchers.</li>
+</ul>
+
+<h2>3. Comparing the memory pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Laboratory experiments with independent measures</td><td>Loftus looked at errors. Grant looked at better recall</td></tr>
+    <tr><td>Both have clear uses</td><td>Films of a crash, and an article</td></tr>
+    <tr><td>Both show that memory depends on cues around us</td><td>Loftus used students only. Grant had ages 17 to 56</td></tr>
+</table>
+
+<h2>4. Moray (1959): auditory attention</h2>
+
+<p><strong>Background.</strong> Cherry studied the <strong>cocktail party effect</strong>: in a noisy room, we can follow one voice and block out others. He used <strong>dichotic listening</strong>, with a different message in each ear. People <strong>shadow</strong> (repeat aloud) one message. They notice little about the other.</p>
+
+<table>
+    <tr><th>Experiment</th><th>What Moray did</th><th>What he found</th></tr>
+    <tr><td>1</td><td>A list of simple words was played 35 times in the <strong>rejected</strong> ear. Later, people tried to recognise the words</td><td>They recognised almost none</td></tr>
+    <tr><td>2</td><td>12 people shadowed ten passages. Instructions were hidden in the rejected ear, with or without the person's <strong>name</strong></td><td>With the name, 20 of 39 were heard. Without it, 4 of 36</td></tr>
+    <tr><td>3</td><td>Two groups of 14 heard numbers in the messages. One group was told to listen for them</td><td>No clear difference</td></tr>
+</table>
+
+<p><strong>Conclusions.</strong> Nearly all of a rejected message is <strong>blocked</strong>. But a message that matters to you, such as your <strong>name</strong>, can break through.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Control.</strong> Both messages had the same volume and voice.</li>
+    <li><strong>Ecological validity</strong> is low. We do not normally hear two separate messages through headphones.</li>
+    <li><strong>Sample.</strong> Small groups of students and research workers.</li>
+    <li><strong>Theory.</strong> It suggests that we process some of the blocked message, or we would never hear our name.</li>
+</ul>
+
+<h2>5. Simons and Chabris (1999): visual inattention</h2>
+
+<p><strong>Background.</strong> If we attend to one thing, we may not see another thing that is in plain view. This is <strong>inattentional blindness</strong>. Neisser had shown it in the 1970s. Simons and Chabris tested what makes it more likely.</p>
+
+<p><strong>Sample.</strong> 228 people, mostly students. After some were left out, for example because they knew of the effect, <strong>192</strong> were used.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>They watched a 75-second film. A team in <strong>white</strong> and a team in <strong>black</strong> passed basketballs.</li>
+    <li>They counted one team's passes. The <strong>easy</strong> task was the total. The <strong>hard</strong> task was to count bounce passes and aerial passes separately.</li>
+    <li>Between 44 and 48 seconds, a woman with an <strong>umbrella</strong> or a person in a <strong>gorilla</strong> suit walked across for five seconds.</li>
+    <li>In the <strong>transparent</strong> film, people looked see-through. In the <strong>opaque</strong> film they looked solid.</li>
+    <li>Afterwards they were asked if they had seen anything unusual.</li>
+</ol>
+
+<p><strong>Results: who noticed?</strong></p>
+
+<table>
+    <tr><th>All</th><th>Opaque</th><th>Transparent</th><th>Umbrella woman</th><th>Gorilla</th></tr>
+    <tr><td>54%</td><td>67%</td><td>42%</td><td>65%</td><td>44%</td></tr>
+</table>
+
+<ul>
+    <li>More people noticed in the <strong>easy</strong> task (64%) than in the <strong>hard</strong> one (45%).</li>
+    <li>The gorilla was noticed more by people who watched the <strong>black</strong> team, because it was black too.</li>
+</ul>
+
+<p><strong>Conclusions.</strong> About half of us miss something obvious when we are busy with a task. It is more likely if the task is hard, or if the thing does not look like what we are watching.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Control.</strong> Every film was carefully timed and standardised.</li>
+    <li><strong>Sample.</strong> Large, but mostly students.</li>
+    <li><strong>Validity.</strong> Counting passes is an odd task. But missing a cyclist while driving is a real example of the same thing.</li>
+</ul>
+
+<h2>6. Comparing the attention pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both show that we miss what we don't attend to</td><td>Hearing, and vision</td></tr>
+    <tr><td>Laboratory experiments with standard materials</td><td>Moray used small groups. Simons and Chabris used 192 people</td></tr>
+    <tr><td>Both show that some things break through</td><td>A person's name, and an object that looks like the target</td></tr>
+</table>
+
+<h2>7. Cognitive area: strengths and weaknesses</h2>
+
+<ul>
+    <li><strong>Strengths.</strong> Good control, scientific methods and clear uses in courts, schools and road safety.</li>
+    <li><strong>Weaknesses.</strong> Artificial tasks. We can't see thinking directly, so we have to infer it. It can leave out emotion and other people.</li>
+</ul>
+
+<h2>8. Model answer: 4 marks</h2>
+
+<p><strong>Question.</strong> Describe one difference between Loftus and Palmer (1974) and Grant et al. (1998).</p>
+
+<div class="definition">
+    One difference is what was studied. Loftus and Palmer looked at how memory can be changed. They found that "smashed" led to a mean speed of 40.5 mph, compared with 31.8 mph for "contacted". Grant looked at how recall can be improved. They found that people scored higher when the noise at study and at test was the same.
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What was the critical question in Loftus and Palmer's first experiment?</li>
+    <li>How many of the "smashed" group said that they saw broken glass?</li>
+    <li>Why did everyone in Grant's study wear headphones?</li>
+    <li>What helped a message to break through in Moray's study?</li>
+    <li>What is inattentional blindness?</li>
+</ul>
+
+</div>
+</body>
+</html>

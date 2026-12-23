@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.3 — Developmental Core Studies</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Developmental Core Studies</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 2, Section A (Developmental area)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>developmental area</strong> looks at how people change from birth to old age. Some changes come from our genes and some from experience.</p>
+
+<table>
+    <tr><th>Key theme</th><th>Classic</th><th>Contemporary</th></tr>
+    <tr><td>External influences on children's behaviour</td><td>Bandura et al. (1961)</td><td>Chaney et al. (2004)</td></tr>
+    <tr><td>Moral development</td><td>Kohlberg (1968)</td><td>Lee et al. (1997)</td></tr>
+</table>
+
+<h2>1. Bandura et al. (1961): transmission of aggression</h2>
+
+<p><strong>Background.</strong> <strong>Social learning theory</strong> says that we learn by watching and copying others, called <strong>models</strong>. Bandura wanted to know if children would copy aggression, even when the model had gone.</p>
+
+<p><strong>Sample.</strong> 72 children (36 boys, 36 girls) from Stanford University's nursery. They were about 3 to 6 years old.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>The children were rated for how aggressive they already were. They were then <strong>matched</strong> in groups of three.</li>
+    <li>24 saw an <strong>aggressive</strong> adult, 24 saw a <strong>calm</strong> adult, and 24 saw no model (the <strong>control group</strong>). Half saw a man and half a woman.</li>
+    <li>The aggressive model hit a <strong>Bobo doll</strong> with a mallet, threw it and said things such as "Sock him in the nose."</li>
+    <li>Each child was then mildly annoyed. They were shown lovely toys and told that they could not have them.</li>
+    <li>They played for <strong>20 minutes</strong> in a room with a Bobo doll, a mallet, a tea set and other toys. Observers watched through a one-way mirror and recorded every <strong>five seconds</strong>.</li>
+</ol>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>Children who saw the aggressive model copied many of its acts and words. The other groups hardly did.</li>
+    <li><strong>Boys</strong> copied more <strong>physical</strong> aggression than girls.</li>
+    <li>The <strong>male model</strong> had more effect, above all on boys.</li>
+</ul>
+
+<p><strong>Conclusion.</strong> Children learn aggression by watching, even without a reward. They are more likely to copy a model of the same sex, when the behaviour is seen as right for that sex.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Reliability.</strong> Standard acts and words. A second observer agreed closely.</li>
+    <li><strong>Control.</strong> Matching and a control group.</li>
+    <li><strong>Validity.</strong> A Bobo doll is made to be hit. We don't know if the effect lasts.</li>
+    <li><strong>Sample.</strong> Both sexes, but all from one university nursery.</li>
+    <li><strong>Ethics.</strong> Children were annoyed and may have learned to be aggressive.</li>
+</ul>
+
+<h2>2. Chaney et al. (2004): the Funhaler</h2>
+
+<p><strong>Background.</strong> Many children with <strong>asthma</strong> do not take their medicine properly. It is boring or scary. <strong>Operant conditioning</strong> says that we repeat what is rewarded. Chaney tested a spacer with toys in it: when the child breathes well, a <strong>disk spins</strong> and a <strong>whistle</strong> blows.</p>
+
+<p><strong>Sample.</strong> 32 Australian children (22 boys, 10 girls) aged 1½ to 6. All had used a normal spacer.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>A field experiment in the children's homes, with <strong>repeated measures</strong>.</li>
+    <li>Parents were asked about the normal spacer.</li>
+    <li>The child then used the <strong>Funhaler</strong> for about two weeks.</li>
+    <li>Parents were phoned at a random time and asked if they had given the medicine the day before. They also filled in a questionnaire.</li>
+</ol>
+
+<p><strong>Results</strong></p>
+
+<table>
+    <tr><th></th><th>Normal spacer</th><th>Funhaler</th></tr>
+    <tr><td>Medicine given the day before</td><td>59%</td><td>81%</td></tr>
+    <tr><td>Took four or more breath cycles</td><td>50%</td><td>80%</td></tr>
+</table>
+
+<p>Parents and children also liked the Funhaler more.</p>
+
+<p><strong>Conclusion.</strong> Making medicine fun can improve how well children take it. This could improve their health.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Ecological validity</strong> is high. Children used it at home.</li>
+    <li><strong>Useful.</strong> It could mean fewer hospital visits.</li>
+    <li><strong>Self-report.</strong> Parents may have said what the researchers wanted to hear.</li>
+    <li><strong>Short.</strong> The toy may become boring after a time.</li>
+    <li><strong>Sample.</strong> Small and from one country.</li>
+</ul>
+
+<h2>3. Comparing the influences pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both tested how outside events change what young children do</td><td>Watching a model, and getting a reward</td></tr>
+    <tr><td>Both used experiments</td><td>A laboratory, and the home</td></tr>
+    <tr><td>Both support <strong>nurture</strong></td><td>Harmful behaviour, and healthy behaviour</td></tr>
+</table>
+
+<h2>4. Kohlberg (1968): stages of moral development</h2>
+
+<p><strong>Background.</strong> Piaget said that children's ideas of right and wrong change with age. Kohlberg wanted to describe the stages.</p>
+
+<p><strong>Sample.</strong> <strong>75 American boys</strong>, aged 10 to 16 at the start. He followed them until they were 22 to 28. He also tested people in Canada, the UK, Mexico, Taiwan and Turkey.</p>
+
+<p><strong>Procedure.</strong> Every three years he gave them <strong>moral dilemmas</strong>. The best known is Heinz: should a man steal a drug to save his wife's life? What mattered was the <strong>reason</strong> and not the answer.</p>
+
+<table>
+    <tr><th>Level</th><th>Stage</th><th>Why should I be good?</th></tr>
+    <tr><td>Preconventional</td><td>1. Punishment and obedience</td><td>To stay out of trouble</td></tr>
+    <tr><td></td><td>2. Instrumental</td><td>To get something back</td></tr>
+    <tr><td>Conventional</td><td>3. Good boy, nice girl</td><td>So that people like me</td></tr>
+    <tr><td></td><td>4. Law and order</td><td>To do my duty and keep the rules</td></tr>
+    <tr><td>Postconventional</td><td>5. Social contract</td><td>Rules are agreements that help everyone, and can be changed</td></tr>
+    <tr><td></td><td>6. Universal principles</td><td>To follow my own idea of justice</td></tr>
+</table>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>Everyone went through the stages in the <strong>same order</strong>. Some stopped early.</li>
+    <li>Middle-class boys moved faster than working-class boys.</li>
+    <li>The same stages were found in other cultures, but at different speeds.</li>
+</ul>
+
+<p><strong>Conclusion.</strong> Moral development happens in a fixed, universal order.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Longitudinal.</strong> It follows the same boys, so we see real change. But it is slow.</li>
+    <li><strong>Sample.</strong> Only boys. Gilligan said that girls may think more about <strong>care</strong> and less about justice.</li>
+    <li><strong>Validity.</strong> What someone says about a story may not be what they would do.</li>
+</ul>
+
+<h2>5. Lee et al. (1997): lying and truth-telling</h2>
+
+<p><strong>Background.</strong> Most earlier work was done in the West. In China, people are taught to be <strong>modest</strong>. They may think that it is good to hide a kind act. Lee asked if culture affects what children think about lying.</p>
+
+<p><strong>Sample.</strong> 120 Chinese and 108 Canadian children, aged <strong>7, 9 and 11</strong>.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>Each child was seen alone and heard <strong>four short stories</strong>.</li>
+    <li>In two, a child did something good. In two, a child did something bad. A teacher then asked who did it, and the child <strong>told the truth</strong> or <strong>lied</strong>.</li>
+    <li>Half of the children heard <strong>social</strong> stories about people. Half heard <strong>physical</strong> ones about objects.</li>
+    <li>They rated the deed and the statement on a chart from "very, very good" (three stars) to "very, very naughty" (three crosses).</li>
+</ol>
+
+<p><strong>Results</strong></p>
+
+<table>
+    <tr><th></th><th>Canadian</th><th>Chinese</th></tr>
+    <tr><td>Truth about a good deed</td><td>Rated good at all ages</td><td>Rated less good with age</td></tr>
+    <tr><td>Lie about a good deed</td><td>Rated bad, but less so with age</td><td>Changed from bad to good with age</td></tr>
+    <tr><td>Truth about a bad deed</td><td>Rated good</td><td>Rated good</td></tr>
+    <tr><td>Lie about a bad deed</td><td>Rated bad</td><td>Rated bad</td></tr>
+</table>
+
+<p><strong>Conclusion.</strong> Moral judgements depend on <strong>culture</strong> as well as age. The effect of culture grows as children get older.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Not ethnocentric.</strong> It compares two cultures.</li>
+    <li><strong>Reliability.</strong> The same stories and chart, with the order varied.</li>
+    <li><strong>Validity.</strong> Simple stories about school suit children. But they are still made up.</li>
+    <li><strong>Snapshot.</strong> Different children were tested at each age, so groups could differ in other ways.</li>
+</ul>
+
+<h2>6. Comparing the moral pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both used stories with children</td><td>Longitudinal (12 years), and cross-sectional (one time)</td></tr>
+    <tr><td>Both used self-report</td><td>Boys only, and boys and girls</td></tr>
+    <tr><td>Both looked at more than one culture</td><td>Kohlberg said that stages are universal. Lee found cultural differences</td></tr>
+</table>
+
+<h2>7. Developmental area: strengths and weaknesses</h2>
+
+<ul>
+    <li><strong>Strengths.</strong> Useful for parents, schools and doctors. Longitudinal studies show real change.</li>
+    <li><strong>Weaknesses.</strong> Children can't give full consent and may not understand questions. It can suggest that everyone develops in the same way.</li>
+</ul>
+
+<h2>8. Model answer: 4 marks</h2>
+
+<p><strong>Question.</strong> Explain how Lee et al. changes our understanding of moral development.</p>
+
+<div class="definition">
+    Kohlberg said that everyone goes through the same six stages, so moral development is universal. Lee found that 11-year-old Chinese children rated a lie about a good deed positively, but Canadian children did not. This fits with the value of modesty in China. So we now know that culture also shapes what children see as right and wrong.
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why were Bandura's children matched before the study?</li>
+    <li>How does the Funhaler reward a child?</li>
+    <li>What are the three levels in Kohlberg's theory?</li>
+    <li>How did Chinese children's ratings of lies about good deeds change with age?</li>
+    <li>What is the difference between a longitudinal and a cross-sectional study?</li>
+</ul>
+
+</div>
+</body>
+</html>

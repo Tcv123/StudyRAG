@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.4 — Biological Core Studies</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Biological Core Studies</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 2, Section A (Biological area)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>biological area</strong> says that behaviour has physical causes, such as the brain, genes and hormones.</p>
+
+<table>
+    <tr><th>Key theme</th><th>Classic</th><th>Contemporary</th></tr>
+    <tr><td>Regions of the brain</td><td>Sperry (1968)</td><td>Casey et al. (2011)</td></tr>
+    <tr><td>Brain plasticity</td><td>Blakemore and Cooper (1970)</td><td>Maguire et al. (2000)</td></tr>
+</table>
+
+<h2>1. Sperry (1968): split-brain patients</h2>
+
+<p><strong>Background.</strong> The brain has two halves, or <strong>hemispheres</strong>. They are joined by a band of fibres, the <strong>corpus callosum</strong>. Each half controls the opposite side of the body. What you see on your <strong>left</strong> goes to your <strong>right</strong> hemisphere, and the other way round. In most people, <strong>speech</strong> is on the left.</p>
+
+<div class="definition">
+    A <strong>split brain</strong> is one in which the corpus callosum has been cut, so the two halves can't share information.
+</div>
+
+<p><strong>Sample.</strong> 11 people with severe epilepsy. Drugs had not worked, so they had the operation to reduce their fits. They were compared with people whose brains were joined. This makes it a <strong>quasi-experiment</strong>.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ul>
+    <li><strong>Vision.</strong> The person covered one eye and looked at a dot in the middle of a screen. A picture was flashed on the left or right for <strong>one-tenth of a second</strong> or less. That is too fast for the eyes to move, so only one hemisphere got it.</li>
+    <li><strong>Touch.</strong> Objects were placed in one hand, hidden behind a screen.</li>
+</ul>
+
+<p><strong>Results</strong></p>
+
+<table>
+    <tr><th>Where the object was</th><th>Which hemisphere</th><th>What the person could do</th></tr>
+    <tr><td>Right visual field or right hand</td><td>Left (speech)</td><td>Name it and write it</td></tr>
+    <tr><td>Left visual field or left hand</td><td>Right (no speech)</td><td>Said "nothing", but could pick it out or draw it with the left hand</td></tr>
+</table>
+
+<p>If a $ sign was on the left and a ? on the right, they drew the $ with the left hand but <strong>said</strong> that they had drawn a ?.</p>
+
+<p><strong>Conclusions.</strong> The hemispheres have different abilities. With a split brain, each half has its own memories and awareness, like two separate minds. In normal life the eyes move, so both halves get the information.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Control.</strong> Set times and special equipment, so it can be repeated.</li>
+    <li><strong>Detail.</strong> It had both numbers and rich description of each person.</li>
+    <li><strong>Sample.</strong> Only 11, with epilepsy and years of strong drugs.</li>
+    <li><strong>Ecological validity</strong> is low. We rarely see things with one eye for a split second.</li>
+</ul>
+
+<h2>2. Casey et al. (2011): delay of gratification</h2>
+
+<p><strong>Background.</strong> In the late 1960s and 1970s, Mischel gave 4-year-olds a choice: one treat now, or two if they could <strong>wait</strong>. Those who waited are <strong>high delayers</strong>. The others are <strong>low delayers</strong>. Casey asked if they still differed 40 years later, and what their brains were doing.</p>
+
+<p><strong>Sample.</strong> From 562 children first tested, 59 adults in their mid-40s took part in Experiment 1 (32 high and 27 low delayers). 27 were scanned in Experiment 2. One scan could not be used.</p>
+
+<p><strong>Procedure.</strong> A <strong>go/no-go task</strong>. A face appears. Press for one kind of face ("go") and hold back for the other ("no-go").</p>
+
+<ul>
+    <li>The <strong>cool</strong> version used neutral faces.</li>
+    <li>The <strong>hot</strong> version used <strong>happy</strong> and <strong>fearful</strong> faces. A happy face is a tempting social reward.</li>
+</ul>
+
+<p>In Experiment 2 they did the hot task in an <strong>fMRI</strong> scanner.</p>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>Both groups were fast and right on "go" trials, and did equally well on the cool task.</li>
+    <li>Low delayers made more mistakes on <strong>happy no-go</strong> trials (about 16%, compared with 11%).</li>
+    <li>When holding back, high delayers used the <strong>inferior frontal gyrus</strong> more. This area helps with control.</li>
+    <li>With happy faces, low delayers had more activity in the <strong>ventral striatum</strong>. This area is linked to <strong>reward</strong>.</li>
+</ul>
+
+<p><strong>Conclusion.</strong> Being able to resist temptation is fairly stable through life. It depends on how "hot" the temptation is, and on control and reward areas of the brain.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Longitudinal.</strong> It follows the same people over 40 years. But most of the first children did not take part.</li>
+    <li><strong>Objective.</strong> fMRI shows a living brain at work.</li>
+    <li><strong>Sample.</strong> Small for the scans, and all from one university nursery.</li>
+    <li><strong>Validity.</strong> Pressing a button for faces is not much like resisting cake.</li>
+</ul>
+
+<h2>3. Comparing the brain regions pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both were quasi-experiments</td><td>Sperry worked out brain function from tasks. Casey could see it with a scan</td></tr>
+    <tr><td>Both used controlled laboratory tasks</td><td>People with a medical condition, and healthy people</td></tr>
+    <tr><td>Both show that areas have different jobs</td><td>Whole hemispheres, and small regions</td></tr>
+</table>
+
+<h2>4. Blakemore and Cooper (1970): kittens and early vision</h2>
+
+<p><strong>Background.</strong> Some cells in the visual cortex respond only to lines in one direction. Are we born with them, or does what we see shape them?</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>Kittens were kept in the <strong>dark</strong> from birth.</li>
+    <li>From two weeks old, they spent about <strong>five hours a day</strong> in a tall cylinder with only <strong>vertical</strong> or only <strong>horizontal</strong> stripes. A wide collar hid their own bodies.</li>
+    <li>At five months they were watched in a normal room. Later, the researchers recorded from cells in the brain.</li>
+</ol>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>At first they did not blink when things came close. They soon improved. But they stayed clumsy.</li>
+    <li>They were <strong>blind</strong> to lines that they had never seen. A kitten raised with vertical stripes ignored a rod held flat.</li>
+    <li>They had <strong>no cells</strong> that responded to the missing direction.</li>
+</ul>
+
+<p><strong>Conclusion.</strong> The brain changes to match the world it finds. This is <strong>plasticity</strong>.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Control.</strong> Their whole visual world was controlled, so the cause is clear.</li>
+    <li><strong>Ethics.</strong> The kittens were harmed. But the work helped doctors to treat eye problems in children early.</li>
+    <li><strong>Animals.</strong> A kitten's brain is not a human's.</li>
+</ul>
+
+<h2>5. Maguire et al. (2000): taxi drivers</h2>
+
+<p><strong>Background.</strong> London taxi drivers learn thousands of streets. This is called <strong>The Knowledge</strong>, and takes about two years. The <strong>hippocampus</strong> is used for finding our way.</p>
+
+<p><strong>Sample.</strong> 16 healthy, right-handed male taxi drivers, average age 44. They had been driving taxis for 14 years on average. The controls were 50 right-handed men who did not drive taxis.</p>
+
+<p><strong>Procedure.</strong> <strong>MRI scans</strong> were measured in two ways: with a computer method (VBM), and by <strong>counting pixels</strong>. The person counting did not know whose scan it was. Size was then <strong>correlated</strong> with years as a taxi driver.</p>
+
+<p><strong>Results</strong></p>
+
+<table>
+    <tr><th></th><th>Taxi drivers</th><th>Controls</th></tr>
+    <tr><td>Posterior (back) hippocampus</td><td><strong>Larger</strong></td><td>Smaller</td></tr>
+    <tr><td>Anterior (front) hippocampus</td><td>Smaller</td><td><strong>Larger</strong></td></tr>
+</table>
+
+<p>The longer they had been driving, the larger the <strong>right posterior</strong> hippocampus.</p>
+
+<p><strong>Conclusion.</strong> The healthy <strong>adult</strong> brain can change with use. The back of the hippocampus seems to store a map of the city.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Objective.</strong> Scans, and the person measuring was "blind" to the groups.</li>
+    <li><strong>Controls.</strong> Same sex, handedness and age range.</li>
+    <li><strong>Sample.</strong> 16 men, so it is hard to say if it is the same for women.</li>
+    <li><strong>Cause.</strong> People with a better hippocampus might choose the job. The correlation with time makes this less likely.</li>
+</ul>
+
+<h2>6. Comparing the plasticity pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both show that experience changes the brain</td><td>Kittens, and humans</td></tr>
+    <tr><td>Both compared groups</td><td>The environment was changed by the researchers, or by the person's own job</td></tr>
+    <tr><td>Both used objective measures</td><td>Early life, and adulthood</td></tr>
+</table>
+
+<h2>7. Biological area: strengths and weaknesses</h2>
+
+<ul>
+    <li><strong>Strengths.</strong> Scientific and objective. Useful for medicine and for recovery after brain damage.</li>
+    <li><strong>Weaknesses.</strong> <strong>Reductionist</strong>: it can ignore thoughts, feelings and other people. Samples are often small.</li>
+</ul>
+
+<h2>8. Model answer: 4 marks</h2>
+
+<p><strong>Question.</strong> Explain how Maguire et al. changes our understanding of brain plasticity.</p>
+
+<div class="definition">
+    Blakemore and Cooper showed that a young kitten's brain changes with what it sees. But this was an animal in early life. Maguire found that the back of the hippocampus was larger in London taxi drivers, and larger still in those with more years of driving. So we now know that human brains can change in adulthood too.
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why did Sperry flash each picture so quickly?</li>
+    <li>What could a split-brain patient do with a picture shown on the left?</li>
+    <li>What is the "hot" task in Casey's study?</li>
+    <li>What did Blakemore and Cooper find in the kittens' brains?</li>
+    <li>What did the correlation in Maguire's study show?</li>
+</ul>
+
+</div>
+</body>
+</html>

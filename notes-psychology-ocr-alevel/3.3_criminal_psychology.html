@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.3 — Criminal Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Criminal Psychology</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 3, Section B (option: Criminal psychology)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of four <strong>options</strong>. You answer on two of them, for 35 marks each.</p>
+
+<table>
+    <tr><th>Topic</th><th>Type</th><th>Key research</th></tr>
+    <tr><td>What makes a criminal?</td><td>Biological</td><td>Raine et al. (1997)</td></tr>
+    <tr><td>Forensic evidence</td><td>Biological</td><td>Hall and Player (2008)</td></tr>
+    <tr><td>Collecting evidence from people</td><td>Cognitive</td><td>Memon and Higham (1999)</td></tr>
+    <tr><td>Psychology and the courtroom</td><td>Cognitive</td><td>Dixon et al. (2002)</td></tr>
+    <tr><td>Crime prevention</td><td>Social</td><td>Wilson and Kelling (1982)</td></tr>
+    <tr><td>The effect of imprisonment</td><td>Social</td><td>Haney et al. (1973)</td></tr>
+</table>
+
+<p><strong>The question has three parts:</strong> (a) 10 marks, explain how the key research helps us to understand something; (b) 15 marks, assess an issue across the whole option; (c) 10 marks, use psychology in a new situation.</p>
+
+<h2>1. What makes a criminal?</h2>
+
+<p><strong>Physiological explanations</strong> are about the body.</p>
+
+<ul>
+    <li><strong>Brain:</strong> weak control from the <strong>prefrontal cortex</strong>, or changes in the <strong>amygdala</strong>.</li>
+    <li><strong>Genes:</strong> crime can run in families. Low-activity <strong>MAOA</strong> genes have been linked with violence.</li>
+</ul>
+
+<p><strong>Non-physiological explanations</strong> are about the person's life.</p>
+
+<ul>
+    <li><strong>Upbringing:</strong> Farrington found that a poor home, a parent with a record and harsh discipline were risk factors.</li>
+    <li><strong>Learning:</strong> Sutherland's <strong>differential association</strong> says that crime is learned from people close to us.</li>
+    <li><strong>Thinking:</strong> some offenders see others as hostile, or play down what they did.</li>
+</ul>
+
+<h2>2. Key research: Raine et al. (1997)</h2>
+
+<p><strong>Aim.</strong> To see if people charged with murder who plead insanity have differences in the brain.</p>
+
+<p><strong>Procedure.</strong> 41 people (39 men, 2 women) were matched with 41 controls by age and sex. Six had schizophrenia, and they were matched with controls who also had it. They took no medication for two weeks. A radioactive tracer was injected. They then did a visual task for 32 minutes before a <strong>PET scan</strong>.</p>
+
+<p><strong>Findings.</strong> Compared with controls, the murderers had:</p>
+
+<ul>
+    <li>less activity in the <strong>prefrontal cortex</strong>, the parietal area and the <strong>corpus callosum</strong></li>
+    <li>less activity on the left and more on the right in the <strong>amygdala</strong> and thalamus</li>
+    <li>more activity in the occipital lobe.</li>
+</ul>
+
+<p>They did the task just as well.</p>
+
+<p><strong>Conclusion.</strong> There may be a biological link to violence in this group. The authors said that this does not mean that biology alone causes violence.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Generalisability.</strong> Large for a scanning study, but only people who pleaded insanity.</li>
+    <li><strong>Reliability.</strong> PET scans and the task were standardised.</li>
+    <li><strong>Application.</strong> It may help in court or in treatment.</li>
+    <li><strong>Validity.</strong> The task had nothing to do with violence. Scans were done after the crime.</li>
+    <li><strong>Ethics.</strong> It is socially sensitive. It could suggest that people are born violent.</li>
+</ul>
+
+<p><strong>Application: a biological strategy.</strong> <strong>Better diet.</strong> Gesch et al. (2002) gave young prisoners vitamins, minerals and fatty acids. They committed about a quarter fewer offences than those on a dummy pill. It is cheap and safe. But it does not deal with causes such as poverty.</p>
+
+<h2>3. Forensic evidence</h2>
+
+<p><strong>Background.</strong> Fingerprints and other marks must be compared by a person. Prints from a crime scene are often smudged. When something is unclear, we may see what we <strong>expect</strong> to see.</p>
+
+<ul>
+    <li><strong>Motivation:</strong> experts may want to solve a serious crime.</li>
+    <li><strong>Confirmation bias:</strong> we look for evidence that fits with what we believe.</li>
+    <li><strong>Case details:</strong> Dror found that experts could change their minds about the same prints when they were told a different story.</li>
+</ul>
+
+<p><strong>Key research: Hall and Player (2008)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if an emotional story affects fingerprint experts.</li>
+    <li><strong>Sample.</strong> 70 fingerprint experts from the Metropolitan Police. They had from 3 months to 30 years of experience.</li>
+    <li><strong>Procedure.</strong> They compared an unclear print on a <strong>£50 note</strong> with a clear set, in their normal office. Half read that it came from a <strong>forgery</strong> (low emotion). Half read that it came from a <strong>murder</strong> (high emotion).</li>
+    <li><strong>Results.</strong> 52% of those who read about the murder said that it affected them. Only 6% did for the forgery. But the <strong>decisions</strong> of the groups did not differ.</li>
+    <li><strong>Conclusion.</strong> Experts notice the emotion, but it does not change their decision.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Real experts in a real office. But they knew that it was a test, and nobody would go to prison because of it.</p>
+
+<p><strong>Application: less bias.</strong> Keep case details from the expert. Have a second expert check "blind". Add some prints that do not match.</p>
+
+<h2>4. The cognitive interview (CI)</h2>
+
+<p>Fisher and Geiselman (1992) used what we know about memory to help witnesses recall more.</p>
+
+<table>
+    <tr><th>Technique</th><th>What the witness does</th><th>Why it helps</th></tr>
+    <tr><td>Report everything</td><td>Includes every detail, even if it seems unimportant</td><td>A small detail may be a cue for a bigger one</td></tr>
+    <tr><td>Reinstate the context</td><td>Pictures the scene and how they felt</td><td>Uses context and state cues</td></tr>
+    <tr><td>Reverse the order</td><td>Describes events from the end to the start, or from the middle</td><td>Stops them from relying on what they expect. It also makes it harder to lie</td></tr>
+    <tr><td>Change perspective</td><td>Describes it from another person's point of view</td><td>Disrupts the effect of schemas</td></tr>
+</table>
+
+<p>The <strong>enhanced cognitive interview</strong> adds social skills, such as when to make eye contact, how to reduce anxiety and asking open questions.</p>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>It works.</strong> Köhnken and others (1999) combined 55 studies. The CI gave an average of 41% more correct information than a standard interview.</li>
+    <li><strong>More errors too.</strong> The same review found more incorrect details, especially with the enhanced version. Police should treat the information with care.</li>
+    <li><strong>Some parts are more useful.</strong> Milne and Bull (2002) found that report everything and context reinstatement together gave better recall than any other technique alone. Forces can use these if time is short.</li>
+    <li><strong>It takes time and training.</strong> Many forces have not had enough of either to use it in full.</li>
+</ul>
+
+<h2>5. Key research: Memon and Higham (1999)</h2>
+
+<p>This is a <strong>review</strong> of studies on the cognitive interview (CI). They discuss four themes.</p>
+
+<ol>
+    <li><strong>Which parts work?</strong> Going back to the context is probably the most useful. Changing perspective may confuse people.</li>
+    <li><strong>What should it be compared with?</strong> A <strong>structured interview</strong> is a fairer comparison than a poor police interview, because both have trained interviewers.</li>
+    <li><strong>How should memory be measured?</strong> Count correct details, errors and made-up details.</li>
+    <li><strong>Training.</strong> Two days may be the least that is needed. Interviewers differ a lot in skill.</li>
+</ol>
+
+<p><strong>Conclusion.</strong> The CI is promising, but we need better tests of it in real police work.</p>
+
+<p><strong>Suspects</strong> are a different case. Older methods used pressure and tricks, and could lead to <strong>false confessions</strong>. Police in England and Wales use the <strong>PEACE</strong> model, which is calm and open.</p>
+
+<h2>6. Psychology and the courtroom</h2>
+
+<p><strong>Background.</strong> A jury should judge only the evidence. But other things can affect them.</p>
+
+<table>
+    <tr><th>Factor</th><th>What research suggests</th></tr>
+    <tr><td>Looks</td><td>Attractive defendants are often judged less harshly</td></tr>
+    <tr><td>Confidence</td><td>Sure witnesses are believed, even if they are wrong</td></tr>
+    <tr><td>Accent and race</td><td>They can set off stereotypes</td></tr>
+    <tr><td>Order</td><td>Evidence told as a <strong>story</strong> is easier to believe</td></tr>
+</table>
+
+<p><strong>Key research: Dixon et al. (2002)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if a Birmingham ("Brummie") accent makes a suspect seem more guilty.</li>
+    <li><strong>Sample.</strong> 119 white psychology students. Those who grew up in Birmingham were left out.</li>
+    <li><strong>Procedure.</strong> They heard a two-minute recording of a police interview. One actor did both accents, which is called the <strong>matched-guise</strong> technique. Three things were changed: <strong>accent</strong> (Birmingham or standard), <strong>race</strong> (Black or white) and <strong>crime</strong> (armed robbery or cheque fraud). They rated guilt from 1 to 7.</li>
+    <li><strong>Results.</strong> The Birmingham accent was rated as <strong>more guilty</strong>. The highest rating was for a Black suspect with this accent accused of armed robbery. People who sounded low in <strong>status</strong> seemed more guilty.</li>
+    <li><strong>Conclusion.</strong> Accent affects how guilty someone seems.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Good control. But students and a short tape are not like a real jury and trial.</p>
+
+<p><strong>Application: influencing a jury.</strong> Pennington and Hastie found that people were more likely to choose "guilty" when the prosecution used <strong>story order</strong>. So a lawyer should tell the story from start to finish.</p>
+
+<h2>7. Crime prevention</h2>
+
+<p><strong>Background.</strong> Features of an area can make crime easier. Newman wrote about <strong>defensible space</strong>: people protect a place that feels like theirs and that they can see. <strong>Zero tolerance</strong> policing acts on every small crime.</p>
+
+<p><strong>Key research: Wilson and Kelling (1982)</strong></p>
+
+<p>This is an <strong>article</strong> and not an experiment.</p>
+
+<ul>
+    <li>In Newark, police <strong>foot patrols</strong> did not reduce crime. But people <strong>felt</strong> safer, because officers kept order.</li>
+    <li>If one window is broken and not mended, the rest will soon be broken. It tells people that <strong>nobody cares</strong>.</li>
+    <li>Then people stay indoors, and serious crime moves in.</li>
+    <li>So the police should keep <strong>order</strong> as well as catch criminals.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> It has been very influential. But disorder and crime may both be caused by poverty. Zero tolerance can lead to unfair arrests.</p>
+
+<p><strong>Application.</strong> Clean up graffiti fast, improve lighting, and let local people design and use the space.</p>
+
+<h2>8. The effect of imprisonment</h2>
+
+<p><strong>Background.</strong> Prison can <strong>punish</strong>, keep the public safe, put others off crime, or <strong>reform</strong> people. But many people reoffend. Prison can cost them their home, job and family.</p>
+
+<p><strong>Key research: Haney et al. (1973)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> Is violence in prison due to the people (<strong>dispositional</strong>) or the place (<strong>situational</strong>)?</li>
+    <li><strong>Sample.</strong> 24 healthy male students, chosen from 75. They were paid $15 a day.</li>
+    <li><strong>Procedure.</strong> They were made guards or prisoners <strong>by chance</strong>. A prison was built in a university basement. Prisoners were arrested at home, given a number and wore smocks. Guards had uniforms, sticks and mirrored sunglasses. It was planned to last two weeks.</li>
+    <li><strong>Results.</strong> Guards became cruel. Prisoners became passive and depressed. <strong>Five</strong> were released early. It ended after <strong>six days</strong>.</li>
+    <li><strong>Conclusion.</strong> The prison situation caused the behaviour. Guards had a <strong>pathology of power</strong>. Prisoners showed <strong>learned helplessness</strong>.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Healthy people were put into roles by chance, so personality is not a likely cause. But some guards were kind. They may have been acting. Zimbardo ran both the study and the prison, so he lost his objectivity. There was real harm.</p>
+
+<p><strong>Application: reducing reoffending.</strong> Work programmes, education, anger management and <strong>restorative justice</strong>.</p>
+
+<h3>Restorative justice</h3>
+
+<div class="definition">
+    <strong>Restorative justice</strong> brings an offender and a victim together to repair the harm. The victim plays an active part.
+</div>
+
+<p>Both must agree. A trained person leads the meeting. The offender hears how the crime affected the victim and may apologise, pay for the damage or do work. It can happen before, with or instead of prison.</p>
+
+<ul>
+    <li><strong>Support.</strong> Shapland and others (2008) found, over seven years, that 85% of victims were satisfied and that each £1 spent saved about £8.</li>
+    <li><strong>Less reoffending.</strong> Strang and others (2013) reviewed ten studies and found less reoffending, most of all for violent crime.</li>
+    <li><strong>It can be abused.</strong> Offenders may take part to avoid prison and not because they are sorry.</li>
+    <li><strong>Not for every crime.</strong> Many believe that it should not be used for domestic violence, because of the balance of power.</li>
+</ul>
+
+<div class="exam-tip">For a 16-mark question on dealing with offending, compare your method with another one on <strong>cost</strong>, <strong>long-term change</strong> and <strong>who it suits</strong>.</div>
+
+<h2>9. Ideas for the 15-mark question</h2>
+
+<table>
+    <tr><th>Issue</th><th>Points to use</th></tr>
+    <tr><td>Validity</td><td>Dixon used a tape. Hall and Player used real experts</td></tr>
+    <tr><td>Usefulness</td><td>The cognitive interview, blind checks, prison reform</td></tr>
+    <tr><td>Ethics and social sensitivity</td><td>Raine could be used to label people. Haney caused distress</td></tr>
+    <tr><td>Individual or situational</td><td>Raine: the person. Haney, and Wilson and Kelling: the place</td></tr>
+    <tr><td>Free will and determinism</td><td>If the brain causes crime, is it fair to punish?</td></tr>
+</table>
+
+<div class="exam-tip">In part (c), say <strong>exactly</strong> what to do and link every idea to the people in the question. All 10 marks are for this.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What did Raine et al. find in the prefrontal cortex?</li>
+    <li>Did emotion change the decisions of fingerprint experts?</li>
+    <li>Which suspect was rated as most guilty by Dixon's students?</li>
+    <li>What is the broken windows idea?</li>
+    <li>Why was Haney's study stopped early?</li>
+</ul>
+
+</div>
+</body>
+</html>

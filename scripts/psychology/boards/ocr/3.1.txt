@@ -1,0 +1,71 @@
+# Component 3 Section A Issues in mental health
+## green
+@4.green 1-5,8-10,14
+@12.green 1-5,11
+@edexcel/5.green 15,17
+What did Rosenhan (1973) want to find out? | If psychiatrists can tell sane people from insane people | If drugs work better than therapy for depression | If mental illness runs in families | If phobias can be learned
+What did Gottesman et al. (2010) study? | The risk of disorders in children whose parents are both ill | How long patients stay in American mental hospitals | Whether mental illness is a myth used to control people | How well drugs work for people with bipolar disorder
+What did Szasz argue? | Mental illness is a myth | Mental illness is always inherited | All patients need stronger drugs | Phobias come from childhood trauma
+## amber
+@4.amber 1,2,3,5,6,8,9,12
+@12.amber 1,2,8,17
+@edexcel/5.amber 14-17
+What did Hippocrates think caused mental illness? | An imbalance of four fluids in the body | Evil spirits that had entered the person | Problems in early childhood | Rewards for strange behaviour
+In Gottesman's study, what was the risk of schizophrenia when both parents had it? | 27.3% | 7.0% | 0.86% | 48.0%
+In Gottesman's study, what was the risk of schizophrenia when only one parent had it? | 7.0% | 27.3% | 0.86% | 15.6%
+According to Szasz, what are people with "mental illness" really having? | Problems in living | Diseases of the brain | A lack of serotonin | Inherited disorders
+## red
+@4.red 1,2,3,4,9
+@edexcel/5.red 6
+Why does Gottesman's study not prove that schizophrenia is only genetic? | Most children with two ill parents were not admitted with it | The study used records from only one hospital in Denmark | The parents had been diagnosed by their own children | The children were all raised by healthy foster parents
+Why might Gottesman's figures be too low? | Some people with a disorder never go to hospital | Some people were counted in more than one group of parents | The records covered only people who had two parents | Denmark has fewer hospitals than any other country
+Which idea of Szasz's best supports Rosenhan's findings? | Diagnosis is a judgement about behaviour and not a test for a disease | Doctors should be allowed to treat people against their will | Every disorder in the DSM has a known cause in the brain | Mental hospitals are the best place for people in distress
+What is the main problem with Szasz's view, according to supporters of the medical model? | It ignores evidence of genes and brain differences | It relies too much on experiments with drugs | It says that nobody ever needs help with their problems | It is based on a study of children in Denmark
+## w-green
+2 | Outline one historical view of mental illness. | People thought that evil spirits caused it; so treatment included prayer, or making a hole in the skull to let the spirit out | 1 mark for a view and 1 for detail. Credit humours, or a psychological cause.
+2 | Outline two characteristics of an anxiety disorder. | A strong and lasting fear of an object or situation; Avoiding it, in a way that affects daily life | 1 mark for each characteristic, up to 2.
+3 | Outline the aim and sample of Gottesman et al. (2010). | To find the risk of severe disorders in people whose parents were both ill; They used records of about 2.7 million people born in Denmark; compared with those with one ill parent or none | 1 mark for each point, up to 3.
+3 | Outline two characteristics of a psychotic disorder. | Hallucinations, which means sensing things that are not there; Delusions, which means false beliefs that are firmly held; Disorganised speech or behaviour | 1 mark for each characteristic, and 1 for detail.
+## w-amber
+@4.w-amber 1
+5 | Explain how the biochemical explanation can account for one mental illness. | Depression has been linked with low levels of serotonin; Serotonin is a neurotransmitter that affects mood; When there is too little at the synapse, mood falls; SSRIs stop it from being taken back up, so more is left in the synapse; Many people improve on them, which fits with the explanation | 1 mark for each point, up to 5. Credit dopamine and schizophrenia.
+5 | Suggest how a clinic could treat a person who has a phobia of dogs without using drugs. | Use systematic desensitisation; First teach a way to relax, such as slow breathing; Then make a list of fears, from a picture of a dog to stroking one; Move up one step at a time while staying relaxed; The person learns a new link between dogs and being calm | 1 mark for each point, up to 5. The treatment must be linked to dogs for full marks.
+5 | Discuss the ethics of Rosenhan (1973). | Hospital staff were deceived and could not give consent; Names of staff and hospitals were kept secret, which protected them; Time was taken away from patients who were really ill; The pseudopatients themselves risked harm and could not easily leave; But the study led to better diagnosis, so many people may have gained from it | 1 mark for knowledge and up to 4 for discussion. Both sides are needed for full marks.
+## w-red
+10 | Compare the medical model of mental illness with one alternative to it. | The medical model says that illness has a physical cause, such as genes or brain chemicals; The behaviourist view says that it is learned; Gottesman found a 27.3% risk with two ill parents, which supports the medical model; Phobias can be explained by classical conditioning, which supports the behaviourist view; The medical model treats with drugs, but the behaviourist view uses therapies such as systematic desensitisation; Both are determinist, because the person has little choice; Both are reductionist, because each looks at one kind of cause; The medical model leans to nature, and the behaviourist view to nurture | C10
+10 | A 19-year-old student hears voices and has stopped going to lectures. Discuss how the medical model could be used to explain and treat this. | Hearing voices is a hallucination, which is a sign of a psychotic disorder such as schizophrenia; The medical model would look at family history, because Gottesman found a higher risk with ill parents; It could also point to too much dopamine activity; Antipsychotic drugs block dopamine receptors and could reduce the voices; so the student may be able to go back to lectures; But the drugs have side effects, such as weight gain or shaking; and stopping lectures could also be due to stress or loneliness, which drugs do not treat; A mix of drugs and therapy may be best | S10
+## practice
+@4.practice 2-6,9,12-15,18,22,25,26,30,31,33-35,40
+2 | Outline | Outline how mental illness was explained in the time of Hippocrates. | An imbalance of four fluids, or humours (1); such as too much black bile causing depression (1)
+4 | Describe | Describe how explanations of mental illness have changed over time. | Early people blamed evil spirits (1); The ancient Greeks looked for physical causes (1); Freud and others looked for causes in the mind (1); Today most doctors use a medical model with genes and brain chemistry (1)
+3 | Explain | Explain why it is useful to have a system for categorising mental disorders. | Doctors can use the same words and signs (1); so a diagnosis is more reliable (1); and the person can get a treatment that is known to work (1)
+4 | Describe | Describe the procedure of the first study in Rosenhan (1973). | Eight healthy people phoned hospitals and said that they heard voices saying "empty", "hollow" and "thud" (1); They were admitted to 12 hospitals in the USA (1); They then acted normally and said that the voices had stopped (1); They wrote notes about how staff treated them (1)
+4 | Describe | Describe the results of the first study in Rosenhan (1973). | All were admitted, nearly all with a diagnosis of schizophrenia (1); They stayed for 7 to 52 days, with an average of 19 (1); Normal acts such as writing were seen as signs of illness (1); 35 of 118 real patients suspected them, but no staff did (1)
+3 | Describe | Describe the results of the second study in Rosenhan (1973). | Staff at one hospital were told that pseudopatients would come (1); They were sure that 41 of 193 new patients were fakes (1); but Rosenhan had sent none (1)
+4 | Explain | Explain one strength and one weakness of the method in Rosenhan (1973). | Staff did not know that they were being watched (1), so ecological validity was high (1); The observers were also part of the study (1), so their notes may have been biased (1)
+2 | Outline | Outline one conclusion from Rosenhan (1973). | We can't tell the sane from the insane in a hospital (1); because once a label is given, everything is seen in its light (1)
+4 | Describe | Describe the procedure of Gottesman et al. (2010). | They used Danish national records of people born from 1968 to 1997 (1), linked to hospital records (1); They found couples who had both been admitted with a disorder (1); They worked out how many of their children had been admitted by the age of 52 (1)
+4 | Describe | Describe the results of Gottesman et al. (2010) for schizophrenia and for bipolar disorder. | With two parents with schizophrenia the risk was 27.3% (1), compared with 7% with one and 0.86% with none (1); With two parents with bipolar disorder the risk was 24.9% (1), compared with 4.4% with one and 0.48% with none (1)
+4 | Explain | Explain one strength and one weakness of the sample in Gottesman et al. (2010). | It was about 2.7 million people (1), so it is very representative of Denmark (1); It covered one country (1), so results may differ elsewhere (1)
+2 | Calculate | In Gottesman's study, the risk was 27.3% with two parents with schizophrenia and 7.0% with one. How many times greater is the first risk? Give your answer to one decimal place. Show your working. | 27.3 ÷ 7.0 (1); 3.9 times (1)
+4 | Explain | Explain how brain abnormality can account for one mental illness. | Some people with schizophrenia have larger ventricles, which are spaces filled with fluid (1); This suggests that brain tissue is missing (1); It may affect thinking and lead to negative symptoms (1); But not everyone with schizophrenia has this (1)
+5 | Suggest | Suggest how a doctor could use a biological treatment for a patient with depression. | Give an SSRI, taken as a tablet each day (1); It stops serotonin from being taken back up, so more stays in the synapse (1); Explain that it may take some weeks to work (1); Check for side effects such as feeling sick (1); Review it after a few months and stop slowly (1)
+3 | Outline | Outline the cognitive explanation of one mental illness. | Depression comes from faulty thinking (1); Beck said that people have negative views of themselves, the world and the future (1); so they notice bad things and ignore good ones (1)
+4 | Outline | Outline the psychodynamic explanation of mental illness. | Illness comes from conflicts in the unconscious (1); often from early childhood (1); The ego uses defence mechanisms such as repression (1); If these fail, symptoms such as anxiety appear (1)
+4 | Outline | Outline two arguments made by Szasz (2011). | Mental illnesses are not real diseases, because no physical cause can be shown (1), so "illness" is only a figure of speech (1); People should not be forced to have treatment (1), because this takes away freedom and responsibility (1)
+4 | Explain | Explain one strength and one weakness of Szasz's argument. | It protects people's rights (1), because it questions treatment by force (1); It ignores evidence of a physical basis (1), such as Gottesman's findings (1)
+4 | Explain | Explain how Rosenhan (1973) could be used to support Szasz. | Healthy people were diagnosed with schizophrenia (1); from one false symptom and no physical test (1); This suggests that diagnosis is an opinion (1); which fits with Szasz's idea that mental illness is not like other illness (1)
+10 | Discuss | Discuss how useful the medical model is in helping people with mental illness. | It offers drugs that act quickly and are easy to take; It can reduce blame, because illness is not the person's fault; Gottesman's findings can be used to advise families on risk; But drugs treat symptoms and may not deal with the cause; Side effects can make people stop taking them; It can ignore problems such as debt or loneliness; Szasz says that it takes away responsibility; For severe disorders it is very useful, and it works best with other support @@ C10
+## cards
+What are three historical views of mental illness? ~~ Evil spirits, an imbalance of body fluids (humours), and causes in the mind.
+What are four ways to define abnormality? ~~ Statistical infrequency, breaking social norms, failure to function adequately, and lack of ideal mental health.
+Rosenhan (1973): what was the procedure of study 1? ~~ Eight healthy people said that they heard "empty", "hollow" and "thud", and got into 12 hospitals.
+Rosenhan (1973): what were the results of study 1? ~~ All were admitted. They stayed for 19 days on average. No staff found them out.
+Rosenhan (1973): what happened in study 2? ~~ A hospital told to expect fakes was sure that 41 of 193 patients were fake. None had been sent.
+Gottesman (2010): what was the sample? ~~ Records of about 2.7 million people born in Denmark.
+Gottesman (2010): what were the results for schizophrenia? ~~ 27.3% with two ill parents, 7% with one and 0.86% with none.
+Gottesman (2010): what were the results for bipolar disorder? ~~ 24.9% with two ill parents, 4.4% with one and 0.48% with none.
+Szasz (2011): what are his main points? ~~ Mental illness is a myth. People have problems in living, and should not be treated by force.
+What are the three medical explanations of mental illness? ~~ Biochemical, genetic and brain abnormality.
+What is an affective disorder? ~~ A disorder of mood, such as depression.
+What is a psychotic disorder? ~~ A disorder in which the person loses touch with reality, such as schizophrenia.

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.5 — Sport and Exercise Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5 Sport and Exercise Psychology</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 3, Section B (option: Sport and exercise psychology)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of four <strong>options</strong>. You answer on two of them, for 35 marks each.</p>
+
+<table>
+    <tr><th>Topic</th><th>Type</th><th>Key research</th></tr>
+    <tr><td>Arousal and anxiety</td><td>Biological</td><td>Fazey and Hardy (1988)</td></tr>
+    <tr><td>Exercise and mental health</td><td>Biological</td><td>Lewis et al. (2014)</td></tr>
+    <tr><td>Motivation</td><td>Cognitive</td><td>Munroe-Chandler et al. (2008)</td></tr>
+    <tr><td>Personality</td><td>Cognitive</td><td>Kroll and Crenshaw (1970)</td></tr>
+    <tr><td>Performing with others</td><td>Social</td><td>Smith et al. (1979)</td></tr>
+    <tr><td>Audience effects</td><td>Social</td><td>Zajonc et al. (1969)</td></tr>
+</table>
+
+<p><strong>The question has three parts:</strong> (a) 10 marks, explain how the key research helps us to understand something; (b) 15 marks, assess an issue across the whole option; (c) 10 marks, use psychology in a new situation.</p>
+
+<h2>1. Arousal and anxiety</h2>
+
+<p><strong>Background</strong></p>
+
+<ul>
+    <li><strong>Arousal</strong> is how alert and ready the body is.</li>
+    <li><strong>Anxiety</strong> is a negative form of it. <strong>Cognitive</strong> anxiety is worry. <strong>Somatic</strong> anxiety is felt in the body, such as a fast heartbeat.</li>
+    <li><strong>Trait</strong> anxiety is part of your personality. <strong>State</strong> anxiety is how you feel at one moment.</li>
+</ul>
+
+<table>
+    <tr><th>Theory</th><th>What it says</th></tr>
+    <tr><td><strong>Drive theory</strong></td><td>More arousal makes your usual response stronger. This helps experts and harms beginners</td></tr>
+    <tr><td><strong>Inverted-U</strong></td><td>Performance is best at a <strong>medium</strong> level of arousal</td></tr>
+    <tr><td><strong>Catastrophe model</strong></td><td>If worry is high, too much arousal causes a <strong>sudden</strong> collapse</td></tr>
+</table>
+
+<p>Sports with fine skills, such as archery, need lower arousal than sports that need power, such as rugby.</p>
+
+<p><strong>Measuring anxiety.</strong> The <strong>CSAI-2</strong> questionnaire gives scores for worry, bodily anxiety and confidence. Heart rate can also be measured.</p>
+
+<p><strong>Key research: Fazey and Hardy (1988)</strong></p>
+
+<p>This is a <strong>theory paper</strong> and not an experiment. They said that the inverted-U is too simple.</p>
+
+<ul>
+    <li>It treats arousal as one thing. It should separate <strong>bodily arousal</strong> from <strong>worry</strong>.</li>
+    <li>It predicts a smooth fall. In real sport, performance can <strong>collapse</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Worry</th><th>What happens as arousal rises</th></tr>
+    <tr><td>Low</td><td>A gentle rise and then a gentle fall</td></tr>
+    <tr><td>High</td><td>Performance rises, then <strong>drops suddenly</strong>. To recover, arousal has to fall a long way</td></tr>
+</table>
+
+<p><strong>Evaluation.</strong> It is realistic and fits with what athletes say. But it is complex and hard to test.</p>
+
+<p><strong>Application: managing arousal.</strong> Slow breathing, muscle relaxation, a set routine, imagery and positive self-talk. To raise arousal, use loud music or a pep talk.</p>
+
+<h2>2. Exercise and mental health</h2>
+
+<p><strong>Background.</strong> Exercise releases <strong>endorphins</strong>, lowers stress hormones, improves sleep and gives people a chance to meet. Regular exercise is linked with less depression and anxiety.</p>
+
+<p><strong>Key research: Lewis et al. (2014)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if social dancing improves mood in people with <strong>Parkinson's disease</strong> and in others of the same age.</li>
+    <li><strong>Sample.</strong> 37 people aged 50 to 80: 22 with Parkinson's and 15 without.</li>
+    <li><strong>Procedure.</strong> A 50-minute dance class each week for <strong>ten weeks</strong>. The style changed every two weeks. Mood was measured with <strong>POMS</strong> before and after the programme, and with <strong>BRUMS</strong> before and after a single class.</li>
+    <li><strong>Results.</strong> Total mood problems fell after ten weeks and after one class. <strong>Anger</strong> fell the most clearly. People who were more depressed at the start felt less tired.</li>
+    <li><strong>Conclusion.</strong> Dance can improve mood in both the short and the long term.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Useful, and enjoyable for those who took part. But the sample was small. There was no group that met <strong>without</strong> dancing, so company or music could be the cause.</p>
+
+<p><strong>Application.</strong> Free weekly classes for older people, walking groups, or exercise "on prescription" from a doctor.</p>
+
+<h2>3. Motivation</h2>
+
+<p><strong>Background</strong></p>
+
+<ul>
+    <li><strong>Intrinsic</strong> motivation: you enjoy it. <strong>Extrinsic</strong> motivation: you want a reward.</li>
+    <li><strong>Self-efficacy</strong> (Bandura) is the belief that you can do a certain task. It comes from past success, watching others, being encouraged, and how your body feels.</li>
+    <li><strong>Sports confidence</strong> (Vealey) is the belief that you can be successful in sport.</li>
+    <li><strong>Sport orientation</strong> (Gill and Deeter) is how much you want to compete, win and reach goals.</li>
+    <li><strong>Imagery</strong> is picturing a skill or a feeling in your mind.</li>
+</ul>
+
+<p><strong>Key research: Munroe-Chandler et al. (2008)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if imagery is linked to confidence in young players.</li>
+    <li><strong>Sample.</strong> 122 soccer players aged 11 to 14. Some played for fun, and some in competitive leagues.</li>
+    <li><strong>Procedure.</strong> Questionnaires on types of imagery, self-confidence and self-efficacy.</li>
+    <li><strong>Results.</strong> Imagining being <strong>confident and in control</strong> (called MG-M imagery) was the best predictor. It explained <strong>40% to 57%</strong> of the differences in confidence and self-efficacy, at both levels.</li>
+    <li><strong>Conclusion.</strong> Coaches should teach young players this type of imagery.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Boys and girls at two levels. But it is a <strong>correlation</strong>. Confident players may just use more imagery. Self-report may be untrue.</p>
+
+<p><strong>Application.</strong> Small goals, a record of progress, and five minutes a day of imagining success.</p>
+
+<h2>4. Personality</h2>
+
+<p><strong>Background.</strong> <strong>Personality</strong> is a stable pattern of how we think and act.</p>
+
+<ul>
+    <li><strong>Eysenck:</strong> extraversion or introversion, and neuroticism or stability.</li>
+    <li><strong>Cattell:</strong> 16 factors, measured with the <strong>16PF</strong>.</li>
+</ul>
+
+<p>Extraverts may like team sports. Introverts may prefer sports that need calm. But the links are weak.</p>
+
+<p><strong>Key research: Kroll and Crenshaw (1970)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if athletes in different sports have different personalities.</li>
+    <li><strong>Sample.</strong> 387 athletes: 81 American football players, 94 wrestlers, 141 gymnasts and 71 karate competitors.</li>
+    <li><strong>Procedure.</strong> They did the 16PF and a <strong>lie scale</strong>. Those with a high lie score were left out.</li>
+    <li><strong>Results.</strong> Football players and wrestlers were <strong>alike</strong>. Gymnasts and karate competitors differed from them and from each other. Gymnasts were the most tense, and karate competitors were the most relaxed.</li>
+    <li><strong>Conclusion.</strong> Some sports have their own profile.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Large sample, a standard test and a check for lies. But it can't tell us if sport shapes personality, or if people choose a sport that suits them.</p>
+
+<p><strong>Application.</strong> Fit training to the person: lively group drills for extraverts, and quiet preparation for introverts.</p>
+
+<h2>5. Performing with others</h2>
+
+<p><strong>Background</strong></p>
+
+<ul>
+    <li><strong>Teams.</strong> Tuckman's stages are <strong>forming, storming, norming</strong> and <strong>performing</strong>. <strong>Cohesion</strong> means sticking together. <strong>Social loafing</strong> means trying less in a group.</li>
+    <li><strong>Leaders.</strong> Some focus on the task, and some on the people. The best style depends on the situation.</li>
+    <li><strong>Coaches</strong> affect how much young people enjoy sport.</li>
+</ul>
+
+<p><strong>Key research: Smith et al. (1979)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To test <strong>Coach Effectiveness Training</strong>.</li>
+    <li><strong>Sample.</strong> 31 coaches of boys' baseball teams: 18 were trained and 13 were not. 325 players were interviewed.</li>
+    <li><strong>Procedure.</strong> Training was a two-hour session: <strong>praise</strong> effort, <strong>encourage</strong> after mistakes, give clear teaching, and do <strong>not</strong> punish. Observers recorded coaches during games.</li>
+    <li><strong>Results.</strong> Trained coaches gave more praise (about 26% of behaviours, compared with 21%). Players liked them and their team more. Their <strong>self-esteem</strong> rose. The number of <strong>wins</strong> did not differ clearly.</li>
+    <li><strong>Conclusion.</strong> Coaches can be trained to give children a better experience.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Real teams, chance allocation and trained observers. But only boys who played baseball.</p>
+
+<p><strong>Application.</strong> Coach training, shared goals, clear roles and team tasks off the pitch.</p>
+
+<h2>6. Audience effects</h2>
+
+<p><strong>Background.</strong> <strong>Social facilitation</strong> is doing better because others are there. <strong>Social inhibition</strong> is doing worse. The <strong>home advantage</strong> may come from the crowd, knowing the ground and not having to travel.</p>
+
+<p><strong>Key research: Zajonc et al. (1969)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To test if the mere presence of others affects performance, by raising arousal.</li>
+    <li><strong>Sample.</strong> 72 female <strong>cockroaches</strong>.</li>
+    <li><strong>Procedure.</strong> A bright light made them run to a dark box. The task was <strong>easy</strong> (a straight runway) or <strong>hard</strong> (a maze). They ran alone, in <strong>pairs</strong>, or with an <strong>audience</strong> of cockroaches in clear boxes.</li>
+    <li><strong>Results</strong></li>
+</ul>
+
+<table>
+    <tr><th></th><th>Easy runway</th><th>Hard maze</th></tr>
+    <tr><td>With others</td><td>Faster</td><td>Slower</td></tr>
+    <tr><td>Alone</td><td>Slower</td><td>Faster</td></tr>
+</table>
+
+<ul>
+    <li><strong>Conclusion.</strong> Others raise arousal, which strengthens the <strong>dominant response</strong>. This helps with easy tasks and harms hard ones. It supports <strong>drive theory</strong>.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Good control, and cockroaches don't worry about being judged. But people do. A repeat study published in 2020 with another type of cockroach found that an audience slowed them on <strong>both</strong> tasks.</p>
+
+<p><strong>Application.</strong> Practise until a skill is automatic. Then train with noise and spectators.</p>
+
+<h2>7. Ideas for the 15-mark question</h2>
+
+<table>
+    <tr><th>Issue</th><th>Points to use</th></tr>
+    <tr><td>Usefulness</td><td>Coach training, imagery and dance classes</td></tr>
+    <tr><td>Validity</td><td>Smith used real teams. Zajonc used insects</td></tr>
+    <tr><td>Reliability</td><td>Standard tests such as 16PF and POMS</td></tr>
+    <tr><td>Individual or situational</td><td>Personality, or the crowd and the coach</td></tr>
+    <tr><td>Ethics</td><td>Children, ill people and animals</td></tr>
+</table>
+
+<div class="exam-tip">Part (b) gives 13 of its 15 marks for <strong>evaluation</strong>. Finish with a judgement.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is the difference between the inverted-U theory and the catastrophe model?</li>
+    <li>What improved after the dance programme?</li>
+    <li>Which type of imagery was linked to confidence?</li>
+    <li>What were trained coaches taught to do?</li>
+    <li>Why did the cockroaches do worse in the maze with others there?</li>
+</ul>
+
+</div>
+</body>
+</html>

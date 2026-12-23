@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.4 — Environmental Psychology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Environmental Psychology</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 3, Section B (option: Environmental psychology)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is one of four <strong>options</strong>. You answer on two of them, for 35 marks each. <strong>Environmental psychology</strong> looks at how places affect us and how we affect them.</p>
+
+<table>
+    <tr><th>Topic</th><th>Type</th><th>Key research</th></tr>
+    <tr><td>Stressors in the environment</td><td>Biological</td><td>Black and Black (2007)</td></tr>
+    <tr><td>Biological rhythms</td><td>Biological</td><td>Czeisler et al. (1982)</td></tr>
+    <tr><td>Recycling and conservation</td><td>Cognitive</td><td>Lord (1994)</td></tr>
+    <tr><td>Ergonomics</td><td>Cognitive</td><td>Drews and Doig (2014)</td></tr>
+    <tr><td>The built environment</td><td>Social</td><td>Ulrich (1984)</td></tr>
+    <tr><td>Territory and personal space</td><td>Social</td><td>Wells (2000)</td></tr>
+</table>
+
+<p><strong>The question has three parts:</strong> (a) 10 marks, explain how the key research helps us to understand something; (b) 15 marks, assess an issue across the whole option; (c) 10 marks, use psychology in a new situation.</p>
+
+<h2>1. Stressors in the environment</h2>
+
+<p><strong>Background.</strong> A <strong>stressor</strong> is something that makes us feel under pressure. Noise, heat, crowding and pollution are examples. We cope less well when it is <strong>unpredictable</strong> and we have <strong>no control</strong>.</p>
+
+<h3>Two systems</h3>
+
+<table>
+    <tr><th></th><th>Sympathomedullary pathway (SAM)</th><th>Hypothalamic pituitary-adrenal system (HPA)</th></tr>
+    <tr><td>Type of stress</td><td>Acute (short-term)</td><td>Chronic (long-term)</td></tr>
+    <tr><td>Speed</td><td>Immediate</td><td>Slower</td></tr>
+    <tr><td>Steps</td><td>Hypothalamus activates the sympathetic branch, which signals the <strong>adrenal medulla</strong></td><td>Hypothalamus releases <strong>CRF</strong>, the pituitary releases <strong>ACTH</strong>, and this signals the <strong>adrenal cortex</strong></td></tr>
+    <tr><td>Hormones</td><td>Adrenaline and noradrenaline</td><td>Cortisol</td></tr>
+    <tr><td>Effects</td><td>Faster heart rate and breathing, less digestion</td><td>Energy is released from stored glucose; the immune system is weakened</td></tr>
+    <tr><td>Ending</td><td>The parasympathetic branch calms the body</td><td>A <strong>feedback</strong> system: high cortisol tells the brain to stop</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Cortisol</strong> is the main hormone of long-term stress. It helps to give a steady supply of energy, but too much for too long lowers the immune system.
+</div>
+
+<p><strong>Evaluation</strong></p>
+
+<ul>
+    <li><strong>Support.</strong> Selye (1936) gave rats stressors such as cold, surgery and too much exercise. The same signs appeared after 6 to 48 hours.</li>
+    <li><strong>Not so general.</strong> Mason (1971) found that different stressors changed cortisol in monkeys in different ways: extreme cold raised it, extreme heat lowered it and exercise did not change it.</li>
+    <li><strong>Useful.</strong> People with <strong>Addison's disease</strong> can't make enough cortisol. They now know to take more when they are under stress.</li>
+    <li><strong>Male bias.</strong> Much of the work was on males. Taylor and others (2000) said that females may <strong>tend and befriend</strong>: protect their young and seek support.</li>
+    <li><strong>Thinking matters.</strong> Lazarus and others said that the response depends on how we judge (<strong>appraise</strong>) the stressor. Biology alone is not enough.</li>
+</ul>
+
+<p><strong>Key research: Black and Black (2007)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if living with aircraft noise is linked to stress and high blood pressure (<strong>hypertension</strong>).</li>
+    <li><strong>Procedure.</strong> Surveys were sent to 1,500 homes, some near <strong>Sydney Airport</strong> and some in a quiet area. 704 were returned complete. Noise was measured in each area. The invitation did not mention aircraft, to avoid bias.</li>
+    <li><strong>Results.</strong> People near the airport were much more annoyed by the noise. They scored lower for health and mental health. They had <strong>2.61 times</strong> the odds of long-term noise stress. People with this stress were more likely to have high blood pressure.</li>
+    <li><strong>Conclusion.</strong> Long-term aircraft noise can harm health and well-being.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Large sample and measured noise. But health was self-reported. The two areas may differ in other ways. It shows a link and not a cause.</p>
+
+<p><strong>Application: managing environmental stress.</strong> Remove the source with thicker windows or limits on night flights. Give people <strong>control</strong> and warning. Teach relaxation.</p>
+
+<h2>2. Biological rhythms</h2>
+
+<table>
+    <tr><th>Rhythm</th><th>Length</th><th>Example</th></tr>
+    <tr><td><strong>Circadian</strong></td><td>About 24 hours</td><td>Sleep and waking</td></tr>
+    <tr><td><strong>Ultradian</strong></td><td>Less than 24 hours</td><td>Stages of sleep</td></tr>
+    <tr><td><strong>Infradian</strong></td><td>More than 24 hours</td><td>The menstrual cycle</td></tr>
+</table>
+
+<p>Our body clock runs for a little <strong>more than 24 hours</strong>. Cues from outside, called <strong>zeitgebers</strong>, reset it. The main one is <strong>light</strong>. <strong>Jet lag</strong> and <strong>shift work</strong> put the clock and the outside world out of step. People may feel tired, unwell and make mistakes.</p>
+
+<p><strong>Key research: Czeisler et al. (1982)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if shift patterns that follow the body clock would help workers.</li>
+    <li><strong>Sample.</strong> 85 men on <strong>rotating</strong> shifts at a minerals plant in Utah, and 68 men on steady shifts as a control.</li>
+    <li><strong>Before.</strong> Shifts moved <strong>backwards</strong> (earlier) every seven days. 29% had fallen asleep at work in the past three months.</li>
+    <li><strong>Change.</strong> Shifts moved <strong>forwards</strong> (later). 33 men still changed every 7 days, and 52 changed every <strong>21 days</strong>. All were taught about sleep.</li>
+    <li><strong>Results.</strong> Workers preferred moving forwards. Complaints that the shifts changed too often fell from <strong>90% to 20%</strong> in the 21-day group. They were happier, and fewer left. Output went up.</li>
+    <li><strong>Conclusion.</strong> Shifts should move <strong>forwards</strong> and change <strong>slowly</strong>.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> A real workplace. But only men, mostly self-report, and the talk about sleep could also have helped.</p>
+
+<p><strong>Application.</strong> For jet lag: change your bedtime before you go, use daylight on arrival and eat at local times. For shifts: move forwards, use bright light at night and keep the bedroom dark in the day.</p>
+
+<h2>3. Recycling and conservation</h2>
+
+<p><strong>Background.</strong> What makes people recycle?</p>
+
+<ul>
+    <li><strong>Ease:</strong> a bin at the door works better than a trip to the tip.</li>
+    <li><strong>Attitudes:</strong> caring helps, but it is often not enough.</li>
+    <li><strong>Norms:</strong> we do what our neighbours do.</li>
+    <li><strong>Feedback and rewards:</strong> seeing results keeps us going.</li>
+</ul>
+
+<p><strong>Key research: Lord (1994)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see which messages and sources change recycling.</li>
+    <li><strong>Sample.</strong> 140 households in one American city.</li>
+    <li><strong>Procedure.</strong> Bins were checked in Week 1. Each house then got a <strong>positive</strong> message (the good that it does) or a <strong>negative</strong> one (the harm if we don't). It came as an <strong>advert</strong>, a <strong>news story</strong> or a <strong>letter from someone they knew</strong>. A control group got nothing. Bins were checked again in Week 2, and people filled in a questionnaire.</li>
+    <li><strong>Results.</strong> All messages helped. <strong>Positive</strong> ones gave the best <strong>attitudes</strong>. A <strong>negative</strong> message from <strong>someone they knew</strong> changed <strong>behaviour</strong> the most, with nearly 8 more items.</li>
+    <li><strong>Conclusion.</strong> Choose the message by what you want to change.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> It measured what people really did. But it lasted only two weeks, and looking in bins without permission is an ethical issue.</p>
+
+<p><strong>Application.</strong> Ask local people to talk to neighbours, make bins easy to use, and post the street's results.</p>
+
+<h2>4. Ergonomics: human factors</h2>
+
+<p><strong>Background.</strong> <strong>Ergonomics</strong> means designing things to suit the people who use them. <strong>Cognitive overload</strong> is having too much to take in. Working memory is limited, so signs can be missed. Being <strong>watched</strong> at work can also add to stress.</p>
+
+<p><strong>Key research: Drews and Doig (2014)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To test a new display of vital signs for intensive care nurses.</li>
+    <li><strong>Sample.</strong> 42 trained nurses, 21 in each group.</li>
+    <li><strong>Procedure.</strong> The usual display has separate numbers. The new one used <strong>shapes, colours and trends</strong> to show how a patient was changing. Nurses judged four simulated patients: early infection, septic shock, a blood clot in the lung and a stable patient.</li>
+    <li><strong>Results.</strong> With the new display, nurses were <strong>faster</strong> and more often <strong>right</strong> about septic shock and the blood clot. They felt less mental effort.</li>
+    <li><strong>Conclusion.</strong> Good design helps people to see patterns, and it could save lives.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Trained nurses, chance allocation and good control. But the patients were not real, and a ward is noisier.</p>
+
+<p><strong>Application.</strong> Put key facts together, keep screens at eye level, use colour only for warnings, and cut false alarms.</p>
+
+<h2>5. The built environment</h2>
+
+<p><strong>Background.</strong> Buildings affect mood and behaviour. Oscar Newman found more crime in tall blocks with long shared halls. <strong>Urban renewal</strong> can improve an area, but moving people away can break up communities.</p>
+
+<p><strong>Key research: Ulrich (1984)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if a view of nature helps people to recover from surgery.</li>
+    <li><strong>Sample.</strong> 46 patients after gall bladder surgery at a hospital in Pennsylvania, in <strong>23 matched pairs</strong>.</li>
+    <li><strong>Procedure.</strong> Hospital <strong>records</strong> were used. In each pair, one had a window facing <strong>trees</strong> and one faced a <strong>brick wall</strong>.</li>
+    <li><strong>Results</strong></li>
+</ul>
+
+<table>
+    <tr><th></th><th>Trees</th><th>Brick wall</th></tr>
+    <tr><td>Days in hospital</td><td>7.96</td><td>8.70</td></tr>
+    <tr><td>Negative notes by nurses, per patient</td><td>1.13</td><td>3.96</td></tr>
+    <tr><td>Strong painkillers</td><td>Fewer</td><td>More</td></tr>
+</table>
+
+<ul>
+    <li><strong>Conclusion.</strong> A view of nature may lower stress and help healing.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Matching gives control, and patients did not know. But it was one type of surgery, and a plain wall may be boring compared with a lively street.</p>
+
+<p><strong>Application.</strong> Hospital gardens, windows by beds, pictures of nature, and low-rise homes with shared green space.</p>
+
+<h2>6. Territory and personal space</h2>
+
+<div class="definition">
+    <strong>Personal space</strong> moves with you. <strong>Territory</strong> stays in one place.
+</div>
+
+<p>Hall described four distances, from intimate (under about half a metre) to public (over about four metres). Culture, sex and the situation change them. At work, people mark their territory with coats, mugs and photographs.</p>
+
+<p><strong>Key research: Wells (2000)</strong></p>
+
+<ul>
+    <li><strong>Aim.</strong> To see if personal items at work are linked to well-being, and if men and women differ.</li>
+    <li><strong>Sample.</strong> 338 office workers from 20 companies in California.</li>
+    <li><strong>Procedure.</strong> A <strong>survey</strong>. Five companies were then studied with interviews, observation and photographs.</li>
+    <li><strong>Results.</strong> Women had about 11 items and men about 7. Women showed family, friends and plants. Men showed sport and achievements. Personal items were linked to being happy with the <strong>space</strong>, then with the <strong>job</strong>, and so to <strong>well-being</strong>. Companies with relaxed rules did better.</li>
+    <li><strong>Conclusion.</strong> Letting staff personalise their desk may be good for them and for the company.</li>
+</ul>
+
+<p><strong>Evaluation.</strong> Several methods agreed. But it is a correlation, and all of the companies were in one area.</p>
+
+<p><strong>Application.</strong> Give people a desk of their own, room for personal items, and enough space on each side.</p>
+
+<h2>7. Ideas for the 15-mark question</h2>
+
+<table>
+    <tr><th>Issue</th><th>Points to use</th></tr>
+    <tr><td>Validity</td><td>Lord looked in bins. Drews used simulated patients</td></tr>
+    <tr><td>Usefulness</td><td>Shifts, hospital design, recycling, safer displays</td></tr>
+    <tr><td>Ethics</td><td>Lord looked at rubbish without asking. Black kept noise out of the invitation</td></tr>
+    <tr><td>Reliability</td><td>Set surveys and displays can be used again</td></tr>
+    <tr><td>Individual or situational</td><td>Most studies show the power of the <strong>place</strong></td></tr>
+</table>
+
+<div class="exam-tip">Part (b) gives 13 of its 15 marks for <strong>evaluation</strong>. Finish with a judgement.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What did Black and Black find about people who lived near the airport?</li>
+    <li>Should shifts move forwards or backwards? Why?</li>
+    <li>Which message changed recycling the most?</li>
+    <li>How long did patients with each view stay in hospital?</li>
+    <li>What is the difference between territory and personal space?</li>
+</ul>
+
+</div>
+</body>
+</html>

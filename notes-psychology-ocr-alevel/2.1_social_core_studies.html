@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.1 — Social Core Studies</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #ea580c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #ea580c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Social Core Studies</h1>
+<p class="spec-ref">OCR A-level Psychology (H567) &mdash; Component 2, Section A (Social area)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>social area</strong> says that behaviour is affected by other people and by the situation. You study two key themes. Each has an older <strong>classic study</strong> and a newer <strong>contemporary study</strong>.</p>
+
+<table>
+    <tr><th>Key theme</th><th>Classic</th><th>Contemporary</th></tr>
+    <tr><td>Responses to people in authority</td><td>Milgram (1963)</td><td>Bocchiaro et al. (2012)</td></tr>
+    <tr><td>Responses to people in need</td><td>Piliavin et al. (1969)</td><td>Levine et al. (2001)</td></tr>
+</table>
+
+<p>For every study, learn the background, method, results and conclusions. Then learn how the two studies in a pair are alike and different, and what the newer one adds.</p>
+
+<h2>1. Milgram (1963): obedience</h2>
+
+<p><strong>Background.</strong> After the Second World War, some people said that Germans were more obedient than others. Milgram wanted to test how far ordinary Americans would obey an order to hurt someone.</p>
+
+<p><strong>Sample.</strong> 40 men aged 20 to 50 from the New Haven area. They answered an advert and were paid $4.50 for turning up.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>The study was at <strong>Yale University</strong>. People were told that it was about memory and punishment.</li>
+    <li>Each man was the "teacher". The "learner", Mr Wallace, was an actor in the next room.</li>
+    <li>The teacher read word pairs. For each mistake he had to give a shock, going up by 15 volts each time, to 450 volts. The shocks were fake.</li>
+    <li>At 300 volts the learner banged on the wall. After 315 volts he went silent.</li>
+    <li>If the teacher wanted to stop, the experimenter used four set <strong>prods</strong>, such as "Please continue."</li>
+</ol>
+
+<p><strong>Results.</strong> All 40 went to at least <strong>300 volts</strong>. 26 of them (<strong>65%</strong>) went to <strong>450 volts</strong>. People had guessed that under 3% would. Many sweated, shook or laughed nervously. Three had seizures.</p>
+
+<p><strong>Conclusions.</strong> Ordinary people will obey an authority even when it goes against their conscience. The setting, the scientific aim and the pressure of the moment all play a part.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Reliability.</strong> The prods and the learner's responses were the same each time, so it is easy to repeat.</li>
+    <li><strong>Validity.</strong> Giving shocks is not an everyday task. But the men's stress suggests that they believed it.</li>
+    <li><strong>Sample.</strong> All men from one area, so it is hard to generalise.</li>
+    <li><strong>Ethics.</strong> They were deceived and distressed, and the prods made it hard to leave. But they were debriefed and met the learner.</li>
+</ul>
+
+<h2>2. Bocchiaro et al. (2012): disobedience and whistle-blowing</h2>
+
+<p><strong>Background.</strong> Milgram's participants could obey or refuse. They had no way to <strong>report</strong> the harm. Bocchiaro wanted to see who would.</p>
+
+<p><strong>Sample.</strong> 149 students at VU University in Amsterdam (96 women, 53 men, average age 20.8). They got 7 euros or course credit. Another 138 students were a <strong>comparison group</strong>.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>Eight pilot tests with 92 students checked that the story was believable and ethical.</li>
+    <li>A male experimenter described a study of <strong>sensory deprivation</strong>. He said that it had made earlier participants panic and see things.</li>
+    <li>He asked each student to write to other students and praise the study, without mentioning the harm.</li>
+    <li>He left the room. Students could <strong>obey</strong> (write it), <strong>disobey</strong> (refuse) or <strong>blow the whistle</strong> by putting a form in a mailbox for the ethics committee.</li>
+    <li>They took personality tests and were debriefed.</li>
+</ol>
+
+<p><strong>Results</strong></p>
+
+<table>
+    <tr><th></th><th>What people did</th><th>What the comparison group said they would do</th></tr>
+    <tr><td>Obey</td><td>76.5%</td><td>3.6%</td></tr>
+    <tr><td>Disobey</td><td>14.1%</td><td>31.9%</td></tr>
+    <tr><td>Blow the whistle</td><td>9.4%</td><td>64.5%</td></tr>
+</table>
+
+<p>There were no clear differences in personality, gender or religion between the groups.</p>
+
+<p><strong>Conclusions.</strong> People obey unjust authority, and they do not expect to. Standing up to authority is hard, and personality does not tell us who will do it.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Sample.</strong> Large, but all students at one university.</li>
+    <li><strong>Validity.</strong> The task was more like real life than giving shocks. 11 suspicious people were left out. But it was still a set-up situation.</li>
+    <li><strong>Ethics.</strong> Pilot tests, approval and a full debrief. But there was deception.</li>
+</ul>
+
+<h2>3. Comparing the authority pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both used a university, a male experimenter and a cover story</td><td>American men in 1963, and Dutch men and women in 2012</td></tr>
+    <tr><td>Both found that most people obeyed</td><td>Milgram's order was to hurt someone. Bocchiaro's was to write something</td></tr>
+    <tr><td>Both deceived people</td><td>Bocchiaro let people report the harm and measured personality</td></tr>
+</table>
+
+<div class="exam-tip"><strong>How far does the newer study change our understanding?</strong> It shows that high obedience is not just "of its time" or only American. It adds that we over-estimate our own courage.</div>
+
+<h2>4. Piliavin et al. (1969): the subway Samaritan</h2>
+
+<p><strong>Background.</strong> In 1964, Kitty Genovese was murdered in New York, and it was reported that many neighbours heard and did nothing. Laboratory studies then found <strong>diffusion of responsibility</strong>: the more people there are, the less each one feels that they must help. Piliavin tested this in real life.</p>
+
+<p><strong>Sample.</strong> About 4,450 passengers on the New York subway, on weekdays between 11am and 3pm.</p>
+
+<p><strong>Procedure</strong></p>
+
+<ol>
+    <li>Teams of four students got on a train. There was a 7½-minute journey with no stops.</li>
+    <li>After about 70 seconds, the male <strong>victim</strong> fell over. He either carried a black <strong>cane</strong> or smelled of alcohol and held a bottle (<strong>drunk</strong>).</li>
+    <li>If nobody helped, a <strong>model</strong> stepped in after about 70 or 150 seconds in some trials.</li>
+    <li>Two female observers noted who helped, how quickly, and what people said.</li>
+</ol>
+
+<p>There were 103 trials.</p>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>The cane victim was helped on <strong>62 of 65</strong> trials before any model stepped in. The drunk victim was helped on <strong>19 of 38</strong>.</li>
+    <li>90% of the first helpers were men.</li>
+    <li>There was no diffusion of responsibility. Groups of seven or more were a little <strong>faster</strong> than groups of three.</li>
+    <li>The longer nobody helped, the more people moved away.</li>
+</ul>
+
+<p><strong>Conclusions.</strong> Piliavin suggested the <strong>cost-reward model</strong>. An emergency makes us feel <strong>aroused</strong>, which is unpleasant. We reduce the feeling by helping, getting help, moving away or deciding that the person does not deserve it. We choose by weighing up costs and rewards.</p>
+
+<table>
+    <tr><th></th><th>Helping</th><th>Not helping</th></tr>
+    <tr><td>Costs</td><td>Danger, disgust, time</td><td>Guilt, being judged</td></tr>
+    <tr><td>Rewards</td><td>Praise, feeling good</td><td>Getting on with your day</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Ecological validity</strong> is high. It was a real train, and nobody knew.</li>
+    <li><strong>Control</strong> is low. People may have seen it more than once.</li>
+    <li><strong>Sample.</strong> Huge, but from one city and only at certain times of day.</li>
+    <li><strong>Ethics.</strong> No consent, deception and no debrief. Some people may have been upset.</li>
+</ul>
+
+<h2>5. Levine et al. (2001): helping in 23 cities</h2>
+
+<p><strong>Background.</strong> Does helping depend on where you live? Levine compared large cities around the world.</p>
+
+<p><strong>Procedure.</strong> In <strong>23 cities</strong> in 23 countries, students acted out three set situations:</p>
+
+<ol>
+    <li><strong>Dropped pen:</strong> does the stranger say something or pick it up?</li>
+    <li><strong>Hurt leg:</strong> someone with a leg brace drops some magazines. Does the stranger help?</li>
+    <li><strong>Blind person:</strong> someone with a white cane waits at a crossing. Does the stranger tell them that the light is green, or help them across?</li>
+</ol>
+
+<p>Levine also collected facts about each city, such as wealth and pace of life.</p>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>Most helpful: <strong>Rio de Janeiro</strong>, 93%. Least helpful: <strong>Kuala Lumpur</strong>, 40%. New York was next to last, at 45%.</li>
+    <li>Richer cities helped <strong>less</strong> (a negative correlation of about -0.43).</li>
+    <li>Countries with <strong>simpatia</strong>, a value of being friendly and helpful, scored about 83%. The others scored about 66%.</li>
+    <li>The three measures agreed with each other.</li>
+</ul>
+
+<p><strong>Conclusions.</strong> Helping strangers is a stable feature of a city, and it is linked to culture and wealth.</p>
+
+<h3>Evaluation</h3>
+
+<ul>
+    <li><strong>Not ethnocentric.</strong> It covered 23 countries. But they were all big cities.</li>
+    <li><strong>Reliability.</strong> The situations were practised and standardised.</li>
+    <li><strong>Validity.</strong> A dropped pen may matter less in some places. Small acts may not show who would help in an emergency.</li>
+    <li><strong>Correlation.</strong> We can't say that wealth <em>causes</em> less helping.</li>
+</ul>
+
+<h2>6. Comparing the need pair</h2>
+
+<table>
+    <tr><th>Similar</th><th>Different</th></tr>
+    <tr><td>Both were field experiments in public places</td><td>One city, and 23 cities</td></tr>
+    <tr><td>Both used actors, so people were deceived</td><td>An emergency, and small everyday problems</td></tr>
+    <tr><td>Both found that help depends on the situation</td><td>Piliavin looked at the victim. Levine looked at the culture</td></tr>
+</table>
+
+<div class="exam-tip">Levine adds <strong>cultural diversity</strong>. Piliavin alone can't tell us if his results are true outside New York.</div>
+
+<h2>7. Social area: strengths and weaknesses</h2>
+
+<ul>
+    <li><strong>Strengths.</strong> It is useful, for example for training staff to speak up. Field studies have high ecological validity.</li>
+    <li><strong>Weaknesses.</strong> It is hard to stay ethical when you test how people behave under pressure. It can ignore individual differences: 35% of Milgram's men did stop.</li>
+</ul>
+
+<h2>8. Model answer: 4 marks</h2>
+
+<p><strong>Question.</strong> Explain how Bocchiaro et al. changes our understanding of responses to people in authority.</p>
+
+<div class="definition">
+    Milgram found that 65% obeyed an order to hurt someone, but his participants had no way to report it. Bocchiaro gave people a mailbox where they could tell a committee. Only 9.4% did, although 64.5% of a comparison group said that they would. So we now know that people not only obey, but also over-estimate how willing they are to stand up to authority.
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What percentage of Milgram's participants went to 450 volts?</li>
+    <li>What three choices did Bocchiaro's participants have?</li>
+    <li>Which victim was helped more in Piliavin's study, and why?</li>
+    <li>What did Levine find about wealth and helping?</li>
+    <li>What is simpatia?</li>
+</ul>
+
+</div>
+</body>
+</html>
