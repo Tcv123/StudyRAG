@@ -790,5 +790,221 @@
  "f7438c47d145": {
   "kind": "text",
   "text": "Du spielst Tennis. Spielst du Tennis?"
+ },
+ "8688b3f6db77": {
+  "kind": "text",
+  "text": "Hallo, hier ist Lea. Letztes Wochenende war ich bei meiner Tante in Köln. Wir haben im Restaurant gegessen und ich hatte Hähnchen. Am Sonntag hat es geregnet, also haben wir Karten gespielt."
+ },
+ "b8d64e82ce24": {
+  "kind": "text",
+  "text": "Achtung, bitte. Das Schwimmbad schließt heute Abend um sechs Uhr und nicht um acht Uhr. Morgen öffnet es um neun Uhr. Das Café bleibt bis sieben Uhr offen. Danke."
+ },
+ "946880260757": {
+  "kind": "text",
+  "text": "Ich heiße Hugo. Ich mag meine Schule, weil die Gebäude modern sind, aber es gibt zu viele Hausaufgaben. Mein Lieblingsfach ist Kunst. Nächstes Jahr möchte ich Spanisch lernen."
+ },
+ "a4599e5504f1": {
+  "kind": "text",
+  "text": "In meiner Stadt gibt es einen neuen Park. Früher war er ein Parkplatz. Jetzt kann man dort Rad fahren und Vögel sehen. Meine Eltern sind froh, weil die Luft sauberer ist. Aber es gibt nicht genug Mülleimer."
+ },
+ "8962f9c950be": {
+  "kind": "text",
+  "text": "Zu meinem Geburtstag wollte ich eine große Party, aber meine Mutter sagte, das ist zu teuer. Am Ende habe ich vier Freunde nach Hause eingeladen. Wir haben Pizza gemacht und gesungen. Das war besser als eine große Party!"
+ },
+ "41a1cbf39c35": {
+  "kind": "text",
+  "text": "Ich bin seit drei Jahren Sänger. Ich reise sehr gern, aber ich vermisse meine Familie. Am schwierigsten ist es, böse Nachrichten online zu lesen. Wenn ich nicht arbeite, koche ich. Eines Tages möchte ich ein Restaurant öffnen."
+ },
+ "6e07baa8253c": {
+  "kind": "text",
+  "text": "Guten Tag, ich habe ein Zimmer für drei Nächte gebucht, aber es gibt ein Problem. Die Dusche funktioniert nicht und es ist sehr laut auf der Straße. Ich möchte ein anderes Zimmer haben. Kostet das Frühstück extra?"
+ },
+ "80bc486c428a": {
+  "kind": "text",
+  "text": "Im Fernsehen sehe ich vor allem Dokumentarfilme. Meine Schwester mag lieber Horrorfilme, aber ich hasse sie. Gestern haben wir zusammen eine Spielshow gesehen. Wir haben eine Stunde lang gelacht. Heute Abend ist der Fernseher kaputt, also werde ich lesen."
+ },
+ "adceec9aa76d": {
+  "kind": "text",
+  "text": "Als ich zwölf war, saß ich immer vor dem Computer. Ich schlief schlecht und meine Noten waren schlecht. Dann hat mich ein Freund in einen Kletterclub eingeladen. Am Anfang hatte ich Angst, aber jetzt gehe ich dreimal pro Woche. Ich bin ruhiger und habe mehr Freunde."
+ },
+ "b7c82a021ce6": {
+  "kind": "text",
+  "text": "Heute sind viele Geschäfte in der Stadtmitte geschlossen. Der Bürgermeister sagt, dass die Leute lieber online kaufen, weil es billiger ist. Die Chefin eines Geschäfts ist nicht dieser Meinung: Sie sagt, das echte Problem ist der Preis für das Parken. Nächsten Monat wird der Bus am Samstag kostenlos sein."
+ },
+ "c6705bacc92c": {
+  "kind": "text",
+  "text": "Ich arbeite ohne Bezahlung in einem Tierheim. Ich wäre gern Tierarzt geworden, aber das Studium ist sehr lang. Am Vormittag putze ich, und am Nachmittag gehe ich mit den Hunden spazieren. Am schönsten ist es, wenn ein Tier eine Familie findet. Leider kaufen viele Leute einen Hund, ohne nachzudenken."
+ },
+ "62063803d1ae": {
+  "kind": "text",
+  "text": "Das Fest in unserem Dorf findet jedes Jahr im August statt. Früher gab es nur einen Markt, aber heute gibt es auch Konzerte. Manche Leute finden es zu laut. Ich denke, dass es gut für das Dorf ist, weil die Besucher Geld ausgeben. Dieses Jahr muss jeder ein eigenes Glas mitbringen, damit es weniger Müll gibt."
+ },
+ "3a4d6e75785c": {
+  "kind": "text",
+  "text": "Vor zwei Jahren ist meine Familie nach Schottland gezogen. Ich wollte nicht gehen, weil ich meine Freunde verlassen musste. Die ersten Monate waren schwer, vor allem wegen der Sprache. Dann bin ich in ein Basketballteam gekommen und alles wurde anders. Wenn ich in mein Land zurückgehen würde, würde ich das Meer sehr vermissen."
+ },
+ "9d6d79b8d8c8": {
+  "kind": "dictation",
+  "text": "Meine Schwester ist sehr lustig. / Wir haben einen großen Garten. / Ich gehe oft ins Kino. / Es gibt hier viele Geschäfte."
+ },
+ "e4733d6b388f": {
+  "kind": "dictation",
+  "text": "Gestern war es sehr heiß. / Letztes Jahr habe ich ein Museum in der Stadt besucht. / Man muss jeden Tag mehr Wasser trinken. / Meine Freunde werden um acht Uhr ankommen."
+ },
+ "a5ca3140f808": {
+  "kind": "dictation",
+  "text": "Der Lehrer spricht zu schnell. / Ich hasse es, am Wochenende zu arbeiten. / Sein Bruder wohnt auf dem Land. / Das Essen war billig und gut."
+ },
+ "0ec96429d6e6": {
+  "kind": "dictation",
+  "text": "Junge Leute verbringen zu viel Zeit online. / Meiner Meinung nach ist Musik wichtig. / Wir könnten die Umwelt besser schützen. / Wenn die Sonne scheint, gehen wir zum Strand."
+ },
+ "5ff75791ad57": {
+  "kind": "dictation",
+  "text": "Meine Mutter arbeitet in einem Büro. / Ich habe kein Geld. / Der Bus kommt in fünf Minuten an. / Unser Haus ist ziemlich alt."
+ },
+ "fe30e29440fc": {
+  "kind": "dictation",
+  "text": "Sie möchte Ärztin werden. / Sie haben schon gefrühstückt. / Mein Lieblingstag ist Freitag. / Ich war nach dem Spiel müde."
+ },
+ "48c9e938dc37": {
+  "kind": "dictation",
+  "text": "Die Straßen sind sauberer als früher. / Niemand hat die Frage verstanden. / Als ich klein war, habe ich gern gemalt. / Das Mädchen, das gut singt, ist meine Cousine."
+ },
+ "98260f5f2341": {
+  "kind": "text",
+  "text": "Ich stehe um Viertel nach sieben auf."
+ },
+ "af0045b74686": {
+  "kind": "text",
+  "text": "Ich habe zwei Schwestern und einen Bruder."
+ },
+ "b1750f469530": {
+  "kind": "text",
+  "text": "Es ist kalt, aber es regnet nicht."
+ },
+ "fc8117d08bb2": {
+  "kind": "text",
+  "text": "Der Bahnhof ist links, nach der Bank."
+ },
+ "e5d0275f9650": {
+  "kind": "text",
+  "text": "Ich mag Geschichte, weil der Lehrer lustig ist."
+ },
+ "9365892343d9": {
+  "kind": "text",
+  "text": "Die Karte kostet fünfzehn Euro."
+ },
+ "a4e2ea40e6be": {
+  "kind": "text",
+  "text": "Ich esse nie Fisch."
+ },
+ "7844193f2efd": {
+  "kind": "text",
+  "text": "Am Samstag werden wir ein Schloss besuchen."
+ },
+ "24f28d36d326": {
+  "kind": "text",
+  "text": "Mein Geburtstag ist am dreizehnten Mai."
+ },
+ "faa793810e9a": {
+  "kind": "text",
+  "text": "Mein Vater arbeitet in einem Krankenhaus."
+ },
+ "0880fa842bd9": {
+  "kind": "text",
+  "text": "Ich habe mein Handy im Bus verloren."
+ },
+ "aacd03d01064": {
+  "kind": "text",
+  "text": "Ich möchte einen Kaffee und eine Flasche Wasser."
+ },
+ "95ef9078828d": {
+  "kind": "text",
+  "text": "Früher habe ich Fußball gespielt, aber jetzt gehe ich schwimmen."
+ },
+ "cd9ed167f2c9": {
+  "kind": "text",
+  "text": "Der Film war ein bisschen lang, aber die Schauspieler waren super."
+ },
+ "5ddcbdb4ab46": {
+  "kind": "text",
+  "text": "Ich möchte nach Italien fahren, aber meine Mutter mag Spanien lieber."
+ },
+ "1eb4eba00cfc": {
+  "kind": "text",
+  "text": "Der Zug um neun Uhr fährt heute nicht. Der nächste fährt um zehn Uhr zwanzig."
+ },
+ "437d7f6f22bd": {
+  "kind": "text",
+  "text": "Meine Schwester ist größer als ich, aber nicht so sportlich."
+ },
+ "e6ab34b4fb10": {
+  "kind": "text",
+  "text": "Ich habe keine Hausaufgaben mehr, also kann ich ausgehen."
+ },
+ "aca656cc9ea3": {
+  "kind": "text",
+  "text": "Wir müssen eine Uniform tragen, und das finde ich praktisch."
+ },
+ "e39aab82ccdb": {
+  "kind": "text",
+  "text": "Ich wohne seit fünf Jahren hier."
+ },
+ "c93e9a302eaa": {
+  "kind": "text",
+  "text": "Vor zwei Jahren habe ich Berlin mit meinen Großeltern besucht."
+ },
+ "434c8c1ecb2a": {
+  "kind": "text",
+  "text": "Wir sind wegen des Schnees zu spät gekommen."
+ },
+ "f37b3dc265df": {
+  "kind": "text",
+  "text": "Wenn ich Zeit habe, werde ich einen Kuchen machen."
+ },
+ "c392e864e239": {
+  "kind": "text",
+  "text": "Zwanzig Prozent der Schüler kommen mit dem Rad, aber die meisten nehmen den Bus."
+ },
+ "42ec12f9bb26": {
+  "kind": "text",
+  "text": "Ich mag weder Tee noch Kaffee."
+ },
+ "14e59011dea4": {
+  "kind": "text",
+  "text": "Mein Bruder hat gerade eine Stelle gefunden."
+ },
+ "51146fafda64": {
+  "kind": "text",
+  "text": "Ich dachte, das Praktikum wäre langweilig, aber ich habe viel gelernt."
+ },
+ "e86a78677d71": {
+  "kind": "text",
+  "text": "Ohne die Hilfe meiner Tante hätte ich meine Prüfungen nie bestanden."
+ },
+ "8e509959b8a3": {
+  "kind": "text",
+  "text": "Obwohl die Stadt klein ist, gibt es immer etwas zu tun."
+ },
+ "15779d1c1065": {
+  "kind": "text",
+  "text": "Ich hätte früher gehen sollen."
+ },
+ "80893321d6f0": {
+  "kind": "text",
+  "text": "Fast die Hälfte der jungen Leute ist mehr als drei Stunden am Tag online."
+ },
+ "7dfcce297432": {
+  "kind": "text",
+  "text": "Statt zu fliegen, sind wir mit dem Zug gefahren."
+ },
+ "5651a0cc39de": {
+  "kind": "text",
+  "text": "Das Geschäft öffnet um neun Uhr, aber nicht am Sonntag."
+ },
+ "5e9ebc522647": {
+  "kind": "text",
+  "text": "Sie raucht seit sechs Monaten nicht mehr und es geht ihr besser."
  }
 }

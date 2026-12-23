@@ -1,0 +1,382 @@
+# Listening and dictation
+## green
+How long do you get to read the questions before the recording starts? | 5 minutes | 1 minute | 15 minutes | 20 minutes
+How many times is each recording played in the listening section? | {Twice||Three times} | {Once||Once} | {Four times||Twice} | {Five times||Five times}
+How many times do you hear each dictation sentence? | Three times | Only once | Four times | Six times
+In which language do you write the dictation? | {NAME} | English | Either one | Both of them
+What do you do in a dictation? | Write exactly what you hear | Translate what you hear | Answer a question about it | Write a short summary
+What is the best use of the reading time? | Underline key words in the questions | Write out the verb tables | Guess all of the answers | Read only the first question
+Can you use a dictionary in the listening paper? | No, never | Yes, at any time | Only at the end | Only in the dictation
+How much of the whole GCSE is the listening paper worth? | 25% | 10% | 40% | 50%
+## green-fr
+[[say: Je me lève à sept heures et quart.]] What time does the speaker get up? | 7:15 | 7:45 | 6:45 | 7:30
+[[say: J'ai deux sœurs et un frère.]] Who is in the speaker's family? | Two sisters and one brother | One sister and two brothers | Two sisters and no brothers | Three brothers and one sister
+[[say: Il fait froid mais il ne pleut pas.]] What is the weather like? | Cold but dry | Cold and wet | Hot but wet | Warm and dry
+[[say: La gare est à gauche, après la banque.]] Where is the station? | On the left, after the bank | On the right, after the bank | On the left, before the bank | Opposite the bank
+[[say: Je préfère l'histoire parce que le prof est drôle.]] Why does the speaker like history? | The teacher is funny | The lessons are easy | The work is useful | The books are short
+[[say: Le billet coûte quinze euros.]] How much is the ticket? | 15 euros | 50 euros | 5 euros | 16 euros
+[[say: Je ne mange jamais de poisson.]] What does the speaker say about fish? | They never eat it | They often eat it | They used to eat it | They want to eat it
+[[say: Samedi, nous allons visiter un château.]] What are they going to do on Saturday? | Visit a castle | Visit a church | Go to the beach | See a film
+[[say: Mon anniversaire est le treize mai.]] When is the speaker's birthday? | 13 May | 3 May | 16 May | 13 March
+[[say: Mon père travaille dans un hôpital.]] Where does the speaker's father work? | In a hospital | In a hotel | In a factory | In a school
+[[say: J'ai perdu mon portable dans le bus.]] What happened? | They lost their phone | They missed their bus | They found a phone | They broke their phone
+[[say: Je voudrais un café et une bouteille d'eau.]] What does the speaker order? | Coffee and water | Tea and water | Coffee and juice | Tea and milk
+## green-es
+[[say: Me levanto a las siete y cuarto.]] What time does the speaker get up? | 7:15 | 7:45 | 6:45 | 7:30
+[[say: Tengo dos hermanas y un hermano.]] Who is in the speaker's family? | Two sisters and one brother | One sister and two brothers | Two sisters and no brothers | Three brothers and one sister
+[[say: Hace frío pero no llueve.]] What is the weather like? | Cold but dry | Cold and wet | Hot but wet | Warm and dry
+[[say: La estación está a la izquierda, después del banco.]] Where is the station? | On the left, after the bank | On the right, after the bank | On the left, before the bank | Opposite the bank
+[[say: Prefiero la historia porque el profesor es divertido.]] Why does the speaker like history? | The teacher is funny | The lessons are easy | The work is useful | The books are short
+[[say: La entrada cuesta quince euros.]] How much is the ticket? | 15 euros | 50 euros | 5 euros | 16 euros
+[[say: Nunca como pescado.]] What does the speaker say about fish? | They never eat it | They often eat it | They used to eat it | They want to eat it
+[[say: El sábado vamos a visitar un castillo.]] What are they going to do on Saturday? | Visit a castle | Visit a church | Go to the beach | See a film
+[[say: Mi cumpleaños es el trece de mayo.]] When is the speaker's birthday? | 13 May | 3 May | 16 May | 13 March
+[[say: Mi padre trabaja en un hospital.]] Where does the speaker's father work? | In a hospital | In a hotel | In a factory | In a school
+[[say: He perdido mi móvil en el autobús.]] What happened? | They lost their phone | They missed their bus | They found a phone | They broke their phone
+[[say: Quisiera un café y una botella de agua.]] What does the speaker order? | Coffee and water | Tea and water | Coffee and juice | Tea and milk
+## green-de
+[[say: Ich stehe um Viertel nach sieben auf.]] What time does the speaker get up? | 7:15 | 7:45 | 6:45 | 7:30
+[[say: Ich habe zwei Schwestern und einen Bruder.]] Who is in the speaker's family? | Two sisters and one brother | One sister and two brothers | Two sisters and no brothers | Three brothers and one sister
+[[say: Es ist kalt, aber es regnet nicht.]] What is the weather like? | Cold but dry | Cold and wet | Hot but wet | Warm and dry
+[[say: Der Bahnhof ist links, nach der Bank.]] Where is the station? | On the left, after the bank | On the right, after the bank | On the left, before the bank | Opposite the bank
+[[say: Ich mag Geschichte, weil der Lehrer lustig ist.]] Why does the speaker like history? | The teacher is funny | The lessons are easy | The work is useful | The books are short
+[[say: Die Karte kostet fünfzehn Euro.]] How much is the ticket? | 15 euros | 50 euros | 5 euros | 16 euros
+[[say: Ich esse nie Fisch.]] What does the speaker say about fish? | They never eat it | They often eat it | They used to eat it | They want to eat it
+[[say: Am Samstag werden wir ein Schloss besuchen.]] What are they going to do on Saturday? | Visit a castle | Visit a church | Go to the beach | See a film
+[[say: Mein Geburtstag ist am dreizehnten Mai.]] When is the speaker's birthday? | 13 May | 3 May | 16 May | 13 March
+[[say: Mein Vater arbeitet in einem Krankenhaus.]] Where does the speaker's father work? | In a hospital | In a hotel | In a factory | In a school
+[[say: Ich habe mein Handy im Bus verloren.]] What happened? | They lost their phone | They missed their bus | They found a phone | They broke their phone
+[[say: Ich möchte einen Kaffee und eine Flasche Wasser.]] What does the speaker order? | Coffee and water | Tea and water | Coffee and juice | Tea and milk
+## amber
+A speaker says one thing, then “but”, then something else. What should you do? | Wait for the second part before you answer | Write the first thing you hear | Leave the question blank | Write both parts in {NAME}
+You hear a word that you do not know. What is the best thing to do? | Keep listening for words you do know | Stop and think about that word only | Write the word in {NAME} | Leave that page and go on
+The question asks for ONE detail and you hear two. What should you write? | Only one, the one you are sure of | Both, in case one is wrong | Neither, and wait for the next | Two guesses with a question mark
+Why should you check endings in a dictation? | Some endings are silent or sound the same | They are always worth more marks | The teacher reads them more loudly | They are printed on the paper
+What helps you to spell a word that you have never seen before? | The sound and spelling rules you know | The English word that means the same | The number of letters in the word | The first word of the sentence
+Some dictation words are not on the vocabulary list. What does this test? | How well you link sounds to spellings | How many rare words you know | How fast you can write in English | How well you can translate
+## amber-fr
+[[say: Avant, je jouais au foot, mais maintenant je fais de la natation.]] Which sport does the speaker do now? | Swimming | Football | Cycling | Tennis
+[[say: Le film était un peu long, mais les acteurs étaient excellents.]] What was good about the film? | The actors | The length | The music | The story
+[[say: Je voudrais aller en Italie, mais ma mère préfère l'Espagne.]] Who prefers Spain? | The mother | The speaker | The father | The brother
+[[say: Le train de neuf heures est annulé. Le prochain part à dix heures vingt.]] When does the next train leave? | 10:20 | 9:00 | 10:10 | 9:20
+[[say: Ma sœur est plus grande que moi, mais moins sportive.]] What do we learn about the sister? | She is taller but less sporty | She is taller and more sporty | She is shorter but more sporty | She is shorter and less sporty
+[[say: Je n'ai plus de devoirs, donc je peux sortir.]] Why can the speaker go out? | The homework is finished | The rain has stopped | The exams are over | The parents are away
+[[say: On doit porter un uniforme, ce que je trouve pratique.]] What does the speaker think of the uniform? | It is practical | It is expensive | It is ugly | It is old-fashioned
+[[say: J'habite ici depuis cinq ans.]] What does the speaker say about living here? | They have lived here for five years | They lived here five years ago | They will live here for five years | They have lived here for fifteen years
+[[say: Il y a deux ans, j'ai visité Paris avec mes grands-parents.]] When did the speaker visit Paris? | Two years ago | Two weeks ago | In two years | For two years
+[[say: Nous sommes arrivés en retard à cause de la neige.]] Why were they late? | Because of the snow | Because of the traffic | Because of the train | Because of the rain
+[[say: Si j'ai le temps, je ferai un gâteau.]] What will the speaker do if there is time? | Make a cake | Go for a walk | Clean the house | Read a book
+[[say: Vingt pour cent des élèves viennent à vélo, mais la plupart prennent le bus.]] How do most students come to school? | By bus | By bike | By car | On foot
+[[say: Je n'aime ni le thé ni le café.]] What do we learn about tea and coffee? | They like neither tea nor coffee | They like tea but not coffee | They like coffee but not tea | They like both tea and coffee
+[[say: Mon frère vient de trouver un emploi.]] What has the brother just done? | Found a job | Left his job | Passed an exam | Bought a flat
+## amber-es
+[[say: Antes jugaba al fútbol, pero ahora hago natación.]] Which sport does the speaker do now? | Swimming | Football | Cycling | Tennis
+[[say: La película fue un poco larga, pero los actores fueron excelentes.]] What was good about the film? | The actors | The length | The music | The story
+[[say: Me gustaría ir a Italia, pero mi madre prefiere Francia.]] Who prefers France? | The mother | The speaker | The father | The brother
+[[say: El tren de las nueve está cancelado. El próximo sale a las diez y veinte.]] When does the next train leave? | 10:20 | 9:00 | 10:10 | 9:20
+[[say: Mi hermana es más alta que yo, pero menos deportista.]] What do we learn about the sister? | She is taller but less sporty | She is taller and more sporty | She is shorter but more sporty | She is shorter and less sporty
+[[say: Ya no tengo deberes, así que puedo salir.]] Why can the speaker go out? | The homework is finished | The rain has stopped | The exams are over | The parents are away
+[[say: Tenemos que llevar uniforme, y me parece práctico.]] What does the speaker think of the uniform? | It is practical | It is expensive | It is ugly | It is old-fashioned
+[[say: Vivo aquí desde hace cinco años.]] What does the speaker say about living here? | They have lived here for five years | They lived here five years ago | They will live here for five years | They have lived here for fifteen years
+[[say: Hace dos años visité Madrid con mis abuelos.]] When did the speaker visit Madrid? | Two years ago | Two weeks ago | In two years | For two years
+[[say: Llegamos tarde a causa de la nieve.]] Why were they late? | Because of the snow | Because of the traffic | Because of the train | Because of the rain
+[[say: Si tengo tiempo, haré una tarta.]] What will the speaker do if there is time? | Make a cake | Go for a walk | Clean the house | Read a book
+[[say: El veinte por ciento de los alumnos viene en bici, pero la mayoría coge el autobús.]] How do most students come to school? | By bus | By bike | By car | On foot
+[[say: No me gusta ni el té ni el café.]] What do we learn about tea and coffee? | They like neither tea nor coffee | They like tea but not coffee | They like coffee but not tea | They like both tea and coffee
+[[say: Mi hermano acaba de encontrar un trabajo.]] What has the brother just done? | Found a job | Left his job | Passed an exam | Bought a flat
+## amber-de
+[[say: Früher habe ich Fußball gespielt, aber jetzt gehe ich schwimmen.]] Which sport does the speaker do now? | Swimming | Football | Cycling | Tennis
+[[say: Der Film war ein bisschen lang, aber die Schauspieler waren super.]] What was good about the film? | The actors | The length | The music | The story
+[[say: Ich möchte nach Italien fahren, aber meine Mutter mag Spanien lieber.]] Who prefers Spain? | The mother | The speaker | The father | The brother
+[[say: Der Zug um neun Uhr fährt heute nicht. Der nächste fährt um zehn Uhr zwanzig.]] When does the next train leave? | 10:20 | 9:00 | 10:10 | 9:20
+[[say: Meine Schwester ist größer als ich, aber nicht so sportlich.]] What do we learn about the sister? | She is taller but less sporty | She is taller and more sporty | She is shorter but more sporty | She is shorter and less sporty
+[[say: Ich habe keine Hausaufgaben mehr, also kann ich ausgehen.]] Why can the speaker go out? | The homework is finished | The rain has stopped | The exams are over | The parents are away
+[[say: Wir müssen eine Uniform tragen, und das finde ich praktisch.]] What does the speaker think of the uniform? | It is practical | It is expensive | It is ugly | It is old-fashioned
+[[say: Ich wohne seit fünf Jahren hier.]] What does the speaker say about living here? | They have lived here for five years | They lived here five years ago | They will live here for five years | They have lived here for fifteen years
+[[say: Vor zwei Jahren habe ich Berlin mit meinen Großeltern besucht.]] When did the speaker visit Berlin? | Two years ago | Two weeks ago | In two years | For two years
+[[say: Wir sind wegen des Schnees zu spät gekommen.]] Why were they late? | Because of the snow | Because of the traffic | Because of the train | Because of the rain
+[[say: Wenn ich Zeit habe, werde ich einen Kuchen machen.]] What will the speaker do if there is time? | Make a cake | Go for a walk | Clean the house | Read a book
+[[say: Zwanzig Prozent der Schüler kommen mit dem Rad, aber die meisten nehmen den Bus.]] How do most students come to school? | By bus | By bike | By car | On foot
+[[say: Ich mag weder Tee noch Kaffee.]] What do we learn about tea and coffee? | They like neither tea nor coffee | They like tea but not coffee | They like coffee but not tea | They like both tea and coffee
+[[say: Mein Bruder hat gerade eine Stelle gefunden.]] What has the brother just done? | Found a job | Left his job | Passed an exam | Bought a flat
+## red
+A question asks for the speaker's opinion: P (positive), N (negative) or P+N. When is P+N right? | When you hear a good point and a bad point | When you are not sure which one it is | When the speaker talks for a long time | When two different people are speaking
+Why is it risky to answer as soon as you hear a word from the question? | The speaker may use it to describe something else | The same word is never used in the right answer | The word is always said in the wrong tense | The recording always gives the answer first
+## red-fr
+[[say: Je pensais que le stage serait ennuyeux, mais en fait j'ai beaucoup appris.]] What did the speaker think of the work experience in the end? | It was useful | It was boring | It was tiring | It was too short
+[[say: Sans l'aide de ma tante, je n'aurais jamais réussi mes examens.]] What do we learn about the exams? | The aunt's help led to success | The aunt failed her exams | The aunt never offered to help | The speaker failed without help
+[[say: Bien que la ville soit petite, il y a toujours quelque chose à faire.]] What does the speaker say about the town? | It is small but there is a lot to do | It is small and there is little to do | It is big and there is a lot to do | It is big but there is little to do
+[[say: J'aurais dû partir plus tôt.]] What does the speaker regret? | Not leaving earlier | Leaving too early | Not staying longer | Leaving without paying
+[[say: Presque la moitié des jeunes passent plus de trois heures par jour en ligne.]] What is true of almost half of young people? | They spend over three hours a day online | They spend under three hours a day online | They go online three times a day | They have been online for three years
+[[say: Au lieu de prendre l'avion, nous avons décidé de voyager en train.]] How did they travel? | By train instead of by plane | By plane instead of by train | By train and then by plane | By plane and then by car
+[[say: Le magasin ouvre à neuf heures, sauf le dimanche.]] When does the shop not open at nine? | On Sundays | On Saturdays | On Mondays | On Fridays
+[[say: Elle a arrêté de fumer il y a six mois, et elle se sent mieux.]] What do we learn? | She stopped smoking six months ago | She started smoking six months ago | She will stop smoking in six months | She smoked for only six months
+## red-es
+[[say: Pensaba que las prácticas serían aburridas, pero en realidad aprendí mucho.]] What did the speaker think of the work experience in the end? | It was useful | It was boring | It was tiring | It was too short
+[[say: Sin la ayuda de mi tía, nunca habría aprobado mis exámenes.]] What do we learn about the exams? | The aunt's help led to success | The aunt failed her exams | The aunt never offered to help | The speaker failed without help
+[[say: Aunque la ciudad es pequeña, siempre hay algo que hacer.]] What does the speaker say about the town? | It is small but there is a lot to do | It is small and there is little to do | It is big and there is a lot to do | It is big but there is little to do
+[[say: Debería haber salido más temprano.]] What does the speaker regret? | Not leaving earlier | Leaving too early | Not staying longer | Leaving without paying
+[[say: Casi la mitad de los jóvenes pasa más de tres horas al día en línea.]] What is true of almost half of young people? | They spend over three hours a day online | They spend under three hours a day online | They go online three times a day | They have been online for three years
+[[say: En vez de coger el avión, decidimos viajar en tren.]] How did they travel? | By train instead of by plane | By plane instead of by train | By train and then by plane | By plane and then by car
+[[say: La tienda abre a las nueve, excepto los domingos.]] When does the shop not open at nine? | On Sundays | On Saturdays | On Mondays | On Fridays
+[[say: Dejó de fumar hace seis meses, y ella se siente mejor.]] What do we learn? | She stopped smoking six months ago | She started smoking six months ago | She will stop smoking in six months | She smoked for only six months
+## red-de
+[[say: Ich dachte, das Praktikum wäre langweilig, aber ich habe viel gelernt.]] What did the speaker think of the work experience in the end? | It was useful | It was boring | It was tiring | It was too short
+[[say: Ohne die Hilfe meiner Tante hätte ich meine Prüfungen nie bestanden.]] What do we learn about the exams? | The aunt's help led to success | The aunt failed her exams | The aunt never offered to help | The speaker failed without help
+[[say: Obwohl die Stadt klein ist, gibt es immer etwas zu tun.]] What does the speaker say about the town? | It is small but there is a lot to do | It is small and there is little to do | It is big and there is a lot to do | It is big but there is little to do
+[[say: Ich hätte früher gehen sollen.]] What does the speaker regret? | Not leaving earlier | Leaving too early | Not staying longer | Leaving without paying
+[[say: Fast die Hälfte der jungen Leute ist mehr als drei Stunden am Tag online.]] What is true of almost half of young people? | They spend over three hours a day online | They spend under three hours a day online | They go online three times a day | They have been online for three years
+[[say: Statt zu fliegen, sind wir mit dem Zug gefahren.]] How did they travel? | By train instead of by plane | By plane instead of by train | By train and then by plane | By plane and then by car
+[[say: Das Geschäft öffnet um neun Uhr, aber nicht am Sonntag.]] When does the shop not open at nine? | On Sundays | On Saturdays | On Mondays | On Fridays
+[[say: Sie raucht seit sechs Monaten nicht mehr und es geht ihr besser.]] What do we learn? | She stopped smoking six months ago | She started smoking six months ago | She will stop smoking in six months | She smoked for only six months
+## rules
+What should you do in the 5 minutes of reading time? | Read every question, underline key words and predict the words you might hear.
+How many times is each listening recording played? | {Twice||Three times}
+How many times is each dictation sentence read? | Three times: all of it, then in short parts, then all of it again.
+What should you do during the first reading of a dictation sentence? | Listen for the meaning. Do not write every word yet.
+What should you do in the last reading of a dictation sentence? | Check each word, its ending and any accents.
+Why do speakers in listening exams change their minds? | To test that you wait for the whole answer. Listen for “but”, “however” and “in the end”.
+Name three time clues to listen for. | Yesterday, now and tomorrow words, plus the verb endings.
+What do you do if you miss an answer? | Leave a gap, move on, and fill it in the next time you hear it.
+Should you ever leave a multiple-choice question blank? | No. A guess might be right and you do not lose marks.
+In which language do you answer the comprehension questions? | English. Only the dictation is in {NAME}.
+How should you practise dictation at home? | Listen to a short sentence, write it, check it against the text, then say the hard words aloud.
+What is a distractor? | A detail that you hear which is not the answer, put there to test careful listening.
+## rules-fr
+Which French letters are often silent at the end of a word? | s, t, d, x, p and the final e: petit, grand, deux
+How do é, er and ez sound at the end of a word? | The same: allé, aller, allez
+How does “eau” sound? | Like “oh”: beau, l'eau. The spellings au and o can sound the same.
+How do “on”, “an” and “in” sound? | Through the nose: maison, enfant, matin
+How does “oi” sound? | Like “wa”: moi, trois, voiture
+How does “ch” sound in French? | Like English “sh”: chat, chercher
+How does “ille” usually sound? | Like “ee-y”: famille, fille (but ville sounds like “veel”)
+What is a liaison? | A silent last letter is heard before a vowel: les amis sounds like “lez-amis”.
+## rules-es
+Which letter is always silent in Spanish? | h: hola, hermano
+How do “b” and “v” sound in Spanish? | The same: vaca and baca sound alike, so learn the spelling.
+How does “ll” sound? | Like an English “y”: llamar, calle
+How does “j” sound? | A strong “h” from the throat: jugar, trabajo
+How do “ge” and “gi” sound? | Like the Spanish j: gente, gimnasio
+How does “ñ” sound? | Like “ny” in canyon: España, mañana
+What does “qu” sound like? | Like “k”: queso, quiero
+What does an accent on a vowel tell you? | That part of the word is said more strongly: jugó, está, inglés
+## rules-de
+How does “w” sound in German? | Like an English “v”: wohnen, Wasser
+How does “v” usually sound in German? | Like an English “f”: Vater, vier
+How does “z” sound in German? | Like “ts”: Zeit, zehn
+How do “ei” and “ie” sound? | ei sounds like “eye” (mein); ie sounds like “ee” (sieben)
+How do “ä”, “ö” and “ü” change a word? | They are different sounds from a, o, u and can change the meaning: schon (already), schön (beautiful)
+How does “sch” sound? | Like English “sh”: Schule. St and sp at the start sound like “sht” and “shp”.
+How do “b”, “d” and “g” sound at the end of a word? | Harder, like p, t and k: gelb, Hund, Tag
+What must you remember about nouns in a German dictation? | Every noun starts with a capital letter: der Hund, die Schule.
+## tr
+My sister is very funny. | Ma sœur est très drôle. | Mi hermana es muy divertida. | Meine Schwester ist sehr lustig.
+We have a big garden. | Nous avons un grand jardin. | Tenemos un jardín grande. | Wir haben einen großen Garten.
+I often go to the cinema. | Je vais souvent au cinéma. | Voy al cine a menudo. | Ich gehe oft ins Kino.
+There are many shops here. | Il y a beaucoup de magasins ici. | Hay muchas tiendas aquí. | Es gibt hier viele Geschäfte.
+Yesterday it was very hot. | Hier, il a fait très chaud. | Ayer hizo mucho calor. | Gestern war es sehr heiß.
+Last year I visited a museum in the city. | L'année dernière, j'ai visité un musée en ville. | El año pasado visité un museo en la ciudad. | Letztes Jahr habe ich ein Museum in der Stadt besucht.
+You must drink more water every day. | Il faut boire plus d'eau tous les jours. | Hay que beber más agua todos los días. | Man muss jeden Tag mehr Wasser trinken.
+My friends will arrive at eight o'clock. | Mes amis vont arriver à huit heures. | Mis amigos van a llegar a las ocho. | Meine Freunde werden um acht Uhr ankommen.
+The teacher speaks too quickly. | Le professeur parle trop vite. | El profesor habla demasiado rápido. | Der Lehrer spricht zu schnell.
+I hate working at the weekend. | Je déteste travailler le week-end. | Odio trabajar los fines de semana. | Ich hasse es, am Wochenende zu arbeiten.
+His brother lives in the country. | Son frère habite à la campagne. | Su hermano vive en el campo. | Sein Bruder wohnt auf dem Land.
+The food was cheap and good. | La nourriture était bon marché et bonne. | La comida era barata y buena. | Das Essen war billig und gut.
+Young people spend too much time online. | Les jeunes passent trop de temps en ligne. | Los jóvenes pasan demasiado tiempo en línea. | Junge Leute verbringen zu viel Zeit online.
+In my opinion, music is important. | À mon avis, la musique est importante. | En mi opinión, la música es importante. | Meiner Meinung nach ist Musik wichtig.
+We could protect the environment better. | Nous pourrions mieux protéger l'environnement. | Podríamos proteger mejor el medio ambiente. | Wir könnten die Umwelt besser schützen.
+If it is sunny, we will go to the beach. | S'il y a du soleil, nous irons à la plage. | Si hace sol, iremos a la playa. | Wenn die Sonne scheint, gehen wir zum Strand.
+My mother works in an office. | Ma mère travaille dans un bureau. | Mi madre trabaja en una oficina. | Meine Mutter arbeitet in einem Büro.
+I do not have any money. | Je n'ai pas d'argent. | No tengo dinero. | Ich habe kein Geld.
+The bus arrives in five minutes. | Le bus arrive dans cinq minutes. | El autobús llega en cinco minutos. | Der Bus kommt in fünf Minuten an.
+Our house is quite old. | Notre maison est assez vieille. | Nuestra casa es bastante vieja. | Unser Haus ist ziemlich alt.
+She wants to become a doctor. | Elle veut devenir médecin. | Ella quiere ser médica. | Sie möchte Ärztin werden.
+They have already eaten breakfast. | Ils ont déjà pris le petit-déjeuner. | Ya han desayunado. | Sie haben schon gefrühstückt.
+My favourite day is Friday. | Mon jour préféré est le vendredi. | Mi día favorito es el viernes. | Mein Lieblingstag ist Freitag.
+I was tired after the match. | J'étais fatigué après le match. | Estaba cansado después del partido. | Ich war nach dem Spiel müde.
+The streets are cleaner than before. | Les rues sont plus propres qu'avant. | Las calles están más limpias que antes. | Die Straßen sind sauberer als früher.
+Nobody understood the question. | Personne n'a compris la question. | Nadie entendió la pregunta. | Niemand hat die Frage verstanden.
+When I was little, I liked drawing. | Quand j'étais petit, j'aimais dessiner. | Cuando era pequeño, me gustaba dibujar. | Als ich klein war, habe ich gern gemalt.
+The girl who sings well is my cousin. | La fille qui chante bien est ma cousine. | La chica que canta bien es mi prima. | Das Mädchen, das gut singt, ist meine Cousine.
+## dictations
+7
+## w-green
+> plain | 3 | Describe
+en Describe three useful things to do in the reading time before a listening exam.
+* a | underline the key words in each question
+* a | think of words you might hear in {NAME}
+* a | check what kind of answer is needed, such as a time, a place or an opinion
+> plain | 3 | Describe
+en Describe how to use the three readings of a dictation sentence.
+* a | first reading: listen for the meaning
+* a | second reading: write down each part
+* a | last reading: check spelling, endings and accents
+> plain | 2 | Explain
+en Explain why you should not write down the first answer that you hear.
+* a | the speaker may change their mind or correct what they said
+* a | there are often extra details that are not the answer
+> plain | 2 | Give
+en Give two reasons why an answer in the comprehension section might get no marks even when you understood the recording.
+* a | it was written in {NAME} and not in English
+* a | it left out a detail that the question asked for, or added a wrong one
+## w-amber
+> in | 5 | Translate
+en The girl never eats breakfast because she gets up too late. Yesterday she was hungry at ten o'clock.
+fr La fille ne prend jamais le petit-déjeuner parce qu'elle se lève trop tard. Hier, elle avait faim à dix heures.
+es La chica nunca desayuna porque se levanta demasiado tarde. Ayer tenía hambre a las diez.
+de Das Mädchen frühstückt nie, weil es zu spät aufsteht. Gestern hatte es um zehn Uhr Hunger.
+> read | 4 | Read
+en This is the script of a recording. Read it and answer in English.
+fr Bonjour, je m'appelle Karim. Avant, je mangeais beaucoup de chocolat, mais j'ai arrêté il y a un mois. Maintenant, je mange des fruits et je dors mieux. Mon frère trouve ça bizarre.
+es Hola, me llamo Karim. Antes comía mucho chocolate, pero dejé de comerlo hace un mes. Ahora como fruta y duermo mejor. Mi hermano piensa que es raro.
+de Hallo, ich heiße Karim. Früher habe ich viel Schokolade gegessen, aber seit einem Monat esse ich keine mehr. Jetzt esse ich Obst und schlafe besser. Mein Bruder findet das komisch.
+* What did Karim use to eat a lot of? | chocolate
+* When did he stop? | a month ago
+* What good effect has he noticed? | he sleeps better
+* What does his brother think? | it is strange or odd
+> plain | 4 | Explain
+en Explain how you can answer correctly when a recording contains words that you have never met.
+* a | use the words around it to work out the meaning
+* a | look for words that are like English words
+* a | use the tone of voice and words such as “but” or “luckily”
+* a | read the question again, because it tells you what kind of information to expect
+> plain | 4 | Explain
+en Explain how tenses can change the answer in a listening question. Use examples in English.
+* a | a speaker may talk about the past and the present in one recording
+* a | the question may ask about only one of them, such as “now”
+* a | time words such as “before” or “next year” show which one is meant
+* a | verb endings and helping verbs also show the tense
+## w-red
+> in | 10 | Translate
+en I used to think that languages were useless, but last summer I worked in a hotel. The customers came from many countries, and I could help them because I spoke {NAME}. If I have the chance, I will go back next year. Without that experience, I would never have chosen this subject.
+fr Je pensais que les langues étaient inutiles, mais l'été dernier, j'ai travaillé dans un hôtel. Les clients venaient de beaucoup de pays, et je pouvais les aider parce que je parlais français. Si j'ai la chance, j'y retournerai l'année prochaine. Sans cette expérience, je n'aurais jamais choisi cette matière.
+es Pensaba que los idiomas eran inútiles, pero el verano pasado trabajé en un hotel. Los clientes venían de muchos países, y podía ayudarlos porque hablaba español. Si tengo la oportunidad, volveré el año que viene. Sin esa experiencia, nunca habría elegido esta asignatura.
+de Ich dachte, Sprachen wären nutzlos, aber letzten Sommer habe ich in einem Hotel gearbeitet. Die Kunden kamen aus vielen Ländern, und ich konnte ihnen helfen, weil ich Deutsch sprach. Wenn ich die Chance habe, werde ich nächstes Jahr zurückkommen. Ohne diese Erfahrung hätte ich dieses Fach nie gewählt.
+> plain | 6 | Explain
+en A student gets most of their listening answers half right. Explain a plan that would help them to improve before the exam.
+* a | do short listening tasks often, not one long one
+* a | read the transcript afterwards and mark the words that were missed
+* a | learn small words that change the meaning, such as never, except, almost and but
+* a | practise numbers, times and dates, which are easy to mix up
+* a | learn the sound and spelling rules and do dictations
+* a | practise with full sample papers and check how much detail the mark scheme wants
+## practice
+> listen | 4 | Listen
+fr Salut, c'est Léa. Le week-end dernier, je suis allée chez ma tante à Lyon. Nous avons mangé au restaurant et j'ai pris du poulet. Dimanche, il a plu, donc nous avons joué aux cartes.
+es Hola, soy Lea. El fin de semana pasado fui a casa de mi tía en Granada. Comimos en un restaurante y tomé pollo. El domingo llovió, así que jugamos a las cartas.
+de Hallo, hier ist Lea. Letztes Wochenende war ich bei meiner Tante in Köln. Wir haben im Restaurant gegessen und ich hatte Hähnchen. Am Sonntag hat es geregnet, also haben wir Karten gespielt.
+* Who did Léa visit? | her aunt
+* What did she eat? | chicken
+* What was the weather like on Sunday? | it rained
+* What did they do on Sunday? | played cards
+> listen | 4 | Listen
+fr Attention, s'il vous plaît. La piscine ferme ce soir à six heures et non à huit heures. Demain, elle ouvre à neuf heures. Le café reste ouvert jusqu'à sept heures. Merci.
+es Atención, por favor. La piscina cierra esta tarde a las seis y no a las ocho. Mañana abre a las nueve. La cafetería está abierta hasta las siete. Gracias.
+de Achtung, bitte. Das Schwimmbad schließt heute Abend um sechs Uhr und nicht um acht Uhr. Morgen öffnet es um neun Uhr. Das Café bleibt bis sieben Uhr offen. Danke.
+* Which place is the announcement about? | the swimming pool
+* What time does it close this evening? | six o'clock
+* When does it open tomorrow? | nine o'clock
+* What is open until seven? | the café
+> listen | 4 | Listen
+fr Je m'appelle Hugo. J'aime mon collège parce que les bâtiments sont modernes, mais il y a trop de devoirs. Ma matière préférée est le dessin. L'année prochaine, je voudrais étudier l'espagnol.
+es Me llamo Hugo. Me gusta mi instituto porque los edificios son modernos, pero hay demasiados deberes. Mi asignatura favorita es el dibujo. El año que viene me gustaría estudiar francés.
+de Ich heiße Hugo. Ich mag meine Schule, weil die Gebäude modern sind, aber es gibt zu viele Hausaufgaben. Mein Lieblingsfach ist Kunst. Nächstes Jahr möchte ich Spanisch lernen.
+* What does Hugo like about his school? | the modern buildings
+* What does he dislike? | too much homework
+* What is his favourite subject? | art or drawing
+* When does he want to start another language? | next year
+> listen | 5 | Listen
+fr Dans ma ville, il y a un nouveau parc. Avant, c'était un parking. Maintenant, on peut y faire du vélo et regarder les oiseaux. Mes parents sont contents parce que l'air est plus propre. Mais il n'y a pas assez de poubelles.
+es En mi ciudad hay un parque nuevo. Antes era un aparcamiento. Ahora se puede montar en bici y mirar los pájaros. Mis padres están contentos porque el aire es más limpio. Pero no hay suficientes papeleras.
+de In meiner Stadt gibt es einen neuen Park. Früher war er ein Parkplatz. Jetzt kann man dort Rad fahren und Vögel sehen. Meine Eltern sind froh, weil die Luft sauberer ist. Aber es gibt nicht genug Mülleimer.
+* What is new in the town? | a park
+* What was there before? | a car park
+* Give one thing that you can do there. | cycle or watch birds
+* Why are the parents pleased? | the air is cleaner
+* What is the problem? | not enough bins
+> listen | 5 | Listen
+fr Pour mon anniversaire, je voulais une grande fête, mais ma mère a dit que c'était trop cher. Finalement, j'ai invité quatre amis à la maison. On a fait des pizzas et on a chanté. C'était mieux qu'une grande fête !
+es Para mi cumpleaños quería una fiesta grande, pero mi madre dijo que era demasiado caro. Al final invité a cuatro amigos a casa. Hicimos pizzas y cantamos. ¡Fue mejor que una fiesta grande!
+de Zu meinem Geburtstag wollte ich eine große Party, aber meine Mutter sagte, das ist zu teuer. Am Ende habe ich vier Freunde nach Hause eingeladen. Wir haben Pizza gemacht und gesungen. Das war besser als eine große Party!
+* What did the speaker want at first? | a big party
+* Why was it not possible? | it was too expensive
+* How many friends came? | four
+* What did they make? | pizzas
+* What does the speaker think of it now? | it was better than a big party
+> listen | 5 | Listen
+fr Je suis chanteur depuis trois ans. J'adore voyager, mais ma famille me manque. Le plus difficile, c'est de lire des messages méchants en ligne. Quand je ne travaille pas, je fais la cuisine. Un jour, je voudrais ouvrir un restaurant.
+es Soy cantante desde hace tres años. Me encanta viajar, pero echo de menos a mi familia. Lo más difícil es leer mensajes crueles en línea. Cuando no trabajo, cocino. Un día me gustaría abrir un restaurante.
+de Ich bin seit drei Jahren Sänger. Ich reise sehr gern, aber ich vermisse meine Familie. Am schwierigsten ist es, böse Nachrichten online zu lesen. Wenn ich nicht arbeite, koche ich. Eines Tages möchte ich ein Restaurant öffnen.
+* How long has the speaker been a singer? | three years
+* What does the speaker miss? | their family
+* What is the most difficult thing? | nasty messages online
+* What does the speaker do when not working? | cooks
+* What is the speaker's dream? | to open a restaurant
+> listen | 5 | Listen
+fr Bonjour, j'ai réservé une chambre pour trois nuits, mais il y a un problème. La douche ne marche pas et il y a beaucoup de bruit dans la rue. Je voudrais changer de chambre. Est-ce que le petit-déjeuner est compris ?
+es Hola, he reservado una habitación para tres noches, pero hay un problema. La ducha no funciona y hay mucho ruido en la calle. Me gustaría cambiar de habitación. ¿El desayuno está incluido?
+de Guten Tag, ich habe ein Zimmer für drei Nächte gebucht, aber es gibt ein Problem. Die Dusche funktioniert nicht und es ist sehr laut auf der Straße. Ich möchte ein anderes Zimmer haben. Kostet das Frühstück extra?
+* How long is the stay? | three nights
+* What does not work? | the shower
+* What is the second problem? | noise in the street
+* What does the guest want? | a different room
+* What does the guest ask about? | whether breakfast is included or costs extra
+> listen | 5 | Listen
+fr À la télé, je regarde surtout des documentaires. Ma sœur préfère les films d'horreur, que je déteste. Hier, nous avons regardé un jeu ensemble. Nous avons ri pendant une heure. Ce soir, la télé est en panne, alors je vais lire.
+es En la tele veo sobre todo documentales. Mi hermana prefiere las películas de terror, que yo odio. Ayer vimos un concurso juntos. Nos reímos durante una hora. Esta noche la tele no funciona, así que voy a leer.
+de Im Fernsehen sehe ich vor allem Dokumentarfilme. Meine Schwester mag lieber Horrorfilme, aber ich hasse sie. Gestern haben wir zusammen eine Spielshow gesehen. Wir haben eine Stunde lang gelacht. Heute Abend ist der Fernseher kaputt, also werde ich lesen.
+* What does the speaker mostly watch? | documentaries
+* What kind of film does the sister prefer? | horror films
+* What did they watch yesterday? | a game show
+* How long did they laugh for? | an hour
+* Why will the speaker read this evening? | the television is broken
+> listen | 6 | Listen
+fr Quand j'avais douze ans, je passais tout mon temps devant l'ordinateur. Je dormais mal et mes notes étaient mauvaises. Puis un ami m'a invité à un club d'escalade. J'avais peur au début, mais maintenant j'y vais trois fois par semaine. Je me sens plus calme et j'ai plus d'amis.
+es Cuando tenía doce años, pasaba todo el tiempo delante del ordenador. Dormía mal y mis notas eran malas. Luego un amigo me invitó a un club de escalada. Al principio tenía miedo, pero ahora voy tres veces a la semana. Me siento más tranquilo y tengo más amigos.
+de Als ich zwölf war, saß ich immer vor dem Computer. Ich schlief schlecht und meine Noten waren schlecht. Dann hat mich ein Freund in einen Kletterclub eingeladen. Am Anfang hatte ich Angst, aber jetzt gehe ich dreimal pro Woche. Ich bin ruhiger und habe mehr Freunde.
+* How old was the speaker at the start of the story? | twelve
+* Give one effect of too much time on the computer. | slept badly or got bad marks
+* What kind of club did the friend invite them to? | a climbing club
+* How did the speaker feel at first? | afraid
+* How often do they go now? | three times a week
+* Give one benefit. | calmer or more friends
+> listen | 6 | Listen
+fr Aujourd'hui, un grand nombre de magasins sont fermés au centre-ville. Selon le maire, les gens préfèrent acheter en ligne parce que c'est moins cher. Une commerçante n'est pas d'accord : elle dit que le vrai problème, c'est le prix du parking. Le mois prochain, le bus sera gratuit le samedi.
+es Hoy muchas tiendas del centro están cerradas. Según el alcalde, la gente prefiere comprar en línea porque es más barato. La dueña de una tienda no está de acuerdo: dice que el problema de verdad es el precio del aparcamiento. El mes que viene el autobús será gratis los sábados.
+de Heute sind viele Geschäfte in der Stadtmitte geschlossen. Der Bürgermeister sagt, dass die Leute lieber online kaufen, weil es billiger ist. Die Chefin eines Geschäfts ist nicht dieser Meinung: Sie sagt, das echte Problem ist der Preis für das Parken. Nächsten Monat wird der Bus am Samstag kostenlos sein.
+* What has happened to many shops? | they are closed
+* What do people prefer, according to the mayor? | buying online
+* Why? | it is cheaper
+* What is the real problem, according to the shop owner? | the price of parking
+* What will change? | the bus will be free
+* On which day? | Saturday
+> listen | 6 | Listen
+fr Je travaille comme bénévole dans un refuge pour animaux. J'aurais voulu être vétérinaire, mais les études sont très longues. Le matin, je nettoie, et l'après-midi, je promène les chiens. Ce que je préfère, c'est quand un animal trouve une famille. Malheureusement, beaucoup de gens achètent un chien sans réfléchir.
+es Trabajo como voluntario en un refugio de animales. Me habría gustado ser veterinario, pero los estudios son muy largos. Por la mañana limpio, y por la tarde paseo a los perros. Lo que más me gusta es cuando un animal encuentra una familia. Por desgracia, mucha gente compra un perro sin pensar.
+de Ich arbeite ohne Bezahlung in einem Tierheim. Ich wäre gern Tierarzt geworden, aber das Studium ist sehr lang. Am Vormittag putze ich, und am Nachmittag gehe ich mit den Hunden spazieren. Am schönsten ist es, wenn ein Tier eine Familie findet. Leider kaufen viele Leute einen Hund, ohne nachzudenken.
+* Where does the speaker work? | an animal shelter
+* Which job would they have liked? | vet
+* Why did they not do it? | the studies are very long
+* What do they do in the afternoon? | walk the dogs
+* What is the best part? | when an animal finds a family
+* What do many people do wrong? | buy a dog without thinking
+> listen | 6 | Listen
+fr La fête de notre village a lieu chaque année en août. Autrefois, il y avait seulement un marché, mais aujourd'hui il y a aussi des concerts. Certains habitants se plaignent du bruit. Moi, je pense que c'est bon pour le village, car les visiteurs dépensent de l'argent. Cette année, tout le monde devra apporter son propre verre pour réduire les déchets.
+es La fiesta de nuestro pueblo se celebra cada año en agosto. Antes solo había un mercado, pero hoy también hay conciertos. Algunos vecinos se quejan del ruido. Yo creo que es bueno para el pueblo, porque los visitantes gastan dinero. Este año todos tendrán que traer su propio vaso para reducir la basura.
+de Das Fest in unserem Dorf findet jedes Jahr im August statt. Früher gab es nur einen Markt, aber heute gibt es auch Konzerte. Manche Leute finden es zu laut. Ich denke, dass es gut für das Dorf ist, weil die Besucher Geld ausgeben. Dieses Jahr muss jeder ein eigenes Glas mitbringen, damit es weniger Müll gibt.
+* When does the festival take place? | in August
+* What was there in the past? | only a market
+* What has been added? | concerts
+* What do some people complain about? | the noise
+* Why does the speaker think it is good for the village? | visitors spend money
+* What must everyone bring this year? | their own glass or cup
+> listen | 6 | Listen
+fr Il y a deux ans, ma famille a déménagé en Écosse. Je ne voulais pas partir, car je devais quitter mes amis. Les premiers mois ont été durs, surtout à cause de la langue. Ensuite, j'ai rejoint une équipe de basket et tout a changé. Si je retournais dans mon pays, la mer me manquerait beaucoup.
+es Hace dos años mi familia se mudó a Escocia. Yo no quería irme, porque tenía que dejar a mis amigos. Los primeros meses fueron duros, sobre todo por el idioma. Después entré en un equipo de baloncesto y todo cambió. Si volviera a mi país, echaría mucho de menos el mar.
+de Vor zwei Jahren ist meine Familie nach Schottland gezogen. Ich wollte nicht gehen, weil ich meine Freunde verlassen musste. Die ersten Monate waren schwer, vor allem wegen der Sprache. Dann bin ich in ein Basketballteam gekommen und alles wurde anders. Wenn ich in mein Land zurückgehen würde, würde ich das Meer sehr vermissen.
+* When did the family move? | two years ago
+* Why did the speaker not want to go? | had to leave friends
+* How were the first months? | hard or difficult
+* What was the main reason? | the language
+* What changed things? | joining a basketball team
+* What would the speaker miss? | the sea

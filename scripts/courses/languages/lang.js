@@ -184,7 +184,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
   const numbered = list => list.map((x, i) => `${i + 1}. ${x}`).join('\n');
   const inTwo = tr => [0, 2, 4, 6].map(k => [4, `Translate these sentences into ${NAME}.\na) ${tr[k][0]}\nb) ${tr[k + 1][0]}`,
     `a) ${tr[k][1]}; b) ${tr[k + 1][1]}`, '2 marks for each sentence: 1 for the meaning and 1 for correct words and grammar.']);
-  const dictation = (rows, tier) => [String(M.dict[tier === 'Higher' ? 1 : 0]), 'Dictation', `Listen to the recording and write down the ${rows.length} sentences that you hear in ${NAME}. Each sentence is read twice. (${tier})`, `${numbered(rows)} @@ DI`, say(rows.join(' / '), 'dictation')];
+  const dictation = (rows, tier, n) => [String(M.dict[tier === 'Higher' ? 1 : 0]), 'Dictation', `Listen to the recording and write down the ${rows.length} sentences that you hear in ${NAME}. Each sentence is read twice. (${n ? `Dictation ${n}, ` : ''}${tier})`, `${numbered(rows)} @@ DI`, say(rows.join(' / '), 'dictation')];
   const withAudio = c => { const out = c.slice(0, 4); if (c[4]) out.audio = c[4]; return out; };
 
   function grammar(key) {
@@ -252,7 +252,7 @@ module.exports = function language({ lang, board, code, topics, colours }) {
       const lines = body.split('\n').map(x => x.replace(/^\d+\. /, '').replace(/ \(1\)$/, ''));
       return [Number(c[0]), c[2], lv && lines.length === 1 ? body : lines.join('; '), lv || '1 mark for each correct point.'];
     });
-    const practice = [...blocks('practice'), ...(E.dictations ? chunk(tr.slice(0, 4 * Number(E.dictations.rows[0])), 4).map((x, i) => dictation(x.map(c => c[1]), i % 2 ? 'Higher' : 'Foundation')) : [])];
+    const practice = [...blocks('practice'), ...(E.dictations ? chunk(tr.slice(0, 4 * Number(E.dictations.rows[0])), 4).map((x, i) => dictation(x.map(c => c[1]), i % 2 ? 'Higher' : 'Foundation', i + 1)) : [])];
     return { green: both('green').map(voiced), amber: both('amber').map(voiced), red: both('red').map(voiced), 'w-green': written('w-green'), 'w-amber': written('w-amber'), 'w-red': written('w-red'), practice: practice.map(withAudio), cards: [...both('rules'), ...tr.map(c => [`Say in ${NAME}: ${c[0]}`, c[1]])] };
   }
 
