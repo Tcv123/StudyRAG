@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B PH.3 — The People’s Health: Industrial Britain, c1750–c1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PH.3 The People’s Health: Industrial Britain, c1750–c1900</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; British history (J411/11, 12 or 13), thematic study: The People's Health, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>Factories and mines drew millions of people into towns. At first health became <strong>worse</strong>. Then fear of <strong>cholera</strong>, better science and votes for working men pushed governments to act.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1831</td><td>Cholera comes to Britain</td></tr>
+    <tr><td>1842</td><td>Chadwick's report</td></tr>
+    <tr><td>1848</td><td>First Public Health Act</td></tr>
+    <tr><td>1854</td><td>John Snow studies the Broad Street pump</td></tr>
+    <tr><td>1858</td><td>The Great Stink</td></tr>
+    <tr><td>1867</td><td>More working men can vote</td></tr>
+    <tr><td>1875</td><td>Second Public Health Act</td></tr>
+</table>
+
+<h2>1. Living conditions in the new towns</h2>
+
+<h3>Industrial towns</h3>
+
+<p>Towns such as Manchester and Leeds grew at great speed.</p>
+
+<ul>
+    <li>Houses were built back to back, with no running water.</li>
+    <li>Many families shared one privy.</li>
+    <li>Cesspits leaked into wells and rivers.</li>
+    <li>Tuberculosis, typhoid and cholera spread easily.</li>
+</ul>
+
+<h3>Food and water</h3>
+
+<ul>
+    <li>Bread, potatoes and tea were the main diet of workers.</li>
+    <li>Some sellers mixed in <strong>chalk or sand</strong> to make more money.</li>
+    <li>Water came from pumps that worked for only a few hours or from dirty rivers.</li>
+    <li>From the 1840s <strong>railways</strong> brought fresher milk and vegetables. Laws of 1872 and 1875 made food safer.</li>
+</ul>
+
+<h2>2. Responses to cholera</h2>
+
+<h3>Cholera</h3>
+
+<p>Cholera came to Britain in <strong>1831</strong> and returned in 1848, 1854 and 1866. It could kill within a day. People blamed bad air. In fact it spread through water that was polluted by sewage.</p>
+
+<p>In 1832 there were also <strong>riots</strong> against doctors. People feared that they wanted bodies to cut up. Many people prayed, and the government held a day of fasting.</p>
+
+<h2>3. Attempts to improve public health</h2>
+
+<h3>The reformers</h3>
+
+<ul>
+    <li><strong>Edwin Chadwick.</strong> His report of <strong>1842</strong> showed that the poor were ill because of their dirty conditions. He said that it would be cheaper to clean the towns than to support the sick. He believed in miasma, but his advice was still useful.</li>
+    <li><strong>John Snow.</strong> In <strong>1854</strong> he mapped deaths in Soho and found that they were close to the <strong>Broad Street pump</strong>. The handle was removed and deaths fell. A cesspit had been leaking into the well.</li>
+    <li><strong>Joseph Bazalgette.</strong> He built about 1,300 miles of sewers for London. Work began after the <strong>Great Stink</strong> of 1858 and was finished by 1875.</li>
+</ul>
+
+<h3>Government action</h3>
+
+<div class="definition">
+    <strong>Laissez-faire</strong> was the belief that government should not interfere in people's lives. It delayed reform.
+</div>
+
+<table>
+    <tr><th></th><th>Public Health Act 1848</th><th>Public Health Act 1875</th></tr>
+    <tr><td>Type</td><td>Towns could choose, unless the death rate was very high</td><td>All councils had to act</td></tr>
+    <tr><td>What it did</td><td>Set up a Board of Health and allowed local boards</td><td>Clean water, sewers, street cleaning and medical officers</td></tr>
+    <tr><td>Result</td><td>Only about a third of towns set up a board. The national board closed in 1858</td><td>Conditions improved across the country</td></tr>
+</table>
+
+<p><strong>Why did the government change its mind?</strong></p>
+
+<ol>
+    <li>Cholera and the Great Stink made the danger clear.</li>
+    <li>Germ theory proved that dirt was dangerous.</li>
+    <li>Many working men could vote after <strong>1867</strong>, so politicians wanted to please them.</li>
+    <li>Statistics from <strong>William Farr</strong> showed where death rates were highest.</li>
+    <li>Some towns had shown what could be done. Birmingham's mayor, Joseph Chamberlain, brought in clean water and cleared slums.</li>
+</ol>
+
+<h3>Local and private action</h3>
+
+<table>
+    <tr><th>Who?</th><th>What did they do?</th></tr>
+    <tr><td><strong>Joseph Chamberlain</strong></td><td>Cleared slums and took over water and gas in Birmingham</td></tr>
+    <tr><td><strong>Titus Salt</strong> and the <strong>Cadburys</strong></td><td>Built model villages with good homes and parks</td></tr>
+    <tr><td><strong>Octavia Hill</strong></td><td>Improved homes for the poor in London</td></tr>
+    <tr><td><strong>Medical Officers</strong></td><td>Reported on disease. Liverpool had the first in 1847</td></tr>
+</table>
+
+<div class="exam-tip"><strong>Laissez-faire</strong> means that government should leave people alone. It helps to explain why change took so long.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"Cholera was the main reason why governments improved public health in the nineteenth century." How far do you agree? (18 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "Cholera killed rich and poor. The 1848 Act was passed as a new epidemic arrived."</p>
+    <p>Disagree: "The 1848 Act was weak. The strong Act came in 1875, after germ theory and after more working men had the vote."</p>
+    <p>Judge: "Cholera started action, but science and votes made it last."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe housing, food and water in an industrial town?</li>
+    <li>Can you explain how people reacted to cholera?</li>
+    <li>Can you compare the Acts of 1848 and 1875?</li>
+    <li>Can you name three people who improved towns?</li>
+    <li>Can you explain why there was opposition to reform?</li>
+</ul>
+
+</div>
+</body>
+</html>

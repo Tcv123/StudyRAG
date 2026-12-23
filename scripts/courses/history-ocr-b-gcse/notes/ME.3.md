@@ -1,4 +1,4 @@
-paper: World history (J411/32, 35 or 38), period study: The Mughal Empire, 1526–1707, part three
+paper: World history (J411/34, 35 or 36), period study: The Mughal Empire, 1526–1707, part three
 ## What this topic covers
 
 **Aurangzeb** ruled for almost 50 years. The empire reached its **largest size**, but it was also close to breaking up. Historians still argue about him.

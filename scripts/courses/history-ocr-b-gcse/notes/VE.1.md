@@ -1,4 +1,4 @@
-paper: World history (J411/31, 34 or 37), period study: Viking Expansion, 750–1050, part one
+paper: World history (J411/31, 32 or 33), period study: Viking Expansion, 750–1050, part one
 ## What this topic covers
 
 This part looks at the Viking **homelands** in about 750, and then at the Vikings who went **east** along the great rivers of what are now Russia and Ukraine.

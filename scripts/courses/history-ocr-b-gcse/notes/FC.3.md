@@ -1,4 +1,4 @@
-paper: World history (J411/31, 32 or 33), world depth study: The First Crusade, c1070–1100, part three
+paper: World history (J411/31, 34 or 37), world depth study: The First Crusade, c1070–1100, part three
 ## What this topic covers
 
 The crusaders reached their goal at last. They captured **Jerusalem** in July 1099. Then they had to keep it.

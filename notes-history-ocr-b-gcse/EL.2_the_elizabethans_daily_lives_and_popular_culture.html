@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B EL.2 — The Elizabethans: Daily Lives and Popular Culture</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>EL.2 The Elizabethans: Daily Lives and Popular Culture</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; British history (J411/12, 15 or 18), British depth study: The Elizabethans, 1580–1603, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>Was this "<strong>Merry England</strong>" or a hard time to be alive? The answer depends on <strong>who</strong> you were and <strong>when</strong>. The 1590s were much harder than the 1580s.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1576</td><td>The Theatre opens in London</td></tr>
+    <tr><td>1583</td><td>Philip Stubbes attacks popular pastimes</td></tr>
+    <tr><td>1594–98</td><td>Four bad harvests</td></tr>
+    <tr><td>1598 and 1601</td><td>Poor Laws</td></tr>
+    <tr><td>1599</td><td>The Globe opens</td></tr>
+</table>
+
+<h2>1. Rich, middling and poor</h2>
+
+<table>
+    <tr><th></th><th>Homes</th><th>Food</th><th>Work</th></tr>
+    <tr><td><strong>Rich</strong> (nobles and gentry)</td><td>Great houses with glass, such as Hardwick Hall</td><td>Meat, fish, spices, wine</td><td>Ran estates and local government</td></tr>
+    <tr><td><strong>Middling</strong> (yeomen, craftsmen)</td><td>New chimneys, more rooms</td><td>Bread, meat, ale</td><td>Farmed or ran a workshop</td></tr>
+    <tr><td><strong>Labouring poor</strong></td><td>One or two rooms</td><td>Bread, pottage, cheese</td><td>Paid by the day</td></tr>
+</table>
+
+<h3>Family life</h3>
+
+<ul>
+    <li>Many children died before the age of ten. Average life was about 40 years.</li>
+    <li>Children often left home in their teens to be <strong>servants</strong> or <strong>apprentices</strong>.</li>
+    <li>By law a husband had power over his wife. But many women ran shops, farms and homes.</li>
+    <li>Letters and graves show that parents did <strong>love</strong> their children.</li>
+</ul>
+
+<h2>2. The problem of poverty</h2>
+
+<h3>Why did poverty grow?</h3>
+
+<ol>
+    <li><strong>Population.</strong> It rose from about 3 million to 4 million. There were too few jobs and homes.</li>
+    <li><strong>Rising prices.</strong> Food cost far more, but wages did not keep up.</li>
+    <li><strong>Enclosure.</strong> Landowners fenced off fields for sheep. Fewer workers were needed, and people lost common land.</li>
+    <li><strong>Bad harvests</strong>, above all from 1594 to 1598.</li>
+    <li><strong>The closing of the monasteries</strong> in the 1530s. They had helped the poor.</li>
+    <li><strong>The cloth trade</strong> had bad years, for example when war closed Antwerp.</li>
+    <li><strong>Soldiers and sailors</strong> came back from war with no work.</li>
+</ol>
+
+<h3>Attitudes to the poor</h3>
+
+<table>
+    <tr><th>Group</th><th>Who they were</th><th>How people saw them</th></tr>
+    <tr><td>Helpless or deserving poor</td><td>Old, sick, orphans</td><td>They should be helped</td></tr>
+    <tr><td>Able-bodied poor</td><td>Wanted work but could not find it</td><td>They should be given work</td></tr>
+    <tr><td>Idle poor or vagabonds</td><td>Said to be able to work but unwilling</td><td>They should be punished</td></tr>
+</table>
+
+<p>People feared <strong>vagabonds</strong>. A writer called Thomas Harman described tricks that some were said to use. A "Counterfeit Crank" pretended to have fits by sucking soap.</p>
+
+<h3>Government action</h3>
+
+<table>
+    <tr><th>Date</th><th>What was done</th></tr>
+    <tr><td>1572</td><td><strong>Vagabonds Act</strong>: whipping and a hole burned through the ear. Local people had to pay to support the helpless poor</td></tr>
+    <tr><td>1576</td><td>Towns had to provide work. Those who refused went to a House of Correction</td></tr>
+    <tr><td>1598 and <strong>1601</strong></td><td><strong>Elizabethan Poor Law</strong>: every parish had overseers, who collected a poor rate. The helpless were cared for, the able-bodied were given work and the idle were punished</td></tr>
+</table>
+
+<p>Some towns had already acted. <strong>Norwich</strong> counted its poor in 1570 and found work for them. York, Ipswich and London had their own schemes.</p>
+
+<p><strong>Why did the government act?</strong> It wanted to help, but it was also afraid. Food riots and a planned rising in Oxfordshire in 1596 made leaders fear rebellion.</p>
+
+<p><strong>How well did it work?</strong> Many people were saved from starving, and the system lasted until 1834. But help depended on the parish, and there were still many vagabonds.</p>
+
+<h2>3. Popular culture</h2>
+
+<h3>What it was like</h3>
+
+<ul>
+    <li>The building was round and open to the sky, so plays were in the afternoon.</li>
+    <li><strong>Groundlings</strong> stood in the pit for a penny. Richer people sat in covered galleries.</li>
+    <li>Boys played the parts of women.</li>
+    <li>Plays had bright costumes, music, fights and trapdoors.</li>
+</ul>
+
+<h3>For and against</h3>
+
+<table>
+    <tr><th>Supporters</th><th>Opponents</th></tr>
+    <tr><td>The queen enjoyed plays at court</td><td><strong>Puritans</strong> thought that plays were sinful</td></tr>
+    <tr><td>Nobles gained status from their own companies</td><td>City leaders blamed theatres for crime and plague</td></tr>
+    <tr><td>Ordinary people loved cheap fun</td><td>Employers said that workers missed work</td></tr>
+</table>
+
+<p><strong>Why was it important to the government?</strong> Plays such as Shakespeare's histories showed that rebellion led to disaster, and praised the Tudors.</p>
+
+<div class="exam-tip">Link the theatre to other topics. It shows culture, social class, royal image and religious conflict all at once.</div>
+
+<h3>Festivals and pastimes</h3>
+
+<p>Villages had <strong>church ales</strong>, maypoles, football, bowls and bear-baiting. <strong>Puritans</strong> said that these were sinful, above all on a Sunday. Some old festivals were linked with Catholic times.</p>
+
+<h3>Witches</h3>
+
+<p>Witchcraft was a crime from <strong>1563</strong>. Most people who were accused were <strong>poor, older women</strong>. Neighbours blamed them for illness, dead animals or bad harvests. Trials rose in the 1580s and 1590s.</p>
+
+<div class="exam-tip">"Golden age" and "Merry England" are <strong>interpretations</strong>. Ask who is included and who is left out.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Interpretations B and C are about life in Elizabethan England. B is an advert for a Tudor fair. C is from a documentary on hunger. How far do they differ, and why? (12 marks)</em></p>
+
+<div class="answer">
+    <p>Compare: "B says that life was full of music and dancing. C says that people starved."</p>
+    <p>Evidence: "B uses festivals. C uses the bad harvests of the 1590s."</p>
+    <p>Explain: "The advert wants people to come for fun. The documentary wants to show suffering that is often forgotten."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the lives of three groups?</li>
+    <li>Can you explain why poverty grew and what was done?</li>
+    <li>Can you explain who opposed the theatre?</li>
+    <li>Can you explain why witches were persecuted?</li>
+    <li>Can you argue both sides of the "golden age"?</li>
+</ul>
+
+</div>
+</body>
+</html>

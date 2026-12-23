@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B ME.3 — The Mughal Empire: Aurangzeb</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>ME.3 The Mughal Empire: Aurangzeb</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; World history (J411/34, 35 or 36), period study: The Mughal Empire, 1526–1707, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Aurangzeb</strong> ruled for almost 50 years. The empire reached its <strong>largest size</strong>, but it was also close to breaking up. Historians still argue about him.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1658</td><td>Aurangzeb takes the throne</td></tr>
+    <tr><td>1666</td><td>Shivaji escapes from Agra</td></tr>
+    <tr><td>1674</td><td>Shivaji is crowned</td></tr>
+    <tr><td>1675</td><td>Guru Tegh Bahadur is executed</td></tr>
+    <tr><td>1679</td><td>The jizya is brought back. Rajput revolt</td></tr>
+    <tr><td>1681</td><td>Aurangzeb moves to the Deccan</td></tr>
+    <tr><td>1686–87</td><td>Bijapur and Golconda fall</td></tr>
+    <tr><td>1707</td><td>Aurangzeb dies</td></tr>
+</table>
+
+<h2>1. What was he like?</h2>
+
+<ul>
+    <li>A brave and experienced <strong>general</strong>.</li>
+    <li>Very <strong>religious</strong>. He ate simply, copied the Quran and sewed caps.</li>
+    <li>Hard-working. He read reports every day.</li>
+    <li>He <strong>trusted few people</strong>. He had killed his brothers and locked up his father.</li>
+</ul>
+
+<h2>2. Religion</h2>
+
+<table>
+    <tr><th>Policy</th><th>Detail</th></tr>
+    <tr><td><strong>Islamic law</strong></td><td>He had a large collection of laws written</td></tr>
+    <tr><td><strong>Court</strong></td><td>No music or wine. No more daily appearance at the window</td></tr>
+    <tr><td><strong>Censors</strong></td><td>Officials checked behaviour in towns</td></tr>
+    <tr><td><strong>Temples</strong></td><td>Some were destroyed, above all in places of revolt. Others were given land</td></tr>
+    <tr><td><strong>Jizya</strong></td><td>Brought back in 1679</td></tr>
+</table>
+
+<p>But the picture is mixed. By the 1690s about a <strong>third</strong> of his top nobles were Hindus. That was more than in Akbar's time.</p>
+
+<h3>Who opposed him?</h3>
+
+<ul>
+    <li><strong>Rajputs:</strong> in 1679 he tried to control Marwar. They rebelled, and his own son Akbar joined them.</li>
+    <li><strong>Sikhs:</strong> he had <strong>Guru Tegh Bahadur</strong> executed. In 1699 Guru Gobind Singh formed the <strong>Khalsa</strong>.</li>
+    <li><strong>Marathas:</strong> see below.</li>
+</ul>
+
+<h2>3. The Marathas and the Deccan</h2>
+
+<p><strong>Shivaji</strong> was a Hindu leader from the hills of western India.</p>
+
+<div class="answer">
+    <p>From the 1640s he took <strong>hill forts</strong>.</p>
+    <p>1664 and 1670: he raided the rich port of <strong>Surat</strong>.</p>
+    <p>1666: he was held at Agra but escaped. The story says that he hid in a basket of sweets.</p>
+    <p>1674: he was crowned king. He died in 1680.</p>
+</div>
+
+<p>In <strong>1681</strong> Aurangzeb moved south with a huge camp. He never went back to the north.</p>
+
+<ul>
+    <li><strong>Success:</strong> he took <strong>Bijapur</strong> (1686) and <strong>Golconda</strong> (1687). He killed Shivaji's son Sambhaji in 1689.</li>
+    <li><strong>Failure:</strong> the Marathas used quick raids and hid in forts. They took forts back as soon as he left.</li>
+</ul>
+
+<h2>4. The empire in 1707</h2>
+
+<ul>
+    <li><strong>Size:</strong> almost all of India.</li>
+    <li><strong>Money:</strong> treasure had been spent on war. Farmland was damaged.</li>
+    <li><strong>Officials:</strong> there was not enough land to pay them all.</li>
+    <li><strong>North:</strong> governors had become more independent.</li>
+    <li><strong>Family:</strong> three sons fought for the throne.</li>
+</ul>
+
+<p>Within fifty years most of the empire had broken away.</p>
+
+<div class="exam-tip">Do not blame one man for everything. Some problems were <strong>older</strong>: high spending, family wars and pressure on farmers.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"Aurangzeb was responsible for the decline of the Mughal Empire." How far do you agree? (18 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: 26 years of war in the Deccan, and policies that lost the support of Hindus and Sikhs.</p>
+    <p>Disagree: money problems and wars between princes had begun before his reign.</p>
+    <p>Judge: "He made old problems much worse, so he shares the blame."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare Aurangzeb with Akbar?</li>
+    <li>Can you explain why Rajputs and Sikhs opposed him?</li>
+    <li>Can you tell the story of Shivaji?</li>
+    <li>Can you explain why the war in the Deccan did so much harm?</li>
+    <li>Can you describe the empire in 1707?</li>
+</ul>
+
+</div>
+</body>
+</html>

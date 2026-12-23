@@ -1,4 +1,4 @@
-paper: World history (J411/32, 35 or 38), period study: The Mughal Empire, 1526–1707, part two
+paper: World history (J411/34, 35 or 36), period study: The Mughal Empire, 1526–1707, part two
 ## What this topic covers
 
 These two reigns saw the Mughal court at its **richest**. But there were problems behind the beauty.

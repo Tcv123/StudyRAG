@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B ME.1 — The Mughal Empire: Babur, Humayun and Akbar</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>ME.1 The Mughal Empire: Babur, Humayun and Akbar</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; World history (J411/34, 35 or 36), period study: The Mughal Empire, 1526–1707, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>Mughals</strong> were a Muslim family from Central Asia. They built one of the richest empires in the world. Part one covers the first three emperors.</p>
+
+<table>
+    <tr><th>Emperor</th><th>Years</th><th>Known for</th></tr>
+    <tr><td><strong>Babur</strong></td><td>1526–30</td><td>Founded the empire</td></tr>
+    <tr><td><strong>Humayun</strong></td><td>1530–40 and 1555–56</td><td>Lost it and won part of it back</td></tr>
+    <tr><td><strong>Akbar</strong></td><td>1556–1605</td><td>Made it large, strong and tolerant</td></tr>
+</table>
+
+<h2>1. Babur</h2>
+
+<ul>
+    <li>He was a prince from <strong>Central Asia</strong>, descended from Timur and Genghis Khan.</li>
+    <li>He lost his own lands and took <strong>Kabul</strong> in 1504.</li>
+    <li>Enemies of Sultan <strong>Ibrahim Lodi</strong> of Delhi asked him to come to India.</li>
+</ul>
+
+<h3>The Battle of Panipat, 1526</h3>
+
+<div class="answer">
+    <p>Babur had about 12,000 men. Ibrahim had many more, with up to 1,000 elephants.</p>
+    <p>Babur tied carts together to protect his <strong>cannon</strong> and gunners.</p>
+    <p>The noise scared the elephants. His horsemen attacked from the sides.</p>
+    <p>Ibrahim was killed. Babur took <strong>Delhi</strong> and <strong>Agra</strong>.</p>
+</div>
+
+<p>In <strong>1527</strong> he beat the Rajput leader <strong>Rana Sanga</strong> at Khanwa. He wrote his memories in the <strong>Baburnama</strong>. He said that India was rich, but hot and without good gardens.</p>
+
+<h3>India in about 1530</h3>
+
+<ul>
+    <li>Many states, both <strong>Muslim</strong> and <strong>Hindu</strong>. Vijayanagara was a great Hindu empire in the south.</li>
+    <li>Most people were Hindu farmers. They were born into groups called <strong>castes</strong>.</li>
+    <li>Towns traded in cotton, spices and gems. The <strong>Portuguese</strong> held Goa on the coast.</li>
+</ul>
+
+<h2>2. Humayun</h2>
+
+<div class="answer">
+    <p>1530: he becomes emperor. His brothers do not support him.</p>
+    <p>1539–40: the Afghan leader <strong>Sher Shah</strong> beats him twice. He flees to <strong>Persia</strong>.</p>
+    <p>Sher Shah builds roads and improves taxes and coins.</p>
+    <p>1555: Humayun returns with Persian help and takes Delhi.</p>
+    <p>January 1556: he falls down his library steps and dies.</p>
+</div>
+
+<h2>3. Akbar</h2>
+
+<p>He was <strong>13</strong> when his father died. <strong>Bairam Khan</strong> ruled for him until 1560. In 1556 his army beat <strong>Hemu</strong> at the second Battle of Panipat.</p>
+
+<h3>Extending the empire</h3>
+
+<ul>
+    <li><strong>War:</strong> he took Gujarat, Bengal, Kashmir and more. At <strong>Chittor</strong> in 1568 thousands of people were killed.</li>
+    <li><strong>Alliance:</strong> he married <strong>Rajput</strong> princesses and gave Rajputs high posts.</li>
+</ul>
+
+<p>By 1605 he ruled most of the north and centre of India.</p>
+
+<h3>Governing the empire</h3>
+
+<table>
+    <tr><th>System</th><th>How it worked</th></tr>
+    <tr><td><strong>Mansabdars</strong></td><td>Every official had a rank. Rank set his pay and how many horsemen he had to bring</td></tr>
+    <tr><td><strong>Provinces</strong></td><td>Each had a governor, a tax officer and a judge. They were moved often</td></tr>
+    <tr><td><strong>Tax</strong></td><td><strong>Todar Mal</strong> had land measured. Tax was about a third of an average harvest</td></tr>
+</table>
+
+<h3>Religion</h3>
+
+<ul>
+    <li>He ended the tax on Hindu pilgrims in 1563 and the <strong>jizya</strong> in 1564.</li>
+    <li>From 1575 scholars of many religions debated at the <strong>ibadat khana</strong> in Fatehpur Sikri.</li>
+    <li>His policy was <strong>sulh-i kul</strong>, "peace with all".</li>
+    <li>The <strong>Din-i Ilahi</strong> was a small group of followers with ideas from many faiths.</li>
+    <li>Some Muslim scholars, such as <strong>Badauni</strong>, were angry.</li>
+</ul>
+
+<h3>Knowledge and art</h3>
+
+<p>Akbar probably could not read, but he had books read to him. He had Hindu works translated into Persian. His workshops made fine <strong>paintings</strong>.</p>
+
+<div class="exam-tip">Much of what we know comes from <strong>Abul Fazl</strong>, who worked for Akbar and praised him. <strong>Badauni</strong> disliked him. Use both.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why Babur won the Battle of Panipat in 1526. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Reason 1: "He had cannon. This frightened the elephants, which turned on their own side."</p>
+    <p>Reason 2: "He used carts as a wall, so that his gunners could reload in safety."</p>
+    <p>Reason 3: "Ibrahim Lodi was unpopular, so some of his nobles did not help him."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why Babur won at Panipat?</li>
+    <li>Can you explain why Humayun lost his empire?</li>
+    <li>Can you give two ways in which Akbar gained land?</li>
+    <li>Can you explain the mansabdari system?</li>
+    <li>Can you describe Akbar's religious policies and who opposed them?</li>
+</ul>
+
+</div>
+</body>
+</html>

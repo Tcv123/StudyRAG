@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B CP.3 — Crime and Punishment: Industrial Britain, c1750–c1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CP.3 Crime and Punishment: Industrial Britain, c1750–c1900</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; British history (J411/14, 15 or 16), thematic study: Crime and Punishment, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>Between 1750 and 1900 factories and towns grew fast. Recorded crime rose. The state took on <strong>two new jobs</strong>: running the <strong>police</strong> and running <strong>prisons</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1749</td><td>Bow Street Runners</td></tr>
+    <tr><td>1777</td><td>John Howard's report on prisons</td></tr>
+    <tr><td>1787</td><td>The first convict ships leave for Australia</td></tr>
+    <tr><td>1820s</td><td>Peel cuts back the Bloody Code</td></tr>
+    <tr><td>1829</td><td>Metropolitan Police</td></tr>
+    <tr><td>1842</td><td>Pentonville Prison opens</td></tr>
+    <tr><td>1856</td><td>Every area must have a police force</td></tr>
+    <tr><td>1868</td><td>The end of public hanging and of transportation</td></tr>
+</table>
+
+<h2>1. Crimes and criminals</h2>
+
+<ul>
+    <li>Recorded crime rose from about <strong>5,000</strong> cases a year in 1800 to over <strong>20,000</strong> in 1840.</li>
+    <li>Most of it was <strong>theft</strong> by poor people, many of them young.</li>
+    <li>Causes were crowded towns, drink, and low pay after 1815.</li>
+    <li>Some protest was treated as crime. In 1834 the <strong>Tolpuddle Martyrs</strong> were transported for swearing a secret oath.</li>
+    <li>After about 1850 crime slowly fell.</li>
+</ul>
+
+<div class="exam-tip">Figures went up partly because more crimes were <strong>recorded</strong>. More police meant that more people were caught.</div>
+
+<h2>2. Law enforcement</h2>
+
+<div class="answer">
+    <p><strong>1749: the Fieldings.</strong> Henry Fielding, a magistrate, set up the <strong>Bow Street Runners</strong>. His half-brother John shared information about crimes in a newspaper.</p>
+    <p><strong>1829: Robert Peel.</strong> The <strong>Metropolitan Police</strong> began with about 3,000 men. They were paid, wore blue and carried a truncheon. Their aim was to <strong>prevent</strong> crime.</p>
+    <p><strong>1856: the Police Act.</strong> Every area had to have a force, with inspectors to check it.</p>
+    <p><strong>1878: the CID.</strong> Detectives worked in plain clothes.</p>
+</div>
+
+<p><strong>Why was there opposition?</strong> People feared for their freedom, disliked the cost and thought that the police would be used against the poor.</p>
+
+<h2>3. Punishing offenders</h2>
+
+<h3>The end of the Bloody Code</h3>
+
+<p>By 1815 over 200 crimes had the death penalty. Juries did not want to hang people for small thefts, so they let them go. Robert Peel cut the number of capital crimes in the 1820s. After 1861 there were only five.</p>
+
+<h3>Transportation</h3>
+
+<p>After America became independent, convicts were sent to <strong>Australia</strong>. About 160,000 went. It ended because it cost a great deal, Australians objected, and some people in Britain thought that it was no longer a punishment.</p>
+
+<h3>Prison reform</h3>
+
+<table>
+    <tr><th>Person</th><th>What they did</th></tr>
+    <tr><td><strong>John Howard</strong></td><td>Visited prisons and wrote a report in 1777. He asked for clean cells, healthy food and paid staff</td></tr>
+    <tr><td><strong>Elizabeth Fry</strong></td><td>Visited women in <strong>Newgate</strong> from 1813. She set up a school and brought in women warders</td></tr>
+    <tr><td><strong>Robert Peel</strong></td><td>Passed the Gaols Act of 1823</td></tr>
+</table>
+
+<div class="exam-tip">Attitudes changed twice. Early reformers wanted prisoners to <strong>reform</strong>. After the 1860s people feared violent crime, so prison became harsher: "hard labour, hard fare and hard board".</div>
+
+<h3>What was prison for?</h3>
+
+<table>
+    <tr><th>Period</th><th>Main idea</th></tr>
+    <tr><td>Before 1800</td><td>To hold people until their trial</td></tr>
+    <tr><td>1810s–1840s</td><td>To <strong>reform</strong> them, with work, prayer and time alone</td></tr>
+    <tr><td>1865 on</td><td>To <strong>deter</strong> others: hard labour, hard fare and a hard board</td></tr>
+</table>
+
+<h2>4. Case study 1: Pentonville Prison</h2>
+
+<ul>
+    <li>It opened in <strong>1842</strong> as a model prison.</li>
+    <li>In the <strong>separate system</strong> each prisoner lived and worked alone in a cell.</li>
+    <li>They wore masks outside the cell and sat in separate boxes in chapel.</li>
+    <li><strong>Aims:</strong> to make them think, to turn them to religion, and to stop them from learning crime from others.</li>
+    <li><strong>Results:</strong> it was copied in about 50 other prisons, but many prisoners became mentally ill.</li>
+</ul>
+
+<h2>5. Case study 2: Robert Peel</h2>
+
+<p>Peel was <strong>Home Secretary</strong> in the 1820s. He ended the death penalty for over 100 crimes, passed the <strong>Gaols Act</strong> and set up the <strong>Metropolitan Police</strong>. He used facts about crime to persuade Parliament. He also told the police to be polite and to win the trust of the public.</p>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"Punishments became less harsh in the years c1750 to c1900." How far do you agree? (18 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "Over 200 crimes could lead to hanging in 1800, but only a few, such as murder and treason, did so after 1861."</p>
+    <p>Disagree: "Prisoners were kept alone at Pentonville, and some became mentally ill. After 1865 prisons were made harder."</p>
+    <p>Judge: "Punishment moved from the body to the mind. It was less bloody but not always kinder."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why recorded crime rose and fell?</li>
+    <li>Can you give four steps in the growth of the police?</li>
+    <li>Can you explain why the Bloody Code ended?</li>
+    <li>Can you describe life for transported convicts?</li>
+    <li>Can you explain how ideas about prison changed?</li>
+</ul>
+
+</div>
+</body>
+</html>

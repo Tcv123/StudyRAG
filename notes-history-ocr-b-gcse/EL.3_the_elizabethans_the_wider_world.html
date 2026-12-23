@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B EL.3 — The Elizabethans: The Wider World</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>EL.3 The Elizabethans: The Wider World</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; British history (J411/12, 15 or 18), British depth study: The Elizabethans, 1580–1603, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>English sailors and merchants went further than ever before. They looked for <strong>treasure, trade and land</strong>. But how much did they achieve by 1603, and who paid the price?</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1577–80</td><td>Drake sails round the world</td></tr>
+    <tr><td>1583</td><td>Ralph Fitch leaves for India</td></tr>
+    <tr><td>1585</td><td>First colony at Roanoke</td></tr>
+    <tr><td>1587</td><td>Second colony at Roanoke</td></tr>
+    <tr><td>1590</td><td>John White finds that the settlers have gone</td></tr>
+    <tr><td>1592</td><td>The Levant Company is set up in its final form</td></tr>
+    <tr><td>1600</td><td>East India Company</td></tr>
+</table>
+
+<h3>Why did exploration grow?</h3>
+
+<ul>
+    <li><strong>Trade.</strong> Quarrels with Spain hurt the cloth trade with Antwerp, so merchants needed new markets.</li>
+    <li><strong>Money.</strong> Spanish treasure and the <strong>trade in enslaved Africans</strong> offered huge profits. John Hawkins began English slave trading in 1562.</li>
+    <li><strong>Ships.</strong> <strong>Galleons</strong> were faster and steadier and could carry more supplies and guns.</li>
+    <li><strong>Navigation.</strong> The <strong>astrolabe</strong> and quadrant helped sailors to find their position. <strong>Mercator's map</strong> of 1569 let them plan a route in a straight line.</li>
+    <li><strong>Adventure.</strong> Printed accounts, some of them invented, made people want to go.</li>
+</ul>
+
+<div class="definition">
+    Hawkins took people from West Africa by force and sold them in the Caribbean. This trade grew for over two hundred years and caused terrible suffering.
+</div>
+
+<h2>1. Adventurers</h2>
+
+<table>
+    <tr><th>Who?</th><th>What did they do?</th></tr>
+    <tr><td><strong>Francis Drake</strong></td><td>Sailed round the world and attacked Spanish ships and ports</td></tr>
+    <tr><td><strong>John Hawkins</strong></td><td>Began English slave trading in the 1560s and later rebuilt the navy</td></tr>
+    <tr><td><strong>John Davis</strong></td><td>Looked for a <strong>north-west passage</strong> to Asia, 1585–87</td></tr>
+    <tr><td><strong>Walter Raleigh</strong></td><td>Planned and paid for Virginia. Looked for El Dorado in 1595</td></tr>
+</table>
+
+<h2>2. Raleigh and Virginia</h2>
+
+<p><strong>Walter Raleigh</strong> raised the money, chose the settlers and named the colony after the Virgin Queen. He did not go himself. <strong>Thomas Harriot</strong> learned some of the Algonquian language and wrote a report on the land and its people.</p>
+
+<table>
+    <tr><th></th><th>First colony, 1585</th><th>Second colony, 1587</th></tr>
+    <tr><td>Settlers</td><td>About 100 men, mostly soldiers</td><td>About 115 men, women and children</td></tr>
+    <tr><td>Leader</td><td>Ralph Lane</td><td>John White</td></tr>
+    <tr><td>What went wrong?</td><td>Arrived too late to plant, food ruined, fighting with local people</td><td>War with Spain delayed supplies</td></tr>
+    <tr><td>End</td><td>Drake took them home in 1586</td><td>They had vanished when White came back in 1590</td></tr>
+</table>
+
+<p><strong>Why did both fail?</strong></p>
+
+<ul>
+    <li>Supplies were poor, and England was too far away to send more quickly.</li>
+    <li>There were too few farmers and craftsmen.</li>
+    <li>Settlers demanded food from the <strong>Algonquian</strong> peoples and used violence. The settlers also brought diseases.</li>
+    <li>Their leaders quarrelled.</li>
+    <li>War with Spain meant that every ship was needed in 1588.</li>
+</ul>
+
+<h3>The "lost colony"</h3>
+
+<div class="answer">
+    <p>1587: over 100 men, women and children land at Roanoke. John <strong>White</strong> goes home for supplies.</p>
+    <p>1588: the war with Spain stops ships from leaving.</p>
+    <p>1590: White comes back. The houses are empty. The word <strong>CROATOAN</strong> is cut in a post.</p>
+    <p>No one knows what happened. They may have joined local people.</p>
+</div>
+
+<h2>3. Trade with the East</h2>
+
+<ul>
+    <li>Spices, silk and cotton came through many traders, so they cost a lot in England.</li>
+    <li><strong>Ralph Fitch</strong> reached India in the 1580s. He wrote that Agra and Fatehpur were each much larger than London.</li>
+    <li>In <strong>1600</strong> merchants set up the <strong>East India Company</strong>. James Lancaster's first voyage brought back pepper from Java and Sumatra.</li>
+    <li>The English were not in charge. The <strong>Mughal Empire</strong> was far richer, and they had to ask for permission to trade.</li>
+</ul>
+
+<div class="exam-tip">Older books called these men "<strong>sea dogs</strong>" and heroes. Today many writers ask about <strong>slavery</strong> and about the people who already lived in America. This is a clear example of how interpretations change.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Interpretation B is a board by a statue of Drake in Devon. Interpretation C is by a campaign group in 2020. How far do they differ, and why? (12 marks)</em></p>
+
+<div class="answer">
+    <p>Compare: "B says that he saved England. C says that he was a thief who began on slave ships."</p>
+    <p>Agree: "Both show that he was an important sailor."</p>
+    <p>Explain: "B is in his home county and shows local pride. C was written when people were asking who should have a statue."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four reasons for the voyages?</li>
+    <li>Can you tell the story of the two Roanoke colonies?</li>
+    <li>Can you explain why the East India Company was set up?</li>
+    <li>Can you compare England with the Mughal Empire?</li>
+    <li>Can you explain why views of Drake and Hawkins have changed?</li>
+</ul>
+
+</div>
+</body>
+</html>

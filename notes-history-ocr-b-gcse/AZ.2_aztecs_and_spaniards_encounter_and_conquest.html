@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B AZ.2 — Aztecs and Spaniards: Encounter and Conquest</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>AZ.2 Aztecs and Spaniards: Encounter and Conquest</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; World history (J411/32, 35 or 38), world depth study: Aztecs and Spaniards, 1519–1535, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>In two and a half years the greatest city in Mexico was destroyed. This part tells the story and asks <strong>why</strong> it happened.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>April 1519</td><td>Cortés lands in Mexico</td></tr>
+    <tr><td>September 1519</td><td>Tlaxcala becomes his ally</td></tr>
+    <tr><td>October 1519</td><td>Massacre at Cholula</td></tr>
+    <tr><td>8 November 1519</td><td>Cortés enters Tenochtitlan</td></tr>
+    <tr><td>May 1520</td><td>Massacre at the festival</td></tr>
+    <tr><td>1 July 1520</td><td>The Spanish flee</td></tr>
+    <tr><td>Autumn 1520</td><td>Smallpox</td></tr>
+    <tr><td>May–August 1521</td><td>Siege</td></tr>
+    <tr><td>13 August 1521</td><td>The city falls</td></tr>
+</table>
+
+<h2>1. Who were the Spanish?</h2>
+
+<ul>
+    <li>Many <strong>conquistadors</strong> were poor men who wanted land and gold.</li>
+    <li>They said that they came for <strong>God, gold and glory</strong>.</li>
+    <li><strong>Hernán Cortés</strong> lived in Cuba. Governor <strong>Velázquez</strong> sent him to explore, then tried to stop him. Cortés sailed anyway, with about 500 men and 16 horses.</li>
+</ul>
+
+<h3>The story of the conquest</h3>
+
+<div class="answer">
+    <p><strong>February 1519.</strong> Velázquez tries to stop Cortés, but he sails with about 500 men and 16 horses.</p>
+    <p><strong>On the coast.</strong> He gains <strong>Malinche</strong>, who can translate. He founds Veracruz and sinks his ships.</p>
+    <p><strong>September.</strong> He fights the <strong>Tlaxcalans</strong>. They then join him against the Aztecs.</p>
+    <p><strong>November.</strong> <strong>Montezuma</strong> lets him into the city. Cortés takes him prisoner.</p>
+    <p><strong>Spring 1520.</strong> Cortés leaves to fight <strong>Narváez</strong>, whom Velázquez has sent to arrest him. <strong>Alvarado</strong> kills many Aztecs at a festival.</p>
+    <p><strong>30 June 1520, Night of Sorrows.</strong> Montezuma has been killed, and the Spanish flee. Hundreds die.</p>
+    <p><strong>Late 1520.</strong> <strong>Smallpox</strong> spreads in the city.</p>
+    <p><strong>May to August 1521.</strong> Cortés returns with 13 ships for the lake and tens of thousands of allies. He cuts off food and water. The city falls on 13 August.</p>
+</div>
+
+<h3>First meetings</h3>
+
+<ul>
+    <li><strong>Moctezuma</strong> sent gifts of gold and feathers. This made the Spanish want more.</li>
+    <li>On the coast Cortés was given <strong>Malinche</strong>, an enslaved woman who spoke Nahuatl and Maya. She became his translator.</li>
+    <li>He found that many peoples <strong>hated</strong> Aztec rule.</li>
+</ul>
+
+<h3>Why did Cortés win?</h3>
+
+<table>
+    <tr><th>Reason</th><th>Detail</th></tr>
+    <tr><td><strong>Allies</strong></td><td>Tlaxcalans gave men, food and shelter</td></tr>
+    <tr><td><strong>Disease</strong></td><td>Smallpox killed the emperor Cuitláhuac and many warriors</td></tr>
+    <tr><td><strong>Weapons</strong></td><td>Steel swords, guns, crossbows and horses</td></tr>
+    <tr><td><strong>Leadership</strong></td><td>Cortés was bold and used divisions among his enemies</td></tr>
+    <tr><td><strong>Aztec mistakes</strong></td><td>Montezuma let the Spanish in</td></tr>
+</table>
+
+<div class="exam-tip">The Spanish won with native help. A few hundred men with good weapons had already been thrown out in 1520.</div>
+
+<h3>How did Moctezuma die?</h3>
+
+<ul>
+    <li><strong>Spanish</strong> writers say that his own people threw stones at him.</li>
+    <li><strong>Nahua</strong> writers say that the Spanish killed him.</li>
+    <li>We cannot be sure. Each side blamed the other.</li>
+</ul>
+
+<div class="exam-tip">The story that Moctezuma thought Cortés was the god <strong>Quetzalcoatl</strong> was written down <strong>after</strong> the conquest. Many historians now doubt it.</div>
+
+<h2>2. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"The Spanish conquered the Aztecs because of their native allies." How far do you agree? (18 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: tens of thousands of Tlaxcalans fought. They gave shelter after July 1520.</p>
+    <p>Disagree: smallpox killed the new emperor and many fighters. Ships held the lake.</p>
+    <p>Judge: "A few hundred Spaniards could not have taken such a city alone, so allies mattered most."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the Spanish came?</li>
+    <li>Can you put eight events in order?</li>
+    <li>Can you explain why the massacre in May 1520 mattered?</li>
+    <li>Can you rank the reasons for the Spanish victory?</li>
+    <li>Can you explain why Spanish and Nahua accounts differ?</li>
+</ul>
+
+</div>
+</body>
+</html>

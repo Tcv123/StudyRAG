@@ -1,4 +1,4 @@
-paper: World history (J411/32, 35 or 38), period study: The Mughal Empire, 1526–1707, part one
+paper: World history (J411/34, 35 or 36), period study: The Mughal Empire, 1526–1707, part one
 ## What this topic covers
 
 The **Mughals** were a Muslim family from Central Asia. They built one of the richest empires in the world. Part one covers the first three emperors.

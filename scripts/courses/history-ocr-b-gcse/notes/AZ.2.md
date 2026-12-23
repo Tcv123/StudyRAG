@@ -1,4 +1,4 @@
-paper: World history (J411/31, 34 or 37), world depth study: Aztecs and Spaniards, 1519–1535, part two
+paper: World history (J411/32, 35 or 38), world depth study: Aztecs and Spaniards, 1519–1535, part two
 ## What this topic covers
 
 In two and a half years the greatest city in Mexico was destroyed. This part tells the story and asks **why** it happened.

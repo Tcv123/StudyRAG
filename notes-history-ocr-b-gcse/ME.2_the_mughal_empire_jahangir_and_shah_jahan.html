@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B ME.2 — The Mughal Empire: Jahangir and Shah Jahan</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>ME.2 The Mughal Empire: Jahangir and Shah Jahan</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; World history (J411/34, 35 or 36), period study: The Mughal Empire, 1526–1707, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>These two reigns saw the Mughal court at its <strong>richest</strong>. But there were problems behind the beauty.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1605</td><td>Jahangir becomes emperor</td></tr>
+    <tr><td>1611</td><td>He marries Nur Jahan</td></tr>
+    <tr><td>1615</td><td>Sir Thomas Roe arrives</td></tr>
+    <tr><td>1628</td><td>Shah Jahan becomes emperor</td></tr>
+    <tr><td>1631</td><td>Mumtaz Mahal dies</td></tr>
+    <tr><td>1648</td><td>The new city at Delhi is opened</td></tr>
+    <tr><td>1657–59</td><td>War between Shah Jahan's sons</td></tr>
+</table>
+
+<h2>1. Jahangir, 1605 to 1627</h2>
+
+<p>As Prince <strong>Salim</strong> he had rebelled against Akbar. As emperor he kept Akbar's system. He hung a <strong>chain of justice</strong> with bells. Anyone could ring it to ask for help.</p>
+
+<ul>
+    <li><strong>Success:</strong> peace with the Rajputs of Mewar in 1615.</li>
+    <li><strong>Problems:</strong> he drank heavily and used <strong>opium</strong>. His sons Khusrau and Khurram both rebelled.</li>
+    <li><strong>Violence:</strong> he had the Sikh leader <strong>Guru Arjan</strong> killed in 1606.</li>
+</ul>
+
+<h3>Nur Jahan</h3>
+
+<p>She married Jahangir in 1611. Her father and brother had top jobs.</p>
+
+<ul>
+    <li><strong>Coins</strong> and orders carried her name.</li>
+    <li>She owned ships and traded.</li>
+    <li>She designed gardens and buildings.</li>
+    <li>When Jahangir died, Shah Jahan sent her away from court.</li>
+</ul>
+
+<h3>Money and trade</h3>
+
+<ul>
+    <li>Most income came from <strong>land tax</strong>.</li>
+    <li>India sold <strong>cotton cloth</strong>, silk, indigo and spices.</li>
+    <li>Europeans paid in <strong>silver</strong>, as Indians did not want many of their goods.</li>
+    <li>The <strong>Portuguese</strong> came first. Then came the <strong>Dutch</strong> and <strong>English</strong>. They needed the emperor's permission.</li>
+</ul>
+
+<h3>Painting</h3>
+
+<p>Jahangir loved small, detailed paintings called <strong>miniatures</strong>. His artists painted animals, flowers and people. They mixed <strong>Persian, Indian</strong> and <strong>European</strong> styles. One picture shows him giving a book to a holy man while King James I has to wait.</p>
+
+<h2>2. Shah Jahan, 1628 to 1658</h2>
+
+<h3>The Taj Mahal</h3>
+
+<div class="answer">
+    <p>1631: his wife <strong>Mumtaz Mahal</strong> dies as she gives birth to their fourteenth child.</p>
+    <p>1632: work begins at <strong>Agra</strong>. About 20,000 people work on it.</p>
+    <p>White marble is brought by elephants and set with precious stones.</p>
+    <p>The gardens show <strong>paradise</strong>.</p>
+    <p>About 1653: it is finished.</p>
+</div>
+
+<h3>Delhi</h3>
+
+<p>From 1639 he built a new capital, <strong>Shahjahanabad</strong>. It had the <strong>Red Fort</strong>, wide streets, markets and water channels. He sat on the jewelled <strong>Peacock Throne</strong>.</p>
+
+<h3>Problems</h3>
+
+<table>
+    <tr><th>Problem</th><th>Detail</th></tr>
+    <tr><td><strong>Famine</strong></td><td>1630–32. Huge numbers died in Gujarat and the Deccan</td></tr>
+    <tr><td><strong>Taxes</strong></td><td>Went up to pay for buildings and wars</td></tr>
+    <tr><td><strong>War</strong></td><td>Failed at Balkh in the 1640s. Lost Kandahar to Persia in 1649</td></tr>
+    <tr><td><strong>Family</strong></td><td>Four sons, and no rule about who came next</td></tr>
+</table>
+
+<h3>The war between brothers</h3>
+
+<div class="answer">
+    <p>September 1657: Shah Jahan falls ill.</p>
+    <p><strong>Dara Shukoh</strong>, the eldest, is his favourite. He is interested in many faiths.</p>
+    <p><strong>Aurangzeb</strong> is a strict Muslim and a good general. He beats Dara in May 1658.</p>
+    <p>He locks his father in <strong>Agra Fort</strong>, where he dies in 1666.</p>
+    <p>Dara and Murad are killed.</p>
+</div>
+
+<div class="exam-tip">Was this a <strong>golden age</strong>? Court artists and historians said so. Travellers also wrote about poor villages. Always ask <strong>who paid</strong>.</div>
+
+<h2>3. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write a clear and organised summary that analyses the role of Nur Jahan in Jahangir's reign. (9 marks)</em></p>
+
+<div class="answer">
+    <p>Theme 1, power: "Coins were made in her name, which was very rare for a woman."</p>
+    <p>Theme 2, family: "Her father and brother held top posts, so her family controlled the court."</p>
+    <p>Theme 3, limits: "Her power ended when Jahangir died in 1627."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what Jahangir did well and badly?</li>
+    <li>Can you explain why Nur Jahan became powerful?</li>
+    <li>Can you explain why Europeans came to India?</li>
+    <li>Can you describe the Taj Mahal and its meaning?</li>
+    <li>Can you explain why Aurangzeb won the throne?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B NC.3 — The Norman Conquest: Conquest and Control</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>NC.3 The Norman Conquest: Conquest and Control</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; British history (J411/11, 14 or 17), British depth study: The Norman Conquest, 1065–1087, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>By 1071 most resistance was over. How did William <strong>control</strong> England, and how far did life <strong>change</strong> by his death in 1087?</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1070</td><td>Lanfranc replaces Stigand as Archbishop of Canterbury</td></tr>
+    <tr><td>1072</td><td>Canterbury is placed above York</td></tr>
+    <tr><td>1085</td><td>Danger of a Danish attack</td></tr>
+    <tr><td>1086</td><td>The Domesday survey and the Oath of Salisbury</td></tr>
+    <tr><td>1087</td><td>William dies</td></tr>
+</table>
+
+<h2>1. The feudal system</h2>
+
+<h3>Tenants-in-chief and knights</h3>
+
+<ul>
+    <li><strong>Tenants-in-chief</strong> held land directly from the king. They fought for him, advised him, ran courts and guarded castles.</li>
+    <li><strong>Knights</strong> gave 40 days of service a year.</li>
+    <li><strong>Relief</strong> was a payment made by an heir to take over land. The king could set it low for friends and high for people he did not trust.</li>
+    <li><strong>Forfeiture</strong> meant losing land as a punishment.</li>
+</ul>
+
+<div class="exam-tip">Feudalism was not completely new. Thegns had also served in return for land. What changed was that every piece of land now came from the king.</div>
+
+<h3>The Domesday Book, 1086</h3>
+
+<p><strong>Why was it made?</strong> In 1085 the Danes threatened to invade, and William needed money. He also wanted to settle disputes about land.</p>
+
+<p><strong>How?</strong> Officials visited each shire. They asked who held the land in the time of King Edward, who held it now, how many people, ploughs, mills and animals there were, and what it was worth. The answers were checked by a second group.</p>
+
+<p><strong>Why does it matter?</strong></p>
+
+<ul>
+    <li>It showed the power and skill of the king's government.</li>
+    <li>It let him tax people more accurately.</li>
+    <li>It proves how much land had changed hands.</li>
+    <li>It covers more than 13,000 places. London, Winchester and parts of the north are missing.</li>
+</ul>
+
+<div class="exam-tip">In 1086 William also made important landholders swear loyalty to him at <strong>Salisbury</strong>. Domesday and the Salisbury Oath both reminded people that the king came first.</div>
+
+<h2>2. The Church in England</h2>
+
+<p><strong>Normanisation of the Church.</strong> By 1087 only one bishop, Wulfstan of Worcester, was English. Cathedrals were rebuilt in the Norman style. Bishops held land from the king and owed him knights, so the Church was part of his system of control.</p>
+
+<h2>3. Language and law</h2>
+
+<ul>
+    <li>Lords spoke <strong>French</strong>. Priests and clerks used <strong>Latin</strong>. Most people still spoke <strong>English</strong>.</li>
+    <li>The <strong>murdrum</strong> fine made a whole area pay if a Norman was killed there.</li>
+    <li>The <strong>Forest Laws</strong> kept large areas for the king's hunting.</li>
+    <li>Shire courts, hundreds and many old laws <strong>stayed</strong>.</li>
+</ul>
+
+<h2>4. Was there a "Norman Yoke"?</h2>
+
+<table>
+    <tr><th>Yes, a heavy yoke</th><th>No, this is a myth</th></tr>
+    <tr><td>Nearly all English lords lost their land</td><td>Villagers went on farming as before</td></tr>
+    <tr><td>The North was ruined</td><td>Slavery slowly ended</td></tr>
+    <tr><td>Forest Laws and fines were hated</td><td>English shires, courts and taxes stayed</td></tr>
+    <tr><td>English lost its place in government</td><td>It survived and took in thousands of French words</td></tr>
+</table>
+
+<div class="exam-tip">The phrase was made popular in the <strong>seventeenth century</strong> by people who opposed Stuart kings. They said that the Normans had stolen English freedom. Think about <strong>why</strong> each writer tells the story.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"The Norman Conquest changed England more for the rich than for the poor." How far do you agree with this view? (20 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "By 1086 only two great English lords still held large estates from the king."</p>
+    <p>Disagree: "People in Yorkshire starved in 1070, and homes in Lincoln were pulled down for the castle."</p>
+    <p>Judge: "The rich lost their whole world. For most of the poor the change was real but smaller, and it depended on where they lived."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain how the feudal system helped William?</li>
+    <li>Can you give three reasons for Domesday Book?</li>
+    <li>Can you list changes in the Church?</li>
+    <li>Can you say what changed and what stayed in law and language?</li>
+    <li>Can you argue both sides on the "Norman Yoke"?</li>
+</ul>
+
+</div>
+</body>
+</html>

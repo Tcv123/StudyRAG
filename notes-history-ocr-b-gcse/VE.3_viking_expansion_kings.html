@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B VE.3 — Viking Expansion: Kings</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>VE.3 Viking Expansion: Kings</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; World history (J411/31, 32 or 33), period study: Viking Expansion, 750–1050, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>By 950 Viking chiefs were becoming <strong>kings</strong> of large lands. Three kings from one family changed the north: <strong>Harald Bluetooth</strong>, his son <strong>Svein Forkbeard</strong> and his grandson <strong>Cnut</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>c958</td><td>Harald Bluetooth becomes king of Denmark</td></tr>
+    <tr><td>c965</td><td>Harald becomes a Christian</td></tr>
+    <tr><td>c986</td><td>Svein overthrows his father</td></tr>
+    <tr><td>1002</td><td>St Brice's Day Massacre</td></tr>
+    <tr><td>1013</td><td>Svein conquers England</td></tr>
+    <tr><td>1016</td><td>Cnut becomes king of England</td></tr>
+    <tr><td>1028</td><td>Cnut takes Norway</td></tr>
+    <tr><td>1035</td><td>Cnut dies</td></tr>
+</table>
+
+<h2>1. Harald Bluetooth, c958 to c986</h2>
+
+<ul>
+    <li>He put up the <strong>Jelling Stone</strong>. It says that he won all Denmark and Norway and made the Danes <strong>Christian</strong>.</li>
+    <li>He built huge <strong>ring forts</strong>, such as Trelleborg. They were perfect circles.</li>
+    <li>He built the <strong>Ravning Bridge</strong>, about 760 metres long.</li>
+</ul>
+
+<h3>Why did he become a Christian?</h3>
+
+<ul>
+    <li>The story says that a priest called <strong>Poppo</strong> held red-hot iron and was not hurt.</li>
+    <li>The <strong>German emperor</strong> was powerful and could use paganism as an excuse to attack.</li>
+    <li>The Church had <strong>writing</strong> and trained helpers. It taught that kings were chosen by God.</li>
+</ul>
+
+<p>Forts and bridges cost a lot. In about 986 his son <strong>Svein</strong> rebelled. Harald was wounded and died.</p>
+
+<h2>2. Svein Forkbeard, c986 to 1014</h2>
+
+<p>England was rich, and its king, <strong>Aethelred the Unready</strong>, was weak.</p>
+
+<div class="answer">
+    <p>From 991: England pays <strong>Danegeld</strong>. The Vikings come back for more.</p>
+    <p>1002: Aethelred orders the killing of Danes in England, on <strong>St Brice's Day</strong>. Svein's sister was said to be among the dead.</p>
+    <p>1003–12: attack after attack.</p>
+    <p>1013: Svein lands with a large army. The Danelaw and then London accept him. Aethelred flees to Normandy.</p>
+    <p>February 1014: Svein dies after about five weeks as king.</p>
+</div>
+
+<h2>3. Cnut, 1016 to 1035</h2>
+
+<h3>How did he win England?</h3>
+
+<div class="answer">
+    <p>1014: the English ask Aethelred to come back. Cnut goes home.</p>
+    <p>1015: Cnut returns with about 200 ships.</p>
+    <p>October 1016: he beats <strong>Edmund Ironside</strong> at <strong>Assandun</strong>. They divide England.</p>
+    <p>November 1016: Edmund dies. Cnut is king of it all.</p>
+</div>
+
+<h3>Cnut, Emma and the North Sea Empire</h3>
+
+<p>Danish attacks began again under King Aethelred. He paid <strong>Danegeld</strong> to make them go away, but they came back for more. In 1002 he ordered Danes in England to be killed.</p>
+
+<p>In 1016 <strong>Cnut</strong> became King of England. He later ruled Denmark and Norway too.</p>
+
+<div class="definition">
+    The <strong>North Sea Empire</strong> was the group of lands around the North Sea that Cnut ruled from 1016 to 1035.
+</div>
+
+<p>He married <strong>Emma of Normandy</strong>, the widow of Aethelred. He kept English laws and gave gifts to the Church. England was peaceful. After his death the empire fell apart.</p>
+
+<p><strong>Emma</strong> linked England to Normandy. Her son Edward the Confessor became king in 1042. Her great-nephew was William of Normandy.</p>
+
+<h3>How did he keep it?</h3>
+
+<table>
+    <tr><th>Method</th><th>Example</th></tr>
+    <tr><td><strong>Force</strong></td><td>Killed several nobles in 1017</td></tr>
+    <tr><td><strong>Marriage</strong></td><td>Emma, the widow of Aethelred</td></tr>
+    <tr><td><strong>Law</strong></td><td>Laws based on those of earlier English kings</td></tr>
+    <tr><td><strong>Trusted men</strong></td><td>Four earldoms. Later, Godwin became Earl of Wessex</td></tr>
+    <tr><td><strong>Church</strong></td><td>Rich gifts, and a visit to <strong>Rome</strong> in 1027</td></tr>
+    <tr><td><strong>Money</strong></td><td>A heavy tax in 1018, but then most of the army went home</td></tr>
+</table>
+
+<p>After he died in 1035 his sons ruled for a short time. By 1042 both were dead, and <strong>Edward the Confessor</strong> became king of England.</p>
+
+<div class="exam-tip">The story of Cnut and the <strong>waves</strong> is often told wrongly. He was showing his nobles that a king has <strong>no</strong> power over the sea. It was written down about 100 years after he died.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"Cnut was the greatest of the Viking kings." How far do you agree? (18 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: he ruled England, Denmark and Norway, and brought peace and trade.</p>
+    <p>Disagree: Harald united and converted Denmark. Svein was the first to conquer England.</p>
+    <p>Judge: "Cnut ruled the most land, but his empire did not last. Harald's changes did."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what the Jelling Stone tells us and why it needs care?</li>
+    <li>Can you give three reasons why Harald became a Christian?</li>
+    <li>Can you explain how Svein conquered England?</li>
+    <li>Can you list six ways in which Cnut kept control?</li>
+    <li>Can you explain why the empire broke up?</li>
+</ul>
+
+</div>
+</body>
+</html>

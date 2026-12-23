@@ -1,4 +1,4 @@
-paper: World history (J411/31, 34 or 37), period study: Viking Expansion, 750–1050, part three
+paper: World history (J411/31, 32 or 33), period study: Viking Expansion, 750–1050, part three
 ## What this topic covers
 
 By 950 Viking chiefs were becoming **kings** of large lands. Three kings from one family changed the north: **Harald Bluetooth**, his son **Svein Forkbeard** and his grandson **Cnut**.

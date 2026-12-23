@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B EL.1 — The Elizabethans: The Queen, Parliament and Catholics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>EL.1 The Elizabethans: The Queen, Parliament and Catholics</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; British history (J411/12, 15 or 18), British depth study: The Elizabethans, 1580–1603, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>This depth study asks whether the end of Elizabeth's reign was a "<strong>golden age</strong>". Part one looks at <strong>power</strong>: how she ruled, how Parliament behaved, and how she dealt with Catholics.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1580</td><td>Jesuit priests arrive</td></tr>
+    <tr><td>1581</td><td>Huge fines for missing church</td></tr>
+    <tr><td>1585</td><td>War with Spain begins. Catholic priests face death</td></tr>
+    <tr><td>1586</td><td>Babington Plot</td></tr>
+    <tr><td>1587</td><td>Mary, Queen of Scots is executed</td></tr>
+    <tr><td>1588</td><td>The Armada</td></tr>
+    <tr><td>1601</td><td>Essex's rebellion. The Golden Speech</td></tr>
+    <tr><td>1603</td><td>Elizabeth dies</td></tr>
+</table>
+
+<h2>1. How did Elizabeth rule?</h2>
+
+<h3>Life at court</h3>
+
+<p>The <strong>court</strong> was made up of about a thousand nobles, advisers and servants who lived around the queen. It moved with her between palaces such as Whitehall, Greenwich and Richmond.</p>
+
+<ul>
+    <li>It was the centre of <strong>power</strong>. To gain anything, you needed to be near the queen.</li>
+    <li>It was a place of <strong>display</strong>, with plays, music, dancing and rich clothes.</li>
+    <li><strong>Portraits</strong> showed her as young, wealthy and strong. They were full of symbols, such as pearls for purity.</li>
+</ul>
+
+<div class="definition">
+    A <strong>progress</strong> was a summer tour of the country. The queen and court stayed at the houses of nobles. She was seen by her people, tested her nobles' loyalty, escaped the plague and saved money, as her hosts paid the bills.
+</div>
+
+<h3>Patronage</h3>
+
+<div class="definition">
+    <strong>Patronage</strong> was giving jobs, titles, land or monopolies to people in return for loyalty.
+</div>
+
+<p>Elizabeth used it with skill. She made nobles compete for her favour, so they looked to her and not to each other. She did not allow one person or family to have it all. This stopped any noble from becoming too powerful.</p>
+
+<p><strong>The weakness:</strong> people who missed out were bitter. This became a serious problem in the 1590s.</p>
+
+<h3>Local government</h3>
+
+<ul>
+    <li><strong>Justices of the Peace</strong> kept law and order. They were local gentlemen and were not paid.</li>
+    <li><strong>Lord Lieutenants</strong> raised troops in each county.</li>
+    <li>Sermons, <strong>portraits</strong> and progresses spread the message that she was a great queen.</li>
+</ul>
+
+<h2>2. Relations with Parliament</h2>
+
+<p>Parliament had two parts: the <strong>House of Lords</strong> (nobles and bishops) and the <strong>House of Commons</strong> (elected gentry and merchants). Very few people could vote.</p>
+
+<p>The queen decided when to call it. In 44 years she called it only <strong>ten times</strong>, mostly because she needed taxes.</p>
+
+<table>
+    <tr><th>Issue</th><th>What happened</th></tr>
+    <tr><td>Marriage and succession</td><td>MPs asked her to marry or name an heir. She said that this was not their business</td></tr>
+    <tr><td>Religion</td><td>Puritan MPs wanted more changes to the Church. She refused</td></tr>
+    <tr><td>Free speech</td><td><strong>Peter Wentworth</strong> demanded it in 1576. He was sent to the Tower</td></tr>
+    <tr><td>Mary, Queen of Scots</td><td>Parliament wanted her executed long before Elizabeth agreed</td></tr>
+    <tr><td>Monopolies</td><td>MPs complained in 1597 and 1601. She gave way</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Monopolies</strong> gave one person the sole right to make or sell something, such as salt. They were a cheap way to reward courtiers, but they raised prices for everyone.
+</div>
+
+<p><strong>The Golden Speech, 1601.</strong> She promised to end the worst monopolies. She told MPs that no ruler had ever loved their people more. Many were moved to tears, and they agreed to her taxes.</p>
+
+<p><strong>How she managed Parliament</strong></p>
+
+<ul>
+    <li>Councillors sat in the Commons to guide debates.</li>
+    <li>She could refuse a law, arrest an MP or send everyone home.</li>
+    <li>She used charm as well as threats.</li>
+</ul>
+
+<h2>3. Essex's rebellion, 1601</h2>
+
+<p><strong>Robert Devereux, Earl of Essex</strong> was a handsome young favourite and the stepson of Leicester. His rival was Robert Cecil.</p>
+
+<ol>
+    <li><strong>Rivalry.</strong> In the 1590s Essex tried to gain jobs for his friends, but Cecil's side usually won.</li>
+    <li><strong>Quarrel.</strong> In 1598 he turned his back on the queen in an argument. She hit him, and he reached for his sword.</li>
+    <li><strong>Ireland.</strong> In 1599 she sent him with a large army to defeat the Earl of Tyrone. He failed, made a truce without her permission and came home against orders. He burst into her bedchamber before she was dressed.</li>
+    <li><strong>Ruin.</strong> She banned him from court. In 1600 she took away his monopoly on sweet wines, which was his main income.</li>
+    <li><strong>Revolt.</strong> On 8 February 1601 he locked up four councillors at <strong>Essex House</strong> and marched into London with about 200 men. He hoped that the people would join him. They did not.</li>
+    <li><strong>Result.</strong> He gave himself up and was executed on 25 February.</li>
+</ol>
+
+<table>
+    <tr><th>What it shows about weakness</th><th>What it shows about strength</th></tr>
+    <tr><td>Patronage was no longer keeping everyone loyal</td><td>London stayed loyal to the queen</td></tr>
+    <tr><td>Old ministers had died, and the balance had gone</td><td>The council acted quickly</td></tr>
+    <tr><td>People were worried about the succession</td><td>Even a former favourite was punished</td></tr>
+</table>
+
+<h2>4. Catholics</h2>
+
+<ul>
+    <li>Everyone had to go to Church of England services. Those who refused were called <strong>recusants</strong>.</li>
+    <li>In <strong>1581</strong> the fine rose from one shilling a week to <strong>£20 a month</strong>.</li>
+    <li>After <strong>1585</strong> a priest trained abroad could be executed. Over 120 priests were killed in the reign.</li>
+    <li>Some rich families hid priests in <strong>priest holes</strong>.</li>
+    <li>Most Catholics were <strong>loyal</strong> and kept quiet.</li>
+</ul>
+
+<h3>Trial and execution</h3>
+
+<p>Mary was tried at <strong>Fotheringhay Castle</strong> in October 1586 and found guilty. Parliament wanted her dead. Elizabeth delayed, because Mary was a queen and a relative, and because her death might cause a war. She signed the warrant on 1 February 1587. The council sent it at once, before she could change her mind. Mary was beheaded on <strong>8 February 1587</strong>.</p>
+
+<p><strong>Impact</strong></p>
+
+<ul>
+    <li>The main centre for Catholic plots had gone.</li>
+    <li>English Catholics did not rebel.</li>
+    <li>Her son, James VI, protested but took no action.</li>
+    <li>Philip II now had one more reason to attack England.</li>
+</ul>
+
+<h3>Why did the Armada fail?</h3>
+
+<table>
+    <tr><th>English strengths</th><th>Spanish weaknesses</th><th>Luck</th></tr>
+    <tr><td>Faster ships and guns</td><td>No deep port to meet Parma</td><td>The wind and storms</td></tr>
+    <tr><td>Fireships</td><td>Poor food and water</td><td>The death of its first commander, Santa Cruz</td></tr>
+    <tr><td>Skilled captains</td><td>A rigid plan from Philip</td><td></td></tr>
+</table>
+
+<p><strong>Results.</strong> England was safe, and people believed that God had helped them. But the war lasted until 1604, and Philip sent two more fleets in the 1590s. Storms turned them back.</p>
+
+<div class="exam-tip">Interpretations of Elizabeth often use the image that she made for herself: <strong>Gloriana</strong>, the Virgin Queen. Ask if the writer is repeating the image or testing it.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Interpretation A says, "Nothing in England moved unless Elizabeth allowed it." If you did further research on this, what would you investigate, and how would it help? (5 marks)</em></p>
+
+<div class="answer">
+    <p>Choose: "I would investigate how far she depended on Lord Burghley."</p>
+    <p>How: "I would read letters and Privy Council records to see who made decisions."</p>
+    <p>Why it helps: "This would show if her power was as great as the interpretation says, and if it changed in the 1590s."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain four ways in which Elizabeth kept control?</li>
+    <li>Can you explain why Parliament sometimes argued with her?</li>
+    <li>Can you describe how laws against Catholics became harsher?</li>
+    <li>Can you explain why Mary was executed?</li>
+    <li>Can you say what Essex's rebellion shows about the 1590s?</li>
+</ul>
+
+</div>
+</body>
+</html>

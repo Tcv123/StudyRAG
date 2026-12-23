@@ -1,4 +1,4 @@
-paper: World history (J411/31, 34 or 37), world depth study: Aztecs and Spaniards, 1519–1535, part three
+paper: World history (J411/32, 35 or 38), world depth study: Aztecs and Spaniards, 1519–1535, part three
 ## What this topic covers
 
 After 1521 the Aztec Empire became **New Spain**. This part asks how life changed for native people, and what stayed the same.

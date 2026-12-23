@@ -1,4 +1,4 @@
-paper: World history (J411/33, 36 or 39), period study: The Making of America, 1789–1900, part two
+paper: World history (J411/37, 38 or 39), period study: The Making of America, 1789–1900, part two
 ## What this topic covers
 
 These sixteen years changed the USA for ever. A **civil war** ended slavery. At the same time, railways, ranchers and farmers took over the **Great Plains**.

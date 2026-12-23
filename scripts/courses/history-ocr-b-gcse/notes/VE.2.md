@@ -1,4 +1,4 @@
-paper: World history (J411/31, 34 or 37), period study: Viking Expansion, 750–1050, part two
+paper: World history (J411/31, 32 or 33), period study: Viking Expansion, 750–1050, part two
 ## What this topic covers
 
 From 793 Vikings went **west**. At first they came to **raid**. Then armies came to **conquer**. In the end many came to **settle**.

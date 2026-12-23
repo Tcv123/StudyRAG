@@ -1,4 +1,4 @@
-paper: World history (J411/31, 34 or 37), world depth study: Aztecs and Spaniards, 1519–1535, part one
+paper: World history (J411/32, 35 or 38), world depth study: Aztecs and Spaniards, 1519–1535, part one
 ## What this topic covers
 
 In 1519 **Moctezuma II** ruled one of the largest cities in the world. This part looks at the Aztec Empire **just before** the Spanish came: how people lived, and how the empire was controlled.

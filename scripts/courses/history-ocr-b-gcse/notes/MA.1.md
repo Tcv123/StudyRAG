@@ -1,4 +1,4 @@
-paper: World history (J411/33, 36 or 39), period study: The Making of America, 1789–1900, part one
+paper: World history (J411/37, 38 or 39), period study: The Making of America, 1789–1900, part one
 ## What this topic covers
 
 In 1789 the USA was thirteen states by the Atlantic Ocean. By 1860 it reached the **Pacific**. This growth gave land and hope to some people. It brought **slavery** and **removal** to others.

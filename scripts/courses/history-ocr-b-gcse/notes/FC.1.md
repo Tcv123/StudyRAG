@@ -1,4 +1,4 @@
-paper: World history (J411/31, 32 or 33), world depth study: The First Crusade, c1070–1100, part one
+paper: World history (J411/31, 34 or 37), world depth study: The First Crusade, c1070–1100, part one
 ## What this topic covers
 
 In 1095 the pope asked Christians to go to war for **Jerusalem**. Tens of thousands of people went. Why did he ask, and why did they say yes?

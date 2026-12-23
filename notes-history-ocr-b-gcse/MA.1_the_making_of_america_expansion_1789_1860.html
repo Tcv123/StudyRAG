@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B MA.1 — The Making of America: Expansion, 1789–1860</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>MA.1 The Making of America: Expansion, 1789–1860</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; World history (J411/37, 38 or 39), period study: The Making of America, 1789–1900, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1789 the USA was thirteen states by the Atlantic Ocean. By 1860 it reached the <strong>Pacific</strong>. This growth gave land and hope to some people. It brought <strong>slavery</strong> and <strong>removal</strong> to others.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1789</td><td>George Washington is the first president</td></tr>
+    <tr><td>1793</td><td>Cotton gin</td></tr>
+    <tr><td>1803</td><td>Louisiana Purchase</td></tr>
+    <tr><td>1830</td><td>Indian Removal Act</td></tr>
+    <tr><td>1838–39</td><td>Trail of Tears</td></tr>
+    <tr><td>1846–47</td><td>Mormons travel to Salt Lake</td></tr>
+    <tr><td>1848</td><td>Gold is found. Mexico gives up California</td></tr>
+</table>
+
+<h2>1. America's expansion, 1789 to 1838</h2>
+
+<h3>New land</h3>
+
+<div class="answer">
+    <p>Settlers crossed the <strong>Appalachian Mountains</strong> into Kentucky, Tennessee and Ohio.</p>
+    <p>1803: the USA bought <strong>Louisiana</strong> from France for 15 million dollars. It doubled the size of the country.</p>
+    <p>1819: Spain gave up <strong>Florida</strong>.</p>
+    <p>Steamboats and canals helped people to move and trade.</p>
+</div>
+
+<h3>Cotton and slavery</h3>
+
+<p>The <strong>cotton gin</strong> cleaned cotton many times faster than by hand. Cotton became "king" in the South.</p>
+
+<ul>
+    <li>The number of enslaved people rose from about <strong>700,000</strong> in 1790 to nearly <strong>4 million</strong> in 1860.</li>
+    <li>About a million were sold from the older states to the <strong>Deep South</strong>. Families were split up.</li>
+    <li>People worked from dawn to dusk under the threat of the whip.</li>
+    <li>They <strong>resisted</strong>. Some worked slowly or broke tools. Some ran away. In 1831 <strong>Nat Turner</strong> led a revolt in Virginia.</li>
+</ul>
+
+<h3>The removal of Native Americans</h3>
+
+<div class="answer">
+    <p>White farmers wanted the good land of the <strong>Cherokee, Creek, Choctaw, Chickasaw</strong> and <strong>Seminole</strong>.</p>
+    <p>1830: President <strong>Jackson</strong> signed the <strong>Indian Removal Act</strong>.</p>
+    <p>1832: the Supreme Court said that Georgia had no right over Cherokee land. Jackson did nothing to enforce this.</p>
+    <p>1838: soldiers forced about 16,000 Cherokee to walk to Oklahoma. About <strong>4,000</strong> died. This was the <strong>Trail of Tears</strong>.</p>
+</div>
+
+<h2>2. The West, 1839 to 1860</h2>
+
+<h3>The Plains Indians' way of life</h3>
+
+<p>Nations such as the <strong>Lakota (Sioux)</strong>, <strong>Cheyenne</strong> and <strong>Arapaho</strong> were <strong>nomads</strong>, who followed the buffalo.</p>
+
+<table>
+    <tr><th>Part of life</th><th>Detail</th></tr>
+    <tr><td><strong>Buffalo</strong></td><td>Food, clothes, tipis, tools and fuel. Almost nothing was wasted</td></tr>
+    <tr><td><strong>Horses</strong></td><td>For hunting, travel and war. A sign of wealth</td></tr>
+    <tr><td><strong>Homes</strong></td><td><strong>Tipis</strong>, which were easy to move. Goods were pulled on a <strong>travois</strong></td></tr>
+    <tr><td><strong>Beliefs</strong></td><td>The Great Spirit, spirits in all things, visions, and dances. Land could not be owned</td></tr>
+    <tr><td><strong>Leadership</strong></td><td>Chiefs were respected, not obeyed like kings. Councils discussed matters</td></tr>
+    <tr><td><strong>War</strong></td><td>Short raids for horses or honour. <strong>Counting coup</strong> meant touching an enemy and escaping</td></tr>
+    <tr><td><strong>Family</strong></td><td>Everyone in the band cared for children. Men could have several wives</td></tr>
+</table>
+
+<p>White Americans often saw this as "savage". They thought that land should be farmed and owned.</p>
+
+<h3>Pioneer farmers</h3>
+
+<table>
+    <tr><th>Push (reasons to leave)</th><th>Pull (reasons to go)</th></tr>
+    <tr><td>Banks failed in 1837, and many lost jobs or savings</td><td>Good farmland in <strong>Oregon</strong> and California</td></tr>
+    <tr><td>Farm prices were low</td><td>The chance to own land</td></tr>
+    <tr><td>Land in the Mississippi valley was crowded</td><td>Reports by explorers such as Frémont</td></tr>
+    <tr><td>Disease in damp areas</td><td>Manifest Destiny and adventure</td></tr>
+</table>
+
+<h3>The journey west</h3>
+
+<p>The <strong>Oregon Trail</strong> was about 2,000 miles long. Families travelled in <strong>wagon trains</strong> and had to leave in April or May to cross the mountains before the snow.</p>
+
+<p><strong>Dangers:</strong> cholera and other diseases, flooded rivers, accidents, lack of water, and snow. Attacks by Plains Indians were rare. Many helped the travellers or traded with them.</p>
+
+<p>In 1846 the <strong>Donner Party</strong> took a short cut that made them late. They were trapped by snow in the Sierra Nevada. About half of the 87 people died, and some of those left ate the dead.</p>
+
+<h3>Brigham Young and the Mormons</h3>
+
+<p><strong>Joseph Smith</strong> started the Mormon church in 1830. Mormons were driven out of Ohio, Missouri and Illinois because:</p>
+
+<ul>
+    <li>people disliked their beliefs, above all <strong>polygamy</strong> (having more than one wife)</li>
+    <li>they voted together and grew rich</li>
+    <li>they were against slavery in some areas where it was accepted</li>
+</ul>
+
+<p>A mob murdered Smith in 1844. <strong>Brigham Young</strong> became leader and decided to move to the <strong>Great Salt Lake</strong>, which was then outside the USA.</p>
+
+<table>
+    <tr><th>Problem</th><th>Young's solution</th></tr>
+    <tr><td>A long journey for about 15,000 people</td><td>Groups with leaders, and rest camps on the way</td></tr>
+    <tr><td>A desert with little water</td><td>Channels were dug from the mountains, and water was shared</td></tr>
+    <tr><td>Land quarrels</td><td>The church shared out land</td></tr>
+    <tr><td>Few workers</td><td>A fund helped more Mormons to come</td></tr>
+</table>
+
+<p>By 1870 there were over 85,000 people in Utah. But there was tension with the US government, because Young wanted to rule his own state.</p>
+
+<h3>Miners</h3>
+
+<p>Gold was found in California in January 1848. In 1849 about 90,000 people arrived, called "<strong>forty-niners</strong>".</p>
+
+<ul>
+    <li>Most found little. Shopkeepers often did better.</li>
+    <li>San Francisco grew from a village into a city.</li>
+    <li>Camps had little law, so miners set up their own harsh courts.</li>
+    <li>Chinese, Mexican and Black miners faced racism.</li>
+    <li>Native Americans in California were killed or died of disease. Their number fell from about 150,000 to 30,000 by 1870.</li>
+    <li>California became a state in 1850.</li>
+</ul>
+
+<div class="exam-tip">Think about <strong>winners and losers</strong>. The same event, such as the Gold Rush, was a chance for some and a disaster for others.</div>
+
+<h2>3. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why the Cherokee were removed from their land. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Reason 1: "Georgia's farmers wanted the land to grow cotton, which was very profitable."</p>
+    <p>Reason 2: "Gold was found on Cherokee land in 1829, so miners came in."</p>
+    <p>Reason 3: "President Jackson supported removal. He signed the act of 1830 and ignored the court."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you list the main ways in which the USA gained land?</li>
+    <li>Can you explain why slavery grew?</li>
+    <li>Can you tell the story of the Trail of Tears?</li>
+    <li>Can you describe the Lakota way of life?</li>
+    <li>Can you explain why three different groups went west?</li>
+</ul>
+
+</div>
+</body>
+</html>

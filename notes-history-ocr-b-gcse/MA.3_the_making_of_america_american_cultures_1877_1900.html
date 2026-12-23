@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B MA.3 — The Making of America: American Cultures, 1877–1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>MA.3 The Making of America: American Cultures, 1877–1900</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; World history (J411/37, 38 or 39), period study: The Making of America, 1789–1900, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>By 1900 the USA was the world's leading <strong>industrial</strong> country. Part three asks what this was like for different groups of Americans.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1877</td><td>Reconstruction ends. A great railway strike</td></tr>
+    <tr><td>1879</td><td>Exodusters move to Kansas</td></tr>
+    <tr><td>1882</td><td>Chinese Exclusion Act</td></tr>
+    <tr><td>1887</td><td>Dawes Act</td></tr>
+    <tr><td>1890</td><td>Wounded Knee</td></tr>
+    <tr><td>1892</td><td>Ellis Island opens. Homestead steel strike</td></tr>
+    <tr><td>1896</td><td>Plessy v. Ferguson</td></tr>
+</table>
+
+<h2>1. Native Americans</h2>
+
+<h3>The destruction of the buffalo</h3>
+
+<p>In 1865 there were about 13 million buffalo. Hunters killed them for skins, for sport and to feed railway workers. By the mid-1880s only a few hundred were left. Without them the Plains Indians could not live freely.</p>
+
+<h3>Life on the reservations</h3>
+
+<table>
+    <tr><th>Method</th><th>Effect</th></tr>
+    <tr><td><strong>Rations</strong></td><td>People had to obey the agent or go hungry</td></tr>
+    <tr><td><strong>Smaller reservations</strong></td><td>No room to hunt, and poor soil for farming</td></tr>
+    <tr><td><strong>Councils and courts</strong></td><td>Chiefs lost their power</td></tr>
+    <tr><td><strong>Boarding schools</strong></td><td>Children had their hair cut and could not use their own language</td></tr>
+    <tr><td><strong>A ban on ceremonies</strong></td><td>Beliefs could not be passed on openly</td></tr>
+</table>
+
+<h3>The Dawes Act, 1887</h3>
+
+<p>This law split reservations into plots for each family. The land left over was sold to white people. The aim was to end tribal life and turn people into American farmers. By 1900 they had lost about half of their remaining land.</p>
+
+<h3>Wounded Knee, 1890</h3>
+
+<p>In their despair many turned to the <strong>Ghost Dance</strong>. They believed that it would bring back the dead and the buffalo. Officials were afraid of a rising. <strong>Sitting Bull</strong> was killed when police came to arrest him.</p>
+
+<p>On 29 December 1890 soldiers stopped a band of Lakota at <strong>Wounded Knee</strong>. As they were taking away weapons, a shot was fired. The soldiers killed at least 250 men, women and children. This was the end of armed resistance.</p>
+
+<h2>2. African Americans</h2>
+
+<ul>
+    <li><strong>Jim Crow laws</strong> kept Black and white people apart in schools, trains and parks.</li>
+    <li>In <strong>1896</strong> the Supreme Court said that this was legal, if places were "separate but equal". They were hardly ever equal.</li>
+    <li><strong>Poll taxes</strong> and reading tests stopped most Black men in the South from voting.</li>
+    <li><strong>Lynching:</strong> over 100 Black people a year were murdered by mobs in some years of the 1890s.</li>
+    <li>Most still worked as <strong>sharecroppers</strong> and were in debt.</li>
+</ul>
+
+<h3>How did people respond?</h3>
+
+<table>
+    <tr><th>Person or group</th><th>What did they do?</th></tr>
+    <tr><td><strong>Exodusters</strong></td><td>About 40,000 moved to Kansas and other states</td></tr>
+    <tr><td><strong>Booker T. Washington</strong></td><td>Taught trades at Tuskegee. Advised slow progress</td></tr>
+    <tr><td><strong>Ida B. Wells</strong></td><td>Wrote to expose lynching</td></tr>
+    <tr><td><strong>Churches and colleges</strong></td><td>Gave support, education and leaders</td></tr>
+</table>
+
+<h2>3. Big business and cities</h2>
+
+<h3>Why did industry grow?</h3>
+
+<ul>
+    <li>Coal, iron and <strong>oil</strong>.</li>
+    <li><strong>Railways</strong> joined the whole country into one market.</li>
+    <li><strong>Migrants</strong> gave cheap labour.</li>
+    <li>There were few laws to control business.</li>
+</ul>
+
+<p><strong>Andrew Carnegie</strong> led in <strong>steel</strong>. <strong>John D. Rockefeller</strong> led in <strong>oil</strong>. They drove out rivals. Later they gave away huge sums. Workers had long hours and low pay. In 1892 a strike at Carnegie's <strong>Homestead</strong> works was broken by force.</p>
+
+<h3>City life</h3>
+
+<ul>
+    <li>Steel and lifts made <strong>skyscrapers</strong> possible.</li>
+    <li>Electric <strong>trams</strong> let people live further out.</li>
+    <li>The poor lived in <strong>tenements</strong>. Rooms had little light or air, and disease spread.</li>
+</ul>
+
+<h2>4. Mass migration</h2>
+
+<p>Over <strong>11 million</strong> people came between 1877 and 1900.</p>
+
+<ul>
+    <li><strong>Push:</strong> poverty in Italy, and <strong>pogroms</strong> against Jews in Russia.</li>
+    <li><strong>Pull:</strong> jobs, freedom and letters from family.</li>
+    <li>From 1892 most were checked at <strong>Ellis Island</strong>.</li>
+    <li>They often lived near people from home, such as in <strong>Little Italy</strong>.</li>
+    <li>Some Americans were hostile. The <strong>Chinese Exclusion Act</strong> of 1882 stopped Chinese workers from coming.</li>
+</ul>
+
+<div class="exam-tip">For a question on "Americans" in these years, show <strong>more than one</strong> experience. A rich owner, a migrant, a sharecropper and a Lakota family lived in very different worlds.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Write a clear and organised summary that analyses the growth of cities in the USA in the years 1877 to 1900. (9 marks)</em></p>
+
+<div class="answer">
+    <p>Theme 1, why: "Factories offered jobs, so people came from farms and from Europe."</p>
+    <p>Theme 2, how they looked: "Steel frames and lifts let builders go up, so skyscrapers rose in Chicago."</p>
+    <p>Theme 3, problems: "Growth was so fast that the poor lived in crowded tenements."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what happened to the buffalo and why it mattered?</li>
+    <li>Can you explain the effects of the Dawes Act?</li>
+    <li>Can you explain how African Americans lost rights, and how they responded?</li>
+    <li>Can you explain why big business grew?</li>
+    <li>Can you describe the lives of new migrants?</li>
+</ul>
+
+</div>
+</body>
+</html>

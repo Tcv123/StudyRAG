@@ -1,4 +1,4 @@
-paper: World history (J411/33, 36 or 39), period study: The Making of America, 1789–1900, part three
+paper: World history (J411/37, 38 or 39), period study: The Making of America, 1789–1900, part three
 ## What this topic covers
 
 By 1900 the USA was the world's leading **industrial** country. Part three asks what this was like for different groups of Americans.

@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — OCR B History Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js" integrity="sha384-Rj26LVGvoeRVR6+mwQmFfcR3QOBEwT+ZmuCWpuiqeTzJpCs0ER4ITAWGb4Hiy3Ok" crossorigin="anonymous"></script>
+  <script src="../level-config.js"></script>
+  <script src="../supabase-config.js"></script>
+  <script src="../study-tracker.js"></script>
+  <script src="../nav-gating.js"></script>
+  <script src="../admin-nav.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #EAF2FC;
+      --surface: #FFFFFF;
+      --surface2: #F0F6FD;
+      --border: #B8D0E8;
+      --border-hover: #2563EB;
+      --text: #0B1E3F;
+      --muted: #445F85;
+      --muted2: #7891B0;
+      --accent: #2563EB;
+      --accent-dark: #1D4ED8;
+      --accent-dim: rgba(37,99,235,0.1);
+      --accent-glow: rgba(37,99,235,0.2);
+      --font-display: 'DM Serif Display', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --sidebar-w: 240px;
+      --topics-w: 300px;
+    }
+
+    html, body { height: 100%; background: var(--bg); color: var(--text); font-family: var(--font-body); font-size: 15px; -webkit-font-smoothing: antialiased; }
+
+    .app { display: flex; height: 100vh; overflow: hidden; }
+
+    .sidebar {
+      width: var(--sidebar-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      padding: 24px 0; flex-shrink: 0;
+      box-shadow: 2px 0 16px rgba(37,99,235,0.08);
+      overflow-y: auto;
+    }
+    .sidebar::-webkit-scrollbar { width: 4px; }
+    .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .sidebar-logo {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 20px 24px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .logo-img { width: 24px; height: 24px; display: inline-block; vertical-align: middle; flex-shrink: 0; }
+    .logo-text { font-family: var(--font-display); font-size: 18px; }
+
+    .nav-section { padding: 0 12px; margin-bottom: 8px; }
+    .nav-label { font-size: 10px; font-weight: 600; color: var(--muted2); text-transform: uppercase; letter-spacing: 0.1em; padding: 0 8px; margin-bottom: 4px; }
+    .nav-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 10px; border-radius: 8px; font-size: 14px; color: var(--muted);
+      cursor: pointer; transition: all 0.15s; text-decoration: none;
+      border: none; background: none; width: 100%; text-align: left; font-family: var(--font-body);
+    }
+    .nav-item:hover { background: var(--surface2); color: var(--text); }
+    .nav-item.active { background: var(--accent-dim); color: var(--accent-dark); font-weight: 500; }
+    .nav-icon { width: 18px; text-align: center; font-size: 15px; flex-shrink: 0; }
+
+    .sidebar-bottom { margin-top: auto; padding: 16px 12px 0; border-top: 1px solid var(--border); }
+    .user-chip { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 10px; background: var(--surface2); border: 1px solid var(--border); }
+    .avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-dim); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: var(--accent-dark); flex-shrink: 0; }
+    .user-info { flex: 1; min-width: 0; }
+    .user-name  { font-size: 13px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .user-email { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .logout-btn { background: none; border: none; color: var(--muted); cursor: pointer; padding: 4px; border-radius: 6px; font-size: 14px; transition: color 0.15s; flex-shrink: 0; }
+    .logout-btn:hover { color: #DC2626; }
+
+    /* ── SIGN-OUT CONFIRM MODAL ── */
+    .signout-overlay { position: fixed; inset: 0; background: rgba(11,30,63,0.45); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; z-index: 1000; }
+    .signout-overlay.active { display: flex; }
+    .signout-modal { background: var(--surface, #fff); border: 1px solid var(--border, #B8D0E8); border-radius: 16px; padding: 28px; width: 90%; max-width: 400px; box-shadow: 0 20px 60px rgba(11,30,63,0.25); text-align: center; animation: signoutPop 0.22s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes signoutPop { from { opacity: 0; transform: scale(0.94) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+    .signout-icon { width: 52px; height: 52px; border-radius: 50%; background: var(--red-bg, rgba(220,38,38,0.07)); border: 1px solid var(--red-border, rgba(220,38,38,0.18)); display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--red-text, #B91C1C); margin: 0 auto 14px; }
+    .signout-title { font-family: var(--font-display, 'DM Serif Display', serif); font-size: 22px; color: var(--text, #0B1E3F); margin-bottom: 6px; }
+    .signout-msg { font-size: 14px; color: var(--muted, #445F85); margin-bottom: 22px; line-height: 1.5; }
+    .signout-actions { display: flex; gap: 10px; }
+    .signout-btn { flex: 1; padding: 11px 16px; border-radius: 10px; font-size: 14px; font-weight: 500; font-family: var(--font-body, 'DM Sans', sans-serif); cursor: pointer; transition: all 0.15s; border: 1px solid transparent; }
+    .signout-btn.cancel { background: var(--surface2, #F0F6FD); color: var(--text, #0B1E3F); border-color: var(--border, #B8D0E8); }
+    .signout-btn.cancel:hover { background: var(--surface3, #DBE8F6); border-color: var(--border-hover, #2563EB); }
+    .signout-btn.confirm { background: var(--red, #DC2626); color: #fff; }
+    .signout-btn.confirm:hover { background: var(--red-text, #B91C1C); }
+
+
+    .topics-panel {
+      width: var(--topics-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      flex-shrink: 0; overflow: hidden;
+    }
+
+    .topics-header {
+      padding: 28px 22px 20px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .topics-subject { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+    .topics-title { font-family: var(--font-display); font-size: 21px; letter-spacing: -0.01em; }
+    .topics-board {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 10px; padding: 4px 12px; border-radius: 20px;
+      background: var(--accent-dim); border: 1px solid rgba(37,99,235,0.25);
+      font-size: 11px; font-weight: 600; color: var(--accent-dark);
+    }
+
+    .topics-body { flex: 1; overflow-y: auto; padding: 14px; }
+    .topics-body::-webkit-scrollbar { width: 4px; }
+    .topics-body::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .paper-label {
+      font-size: 10px; font-weight: 600; color: var(--muted2);
+      text-transform: uppercase; letter-spacing: 0.1em;
+      padding: 10px 10px 6px; margin-top: 10px;
+    }
+    .paper-label:first-child { margin-top: 0; }
+
+    .topic-btn {
+      display: flex; flex-direction: column;
+      width: 100%; padding: 12px 14px;
+      border: 1px solid transparent; border-radius: 12px;
+      background: none; cursor: pointer; text-align: left;
+      font-family: var(--font-body); transition: all 0.15s;
+      margin-bottom: 6px;
+    }
+    .topic-btn:hover { background: var(--surface2); border-color: var(--border); }
+    .topic-btn.active { background: var(--accent-dim); border-color: rgba(37,99,235,0.3); }
+
+    .topic-main { display: flex; align-items: center; gap: 12px; width: 100%; }
+
+    .topic-num {
+      width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0;
+      background: var(--surface2); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 700; color: var(--muted);
+    }
+    .topic-btn.active .topic-num { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .topic-info { flex: 1; min-width: 0; }
+    .topic-name { font-size: 13.5px; font-weight: 500; color: var(--text); line-height: 1.4; }
+    .topic-btn.active .topic-name { color: var(--accent-dark); font-weight: 600; }
+    .topic-sub  { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .rag-dot {
+      width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0;
+      background: var(--border); transition: background 0.3s;
+    }
+    .rag-dot.green { background: #22C55E; box-shadow: 0 0 6px rgba(34,197,94,0.4); }
+    .rag-dot.amber { background: #F59E0B; box-shadow: 0 0 6px rgba(245,158,11,0.4); }
+    .rag-dot.red   { background: #EF4444; box-shadow: 0 0 6px rgba(239,68,68,0.4); }
+
+    .viewer { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+
+    .viewer-header {
+      padding: 20px 32px; border-bottom: 1px solid var(--border);
+      background: var(--surface); display: flex; align-items: center; justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .viewer-title { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.01em; }
+    .viewer-sub   { font-size: 13px; color: var(--muted); margin-top: 3px; }
+    .viewer-actions { display: flex; gap: 8px; }
+    .viewer-btn {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 8px;
+      font-size: 13px; font-weight: 500; cursor: pointer;
+      text-decoration: none; transition: all 0.15s;
+      border: 1px solid var(--border); background: var(--surface2); color: var(--muted);
+      font-family: var(--font-body);
+    }
+    .viewer-btn:hover { border-color: var(--border-hover); color: var(--text); }
+    .viewer-btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #fff; border-color: var(--accent);
+      box-shadow: 0 2px 8px var(--accent-glow);
+    }
+    .viewer-btn.primary:hover { filter: brightness(1.05); }
+
+    .pdf-frame { flex: 1; border: none; display: block; }
+
+    .empty-state {
+      flex: 1; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 14px; padding: 48px; text-align: center;
+    }
+    .empty-icon { font-size: 52px; opacity: 0.5; }
+    .empty-title { font-family: var(--font-display); font-size: 22px; color: var(--text); }
+    .empty-sub { font-size: 14px; color: var(--muted); line-height: 1.6; max-width: 320px; }
+  
+    .mobile-menu-btn {
+      display: none; width: 36px; height: 36px; border-radius: 10px;
+      background: var(--surface); border: 1px solid var(--border);
+      align-items: center; justify-content: center; cursor: pointer;
+      font-size: 18px;
+    }
+    .mobile-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.3); z-index: 99; }
+    .mobile-overlay.active { display: block; }
+    @media (max-width: 768px) {
+      .mobile-menu-btn { display: flex; }
+      .sidebar { position: fixed; transform: translateX(-100%); transition: transform 0.3s ease; z-index: 100; top: 0; left: 0; bottom: 0; }
+      .sidebar.open { transform: translateX(0); }
+      .main { margin-left: 0 !important; padding: 16px 14px !important; }
+    }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  </style>
+  <script src="../notes-mobile.js" defer></script>
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="../Dashboard.html" class="sidebar-logo" style="text-decoration:none;color:inherit;cursor:pointer;">
+      <img src="../favicon.svg" alt="RAG Learning" class="logo-img" />
+      <div class="logo-text">RAG Learning</div>
+    </a>
+
+    <div class="nav-section">
+      <div class="nav-label">Menu</div>
+      <a class="nav-item" href="../Dashboard.html"><span class="nav-icon">⊞</span> Dashboard</a>
+      <a class="nav-item" href="../breakdown.html"><span class="nav-icon">📊</span> Breakdown</a>
+      <a class="nav-item active" href="../notes.html"><span class="nav-icon">📄</span> Notes</a>
+      <a class="nav-item" href="../Dashboard.html#diagnostic"><span class="nav-icon">◎</span> Diagnostic</a>
+      <a class="nav-item" href="../medals.html"><span class="nav-icon">🏅</span> Medals</a>
+      <a class="nav-item" href="../practice.html"><span class="nav-icon">✦</span> Practice questions</a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Premium</div>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📆</span> Revision timetable <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🃏</span> Flashcards <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📜</span> Test history <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🤖</span> AI feedback <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📄</span> Past papers <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📋</span> Mark schemes <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Account</div>
+      <a class="nav-item" href="../auth/setup.html"><span class="nav-icon">✏️</span> Edit subjects</a>
+      <a class="nav-item" href="../settings.html"><span class="nav-icon">⚙</span> Settings</a>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="user-chip">
+        <div class="avatar" id="avatarInitials" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">?</div>
+        <div class="user-info" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">
+          <div class="user-name"  id="sidebarName">Loading…</div>
+        </div>
+        <button class="logout-btn" onclick="confirmSignOut()" title="Sign out">⏻</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Topics panel -->
+  <div class="topics-panel">
+    <div class="topics-header">
+      <div class="topics-subject">History</div>
+      <div class="topics-title">Revision Notes</div>
+      <div class="topics-board">📜 OCR B · GCSE</div>
+    </div>
+
+    <div class="topics-body">
+
+      <div class="paper-label">History Around Us (everyone)</div>
+
+      <button class="topic-btn" id="topicBtn-HA.1" onclick="openTopic(this, 'HA.1', 'History Around Us: Knowing Your Site', '../notes-history-ocr-b-gcse/HA.1_history_around_us_knowing_your_site.html')">
+        <div class="topic-main">
+          <div class="topic-num">HA.1</div>
+          <div class="topic-info">
+            <div class="topic-name">History Around Us: Knowing Your Site</div>
+            <div class="topic-sub">Location, change, people, features</div>
+          </div>
+          <span class="rag-dot" id="rag-HA.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-HA.2" onclick="openTopic(this, 'HA.2', 'History Around Us: Answering the Questions', '../notes-history-ocr-b-gcse/HA.2_history_around_us_answering_the_questions.html')">
+        <div class="topic-main">
+          <div class="topic-num">HA.2</div>
+          <div class="topic-info">
+            <div class="topic-name">History Around Us: Answering the Questions</div>
+            <div class="topic-sub">Exam technique and interpretations</div>
+          </div>
+          <span class="rag-dot" id="rag-HA.2"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">British history: The People’s Health (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-PH.1" onclick="openTopic(this, 'PH.1', 'The People’s Health: Medieval Britain, c1250–c1500', '../notes-history-ocr-b-gcse/PH.1_the_peoples_health_medieval_britain_c1250_c1500.html')">
+        <div class="topic-main">
+          <div class="topic-num">PH.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The People’s Health: Medieval Britain, c1250–c1500</div>
+            <div class="topic-sub">Towns, monasteries and the Black Death</div>
+          </div>
+          <span class="rag-dot" id="rag-PH.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-PH.2" onclick="openTopic(this, 'PH.2', 'The People’s Health: Early Modern Britain, c1500–c1750', '../notes-history-ocr-b-gcse/PH.2_the_peoples_health_early_modern_britain_c1500_c1750.html')">
+        <div class="topic-main">
+          <div class="topic-num">PH.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The People’s Health: Early Modern Britain, c1500–c1750</div>
+            <div class="topic-sub">Tudor and Stuart towns, plague, gin</div>
+          </div>
+          <span class="rag-dot" id="rag-PH.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-PH.3" onclick="openTopic(this, 'PH.3', 'The People’s Health: Industrial Britain, c1750–c1900', '../notes-history-ocr-b-gcse/PH.3_the_peoples_health_industrial_britain_c1750_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">PH.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The People’s Health: Industrial Britain, c1750–c1900</div>
+            <div class="topic-sub">Cholera, Chadwick, public health acts</div>
+          </div>
+          <span class="rag-dot" id="rag-PH.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-PH.4" onclick="openTopic(this, 'PH.4', 'The People’s Health: Britain since c1900', '../notes-history-ocr-b-gcse/PH.4_the_peoples_health_britain_since_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">PH.4</div>
+          <div class="topic-info">
+            <div class="topic-name">The People’s Health: Britain since c1900</div>
+            <div class="topic-sub">Housing, food, HIV and lifestyle</div>
+          </div>
+          <span class="rag-dot" id="rag-PH.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">British history: Crime and Punishment (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-CP.1" onclick="openTopic(this, 'CP.1', 'Crime and Punishment: Medieval Britain, c1250–c1500', '../notes-history-ocr-b-gcse/CP.1_crime_and_punishment_medieval_britain_c1250_c1500.html')">
+        <div class="topic-main">
+          <div class="topic-num">CP.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: Medieval Britain, c1250–c1500</div>
+            <div class="topic-sub">Crimes, sheriffs, courts and hanging</div>
+          </div>
+          <span class="rag-dot" id="rag-CP.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-CP.2" onclick="openTopic(this, 'CP.2', 'Crime and Punishment: Early Modern Britain, c1500–c1750', '../notes-history-ocr-b-gcse/CP.2_crime_and_punishment_early_modern_britain_c1500_c1750.html')">
+        <div class="topic-main">
+          <div class="topic-num">CP.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: Early Modern Britain, c1500–c1750</div>
+            <div class="topic-sub">Vagrants, puritans, the Bloody Code</div>
+          </div>
+          <span class="rag-dot" id="rag-CP.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-CP.3" onclick="openTopic(this, 'CP.3', 'Crime and Punishment: Industrial Britain, c1750–c1900', '../notes-history-ocr-b-gcse/CP.3_crime_and_punishment_industrial_britain_c1750_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">CP.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: Industrial Britain, c1750–c1900</div>
+            <div class="topic-sub">Police, transportation and prisons</div>
+          </div>
+          <span class="rag-dot" id="rag-CP.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-CP.4" onclick="openTopic(this, 'CP.4', 'Crime and Punishment: Britain since c1900', '../notes-history-ocr-b-gcse/CP.4_crime_and_punishment_britain_since_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">CP.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: Britain since c1900</div>
+            <div class="topic-sub">Technology, juveniles, ending hanging</div>
+          </div>
+          <span class="rag-dot" id="rag-CP.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">British history: Migrants to Britain (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-MB.1" onclick="openTopic(this, 'MB.1', 'Migrants to Britain: Medieval Britain, c1250–c1500', '../notes-history-ocr-b-gcse/MB.1_migrants_to_britain_medieval_britain_c1250_c1500.html')">
+        <div class="topic-main">
+          <div class="topic-num">MB.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Migrants to Britain: Medieval Britain, c1250–c1500</div>
+            <div class="topic-sub">Jews, Flemish weavers, merchants</div>
+          </div>
+          <span class="rag-dot" id="rag-MB.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-MB.2" onclick="openTopic(this, 'MB.2', 'Migrants to Britain: Early Modern Britain, c1500–c1750', '../notes-history-ocr-b-gcse/MB.2_migrants_to_britain_early_modern_britain_c1500_c1750.html')">
+        <div class="topic-main">
+          <div class="topic-num">MB.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Migrants to Britain: Early Modern Britain, c1500–c1750</div>
+            <div class="topic-sub">Huguenots, Palatines, Africans, Roma</div>
+          </div>
+          <span class="rag-dot" id="rag-MB.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-MB.3" onclick="openTopic(this, 'MB.3', 'Migrants to Britain: Industrial Britain, c1750–c1900', '../notes-history-ocr-b-gcse/MB.3_migrants_to_britain_industrial_britain_c1750_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">MB.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Migrants to Britain: Industrial Britain, c1750–c1900</div>
+            <div class="topic-sub">Irish, Jewish and other migrants</div>
+          </div>
+          <span class="rag-dot" id="rag-MB.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-MB.4" onclick="openTopic(this, 'MB.4', 'Migrants to Britain: Britain since c1900', '../notes-history-ocr-b-gcse/MB.4_migrants_to_britain_britain_since_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">MB.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Migrants to Britain: Britain since c1900</div>
+            <div class="topic-sub">World wars, Windrush, refugees, the EU</div>
+          </div>
+          <span class="rag-dot" id="rag-MB.4"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">British history: The Norman Conquest, 1065–1087 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-NC.1" onclick="openTopic(this, 'NC.1', 'The Norman Conquest: England before 1066 and the Invasion', '../notes-history-ocr-b-gcse/NC.1_the_norman_conquest_england_before_1066_and_the_invasion.html')">
+        <div class="topic-main">
+          <div class="topic-num">NC.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The Norman Conquest: England before 1066 and the Invasion</div>
+            <div class="topic-sub">Anglo-Saxon England and Hastings</div>
+          </div>
+          <span class="rag-dot" id="rag-NC.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-NC.2" onclick="openTopic(this, 'NC.2', 'The Norman Conquest: Resistance and Castles', '../notes-history-ocr-b-gcse/NC.2_the_norman_conquest_resistance_and_castles.html')">
+        <div class="topic-main">
+          <div class="topic-num">NC.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The Norman Conquest: Resistance and Castles</div>
+            <div class="topic-sub">Rebellion, the North and castles</div>
+          </div>
+          <span class="rag-dot" id="rag-NC.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-NC.3" onclick="openTopic(this, 'NC.3', 'The Norman Conquest: Conquest and Control', '../notes-history-ocr-b-gcse/NC.3_the_norman_conquest_conquest_and_control.html')">
+        <div class="topic-main">
+          <div class="topic-num">NC.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The Norman Conquest: Conquest and Control</div>
+            <div class="topic-sub">Domesday, lords, Church and language</div>
+          </div>
+          <span class="rag-dot" id="rag-NC.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">British history: The Elizabethans, 1580–1603 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-EL.1" onclick="openTopic(this, 'EL.1', 'The Elizabethans: The Queen, Parliament and Catholics', '../notes-history-ocr-b-gcse/EL.1_the_elizabethans_the_queen_parliament_and_catholics.html')">
+        <div class="topic-main">
+          <div class="topic-num">EL.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The Elizabethans: The Queen, Parliament and Catholics</div>
+            <div class="topic-sub">Power, Parliament, plots and priests</div>
+          </div>
+          <span class="rag-dot" id="rag-EL.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-EL.2" onclick="openTopic(this, 'EL.2', 'The Elizabethans: Daily Lives and Popular Culture', '../notes-history-ocr-b-gcse/EL.2_the_elizabethans_daily_lives_and_popular_culture.html')">
+        <div class="topic-main">
+          <div class="topic-num">EL.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The Elizabethans: Daily Lives and Popular Culture</div>
+            <div class="topic-sub">Rich and poor, theatres, witches</div>
+          </div>
+          <span class="rag-dot" id="rag-EL.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-EL.3" onclick="openTopic(this, 'EL.3', 'The Elizabethans: The Wider World', '../notes-history-ocr-b-gcse/EL.3_the_elizabethans_the_wider_world.html')">
+        <div class="topic-main">
+          <div class="topic-num">EL.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The Elizabethans: The Wider World</div>
+            <div class="topic-sub">Adventurers, Roanoke and India</div>
+          </div>
+          <span class="rag-dot" id="rag-EL.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">British history: Britain in Peace and War, 1900–1918 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-BW.1" onclick="openTopic(this, 'BW.1', 'Britain in Peace and War: Wealth and Politics', '../notes-history-ocr-b-gcse/BW.1_britain_in_peace_and_war_wealth_and_politics.html')">
+        <div class="topic-main">
+          <div class="topic-num">BW.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain in Peace and War: Wealth and Politics</div>
+            <div class="topic-sub">Class, Liberal reforms, strikes</div>
+          </div>
+          <span class="rag-dot" id="rag-BW.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-BW.2" onclick="openTopic(this, 'BW.2', 'Britain in Peace and War: Women and Empire', '../notes-history-ocr-b-gcse/BW.2_britain_in_peace_and_war_women_and_empire.html')">
+        <div class="topic-main">
+          <div class="topic-num">BW.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain in Peace and War: Women and Empire</div>
+            <div class="topic-sub">Suffrage, the Raj, Home Rule</div>
+          </div>
+          <span class="rag-dot" id="rag-BW.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-BW.3" onclick="openTopic(this, 'BW.3', 'Britain in Peace and War: The First World War', '../notes-history-ocr-b-gcse/BW.3_britain_in_peace_and_war_the_first_world_war.html')">
+        <div class="topic-main">
+          <div class="topic-num">BW.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Britain in Peace and War: The First World War</div>
+            <div class="topic-sub">Propaganda, conscription, women’s work</div>
+          </div>
+          <span class="rag-dot" id="rag-BW.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">World history: Viking Expansion, c750–c1050 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-VE.1" onclick="openTopic(this, 'VE.1', 'Viking Expansion: Homelands and the Volga', '../notes-history-ocr-b-gcse/VE.1_viking_expansion_homelands_and_the_volga.html')">
+        <div class="topic-main">
+          <div class="topic-num">VE.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Viking Expansion: Homelands and the Volga</div>
+            <div class="topic-sub">Ships, beliefs, the Rus and the East</div>
+          </div>
+          <span class="rag-dot" id="rag-VE.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-VE.2" onclick="openTopic(this, 'VE.2', 'Viking Expansion: Raiders, Invaders and Settlers', '../notes-history-ocr-b-gcse/VE.2_viking_expansion_raiders_invaders_and_settlers.html')">
+        <div class="topic-main">
+          <div class="topic-num">VE.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Viking Expansion: Raiders, Invaders and Settlers</div>
+            <div class="topic-sub">Great Army, Danelaw, Iceland, Vinland</div>
+          </div>
+          <span class="rag-dot" id="rag-VE.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-VE.3" onclick="openTopic(this, 'VE.3', 'Viking Expansion: Kings', '../notes-history-ocr-b-gcse/VE.3_viking_expansion_kings.html')">
+        <div class="topic-main">
+          <div class="topic-num">VE.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Viking Expansion: Kings</div>
+            <div class="topic-sub">Harald Bluetooth, Svein and Cnut</div>
+          </div>
+          <span class="rag-dot" id="rag-VE.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">World history: The Mughal Empire, 1526–1707 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-ME.1" onclick="openTopic(this, 'ME.1', 'The Mughal Empire: Babur, Humayun and Akbar', '../notes-history-ocr-b-gcse/ME.1_the_mughal_empire_babur_humayun_and_akbar.html')">
+        <div class="topic-main">
+          <div class="topic-num">ME.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The Mughal Empire: Babur, Humayun and Akbar</div>
+            <div class="topic-sub">Panipat, conquest, tolerance, rule</div>
+          </div>
+          <span class="rag-dot" id="rag-ME.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-ME.2" onclick="openTopic(this, 'ME.2', 'The Mughal Empire: Jahangir and Shah Jahan', '../notes-history-ocr-b-gcse/ME.2_the_mughal_empire_jahangir_and_shah_jahan.html')">
+        <div class="topic-main">
+          <div class="topic-num">ME.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The Mughal Empire: Jahangir and Shah Jahan</div>
+            <div class="topic-sub">Nur Jahan, painting, the Taj Mahal</div>
+          </div>
+          <span class="rag-dot" id="rag-ME.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-ME.3" onclick="openTopic(this, 'ME.3', 'The Mughal Empire: Aurangzeb', '../notes-history-ocr-b-gcse/ME.3_the_mughal_empire_aurangzeb.html')">
+        <div class="topic-main">
+          <div class="topic-num">ME.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The Mughal Empire: Aurangzeb</div>
+            <div class="topic-sub">Religion, the Marathas, the Deccan</div>
+          </div>
+          <span class="rag-dot" id="rag-ME.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">World history: The Making of America, 1789–1900 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-MA.1" onclick="openTopic(this, 'MA.1', 'The Making of America: Expansion, 1789–1860', '../notes-history-ocr-b-gcse/MA.1_the_making_of_america_expansion_1789_1860.html')">
+        <div class="topic-main">
+          <div class="topic-num">MA.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The Making of America: Expansion, 1789–1860</div>
+            <div class="topic-sub">Cotton, removal, the West</div>
+          </div>
+          <span class="rag-dot" id="rag-MA.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-MA.2" onclick="openTopic(this, 'MA.2', 'The Making of America: Civil War and the Plains, 1861–77', '../notes-history-ocr-b-gcse/MA.2_the_making_of_america_civil_war_and_the_plains_1861_77.html')">
+        <div class="topic-main">
+          <div class="topic-num">MA.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The Making of America: Civil War and the Plains, 1861–77</div>
+            <div class="topic-sub">Reconstruction, railways, Sioux wars</div>
+          </div>
+          <span class="rag-dot" id="rag-MA.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-MA.3" onclick="openTopic(this, 'MA.3', 'The Making of America: American Cultures, 1877–1900', '../notes-history-ocr-b-gcse/MA.3_the_making_of_america_american_cultures_1877_1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">MA.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The Making of America: American Cultures, 1877–1900</div>
+            <div class="topic-sub">Reservations, Jim Crow, cities</div>
+          </div>
+          <span class="rag-dot" id="rag-MA.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">World history: The First Crusade, c1070–1100 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-FC.1" onclick="openTopic(this, 'FC.1', 'The First Crusade: Origins and Responses', '../notes-history-ocr-b-gcse/FC.1_the_first_crusade_origins_and_responses.html')">
+        <div class="topic-main">
+          <div class="topic-num">FC.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The First Crusade: Origins and Responses</div>
+            <div class="topic-sub">Islam, Byzantium, Pope Urban II</div>
+          </div>
+          <span class="rag-dot" id="rag-FC.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-FC.2" onclick="openTopic(this, 'FC.2', 'The First Crusade: Asia Minor and Antioch', '../notes-history-ocr-b-gcse/FC.2_the_first_crusade_asia_minor_and_antioch.html')">
+        <div class="topic-main">
+          <div class="topic-num">FC.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The First Crusade: Asia Minor and Antioch</div>
+            <div class="topic-sub">Nicaea, Dorylaeum, the siege</div>
+          </div>
+          <span class="rag-dot" id="rag-FC.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-FC.3" onclick="openTopic(this, 'FC.3', 'The First Crusade: Jerusalem', '../notes-history-ocr-b-gcse/FC.3_the_first_crusade_jerusalem.html')">
+        <div class="topic-main">
+          <div class="topic-num">FC.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The First Crusade: Jerusalem</div>
+            <div class="topic-sub">Capture, kingdom, Muslim response</div>
+          </div>
+          <span class="rag-dot" id="rag-FC.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">World history: Aztecs and the Spanish Conquest, 1519–1535 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-AZ.1" onclick="openTopic(this, 'AZ.1', 'Aztecs and Spaniards: The Aztec Empire', '../notes-history-ocr-b-gcse/AZ.1_aztecs_and_spaniards_the_aztec_empire.html')">
+        <div class="topic-main">
+          <div class="topic-num">AZ.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Aztecs and Spaniards: The Aztec Empire</div>
+            <div class="topic-sub">Tenochtitlan, tribute and sacrifice</div>
+          </div>
+          <span class="rag-dot" id="rag-AZ.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-AZ.2" onclick="openTopic(this, 'AZ.2', 'Aztecs and Spaniards: Encounter and Conquest', '../notes-history-ocr-b-gcse/AZ.2_aztecs_and_spaniards_encounter_and_conquest.html')">
+        <div class="topic-main">
+          <div class="topic-num">AZ.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Aztecs and Spaniards: Encounter and Conquest</div>
+            <div class="topic-sub">Cortés, Moctezuma, the siege</div>
+          </div>
+          <span class="rag-dot" id="rag-AZ.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-AZ.3" onclick="openTopic(this, 'AZ.3', 'Aztecs and Spaniards: The Birth of New Spain', '../notes-history-ocr-b-gcse/AZ.3_aztecs_and_spaniards_the_birth_of_new_spain.html')">
+        <div class="topic-main">
+          <div class="topic-num">AZ.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Aztecs and Spaniards: The Birth of New Spain</div>
+            <div class="topic-sub">Encomienda, friars and change</div>
+          </div>
+          <span class="rag-dot" id="rag-AZ.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">World history: Living under Nazi Rule, 1933–1945 (choose one of 3)</div>
+
+      <button class="topic-btn" id="topicBtn-LN.1" onclick="openTopic(this, 'LN.1', 'Living under Nazi Rule: Dictatorship and Control', '../notes-history-ocr-b-gcse/LN.1_living_under_nazi_rule_dictatorship_and_control.html')">
+        <div class="topic-main">
+          <div class="topic-num">LN.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Living under Nazi Rule: Dictatorship and Control</div>
+            <div class="topic-sub">Hitler’s power, terror, opposition</div>
+          </div>
+          <span class="rag-dot" id="rag-LN.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-LN.2" onclick="openTopic(this, 'LN.2', 'Living under Nazi Rule: Changing Lives', '../notes-history-ocr-b-gcse/LN.2_living_under_nazi_rule_changing_lives.html')">
+        <div class="topic-main">
+          <div class="topic-num">LN.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Living under Nazi Rule: Changing Lives</div>
+            <div class="topic-sub">Work, youth, persecution</div>
+          </div>
+          <span class="rag-dot" id="rag-LN.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-LN.3" onclick="openTopic(this, 'LN.3', 'Living under Nazi Rule: War and Occupation', '../notes-history-ocr-b-gcse/LN.3_living_under_nazi_rule_war_and_occupation.html')">
+        <div class="topic-main">
+          <div class="topic-num">LN.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Living under Nazi Rule: War and Occupation</div>
+            <div class="topic-sub">Total war, occupation, the Holocaust</div>
+          </div>
+          <span class="rag-dot" id="rag-LN.3"></span>
+        </div>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- PDF Viewer -->
+  <div class="viewer" id="viewer">
+
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">📄</div>
+      <div class="empty-title">Select a topic</div>
+      <div class="empty-sub">Choose a topic from the list on the left to open your revision notes.</div>
+    </div>
+
+    <div id="viewerContent" style="display:none; flex:1; flex-direction:column; overflow:hidden;">
+      <div class="viewer-header">
+        <div>
+          <div class="viewer-title" id="viewerTitle">Topic</div>
+          <div class="viewer-sub" id="viewerSub">OCR B GCSE History</div>
+        </div>
+        <div class="viewer-actions">
+          <a id="downloadBtn" href="#" download class="viewer-btn">⬇ Download PDF</a>
+          <a id="openBtn" href="#" target="_blank" class="viewer-btn primary">↗ Open full screen</a>
+        </div>
+      </div>
+      <iframe id="pdfFrame" class="pdf-frame" src=""></iframe>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+(async () => {
+  const { data: { user } } = await supabaseClient.auth.getUser();
+  if (!user) { window.location = '../auth/login.html'; return; }
+
+  const { data: profile } = await supabaseClient
+    .from('profiles').select('first_name, last_name, avatar_url').eq('id', user.id).single();
+  const first = profile?.first_name || '';
+  const last  = profile?.last_name  || '';
+  document.getElementById('sidebarName').textContent    = `${first} ${last}`.trim() || user.email;
+  queueMicrotask(() => { if (profile?.avatar_url) { const _av = document.getElementById('avatarInitials'), _img = document.createElement('img'); _img.src = profile.avatar_url; _img.alt = ''; _img.style.cssText = 'width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;'; _av.replaceChildren(_img); } });
+  document.getElementById('avatarInitials').textContent = ((first[0]||'')+(last[0]||'')).toUpperCase() || '?';
+
+  const { data: rows } = await supabaseClient
+    .from('topic_progress')
+    .select('topic, rag_status')
+    .eq('user_id', user.id).eq('subject', 'History').eq('exam_board', 'OCR B');
+
+  if (rows) {
+    rows.forEach(row => {
+      const dot = document.getElementById(`rag-${row.topic}`);
+      if (dot) dot.className = `rag-dot ${row.rag_status}`;
+    });
+  }
+})();
+
+function confirmSignOut(){document.getElementById('signoutOverlay').classList.add('active');}
+function cancelSignOut(){document.getElementById('signoutOverlay').classList.remove('active');}
+async function logout() {
+  await supabaseClient.auth.signOut();
+  window.location = '../auth/login.html';
+}
+
+function openTopic(btn, num, name, path) {
+  document.querySelectorAll('.topic-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+
+  document.getElementById('emptyState').style.display = 'none';
+  document.getElementById('viewerContent').style.display = 'flex';
+
+  document.getElementById('viewerTitle').textContent = `${num} — ${name}`;
+  document.getElementById('viewerSub').textContent   = 'OCR B GCSE History';
+
+  document.getElementById('pdfFrame').src     = path;
+  document.getElementById('downloadBtn').href = path.replace(/.html$/, '.pdf');
+  document.getElementById('openBtn').href     = path;
+}
+</script>
+<div class="mobile-overlay" onclick="document.querySelector('.sidebar').classList.remove('open');this.classList.remove('active');"></div>
+
+<!-- ── SIGN-OUT CONFIRM MODAL ── -->
+<div class="signout-overlay" id="signoutOverlay" onclick="if(event.target===this)cancelSignOut()">
+  <div class="signout-modal" role="dialog" aria-modal="true" aria-labelledby="signoutTitle">
+    <div class="signout-icon">&#x23FB;</div>
+    <div class="signout-title" id="signoutTitle">Sign out?</div>
+    <div class="signout-msg">Are you sure you want to sign out? You'll need to log back in to access your notes, diagnostics and practice.</div>
+    <div class="signout-actions">
+      <button class="signout-btn cancel" onclick="cancelSignOut()">Cancel</button>
+      <button class="signout-btn confirm" onclick="logout()">Sign out</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

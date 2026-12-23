@@ -1,4 +1,4 @@
-paper: World history (J411/31, 32 or 33), world depth study: The First Crusade, c1070–1100, part two
+paper: World history (J411/31, 34 or 37), world depth study: The First Crusade, c1070–1100, part two
 ## What this topic covers
 
 The main armies crossed **Asia Minor** and reached **Antioch**. They won battles, but they nearly starved. By the end the crusaders and the Byzantines no longer trusted each other.

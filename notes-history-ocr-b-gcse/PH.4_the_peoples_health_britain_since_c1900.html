@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR B PH.4 — The People’s Health: Britain since c1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>PH.4 The People’s Health: Britain since c1900</h1>
+<p class="spec-ref">OCR B GCSE History (J411) &mdash; British history (J411/11, 12 or 13), thematic study: The People's Health, part four</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1900 the average person in Britain lived to about 50. Today it is over 80. But new problems have come from <strong>the way we live</strong>: smoking, diet, pollution and lack of exercise.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1906–11</td><td>Liberal reforms</td></tr>
+    <tr><td>1918–19</td><td>Spanish Influenza</td></tr>
+    <tr><td>1940–54</td><td>Rationing</td></tr>
+    <tr><td>1948</td><td>The NHS begins</td></tr>
+    <tr><td>1952</td><td>The Great Smog</td></tr>
+    <tr><td>1956</td><td>Clean Air Act</td></tr>
+    <tr><td>1981</td><td>First cases of AIDS are reported</td></tr>
+    <tr><td>2007</td><td>Smoking is banned in public places in England</td></tr>
+</table>
+
+<h2>1. Living conditions</h2>
+
+<ul>
+    <li><strong>Housing:</strong> councils built homes after 1918 and again after 1945. <strong>High-rise flats</strong> replaced many slums, but some were damp and badly built.</li>
+    <li><strong>Food:</strong> rationing gave people a plain, fair diet. Since the 1950s people have eaten more <strong>sugar, fat and ready-made food</strong>.</li>
+    <li><strong>Air:</strong> coal smoke caused <strong>smog</strong>. In December <strong>1952</strong> it killed thousands in London. Today <strong>cars</strong> are the main problem.</li>
+    <li><strong>Inactivity:</strong> fewer jobs need physical work, and more people drive. Obesity and type 2 diabetes have risen.</li>
+</ul>
+
+<h2>2. Responses to epidemics</h2>
+
+<table>
+    <tr><th></th><th>Spanish Influenza, 1918–19</th><th>AIDS, from the 1980s</th></tr>
+    <tr><td><strong>Cause known?</strong></td><td>Not the virus</td><td>HIV was found in 1983–84</td></tr>
+    <tr><td><strong>Deaths in Britain</strong></td><td>About 228,000</td><td>Thousands</td></tr>
+    <tr><td><strong>Government</strong></td><td>Little national action. Local councils closed schools and sprayed streets</td><td>Leaflets to every home and the "Don't Die of Ignorance" adverts in 1987</td></tr>
+    <tr><td><strong>People</strong></td><td>Masks, false cures</td><td>Fear and prejudice, above all against <strong>gay men</strong>. Charities such as the <strong>Terrence Higgins Trust</strong> gave help</td></tr>
+</table>
+
+<h2>3. Attempts to improve public health</h2>
+
+<h3>Poverty and the Liberal reforms</h3>
+
+<p>In 1900 many people were still poor and unhealthy. Two researchers proved it.</p>
+
+<ul>
+    <li><strong>Charles Booth</strong> found that about 30% of Londoners were poor.</li>
+    <li><strong>Seebohm Rowntree</strong> found that about 28% of people in York were poor.</li>
+</ul>
+
+<p>They showed that low pay, illness and old age were to blame, not laziness.</p>
+
+<p>The <strong>Boer War (1899–1902)</strong> was a shock. More than a third of the men who tried to join the army were not fit enough. Politicians feared for Britain's empire and its industry.</p>
+
+<table>
+    <tr><th>Date</th><th>Liberal reform</th></tr>
+    <tr><td>1906</td><td>Councils could give free school meals</td></tr>
+    <tr><td>1907</td><td>Medical checks in schools</td></tr>
+    <tr><td>1908</td><td>Old age pensions for people over 70</td></tr>
+    <tr><td>1911</td><td><strong>National Insurance</strong>: sick pay and a doctor for many workers</td></tr>
+</table>
+
+<p><strong>Limits:</strong> school meals were not compulsory at first, pensions were small, and National Insurance did not cover a worker's wife or children.</p>
+
+<h3>The Beveridge Report and the Welfare State</h3>
+
+<p>In 1942 <strong>William Beveridge</strong> named five "Giant Evils" that the government should fight.</p>
+
+<table>
+    <tr><th>Giant</th><th>Meaning</th><th>Action after 1945</th></tr>
+    <tr><td>Want</td><td>Poverty</td><td>National Insurance for all</td></tr>
+    <tr><td>Disease</td><td>Ill health</td><td>The NHS</td></tr>
+    <tr><td>Ignorance</td><td>Poor education</td><td>Free secondary schools</td></tr>
+    <tr><td>Squalor</td><td>Bad housing</td><td>Council houses and new towns</td></tr>
+    <tr><td>Idleness</td><td>Unemployment</td><td>Policies to keep people in work</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>Welfare State</strong> means that the government looks after people "from the cradle to the grave".
+</div>
+
+<h3>The National Health Service</h3>
+
+<p><strong>Aneurin Bevan</strong> was the Labour Minister of Health. The NHS began on <strong>5 July 1948</strong>. Care was free for all and was paid for by taxes.</p>
+
+<p><strong>Who was against it?</strong></p>
+
+<ul>
+    <li>Many doctors did not want to be controlled by the government or to lose income.</li>
+    <li>Some Conservatives said that it would cost too much.</li>
+    <li>Some councils and charities did not want to lose their hospitals.</li>
+</ul>
+
+<p>Bevan let consultants go on treating private patients. By July, nine out of ten doctors had joined.</p>
+
+<p><strong>Impact</strong></p>
+
+<ul>
+    <li>Demand was enormous. Millions of people asked for glasses and dental care.</li>
+    <li>Fewer babies and mothers died.</li>
+    <li>Life expectancy rose, although better food and housing helped too.</li>
+</ul>
+
+<h3>Clean air and healthy living</h3>
+
+<ul>
+    <li><strong>Clean Air Act (1956):</strong> smokeless zones in towns.</li>
+    <li><strong>Smoking:</strong> the link with lung cancer was shown in 1950. Adverts on television were banned in 1965, and smoking in public places in 2007.</li>
+    <li><strong>Food:</strong> "5 A Day", labels and a tax on sugary drinks (2018).</li>
+</ul>
+
+<div class="exam-tip">Some people say that these laws take away <strong>freedom to choose</strong>. Compare this with the arguments about <strong>laissez-faire</strong> in the nineteenth century.</div>
+
+<h2>4. Looking back</h2>
+
+<table>
+    <tr><th>Issue</th><th>What changed?</th><th>What stayed the same?</th></tr>
+    <tr><td><strong>Living conditions</strong></td><td>Clean water, sewers and better homes</td><td>The poor still have worse health</td></tr>
+    <tr><td><strong>Epidemics</strong></td><td>Science found causes and cures</td><td>Fear, blame and false cures</td></tr>
+    <tr><td><strong>Public health</strong></td><td>Government now acts for everyone</td><td>Arguments about cost and freedom</td></tr>
+</table>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"People have responded to epidemics in the same way since c1250." How far do you agree? (18 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "In 1348 and in the 1980s people were afraid and blamed groups that they already disliked."</p>
+    <p>Disagree: "In 1348 most people prayed. In the 1980s scientists found the virus, and the government sent a leaflet to every home."</p>
+    <p>Judge: "Feelings have changed little, but knowledge and government have changed a great deal."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe changes in housing, food and air?</li>
+    <li>Can you compare Spanish Influenza with AIDS?</li>
+    <li>Can you explain how the NHS began?</li>
+    <li>Can you give three ways in which governments try to change habits?</li>
+    <li>Can you compare all four periods for one issue?</li>
+</ul>
+
+</div>
+</body>
+</html>
