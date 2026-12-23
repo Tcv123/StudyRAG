@@ -1,0 +1,292 @@
+# Identity and relationships
+## about
+Describe yourself, your family and your friends, and say how you get on with people.
+## vocab
+> Family
+stepmother | la belle-mère | la madrastra | die Stiefmutter
+half-brother | le demi-frère | el medio hermano | der Halbbruder
+only child | l'enfant unique | el hijo único | das Einzelkind
+grandparents | les grands-parents | los abuelos | die Großeltern
+cousin (male) | le cousin | el primo | der Cousin
+> Looks
+tall | grand | alto | groß
+short hair | les cheveux courts | el pelo corto | kurze Haare
+curly hair | les cheveux bouclés | el pelo rizado | lockige Haare
+blue eyes | les yeux bleus | los ojos azules | blaue Augen
+glasses | les lunettes | las gafas | die Brille
+> Good qualities
+funny | drôle | divertido | lustig
+kind | gentil | amable | nett
+hard-working | travailleur | trabajador | fleißig
+honest | honnête | honesto | ehrlich
+patient | patient | paciente | geduldig
+> Less good qualities
+lazy | paresseux | perezoso | faul
+selfish | égoïste | egoísta | egoistisch
+jealous | jaloux | celoso | eifersüchtig
+annoying | embêtant | molesto | nervig
+shy | timide | tímido | schüchtern
+> Getting on with people
+to get on well with | s'entendre bien avec | llevarse bien con | sich gut verstehen mit
+to argue | se disputer | discutir | streiten
+to trust | faire confiance à | confiar en | vertrauen
+to help | aider | ayudar | helfen
+to share | partager | compartir | teilen
+> Love and couples
+to fall in love | tomber amoureux | enamorarse | sich verlieben
+wedding | le mariage | la boda | die Hochzeit
+married | marié | casado | verheiratet
+separated | séparé | separado | getrennt
+single | célibataire | soltero | ledig
+> Who you are
+age | l'âge | la edad | das Alter
+birthday | l'anniversaire | el cumpleaños | der Geburtstag
+first name | le prénom | el nombre | der Vorname
+language | la langue | la lengua | die Sprache
+country | le pays | el país | das Land
+> Friends
+best friend (female) | la meilleure amie | la mejor amiga | die beste Freundin
+friendship | l'amitié | la amistad | die Freundschaft
+secret | le secret | el secreto | das Geheimnis
+to laugh | rire | reír | lachen
+to know (a person) | connaître | conocer | kennen
+## L1
+fr Je m'appelle Emma et j'ai seize ans. J'habite avec ma mère, mon beau-père et ma petite sœur. Ma sœur est très drôle, mais elle prend souvent mes vêtements sans demander. Je m'entends bien avec mon beau-père parce qu'il est patient et il m'aide avec mes devoirs.
+es Me llamo Emma y tengo dieciséis años. Vivo con mi madre, mi padrastro y mi hermana pequeña. Mi hermana es muy divertida, pero muchas veces coge mi ropa sin preguntar. Me llevo bien con mi padrastro porque es paciente y me ayuda con los deberes.
+de Ich heiße Emma und ich bin sechzehn Jahre alt. Ich wohne mit meiner Mutter, meinem Stiefvater und meiner kleinen Schwester. Meine Schwester ist sehr lustig, aber sie nimmt oft meine Kleidung, ohne zu fragen. Ich verstehe mich gut mit meinem Stiefvater, weil er geduldig ist und mir bei den Hausaufgaben hilft.
+? What annoys Emma about her sister? | She takes her clothes | She makes too much noise | She never laughs | She tells her secrets
+? Why does Emma get on well with her stepfather? | He is patient and helps her | He is funny and cooks well | He gives her money | He lets her go out late
+* How old is Emma? | 16
+* What is her sister like? | very funny
+* What does her sister do without asking? | takes Emma's clothes
+* What does her stepfather help her with? | homework
+## L2
+fr Mon meilleur ami s'appelle Noah. Nous nous connaissons depuis dix ans. Il est grand et il porte des lunettes. J'aime passer du temps avec lui parce que nous aimons la même musique. L'année dernière, nous nous sommes disputés, mais après deux jours, il m'a téléphoné pour dire pardon.
+es Mi mejor amigo se llama Noah. Nos conocemos desde hace diez años. Es alto y lleva gafas. Me gusta pasar tiempo con él porque nos gusta la misma música. El año pasado discutimos, pero después de dos días me llamó para pedir perdón.
+de Mein bester Freund heißt Noah. Wir kennen uns seit zehn Jahren. Er ist groß und trägt eine Brille. Ich verbringe gern Zeit mit ihm, weil wir dieselbe Musik mögen. Letztes Jahr haben wir uns gestritten, aber nach zwei Tagen hat er mich angerufen und sich entschuldigt.
+? How long has the speaker known Noah? | Ten years | Two years | Six years | Twelve years
+? What happened two days after the argument? | Noah phoned to say sorry | The speaker wrote a letter | They went to a concert | Noah moved to a new school
+* What does Noah wear? | glasses
+* What do the two friends both like? | the same music
+* When did they argue? | last year
+* What did Noah do after two days? | phoned to say sorry
+## L3
+fr Quand j'étais plus jeune, je voulais toujours être comme les autres. Je cachais mes opinions parce que j'avais peur de perdre mes amis. Maintenant, je pense qu'un vrai ami doit t'accepter comme tu es. Je n'ai que trois bons amis, mais je peux tout leur dire. À mon avis, c'est mieux que d'avoir des centaines d'amis en ligne.
+es Cuando era más joven, siempre quería ser como los demás. Escondía mis opiniones porque tenía miedo de perder a mis amigos. Ahora pienso que un amigo de verdad debe aceptarte como eres. Solo tengo tres buenos amigos, pero puedo contarles todo. En mi opinión, es mejor que tener cientos de amigos en línea.
+de Als ich jünger war, wollte ich immer wie die anderen sein. Ich habe meine Meinungen versteckt, weil ich Angst hatte, meine Freunde zu verlieren. Jetzt denke ich, dass ein echter Freund dich so akzeptieren muss, wie du bist. Ich habe nur drei gute Freunde, aber ich kann ihnen alles sagen. Meiner Meinung nach ist das besser, als Hunderte von Online-Freunden zu haben.
+? Why did the speaker hide their opinions in the past? | They were afraid of losing friends | They did not have any opinions | Their parents told them to be quiet | They wanted to surprise people
+? What does the speaker value most now? | A few friends who accept them | Hundreds of friends online | Friends who all think the same | Having no close friends at all
+* What did the speaker want when they were younger? | to be like the others
+* Why did they hide their opinions? | they were afraid of losing their friends
+* What must a real friend do? | accept you as you are
+* How many good friends do they have? | three
+## R1
+fr Ma grand-mère a soixante-dix ans, mais elle est plus active que moi ! Elle nage le lundi et elle apprend l'espagnol le jeudi. Elle n'est jamais de mauvaise humeur. Quand j'ai un problème, je parle avec elle parce qu'elle écoute bien et elle garde mes secrets.
+es Mi abuela tiene setenta años, ¡pero es más activa que yo! Nada los lunes y aprende inglés los jueves. Nunca está de mal humor. Cuando tengo un problema, hablo con ella porque escucha bien y guarda mis secretos.
+de Meine Großmutter ist siebzig Jahre alt, aber sie ist aktiver als ich! Montags schwimmt sie und donnerstags lernt sie Spanisch. Sie hat nie schlechte Laune. Wenn ich ein Problem habe, spreche ich mit ihr, weil sie gut zuhört und meine Geheimnisse für sich behält.
+? What does the grandmother do on Mondays? | She swims | She learns a language | She visits friends | She cooks
+? What is said about the grandmother's mood? | She is never in a bad mood | She is sometimes sad | She is often angry | She is happy only on Mondays
+? Why does the writer talk to her about problems? | She listens and keeps secrets | She knows all the teachers | She gives good presents | She lives very near
+* How old is the grandmother? | 70
+* What does she do on Thursdays? | learns a language
+* When does the writer talk to her? | when they have a problem
+* Give one reason why. | she listens well / she keeps secrets
+## R2
+fr Mes parents sont séparés depuis trois ans. Au début, c'était difficile, mais maintenant la situation est plus calme. Je passe la semaine chez ma mère et le week-end chez mon père. J'ai deux chambres, donc je dois toujours penser à mes affaires. Le mois prochain, mon père va se marier avec sa nouvelle copine. Je suis content parce qu'elle est honnête et gentille.
+es Mis padres están separados desde hace tres años. Al principio fue difícil, pero ahora la situación es más tranquila. Paso la semana en casa de mi madre y el fin de semana en casa de mi padre. Tengo dos habitaciones, así que siempre tengo que pensar en mis cosas. El mes que viene, mi padre va a casarse con su nueva novia. Estoy contento porque ella es honesta y amable.
+de Meine Eltern sind seit drei Jahren getrennt. Am Anfang war es schwierig, aber jetzt ist die Situation ruhiger. Ich verbringe die Woche bei meiner Mutter und das Wochenende bei meinem Vater. Ich habe zwei Zimmer, also muss ich immer an meine Sachen denken. Nächsten Monat heiratet mein Vater seine neue Freundin. Ich freue mich, weil sie ehrlich und nett ist.
+? Where does the writer spend the weekend? | At their father's home | At their mother's home | With grandparents | With friends
+? What is the problem with having two bedrooms? | They must think about their things | They cannot sleep well | They have to share both | They must clean every day
+? What will happen next month? | The father will get married | The mother will move away | The writer will change school | The parents will separate
+* How long have the parents been separated? | three years
+* How is the situation now? | calmer
+* What will the father do next month? | get married (to his new girlfriend)
+* What is his girlfriend like? | honest and kind
+## R3
+fr Selon une étude récente, les jeunes se disputent avec leurs parents surtout à cause du téléphone et des devoirs. Pourtant, huit jeunes sur dix disent qu'ils ont une bonne relation avec leur famille. Les experts conseillent aux parents d'écouter sans juger. Manger ensemble le soir, sans écran, peut aussi aider, car c'est souvent à table que les adolescents parlent de ce qui les inquiète.
+es Según un estudio reciente, los jóvenes discuten con sus padres sobre todo por el móvil y los deberes. Sin embargo, ocho de cada diez jóvenes dicen que tienen una buena relación con su familia. Los expertos aconsejan a los padres escuchar sin juzgar. Cenar juntos, sin pantallas, también puede ayudar, porque muchas veces es en la mesa donde los adolescentes hablan de lo que les preocupa.
+de Laut einer neuen Studie streiten Jugendliche mit ihren Eltern vor allem wegen des Handys und der Hausaufgaben. Trotzdem sagen acht von zehn Jugendlichen, dass sie eine gute Beziehung zu ihrer Familie haben. Experten raten Eltern, zuzuhören, ohne zu urteilen. Abends zusammen ohne Bildschirm zu essen, kann auch helfen, denn oft sprechen Jugendliche am Tisch über das, was ihnen Sorgen macht.
+? What do most young people say? | They get on well with their family | They argue every day | They never do homework | They dislike eating at home
+? What do experts tell parents to do? | Listen without judging | Take phones away | Check homework each night | Give more advice
+? Why can eating together help? | Young people talk about their worries | Food is cheaper at home | Parents can explain the rules | Everyone can watch television
+* What are the two main causes of arguments? | the phone and homework
+* How many young people have a good relationship with their family? | eight out of ten
+* What advice do experts give to parents? | listen without judging
+* When do teenagers often talk about their worries? | at the table / when eating
+## D1
+fr J'ai deux sœurs. / Mon frère est timide. / Elle a les yeux bleus. / Nous rions beaucoup ensemble.
+es Tengo dos hermanas. / Mi hermano es tímido. / Ella tiene los ojos azules. / Nos reímos mucho juntos.
+de Ich habe zwei Schwestern. / Mein Bruder ist schüchtern. / Sie hat blaue Augen. / Wir lachen viel zusammen.
+## D2
+fr Mes parents me font confiance. / Je me dispute rarement avec mes amis. / Hier, j'ai aidé mon grand-père. / Je voudrais une grande famille.
+es Mis padres confían en mí. / Discuto pocas veces con mis amigos. / Ayer ayudé a mi abuelo. / Me gustaría tener una familia grande.
+de Meine Eltern vertrauen mir. / Ich streite selten mit meinen Freunden. / Gestern habe ich meinem Opa geholfen. / Ich möchte eine große Familie haben.
+## in1
+en My cousin is funny but a bit lazy. She lives with her grandparents. I see her every weekend. Yesterday we went to the park together. Next year she will visit our house.
+fr Ma cousine est drôle mais un peu paresseuse. Elle habite avec ses grands-parents. Je la vois tous les week-ends. Hier, nous sommes allées au parc ensemble. L'année prochaine, elle va visiter notre maison.
+es Mi prima es divertida pero un poco perezosa. Vive con sus abuelos. La veo todos los fines de semana. Ayer fuimos juntas al parque. El año que viene va a visitar nuestra casa.
+de Meine Cousine ist lustig, aber ein bisschen faul. Sie wohnt bei ihren Großeltern. Ich sehe sie jedes Wochenende. Gestern sind wir zusammen in den Park gegangen. Nächstes Jahr wird sie unser Haus besuchen.
+## in2
+en I have known my best friend since primary school. When we were small, we argued about everything. Now I trust her because she always tells the truth. If I had a serious problem, I would talk to her before speaking to my parents.
+fr Je connais ma meilleure amie depuis l'école primaire. Quand nous étions petites, nous nous disputions pour tout. Maintenant, je lui fais confiance parce qu'elle dit toujours la vérité. Si j'avais un problème grave, je lui parlerais avant de parler à mes parents.
+es Conozco a mi mejor amiga desde la escuela primaria. Cuando éramos pequeñas, discutíamos por todo. Ahora confío en ella porque siempre dice la verdad. Si tuviera un problema grave, hablaría con ella antes de hablar con mis padres.
+de Ich kenne meine beste Freundin seit der Grundschule. Als wir klein waren, haben wir über alles gestritten. Jetzt vertraue ich ihr, weil sie immer die Wahrheit sagt. Wenn ich ein ernstes Problem hätte, würde ich mit ihr sprechen, bevor ich mit meinen Eltern spreche.
+## out1
+en I have a brother and a sister. My brother is very tall. My mother likes music. We often eat together. Last week I helped my father.
+fr J'ai un frère et une sœur. Mon frère est très grand. Ma mère aime la musique. Nous mangeons souvent ensemble. La semaine dernière, j'ai aidé mon père.
+es Tengo un hermano y una hermana. Mi hermano es muy alto. A mi madre le gusta la música. Comemos juntos a menudo. La semana pasada ayudé a mi padre.
+de Ich habe einen Bruder und eine Schwester. Mein Bruder ist sehr groß. Meine Mutter mag Musik. Wir essen oft zusammen. Letzte Woche habe ich meinem Vater geholfen.
+## out2
+en I get on well with my sister because she is patient. When I was young, I was shy, but now I have many friends. In the future, I would like to live in another country.
+fr Je m'entends bien avec ma sœur parce qu'elle est patiente. Quand j'étais jeune, j'étais timide, mais maintenant j'ai beaucoup d'amis. À l'avenir, je voudrais habiter dans un autre pays.
+es Me llevo bien con mi hermana porque es paciente. Cuando era joven, era tímido, pero ahora tengo muchos amigos. En el futuro, me gustaría vivir en otro país.
+de Ich verstehe mich gut mit meiner Schwester, weil sie geduldig ist. Als ich jung war, war ich schüchtern, aber jetzt habe ich viele Freunde. In der Zukunft möchte ich in einem anderen Land wohnen.
+## out3
+en My friends are important to me because they listen when I have problems. Last weekend we went to the cinema and laughed a lot. If I had more time, I would see them every day.
+fr Mes amis sont importants pour moi parce qu'ils écoutent quand j'ai des problèmes. Le week-end dernier, nous sommes allés au cinéma et nous avons beaucoup ri. Si j'avais plus de temps, je les verrais tous les jours.
+es Mis amigos son importantes para mí porque escuchan cuando tengo problemas. El fin de semana pasado fuimos al cine y nos reímos mucho. Si tuviera más tiempo, los vería todos los días.
+de Meine Freunde sind mir wichtig, weil sie zuhören, wenn ich Probleme habe. Letztes Wochenende sind wir ins Kino gegangen und haben viel gelacht. Wenn ich mehr Zeit hätte, würde ich sie jeden Tag sehen.
+## short
+I am fifteen years old. | J'ai quinze ans. | Tengo quince años. | Ich bin fünfzehn Jahre alt.
+She has long hair. | Elle a les cheveux longs. | Tiene el pelo largo. | Sie hat lange Haare.
+My father is kind. | Mon père est gentil. | Mi padre es amable. | Mein Vater ist nett.
+I do not have a brother. | Je n'ai pas de frère. | No tengo hermanos. | Ich habe keinen Bruder.
+We live in a small house. | Nous habitons dans une petite maison. | Vivimos en una casa pequeña. | Wir wohnen in einem kleinen Haus.
+My friends make me laugh. | Mes amis me font rire. | Mis amigos me hacen reír. | Meine Freunde bringen mich zum Lachen.
+I argued with my sister. | Je me suis disputé avec ma sœur. | Discutí con mi hermana. | Ich habe mit meiner Schwester gestritten.
+I would like to get married one day. | Je voudrais me marier un jour. | Me gustaría casarme algún día. | Ich möchte eines Tages heiraten.
+## photo
+en A family of four is sitting at a table in a garden. They are eating and smiling. There is a dog.
+fr Il y a quatre personnes. / La famille mange dans le jardin. / Il fait beau. / Il y a un chien. / Ils sont contents.
+es Hay cuatro personas. / La familia come en el jardín. / Hace sol. / Hay un perro. / Están contentos.
+de Es gibt vier Personen. / Die Familie isst im Garten. / Das Wetter ist schön. / Es gibt einen Hund. / Sie sind glücklich.
+## role1
+en You are talking to an exchange student about your family.
+- Say how many people are in your family.
+- Describe one person in your family (one detail).
+- Say what you do together at the weekend (one activity).
+- Give one opinion about your family.
+- Ask the student a question about brothers and sisters.
+fr Il y a cinq personnes dans ma famille. / Ma mère est grande. / Le week-end, nous faisons du vélo. / J'aime ma famille parce qu'elle est drôle. / Est-ce que tu as des frères et sœurs ?
+es Hay cinco personas en mi familia. / Mi madre es alta. / El fin de semana montamos en bici. / Me gusta mi familia porque es divertida. / ¿Tienes hermanos?
+de Es gibt fünf Personen in meiner Familie. / Meine Mutter ist groß. / Am Wochenende fahren wir Rad. / Ich mag meine Familie, weil sie lustig ist. / Hast du Geschwister?
+## role2
+en You are talking to a friend about friendship.
+- Say what your best friend is like (two details).
+- Say where you met.
+- Say what you did together last weekend.
+- Give one reason why friends are important.
+- Ask your friend what they would like to do on Saturday.
+fr Il est honnête et sportif. / Je l'ai rencontré à l'école. / Nous avons regardé un film. / Les amis sont importants parce qu'ils nous aident. / Qu'est-ce que tu voudrais faire samedi ?
+es Es honesto y deportista. / Lo conocí en el instituto. / Vimos una película. / Los amigos son importantes porque nos ayudan. / ¿Qué te gustaría hacer el sábado?
+de Er ist ehrlich und sportlich. / Ich habe ihn in der Schule kennengelernt. / Wir haben einen Film gesehen. / Freunde sind wichtig, weil sie uns helfen. / Was möchtest du am Samstag machen?
+## aloud
+fr Ma famille est assez petite. J'ai une sœur qui s'appelle Clara. Elle est plus jeune que moi. Le soir, nous regardons souvent la télévision ensemble. Hier, elle m'a raconté une histoire très drôle.
+es Mi familia es bastante pequeña. Tengo una hermana que se llama Clara. Es más joven que yo. Por la noche vemos la televisión juntos muchas veces. Ayer me contó una historia muy divertida.
+de Meine Familie ist ziemlich klein. Ich habe eine Schwester, die Clara heißt. Sie ist jünger als ich. Am Abend sehen wir oft zusammen fern. Gestern hat sie mir eine sehr lustige Geschichte erzählt.
+## ask
+- What is your best friend like?
+fr Comment est ton meilleur ami ou ta meilleure amie ? ~ Ma meilleure amie s'appelle Laura. Elle est patiente et elle me fait toujours rire.
+es ¿Cómo es tu mejor amigo o tu mejor amiga? ~ Mi mejor amiga se llama Laura. Es paciente y siempre me hace reír.
+de Wie ist dein bester Freund oder deine beste Freundin? ~ Meine beste Freundin heißt Laura. Sie ist geduldig und bringt mich immer zum Lachen.
+- Do you get on well with your family? Why?
+fr Est-ce que tu t'entends bien avec ta famille ? Pourquoi ? ~ Oui, je m'entends bien avec ma famille parce que nous parlons beaucoup, mais mon frère est parfois embêtant.
+es ¿Te llevas bien con tu familia? ¿Por qué? ~ Sí, me llevo bien con mi familia porque hablamos mucho, pero mi hermano es a veces molesto.
+de Verstehst du dich gut mit deiner Familie? Warum? ~ Ja, ich verstehe mich gut mit meiner Familie, weil wir viel reden, aber mein Bruder ist manchmal nervig.
+- What did you do with your family last weekend?
+fr Qu'est-ce que tu as fait avec ta famille le week-end dernier ? ~ Samedi, j'ai mangé chez mes grands-parents et dimanche nous sommes allés à la plage.
+es ¿Qué hiciste con tu familia el fin de semana pasado? ~ El sábado comí en casa de mis abuelos y el domingo fuimos a la playa.
+de Was hast du letztes Wochenende mit deiner Familie gemacht? ~ Am Samstag habe ich bei meinen Großeltern gegessen und am Sonntag sind wir an den Strand gefahren.
+- Would you like to get married in the future?
+fr Est-ce que tu voudrais te marier à l'avenir ? ~ Je ne sais pas. Pour moi, l'amour est plus important que le mariage, mais je voudrais avoir des enfants.
+es ¿Te gustaría casarte en el futuro? ~ No lo sé. Para mí, el amor es más importante que la boda, pero me gustaría tener hijos.
+de Möchtest du in der Zukunft heiraten? ~ Ich weiß es nicht. Für mich ist die Liebe wichtiger als die Hochzeit, aber ich möchte Kinder haben.
+## card
+en Photo 1: three friends are laughing in a park. Photo 2: a grandfather is cooking with a child in a kitchen.
+fr Sur la première photo, il y a trois amis dans un parc. Ils rient et je pense qu'ils sont heureux. Il fait beau. Sur la deuxième photo, un homme prépare un repas avec un enfant. L'homme porte des lunettes. C'est peut-être son grand-père. Ils sont dans une cuisine.
+es En la primera foto hay tres amigos en un parque. Se ríen y pienso que son felices. Hace buen tiempo. En la segunda foto, un hombre prepara una comida con un niño. El hombre lleva gafas. Quizás es su abuelo. Están en una cocina.
+de Auf dem ersten Foto sind drei Freunde in einem Park. Sie lachen und ich denke, dass sie glücklich sind. Das Wetter ist schön. Auf dem zweiten Foto kocht ein Mann mit einem Kind. Der Mann trägt eine Brille. Vielleicht ist er sein Opa. Sie sind in einer Küche.
+## w50
+en You are writing to a new friend about your family.
+- your family members
+- what they look like
+- what you do together
+- your opinion of your family
+- your home
+fr Dans ma famille, il y a quatre personnes. Ma mère est petite et elle a les cheveux courts. Mon père est grand. Le week-end, nous jouons au foot ensemble. J'aime ma famille parce qu'elle est drôle. Nous habitons dans une petite maison près du parc.
+es En mi familia hay cuatro personas. Mi madre es baja y tiene el pelo corto. Mi padre es alto. El fin de semana jugamos al fútbol juntos. Me gusta mi familia porque es divertida. Vivimos en una casa pequeña cerca del parque.
+de In meiner Familie gibt es vier Personen. Meine Mutter ist klein und hat kurze Haare. Mein Vater ist groß. Am Wochenende spielen wir zusammen Fußball. Ich mag meine Familie, weil sie lustig ist. Wir wohnen in einem kleinen Haus in der Nähe vom Park.
+## w90
+en You are writing an article about friendship for a website.
+- what makes a good friend
+- something you did recently with a friend
+- what you will do together in the future
+fr Pour moi, un bon ami est honnête et il écoute sans juger. Ma meilleure amie, Laura, est toujours là quand j'ai besoin d'aide. Nous avons les mêmes goûts et nous rions beaucoup. Samedi dernier, nous sommes allées en ville. Nous avons acheté des vêtements et après, nous avons mangé une pizza. C'était génial parce qu'il n'y avait pas de devoirs ! L'été prochain, nous allons passer une semaine au bord de la mer avec sa famille. Nous allons nager tous les jours et je vais apprendre à faire de la voile. J'ai hâte !
+es Para mí, un buen amigo es honesto y escucha sin juzgar. Mi mejor amiga, Laura, siempre está ahí cuando necesito ayuda. Tenemos los mismos gustos y nos reímos mucho. El sábado pasado fuimos al centro. Compramos ropa y después comimos una pizza. ¡Fue genial porque no había deberes! El verano que viene vamos a pasar una semana en la costa con su familia. Vamos a nadar todos los días y voy a aprender a hacer vela. ¡Tengo muchas ganas!
+de Für mich ist ein guter Freund ehrlich und hört zu, ohne zu urteilen. Meine beste Freundin Laura ist immer da, wenn ich Hilfe brauche. Wir haben den gleichen Geschmack und lachen viel. Letzten Samstag sind wir in die Stadt gefahren. Wir haben Kleidung gekauft und danach haben wir eine Pizza gegessen. Es war toll, weil wir keine Hausaufgaben hatten! Nächsten Sommer werden wir mit ihrer Familie eine Woche am Meer verbringen. Wir werden jeden Tag schwimmen und ich werde segeln lernen. Ich freue mich darauf!
+## w90b
+en You are writing a blog about your family.
+- how you get on with your family
+- a family party in the past
+- your ideas for a family trip
+fr En général, je m'entends bien avec ma famille. Ma mère me fait confiance et mon frère est amusant, mais il ne range jamais ses affaires. Le mois dernier, nous avons fêté les quatre-vingts ans de ma grand-mère. Toute la famille est venue et mon oncle a chanté. J'ai préparé un gâteau au chocolat et ma grand-mère a pleuré de joie. L'année prochaine, je voudrais faire un voyage en train avec toute la famille. Nous pourrions visiter l'Italie parce que nous adorons la cuisine italienne. Ce serait super !
+es En general, me llevo bien con mi familia. Mi madre confía en mí y mi hermano es divertido, pero nunca ordena sus cosas. El mes pasado celebramos los ochenta años de mi abuela. Vino toda la familia y mi tío cantó. Preparé una tarta de chocolate y mi abuela lloró de alegría. El año que viene me gustaría hacer un viaje en tren con toda la familia. Podríamos visitar Italia porque nos encanta la comida italiana. ¡Sería estupendo!
+de Im Allgemeinen verstehe ich mich gut mit meiner Familie. Meine Mutter vertraut mir und mein Bruder ist lustig, aber er räumt nie seine Sachen auf. Letzten Monat haben wir den achtzigsten Geburtstag meiner Oma gefeiert. Die ganze Familie ist gekommen und mein Onkel hat gesungen. Ich habe einen Schokoladenkuchen gebacken und meine Oma hat vor Freude geweint. Nächstes Jahr möchte ich mit der ganzen Familie eine Zugreise machen. Wir könnten Italien besuchen, weil wir das italienische Essen lieben. Das wäre super!
+## w150
+en You are writing an article about relationships between young people and their parents.
+- why young people and parents sometimes argue
+- how you solved a problem with someone in the past
+fr Les disputes entre les jeunes et leurs parents sont normales. À mon avis, le problème principal, c'est le portable. Les parents pensent que nous passons trop de temps devant un écran, tandis que nous voulons rester en contact avec nos amis. De plus, beaucoup de jeunes veulent sortir plus tard le soir. Je comprends que les parents aient peur, mais ils devraient nous faire confiance. L'année dernière, je me suis disputé avec mon père parce que je n'avais pas fait mes devoirs. Il était furieux et il a pris mon téléphone. Pendant deux jours, je ne lui ai pas parlé. Finalement, ma mère nous a demandé de nous asseoir ensemble. J'ai expliqué que j'étais fatigué et il m'a écouté. Nous avons décidé que je ferais mes devoirs avant le dîner. Depuis ce jour-là, tout va mieux. Je pense donc que la meilleure solution est de parler calmement.
+es Las discusiones entre los jóvenes y sus padres son normales. En mi opinión, el problema principal es el móvil. Los padres piensan que pasamos demasiado tiempo delante de una pantalla, mientras que nosotros queremos estar en contacto con nuestros amigos. Además, muchos jóvenes quieren volver más tarde por la noche. Entiendo que los padres tienen miedo, pero deberían confiar en nosotros. El año pasado discutí con mi padre porque no había hecho los deberes. Estaba furioso y me quitó el teléfono. Durante dos días no hablé con él. Al final, mi madre nos pidió que nos sentáramos juntos. Expliqué que estaba cansado y él me escuchó. Decidimos que haría los deberes antes de cenar. Desde ese día, todo va mejor. Por eso pienso que la mejor solución es hablar con calma.
+de Streit zwischen Jugendlichen und ihren Eltern ist normal. Meiner Meinung nach ist das Handy das größte Problem. Die Eltern denken, dass wir zu viel Zeit vor einem Bildschirm verbringen, während wir mit unseren Freunden in Kontakt bleiben wollen. Außerdem wollen viele Jugendliche abends länger ausgehen. Ich verstehe, dass die Eltern Angst haben, aber sie sollten uns vertrauen. Letztes Jahr habe ich mit meinem Vater gestritten, weil ich meine Hausaufgaben nicht gemacht hatte. Er war wütend und hat mein Handy genommen. Zwei Tage lang habe ich nicht mit ihm gesprochen. Am Ende hat meine Mutter gesagt, dass wir uns zusammensetzen sollen. Ich habe erklärt, dass ich müde war, und er hat zugehört. Wir haben entschieden, dass ich meine Hausaufgaben vor dem Abendessen mache. Seit diesem Tag ist alles besser. Deshalb denke ich, dass es am besten ist, ruhig zu sprechen.
+## gap-fr
+Ma sœur est très ___. (kind) | gentille | gentil | gentils | gentilles
+Je m'___ bien avec mes parents. (get on) | entends | entend | entendre | entendons
+Mes cousins ___ dix ans. (are) | ont | sont | as | avez
+___ grand-mère habite près de chez moi. (my) | Ma | Mon | Mes | Moi
+Hier, je ___ disputé avec mon frère. (argued) | me suis | m'ai | suis | me as
+Il est plus grand ___ moi. (than) | que | de | comme | qui
+Nous nous connaissons ___ cinq ans. (for) | depuis | pendant que | il y a | dans
+Mes amis ___ font rire. (me) | me | je | moi | mon
+C'est une amie ___ écoute bien. (who) | qui | que | où | quand
+Elle ne parle ___ de ses problèmes. (never) | jamais | rien | personne | plus de
+## best-fr
+I trust my mother. | Je fais confiance à ma mère. | Je fais confiance ma mère. | J'ai confiance de ma mère. | Je confiance à ma mère.
+We used to argue every day. | Nous nous disputions tous les jours. | Nous nous disputons tous les jours. | Nous nous disputerons tous les jours. | Nous disputer tous les jours.
+He is the most patient person that I know. | C'est la personne la plus patiente que je connais. | C'est la personne plus patiente que je sais. | C'est le plus patient personne que je connais. | C'est une personne patiente que je connaissait.
+I only have one sister. | Je n'ai qu'une sœur. | Je n'ai pas une sœur. | Je n'ai plus de sœur. | Je n'ai jamais une sœur.
+They have just got married. | Ils viennent de se marier. | Ils vont se marier. | Ils veulent se marier. | Ils se marient souvent.
+## gap-es
+Mi hermana es muy ___. (tall) | alta | alto | altas | altos
+Me ___ bien con mis padres. (get on) | llevo | llevas | lleva | llevar
+Mis primos ___ diez años. (are) | tienen | son | están | tenemos
+___ abuelos viven cerca. (my) | Mis | Mi | Mío | Me
+Ayer ___ con mi hermano. (I argued) | discutí | discuto | discutió | discutir
+Es más alto ___ yo. (than) | que | de | como | quien
+Nos conocemos desde ___ cinco años. (for) | hace | hacen | hizo | haciendo
+Mis amigos ___ hacen reír. (me) | me | yo | mi | mí
+Mi padre ___ cansado hoy. (is) | está | es | soy | son
+No habla ___ de sus problemas. (never) | nunca | nada | nadie | ningún
+## best-es
+I trust my mother. | Confío en mi madre. | Confío a mi madre. | Confío mi madre. | Confianza en mi madre.
+We used to argue every day. | Discutíamos todos los días. | Discutimos todos los días ahora. | Discutiremos todos los días. | Discutir todos los días.
+She is the most patient person that I know. | Es la persona más paciente que conozco. | Es la persona más paciente que sé. | Es una persona más paciente de conozco. | Es la más persona paciente que conozco.
+I only have one sister. | Solo tengo una hermana. | No tengo una hermana. | Ya no tengo hermana. | Nunca tengo una hermana.
+They have just got married. | Acaban de casarse. | Van a casarse. | Quieren casarse. | Suelen casarse.
+## gap-de
+Ich habe ___ Bruder. (a) | einen | ein | eine | einer
+Ich verstehe ___ gut mit meinen Eltern. (get on) | mich | mir | sich | dich
+Meine Cousins ___ zehn Jahre alt. (are) | sind | haben | ist | seid
+___ Großmutter wohnt in der Nähe. (my) | Meine | Mein | Meinen | Mich
+Gestern habe ich mit meinem Bruder ___. (argued) | gestritten | streiten | streite | gestreit
+Er ist größer ___ ich. (than) | als | wie | denn | dass
+Wir kennen uns ___ fünf Jahren. (for) | seit | vor | für | nach
+Meine Schwester hilft ___ oft. (me) | mir | mich | ich | mein
+Ich mag sie, weil sie nett ___. (is) | ist | hat | sein | war es
+Er spricht ___ über seine Probleme. (never) | nie | nichts | niemand | kein
+## best-de
+I trust my mother. | Ich vertraue meiner Mutter. | Ich vertraue meine Mutter. | Ich vertraue auf mein Mutter. | Ich traue an meine Mutter.
+We used to argue every day. | Früher haben wir jeden Tag gestritten. | Früher wir haben jeden Tag gestritten. | Wir werden jeden Tag streiten. | Früher haben wir gestritten jeden Tag.
+She is the most patient person that I know. | Sie ist die geduldigste Person, die ich kenne. | Sie ist die geduldigere Person, die ich weiß. | Sie ist die geduldigste Person, die kenne ich. | Sie ist die mehr geduldige Person, die ich kenne.
+I only have one sister. | Ich habe nur eine Schwester. | Ich habe keine Schwester. | Ich habe nie eine Schwester. | Ich habe nur einen Schwester.
+They got married last year. | Sie haben letztes Jahr geheiratet. | Sie heiraten nächstes Jahr. | Sie haben geheiratet letztes Jahr. | Sie sind letztes Jahr geheiratet.
