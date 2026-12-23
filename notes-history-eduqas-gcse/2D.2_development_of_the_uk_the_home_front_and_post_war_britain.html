@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2D.2 — Development of the UK: The Home Front and Post-war Britain</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2D.2 Development of the UK: The Home Front and Post-war Britain</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, period study 2D: The Development of the UK, 1919–90, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at the <strong>Home Front</strong> in the Second World War and at the <strong>Labour government</strong> that followed it.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>September 1939</td><td>War begins. First evacuation</td></tr>
+    <tr><td>January 1940</td><td>Food rationing begins</td></tr>
+    <tr><td>September 1940 – May 1941</td><td>The Blitz</td></tr>
+    <tr><td>December 1941</td><td>Women can be called up</td></tr>
+    <tr><td>1942</td><td>Beveridge Report</td></tr>
+    <tr><td>July 1945</td><td>Labour wins the election</td></tr>
+    <tr><td>5 July 1948</td><td>The NHS begins</td></tr>
+</table>
+
+<h2>1. The Home Front</h2>
+
+<h3>Getting ready</h3>
+
+<ul>
+    <li>Everyone was given a <strong>gas mask</strong>.</li>
+    <li><strong>Air raid wardens</strong> checked the <strong>blackout</strong>.</li>
+    <li>Families could have an <strong>Anderson shelter</strong> in the garden or, from 1941, a <strong>Morrison shelter</strong> indoors.</li>
+</ul>
+
+<h3>The Blitz</h3>
+
+<ul>
+    <li>From <strong>September 1940 to May 1941</strong> German planes bombed cities such as London, <strong>Coventry</strong>, <strong>Liverpool</strong> and <strong>Swansea</strong>.</li>
+    <li>Over <strong>40,000</strong> people were killed, and about a million homes were damaged or destroyed.</li>
+    <li>Many Londoners slept in <strong>Underground</strong> stations.</li>
+    <li>Later came the <strong>V1</strong> flying bombs and <strong>V2</strong> rockets of 1944–45.</li>
+</ul>
+
+<h3>Evacuation</h3>
+
+<div class="answer">
+    <p>Over a <strong>million</strong> children, mothers and teachers left the cities in a few days in 1939.</p>
+    <p>Country families chose who came to stay. Some children were happy, and some were treated badly.</p>
+    <p>Many went home when no bombs fell. They left again in the Blitz.</p>
+    <p>People in the country were shocked to see how <strong>poor</strong> some city children were.</p>
+</div>
+
+<h3>Rationing</h3>
+
+<ul>
+    <li>Britain brought most of its food by ship, and <strong>U-boats</strong> were sinking those ships.</li>
+    <li>Bacon, butter and sugar were rationed from January 1940. More foods and clothes followed.</li>
+    <li><strong>Dig for Victory</strong> asked people to grow their own food.</li>
+    <li>Some goods were sold illegally on the <strong>black market</strong>.</li>
+    <li>Many poor people ate <strong>better</strong> than before.</li>
+</ul>
+
+<h3>Women</h3>
+
+<table>
+    <tr><th>Role</th><th>What did they do?</th></tr>
+    <tr><td><strong>Factories</strong></td><td>Made planes, tanks and shells</td></tr>
+    <tr><td><strong>Women's Land Army</strong></td><td>Worked on farms</td></tr>
+    <tr><td><strong>Forces</strong></td><td>ATS, WAAF and WRNS</td></tr>
+    <tr><td><strong>Volunteers</strong></td><td>WVS, wardens, nurses</td></tr>
+</table>
+
+<p>From December 1941 unmarried women aged 20 to 30 could be <strong>called up</strong>. They were still paid less than men.</p>
+
+<h3>Media and propaganda</h3>
+
+<ul>
+    <li>The <strong>Ministry of Information</strong> made posters and films, and controlled the news.</li>
+    <li>The <strong>BBC</strong> gave news and comedy. <strong>Churchill's</strong> speeches gave people hope.</li>
+    <li>The <strong>cinema</strong> was more popular than ever.</li>
+</ul>
+
+<div class="exam-tip">Propaganda shows what the government <strong>wanted</strong> people to do. It does not prove that they did it.</div>
+
+<h2>2. Post-war Britain, 1945–51</h2>
+
+<h3>Why did Labour win in 1945?</h3>
+
+<p>People remembered the unemployment of the <strong>1930s</strong>, liked the <strong>Beveridge Report</strong> and wanted a fairer country.</p>
+
+<h3>The welfare state</h3>
+
+<p>Beveridge had named five "giants":</p>
+
+<table>
+    <tr><th>Giant</th><th>What did it mean?</th><th>What was done?</th></tr>
+    <tr><td><strong>Want</strong></td><td>Poverty</td><td>National Insurance Act 1946, family allowances</td></tr>
+    <tr><td><strong>Disease</strong></td><td>Poor health</td><td><strong>NHS</strong>, 1948</td></tr>
+    <tr><td><strong>Ignorance</strong></td><td>Poor education</td><td>Butler Act 1944, leaving age of 15 in 1947</td></tr>
+    <tr><td><strong>Squalor</strong></td><td>Bad housing</td><td>Over a million homes, new towns</td></tr>
+    <tr><td><strong>Idleness</strong></td><td>Unemployment</td><td>Policy of jobs for all</td></tr>
+</table>
+
+<h3>The NHS</h3>
+
+<p><strong>Aneurin Bevan</strong> set it up. It was free for everyone and paid for by taxes. Many <strong>doctors</strong> opposed it at first. It cost more than expected, and in 1951 there were charges for glasses and false teeth.</p>
+
+<h3>Nationalisation</h3>
+
+<p>The government took over the <strong>Bank of England</strong>, <strong>coal</strong>, <strong>railways</strong>, <strong>gas</strong>, <strong>electricity</strong> and <strong>steel</strong>. Some people said that this was fair. Others said that it was badly run.</p>
+
+<h3>Hard times</h3>
+
+<p>Britain was deep in <strong>debt</strong>. <strong>Rationing</strong> went on, and even bread was rationed in 1946. The winter of <strong>1947</strong> was terrible.</p>
+
+<h2>3. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Describe the evacuation of children in the Second World War. (5 marks)</em></p>
+
+<p>"In September 1939 over a million children left cities by train with labels and gas masks. Families in the country chose who would stay with them. Some were happy, but others were homesick or treated badly. Many came home by early 1940, because no bombs had fallen. They left again when the Blitz began."</p>
+
+<div class="exam-tip">"Describe" needs <strong>facts</strong>, not reasons or a judgement.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe the Blitz and how people were protected?</li>
+    <li>Can you explain why food was rationed?</li>
+    <li>Can you explain the part played by women?</li>
+    <li>Can you name the five giants and what was done about each?</li>
+    <li>Can you explain why life was still hard after 1945?</li>
+</ul>
+
+</div>
+</body>
+</html>

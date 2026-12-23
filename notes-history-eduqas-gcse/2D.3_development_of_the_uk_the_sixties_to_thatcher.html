@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2D.3 — Development of the UK: The Sixties to Thatcher</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2D.3 Development of the UK: The Sixties to Thatcher</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, period study 2D: The Development of the UK, 1919–90, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part goes from the <strong>affluence</strong> of the 1950s and 1960s, through the troubled <strong>1970s</strong>, to <strong>Margaret Thatcher's</strong> governments.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1948</td><td>Empire Windrush arrives</td></tr>
+    <tr><td>1963–64</td><td>Beatlemania</td></tr>
+    <tr><td>1967</td><td>Laws on abortion and gay men</td></tr>
+    <tr><td>1972</td><td>Bloody Sunday</td></tr>
+    <tr><td>1973</td><td>Britain joins the EEC</td></tr>
+    <tr><td>1978–79</td><td>Winter of Discontent</td></tr>
+    <tr><td>1979</td><td>Thatcher becomes prime minister</td></tr>
+    <tr><td>1982</td><td>Falklands War</td></tr>
+    <tr><td>1984–85</td><td>Miners' strike</td></tr>
+    <tr><td>1990</td><td>Poll tax riots. Thatcher resigns</td></tr>
+</table>
+
+<h2>1. Social change, 1951–79</h2>
+
+<h2>2. Entertainment and fashion</h2>
+
+<h3>Music</h3>
+
+<table>
+    <tr><th>Time</th><th>Style</th><th>Names</th></tr>
+    <tr><td><strong>1950s</strong></td><td>Skiffle, and rock and roll from the USA</td><td>Lonnie Donegan, Elvis Presley, Cliff Richard</td></tr>
+    <tr><td><strong>1960s</strong></td><td>Pop and beat groups</td><td>The Beatles, the Rolling Stones, the Who</td></tr>
+    <tr><td><strong>1970s</strong></td><td>Glam rock, reggae, disco and punk</td><td>David Bowie, Bob Marley, the Sex Pistols</td></tr>
+</table>
+
+<p><strong>How did people listen?</strong> They used juke boxes in coffee bars, <strong>transistor radios</strong>, record players at home and live shows. <strong>Pirate radio</strong> ships such as Radio Caroline played pop all day. They were banned in 1967, and the BBC started <strong>Radio 1</strong>.</p>
+
+<h3>Television</h3>
+
+<ul>
+    <li>Over 20 million people watched the <strong>coronation</strong> in 1953.</li>
+    <li><strong>ITV</strong> brought adverts and more American shows from 1955.</li>
+    <li>By 1970 over nine homes in ten had a TV. Many <strong>cinemas</strong> closed.</li>
+</ul>
+
+<h3>Fashion</h3>
+
+<ul>
+    <li><strong>Teddy Boys</strong> (1950s): long jackets, narrow trousers and greased hair.</li>
+    <li><strong>Mods</strong> (1960s): smart suits and scooters. <strong>Rockers</strong>: leather and motorbikes. They fought at Brighton and Margate in 1964.</li>
+    <li><strong>Mary Quant</strong> sold the <strong>mini-skirt</strong> in her shops in London.</li>
+    <li><strong>Hippies</strong> (late 1960s): long hair, flowers and bright colours.</li>
+    <li><strong>Punks</strong> (late 1970s): ripped clothes, safety pins and spiked hair.</li>
+</ul>
+
+<p>Why then? Young people had <strong>jobs and money</strong>. Shops and record firms began to sell to the <strong>teenager</strong>.</p>
+
+<h3>The "permissive society"</h3>
+
+<table>
+    <tr><th>Change</th><th>Date</th></tr>
+    <tr><td><em>Lady Chatterley's Lover</em> can be sold</td><td>1960</td></tr>
+    <tr><td>Death penalty for murder suspended</td><td>1965</td></tr>
+    <tr><td>Sex between men over 21 in private made legal in England and Wales</td><td>1967</td></tr>
+    <tr><td>Censorship of theatre ends</td><td>1968</td></tr>
+</table>
+
+<ul>
+    <li>The home secretary <strong>Roy Jenkins</strong> supported many of these reforms.</li>
+    <li>Some young people used <strong>drugs</strong> such as cannabis and LSD. The law on drugs became stricter.</li>
+    <li><strong>Mary Whitehouse</strong> led a campaign against sex and bad language on TV.</li>
+</ul>
+
+<h3>Consumerism</h3>
+
+<p>People bought cars, televisions and fridges, often on <strong>hire purchase</strong>. <strong>Supermarkets</strong> took the place of small shops, and cheap flights took families to Spain.</p>
+
+<h3>Immigration</h3>
+
+<ul>
+    <li>The <strong>Empire Windrush</strong> brought about 500 people from the Caribbean in 1948. Others came from India, Pakistan and Bangladesh.</li>
+    <li>They worked in the <strong>NHS</strong>, on buses and in factories.</li>
+    <li>They met <strong>racism</strong> when they looked for homes and jobs. There were riots in <strong>Notting Hill</strong> in 1958.</li>
+    <li>Laws from <strong>1962</strong> limited who could come. <strong>Race Relations Acts</strong> (1965, 1968 and 1976) banned unfair treatment.</li>
+</ul>
+
+<h2>3. Political and economic challenges</h2>
+
+<h3>Northern Ireland</h3>
+
+<div class="answer">
+    <p>In 1968 <strong>Catholics</strong> marched for equal rights to homes, jobs and votes.</p>
+    <p>Violence grew. <strong>British troops</strong> were sent in 1969.</p>
+    <p><strong>Internment</strong> without trial began in 1971.</p>
+    <p>On <strong>Bloody Sunday</strong>, 30 January 1972, soldiers shot 13 people dead at a march in Derry.</p>
+    <p>London took direct control. The <strong>IRA</strong> and loyalist groups both used bombs and guns.</p>
+</div>
+
+<h3>Europe</h3>
+
+<p>Britain joined the <strong>EEC</strong> in <strong>1973</strong> under Edward Heath. In <strong>1975</strong> two thirds of voters chose to stay in.</p>
+
+<h3>Scotland and Wales</h3>
+
+<ul>
+    <li><strong>North Sea oil</strong> helped the <strong>SNP</strong>. It won 11 seats in October 1974.</li>
+    <li><strong>Plaid Cymru</strong> campaigned for Wales and the <strong>Welsh language</strong>.</li>
+    <li>In 1979 votes were held on parliaments for both. Neither was set up.</li>
+</ul>
+
+<h3>The 1970s</h3>
+
+<ul>
+    <li><strong>Prices</strong> rose very fast after the oil crisis of 1973.</li>
+    <li><strong>Miners' strikes</strong> led to power cuts and a <strong>three-day week</strong>.</li>
+    <li>In the <strong>Winter of Discontent</strong> of 1978–79 rubbish was not collected, and some hospitals took only urgent cases.</li>
+</ul>
+
+<h2>4. Thatcher's Britain, 1979–90</h2>
+
+<h3>Recession and recovery</h3>
+
+<ul>
+    <li>To bring down <strong>inflation</strong> she raised interest rates and cut spending. Many factories closed, and over <strong>3 million</strong> people had no job by 1982.</li>
+    <li>From about 1983 the economy grew. <strong>Finance</strong> and services did well, mostly in the South East.</li>
+</ul>
+
+<h3>The main policies</h3>
+
+<table>
+    <tr><th>Policy</th><th>What happened?</th></tr>
+    <tr><td><strong>Privatisation</strong></td><td>British Telecom, British Gas and other state firms were sold</td></tr>
+    <tr><td><strong>Right to buy</strong></td><td>Over a million council homes were sold to tenants</td></tr>
+    <tr><td><strong>Union laws</strong></td><td>Votes had to be held before a strike</td></tr>
+</table>
+
+<h3>The Falklands War, 1982</h3>
+
+<p><strong>Argentina</strong> invaded the islands in April. A British <strong>task force</strong> won them back by 14 June. 255 British people and about 650 Argentines died. The victory made Thatcher popular.</p>
+
+<h3>The miners' strike, 1984–85</h3>
+
+<ul>
+    <li>The government planned to close <strong>20 pits</strong>. <strong>Arthur Scargill</strong> led the miners out.</li>
+    <li>There was no <strong>national vote</strong>, and miners in Nottinghamshire worked on.</li>
+    <li>The government had <strong>stored coal</strong> and used thousands of police. There was a battle at <strong>Orgreave</strong>.</li>
+    <li>The miners went back in March 1985 with nothing. Most pits then closed.</li>
+</ul>
+
+<h3>The end</h3>
+
+<p>The <strong>poll tax</strong> charged each adult the same, rich or poor. There were riots in 1990. Her party was also split over <strong>Europe</strong>. She resigned in November 1990.</p>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How important was Margaret Thatcher in changing Britain in the years 1979 to 1990? (12 marks)</em></p>
+
+<div class="answer">
+    <p>Important: "She sold state firms, limited the unions and let over a million tenants buy their homes."</p>
+    <p>Other factors: "Coal and steel had been in decline for years. North Sea oil brought in money."</p>
+    <p>Limits: "The gains were mostly in the South East."</p>
+    <p>Judge: "She was the most important person in these changes, but she speeded up some that had already begun."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe popular culture in the 1960s?</li>
+    <li>Can you explain why some laws and attitudes changed?</li>
+    <li>Can you explain why the Troubles began?</li>
+    <li>Can you explain the problems of the 1970s?</li>
+    <li>Can you give arguments for and against Thatcher's policies?</li>
+</ul>
+
+</div>
+</body>
+</html>

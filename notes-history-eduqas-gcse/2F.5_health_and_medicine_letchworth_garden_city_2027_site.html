@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2F.5 — Health and Medicine: Letchworth Garden City (2027 site)</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2F.5 Health and Medicine: Letchworth Garden City (2027 site)</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, thematic study 2F: the study of an historic environment. Improvements in housing: Letchworth Garden City, c1903 to the present day</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is the <strong>historic site</strong> for the health and medicine option. You study how one place tried to give people <strong>healthier homes</strong>, and how it fits the story of <strong>public health</strong> in Britain.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1898</td><td>Ebenezer Howard's book</td></tr>
+    <tr><td>1903</td><td>First Garden City Ltd buys the land</td></tr>
+    <tr><td>1905</td><td>Cheap Cottages Exhibition</td></tr>
+    <tr><td>c1909</td><td>Roundabout at Sollershott Circus</td></tr>
+    <tr><td>1912</td><td>Permanent railway station</td></tr>
+    <tr><td>1920</td><td>Welwyn Garden City begins</td></tr>
+    <tr><td>1946</td><td>New Towns Act</td></tr>
+    <tr><td>1963</td><td>Letchworth Garden City Corporation</td></tr>
+    <tr><td>1995</td><td>Heritage Foundation</td></tr>
+</table>
+
+<h2>1. Why was it built?</h2>
+
+<ul>
+    <li>In 1900 many workers lived in <strong>crowded and dirty</strong> city streets. Disease such as TB spread fast.</li>
+    <li>Farm workers were leaving the <strong>countryside</strong> because jobs there were few and badly paid.</li>
+    <li><strong>Ebenezer Howard</strong> wanted to join the best of both. A <strong>garden city</strong> would have jobs and shops, but also gardens, clean air and farmland.</li>
+    <li>Some employers had already built model villages, such as <strong>Bournville</strong> and <strong>Port Sunlight</strong>. Letchworth was different because it was a <strong>whole town</strong>, not the property of one factory owner.</li>
+</ul>
+
+<h2>2. How was it planned?</h2>
+
+<ul>
+    <li><strong>First Garden City Ltd</strong> sold shares and bought cheap land in <strong>Hertfordshire</strong>, close to a railway.</li>
+    <li>The architects were <strong>Raymond Unwin</strong> and <strong>Barry Parker</strong>.</li>
+    <li>There were only about <strong>12 homes to the acre</strong>, so that each had light, air and a garden.</li>
+    <li><strong>Factories</strong> were kept together in the east. A <strong>belt of farmland</strong> went round the town.</li>
+</ul>
+
+<table>
+    <tr><th>Area</th><th>Who lived there?</th></tr>
+    <tr><td><strong>Near the centre and factories</strong></td><td>Workers, in cottages</td></tr>
+    <tr><td><strong>The outskirts</strong></td><td>Middle-class families, in larger houses</td></tr>
+</table>
+
+<ul>
+    <li><strong>Sollershott Circus</strong> is said to be the first <strong>roundabout</strong> in Britain.</li>
+    <li>The <strong>Spirella</strong> factory made corsets. It had large windows, baths and a library for its workers.</li>
+</ul>
+
+<h2>3. Life in Letchworth</h2>
+
+<ul>
+    <li><strong>Non-conformist</strong> Christians, such as Quakers, were strong there.</li>
+    <li>The founders thought that <strong>drink</strong> harmed families. The <strong>Skittles Inn</strong> was a pub with no alcohol. The first pub to sell alcohol in the centre opened in about <strong>1962</strong>.</li>
+    <li>Visitors laughed at people who wore sandals and ate no meat. The town was seen as a home of <strong>new ideas</strong>.</li>
+</ul>
+
+<h2>4. How did it change after 1945?</h2>
+
+<div class="answer">
+    <p>Large <strong>council estates</strong> were built for people from crowded <strong>London</strong>. This was called <strong>overspill</strong>.</p>
+    <p>In the <strong>1970s</strong> private estates were built, with homes for sale.</p>
+    <p>In the early 1960s a private company took control. People feared that it would take the money, so an act of <strong>1963</strong> set up a public <strong>corporation</strong>.</p>
+    <p>In <strong>1995</strong> the <strong>Heritage Foundation</strong> took over. It spends the rents on the town.</p>
+</div>
+
+<h2>5. Why does Letchworth matter?</h2>
+
+<ul>
+    <li>It was the <strong>first garden city</strong> in the world. Planners came from many countries.</li>
+    <li>Its ideas were used for <strong>council homes</strong> after 1919, for <strong>Welwyn</strong>, and for <strong>new towns</strong> such as Stevenage after 1946.</li>
+    <li>It helped to lead to <strong>green belts</strong> round cities.</li>
+    <li>But rents were too high for the <strong>poorest</strong>, and most workers in Britain still lived in old streets.</li>
+</ul>
+
+<div class="exam-tip">For the 12-mark question, link Letchworth to the <strong>rest of Britain</strong>: slums, public health laws, council housing and new towns.</div>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Describe two main features of the houses built in early Letchworth. (8 marks)</em></p>
+
+<p>"One main feature was cottages for workers. They stood near the factories, with only about 12 homes to the acre, so each had light and a garden for vegetables.</p>
+
+<p>Another main feature was larger houses for middle-class families. These were on the outskirts, on wide roads with trees, and each was built in its own style."</p>
+
+<div class="exam-tip">Write <strong>two paragraphs</strong>, with one feature in each, and add <strong>detail</strong>.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why Howard wanted garden cities?</li>
+    <li>Can you describe how the town was planned?</li>
+    <li>Can you explain the argument about pubs?</li>
+    <li>Can you describe two changes after 1945?</li>
+    <li>Can you explain how Letchworth changed housing in the rest of Britain?</li>
+</ul>
+
+</div>
+</body>
+</html>

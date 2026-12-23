@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2D.1 — Development of the UK: The Twenties and the Depression</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2D.1 Development of the UK: The Twenties and the Depression</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, period study 2D: The Development of the UK, 1919–90, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>A <strong>period study</strong> follows one country over many years. This part looks at Britain after the First World War and in the <strong>Depression</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1919</td><td>Housing act. Nancy Astor takes her seat</td></tr>
+    <tr><td>1919–21</td><td>War in Ireland</td></tr>
+    <tr><td>December 1921</td><td>Anglo-Irish Treaty</td></tr>
+    <tr><td>May 1926</td><td>General Strike</td></tr>
+    <tr><td>1928</td><td>Women can vote at 21</td></tr>
+    <tr><td>1931</td><td>Cuts and the Means Test</td></tr>
+    <tr><td>October 1936</td><td>Jarrow Crusade</td></tr>
+</table>
+
+<h2>1. After the war</h2>
+
+<h3>Hopes and problems</h3>
+
+<ul>
+    <li>About <strong>750,000</strong> British soldiers had died. The <strong>Cenotaph</strong> was put up in London to remember them.</li>
+    <li><strong>Spanish flu</strong> killed over 200,000 more.</li>
+    <li>Lloyd George promised "<strong>homes fit for heroes</strong>". The Housing Act of <strong>1919</strong> paid for council houses, but the money was cut in 1921.</li>
+    <li>In 1920 more workers were given <strong>unemployment insurance</strong>, which paid them for a time if they lost a job. People called it the <strong>dole</strong>.</li>
+</ul>
+
+<h3>Ireland</h3>
+
+<ul>
+    <li>In 1919 the <strong>IRA</strong> began a war for independence. Britain sent in the <strong>Black and Tans</strong>, who became hated for their violence.</li>
+    <li>The <strong>Treaty</strong> of December 1921 set up the <strong>Irish Free State</strong>. Six counties in the north stayed in the UK as <strong>Northern Ireland</strong>.</li>
+</ul>
+
+<h3>Women</h3>
+
+<ul>
+    <li>Women over 30 with property could vote from <strong>1918</strong>, and all women over 21 from <strong>1928</strong>.</li>
+    <li><strong>Nancy Astor</strong> was the first woman to sit in the Commons.</li>
+    <li>Many lost their war jobs, but work in <strong>offices, shops and light industry</strong> grew.</li>
+</ul>
+
+<h2>2. The General Strike, 1926</h2>
+
+<h3>Why did it happen?</h3>
+
+<div class="answer">
+    <p>Coal prices fell. Mine owners wanted to <strong>cut pay</strong> and make hours longer.</p>
+    <p>The government paid to keep wages up for nine months, and then stopped.</p>
+    <p>Miners refused the cuts and were <strong>locked out</strong>.</p>
+    <p>The <strong>TUC</strong> called out other workers to support them on 3 May.</p>
+</div>
+
+<h3>What happened?</h3>
+
+<ul>
+    <li>Almost <strong>three million</strong> workers stopped work. There were no trains, buses or newspapers.</li>
+    <li><strong>Volunteers</strong> drove buses and unloaded food. The government printed the <strong>British Gazette</strong>.</li>
+    <li>After <strong>nine days</strong> the TUC gave in. The miners stayed out until November, and then had to accept lower pay.</li>
+</ul>
+
+<h3>Results</h3>
+
+<p>Union membership fell. In <strong>1927</strong> a new law banned strikes in support of other workers.</p>
+
+<h2>3. The Depression</h2>
+
+<h3>Why was there unemployment?</h3>
+
+<ul>
+    <li>The <strong>old industries</strong> were coal, cotton, steel and shipbuilding. They had old machines and faced <strong>competition</strong> from abroad.</li>
+    <li>After the <strong>Wall Street Crash</strong> of 1929 world trade fell. By the winter of 1932–33 about <strong>3 million</strong> people had no job.</li>
+    <li>The worst areas were <strong>South Wales</strong>, the <strong>North East</strong>, <strong>Lancashire</strong> and central <strong>Scotland</strong>.</li>
+</ul>
+
+<h3>The dole and the Means Test</h3>
+
+<p>In <strong>1931</strong> the government cut the dole by 10%. After 26 weeks a family had to pass the <strong>Means Test</strong>. An official looked at what they earned and owned. They might have to sell furniture first. If a child had a job, the father could lose money.</p>
+
+<h3>Protest</h3>
+
+<ul>
+    <li>The <strong>National Unemployed Workers' Movement</strong> led <strong>hunger marches</strong>.</li>
+    <li>In October <strong>1936</strong> 200 men walked from <strong>Jarrow</strong> to London, after their shipyard had closed. They won sympathy, but no new yard.</li>
+</ul>
+
+<h3>The other side of the 1930s</h3>
+
+<ul>
+    <li><strong>New industries</strong> such as cars, radios and chemicals grew in the <strong>Midlands and South East</strong>.</li>
+    <li>They used <strong>electricity</strong>, so they did not need to be near coal.</li>
+    <li>Many people <strong>moved</strong> from Wales and the North to find work.</li>
+    <li><strong>Prices fell</strong>, so people with jobs could buy more. Three million new homes were built.</li>
+</ul>
+
+<div class="exam-tip">Do not write that everyone was poor in the 1930s. It depended on <strong>where</strong> you lived and <strong>what job</strong> you did.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why the General Strike failed. (8 marks)</em></p>
+
+<div class="answer">
+    <p>Reason 1: "The government had nine months to get ready, with volunteers, lorries and coal."</p>
+    <p>Reason 2: "The TUC feared that it would lose control, and it was running out of money."</p>
+    <p>Reason 3: "Many middle-class people were against it, and the British Gazette called it a threat to Parliament."</p>
+    <p>Link: "So the TUC gave in after nine days, and the miners were left alone."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe Britain's problems in 1919?</li>
+    <li>Can you explain the causes and results of the General Strike?</li>
+    <li>Can you explain how Ireland was divided?</li>
+    <li>Can you explain why the Means Test was hated?</li>
+    <li>Can you compare two areas of Britain in the 1930s?</li>
+</ul>
+
+</div>
+</body>
+</html>

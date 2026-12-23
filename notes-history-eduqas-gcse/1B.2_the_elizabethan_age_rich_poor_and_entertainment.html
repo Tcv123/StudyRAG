@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1B.2 — The Elizabethan Age: Rich, Poor and Entertainment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1B.2 The Elizabethan Age: Rich, Poor and Entertainment</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 1, British study in depth 1B: The Elizabethan Age, 1558–1603, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part compares the <strong>lives of rich and poor</strong> in Elizabethan England and looks at what people did for <strong>fun</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1572</td><td>Harsh law against vagabonds</td></tr>
+    <tr><td>1576</td><td>The Theatre is built in London</td></tr>
+    <tr><td>1594–98</td><td>Bad harvests</td></tr>
+    <tr><td>1599</td><td>The Globe opens</td></tr>
+    <tr><td>1601</td><td>The Elizabethan Poor Law</td></tr>
+</table>
+
+<h2>1. The lives of the rich</h2>
+
+<h3>Living standards and the rise of the gentry</h3>
+
+<p>The <strong>gentry</strong> were landowners below the nobles. They did very well in this period.</p>
+
+<ul>
+    <li>They had bought land from the monasteries that Henry VIII closed.</li>
+    <li>Population growth pushed up food prices and rents, so land brought in more money.</li>
+    <li>They became JPs and MPs and sent their sons to university.</li>
+</ul>
+
+<p>The merchant class also grew richer from trade. Labourers did not, because wages rose more slowly than prices.</p>
+
+<h3>Houses</h3>
+
+<p>In the <strong>Great Rebuilding</strong> many families rebuilt or improved their homes.</p>
+
+<ul>
+    <li>England was more peaceful, so houses no longer needed moats and thick walls.</li>
+    <li>They had large glass windows, tall chimneys and a balanced, symmetrical shape. This style came from the Renaissance.</li>
+    <li><strong>Long galleries</strong> were used for walking, talking and showing pictures.</li>
+    <li><strong>Hardwick Hall</strong>, built in the 1590s for Bess of Hardwick, was so full of windows that people said it was "more glass than wall".</li>
+</ul>
+
+<h3>Fashion</h3>
+
+<p>Clothes showed your rank. Rich men wore <strong>doublets</strong>, <strong>hose</strong> and <strong>ruffs</strong>. Rich women wore wide skirts held out by a <strong>farthingale</strong>. Laws tried to stop people from wearing cloth that was above their class, but these were hard to enforce.</p>
+
+<h2>2. The lives of the poor</h2>
+
+<ul>
+    <li>Most people were <strong>labourers</strong> or small farmers. They worked from dawn to dusk.</li>
+    <li>They ate bread, <strong>pottage</strong>, cheese and ale. Meat was rare.</li>
+    <li>Homes had one or two rooms, a dirt floor and little furniture.</li>
+    <li>A bad harvest or an illness could push a family into real need.</li>
+</ul>
+
+<h2>3. The problem of poverty</h2>
+
+<h3>Why did poverty grow?</h3>
+
+<ol>
+    <li><strong>Population.</strong> It rose from about 3 million to 4 million. There were too few jobs and homes.</li>
+    <li><strong>Rising prices.</strong> Food cost far more, but wages did not keep up.</li>
+    <li><strong>Enclosure.</strong> Landowners fenced off fields for sheep. Fewer workers were needed, and people lost common land.</li>
+    <li><strong>Bad harvests</strong>, above all from 1594 to 1598.</li>
+    <li><strong>The closing of the monasteries</strong> in the 1530s. They had helped the poor.</li>
+    <li><strong>The cloth trade</strong> had bad years, for example when war closed Antwerp.</li>
+    <li><strong>Soldiers and sailors</strong> came back from war with no work.</li>
+</ol>
+
+<h3>Attitudes to the poor</h3>
+
+<table>
+    <tr><th>Group</th><th>Who they were</th><th>How people saw them</th></tr>
+    <tr><td>Helpless or deserving poor</td><td>Old, sick, orphans</td><td>They should be helped</td></tr>
+    <tr><td>Able-bodied poor</td><td>Wanted work but could not find it</td><td>They should be given work</td></tr>
+    <tr><td>Idle poor or vagabonds</td><td>Said to be able to work but unwilling</td><td>They should be punished</td></tr>
+</table>
+
+<p>People feared <strong>vagabonds</strong>. A writer called Thomas Harman described tricks that some were said to use. A "Counterfeit Crank" pretended to have fits by sucking soap.</p>
+
+<h3>Government action</h3>
+
+<table>
+    <tr><th>Date</th><th>What was done</th></tr>
+    <tr><td>1572</td><td><strong>Vagabonds Act</strong>: whipping and a hole burned through the ear. Local people had to pay to support the helpless poor</td></tr>
+    <tr><td>1576</td><td>Towns had to provide work. Those who refused went to a House of Correction</td></tr>
+    <tr><td>1598 and <strong>1601</strong></td><td><strong>Elizabethan Poor Law</strong>: every parish had overseers, who collected a poor rate. The helpless were cared for, the able-bodied were given work and the idle were punished</td></tr>
+</table>
+
+<p>Some towns had already acted. <strong>Norwich</strong> counted its poor in 1570 and found work for them. York, Ipswich and London had their own schemes.</p>
+
+<p><strong>Why did the government act?</strong> It wanted to help, but it was also afraid. Food riots and a planned rising in Oxfordshire in 1596 made leaders fear rebellion.</p>
+
+<p><strong>How well did it work?</strong> Many people were saved from starving, and the system lasted until 1834. But help depended on the parish, and there were still many vagabonds.</p>
+
+<h2>4. Popular entertainment</h2>
+
+<table>
+    <tr><th>Entertainment</th><th>Who enjoyed it?</th><th>What was it like?</th></tr>
+    <tr><td><strong>Hunting and hawking</strong></td><td>The rich</td><td>Deer parks. The queen loved to hunt</td></tr>
+    <tr><td><strong>Music and dancing</strong></td><td>Everyone</td><td>Lute and virginals in rich homes, pipes and drums in villages</td></tr>
+    <tr><td><strong>Bear- and bull-baiting</strong></td><td>All classes</td><td>Dogs attacked a chained animal while people placed bets</td></tr>
+    <tr><td><strong>Cockfighting</strong></td><td>All classes</td><td>Birds fought to the death</td></tr>
+    <tr><td><strong>Football and wrestling</strong></td><td>Ordinary men</td><td>Few rules and many injuries</td></tr>
+    <tr><td><strong>Church ales and May Day</strong></td><td>Villages</td><td>Drinking, dancing and games to raise money</td></tr>
+</table>
+
+<h2>5. The theatre</h2>
+
+<h3>How it grew</h3>
+
+<ul>
+    <li>Early actors travelled and played in inn yards.</li>
+    <li>From 1572 actors needed the support of a noble, or they could be treated as vagabonds.</li>
+    <li><strong>James Burbage</strong> built <strong>The Theatre</strong> in 1576. The Curtain, the Rose, the Swan and the <strong>Globe</strong> (1599) came next.</li>
+    <li>Theatres were built outside the city walls, because London's leaders did not want them.</li>
+</ul>
+
+<h3>What it was like</h3>
+
+<ul>
+    <li>The building was round and open to the sky, so plays were in the afternoon.</li>
+    <li><strong>Groundlings</strong> stood in the pit for a penny. Richer people sat in covered galleries.</li>
+    <li>Boys played the parts of women.</li>
+    <li>Plays had bright costumes, music, fights and trapdoors.</li>
+</ul>
+
+<h3>For and against</h3>
+
+<table>
+    <tr><th>Supporters</th><th>Opponents</th></tr>
+    <tr><td>The queen enjoyed plays at court</td><td><strong>Puritans</strong> thought that plays were sinful</td></tr>
+    <tr><td>Nobles gained status from their own companies</td><td>City leaders blamed theatres for crime and plague</td></tr>
+    <tr><td>Ordinary people loved cheap fun</td><td>Employers said that workers missed work</td></tr>
+</table>
+
+<p><strong>Why was it important to the government?</strong> Plays such as Shakespeare's histories showed that rebellion led to disaster, and praised the Tudors.</p>
+
+<div class="exam-tip">Link the theatre to other topics. It shows culture, social class, royal image and religious conflict all at once.</div>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>What can be learnt from Sources A and B about popular entertainment? (4 marks)</em></p>
+
+<p>Source A: a preacher says that a play draws a thousand people, but a church bell only a hundred. Source B: a visitor says that a fine play costs a penny to stand and watch.</p>
+
+<div class="answer">
+    <p>Use Source A: "It shows that the theatre was very popular, and that some religious people were angry about it."</p>
+    <p>Use Source B: "It shows that plays were cheap, so ordinary people could go."</p>
+    <p>You get no marks for extra knowledge here, so keep it short.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare the homes, food and clothes of rich and poor?</li>
+    <li>Can you give five causes of poverty?</li>
+    <li>Can you describe how the treatment of the poor changed by 1601?</li>
+    <li>Can you name five kinds of entertainment?</li>
+    <li>Can you explain who opposed the theatre, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

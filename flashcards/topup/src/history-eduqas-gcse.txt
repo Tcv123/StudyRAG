@@ -1,0 +1,1795 @@
+deck: History|Eduqas|gcse
+# Eduqas GCSE History (C100).
+# Made by scripts/build-course.js from scripts/courses/history-eduqas-gcse/.
+
+## 1A.1
+Give four causes of the Hundred Years' War. ~~ Quarrels over Aquitaine, Edward III's claim to the throne, French help for Scotland, and the wool trade with Flanders.
+What happened in 1337? ~~ Philip VI took Aquitaine from Edward III, and the war began.
+Name three English victories in the years 1340 to 1356. ~~ Sluys (1340), Crécy (1346) and Poitiers (1356).
+What was agreed at Brétigny in 1360? ~~ Edward got a larger Aquitaine and Calais, and gave up his claim to the French throne.
+Why was the longbow such a good weapon? ~~ It was quick to shoot, had a long range and could stop charging knights.
+Who was king of England from 1327 to 1377? ~~ Edward III.
+Which country did England fight in the Hundred Years' War? ~~ France.
+What was the main export of England in the fourteenth century? ~~ Wool.
+What was a villein? ~~ A peasant who was not free.
+Which weapon did English archers use? ~~ The longbow.
+Which battle did England win in August 1346? ~~ Crécy.
+Which port did Edward III capture in 1347? ~~ Calais.
+Who was the Black Prince? ~~ Edward III's eldest son.
+Which king was captured at Poitiers in 1356? ~~ John II of France.
+Which treaty was agreed in 1360? ~~ The Treaty of Brétigny.
+What was a chevauchée? ~~ A raid on horseback through enemy land.
+Which land in south-west France belonged to the English king? ~~ Aquitaine (Gascony).
+Who was the mother of Edward III? ~~ Isabella of France.
+Who was king of France when the war began? ~~ Philip VI.
+Which country had an alliance with France against England? ~~ Scotland.
+Where did much of England's wool go to be made into cloth? ~~ Flanders.
+What was a tithe? ~~ A tenth of a peasant's produce, paid to the Church.
+What was the Staple? ~~ A town through which wool exports had to pass.
+Why did Edward III say that he should be king of France? ~~ His mother was the sister of the last French king.
+Why did the French reject Edward's claim in 1328? ~~ They said that it could not pass through a woman.
+What did Philip VI do in 1337 that led to war? ~~ He confiscated Aquitaine from Edward.
+Why did English kings dislike doing homage for Aquitaine? ~~ It meant kneeling to the French king as a vassal.
+How did Scotland help to cause the war with France? ~~ France gave help to the Scots against England.
+Why did Flanders matter to England? ~~ Its cloth towns bought English wool.
+Why were longbows so effective at Crécy? ~~ Archers could shoot many arrows each minute.
+
+## 1A.2
+When did the Black Death arrive in England, and where? ~~ In the summer of 1348, probably at Melcombe Regis (Weymouth) in Dorset.
+About how many people died in the years 1348 to 1350? ~~ At least a third of the population, and perhaps nearly half.
+What did people think had caused the Black Death? ~~ God's anger, bad air (miasma), the planets, or humours that were out of balance.
+What was the Statute of Labourers? ~~ A law of 1351 that kept wages at the level before the plague and stopped workers from moving.
+How did survivors gain from the plague? ~~ Higher wages, lower rents, more land and more freedom.
+What was a buboe? ~~ A swelling in the armpit or groin.
+What were flagellants? ~~ People who whipped themselves to ask God's forgiveness.
+What did the Statute of Labourers of 1351 do? ~~ It tried to keep wages at the level before the plague.
+Which port is said to be where the Black Death first reached England? ~~ Melcombe Regis (Weymouth).
+Which part of the world did the Black Death come from? ~~ Asia.
+How did the plague reach Europe? ~~ On trading ships.
+What do historians think spread bubonic plague? ~~ Fleas that lived on rats.
+Which type of plague attacked the lungs? ~~ Pneumonic.
+When did the first outbreak in England come to an end? ~~ By 1350.
+Which law of 1349 tried to keep wages at the old level? ~~ The Ordinance of Labourers.
+What did people call the disease at the time? ~~ The Great Pestilence.
+What did many people think had sent the plague? ~~ God.
+What was the "Dance of Death"? ~~ Art that showed skeletons leading people away.
+What happened to some villages after the plague? ~~ They were deserted.
+What happened to wages after 1350? ~~ They rose.
+Which people were often short in number after the plague? ~~ Farm workers and priests.
+What was a plague pit? ~~ A large grave for many bodies.
+Why did people burn herbs during the Black Death? ~~ To drive away the bad air.
+What was one way that people tried to stop the Black Death spreading? ~~ They kept travellers out of some towns.
+What was one effect of the Black Death on workers? ~~ They could ask for higher wages.
+How did the Black Death help peasants who survived? ~~ Workers were scarce, so they could ask for higher wages.
+Why did the Black Death spread quickly in towns? ~~ Houses were crowded and streets were dirty.
+How did trade help the plague to spread? ~~ Rats and fleas travelled with goods on ships and carts.
+Why could the clergy have a high death rate? ~~ They visited the dying.
+Why did crops rot in the fields in 1349? ~~ There were too few people to harvest them.
+
+## 1A.3
+Give four long-term causes of the Peasants' Revolt. ~~ Serfdom, the Statute of Labourers, the ideas of John Ball, and the costly war with France.
+What was the short-term trigger? ~~ The third poll tax, of one shilling a head, and the attempt to collect it again in 1381.
+What happened at Mile End on 14 June 1381? ~~ Richard II agreed to end serfdom and set low rents. Many rebels went home.
+What happened at Smithfield on 15 June 1381? ~~ Wat Tyler was killed. Richard calmed the crowd and led it away.
+Give two results of the revolt. ~~ Promises were broken and leaders were executed, but the poll tax was dropped and serfdom went on fading.
+Who was king during the Peasants' Revolt? ~~ Richard II.
+Who led the rebels from Kent in 1381? ~~ Wat Tyler.
+Which priest preached that all people were equal? ~~ John Ball.
+What was the poll tax? ~~ A tax paid by every adult.
+Where was Wat Tyler killed? ~~ Smithfield.
+Which county did the revolt begin in? ~~ Essex.
+How old was Richard II in June 1381? ~~ 14.
+Who was killed by the rebels at the Tower of London? ~~ Simon Sudbury.
+Whose palace, the Savoy, was burned by the rebels? ~~ John of Gaunt.
+Who struck down Wat Tyler at Smithfield? ~~ William Walworth, Mayor of London.
+How much was the poll tax of 1380? ~~ One shilling (12 pence).
+How many poll taxes were there in the years 1377 to 1381? ~~ Three.
+Where did the rebels from Kent camp outside London? ~~ Blackheath.
+Where did John Ball come from as a prisoner freed by the rebels? ~~ Maidstone gaol.
+What was serfdom? ~~ Being tied to a lord and his land.
+Who was the king's uncle and a very powerful noble? ~~ John of Gaunt.
+What did rebels often burn? ~~ Manor court records and tax rolls.
+Which group did the rebels in London attack and kill? ~~ Flemish merchants.
+Which town in Norfolk or Suffolk also saw a rising in 1381? ~~ Bury St Edmunds.
+Why did peasants hate the poll tax of 1380? ~~ Rich and poor had to pay the same basic amount.
+What did John Ball mean by "When Adam delved and Eve span, who was then the gentleman?" ~~ God did not make some people lords and others peasants.
+Where did Richard II first meet the rebels and agree to their demands? ~~ Mile End.
+Whom did the rebels kill at the Tower of London? ~~ Simon Sudbury, the Archbishop of Canterbury.
+What happened after Wat Tyler's death? ~~ Richard II calmed the rebels, then broke his promises.
+What was one long-term result after 1381? ~~ No government tried a poll tax again for centuries.
+
+## 1B.1
+Give three reasons why Elizabeth's position was weak in 1558. ~~ She was a woman, many Catholics thought that she was illegitimate, and the country was in debt and divided by religion.
+Name four key ministers or favourites. ~~ William Cecil (Burghley), Francis Walsingham, Robert Dudley (Leicester) and Christopher Hatton.
+What was the Religious Settlement of 1559? ~~ The Acts of Supremacy and Uniformity. Elizabeth became Supreme Governor, and services were in English, with some Catholic features kept.
+What did Puritans want? ~~ A simpler Church with no robes, ornaments or, for some, bishops.
+How did Elizabeth govern the counties? ~~ Through Lord Lieutenants and unpaid Justices of the Peace, who got orders from the Privy Council.
+Who were Elizabeth's parents? ~~ Henry VIII and Anne Boleyn.
+What was the Privy Council? ~~ The queen's main group of advisers.
+Who was Elizabeth's chief minister for most of her reign? ~~ William Cecil, Lord Burghley.
+Who ran Elizabeth's network of spies? ~~ Francis Walsingham.
+What was patronage? ~~ Giving out jobs, land and titles to win loyalty.
+What was a royal progress? ~~ A tour of the country by the queen and her court.
+What were the two houses of Parliament? ~~ Lords and Commons.
+Who could call and dismiss Parliament? ~~ The queen.
+What was Parliament most often called for? ~~ To agree taxes.
+What was the Religious Settlement of 1559 meant to be? ~~ A middle way between Catholics and Protestants.
+What title did Elizabeth take in the Church? ~~ Supreme Governor.
+What was a recusant? ~~ A person who refused to go to church services.
+Who were the Puritans? ~~ Strict Protestants who wanted a simpler Church.
+What was the job of a Justice of the Peace? ~~ To keep law and order in a county.
+Which law made Elizabeth head of the Church of England? ~~ The Act of Supremacy.
+Which book had to be used in every church after 1559? ~~ The Book of Common Prayer.
+Which Puritan MP argued for freedom of speech? ~~ Peter Wentworth.
+What was a Lord Lieutenant in charge of? ~~ The county's soldiers.
+Why did it matter to be at court? ~~ It gave people a chance to win the queen's favour.
+How did Elizabeth use rivalry between courtiers? ~~ She kept a balance so that no one became too strong.
+Why did Elizabeth go on progresses? ~~ To be seen, build loyalty and save money.
+What was one reason for using portraits with symbols? ~~ To show power and hide signs of age.
+How often did Parliament meet during her 44-year reign? ~~ It was called ten times.
+Why did some MPs annoy Elizabeth? ~~ They tried to discuss her marriage and religion.
+What happened to Peter Wentworth? ~~ He was sent to the Tower for demanding free speech.
+
+## 1B.2
+Give three signs of a Golden Age and three against. ~~ For: theatre, great houses and exploration. Against: poverty, bad harvests and harsh punishments.
+Who supported and who opposed the theatre? ~~ For: the queen, nobles and ordinary people. Against: Puritans and the city authorities.
+Give four causes of poverty. ~~ Growing population, enclosure, rising prices and bad harvests. The closing of monasteries also took away help.
+What were the three groups of poor? ~~ The helpless (old or sick), the able-bodied who wanted work, and the idle or vagabonds.
+What did the 1601 Poor Law do for each group? ~~ The helpless were cared for, the able-bodied were given work, and the idle were sent to a House of Correction.
+Who were the gentry? ~~ Landowners below the nobility.
+What was the "Great Rebuilding"? ~~ Many people built or improved their homes.
+What did rich Elizabethans wear around their necks? ~~ Ruffs.
+What was the name of the theatre built by James Burbage in 1576? ~~ The Theatre.
+Which playwright is linked with the Globe? ~~ William Shakespeare.
+What were groundlings? ~~ People who paid a penny to stand in the pit.
+Who played female parts on stage? ~~ Boys.
+What did the authorities of London think of theatres? ~~ They caused crime, disease and idleness.
+What were "vagabonds"? ~~ Homeless people who wandered in search of work or begged.
+What was enclosure? ~~ Fencing off land, often to keep sheep.
+Who were the "deserving poor"? ~~ People who could not help being poor, such as the old and sick.
+Which law of 1601 set up a national system to help the poor? ~~ The Elizabethan Poor Law.
+What was the poor rate? ~~ A local tax to help the poor.
+What was a yeoman? ~~ A farmer with a good amount of land.
+What did a labouring family mostly eat? ~~ Bread, pottage and cheese.
+What was a church ale? ~~ A party to raise money for the church.
+What was a maypole? ~~ A tall pole for dancing around.
+What was bear-baiting? ~~ Dogs were set on a chained bear.
+Which great house was built for Bess of Hardwick? ~~ Hardwick Hall.
+Where in London was the Globe theatre built in 1599? ~~ Bankside, south of the Thames.
+Why did the gentry become richer? ~~ Food prices and rents rose while they owned the land.
+What did the houses of the rich show about the age? ~~ People felt safer and wanted comfort and display.
+Which building was known for having "more glass than wall"? ~~ Hardwick Hall.
+How did fashion show a person's rank? ~~ Laws limited certain cloths and colours to the rich.
+Why did theatres grow in popularity? ~~ They were cheap, exciting and open to all classes.
+
+## 1B.3
+Causes, events and result of the Northern Rebellion? ~~ Causes: religion and lost power. Events: Mass in Durham, march south. Result: failure and hundreds of hangings.
+Give the plots in order. ~~ Ridolfi (1571), Throckmorton (1583), Babington (1586).
+What did the government do against Catholics? ~~ Raised fines, executed priests, used spies and torture, and made it treason to hide priests.
+Why did Elizabeth not execute Mary sooner? ~~ Mary was a queen and her cousin. Killing her might lead to war and set a dangerous example.
+Give four reasons for war with Spain. ~~ Religion, attacks on Spanish treasure, English help for the Dutch and the execution of Mary.
+What was the plan of the Armada? ~~ Sail up the Channel, collect Parma's army from the Netherlands and land in Kent.
+Which two earls led the Northern Rebellion? ~~ Northumberland and Westmorland.
+What did the Pope do to Elizabeth in 1570? ~~ Excommunicated her.
+What was a Jesuit? ~~ A member of a Catholic order of priests.
+Which Jesuit was executed in 1581? ~~ Edmund Campion.
+What relation was Mary, Queen of Scots to Elizabeth? ~~ Cousin.
+Which plot of 1586 led to Mary's execution? ~~ The Babington Plot.
+Where was Mary, Queen of Scots executed? ~~ Fotheringhay Castle.
+Who was King of Spain in 1588? ~~ Philip II.
+What was the Spanish Armada? ~~ A fleet sent to invade England.
+Who commanded the Armada? ~~ The Duke of Medina Sidonia.
+Who was waiting with an army in the Netherlands in 1588? ~~ The Duke of Parma.
+What were fireships? ~~ Burning ships sent towards the enemy.
+Which battle followed the fireship attack? ~~ Gravelines.
+Who was the overall commander of the English fleet? ~~ Lord Howard of Effingham.
+How many fireships did the English send at Calais? ~~ Eight.
+Where did Elizabeth speak to her troops? ~~ Tilbury.
+Why did the northern earls rebel in 1569? ~~ They had lost power and wanted the old religion back.
+What did the rebels do in Durham Cathedral? ~~ They held a Catholic Mass.
+Why did the Northern Rebellion fail? ~~ It was badly organised and had little support outside the north.
+How were the northern rebels punished? ~~ Several hundred ordinary people were hanged.
+Why did the papal bull of 1570 make life harder for English Catholics? ~~ They could now be seen as traitors to the queen.
+Why did priests such as Campion come to England? ~~ To support Catholics and keep their faith alive.
+What did the law of 1581 do? ~~ Raised recusancy fines to £20 a month.
+Who was William Allen? ~~ He set up a college at Douai to train Catholic priests.
+
+## 1C.1
+Give three causes of the Second Boer War. ~~ Gold in the Transvaal, the rights of the uitlanders, and Britain's wish to control southern Africa.
+Give the three stages of the Boer War. ~~ Boer victories and sieges in 1899, British advance in 1900, then guerrilla war until 1902.
+What did Emily Hobhouse do? ~~ She visited the camps in South Africa and told people in Britain about the terrible conditions.
+What was the People's Budget? ~~ Lloyd George's plan of 1909 to tax the rich and landowners to pay for pensions and battleships.
+What did the Parliament Act of 1911 do? ~~ It stopped the Lords from blocking money bills. They could only delay others for two years.
+Which party brought in social reforms between 1906 and 1911? ~~ The Liberals.
+Which two parties took turns to govern before 1914? ~~ Conservatives and Liberals.
+What was the Labour Representation Committee of 1900? ~~ The start of the Labour Party.
+Who was Labour's first leader in Parliament? ~~ Keir Hardie.
+Who introduced the People's Budget of 1909? ~~ David Lloyd George.
+Which house of Parliament rejected the People's Budget? ~~ The House of Lords.
+What did the Parliament Act of 1911 cut? ~~ The power of the House of Lords.
+What is a strike? ~~ When workers stop work to win a demand.
+What name is given to the time of strikes from 1910 to 1914? ~~ The Great Unrest.
+Who were the Boers? ~~ Farmers in southern Africa whose families came from the Netherlands.
+What did the British set up to hold Boer women and children? ~~ Concentration camps.
+Who was prime minister from 1908 to 1916? ~~ Herbert Asquith.
+Which town did Baden-Powell hold during a siege of 217 days? ~~ Mafeking.
+What was discovered in the Transvaal in 1886? ~~ Gold.
+Who was president of the Transvaal? ~~ Paul Kruger.
+What was "Black Week" in December 1899? ~~ Three British defeats in one week.
+Which general used scorched earth to beat the Boer guerrillas? ~~ Lord Kitchener.
+What is guerrilla warfare? ~~ Small groups make surprise attacks.
+Which treaty ended the Second Boer War in 1902? ~~ Vereeniging.
+Why did the Boer War worry the government? ~~ About a third of volunteers were not fit to fight.
+Why did trade unions help to set up the Labour Party? ~~ They wanted MPs who would speak for working people.
+What was the Taff Vale case of 1901 about? ~~ A union was made to pay for losses from a strike.
+What was the secret deal of 1903 between Labour and the Liberals? ~~ They agreed not to stand against each other in some seats.
+Who was to pay more under the People's Budget? ~~ The rich, through higher taxes on income and land.
+Why did the Lords pass the Parliament Act in 1911? ~~ The king was ready to make enough new Liberal lords.
+
+## 1C.2
+Give five Liberal reforms. ~~ Free school meals (1906), medical checks (1907), pensions (1908), labour exchanges (1909) and National Insurance (1911).
+Compare suffragists and suffragettes. ~~ Suffragists (NUWSS, Fawcett, 1897): peaceful. Suffragettes (WSPU, Pankhurst, 1903): militant.
+How did the government react to suffragettes? ~~ Arrests, force-feeding, the Cat and Mouse Act of 1913, and dropping bills for the vote.
+What did Booth and Rowntree prove? ~~ About 30% of people in London and York were poor, often because of low pay, old age or illness.
+Name four writers of the period 1890 to 1914. ~~ Thomas Hardy, George Bernard Shaw, H.G. Wells and Beatrix Potter.
+Who studied poverty in London in the 1880s and 1890s? ~~ Charles Booth.
+Which city did Seebohm Rowntree study? ~~ York.
+What did the 1911 National Insurance Act give some workers? ~~ Sick pay and medical help.
+What was Rowntree's "poverty line"? ~~ The money needed for the basics of life.
+What was the workhouse? ~~ A place where the very poor got shelter in return for work.
+Who got the first old age pensions in 1909? ~~ Poor people aged 70 and over.
+What did the suffragists and suffragettes want? ~~ Votes for women.
+Who led the NUWSS (the suffragists)? ~~ Millicent Fawcett.
+Who founded the WSPU (the suffragettes) in 1903? ~~ Emmeline Pankhurst.
+What does "suffrage" mean? ~~ The right to vote.
+What was the motto of the suffragettes? ~~ Deeds not words.
+Which suffragette died after the Derby of 1913? ~~ Emily Davison.
+What was the "Cat and Mouse Act" of 1913 about? ~~ Hunger strikers in prison.
+What did the 1902 Education Act set up? ~~ Local education authorities.
+Which author wrote The Time Machine and The War of the Worlds? ~~ H.G. Wells.
+Who wrote and drew The Tale of Peter Rabbit? ~~ Beatrix Potter.
+Who wrote the novel Tess of the d'Urbervilles? ~~ Thomas Hardy.
+Who wrote the play Pygmalion? ~~ George Bernard Shaw.
+What was a music hall? ~~ A theatre with songs, comedy and other acts.
+How much was the old age pension of 1908 for a single person? ~~ Up to five shillings a week.
+What did Booth and Rowntree show? ~~ About 30% of people in the places they studied lived in poverty.
+Which Liberal reform helped poor children? ~~ Free school meals from 1906.
+What did Rowntree find was the main cause of the worst poverty in York? ~~ Low wages, even for people who had work.
+Why did the Liberals bring in reforms after 1906? ~~ They were moved by reports on poverty and feared losing votes to Labour.
+How did the methods of suffragists and suffragettes differ? ~~ Suffragists used peaceful persuasion, while suffragettes broke the law.
+
+## 1C.3
+Give four reasons why men volunteered in 1914. ~~ Patriotism, friends (pals), pressure such as white feathers, and regular pay or adventure.
+What was conscription? ~~ From 1916 the law made men aged 18 to 41 join the forces, unless a tribunal excused them.
+What did DORA do? ~~ From August 1914 it let the government censor news, take over land and factories, and control daily life.
+What work did women do in the war? ~~ Munitions, farms, buses, offices, nursing, and later the women's army, navy and air force.
+What was trench life like? ~~ Mud, rats, lice, trench foot, boredom, shelling, and a few days at the front followed by rest behind the lines.
+What does DORA stand for? ~~ Defence of the Realm Act.
+What was a conscientious objector? ~~ A person who refused to fight for reasons of belief.
+Whose face was on the famous poster "Your Country Needs You"? ~~ Lord Kitchener.
+What was a "pals' battalion"? ~~ Friends from one place who joined up together.
+When did the First World War end? ~~ 11 November 1918.
+What was the Women's Land Army? ~~ Women who did farm work.
+What were munitions? ~~ Weapons, shells and bullets.
+What was introduced in 1918 to share out food fairly? ~~ Rationing.
+What nickname did women in shell factories get, as chemicals changed their skin? ~~ Canaries.
+What does "stalemate" mean? ~~ Neither side can win.
+What was the area between the two sides' trenches called? ~~ No man's land.
+What was "going over the top"? ~~ Climbing out of a trench to attack.
+What was a dugout? ~~ A shelter dug into the side of a trench.
+What was trench foot? ~~ A painful condition caused by standing in wet mud.
+Where were tanks first used in battle? ~~ The Somme.
+Who commanded the British army on the Western Front from December 1915? ~~ Douglas Haig.
+What is a war of attrition? ~~ Wearing down the enemy until it cannot go on.
+What is another name for the Third Battle of Ypres? ~~ Passchendaele.
+Why was conscription needed in 1916? ~~ Volunteers were no longer enough to replace losses.
+Why did many men volunteer in 1914? ~~ Patriotism, pressure from others, and a wish for pay or adventure.
+Why were pals' battalions good for recruitment? ~~ Men were more willing to join with friends and workmates.
+What was the tragic result of pals' battalions? ~~ Whole communities could lose most of their young men in one day.
+Who had to serve under the first conscription law of January 1916? ~~ Single men aged 18 to 41.
+What did DORA allow the government to do? ~~ Take over land and factories, and censor the press.
+What was the aim of government propaganda? ~~ To keep up recruitment, support and hatred of the enemy.
+
+## 1D.1
+Why was there austerity in the early 1950s? ~~ War debts, high defence costs, limits on imports, a housing shortage and rationing until 1954.
+What did Macmillan say in 1957? ~~ That most people had "never had it so good". Wages were up and unemployment was low.
+Give four signs of affluence. ~~ Televisions, cars, washing machines and more holidays, often bought on hire purchase.
+What was the Beeching axe? ~~ The 1963 report that led to about a third of railway lines and over 2,000 stations being closed.
+What changed in schools from 1965? ~~ Labour asked councils to replace the eleven-plus system with comprehensive schools.
+What does "austerity" mean? ~~ A time of saving, shortages and few luxuries.
+Which party won the general election of October 1951? ~~ The Conservatives.
+Who became prime minister again in 1951? ~~ Winston Churchill.
+Which was the last food to come off the ration? ~~ Meat.
+What was the Festival of Britain in 1951? ~~ A national show of design and science.
+What does "nationalised" mean? ~~ Owned and run by the state.
+Which industry had been nationalised in 1947? ~~ Coal.
+What were prefabs? ~~ Small homes made in factories and put up quickly.
+Which town was built as a new town near London? ~~ Harlow.
+Who said that most people had "never had it so good"? ~~ Harold Macmillan.
+Who spoke of the "white heat" of technology in 1963? ~~ Harold Wilson.
+Which was the first long motorway in Britain, opened in 1959? ~~ The M1.
+What was the "Beeching axe"? ~~ Large cuts to the railways.
+What was a comprehensive school? ~~ A school for children of all abilities.
+What was the exam that children took to get into grammar school? ~~ The eleven-plus.
+What is hire purchase? ~~ Paying for goods in small sums over time.
+Which party did Harold Wilson lead? ~~ Labour.
+What kinds of goods did many families buy for the first time in the 1950s? ~~ Televisions and washing machines.
+Why was Britain so short of money in 1951? ~~ The war had left huge debts, mostly to the USA.
+Why did rationing go on for so long after the war? ~~ Britain had to limit imports to pay its debts.
+Why was there a housing shortage in the early 1950s? ~~ Bombing, slums, and more families after the war.
+What did the Conservatives promise on housing in 1951? ~~ 300,000 new homes a year.
+How did the cost of welfare cause arguments in 1951? ~~ Charges were brought in for glasses and false teeth.
+Why were new towns built? ~~ To move people out of crowded cities.
+Why did many families feel better off by the late 1950s? ~~ Wages rose faster than prices, and there was work.
+
+## 1D.2
+Name five youth groups and one fact on each. ~~ Teddy Boys (1950s, long jackets), Mods (scooters), Rockers (motorbikes), hippies (peace) and punks (1976, torn clothes).
+List five reforms of the 1960s. ~~ End of hanging (1965), abortion and homosexuality laws (1967), theatre censorship ended (1968), divorce reform (1969).
+How did women's rights at work improve? ~~ Ford strike (1968), Equal Pay Act (1970) and Sex Discrimination Act (1975).
+What was the Profumo Scandal? ~~ In 1963 the war minister lied to Parliament about an affair with Christine Keeler and had to resign.
+What was CND? ~~ A movement from 1958 against nuclear weapons, with yearly marches to or from Aldermaston.
+Which group from Liverpool became world famous in the 1960s? ~~ The Beatles.
+What event in 1953 made many families buy a television? ~~ The coronation of Elizabeth II.
+Which new channel with adverts began in 1955? ~~ ITV.
+What did Teddy Boys wear? ~~ Long jackets and narrow trousers.
+Who made the mini-skirt famous in Britain? ~~ Mary Quant.
+What did Mods like to ride? ~~ Scooters.
+Which two youth groups fought at seaside towns in 1964? ~~ Mods and Rockers.
+Which group is linked with punk in the 1970s? ~~ The Sex Pistols.
+Which law of 1967 made some abortions legal? ~~ The Abortion Act.
+Which law of 1970 said that women must get the same pay for the same work? ~~ The Equal Pay Act.
+Which law of 1975 banned unfair treatment of women at work and in education? ~~ The Sex Discrimination Act.
+Who wrote The Female Eunuch in 1970? ~~ Germaine Greer.
+What was suspended in 1965 and ended for murder in 1969? ~~ The death penalty.
+What does CND stand for? ~~ Campaign for Nuclear Disarmament.
+Which minister had to resign over a scandal in 1963? ~~ John Profumo.
+Which law of 1967 changed the position of gay men in England and Wales? ~~ The Sexual Offences Act.
+Where was there a large protest against the Vietnam War in 1968? ~~ Grosvenor Square, London.
+Which book was at the centre of a famous trial in 1960? ~~ Lady Chatterley's Lover.
+Why did the teenager become important to shops in the 1950s? ~~ Young people had jobs and money to spend.
+How did American culture reach Britain in the 1950s? ~~ Through films, rock and roll records and TV.
+Why were transistor radios popular with the young? ~~ They were small, cheap and could be taken anywhere.
+What was Radio Caroline? ~~ A pirate radio station on a ship.
+How did the BBC respond to pirate radio in 1967? ~~ It started Radio 1.
+How did television change home life? ~~ Families stayed in more, and cinemas lost customers.
+Why did some people dislike the "permissive society"? ~~ They thought that morals were getting worse.
+
+## 1D.3
+Why did people come to Britain after 1948? ~~ Jobs, the right to settle under the British Nationality Act, and recruiting by the NHS and London Transport.
+List the three Race Relations Acts. ~~ 1965 (public places), 1968 (housing and jobs) and 1976 (stronger, and it set up the Commission for Racial Equality).
+What was the three-day week? ~~ From January to March 1974 firms could use electricity on only three days a week, because of the miners' action.
+What was the Winter of Discontent? ~~ Strikes in 1978–79 by lorry drivers, refuse collectors, hospital staff and others against a 5% pay limit.
+What happened on Bloody Sunday? ~~ On 30 January 1972 soldiers shot people at a civil rights march in Derry. Fourteen people died.
+What was the name of the ship that brought people from the Caribbean in June 1948? ~~ Empire Windrush.
+Which leader forced Asians out of Uganda in 1972? ~~ Idi Amin.
+What did the British Nationality Act of 1948 do? ~~ It gave people in the empire and Commonwealth the right to live in Britain.
+Which new organisation employed many Caribbean nurses after 1948? ~~ The National Health Service.
+What did the Race Relations Act of 1965 ban? ~~ Racial discrimination in public places.
+What was the name of Enoch Powell's famous speech of 1968 against immigration? ~~ Rivers of Blood.
+When did the Notting Hill riots take place? ~~ August and September 1958.
+Who was murdered in Notting Hill in May 1959? ~~ Kelso Cochrane.
+Who was prime minister from 1970 to 1974? ~~ Edward Heath.
+What was the three-day week of early 1974? ~~ Firms could use electricity on only three days a week.
+Which union's strikes caused the power cuts of 1972 and 1974? ~~ The National Union of Mineworkers.
+What name was given to the winter of 1978–79? ~~ The Winter of Discontent.
+Who won the general election of May 1979? ~~ Margaret Thatcher.
+Who was prime minister in the winter of 1978–79? ~~ James Callaghan.
+What does "inflation" mean? ~~ A rise in prices.
+What does IRA stand for? ~~ Irish Republican Army.
+What was internment? ~~ Prison without trial.
+Why did people come from the Caribbean to Britain after 1948? ~~ There were jobs in Britain and few at home.
+What problems did many Caribbean migrants face in the 1950s? ~~ Racism in housing and jobs.
+How did the Commonwealth Immigrants Act of 1962 change policy? ~~ It limited who could come by using work vouchers.
+What did the Race Relations Act of 1965 do? ~~ It made some types of racial discrimination illegal.
+How did Ugandan Asians affect Britain? ~~ Many started businesses, for example in Leicester.
+What did the Commonwealth Immigrants Act of 1968 do? ~~ It limited entry for people who had no parent or grandparent born in Britain.
+Why did the Bristol Bus Boycott begin? ~~ The bus company refused to hire Black and Asian crews.
+What was the result of the Bristol Bus Boycott? ~~ The bus company ended its colour bar in August 1963.
+
+## 1E.1
+What was the Investiture Contest? ~~ A quarrel between popes and German emperors over who could choose bishops. It lasted from 1075 to 1122.
+Why was Cluny important? ~~ Its strict life was copied by hundreds of abbeys, and it supported reform and the power of the pope.
+What did Urban II do at Clermont in 1095? ~~ He called on knights to help eastern Christians and free Jerusalem, and offered forgiveness of sins.
+Why did Alexios ask for help? ~~ The Turks had taken most of Asia Minor after Manzikert (1071), and he needed trained soldiers.
+How was the Islamic world divided? ~~ Sunni Seljuk Turks against Shia Fatimids in Egypt, and local rulers against each other.
+Which pope called for the First Crusade? ~~ Urban II.
+Which city did crusaders most want to reach? ~~ Jerusalem.
+What was the capital of the Byzantine Empire? ~~ Constantinople.
+Which Muslim people had taken much of Asia Minor from the Byzantines? ~~ The Seljuk Turks.
+What are the two main branches of Islam? ~~ Sunni and Shia.
+What did crusaders sew on their clothes? ~~ A cross.
+What was a pilgrimage? ~~ A journey to a holy place.
+Who led the People's Crusade? ~~ Peter the Hermit.
+Which Norman from southern Italy joined the crusade? ~~ Bohemond of Taranto.
+Which people were attacked in the Rhineland in 1096? ~~ Jews.
+What is the Church of the Holy Sepulchre? ~~ The church built where Jesus was said to be buried.
+What does "papacy" mean? ~~ The office and power of the pope.
+What was the Investiture Contest about? ~~ Who had the right to choose bishops.
+Which pope quarrelled with the German emperor Henry IV? ~~ Gregory VII.
+Where did Henry IV stand in the snow in 1077 to ask for forgiveness? ~~ Canossa.
+What does "excommunicate" mean? ~~ To shut a person out of the Church.
+What was simony? ~~ Buying or selling jobs in the Church.
+What did Alexios want from the pope in 1095? ~~ Some trained soldiers to help him win back land from the Turks.
+What had split the Christian Church in 1054? ~~ An argument over beliefs and over the power of the pope.
+Why was the Seljuk Empire weaker by 1095? ~~ Its sultan had died in 1092, and his family fought over power.
+What had Pope Gregory VII argued about with the German emperor? ~~ Who had the right to choose bishops.
+How might a crusade help Pope Urban's power? ~~ It would show that he, and not a king, led the Christian world.
+What reward did Urban offer to those who went? ~~ Forgiveness, so that they need do no other penance for their sins.
+How did the crusade fit with the idea of pilgrimage? ~~ It was seen as an armed pilgrimage to a holy place.
+Why was knights' violence a problem in France? ~~ Local wars harmed churches and ordinary people.
+
+## 1E.2
+What did the leaders swear to Alexios? ~~ To give back former Byzantine lands. In return he promised supplies and support.
+What happened at Nicaea? ~~ The city gave in to Alexios's men in June 1097. Crusaders were kept out.
+Why did it take a year to reach Jerusalem after Antioch? ~~ Quarrels over Antioch, disease, the death of Adhemar and hunger at Ma'arrat.
+How was Jerusalem captured? ~~ With siege towers built from ships' wood. Godfrey's men got over the wall on 15 July 1099.
+Name the four crusader states in the order in which they were set up. ~~ Edessa (1098), Antioch (1098), Jerusalem (1099) and Tripoli (1109).
+Which city was the first that the main crusade captured, in June 1097? ~~ Nicaea.
+Which battle did the crusaders win on 1 July 1097? ~~ Dorylaeum.
+When did the siege of Antioch begin? ~~ October 1097.
+Who let Bohemond's men into Antioch? ~~ Firouz.
+What was dug up in a church in Antioch? ~~ The Holy Lance.
+Which leader kept Antioch for himself? ~~ Bohemond.
+When did the crusaders capture Jerusalem? ~~ July 1099.
+Who held Jerusalem when the crusaders arrived? ~~ The Fatimids of Egypt.
+What did crusaders do around the walls of Jerusalem on 8 July 1099? ~~ They walked in a procession.
+What was a siege tower? ~~ A tall wooden tower on wheels.
+What title did Godfrey take? ~~ Defender of the Holy Sepulchre.
+Which battle in August 1099 was against an Egyptian army? ~~ Ascalon.
+Who became the first king of Jerusalem in 1100? ~~ Baldwin.
+How many main crusader states were there by 1109? ~~ Four.
+Which holy building in Jerusalem is sacred to Muslims? ~~ The Dome of the Rock.
+What was the name for the lands that the crusaders ruled? ~~ Outremer.
+Which was the first crusader state to be set up? ~~ Edessa.
+Which crusader state was the last to be set up, in 1109? ~~ Tripoli.
+Which Italian city sent ships to trade with the crusader states? ~~ Venice.
+What did the leaders promise in their oath to Alexios? ~~ To give back any land that had once been Byzantine.
+Why were some crusaders angry after Nicaea fell? ~~ They were not allowed to take plunder from the city.
+Why was Antioch so hard to capture? ~~ It had huge walls, hundreds of towers and steep hills.
+How did the crusaders suffer in the winter of 1097–98? ~~ They starved, and many died or ran away.
+What went wrong straight after they captured the city? ~~ They were trapped inside by Kerbogha's army.
+Why did Alexios turn back in June 1098? ~~ Stephen of Blois told him that the crusade was lost.
+
+## 1E.3
+Why was the Second Crusade called? ~~ Zengi captured Edessa in 1144, the first crusader state to be lost.
+Who led and who preached the Second Crusade? ~~ Louis VII of France and Conrad III of Germany led it. Bernard of Clairvaux preached it for Pope Eugenius III.
+Give four reasons why the Second Crusade failed. ~~ Losses in Asia Minor, quarrels between leaders, little Byzantine help, and the poor choice to attack Damascus.
+Who were the Templars and the Hospitallers? ~~ Military Orders: monks who also fought. They protected pilgrims, held castles and gave trained soldiers.
+Give four wider effects of the Crusades. ~~ More trade for Italian cities, new foods and words, religious hatred, and new taxes that helped kings.
+Which city fell to Zengi in December 1144? ~~ Edessa.
+Who was Zengi? ~~ The Muslim ruler of Mosul and Aleppo.
+Which pope called for the Second Crusade? ~~ Eugenius III.
+Which famous monk preached the Second Crusade? ~~ Bernard of Clairvaux.
+Which French king went on the Second Crusade? ~~ Louis VII.
+Which German king went on the Second Crusade? ~~ Conrad III.
+Which queen went with her husband on the Second Crusade? ~~ Eleanor of Aquitaine.
+Which city did the crusaders attack in July 1148? ~~ Damascus.
+How long did the siege of Damascus last? ~~ About four days.
+Which son of Zengi became a powerful leader? ~~ Nur ad-Din.
+Which city in Portugal was captured by crusaders in 1147? ~~ Lisbon.
+Who were the Knights Hospitaller? ~~ An order that cared for the sick and also fought.
+Who were the Knights Templar? ~~ Monks who were also trained knights.
+What did Templars wear? ~~ A white robe with a red cross.
+What did Templars first promise to do? ~~ Protect pilgrims on the roads.
+What is a concentric castle? ~~ A castle with one ring of walls inside another.
+Which food reached Europe in larger amounts because of contact with the East? ~~ Sugar.
+Which number system spread to Europe from the Islamic world? ~~ Arabic numerals (1, 2, 3).
+What does "intolerance" mean? ~~ Not accepting people with other beliefs.
+Why did the fall of Edessa cause such shock? ~~ It was the first crusader state to be lost.
+Why was Bernard of Clairvaux a good choice to preach the crusade? ~~ He was famous, holy and a gifted speaker.
+What was new about the leaders of the Second Crusade? ~~ Kings took part.
+What happened to Conrad's army at Dorylaeum in October 1147? ~~ It was badly beaten by the Turks.
+Why did Louis VII lose so many men in Asia Minor? ~~ Turkish attacks in the mountains, hunger and cold.
+How did the Byzantine emperor Manuel affect the crusade? ~~ He made a truce with the Turks, and crusaders did not trust him.
+
+## 1F.1
+Give four reasons for the voyages of discovery. ~~ Trade in spices and gold, spreading Christianity, rivalry between Spain and Portugal, and new technology.
+Match the explorer to the achievement: Diaz, da Gama, Vespucci, Magellan. ~~ Diaz: tip of Africa (1488). Da Gama: India (1498). Vespucci: said that America was a new continent. Magellan: began the first voyage round the world (1519).
+What happened on the first voyage of Columbus? ~~ He left Spain in August 1492, reached the Bahamas on 12 October, and met the Tainos.
+What went wrong on Hispaniola? ~~ La Navidad was destroyed, settlers quarrelled over gold, and Tainos were forced to work and died of disease.
+What did the Treaty of Tordesillas do in 1494? ~~ It drew a line in the Atlantic. Lands to the west went to Spain, and lands to the east went to Portugal.
+Who led the Spanish voyage across the Atlantic in 1492? ~~ Christopher Columbus.
+Which queen supported the voyage of Columbus? ~~ Isabella of Castile.
+What was Columbus looking for in 1492? ~~ A western sea route to Asia.
+Which three ships sailed in 1492? ~~ Santa María, Pinta and Niña.
+Where did Columbus land first in October 1492? ~~ An island in the Bahamas.
+Who lived on the first islands that Columbus reached? ~~ The Tainos.
+What was La Navidad? ~~ A small fort left on Hispaniola in 1492.
+What did the Treaty of Tordesillas do? ~~ Shared out new lands between two countries.
+Which title was Columbus promised if he succeeded? ~~ Admiral of the Ocean Sea.
+How did Columbus return to Spain in 1500? ~~ As a prisoner in chains.
+Who was the first Spaniard to see the Pacific Ocean from America, in 1513? ~~ Vasco Núñez de Balboa.
+Who led the voyage of 1519 that became the first to go round the world? ~~ Ferdinand Magellan.
+Which was the only ship of Magellan's fleet to complete the voyage? ~~ Victoria.
+Which explorer reached the southern tip of Africa in 1488? ~~ Bartholomew Diaz.
+Who sailed from Portugal to India and back in the years 1497 to 1499? ~~ Vasco da Gama.
+What was a caravel? ~~ A small, fast sailing ship.
+What was an astrolabe used for? ~~ Working out how far north or south a ship was.
+What is meant by Spain's "crusading spirit"? ~~ A strong wish to spread Christianity and defeat other faiths.
+Why did Spain want a new route to Asia? ~~ Portugal controlled the route around Africa, and spices were worth a fortune.
+Why did Isabella refuse to help Columbus at first? ~~ Her experts thought that he was wrong about the distance to Asia.
+Why did Isabella change her mind in 1492? ~~ Granada had fallen, so she had time and money for new plans.
+Why was the first voyage so frightening for the crew? ~~ They sailed for weeks without seeing land and feared that they could not return.
+Why was Columbus's first voyage seen as a success? ~~ He came back with some gold, native people and news of new lands.
+What happened to the men left at La Navidad? ~~ They were all killed after they had treated the Tainos badly.
+How did the Treaty of Tordesillas help Spain? ~~ It gave Spain the right to most of the lands to the west.
+
+## 1F.2
+What was special about Tenochtitlan? ~~ About 200,000 people, on an island, with causeways, canals, an aqueduct and a huge market.
+What were chinampas? ~~ Garden plots built in the shallow lake. They gave several harvests a year.
+How did the Aztecs control their empire? ~~ War, tribute, fear, alliances and local rulers who obeyed.
+Put in order: Cholula, Sad Night, siege, entry to the city, festival massacre. ~~ Cholula (Oct 1519), entry (Nov 1519), massacre (May 1520), Sad Night (1 July 1520), siege (May to Aug 1521).
+Who was Malinche? ~~ An enslaved Nahua woman who translated for Cortés and advised him.
+Who was the Aztec emperor when the Spanish arrived? ~~ Montezuma.
+Where was Tenochtitlan built? ~~ On an island in a lake.
+What did the Aztecs call themselves? ~~ The Mexica.
+Which three cities made up the Triple Alliance? ~~ Tenochtitlan, Texcoco and Tlacopan.
+What was tribute? ~~ Goods that conquered peoples had to pay.
+Who was the Aztec god of war and the sun? ~~ Huitzilopochtli.
+Who was the Aztec god of rain? ~~ Tlaloc.
+What were the Aztecs' two best groups of warriors called? ~~ Eagles and jaguars.
+Who were the pochteca? ~~ Long-distance traders.
+What was a causeway? ~~ A raised road across the lake.
+What did Aztec scribes use to keep records? ~~ Books of pictures called codices.
+Who led the expedition to Mexico in 1519? ~~ Hernán Cortés.
+Which people became the main allies of Cortés? ~~ The Tlaxcalans.
+What did Cortés do to his ships at Veracruz in 1519? ~~ He had them sunk or put out of use.
+Who was the governor who sent Cortés and then tried to stop him? ~~ Velázquez.
+Who translated for Cortés? ~~ Malinche.
+Which people on the coast were the first to become allies of Cortés? ~~ The Totonacs.
+What is a codex? ~~ A book of pictures and signs.
+Why did many peoples in Mexico resent the Aztecs? ~~ They had to pay heavy tribute and give people for sacrifice.
+What did Aztec women do? ~~ Ran homes, wove cloth, sold goods and worked as midwives.
+What was the emperor called in Nahuatl? ~~ Tlatoani, or "speaker".
+How did the Aztecs treat most conquered cities? ~~ They left local rulers in place as long as tribute was paid.
+What kinds of tribute came to the capital? ~~ Maize, cloth, feathers, cacao and warriors' clothes.
+Why did the Aztecs believe that human sacrifice was needed? ~~ To repay the gods and keep the sun moving.
+Who was most often sacrificed? ~~ Prisoners of war.
+
+## 1F.3
+Why did Tlaxcala join the Spanish? ~~ It was an old enemy of the Aztecs and saw a chance to beat them.
+Give four reasons why Cortés won. ~~ Native allies, smallpox, weapons and ships, and leadership.
+How was the siege won? ~~ Ships held the lake, the water supply was cut, allies blocked the causeways, and hunger and disease did the rest.
+What was the encomienda? ~~ A Spaniard was given the labour and tribute of native people, and was meant to protect and teach them.
+How did the conquest affect Europe? ~~ Gold and silver made Spain rich, trade grew, new foods arrived, and prices rose (inflation).
+Which disease killed many Aztecs in 1520? ~~ Smallpox.
+Which Spanish captain ordered the killings at the festival in May 1520? ~~ Alvarado.
+What did the Spanish call the night of 30 June to 1 July 1520? ~~ The Sad Night.
+Who became emperor after Moctezuma? ~~ Cuitláhuac.
+Who was the last Aztec emperor, who gave in in August 1521? ~~ Cuauhtémoc.
+What did the Spanish build in order to control the lake? ~~ Thirteen small warships.
+Who was Narváez? ~~ The man sent to arrest Cortés.
+Which town did the Spanish build on the ruins of Tenochtitlan? ~~ Mexico City.
+What was the name for the land that Spain took from the Aztecs? ~~ New Spain.
+What was an encomienda? ~~ A grant of native workers to a Spaniard.
+What was a friar? ~~ A member of a religious order who preached.
+Which language did many friars learn? ~~ Nahuatl.
+What is baptism? ~~ A ceremony to become a Christian.
+Who were mestizos? ~~ People with Spanish and native parents.
+Which animals did the Spanish bring to Mexico? ~~ Cattle, sheep, pigs and horses.
+Which crop did the Spanish bring from Europe? ~~ Wheat.
+What does "ransom" mean? ~~ Money or goods paid to free a prisoner.
+Which metal from the Americas flooded into Europe later in the 1500s? ~~ Silver.
+Which food crop came to Europe from the Americas? ~~ Maize.
+What did Cortés do soon after he entered Tenochtitlan? ~~ He took Montezuma prisoner in his own city.
+Why did Cortés leave Tenochtitlan in spring 1520? ~~ A Spanish force had been sent from Cuba to arrest him.
+What did Alvarado do while Cortés was away? ~~ He killed many Aztecs at a religious festival.
+Why did the Aztecs rise against the Spanish in June 1520? ~~ They were angry about the killings and the capture of their emperor.
+How did smallpox help the Spanish? ~~ It killed many Aztecs, including their new emperor.
+How did Cortés take Tenochtitlan in 1521? ~~ He built ships for the lake, cut off food and water, and fought street by street.
+
+## 1G.1
+Give four problems that the Weimar Republic faced in 1919. ~~ Defeat, the Treaty of Versailles, risings from left and right, and weaknesses in the constitution.
+What are the key terms of the Treaty of Versailles? ~~ Land lost, army of 100,000, blame (Article 231) and reparations, later set at £6,600 million.
+Compare the Spartacist Revolt and the Kapp Putsch. ~~ Spartacists: left wing, January 1919, crushed by the Freikorps. Kapp: right wing, March 1920, beaten by a general strike.
+Put these in order: Dawes Plan, Ruhr occupied, Locarno, Rentenmark. ~~ Ruhr (January 1923), Rentenmark (November 1923), Dawes Plan (1924), Locarno (1925).
+Give three of Stresemann's successes abroad. ~~ The Locarno treaties (1925), joining the League (1926) and better terms on reparations.
+Who was the first President of the Weimar Republic? ~~ Friedrich Ebert.
+What were reparations? ~~ Payments for war damage.
+What was hyperinflation? ~~ Prices rising out of control.
+Which countries sent troops into the Ruhr in January 1923? ~~ France and Belgium.
+Who led the Spartacist revolt? ~~ Rosa Luxemburg and Karl Liebknecht.
+What were the Freikorps? ~~ Groups of armed ex-soldiers.
+What was the new currency of November 1923 called? ~~ The Rentenmark.
+Which plan of 1924 brought American loans to Germany? ~~ The Dawes Plan.
+Which organisation did Germany join in 1926? ~~ The League of Nations.
+What was the Bauhaus? ~~ A school of modern design.
+What was proportional representation? ~~ Seats shared out by share of the vote.
+What was the "stab in the back" myth? ~~ That politicians had betrayed the army.
+Which article of the Treaty of Versailles blamed Germany for the war? ~~ Article 231.
+What was a diktat? ~~ A treaty forced on Germany.
+Who became Chancellor in August 1923 and later Foreign Minister? ~~ Gustav Stresemann.
+What began the German Revolution in autumn 1918? ~~ Sailors at Kiel refused orders.
+Why did some Germans call the new politicians the "November Criminals"? ~~ They had signed the armistice.
+What was the weakness of Article 48? ~~ The president could rule without the Reichstag.
+Why were coalition governments common in the Weimar Republic? ~~ No single party won more than half the seats.
+How did the government defeat the Spartacists? ~~ It used the Freikorps.
+How was the Kapp Putsch defeated in 1920? ~~ Workers held a general strike.
+Why did French and Belgian troops enter the Ruhr? ~~ Germany had fallen behind with reparations.
+What was "passive resistance" in the Ruhr? ~~ Workers refused to work for the occupiers.
+Why did passive resistance make inflation worse? ~~ The government printed money to pay the strikers.
+Who lost most from hyperinflation? ~~ People living on savings or fixed pensions.
+
+## 1G.2
+Give the steps from Hitler joining the party to leading it. ~~ Joined in 1919, wrote the Twenty-Five Points with Drexler in 1920, became leader in July 1921.
+Why did the Munich Putsch fail? ~~ The Bavarian leaders backed out, the police opened fire and the army stayed loyal.
+Give three ways in which the Nazis reorganised after 1924. ~~ Local branches under Gauleiter, groups for young people and women, and the SS.
+Give the six steps to dictatorship. ~~ Reichstag Fire, March election, Enabling Act, ban on unions and parties, Night of the Long Knives, death of Hindenburg.
+What were the three parts of the police state? ~~ The SS, the Gestapo and the concentration camps, supported by Nazi courts.
+What happened in New York in October 1929? ~~ The Wall Street Crash.
+What colour shirts did the SA wear? ~~ Brown.
+Who was President of Germany from 1925 to 1934? ~~ Paul von Hindenburg.
+Who persuaded Hindenburg to make Hitler Chancellor? ~~ Franz von Papen.
+What was the book that Hitler wrote in prison called? ~~ Mein Kampf.
+Which party gained most from workers' anger in the Depression, apart from the Nazis? ~~ The Communists.
+Which building burned down on 27 February 1933? ~~ The Reichstag.
+What did the Enabling Act allow Hitler to do? ~~ Make laws without the Reichstag.
+What happened to trade unions in May 1933? ~~ They were banned.
+What replaced trade unions? ~~ The German Labour Front.
+Who was the leader of the SA in 1934? ~~ Ernst Röhm.
+Which group carried out the killings on the Night of the Long Knives? ~~ The SS.
+When did Hindenburg die? ~~ August 1934.
+What did the army do after Hindenburg's death? ~~ Swore an oath of loyalty to Hitler.
+Who was in charge of Nazi propaganda? ~~ Joseph Goebbels.
+Who led the SS? ~~ Heinrich Himmler.
+Why did Hitler think that a putsch could succeed in 1923? ~~ The government was unpopular and in crisis.
+What was one result of the Munich Putsch for Hitler? ~~ His trial made him known across Germany.
+Why did the Wall Street Crash hit Germany so hard? ~~ American banks asked for their loans back.
+Why did Brüning become known as the "Hunger Chancellor"? ~~ He cut wages and unemployment benefit.
+How did Brüning's government pass laws from 1930? ~~ By presidential decree under Article 48.
+Why did support for the Communists rise after 1929? ~~ They promised work and power for the workers.
+Why did many business owners support the Nazis? ~~ They feared a communist takeover.
+How did the SA help the Nazis to win support? ~~ It looked disciplined and broke up rivals' meetings.
+Which promise was aimed at farmers? ~~ Higher prices for their produce.
+
+## 1G.3
+Give three ways in which the Nazis reduced unemployment. ~~ Public works such as autobahns, the Labour Service, and rearmament with conscription.
+What were the three schemes for workers? ~~ Labour Front, Strength through Joy and Beauty of Labour.
+How did Nazi policy on women's work change by 1937? ~~ Women had been pushed out of jobs, but were then needed for rearmament.
+How did the Nazis control people? ~~ The SS, the Gestapo and camps; Nazi courts and judges; and Goebbels's control of radio, film, books and newspapers.
+List Hitler's steps to war. ~~ Rhineland (1936), Austria (March 1938), Sudetenland (October 1938), the rest of the Czech lands (March 1939), Nazi-Soviet Pact (August 1939), Poland (1 September 1939).
+What was built by the National Labour Service and other workers in the 1930s? ~~ Autobahns (motorways).
+Who took charge of the Four Year Plan in 1936? ~~ Hermann Göring.
+What were the "three Ks" for women? ~~ Children, kitchen, church.
+Which group did boys aged 14 to 18 join? ~~ The Hitler Youth.
+Which school subject was changed to teach ideas about race? ~~ Biology.
+What did the Nuremberg Laws of 1935 do? ~~ Took German citizenship from Jews.
+What happened on Kristallnacht in November 1938? ~~ Jewish shops and synagogues were attacked.
+What was the Gestapo? ~~ The secret police.
+What were concentration camps first used for in 1933? ~~ To hold political opponents.
+Which pastor set up the Confessing Church? ~~ Martin Niemöller.
+What does "Lebensraum" mean? ~~ Living space.
+What did Hitler bring back in March 1935? ~~ Conscription.
+When did German troops enter the Rhineland? ~~ March 1936.
+What was the Anschluss of March 1938? ~~ The union of Germany and Austria.
+What was appeasement? ~~ Giving in to some demands to avoid war.
+Which British Prime Minister is linked with appeasement? ~~ Neville Chamberlain.
+Which four countries signed the Munich Agreement? ~~ Britain, France, Germany and Italy.
+When was the Nazi-Soviet Pact signed? ~~ August 1939.
+Which country did Germany invade on 1 September 1939? ~~ Poland.
+When did Britain declare war on Germany? ~~ 3 September 1939.
+Why did official unemployment figures fall so quickly after 1933? ~~ Jews and many married women were not counted.
+How did the Nazis encourage couples to have more children? ~~ They gave marriage loans, reduced with each child.
+Why did Nazi policy on women's work change after 1937? ~~ Workers were needed for rearmament and war.
+What was the main aim of Nazi education? ~~ To make loyal Nazis, soldiers and mothers.
+What did the Labour Front do? ~~ It replaced trade unions and controlled workers.
+
+## 1H.1
+What was the "Open Door", and when did it close? ~~ Free entry to the USA for almost everyone. It closed with the laws of 1917, 1921 and 1924.
+Why did hostility to immigrants grow? ~~ Fears about jobs and housing, dislike of other religions and races, and the Red Scare after 1917.
+What happened in the Monkey Trial? ~~ In Tennessee in 1925 the teacher John Scopes was fined for teaching evolution.
+Compare the NAACP and the UNIA. ~~ NAACP: equal rights through the courts. UNIA (Marcus Garvey): Black pride, Black businesses and a return to Africa.
+How were Native Americans treated? ~~ They lived on poor reservations, children were sent to boarding schools, and they became citizens only in 1924.
+What did KKK stand for? ~~ Ku Klux Klan.
+What was the Red Scare? ~~ A fear of communism in the USA.
+Who were Sacco and Vanzetti? ~~ Italian anarchists who were executed for murder.
+What were the "Jim Crow" laws? ~~ Laws that kept Black and white people apart.
+What did the NAACP do in the 1920s? ~~ It fought lynching and discrimination, mostly through the courts.
+Who led the UNIA, which told Black people to be proud of Africa? ~~ Marcus Garvey.
+Who ordered the raids on suspected communists in 1919–20? ~~ A. Mitchell Palmer.
+What is an immigrant? ~~ A person who moves to live in another country.
+What was the "Open Door" policy? ~~ Letting nearly anyone come to live in the USA.
+Where did most immigrants land when they came to New York? ~~ Ellis Island.
+What does xenophobia mean? ~~ Fear or hatred of foreigners.
+What was the "Bible Belt"? ~~ Parts of the South and Midwest with strong Christian beliefs.
+What was the teacher John Scopes put on trial for? ~~ Teaching about evolution.
+What is lynching? ~~ Killing by a mob without a trial.
+What did segregation mean in the southern states? ~~ Black and white people were kept apart.
+What was a reservation? ~~ Land set aside for Native Americans.
+What did the 1924 citizenship act do for Native Americans? ~~ It made them all US citizens.
+What was the movement of Black Americans to northern cities called? ~~ The Great Migration.
+What did immigrants of the late 1800s often live in when they reached the big cities? ~~ Crowded blocks called tenements.
+Why did many Americans want to limit immigration? ~~ They feared for jobs and disliked new customs and ideas.
+What did the immigration laws of 1921 and 1924 do? ~~ They set quotas that favoured people from northern Europe.
+Why was the trial of Sacco and Vanzetti seen as unfair? ~~ The evidence was weak and the judge was prejudiced against them.
+Whom did the Ku Klux Klan attack? ~~ Black Americans, Jews, Catholics and immigrants.
+What was the aim of Marcus Garvey's "Back to Africa" idea? ~~ To give Black Americans a proud home of their own.
+Why did many Black Americans move north in the 1920s? ~~ To escape racism and find work in factories.
+
+## 1H.2
+Why did Prohibition fail? ~~ People still wanted to drink, there were too few agents, borders were long, and officials took bribes.
+Who was Al Capone? ~~ The leading gangster in Chicago. He was linked to the St Valentine's Day Massacre of 1929 and jailed in 1931 for not paying tax.
+What was the Teapot Dome scandal? ~~ Albert Fall, one of Harding's ministers, took bribes to lease oil land to private firms.
+Give five causes of the boom. ~~ The effects of the First World War, mass production, electricity, hire purchase and Republican policies.
+Give four causes of the Wall Street Crash. ~~ Overproduction, falling demand, speculation on borrowed money, and panic selling in October 1929.
+What is an economic boom? ~~ A time when business and spending grow quickly.
+Which car did Henry Ford make on an assembly line? ~~ The Model T.
+What is hire purchase? ~~ Buying goods and paying for them in instalments.
+What is mass production? ~~ Making large numbers of the same product cheaply.
+Which party was in power in the USA for most of the 1920s? ~~ The Republicans.
+What does "laissez-faire" mean? ~~ The government leaves business alone.
+What was Prohibition? ~~ A ban on making and selling alcohol.
+What was a speakeasy? ~~ A secret bar that sold alcohol.
+Who was the most famous gangster in Chicago? ~~ Al Capone.
+What was Prohibition ended by in 1933? ~~ The 21st Amendment.
+What was "bootlegging"? ~~ Making, moving or selling illegal alcohol.
+What was "moonshine"? ~~ Alcohol made at home.
+What happened on St Valentine's Day in 1929? ~~ Seven gang members were shot in Chicago.
+Who was the US president from 1921 to 1923? ~~ Warren Harding.
+What was the "Ohio Gang"? ~~ Friends of President Harding who had been given jobs.
+What was the Teapot Dome scandal about? ~~ Oil land that was leased in return for bribes.
+What does "speculation" mean? ~~ Buying shares in the hope of selling them for more.
+What was "rugged individualism"? ~~ The belief that people should succeed by their own efforts.
+How did the assembly line help Ford? ~~ Cars were made faster and so could be sold more cheaply.
+How did the car industry help other industries? ~~ It created demand for steel, rubber, glass, oil and roads.
+How did the First World War help the US economy? ~~ US firms sold goods to the Allies and took over markets.
+How did tariffs help American industry? ~~ They made foreign goods more expensive.
+What did low taxes under the Republicans encourage? ~~ People and firms spent and invested more.
+How did advertising help the boom? ~~ It persuaded people to want new goods.
+Which group did not share in the boom? ~~ Many farmers.
+
+## 1H.3
+How did the cinema change in the 1920s? ~~ Hollywood grew, stars such as Chaplin and Clara Bow became famous, and sound arrived in 1927 with The Jazz Singer.
+Why did jazz become popular? ~~ Black musicians brought it north, and records, radio and clubs such as the Cotton Club spread it.
+What was life like for women before 1914? ~~ Most were expected to marry, stay at home, dress modestly and go out with a chaperone. Few could vote.
+What did flappers do? ~~ They cut their hair, wore short skirts, smoked, danced, drove and went out without a chaperone.
+How do we know that change for women was limited? ~~ They were paid less than men, few had power, and life in the countryside stayed much the same.
+What were flappers? ~~ Young women with a new and freer style of life.
+Which music became very popular in the 1920s? ~~ Jazz.
+When did American women gain the vote in national elections? ~~ 1920.
+Where was the centre of the US film industry? ~~ Hollywood.
+Which film of 1927 was the first full-length "talkie"? ~~ The Jazz Singer.
+Which film star was known as the "Little Tramp"? ~~ Charlie Chaplin.
+Which female star was called the "It Girl"? ~~ Clara Bow.
+How did silent films show what people were saying? ~~ With words written on the screen.
+Which jazz musician was famous for playing the trumpet? ~~ Louis Armstrong.
+What was the Charleston? ~~ A lively dance.
+What was a gramophone used for? ~~ Playing records.
+What was KDKA in Pittsburgh in 1920? ~~ One of the first radio stations.
+Which song and dance bars sold alcohol illegally? ~~ Speakeasies.
+Which change to the constitution gave women the vote? ~~ The 19th Amendment.
+How long was the skirt of a typical flapper? ~~ About to the knee.
+What did many flappers do with their hair? ~~ They cut it short in a bob.
+What was a chaperone? ~~ An older person who watched over a young woman.
+What did Mary Pickford, Charlie Chaplin and others set up in 1919? ~~ The film company United Artists.
+What are suffragists? ~~ People who campaign for the vote.
+How did the lives of some women change in the 1920s? ~~ They had more jobs in offices and more freedom to go out.
+What did the Sheppard-Towner Act of 1921 pay for? ~~ Health care for mothers and babies.
+Why should historians be careful with the image of the flapper? ~~ Most women, above all in rural areas, lived much as before.
+Why were films so popular in the 1920s? ~~ They were cheap and let people escape from daily life.
+What was the "star system"? ~~ Film companies made actors famous to sell their films.
+Why did some silent film stars lose work after 1927? ~~ Their voices did not suit films with sound.
+
+## 2A.1
+What did the Wall Street Crash lead to? ~~ Bank failures, closed factories, and about a quarter of workers without a job by 1933.
+What were the aims of the New Deal? ~~ Relief for the poor, recovery of the economy, and reform to stop it from happening again.
+What ended the Depression? ~~ War orders. Unemployment almost disappeared after 1941.
+Give five signs of affluence in the 1950s. ~~ Cars, televisions, suburbs, shopping malls and credit cards.
+Who missed out on affluence? ~~ Many Black Americans, old people, farm workers and Native Americans.
+When did the Wall Street Crash happen? ~~ October 1929.
+Who was President when the crash happened? ~~ Herbert Hoover.
+Who became President in March 1933? ~~ Franklin D. Roosevelt.
+What was the New Deal? ~~ Roosevelt's plan to end the Depression.
+What were Hoovervilles? ~~ Shanty towns built by homeless people.
+What was the Dust Bowl? ~~ An area of the Midwest ruined by drought and wind.
+What were the three aims of the New Deal? ~~ Relief, recovery and reform.
+What did Roosevelt call his talks on the radio? ~~ Fireside chats.
+What were the "Hundred Days"? ~~ The first months of 1933, when Roosevelt passed many new laws.
+What did TVA stand for? ~~ Tennessee Valley Authority.
+What did the CCC do? ~~ Gave young men work in the countryside.
+When did the USA enter the Second World War? ~~ December 1941.
+What event brought the USA into the Second World War? ~~ The Japanese attack on Pearl Harbor.
+What was Lend Lease? ~~ A plan to supply weapons and goods to the Allies.
+Who was "Rosie the Riveter"? ~~ A symbol of women in war factories.
+What does "consumerism" mean? ~~ A way of life based on buying goods.
+What kind of entertainment spread to most US homes in the 1950s? ~~ Television.
+Where did many Americans move to in the 1950s? ~~ New houses in the suburbs.
+What was a shopping mall? ~~ Many shops under one roof with a car park.
+Why did the Wall Street Crash happen? ~~ People lost confidence and rushed to sell overpriced shares.
+Why did many banks fail after the crash? ~~ They had lent money for shares, and people could not pay it back.
+How did overproduction help to cause the Depression? ~~ Factories made more than people could buy, so workers were sacked.
+How did the Depression affect farmers? ~~ Prices fell so low that many could not pay their debts.
+What did Hoover believe about help for the poor? ~~ People should rely on their own efforts and on local charity.
+Why was the treatment of the Bonus Army damaging for Hoover? ~~ Troops used tear gas on former soldiers who were asking for help.
+
+## 2A.2
+Name three steps in the fight for civil rights in the 1950s. ~~ Brown v Topeka (1954), the Montgomery Bus Boycott (1955–56) and Little Rock (1957).
+What did the laws of 1964 and 1965 do? ~~ 1964: banned segregation in public places and at work. 1965: protected the right to vote.
+What was Watergate? ~~ A break-in in 1972 and a cover-up. President Nixon resigned in 1974.
+What did Reagan do for the economy? ~~ He cut taxes and welfare and spent more on arms. Business grew, but so did debt and the gap between rich and poor.
+How did life change for women after 1960? ~~ The Equal Pay Act (1963), NOW (1966), Roe v Wade (1973) and many more women in paid work.
+Which singer became the "King" of rock and roll? ~~ Elvis Presley.
+Which 1954 court case said that segregated schools were illegal? ~~ Brown v Board of Education.
+Who refused to give up her seat on a bus in Montgomery in 1955? ~~ Rosa Parks.
+Who gave the "I have a dream" speech? ~~ Martin Luther King.
+Where did troops protect nine Black students in 1957? ~~ Little Rock.
+What was a sit-in? ~~ A protest in which people sat in places closed to them.
+Which leader was linked with the Nation of Islam? ~~ Malcolm X.
+Which law of 1964 banned segregation in public places? ~~ The Civil Rights Act.
+What did the Civil Rights Act of 1968 deal with? ~~ Discrimination in housing.
+Who wrote The Feminine Mystique? ~~ Betty Friedan.
+What did the Watergate scandal make President Nixon do in 1974? ~~ Resign.
+Which president was killed in Dallas in November 1963? ~~ John F. Kennedy.
+What did Kennedy call his plans for change? ~~ The New Frontier.
+Which former film actor became president in 1981? ~~ Ronald Reagan.
+Which president was put on trial by the Senate in 1999 and found not guilty? ~~ Bill Clinton.
+What were the young people called who dropped out of normal life in the 1960s? ~~ Hippies.
+Which huge music festival was held in New York state in August 1969? ~~ Woodstock.
+What does MTV, set up in 1981, stand for? ~~ Music Television.
+What was hip hop? ~~ A music style that began in the Bronx, New York.
+Why did teenagers become important to business in the 1950s? ~~ They had money to spend on music, clothes and films.
+What was the result of the Montgomery Bus Boycott? ~~ Segregation on the city's buses was ended by a court ruling.
+Why were the events in Birmingham, Alabama, in 1963 important? ~~ TV pictures of police dogs and fire hoses shocked people.
+Why did Eisenhower send troops to Little Rock? ~~ The state governor had tried to stop Black students from going to school.
+How did the ideas of Malcolm X differ from those of King? ~~ He said that Black people should defend themselves and not wait for white help.
+What did "Black Power" mean to its supporters? ~~ Pride in being Black and control of their own communities.
+
+## 2A.3
+What was containment? ~~ The US policy, from Truman onwards, of stopping communism from spreading.
+What did the USA gain and give in the Cuban Missile Crisis? ~~ Soviet missiles left Cuba. The USA promised not to invade, and secretly took missiles out of Turkey.
+Why did the USA leave Vietnam? ~~ It could not beat the Vietcong, costs and deaths were high, and protest at home grew.
+What was détente? ~~ Better relations in the 1970s: SALT 1 (1972), Nixon in China (1972) and Helsinki (1975).
+What happened in the Gulf War? ~~ Iraq invaded Kuwait in 1990. A US-led force drove it out in 1991.
+What does the term "Cold War" mean? ~~ A state of tension without direct fighting.
+What was the Truman Doctrine? ~~ A US promise to help countries that resisted communism.
+What did the Marshall Plan offer? ~~ Money to rebuild Europe.
+When did the Berlin Blockade begin? ~~ June 1948.
+How did the West supply Berlin during the blockade? ~~ By air.
+What does NATO stand for? ~~ North Atlantic Treaty Organisation.
+Who was leader of the USSR during the Cuban Missile Crisis? ~~ Khrushchev.
+Who led the revolution in Cuba in 1959? ~~ Fidel Castro.
+What did Kennedy use to stop Soviet ships reaching Cuba? ~~ A naval blockade.
+What was set up in 1963 between Washington and Moscow? ~~ A hotline for leaders to talk quickly.
+What does détente mean? ~~ A relaxing of tension.
+Which agreement limited nuclear missiles in 1972? ~~ SALT 1.
+What did Ronald Reagan call the USSR in 1983? ~~ An "evil empire".
+When was the Paris peace agreement signed? ~~ January 1973.
+What did the domino theory say? ~~ If one country became communist, its neighbours would follow.
+Which country did Nixon visit in February 1972 to improve relations? ~~ China.
+Whose army invaded Kuwait in August 1990? ~~ Iraq's.
+Who were held for 444 days in Iran from 1979? ~~ Staff of the US embassy.
+What was the US policy of containment? ~~ Stopping communism from spreading further.
+Why did Stalin blockade Berlin? ~~ He hoped to force the West out of the city.
+Why did Stalin not shoot down the planes in the airlift? ~~ It would have been an act of war against a country with atom bombs.
+What was one result of the Berlin crisis? ~~ The West formed NATO in 1949.
+Why did Cuba turn to the USSR? ~~ The USA stopped buying its sugar and became hostile.
+Why did the Bay of Pigs invasion fail? ~~ There was no popular rising, and Castro was ready.
+Why did Khrushchev put missiles in Cuba? ~~ To defend Cuba and to balance US missiles in Turkey.
+
+## 2B.1
+Give four problems that the Weimar Republic faced in 1919. ~~ Defeat, the Treaty of Versailles, risings from left and right, and weaknesses in the constitution.
+What are the key terms of the Treaty of Versailles? ~~ Land lost, army of 100,000, blame (Article 231) and reparations, later set at £6,600 million.
+Give the steps from Hitler joining the party to leading it. ~~ Joined in 1919, wrote the Twenty-Five Points with Drexler in 1920, became leader in July 1921.
+Why did the Munich Putsch fail? ~~ The Bavarian leaders backed out, the police opened fire and the army stayed loyal.
+Give the six steps to dictatorship. ~~ Reichstag Fire, March election, Enabling Act, ban on unions and parties, Night of the Long Knives, death of Hindenburg.
+Who was the first President of the Weimar Republic? ~~ Friedrich Ebert.
+What were reparations? ~~ Payments for war damage.
+What was hyperinflation? ~~ Prices rising out of control.
+Which countries sent troops into the Ruhr in January 1923? ~~ France and Belgium.
+Who led the Spartacist revolt? ~~ Rosa Luxemburg and Karl Liebknecht.
+What was the new currency of November 1923 called? ~~ The Rentenmark.
+Which plan of 1924 brought American loans to Germany? ~~ The Dawes Plan.
+Which organisation did Germany join in 1926? ~~ The League of Nations.
+Which article of the Treaty of Versailles blamed Germany for the war? ~~ Article 231.
+Who became Chancellor in August 1923 and later Foreign Minister? ~~ Gustav Stresemann.
+What happened in New York in October 1929? ~~ The Wall Street Crash.
+What did the letters SA stand for in English? ~~ Storm Troopers.
+What was the book that Hitler wrote in prison called? ~~ Mein Kampf.
+What did the Enabling Act allow Hitler to do? ~~ Make laws without the Reichstag.
+What is a one-party state? ~~ A country where only one party is allowed.
+What was the weakness of Article 48? ~~ The president could rule without the Reichstag.
+Why were coalition governments common in the Weimar Republic? ~~ No single party won more than half the seats.
+How did the government defeat the Spartacists? ~~ It used the Freikorps.
+How was the Kapp Putsch defeated in 1920? ~~ Workers held a general strike.
+Why did French and Belgian troops enter the Ruhr? ~~ Germany had fallen behind with reparations.
+What was "passive resistance" in the Ruhr? ~~ Workers refused to work for the occupiers.
+Why did passive resistance make inflation worse? ~~ The government printed money to pay the strikers.
+Who lost most from hyperinflation? ~~ People living on savings or fixed pensions.
+How did the Dawes Plan help the German economy? ~~ It brought American loans and lower yearly payments.
+Why did many Germans hate the Treaty of Versailles? ~~ It took land and blamed Germany for the war.
+
+## 2B.2
+How did the Nazis cut unemployment? ~~ Public works, labour service, conscription, rearmament and leaving some groups out of the figures.
+What changed for women under the Nazis? ~~ They were pushed towards marriage and children, and then needed again in factories after 1937.
+Put in order the steps against the Jews. ~~ Boycott (1933), Nuremberg Laws (1935), Kristallnacht (1938), ghettos (1939–40), killing squads (1941), death camps (1942).
+Name three kinds of wartime opposition. ~~ The White Rose, Cardinal Galen's sermons and the July 1944 bomb plot.
+Why was Germany defeated? ~~ War against the USSR, the USA and Britain at once; Stalingrad; bombing; D-Day; and shortages of oil and men.
+What was autarky? ~~ Making Germany self-sufficient.
+What was built by the National Labour Service and other workers in the 1930s? ~~ Autobahns (motorways).
+What did conscription mean from 1935? ~~ Young men had to serve in the armed forces.
+Who took charge of the Four Year Plan in 1936? ~~ Hermann Göring.
+What were the "three Ks" for women? ~~ Children, kitchen, church.
+Which group did boys aged 14 to 18 join? ~~ The Hitler Youth.
+Which group did girls aged 14 to 18 join? ~~ The League of German Maidens.
+What did the Nuremberg Laws of 1935 do? ~~ Took German citizenship from Jews.
+What happened on Kristallnacht in November 1938? ~~ Jewish shops and synagogues were attacked.
+What was the "Final Solution"? ~~ The plan to murder all the Jews of Europe.
+Who placed the bomb in the July 1944 plot? ~~ Claus von Stauffenberg.
+Which group of Munich students handed out anti-Nazi leaflets? ~~ The White Rose.
+Which country did Germany defeat in June 1940? ~~ France.
+Which country did Germany invade in June 1941? ~~ The USSR.
+What does "total war" mean? ~~ The whole country and all its people are used for the war.
+Which city was badly bombed in February 1945? ~~ Dresden.
+What was a ghetto in Nazi-occupied Poland? ~~ A walled area where Jews were forced to live.
+When did Germany surrender in the Second World War? ~~ May 1945.
+What did Hitler do on 30 April 1945? ~~ He killed himself.
+Why did official unemployment figures fall so quickly after 1933? ~~ Jews and many married women were not counted.
+Why did rearmament create jobs? ~~ Factories needed workers to make weapons.
+How did the war affect food supplies in Germany from 1939? ~~ Food was rationed from the start.
+What did "total war" mean in Germany from 1943? ~~ Everything was directed to the war effort.
+How did the Nazis encourage couples to have more children? ~~ They gave marriage loans, reduced with each child.
+Why did Nazi policy on women's work change after 1937? ~~ Workers were needed for rearmament and war.
+
+## 2B.3
+How was Germany divided? ~~ Into four zones in 1945, and then into West Germany (May 1949) and East Germany (October 1949).
+What was the "economic miracle"? ~~ The fast growth of West Germany in the 1950s, helped by Erhard's new currency and Marshall aid.
+Why was the Berlin Wall built? ~~ To stop skilled people from leaving the East. Over 2.5 million had gone by 1961.
+What was Ostpolitik? ~~ Willy Brandt's policy of better relations with the East. It led to the Basic Treaty of 1972.
+How was Germany reunited? ~~ Protests and Gorbachev's policy opened the wall on 9 November 1989. Kohl led the way to unity on 3 October 1990.
+What was de-Nazification? ~~ Removing Nazis and Nazi ideas from German life.
+Who became the first Chancellor of West Germany in 1949? ~~ Konrad Adenauer.
+Who led the Communists in East Germany in the early 1950s? ~~ Walter Ulbricht.
+What was the Stasi? ~~ The secret police of East Germany.
+What happened in East Germany on 17 June 1953? ~~ Workers rose up and were crushed by Soviet tanks.
+When did the Berlin Blockade begin? ~~ June 1948.
+How did the West supply Berlin during the blockade? ~~ By air.
+When was the Berlin Wall opened? ~~ November 1989.
+Which part of Berlin was run by the USA, Britain and France? ~~ West Berlin.
+What was "Ostpolitik"? ~~ A policy of better relations with the East.
+Which West German chancellor is linked with Ostpolitik? ~~ Willy Brandt.
+Who was the chancellor of West Germany when Germany was reunited? ~~ Helmut Kohl.
+Which town on the Rhine became the capital of West Germany? ~~ Bonn.
+Which alliance did West Germany join in 1955? ~~ NATO.
+What problems did Germans face in 1945–47? ~~ Ruined cities, hunger and millions of refugees.
+How did the Allies carry out de-Nazification? ~~ They used trials, questionnaires and lessons on democracy.
+Why was de-Nazification not completed in the western zones? ~~ Skilled people were needed, and the Cold War became more important.
+How did de-Nazification differ in the Soviet zone? ~~ Land and factories were taken from owners, and communists took top posts.
+How did the Marshall Plan affect West Germany? ~~ It helped to pay for new factories and trade.
+How did life differ for people in East and West Germany by 1955? ~~ The West had more goods and freedom, while the East had secure jobs but little choice.
+Why did many people leave East Germany before 1961? ~~ They wanted more freedom and a better standard of living.
+What did the Western powers do in June 1948 that angered Stalin? ~~ They brought a new currency into their zones.
+Why did Stalin blockade Berlin? ~~ He hoped to force the West out of the city.
+What was one result of the Berlin crisis? ~~ The West formed NATO in 1949.
+Why was the Warsaw Pact formed in 1955? ~~ West Germany had been allowed to join NATO.
+
+## 2C.1
+How did Stalin win the struggle for power? ~~ He used his post as General Secretary to place his supporters, and he played his rivals off against each other.
+What was collectivisation, and what were its results? ~~ Farms were joined and run by the state. Kulaks were removed and millions died in the famine of 1932–33.
+What did the Five Year Plans achieve? ~~ Huge growth in coal, steel and power, but poor quality and few goods for people.
+How did Stalin control people? ~~ Purges, the NKVD, the Gulag, propaganda and the cult of Stalin.
+How did life change for women? ~~ Many more worked and learned to read, but they still did the housework, and divorce became harder in 1936.
+Who won the struggle to lead the USSR after Lenin's death? ~~ Stalin.
+What post did Stalin hold in the Communist Party from 1922? ~~ General Secretary.
+What did Lenin say about Stalin in his Testament? ~~ He was too rude and should be removed.
+What was "socialism in one country"? ~~ Stalin's idea of making the USSR strong first.
+What was the Gulag? ~~ The system of labour camps.
+What was the name of Stalin's secret police in the 1930s? ~~ NKVD.
+What were the show trials? ~~ Public trials of leading communists who confessed to false crimes.
+Whose murder in 1934 helped to start the Purges? ~~ Kirov.
+What is a cult of personality? ~~ Making a leader seem like a god or hero.
+Which city was named after Stalin? ~~ Stalingrad.
+What was collectivisation? ~~ Joining small farms into large ones run together.
+What was a kolkhoz? ~~ A collective farm.
+Who were the kulaks? ~~ Richer peasants.
+When did the first Five Year Plan begin? ~~ 1928.
+What did the Five Year Plans aim to do? ~~ Build up industry quickly.
+Who was Alexei Stakhanov? ~~ A coal miner praised as a model worker.
+What does "industrialisation" mean? ~~ Building up factories and heavy industry.
+What was Gosplan? ~~ The state planning body that set targets.
+Which area suffered most in the famine of 1932 to 1933? ~~ Ukraine.
+What was the "dizzy with success" article of 1930 about? ~~ Slowing down collectivisation.
+How did Stalin use his post as General Secretary? ~~ He gave jobs to people who would support him.
+How did Stalin trick Trotsky at the time of Lenin's funeral? ~~ He gave him the wrong date so that he was absent.
+Why was Trotsky not popular with many in the party? ~~ He was thought to be arrogant and had joined late.
+Why did Stalin purge the army in 1937 to 1938? ~~ He feared that its leaders might turn against him.
+What effect did the purge of the army have? ~~ The army lost many skilled officers before the German invasion.
+
+## 2C.2
+Why was the USSR unready in 1941? ~~ Stalin ignored warnings, trusted the Nazi-Soviet Pact and had purged the army.
+Name three key events on the Eastern Front. ~~ The siege of Leningrad, the defence of Moscow (1941) and Stalingrad (1942–43).
+How did the USSR rebuild after the war? ~~ The fourth Five Year Plan put heavy industry first. Goods were taken from Germany.
+What was the Warsaw Pact? ~~ A military alliance of the USSR and eastern Europe, set up in 1955 in answer to NATO.
+What was the "Second Cold War"? ~~ The rise in tension from 1979, after the invasion of Afghanistan and with Reagan's arms spending.
+What does the term "Cold War" mean? ~~ A state of tension without direct fighting.
+What was the Truman Doctrine? ~~ A US promise to help countries that resisted communism.
+When did the Berlin Blockade begin? ~~ June 1948.
+Which countries made up the Grand Alliance of 1941? ~~ The USA, the USSR and Britain.
+What was a satellite state? ~~ A country under Soviet influence.
+Who was leader of the USSR during the Cuban Missile Crisis? ~~ Khrushchev.
+Which country did the USSR invade in December 1979? ~~ Afghanistan.
+What was the code name for the German attack on the USSR in June 1941? ~~ Operation Barbarossa.
+Which Soviet city was under siege for almost 900 days? ~~ Leningrad.
+What did Soviet people call the war against Germany? ~~ The Great Patriotic War.
+Which Soviet general led the defence of Moscow and the capture of Berlin? ~~ Zhukov.
+What did "scorched earth" mean? ~~ Destroying anything that could be useful to the enemy.
+What does "arms race" mean? ~~ Rivals compete to have more and better weapons.
+When did the USSR test its first atom bomb? ~~ 1949.
+Which Soviet craft became the first satellite in space in 1957? ~~ Sputnik.
+Why did Stalin want control of eastern Europe? ~~ To protect the USSR from another invasion.
+How did the atom bomb increase tension? ~~ Stalin was angry that he had not been fully told about it.
+How did Stalin react to the Marshall Plan? ~~ He stopped eastern European countries from taking part.
+Why did Stalin blockade Berlin? ~~ He hoped to force the West out of the city.
+Why was the Warsaw Pact formed in 1955? ~~ West Germany had been allowed to join NATO.
+How did the USSR develop its nuclear weapons by 1953? ~~ It tested an atom bomb in 1949 and a hydrogen bomb in 1953.
+Why was the Berlin Wall built? ~~ To stop people from leaving East Germany for the West.
+Why did Cuba turn to the USSR? ~~ The USA stopped buying its sugar and became hostile.
+Why did Khrushchev put missiles in Cuba? ~~ To defend Cuba and to balance US missiles in Turkey.
+Why did the USSR want détente by 1970? ~~ It needed to spend less on arms and feared China.
+
+## 2C.3
+What was de-Stalinisation? ~~ Khrushchev's attack on Stalin's cult and terror from 1956. Prisoners were freed and Stalingrad was renamed.
+Why did Khrushchev fall in 1964? ~~ His farm plans failed, Cuba had been embarrassing, and party leaders disliked his sudden changes.
+What do perestroika and glasnost mean? ~~ Perestroika: restructuring the economy. Glasnost: openness and more free speech.
+How did communism end in eastern Europe? ~~ In 1989 people protested, and Gorbachev did not send in troops. Governments fell one after another.
+How did the USSR end? ~~ The coup of August 1991 failed, republics left, and Gorbachev resigned on 25 December 1991.
+Who was the reforming leader of Hungary in 1956? ~~ Imre Nagy.
+Who became leader of Czechoslovakia in January 1968? ~~ Alexander Dubcek.
+Who was Soviet leader during the Prague Spring? ~~ Leonid Brezhnev.
+What was the Brezhnev Doctrine? ~~ The USSR would act if communism was in danger in any satellite.
+Who became leader of the USSR in 1985? ~~ Mikhail Gorbachev.
+What does "glasnost" mean? ~~ Openness.
+What does "perestroika" mean? ~~ Restructuring.
+When was the Berlin Wall opened? ~~ November 1989.
+What was Solidarity? ~~ A trade union in Poland.
+When was the Warsaw Pact ended? ~~ 1991.
+Who became the most powerful politician in Russia after the coup of 1991? ~~ Boris Yeltsin.
+What did "de-Stalinisation" mean? ~~ Moving away from Stalin's methods and his cult.
+What was the "Virgin Lands" scheme? ~~ Ploughing up new land in places such as Kazakhstan.
+Who led the Soviet Union from 1964 to 1982? ~~ Leonid Brezhnev.
+Who were the two old and ill leaders of the years 1982 to 1985? ~~ Andropov and Chernenko.
+Who became the first person in space in April 1961? ~~ Yuri Gagarin.
+What did Khrushchev do in his "secret speech" of 1956? ~~ He criticised Stalin's crimes.
+Why did Hungarians protest in October 1956? ~~ They hated Soviet control, the secret police and shortages.
+Which decision by Nagy did Khrushchev refuse to accept? ~~ Leaving the Warsaw Pact.
+What reforms did Dubcek make? ~~ Less censorship and more freedom to criticise the government.
+Why did Brezhnev decide to invade Czechoslovakia? ~~ He feared that reform would spread and weaken the Warsaw Pact.
+Why did Gorbachev want better relations with the West? ~~ The Soviet economy could not afford the arms race.
+What did Gorbachev's "new thinking" mean for eastern Europe? ~~ The USSR would no longer use force to keep communists in power.
+Why did the Berlin Wall open in November 1989? ~~ Huge protests and the opening of other borders left leaders with no choice.
+What happened to the Baltic states in 1990? ~~ They said that they were independent from the USSR.
+
+## 2D.1
+Why was there a General Strike in 1926? ~~ Mine owners wanted lower pay and longer hours, and the TUC called other workers out in support.
+Why did it fail? ~~ The government had volunteers and supplies ready, and the TUC gave in after nine days.
+What was the Means Test? ~~ A check on a family's income and belongings, which could cut the dole.
+What was the Jarrow Crusade? ~~ A march to London in October 1936 by 200 men after their shipyard had closed.
+Which areas did well, and which did badly, in the 1930s? ~~ Well: the Midlands and South East, with new industries. Badly: South Wales, the North East and Scotland.
+What did Lloyd George promise soldiers in 1918? ~~ Homes fit for heroes.
+Which war memorial was put up in Whitehall, London, in 1920? ~~ The Cenotaph.
+Which disease killed over 200,000 people in Britain in 1918 and 1919? ~~ Spanish flu.
+Which workers did the General Strike support? ~~ Coal miners.
+How many days did the General Strike last? ~~ Nine.
+Who was prime minister during the General Strike? ~~ Stanley Baldwin.
+What did TUC stand for? ~~ Trades Union Congress.
+Who became the first woman to take a seat in the House of Commons in 1919? ~~ Nancy Astor.
+Which treaty of December 1921 set up the Irish Free State? ~~ The Anglo-Irish Treaty.
+What was the "dole"? ~~ Money paid to people without a job.
+Which industry had closed in Jarrow? ~~ Shipbuilding.
+Which areas suffered most from unemployment in the 1930s? ~~ South Wales, the North East and central Scotland.
+Which new industry grew around Oxford and Birmingham? ~~ Car making.
+Which kind of home entertainment had reached most British homes by 1939? ~~ The radio.
+Which union leader used the slogan "Not a penny off the pay, not a minute on the day"? ~~ A. J. Cook.
+Why were many people disappointed with "homes fit for heroes"? ~~ Building was cut back when money ran short in 1921.
+Why did Britain lose markets for its goods after 1918? ~~ Other countries had built their own industries during the war.
+What did the Unemployment Insurance Act of 1920 do? ~~ It gave more workers a payment for some weeks if they lost their jobs.
+What did Red Friday in 1925 mean for the coal industry? ~~ The government gave money for nine months to keep up wages.
+Why did the government manage well in the General Strike? ~~ It had prepared with volunteers, lorries and stores of coal.
+Which newspaper did the government print during the strike? ~~ The British Gazette.
+What was one result of the General Strike for trade unions? ~~ Membership fell, and strikes in sympathy were banned in 1927.
+Why was there fighting in Ireland in the years 1919 to 1921? ~~ The IRA wanted independence from Britain.
+Who were the "Black and Tans"? ~~ Former soldiers who were sent to help the police in Ireland.
+How did the Irish treaty divide the country? ~~ Six counties in the north stayed in the United Kingdom.
+
+## 2D.2
+Name four ways in which civilians were protected in the war. ~~ Shelters, blackout, evacuation and gas masks.
+How did the government feed people in the war? ~~ Rationing, Dig for Victory and the Women's Land Army.
+What were Beveridge's five giants? ~~ Want, disease, ignorance, squalor and idleness.
+What did Labour do in 1945–51? ~~ It set up the NHS and National Insurance, nationalised coal and railways, and built over a million homes.
+Why was life still hard after 1945? ~~ Britain was in debt, rationing went on, and there were too few homes.
+What was the Blitz? ~~ The heavy bombing of British cities in 1940 and 1941.
+What was an Anderson shelter? ~~ A steel shelter buried in the garden.
+What was a Morrison shelter? ~~ A steel cage used indoors, often as a table.
+What was a V1? ~~ A flying bomb with an engine.
+What was a V2? ~~ A rocket that gave no warning.
+When did V2 rockets begin to hit London? ~~ September 1944.
+What was the blackout? ~~ Hiding all lights at night so that bombers could not see.
+What did ARP stand for? ~~ Air Raid Precautions.
+What did "Dig for Victory" ask people to do? ~~ Grow their own food.
+What was evacuation? ~~ Moving children and others to safer places.
+What was the job of an air raid warden? ~~ To check the blackout and help during raids.
+Who became prime minister in May 1940? ~~ Winston Churchill.
+What was rationing? ~~ A fair share of food for each person, fixed by law.
+Whose report of 1942 listed five "giants" that had to be beaten? ~~ William Beveridge.
+Which minister set up the National Health Service in 1948? ~~ Aneurin Bevan.
+Which party won the general election of July 1945? ~~ Labour.
+Who was prime minister in the years 1945 to 1951? ~~ Clement Attlee.
+What was the Women's Land Army? ~~ Women who worked on farms.
+Which industry was nationalised on 1 January 1947? ~~ Coal.
+What age did the school leaving age rise to in 1947? ~~ 15.
+Why were people warned about "careless talk"? ~~ Enemy spies might hear useful information.
+Why did the government censor photographs of bomb damage? ~~ It did not want to harm morale or help the enemy.
+How did theatres and cinemas help Londoners? ~~ They gave people a break from worry and kept up morale.
+What was the aim of the Dig for Victory campaign? ~~ To grow more food at home, because ships were being sunk.
+Why were the first months of the war called the "Phoney War"? ~~ There was little fighting or bombing in Britain.
+
+## 2D.3
+What was the "permissive society"? ~~ The time from the 1960s when laws and attitudes became more relaxed, for example on abortion, divorce and gay men.
+What were the main problems of the 1970s? ~~ Inflation, strikes, the three-day week, the Troubles and the Winter of Discontent.
+What did Mrs Thatcher do to the economy? ~~ She cut state spending, sold state firms, limited the unions and let tenants buy council homes.
+Why did the miners lose the strike of 1984–85? ~~ Coal had been stored, no national vote was held, some miners kept working, and the police were used in large numbers.
+Why did Mrs Thatcher fall from power in 1990? ~~ The poll tax, arguments over Europe and fear in her party of losing the next election.
+Which group from Liverpool became world famous in the 1960s? ~~ The Beatles.
+What did Mods like to ride? ~~ Scooters.
+Which law of 1970 said that women must get the same pay for the same work? ~~ The Equal Pay Act.
+Which law of 1975 banned unfair treatment of women at work and in education? ~~ The Sex Discrimination Act.
+Who became Britain's first woman prime minister in 1979? ~~ Margaret Thatcher.
+Which country invaded the Falkland Islands in April 1982? ~~ Argentina.
+Who led the National Union of Mineworkers in the strike of 1984 to 1985? ~~ Arthur Scargill.
+What does "privatisation" mean? ~~ Selling state-owned firms to private owners.
+Which tax, brought in for England in 1990, helped to end Thatcher's time in power? ~~ The poll tax.
+What was the "Winter of Discontent"? ~~ A time of many strikes in 1978 and 1979.
+What name is given to the violence in Northern Ireland from the late 1960s? ~~ The Troubles.
+Which party wants an independent Scotland? ~~ The SNP.
+Which party campaigns for the interests of Wales? ~~ Plaid Cymru.
+Which ship brought people from the Caribbean to Britain in June 1948? ~~ Empire Windrush.
+Which law first made racial discrimination in public places illegal, in 1965? ~~ The Race Relations Act.
+What did many council tenants gain from 1980? ~~ The right to buy their homes.
+Which firm did the government sell to the public in 1984? ~~ British Telecom.
+Which group of workers went on strike for a year from March 1984? ~~ Miners.
+What was a "yuppie" in the 1980s? ~~ A young worker in a well-paid city job.
+Why did the teenager become important to shops in the 1950s? ~~ Young people had jobs and money to spend.
+Why did some people dislike the "permissive society"? ~~ They thought that morals were getting worse.
+Which home secretary supported many of the reforms of the 1960s? ~~ Roy Jenkins.
+What did the Divorce Reform Act of 1969 allow? ~~ Divorce when a marriage had broken down.
+How did the Pill change women's lives? ~~ They could choose when to have children.
+Why did public workers strike in the Winter of Discontent? ~~ The government had set a 5% limit on pay rises.
+
+## 2E.1
+Name three ways in which Saxon communities enforced the law. ~~ Tithings, the hue and cry, and swearing oaths in court.
+Name the main types of trial by ordeal. ~~ Hot iron, hot water, cold water and blessed bread. The Normans added combat.
+What changed and what stayed the same after 1066? ~~ Changed: Forest Laws, no wergild, harsher punishments, Church courts. Same: tithings, hue and cry, ordeals.
+Give three ways to avoid the king's justice. ~~ Sanctuary, benefit of clergy and leaving the area.
+What are the five main aims of punishment? ~~ Deterrence, retribution, removal, reform and payment to the victim.
+What was a tithing? ~~ A group of ten men who were responsible for each other.
+What did people have to do in a hue and cry? ~~ Join in the chase to catch a criminal.
+What was wergild? ~~ Money paid to a victim or their family.
+What was trial by ordeal meant to show? ~~ God's judgement on guilt or innocence.
+Which type of ordeal was used for priests? ~~ Trial by blessed bread.
+What new type of trial by ordeal did the Normans bring in? ~~ Trial by combat.
+What was sanctuary? ~~ Protection from arrest in a church.
+What was benefit of clergy? ~~ The right of churchmen to be tried in Church courts.
+What was the Norman "murdrum" fine? ~~ A fine paid by an area if a Norman was killed there.
+What were the Forest Laws? ~~ Rules that kept large areas for the king's hunting.
+What crime was hunting the king's deer? ~~ Poaching.
+What was the role of a constable from the late 1200s? ~~ To keep the peace in a local area without pay.
+What replaced trial by ordeal? ~~ Trial by jury.
+What was the job of a Justice of the Peace from 1361? ~~ To hear minor cases and keep order in a county.
+What is a deterrent? ~~ A punishment that puts others off crime.
+What does retribution mean? ~~ Making a criminal suffer for what they did.
+Which crime was seen as the most serious, because it was against the king? ~~ Treason.
+What were the stocks and the pillory used for? ~~ Public humiliation.
+What was a crime against the Church's teaching called? ~~ Heresy.
+Why did tithings work well in Saxon England? ~~ Villages were small, so everyone knew each other.
+Why was wergild introduced? ~~ To stop families from taking revenge on each other.
+What does the system of wergild show about Saxon society? ~~ People's lives were given different values based on rank.
+Why did William I use harsher punishments? ~~ He wanted to show his power and to stop rebellion.
+Why did ordinary people hate the Forest Laws? ~~ They were punished for taking food and wood that they had always used.
+What was a "social crime"? ~~ A crime that many people did not think was really wrong.
+
+## 2E.2
+Name three crimes that grew in importance between 1500 and 1700. ~~ Heresy, vagrancy and witchcraft (also smuggling).
+What was the timeline of the Gunpowder Plot? ~~ James disappoints Catholics (1603–04), letter to Monteagle (October 1605), Fawkes found (5 November), plotters executed (January 1606).
+Give four reasons for the witch-hunts of 1645–47. ~~ Matthew Hopkins, the Civil War, hard times, and religious fear.
+How did the authorities treat vagrants in 1547 and in 1601? ~~ 1547: slavery for two years. 1601: help for those unable to work and punishment for those who refused.
+What was new in punishment and what was the same by 1700? ~~ New: transportation and more crimes with the death penalty. Same: public punishment meant to frighten others.
+What does heresy mean? ~~ Holding religious beliefs that go against the official Church.
+What was a vagabond? ~~ A homeless person without work.
+Who was known as the "Witchfinder General"? ~~ Matthew Hopkins.
+Who was the leader of the Gunpowder Plotters? ~~ Robert Catesby.
+What was transportation? ~~ Sending criminals to a colony such as North America.
+What was the "Bloody Code"? ~~ A system in which many crimes were punished by death.
+Which king wrote a book about witchcraft called Demonologie? ~~ James I.
+What was a night watchman's job? ~~ To patrol the streets after dark.
+What was a thief-taker? ~~ A person who was paid a reward for catching criminals.
+What was a house of correction, such as Bridewell? ~~ A place where vagrants and others were made to work.
+What was smuggling? ~~ Bringing goods into the country without paying tax.
+How were heretics often executed? ~~ By burning.
+What did the Vagrancy Act of 1547 allow? ~~ Vagrants could be made into slaves for two years.
+Which monarch burned nearly 300 Protestants for heresy? ~~ Mary I.
+What change was made to benefit of clergy in the Tudor period? ~~ It could not be used for the most serious crimes.
+Who found the gunpowder under Parliament in 1605? ~~ Men sent by the king's ministers.
+Where were most transported criminals sent in the 1600s? ~~ North America.
+What was a "familiar" said to be? ~~ An animal that helped a witch.
+Why did heresy become a more common crime in the sixteenth century? ~~ The official religion of England changed several times.
+Why were vagabonds seen as a threat? ~~ They were blamed for crime and for being lazy.
+Why did the number of vagrants grow in the sixteenth century? ~~ The population rose, prices went up and there was not enough work.
+How did the closing of the monasteries affect the poor? ~~ They lost a source of food and shelter.
+How did the Poor Laws treat different kinds of poor people? ~~ They helped those who could not work and punished those who would not.
+Why did poaching and smuggling count as social crimes? ~~ Many ordinary people did not think that they were wrong.
+Why did accusations of witchcraft increase in the seventeenth century? ~~ Religious fear, economic problems and war made people look for someone to blame.
+
+## 2E.3
+Name three crimes linked with the eighteenth century. ~~ Highway robbery, poaching and smuggling.
+Put these in order: CID, Bow Street Runners, Metropolitan Police, Police Act. ~~ Bow Street Runners (1749), Metropolitan Police (1829), Police Act (1856), CID (1878).
+Compare John Howard with Elizabeth Fry. ~~ Howard inspected prisons and wrote a report (1777). Fry worked with women at Newgate from 1813.
+What were Peel's three main reforms? ~~ Fewer capital crimes, the Gaols Act (1823) and the Metropolitan Police (1829).
+What happened to the Tolpuddle Martyrs? ~~ Six farm workers in Dorset were transported to Australia in 1834 for a secret oath, and pardoned in 1836 after protests.
+What was a highway robber? ~~ A person who robbed travellers on the roads.
+Who was a famous highway robber who was hanged in 1739? ~~ Dick Turpin.
+Who set up the Bow Street Runners? ~~ Henry Fielding.
+Who set up the Metropolitan Police? ~~ Robert Peel.
+What does CID stand for? ~~ Criminal Investigation Department.
+Where were the Tolpuddle Martyrs from? ~~ Dorset.
+What were the Tolpuddle Martyrs punished for? ~~ Swearing a secret oath.
+Where were the Tolpuddle Martyrs sent? ~~ Australia.
+Which prison opened in London in 1842 with the separate system? ~~ Pentonville.
+Who worked to improve conditions for women in Newgate Prison? ~~ Elizabeth Fry.
+Who wrote a report in 1777 on the state of prisons? ~~ John Howard.
+What was the crank? ~~ A handle that prisoners turned for no useful purpose.
+What was a common nickname for the new police? ~~ Peelers.
+Which goods were often smuggled in the eighteenth century? ~~ Tea and brandy.
+What was the Black Act of 1723 mainly aimed at? ~~ Poachers.
+What was the separate system? ~~ Keeping prisoners alone in their own cells.
+Why did highway robbery increase in the eighteenth century? ~~ More people travelled and carried money on lonely roads.
+Why did highway robbery decline by the early nineteenth century? ~~ Roads were busier, mounted patrols were used and banks grew.
+Why did smuggling decline by the middle of the nineteenth century? ~~ Taxes on imports were cut, so there was less profit.
+Why did the government see the Tolpuddle Martyrs as dangerous? ~~ It feared that workers would join together and rebel.
+What was the public reaction to the punishment of the Tolpuddle Martyrs? ~~ There was a mass protest, and they were later pardoned.
+How did the Bow Street Runners work? ~~ They were a small team who looked for criminals and shared information.
+Why were many people against the idea of a police force? ~~ They thought that it would cost too much and limit their freedom.
+How did Peel make the police seem different from the army? ~~ They wore blue uniforms and carried only a truncheon.
+Why did juries often refuse to convict people under the Bloody Code? ~~ They thought that hanging was too harsh for small crimes.
+
+## 2E.4
+Name four crimes that are new or newly defined since 1900. ~~ Driving offences, cybercrime, race crime and drug offences.
+Compare conscientious objectors in 1916 and 1940. ~~ 1916: harsh tribunals, many in prison. 1940: fairer tribunals, more given other work.
+What were the main steps to the end of the death penalty? ~~ Evans (1950), Bentley (1953), Homicide Act (1957), five-year end (1965), made permanent (1969).
+How has crime changed since 1900? ~~ New crimes such as speeding, drug-dealing and cybercrime. Many are old crimes in new forms.
+What alternatives to prison are there now? ~~ Probation (from 1907), community service (from the 1970s), electronic tags and fines.
+Who was hanged in 1953 for his part in the murder of a policeman? ~~ Derek Bentley.
+What is Neighbourhood Watch? ~~ A group of local people who look out for crime.
+What is an open prison? ~~ A prison where trusted prisoners have more freedom.
+What is probation? ~~ Being watched and supported by an officer instead of prison.
+What were borstals? ~~ Special prisons for young offenders.
+What is cybercrime? ~~ Crime that uses computers and the internet.
+What scientific method was first used to catch a murderer in Britain in the 1980s? ~~ DNA evidence.
+What did police begin to use to identify people from 1901? ~~ Fingerprints.
+Which campaign group for prison reform is named after John Howard? ~~ The Howard League.
+What did the Race Relations Act of 1965 make illegal? ~~ Discrimination because of race.
+What is community service, first used in the 1970s? ~~ Unpaid work done by offenders to help others.
+What was the last year in which people were hanged in Britain? ~~ 1964.
+Which kind of evidence does CCTV provide? ~~ Video pictures.
+Which police officers began in Britain in 1914 to 1919? ~~ The first women.
+What radio-equipped vehicles did police begin to use in the twentieth century? ~~ Patrol cars.
+What is a hate crime? ~~ A crime against a person because of who they are.
+Who was the last woman to be hanged in Britain, in 1955? ~~ Ruth Ellis.
+What is a suspended sentence? ~~ A prison term that is served only if the person offends again.
+Why did driving offences become a new type of crime? ~~ Cars became common, and laws were needed to keep people safe.
+How is people trafficking similar to an older crime? ~~ It is like the slave trade, as people are moved and used for profit.
+Why have some crimes been called "old crimes in new forms"? ~~ New technology is used for theft, fraud and smuggling.
+Why did homosexuality stop being a crime between adult men in 1967? ~~ Attitudes in society had become more tolerant.
+How did the police become more specialised? ~~ Units were set up to deal with drugs, fraud and terrorism.
+How have computers helped the police? ~~ They can store and share information about crimes and suspects.
+Why did the police move from foot patrols to cars in the twentieth century? ~~ They could cover a larger area and reach crimes faster.
+
+## 2E.5
+Why was there so much crime in Liverpool? ~~ Fast growth, poverty, uncertain work, a busy port, drink and gangs.
+Who policed Liverpool before 1836? ~~ Night watchmen (the Charlies) in four districts, day constables and dock police.
+What happened in 1836? ~~ One paid force was set up under Michael Whitty, because of the Municipal Corporations Act of 1835.
+Give the dates of three special units. ~~ Detectives (1844), river police (1865) and mounted police (1886).
+How does Liverpool fit the national story? ~~ It shows the move from watchmen to a trained police force after Peel's reform of 1829.
+Which river runs beside Liverpool? ~~ The Mersey.
+Why did Liverpool grow so fast after 1750? ~~ It was a busy port.
+What were the night watchmen called? ~~ The Charlies.
+What did a night watchman carry? ~~ A lamp and a rattle.
+Which law of 1835 told towns to set up a police force? ~~ The Municipal Corporations Act.
+Who was the first head constable of Liverpool's police? ~~ Michael Whitty.
+Which law of 1856 brought in inspections of police forces? ~~ The County and Borough Police Act.
+Which kind of home did many of Liverpool's poor live in? ~~ Cellars and courts.
+What was the Irish disaster of 1845 to 1849 called? ~~ The Great Famine.
+What was a "court" in a Liverpool slum? ~~ A small yard with houses packed around it.
+What was a "crimp" in a port? ~~ A person who tricked or cheated sailors.
+Which part of the force was set up in 1886? ~~ The mounted police.
+What did detectives do? ~~ Looked into crimes in plain clothes.
+Who were the "High Rip" and the "Cornermen"? ~~ Street gangs.
+Which offence did Liverpool's police deal with most often? ~~ Being drunk.
+Why did the port attract crime? ~~ Goods and sailors with pay were easy targets.
+How did poverty lead to crime in Liverpool? ~~ People stole food, clothes and coal to live or to sell.
+Why was the work of dockers so uncertain? ~~ They were hired by the day or half-day, depending on the ships.
+Why were many children involved in crime? ~~ They were poor, often homeless, and could pick pockets easily.
+Why were the Charlies not very effective? ~~ Many were old, badly paid and few in number.
+What did Lieutenant Parlour do in Liverpool from 1830? ~~ He used ideas from the Metropolitan Police to improve the night watch.
+Why did the town change its force in 1836? ~~ A new law told elected councils to run a paid police force.
+What had policed Liverpool before 1836? ~~ Separate forces for the day, the night and the docks.
+What kind of person did Michael Whitty want in the police? ~~ Fit, sober men who could read and write.
+Why were so many early policemen sacked? ~~ They were drunk or broke the rules.
+
+## 2F.1
+Name three supernatural explanations of disease in the Middle Ages. ~~ A punishment from God, the position of the stars and planets, and evil spirits.
+Name three rational explanations of disease in the Middle Ages. ~~ The four humours, miasma, and Galen's theory of opposites for treatment.
+Who treated the sick in medieval England? ~~ Physicians, apothecaries, barber-surgeons, women at home and Church hospitals.
+Give three ways in which people tried to prevent illness. ~~ A healthy routine (regimen sanitatis), clean air, and prayer.
+What would you write about the Black Death in an exam answer? ~~ 1348–49, at least a third died, causes blamed on God and bad air, treatments failed.
+What were the four humours? ~~ Blood, phlegm, yellow bile and black bile.
+What did people think caused illness in the theory of the four humours? ~~ The humours were out of balance.
+What does "supernatural" mean? ~~ Beyond the laws of nature, such as God or magic.
+What was miasma? ~~ Bad air that was thought to cause disease.
+What was bloodletting? ~~ Removing blood to balance the humours.
+Who carried out most simple surgery in the Middle Ages? ~~ Barber-surgeons.
+What did an apothecary do? ~~ Mixed and sold medicines.
+What did doctors study in a sample of urine? ~~ Its colour, smell and even taste.
+Who ran most medieval hospitals? ~~ The Church.
+What was a buboe? ~~ A swelling in the armpit or groin.
+What were flagellants? ~~ People who whipped themselves to ask God's forgiveness.
+What was cauterisation? ~~ Burning a wound to seal it.
+Which Roman doctor's books were used to train physicians in the Middle Ages? ~~ Galen.
+What did the theory of opposites aim to do? ~~ Bring the humours back into balance.
+What was phlebotomy? ~~ Bloodletting.
+What was a common name for a mixture of up to 70 ingredients used against poison and disease? ~~ Theriaca.
+What did physicians use a zodiac chart for? ~~ To decide the best time for treatment.
+What was a regimen sanitatis? ~~ A set of instructions for staying healthy.
+What did purging mean? ~~ Making a patient vomit or empty the bowels.
+Why did the Church support Galen's ideas? ~~ They fitted the belief that God designed the body.
+Why did few doctors question Galen? ~~ The Church controlled learning and taught that he was right.
+What did Galen mean by treating with "opposites"? ~~ A cold illness should be treated with something hot.
+Why did Galen make mistakes about the human body? ~~ He mostly dissected animals.
+Why did medieval surgery often fail? ~~ Pain, bleeding and infection could not be controlled.
+What was the main purpose of most medieval hospitals? ~~ To give care, rest and prayer.
+
+## 2F.2
+Match the person to the work: Vesalius, Harvey, Sydenham. ~~ Vesalius: anatomy (1543). Harvey: circulation (1628). Sydenham: observing symptoms (1676).
+Give two reasons why Harvey's work did not help patients straight away. ~~ It did not explain the cause of disease, and it gave no new treatment.
+List four actions taken by the authorities in 1665. ~~ Shutting up houses, red crosses, searchers and watchmen, and bans on crowds.
+What stayed the same between c1250 and c1700? ~~ Bleeding, purging, herbs, prayer, belief in miasma, and care by women at home.
+What changed between c1500 and c1700? ~~ Knowledge of anatomy, printing, weaker Church control, the Royal Society, and more action by government.
+What does "Renaissance" mean? ~~ Rebirth.
+Who wrote The Fabric of the Human Body in 1543? ~~ Andreas Vesalius.
+What did Vesalius study by dissecting bodies? ~~ Anatomy.
+What did William Harvey discover? ~~ Blood circulates around the body.
+What did Harvey say the heart acted like? ~~ A pump.
+What was painted on the doors of plague houses? ~~ A red cross.
+What were the Bills of Mortality? ~~ Weekly lists of deaths in London.
+Who was called "the English Hippocrates" for his careful observation of patients? ~~ Thomas Sydenham.
+What was the journal of the Royal Society called? ~~ Philosophical Transactions.
+Which invention helped medical ideas to spread quickly from the late 1400s? ~~ The printing press.
+What was the theory of transference? ~~ The belief that an illness could be passed to something else.
+What was a pest house? ~~ A place for people with infectious diseases.
+What event of the 1530s closed most hospitals in England? ~~ The dissolution of the monasteries.
+What was iatrochemistry? ~~ Treating disease with chemicals.
+What did plague doctors put in the beaks of their masks? ~~ Sweet-smelling herbs.
+What did Vesalius find out about the human jaw? ~~ It is one bone and not two.
+Which English king supported the Royal Society? ~~ Charles II.
+Why did the printing press help medicine? ~~ New ideas could spread quickly and accurately.
+What did Vesalius prove about Galen? ~~ Galen had made mistakes about human anatomy.
+Why was Vesalius's book useful to doctors? ~~ It had detailed and accurate drawings.
+How did Harvey prove his ideas? ~~ He did experiments and careful measurements.
+Which older idea did Harvey's work challenge? ~~ The liver makes new blood all the time.
+Why did Harvey's discovery have little effect on treatment at first? ~~ It did not lead to any new cures.
+Why did some doctors oppose Harvey? ~~ He contradicted Galen, whom they trusted.
+What did Thomas Sydenham stress? ~~ Careful observation of each patient's symptoms.
+
+## 2F.3
+Give the date and importance of: vaccination, germ theory, chloroform. ~~ Vaccination 1796 (first safe prevention). Germ theory 1861 (cause of infection). Chloroform 1847 (ended pain).
+How are Pasteur, Koch and Lister linked? ~~ Pasteur found that germs cause decay and disease, Koch matched germs to diseases, and Lister killed germs in surgery.
+Give three things Florence Nightingale changed. ~~ Hygiene in hospitals, the training of nurses, and the design of wards.
+Why did the 1875 Public Health Act work better than the 1848 Act? ~~ The 1875 Act was compulsory. The 1848 Act let most towns choose.
+What were the two case studies in this period? ~~ Jenner and vaccination, and John Snow and cholera in London, 1854.
+Who developed vaccination? ~~ Edward Jenner.
+What disease did Jenner use to protect people from smallpox? ~~ Cowpox.
+Which Latin word does "vaccination" come from? ~~ Vacca, meaning cow.
+Who published germ theory in 1861? ~~ Louis Pasteur.
+What does germ theory say? ~~ Microbes cause decay and disease.
+What was spontaneous generation? ~~ The idea that rotting matter creates germs.
+What nationality was Robert Koch? ~~ German.
+Which disease's microbe did Koch find in 1882? ~~ Tuberculosis.
+What did Koch use so that he could see bacteria clearly? ~~ Dyes to stain them.
+What does an anaesthetic do? ~~ Stops a patient from feeling pain.
+Who first used chloroform in childbirth? ~~ James Simpson.
+Which chemical did Lister use as an antiseptic? ~~ Carbolic acid.
+What does "aseptic surgery" mean? ~~ Germs are kept out of the operating room.
+What disease came to Britain in 1831 and killed thousands? ~~ Cholera.
+How is cholera spread? ~~ By dirty water.
+Who linked cholera to the Broad Street pump in 1854? ~~ John Snow.
+What does "laissez-faire" mean? ~~ Government should leave things alone.
+What did Florence Nightingale write in 1859? ~~ Notes on Nursing.
+How did Jenner test his idea? ~~ He gave a boy cowpox and later tried to give him smallpox.
+Why did inoculators oppose Jenner? ~~ They would lose money if vaccination spread.
+How did the government support Jenner? ~~ It gave him £30,000 for his work.
+How did Pasteur prove germ theory? ~~ Liquid in swan-neck flasks did not go bad until air got in.
+Why did many doctors not accept germ theory at once? ~~ They could not see how tiny germs could kill a person.
+How was Koch's work different from Pasteur's? ~~ He matched particular microbes to particular diseases.
+Why was ether replaced by chloroform? ~~ Ether irritated the lungs and could catch fire.
+
+## 2F.4
+Put these in order: NHS, DNA, penicillin discovered, smoking linked to cancer. ~~ Penicillin discovered (1928), NHS (1948), smoking linked to cancer (1950), DNA (1953).
+What are the three main causes of illness that we now know about? ~~ Germs, genes and lifestyle.
+Give three ways of treating lung cancer. ~~ Surgery, radiotherapy and chemotherapy.
+Give three steps taken by government against smoking. ~~ A ban on TV adverts (1965), higher taxes and warnings, and a ban in enclosed public places (2007).
+What did Florey and Chain do that Fleming did not? ~~ They made penicillin pure, tested it on people, and got help for mass production.
+Who noticed that a mould killed bacteria in 1928? ~~ Alexander Fleming.
+What was the mould called? ~~ Penicillium.
+Who developed penicillin into a drug? ~~ Florey and Chain.
+What is an antibiotic? ~~ A drug that kills bacteria.
+Who discovered X-rays in 1895? ~~ Wilhelm Röntgen.
+Who carried out the first human heart transplant in 1967? ~~ Christiaan Barnard.
+What is keyhole surgery? ~~ Operating through very small cuts.
+Which minister set up the NHS? ~~ Aneurin Bevan.
+What is antibiotic resistance? ~~ When bacteria are no longer killed by a drug.
+What was Paul Ehrlich's "magic bullet" of 1909 called? ~~ Salvarsan 606.
+Which disease did Salvarsan 606 treat? ~~ Syphilis.
+Who described the shape of DNA in 1953? ~~ Watson and Crick.
+Whose X-ray pictures helped to show the shape of DNA? ~~ Rosalind Franklin.
+What was the aim of the Human Genome Project, which began in 1990? ~~ To map all the genes in human DNA.
+What did scientists link to lung cancer in 1950? ~~ Smoking.
+What was the first sulphonamide drug, found by Gerhard Domagk in 1932? ~~ Prontosil.
+What is chemotherapy? ~~ Using drugs to attack cancer.
+What was banned on television in Britain in 1965? ~~ Cigarette advertising.
+What part did chance play in the discovery of penicillin? ~~ Mould grew by accident on a dish of bacteria.
+Why did Fleming not turn penicillin into a drug? ~~ He could not make enough or get money to do it.
+Why did the USA pay for the mass production of penicillin? ~~ It joined the war and wanted to treat its soldiers.
+Who was Albert Alexander? ~~ A policeman who was the first patient given penicillin.
+What problem did early heart transplants face? ~~ The body rejected the new heart.
+How can radiation help patients? ~~ It can destroy cancer cells.
+Why did many doctors oppose the NHS at first? ~~ They feared losing income and independence.
+
+## 2F.5
+What was Ebenezer Howard's idea? ~~ A planned garden city that joined the best of town and country, with homes, jobs, gardens and a belt of farmland.
+Why is 1903 important? ~~ First Garden City Ltd was set up and bought the land at Letchworth.
+Why were there no pubs in Letchworth? ~~ The founders thought that drink harmed families. The first pub to sell alcohol in the centre opened in about 1962.
+How did Letchworth change after 1945? ~~ Council estates for people from London were built, and then private estates in the 1970s.
+How did it influence Britain? ~~ Its ideas shaped council estates after 1919, Welwyn, the new towns after 1946 and green belts.
+Who had the idea of the garden city? ~~ Ebenezer Howard.
+What did the idea of a garden city aim to join together? ~~ The best of town and country.
+Which two architects planned Letchworth? ~~ Raymond Unwin and Barry Parker.
+What did Letchworth have around it to stop it from growing too large? ~~ A belt of farmland.
+What was built at Sollershott Circus in about 1909? ~~ A roundabout, said to be the first in Britain.
+When was the permanent railway station opened? ~~ 1912.
+What were workers' homes at Letchworth usually built as? ~~ Cottages with gardens.
+What was the Cheap Cottages Exhibition of 1905 about? ~~ How to build good homes at a low cost.
+What was unusual about pubs in early Letchworth? ~~ None of them could sell alcohol.
+When did the first pub to sell alcohol open in the centre of the town? ~~ About 1962.
+Which kind of churches were strong in early Letchworth? ~~ Non-conformist.
+What came to Letchworth as well as homes? ~~ Factories.
+What was the corset factory in Letchworth called? ~~ The Spirella Building.
+What was the name of the body that ran the town from 1963? ~~ Letchworth Garden City Corporation.
+What took over the town's property in 1995? ~~ The Heritage Foundation.
+Which later garden city was also started by Howard? ~~ Welwyn.
+What is an "overspill" estate? ~~ Homes for people who move out of a crowded city.
+Why did Ebenezer Howard want new towns? ~~ Cities were crowded and unhealthy, while the countryside had few jobs.
+What was the title of Howard's book of 1898? ~~ To-morrow: A Peaceful Path to Real Reform.
+How did First Garden City Ltd pay for the town? ~~ People bought shares, and rents were used for the town.
+Why was the site at Letchworth chosen? ~~ The land was cheap and near to a railway line.
+Where were workers' cottages mostly built? ~~ Close to the factories and the centre.
+Where did many middle-class families live? ~~ In larger houses on the outskirts.
+How were factories kept from harming people's health? ~~ They were placed to the east, away from most homes.
+Why were houses built at only about 12 to the acre? ~~ To give light, fresh air and room for gardens.
+
+## 2G.1
+Compare Falkirk and Agincourt. ~~ Falkirk (1298): Edward I beat Scottish schiltrons with archers and cavalry. Agincourt (1415): Henry V beat French knights with archers, stakes and mud.
+Name three weapons that weakened the mounted knight. ~~ The longbow, the pike and, later, gunpowder weapons.
+Name three ways of raising an army in the Middle Ages. ~~ Feudal service, contracts for pay, and calling up local men.
+Give three ways in which war affected ordinary people. ~~ Taxes, purveyance and raids (also compulsory archery).
+What was the state of gunpowder weapons by 1500? ~~ Useful in sieges, but still slow and unsafe in battle.
+Which weapon could an English archer shoot up to about twelve times a minute? ~~ The longbow.
+What was a schiltron? ~~ A tight group of spearmen.
+Who led the Scots at Falkirk in 1298? ~~ William Wallace.
+Which king led the English at Falkirk? ~~ Edward I.
+Which king led the English at Agincourt? ~~ Henry V.
+What were men-at-arms? ~~ Trained soldiers in armour who could fight on horse or on foot.
+What was the feudal levy? ~~ An army raised from men who owed service in return for land.
+What does "mercenary" mean? ~~ A soldier who fights for pay for any side.
+What was a trebuchet? ~~ A machine that threw large stones.
+When was gunpowder first used in battle by English armies? ~~ In the fourteenth century.
+What did statutes tell all men to practise from the thirteenth century onwards? ~~ Archery.
+What does "infantry" mean? ~~ Soldiers who fight on foot.
+What does "cavalry" mean? ~~ Soldiers who fight on horses.
+What was a pike? ~~ A very long spear.
+What was purveyance? ~~ The king's right to take or buy food and goods for the army.
+What was a chevauchée? ~~ A raid through enemy land to burn and destroy.
+What was plate armour made of? ~~ Sheets of metal.
+What was scutage? ~~ Money paid by a knight to avoid fighting.
+Why was the longbow so effective? ~~ It could be shot fast, over a long distance, and could stop a charge.
+What was the main weakness of the crossbow compared with the longbow? ~~ It was slower to load.
+How did schiltrons help the Scots against cavalry? ~~ Horses would not charge at a wall of long spears.
+Why did the schiltrons fail at Falkirk? ~~ They could not move and were an easy target for archers.
+Why did the role of the mounted knight become less important? ~~ Infantry with pikes and longbows could defeat a charge.
+How did knights adapt to the threat of the longbow? ~~ They wore plate armour and often fought on foot.
+What effect did early cannon have on warfare? ~~ They were slow and unsafe in battle but became useful in sieges.
+
+## 2G.2
+What happened in each part of Naseby? ~~ Rupert broke one wing but rode on to the baggage. Cromwell won on the other and turned on the infantry. The king's army was captured.
+List the changes from longbow to bayonet. ~~ Longbow, matchlock musket with pikes, flintlock, then the bayonet, which replaced the pike.
+Give four features of the New Model Army. ~~ National, regular pay, strict discipline and drill, and officers chosen for skill.
+Why did people fear a standing army? ~~ A ruler could use it to rule without Parliament, and it had to be paid for with taxes.
+Give three effects of the Civil War on civilians. ~~ Goods and food taken, high taxes, and sieges that brought hunger and disease.
+What was a musket? ~~ A long gun that was fired from the shoulder.
+What was the job of a pikeman? ~~ To protect musketeers from cavalry.
+Which two sides fought at Naseby? ~~ Royalists and Parliament.
+What was the name of the army set up by Parliament in 1645? ~~ The New Model Army.
+Who was the commander of the New Model Army at Naseby? ~~ Sir Thomas Fairfax.
+Who led Parliament's cavalry on the right wing at Naseby? ~~ Oliver Cromwell.
+Who led the Royalist cavalry on the right wing at Naseby? ~~ Prince Rupert.
+What was a standing army? ~~ A permanent army that is kept in peacetime.
+What was a matchlock? ~~ A gun fired by a slow-burning cord.
+What was a flintlock? ~~ A gun fired by a spark from a stone.
+What is a bayonet? ~~ A blade fixed to the end of a gun.
+What were the Trained Bands? ~~ Local men who were given some military training.
+What was a dragoon? ~~ A soldier who rode to battle but usually fought on foot.
+What was impressment? ~~ Forcing men to join the army or navy.
+What does "billeting" mean? ~~ Making people house soldiers.
+What was a volley? ~~ Many guns being fired at the same time.
+What colour were the coats of the New Model Army? ~~ Red.
+What did soldiers in the New Model Army receive that many earlier soldiers did not? ~~ Regular pay and uniform training.
+Why did pikemen and musketeers fight side by side? ~~ Muskets were slow to load, so pikemen kept cavalry away.
+How did the bayonet change the infantry? ~~ Musketeers could defend themselves, so pikemen were no longer needed.
+Why was the flintlock better than the matchlock? ~~ It was quicker to fire and worked better in wet weather.
+How did infantry with muskets keep up a steady fire? ~~ They stood in rows, and each row fired in turn.
+Why did cavalry stay important in the seventeenth century? ~~ It could break up weak infantry and chase a beaten enemy.
+How did cavalry tactics change by the time of Naseby? ~~ Riders charged with swords and kept together under control.
+Why did people distrust a standing army? ~~ They feared that a ruler could use it against them.
+
+## 2G.3
+Compare Waterloo and Balaclava. ~~ Waterloo (1815): Wellington beat Napoleon with squares, a ridge and Prussian help. Balaclava (1854): famous for the Light Brigade and confused orders.
+List the main changes in guns from 1700 to 1900. ~~ Flintlock musket, rifled barrel, breech-loading rifle, magazine rifle and machine gun.
+Name four of Cardwell's reforms. ~~ No purchase of commissions, short service, local regiments, and no flogging in peacetime.
+How did news of war change? ~~ The telegraph, reporters such as Russell, Fenton's photographs and cheap newspapers brought war to the public.
+How did industry change war? ~~ Mass-produced weapons, railways, steamships and the telegraph.
+Who led the British army at Waterloo? ~~ The Duke of Wellington.
+Who led the French at Waterloo? ~~ Napoleon.
+What happened in the Charge of the Light Brigade? ~~ Cavalry rode straight at Russian guns by mistake.
+Who reported on the Crimean War for The Times? ~~ William Howard Russell.
+Who took famous photographs of the Crimean War? ~~ Roger Fenton.
+Which Secretary of State for War reformed the army between 1868 and 1874? ~~ Edward Cardwell.
+What was purchase of commissions? ~~ Rich men could buy their rank as officers.
+What was the infantry square used for? ~~ Defence against cavalry.
+What is a rifle? ~~ A gun with grooves in the barrel that make the bullet spin.
+What was the Maxim gun? ~~ A machine gun.
+What does "conscription" mean? ~~ Forcing men by law to join the armed forces.
+Which war was fought in South Africa from 1899 to 1902? ~~ The Boer War.
+What does "artillery" mean? ~~ Large guns.
+Which form of transport took troops and supplies to ports quickly in the nineteenth century? ~~ Railways.
+What was the farm at Waterloo that British troops held for most of the day? ~~ Hougoumont.
+Which allied army arrived late in the day to help Wellington at Waterloo? ~~ The Prussians.
+What was "the thin red line" at Balaclava? ~~ A line of Highland infantry who stopped Russian cavalry.
+How did rifles change the way in which infantry fought? ~~ Men could hit targets much further away, so lines spread out.
+Why did breech-loading guns make a difference? ~~ Soldiers could load faster and while lying down.
+How did artillery improve by the end of the nineteenth century? ~~ Shells exploded, and guns could fire further and faster.
+Why did cavalry become less effective by 1900? ~~ Modern rifles and machine guns could stop a charge.
+Why did Wellington place many of his men behind a ridge at Waterloo? ~~ To protect them from French cannon.
+Why did the French cavalry fail at Waterloo? ~~ It could not break British infantry squares without support.
+What part did the Prussians play at Waterloo? ~~ They attacked the French side and turned the battle into a clear victory.
+Why did the Charge of the Light Brigade happen? ~~ An order was unclear and was passed on badly.
+
+## 2G.4
+Compare the Somme with Iraq in 2003. ~~ The Somme: mass armies, trenches, over 400,000 British casualties. Iraq: small professional army, guided weapons, then insurgents.
+Give the dates of conscription and National Service in Britain. ~~ Conscription 1916–1919 and 1939–1945, then National Service until the last call-ups in 1960.
+Name five new weapons since 1900. ~~ Tanks, gas, bombers, the atomic bomb and guided missiles.
+Name five ways in which civilians were affected by total war. ~~ Bombing, rationing, conscription, war work and censorship.
+Why did people protest against the Iraq War? ~~ They doubted that Iraq had weapons of mass destruction, and there was no clear UN agreement.
+Who was the British commander at the Somme? ~~ Douglas Haig.
+When did tanks first appear in battle? ~~ September 1916.
+Which gas was first used by the Germans in April 1915? ~~ Chlorine.
+What was radar used for in the Second World War? ~~ To find enemy aircraft.
+Which weapon was dropped on Hiroshima in 1945? ~~ An atomic bomb.
+What does "Home Front" mean? ~~ The part played by civilians in wartime.
+What does DORA stand for? ~~ Defence of the Realm Act.
+What was rationing? ~~ Limiting how much food and goods each person could have.
+What does "propaganda" mean? ~~ Information used to influence what people think.
+What was a creeping barrage? ~~ Shell fire that moved forward just ahead of the infantry.
+What is guerrilla warfare? ~~ Small groups that use surprise attacks and then hide.
+What was Saddam Hussein? ~~ The ruler of Iraq.
+What are smart bombs? ~~ Bombs that are guided to a target.
+What was National Service? ~~ A period of compulsory service in the forces after the Second World War.
+What was the MAUD Committee of 1940 to 1941 about? ~~ Whether an atomic bomb could be made.
+What was a conscientious objector? ~~ A person who refused to fight for reasons of belief.
+Why did trenches appear on the Western Front in 1914? ~~ Machine guns and shells made it too dangerous to stay in the open.
+Why did the bombardment before the Somme fail? ~~ Many shells did not explode, and German dugouts were deep.
+What was a weakness of the first tanks? ~~ They were slow and often broke down.
+How did tactics improve during and after the Somme? ~~ Infantry, artillery, tanks and aircraft learned to work together.
+Why was conscription needed in 1916? ~~ Volunteers were no longer enough to replace losses.
+How did aircraft change warfare in the twentieth century? ~~ They could scout, bomb cities and support troops on the ground.
+How did nuclear weapons affect warfare after 1945? ~~ The danger of total destruction made the great powers avoid direct war.
+How did the role of women change during the world wars? ~~ Many took over jobs in factories, on farms and in transport.
+How did governments use censorship? ~~ They stopped news that might harm morale or help the enemy.
+
+## 2G.5
+Why was Chatham a good place for the navy? ~~ The Medway was sheltered, close to London and near the North Sea and the Dutch coast.
+What happened in 1667? ~~ The Dutch raided the Medway, burned ships and towed away the Royal Charles.
+Name five parts of the yard and what they did. ~~ Ropery (rope), sail loft (sails), mast ponds (timber), smithery (metal) and dry docks (repairs).
+How did the yard change in the 1800s? ~~ Steam power, metal mills, iron ships such as HMS Achilles (1863), three new basins and barracks (1897).
+Why did it close in 1984? ~~ The navy was smaller, the river was too shallow for large ships, and the government wanted to save money.
+Which Tudor king built up a permanent navy? ~~ Henry VIII.
+Which queen visited the new dockyard in 1573? ~~ Elizabeth I.
+What was a dry dock for? ~~ Repairing the bottom of a ship out of the water.
+What was made in the ropery? ~~ Rope for ships' rigging.
+What was made in the sail loft? ~~ Sails and flags.
+What were mast ponds used for? ~~ Keeping timber under water so that it did not crack.
+What happened in the forge or smithery? ~~ Metal was heated and shaped.
+Which famous ship was built at Chatham and launched in 1765? ~~ HMS Victory.
+Which country's fleet raided the Medway in June 1667? ~~ The Netherlands.
+What kind of ships were built at Chatham from 1908? ~~ Submarines.
+When did the dockyard close? ~~ 1984.
+What was built in 1897 for sailors to live in? ~~ Naval barracks.
+What can visitors find at the dockyard today? ~~ A museum.
+Which other dockyard stood at the mouth of the Medway? ~~ Sheerness.
+Which new town grew up beside the dockyard from the 1690s? ~~ Brompton.
+What new kind of power was used in the sawmill of 1814? ~~ Steam.
+Which kind of ships' armour was used in the 1860s? ~~ Iron plates.
+Why was the Medway a good place for the fleet? ~~ It was sheltered, close to London and near the enemy coasts.
+Why did Henry VIII need dockyards? ~~ He built a navy because he feared attack from France and Spain.
+Why was the 1667 raid such a shock? ~~ Dutch ships burned the fleet and towed away the Royal Charles.
+What was the Anchor Wharf storehouse used for? ~~ Keeping huge amounts of rope, sails and other stores.
+Why was the ropery so long? ~~ Ropes for large ships had to be made in one straight piece.
+Why did ships need so much rope? ~~ A large warship used about 20 miles of it or more.
+What did the arrival of steam change in the yard? ~~ Machines cut timber and made metal parts much faster.
+Why did screw propellers and iron armour lead to new docks? ~~ Ships became much larger and heavier than before.
+
+## 2H.1
+What were holy days? ~~ Days off work set by the Church, with feasts, plays, games and fairs. The word "holiday" comes from them.
+What were mystery plays? ~~ Bible stories acted by town guilds, often on wagons.
+Why did kings ban football? ~~ It was violent, and it took men away from archery practice.
+How did rich people spend their leisure time? ~~ Hunting, hawking, tournaments, feasts, and music from minstrels.
+Name three cruel entertainments. ~~ Bull-baiting, bear-baiting and cockfighting. Public executions drew crowds too.
+What did the word "holiday" first mean? ~~ A holy day.
+What was a saga? ~~ A long story about heroes.
+What did mystery plays tell? ~~ Stories from the Bible.
+Who paid for and acted in many mystery plays? ~~ Town guilds.
+What did miracle plays show? ~~ The lives of saints.
+Who were mummers? ~~ People in masks who acted short plays.
+What was a tournament? ~~ A contest between knights.
+What was jousting? ~~ Two knights charged with lances.
+What was medieval mob football like? ~~ Violent, with few rules.
+What sport were men told to practise on Sundays? ~~ Archery.
+Who was a minstrel? ~~ A travelling singer and player.
+What was a jester's job? ~~ To make a lord and guests laugh.
+Which instrument is played with strings? ~~ The lute.
+What did monks sing in church? ~~ Plainsong.
+What is hawking? ~~ Hunting with trained birds.
+Who could hunt deer in the royal forests? ~~ The king and those he allowed.
+What was cockfighting? ~~ Birds were made to fight each other.
+What were medieval toys often made of? ~~ Wood, clay and cloth.
+What was a pilgrimage? ~~ A journey to a holy place.
+Why was the Church important in medieval leisure? ~~ Holy days gave people time off work, and plays taught Bible stories.
+Why did kings ban football in the fourteenth century? ~~ It took men away from archery practice, and it was violent.
+Why did lords hold tournaments? ~~ They trained for war and showed off their skill and wealth.
+Why were mystery plays performed on wagons? ~~ They could move through the town so that many people could see them.
+Why did people like to hear sagas? ~~ Few could read, and the stories praised brave heroes.
+Why did many pilgrims enjoy their journey? ~~ They saw new places, met others and told stories on the way.
+
+## 2H.2
+What was built in London in 1576? ~~ The Theatre, the first building in London made for plays. The Globe followed in 1599.
+Why did Puritans dislike the theatre? ~~ They thought it led to sin, crime and missed church services.
+What happened to theatres in 1642 and 1660? ~~ Parliament closed them in 1642. Charles II let them open again in 1660, now with women actors.
+What was the Grand Tour? ~~ A long trip round Europe for rich young men to learn about art, languages and manners.
+What was the Book of Sports (1618)? ~~ James I's list of games that people could play on Sundays after church. Puritans hated it.
+What was the first building made for plays in London, in 1576? ~~ The Theatre.
+Which famous writer had a share in the Globe? ~~ William Shakespeare.
+Who played women's parts in Elizabethan theatres? ~~ Boys.
+Where did the poorest people stand to watch a play? ~~ In the pit.
+What were the people who stood in the pit called? ~~ Groundlings.
+Which religious group disliked theatres? ~~ Puritans.
+Which king opened the theatres again in 1660? ~~ Charles II.
+What was new on the stage after 1660? ~~ Women actors.
+Which sport did Henry VIII play at Hampton Court? ~~ Real tennis.
+Which town became known for horse racing under the Stuarts? ~~ Newmarket.
+Which king issued the Book of Sports in 1618? ~~ James I.
+What did rich people drink at spa towns for their health? ~~ Mineral water.
+What was a strolling player? ~~ An actor who travelled.
+What was bear-baiting? ~~ Dogs attacked a chained bear.
+What stringed instruments were popular at Tudor courts? ~~ Lutes and viols.
+Which Christmas activity did Puritans try to stop? ~~ Feasts and games.
+Why did theatres become popular under Elizabeth I? ~~ They were cheap and exciting, and the queen and nobles supported them.
+Why did Puritans oppose the theatre? ~~ They thought that it led people to sin and away from church.
+Why were theatres built outside the City walls? ~~ The City authorities disliked them, but had no power there.
+Why were strolling players at risk before 1572? ~~ They could be punished as vagrants unless a lord protected them.
+What did the Puritans do to leisure in the years 1642 to 1660? ~~ They closed theatres and banned many games, sports and feasts.
+Why did mystery plays die out in the late sixteenth century? ~~ Protestants saw them as Catholic and stopped them.
+How did the Restoration change leisure in 1660? ~~ Theatres, racing and Christmas customs came back.
+Why did rich families send sons on the Grand Tour? ~~ To learn about art, languages and manners.
+Why did people go to spa towns? ~~ They hoped to be cured, and they enjoyed meeting others.
+
+## 2H.3
+Why were railways important for leisure? ~~ They made day trips, away matches and theatre tours cheap and quick.
+What did the Bank Holiday Act do? ~~ In 1871 it gave workers extra days off.
+Name four steps in the growth of organised football. ~~ Football Association (1863), Saturday half-days, paid players (1885) and the Football League (1888).
+What was a music hall? ~~ A cheap, lively theatre with songs, comedy and other acts.
+What did the law of 1835 ban? ~~ Bull-baiting, bear-baiting and cockfighting. Fox hunting, a sport of the rich, was left alone.
+What allowed ordinary people to take trips to the seaside from the 1840s? ~~ Railways.
+What did the Bank Holiday Act of 1871 give workers? ~~ Extra days off.
+Which seaside town became popular with mill workers in Lancashire? ~~ Blackpool.
+What began in 1888? ~~ The Football League.
+What was a brass band? ~~ A group that played instruments such as cornets.
+Which group was formed in 1824 to protect animals? ~~ The SPCA, later the RSPCA.
+Which sports were banned by a law of 1835? ~~ Bear-baiting, bull-baiting and cockfighting.
+What was bare-knuckle boxing? ~~ Fighting without gloves.
+What did the Queensberry Rules of 1867 bring to boxing? ~~ Gloves and timed rounds.
+When was the last public hanging in Britain? ~~ 1868.
+Who organised a famous railway trip in 1841? ~~ Thomas Cook.
+Where did many people go to hear orchestras? ~~ Concert halls.
+What was the Great Exhibition of 1851? ~~ A show of goods and machines in London.
+What was the seaside entertainment for children with two noisy puppets? ~~ Punch and Judy.
+What was a glee club? ~~ A group who met to sing.
+Which team game was played by rich and poor in eighteenth-century villages? ~~ Cricket.
+What toy was popular with rich Victorian children? ~~ The rocking horse.
+What did many workers get off from the 1850s onwards? ~~ Saturday afternoon.
+Why did sport become more organised in the nineteenth century? ~~ Public schools wrote down rules, and railways let teams travel.
+Why did professional football grow in the 1880s? ~~ Crowds paid to watch, so clubs could pay good players.
+Why did the Grand Tour become less special in the nineteenth century? ~~ Railways and steamships let more people travel abroad.
+Why were railways so important for leisure? ~~ They were fast and cheap enough for workers to have days out.
+How did the seaside change in the nineteenth century? ~~ Resorts for the rich became places for all classes, with piers and shows.
+Why did factory owners support brass bands and works teams? ~~ They hoped to keep workers healthy, sober and loyal.
+Why were music halls popular with working people? ~~ They were cheap and lively, with songs about everyday life.
+
+## 2H.4
+What did the Holidays with Pay Act (1938) do? ~~ It encouraged a week of paid holiday for workers, which helped seaside resorts and camps.
+How did television change leisure? ~~ People stayed at home, cinema crowds fell, and sport gained money and huge audiences.
+Name three kinds of popular music since 1900. ~~ Jazz in the 1920s, rock and roll in the 1950s and pop such as the Beatles in the 1960s.
+What did the Hunting Act (2004) do? ~~ It banned hunting foxes and other wild mammals with dogs in England and Wales.
+Why did package holidays grow in the 1960s? ~~ Jet planes, lower prices, higher wages and more paid holiday.
+What did the Holidays with Pay Act of 1938 encourage? ~~ A week of paid holiday for workers.
+Who opened a holiday camp at Skegness in 1936? ~~ Billy Butlin.
+What is a package holiday? ~~ Travel and a room sold together.
+Which was the first national park in Britain, in 1951? ~~ The Peak District.
+What were early films without sound called? ~~ Silent films.
+What were the first films with sound called? ~~ Talkies.
+Which company began radio broadcasts in Britain in 1922? ~~ The BBC.
+Which television channel with adverts began in 1955? ~~ ITV.
+Which style of music came to Britain from the USA after the First World War? ~~ Jazz.
+Which singer from the USA was a star of rock and roll in the 1950s? ~~ Elvis Presley.
+Which band from Liverpool was the most famous of the 1960s? ~~ The Beatles.
+Who won the football World Cup in 1966? ~~ England.
+Which comic first came out in 1938? ~~ The Beano.
+Which children's programme began on the BBC in 1958? ~~ Blue Peter.
+What did the Hunting Act of 2004 ban in England and Wales? ~~ Hunting foxes with dogs.
+What device did many teenagers use to hear music in the 1980s? ~~ A Walkman.
+What did the football Premier League begin with in 1992? ~~ A large television deal.
+Who can watch films and music through streaming? ~~ Anyone with an internet link.
+What was banned from British boxing halls for women until 1998? ~~ Professional fights.
+Why did cinema become so popular in the 1920s and 1930s? ~~ It was cheap and warm and let people forget their problems.
+Why did cinema crowds fall after the 1950s? ~~ More families had a television at home.
+Why did teenagers become important to the music business in the 1950s? ~~ They had jobs and money to spend on records.
+Why were holiday camps popular after 1945? ~~ One price covered food, a room and fun for all the family.
+Why did package holidays grow in the 1960s and 1970s? ~~ Jet planes and lower prices made Spain affordable.
+Why were national parks set up after 1949? ~~ To protect fine countryside and let people enjoy it.
+
+## 2H.5
+How did the festival begin? ~~ Farmer Michael Eavis held a small event at Worthy Farm, Pilton, on 19 September 1970. Tickets were £1 with free milk.
+What was special about 1971? ~~ The free "Glastonbury Fair" had the first Pyramid Stage, hippie ideas and David Bowie.
+What problems did it face? ~~ Licences, noise, drugs, violence in 1990, and huge numbers who climbed in without tickets.
+How has the music changed? ~~ Folk and glam in the 1970s, rock and indie in the 1980s, pop and Britpop in the 1990s, and dance from the mid-1990s.
+Why is the festival significant? ~~ It shows how youth culture, music, media and leisure as a business have changed since 1970.
+Who owned the farm and started the festival? ~~ Michael Eavis.
+What was the first event in 1970 called? ~~ The Pilton festival.
+How much did a ticket cost in 1970? ~~ £1.
+What did people get free with their ticket in 1970? ~~ Milk from the farm.
+Which act was the main one in 1970? ~~ Tyrannosaurus Rex.
+What was the event in June 1971 called? ~~ Glastonbury Fair.
+Which famous singer played in 1971? ~~ David Bowie.
+Which well-known stage was first built in 1971? ~~ The Pyramid Stage.
+What is a "fallow" year? ~~ A year with no festival, so that the land can rest.
+What was built round the site in 2002? ~~ A very strong fence.
+What music was given its own tent in 1995? ~~ Dance music.
+Which broadcaster has shown the festival since 1997? ~~ The BBC.
+Which charity has long worked with the festival? ~~ Oxfam.
+What is the Sunday "Legends" slot? ~~ A set by a famous older star.
+Why were there no festivals in 2020 and 2021? ~~ Covid-19.
+What does the festival offer as well as music? ~~ Comedy, circus, theatre and crafts.
+What gave Michael Eavis the idea for a festival? ~~ He had seen a blues festival near Bath in 1970.
+How was the 1971 festival different from the one in 1970? ~~ It was free, and it was linked to hippie ideas about peace and nature.
+How did the counter-culture of the 1960s shape the festival? ~~ Young people wanted freedom, peace and new ways to live.
+Why was the 1978 event unusual? ~~ It was not planned, and began when travellers arrived from Stonehenge.
+Which cause did the festival support in the early 1980s? ~~ The Campaign for Nuclear Disarmament.
+Why did the festival need a licence from 1983? ~~ A new law let councils control large outdoor events.
+Why did some local people object to the festival? ~~ They disliked the noise, traffic, rubbish and drugs.
+What happened in 1990? ~~ There was violence between travellers and security staff.
+Why was the festival shut for a year after 2000? ~~ Too many people had climbed in without tickets.

@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Learning — Eduqas History Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js" integrity="sha384-Rj26LVGvoeRVR6+mwQmFfcR3QOBEwT+ZmuCWpuiqeTzJpCs0ER4ITAWGb4Hiy3Ok" crossorigin="anonymous"></script>
+  <script src="../level-config.js"></script>
+  <script src="../supabase-config.js"></script>
+  <script src="../study-tracker.js"></script>
+  <script src="../nav-gating.js"></script>
+  <script src="../admin-nav.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #EAF2FC;
+      --surface: #FFFFFF;
+      --surface2: #F0F6FD;
+      --border: #B8D0E8;
+      --border-hover: #2563EB;
+      --text: #0B1E3F;
+      --muted: #445F85;
+      --muted2: #7891B0;
+      --accent: #2563EB;
+      --accent-dark: #1D4ED8;
+      --accent-dim: rgba(37,99,235,0.1);
+      --accent-glow: rgba(37,99,235,0.2);
+      --font-display: 'DM Serif Display', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --sidebar-w: 240px;
+      --topics-w: 300px;
+    }
+
+    html, body { height: 100%; background: var(--bg); color: var(--text); font-family: var(--font-body); font-size: 15px; -webkit-font-smoothing: antialiased; }
+
+    .app { display: flex; height: 100vh; overflow: hidden; }
+
+    .sidebar {
+      width: var(--sidebar-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      padding: 24px 0; flex-shrink: 0;
+      box-shadow: 2px 0 16px rgba(37,99,235,0.08);
+      overflow-y: auto;
+    }
+    .sidebar::-webkit-scrollbar { width: 4px; }
+    .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .sidebar-logo {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 20px 24px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .logo-img { width: 24px; height: 24px; display: inline-block; vertical-align: middle; flex-shrink: 0; }
+    .logo-text { font-family: var(--font-display); font-size: 18px; }
+
+    .nav-section { padding: 0 12px; margin-bottom: 8px; }
+    .nav-label { font-size: 10px; font-weight: 600; color: var(--muted2); text-transform: uppercase; letter-spacing: 0.1em; padding: 0 8px; margin-bottom: 4px; }
+    .nav-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 10px; border-radius: 8px; font-size: 14px; color: var(--muted);
+      cursor: pointer; transition: all 0.15s; text-decoration: none;
+      border: none; background: none; width: 100%; text-align: left; font-family: var(--font-body);
+    }
+    .nav-item:hover { background: var(--surface2); color: var(--text); }
+    .nav-item.active { background: var(--accent-dim); color: var(--accent-dark); font-weight: 500; }
+    .nav-icon { width: 18px; text-align: center; font-size: 15px; flex-shrink: 0; }
+
+    .sidebar-bottom { margin-top: auto; padding: 16px 12px 0; border-top: 1px solid var(--border); }
+    .user-chip { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 10px; background: var(--surface2); border: 1px solid var(--border); }
+    .avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-dim); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: var(--accent-dark); flex-shrink: 0; }
+    .user-info { flex: 1; min-width: 0; }
+    .user-name  { font-size: 13px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .user-email { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .logout-btn { background: none; border: none; color: var(--muted); cursor: pointer; padding: 4px; border-radius: 6px; font-size: 14px; transition: color 0.15s; flex-shrink: 0; }
+    .logout-btn:hover { color: #DC2626; }
+
+    /* ── SIGN-OUT CONFIRM MODAL ── */
+    .signout-overlay { position: fixed; inset: 0; background: rgba(11,30,63,0.45); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; z-index: 1000; }
+    .signout-overlay.active { display: flex; }
+    .signout-modal { background: var(--surface, #fff); border: 1px solid var(--border, #B8D0E8); border-radius: 16px; padding: 28px; width: 90%; max-width: 400px; box-shadow: 0 20px 60px rgba(11,30,63,0.25); text-align: center; animation: signoutPop 0.22s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes signoutPop { from { opacity: 0; transform: scale(0.94) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+    .signout-icon { width: 52px; height: 52px; border-radius: 50%; background: var(--red-bg, rgba(220,38,38,0.07)); border: 1px solid var(--red-border, rgba(220,38,38,0.18)); display: flex; align-items: center; justify-content: center; font-size: 24px; color: var(--red-text, #B91C1C); margin: 0 auto 14px; }
+    .signout-title { font-family: var(--font-display, 'DM Serif Display', serif); font-size: 22px; color: var(--text, #0B1E3F); margin-bottom: 6px; }
+    .signout-msg { font-size: 14px; color: var(--muted, #445F85); margin-bottom: 22px; line-height: 1.5; }
+    .signout-actions { display: flex; gap: 10px; }
+    .signout-btn { flex: 1; padding: 11px 16px; border-radius: 10px; font-size: 14px; font-weight: 500; font-family: var(--font-body, 'DM Sans', sans-serif); cursor: pointer; transition: all 0.15s; border: 1px solid transparent; }
+    .signout-btn.cancel { background: var(--surface2, #F0F6FD); color: var(--text, #0B1E3F); border-color: var(--border, #B8D0E8); }
+    .signout-btn.cancel:hover { background: var(--surface3, #DBE8F6); border-color: var(--border-hover, #2563EB); }
+    .signout-btn.confirm { background: var(--red, #DC2626); color: #fff; }
+    .signout-btn.confirm:hover { background: var(--red-text, #B91C1C); }
+
+
+    .topics-panel {
+      width: var(--topics-w); background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      flex-shrink: 0; overflow: hidden;
+    }
+
+    .topics-header {
+      padding: 28px 22px 20px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .topics-subject { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+    .topics-title { font-family: var(--font-display); font-size: 21px; letter-spacing: -0.01em; }
+    .topics-board {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 10px; padding: 4px 12px; border-radius: 20px;
+      background: var(--accent-dim); border: 1px solid rgba(37,99,235,0.25);
+      font-size: 11px; font-weight: 600; color: var(--accent-dark);
+    }
+
+    .topics-body { flex: 1; overflow-y: auto; padding: 14px; }
+    .topics-body::-webkit-scrollbar { width: 4px; }
+    .topics-body::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .paper-label {
+      font-size: 10px; font-weight: 600; color: var(--muted2);
+      text-transform: uppercase; letter-spacing: 0.1em;
+      padding: 10px 10px 6px; margin-top: 10px;
+    }
+    .paper-label:first-child { margin-top: 0; }
+
+    .topic-btn {
+      display: flex; flex-direction: column;
+      width: 100%; padding: 12px 14px;
+      border: 1px solid transparent; border-radius: 12px;
+      background: none; cursor: pointer; text-align: left;
+      font-family: var(--font-body); transition: all 0.15s;
+      margin-bottom: 6px;
+    }
+    .topic-btn:hover { background: var(--surface2); border-color: var(--border); }
+    .topic-btn.active { background: var(--accent-dim); border-color: rgba(37,99,235,0.3); }
+
+    .topic-main { display: flex; align-items: center; gap: 12px; width: 100%; }
+
+    .topic-num {
+      width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0;
+      background: var(--surface2); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 700; color: var(--muted);
+    }
+    .topic-btn.active .topic-num { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .topic-info { flex: 1; min-width: 0; }
+    .topic-name { font-size: 13.5px; font-weight: 500; color: var(--text); line-height: 1.4; }
+    .topic-btn.active .topic-name { color: var(--accent-dark); font-weight: 600; }
+    .topic-sub  { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .rag-dot {
+      width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0;
+      background: var(--border); transition: background 0.3s;
+    }
+    .rag-dot.green { background: #22C55E; box-shadow: 0 0 6px rgba(34,197,94,0.4); }
+    .rag-dot.amber { background: #F59E0B; box-shadow: 0 0 6px rgba(245,158,11,0.4); }
+    .rag-dot.red   { background: #EF4444; box-shadow: 0 0 6px rgba(239,68,68,0.4); }
+
+    .viewer { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+
+    .viewer-header {
+      padding: 20px 32px; border-bottom: 1px solid var(--border);
+      background: var(--surface); display: flex; align-items: center; justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .viewer-title { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.01em; }
+    .viewer-sub   { font-size: 13px; color: var(--muted); margin-top: 3px; }
+    .viewer-actions { display: flex; gap: 8px; }
+    .viewer-btn {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 8px;
+      font-size: 13px; font-weight: 500; cursor: pointer;
+      text-decoration: none; transition: all 0.15s;
+      border: 1px solid var(--border); background: var(--surface2); color: var(--muted);
+      font-family: var(--font-body);
+    }
+    .viewer-btn:hover { border-color: var(--border-hover); color: var(--text); }
+    .viewer-btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #fff; border-color: var(--accent);
+      box-shadow: 0 2px 8px var(--accent-glow);
+    }
+    .viewer-btn.primary:hover { filter: brightness(1.05); }
+
+    .pdf-frame { flex: 1; border: none; display: block; }
+
+    .empty-state {
+      flex: 1; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 14px; padding: 48px; text-align: center;
+    }
+    .empty-icon { font-size: 52px; opacity: 0.5; }
+    .empty-title { font-family: var(--font-display); font-size: 22px; color: var(--text); }
+    .empty-sub { font-size: 14px; color: var(--muted); line-height: 1.6; max-width: 320px; }
+  
+    .mobile-menu-btn {
+      display: none; width: 36px; height: 36px; border-radius: 10px;
+      background: var(--surface); border: 1px solid var(--border);
+      align-items: center; justify-content: center; cursor: pointer;
+      font-size: 18px;
+    }
+    .mobile-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.3); z-index: 99; }
+    .mobile-overlay.active { display: block; }
+    @media (max-width: 768px) {
+      .mobile-menu-btn { display: flex; }
+      .sidebar { position: fixed; transform: translateX(-100%); transition: transform 0.3s ease; z-index: 100; top: 0; left: 0; bottom: 0; }
+      .sidebar.open { transform: translateX(0); }
+      .main { margin-left: 0 !important; padding: 16px 14px !important; }
+    }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  </style>
+  <script src="../notes-mobile.js" defer></script>
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="../Dashboard.html" class="sidebar-logo" style="text-decoration:none;color:inherit;cursor:pointer;">
+      <img src="../favicon.svg" alt="RAG Learning" class="logo-img" />
+      <div class="logo-text">RAG Learning</div>
+    </a>
+
+    <div class="nav-section">
+      <div class="nav-label">Menu</div>
+      <a class="nav-item" href="../Dashboard.html"><span class="nav-icon">⊞</span> Dashboard</a>
+      <a class="nav-item" href="../breakdown.html"><span class="nav-icon">📊</span> Breakdown</a>
+      <a class="nav-item active" href="../notes.html"><span class="nav-icon">📄</span> Notes</a>
+      <a class="nav-item" href="../Dashboard.html#diagnostic"><span class="nav-icon">◎</span> Diagnostic</a>
+      <a class="nav-item" href="../medals.html"><span class="nav-icon">🏅</span> Medals</a>
+      <a class="nav-item" href="../practice.html"><span class="nav-icon">✦</span> Practice questions</a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Premium</div>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📆</span> Revision timetable <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🃏</span> Flashcards <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📜</span> Test history <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">🤖</span> AI feedback <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📄</span> Past papers <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+      <a class="nav-item" href="#" style="opacity:0.5;"><span class="nav-icon">📋</span> Mark schemes <span style="margin-left:auto;font-size:10px;color:#D97706;font-weight:600;">PRO</span></a>
+    </div>
+
+    <div class="nav-section" style="margin-top:8px;">
+      <div class="nav-label">Account</div>
+      <a class="nav-item" href="../auth/setup.html"><span class="nav-icon">✏️</span> Edit subjects</a>
+      <a class="nav-item" href="../settings.html"><span class="nav-icon">⚙</span> Settings</a>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="user-chip">
+        <div class="avatar" id="avatarInitials" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">?</div>
+        <div class="user-info" onclick="location.href='../settings.html'" style="cursor:pointer" title="Account settings">
+          <div class="user-name"  id="sidebarName">Loading…</div>
+        </div>
+        <button class="logout-btn" onclick="confirmSignOut()" title="Sign out">⏻</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Topics panel -->
+  <div class="topics-panel">
+    <div class="topics-header">
+      <div class="topics-subject">History</div>
+      <div class="topics-title">Revision Notes</div>
+      <div class="topics-board">📜 Eduqas · GCSE</div>
+    </div>
+
+    <div class="topics-body">
+
+      <div class="paper-label">Component 1: British study in depth: Conflict and Upheaval, 1337–1381 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1A.1" onclick="openTopic(this, '1A.1', 'Conflict and Upheaval: The Hundred Years’ War', '../notes-history-eduqas-gcse/1A.1_conflict_and_upheaval_the_hundred_years_war.html')">
+        <div class="topic-main">
+          <div class="topic-num">1A.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Conflict and Upheaval: The Hundred Years’ War</div>
+            <div class="topic-sub">Edward III, Crécy and Agincourt</div>
+          </div>
+          <span class="rag-dot" id="rag-1A.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1A.2" onclick="openTopic(this, '1A.2', 'Conflict and Upheaval: The Black Death', '../notes-history-eduqas-gcse/1A.2_conflict_and_upheaval_the_black_death.html')">
+        <div class="topic-main">
+          <div class="topic-num">1A.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Conflict and Upheaval: The Black Death</div>
+            <div class="topic-sub">Spread, beliefs and effects</div>
+          </div>
+          <span class="rag-dot" id="rag-1A.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1A.3" onclick="openTopic(this, '1A.3', 'Conflict and Upheaval: The Peasants’ Revolt', '../notes-history-eduqas-gcse/1A.3_conflict_and_upheaval_the_peasants_revolt.html')">
+        <div class="topic-main">
+          <div class="topic-num">1A.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Conflict and Upheaval: The Peasants’ Revolt</div>
+            <div class="topic-sub">Causes, events and results of 1381</div>
+          </div>
+          <span class="rag-dot" id="rag-1A.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 1: British study in depth: The Elizabethan Age, 1558–1603 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1B.1" onclick="openTopic(this, '1B.1', 'The Elizabethan Age: Government and Religion', '../notes-history-eduqas-gcse/1B.1_the_elizabethan_age_government_and_religion.html')">
+        <div class="topic-main">
+          <div class="topic-num">1B.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The Elizabethan Age: Government and Religion</div>
+            <div class="topic-sub">Court, council and the Settlement</div>
+          </div>
+          <span class="rag-dot" id="rag-1B.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1B.2" onclick="openTopic(this, '1B.2', 'The Elizabethan Age: Rich, Poor and Entertainment', '../notes-history-eduqas-gcse/1B.2_the_elizabethan_age_rich_poor_and_entertainment.html')">
+        <div class="topic-main">
+          <div class="topic-num">1B.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The Elizabethan Age: Rich, Poor and Entertainment</div>
+            <div class="topic-sub">Rich, poor, theatre and pastimes</div>
+          </div>
+          <span class="rag-dot" id="rag-1B.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1B.3" onclick="openTopic(this, '1B.3', 'The Elizabethan Age: The Catholic Threat and the Armada', '../notes-history-eduqas-gcse/1B.3_the_elizabethan_age_the_catholic_threat_and_the_armada.html')">
+        <div class="topic-main">
+          <div class="topic-num">1B.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The Elizabethan Age: The Catholic Threat and the Armada</div>
+            <div class="topic-sub">Mary, plots, the Armada, Puritans</div>
+          </div>
+          <span class="rag-dot" id="rag-1B.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 1: British study in depth: Empire, Reform and War, 1890–1918 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1C.1" onclick="openTopic(this, '1C.1', 'Empire, Reform and War: The Boer War and Politics', '../notes-history-eduqas-gcse/1C.1_empire_reform_and_war_the_boer_war_and_politics.html')">
+        <div class="topic-main">
+          <div class="topic-num">1C.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Empire, Reform and War: The Boer War and Politics</div>
+            <div class="topic-sub">War in South Africa, the 1906 election</div>
+          </div>
+          <span class="rag-dot" id="rag-1C.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1C.2" onclick="openTopic(this, '1C.2', 'Empire, Reform and War: Social Reform, Suffrage and Culture', '../notes-history-eduqas-gcse/1C.2_empire_reform_and_war_social_reform_suffrage_and_culture.html')">
+        <div class="topic-main">
+          <div class="topic-num">1C.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Empire, Reform and War: Social Reform, Suffrage and Culture</div>
+            <div class="topic-sub">Liberal reforms, votes, leisure</div>
+          </div>
+          <span class="rag-dot" id="rag-1C.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1C.3" onclick="openTopic(this, '1C.3', 'Empire, Reform and War: The First World War', '../notes-history-eduqas-gcse/1C.3_empire_reform_and_war_the_first_world_war.html')">
+        <div class="topic-main">
+          <div class="topic-num">1C.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Empire, Reform and War: The First World War</div>
+            <div class="topic-sub">Recruitment, the Home Front, 1918–19</div>
+          </div>
+          <span class="rag-dot" id="rag-1C.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 1: British study in depth: Austerity, Affluence and Discontent, 1951–1979 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1D.1" onclick="openTopic(this, '1D.1', 'Austerity, Affluence and Discontent: The Economy, 1951–70', '../notes-history-eduqas-gcse/1D.1_austerity_affluence_and_discontent_the_economy_1951_70.html')">
+        <div class="topic-main">
+          <div class="topic-num">1D.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Austerity, Affluence and Discontent: The Economy, 1951–70</div>
+            <div class="topic-sub">Rationing, spending and decline</div>
+          </div>
+          <span class="rag-dot" id="rag-1D.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1D.2" onclick="openTopic(this, '1D.2', 'Austerity, Affluence and Discontent: A Changing Society', '../notes-history-eduqas-gcse/1D.2_austerity_affluence_and_discontent_a_changing_society.html')">
+        <div class="topic-main">
+          <div class="topic-num">1D.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Austerity, Affluence and Discontent: A Changing Society</div>
+            <div class="topic-sub">Pop, TV, women and protest</div>
+          </div>
+          <span class="rag-dot" id="rag-1D.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1D.3" onclick="openTopic(this, '1D.3', 'Austerity, Affluence and Discontent: Immigration and the 1970s', '../notes-history-eduqas-gcse/1D.3_austerity_affluence_and_discontent_immigration_and_the_1970s.html')">
+        <div class="topic-main">
+          <div class="topic-num">1D.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Austerity, Affluence and Discontent: Immigration and the 1970s</div>
+            <div class="topic-sub">Windrush, race and industrial unrest</div>
+          </div>
+          <span class="rag-dot" id="rag-1D.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 1: Non-British study in depth: The Crusades, c1095–1149 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1E.1" onclick="openTopic(this, '1E.1', 'The Crusades: The Papacy and the Call to Crusade', '../notes-history-eduqas-gcse/1E.1_the_crusades_the_papacy_and_the_call_to_crusade.html')">
+        <div class="topic-main">
+          <div class="topic-num">1E.1</div>
+          <div class="topic-info">
+            <div class="topic-name">The Crusades: The Papacy and the Call to Crusade</div>
+            <div class="topic-sub">Popes, Urban II and Clermont</div>
+          </div>
+          <span class="rag-dot" id="rag-1E.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1E.2" onclick="openTopic(this, '1E.2', 'The Crusades: The First Crusade and the Crusader States', '../notes-history-eduqas-gcse/1E.2_the_crusades_the_first_crusade_and_the_crusader_states.html')">
+        <div class="topic-main">
+          <div class="topic-num">1E.2</div>
+          <div class="topic-info">
+            <div class="topic-name">The Crusades: The First Crusade and the Crusader States</div>
+            <div class="topic-sub">Nicaea to Jerusalem, 1099</div>
+          </div>
+          <span class="rag-dot" id="rag-1E.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1E.3" onclick="openTopic(this, '1E.3', 'The Crusades: The Second Crusade and its Effects', '../notes-history-eduqas-gcse/1E.3_the_crusades_the_second_crusade_and_its_effects.html')">
+        <div class="topic-main">
+          <div class="topic-num">1E.3</div>
+          <div class="topic-info">
+            <div class="topic-name">The Crusades: The Second Crusade and its Effects</div>
+            <div class="topic-sub">Edessa, Damascus and results</div>
+          </div>
+          <span class="rag-dot" id="rag-1E.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 1: Non-British study in depth: The Voyages of Discovery, 1492–1522 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1F.1" onclick="openTopic(this, '1F.1', 'Voyages of Discovery: Columbus and the Explorers', '../notes-history-eduqas-gcse/1F.1_voyages_of_discovery_columbus_and_the_explorers.html')">
+        <div class="topic-main">
+          <div class="topic-num">1F.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Voyages of Discovery: Columbus and the Explorers</div>
+            <div class="topic-sub">Reasons, ships and the New World</div>
+          </div>
+          <span class="rag-dot" id="rag-1F.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1F.2" onclick="openTopic(this, '1F.2', 'Voyages of Discovery: The Aztecs and Cortés', '../notes-history-eduqas-gcse/1F.2_voyages_of_discovery_the_aztecs_and_cort_s.html')">
+        <div class="topic-main">
+          <div class="topic-num">1F.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Voyages of Discovery: The Aztecs and Cortés</div>
+            <div class="topic-sub">Moctezuma, Tenochtitlan and Spain</div>
+          </div>
+          <span class="rag-dot" id="rag-1F.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1F.3" onclick="openTopic(this, '1F.3', 'Voyages of Discovery: Conquest and its Effects', '../notes-history-eduqas-gcse/1F.3_voyages_of_discovery_conquest_and_its_effects.html')">
+        <div class="topic-main">
+          <div class="topic-num">1F.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Voyages of Discovery: Conquest and its Effects</div>
+            <div class="topic-sub">The Inca, disease and empire</div>
+          </div>
+          <span class="rag-dot" id="rag-1F.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 1: Non-British study in depth: Germany in Transition, 1919–1939 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1G.1" onclick="openTopic(this, '1G.1', 'Germany in Transition: Weimar Germany, 1919–29', '../notes-history-eduqas-gcse/1G.1_germany_in_transition_weimar_germany_1919_29.html')">
+        <div class="topic-main">
+          <div class="topic-num">1G.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Germany in Transition: Weimar Germany, 1919–29</div>
+            <div class="topic-sub">Versailles, crises and recovery</div>
+          </div>
+          <span class="rag-dot" id="rag-1G.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1G.2" onclick="openTopic(this, '1G.2', 'Germany in Transition: The End of Weimar and Nazi Control', '../notes-history-eduqas-gcse/1G.2_germany_in_transition_the_end_of_weimar_and_nazi_control.html')">
+        <div class="topic-main">
+          <div class="topic-num">1G.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Germany in Transition: The End of Weimar and Nazi Control</div>
+            <div class="topic-sub">Depression, Hitler, one-party rule</div>
+          </div>
+          <span class="rag-dot" id="rag-1G.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1G.3" onclick="openTopic(this, '1G.3', 'Germany in Transition: Nazi Policy, Terror and the Road to War', '../notes-history-eduqas-gcse/1G.3_germany_in_transition_nazi_policy_terror_and_the_road_to_war.html')">
+        <div class="topic-main">
+          <div class="topic-num">1G.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Germany in Transition: Nazi Policy, Terror and the Road to War</div>
+            <div class="topic-sub">Work, youth, persecution, expansion</div>
+          </div>
+          <span class="rag-dot" id="rag-1G.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 1: Non-British study in depth: The USA: A Nation of Contrasts, 1910–1929 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-1H.1" onclick="openTopic(this, '1H.1', 'USA, A Nation of Contrasts: Immigration, Religion and Race', '../notes-history-eduqas-gcse/1H.1_usa_a_nation_of_contrasts_immigration_religion_and_race.html')">
+        <div class="topic-main">
+          <div class="topic-num">1H.1</div>
+          <div class="topic-info">
+            <div class="topic-name">USA, A Nation of Contrasts: Immigration, Religion and Race</div>
+            <div class="topic-sub">The Red Scare, faith and Jim Crow</div>
+          </div>
+          <span class="rag-dot" id="rag-1H.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1H.2" onclick="openTopic(this, '1H.2', 'USA, A Nation of Contrasts: Crime, Boom and Crash', '../notes-history-eduqas-gcse/1H.2_usa_a_nation_of_contrasts_crime_boom_and_crash.html')">
+        <div class="topic-main">
+          <div class="topic-num">1H.2</div>
+          <div class="topic-info">
+            <div class="topic-name">USA, A Nation of Contrasts: Crime, Boom and Crash</div>
+            <div class="topic-sub">Prohibition, cars, shares, 1929</div>
+          </div>
+          <span class="rag-dot" id="rag-1H.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-1H.3" onclick="openTopic(this, '1H.3', 'USA, A Nation of Contrasts: Entertainment and Women', '../notes-history-eduqas-gcse/1H.3_usa_a_nation_of_contrasts_entertainment_and_women.html')">
+        <div class="topic-main">
+          <div class="topic-num">1H.3</div>
+          <div class="topic-info">
+            <div class="topic-name">USA, A Nation of Contrasts: Entertainment and Women</div>
+            <div class="topic-sub">Cinema, jazz, sport and flappers</div>
+          </div>
+          <span class="rag-dot" id="rag-1H.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Period study: The Development of the USA, 1929–2000 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2A.1" onclick="openTopic(this, '2A.1', 'Development of the USA: Depression to Affluence', '../notes-history-eduqas-gcse/2A.1_development_of_the_usa_depression_to_affluence.html')">
+        <div class="topic-main">
+          <div class="topic-num">2A.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the USA: Depression to Affluence</div>
+            <div class="topic-sub">New Deal, war, the 1950s</div>
+          </div>
+          <span class="rag-dot" id="rag-2A.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2A.2" onclick="openTopic(this, '2A.2', 'Development of the USA: Civil Rights, Politics and Society', '../notes-history-eduqas-gcse/2A.2_development_of_the_usa_civil_rights_politics_and_society.html')">
+        <div class="topic-main">
+          <div class="topic-num">2A.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the USA: Civil Rights, Politics and Society</div>
+            <div class="topic-sub">King, Kennedy, Nixon and change</div>
+          </div>
+          <span class="rag-dot" id="rag-2A.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2A.3" onclick="openTopic(this, '2A.3', 'Development of the USA: The Cold War and World Peace', '../notes-history-eduqas-gcse/2A.3_development_of_the_usa_the_cold_war_and_world_peace.html')">
+        <div class="topic-main">
+          <div class="topic-num">2A.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the USA: The Cold War and World Peace</div>
+            <div class="topic-sub">Containment, Vietnam, détente</div>
+          </div>
+          <span class="rag-dot" id="rag-2A.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Period study: The Development of Germany, 1919–1991 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2B.1" onclick="openTopic(this, '2B.1', 'Development of Germany: Weimar and the Rise of the Nazis', '../notes-history-eduqas-gcse/2B.1_development_of_germany_weimar_and_the_rise_of_the_nazis.html')">
+        <div class="topic-main">
+          <div class="topic-num">2B.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of Germany: Weimar and the Rise of the Nazis</div>
+            <div class="topic-sub">Weimar problems to Hitler’s power</div>
+          </div>
+          <span class="rag-dot" id="rag-2B.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2B.2" onclick="openTopic(this, '2B.2', 'Development of Germany: Life under the Nazis and War', '../notes-history-eduqas-gcse/2B.2_development_of_germany_life_under_the_nazis_and_war.html')">
+        <div class="topic-main">
+          <div class="topic-num">2B.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of Germany: Life under the Nazis and War</div>
+            <div class="topic-sub">Terror, work, persecution and war</div>
+          </div>
+          <span class="rag-dot" id="rag-2B.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2B.3" onclick="openTopic(this, '2B.3', 'Development of Germany: Divided and Reunited, 1945–91', '../notes-history-eduqas-gcse/2B.3_development_of_germany_divided_and_reunited_1945_91.html')">
+        <div class="topic-main">
+          <div class="topic-num">2B.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of Germany: Divided and Reunited, 1945–91</div>
+            <div class="topic-sub">Berlin, two Germanies, the Wall</div>
+          </div>
+          <span class="rag-dot" id="rag-2B.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Period study: The Development of the USSR, 1924–1991 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2C.1" onclick="openTopic(this, '2C.1', 'Development of the USSR: Stalin’s Rule', '../notes-history-eduqas-gcse/2C.1_development_of_the_ussr_stalins_rule.html')">
+        <div class="topic-main">
+          <div class="topic-num">2C.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the USSR: Stalin’s Rule</div>
+            <div class="topic-sub">Collective farms, plans, purges</div>
+          </div>
+          <span class="rag-dot" id="rag-2C.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2C.2" onclick="openTopic(this, '2C.2', 'Development of the USSR: War and Cold War', '../notes-history-eduqas-gcse/2C.2_development_of_the_ussr_war_and_cold_war.html')">
+        <div class="topic-main">
+          <div class="topic-num">2C.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the USSR: War and Cold War</div>
+            <div class="topic-sub">The Great Patriotic War and after</div>
+          </div>
+          <span class="rag-dot" id="rag-2C.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2C.3" onclick="openTopic(this, '2C.3', 'Development of the USSR: Khrushchev to Collapse', '../notes-history-eduqas-gcse/2C.3_development_of_the_ussr_khrushchev_to_collapse.html')">
+        <div class="topic-main">
+          <div class="topic-num">2C.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the USSR: Khrushchev to Collapse</div>
+            <div class="topic-sub">Khrushchev, Brezhnev, Gorbachev</div>
+          </div>
+          <span class="rag-dot" id="rag-2C.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Period study: The Development of the UK, 1919–1990 (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2D.1" onclick="openTopic(this, '2D.1', 'Development of the UK: The Twenties and the Depression', '../notes-history-eduqas-gcse/2D.1_development_of_the_uk_the_twenties_and_the_depression.html')">
+        <div class="topic-main">
+          <div class="topic-num">2D.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the UK: The Twenties and the Depression</div>
+            <div class="topic-sub">Boom, strike, unemployment</div>
+          </div>
+          <span class="rag-dot" id="rag-2D.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2D.2" onclick="openTopic(this, '2D.2', 'Development of the UK: The Home Front and Post-war Britain', '../notes-history-eduqas-gcse/2D.2_development_of_the_uk_the_home_front_and_post_war_britain.html')">
+        <div class="topic-main">
+          <div class="topic-num">2D.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the UK: The Home Front and Post-war Britain</div>
+            <div class="topic-sub">Blitz, Beveridge and the NHS</div>
+          </div>
+          <span class="rag-dot" id="rag-2D.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2D.3" onclick="openTopic(this, '2D.3', 'Development of the UK: The Sixties to Thatcher', '../notes-history-eduqas-gcse/2D.3_development_of_the_uk_the_sixties_to_thatcher.html')">
+        <div class="topic-main">
+          <div class="topic-num">2D.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Development of the UK: The Sixties to Thatcher</div>
+            <div class="topic-sub">Social change, strikes and Thatcher</div>
+          </div>
+          <span class="rag-dot" id="rag-2D.3"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Thematic study: Changes in Crime and Punishment (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2E.1" onclick="openTopic(this, '2E.1', 'Crime and Punishment: c500–c1500', '../notes-history-eduqas-gcse/2E.1_crime_and_punishment_c500_c1500.html')">
+        <div class="topic-main">
+          <div class="topic-num">2E.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: c500–c1500</div>
+            <div class="topic-sub">Saxon, Norman and later medieval law</div>
+          </div>
+          <span class="rag-dot" id="rag-2E.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2E.2" onclick="openTopic(this, '2E.2', 'Crime and Punishment: c1500–c1700', '../notes-history-eduqas-gcse/2E.2_crime_and_punishment_c1500_c1700.html')">
+        <div class="topic-main">
+          <div class="topic-num">2E.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: c1500–c1700</div>
+            <div class="topic-sub">Vagrants, heretics, smugglers</div>
+          </div>
+          <span class="rag-dot" id="rag-2E.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2E.3" onclick="openTopic(this, '2E.3', 'Crime and Punishment: c1700–c1900', '../notes-history-eduqas-gcse/2E.3_crime_and_punishment_c1700_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">2E.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: c1700–c1900</div>
+            <div class="topic-sub">Bloody Code, police and prisons</div>
+          </div>
+          <span class="rag-dot" id="rag-2E.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2E.4" onclick="openTopic(this, '2E.4', 'Crime and Punishment: c1900–present', '../notes-history-eduqas-gcse/2E.4_crime_and_punishment_c1900_present.html')">
+        <div class="topic-main">
+          <div class="topic-num">2E.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: c1900–present</div>
+            <div class="topic-sub">New crimes, new policing</div>
+          </div>
+          <span class="rag-dot" id="rag-2E.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2E.5" onclick="openTopic(this, '2E.5', 'Crime and Punishment: Policing in Liverpool (2027 site)', '../notes-history-eduqas-gcse/2E.5_crime_and_punishment_policing_in_liverpool_2027_site.html')">
+        <div class="topic-main">
+          <div class="topic-num">2E.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Crime and Punishment: Policing in Liverpool (2027 site)</div>
+            <div class="topic-sub">Policing a growing port, c1836 on</div>
+          </div>
+          <span class="rag-dot" id="rag-2E.5"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Thematic study: Changes in Health and Medicine (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2F.1" onclick="openTopic(this, '2F.1', 'Health and Medicine: c500–c1500', '../notes-history-eduqas-gcse/2F.1_health_and_medicine_c500_c1500.html')">
+        <div class="topic-main">
+          <div class="topic-num">2F.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Health and Medicine: c500–c1500</div>
+            <div class="topic-sub">Black Death, humours and monks</div>
+          </div>
+          <span class="rag-dot" id="rag-2F.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2F.2" onclick="openTopic(this, '2F.2', 'Health and Medicine: c1500–c1700', '../notes-history-eduqas-gcse/2F.2_health_and_medicine_c1500_c1700.html')">
+        <div class="topic-main">
+          <div class="topic-num">2F.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Health and Medicine: c1500–c1700</div>
+            <div class="topic-sub">Plague, Vesalius, Paré and Harvey</div>
+          </div>
+          <span class="rag-dot" id="rag-2F.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2F.3" onclick="openTopic(this, '2F.3', 'Health and Medicine: c1700–c1900', '../notes-history-eduqas-gcse/2F.3_health_and_medicine_c1700_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">2F.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Health and Medicine: c1700–c1900</div>
+            <div class="topic-sub">Cholera, Jenner, Pasteur, hospitals</div>
+          </div>
+          <span class="rag-dot" id="rag-2F.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2F.4" onclick="openTopic(this, '2F.4', 'Health and Medicine: c1900–present', '../notes-history-eduqas-gcse/2F.4_health_and_medicine_c1900_present.html')">
+        <div class="topic-main">
+          <div class="topic-num">2F.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Health and Medicine: c1900–present</div>
+            <div class="topic-sub">X-rays, penicillin and the NHS</div>
+          </div>
+          <span class="rag-dot" id="rag-2F.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2F.5" onclick="openTopic(this, '2F.5', 'Health and Medicine: Letchworth Garden City (2027 site)', '../notes-history-eduqas-gcse/2F.5_health_and_medicine_letchworth_garden_city_2027_site.html')">
+        <div class="topic-main">
+          <div class="topic-num">2F.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Health and Medicine: Letchworth Garden City (2027 site)</div>
+            <div class="topic-sub">Ebenezer Howard’s healthy town</div>
+          </div>
+          <span class="rag-dot" id="rag-2F.5"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Thematic study: The Development of Warfare (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2G.1" onclick="openTopic(this, '2G.1', 'Warfare: c500–c1500', '../notes-history-eduqas-gcse/2G.1_warfare_c500_c1500.html')">
+        <div class="topic-main">
+          <div class="topic-num">2G.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Warfare: c500–c1500</div>
+            <div class="topic-sub">Knights, longbows and castles</div>
+          </div>
+          <span class="rag-dot" id="rag-2G.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2G.2" onclick="openTopic(this, '2G.2', 'Warfare: c1500–c1700', '../notes-history-eduqas-gcse/2G.2_warfare_c1500_c1700.html')">
+        <div class="topic-main">
+          <div class="topic-num">2G.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Warfare: c1500–c1700</div>
+            <div class="topic-sub">Pike and shot, the Armada, Naseby</div>
+          </div>
+          <span class="rag-dot" id="rag-2G.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2G.3" onclick="openTopic(this, '2G.3', 'Warfare: c1700–c1900', '../notes-history-eduqas-gcse/2G.3_warfare_c1700_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">2G.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Warfare: c1700–c1900</div>
+            <div class="topic-sub">Waterloo, Crimea and industry</div>
+          </div>
+          <span class="rag-dot" id="rag-2G.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2G.4" onclick="openTopic(this, '2G.4', 'Warfare: c1900–present', '../notes-history-eduqas-gcse/2G.4_warfare_c1900_present.html')">
+        <div class="topic-main">
+          <div class="topic-num">2G.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Warfare: c1900–present</div>
+            <div class="topic-sub">Trenches, total war, high-tech war</div>
+          </div>
+          <span class="rag-dot" id="rag-2G.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2G.5" onclick="openTopic(this, '2G.5', 'Warfare: Chatham Dockyard (2027 site)', '../notes-history-eduqas-gcse/2G.5_warfare_chatham_dockyard_2027_site.html')">
+        <div class="topic-main">
+          <div class="topic-num">2G.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Warfare: Chatham Dockyard (2027 site)</div>
+            <div class="topic-sub">The Royal Navy’s yard, c1567–1984</div>
+          </div>
+          <span class="rag-dot" id="rag-2G.5"></span>
+        </div>
+      </button>
+
+      <div class="paper-label">Component 2: Thematic study: Changes in Entertainment and Leisure (choose one of 4)</div>
+
+      <button class="topic-btn" id="topicBtn-2H.1" onclick="openTopic(this, '2H.1', 'Entertainment and Leisure: c500–c1500', '../notes-history-eduqas-gcse/2H.1_entertainment_and_leisure_c500_c1500.html')">
+        <div class="topic-main">
+          <div class="topic-num">2H.1</div>
+          <div class="topic-info">
+            <div class="topic-name">Entertainment and Leisure: c500–c1500</div>
+            <div class="topic-sub">Holy days, mystery plays, mob football</div>
+          </div>
+          <span class="rag-dot" id="rag-2H.1"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2H.2" onclick="openTopic(this, '2H.2', 'Entertainment and Leisure: c1500–c1700', '../notes-history-eduqas-gcse/2H.2_entertainment_and_leisure_c1500_c1700.html')">
+        <div class="topic-main">
+          <div class="topic-num">2H.2</div>
+          <div class="topic-info">
+            <div class="topic-name">Entertainment and Leisure: c1500–c1700</div>
+            <div class="topic-sub">The Globe, Puritans, the Grand Tour</div>
+          </div>
+          <span class="rag-dot" id="rag-2H.2"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2H.3" onclick="openTopic(this, '2H.3', 'Entertainment and Leisure: c1700–c1900', '../notes-history-eduqas-gcse/2H.3_entertainment_and_leisure_c1700_c1900.html')">
+        <div class="topic-main">
+          <div class="topic-num">2H.3</div>
+          <div class="topic-info">
+            <div class="topic-name">Entertainment and Leisure: c1700–c1900</div>
+            <div class="topic-sub">Seaside, music halls, league football</div>
+          </div>
+          <span class="rag-dot" id="rag-2H.3"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2H.4" onclick="openTopic(this, '2H.4', 'Entertainment and Leisure: c1900–present', '../notes-history-eduqas-gcse/2H.4_entertainment_and_leisure_c1900_present.html')">
+        <div class="topic-main">
+          <div class="topic-num">2H.4</div>
+          <div class="topic-info">
+            <div class="topic-name">Entertainment and Leisure: c1900–present</div>
+            <div class="topic-sub">Cinema, TV, pop and holidays abroad</div>
+          </div>
+          <span class="rag-dot" id="rag-2H.4"></span>
+        </div>
+      </button>
+
+      <button class="topic-btn" id="topicBtn-2H.5" onclick="openTopic(this, '2H.5', 'Entertainment and Leisure: Glastonbury Festival (2027 site)', '../notes-history-eduqas-gcse/2H.5_entertainment_and_leisure_glastonbury_festival_2027_site.html')">
+        <div class="topic-main">
+          <div class="topic-num">2H.5</div>
+          <div class="topic-info">
+            <div class="topic-name">Entertainment and Leisure: Glastonbury Festival (2027 site)</div>
+            <div class="topic-sub">Worthy Farm, 1970 to today</div>
+          </div>
+          <span class="rag-dot" id="rag-2H.5"></span>
+        </div>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- PDF Viewer -->
+  <div class="viewer" id="viewer">
+
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">📄</div>
+      <div class="empty-title">Select a topic</div>
+      <div class="empty-sub">Choose a topic from the list on the left to open your revision notes.</div>
+    </div>
+
+    <div id="viewerContent" style="display:none; flex:1; flex-direction:column; overflow:hidden;">
+      <div class="viewer-header">
+        <div>
+          <div class="viewer-title" id="viewerTitle">Topic</div>
+          <div class="viewer-sub" id="viewerSub">Eduqas GCSE History</div>
+        </div>
+        <div class="viewer-actions">
+          <a id="downloadBtn" href="#" download class="viewer-btn">⬇ Download PDF</a>
+          <a id="openBtn" href="#" target="_blank" class="viewer-btn primary">↗ Open full screen</a>
+        </div>
+      </div>
+      <iframe id="pdfFrame" class="pdf-frame" src=""></iframe>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+(async () => {
+  const { data: { user } } = await supabaseClient.auth.getUser();
+  if (!user) { window.location = '../auth/login.html'; return; }
+
+  const { data: profile } = await supabaseClient
+    .from('profiles').select('first_name, last_name, avatar_url').eq('id', user.id).single();
+  const first = profile?.first_name || '';
+  const last  = profile?.last_name  || '';
+  document.getElementById('sidebarName').textContent    = `${first} ${last}`.trim() || user.email;
+  queueMicrotask(() => { if (profile?.avatar_url) { const _av = document.getElementById('avatarInitials'), _img = document.createElement('img'); _img.src = profile.avatar_url; _img.alt = ''; _img.style.cssText = 'width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;'; _av.replaceChildren(_img); } });
+  document.getElementById('avatarInitials').textContent = ((first[0]||'')+(last[0]||'')).toUpperCase() || '?';
+
+  const { data: rows } = await supabaseClient
+    .from('topic_progress')
+    .select('topic, rag_status')
+    .eq('user_id', user.id).eq('subject', 'History').eq('exam_board', 'Eduqas');
+
+  if (rows) {
+    rows.forEach(row => {
+      const dot = document.getElementById(`rag-${row.topic}`);
+      if (dot) dot.className = `rag-dot ${row.rag_status}`;
+    });
+  }
+})();
+
+function confirmSignOut(){document.getElementById('signoutOverlay').classList.add('active');}
+function cancelSignOut(){document.getElementById('signoutOverlay').classList.remove('active');}
+async function logout() {
+  await supabaseClient.auth.signOut();
+  window.location = '../auth/login.html';
+}
+
+function openTopic(btn, num, name, path) {
+  document.querySelectorAll('.topic-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+
+  document.getElementById('emptyState').style.display = 'none';
+  document.getElementById('viewerContent').style.display = 'flex';
+
+  document.getElementById('viewerTitle').textContent = `${num} — ${name}`;
+  document.getElementById('viewerSub').textContent   = 'Eduqas GCSE History';
+
+  document.getElementById('pdfFrame').src     = path;
+  document.getElementById('downloadBtn').href = path.replace(/.html$/, '.pdf');
+  document.getElementById('openBtn').href     = path;
+}
+</script>
+<div class="mobile-overlay" onclick="document.querySelector('.sidebar').classList.remove('open');this.classList.remove('active');"></div>
+
+<!-- ── SIGN-OUT CONFIRM MODAL ── -->
+<div class="signout-overlay" id="signoutOverlay" onclick="if(event.target===this)cancelSignOut()">
+  <div class="signout-modal" role="dialog" aria-modal="true" aria-labelledby="signoutTitle">
+    <div class="signout-icon">&#x23FB;</div>
+    <div class="signout-title" id="signoutTitle">Sign out?</div>
+    <div class="signout-msg">Are you sure you want to sign out? You'll need to log back in to access your notes, diagnostics and practice.</div>
+    <div class="signout-actions">
+      <button class="signout-btn cancel" onclick="cancelSignOut()">Cancel</button>
+      <button class="signout-btn confirm" onclick="logout()">Sign out</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

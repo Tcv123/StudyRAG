@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2F.3 — Health and Medicine: c1700–c1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2F.3 Health and Medicine: c1700–c1900</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, thematic study 2F: Changes in Health and Medicine in Britain, c500 to the present day, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part covers <strong>c1700 to c1900</strong>, when the real cause of disease was found.</p>
+
+<table>
+    <tr><th>Theme</th><th>c1700–c1900 in one line</th></tr>
+    <tr><td><strong>Causes</strong></td><td>Miasma, and then germ theory (1861)</td></tr>
+    <tr><td><strong>Prevention</strong></td><td>Inoculation, vaccination and clean water</td></tr>
+    <tr><td><strong>Treatment</strong></td><td>Anaesthetics and antiseptics. Few drugs that worked</td></tr>
+    <tr><td><strong>Knowledge</strong></td><td>Pasteur and Koch</td></tr>
+    <tr><td><strong>Patient care</strong></td><td>Hospitals paid for by gifts. Nightingale's trained nurses</td></tr>
+    <tr><td><strong>Public health</strong></td><td>From no action to the act of 1875</td></tr>
+</table>
+
+<h2>1. Ideas about the cause of disease</h2>
+
+<h2>2. Preventing smallpox</h2>
+
+<p>Smallpox killed many children and left others blind or scarred.</p>
+
+<h3>Inoculation</h3>
+
+<p><strong>Inoculation</strong> gave a healthy person a mild dose of smallpox. After that they were safe from it. It had been used in China, India and Turkey for centuries. <strong>Lady Mary Wortley Montagu</strong> saw it in Turkey and had her own children treated.</p>
+
+<p><strong>Problems:</strong> about 1 in 50 died, treated people could spread smallpox, and it cost too much for the poor.</p>
+
+<h3>Jenner and vaccination</h3>
+
+<p><strong>Edward Jenner</strong> was a country doctor in Gloucestershire. He had heard that milkmaids who caught <strong>cowpox</strong> did not catch smallpox.</p>
+
+<ol>
+    <li>In May 1796 he took matter from a cowpox sore on the hand of Sarah Nelmes.</li>
+    <li>He put it into cuts on the arm of James Phipps, aged eight.</li>
+    <li>Six weeks later he gave James smallpox. The boy did not fall ill.</li>
+    <li>He tested more people and published his results in 1798.</li>
+</ol>
+
+<table>
+    <tr><th>Opposition</th><th>Support</th></tr>
+    <tr><td>He could not explain why it worked</td><td>The royal family was vaccinated</td></tr>
+    <tr><td>Inoculators would lose money</td><td>Parliament gave him £10,000 in 1802 and £20,000 in 1807</td></tr>
+    <tr><td>Some thought that using animals was wrong</td><td>Napoleon had his army vaccinated</td></tr>
+    <tr><td>Careless doctors mixed cowpox and smallpox</td><td>Vaccination was free in 1840 and compulsory in 1853</td></tr>
+</table>
+
+<p><strong>Significance:</strong> deaths from smallpox fell sharply. Nobody knew why it worked, so doctors could not copy the idea for other diseases until Pasteur, 80 years later. In 1980 smallpox was declared ended.</p>
+
+<h2>3. A revolution in surgery</h2>
+
+<h3>Pain: anaesthetics</h3>
+
+<table>
+    <tr><th>Date</th><th>Who</th><th>What</th></tr>
+    <tr><td>1799</td><td>Humphry Davy</td><td>Noticed that nitrous oxide ("laughing gas") reduced pain</td></tr>
+    <tr><td>1846</td><td>William Morton</td><td>Showed the use of ether in the USA</td></tr>
+    <tr><td>1847</td><td>James Simpson</td><td>Found that chloroform worked and used it in childbirth</td></tr>
+</table>
+
+<p><strong>Opposition</strong></p>
+
+<ul>
+    <li>Some said that God meant childbirth to hurt.</li>
+    <li>The dose was hard to judge. <strong>Hannah Greener</strong>, aged 15, died in 1848.</li>
+    <li>Longer operations led to more infection and blood loss. This was the "black period" of surgery.</li>
+</ul>
+
+<p>In 1853 <strong>Queen Victoria</strong> used chloroform when she had a baby. After that it was widely accepted.</p>
+
+<h3>Infection: antiseptics</h3>
+
+<p>Surgeons wore old, blood-stained coats and did not wash their hands. <strong>Joseph Lister</strong> read about Pasteur's work and thought that germs caused wounds to rot. He knew that <strong>carbolic acid</strong> was used on sewage.</p>
+
+<ul>
+    <li>From 1865 he used it on wounds, bandages, tools and hands, and later as a spray.</li>
+    <li>Deaths after his amputations fell from about <strong>46% to 15%</strong>.</li>
+</ul>
+
+<p><strong>Opposition:</strong> carbolic cracked the skin, smelled bad and slowed the work. Many surgeons did not yet believe in germs. Lister also kept changing his method, so people thought that it did not work.</p>
+
+<h3>Aseptic surgery</h3>
+
+<p>By the 1890s surgeons tried to keep germs out altogether. This is <strong>aseptic</strong> surgery.</p>
+
+<ul>
+    <li>Tools were steamed.</li>
+    <li>Staff wore gowns and masks. <strong>William Halsted</strong> introduced rubber gloves.</li>
+    <li>Operating rooms were kept very clean.</li>
+</ul>
+
+<table>
+    <tr><th>Problem</th><th>Position in 1800</th><th>Position in 1900</th></tr>
+    <tr><td>Pain</td><td>Alcohol or opium, and speed</td><td>Anaesthetics</td></tr>
+    <tr><td>Infection</td><td>Not understood</td><td>Antiseptic and aseptic methods</td></tr>
+    <tr><td>Bleeding</td><td>Ligatures or cauterising</td><td>Safe ligatures, but transfusions were not yet reliable</td></tr>
+</table>
+
+<div class="exam-tip">Bleeding was the last of the three problems to be solved. Blood groups were found in 1901, which belongs to part four.</div>
+
+<h3>Nightingale and hospital care</h3>
+
+<p><strong>Florence Nightingale</strong> went to the army hospital at <strong>Scutari</strong> in the Crimean War in 1854. She and her nurses cleaned the wards and gave better food and care. The death rate fell from about 40% to 2%.</p>
+
+<ul>
+    <li>Her book <em>Notes on Nursing</em> (1859) set standards.</li>
+    <li>Her <strong>training school</strong> opened in London in 1860. Nursing became a respected job.</li>
+    <li>She wanted <strong>pavilion</strong> hospitals, with separate wards, wide windows and fresh air.</li>
+</ul>
+
+<p>She believed in <strong>miasma</strong>, but cleaning out dirt also removed germs.</p>
+
+<p><strong>Opposition.</strong> Some said that pain in childbirth was God's will. Many surgeons disliked carbolic acid, as it hurt their skin and slowed them down.</p>
+
+<h3>Endowed hospitals</h3>
+
+<p>An <strong>endowed hospital</strong> was paid for by gifts from rich people. <strong>Guy's Hospital</strong> in London opened in 1725. Doctors often worked there without pay and trained students.</p>
+
+<h2>4. Improvements in public health</h2>
+
+<h3>Industrial towns</h3>
+
+<p>Towns such as Manchester and Leeds grew at great speed.</p>
+
+<ul>
+    <li>Houses were built back to back, with no running water.</li>
+    <li>Many families shared one privy.</li>
+    <li>Cesspits leaked into wells and rivers.</li>
+    <li>Tuberculosis, typhoid and cholera spread easily.</li>
+</ul>
+
+<h3>Cholera</h3>
+
+<p>Cholera came to Britain in <strong>1831</strong> and returned in 1848, 1854 and 1866. It could kill within a day. People blamed bad air. In fact it spread through water that was polluted by sewage.</p>
+
+<h3>The reformers</h3>
+
+<ul>
+    <li><strong>Edwin Chadwick.</strong> His report of <strong>1842</strong> showed that the poor were ill because of their dirty conditions. He said that it would be cheaper to clean the towns than to support the sick. He believed in miasma, but his advice was still useful.</li>
+    <li><strong>John Snow.</strong> In <strong>1854</strong> he mapped deaths in Soho and found that they were close to the <strong>Broad Street pump</strong>. The handle was removed and deaths fell. A cesspit had been leaking into the well.</li>
+    <li><strong>Joseph Bazalgette.</strong> He built about 1,300 miles of sewers for London. Work began after the <strong>Great Stink</strong> of 1858 and was finished by 1875.</li>
+</ul>
+
+<h3>Government action</h3>
+
+<div class="definition">
+    <strong>Laissez-faire</strong> was the belief that government should not interfere in people's lives. It delayed reform.
+</div>
+
+<table>
+    <tr><th></th><th>Public Health Act 1848</th><th>Public Health Act 1875</th></tr>
+    <tr><td>Type</td><td>Towns could choose, unless the death rate was very high</td><td>All councils had to act</td></tr>
+    <tr><td>What it did</td><td>Set up a Board of Health and allowed local boards</td><td>Clean water, sewers, street cleaning and medical officers</td></tr>
+    <tr><td>Result</td><td>Only about a third of towns set up a board. The national board closed in 1858</td><td>Conditions improved across the country</td></tr>
+</table>
+
+<p><strong>Why did the government change its mind?</strong></p>
+
+<ol>
+    <li>Cholera and the Great Stink made the danger clear.</li>
+    <li>Germ theory proved that dirt was dangerous.</li>
+    <li>Many working men could vote after <strong>1867</strong>, so politicians wanted to please them.</li>
+    <li>Statistics from <strong>William Farr</strong> showed where death rates were highest.</li>
+    <li>Some towns had shown what could be done. Birmingham's mayor, Joseph Chamberlain, brought in clean water and cleared slums.</li>
+</ol>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why public health improved in the nineteenth century. (9 marks)</em></p>
+
+<div class="answer">
+    <p>Reason 1: "Cholera killed rich and poor, and fear made people act."</p>
+    <p>Reason 2: "Chadwick's report of 1842 and Snow's work of 1854 gave evidence."</p>
+    <p>Reason 3: "Pasteur's germ theory of 1861 proved that dirt spread disease."</p>
+    <p>Reason 4: "Working men in towns could vote from 1867, so politicians listened."</p>
+    <p>Link: "Together these led to the act of 1875, which made councils provide clean water and sewers."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between inoculation and vaccination?</li>
+    <li>Can you explain why germ theory was so important?</li>
+    <li>Can you explain how pain and infection were beaten?</li>
+    <li>Can you describe Nightingale's work?</li>
+    <li>Can you explain why the government took so long to act on public health?</li>
+</ul>
+
+</div>
+</body>
+</html>

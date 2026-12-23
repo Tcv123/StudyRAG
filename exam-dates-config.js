@@ -114,6 +114,11 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Researching and Understanding Social Inequalities', date: '2027-05-21', time: 'AM', duration: '2h 15m' },
     { paper: 'Component 3 — Debates in Contemporary Society', date: '2027-06-10', time: 'AM', duration: '2h 15m' },
   ],
+  // Eduqas History C100, from Eduqas's summer 2027 timetable.
+  'History_Eduqas|gcse': [
+    { paper: 'Component 1 — Studies in Depth', date: '2027-05-20', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Studies in Breadth', date: '2027-05-28', time: 'AM', duration: '2h' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

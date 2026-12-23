@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1A.3 — Conflict and Upheaval: The Peasants’ Revolt</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1A.3 Conflict and Upheaval: The Peasants’ Revolt</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 1, British study in depth 1A: Conflict and Upheaval, England, 1337–1381, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>In the summer of <strong>1381</strong> thousands of ordinary people marched on London. This part looks at <strong>why</strong> they did it, <strong>what happened</strong> and <strong>how much it mattered</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1377, 1379, 1380</td><td>Three poll taxes</td></tr>
+    <tr><td>30 May 1381</td><td>Collectors are attacked at Brentwood in Essex</td></tr>
+    <tr><td>7 June</td><td>Wat Tyler becomes leader in Kent</td></tr>
+    <tr><td>13 June</td><td>Rebels enter London and burn the Savoy Palace</td></tr>
+    <tr><td>14 June</td><td>Meeting at Mile End. Sudbury is killed at the Tower</td></tr>
+    <tr><td>15 June</td><td>Wat Tyler is killed at Smithfield</td></tr>
+    <tr><td>July</td><td>John Ball is executed</td></tr>
+</table>
+
+<h2>1. Why did people rebel?</h2>
+
+<h3>Long-term causes</h3>
+
+<ul>
+    <li><strong>After the Black Death.</strong> Workers could ask for more pay. The <strong>Statute of Labourers</strong> (1351) tried to stop them.</li>
+    <li><strong>Serfdom.</strong> Villeins still had to work for their lord without pay. After 1350 they hoped to be free, and lords stood in the way.</li>
+    <li><strong>Religious ideas.</strong> The priest <strong>John Ball</strong> said that God had made all people equal. He asked, "When Adam dug and Eve span, who was then the gentleman?"</li>
+    <li><strong>The French wars.</strong> From 1369 England was losing. The French raided the south coast, and people felt that their taxes were wasted.</li>
+    <li><strong>Hated advisers.</strong> Richard II was a boy. People blamed his uncle, <strong>John of Gaunt</strong>, the Archbishop <strong>Simon Sudbury</strong> and the treasurer <strong>Robert Hales</strong>.</li>
+</ul>
+
+<h3>The short-term cause: the poll tax</h3>
+
+<table>
+    <tr><th>Year</th><th>How much?</th></tr>
+    <tr><td>1377</td><td>Four pence for each person</td></tr>
+    <tr><td>1379</td><td>More for the rich, less for the poor</td></tr>
+    <tr><td>1380</td><td><strong>One shilling</strong> (12 pence) for nearly everyone over 15</td></tr>
+</table>
+
+<p>Villages hid people from the collectors. In 1381 new officials came to find those who had not paid. At <strong>Brentwood</strong> they were attacked, and the revolt spread through Essex and Kent.</p>
+
+<h2>2. What happened?</h2>
+
+<div class="answer">
+    <p>Rebels in Kent took Rochester and Canterbury. They chose <strong>Wat Tyler</strong> to lead them, and freed John Ball from Maidstone gaol.</p>
+    <p>They burned manor records, so that no one could prove who was a villein.</p>
+    <p>13 June: friends in the city let them in. They burned the <strong>Savoy</strong>, John of Gaunt's palace.</p>
+    <p>14 June: Richard met them at <strong>Mile End</strong>. He agreed to end serfdom and to set low rents. Many went home.</p>
+    <p>On the same day others broke into the <strong>Tower</strong> and killed Sudbury and Hales. Flemish merchants were also murdered.</p>
+    <p>15 June: Richard met Tyler at <strong>Smithfield</strong>. Tyler asked for more, such as sharing out Church land. There was a fight, and <strong>William Walworth</strong>, the mayor, struck him down.</p>
+    <p>Richard rode to the crowd and said that he would be their captain. They followed him and then went home.</p>
+</div>
+
+<p>There were also risings in other places, such as Bury St Edmunds, Norwich and St Albans.</p>
+
+<div class="exam-tip">Most accounts were written by <strong>monks and officials</strong>. Some of them had been attacked. No account by a rebel has survived.</div>
+
+<h2>3. How significant was the revolt?</h2>
+
+<table>
+    <tr><th>Failure</th><th>Success</th></tr>
+    <tr><td>Richard <strong>broke his promises</strong> within weeks</td><td>The <strong>poll tax</strong> was dropped</td></tr>
+    <tr><td>Leaders were executed</td><td>Parliament was careful about new taxes</td></tr>
+    <tr><td>Serfdom was still legal</td><td>Serfdom went on <strong>fading</strong>, and was almost gone by 1500</td></tr>
+    <tr><td>Wage laws stayed</td><td>Wages kept rising, and the laws were hard to enforce</td></tr>
+</table>
+
+<p><strong>The war with France</strong> was fought on a smaller scale, as there was less money for it.</p>
+
+<div class="exam-tip">Did the revolt end serfdom? Most historians say that the <strong>shortage of workers</strong> did more. But lords had seen how angry people could be.</div>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How far do you agree with this interpretation of the results of the Peasants' Revolt? "The Peasants' Revolt was a total failure." (16 marks)</em></p>
+
+<div class="answer">
+    <p>Say what the interpretation claims and what supports it: broken promises and executions.</p>
+    <p>Challenge it: no more poll tax, higher wages, fading serfdom.</p>
+    <p>Explain why views differ: "A writer who looks only at 1381 sees failure. One who looks at the next hundred years sees change."</p>
+    <p>Judge: "It failed in the short term, but 'total' is too strong."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain four long-term causes?</li>
+    <li>Can you explain why the third poll tax caused such anger?</li>
+    <li>Can you put the events of June 1381 in order?</li>
+    <li>Can you say what John Ball believed?</li>
+    <li>Can you argue both sides on whether the revolt failed?</li>
+</ul>
+
+</div>
+</body>
+</html>

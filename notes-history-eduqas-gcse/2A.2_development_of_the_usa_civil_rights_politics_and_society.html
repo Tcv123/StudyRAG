@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2A.2 — Development of the USA: Civil Rights, Politics and Society</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2A.2 Development of the USA: Civil Rights, Politics and Society</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, period study 2A: The Development of the USA, 1929–2000, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part covers <strong>civil rights</strong> from 1941 to 1970, the main <strong>presidents</strong> after 1960, and <strong>social change</strong> from 1950 to 2000.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1948</td><td>Truman ends segregation in the army</td></tr>
+    <tr><td>1954</td><td>Brown v Topeka</td></tr>
+    <tr><td>1955–56</td><td>Montgomery Bus Boycott</td></tr>
+    <tr><td>1957</td><td>Little Rock</td></tr>
+    <tr><td>1963</td><td>March on Washington. Kennedy is killed</td></tr>
+    <tr><td>1964</td><td>Civil Rights Act</td></tr>
+    <tr><td>1965</td><td>Voting Rights Act</td></tr>
+    <tr><td>1974</td><td>Nixon resigns</td></tr>
+    <tr><td>1981</td><td>Reagan becomes president</td></tr>
+    <tr><td>1993</td><td>Clinton becomes president</td></tr>
+</table>
+
+<h2>1. Civil rights, 1941–70</h2>
+
+<h3>The effect of the war</h3>
+
+<ul>
+    <li>Over a million Black Americans served, but in <strong>separate units</strong>.</li>
+    <li>The <strong>Double V</strong> campaign called for victory over racism at home as well as over Hitler.</li>
+    <li>The <strong>NAACP</strong> grew from about 50,000 members to 450,000.</li>
+</ul>
+
+<h3>Segregation</h3>
+
+<p>In the south, <strong>Jim Crow laws</strong> separated people in schools, buses, parks and restaurants. In the north there were no such laws, but Black people often had the worst homes and jobs.</p>
+
+<h3>Peaceful protest</h3>
+
+<table>
+    <tr><th>Event</th><th>What happened</th><th>Result</th></tr>
+    <tr><td><strong>Brown v Board</strong>, 1954</td><td>The NAACP took a school case to the Supreme Court</td><td>Segregated schools were ruled illegal</td></tr>
+    <tr><td><strong>Montgomery Bus Boycott</strong>, 1955–1956</td><td>After <strong>Rosa Parks</strong> was arrested, Black people refused to use buses for 381 days</td><td>Bus segregation was ended. <strong>Martin Luther King</strong> became known</td></tr>
+    <tr><td><strong>Little Rock</strong>, 1957</td><td>A governor tried to stop nine Black students. Eisenhower sent troops</td><td>The students went to school</td></tr>
+    <tr><td><strong>Sit-ins</strong>, 1960</td><td>Students sat at "whites only" lunch counters</td><td>Many shops changed</td></tr>
+    <tr><td><strong>Freedom Rides</strong>, 1961</td><td>People tested the law on buses between states. They were beaten</td><td>The government enforced the law</td></tr>
+    <tr><td><strong>Birmingham</strong>, 1963</td><td>Police used dogs and hoses on children</td><td>TV pictures shocked the world</td></tr>
+    <tr><td><strong>March on Washington</strong>, 1963</td><td>About 250,000 people came. King said "I have a dream"</td><td>Pressure for a new law</td></tr>
+</table>
+
+<p>King believed in <strong>non-violent direct action</strong>. It broke unfair laws in a peaceful way and showed who was really violent.</p>
+
+<h3>Malcolm X and Black Power</h3>
+
+<p><strong>Malcolm X</strong> grew up in northern cities. For years he spoke for the <strong>Nation of Islam</strong>. He said that Black people should be proud, run their own communities and defend themselves "by any means necessary". He was murdered in 1965.</p>
+
+<p><strong>Black Power</strong> grew from 1966. The <strong>Black Panthers</strong> carried guns and watched the police, but also gave free breakfasts to children. In 1968 two US athletes raised their fists at the Olympics.</p>
+
+<p>From 1965 there were riots in cities such as Los Angeles, Newark and Detroit. After King was killed in April 1968 there was violence in more than 100 places.</p>
+
+<h3>The laws</h3>
+
+<ul>
+    <li><strong>Civil Rights Act 1964:</strong> banned segregation in public places and discrimination in jobs.</li>
+    <li><strong>Voting Rights Act 1965:</strong> banned unfair tests for voters.</li>
+    <li><strong>Civil Rights Act 1968:</strong> banned discrimination in housing.</li>
+</ul>
+
+<div class="exam-tip">Laws changed what was <strong>legal</strong>. They did not end poverty or prejudice. Good answers show both sides.</div>
+
+<h2>2. Political change, 1960–2000</h2>
+
+<table>
+    <tr><th>President</th><th>Main points at home</th></tr>
+    <tr><td><strong>Kennedy</strong> (1961–63)</td><td>New Frontier: higher minimum wage, space race. Civil rights bill. Killed in Dallas</td></tr>
+    <tr><td><strong>Johnson</strong> (1963–69)</td><td>Great Society: Medicare, help for schools, civil rights laws</td></tr>
+    <tr><td><strong>Nixon</strong> (1969–74)</td><td>Watergate. Resigned</td></tr>
+    <tr><td><strong>Reagan</strong> (1981–89)</td><td>"Reaganomics": lower taxes, less welfare, more spending on arms</td></tr>
+    <tr><td><strong>Bush Senior</strong> (1989–93)</td><td>Promised "no new taxes" and then raised them. A slump in 1990</td></tr>
+    <tr><td><strong>Clinton</strong> (1993–2001)</td><td>Strong economy and lower debt. Put on trial for lying about an affair, and cleared</td></tr>
+</table>
+
+<h3>Watergate</h3>
+
+<div class="answer">
+    <p>In June 1972 burglars were caught in the Democrats' offices in the <strong>Watergate</strong> building.</p>
+    <p>They had links to Nixon's campaign.</p>
+    <p>Reporters from the <strong>Washington Post</strong> followed the story.</p>
+    <p>Nixon had <strong>taped</strong> his talks. The Supreme Court made him hand over the tapes.</p>
+    <p>He <strong>resigned</strong> in August 1974. Many Americans lost trust in politics.</p>
+</div>
+
+<h2>3. Social change, 1950–2000</h2>
+
+<h3>Music and media</h3>
+
+<ul>
+    <li><strong>1950s:</strong> rock and roll. <strong>Elvis Presley</strong> shocked parents.</li>
+    <li><strong>1960s:</strong> Motown, and protest songs by <strong>Bob Dylan</strong>. <strong>Woodstock</strong> was held in 1969.</li>
+    <li><strong>1970s and 1980s:</strong> disco, <strong>MTV</strong> (1981) and <strong>hip hop</strong>.</li>
+    <li><strong>Television</strong> was in about 90% of homes by 1960. Later came cable, video and the internet.</li>
+</ul>
+
+<h3>Books</h3>
+
+<p><em>The Catcher in the Rye</em> (1951) spoke to unhappy teenagers. <em>The Feminine Mystique</em> (1963) spoke to unhappy housewives. <strong>Toni Morrison</strong> and <strong>Alice Walker</strong> wrote about the lives of Black women.</p>
+
+<h3>Young people</h3>
+
+<ul>
+    <li>Teenagers had money and their own style in the 1950s.</li>
+    <li>In the 1960s <strong>students</strong> protested for free speech and civil rights, and against the war in <strong>Vietnam</strong>.</li>
+    <li><strong>Hippies</strong> wanted peace, and turned away from their parents' way of life.</li>
+</ul>
+
+<h3>Feminism</h3>
+
+<p>In the 1950s many women were unhappy with life as housewives. In 1963 <strong>Betty Friedan</strong> described this in <em>The Feminine Mystique</em>.</p>
+
+<table>
+    <tr><th>Date</th><th>Step</th></tr>
+    <tr><td>1963</td><td><strong>Equal Pay Act</strong></td></tr>
+    <tr><td>1964</td><td>Civil Rights Act also banned job discrimination against women</td></tr>
+    <tr><td>1966</td><td><strong>NOW</strong> (National Organization for Women) is founded</td></tr>
+    <tr><td>1972</td><td>A Supreme Court ruling gave unmarried people the right to use contraception. A new law banned discrimination in education</td></tr>
+    <tr><td>1973</td><td><strong>Roe v Wade</strong>: the Supreme Court gave women a right to abortion</td></tr>
+</table>
+
+<p>Congress passed the <strong>Equal Rights Amendment</strong> in 1972. It said that nobody could be treated differently by law because of their sex. At least 38 states had to agree. <strong>Phyllis Schlafly</strong> led a campaign against it. She said that women would lose protection and might have to fight in wars. It never reached 38 states in time.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How far did the lives of Black Americans change in the years 1941 to 1970? (6 marks)</em></p>
+
+<div class="answer">
+    <p>Change: "In 1941 the army, schools and buses were segregated. By 1965 laws had banned this and protected the vote."</p>
+    <p>Same: "Many Black people still lived in poor city areas, and there were riots after 1965."</p>
+    <p>Judge: "There was great change in the law, but much less in wealth and housing."</p>
+</div>
+
+<div class="exam-tip">"How far did it change?" needs <strong>both</strong> change and things that stayed the same.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain five steps in the fight for civil rights?</li>
+    <li>Can you compare King and Malcolm X?</li>
+    <li>Can you describe Watergate?</li>
+    <li>Can you explain what Reagan did?</li>
+    <li>Can you describe changes for women and young people?</li>
+</ul>
+
+</div>
+</body>
+</html>

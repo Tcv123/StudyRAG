@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1H.2 — USA, A Nation of Contrasts: Crime, Boom and Crash</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1H.2 USA, A Nation of Contrasts: Crime, Boom and Crash</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 1, non-British study in depth 1H: The USA, A Nation of Contrasts, 1910–29, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at <strong>Prohibition and gangsters</strong>, <strong>corruption</strong> in government, the economic <strong>boom</strong> and the <strong>crash</strong> of 1929.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>January 1920</td><td>Prohibition begins</td></tr>
+    <tr><td>1921</td><td>Harding becomes president</td></tr>
+    <tr><td>1922–23</td><td>Teapot Dome scandal comes to light</td></tr>
+    <tr><td>1923</td><td>Coolidge becomes president</td></tr>
+    <tr><td>14 February 1929</td><td>St Valentine's Day Massacre</td></tr>
+    <tr><td>24 October 1929</td><td>Black Thursday</td></tr>
+    <tr><td>1931</td><td>Al Capone goes to prison</td></tr>
+    <tr><td>1933</td><td>Prohibition ends</td></tr>
+</table>
+
+<h2>1. Prohibition</h2>
+
+<h3>Why was it brought in?</h3>
+
+<ul>
+    <li><strong>Religious groups</strong> and the <strong>Anti-Saloon League</strong> said that drink caused poverty, violence and crime.</li>
+    <li>Many <strong>women's groups</strong> supported a ban.</li>
+    <li>In the war, it was said to be <strong>patriotic</strong>. Many brewers were of German family.</li>
+    <li>The <strong>18th Amendment</strong> banned making and selling alcohol. The <strong>Volstead Act</strong> set out how it would work.</li>
+</ul>
+
+<h3>Why did it fail?</h3>
+
+<ul>
+    <li>Millions still wanted to drink. They went to <strong>speakeasies</strong> or made <strong>moonshine</strong>.</li>
+    <li><strong>Bootleggers</strong> brought alcohol in from Canada and by sea.</li>
+    <li>There were too few <strong>agents</strong>, and many of them took bribes.</li>
+</ul>
+
+<h3>Organised crime</h3>
+
+<p>Gangsters became rich by selling alcohol in <strong>speakeasies</strong>. <strong>Al Capone</strong> controlled much of Chicago and earned about $60 million a year. On <strong>St Valentine's Day 1929</strong> seven members of a rival gang were murdered. Prohibition ended in 1933.</p>
+
+<h3>The St Valentine's Day Massacre</h3>
+
+<p>On 14 February 1929, men dressed as police shot seven members of the <strong>Moran</strong> gang in Chicago. <strong>Capone</strong> was in Florida, but he was blamed. The public was shocked. In 1931 he was jailed for <strong>not paying tax</strong>.</p>
+
+<h2>2. Corruption in government</h2>
+
+<ul>
+    <li>President <strong>Warren Harding</strong> (1921–23) gave jobs to old friends. They were called the <strong>Ohio Gang</strong>, and some of them were dishonest.</li>
+    <li><strong>Teapot Dome</strong> was an area of oil land in Wyoming. <strong>Albert Fall</strong> secretly leased it to oil firms in return for bribes. He later went to prison.</li>
+    <li>Harding died in 1923. The scandal made people trust politicians less.</li>
+</ul>
+
+<h2>3. The boom</h2>
+
+<h3>The economy in 1910</h3>
+
+<p>The USA was already the leading industrial country. It had coal, oil, iron, a huge railway network and a growing population.</p>
+
+<h3>Why was there a boom?</h3>
+
+<table>
+    <tr><th>Cause</th><th>How did it help?</th></tr>
+    <tr><td><strong>First World War</strong></td><td>The USA sold goods and lent money to the Allies, and took over markets</td></tr>
+    <tr><td><strong>Mass production</strong></td><td>Ford's assembly line made cars fast and cheaply</td></tr>
+    <tr><td><strong>Electricity</strong></td><td>It ran factories and new goods such as fridges and radios</td></tr>
+    <tr><td><strong>Hire purchase</strong></td><td>People could buy now and pay later</td></tr>
+    <tr><td><strong>Laissez-faire</strong></td><td>Republican governments left business alone and cut taxes</td></tr>
+    <tr><td><strong>Protectionism</strong></td><td>High tariffs in 1922 made foreign goods dear</td></tr>
+    <tr><td><strong>Individualism</strong></td><td>People believed that hard work would make them rich</td></tr>
+</table>
+
+<h3>Who missed out?</h3>
+
+<p><strong>Farmers</strong> grew too much, so prices fell. <strong>Coal miners</strong>, <strong>Black Americans</strong> and many <strong>immigrants</strong> stayed poor.</p>
+
+<h2>4. The end of prosperity</h2>
+
+<div class="answer">
+    <p><strong>Overproduction.</strong> Factories made more than people could buy.</p>
+    <p><strong>Falling demand.</strong> Those with money already had a car and a radio. Other countries put tariffs on American goods.</p>
+    <p><strong>Property.</strong> Land prices in <strong>Florida</strong> crashed in 1926.</p>
+    <p><strong>Speculation.</strong> People bought shares "on the margin" with borrowed money. Prices went far too high.</p>
+    <p><strong>Panic.</strong> On <strong>Black Thursday</strong>, 24 October 1929, 13 million shares were sold. On 29 October it was 16 million.</p>
+</div>
+
+<div class="exam-tip">The crash was a <strong>trigger</strong>. The deeper causes had built up all through the 1920s.</div>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>"Speculation was the main cause of the Wall Street Crash." To what extent do you agree? (16 marks)</em></p>
+
+<div class="answer">
+    <p>Agree: "Hundreds of thousands of people had borrowed money to buy shares, so a small fall led to panic."</p>
+    <p>Disagree: "Factories were making too much, and about 60% of families were too poor to buy the goods."</p>
+    <p>Why views differ: "Reporters in 1929 saw the panic. Economists later looked at the whole decade."</p>
+    <p>Judge: "Speculation explains why it was so sudden. Overproduction explains why it was so deep."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give four reasons why Prohibition was brought in?</li>
+    <li>Can you explain why it failed?</li>
+    <li>Can you describe Capone's power?</li>
+    <li>Can you explain seven causes of the boom?</li>
+    <li>Can you explain five causes of the crash?</li>
+</ul>
+
+</div>
+</body>
+</html>

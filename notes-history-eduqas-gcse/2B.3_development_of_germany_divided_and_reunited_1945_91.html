@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2B.3 — Development of Germany: Divided and Reunited, 1945–91</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2B.3 Development of Germany: Divided and Reunited, 1945–91</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, period study 2B: The Development of Germany, 1919–91, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at how Germany was <strong>divided</strong> after 1945, how the two states lived <strong>side by side</strong>, and how they were <strong>reunited</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1945</td><td>Germany and Berlin are split into four zones</td></tr>
+    <tr><td>1948–49</td><td>Berlin Blockade and Airlift</td></tr>
+    <tr><td>1949</td><td>West Germany and East Germany are set up</td></tr>
+    <tr><td>June 1953</td><td>Rising in East Germany</td></tr>
+    <tr><td>1955</td><td>West Germany joins NATO</td></tr>
+    <tr><td>August 1961</td><td>Berlin Wall</td></tr>
+    <tr><td>1972</td><td>Basic Treaty</td></tr>
+    <tr><td>9 November 1989</td><td>The wall opens</td></tr>
+    <tr><td>3 October 1990</td><td>Germany is reunited</td></tr>
+</table>
+
+<h2>1. Defeat and occupation</h2>
+
+<p>In 1945 Germany was in ruins. About 12 million Germans fled or were driven out of eastern Europe. The country was divided into <strong>four zones</strong>.</p>
+
+<h3>De-Nazification</h3>
+
+<table>
+    <tr><th>Method</th><th>How well did it work?</th></tr>
+    <tr><td><strong>Trials.</strong> Leaders were tried at Nuremberg in 1945–46. Twelve were sentenced to death</td><td>Showed the world what had been done</td></tr>
+    <tr><td><strong>Questionnaires.</strong> Millions had to list their links with the Nazis</td><td>Many lied or were let off</td></tr>
+    <tr><td><strong>Education.</strong> New books and films about the camps</td><td>Schools changed slowly</td></tr>
+    <tr><td><strong>In the Soviet zone.</strong> Land and factories were taken, and Communists took top posts</td><td>It removed Nazis but built a new dictatorship</td></tr>
+</table>
+
+<p>By about 1948 the <strong>Cold War</strong> mattered more. Skilled people were needed, so many former Nazis got their jobs back.</p>
+
+<h2>2. Two Germanies, 1949–55</h2>
+
+<table>
+    <tr><th>West Germany</th><th>East Germany</th></tr>
+    <tr><td>Led by <strong>Konrad Adenauer</strong></td><td>Led by <strong>Walter Ulbricht</strong></td></tr>
+    <tr><td>Free elections</td><td>One party in control</td></tr>
+    <tr><td><strong>Marshall aid</strong> and the "<strong>economic miracle</strong>"</td><td>Factories owned by the state, with set targets</td></tr>
+    <tr><td>More goods to buy</td><td>Shortages, but secure jobs, cheap rent and child care</td></tr>
+    <tr><td>Joined NATO in 1955</td><td>Joined the Warsaw Pact in 1955. The <strong>Stasi</strong> watched people</td></tr>
+</table>
+
+<p><strong>The uprising of June 1953.</strong> Workers in East Berlin went on strike against higher work targets. It spread to hundreds of places. Soviet tanks crushed it. Many people went on leaving for the West.</p>
+
+<h2>3. The Cold War in Germany</h2>
+
+<h3>The Berlin Blockade and Airlift</h3>
+
+<div class="answer">
+    <p>In June 1948 the West brought in a <strong>new currency</strong>. Stalin was angry.</p>
+    <p>He closed all roads and railways to <strong>West Berlin</strong>.</p>
+    <p>The West sent in food and coal <strong>by air</strong> for 11 months.</p>
+    <p>Stalin gave up in May 1949. Two German states were set up that year.</p>
+</div>
+
+<h3>The two alliances</h3>
+
+<p>West Germany joined <strong>NATO</strong> in 1955. A few days later the USSR set up the <strong>Warsaw Pact</strong>, and East Germany joined it.</p>
+
+<h3>The Berlin Wall, 1961</h3>
+
+<ul>
+    <li>By 1961 more than <strong>2.5 million</strong> people had left for the West. Many were young and skilled.</li>
+    <li>On <strong>13 August 1961</strong> the East closed the border with barbed wire, and then built a wall.</li>
+    <li>Families were split. More than 100 people died as they tried to cross.</li>
+    <li>Kennedy did not try to pull it down. He said that a wall was "a hell of a lot better than a war".</li>
+</ul>
+
+<h3>Brandt and Ostpolitik</h3>
+
+<ul>
+    <li><strong>Willy Brandt</strong> was chancellor from 1969 to 1974.</li>
+    <li>He made treaties with the <strong>USSR</strong> and <strong>Poland</strong> in 1970.</li>
+    <li>In the <strong>Basic Treaty</strong> of 1972 the two Germanys accepted each other. Visits, phone calls and trade became easier.</li>
+    <li>In Warsaw he <strong>knelt</strong> at the memorial to the Jews of the ghetto.</li>
+</ul>
+
+<h2>4. The road to reunification</h2>
+
+<h3>The collapse of communism</h3>
+
+<div class="answer">
+    <p><strong>Gorbachev</strong> said that the USSR would not use force to save communist governments.</p>
+    <p>In summer 1989 <strong>Hungary</strong> opened its border with Austria, and thousands of East Germans left.</p>
+    <p>Huge peaceful <strong>marches</strong> were held in Leipzig every Monday.</p>
+    <p>The leader, <strong>Erich Honecker</strong>, was removed in October.</p>
+    <p>On <strong>9 November 1989</strong> the border was opened. Crowds began to break up the wall.</p>
+</div>
+
+<h3>Kohl and reunification</h3>
+
+<ul>
+    <li><strong>Helmut Kohl</strong> put forward a ten-point plan for unity.</li>
+    <li>Parties that wanted quick unity won the East German vote of <strong>March 1990</strong>.</li>
+    <li>The two shared one currency from July 1990. They became <strong>one country</strong> on <strong>3 October 1990</strong>.</li>
+    <li>Kohl won the first all-German election in December 1990.</li>
+    <li>Many factories in the East closed, so unemployment was high there.</li>
+</ul>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why East Germany built the Berlin Wall in 1961. (8 marks)</em></p>
+
+<div class="answer">
+    <p>Reason 1: "Over 2.5 million people had left, and many were doctors and engineers whom the East needed."</p>
+    <p>Reason 2: "The richer West made communism look bad."</p>
+    <p>Reason 3: "Khrushchev thought that Kennedy was weak and would not act."</p>
+    <p>Link: "The wall was the quickest way to stop the loss without giving people more freedom."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain how Germany came to be divided?</li>
+    <li>Can you compare life in the East and the West?</li>
+    <li>Can you explain why the wall was built?</li>
+    <li>Can you explain what Ostpolitik was?</li>
+    <li>Can you explain why communism fell and Germany was reunited?</li>
+</ul>
+
+</div>
+</body>
+</html>

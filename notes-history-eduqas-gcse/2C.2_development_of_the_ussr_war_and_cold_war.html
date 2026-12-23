@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2C.2 — Development of the USSR: War and Cold War</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2C.2 Development of the USSR: War and Cold War</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, period study 2C: The Development of the USSR, 1924–91, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part covers the <strong>Great Patriotic War</strong> against Germany, how the country was <strong>rebuilt</strong>, and the <strong>Cold War</strong> as seen from the Soviet side.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>August 1939</td><td>Nazi-Soviet Pact</td></tr>
+    <tr><td>22 June 1941</td><td>Operation Barbarossa</td></tr>
+    <tr><td>1941–44</td><td>Siege of Leningrad</td></tr>
+    <tr><td>1942–43</td><td>Battle of Stalingrad</td></tr>
+    <tr><td>May 1945</td><td>Soviet troops take Berlin</td></tr>
+    <tr><td>1949</td><td>First Soviet atom bomb</td></tr>
+    <tr><td>1955</td><td>Warsaw Pact</td></tr>
+    <tr><td>1961</td><td>Berlin Wall</td></tr>
+    <tr><td>1962</td><td>Cuban Missile Crisis</td></tr>
+    <tr><td>December 1979</td><td>Invasion of Afghanistan</td></tr>
+</table>
+
+<h2>1. Getting ready for war</h2>
+
+<ul>
+    <li>The third <strong>Five Year Plan</strong> (1938) put arms first. New factories were built far to the east.</li>
+    <li>The <strong>Nazi-Soviet Pact</strong> gave the USSR time and part of Poland.</li>
+    <li>But the <strong>Purges</strong> had removed many of the best officers.</li>
+    <li>Stalin did not believe <strong>warnings</strong> that Hitler was about to attack.</li>
+</ul>
+
+<h2>2. The Great Patriotic War</h2>
+
+<h3>Barbarossa</h3>
+
+<p>On <strong>22 June 1941</strong> about three million German troops crossed the border. Whole Soviet armies were surrounded. The Germans came close to <strong>Moscow</strong>, but were stopped in December by the cold and by fresh troops.</p>
+
+<h3>Leningrad</h3>
+
+<p>The city was cut off for almost <strong>900 days</strong>. Perhaps a million people died, mostly of hunger. In winter lorries brought food over the ice of <strong>Lake Ladoga</strong>.</p>
+
+<h3>Stalingrad</h3>
+
+<p>Soldiers fought for every house. In November 1942 Soviet armies <strong>surrounded</strong> the Germans. In February 1943 about 90,000 of them gave up. After this, the USSR moved forward.</p>
+
+<h3>How did the USSR survive?</h3>
+
+<ul>
+    <li><strong>Scorched earth:</strong> retreating troops destroyed crops, bridges and factories.</li>
+    <li><strong>Industry:</strong> over 1,500 factories were moved east.</li>
+    <li><strong>People:</strong> women ran farms and worked in factories. Hundreds of thousands served in the army.</li>
+    <li><strong>Patriotism:</strong> Stalin called on people to defend their homeland. Churches were allowed to open.</li>
+    <li><strong>Discipline:</strong> Order 227 said "Not one step back".</li>
+    <li><strong>Allies:</strong> the USA and Britain sent trucks, food and planes.</li>
+</ul>
+
+<p>The siege of <strong>Leningrad</strong> lasted almost 900 days, and hundreds of thousands starved. The victory at <strong>Stalingrad</strong> in early 1943 was the turning point.</p>
+
+<h3>Rebuilding</h3>
+
+<ul>
+    <li>About <strong>27 million</strong> people had died, and 25 million had no home.</li>
+    <li>The <strong>fourth Five Year Plan</strong> (1946) put coal, steel and power first.</li>
+    <li>Machines were taken from <strong>Germany</strong>.</li>
+    <li>By 1950 industry was larger than in 1940, but homes, food and clothes were short.</li>
+</ul>
+
+<h2>3. The USSR and the Cold War</h2>
+
+<h3>The Grand Alliance and Tehran, 1943</h3>
+
+<p>The <strong>Grand Alliance</strong> of 1941 joined the USA, the USSR and Britain against Hitler. It was a partnership of need. At <strong>Tehran</strong> in November 1943 Stalin, Roosevelt and Churchill agreed that:</p>
+
+<ul>
+    <li>Britain and the USA would open a <strong>second front</strong> in France in 1944</li>
+    <li>the USSR would join the war against Japan once Germany was beaten</li>
+    <li>Poland's borders would be moved, and there would be a new international body, the United Nations.</li>
+</ul>
+
+<p>Stalin was pleased about the second front, but he was angry that it had taken so long.</p>
+
+<h3>What did Stalin want?</h3>
+
+<p>He wanted <strong>friendly states</strong> on his border, because the USSR had been attacked from the west twice in thirty years. By 1948 communists ruled in most of eastern Europe.</p>
+
+<h3>Alliances and arms</h3>
+
+<ul>
+    <li><strong>NATO</strong> (1949) and the <strong>Warsaw Pact</strong> (1955) faced each other in Europe.</li>
+    <li>The USSR tested an <strong>atom bomb</strong> in 1949 and a <strong>hydrogen bomb</strong> in 1953.</li>
+    <li>In 1957 it sent up <strong>Sputnik</strong>, the first satellite. This showed that its rockets could reach the USA.</li>
+</ul>
+
+<h3>Three clashes</h3>
+
+<table>
+    <tr><th>Clash</th><th>What did the USSR do?</th><th>Result</th></tr>
+    <tr><td><strong>Berlin</strong></td><td>Blockade in 1948–49. Wall in 1961</td><td>Germany stayed divided</td></tr>
+    <tr><td><strong>Cuba, 1962</strong></td><td>Put missiles there to defend Cuba and to match US missiles in Turkey</td><td>Khrushchev took them out. He looked weak</td></tr>
+    <tr><td><strong>Afghanistan, 1979</strong></td><td>Sent in troops to support a communist government</td><td>A long and costly war. Troops left in 1989</td></tr>
+</table>
+
+<h3>The Second Cold War</h3>
+
+<p>After 1979 tension rose. The USA stayed away from the Moscow <strong>Olympics</strong> of 1980. <strong>Reagan</strong> called the USSR an "evil empire" and spent far more on arms. The USSR could not afford to keep up.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>These three are to do with the Soviet victory over Germany: the winter of 1941, the Battle of Stalingrad, factories in the east. Arrange them in order of their significance. Explain your choices. (9 marks)</em></p>
+
+<div class="answer">
+    <p>First: "Factories in the east were most significant. By 1943 they made more tanks than Germany did."</p>
+    <p>Second: "Stalingrad destroyed a whole German army and turned the war."</p>
+    <p>Third: "The winter of 1941 stopped the Germans near Moscow, but it only gained time."</p>
+    <p>Link: "Without the factories there would have been no tanks to surround Stalingrad."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why 1941 was so bad for the USSR?</li>
+    <li>Can you describe Leningrad and Stalingrad?</li>
+    <li>Can you explain how the USSR won and rebuilt?</li>
+    <li>Can you explain why Stalin wanted to control eastern Europe?</li>
+    <li>Can you describe the Soviet role in Berlin, Cuba and Afghanistan?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1F.2 — Voyages of Discovery: The Aztecs and Cortés</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1F.2 Voyages of Discovery: The Aztecs and Cortés</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 1, non-British study in depth 1F: The Voyages of Discovery and Conquest of the Americas, 1492–1522, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at how the <strong>Aztecs</strong> lived and ruled, and how <strong>Hernán Cortés</strong> made his way into their empire in <strong>1519</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1325</td><td>Tenochtitlan is founded</td></tr>
+    <tr><td>1502</td><td>Moctezuma II (Montezuma) becomes emperor</td></tr>
+    <tr><td>February 1519</td><td>Cortés leaves Cuba</td></tr>
+    <tr><td>April 1519</td><td>He lands near Veracruz</td></tr>
+    <tr><td>September 1519</td><td>The Tlaxcalans become his allies</td></tr>
+    <tr><td>October 1519</td><td>Massacre at Cholula</td></tr>
+    <tr><td>8 November 1519</td><td>Cortés enters Tenochtitlan</td></tr>
+</table>
+
+<h2>1. Aztec civilisation</h2>
+
+<h2>2. Tenochtitlan</h2>
+
+<ul>
+    <li>Built on an <strong>island</strong> in Lake Texcoco from about 1325.</li>
+    <li>About <strong>200,000</strong> people. London had about 60,000.</li>
+    <li>Three <strong>causeways</strong> joined it to the land. They had bridges that could be taken away.</li>
+    <li>An <strong>aqueduct</strong> brought fresh water.</li>
+    <li>In the centre stood the <strong>Great Temple</strong>, with shrines to two gods.</li>
+    <li>The market at <strong>Tlatelolco</strong> had tens of thousands of people on a busy day.</li>
+</ul>
+
+<h2>3. How was the empire controlled?</h2>
+
+<ul>
+    <li><strong>Triple Alliance:</strong> Tenochtitlan, Texcoco and Tlacopan worked together.</li>
+    <li><strong>Warfare:</strong> warriors tried to take <strong>captives</strong>. The best became <strong>eagle</strong> or <strong>jaguar</strong> warriors.</li>
+    <li><strong>Tribute:</strong> beaten cities sent maize, cloth, cacao, feathers and gold several times a year.</li>
+    <li><strong>Local rulers</strong> kept their posts if they obeyed.</li>
+    <li><strong>Religion:</strong> the gods needed to be fed so that the sun would rise.</li>
+</ul>
+
+<h3>Human sacrifice</h3>
+
+<p>The Aztecs believed that the gods had given their own blood to make the world. People had to repay this. Most victims were <strong>prisoners of war</strong>. Spanish writers gave huge numbers. Archaeologists have found skulls and altars, so it did happen, but we do not know how many died.</p>
+
+<h3>Weaknesses</h3>
+
+<ul>
+    <li>Subject peoples <strong>hated</strong> paying tribute.</li>
+    <li><strong>Tlaxcala</strong> had never been beaten.</li>
+    <li>The empire was a set of cities, not one nation.</li>
+</ul>
+
+<div class="exam-tip"><strong>How do we know?</strong> The Spanish burned most Aztec books. The <strong>Florentine Codex</strong> was made from about 1545 by the friar <strong>Sahagún</strong> and Nahua writers. It is full of detail, but it was made after the conquest.</div>
+
+<div class="exam-tip">You cannot choose this depth study together with <strong>The Elizabethans</strong>.</div>
+
+<h3>Beliefs and codices</h3>
+
+<ul>
+    <li>The Aztecs had many gods. The two greatest were <strong>Huitzilopochtli</strong> (war and the sun) and <strong>Tlaloc</strong> (rain).</li>
+    <li>They believed that the gods had given their own blood to make the world, so people had to give blood back.</li>
+    <li>Scribes wrote in <strong>codices</strong>. These were folded books with pictures and signs. They held calendars, laws, histories and lists of tribute.</li>
+    <li>Most were burned by the Spanish. Those that we have were mostly made after 1521.</li>
+</ul>
+
+<h2>4. Hernán Cortés</h2>
+
+<h3>Cortés and Velázquez</h3>
+
+<ul>
+    <li>Cortés was born in Spain in 1485. He went to Hispaniola in 1504 and helped to conquer Cuba in 1511.</li>
+    <li><strong>Diego Velázquez</strong>, governor of Cuba, chose him to lead a trip to Mexico to explore and trade.</li>
+    <li>He then changed his mind, as he did not trust Cortés. Cortés left before he could be stopped.</li>
+    <li>At <strong>Veracruz</strong> Cortés set up a town in the name of the king. This let him say that he no longer had to obey Velázquez. Then he wrecked his ships, so that his men could not leave.</li>
+</ul>
+
+<h3>His allies</h3>
+
+<table>
+    <tr><th>People</th><th>Why did they join him?</th></tr>
+    <tr><td><strong>Totonacs</strong> of Cempoala</td><td>They were tired of paying tribute</td></tr>
+    <tr><td><strong>Tlaxcalans</strong></td><td>Old enemies of the Aztecs. They fought Cortés first, and then joined him</td></tr>
+    <tr><td>Other <strong>Nahua</strong> towns</td><td>They saw a chance to break free, or were afraid</td></tr>
+</table>
+
+<p><strong>Malinche</strong> (Doña Marina) had been given to him as a slave. She spoke Nahuatl and Maya, and explained how local people thought.</p>
+
+<h3>The massacre at Cholula, October 1519</h3>
+
+<p>Cholula was a holy city on the road to the capital. The Spanish and Tlaxcalans killed thousands of unarmed people there.</p>
+
+<ul>
+    <li><strong>Cortés said</strong> that there was a plan to kill him.</li>
+    <li><strong>Native accounts said</strong> that the people had done nothing.</li>
+    <li>Some historians think that the Tlaxcalans wanted revenge on Cholula.</li>
+</ul>
+
+<p>It spread <strong>fear</strong>. Moctezuma let the Spanish come into his city a few weeks later.</p>
+
+<h2>5. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>What was the purpose of Source B? (8 marks)</em></p>
+
+<p>Source B: in July 1519 Cortés tells King Charles that Velázquez "thinks only of his own gain", and asks for the right to settle.</p>
+
+<div class="answer">
+    <p>Message: "Velázquez is greedy, and Cortés is loyal."</p>
+    <p>Context: "Cortés had disobeyed the governor and could be hanged for it."</p>
+    <p>Audience: "Only the king could overrule Velázquez."</p>
+    <p>Purpose: "He wrote to win the king's support and to make his actions look legal."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe Tenochtitlan?</li>
+    <li>Can you explain how tribute worked?</li>
+    <li>Can you explain why the Aztecs practised sacrifice?</li>
+    <li>Can you explain why Cortés quarrelled with Velázquez?</li>
+    <li>Can you say who his allies were, and why they joined?</li>
+</ul>
+
+</div>
+</body>
+</html>

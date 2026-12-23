@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2E.3 — Crime and Punishment: c1700–c1900</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2E.3 Crime and Punishment: c1700–c1900</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 2, thematic study 2E: Changes in Crime and Punishment in Britain, c500 to the present day, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part covers <strong>c1700 to c1900</strong>, the time of the greatest change in <strong>policing</strong> and <strong>prisons</strong>.</p>
+
+<table>
+    <tr><th>Theme</th><th>c1700–c1900 in one line</th></tr>
+    <tr><td><strong>Causes of crime</strong></td><td>Growth of towns, poverty, drink and high taxes on goods</td></tr>
+    <tr><td><strong>Types of crime</strong></td><td>Highway robbery, smuggling, poaching and theft in towns</td></tr>
+    <tr><td><strong>Catching criminals</strong></td><td>Bow Street Runners, and then the police from 1829</td></tr>
+    <tr><td><strong>Punishment</strong></td><td>From hanging to transportation, and then to prison</td></tr>
+    <tr><td><strong>Attitudes</strong></td><td>Growing belief that criminals could be reformed</td></tr>
+</table>
+
+<h2>1. What was a crime?</h2>
+
+<table>
+    <tr><th>Crime</th><th>Why it grew</th><th>Why it declined</th></tr>
+    <tr><td><strong>Highway robbery</strong></td><td>More travel, lonely roads, few banks</td><td>Busier roads, mounted patrols, more banks, railways</td></tr>
+    <tr><td><strong>Poaching</strong></td><td>Hunger, high prices for game</td><td>Harsh laws did not stop it. The death penalty for it ended in 1823</td></tr>
+    <tr><td><strong>Smuggling</strong></td><td>High taxes on tea and brandy</td><td>Taxes were cut in the 1780s and 1840s</td></tr>
+</table>
+
+<p>Poaching and smuggling were <strong>social crimes</strong>. Many people gained from them and protected those who took part.</p>
+
+<h3>The Tolpuddle Martyrs, 1834</h3>
+
+<p>Six farm workers in <strong>Tolpuddle</strong>, Dorset, formed a union (a "friendly society") because their wages had been cut. Unions were legal. The authorities used an old law against <strong>secret oaths</strong> and sentenced them to seven years in <strong>Australia</strong>. There was a huge protest, and they were pardoned in 1836. The case shows how those in power used the law to protect themselves.</p>
+
+<h2>2. Law enforcement</h2>
+
+<div class="answer">
+    <p><strong>1749: the Fieldings.</strong> Henry Fielding, a magistrate, set up the <strong>Bow Street Runners</strong>. His half-brother John shared information about crimes in a newspaper.</p>
+    <p><strong>1829: Robert Peel.</strong> The <strong>Metropolitan Police</strong> began with about 3,000 men. They were paid, wore blue and carried a truncheon. Their aim was to <strong>prevent</strong> crime.</p>
+    <p><strong>1856: the Police Act.</strong> Every area had to have a force, with inspectors to check it.</p>
+    <p><strong>1878: the CID.</strong> Detectives worked in plain clothes.</p>
+</div>
+
+<p><strong>Why was there opposition?</strong> People feared for their freedom, disliked the cost and thought that the police would be used against the poor.</p>
+
+<h2>3. Case study 2: Robert Peel</h2>
+
+<p>Peel was <strong>Home Secretary</strong> in the 1820s. He ended the death penalty for over 100 crimes, passed the <strong>Gaols Act</strong> and set up the <strong>Metropolitan Police</strong>. He used facts about crime to persuade Parliament. He also told the police to be polite and to win the trust of the public.</p>
+
+<h2>4. Punishment</h2>
+
+<h3>The end of the Bloody Code</h3>
+
+<p>By 1815 over 200 crimes had the death penalty. Juries did not want to hang people for small thefts, so they let them go. Robert Peel cut the number of capital crimes in the 1820s. After 1861 there were only five.</p>
+
+<h3>Transportation</h3>
+
+<p>After America became independent, convicts were sent to <strong>Australia</strong>. About 160,000 went. It ended because it cost a great deal, Australians objected, and some people in Britain thought that it was no longer a punishment.</p>
+
+<h3>Prison reform</h3>
+
+<table>
+    <tr><th>Person</th><th>What they did</th></tr>
+    <tr><td><strong>John Howard</strong></td><td>Visited prisons and wrote a report in 1777. He asked for clean cells, healthy food and paid staff</td></tr>
+    <tr><td><strong>Elizabeth Fry</strong></td><td>Visited women in <strong>Newgate</strong> from 1813. She set up a school and brought in women warders</td></tr>
+    <tr><td><strong>Robert Peel</strong></td><td>Passed the Gaols Act of 1823</td></tr>
+</table>
+
+<div class="exam-tip">Attitudes changed twice. Early reformers wanted prisoners to <strong>reform</strong>. After the 1860s people feared violent crime, so prison became harsher: "hard labour, hard fare and hard board".</div>
+
+<h2>5. Case study 1: Pentonville Prison</h2>
+
+<ul>
+    <li>It opened in <strong>1842</strong> as a model prison.</li>
+    <li>In the <strong>separate system</strong> each prisoner lived and worked alone in a cell.</li>
+    <li>They wore masks outside the cell and sat in separate boxes in chapel.</li>
+    <li><strong>Aims:</strong> to make them think, to turn them to religion, and to stop them from learning crime from others.</li>
+    <li><strong>Results:</strong> it was copied in about 50 other prisons, but many prisoners became mentally ill.</li>
+</ul>
+
+<h3>Three prison reformers</h3>
+
+<table>
+    <tr><th>Reformer</th><th>What did they do?</th></tr>
+    <tr><td><strong>John Howard</strong></td><td>Visited hundreds of prisons. His report of 1777 asked for clean cells, food and paid gaolers</td></tr>
+    <tr><td><strong>Sir George Paul</strong></td><td>Built a new prison at <strong>Gloucester</strong> in 1791 with separate areas, work, exercise and doctors</td></tr>
+    <tr><td><strong>Elizabeth Fry</strong></td><td>Helped women at <strong>Newgate</strong> from 1813 with a school, sewing and Bible reading</td></tr>
+</table>
+
+<h2>6. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain why the Metropolitan Police was set up in 1829. (9 marks)</em></p>
+
+<div class="answer">
+    <p>Reason 1: "London had grown to over a million people, so watchmen and constables could not cope."</p>
+    <p>Reason 2: "There was fear of crime and riots after 1815."</p>
+    <p>Reason 3: "Robert Peel was Home Secretary. He had already set up a force in Ireland, and he won over Parliament."</p>
+    <p>Link: "Growth of towns created the need, and Peel turned it into law."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why highway robbery rose and then fell?</li>
+    <li>Can you explain why people disliked the new police?</li>
+    <li>Can you explain why the Bloody Code ended?</li>
+    <li>Can you compare the separate and silent systems?</li>
+    <li>Can you say what Howard, Paul and Fry each did?</li>
+</ul>
+
+</div>
+</body>
+</html>

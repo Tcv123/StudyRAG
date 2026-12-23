@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1B.3 — The Elizabethan Age: The Catholic Threat and the Armada</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1B.3 The Elizabethan Age: The Catholic Threat and the Armada</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 1, British study in depth 1B: The Elizabethan Age, 1558–1603, part three</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at why <strong>Catholics</strong> were a threat to Elizabeth, how she dealt with them, and how the <strong>Spanish Armada</strong> was defeated in <strong>1588</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1568</td><td>Mary, Queen of Scots arrives in England</td></tr>
+    <tr><td>1569</td><td>Rebellion of the Northern Earls</td></tr>
+    <tr><td>1570</td><td>The pope excommunicates Elizabeth</td></tr>
+    <tr><td>1571, 1583, 1586</td><td>Ridolfi, Throckmorton and Babington plots</td></tr>
+    <tr><td>1587</td><td>Mary is executed. Drake attacks Cadiz</td></tr>
+    <tr><td>1588</td><td>The Spanish Armada</td></tr>
+</table>
+
+<h2>1. The Catholic threat</h2>
+
+<h3>The Northern Rebellion, 1569</h3>
+
+<p><strong>Causes</strong></p>
+
+<ul>
+    <li>The Earls of <strong>Northumberland</strong> and <strong>Westmorland</strong> were Catholics. They wanted the old faith back.</li>
+    <li>They had lost land and power to men whom Elizabeth had sent north.</li>
+    <li>Mary, Queen of Scots had arrived the year before. A plan to marry her to the Duke of Norfolk had been discovered.</li>
+</ul>
+
+<p><strong>Events.</strong> In November the earls took Durham and held a Catholic Mass in the cathedral. They marched south with about 5,000 men, but Mary had been moved out of reach. Few others joined. When a royal army came, the earls fled to Scotland.</p>
+
+<p><strong>Result.</strong> Hundreds of ordinary rebels were hanged. Northumberland was executed later, and Westmorland escaped abroad.</p>
+
+<h3>Excommunication and missionaries</h3>
+
+<p>In <strong>1570</strong> the Pope issued a statement, or <strong>bull</strong>, called <em>Regnans in Excelsis</em>. It <strong>excommunicated</strong> Elizabeth and told Catholics that they did not have to obey her.</p>
+
+<div class="exam-tip">This was a turning point. After 1570 the government could treat any Catholic as a possible traitor.</div>
+
+<ul>
+    <li><strong>William Allen</strong> set up a college at <strong>Douai</strong> in the Netherlands to train priests. They came to England from 1574.</li>
+    <li><strong>Jesuits</strong> arrived in 1580. <strong>Edmund Campion</strong> was caught, tortured and executed in 1581.</li>
+    <li>Catholic families hid priests in secret rooms called <strong>priest holes</strong>.</li>
+</ul>
+
+<table>
+    <tr><th>Date</th><th>Laws against Catholics</th></tr>
+    <tr><td>1571</td><td>It was treason to say that Elizabeth was not queen, or to bring in papal bulls</td></tr>
+    <tr><td>1581</td><td>Fines rose to £20 a month. Converting people to the Catholic faith was treason</td></tr>
+    <tr><td>1585</td><td>Any priest ordained abroad since 1559 was a traitor. Helping one could mean death</td></tr>
+</table>
+
+<p>About 130 priests were executed in the reign. Yet most Catholics stayed loyal, even in 1588.</p>
+
+<h2>2. Mary, Queen of Scots</h2>
+
+<h3>Why was she a threat?</h3>
+
+<ul>
+    <li>She was Elizabeth's cousin and next in line to the throne.</li>
+    <li>She was Catholic. Many Catholics thought that she should be queen already.</li>
+    <li>She had links with France and might be helped by Spain.</li>
+</ul>
+
+<p>She had lost her throne in Scotland after the murder of her husband, Lord Darnley, and her marriage to the man suspected of killing him. She fled to England in <strong>1568</strong>. Elizabeth did not know what to do. She could not send her back, set her free or meet her, so she kept her as a prisoner for 19 years.</p>
+
+<h3>The plots</h3>
+
+<table>
+    <tr><th>Plot</th><th>Plan</th><th>How it ended</th></tr>
+    <tr><td><strong>Ridolfi, 1571</strong></td><td>Spanish troops would land. Mary would marry the Duke of Norfolk</td><td>Norfolk was executed in 1572</td></tr>
+    <tr><td><strong>Throckmorton, 1583</strong></td><td>A French army, paid for by Spain, would put Mary on the throne</td><td>Throckmorton was executed. The Spanish ambassador was sent home</td></tr>
+    <tr><td><strong>Babington, 1586</strong></td><td>Elizabeth would be murdered and Mary freed</td><td>Walsingham read Mary's coded letters, which were hidden in beer barrels</td></tr>
+</table>
+
+<h3>Trial and execution</h3>
+
+<p>Mary was tried at <strong>Fotheringhay Castle</strong> in October 1586 and found guilty. Parliament wanted her dead. Elizabeth delayed, because Mary was a queen and a relative, and because her death might cause a war. She signed the warrant on 1 February 1587. The council sent it at once, before she could change her mind. Mary was beheaded on <strong>8 February 1587</strong>.</p>
+
+<p><strong>Impact</strong></p>
+
+<ul>
+    <li>The main centre for Catholic plots had gone.</li>
+    <li>English Catholics did not rebel.</li>
+    <li>Her son, James VI, protested but took no action.</li>
+    <li>Philip II now had one more reason to attack England.</li>
+</ul>
+
+<div class="exam-tip">How serious was the threat? Most Catholics stayed <strong>loyal</strong>. But a single successful plot could have killed the queen, and Spain was ready to help.</div>
+
+<h2>3. Why did Spain send the Armada?</h2>
+
+<h3>Causes</h3>
+
+<ol>
+    <li><strong>Religion.</strong> Philip II thought that it was his duty to bring back the Catholic faith.</li>
+    <li><strong>Trade and treasure.</strong> Drake and Hawkins attacked Spanish ships and ports.</li>
+    <li><strong>The Netherlands.</strong> Protestants there were in revolt against Spain. Elizabeth feared a large Spanish army so close to England. In <strong>1585</strong> she sent troops under Leicester.</li>
+    <li><strong>Plots.</strong> Spain helped plotters against Elizabeth.</li>
+    <li><strong>Mary's execution</strong> in 1587.</li>
+</ol>
+
+<p>In April 1587 Drake attacked <strong>Cadiz</strong> and burned about 30 ships. This "singed the King of Spain's beard" and delayed the Armada by a year. He also destroyed wood for barrels, so Spanish food went bad in 1588.</p>
+
+<h3>Ships and tactics</h3>
+
+<table>
+    <tr><th></th><th>English</th><th>Spanish</th></tr>
+    <tr><td>Ships</td><td>Long, low and quick to turn</td><td>Many were tall, slow and heavy</td></tr>
+    <tr><td>Guns</td><td>Could be reloaded fast</td><td>Hard to reload in battle</td></tr>
+    <tr><td>Aim</td><td>Fire from a distance</td><td>Get close, then send soldiers on board</td></tr>
+    <tr><td>Leaders</td><td>Howard, with Drake and Hawkins</td><td>Medina Sidonia, who had little experience at sea</td></tr>
+</table>
+
+<h3>The defeat of the Armada</h3>
+
+<p>About 130 ships left Spain. The plan was to sail to the Netherlands, protect <strong>Parma's</strong> army as it crossed the Channel and land in Kent.</p>
+
+<ol>
+    <li>The Armada was seen off Cornwall on 29 July 1588. It sailed up the Channel in a strong <strong>crescent</strong> shape.</li>
+    <li>It anchored near <strong>Calais</strong>. Parma's army was not ready.</li>
+    <li>On the night of 7 August the English sent eight <strong>fireships</strong>. The Spanish cut their anchors and scattered.</li>
+    <li>On 8 August the English attacked at <strong>Gravelines</strong> and did serious damage.</li>
+    <li>The wind blew the Armada into the North Sea. It had to go home around Scotland and Ireland, where storms wrecked many ships. Only about half got back.</li>
+</ol>
+
+<p>About ten days later Elizabeth spoke to her troops at <strong>Tilbury</strong>. She said that she had "the heart and stomach of a king".</p>
+
+<h3>Why did the Armada fail?</h3>
+
+<table>
+    <tr><th>English strengths</th><th>Spanish weaknesses</th><th>Luck</th></tr>
+    <tr><td>Faster ships and guns</td><td>No deep port to meet Parma</td><td>The wind and storms</td></tr>
+    <tr><td>Fireships</td><td>Poor food and water</td><td>The death of its first commander, Santa Cruz</td></tr>
+    <tr><td>Skilled captains</td><td>A rigid plan from Philip</td><td></td></tr>
+</table>
+
+<p><strong>Results.</strong> England was safe, and people believed that God had helped them. But the war lasted until 1604, and Philip sent two more fleets in the 1590s. Storms turned them back.</p>
+
+<h3>Why was it significant?</h3>
+
+<ul>
+    <li>England was not invaded, and stayed <strong>Protestant</strong>.</li>
+    <li>Elizabeth's image was at its strongest. The <strong>Armada Portrait</strong> was painted to mark it.</li>
+    <li>The war went on until 1604, and Spain sent more fleets in the 1590s. The cost was high.</li>
+</ul>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain the connections between TWO of the following that are to do with the Spanish Armada: Philip II; the Duke of Parma; fireships; the weather. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Choose Parma and fireships.</p>
+    <p>Link: "The Armada had to wait at Calais because Parma's army was not ready."</p>
+    <p>Next link: "While it was at anchor, the English could send fireships. The Spanish cut their cables and lost their formation."</p>
+    <p>Result: "So Parma's delay gave the English the chance to use fireships, and the two together ruined the plan."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the northern earls rebelled?</li>
+    <li>Can you name three plots and say what happened to each?</li>
+    <li>Can you explain why Mary was executed?</li>
+    <li>Can you give four causes of war with Spain?</li>
+    <li>Can you judge why the Armada failed?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1A.1 — Conflict and Upheaval: The Hundred Years’ War</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1A.1 Conflict and Upheaval: The Hundred Years’ War</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 1, British study in depth 1A: Conflict and Upheaval, England, 1337–1381, part one</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at <strong>life in England</strong> in the fourteenth century, why the <strong>Hundred Years' War</strong> began, and what happened up to <strong>1360</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1327</td><td>Edward III becomes king</td></tr>
+    <tr><td>1328</td><td>Philip VI is chosen as king of France</td></tr>
+    <tr><td>1337</td><td>Philip takes Aquitaine. The war begins</td></tr>
+    <tr><td>1340</td><td>English victory at sea at Sluys</td></tr>
+    <tr><td>1346</td><td>Battle of Crécy</td></tr>
+    <tr><td>1347</td><td>Calais is captured</td></tr>
+    <tr><td>1356</td><td>Battle of Poitiers. King John II is captured</td></tr>
+    <tr><td>1360</td><td>Treaty of Brétigny</td></tr>
+</table>
+
+<h2>1. Life in fourteenth-century England</h2>
+
+<h3>Society</h3>
+
+<p>England had about five million people in 1300. Most lived in villages. Under the <strong>feudal system</strong> people held land in return for service.</p>
+
+<table>
+    <tr><th>Group</th><th>What was life like?</th></tr>
+    <tr><td><strong>King and nobles</strong></td><td>Owned large estates. Lived in castles and manor houses. Fought in wars</td></tr>
+    <tr><td><strong>Knights</strong></td><td>Held land from a lord and fought for him</td></tr>
+    <tr><td><strong>Freemen</strong></td><td>Paid rent for their land and could move away</td></tr>
+    <tr><td><strong>Villeins</strong></td><td>Not free. Worked on the lord's land for part of each week and needed his leave to move or marry</td></tr>
+</table>
+
+<h3>Rich and poor</h3>
+
+<ul>
+    <li>The rich ate meat, white bread and wine, and wore dyed cloth and fur.</li>
+    <li>The poor ate dark bread, pottage and a little cheese. Homes had one or two rooms, and animals often slept inside.</li>
+    <li>A bad harvest could bring <strong>famine</strong>, as in 1315–17.</li>
+</ul>
+
+<h3>The Church</h3>
+
+<ul>
+    <li>Everyone went to <strong>Mass</strong>. Holy days gave people time off work.</li>
+    <li>Peasants paid a <strong>tithe</strong>, a tenth of what they grew.</li>
+    <li>The Church owned about a third of the land. It ran schools and hospitals and helped the poor.</li>
+    <li>It taught that God had given each person a place in society.</li>
+</ul>
+
+<h3>The wool trade</h3>
+
+<ul>
+    <li>Wool was England's main <strong>export</strong>. Much of it went to the cloth towns of <strong>Flanders</strong>.</li>
+    <li>It made merchants rich. Some paid for fine churches in the Cotswolds and East Anglia.</li>
+    <li>The king put heavy <strong>taxes</strong> on wool to pay for war. Exports had to pass through a town called the <strong>Staple</strong>.</li>
+</ul>
+
+<h3>Women</h3>
+
+<ul>
+    <li>By law a wife was under the control of her husband.</li>
+    <li>Women worked in the fields, brewed ale, spun wool and looked after homes.</li>
+    <li>A <strong>widow</strong> had more freedom. She could hold land or run a business.</li>
+</ul>
+
+<h2>2. Why did the war begin?</h2>
+
+<ul>
+    <li><strong>Land in France.</strong> English kings had held land in France since 1066. By 1327 only <strong>Aquitaine</strong> (Gascony) and a small area called Ponthieu were left. The king had to do <strong>homage</strong> for them, which meant kneeling to the French king as his <strong>vassal</strong>.</li>
+    <li><strong>The throne.</strong> Charles IV of France died in 1328 with no son. <strong>Edward III</strong> was his nephew, through his mother <strong>Isabella of France</strong>. The French said that the crown could not pass through a woman. They chose <strong>Philip VI</strong>, a cousin.</li>
+    <li><strong>Scotland.</strong> France and Scotland were allies. When Edward beat the Scots in 1333, their young king, David II, was given shelter in France.</li>
+    <li><strong>Trade.</strong> Wine came from Gascony and wool went to Flanders. French power threatened both.</li>
+    <li><strong>The trigger.</strong> In May 1337 Philip <strong>confiscated Aquitaine</strong>. Edward answered by claiming the French throne, and took the title in 1340.</li>
+</ul>
+
+<div class="exam-tip">What did Edward really want? Some say the crown. Others say that the claim was a tool to win a <strong>free Aquitaine</strong>. In 1360 he gave up the claim in return for land.</div>
+
+<h2>3. The course of the war to 1360</h2>
+
+<h3>Tactics</h3>
+
+<ul>
+    <li><strong>Alliances.</strong> Edward paid princes in Flanders and Germany to help him. This cost a great deal and achieved little.</li>
+    <li><strong>Chevauchées.</strong> These were fast raids that burned crops and villages. They hurt the French economy and made the king look weak.</li>
+    <li><strong>The longbow.</strong> A trained archer could shoot about ten arrows a minute. Archers stood on the sides, while knights fought on foot in the middle.</li>
+</ul>
+
+<h3>Crécy, 26 August 1346</h3>
+
+<div class="answer">
+    <p>Edward chose a slope and had time to rest his men.</p>
+    <p>The French arrived late and tired. Their crossbowmen were driven back.</p>
+    <p>French knights charged uphill again and again into the arrows.</p>
+    <p>The French lost perhaps 1,500 knights. English losses were small.</p>
+    <p>Edward's son, the <strong>Black Prince</strong>, fought there at the age of 16.</p>
+</div>
+
+<h3>Calais, 1346–47</h3>
+
+<p>Edward surrounded the port for eleven months until hunger made it give up. England now had a gate into France, and kept it until 1558.</p>
+
+<h3>Poitiers, 19 September 1356</h3>
+
+<p>The Black Prince led a raid through central France. A larger army caught him near Poitiers, but he won and captured <strong>King John II</strong>. France had to agree to a ransom of three million gold crowns.</p>
+
+<h3>The Treaty of Brétigny, 1360</h3>
+
+<table>
+    <tr><th>England gained</th><th>England gave up</th></tr>
+    <tr><td>A much larger Aquitaine, with no homage</td><td>Edward's claim to the French throne</td></tr>
+    <tr><td>Calais</td><td>The claim to Normandy and other lands</td></tr>
+</table>
+
+<p>The peace did not last. War began again in 1369, and by 1375 most of these gains had been lost.</p>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>Explain the connections between TWO of the following that are to do with the causes of the Hundred Years' War: Aquitaine; Edward III's claim to the throne; Scotland; the wool trade. (10 marks)</em></p>
+
+<div class="answer">
+    <p>Choose two that clearly affected each other: "Aquitaine and Edward's claim".</p>
+    <p>Link one: "Edward hated doing homage for Aquitaine. If he were king of France, he would not have to."</p>
+    <p>Link two: "When Philip took Aquitaine in 1337, Edward used his claim to answer him and to win allies."</p>
+    <p>Do not write two separate descriptions. Every sentence should join the two.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe life for a villein, a merchant and a widow?</li>
+    <li>Can you explain four causes of the war?</li>
+    <li>Can you explain why the English won at Crécy?</li>
+    <li>Can you say why Calais mattered?</li>
+    <li>Can you list what each side got in 1360?</li>
+</ul>
+
+</div>
+</body>
+</html>

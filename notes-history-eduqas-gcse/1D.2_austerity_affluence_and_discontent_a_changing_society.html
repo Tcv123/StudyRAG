@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1D.2 — Austerity, Affluence and Discontent: A Changing Society</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #b45309; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #92400e; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #fef3c7; }
+        h3 { font-size: 1.15rem; color: #78350f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fffbeb; color: #92400e; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fffbeb; border-left: 4px solid #b45309; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1D.2 Austerity, Affluence and Discontent: A Changing Society</h1>
+<p class="spec-ref">Eduqas GCSE History (C100) &mdash; Component 1, British study in depth 1D: Austerity, Affluence and Discontent, Britain, 1951–1979, part two</p>
+
+<h2>What this topic covers</h2>
+
+<p>This part looks at <strong>music, television and fashion</strong>, at the changing <strong>lives of women</strong>, and at new <strong>attitudes to authority</strong>.</p>
+
+<table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>1953</td><td>The coronation is shown on TV</td></tr>
+    <tr><td>1955</td><td>ITV begins</td></tr>
+    <tr><td>1961</td><td>The Pill becomes available</td></tr>
+    <tr><td>1963</td><td>The Profumo Scandal. Beatlemania</td></tr>
+    <tr><td>1967</td><td>Laws on abortion and homosexuality</td></tr>
+    <tr><td>1970</td><td>Equal Pay Act</td></tr>
+    <tr><td>1975</td><td>Sex Discrimination Act</td></tr>
+    <tr><td>1976</td><td>Punk</td></tr>
+</table>
+
+<h2>1. Entertainment and fashion</h2>
+
+<h3>Music</h3>
+
+<table>
+    <tr><th>Time</th><th>Style</th><th>Names</th></tr>
+    <tr><td><strong>1950s</strong></td><td>Skiffle, and rock and roll from the USA</td><td>Lonnie Donegan, Elvis Presley, Cliff Richard</td></tr>
+    <tr><td><strong>1960s</strong></td><td>Pop and beat groups</td><td>The Beatles, the Rolling Stones, the Who</td></tr>
+    <tr><td><strong>1970s</strong></td><td>Glam rock, reggae, disco and punk</td><td>David Bowie, Bob Marley, the Sex Pistols</td></tr>
+</table>
+
+<p><strong>How did people listen?</strong> They used juke boxes in coffee bars, <strong>transistor radios</strong>, record players at home and live shows. <strong>Pirate radio</strong> ships such as Radio Caroline played pop all day. They were banned in 1967, and the BBC started <strong>Radio 1</strong>.</p>
+
+<h3>Television</h3>
+
+<ul>
+    <li>Over 20 million people watched the <strong>coronation</strong> in 1953.</li>
+    <li><strong>ITV</strong> brought adverts and more American shows from 1955.</li>
+    <li>By 1970 over nine homes in ten had a TV. Many <strong>cinemas</strong> closed.</li>
+</ul>
+
+<h3>Fashion</h3>
+
+<ul>
+    <li><strong>Teddy Boys</strong> (1950s): long jackets, narrow trousers and greased hair.</li>
+    <li><strong>Mods</strong> (1960s): smart suits and scooters. <strong>Rockers</strong>: leather and motorbikes. They fought at Brighton and Margate in 1964.</li>
+    <li><strong>Mary Quant</strong> sold the <strong>mini-skirt</strong> in her shops in London.</li>
+    <li><strong>Hippies</strong> (late 1960s): long hair, flowers and bright colours.</li>
+    <li><strong>Punks</strong> (late 1970s): ripped clothes, safety pins and spiked hair.</li>
+</ul>
+
+<p>Why then? Young people had <strong>jobs and money</strong>. Shops and record firms began to sell to the <strong>teenager</strong>.</p>
+
+<h2>2. The changing lives of women</h2>
+
+<ul>
+    <li>In the 1950s most married women were expected to stay at home. <strong>Vacuum cleaners</strong> and <strong>washing machines</strong> slowly cut the hours of housework.</li>
+    <li>More married women took <strong>paid work</strong>, often part-time and badly paid.</li>
+    <li>The <strong>Pill</strong> (1961) let women choose when to have children.</li>
+    <li>The <strong>Abortion Act</strong> (1967) and the <strong>Divorce Reform Act</strong> (1969) gave more choice.</li>
+    <li>In 1968 women at <strong>Ford in Dagenham</strong> went on strike over pay. This led to the <strong>Equal Pay Act</strong> of 1970.</li>
+    <li>The first <strong>Women's Liberation</strong> conference met at Oxford in 1970.</li>
+    <li>The <strong>Sex Discrimination Act</strong> (1975) banned unfair treatment in jobs and education.</li>
+</ul>
+
+<div class="exam-tip">By 1979 there was a woman prime minister, but women still earned <strong>much less</strong> than men, and few had top jobs.</div>
+
+<h2>3. Changing attitudes to authority</h2>
+
+<h3>The "permissive society"</h3>
+
+<table>
+    <tr><th>Change</th><th>Date</th></tr>
+    <tr><td><em>Lady Chatterley's Lover</em> can be sold</td><td>1960</td></tr>
+    <tr><td>Death penalty for murder suspended</td><td>1965</td></tr>
+    <tr><td>Sex between men over 21 in private made legal in England and Wales</td><td>1967</td></tr>
+    <tr><td>Censorship of theatre ends</td><td>1968</td></tr>
+</table>
+
+<ul>
+    <li>The home secretary <strong>Roy Jenkins</strong> supported many of these reforms.</li>
+    <li>Some young people used <strong>drugs</strong> such as cannabis and LSD. The law on drugs became stricter.</li>
+    <li><strong>Mary Whitehouse</strong> led a campaign against sex and bad language on TV.</li>
+</ul>
+
+<h3>Less respect for leaders</h3>
+
+<ul>
+    <li><strong>Profumo, 1963.</strong> The war minister had an affair with <strong>Christine Keeler</strong>, who also knew a Soviet officer. He lied to Parliament and had to go.</li>
+    <li><strong>Satire.</strong> TV shows and <em>Private Eye</em> made fun of politicians.</li>
+    <li><strong>CND</strong> held marches against nuclear weapons from 1958.</li>
+    <li><strong>1968.</strong> Students held sit-ins, and thousands protested against the Vietnam War in <strong>Grosvenor Square</strong>.</li>
+</ul>
+
+<h2>4. Exam practice</h2>
+
+<p><strong>Worked example.</strong> <em>How far do you agree with this interpretation of social change in the 1960s? "The 1960s was the decade that set people free." (16 marks)</em></p>
+
+<div class="answer">
+    <p>Support: new laws, the Pill, music and fashion.</p>
+    <p>Challenge: many people lived as before, women were paid less, and change was slow outside big cities.</p>
+    <p>Why views differ: "A pop singer was part of the change. A person in a small village may remember very little of it."</p>
+    <p>Judge: "The laws gave real freedom, but it took longer for daily life to change."</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name a singer or group from each decade?</li>
+    <li>Can you explain how television changed life?</li>
+    <li>Can you give four changes in women's lives, with dates?</li>
+    <li>Can you explain the term "permissive society"?</li>
+    <li>Can you describe three challenges to authority?</li>
+</ul>
+
+</div>
+</body>
+</html>
