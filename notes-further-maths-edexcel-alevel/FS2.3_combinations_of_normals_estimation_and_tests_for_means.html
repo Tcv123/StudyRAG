@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FS2.3: Combinations of Normals, Estimation and Tests for Means — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FS2.3</p>
+<h1>FS2.3: Combinations of Normals, Estimation and Tests for Means</h1>
+<div class="definition"><strong>Independent:</strong> knowing the value of one variable tells you nothing about the other.</div>
+<div class="definition"><strong>Estimator:</strong> a rule, or random variable, that is used to estimate a population parameter. The value from one sample is an <strong>estimate</strong>.</div>
+<div class="definition"><strong>Standard error:</strong> the standard deviation of an estimator.</div>
+
+<h2>1. Combinations of independent normal variables</h2>
+<p>If \(X\sim N(\mu_x,\sigma_x^2)\) and \(Y\sim N(\mu_y,\sigma_y^2)\) are <strong>independent</strong>, then \(aX\pm bY\) is also normal.</p>
+<div class="equation">$$aX\pm bY\sim N\left(a\mu_x\pm b\mu_y,\;a^2\sigma_x^2+b^2\sigma_y^2\right)$$</div>
+<div class="exam-tip"><strong>Exam tip:</strong> The variances are always <strong>added</strong>, even for \(X-Y\). Square the multipliers, and never add standard deviations.</div>
+<h3>Two different things</h3>
+<table>
+  <tr><th>What you have</th><th>Mean</th><th>Variance</th></tr>
+  <tr><td>The total of \(n\) separate items, \(X_1+X_2+\dots+X_n\)</td><td>\(n\mu\)</td><td>\(n\sigma^2\)</td></tr>
+  <tr><td>One item made \(n\) times as large, \(nX\)</td><td>\(n\mu\)</td><td>\(n^2\sigma^2\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: a total</strong><br>The mass of an adult is \(N(76,12^2)\) kg. A lift is safe up to 680 kg. Find the probability that 8 adults are too heavy.<br>Total \(T\sim N(8\times76,\;8\times144)=N(608,1152)\)<br>\(P(T>680)=P\left(Z>\dfrac{680-608}{\sqrt{1152}}\right)=P(Z>2.121)=0.0170\)</div>
+<div class="example"><strong>Worked example: compare two variables</strong><br>\(X\sim N(30,5)\) and \(Y\sim N(26,4)\). Find \(P(X>Y)\).<br>Use \(D=X-Y\). Then \(D\sim N(4,9)\).<br>\(P(D>0)=P\left(Z>-\tfrac43\right)=0.909\)</div>
+<p>To compare a large item \(L\) with three times a small item \(S\), use \(L-3S\). To find the chance that two values are within 5 of each other, use \(P(-5&lt;D&lt;5)\).</p>
+
+<h2>2. Good estimators</h2>
+<div class="definition"><strong>Unbiased:</strong> an estimator \(T\) of \(\theta\) is unbiased if \(E(T)=\theta\).</div>
+<div class="equation">$$\text{bias}=E(T)-\theta$$</div>
+<table>
+  <tr><th>Parameter</th><th>Unbiased estimator</th></tr>
+  <tr><td>Mean \(\mu\)</td><td>\(\bar X\), with standard error \(\dfrac\sigma{\sqrt n}\)</td></tr>
+  <tr><td>Variance \(\sigma^2\)</td><td>\(S^2=\dfrac1{n-1}\left(\sum X^2-\dfrac{(\sum X)^2}n\right)\)</td></tr>
+  <tr><td>Proportion \(p\), when \(X\sim B(n,p)\)</td><td>\(\dfrac Xn\), with standard error \(\sqrt{\dfrac{p(1-p)}n}\)</td></tr>
+</table>
+<p>If two estimators are both unbiased, the better one has the <strong>smaller variance</strong>. A good estimator also has a variance that goes to 0 as \(n\) becomes large.</p>
+<div class="example"><strong>Worked example: compare two estimators</strong><br>\(X_1,X_2,X_3\) are independent, each with mean \(\mu\) and variance \(\sigma^2\). Compare \(T=\tfrac14(X_1+2X_2+X_3)\) with \(\bar X\).<br>\(E(T)=\tfrac14(\mu+2\mu+\mu)=\mu\), so \(T\) is unbiased. \(\bar X\) is unbiased too.<br>\(\text{Var}(T)=\tfrac1{16}(1+4+1)\sigma^2=\tfrac38\sigma^2\) and \(\text{Var}(\bar X)=\tfrac13\sigma^2\).<br>\(\bar X\) has the smaller variance, so it is better.</div>
+<h3>The largest value of a sample</h3>
+<p>\(X\) is uniform on \([0,k]\) and \(M\) is the largest of \(n\) values. Then \(M\) has the density \(\dfrac{nm^{n-1}}{k^n}\), and \(E(M)=\dfrac{nk}{n+1}\). So \(M\) is biased, and \(\dfrac{n+1}nM\) is an unbiased estimator of \(k\).</p>
+
+<h2>3. Confidence intervals for a mean, with known variance</h2>
+<div class="definition"><strong>95% confidence interval:</strong> an interval found by a method that catches the true parameter for 95% of samples.</div>
+<div class="equation">$$\bar x\pm z\frac\sigma{\sqrt n}$$</div>
+<table>
+  <tr><th>Confidence level</th><th>\(z\)</th></tr>
+  <tr><td>90%</td><td>1.6449</td></tr>
+  <tr><td>95%</td><td>1.9600</td></tr>
+  <tr><td>98%</td><td>2.3263</td></tr>
+  <tr><td>99%</td><td>2.5758</td></tr>
+</table>
+<ul>
+  <li>\(\bar x\) is in the middle, and the width is \(2z\dfrac\sigma{\sqrt n}\).</li>
+  <li>A larger sample makes the interval narrower. To halve the width, take 4 times the sample.</li>
+  <li>A higher level of confidence makes the interval wider.</li>
+</ul>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 206" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Ten samples give ten different confidence intervals" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar5k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar5r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar5g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar5o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Ten samples give ten different confidence intervals</text>
+<line x1="300.0" y1="40.0" x2="300.0" y2="196.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><text x="300" y="36" text-anchor="middle" font-family="system-ui" font-size="11" fill="#b91c1c" font-weight="600">true mean μ</text><line x1="222.0" y1="52.0" x2="342.0" y2="52.0" stroke="#1a73e8" stroke-width="2"/><circle cx="282.0" cy="52.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="264.0" y1="66.0" x2="384.0" y2="66.0" stroke="#1a73e8" stroke-width="2"/><circle cx="324.0" cy="66.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="246.0" y1="80.0" x2="366.0" y2="80.0" stroke="#1a73e8" stroke-width="2"/><circle cx="306.0" cy="80.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="200.0" y1="94.0" x2="320.0" y2="94.0" stroke="#1a73e8" stroke-width="2"/><circle cx="260.0" cy="94.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="271.0" y1="108.0" x2="391.0" y2="108.0" stroke="#1a73e8" stroke-width="2"/><circle cx="331.0" cy="108.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="232.0" y1="122.0" x2="352.0" y2="122.0" stroke="#1a73e8" stroke-width="2"/><circle cx="292.0" cy="122.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="322.0" y1="136.0" x2="442.0" y2="136.0" stroke="#dc2626" stroke-width="2"/><circle cx="382.0" cy="136.0" r="3.5" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="213.0" y1="150.0" x2="333.0" y2="150.0" stroke="#1a73e8" stroke-width="2"/><circle cx="273.0" cy="150.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="252.0" y1="164.0" x2="372.0" y2="164.0" stroke="#1a73e8" stroke-width="2"/><circle cx="312.0" cy="164.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><line x1="237.0" y1="178.0" x2="357.0" y2="178.0" stroke="#1a73e8" stroke-width="2"/><circle cx="297.0" cy="178.0" r="3.5" fill="#1a73e8" stroke="none" stroke-width="1.5"/><text x="456" y="140" text-anchor="start" font-family="system-ui" font-size="11" fill="#b91c1c">this interval misses μ</text>
+</svg></div>
+
+<h2>4. Testing one mean</h2>
+<table>
+  <tr><th>What you know</th><th>Test statistic</th></tr>
+  <tr><td>Normal population, \(\sigma\) known</td><td>\(z=\dfrac{\bar x-\mu}{\sigma/\sqrt n}\)</td></tr>
+  <tr><td>Any population, large \(n\)</td><td>the same, by the <strong>central limit theorem</strong>. Use \(s\) if \(\sigma\) is not known</td></tr>
+</table>
+<div class="example"><strong>Worked example: one mean</strong><br>Bags have masses with \(\sigma=15\) g. A sample of 40 has mean 506 g. Test, at the 5% level, whether the mean is different from 500 g.<br>\(H_0:\mu=500\), \(H_1:\mu\ne500\)<br>\(z=\dfrac{506-500}{15/\sqrt{40}}=2.53\)<br>\(2.53>1.96\), so reject \(H_0\). There is evidence that the mean mass is not 500 g.</div>
+
+<h2>5. Testing the difference between two means</h2>
+<p>Take two <strong>independent</strong> random samples. \(\bar X-\bar Y\) is normal, or nearly normal for large samples.</p>
+<div class="equation">$$z=\frac{(\bar x-\bar y)-(\mu_x-\mu_y)}{\sqrt{\dfrac{\sigma_x^2}{n_x}+\dfrac{\sigma_y^2}{n_y}}}$$</div>
+<ul>
+  <li>For "no difference", \(H_0\) is \(\mu_x=\mu_y\), so \(\mu_x-\mu_y=0\).</li>
+  <li>For "more than 3 larger", \(H_0\) is \(\mu_x-\mu_y=3\). Subtract the 3 in the top line.</li>
+  <li>If the variances are not known but both samples are <strong>large</strong>, use \(s_x^2\) and \(s_y^2\).</li>
+</ul>
+<div class="example"><strong>Worked example: two large samples</strong><br>Class A: \(n=100\), mean sleep 7.42 h, \(s^2=1.21\). Class B: \(n=120\), mean 7.11 h, \(s^2=1.44\). Test at the 5% level whether A sleeps longer on average.<br>\(H_0:\mu_A=\mu_B\), \(H_1:\mu_A>\mu_B\)<br>\(z=\dfrac{7.42-7.11}{\sqrt{\dfrac{1.21}{100}+\dfrac{1.44}{120}}}=\dfrac{0.31}{0.1552}=2.00\)<br>\(2.00>1.6449\), so reject \(H_0\). There is evidence that A sleeps longer on average.</div>
+<p>The confidence interval for \(\mu_x-\mu_y\) is \((\bar x-\bar y)\pm z\sqrt{\dfrac{\sigma_x^2}{n_x}+\dfrac{\sigma_y^2}{n_y}}\). If it contains 0, there is no evidence of a difference in a two-tailed test at the matching level.</p>
+
+<h2>6. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>\(\text{Var}(X-Y)=\text{Var}(X)-\text{Var}(Y)\)</td><td>Add the variances</td></tr>
+  <tr><td>Using \(n^2\sigma^2\) for a total of \(n\) items</td><td>A total of separate items has variance \(n\sigma^2\)</td></tr>
+  <tr><td>"95% of the values are in the interval"</td><td>The interval is about the <strong>mean</strong>, not single values</td></tr>
+  <tr><td>Dividing by \(n\) for the estimate of \(\sigma^2\)</td><td>Divide by \(n-1\)</td></tr>
+  <tr><td>Using \(\sigma\) in place of \(\dfrac\sigma{\sqrt n}\)</td><td>A sample mean needs the standard error</td></tr>
+  <tr><td>Using this test for the same people before and after</td><td>The two samples are not independent. Use paired data</td></tr>
+</table>
+
+<h2>7. Quick check</h2>
+<ol>
+  <li>\(X\sim N(20,9)\) and \(Y\sim N(15,16)\) are independent. Write down the distribution of \(X-Y\).</li>
+  <li>Is \(T=\tfrac13(X_1+2X_2)\) an unbiased estimator of \(\mu\)?</li>
+  <li>\(\bar x=50\), \(\sigma=10\) and \(n=100\). Find a 95% confidence interval for \(\mu\).</li>
+  <li>What is the standard error of \(\bar X-\bar Y\) when \(\sigma_x^2=36\), \(n_x=9\), \(\sigma_y^2=60\) and \(n_y=12\)?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(N(5,25)\). (2) Yes: \(\tfrac13(\mu+2\mu)=\mu\). (3) \((48.04,51.96)\). (4) \(\sqrt{4+5}=3\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

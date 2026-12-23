@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FM2.3: Further Centres of Mass — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FM2.3</p>
+<h1>FM2.3: Further Centres of Mass</h1>
+<div class="definition"><strong>Centre of mass:</strong> the point at which the whole mass of a body can be taken to act. We often call it \(G\).</div>
+<div class="definition"><strong>Uniform:</strong> the mass is spread evenly. In a <strong>non-uniform</strong> body, the density changes from place to place.</div>
+<div class="definition"><strong>Topple:</strong> to fall over by turning about the lower edge.</div>
+<p>This page uses integration to find \(G\). Then it uses \(G\) to decide if a body slides or topples.</p>
+
+<h2>1. The idea</h2>
+<p>Cut the body into very thin strips or discs. Find the mass of one, and the position of its centre. Then add them all with an integral.</p>
+<div class="equation">$$\bar x=\frac{\int x\,dm}{\int dm}$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 660 262" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A strip of a lamina, and a disc of a solid" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar14k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar14b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar14r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar14g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar14o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="330.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A strip of a lamina, and a disc of a solid</text>
+<line x1="60.0" y1="180.0" x2="280.0" y2="180.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><line x1="60.0" y1="180.0" x2="60.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><text x="170.0" y="212" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">x</text><text x="26" y="110.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,26,110.0)">y</text><path d="M60,180 C120,110 180,84 260,66 L260,180 Z" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2"/><rect x="160" y="93" width="14" height="87" rx="0" fill="#fde68a" stroke="#ca8a04" stroke-width="1.5"/><circle cx="167.0" cy="136.0" r="3.5" fill="#dc2626" stroke="none" stroke-width="1.5"/><text x="182" y="140" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">(x, y/2)</text><text x="167" y="86" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">dx</text><line x1="390.0" y1="180.0" x2="600.0" y2="180.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><line x1="390.0" y1="180.0" x2="390.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar14k)"/><text x="495.0" y="212" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">x</text><text x="356" y="110.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,356,110.0)"></text><path d="M400,180 C440,150 500,120 570,112 L570,180 Z" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2"/><ellipse cx="490" cy="180" rx="9" ry="56" fill="#fde68a" stroke="#ca8a04"/><path d="M400,180 C440,210 500,240 570,248" fill="none" stroke="#93c5fd" stroke-width="1.5"/><ellipse cx="570" cy="180" rx="12" ry="68" fill="none" stroke="#93c5fd"/><line x1="490.0" y1="122.0" x2="490.0" y2="96.0" stroke="#94a3b8" stroke-width="1.2"/><text x="490" y="88" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">disc: volume πy²dx</text>
+</svg></div>
+
+<h2>2. Rods that are not uniform</h2>
+<p>If the mass per unit length is \(\rho(x)\), a short piece has mass \(\rho(x)\,dx\).</p>
+<div class="equation">$$\bar x=\frac{\int x\,\rho(x)\,dx}{\int\rho(x)\,dx}$$</div>
+<div class="example"><strong>Worked example: a non-uniform rod</strong><br>A rod of length 4 m has mass per unit length \((1+x)\) kg m⁻¹, where \(x\) m is the distance from A.<br>Mass: \(\int_0^4(1+x)\,dx=12\) kg<br>\(\int_0^4x(1+x)\,dx=8+\tfrac{64}3=\tfrac{88}3\)<br>\(\bar x=\tfrac{88}3\div12=2.44\) m from A. This is past the middle, because the rod is heavier at the far end.</div>
+
+<h2>3. Uniform laminas</h2>
+<p>For the region between \(y=f(x)\), the \(x\)-axis, \(x=a\) and \(x=b\):</p>
+<div class="equation">$$\bar x=\frac{\int_a^bxy\,dx}{\int_a^by\,dx}\qquad\qquad\bar y=\frac{\int_a^b\tfrac12y^2\,dx}{\int_a^by\,dx}$$</div>
+<p><strong>Why?</strong> A thin strip has area \(y\,dx\). Its centre is at \(\left(x,\tfrac12y\right)\).</p>
+<div class="example"><strong>Worked example: a lamina</strong><br>Find the centre of mass of the region under \(y=x^2\) from \(x=0\) to \(x=2\).<br>\(\int_0^2x^2dx=\tfrac83\), \(\int_0^2x^3dx=4\) and \(\int_0^2\tfrac12x^4dx=\tfrac{16}5\).<br>\(\bar x=4\div\tfrac83=1.5\) and \(\bar y=\tfrac{16}5\div\tfrac83=1.2\).</div>
+<h3>Between two curves</h3>
+<p>For the region between \(y_1\) (top) and \(y_2\) (bottom), use \((y_1-y_2)\) for the area and for \(\bar x\). For \(\bar y\) use \(\tfrac12\left(y_1^2-y_2^2\right)\).</p>
+
+<h2>4. Solids of revolution</h2>
+<p>By symmetry, the centre of mass is on the axis.</p>
+<table>
+  <tr><th>Rotated about</th><th>Formula</th></tr>
+  <tr><td>The \(x\)-axis</td><td>\(\bar x=\dfrac{\int xy^2\,dx}{\int y^2\,dx}\)</td></tr>
+  <tr><td>The \(y\)-axis</td><td>\(\bar y=\dfrac{\int yx^2\,dy}{\int x^2\,dy}\)</td></tr>
+</table>
+<p><strong>Why?</strong> A thin disc has volume \(\pi y^2\,dx\) and its centre is at \(x\). The \(\pi\) cancels.</p>
+<div class="example"><strong>Worked example: the solid cone</strong><br>A cone of height \(h\) is made by rotating \(y=\dfrac{rx}{h}\) about the \(x\)-axis.<br>\(\bar x=\dfrac{\int_0^hx^3dx}{\int_0^hx^2dx}=\dfrac{h^4/4}{h^3/3}=\tfrac34h\) from the vertex, which is \(\tfrac14h\) from the base.</div>
+<div class="example"><strong>Worked example: the solid hemisphere</strong><br>Rotate \(y=\sqrt{r^2-x^2}\), for \(0\le x\le r\), about the \(x\)-axis.<br>\(\int_0^rx(r^2-x^2)\,dx=\tfrac14r^4\) and \(\int_0^r(r^2-x^2)\,dx=\tfrac23r^3\).<br>\(\bar x=\tfrac14r^4\div\tfrac23r^3=\tfrac38r\) from the flat face.</div>
+
+<h2>5. Standard results and composite solids</h2>
+<table>
+  <tr><th>Uniform body</th><th>Centre of mass</th></tr>
+  <tr><td>Solid hemisphere, radius \(r\)</td><td>\(\tfrac38r\) from the flat face</td></tr>
+  <tr><td>Hollow hemisphere (a thin shell), radius \(r\)</td><td>\(\tfrac12r\) from the centre</td></tr>
+  <tr><td>Solid cone or pyramid, height \(h\)</td><td>\(\tfrac14h\) from the base</td></tr>
+  <tr><td>Hollow cone (curved surface only), height \(h\)</td><td>\(\tfrac13h\) from the base</td></tr>
+</table>
+<p>Use <strong>volume</strong> as mass for solids of the same material. Use <strong>area</strong> for thin shells. If the densities are different, use density × volume. A part that is cut out has a <strong>negative</strong> mass.</p>
+<div class="example"><strong>Worked example: a composite solid</strong><br>A solid cone (radius \(r\), height \(4r\)) is fixed to a solid hemisphere of the same material with the same flat face. Measure from the flat face, towards the vertex.<br>Cone: volume \(\tfrac43\pi r^3\), at \(+r\). Hemisphere: volume \(\tfrac23\pi r^3\), at \(-\tfrac38r\).<br>The ratio of volumes is \(2:1\), so \(\bar x=\dfrac{2(r)+1(-\tfrac38r)}{3}=\dfrac{13}{24}r\) from the flat face, inside the cone.</div>
+
+<h2>6. Sliding and toppling</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 238" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Toppling on a slope" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar15k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar15b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar15r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar15g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar15o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Toppling on a slope</text>
+<text x="110" y="44" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Stable</text><g transform="translate(65,190) rotate(-12)"><line x1="-20.0" y1="0.0" x2="140.0" y2="0.0" stroke="#64748b" stroke-width="2.5"/><rect x="20" y="-100" width="50" height="100" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><circle cx="45.0" cy="-50.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="20.0" cy="0.0" r="3.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/></g><line x1="98.6" y1="131.7" x2="98.6" y2="204.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#ar15r)"/><text x="320" y="44" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">About to topple</text><g transform="translate(275,190) rotate(-26.57)"><line x1="-20.0" y1="0.0" x2="140.0" y2="0.0" stroke="#64748b" stroke-width="2.5"/><rect x="20" y="-100" width="50" height="100" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><circle cx="45.0" cy="-50.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="20.0" cy="0.0" r="3.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/></g><line x1="292.9" y1="125.2" x2="292.9" y2="204.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#ar15r)"/><text x="530" y="44" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Topples</text><g transform="translate(485,190) rotate(-36)"><line x1="-20.0" y1="0.0" x2="140.0" y2="0.0" stroke="#64748b" stroke-width="2.5"/><rect x="20" y="-100" width="50" height="100" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><circle cx="45.0" cy="-50.0" r="4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="20.0" cy="0.0" r="3.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/></g><line x1="492.0" y1="123.1" x2="492.0" y2="204.0" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#ar15r)"/><text x="320" y="226" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">It topples when the vertical line through G passes outside the lower edge</text>
+</svg></div>
+<p>A body on a slope is <strong>about to topple</strong> when its centre of mass is directly above the lower edge. Let \(G\) be at height \(h\) above the base and a distance \(a\) from the lower edge.</p>
+<table>
+  <tr><th>Event</th><th>Condition</th></tr>
+  <tr><td>Slides</td><td>\(\tan\alpha=\mu\)</td></tr>
+  <tr><td>Topples</td><td>\(\tan\alpha=\dfrac ah\)</td></tr>
+</table>
+<p>As the slope gets steeper, the event with the <strong>smaller</strong> value of \(\tan\alpha\) happens first.</p>
+<div class="example"><strong>Worked example: a cone on a slope</strong><br>A uniform solid cone has base radius 4 cm and height 12 cm. \(\mu=1.2\). The slope gets steeper.<br>\(G\) is \(\tfrac14\times12=3\) cm above the base. Topple: \(\tan\alpha=\tfrac43\). Slide: \(\tan\alpha=1.2\).<br>\(1.2&lt;\tfrac43\), so it slides first, at \(\alpha=50.2°\).</div>
+<h3>Pushed along a flat floor</h3>
+<p>A horizontal force \(P\) acts at height \(H\) on a block of weight \(W\). \(G\) is a distance \(a\) from the front edge.</p>
+<ul>
+  <li>It slides when \(P=\mu W\).</li>
+  <li>It tips about the front edge when \(PH=Wa\), so \(P=\dfrac{Wa}{H}\).</li>
+  <li>The smaller value of \(P\) happens first. A low push makes it slide, and a high push makes it tip.</li>
+</ul>
+<h3>A curved surface on the ground</h3>
+<p>A toy with a hemisphere at the bottom stands upright again after a small push if \(G\) is <strong>below the centre</strong> of the hemisphere. The reaction always passes through that centre.</p>
+<div class="exam-tip"><strong>Exam tip:</strong> At the point of toppling, the reaction acts at the edge. Before this, it acts at some other point inside the base, directly below \(G\).</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using \(\bar y=\dfrac{\int y^2dx}{\int y\,dx}\)</td><td>The strip's centre is at \(\tfrac12y\), so include \(\tfrac12\)</td></tr>
+  <tr><td>Using \(xy\) for a solid</td><td>A disc has volume \(\pi y^2dx\), so use \(xy^2\)</td></tr>
+  <tr><td>Forgetting that a cone is \(\tfrac14h\) from the <strong>base</strong></td><td>It is \(\tfrac34h\) from the vertex</td></tr>
+  <tr><td>Using the solid result for a shell</td><td>A hollow hemisphere has \(\tfrac12r\), not \(\tfrac38r\)</td></tr>
+  <tr><td>Using total width for \(a\) in toppling</td><td>Use the distance from \(G\) to the edge</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>A rod of length 2 m has mass per unit length \(3x\). Find \(\bar x\).</li>
+  <li>The region under \(y=x\) from 0 to 3 is rotated about the \(x\)-axis. Find \(\bar x\).</li>
+  <li>A solid hemisphere has radius 16 cm. How far is \(G\) from the flat face?</li>
+  <li>A cube stands on a slope with \(\mu=0.8\). Does it slide or topple first?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(8\div6=\tfrac43\) m. (2) \(\tfrac34\times3=2.25\). (3) 6 cm. (4) It topples when \(\tan\alpha=1\) and slides when \(\tan\alpha=0.8\), so it slides first.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

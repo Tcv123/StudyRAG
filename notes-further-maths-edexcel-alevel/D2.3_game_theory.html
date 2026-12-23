@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — D2.3: Game Theory — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic D2.3</p>
+<h1>D2.3: Game Theory</h1>
+<div class="definition"><strong>Zero-sum game:</strong> a game for two players in which one player's gain is always equal to the other player's loss. The two pay-offs add up to 0.</div>
+<p>We call the player who chooses a <strong>row</strong> Rose, and the player who chooses a <strong>column</strong> Colin.</p>
+
+<h2>1. Zero-sum games and pay-off matrices</h2>
+<div class="definition"><strong>Pay-off matrix:</strong> a table of what the <strong>row</strong> player wins for each pair of choices. The column player wins the same numbers with the signs changed.</div>
+<div class="definition"><strong>Play-safe strategy:</strong> the choice whose <strong>worst</strong> result is the best.</div>
+<table>
+  <tr><th>Rose \ Colin</th><th>X</th><th>Y</th><th>Z</th><th>Row minimum</th></tr>
+  <tr><td>A</td><td>3</td><td>1</td><td>4</td><td><strong>1</strong></td></tr>
+  <tr><td>B</td><td>2</td><td>−1</td><td>5</td><td>−1</td></tr>
+  <tr><td>Column maximum</td><td>3</td><td><strong>1</strong></td><td>5</td><td>  </td></tr>
+</table>
+<ul>
+  <li>Rose looks at the row minimums and takes the largest: 1, so she plays A.</li>
+  <li>Colin looks at the column maximums and takes the smallest: 1, so he plays Y.</li>
+</ul>
+<div class="definition"><strong>Stable solution:</strong> exists when the largest row minimum <strong>equals</strong> the smallest column maximum. This number is the <strong>value of the game</strong>. Neither player can do better by changing alone.</div>
+<p><strong>Why?</strong> If max of row minimums \(=\) min of column maximums \(=v\), then Rose can make sure that she gets at least \(v\), and Colin can make sure that she gets no more than \(v\). So neither gains from a change.</p>
+<h3>Dominated strategies</h3>
+<div class="definition"><strong>Dominated:</strong> a strategy that is never better than another, whatever the other player does. Remove it.</div>
+<ul>
+  <li>Remove a <strong>row</strong> if every number is less than or equal to the matching number in another row.</li>
+  <li>Remove a <strong>column</strong> if every number is greater than or equal to the matching number in another column.</li>
+</ul>
+<p>In the table, column Y is less than column X in both rows and less than column Z in both rows. Colin should never play X or Z.</p>
+<h3>The pay-off matrix for the other player</h3>
+<p>To write the game from Colin's side, change every sign <strong>and</strong> swap the rows and columns.</p>
+<table>
+  <tr><th>Colin \ Rose</th><th>A</th><th>B</th></tr>
+  <tr><td>X</td><td>−3</td><td>−2</td></tr>
+  <tr><td>Y</td><td>−1</td><td>1</td></tr>
+  <tr><td>Z</td><td>−4</td><td>−5</td></tr>
+</table>
+<p>Now Colin is the row player, so you can use all the usual methods for him. The value of the game for Colin is the value for Rose with the sign changed.</p>
+
+<h2>2. Mixed strategies</h2>
+<p>If there is no stable solution, a player should choose at random, with the best probabilities. This is a <strong>mixed strategy</strong>.</p>
+<table>
+  <tr><th>Rose \ Colin</th><th>X</th><th>Y</th><th>Z</th></tr>
+  <tr><td>A</td><td>4</td><td>−2</td><td>1</td></tr>
+  <tr><td>B</td><td>−1</td><td>3</td><td>2</td></tr>
+</table>
+<div class="example"><strong>Worked example: Rose's best strategy</strong><br>Rose plays A with probability \(p\) and B with probability \(1-p\). Her expected pay-offs are:<br>X: \(4p-(1-p)=5p-1\)<br>Y: \(-2p+3(1-p)=3-5p\)<br>Z: \(p+2(1-p)=2-p\)</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 660 252" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Rose's expected pay-off against each of Colin's choices" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar22k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar22b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar22r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar22g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar22o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="330.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Rose's expected pay-off against each of Colin's choices</text>
+<line x1="80.0" y1="215.2" x2="80.0" y2="49.6" stroke="#1a1a2e" stroke-width="1.5"/><line x1="340.0" y1="215.2" x2="340.0" y2="49.6" stroke="#1a1a2e" stroke-width="1.5"/><line x1="80.0" y1="160.0" x2="340.0" y2="160.0" stroke="#94a3b8" stroke-width="1.2"/><line x1="80.0" y1="184.0" x2="340.0" y2="64.0" stroke="#1a73e8" stroke-width="2.2"/><text x="348" y="68" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a73e8" font-weight="600">X: 4</text><text x="72" y="188" text-anchor="end" font-family="system-ui" font-size="12" fill="#1a73e8">−1</text><line x1="80.0" y1="88.0" x2="340.0" y2="208.0" stroke="#d97706" stroke-width="2.2"/><text x="348" y="212" text-anchor="start" font-family="system-ui" font-size="12" fill="#d97706" font-weight="600">Y: −2</text><text x="72" y="92" text-anchor="end" font-family="system-ui" font-size="12" fill="#d97706">3</text><line x1="80.0" y1="112.0" x2="340.0" y2="136.0" stroke="#9333ea" stroke-width="2.2"/><text x="348" y="140" text-anchor="start" font-family="system-ui" font-size="12" fill="#9333ea" font-weight="600">Z: 1</text><text x="72" y="116" text-anchor="end" font-family="system-ui" font-size="12" fill="#9333ea">2</text><polyline points="80.0,184.0 184.0,136.0 340.0,208.0" fill="none" stroke="#16a34a" stroke-width="5"/><circle cx="184.0" cy="136.0" r="6" fill="#dc2626" stroke="none" stroke-width="1.5"/><line x1="184.0" y1="136.0" x2="184.0" y2="215.2" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4 3"/><text x="184.0" y="231.2" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="600">p = 0.4</text><text x="80" y="231.2" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">p = 0</text><text x="340" y="231.2" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">p = 1</text><text x="420" y="80" text-anchor="start" font-family="system-ui" font-size="12" fill="#15803d">green: the worst result for Rose</text><text x="420" y="100" text-anchor="start" font-family="system-ui" font-size="12" fill="#b91c1c">red: the highest point on green</text><text x="420" y="120" text-anchor="start" font-family="system-ui" font-size="12.5" fill="#1a1a2e" font-weight="600">value of the game = 1</text>
+</svg></div>
+<p>Colin will choose the <strong>lowest</strong> line, so Rose looks for the <strong>highest</strong> point of the lowest lines. This is where \(5p-1=3-5p\), so \(p=0.4\). Rose plays A with probability 0.4 and B with probability 0.6. The value of the game is \(5(0.4)-1=1\).</p>
+<div class="example"><strong>Worked example: Colin's best strategy</strong><br>The best point is where lines X and Y meet, so Colin never plays Z. He plays X with probability \(q\) and Y with probability \(1-q\).<br>Against A, Rose expects \(4q-2(1-q)=6q-2\). Set this equal to the value of the game: \(6q-2=1\), so \(q=0.5\).<br>Check with B: \(-q+3(1-q)=3-4q=1\). This is correct.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Always show <strong>which</strong> lines meet at the best point. Two other lines may cross at a point that is not on the lowest edge.</div>
+<h3>When Rose has three choices and Colin has two</h3>
+<p>A graph still works, but you must draw it for <strong>Colin</strong>. Let him play X with probability \(q\).</p>
+<div class="example"><strong>Worked example: three rows and two columns</strong><br>Rose's rows are A (1, 4), B (3, 2) and C (4, 0). If Colin plays X with probability \(q\), then Rose expects:<br>A: \(q+4(1-q)=4-3q\)<br>B: \(3q+2(1-q)=2+q\)<br>C: \(4q\)<br>Rose will choose the <strong>highest</strong> line, so Colin looks for the <strong>lowest</strong> point of the highest lines. \(4-3q=2+q\) gives \(q=0.5\), and the value is 2.5.<br>At \(q=0.5\), line C gives 2, which is lower, so Rose never plays C.</div>
+
+<h2>3. A game as a linear programming problem</h2>
+<p>When each player has three or more choices, a graph does not work. Use the Simplex algorithm.</p>
+<ol>
+  <li>If any number is negative or zero, add a constant to every number to make them all positive. This makes sure that \(V>0\). It does not change the best strategy.</li>
+  <li>Let Rose play her rows with probabilities \(p_1,p_2,p_3\).</li>
+  <li><strong>Maximise</strong> \(P=V\), where \(V\) is the value of the new game.</li>
+  <li>For each column: \(V\le\) expected pay-off for that column.</li>
+  <li>\(p_1+p_2+p_3\le1\) and all variables are \(\ge0\).</li>
+  <li>At the end, <strong>subtract</strong> the constant from \(V\).</li>
+</ol>
+<div class="example"><strong>Worked example: write the constraints</strong><br>After adding 4, the first column is 7, 3, 4. The constraint is \(V\le7p_1+3p_2+4p_3\), or \(V-7p_1-3p_2-4p_3+s=0\) with a slack variable.</div>
+<div class="example"><strong>Worked example: write the full problem</strong><br>Rose's rows are A (1, −2, 3), B (−1, 2, 0) and C (2, 1, −3).<br>Add 4: A (5, 2, 7), B (3, 6, 4) and C (6, 5, 1).<br>Let Rose play A, B and C with probabilities \(p_1\), \(p_2\) and \(p_3\). Let \(V\) be the value of the new game.<br><strong>Maximise</strong> \(P=V\), subject to<br>\(V-5p_1-3p_2-6p_3\le0\)<br>\(V-2p_1-6p_2-5p_3\le0\)<br>\(V-7p_1-4p_2-p_3\le0\)<br>\(p_1+p_2+p_3\le1\), and all variables \(\ge0\).<br>The value of the first game is \(V-4\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Write <strong>one constraint for each column</strong>, because each column is one thing that Colin can do. The numbers in a constraint go down the column.</div>
+
+<h2>4. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Removing the column with the <strong>smaller</strong> numbers</td><td>Colin wants small numbers. Remove the larger column</td></tr>
+  <tr><td>Choosing the lowest crossing point for Rose</td><td>Choose the highest point of the lowest lines</td></tr>
+  <tr><td>Changing the signs but not swapping rows and columns</td><td>Do both to write Colin's matrix</td></tr>
+  <tr><td>Forgetting to subtract the constant</td><td>The value of the first game is \(V-\) constant</td></tr>
+  <tr><td>Writing a constraint for each row</td><td>Write one for each <strong>column</strong></td></tr>
+  <tr><td>Saying "play A 0.4 times"</td><td>Rose plays A at random, with probability 0.4</td></tr>
+</table>
+
+<h2>5. Quick check</h2>
+<ol>
+  <li>Row minimums are \(-1\), 2 and 0. Column maximums are 2, 5 and 3. Is there a stable solution?</li>
+  <li>Rose's rows are (2, −1) and (−3, 4). Find her best mixed strategy.</li>
+  <li>Find the value of the game in question 2, for Rose and for Colin.</li>
+  <li>5 is added to every pay-off and the new value is 4.2. What is the value of the first game?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) Yes, because \(2=2\). (2) \(5p-3=4-5p\), so \(p=0.7\). (3) 0.5 for Rose and \(-0.5\) for Colin. (4) \(-0.8\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

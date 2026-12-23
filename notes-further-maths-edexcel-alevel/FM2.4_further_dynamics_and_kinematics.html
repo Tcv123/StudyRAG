@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FM2.4: Further Dynamics and Kinematics — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FM2.4</p>
+<h1>FM2.4: Further Dynamics and Kinematics</h1>
+<div class="definition"><strong>Variable force:</strong> a force that changes with time, position or speed. The acceleration is then not constant, so you <strong>cannot</strong> use the suvat equations.</div>
+<div class="definition"><strong>Simple harmonic motion (SHM):</strong> motion in a line in which the acceleration always points to a fixed point and is proportional to the distance from it.</div>
+
+<h2>1. Choose the form of the acceleration</h2>
+<div class="equation">$$a=\frac{dv}{dt}=v\frac{dv}{dx}=\frac{d}{dx}\left(\tfrac12v^2\right)$$</div>
+<table>
+  <tr><th>Acceleration depends on</th><th>You want</th><th>Use</th></tr>
+  <tr><td>time, \(t\)</td><td>\(v\) or \(x\) at a time</td><td>\(\dfrac{dv}{dt}\), then integrate again</td></tr>
+  <tr><td>position, \(x\)</td><td>\(v\) at a position</td><td>\(\dfrac{d}{dx}\left(\tfrac12v^2\right)\)</td></tr>
+  <tr><td>speed, \(v\)</td><td>a <strong>time</strong></td><td>\(\dfrac{dv}{dt}\), and separate the variables</td></tr>
+  <tr><td>speed, \(v\)</td><td>a <strong>distance</strong></td><td>\(v\dfrac{dv}{dx}\), and separate the variables</td></tr>
+</table>
+<p>Always add the constant of integration, or use limits.</p>
+<div class="example"><strong>Worked example: a depends on x</strong><br>\(a=4x+2\), and \(v=3\) when \(x=0\). Find \(v\) when \(x=2\).<br>\(\tfrac12v^2=2x^2+2x+c\), with \(c=4.5\). So \(v^2=4x^2+4x+9\).<br>At \(x=2\), \(v^2=33\) and \(v=5.74\) m s⁻¹.</div>
+<div class="example"><strong>Worked example: a depends on v</strong><br>\(a=-0.5v\), and \(v=8\) when \(t=0\) and \(x=0\).<br>For time: \(\displaystyle\int\frac{dv}v=\int-0.5\,dt\), so \(v=8e^{-0.5t}\).<br>For distance: \(v\dfrac{dv}{dx}=-0.5v\), so \(\dfrac{dv}{dx}=-0.5\) and \(v=8-0.5x\). It stops after 16 m.</div>
+
+<h2>2. Newton's second law with a variable force</h2>
+<p>Write (total force in the direction of motion) \(=ma\), with a suitable form of \(a\).</p>
+<div class="example"><strong>Worked example: a falling body</strong><br>A 0.5 kg ball falls from rest. The resistance is \(0.7v\) N. Find \(v\) at time \(t\).<br>\(0.5\dfrac{dv}{dt}=4.9-0.7v\), so \(\dfrac{dv}{dt}=9.8-1.4v\).<br>\(\displaystyle\int\frac{dv}{9.8-1.4v}=\int dt\) gives \(-\dfrac1{1.4}\ln\left(\dfrac{9.8-1.4v}{9.8}\right)=t\).<br>\(v=7\left(1-e^{-1.4t}\right)\).</div>
+<div class="definition"><strong>Terminal speed:</strong> the constant speed that a falling body gets close to. It is where the total force is 0. In the example it is 7 m s⁻¹.</div>
+<p><strong>On the way up</strong>, gravity and resistance both act down: \(ma=-(mg+R)\). <strong>On the way down</strong>, they are opposite: \(ma=mg-R\). Use two separate equations.</p>
+<p><strong>Constant power:</strong> the driving force is \(\dfrac Pv\), so it falls as the speed rises.</p>
+<div class="example"><strong>Worked example: constant power</strong><br>A 1000 kg car has power 20 kW and no resistance. Find the distance as \(v\) goes from 10 to 20 m s⁻¹.<br>\(1000v\dfrac{dv}{dx}=\dfrac{20000}v\), so \(\displaystyle\int_{10}^{20}v^2dv=\int20\,dx\).<br>\(\dfrac{8000-1000}3=20x\), so \(x=117\) m.</div>
+
+<h2>3. Gravitation</h2>
+<p>Newton's law: the force between two bodies is proportional to \(\dfrac1{x^2}\), where \(x\) is the distance between their centres. On a mass \(m\) outside the Earth:</p>
+<div class="equation">$$F=\frac{mgR^2}{x^2}$$</div>
+<p>Here \(R\) is the radius of the Earth, and \(g\) is the acceleration at the surface. <strong>Why?</strong> Write \(F=\dfrac k{x^2}\). At the surface \(x=R\) and \(F=mg\), so \(k=mgR^2\).</p>
+<div class="example"><strong>Worked example: the escape speed</strong><br>A rocket leaves the surface with speed \(U\) and no engine. Find \(v\) at distance \(x\) from the centre.<br>\(v\dfrac{dv}{dx}=-\dfrac{gR^2}{x^2}\), so \(\tfrac12v^2=\dfrac{gR^2}x+c\), with \(c=\tfrac12U^2-gR\).<br>\(v^2=U^2-2gR+\dfrac{2gR^2}x\)<br>It never comes back if \(U^2\ge2gR\). For \(R=6.4\times10^6\) m, this is \(U=11\,200\) m s⁻¹.</div>
+
+<h2>4. Simple harmonic motion</h2>
+<div class="equation">$$\ddot x=-\omega^2x$$</div>
+<p>To <strong>prove</strong> that a motion is SHM, find the force at a general point \(x\) from the centre, and show that the equation has this form.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 292" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Displacement and velocity in simple harmonic motion" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar16k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar16b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar16r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar16g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar16o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Displacement and velocity in simple harmonic motion</text>
+<line x1="60.0" y1="90.0" x2="420.0" y2="90.0" stroke="#64748b" stroke-width="1.3" marker-end="url(#ar16k)"/><line x1="70.0" y1="146.0" x2="70.0" y2="36.0" stroke="#64748b" stroke-width="1.3" marker-end="url(#ar16k)"/><path d="M70.0 50.0 L72.6 50.0 L75.2 50.2 L77.8 50.4 L80.4 50.8 L83.0 51.2 L85.6 51.8 L88.2 52.4 L90.8 53.2 L93.4 54.0 L96.0 54.9 L98.6 55.9 L101.2 57.0 L103.8 58.2 L106.4 59.4 L109.0 60.7 L111.6 62.1 L114.2 63.6 L116.8 65.1 L119.4 66.7 L122.0 68.4 L124.6 70.1 L127.2 71.9 L129.8 73.7 L132.4 75.5 L135.0 77.4 L137.6 79.3 L140.2 81.2 L142.8 83.2 L145.4 85.2 L148.0 87.2 L150.6 89.2 L153.2 91.2 L155.8 93.2 L158.4 95.2 L161.0 97.1 L163.6 99.1 L166.2 101.0 L168.8 102.9 L171.4 104.8 L174.0 106.6 L176.6 108.4 L179.2 110.2 L181.8 111.9 L184.4 113.5 L187.0 115.1 L189.6 116.7 L192.2 118.1 L194.8 119.5 L197.4 120.8 L200.0 122.0 L202.6 123.2 L205.2 124.3 L207.8 125.3 L210.4 126.2 L213.0 127.0 L215.6 127.7 L218.2 128.3 L220.8 128.8 L223.4 129.3 L226.0 129.6 L228.6 129.8 L231.2 130.0 L233.8 130.0 L236.4 129.9 L239.0 129.8 L241.6 129.5 L244.2 129.1 L246.8 128.7 L249.4 128.1 L252.0 127.5 L254.6 126.7 L257.2 125.9 L259.8 124.9 L262.4 123.9 L265.0 122.8 L267.6 121.6 L270.2 120.4 L272.8 119.0 L275.4 117.6 L278.0 116.1 L280.6 114.6 L283.2 113.0 L285.8 111.3 L288.4 109.6 L291.0 107.8 L293.6 106.0 L296.2 104.2 L298.8 102.3 L301.4 100.4 L304.0 98.4 L306.6 96.5 L309.2 94.5 L311.8 92.5 L314.4 90.5 L317.0 88.5 L319.6 86.5 L322.2 84.5 L324.8 82.5 L327.4 80.6 L330.0 78.7 L332.6 76.8 L335.2 74.9 L337.8 73.0 L340.4 71.3 L343.0 69.5 L345.6 67.8 L348.2 66.2 L350.8 64.6 L353.4 63.1 L356.0 61.7 L358.6 60.3 L361.2 59.0 L363.8 57.8 L366.4 56.6 L369.0 55.6 L371.6 54.6 L374.2 53.7 L376.8 52.9 L379.4 52.2 L382.0 51.6 L384.6 51.1 L387.2 50.7 L389.8 50.4 L392.4 50.1 L395.0 50.0 L397.6 50.0" fill="none" stroke="#1a73e8" stroke-width="2.4"/><text x="82" y="40" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">x</text><text x="428" y="94" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">t</text><text x="52" y="54" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">a</text><text x="48" y="134" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">−a</text><line x1="60.0" y1="214.0" x2="420.0" y2="214.0" stroke="#64748b" stroke-width="1.3" marker-end="url(#ar16k)"/><line x1="70.0" y1="270.0" x2="70.0" y2="160.0" stroke="#64748b" stroke-width="1.3" marker-end="url(#ar16k)"/><path d="M70.0 214.0 L72.6 216.0 L75.2 218.0 L77.8 220.0 L80.4 221.9 L83.0 223.9 L85.6 225.8 L88.2 227.7 L90.8 229.6 L93.4 231.4 L96.0 233.2 L98.6 234.9 L101.2 236.6 L103.8 238.2 L106.4 239.8 L109.0 241.3 L111.6 242.7 L114.2 244.1 L116.8 245.3 L119.4 246.5 L122.0 247.7 L124.6 248.7 L127.2 249.6 L129.8 250.5 L132.4 251.3 L135.0 252.0 L137.6 252.5 L140.2 253.0 L142.8 253.4 L145.4 253.7 L148.0 253.9 L150.6 254.0 L153.2 254.0 L155.8 253.9 L158.4 253.7 L161.0 253.4 L163.6 253.0 L166.2 252.5 L168.8 251.9 L171.4 251.2 L174.0 250.4 L176.6 249.5 L179.2 248.5 L181.8 247.5 L184.4 246.3 L187.0 245.1 L189.6 243.8 L192.2 242.5 L194.8 241.0 L197.4 239.5 L200.0 237.9 L202.6 236.3 L205.2 234.6 L207.8 232.9 L210.4 231.1 L213.0 229.3 L215.6 227.4 L218.2 225.5 L220.8 223.6 L223.4 221.6 L226.0 219.6 L228.6 217.7 L231.2 215.7 L233.8 213.7 L236.4 211.7 L239.0 209.7 L241.6 207.7 L244.2 205.7 L246.8 203.8 L249.4 201.9 L252.0 200.0 L254.6 198.1 L257.2 196.3 L259.8 194.5 L262.4 192.8 L265.0 191.1 L267.6 189.5 L270.2 188.0 L272.8 186.5 L275.4 185.1 L278.0 183.7 L280.6 182.5 L283.2 181.3 L285.8 180.2 L288.4 179.1 L291.0 178.2 L293.6 177.4 L296.2 176.6 L298.8 175.9 L301.4 175.4 L304.0 174.9 L306.6 174.5 L309.2 174.3 L311.8 174.1 L314.4 174.0 L317.0 174.0 L319.6 174.2 L322.2 174.4 L324.8 174.7 L327.4 175.1 L330.0 175.6 L332.6 176.3 L335.2 177.0 L337.8 177.8 L340.4 178.7 L343.0 179.6 L345.6 180.7 L348.2 181.9 L350.8 183.1 L353.4 184.4 L356.0 185.8 L358.6 187.2 L361.2 188.7 L363.8 190.3 L366.4 192.0 L369.0 193.7 L371.6 195.4 L374.2 197.2 L376.8 199.0 L379.4 200.9 L382.0 202.8 L384.6 204.8 L387.2 206.7 L389.8 208.7 L392.4 210.7 L395.0 212.7 L397.6 214.7" fill="none" stroke="#dc2626" stroke-width="2.4"/><text x="82" y="166" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">v</text><text x="428" y="218" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">t</text><text x="48" y="178" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">aω</text><text x="44" y="258" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">−aω</text><line x1="151.7" y1="46.0" x2="151.7" y2="262.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4"/><line x1="233.4" y1="46.0" x2="233.4" y2="262.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4"/><line x1="315.0" y1="46.0" x2="315.0" y2="262.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4"/><line x1="396.7" y1="46.0" x2="396.7" y2="262.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4"/><text x="396.7256359733385" y="282" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">one period</text><text x="446" y="70" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a73e8">x = a cos ωt</text><text x="446" y="196" text-anchor="start" font-family="system-ui" font-size="13" fill="#b91c1c">v = −aω sin ωt</text><text x="446" y="120" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">At the ends: v = 0.</text><text x="446" y="138" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">At the centre: v is greatest.</text>
+</svg></div>
+<table>
+  <tr><th>Quantity</th><th>Formula</th></tr>
+  <tr><td>Period</td><td>\(T=\dfrac{2\pi}\omega\)</td></tr>
+  <tr><td>Speed at \(x\)</td><td>\(v^2=\omega^2(a^2-x^2)\)</td></tr>
+  <tr><td>Greatest speed (at the centre)</td><td>\(a\omega\)</td></tr>
+  <tr><td>Greatest acceleration (at the ends)</td><td>\(a\omega^2\)</td></tr>
+  <tr><td>Starts at the centre</td><td>\(x=a\sin\omega t\)</td></tr>
+  <tr><td>Starts at an end</td><td>\(x=a\cos\omega t\)</td></tr>
+</table>
+<div class="definition"><strong>Amplitude, a:</strong> the greatest distance from the centre. The period does <strong>not</strong> depend on it.</div>
+<div class="example"><strong>Worked example: find the amplitude</strong><br>A particle in SHM has speed 8 m s⁻¹ at 3 m from the centre, and 6 m s⁻¹ at 4 m.<br>\(64=\omega^2(a^2-9)\) and \(36=\omega^2(a^2-16)\). Subtract: \(28=7\omega^2\), so \(\omega=2\).<br>\(a^2=16+9=25\), so \(a=5\) m.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For a time between two points, choose \(\sin\) or \(\cos\) to match the start. Set your calculator to radians.</div>
+
+<h2>5. SHM with elastic springs and strings</h2>
+<h3>Horizontal</h3>
+<p>A spring of natural length \(l\) and modulus \(\lambda\) has tension \(\dfrac{\lambda x}l\), where \(x\) is the extension. So \(m\ddot x=-\dfrac{\lambda x}l\) and \(\omega^2=\dfrac\lambda{ml}\).</p>
+<h3>Vertical</h3>
+<ol>
+  <li>Find the extension \(e\) in equilibrium from \(\dfrac{\lambda e}l=mg\).</li>
+  <li>Let \(x\) be the distance <strong>below the equilibrium point</strong>. The extension is \(e+x\).</li>
+  <li>\(m\ddot x=mg-\dfrac{\lambda(e+x)}l=-\dfrac{\lambda x}l\), so the motion is SHM about the <strong>equilibrium point</strong>.</li>
+</ol>
+<div class="example"><strong>Worked example: a vertical spring</strong><br>A 0.4 kg mass hangs from a spring with \(l=0.5\) m and \(\lambda=9.8\) N. It is pulled down 0.1 m and let go.<br>\(19.6e=3.92\), so \(e=0.2\) m.<br>\(0.4\ddot x=-19.6x\), so \(\ddot x=-49x\) and \(\omega=7\).<br>Period \(\dfrac{2\pi}7=0.898\) s. Greatest speed \(0.1\times7=0.7\) m s⁻¹.</div>
+<p><strong>String, not spring:</strong> a string becomes slack when its extension is 0. If the amplitude is more than \(e\), SHM stops at that point. Then the mass moves freely under gravity.</p>
+
+<h2>6. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using suvat with a variable force</td><td>Use calculus</td></tr>
+  <tr><td>Using \(\dfrac{dv}{dt}\) when \(a\) depends on \(x\)</td><td>Use \(\dfrac{d}{dx}\left(\tfrac12v^2\right)\)</td></tr>
+  <tr><td>Measuring \(x\) from the surface in \(\dfrac{mgR^2}{x^2}\)</td><td>\(x\) is from the <strong>centre</strong> of the Earth</td></tr>
+  <tr><td>Measuring \(x\) from the natural length in vertical SHM</td><td>Measure from the equilibrium point</td></tr>
+  <tr><td>Leaving out the minus sign in \(\ddot x=-\omega^2x\)</td><td>The acceleration points to the centre</td></tr>
+</table>
+
+<h2>7. Quick check</h2>
+<ol>
+  <li>\(a=6/(t+1)^2\) and the particle starts from rest. Find \(v\) at time \(t\).</li>
+  <li>A particle has \(\ddot x=-16x\) and amplitude 0.5 m. Find its period and greatest speed.</li>
+  <li>A body is at a height \(R\) above the Earth's surface. What is the acceleration due to gravity?</li>
+  <li>\(\dfrac{dv}{dt}=4-v\). What is the terminal speed?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(v=6-\dfrac6{t+1}\). (2) \(\tfrac\pi2\) s and 2 m s⁻¹. (3) \(\dfrac{g}{4}=2.45\) m s⁻². (4) 4 m s⁻¹.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

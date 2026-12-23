@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FM2.2: Centres of Mass of Plane Figures — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FM2.2</p>
+<h1>FM2.2: Centres of Mass of Plane Figures</h1>
+<div class="definition"><strong>Centre of mass:</strong> the point at which the whole mass of a body can be taken to act. We write it as \((\bar x,\bar y)\) and often call it \(G\).</div>
+<div class="definition"><strong>Lamina:</strong> a flat shape with no thickness.</div>
+<div class="definition"><strong>Framework:</strong> a shape made of thin rods or wire that are joined at their ends.</div>
+<div class="definition"><strong>Uniform:</strong> the mass is spread evenly.</div>
+
+<h2>1. A system of particles</h2>
+<div class="equation">$$\bar x=\frac{\sum mx}{\sum m}\qquad\qquad\bar y=\frac{\sum my}{\sum m}$$</div>
+<div class="example"><strong>Worked example: three particles</strong><br>Masses of 2, 3 and 5 kg are at \((1,0)\), \((4,2)\) and \((2,6)\).<br>\(\bar x=\dfrac{2+12+10}{10}=2.4\) and \(\bar y=\dfrac{0+6+30}{10}=3.6\).</div>
+<div class="example"><strong>Worked example: an unknown mass</strong><br>Masses of 4 kg at \(x=1\) and \(m\) kg at \(x=6\) have \(\bar x=3\).<br>\(4\times1+6m=3(4+m)\), so \(3m=8\) and \(m=\tfrac83\).</div>
+
+<h2>2. Standard results</h2>
+<p>If a uniform body has a line of symmetry, its centre of mass is on that line.</p>
+<table>
+  <tr><th>Uniform body</th><th>Centre of mass</th></tr>
+  <tr><td>Rod</td><td>The middle</td></tr>
+  <tr><td>Rectangle or circle</td><td>The centre</td></tr>
+  <tr><td>Triangle</td><td>The mean of the three vertices. This is \(\tfrac23\) of the way along each median from the vertex</td></tr>
+  <tr><td>Semicircular lamina, radius \(r\)</td><td>\(\dfrac{4r}{3\pi}\) from the centre</td></tr>
+  <tr><td>Sector, radius \(r\), angle \(2\alpha\) at the centre</td><td>\(\dfrac{2r\sin\alpha}{3\alpha}\) from the centre</td></tr>
+  <tr><td>Circular arc, radius \(r\), angle \(2\alpha\) at the centre</td><td>\(\dfrac{r\sin\alpha}{\alpha}\) from the centre</td></tr>
+</table>
+<p>The angle \(\alpha\) is in <strong>radians</strong>, and it is <strong>half</strong> of the angle at the centre. Check your formula booklet for these results.</p>
+
+<h2>3. Composite laminas</h2>
+<p>Split the lamina into simple parts. Replace each part with a particle at its own centre of mass. For a uniform lamina, use <strong>area</strong> as mass. If a part is cut out, use a <strong>negative</strong> mass.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 264" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Centre of mass of a rectangle with a hole" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar12k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar12b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar12r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar12g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar12o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Centre of mass of a rectangle with a hole</text>
+<rect x="70" y="56" width="340" height="180" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><circle cx="342" cy="146" r="32" fill="#f8fafc" stroke="#1a73e8" stroke-width="2"/><line x1="50.0" y1="236.0" x2="440.0" y2="236.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar12k)"/><line x1="70.0" y1="252.0" x2="70.0" y2="40.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar12k)"/><text x="448" y="240" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">x</text><text x="56" y="46" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">y</text><circle cx="342.0" cy="146.0" r="3.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="342" y="136" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">(8, 3)</text><circle cx="234.2" cy="146.0" r="4.5" fill="#dc2626" stroke="none" stroke-width="1.5"/><text x="234.22" y="166" text-anchor="middle" font-family="system-ui" font-size="13" fill="#b91c1c">G (4.83, 3)</text><text x="414" y="48" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">(10, 6)</text><text x="58" y="252" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">O</text><text x="460" y="110" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">Removing the hole on the</text><text x="460" y="128" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">right moves G to the left</text><text x="460" y="146" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">of the centre (5, 3).</text>
+</svg></div>
+<div class="example"><strong>Worked example: a lamina with a hole</strong><br>A 10 cm × 6 cm rectangle has corners \((0,0)\) and \((10,6)\). A circle of radius 1 cm with centre \((8,3)\) is cut out.</div>
+<table>
+  <tr><th>Part</th><th>Area</th><th>\(x\)</th><th>\(y\)</th></tr>
+  <tr><td>Rectangle</td><td>60</td><td>5</td><td>3</td></tr>
+  <tr><td>Circle</td><td>\(-\pi\)</td><td>8</td><td>3</td></tr>
+  <tr><td>Whole</td><td>\(60-\pi\)</td><td>\(\bar x\)</td><td>\(\bar y\)</td></tr>
+</table>
+<p>\(\bar x=\dfrac{60\times5-8\pi}{60-\pi}=4.83\) cm. By symmetry \(\bar y=3\) cm.</p>
+<div class="exam-tip"><strong>Exam tip:</strong> Set out the parts in a table. It wins method marks and helps you to see mistakes. Check that the answer is a sensible point.</div>
+
+<h2>4. Frameworks</h2>
+<p>For a uniform framework, use the <strong>length</strong> of each rod as its mass. Each rod acts at its middle.</p>
+<div class="example"><strong>Worked example: a framework</strong><br>A uniform wire is bent into an L-shape: OA is 8 cm along the \(x\)-axis and OB is 4 cm along the \(y\)-axis.</div>
+<table>
+  <tr><th>Rod</th><th>Length</th><th>\(x\)</th><th>\(y\)</th></tr>
+  <tr><td>OA</td><td>8</td><td>4</td><td>0</td></tr>
+  <tr><td>OB</td><td>4</td><td>0</td><td>2</td></tr>
+  <tr><td>Whole</td><td>12</td><td>\(\bar x\)</td><td>\(\bar y\)</td></tr>
+</table>
+<p>\(\bar x=\dfrac{32}{12}=2.67\) cm and \(\bar y=\dfrac8{12}=0.667\) cm. This point is not on the wire, and that is normal.</p>
+<p>If particles are fixed to the framework, first find \(G\) for the framework. Then use its <strong>total mass</strong> at \(G\), with each particle as another part.</p>
+
+<h2>5. A lamina or framework that hangs freely</h2>
+<p>A body that hangs at rest from a point has its centre of mass <strong>directly below</strong> that point.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 268" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A lamina that hangs from corner A" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar13k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar13b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar13r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar13g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar13o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A lamina that hangs from corner A</text>
+<polygon points="50.0,196.0 270.0,196.0 270.0,64.0 50.0,64.0" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><line x1="50.0" y1="196.0" x2="156.3" y2="130.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/><circle cx="156.3" cy="130.0" r="4.5" fill="#dc2626" stroke="none" stroke-width="1.5"/><text x="170.26" y="124" text-anchor="middle" font-family="system-ui" font-size="14" fill="#b91c1c">G</text><text x="38" y="208" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">A</text><text x="109.4" y="186.1" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">θ</text><text x="160" y="226" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e">tan θ = 3 ÷ 4.83</text><polygon points="440.0,52.0 355.6,187.9 437.1,238.6 521.5,102.7" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><line x1="440.0" y1="40.0" x2="440.0" y2="246.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/><circle cx="440.0" cy="52.0" r="4.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><circle cx="440.0" cy="143.0" r="4.5" fill="#dc2626" stroke="none" stroke-width="1.5"/><text x="454.0" y="146.97361375695704" text-anchor="middle" font-family="system-ui" font-size="14" fill="#b91c1c">G</text><text x="454" y="50" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">A</text><text x="450" y="256" text-anchor="start" font-family="system-ui" font-size="12" fill="#b91c1c">vertical</text><text x="429" y="102" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">θ</text>
+</svg></div>
+<div class="example"><strong>Worked example: find the angle</strong><br>The lamina in section 3 hangs from the corner \((0,0)\). Find the angle between its 10 cm side and the vertical.<br>The vertical is the line from \((0,0)\) to \(G(4.83,3)\).<br>\(\tan\theta=\dfrac3{4.83}\), so \(\theta=31.8°\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Do not draw the shape again in its new position. Draw a line from the hanging point to \(G\) and label it "vertical".</div>
+
+<h2>6. Other problems about equilibrium</h2>
+<p>A plane figure is in equilibrium if the resultant force is zero <strong>and</strong> the total moment about any point is zero. Put the whole weight at \(G\).</p>
+<h3>Held by strings, hinges or forces</h3>
+<div class="example"><strong>Worked example: two vertical strings</strong><br>A lamina of weight 24 N hangs with AB horizontal, from vertical strings at A and B. AB is 0.8 m and \(G\) is 0.3 m from the line of the string at A.<br>Moments about A: \(0.8T_B=24\times0.3\), so \(T_B=9\) N.<br>Up: \(T_A=24-9=15\) N.</div>
+<h3>On an inclined plane</h3>
+<p>A lamina stands with one edge on a rough slope at angle \(\alpha\). It is about to topple when \(G\) is directly above the lower end of that edge.</p>
+<div class="example"><strong>Worked example: toppling</strong><br>A uniform rectangle stands on its 0.4 m edge. Its height is 1 m.<br>It is about to topple when \(\tan\alpha=\dfrac{0.2}{0.5}\), so \(\alpha=21.8°\).</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using area for a framework</td><td>Use length for rods and wires</td></tr>
+  <tr><td>Adding a hole</td><td>Subtract its area and its moment</td></tr>
+  <tr><td>Measuring distances from different places</td><td>Use one origin for every part</td></tr>
+  <tr><td>Using the full angle for \(\alpha\) in a sector or arc</td><td>\(\alpha\) is half of the angle, in radians</td></tr>
+  <tr><td>Using the mean of the vertices for a triangular <strong>framework</strong></td><td>This is only true for a triangular <strong>lamina</strong></td></tr>
+  <tr><td>Using degrees in \(\dfrac{\sin\alpha}\alpha\)</td><td>Use radians</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>Masses of 1 kg and 4 kg are at \(x=0\) and \(x=10\). Find \(\bar x\).</li>
+  <li>A uniform triangular lamina has vertices \((0,0)\), \((6,0)\) and \((0,9)\). Find its centre of mass.</li>
+  <li>Find the distance from the centre to \(G\) for a uniform semicircular wire of radius 10 cm.</li>
+  <li>\(G\) is at \((4,3)\), and the lamina hangs from \((0,0)\). Find the angle between the \(x\)-axis side and the vertical.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 8. (2) \((2,3)\). (3) \(\alpha=\tfrac\pi2\), so \(\dfrac{10\times1}{\pi/2}=6.37\) cm. (4) \(\tan\theta=\tfrac34\), so \(\theta=36.9°\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

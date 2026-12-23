@@ -606,7 +606,8 @@
       page: 'diagnostics/further-maths-edexcel-diagnostic.html',
       examinedTotal: 25,
       /* Papers 1 and 2 are the 17 Core Pure topics. Papers 3 and 4 are two
-         options of four topics each, so 25 topics can be examined. A choice
+         options of four topics each, so 25 topics can be examined. The second
+         option of a subject needs the first (FP2 needs FP1). A choice
          here is a pair, so it names what it hides, not one prefix. */
       optionGroups: [
         {
@@ -614,12 +615,16 @@
           label: 'Paper 3 and 4 options',
           prompt: 'Which two options are you studying?',
           choices: [
-            { value: 'FP1FS1', label: 'Further Pure 1 and Further Statistics 1', hides: ['FM1.', 'D1.'] },
-            { value: 'FP1FM1', label: 'Further Pure 1 and Further Mechanics 1', hides: ['FS1.', 'D1.'] },
-            { value: 'FP1D1', label: 'Further Pure 1 and Decision 1', hides: ['FS1.', 'FM1.'] },
-            { value: 'FS1FM1', label: 'Further Statistics 1 and Further Mechanics 1', hides: ['FP1.', 'D1.'] },
-            { value: 'FS1D1', label: 'Further Statistics 1 and Decision 1', hides: ['FP1.', 'FM1.'] },
-            { value: 'FM1D1', label: 'Further Mechanics 1 and Decision 1', hides: ['FP1.', 'FS1.'] },
+            { value: 'FP1FS1', label: 'Further Pure 1 and Further Statistics 1', hides: ['FM1.', 'D1.', 'FP2.', 'FS2.', 'FM2.', 'D2.'] },
+            { value: 'FP1FM1', label: 'Further Pure 1 and Further Mechanics 1', hides: ['FS1.', 'D1.', 'FP2.', 'FS2.', 'FM2.', 'D2.'] },
+            { value: 'FP1D1', label: 'Further Pure 1 and Decision 1', hides: ['FS1.', 'FM1.', 'FP2.', 'FS2.', 'FM2.', 'D2.'] },
+            { value: 'FS1FM1', label: 'Further Statistics 1 and Further Mechanics 1', hides: ['FP1.', 'D1.', 'FP2.', 'FS2.', 'FM2.', 'D2.'] },
+            { value: 'FS1D1', label: 'Further Statistics 1 and Decision 1', hides: ['FP1.', 'FM1.', 'FP2.', 'FS2.', 'FM2.', 'D2.'] },
+            { value: 'FM1D1', label: 'Further Mechanics 1 and Decision 1', hides: ['FP1.', 'FS1.', 'FP2.', 'FS2.', 'FM2.', 'D2.'] },
+            { value: 'FP1FP2', label: 'Further Pure 1 and Further Pure 2', hides: ['FS1.', 'FM1.', 'D1.', 'FS2.', 'FM2.', 'D2.'] },
+            { value: 'FS1FS2', label: 'Further Statistics 1 and Further Statistics 2', hides: ['FP1.', 'FM1.', 'D1.', 'FP2.', 'FM2.', 'D2.'] },
+            { value: 'FM1FM2', label: 'Further Mechanics 1 and Further Mechanics 2', hides: ['FP1.', 'FS1.', 'D1.', 'FP2.', 'FS2.', 'D2.'] },
+            { value: 'D1D2', label: 'Decision 1 and Decision 2', hides: ['FP1.', 'FS1.', 'FM1.', 'FP2.', 'FS2.', 'FM2.'] },
           ],
         },
       ],
@@ -657,6 +662,22 @@
         { id: 'D1.2', name: 'Algorithms on Networks', sub: 'Spanning trees, shortest paths, route inspection and the travelling salesman — optional' },
         { id: 'D1.3', name: 'Critical Path Analysis', sub: 'Activity networks, float, Gantt charts, histograms and scheduling — optional' },
         { id: 'D1.4', name: 'Linear Programming', sub: 'Graphical methods, the Simplex algorithm, two-stage and big-M — optional' },
+        { id: 'FP2.1', name: 'Groups', sub: 'Group axioms, Cayley tables, subgroups, Lagrange\'s theorem and isomorphism — optional' },
+        { id: 'FP2.2', name: 'Number Theory and Recurrence Relations', sub: 'Euclid, congruences, counting, first- and second-order recurrence relations — optional' },
+        { id: 'FP2.3', name: 'Matrix Algebra', sub: 'Eigenvalues, eigenvectors, diagonal form, the Cayley–Hamilton theorem — optional' },
+        { id: 'FP2.4', name: 'Further Calculus and Complex Numbers', sub: 'Reduction formulae, arc length, surface area, loci and transformations — optional' },
+        { id: 'FS2.1', name: 'Regression and Correlation', sub: 'Least squares lines, residuals, RSS, product moment and Spearman\'s rank correlation — optional' },
+        { id: 'FS2.2', name: 'Continuous Distributions', sub: 'pdf and cdf, mean, variance, mode, median, skewness, continuous uniform — optional' },
+        { id: 'FS2.3', name: 'Combinations of Normals, Estimation and Tests for Means', sub: 'Combined normal variables, unbiased estimators, confidence intervals and tests for one or two means — optional' },
+        { id: 'FS2.4', name: 'Variance Tests and t-Tests', sub: 'Chi-squared and F-tests for variances, one-sample, paired and pooled two-sample t-tests, and confidence intervals — optional' },
+        { id: 'FM2.1', name: 'Motion in a Circle', sub: 'Horizontal circles, conical pendulums, banked tracks and motion in a vertical circle — optional' },
+        { id: 'FM2.2', name: 'Centres of Mass of Plane Figures', sub: 'Particles, laminas, composite shapes and frameworks, and their equilibrium — optional' },
+        { id: 'FM2.3', name: 'Further Centres of Mass', sub: 'Integration for rods, laminas and solids, and whether a body slides or topples — optional' },
+        { id: 'FM2.4', name: 'Further Dynamics and Kinematics', sub: 'Variable forces and acceleration, resistance, gravitation and simple harmonic motion — optional' },
+        { id: 'D2.1', name: 'Transportation and Allocation', sub: 'North-west corner, stepping-stone, the Hungarian algorithm and linear programming — optional' },
+        { id: 'D2.2', name: 'Flows in Networks', sub: 'Cuts, the labelling procedure, lower capacities, several sources and sinks, and limits at a vertex — optional' },
+        { id: 'D2.3', name: 'Game Theory', sub: 'Play-safe strategies, stable solutions, dominance, mixed strategies and linear programming — optional' },
+        { id: 'D2.4', name: 'Dynamic Programming, Recurrence Relations and Decision Analysis', sub: 'Bellman\'s principle, minimax routes, recurrence relations, decision trees and utility — optional' },
       ],
     },
     'Further Mathematics_OCR A': {

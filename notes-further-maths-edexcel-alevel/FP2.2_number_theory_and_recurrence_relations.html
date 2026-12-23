@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FP2.2: Number Theory and Recurrence Relations — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FP2.2</p>
+<h1>FP2.2: Number Theory and Recurrence Relations</h1>
+<div class="definition"><strong>Number theory:</strong> the study of the integers: factors, remainders and primes. It is used in codes, check digits and computer security.</div>
+<div class="definition"><strong>Recurrence relation:</strong> a rule that gives each term of a sequence from the terms before it.</div>
+
+<h2>1. Division and the Euclidean algorithm</h2>
+<p>For integers \(a\) and \(b\) with \(b>0\) there is exactly one pair \(q\) and \(r\) with</p>
+<div class="equation">$$a=bq+r,\qquad 0\le r&lt;b$$</div>
+<p>\(q\) is the <strong>quotient</strong> and \(r\) is the <strong>remainder</strong>. \(b\mid a\) means "\(b\) divides \(a\)", so \(r=0\).</p>
+<p><strong>The Euclidean algorithm</strong> finds the highest common factor (hcf). Divide, then divide the last divisor by the remainder. Stop when the remainder is 0. The hcf is the last remainder that is not 0.</p>
+<div class="example"><strong>Worked example: the hcf of 252 and 105</strong><br>\(252=2\times105+42\)<br>\(105=2\times42+21\)<br>\(42=2\times21+0\)<br>The hcf is 21.</div>
+<h3>Bezout's identity</h3>
+<p>If \(h\) is the hcf of \(a\) and \(b\), there are integers \(x\) and \(y\) with \(ax+by=h\). Work <strong>backwards</strong> through the algorithm to find them.</p>
+<div class="example"><strong>Worked example: go backwards</strong><br>\(21=105-2\times42\)<br>\(42=252-2\times105\), so \(21=105-2(252-2\times105)\)<br>\(21=5\times105-2\times252\). So \(x=-2\) and \(y=5\) for \(252x+105y=21\).</div>
+<p>Two integers are <strong>coprime</strong> if their hcf is 1. Then there are integers with \(ax+by=1\).</p>
+
+<h2>2. Modular arithmetic</h2>
+<div class="definition"><strong>Congruence:</strong> \(a\equiv b\pmod n\) means that \(n\) divides \(a-b\). So \(a\) and \(b\) have the same remainder when you divide by \(n\).</div>
+<p>If \(a\equiv b\) and \(c\equiv d\pmod n\), then</p>
+<table>
+  <tr><th>Rule</th><th>Example modulo 7</th></tr>
+  <tr><td>\(a+c\equiv b+d\)</td><td>\(10+16\equiv3+2=5\)</td></tr>
+  <tr><td>\(ac\equiv bd\)</td><td>\(10\times16\equiv3\times2=6\)</td></tr>
+  <tr><td>\(a^k\equiv b^k\)</td><td>\(10^3\equiv3^3=27\equiv6\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: a remainder of a large power</strong><br>Find the remainder when \(3^{100}\) is divided by 7.<br>\(3^2=9\equiv2\), so \(3^3\equiv6\equiv-1\) and \(3^6\equiv1\).<br>\(100=6\times16+4\), so \(3^{100}\equiv3^4=81\equiv4\). The remainder is 4.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> Look for a power that is congruent to 1 or \(-1\). Then the rest is quick.</div>
+<h3>Fermat's little theorem</h3>
+<p>If \(p\) is <strong>prime</strong> and \(p\) does not divide \(a\), then</p>
+<div class="equation">$$a^{p-1}\equiv1\pmod p$$</div>
+<p>For every integer \(a\): \(a^p\equiv a\pmod p\).</p>
+<div class="example"><strong>Worked example: use the theorem</strong><br>Find the remainder when \(5^{103}\) is divided by 11.<br>\(5^{10}\equiv1\pmod{11}\) and \(103=10\times10+3\).<br>\(5^{103}\equiv5^3=125\equiv4\). The remainder is 4.</div>
+
+<h2>3. Divisibility tests</h2>
+<p>Write a number as \(N=a_0+10a_1+100a_2+\dots\), where \(a_0\) is the units digit.</p>
+<table>
+  <tr><th>Divide by</th><th>Test</th><th>Why</th></tr>
+  <tr><td>3 or 9</td><td>The sum of the digits is divisible by 3 or 9</td><td>\(10\equiv1\), so \(N\equiv a_0+a_1+a_2+\dots\)</td></tr>
+  <tr><td>11</td><td>The alternating sum of the digits is divisible by 11</td><td>\(10\equiv-1\), so \(N\equiv a_0-a_1+a_2-\dots\)</td></tr>
+  <tr><td>4</td><td>The last two digits are divisible by 4</td><td>\(100\equiv0\pmod4\)</td></tr>
+  <tr><td>6</td><td>It is divisible by 2 and by 3</td><td>2 and 3 are coprime</td></tr>
+</table>
+<div class="example"><strong>Worked example: test for 11</strong><br>4917: \(7-1+9-4=11\), so 11 divides 4917.</div>
+
+<h2>4. Linear congruences</h2>
+<p>Solve \(ax\equiv b\pmod n\). Let \(h\) be the hcf of \(a\) and \(n\).</p>
+<table>
+  <tr><th>Case</th><th>Number of solutions modulo \(n\)</th></tr>
+  <tr><td>\(h=1\)</td><td>Exactly one</td></tr>
+  <tr><td>\(h\) does not divide \(b\)</td><td>None</td></tr>
+  <tr><td>\(h\) divides \(b\)</td><td>\(h\) solutions. Divide everything by \(h\), <strong>also the modulus</strong></td></tr>
+</table>
+<p>The number \(c\) with \(ac\equiv1\pmod n\) is the <strong>multiplicative inverse</strong> of \(a\). It exists only if \(a\) and \(n\) are coprime.</p>
+<div class="example"><strong>Worked example: use an inverse</strong><br>Solve \(7x\equiv3\pmod{26}\).<br>\(7\times15=105=4\times26+1\), so the inverse of 7 is 15.<br>\(x\equiv15\times3=45\equiv19\pmod{26}\). Check: \(7\times19=133=5\times26+3\).</div>
+<div class="example"><strong>Worked example: more than one solution</strong><br>Solve \(6x\equiv9\pmod{15}\).<br>The hcf of 6 and 15 is 3, and 3 divides 9. Divide by 3: \(2x\equiv3\pmod5\).<br>\(x\equiv4\pmod5\), so \(x\equiv4,\ 9\) or \(14\pmod{15}\).</div>
+
+<h2>5. Counting</h2>
+<table>
+  <tr><th>Situation</th><th>Number of ways</th></tr>
+  <tr><td>Choices one after the other</td><td><strong>Multiply</strong> the numbers of choices</td></tr>
+  <tr><td>Choices that cannot happen together</td><td><strong>Add</strong> the numbers of ways</td></tr>
+  <tr><td>Put \(n\) different objects in order</td><td>\(n!\)</td></tr>
+  <tr><td>Choose \(r\) of \(n\), and the order matters</td><td>\({}^nP_r=\dfrac{n!}{(n-r)!}\)</td></tr>
+  <tr><td>Choose \(r\) of \(n\), and the order does not matter</td><td>\({}^nC_r=\dfrac{n!}{r!(n-r)!}\)</td></tr>
+  <tr><td>Put \(n\) objects in order, with \(p\) the same and \(q\) the same</td><td>\(\dfrac{n!}{p!\,q!}\)</td></tr>
+</table>
+<p>A set with \(n\) members has \(2^n\) subsets, because each member is either in or out.</p>
+<div class="example"><strong>Worked example: a restriction</strong><br>Eight people sit in a row. Two of them must not sit together. In how many ways can they sit?<br>All orders: \(8!=40\,320\).<br>Together: treat the two as one block. \(7!\times2=10\,080\).<br>Not together: \(40\,320-10\,080=30\,240\).</div>
+
+<h2>6. First-order recurrence relations</h2>
+<p>A <strong>first-order</strong> relation uses one earlier term: \(u_{n+1}=au_n+g(n)\).</p>
+<table>
+  <tr><th>Step</th><th>What to do</th></tr>
+  <tr><td>1</td><td>Complementary function: \(c\,a^n\)</td></tr>
+  <tr><td>2</td><td>Particular solution: the same form as \(g(n)\). If it is already in the complementary function, multiply it by \(n\)</td></tr>
+  <tr><td>3</td><td>General solution \(=\) complementary function \(+\) particular solution</td></tr>
+  <tr><td>4</td><td>Use the first term to find \(c\)</td></tr>
+  <tr><td>\(g(n)\)</td><td>Try</td></tr>
+  <tr><td>constant</td><td>\(\lambda\)</td></tr>
+  <tr><td>linear</td><td>\(\lambda n+\mu\)</td></tr>
+  <tr><td>\(k\,b^n\)</td><td>\(\lambda b^n\) (or \(\lambda nb^n\) if \(b=a\))</td></tr>
+</table>
+<div class="example"><strong>Worked example: a first-order relation</strong><br>\(u_{n+1}=3u_n-4\) with \(u_1=5\).<br>Complementary function: \(c\,3^n\). Try \(\lambda\): \(\lambda=3\lambda-4\), so \(\lambda=2\).<br>\(u_n=c\,3^n+2\). \(u_1=5\) gives \(3c=3\), so \(c=1\).<br>\(u_n=3^n+2\). Check: \(u_2=11\) and \(3(5)-4=11\).</div>
+
+<h2>7. Second-order recurrence relations</h2>
+<p>For \(u_{n+2}=pu_{n+1}+qu_n\), solve the <strong>auxiliary equation</strong> \(r^2=pr+q\).</p>
+<table>
+  <tr><th>Roots</th><th>General solution</th></tr>
+  <tr><td>Two different roots \(\alpha\) and \(\beta\)</td><td>\(u_n=A\alpha^n+B\beta^n\)</td></tr>
+  <tr><td>A repeated root \(\alpha\)</td><td>\(u_n=(A+Bn)\alpha^n\)</td></tr>
+  <tr><td>Complex roots \(\rho(\cos\theta\pm\mathrm i\sin\theta)\)</td><td>\(u_n=\rho^n(A\cos n\theta+B\sin n\theta)\)</td></tr>
+</table>
+<p>If there is also a term \(g(n)\), add a particular solution, as for first order.</p>
+<div class="example"><strong>Worked example: a second-order relation</strong><br>\(u_{n+2}=5u_{n+1}-6u_n\) with \(u_0=1\) and \(u_1=4\).<br>\(r^2-5r+6=0\), so \(r=2\) or \(r=3\).<br>\(u_n=A\,2^n+B\,3^n\) with \(A+B=1\) and \(2A+3B=4\). So \(B=2\) and \(A=-1\).<br>\(u_n=2\times3^n-2^n\)</div>
+<h3>Prove a solution by induction</h3>
+<div class="example"><strong>Worked example: induction</strong><br>\(u_{n+1}=3u_n-4\) and \(u_1=5\). Prove that \(u_n=3^n+2\).<br>\(n=1\): \(3+2=5\), so it is true.<br>Assume that \(u_k=3^k+2\). Then \(u_{k+1}=3(3^k+2)-4=3^{k+1}+2\).<br>So if it is true for \(n=k\), it is true for \(n=k+1\). It is true for \(n=1\), so it is true for all \(n\ge1\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For a <strong>second-order</strong> relation, check <strong>two</strong> starting values and assume the result for \(n=k\) <strong>and</strong> \(n=k+1\).</div>
+
+<h2>8. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Dividing \(6x\equiv9\pmod{15}\) by 3 and keeping modulus 15</td><td>Divide the modulus too: \(2x\equiv3\pmod5\)</td></tr>
+  <tr><td>Fermat's little theorem with a modulus that is not prime</td><td>It needs a prime \(p\) that does not divide \(a\)</td></tr>
+  <tr><td>Finding \(c\) before you add the particular solution</td><td>Use the first term in the <strong>general</strong> solution</td></tr>
+  <tr><td>A repeated root written as \(A\alpha^n+B\alpha^n\)</td><td>Use \((A+Bn)\alpha^n\)</td></tr>
+  <tr><td>\({}^nP_r\) for a committee</td><td>The order does not matter for a committee, so use \({}^nC_r\)</td></tr>
+</table>
+
+<h2>9. Quick check</h2>
+<ol>
+  <li>Find the hcf of 143 and 91.</li>
+  <li>Find the remainder when \(2^{50}\) is divided by 13.</li>
+  <li>Solve \(3x\equiv5\pmod7\).</li>
+  <li>Solve \(u_{n+2}=6u_{n+1}-9u_n\) in general form.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 13. (2) \(2^{12}\equiv1\) and \(50=48+2\), so 4. (3) \(x\equiv4\pmod7\). (4) \(u_n=(A+Bn)3^n\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

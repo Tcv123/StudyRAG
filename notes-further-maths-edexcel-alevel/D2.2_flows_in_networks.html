@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — D2.2: Flows in Networks — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic D2.2</p>
+<h1>D2.2: Flows in Networks</h1>
+<p>A network of <strong>directed</strong> arcs can model pipes, roads or cables. The aim is to send as much as possible from the start to the end.</p>
+
+<h2>1. The rules for a flow</h2>
+<div class="definition"><strong>Capacity:</strong> the greatest flow that an arc can carry.</div>
+<div class="definition"><strong>Source and sink:</strong> flow starts at the source, \(S\), and ends at the sink, \(T\).</div>
+<p>Two rules must be true:</p>
+<ul>
+  <li>the flow in each arc is not more than its capacity</li>
+  <li>at every vertex except \(S\) and \(T\), flow in = flow out.</li>
+</ul>
+<div class="definition"><strong>Saturated arc:</strong> an arc whose flow is equal to its capacity.</div>
+<div class="example"><strong>Worked example: find missing flows</strong><br>The flows are SA 9, SB 7, AB \(x\), AC 5, BC \(y\), BT 4 and CT \(z\).<br>At A: \(9=x+5\), so \(x=4\). At B: \(7+4=y+4\), so \(y=7\). At C: \(5+7=z\), so \(z=12\).<br>Check: the flow out of \(S\) is 16, and the flow into \(T\) is \(4+12=16\).</div>
+
+<h2>2. Cuts</h2>
+<div class="definition"><strong>Cut:</strong> a line that separates the vertices into two sets, one with \(S\) and one with \(T\).</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 540 242" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A flow network with the capacity of each arc" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar18k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar18b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar18r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar18g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar18o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="270.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A flow network with the capacity of each arc</text>
+<line x1="61.6" y1="114.2" x2="166.6" y2="61.7" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="102.0" y="78.5" width="26" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="115.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">10</text><line x1="61.6" y1="125.8" x2="166.6" y2="178.3" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="105.5" y="143.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="115.0" y="156.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">8</text><line x1="180.0" y1="68.0" x2="180.0" y2="170.0" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="170.5" y="111.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="180.0" y="124.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">3</text><line x1="193.0" y1="55.0" x2="325.0" y2="55.0" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="250.5" y="46.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="260.0" y="59.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">6</text><line x1="193.0" y1="185.0" x2="325.0" y2="185.0" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="250.5" y="176.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="260.0" y="189.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">9</text><line x1="340.0" y1="68.0" x2="340.0" y2="170.0" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="330.5" y="111.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="340.0" y="124.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">2</text><line x1="351.6" y1="60.8" x2="456.6" y2="113.3" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="395.5" y="78.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="405.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">7</text><line x1="351.6" y1="179.2" x2="456.6" y2="126.7" stroke="#64748b" stroke-width="2" marker-end="url(#ar18k)"/><rect x="392.0" y="143.5" width="26" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="405.0" y="156.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">10</text><circle cx="50.0" cy="120.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="50" y="124" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">S</text><circle cx="180.0" cy="55.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="180" y="59" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="180.0" cy="185.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="180" y="189" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="340.0" cy="55.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="340" y="59" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="340.0" cy="185.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="340" y="189" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><circle cx="470.0" cy="120.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="470" y="124" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">T</text><path d="M296,48 L296,212" fill="none" stroke="#dc2626" stroke-width="2"/><text x="296" y="42" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b91c1c" font-weight="600">cut</text><text x="40" y="96" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">source</text><text x="484" y="96" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">sink</text><text x="262" y="230" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#b91c1c" font-weight="600">value of cut = 6 + 9 = 15</text>
+</svg></div>
+<p>The <strong>value of a cut</strong> is the total capacity of the arcs that go from the \(S\) side to the \(T\) side. Do <strong>not</strong> count arcs that go back.</p>
+<div class="equation">$$\text{maximum flow}=\text{minimum cut}$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 540 240" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A maximum flow of 15" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar19k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar19b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar19r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar19g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar19o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="270.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A maximum flow of 15</text>
+<line x1="61.6" y1="114.2" x2="166.6" y2="61.7" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="105.5" y="78.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="115.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">7</text><line x1="61.6" y1="125.8" x2="166.6" y2="178.3" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="105.5" y="143.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="115.0" y="156.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">8</text><line x1="180.0" y1="68.0" x2="180.0" y2="170.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="170.5" y="111.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="180.0" y="124.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">1</text><line x1="193.0" y1="55.0" x2="325.0" y2="55.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="250.5" y="46.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="260.0" y="59.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">6</text><line x1="193.0" y1="185.0" x2="325.0" y2="185.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="250.5" y="176.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="260.0" y="189.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">9</text><line x1="340.0" y1="68.0" x2="340.0" y2="170.0" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="330.5" y="111.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="340.0" y="124.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">0</text><line x1="351.6" y1="60.8" x2="456.6" y2="113.3" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="395.5" y="78.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="405.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">6</text><line x1="351.6" y1="179.2" x2="456.6" y2="126.7" stroke="#1a73e8" stroke-width="2" marker-end="url(#ar19b)"/><rect x="395.5" y="143.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="405.0" y="156.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">9</text><circle cx="50.0" cy="120.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="50" y="124" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">S</text><circle cx="180.0" cy="55.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="180" y="59" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">A</text><circle cx="180.0" cy="185.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="180" y="189" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">B</text><circle cx="340.0" cy="55.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="340" y="59" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">C</text><circle cx="340.0" cy="185.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="340" y="189" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">D</text><circle cx="470.0" cy="120.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="470" y="124" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">T</text><text x="262" y="226" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e" font-weight="600">flow = 7 + 8 = 15 out of S, and 6 + 9 = 15 into T</text>
+</svg></div>
+<div class="example"><strong>Worked example: prove that a flow is maximum</strong><br>The flow in the figure is 15. The cut {S, A, B} | {C, D, T} has value \(6+9=15\).<br>The flow is equal to the value of a cut. By the maximum flow–minimum cut theorem, 15 is the maximum flow.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> To find the minimum cut quickly, look for a line that crosses only saturated arcs from the \(S\) side to the \(T\) side, and only empty arcs in the other direction.</div>
+
+<h2>3. The labelling procedure</h2>
+<div class="definition"><strong>Flow-augmenting route:</strong> a path from \(S\) to \(T\) along which more flow can be sent.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 580 214" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Labels for increase and decrease on each arc" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar20k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar20b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar20r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar20g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar20o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="290.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Labels for increase and decrease on each arc</text>
+<line x1="87.0" y1="118.0" x2="191.0" y2="118.0" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ar20k)"/><text x="140.0" y="86" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">capacity 12, flow 7</text><line x1="104.0" y1="104.0" x2="142.0" y2="104.0" stroke="#15803d" stroke-width="2" marker-end="url(#ar20g)"/><text x="158" y="108" text-anchor="middle" font-family="system-ui" font-size="13" fill="#15803d">+5</text><line x1="176.0" y1="134.0" x2="138.0" y2="134.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar20r)"/><text x="122" y="139" text-anchor="middle" font-family="system-ui" font-size="13" fill="#b91c1c">−7</text><line x1="227.0" y1="118.0" x2="331.0" y2="118.0" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ar20k)"/><text x="280.0" y="86" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">capacity 9, flow 6</text><line x1="244.0" y1="104.0" x2="282.0" y2="104.0" stroke="#15803d" stroke-width="2" marker-end="url(#ar20g)"/><text x="298" y="108" text-anchor="middle" font-family="system-ui" font-size="13" fill="#15803d">+3</text><line x1="316.0" y1="134.0" x2="278.0" y2="134.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar20r)"/><text x="262" y="139" text-anchor="middle" font-family="system-ui" font-size="13" fill="#b91c1c">−6</text><line x1="367.0" y1="118.0" x2="471.0" y2="118.0" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ar20k)"/><text x="420.0" y="86" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">capacity 10, flow 6</text><line x1="384.0" y1="104.0" x2="422.0" y2="104.0" stroke="#15803d" stroke-width="2" marker-end="url(#ar20g)"/><text x="438" y="108" text-anchor="middle" font-family="system-ui" font-size="13" fill="#15803d">+4</text><line x1="456.0" y1="134.0" x2="418.0" y2="134.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar20r)"/><text x="402" y="139" text-anchor="middle" font-family="system-ui" font-size="13" fill="#b91c1c">−6</text><circle cx="70" cy="118" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="70" y="123" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">S</text><circle cx="210" cy="118" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="210" y="123" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">A</text><circle cx="350" cy="118" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="350" y="123" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">B</text><circle cx="490" cy="118" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="490" y="123" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">T</text><text x="280" y="176" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e">Green: how much the flow can increase.  Red: how much it can decrease.</text><text x="280" y="198" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e">Extra flow along S → A → B → T: the smallest of 5, 3 and 4, which is 3.</text>
+</svg></div>
+<ol>
+  <li>Start with any flow, such as one that you find by looking.</li>
+  <li>On each arc write <strong>two</strong> numbers: how much the flow can <strong>increase</strong> (along the arc), and how much it can <strong>decrease</strong> (against the arc).</li>
+  <li>Find a route from \(S\) to \(T\) where every number in your direction is more than 0. The smallest number on the route is the extra flow.</li>
+  <li>Take this from the numbers in your direction, and add it to the numbers in the opposite direction.</li>
+  <li>Repeat until there is no route left. Then prove that the flow is maximum with a cut.</li>
+</ol>
+<p>A route can go <strong>against</strong> an arc that already has some flow. This reduces the flow in that arc.</p>
+<div class="example"><strong>Worked example: a route against an arc</strong><br>Capacities: SA 18, SB 12, AC 10, AD 7, BA 3, BD 8, CT 14, DC 5, DT 9. A flow of 22 has SA 15, SB 7, AC 8, AD 7, BA 0, BD 7, CT 13, DC 5 and DT 9.<br>Route S → B → D → A → C → T: SB can rise by 5, BD by 1, AD can <strong>fall</strong> by 7, AC can rise by 2 and CT by 1.<br>The smallest number is 1, so the new flow is 23. AD is now 6.<br>The cut {S, A, B, C, D} | {T} has value \(14+9=23\), so 23 is the maximum flow.</div>
+
+<h2>4. Lower capacities</h2>
+<p>Some arcs also have a <strong>smallest</strong> flow. An arc marked \((3,8)\) must carry between 3 and 8.</p>
+<div class="equation">$$\text{value of a cut}=\sum\text{upper capacities}\ (S\to T)-\sum\text{lower capacities}\ (T\to S)$$</div>
+<div class="example"><strong>Worked example: a cut with a lower capacity</strong><br>Arcs \((2,9)\) and \((4,7)\) cross a cut from the \(S\) side to the \(T\) side. An arc \((3,6)\) crosses back.<br>Value \(=9+7-3=13\).</div>
+<ul>
+  <li>For the increase on an arc, use (upper capacity \(-\) flow). For the decrease, use (flow \(-\) lower capacity).</li>
+  <li>You must start with a flow that obeys all the lower capacities.</li>
+  <li>Sometimes no flow is possible. For example, a vertex must receive at least 9, but can send out at most 8.</li>
+</ul>
+
+<h2>5. Several sources or sinks</h2>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 530 228" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Two sources, P and Q, and two sinks, Y and Z" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar21k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar21b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar21r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar21g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar21o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="265.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Two sources, P and Q, and two sinks, Y and Z</text>
+<line x1="161.6" y1="65.8" x2="246.6" y2="108.3" stroke="#64748b" stroke-width="2" marker-end="url(#ar21k)"/><rect x="192.0" y="78.5" width="26" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="205.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">12</text><line x1="161.6" y1="164.2" x2="246.6" y2="121.7" stroke="#64748b" stroke-width="2" marker-end="url(#ar21k)"/><rect x="195.5" y="133.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="205.0" y="146.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">9</text><line x1="163.0" y1="60.0" x2="355.0" y2="60.0" stroke="#64748b" stroke-width="2" marker-end="url(#ar21k)"/><rect x="250.5" y="51.0" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="260.0" y="64.0" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">5</text><line x1="271.6" y1="109.2" x2="356.6" y2="66.7" stroke="#64748b" stroke-width="2" marker-end="url(#ar21k)"/><rect x="305.5" y="78.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="315.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">8</text><line x1="271.6" y1="120.8" x2="356.6" y2="163.3" stroke="#64748b" stroke-width="2" marker-end="url(#ar21k)"/><rect x="302.0" y="133.5" width="26" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="315.0" y="146.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">11</text><line x1="51.6" y1="109.2" x2="136.6" y2="66.7" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar21g)"/><rect x="82.0" y="78.5" width="26" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="95.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">17</text><line x1="51.6" y1="120.8" x2="136.6" y2="163.3" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar21g)"/><rect x="85.5" y="133.5" width="19" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="95.0" y="146.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">9</text><line x1="381.6" y1="65.8" x2="466.6" y2="108.3" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar21g)"/><rect x="412.0" y="78.5" width="26" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="425.0" y="91.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">13</text><line x1="381.6" y1="164.2" x2="466.6" y2="121.7" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar21g)"/><rect x="412.0" y="133.5" width="26" height="18" rx="3" fill="#f8fafc" stroke="none" stroke-width="1.5"/><text x="425.0" y="146.5" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">11</text><circle cx="150.0" cy="60.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="150" y="64" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">P</text><circle cx="150.0" cy="170.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="150" y="174" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Q</text><circle cx="260.0" cy="115.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="260" y="119" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">X</text><circle cx="370.0" cy="60.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="370" y="64" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Y</text><circle cx="370.0" cy="170.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="370" y="174" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Z</text><circle cx="40.0" cy="115.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="40" y="119" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">S</text><circle cx="480.0" cy="115.0" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/><text x="480" y="119" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">T</text><circle cx="40.0" cy="115.0" r="13" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="40" y="119" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">S</text><circle cx="480.0" cy="115.0" r="13" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="480" y="119" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">T</text><text x="262" y="214" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">S is the supersource. T is the supersink.</text>
+</svg></div>
+<p>Add a <strong>supersource</strong> that joins to every source, and a <strong>supersink</strong> that every sink joins to. Give each new arc a capacity equal to the most that its source can send, or that its sink can receive. For source P above, this is \(12+5=17\).</p>
+
+<h2>6. A vertex with a limit</h2>
+<p>If a vertex X can handle only 20 units, replace it with two vertices, X₁ and X₂. Join them with one arc of capacity 20. All flow in goes to X₁, and all flow out leaves X₂.</p>
+
+<h2>7. Flows as a linear programming problem</h2>
+<p>Use one variable for the flow in each arc.</p>
+<ul>
+  <li><strong>Maximise</strong> the total flow out of \(S\).</li>
+  <li>Each arc: flow \(\le\) capacity (and \(\ge\) lower capacity).</li>
+  <li>Each vertex except \(S\) and \(T\): flow in \(-\) flow out \(=0\).</li>
+</ul>
+<div class="example"><strong>Worked example: write the problem</strong><br>Arcs: SA 8, SB 6, AB 3, AT 5, BT 9.<br>Maximise \(SA+SB\).<br>\(SA\le8\), \(SB\le6\), \(AB\le3\), \(AT\le5\), \(BT\le9\).<br>\(SA-AB-AT=0\) and \(SB+AB-BT=0\). All variables are \(\ge0\).</div>
+
+<h2>8. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Counting an arc that goes back across a cut</td><td>Ignore it, or subtract its <strong>lower</strong> capacity</td></tr>
+  <tr><td>Using the largest number on a route</td><td>The extra flow is the <strong>smallest</strong> number</td></tr>
+  <tr><td>Changing the numbers in one direction only</td><td>Change both numbers on every arc of the route</td></tr>
+  <tr><td>Saying "the flow is maximum" with no reason</td><td>Name a cut with the same value, and the theorem</td></tr>
+  <tr><td>Giving an arc from a supersource no capacity</td><td>Use the total capacity of the arcs that leave that source</td></tr>
+</table>
+
+<h2>9. Quick check</h2>
+<ol>
+  <li>An arc \((2,9)\) has flow 6. By how much can the flow rise and fall?</li>
+  <li>A cut has arcs \((1,8)\) and \((3,10)\) forward, and \((2,5)\) back. Find its value.</li>
+  <li>A flow of 20 and a cut of value 20 are found. What do you know?</li>
+  <li>Sink Y has arcs of capacity 9 and 7 into it. What is the capacity of the arc from Y to the supersink?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) Up by 3 and down by 4. (2) \(8+10-2=16\). (3) 20 is the maximum flow. (4) 16.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

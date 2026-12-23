@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FP2.3: Matrix Algebra — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FP2.3</p>
+<h1>FP2.3: Matrix Algebra</h1>
+<div class="definition"><strong>Eigenvector:</strong> a non-zero vector \(\mathbf x\) that a matrix only stretches: \(\mathbf{Mx}=\lambda\mathbf x\). Its direction does not change (or it is reversed).</div>
+<div class="definition"><strong>Eigenvalue, \(\lambda\):</strong> the scale factor of the stretch along an eigenvector.</div>
+<div class="definition"><strong>Characteristic equation:</strong> \(\det(\mathbf M-\lambda\mathbf I)=0\). Its roots are the eigenvalues.</div>
+
+<h2>1. Eigenvalues of a \(2\times2\) matrix</h2>
+<p>\(\mathbf{Mx}=\lambda\mathbf x\) means \((\mathbf M-\lambda\mathbf I)\mathbf x=\mathbf0\). This has a non-zero solution only if \(\det(\mathbf M-\lambda\mathbf I)=0\).</p>
+<div class="example"><strong>Worked example: eigenvalues and eigenvectors</strong><br>\(\mathbf M=\begin{pmatrix}4&amp;1\\2&amp;3\end{pmatrix}\)<br>\((4-\lambda)(3-\lambda)-2=0\), so \(\lambda^2-7\lambda+10=0\) and \(\lambda=2\) or \(\lambda=5\).<br>\(\lambda=5\): \(4x+y=5x\), so \(y=x\). An eigenvector is \(\begin{pmatrix}1\\1\end{pmatrix}\).<br>\(\lambda=2\): \(4x+y=2x\), so \(y=-2x\). An eigenvector is \(\begin{pmatrix}1\\-2\end{pmatrix}\).</div>
+<p>For a \(2\times2\) matrix there is a quick form:</p>
+<div class="equation">$$\lambda^2-(\text{trace})\lambda+\det\mathbf M=0$$</div>
+<p>The <strong>trace</strong> is the sum of the numbers on the main diagonal. So:</p>
+<ul>
+  <li>the sum of the eigenvalues is the trace</li>
+  <li>the product of the eigenvalues is the determinant.</li>
+</ul>
+<div class="exam-tip"><strong>Exam tip:</strong> Use the trace and the determinant to check your eigenvalues. This works for \(3\times3\) matrices too.</div>
+<h3>What eigenvectors mean</h3>
+<p>A line through the origin in the direction of an eigenvector is an <strong>invariant line</strong> of the transformation. If \(\lambda=1\), every point on the line stays where it is.</p>
+<p>A repeated eigenvalue may have one direction of eigenvectors or two. A rotation of the plane (not through 0° or 180°) has no real eigenvalues.</p>
+<h3>Normalised eigenvectors</h3>
+<p>A <strong>normalised</strong> eigenvector has size 1. Divide by the size: \(\begin{pmatrix}1\\-2\end{pmatrix}\) becomes \(\dfrac1{\sqrt5}\begin{pmatrix}1\\-2\end{pmatrix}\).</p>
+
+<h2>2. Eigenvalues of a \(3\times3\) matrix</h2>
+<p>The characteristic equation is a cubic. Look for a factor before you expand.</p>
+<div class="example"><strong>Worked example: a \(3\times3\) matrix</strong><br>\(\mathbf M=\begin{pmatrix}2&amp;0&amp;1\\0&amp;3&amp;0\\1&amp;0&amp;2\end{pmatrix}\)<br>Expand along the second row: \((3-\lambda)\left[(2-\lambda)^2-1\right]=0\).<br>\(\lambda=3\) or \(2-\lambda=\pm1\), so \(\lambda=1\), 3 and 3.<br>\(\lambda=1\): \(x+z=0\) and \(2y=0\). An eigenvector is \(\begin{pmatrix}1\\0\\-1\end{pmatrix}\).<br>\(\lambda=3\): \(-x+z=0\), and \(y\) can be anything. Two eigenvectors are \(\begin{pmatrix}1\\0\\1\end{pmatrix}\) and \(\begin{pmatrix}0\\1\\0\end{pmatrix}\).</div>
+<div class="example"><strong>Worked example: check a given eigenvector</strong><br>Multiply: \(\begin{pmatrix}3&amp;1&amp;1\\1&amp;3&amp;1\\1&amp;1&amp;3\end{pmatrix}\begin{pmatrix}1\\1\\1\end{pmatrix}=\begin{pmatrix}5\\5\\5\end{pmatrix}=5\begin{pmatrix}1\\1\\1\end{pmatrix}\).<br>So it is an eigenvector with eigenvalue 5.</div>
+
+<h2>3. Diagonal form</h2>
+<p>Put the eigenvectors in the columns of \(\mathbf P\). Put the eigenvalues, <strong>in the same order</strong>, on the diagonal of \(\mathbf D\). Then</p>
+<div class="equation">$$\mathbf P^{-1}\mathbf{MP}=\mathbf D\qquad\text{and}\qquad\mathbf M=\mathbf{PDP}^{-1}$$</div>
+<p>\(\mathbf P\) must have an inverse. So a \(2\times2\) matrix needs two independent eigenvectors, and a \(3\times3\) matrix needs three.</p>
+<div class="example"><strong>Worked example: reduce to diagonal form</strong><br>For \(\mathbf M=\begin{pmatrix}4&amp;1\\2&amp;3\end{pmatrix}\): \(\mathbf P=\begin{pmatrix}1&amp;1\\1&amp;-2\end{pmatrix}\) and \(\mathbf D=\begin{pmatrix}5&amp;0\\0&amp;2\end{pmatrix}\).</div>
+<h3>Powers of a matrix</h3>
+<div class="equation">$$\mathbf M^n=\mathbf{PD}^n\mathbf P^{-1}$$</div>
+<p>\(\mathbf D^n\) is easy: raise each number on the diagonal to the power \(n\).</p>
+<div class="example"><strong>Worked example: find a power</strong><br>\(\mathbf P^{-1}=\dfrac13\begin{pmatrix}2&amp;1\\1&amp;-1\end{pmatrix}\)<br>\(\mathbf M^n=\dfrac13\begin{pmatrix}1&amp;1\\1&amp;-2\end{pmatrix}\begin{pmatrix}5^n&amp;0\\0&amp;2^n\end{pmatrix}\begin{pmatrix}2&amp;1\\1&amp;-1\end{pmatrix}=\dfrac13\begin{pmatrix}2(5^n)+2^n&amp;5^n-2^n\\2(5^n)-2^{n+1}&amp;5^n+2^{n+1}\end{pmatrix}\)<br>Check with \(n=1\): \(\dfrac13\begin{pmatrix}12&amp;3\\6&amp;9\end{pmatrix}=\mathbf M\).</div>
+
+<h2>4. Symmetric matrices</h2>
+<p>A <strong>symmetric</strong> matrix has \(\mathbf M^{\mathrm T}=\mathbf M\). It has two special properties:</p>
+<ul>
+  <li>all its eigenvalues are real</li>
+  <li>eigenvectors for <strong>different</strong> eigenvalues are at right angles.</li>
+</ul>
+<div class="definition"><strong>Orthogonal matrix:</strong> a square matrix with \(\mathbf{PP}^{\mathrm T}=\mathbf I\), so \(\mathbf P^{-1}=\mathbf P^{\mathrm T}\). Its columns are unit vectors at right angles to each other.</div>
+<p>If you use <strong>normalised</strong> eigenvectors of a symmetric matrix, \(\mathbf P\) is orthogonal and</p>
+<div class="equation">$$\mathbf P^{\mathrm T}\mathbf{MP}=\mathbf D$$</div>
+<div class="example"><strong>Worked example: orthogonal diagonalisation</strong><br>\(\mathbf M=\begin{pmatrix}7&amp;-2\\-2&amp;4\end{pmatrix}\)<br>\(\lambda^2-11\lambda+24=0\), so \(\lambda=3\) or \(\lambda=8\).<br>\(\lambda=3\): \(4x-2y=0\), giving \(\begin{pmatrix}1\\2\end{pmatrix}\). \(\lambda=8\): \(-x-2y=0\), giving \(\begin{pmatrix}2\\-1\end{pmatrix}\).<br>Both have size \(\sqrt5\), so \(\mathbf P=\dfrac1{\sqrt5}\begin{pmatrix}1&amp;2\\2&amp;-1\end{pmatrix}\) and \(\mathbf D=\begin{pmatrix}3&amp;0\\0&amp;8\end{pmatrix}\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> If the question says "orthogonal matrix \(\mathbf P\)", you <strong>must</strong> normalise the eigenvectors.</div>
+
+<h2>5. The Cayley–Hamilton theorem</h2>
+<div class="definition"><strong>Cayley–Hamilton theorem:</strong> every square matrix satisfies its own characteristic equation.</div>
+<p>If the characteristic equation is \(\lambda^2-7\lambda+10=0\), then \(\mathbf M^2-7\mathbf M+10\mathbf I=\mathbf0\). Note the \(\mathbf I\) on the constant.</p>
+<table>
+  <tr><th>Use</th><th>How</th></tr>
+  <tr><td>A higher power</td><td>\(\mathbf M^2=7\mathbf M-10\mathbf I\). Multiply by \(\mathbf M\) to get \(\mathbf M^3=7\mathbf M^2-10\mathbf M\)</td></tr>
+  <tr><td>The inverse</td><td>Multiply by \(\mathbf M^{-1}\): \(\mathbf M-7\mathbf I+10\mathbf M^{-1}=\mathbf0\)</td></tr>
+</table>
+<div class="example"><strong>Worked example: the inverse</strong><br>\(\mathbf M^{-1}=\dfrac1{10}(7\mathbf I-\mathbf M)=\dfrac1{10}\begin{pmatrix}3&amp;-1\\-2&amp;4\end{pmatrix}\)</div>
+<div class="example"><strong>Worked example: a cube</strong><br>\(\mathbf M^3=7(7\mathbf M-10\mathbf I)-10\mathbf M=39\mathbf M-70\mathbf I=\begin{pmatrix}86&amp;39\\78&amp;47\end{pmatrix}\)</div>
+<div class="example"><strong>Worked example: a \(3\times3\) matrix</strong><br>\(\mathbf M\) has characteristic equation \(\lambda^3-6\lambda^2+11\lambda-6=0\).<br>\(\mathbf M^3-6\mathbf M^2+11\mathbf M-6\mathbf I=\mathbf0\), so \(\mathbf M^{-1}=\tfrac16\left(\mathbf M^2-6\mathbf M+11\mathbf I\right)\).</div>
+
+<h2>6. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Giving \(\mathbf0\) as an eigenvector</td><td>An eigenvector is never the zero vector</td></tr>
+  <tr><td>Eigenvalues and eigenvectors in different orders</td><td>Column 1 of \(\mathbf P\) goes with the first number in \(\mathbf D\)</td></tr>
+  <tr><td>Using \(\mathbf P^{\mathrm T}\) when \(\mathbf M\) is not symmetric</td><td>Use \(\mathbf P^{-1}\)</td></tr>
+  <tr><td>\(\mathbf M^2-7\mathbf M+10=\mathbf0\)</td><td>The number must be multiplied by \(\mathbf I\)</td></tr>
+  <tr><td>Writing \(\mathbf M^n=\mathbf P^n\mathbf D^n\mathbf P^{-n}\)</td><td>Only \(\mathbf D\) has the power: \(\mathbf{PD}^n\mathbf P^{-1}\)</td></tr>
+</table>
+
+<h2>7. Quick check</h2>
+<ol>
+  <li>Find the eigenvalues of \(\begin{pmatrix}1&amp;2\\2&amp;1\end{pmatrix}\).</li>
+  <li>Find an eigenvector for the larger eigenvalue in question 1.</li>
+  <li>The eigenvalues of a \(2\times2\) matrix are 4 and \(-3\). Write down its characteristic equation.</li>
+  <li>\(\mathbf M^2=6\mathbf M-8\mathbf I\). Write \(\mathbf M^{-1}\) in terms of \(\mathbf M\) and \(\mathbf I\).</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 3 and \(-1\). (2) \(\begin{pmatrix}1\\1\end{pmatrix}\). (3) \(\lambda^2-\lambda-12=0\). (4) \(\mathbf M^{-1}=\tfrac18(6\mathbf I-\mathbf M)\).</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

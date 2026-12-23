@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — D2.4: Dynamic Programming, Recurrence Relations and Decision Analysis — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic D2.4</p>
+<h1>D2.4: Dynamic Programming, Recurrence Relations and Decision Analysis</h1>
+<p>This page has three parts: decisions in stages, rules that link one term to the next, and decisions with risk.</p>
+
+<h2>1. Dynamic programming</h2>
+<div class="definition"><strong>Dynamic programming:</strong> a way to solve a problem in <strong>stages</strong>, by working <strong>backwards</strong> from the end.</div>
+<table>
+  <tr><th>Word</th><th>Meaning</th></tr>
+  <tr><td>Stage</td><td>One step of the problem. In a network, it is the number of moves that are left</td></tr>
+  <tr><td>State</td><td>Where you are at the start of a stage, such as a vertex or the number of items in store</td></tr>
+  <tr><td>Action</td><td>The choice that you make</td></tr>
+  <tr><td>Destination</td><td>The state that the action leads to</td></tr>
+  <tr><td>Value</td><td>The best result from this state to the end</td></tr>
+</table>
+<div class="definition"><strong>Bellman's principle:</strong> any part of an optimal path is itself optimal. So from each state you only need to keep the best way to the end.</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 240" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A network with three stages (red: the shortest route)" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar23k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar23b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar23r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar23g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar23o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="300.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A network with three stages (red: the shortest route)</text>
+<line x1="95.6" y1="113.3" x2="201.6" y2="67.9" stroke="#475569" stroke-width="1.8" marker-end="url(#ar23k)"/><text x="144.0" y="84.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">5</text><line x1="95.6" y1="126.7" x2="201.6" y2="172.1" stroke="#dc2626" stroke-width="2.6" marker-end="url(#ar23r)"/><text x="144.0" y="170.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">7</text><line x1="237.0" y1="60.0" x2="360.0" y2="60.0" stroke="#475569" stroke-width="1.8" marker-end="url(#ar23k)"/><text x="300.0" y="55.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">6</text><line x1="233.6" y1="70.2" x2="364.0" y2="168.0" stroke="#475569" stroke-width="1.8" marker-end="url(#ar23k)"/><text x="266.0" y="110.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">9</text><line x1="233.6" y1="169.8" x2="364.0" y2="72.0" stroke="#475569" stroke-width="1.8" marker-end="url(#ar23k)"/><text x="258.0" y="146.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">3</text><line x1="237.0" y1="180.0" x2="360.0" y2="180.0" stroke="#dc2626" stroke-width="2.6" marker-end="url(#ar23r)"/><text x="300.0" y="202.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">4</text><line x1="395.6" y1="66.7" x2="501.6" y2="112.1" stroke="#475569" stroke-width="1.8" marker-end="url(#ar23k)"/><text x="456.0" y="84.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">8</text><line x1="395.6" y1="173.3" x2="501.6" y2="127.9" stroke="#dc2626" stroke-width="2.6" marker-end="url(#ar23r)"/><text x="456.0" y="170.0" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">6</text><circle cx="80" cy="120" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="80" y="125" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">S</text><circle cx="220" cy="60" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="220" y="65" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">A</text><circle cx="220" cy="180" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="220" y="185" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">B</text><circle cx="380" cy="60" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="380" y="65" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">C</text><circle cx="380" cy="180" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="380" y="185" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">D</text><circle cx="520" cy="120" r="16" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><text x="520" y="125" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a1a2e">T</text><text x="150" y="226" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">stage 3</text><text x="300" y="226" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">stage 2</text><text x="450" y="226" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">stage 1</text>
+</svg></div>
+<div class="example"><strong>Worked example: the shortest route</strong><br>Work back from T for the network in the figure. An asterisk (*) shows the best value for each state.</div>
+<table>
+  <tr><th>Stage</th><th>State</th><th>Action</th><th>Value</th></tr>
+  <tr><td>1</td><td>C</td><td>CT</td><td>8*</td></tr>
+  <tr><td>1</td><td>D</td><td>DT</td><td>6*</td></tr>
+  <tr><td>2</td><td>A</td><td>AC</td><td>\(6+8=14\)*</td></tr>
+  <tr><td>2</td><td>A</td><td>AD</td><td>\(9+6=15\)</td></tr>
+  <tr><td>2</td><td>B</td><td>BC</td><td>\(3+8=11\)</td></tr>
+  <tr><td>2</td><td>B</td><td>BD</td><td>\(4+6=10\)*</td></tr>
+  <tr><td>3</td><td>S</td><td>SA</td><td>\(5+14=19\)</td></tr>
+  <tr><td>3</td><td>S</td><td>SB</td><td>\(7+10=17\)*</td></tr>
+</table>
+<p>The shortest route is 17. Read the actions <strong>forwards</strong>: S → B → D → T.</p>
+<h3>Minimax and maximin</h3>
+<table>
+  <tr><th>Problem</th><th>What you want</th><th>Value of an action</th><th>Choose</th></tr>
+  <tr><td>Shortest route</td><td>The smallest total</td><td>arc \(+\) next value</td><td>the smallest</td></tr>
+  <tr><td>Longest route</td><td>The largest total</td><td>arc \(+\) next value</td><td>the largest</td></tr>
+  <tr><td><strong>Minimax</strong></td><td>The largest arc on the route is as small as possible</td><td>the <strong>larger</strong> of arc and next value</td><td>the smallest</td></tr>
+  <tr><td><strong>Maximin</strong></td><td>The smallest arc on the route is as large as possible</td><td>the <strong>smaller</strong> of arc and next value</td><td>the largest</td></tr>
+</table>
+<p>A minimax route is useful for a driver who wants short trips between stops. A maximin route is useful for a heavy lorry on roads with weight limits.</p>
+<div class="example"><strong>Worked example: minimax</strong><br>In the same network, C is 8 and D is 6. A: AC gives \(\max(6,8)=8\) and AD gives \(\max(9,6)=9\), so A is 8. B: BC gives 8 and BD gives 6, so B is 6.<br>S: SA gives \(\max(5,8)=8\) and SB gives \(\max(7,6)=7\). The minimax route is S → B → D → T, with a longest arc of 7.</div>
+<h3>Problems without a network</h3>
+<p>For production, the <strong>stage</strong> is the month, the <strong>state</strong> is the number in store at the start, and the <strong>action</strong> is how many to make. For sharing hours or money, the stage is the subject or project, and the state is the amount that is left.</p>
+<div class="exam-tip"><strong>Exam tip:</strong> Always say what the stage, state and action mean. Give the final answer as a list of actions, not only a number.</div>
+
+<h2>2. First-order recurrence relations</h2>
+<p>A <strong>first-order</strong> relation uses one earlier term: \(u_{n+1}=au_n+g(n)\).</p>
+<table>
+  <tr><th>Step</th><th>What to do</th></tr>
+  <tr><td>1</td><td>Complementary function: \(c\,a^n\)</td></tr>
+  <tr><td>2</td><td>Particular solution: the same form as \(g(n)\). If it is already in the complementary function, multiply it by \(n\)</td></tr>
+  <tr><td>3</td><td>General solution \(=\) complementary function \(+\) particular solution</td></tr>
+  <tr><td>4</td><td>Use the first term to find \(c\)</td></tr>
+  <tr><td>\(g(n)\)</td><td>Try</td></tr>
+  <tr><td>constant</td><td>\(\lambda\)</td></tr>
+  <tr><td>linear</td><td>\(\lambda n+\mu\)</td></tr>
+  <tr><td>\(k\,b^n\)</td><td>\(\lambda b^n\) (or \(\lambda nb^n\) if \(b=a\))</td></tr>
+</table>
+<div class="example"><strong>Worked example: a first-order relation</strong><br>\(u_{n+1}=3u_n-4\) with \(u_1=5\).<br>Complementary function: \(c\,3^n\). Try \(\lambda\): \(\lambda=3\lambda-4\), so \(\lambda=2\).<br>\(u_n=c\,3^n+2\). \(u_1=5\) gives \(3c=3\), so \(c=1\).<br>\(u_n=3^n+2\). Check: \(u_2=11\) and \(3(5)-4=11\).</div>
+<h3>A model for growth or decay</h3>
+<div class="example"><strong>Worked example: savings</strong><br>A person has £200. Each month the account gains 2%, and then £50 is added. Find the amount after \(n\) months.<br>\(u_{n+1}=1.02u_n+50\) with \(u_0=200\). Try \(\lambda\): \(\lambda=1.02\lambda+50\), so \(\lambda=-2500\).<br>\(u_n=c(1.02)^n-2500\), and \(u_0=200\) gives \(c=2700\).<br>\(u_n=2700(1.02)^n-2500\)</div>
+
+<h2>3. Second-order recurrence relations</h2>
+<p>For \(u_{n+2}=pu_{n+1}+qu_n\), solve the <strong>auxiliary equation</strong> \(r^2=pr+q\).</p>
+<table>
+  <tr><th>Roots</th><th>General solution</th></tr>
+  <tr><td>Two different roots \(\alpha\) and \(\beta\)</td><td>\(u_n=A\alpha^n+B\beta^n\)</td></tr>
+  <tr><td>A repeated root \(\alpha\)</td><td>\(u_n=(A+Bn)\alpha^n\)</td></tr>
+  <tr><td>Complex roots \(\rho(\cos\theta\pm\mathrm i\sin\theta)\)</td><td>\(u_n=\rho^n(A\cos n\theta+B\sin n\theta)\)</td></tr>
+</table>
+<p>If there is also a term \(g(n)\), add a particular solution, as for first order.</p>
+<div class="example"><strong>Worked example: a second-order relation</strong><br>\(u_{n+2}=5u_{n+1}-6u_n\) with \(u_0=1\) and \(u_1=4\).<br>\(r^2-5r+6=0\), so \(r=2\) or \(r=3\).<br>\(u_n=A\,2^n+B\,3^n\) with \(A+B=1\) and \(2A+3B=4\). So \(B=2\) and \(A=-1\).<br>\(u_n=2\times3^n-2^n\)</div>
+<h3>Prove a solution by induction</h3>
+<div class="example"><strong>Worked example: induction</strong><br>\(u_{n+1}=3u_n-4\) and \(u_1=5\). Prove that \(u_n=3^n+2\).<br>\(n=1\): \(3+2=5\), so it is true.<br>Assume that \(u_k=3^k+2\). Then \(u_{k+1}=3(3^k+2)-4=3^{k+1}+2\).<br>So if it is true for \(n=k\), it is true for \(n=k+1\). It is true for \(n=1\), so it is true for all \(n\ge1\).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For a <strong>second-order</strong> relation, check <strong>two</strong> starting values and assume the result for \(n=k\) <strong>and</strong> \(n=k+1\).</div>
+
+<h2>4. Decision trees</h2>
+<div class="definition"><strong>Expected monetary value (EMV):</strong> the mean pay-off of a choice: the sum of probability × pay-off.</div>
+<table>
+  <tr><th>Node</th><th>Shape</th><th>What to do</th></tr>
+  <tr><td>Decision</td><td>Square</td><td>Choose the branch with the largest EMV</td></tr>
+  <tr><td>Chance</td><td>Circle</td><td>Find \(\sum\) probability × value</td></tr>
+  <tr><td>End pay-off</td><td>Triangle</td><td>Write the final amount, after all costs</td></tr>
+</table>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 246" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A decision tree" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar24k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar24b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar24r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar24g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar24o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A decision tree</text>
+<g transform="translate(0 28)"><rect x="60" y="104" width="24" height="24" fill="#dbeafe" stroke="#1a73e8" stroke-width="2"/><line x1="84.0" y1="112.0" x2="232.0" y2="66.0" stroke="#475569" stroke-width="2"/><line x1="84.0" y1="122.0" x2="392.0" y2="196.0" stroke="#475569" stroke-width="2"/><circle cx="246" cy="62" r="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><line x1="260.0" y1="58.0" x2="392.0" y2="44.0" stroke="#475569" stroke-width="2"/><line x1="259.0" y1="68.0" x2="392.0" y2="110.0" stroke="#475569" stroke-width="2"/><path d="M392 44 L410 34 L410 54 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="420" y="49" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">£130 000</text><path d="M392 110 L410 100 L410 120 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="420" y="115" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">−£20 000</text><path d="M392 196 L410 186 L410 206 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="420" y="201" text-anchor="start" font-family="system-ui" font-size="13" fill="#1a1a2e">£35 000</text><text x="140" y="80" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e">make it</text><text x="214" y="178" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e">keep the profit</text><text x="334" y="34" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e">sells well, 0.4</text><text x="318" y="112" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a1a2e">sells badly, 0.6</text><text x="238" y="40" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#b45309">EMV £40 000</text><line x1="150.0" y1="130.0" x2="144.0" y2="148.0" stroke="#dc2626" stroke-width="2.2"/><line x1="157.0" y1="132.0" x2="151.0" y2="150.0" stroke="#dc2626" stroke-width="2.2"/><text x="72" y="94" text-anchor="middle" font-family="system-ui" font-size="12.5" fill="#1a73e8">£40 000</text><text x="500" y="80" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">square: decision</text><text x="500" y="98" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">circle: chance</text><text x="500" y="116" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">triangle: end pay-off</text><text x="500" y="134" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">two short lines:</text><text x="500" y="152" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">not chosen</text></g>
+</svg></div>
+<div class="example"><strong>Worked example: a decision tree</strong><br>A shop can keep its profit of £35 000, or make a new product for £50 000. The product brings in £180 000 (probability 0.4) or £30 000 (probability 0.6).<br>End pay-offs: \(180-50=130\) and \(30-50=-20\) (thousands).<br>EMV \(=0.4\times130+0.6\times(-20)=40\), so £40 000.<br>\(40>35\), so the shop should make the product.</div>
+<p>Work from right to left. Put two short lines across each branch that you do <strong>not</strong> choose.</p>
+<h3>The value of information</h3>
+<div class="example"><strong>Worked example: perfect information</strong><br>A farmer's profits (in thousands of pounds) for dry, normal and wet weather are: wheat 10, 40, 30 and barley 25, 30, 20. The probabilities are 0.3, 0.5 and 0.2.<br>Wheat: \(3+20+6=29\). Barley: \(7.5+15+4=26.5\). So choose wheat, with EMV 29.<br>If the farmer knew the weather, the best choices give \(0.3(25)+0.5(40)+0.2(30)=33.5\).<br>So perfect information is worth up to \(33.5-29=4.5\), which is £4500.</div>
+
+<h2>5. Utility</h2>
+<div class="definition"><strong>Utility:</strong> a number that shows how much an amount of money is worth to a person. It allows for how the person feels about risk.</div>
+<p>Find the utility of each end pay-off. Then use <strong>expected utility</strong> in place of EMV.</p>
+<div class="example"><strong>Worked example: utility can change the choice</strong><br>A player can keep £8000 or guess. A correct answer (probability 0.6) gives £16 000. A wrong answer leaves £1000. The utility is \(u=\sqrt x\), where \(x\) is in thousands of pounds.<br>EMV of guessing: \(0.6(16)+0.4(1)=10\), which is more than 8. So EMV says "guess".<br>Expected utility of guessing: \(0.6(4)+0.4(1)=2.8\). Keeping the money: \(\sqrt8=2.83\). So this player should keep the money.</div>
+
+<h2>6. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Working forwards from S</td><td>Dynamic programming works back from T</td></tr>
+  <tr><td>Adding the arcs in a minimax problem</td><td>Take the larger of the two numbers</td></tr>
+  <tr><td>Finding \(c\) before you add the particular solution</td><td>Use the general solution</td></tr>
+  <tr><td>Leaving a cost out of an end pay-off</td><td>Take away every cost on the path</td></tr>
+  <tr><td>Finding the mean at a decision node</td><td>Choose the best branch. Use the mean only at chance nodes</td></tr>
+  <tr><td>Finding the utility of the EMV</td><td>Find the mean of the utilities</td></tr>
+</table>
+
+<h2>7. Quick check</h2>
+<ol>
+  <li>In a maximin problem an arc is 7 and the next value is 9. What is the value of this action?</li>
+  <li>Solve \(u_{n+1}=3u_n-4\) with \(u_1=5\).</li>
+  <li>A choice gives £200 with probability 0.3 and a loss of £50 with probability 0.7. Find its EMV.</li>
+  <li>What does a square show in a decision tree?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 7. (2) \(u_n=3^n+2\). (3) \(60-35=\) £25. (4) A decision.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

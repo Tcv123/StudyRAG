@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Learning — FS2.1: Regression and Correlation — Edexcel Further Maths</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-edexcel-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">Edexcel Further Maths</a>
+</div>
+
+<p class="spec-ref">Edexcel A-Level Further Mathematics (9FM0) — Topic FS2.1</p>
+<h1>FS2.1: Regression and Correlation</h1>
+<div class="definition"><strong>Regression line of \(y\) on \(x\):</strong> the straight line that gives the best estimate of \(y\) from \(x\). \(x\) is the <strong>independent</strong> (explanatory) variable and \(y\) is the <strong>dependent</strong> (response) variable.</div>
+<div class="definition"><strong>Residual:</strong> observed \(y\) minus the \(y\) from the line. A positive residual means that the point is above the line.</div>
+<div class="definition"><strong>Correlation coefficient:</strong> a number from \(-1\) to 1 that measures how closely two variables are linked.</div>
+
+<h2>1. The summary statistics</h2>
+<div class="equation">$$S_{xx}=\sum x^2-\frac{(\sum x)^2}n\qquad S_{yy}=\sum y^2-\frac{(\sum y)^2}n\qquad S_{xy}=\sum xy-\frac{\sum x\sum y}n$$</div>
+<p>\(S_{xx}\) and \(S_{yy}\) are never negative. \(S_{xy}\) can be negative.</p>
+
+<h2>2. The least squares line</h2>
+<p>The <strong>least squares</strong> line makes the sum of the squares of the residuals as small as possible.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 258" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Residuals from a least squares line" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar3k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar3g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar3o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="310.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Residuals from a least squares line</text>
+<line x1="50.0" y1="230.0" x2="385.0" y2="230.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><line x1="60.0" y1="238.0" x2="60.0" y2="36.0" stroke="#64748b" stroke-width="1.4" marker-end="url(#ar3k)"/><text x="394" y="234" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">x</text><text x="48" y="42" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">y</text><line x1="60.0" y1="226.4" x2="378.0" y2="42.0" stroke="#1a73e8" stroke-width="2.4"/><line x1="120.0" y1="194.0" x2="120.0" y2="191.6" stroke="#dc2626" stroke-width="2.4"/><circle cx="120.0" cy="194.0" r="4.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="120" y="246" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">2</text><line x1="180.0" y1="146.0" x2="180.0" y2="156.8" stroke="#dc2626" stroke-width="2.4"/><circle cx="180.0" cy="146.0" r="4.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="180" y="246" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">4</text><line x1="240.0" y1="134.0" x2="240.0" y2="122.0" stroke="#dc2626" stroke-width="2.4"/><circle cx="240.0" cy="134.0" r="4.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="240" y="246" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">6</text><line x1="300.0" y1="86.0" x2="300.0" y2="87.2" stroke="#dc2626" stroke-width="2.4"/><circle cx="300.0" cy="86.0" r="4.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="300" y="246" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">8</text><line x1="360.0" y1="50.0" x2="360.0" y2="52.4" stroke="#dc2626" stroke-width="2.4"/><circle cx="360.0" cy="50.0" r="4.5" fill="#1a1a2e" stroke="none" stroke-width="1.5"/><text x="360" y="246" text-anchor="middle" font-family="system-ui" font-size="11.5" fill="#1a1a2e">10</text><text x="410" y="90" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a73e8">blue: y = 0.3 + 1.45x</text><text x="410" y="114" text-anchor="start" font-family="system-ui" font-size="12" fill="#b91c1c">red: the residuals</text><text x="410" y="144" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">above the line: positive</text><text x="410" y="162" text-anchor="start" font-family="system-ui" font-size="12" fill="#1a1a2e">below the line: negative</text>
+</svg></div>
+<div class="equation">$$y=a+bx\qquad b=\frac{S_{xy}}{S_{xx}}\qquad a=\bar y-b\bar x$$</div>
+<p>The line always passes through \((\bar x,\bar y)\).</p>
+<div class="example"><strong>Worked example: find the line</strong><br>\(x\): 2, 4, 6, 8, 10. \(y\): 3, 7, 8, 12, 15.<br>\(\sum x=30\), \(\sum y=45\), \(\sum x^2=220\), \(\sum y^2=491\) and \(\sum xy=328\).<br>\(S_{xx}=220-\tfrac{900}5=40\) and \(S_{xy}=328-\tfrac{30\times45}5=58\).<br>\(b=\tfrac{58}{40}=1.45\) and \(a=9-1.45\times6=0.3\), so \(y=0.3+1.45x\).</div>
+<h3>Meaning in context</h3>
+<ul>
+  <li>\(b\): the change in \(y\), on average, when \(x\) goes up by 1. Give the units.</li>
+  <li>\(a\): the value of \(y\) when \(x=0\). This may have no real meaning if 0 is far from the data.</li>
+</ul>
+<table>
+  <tr><th>Estimate</th><th>Is it reliable?</th></tr>
+  <tr><td><strong>Interpolation</strong>: \(x\) is inside the range of the data</td><td>Yes, if the points are close to the line</td></tr>
+  <tr><td><strong>Extrapolation</strong>: \(x\) is outside the range</td><td>No. The pattern may not continue</td></tr>
+</table>
+<h3>Coding</h3>
+<p>If \(u=\dfrac{x-p}q\) and \(v=\dfrac{y-r}s\), find the line of \(v\) on \(u\). Then replace \(u\) and \(v\), and make \(y\) the subject.</p>
+
+<h2>3. Residuals and the residual sum of squares</h2>
+<div class="definition"><strong>Residual sum of squares (RSS):</strong> the sum of the squares of all the residuals. A small RSS means that the points are close to the line.</div>
+<div class="equation">$$\text{RSS}=S_{yy}-\frac{(S_{xy})^2}{S_{xx}}=S_{yy}(1-r^2)$$</div>
+<p>The residuals of the least squares line always add up to 0.</p>
+<div class="example"><strong>Worked example: residuals</strong><br>For the line above: the \(y\)-values from the line are 3.2, 6.1, 9.0, 11.9 and 14.8.<br>The residuals are \(-0.2\), 0.9, \(-1.0\), 0.1 and 0.2. They add up to 0.<br>\(\text{RSS}=0.04+0.81+1+0.01+0.04=1.9\)<br>Check: \(S_{yy}=491-405=86\), and \(86-\tfrac{58^2}{40}=1.9\).</div>
+<table>
+  <tr><th>What you see in the residuals</th><th>What it suggests</th></tr>
+  <tr><td>Positive and negative with no pattern</td><td>A linear model is suitable</td></tr>
+  <tr><td>A curve, such as \(+,-,-,-,+\)</td><td>A linear model is <strong>not</strong> suitable</td></tr>
+  <tr><td>One very large residual</td><td>A possible outlier. Check the value before you remove it</td></tr>
+</table>
+<div class="exam-tip"><strong>Exam tip:</strong> RSS has units: the square of the units of \(y\). So you can only compare the RSS of two models for the <strong>same</strong> \(y\)-values. To compare different data, use \(r\).</div>
+
+<h2>4. The product moment correlation coefficient</h2>
+<div class="equation">$$r=\frac{S_{xy}}{\sqrt{S_{xx}S_{yy}}}$$</div>
+<table>
+  <tr><th>Value of \(r\)</th><th>Meaning</th></tr>
+  <tr><td>1</td><td>All the points are on a line with a positive gradient</td></tr>
+  <tr><td>Close to 0</td><td>No <strong>linear</strong> correlation. There may still be a curve</td></tr>
+  <tr><td>\(-1\)</td><td>All the points are on a line with a negative gradient</td></tr>
+</table>
+<p>For the data above, \(r=\dfrac{58}{\sqrt{40\times86}}=0.989\).</p>
+<ul>
+  <li>Linear coding with positive scale factors does not change \(r\).</li>
+  <li>\(r^2\) is the proportion of the variation in \(y\) that the line explains.</li>
+  <li>Correlation does <strong>not</strong> prove that one variable causes the other.</li>
+</ul>
+
+<h2>5. Spearman's rank correlation coefficient</h2>
+<p>Put each set of values in order and give them ranks. \(d\) is the difference between the two ranks of a pair.</p>
+<div class="equation">$$r_s=1-\frac{6\sum d^2}{n(n^2-1)}$$</div>
+<p>Use \(r_s\) when:</p>
+<ul>
+  <li>the data are ranks or opinions</li>
+  <li>the pattern always goes up (or down) but is <strong>not</strong> a straight line</li>
+  <li>the variables do not have a normal distribution.</li>
+</ul>
+<div class="example"><strong>Worked example: ranks from two judges</strong><br>Judge 1: 1, 2, 3, 4, 5, 6, 7, 8. Judge 2: 2, 1, 4, 3, 6, 8, 5, 7.<br>\(\sum d^2=1+1+1+1+1+4+4+1=14\)<br>\(r_s=1-\dfrac{6\times14}{8\times63}=0.833\)</div>
+<p><strong>Tied values:</strong> give each one the mean of the ranks that they would have. Two values that share places 2 and 3 both get rank 2.5. With ties, find the product moment correlation coefficient of the <strong>ranks</strong>. The formula with \(d^2\) is then only approximate.</p>
+
+<h2>6. Hypothesis tests for correlation</h2>
+<p>\(\rho\) is the correlation coefficient of the whole <strong>population</strong>.</p>
+<table>
+  <tr><th>Step</th><th>What to write</th></tr>
+  <tr><td>1</td><td>\(H_0:\rho=0\) and \(H_1:\rho>0\), \(\rho&lt;0\) or \(\rho\ne0\)</td></tr>
+  <tr><td>2</td><td>The critical value from the table, for this \(n\), level and number of tails</td></tr>
+  <tr><td>3</td><td>Compare \(|r|\) or \(|r_s|\) with it. Reject \(H_0\) if it is larger</td></tr>
+  <tr><td>4</td><td>A conclusion in context, with "there is evidence that…"</td></tr>
+</table>
+<div class="example"><strong>Worked example: a test with \(r_s\)</strong><br>For the two judges, \(r_s=0.833\) and \(n=8\). Test for positive association at the 5% level. The critical value is 0.6429.<br>\(H_0:\rho_s=0\) and \(H_1:\rho_s>0\).<br>\(0.833>0.6429\), so reject \(H_0\). There is evidence that the two judges tend to agree.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> The test with \(r\) needs \(x\) and \(y\) to be <strong>jointly normally distributed</strong>. The test with \(r_s\) does not. The two tests have different tables, so read the correct column.</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Using \(S_{yy}\) for the gradient of \(y\) on \(x\)</td><td>Divide by \(S_{xx}\)</td></tr>
+  <tr><td>Residual \(=\) line \(-\) observed</td><td>It is observed \(-\) line</td></tr>
+  <tr><td>"\(r=0\), so there is no link"</td><td>There may be a link that is not linear</td></tr>
+  <tr><td>"A high \(r\) proves the cause"</td><td>It does not</td></tr>
+  <tr><td>Writing \(H_0:r=0\)</td><td>Hypotheses use \(\rho\), the population value</td></tr>
+  <tr><td>Ranking one set from high to low and the other from low to high</td><td>Rank both in the same direction</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>\(S_{xy}=30\), \(S_{xx}=20\), \(\bar x=4\) and \(\bar y=11\). Find the regression line of \(y\) on \(x\).</li>
+  <li>\(S_{yy}=50\) and \(r=0.8\). Find the RSS.</li>
+  <li>\(n=6\) and \(\sum d^2=4\). Find \(r_s\).</li>
+  <li>\(n=10\), \(r=0.6\). The critical value for a one-tailed 5% test is 0.5494. What do you decide?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(y=5+1.5x\). (2) \(50(1-0.64)=18\). (3) \(1-\tfrac{24}{210}=0.886\). (4) Reject \(H_0\): there is evidence of positive correlation.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>
