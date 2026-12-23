@@ -85,6 +85,7 @@ D4 | features of the Scottish army at Stirling Bridge. | Most were foot soldiers
 D4 | ways in which money problems affected the English campaign in 1297. | Some troops were sent home to save money; Cressingham wanted to fight quickly and not spend more
 D4 | ways in which the battle is remembered today. | The Wallace Monument stands on Abbey Craig; Films and stories, such as Braveheart, show Wallace as a hero, though not always correctly
 D4 | reasons why Edward was not at the battle. | He was in Flanders, fighting against France; He believed that Scotland had been conquered in 1296
+D4 | dangers of the bridge for the English army. | It was so narrow that men could cross only slowly; It could be blocked by the enemy, so men could not get back
 ## cards
 Give the order of the battle in four steps. ~~ English start to cross. Scots wait on Abbey Craig. Scots charge and take the end of the bridge. Those who have crossed are killed, and the rest retreat.
 Name the leaders on both sides. ~~ Scots: Wallace and Moray. English: de Warenne (Earl of Surrey) and Cressingham.
