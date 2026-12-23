@@ -166,7 +166,7 @@
       const visible = new Set(window.TOPICS_VISIBLE(diagData, options).map(t => t.id));
       rows = rows.filter(r => visible.has(r.topic));
       total = (typeof window.TOPICS_EXAMINED_TOTAL === 'function'
-        ? window.TOPICS_EXAMINED_TOTAL(diagData) : 0) || visible.size;
+        ? window.TOPICS_EXAMINED_TOTAL(diagData, options) : 0) || visible.size;
     }
     const cutoff = Date.now() - PRACTICE_WINDOW_DAYS * 86400000;
     const practice = (practiceRows || []).filter(r => {

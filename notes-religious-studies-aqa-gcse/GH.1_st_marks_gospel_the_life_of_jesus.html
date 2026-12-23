@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA GH.1 — St Mark’s Gospel: The Life of Jesus</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>GH.1 St Mark’s Gospel: The Life of Jesus</h1>
+<p class="spec-ref">AQA GCSE Religious Studies (8062) &mdash; Paper 2: Thematic studies</p>
+
+<h2>What this topic covers</h2>
+
+<p>The story of <strong>Jesus's life, death and resurrection</strong> in <strong>St Mark's Gospel</strong>, and what the events show about <strong>who he is</strong>.</p>
+
+<h2>1. Who was Mark?</h2>
+
+<p>Mark's Gospel is probably the <strong>earliest</strong> (about AD 65–75) and the shortest. Many Christians believe that Mark wrote down what <strong>Peter</strong> remembered.</p>
+
+<h2>2. Titles for Jesus</h2>
+
+<table>
+    <tr><th>Title</th><th>What it shows</th></tr>
+    <tr><td><strong>Son of God</strong></td><td>Jesus is divine. Used at the baptism, the Transfiguration and the cross</td></tr>
+    <tr><td><strong>Messiah</strong> (Christ)</td><td>The saviour whom the Jews were waiting for</td></tr>
+    <tr><td><strong>Son of Man</strong></td><td>Jesus's own name for himself. He is human, he will suffer, and he has authority</td></tr>
+    <tr><td><strong>Son of David</strong></td><td>He comes from the family of King David</td></tr>
+</table>
+
+<h2>3. The early ministry</h2>
+
+<ul>
+    <li><strong>John the Baptist</strong> (1:1–8) prepares the way and calls people to repent.</li>
+    <li><strong>Baptism</strong> (1:9–11): the Spirit comes like a dove. “You are my Son, whom I love.”</li>
+    <li><strong>Temptation</strong> (1:12–13): forty days in the wilderness.</li>
+    <li><strong>The paralysed man</strong> (2:1–12): friends lower him through the roof. Jesus <strong>forgives</strong> his sins and heals him. The teachers of the law say that this is <strong>blasphemy</strong>.</li>
+</ul>
+
+<h2>4. The later ministry</h2>
+
+<ul>
+    <li><strong>Jairus's daughter</strong> (5:21–24, 35–43): “Little girl, get up!” Jesus has power over <strong>death</strong>.</li>
+    <li><strong>Rejection at Nazareth</strong> (6:1–6): people know his family and lack faith.</li>
+    <li><strong>Feeding the 5,000</strong> (6:30–44): five loaves, two fish, twelve baskets left.</li>
+    <li><strong>Caesarea Philippi</strong> (8:27–33): Peter says, “You are the <strong>Messiah</strong>.” Jesus says that he must <strong>suffer</strong>.</li>
+    <li><strong>Transfiguration</strong> (9:2–9): Jesus shines white, with <strong>Elijah</strong> and <strong>Moses</strong>.</li>
+    <li><strong>Third prediction and the request of James and John</strong> (10:32–45): greatness means <strong>serving</strong>.</li>
+    <li><strong>Bartimaeus</strong> (10:46–52): a blind man has faith, is healed and <strong>follows</strong> Jesus.</li>
+    <li><strong>Entry into Jerusalem</strong> (11:1–11): on a donkey, a king of <strong>peace</strong>.</li>
+</ul>
+
+<div class="definition">
+    “The Son of Man did not come to be served, but to serve, and to give his life as a ransom for many.” (Mark 10:45)
+</div>
+
+<h2>5. The last days</h2>
+
+<table>
+    <tr><th>Event</th><th>Key point</th></tr>
+    <tr><td><strong>Last Supper</strong> (14:12–26)</td><td>“This is my body … this is my blood”</td></tr>
+    <tr><td><strong>Gethsemane</strong> (14:32–52)</td><td>“Not what I will, but what you will.” Judas betrays him with a kiss</td></tr>
+    <tr><td><strong>Trial by the council</strong> (14:53, 57–65)</td><td>Asked if he is the Messiah, Jesus says “I am”. He is accused of <strong>blasphemy</strong></td></tr>
+    <tr><td><strong>Trial by Pilate</strong> (15:1–15)</td><td>The crowd chooses <strong>Barabbas</strong></td></tr>
+    <tr><td><strong>Crucifixion</strong> (15:21–39)</td><td>Darkness, the torn curtain, the <strong>centurion's</strong> words</td></tr>
+    <tr><td><strong>Burial and empty tomb</strong> (15:40–16:8)</td><td>Joseph of Arimathea's tomb. “He has risen! He is not here”</td></tr>
+</table>
+
+<div class="exam-tip">In the exam, give the <strong>story</strong> quickly and spend most of your time on what it <strong>means</strong> for Christians.</div>
+
+<h2>6. How AQA asks about this</h2>
+
+<p>Each part of the exam has the same five questions, worth <strong>24 marks</strong>.</p>
+
+<table>
+    <tr><th>Marks</th><th>Question</th><th>What to do</th></tr>
+    <tr><td>1</td><td>Multiple choice</td><td>Choose one answer</td></tr>
+    <tr><td>1</td><td>Give one …</td><td>One short fact</td></tr>
+    <tr><td>4</td><td>Explain two …</td><td>Two points. Develop each one</td></tr>
+    <tr><td>6</td><td>Explain two … with sacred writings</td><td>Two developed points, and name and use a source</td></tr>
+    <tr><td>12</td><td>Evaluate this statement</td><td>Arguments on both sides and a justified conclusion</td></tr>
+</table>
+
+<div class="exam-tip">These question types were new in 2026. Older papers use 1, 2, 4, 5 and 12 marks, but the content is the same.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain four titles of Jesus?</li>
+    <li>Can you retell the events of the last week in order?</li>
+    <li>Can you explain why the centurion's words matter?</li>
+</ul>
+
+</div>
+</body>
+</html>

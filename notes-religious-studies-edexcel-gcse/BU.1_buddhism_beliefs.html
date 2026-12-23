@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel BU.1 — Buddhism: Beliefs</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>BU.1 Buddhism: Beliefs</h1>
+<p class="spec-ref">Edexcel GCSE Religious Studies (1RB0) &mdash; Beliefs and Living the Religious Life, in every paper</p>
+
+<h2>What this topic covers</h2>
+
+<p>The <strong>life of the Buddha</strong> and the main Buddhist <strong>teachings (Dhamma)</strong> about suffering, change and how to be free.</p>
+
+<h2>1. The life of the Buddha</h2>
+
+<ol>
+    <li><strong>Birth</strong>: Siddhartha Gautama was born a prince, about 2,500 years ago. A prophecy said that he would be a great <strong>king</strong> or a great <strong>holy man</strong>.</li>
+    <li><strong>Luxury</strong>: his father hid all suffering from him.</li>
+    <li><strong>The Four Sights</strong>: he saw an <strong>old man</strong>, a <strong>sick man</strong>, a <strong>dead man</strong> and a <strong>holy man</strong>.</li>
+    <li><strong>Ascetic life</strong>: he left the palace and lived with almost no food for six years. It did not work.</li>
+    <li><strong>The Middle Way</strong>: he chose a path between luxury and hardship.</li>
+    <li><strong>Enlightenment</strong>: he meditated under the <strong>Bodhi tree</strong>. The demon <strong>Mara</strong> tried to stop him.</li>
+    <li><strong>Teaching</strong>: he taught for 45 years.</li>
+</ol>
+
+<h2>2. The Four Noble Truths</h2>
+
+<table>
+    <tr><th>Truth</th><th>Meaning</th><th>Like a doctor</th></tr>
+    <tr><td><strong>1. Dukkha</strong></td><td>Life has suffering</td><td>The illness</td></tr>
+    <tr><td><strong>2. Tanha</strong> (samudaya)</td><td>It is caused by <strong>craving</strong></td><td>The cause</td></tr>
+    <tr><td><strong>3. Nibbana</strong> (nirodha)</td><td>Suffering can end</td><td>The cure</td></tr>
+    <tr><td><strong>4. Magga</strong></td><td>The <strong>Eightfold Path</strong></td><td>The treatment</td></tr>
+</table>
+
+<h2>3. The Eightfold Path</h2>
+
+<table>
+    <tr><th>Section</th><th>Parts</th></tr>
+    <tr><td><strong>Wisdom</strong> (panna)</td><td>Right understanding, right intention</td></tr>
+    <tr><td><strong>Ethics</strong> (sila)</td><td>Right speech, right action, right livelihood</td></tr>
+    <tr><td><strong>Meditation</strong> (samadhi)</td><td>Right effort, right mindfulness, right concentration</td></tr>
+</table>
+
+<h2>4. The Three Marks of Existence</h2>
+
+<ul>
+    <li><strong>Dukkha</strong>: suffering, or feeling that life is not satisfying.</li>
+    <li><strong>Anicca</strong>: nothing lasts. In the story of <strong>Kisa Gotami</strong>, a mother learns that every home has known death.</li>
+    <li><strong>Anatta</strong>: there is no fixed self. <strong>Nagasena</strong> said that a chariot is only a name for its parts. So is a person.</li>
+</ul>
+
+<p>People suffer because they <strong>cling</strong> to things that do not last.</p>
+
+<h2>5. Other key teachings</h2>
+
+<ul>
+    <li><strong>Dependent arising</strong>: everything depends on causes. The <strong>Tibetan Wheel of Life</strong> shows this.</li>
+    <li><strong>Kamma</strong>: actions have results. Good intentions lead to good results.</li>
+    <li><strong>Samsara</strong>: the cycle of birth, death and rebirth.</li>
+    <li><strong>The Three Poisons</strong>: greed, hatred and ignorance.</li>
+</ul>
+
+<h2>6. Different kinds of Buddhism</h2>
+
+<table>
+    <tr><th><strong>Theravada</strong></th><th><strong>Mahayana</strong></th></tr>
+    <tr><td>Common in Sri Lanka and Thailand</td><td>Common in China, Japan and Tibet</td></tr>
+    <tr><td>Goal: become an <strong>arhat</strong></td><td>Goal: become a <strong>Bodhisattva</strong>, who helps all beings</td></tr>
+    <tr><td>A person is made of <strong>five aggregates</strong> (skandhas)</td><td>Everything is <strong>empty</strong> of a fixed nature (<strong>sunyata</strong>)</td></tr>
+    <tr><td></td><td>Everyone has <strong>Buddha-nature</strong></td></tr>
+</table>
+
+<p><strong>Pure Land</strong> Buddhists put their faith in <strong>Amitabha</strong> Buddha and repeat his name. They hope to be reborn in the Pure Land, where enlightenment is easier.</p>
+
+<div class="exam-tip">Buddhists do <strong>not</strong> worship the Buddha as a creator god. He was a human who found the truth.</div>
+
+<h2>7. How Edexcel asks about this</h2>
+
+<p>Each section of the exam has the same four questions, worth <strong>24 marks</strong>.</p>
+
+<table>
+    <tr><th>Part</th><th>Marks</th><th>Question</th><th>What to do</th></tr>
+    <tr><td>(a)</td><td>3</td><td>Outline three …</td><td>Three short points</td></tr>
+    <tr><td>(b)</td><td>4</td><td>Explain two …</td><td>Two points. Develop each one</td></tr>
+    <tr><td>(c)</td><td>5</td><td>Explain two … with a source of wisdom</td><td>Two developed points and one source</td></tr>
+    <tr><td>(d)</td><td>12</td><td>Evaluate this statement</td><td>Arguments for and against, and a justified conclusion</td></tr>
+</table>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name the Four Sights and the Four Noble Truths?</li>
+    <li>Can you explain anicca, anatta and dukkha with an example of each?</li>
+    <li>Can you compare an arhat with a Bodhisattva?</li>
+</ul>
+
+</div>
+</body>
+</html>

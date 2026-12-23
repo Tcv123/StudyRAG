@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.3 — Good, Evil and Suffering</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Good, Evil and Suffering</h1>
+<p class="spec-ref">Eduqas GCSE Religious Studies (C120) &mdash; Component 1: Religious, philosophical and ethical studies</p>
+
+<h2>What this topic covers</h2>
+
+<p>What <strong>good</strong> and <strong>evil</strong> are, where evil <strong>comes from</strong>, and how believers <strong>respond</strong> to suffering.</p>
+
+<h2>1. Two kinds of evil</h2>
+
+<table>
+    <tr><th><strong>Moral evil</strong></th><th><strong>Natural evil</strong></th></tr>
+    <tr><td>Caused by <strong>people</strong></td><td>Caused by <strong>nature</strong></td></tr>
+    <tr><td>Murder, bullying, war</td><td>Earthquakes, disease, floods</td></tr>
+</table>
+
+<h2>2. How do people know what is good?</h2>
+
+<ul>
+    <li><strong>Holy books</strong>, such as the Ten Commandments</li>
+    <li>The <strong>example</strong> of Jesus, Muhammad or Moses</li>
+    <li><strong>Conscience</strong>: an inner sense of right and wrong</li>
+    <li><strong>Religious leaders</strong> and the community</li>
+    <li>For <strong>humanists</strong>: reason and kindness</li>
+</ul>
+
+<h2>3. The problem of evil</h2>
+
+<ol>
+    <li>God is <strong>all-loving</strong>, so he would want to stop evil.</li>
+    <li>God is <strong>all-powerful</strong>, so he could stop evil.</li>
+    <li>But evil <strong>exists</strong>.</li>
+</ol>
+
+<p>Atheists say that this shows that there is <strong>no such God</strong>.</p>
+
+<h2>4. Where does evil come from?</h2>
+
+<table>
+    <tr><th>View</th><th>Explanation</th></tr>
+    <tr><td><strong>The Fall</strong> (Genesis 3)</td><td>Adam and Eve disobeyed God, and sin entered the world</td></tr>
+    <tr><td><strong>St Augustine</strong></td><td>Evil is a <strong>lack of good</strong>. It came from the misuse of <strong>free will</strong></td></tr>
+    <tr><td><strong>St Irenaeus</strong></td><td>God allows evil so that people can <strong>grow</strong> and become like him</td></tr>
+    <tr><td><strong>Islam</strong></td><td><strong>Iblis</strong> (Shaytan) refused to bow to Adam and tempts people. Life is a <strong>test</strong></td></tr>
+    <tr><td><strong>Judaism</strong></td><td>People have a <strong>good</strong> and an <strong>evil inclination</strong> and must choose</td></tr>
+    <tr><td><strong>Humanism</strong></td><td>It comes from human choices and natural causes</td></tr>
+</table>
+
+<div class="definition">
+    “We will certainly test you with fear and hunger and loss.” (from Surah 2:155)
+</div>
+
+<h2>5. Free will</h2>
+
+<p>People can <strong>choose</strong>. Without free will there could be no real love or goodness, but people can also choose to do harm.</p>
+
+<p><strong>Problem:</strong> free will does not explain <strong>natural</strong> evil.</p>
+
+<h2>6. Suffering and faith</h2>
+
+<p><strong>Christians</strong> look at:</p>
+
+<ul>
+    <li><strong>Job</strong>, a good man who suffered and still trusted God.</li>
+    <li><strong>Jesus</strong>, who suffered on the cross and forgave his killers.</li>
+</ul>
+
+<p><strong>Jews</strong> have thought deeply about the <strong>Holocaust</strong>, in which six million Jews were murdered.</p>
+
+<ul>
+    <li>Some <strong>lost</strong> their faith.</li>
+    <li>Some believe that God <strong>suffered with</strong> them.</li>
+    <li><strong>Emil Fackenheim</strong> said that to give up Judaism would hand <strong>Hitler</strong> a victory.</li>
+    <li><strong>Elie Wiesel</strong> wrote about his struggle to believe.</li>
+</ul>
+
+<p><strong>Muslims</strong> try to be <strong>patient</strong> and trust God's plan.</p>
+
+<h2>7. Responding to evil</h2>
+
+<ul>
+    <li><strong>Pray</strong> and <strong>help</strong>: charity, visiting, nursing.</li>
+    <li><strong>Forgive</strong>: after her son Anthony was murdered, <strong>Gee Walker</strong> forgave his killers.</li>
+    <li>Work for <strong>justice</strong>.</li>
+</ul>
+
+<div class="definition">
+    “Do not be overcome by evil, but overcome evil with good.” (Romans 12:21)
+</div>
+
+<div class="exam-tip">In the 15 mark question include a <strong>non-religious</strong> view, such as humanism, when it helps your argument.</div>
+
+<h2>8. How Eduqas asks about this</h2>
+
+<p>Each section of the exam has the same four questions, worth <strong>30 marks</strong>.</p>
+
+<table>
+    <tr><th>Part</th><th>Marks</th><th>Question</th><th>What to do</th></tr>
+    <tr><td>(a)</td><td>2</td><td>What is meant by …?</td><td>A clear definition of a key concept</td></tr>
+    <tr><td>(b)</td><td>5</td><td>Describe …</td><td>Several facts with detail</td></tr>
+    <tr><td>(c)</td><td>8</td><td>Explain …</td><td>Developed points with sources. In the themes, use two religions or traditions</td></tr>
+    <tr><td>(d)</td><td>15</td><td>Discuss this statement</td><td>More than one point of view and a judgement</td></tr>
+</table>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between moral and natural evil?</li>
+    <li>Can you compare Augustine and Irenaeus?</li>
+    <li>Can you explain two responses to the Holocaust?</li>
+</ul>
+
+</div>
+</body>
+</html>

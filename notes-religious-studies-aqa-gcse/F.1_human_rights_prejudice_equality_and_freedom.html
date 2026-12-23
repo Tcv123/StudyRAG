@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA F.1 — Human Rights: Prejudice, Equality and Freedom</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>F.1 Human Rights: Prejudice, Equality and Freedom</h1>
+<p class="spec-ref">AQA GCSE Religious Studies (8062) &mdash; Paper 2: Thematic studies</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Human rights</strong>, <strong>freedom of religion</strong>, <strong>prejudice and discrimination</strong>, and how religious people work for <strong>social justice</strong>.</p>
+
+<h2>1. Human rights</h2>
+
+<p><strong>Human rights</strong> are the basic rights that everyone should have. In <strong>1948</strong> the United Nations agreed the <strong>Universal Declaration of Human Rights</strong>.</p>
+
+<table>
+    <tr><th>Right</th><th>Responsibility</th></tr>
+    <tr><td>To life</td><td>Not to harm others</td></tr>
+    <tr><td>To education</td><td>To let others learn</td></tr>
+    <tr><td>To freedom of religion (<strong>Article 18</strong>)</td><td>To respect other people's beliefs</td></tr>
+    <tr><td>To free expression</td><td>Not to stir up hatred</td></tr>
+</table>
+
+<p>Every <strong>right</strong> comes with a <strong>responsibility</strong>.</p>
+
+<p><strong>Why believers support human rights:</strong></p>
+
+<div class="definition">
+    “God created mankind in his own image.” (Genesis 1:27)
+</div>
+
+<p>Every person has <strong>dignity</strong>, because God made them.</p>
+
+<h2>2. Social justice</h2>
+
+<p><strong>Social justice</strong> means making society fair, so that everyone has a chance.</p>
+
+<ul>
+    <li><strong>Oscar Romero</strong> spoke up for the poor in El Salvador and was killed in 1980.</li>
+    <li><strong>Liberation theology</strong> says that Christians should act to free the poor from injustice.</li>
+</ul>
+
+<div class="definition">
+    “Act justly … love mercy … walk humbly with your God.” (Micah 6:8)
+</div>
+
+<h2>3. Prejudice and discrimination</h2>
+
+<table>
+    <tr><th><strong>Prejudice</strong></th><th><strong>Discrimination</strong></th></tr>
+    <tr><td>An unfair <strong>thought</strong></td><td>An unfair <strong>action</strong></td></tr>
+    <tr><td>“I don't like people from there”</td><td>Not giving someone a job because of their race</td></tr>
+</table>
+
+<p>The <strong>Equality Act (2010)</strong> makes discrimination illegal in Britain.</p>
+
+<div class="exam-tip">Remember: prejudice is what you <strong>think</strong>. Discrimination is what you <strong>do</strong>.</div>
+
+<h2>4. Racism</h2>
+
+<p>All the main religions say that it is <strong>wrong</strong>.</p>
+
+<ul>
+    <li><strong>Christianity</strong>: “You are all one in Christ Jesus” (Galatians 3:28).</li>
+    <li><strong>Islam</strong>: Muhammad said that an Arab is not better than a non-Arab. On <strong>Hajj</strong> people of all races stand together.</li>
+    <li><strong>Sikhism</strong>: the langar is open to all.</li>
+    <li><strong>Buddhism</strong>: prejudice comes from <strong>ignorance</strong>.</li>
+</ul>
+
+<p><strong>People to know:</strong> <strong>Martin Luther King</strong> led peaceful protest in the USA. <strong>Desmond Tutu</strong> worked against <strong>apartheid</strong> in South Africa.</p>
+
+<h2>5. Women, disability and sexuality</h2>
+
+<ul>
+    <li><strong>Women</strong>: Catholics and Orthodox Christians have only male priests. The Church of England, Sikhs and Quakers let women lead.</li>
+    <li><strong>Disability</strong>: many places of worship have ramps and sign language.</li>
+    <li><strong>Sexuality</strong>: Quakers support same-sex marriage. The Catholic Church teaches respect but does not accept it.</li>
+</ul>
+
+<h2>6. Freedom of religion</h2>
+
+<ul>
+    <li>In the UK people can follow <strong>any religion or none</strong>, and can change their religion.</li>
+    <li>The Qur'an says, “<strong>There is no compulsion in religion</strong>” (Surah 2:256).</li>
+    <li>Some disagree about religious <strong>symbols</strong> at work, such as a cross or hijab.</li>
+</ul>
+
+<p><strong>Censorship</strong> means limiting what people can say or see. Some want it to protect people. Others say that it takes away <strong>freedom</strong>.</p>
+
+<p><strong>Extremism</strong> means very strong views that may support hatred or violence. Nearly all believers reject it.</p>
+
+<h2>7. How AQA asks about this</h2>
+
+<p>Each part of the exam has the same five questions, worth <strong>24 marks</strong>.</p>
+
+<table>
+    <tr><th>Marks</th><th>Question</th><th>What to do</th></tr>
+    <tr><td>1</td><td>Multiple choice</td><td>Choose one answer</td></tr>
+    <tr><td>1</td><td>Give one …</td><td>One short fact</td></tr>
+    <tr><td>4</td><td>Explain two …</td><td>Two points. Develop each one</td></tr>
+    <tr><td>6</td><td>Explain two … with sacred writings</td><td>Two developed points, and name and use a source</td></tr>
+    <tr><td>12</td><td>Evaluate this statement</td><td>Arguments on both sides and a justified conclusion</td></tr>
+</table>
+
+<div class="exam-tip">These question types were new in 2026. Older papers use 1, 2, 4, 5 and 12 marks, but the content is the same.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the link between rights and responsibilities?</li>
+    <li>Can you give a teaching from two religions against racism?</li>
+    <li>Can you explain one argument for and one against limits on free speech?</li>
+</ul>
+
+</div>
+</body>
+</html>

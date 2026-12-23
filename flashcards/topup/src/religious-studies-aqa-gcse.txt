@@ -1,0 +1,1027 @@
+deck: Religious Studies|AQA|gcse
+# AQA GCSE Religious Studies (8062).
+# Made by scripts/build-course.js from scripts/courses/religious-studies-aqa-gcse/.
+
+## CH.1
+What is the Trinity? ~~ The belief that there is one God in three Persons: the Father, the Son (Jesus) and the Holy Spirit.
+Give a quotation that shows God's love. ~~ “God so loved the world that he gave his only Son” (John 3:16).
+Give a quotation about creation. ~~ “In the beginning God created the heavens and the earth” (Genesis 1:1).
+Give a quotation about life after death. ~~ “I am the resurrection and the life” (John 11:25).
+Three answers to the problem of evil? ~~ Free will; suffering helps people to grow; we cannot understand all of God's plan (Job).
+What does the parable of the Sheep and the Goats teach? ~~ People will be judged on how they treated others: helping the hungry, the sick and prisoners is helping Jesus (Matthew 25).
+Moral evil or natural suffering? ~~ Moral evil is caused by humans (murder). Natural suffering is not (earthquakes, disease).
+What does “omnipotent” mean? ~~ All-powerful.
+What does “omnibenevolent” mean? ~~ All-loving.
+What does “omniscient” mean? ~~ All-knowing.
+How many Gods do Christians believe in? ~~ One.
+Who are the three Persons of the Trinity? ~~ Father, Son and Holy Spirit.
+What does “monotheism” mean? ~~ Belief in one God.
+Which book of the Bible tells the creation story? ~~ Genesis.
+How many days does creation take in Genesis 1, before God rests? ~~ Six.
+Who are the first man and woman in Genesis? ~~ Adam and Eve.
+What does “In the beginning was the Word” refer to? ~~ Jesus.
+What is the resurrection of the dead? ~~ Being raised to life after death.
+What is heaven for Christians? ~~ Being with God for ever.
+What is hell for many Christians today? ~~ Being separated from God.
+What is the Day of Judgement? ~~ When God judges all people.
+What is evil? ~~ Something very wrong or harmful.
+What is an earthquake an example of? ~~ Natural suffering.
+What is murder an example of? ~~ Moral evil.
+What does “immanent” mean when it describes God? ~~ Present and active in the world.
+What does “transcendent” mean when it describes God? ~~ Beyond and outside the world.
+What does the Nicene Creed do? ~~ It sets out what Christians believe about God.
+Where do all three Persons of the Trinity appear together? ~~ At the baptism of Jesus.
+What form does the Holy Spirit take at the baptism of Jesus? ~~ A dove.
+What does Genesis 1:26–27 say about humans? ~~ They are made in the image of God.
+
+## CH.2
+What is the incarnation? ~~ God the Son became human in Jesus. “The Word became flesh” (John 1:14).
+Say the last events of Jesus's life in order. ~~ Last Supper, arrest, trial, crucifixion, burial, resurrection, ascension.
+What is atonement? ~~ The death of Jesus repaired the relationship between God and humans, which sin had broken.
+Three means of salvation? ~~ Law (obeying God's commands), grace (God's free gift of love) and the Holy Spirit.
+Give a quotation about the importance of the resurrection. ~~ Paul: if Christ has not been raised, your faith is useless (1 Corinthians 15).
+What did Jesus say from the cross about forgiveness? ~~ “Father, forgive them, for they do not know what they are doing” (Luke 23:34).
+What does the ascension mean for Christians? ~~ Jesus is with the Father in heaven, and the Holy Spirit is with believers on Earth.
+Who was the mother of Jesus? ~~ Mary.
+Who told Mary that she would have a son? ~~ The angel Gabriel.
+What does “Christ” or “Messiah” mean? ~~ The anointed one.
+What is crucifixion? ~~ Being put to death on a cross.
+Who sentenced Jesus to death? ~~ Pontius Pilate.
+What is the ascension? ~~ Jesus returning to heaven.
+How many days after the resurrection was the ascension? ~~ 40.
+What is sin? ~~ Thoughts or actions against God's will.
+What is original sin? ~~ The sin that began with Adam and Eve.
+What is salvation? ~~ Being saved from sin and its results.
+What does “grace” mean? ~~ God's love, freely given.
+Who found the empty tomb first? ~~ Women, including Mary Magdalene.
+What title shows that Jesus is divine? ~~ Son of God.
+What meal did Jesus share the night before he died? ~~ The Last Supper.
+Which disciple betrayed Jesus? ~~ Judas.
+What does John 1:14 say about the Word? ~~ “The Word became flesh”.
+How is Jesus both human and divine in Christian belief? ~~ He is fully God and fully man.
+Which event shows that Jesus was human? ~~ He wept when his friend died.
+Which event shows that Jesus was divine? ~~ He raised Lazarus from the dead.
+What does the virgin birth teach Christians? ~~ Jesus is the Son of God.
+What did Jesus say on the cross about the people who killed him? ~~ “Father, forgive them”.
+What does Paul say would be true if Christ had not been raised? ~~ Christian faith would be useless.
+What is salvation through law? ~~ Obeying God's commands.
+
+## CH.3
+What are the seven sacraments? ~~ Baptism, confirmation, Eucharist, reconciliation, anointing of the sick, marriage (matrimony) and holy orders.
+Liturgical, non-liturgical and informal worship? ~~ Liturgical: set pattern. Non-liturgical: some structure, led by the Bible and a sermon. Informal: free and spontaneous.
+Infant or believer's baptism? ~~ Infant (Catholic, Orthodox, Anglican): removes original sin and welcomes the baby. Believer's (Baptist): a free choice, with full immersion.
+Two views of the Eucharist? ~~ Catholics: Christ is really present (transubstantiation). Many Protestants: a memorial of the Last Supper.
+Why do pilgrims go to Lourdes? ~~ Bernadette saw visions of Mary there in 1858. People go for healing, prayer and to help the sick.
+Why do pilgrims go to Iona? ~~ St Columba started a monastery there. It is a quiet island where people feel close to God.
+What happens in Holy Week? ~~ Palm Sunday, Maundy Thursday (Last Supper), Good Friday (crucifixion) and then Easter Sunday (resurrection).
+What is worship? ~~ Showing love and respect to God.
+What is liturgical worship? ~~ A service that follows a set pattern.
+What is private worship? ~~ Praying to God alone or with family.
+Which prayer did Jesus teach his disciples? ~~ The Lord's Prayer.
+What is a sacrament? ~~ A holy ritual that brings God's blessing.
+How many sacraments does the Catholic Church have? ~~ Seven.
+Which two sacraments do most Protestant churches accept? ~~ Baptism and Eucharist.
+What is used in baptism? ~~ Water.
+What is the Eucharist also called? ~~ Holy Communion.
+What do bread and wine stand for in the Eucharist? ~~ The body and blood of Jesus.
+What is a pilgrimage? ~~ A journey to a holy place.
+Which place in France is visited by sick pilgrims? ~~ Lourdes.
+Which Scottish island is a place of pilgrimage? ~~ Iona.
+What does Christmas celebrate? ~~ The birth of Jesus.
+What does Easter celebrate? ~~ The resurrection of Jesus.
+What is Advent? ~~ The weeks before Christmas.
+What is Lent? ~~ 40 days of preparation for Easter.
+Who appeared to Bernadette at Lourdes? ~~ Mary.
+What is infant baptism? ~~ Baptising babies.
+What is informal prayer? ~~ Prayer in your own words.
+What is non-liturgical worship often like? ~~ It has Bible readings and a sermon but no fixed order.
+What do Quakers often do in their meetings? ~~ Sit in silence until someone feels moved to speak.
+What is charismatic worship? ~~ Lively worship led by the Holy Spirit.
+
+## CH.4
+Give two ways that churches help the local community. ~~ Food banks (such as the Trussell Trust) and street pastors, who care for people at night.
+What is the Great Commission? ~~ Jesus told his disciples: “Go and make disciples of all nations” (Matthew 28:19).
+How do Christians work for reconciliation? ~~ Corrymeela in Northern Ireland, the Community of the Cross of Nails in Coventry, and ecumenical groups.
+How does CAFOD, Christian Aid or Tearfund help? ~~ Emergency aid after disasters, long-term projects (water, farming, education) and campaigns for fair laws.
+What does the parable of the Good Samaritan teach? ~~ Help anyone in need, even someone from a group that you do not like.
+How do Christians respond to persecution? ~~ Prayer, letters, money and groups such as Open Doors and Release International.
+Difference between mission and evangelism? ~~ Mission is the Church's work of sharing and living the faith. Evangelism is telling people about Jesus.
+What does “the Church” with a capital C mean? ~~ All Christian people.
+What is a parish? ~~ The area served by a local church.
+What does a food bank do? ~~ Gives food to people in need.
+Who are street pastors? ~~ Volunteers who help people at night.
+What is mission? ~~ Spreading the Christian faith.
+What is evangelism? ~~ Telling others about Jesus.
+What is a convert? ~~ A person who changes to a new faith.
+What is reconciliation? ~~ Making peace after a quarrel.
+What is persecution? ~~ Cruel treatment because of beliefs.
+What does CAFOD do? ~~ Helps poor people around the world.
+Which charity is linked with many Protestant churches? ~~ Christian Aid.
+What is Tearfund? ~~ A Christian charity that fights poverty.
+What is a rite of passage? ~~ A ceremony that marks a stage in life.
+What is emergency aid? ~~ Quick help after a disaster.
+What is long-term aid? ~~ Help that lets people support themselves.
+What does “ecumenical” mean? ~~ Different Christian churches working together.
+What is Corrymeela? ~~ A community that works for peace.
+What does “agape” mean? ~~ Selfless Christian love.
+Which book of the Bible tells the story of the first Christians? ~~ Acts.
+What did Jesus say about helping others in Matthew 25? ~~ Helping people in need is like helping him.
+Which organisation set up a large network of UK food banks? ~~ The Trussell Trust.
+Why do street pastors do their work? ~~ To show Christian love in a practical way.
+How can a local church help families? ~~ It can run a toddler group and Sunday school.
+
+## CC.1
+What is the magisterium? ~~ The teaching authority of the Church: the Pope and the bishops.
+What is the Paschal Mystery? ~~ The suffering, death, resurrection and ascension of Jesus, through which people are saved.
+What are the four marks of the Church? ~~ One, holy, catholic (universal) and apostolic (going back to the apostles).
+What is purgatory? ~~ A state in which people who die in God's grace are made clean before they enter heaven.
+What does Gaudium et Spes teach? ~~ Every human being has dignity, and people should respect others as “another self”.
+What is imago dei? ~~ Latin for “image of God”: humans are made like God, so every life is sacred (Genesis 1:26–27).
+Particular or final judgement? ~~ Particular: each person at death. Final: everyone, when Christ comes again.
+Who is the leader of the Catholic Church? ~~ The Pope.
+Where does the Pope live? ~~ Vatican City.
+What does the Nicene Creed set out? ~~ The main beliefs of the Church.
+How many Persons are there in the Trinity? ~~ Three.
+What does “created in the image of God” mean? ~~ Humans share in God's qualities.
+What is a saint? ~~ A holy person who is with God in heaven.
+What is salvation? ~~ Being saved from sin.
+Who is the mother of Jesus? ~~ Mary.
+What does “incarnate” mean? ~~ Made flesh.
+What is grace? ~~ God's free gift of love and help.
+What did the angel Gabriel tell Mary? ~~ She would have a son, Jesus.
+What is the communion of saints? ~~ The unity of all Christians, living and dead.
+What is conscience? ~~ An inner sense of right and wrong.
+What is stewardship? ~~ Caring for the world for God.
+What are the last things in Catholic belief? ~~ Death, judgement, heaven and hell.
+What is natural law? ~~ Moral rules that people can know through reason.
+Which council agreed the first version of the Nicene Creed? ~~ Nicaea, in 325.
+Which council in the 1960s changed how Catholics worship? ~~ The Second Vatican Council.
+What does Gaudium et Spes say about human life? ~~ Every person has dignity and must be respected.
+How did St Augustine describe the Trinity? ~~ It is like lover, beloved and the love between them.
+Which passage shows the Trinity at the baptism of Jesus? ~~ Matthew 3:16–17.
+What does Genesis 2 say God breathed into Adam? ~~ The breath of life.
+What do Catholics call the sin that all people are born with? ~~ Original sin.
+
+## CC.2
+Name the seven sacraments in three groups. ~~ Initiation: baptism, confirmation, Eucharist. Healing: reconciliation, anointing of the sick. Service: marriage, holy orders.
+What are the steps in reconciliation? ~~ Contrition (being sorry), confession, absolution from the priest and penance.
+What are the Stations of the Cross? ~~ Fourteen images or stops that help people to pray about the suffering and death of Jesus.
+Why is the Eucharist so important to Catholics? ~~ Christ is truly present. It is called the “source and summit” of Christian life.
+What does CAFOD do? ~~ It is the Catholic charity for England and Wales that gives emergency aid, runs long-term projects and campaigns for justice.
+What does the SVP do? ~~ The St Vincent de Paul Society visits lonely, sick and poor people in local parishes.
+What are the main features of a Catholic church? ~~ Altar, lectern, tabernacle, crucifix, font and confessional.
+What is the Mass? ~~ The main Catholic service, with the Eucharist.
+How many sacraments are there in the Catholic Church? ~~ Seven.
+Which sacrament is the first that Catholics receive? ~~ Baptism.
+What happens in the sacrament of reconciliation? ~~ A person confesses sins and is forgiven.
+Who can give absolution in the Catholic Church? ~~ A priest.
+What is the Rosary? ~~ A prayer using beads, about the lives of Jesus and Mary.
+What is confirmation? ~~ Receiving the Holy Spirit to strengthen faith.
+What are holy orders? ~~ The sacrament that makes a man a deacon, priest or bishop.
+What is the tabernacle in a Catholic church? ~~ The place where the consecrated bread is kept.
+What is the altar? ~~ The table where the Eucharist is celebrated.
+What is the lectern used for? ~~ Reading from the Bible.
+What is a crucifix? ~~ A cross with the figure of Jesus on it.
+Which charity helps poor countries for Catholics in England and Wales? ~~ CAFOD.
+What oil is used in confirmation? ~~ Chrism.
+What is Marian prayer? ~~ Prayer that honours Mary.
+Which day of the week must Catholics go to Mass? ~~ Sunday.
+What is popular piety? ~~ Forms of devotion outside the Mass.
+What is a funeral Mass called? ~~ A Requiem Mass.
+What are the two main parts of the Mass? ~~ Liturgy of the Word and Liturgy of the Eucharist.
+Why do many Catholics kneel at the consecration? ~~ They believe that Christ becomes truly present.
+Which words are used when the bread is consecrated? ~~ “This is my body”.
+Which three are the sacraments of initiation? ~~ Baptism, confirmation and Eucharist.
+Which two are the sacraments of healing? ~~ Reconciliation and anointing of the sick.
+
+## IS.1
+What is Tawhid? ~~ The belief that God is one, with no partner, child or equal. “He is God the One” (Surah 112).
+Name the six articles of faith in Sunni Islam. ~~ Tawhid, angels, holy books, prophets, the Day of Judgement and al-Qadr (God's plan).
+Name the five roots of Usul ad-Din in Shi'a Islam. ~~ Tawhid, Adalat (justice), prophethood, Imamate and al-Mi'ad (resurrection and judgement).
+Why did Sunni and Shi'a Muslims split? ~~ After Muhammad died in 632, Sunnis chose Abu Bakr as leader. Shi'as believe that Muhammad had chosen Ali.
+Give four qualities of Allah. ~~ Omnipotent, merciful, just and beneficent (kind). Also transcendent and immanent.
+What is shirk? ~~ The sin of treating anyone or anything as equal to God.
+What is al-Qadr? ~~ The belief that God knows and plans everything. People are still responsible for their choices.
+What does “Islam” mean? ~~ Submission to God, and peace.
+What is the Arabic word for God? ~~ Allah.
+Which book is most holy for Muslims? ~~ The Qur'an.
+Who is the last prophet in Islam? ~~ Muhammad.
+What are the two main groups in Islam? ~~ Sunni and Shi'a.
+Which is the larger group of Muslims in the world? ~~ Sunni.
+How many articles of faith do Sunni Muslims have? ~~ Six.
+How many roots of Usul ad-Din do many Shi'a Muslims have? ~~ Five.
+What does al-Qadr mean? ~~ God's plan for everything.
+What does Adalat mean? ~~ The justice of God.
+What is an imam in Sunni Islam? ~~ A person who leads prayers.
+What does “merciful” mean? ~~ Ready to forgive.
+How many names for Allah are there by tradition? ~~ 99.
+What is a surah? ~~ A chapter of the Qur'an.
+Which surah says “He is God the One”? ~~ Surah 112.
+What is risalah? ~~ Belief in prophets.
+What are malaikah? ~~ Angels.
+What is the Sunnah? ~~ The example and way of life of Muhammad.
+Why did Muslims split into Sunni and Shi'a? ~~ They disagreed about who should lead after Muhammad.
+Who did Sunni Muslims accept as the first leader after Muhammad? ~~ Abu Bakr.
+Who do Shi'a Muslims believe was the rightful successor? ~~ Ali.
+How was Ali related to Muhammad? ~~ He was his cousin and son-in-law.
+What is the Imamate? ~~ The belief in leaders chosen by God after Muhammad.
+
+## IS.2
+Name four prophets and why each matters. ~~ Adam: the first. Ibrahim: rejected idols, built the Kaaba. Isa: given the Gospel. Muhammad: the last, given the Qur'an.
+What happened on the Night of Power? ~~ Jibril brought Muhammad the first words of the Qur'an in the cave of Hira, in 610.
+Name the holy books of Islam. ~~ Qur'an, Tawrat (Torah, Musa), Zabur (Psalms, Dawud), Injil (Gospel, Isa) and the Scrolls of Ibrahim.
+What do Jibril and Mika'il do? ~~ Jibril brings God's messages to prophets. Mika'il is the angel of mercy, who brings rain and food.
+What is Akhirah? ~~ Life after death: barzakh, the Day of Judgement, then Jannah (paradise) or Jahannam (hell).
+How do Muslims see Isa (Jesus)? ~~ A great prophet, born of the virgin Maryam, but not the Son of God.
+Why do Muslims treat the Qur'an with great respect? ~~ It is the exact word of God. They wash first, keep it on a high shelf and do not let it touch the floor.
+What is a prophet? ~~ A person who brings God's message.
+Who is seen as the first prophet in Islam? ~~ Adam.
+What is the English name for Ibrahim? ~~ Abraham.
+What is the English name for Isa? ~~ Jesus.
+What is the English name for Musa? ~~ Moses.
+What was the name of the angel who spoke to Muhammad? ~~ Jibril.
+What does “Qur'an” mean? ~~ The recitation.
+What is the Kaaba? ~~ A cube-shaped building in Makkah.
+What are the angels made from in Muslim belief? ~~ Light.
+What is Jannah? ~~ Paradise.
+What is Jahannam? ~~ Hell.
+What does “khalifah” mean? ~~ A steward who looks after the Earth.
+What is the Torah called in Islam? ~~ Tawrat.
+What is the Injil? ~~ The Gospel given to Isa.
+Who was given the Zabur (Psalms)? ~~ Dawud.
+What does “Seal of the Prophets” mean? ~~ Muhammad was the last prophet.
+What was Muhammad doing when he received the first revelation? ~~ Praying alone in a cave.
+What was Jibril's first command to Muhammad? ~~ “Recite!” or “Read!”.
+What did Ibrahim nearly do to show that he obeyed God? ~~ Sacrifice his son.
+Which festival remembers Ibrahim's obedience? ~~ Id-ul-Adha.
+What did Ibrahim and Isma'il build, in Muslim belief? ~~ The Kaaba.
+Why is Adam important in Islam? ~~ He was the first human and the first prophet.
+How do Muslim beliefs about Isa differ from Christian beliefs about Jesus? ~~ He was a prophet, not the Son of God.
+
+## IS.3
+Say the Shahadah in English. ~~ “There is no god but Allah, and Muhammad is the messenger of Allah.” Shi'as often add that Ali is the friend of God.
+Name the Five Pillars. ~~ Shahadah (faith), Salah (prayer), Zakah (charity), Sawm (fasting) and Hajj (pilgrimage).
+What are the Ten Obligatory Acts? ~~ Shi'a duties: Salah, Sawm, Zakah, khums, Hajj, jihad, encouraging good, forbidding evil, loving God's friends and turning away from God's enemies.
+What are the five daily prayers? ~~ Fajr (dawn), Zuhr (midday), Asr (afternoon), Maghrib (sunset) and Isha (night).
+How do Sunni and Shi'a prayers differ? ~~ Shi'as may combine prayers into three times, use a clay stone for the forehead and often keep their arms by their sides.
+Why do Muslims fast in Ramadan? ~~ God commands it, the Qur'an was revealed then, and it teaches self-control and care for the poor.
+Who is excused from fasting? ~~ Children, people who are ill or old, travellers, and women who are pregnant, breastfeeding or having a period.
+How many pillars does Sunni Islam have? ~~ Five.
+What is the Shahadah? ~~ The statement of faith.
+What is Salah? ~~ Prayer.
+What is Sawm? ~~ Fasting.
+How many times a day do Sunni Muslims pray? ~~ Five.
+Which direction do Muslims face when they pray? ~~ Towards Makkah.
+What is wudu? ~~ Washing before prayer.
+What is a mosque? ~~ A place where Muslims worship.
+What is a rak'ah? ~~ A set of movements in prayer.
+What is the special prayer on Friday called? ~~ Jummah.
+When may Muslims eat during Ramadan? ~~ After sunset and before dawn.
+Who calls Muslims to prayer? ~~ The muezzin.
+What is a minaret? ~~ A tall tower on a mosque.
+What is a mihrab? ~~ A niche in the wall that shows the direction of prayer.
+Who does not have to fast? ~~ People who are ill.
+What is du'a? ~~ Personal prayer.
+What do Muslims do in sujud? ~~ Put their forehead on the ground.
+What is iftar? ~~ The meal that ends the fast.
+What does the Shahadah say about Muhammad? ~~ He is the messenger of God.
+What do Shi'a Muslims often add to the Shahadah? ~~ “Ali is the friend of God”.
+How do many Shi'a Muslims fit in the five daily prayers? ~~ They combine some, so that they pray at three times.
+Which prayer is said before sunrise? ~~ Fajr.
+Which prayer is said just after sunset? ~~ Maghrib.
+
+## IS.4
+How much is Zakah and who gets it? ~~ 2.5% of savings above a set amount each year. It goes to the poor, people in debt and others in need.
+What is khums? ~~ A Shi'a duty: 20% of extra income. Half goes to religious leaders and half to people in need from the Prophet's family.
+Put the main events of Hajj in order. ~~ Ihram, circling the Kaaba, Safa and Marwah, Arafat, Muzdalifah, stoning at Mina, sacrifice, circling the Kaaba again.
+Greater or lesser jihad? ~~ Greater: the daily struggle to live as a good Muslim. Lesser: the struggle to defend Islam, with strict rules.
+What does Id-ul-Fitr celebrate? ~~ The end of Ramadan. Muslims thank God, pray together, share food and give to the poor.
+What does Id-ul-Adha celebrate? ~~ Ibrahim's readiness to obey God. It comes at the end of Hajj. An animal is sacrificed and the meat is shared.
+What is Ashura? ~~ 10 Muharram. Shi'as mourn Husayn, who was killed at Karbala in 680. Some Sunnis fast.
+What is Zakah? ~~ Giving part of your savings to people in need.
+How much of their savings do Muslims give as Zakah? ~~ 2.5%.
+What is Hajj? ~~ The pilgrimage to Makkah.
+How often should a Muslim go on Hajj? ~~ At least once in their life if they can.
+What does “jihad” mean? ~~ Struggle or effort.
+What is the greater jihad? ~~ The struggle to live a good Muslim life.
+What is Id-ul-Fitr? ~~ The festival at the end of Ramadan.
+What is Id-ul-Adha also called? ~~ The festival of sacrifice.
+What do Muslims circle seven times on Hajj? ~~ The Kaaba.
+What are the white clothes worn on Hajj called? ~~ Ihram.
+What do pilgrims throw at the pillars at Mina? ~~ Pebbles.
+Who do the pillars at Mina stand for? ~~ The devil.
+What is a person who has completed Hajj called? ~~ Hajji.
+What is sadaqah? ~~ Giving to charity by choice.
+What do families give to each other at Id-ul-Fitr? ~~ Cards and presents.
+What is the word for the worldwide Muslim community? ~~ Ummah.
+Who died at the Battle of Karbala? ~~ Husayn.
+What does the word Zakah mean? ~~ To purify.
+Why do Muslims believe that they should pay Zakah? ~~ Wealth is a gift from God that should be shared.
+Who can receive Zakah? ~~ The poor, people in debt and travellers in need.
+How is khums used in Shi'a Islam? ~~ Half goes to religious leaders and half to the needy among the Prophet's family.
+What do pilgrims do at Arafat? ~~ Stand and pray for forgiveness from noon to sunset.
+Why do pilgrims walk between Safa and Marwah? ~~ To remember Hajar's search for water.
+
+## BU.1
+What are the Four Noble Truths? ~~ 1. Life has suffering (dukkha). 2. It is caused by craving (tanha). 3. It can end (nibbana). 4. The Eightfold Path is the way.
+What are the Three Marks of Existence? ~~ Dukkha (suffering), anicca (nothing lasts) and anatta (no fixed self).
+What are the Four Sights? ~~ An old man, a sick man, a dead man and a holy man. They led Siddhartha to leave the palace.
+What are the three sections of the Eightfold Path? ~~ Panna (wisdom), sila (ethics) and samadhi (meditation).
+Arhat or Bodhisattva? ~~ Arhat (Theravada): reaches nibbana by following the Path. Bodhisattva (Mahayana): delays it to help all beings.
+What are the Three Poisons? ~~ Greed, hatred and ignorance. They keep people in samsara.
+What is dependent arising? ~~ Everything depends on causes and conditions. Nothing exists on its own.
+Who was the founder of Buddhism? ~~ Siddhartha Gautama.
+What does “Buddha” mean? ~~ The enlightened one.
+What does “Dhamma” mean? ~~ The Buddha's teaching.
+How many Noble Truths are there? ~~ Four.
+How many parts does the path to end suffering have? ~~ Eight.
+What does dukkha mean? ~~ Suffering.
+What does anicca mean? ~~ Nothing lasts for ever.
+What does anatta mean? ~~ There is no fixed self or soul.
+What is nibbana (nirvana)? ~~ Freedom from suffering and craving.
+What does tanha mean? ~~ Craving.
+What did Siddhartha see for the first time when he left the palace? ~~ An old man, a sick man, a dead man and a holy man.
+Where was the Buddha when he became enlightened? ~~ Under a Bodhi tree.
+What is kamma? ~~ Actions and their results.
+What is an ascetic? ~~ A person who lives a very simple, hard life.
+What is the “Middle Way”? ~~ A life between luxury and hardship.
+What is samsara? ~~ The cycle of birth, death and rebirth.
+What is an arhat? ~~ A Theravada Buddhist who has become enlightened.
+What is a Bodhisattva? ~~ Someone who stays in samsara to help others.
+What did the prophecy about Siddhartha say? ~~ He would be a great king or a great holy man.
+Why did his father keep him in the palace? ~~ So that he would not see suffering.
+Which sight gave Siddhartha hope? ~~ The holy man.
+Why did Siddhartha give up the ascetic life? ~~ It made him weak and did not lead to enlightenment.
+Who tried to stop Siddhartha from becoming enlightened? ~~ The demon Mara.
+
+## BU.2
+What are the five moral precepts? ~~ Do not harm living beings, steal, misuse sex, lie, or take drink or drugs that cloud the mind.
+What are the six perfections? ~~ Giving, morality, patience, energy, meditation and wisdom.
+Samatha or vipassana? ~~ Samatha: calming meditation, often on the breath. Vipassana: insight into the Three Marks of Existence.
+What do offerings at a shrine mean? ~~ Flowers: things fade (anicca). Candles: wisdom. Incense: good actions spreading out.
+What are the Three Refuges? ~~ The Buddha, the Dhamma (teaching) and the Sangha (community).
+What do Wesak and Parinirvana Day remember? ~~ Wesak: the Buddha's birth, enlightenment and death. Parinirvana Day: his passing away.
+Metta or karuna? ~~ Metta: loving-kindness, wanting all beings to be happy. Karuna: compassion, wanting their suffering to end.
+What is a vihara? ~~ A Buddhist monastery or temple.
+What is a stupa? ~~ A mound or tower that holds holy remains.
+What is the Sangha? ~~ The Buddhist community.
+What does puja mean? ~~ Worship or devotion.
+What is a Buddha rupa? ~~ A statue of the Buddha.
+What is chanting? ~~ Saying holy words in rhythm.
+What are malas? ~~ Prayer beads.
+What does metta mean? ~~ Loving-kindness.
+What does karuna mean? ~~ Compassion.
+How many moral precepts do all Buddhists try to follow? ~~ Five.
+What is the first of the five moral precepts? ~~ Do not harm living beings.
+What is samatha meditation? ~~ Calming meditation.
+What is vipassana meditation? ~~ Insight meditation.
+What does Wesak celebrate? ~~ The Buddha's birth, enlightenment and death.
+What do Buddhists offer at a shrine? ~~ Flowers, candles and incense.
+What does an offering of flowers remind Buddhists of? ~~ Everything fades and dies.
+What is a mantra? ~~ A short phrase repeated many times.
+What is a mandala? ~~ A pattern that is used in meditation.
+What is zazen? ~~ Sitting meditation in Zen Buddhism.
+What does Parinirvana Day remember? ~~ The Buddha's passing away.
+Why do Buddhists bow to a statue of the Buddha? ~~ To show respect and thanks for his teaching.
+Why do some Buddhists focus on their breath in meditation? ~~ It helps to calm the mind.
+What does vipassana help Buddhists to understand? ~~ The Three Marks of Existence.
+
+## HI.1
+What is Brahman? ~~ The one ultimate reality. Nirguna: without form. Saguna: with form, as the deities.
+Who are the Tri-murti? ~~ Brahma (creator), Vishnu (preserver) and Shiva (destroyer).
+What are atman, karma, samsara and moksha? ~~ Atman: soul. Karma: actions and results. Samsara: cycle of rebirth. Moksha: freedom from it.
+What are the four aims of life? ~~ Dharma (duty), artha (wealth), kama (pleasure) and moksha (freedom).
+What are the four stages of life (ashramas)? ~~ Student, householder, retired person and sannyasin (gives up everything).
+What are the tri-guna? ~~ Sattva (goodness), rajas (passion) and tamas (darkness).
+What is an avatara? Give two examples. ~~ A form in which a deity comes to Earth, such as Rama and Krishna, avataras of Vishnu.
+What is the atman? ~~ The true self or soul.
+What does samsara mean? ~~ The cycle of birth, death and rebirth.
+What does karma mean? ~~ Actions and their results.
+What does moksha mean? ~~ Freedom from the cycle of rebirth.
+What does dharma mean? ~~ Duty, or the right way to live.
+Who are the three gods of the Tri-murti? ~~ Brahma, Vishnu and Shiva.
+Which god is the creator? ~~ Brahma.
+Which god is the preserver? ~~ Vishnu.
+Which god is the destroyer? ~~ Shiva.
+Which god has the head of an elephant? ~~ Ganesha.
+What is an avatara? ~~ A god who comes to Earth in a living form.
+Which god is Rama a form of? ~~ Vishnu.
+Who is Lakshmi? ~~ The goddess of wealth and good fortune.
+What are the Vedas? ~~ The oldest Hindu scriptures.
+What is a murti? ~~ An image or statue of a deity.
+What does ahimsa mean? ~~ Not harming living things.
+Which book has Krishna teaching Arjuna? ~~ The Bhagavad Gita.
+How many aims of human life are there in Hindu teaching? ~~ Four.
+Which god is known as the monkey god? ~~ Hanuman.
+What does “nirguna Brahman” mean? ~~ Brahman without any form or qualities.
+What does “saguna Brahman” mean? ~~ Brahman with form and qualities.
+Why did Vishnu come to Earth as Krishna and Rama? ~~ To restore goodness when evil grew strong.
+What does the story of Rama and Sita show? ~~ Good wins over evil.
+
+## HI.2
+What happens in puja? ~~ The deity is welcomed with water, flowers, incense, light (arati) and food. The blessed food (prashad) is shared.
+What does Diwali celebrate? ~~ Rama and Sita returning home after Ravana was defeated. Lamps show light over darkness. Lakshmi is worshipped.
+What does Holi celebrate? ~~ Spring, and the story of Prahlad and Holika. Bonfires are lit and coloured powder is thrown.
+What are the four paths of yoga? ~~ Karma (selfless action), jnana (knowledge), raja or astanga (meditation) and bhakti (devotion).
+Why is Varanasi important? ~~ It is a holy city on the Ganges, linked with Shiva. Many Hindus bathe or scatter ashes there.
+What is the Kumbh Mela? ~~ A huge pilgrimage. Millions bathe where holy rivers meet, hoping to wash away bad karma.
+How do Hindus care for the world and for others? ~~ Cow protection, vegetarian food, care for the environment, and charities such as Food for Life.
+What is a mandir? ~~ A Hindu temple.
+What is puja? ~~ Worship of a deity.
+What is arati? ~~ An offering of light in worship.
+What is prashad? ~~ Food that has been offered to God and is then shared.
+Which festival is called the festival of lights? ~~ Diwali.
+Which festival is known for throwing coloured powder? ~~ Holi.
+Which river is most holy to Hindus? ~~ The Ganges.
+What does “aum” (om) stand for? ~~ A holy sound of the divine.
+What is a mantra? ~~ A sacred word or phrase that is repeated.
+What do many Hindus have in their home for worship? ~~ A shrine.
+What is japa? ~~ Repeating a mantra or a name of God.
+What are bhajans? ~~ Hymns or songs of devotion.
+What is a yatra? ~~ A pilgrimage.
+Why do many Hindus protect the cow? ~~ It gives milk and is a symbol of life.
+Which city on the Ganges is a famous place of pilgrimage? ~~ Varanasi.
+What does bhakti mean? ~~ Loving devotion.
+What do many Hindus do with their shoes at a temple? ~~ Take them off before they go in.
+What is a sacred thread ceremony about? ~~ A boy starting to study the scriptures.
+How are most Hindus' bodies dealt with after death? ~~ They are cremated.
+Who is remembered at Diwali by many Hindus? ~~ Rama and Sita.
+What do the lamps at Diwali stand for? ~~ The victory of light over darkness.
+Which story is linked with Holi? ~~ Prahlad and the evil Holika.
+Which deity do many Hindus worship at Diwali for good fortune? ~~ Lakshmi.
+
+## JU.1
+Give four Jewish beliefs about God. ~~ God is one, the creator, the law-giver and the judge. He is both loving and just.
+What is the covenant with Abraham? ~~ God promised Abraham land and many descendants. In return his people worship only God. The sign is circumcision (Genesis 12 and 17).
+What is the covenant with Moses? ~~ At Mount Sinai God gave the Torah and the Ten Commandments, and the Jews agreed to obey (Exodus 20).
+What is Pikuach Nefesh? ~~ The duty to save a life, even if it means breaking other laws, such as those of Shabbat.
+Orthodox and Reform views of the Messiah? ~~ Orthodox: a human leader from the family of David. Reform: a Messianic age that people help to bring about.
+What is the Shekhinah? ~~ The presence of God on Earth. It was felt in the Temple and is felt in prayer and study today.
+What are tikkun olam and chesed? ~~ Tikkun olam: repairing the world. Chesed: loving kindness to others.
+How many Gods do Jews believe in? ~~ One.
+What is the Jewish holy book called? ~~ The Tenakh.
+What is the Torah? ~~ The first five books of the Tenakh.
+What is the Shema? ~~ A prayer that says God is one.
+Who led the Jews out of slavery in Egypt? ~~ Moses.
+How many commandments are carved on the two stone tablets? ~~ Ten.
+What does “covenant” mean? ~~ An agreement between God and people.
+Who is seen as the father of the Jewish people? ~~ Abraham.
+What is the Messiah? ~~ A future leader sent by God.
+What does “kosher” mean? ~~ Allowed by Jewish law.
+What are mitzvot? ~~ Commandments.
+How many mitzvot are there in the Torah? ~~ 613.
+What does Pikuach Nefesh mean? ~~ Saving a life.
+Which land did God promise to Abraham? ~~ Canaan.
+What does “repairing the world” mean in Hebrew? ~~ Tikkun olam.
+What is the main Jewish belief about God in Genesis 1? ~~ He is the creator.
+What is the Talmud? ~~ A book of Jewish teaching and discussion of the law.
+What is free will? ~~ The ability to choose how to act.
+What are the opening words of the Shema? ~~ “Hear, O Israel: the Lord our God, the Lord is one”.
+Why do some Jews write “G-d”? ~~ To show respect for God's name.
+What was the sign of the covenant with Abraham? ~~ Circumcision.
+What did God promise Abraham? ~~ Many descendants and a land.
+What did the Jews agree to at Mount Sinai? ~~ To obey God's laws.
+
+## JU.2
+Name the main features of a synagogue. ~~ Ark (Aron Hakodesh), bimah, everlasting light (ner tamid), Torah scrolls and seats facing Jerusalem.
+How do Orthodox and Reform services differ? ~~ Orthodox: in Hebrew, men and women sit apart, no instruments. Reform: more English, families sit together, women can lead.
+What happens on Friday night at home? ~~ Candles are lit, wine is blessed (Kiddush), challah is eaten and the family shares a special meal.
+What are the main kosher rules? ~~ No pork or shellfish, no blood, no meat with milk, and animals must be killed in the correct way.
+What are the main rites of passage? ~~ Brit Milah (8 days), Bar Mitzvah (13) or Bat Mitzvah (12 or 13), marriage under the chuppah, and funeral with shiva.
+What happens at Pesach? ~~ Yeast is removed from the home. At the Seder the Haggadah tells the story of the Exodus, with symbolic foods.
+What happens at Yom Kippur? ~~ Jews fast for 25 hours, wear white, pray all day in the synagogue and ask God for forgiveness.
+What is a synagogue? ~~ A Jewish place of worship.
+What is Shabbat? ~~ The Jewish day of rest.
+When does Shabbat begin? ~~ At sunset on Friday.
+What is a rabbi? ~~ A Jewish teacher and leader.
+What is the Ark in a synagogue? ~~ The cupboard where the Torah scrolls are kept.
+What is a kippah? ~~ A small cap.
+What is a tallit? ~~ A prayer shawl.
+Which meat may Jews not eat? ~~ Pork.
+What does “trefah” mean? ~~ Food that is not allowed.
+What is a girl's coming of age ceremony called? ~~ Bat Mitzvah.
+What is Brit Milah? ~~ Circumcision of a baby boy.
+What is Rosh Hashanah? ~~ The Jewish New Year.
+What is Yom Kippur? ~~ The Day of Atonement.
+What does Pesach (Passover) remember? ~~ The escape from slavery in Egypt.
+What is the special Pesach meal called? ~~ The Seder.
+What is unleavened bread called? ~~ Matzah.
+What is a shofar? ~~ A ram's horn that is blown like a trumpet.
+What is a mezuzah? ~~ A small box on a door frame with the Shema inside.
+What is a chuppah? ~~ A wedding canopy.
+What is the bimah? ~~ The raised platform where the Torah is read.
+What does the ner tamid (everlasting light) stand for? ~~ God is always present.
+How many people make up a minyan? ~~ Ten.
+What is different about seating in many Orthodox synagogues? ~~ Men and women sit apart.
+
+## SI.1
+What does the Mool Mantra teach? ~~ God is one, truth, creator, without fear or hate, eternal, not born, and known by the Guru's grace.
+What are the three main duties of a Sikh? ~~ Nam japna (remember God), kirat karna (work honestly) and vand chhakna (share with others).
+What are the five khands? ~~ Dharam (duty), Gian (knowledge), Saram (effort), Karam (grace) and Sach (truth).
+What are the five evils? ~~ Lust, anger, greed, attachment and pride.
+What are the three types of sewa? ~~ Tan: physical work. Man: using the mind. Dhan: giving money or goods.
+What did Guru Nanak and Guru Gobind Singh do for equality? ~~ Guru Nanak taught that all are equal and began the langar. Guru Gobind Singh began the Khalsa, open to everyone.
+Gurmukh or manmukh? ~~ Gurmukh: lives by the Guru's teaching. Manmukh: led by selfish desires.
+Who was the first Sikh Guru? ~~ Guru Nanak.
+How many human Gurus were there? ~~ Ten.
+What is the Sikh holy book called? ~~ The Guru Granth Sahib.
+What does “Ik Onkar” mean? ~~ There is only one God.
+What is the Mool Mantra? ~~ The first statement of belief about God.
+What does “Sikh” mean? ~~ Learner or disciple.
+What is sewa? ~~ Selfless service.
+What is the sangat? ~~ The Sikh community that meets for worship.
+What does “Waheguru” mean? ~~ Wonderful Lord, a name for God.
+What is haumai? ~~ Pride or self-centredness.
+What does mukti mean? ~~ Freedom from the cycle of rebirth.
+What do Sikhs believe about men and women? ~~ They are equal.
+What is karma? ~~ Actions and their results.
+What is a gurmukh? ~~ A person who lives by the Guru's teaching.
+What is a manmukh? ~~ A person led by their own desires.
+Who began the Khalsa? ~~ Guru Gobind Singh.
+What is the langar? ~~ The free kitchen and meal.
+Which virtue is important in Sikhism? ~~ Compassion.
+What do Sikhs believe that God is like? ~~ Without form, eternal and creator.
+What does the Mool Mantra say about God? ~~ God is one, true and without fear or hate.
+Which story shows that Guru Nanak met God? ~~ His disappearance in the river for three days.
+What did Guru Nanak say when he came back from the river? ~~ “There is neither Hindu nor Muslim”.
+Which khand is the first stage? ~~ Dharam Khand, the realm of duty.
+
+## SI.2
+Name the five Ks and their meanings. ~~ Kesh (uncut hair: God's gift), kangha (comb: order), kara (bracelet: eternity), kachera (shorts: self-control), kirpan (sword: justice).
+What are the main features of a gurdwara? ~~ Nishan Sahib (flag), diwan hall with the Guru Granth Sahib on a throne (takht), and the langar.
+How is the Guru Granth Sahib shown respect? ~~ It is placed on a throne under a canopy, a chauri is waved over it, people bow, and it is put to rest at night.
+What do Vaisakhi and Divali celebrate for Sikhs? ~~ Vaisakhi: the start of the Khalsa in 1699. Divali: Guru Hargobind's release from prison with 52 princes.
+What happens in the Amrit ceremony? ~~ Five Khalsa Sikhs stir sugar and water with a sword. The person drinks it, makes promises and joins the Khalsa.
+What happens in the naming ceremony? ~~ The holy book is opened at random. The first letter of the hymn gives the first letter of the name. Singh or Kaur is added.
+Why is the Golden Temple important? ~~ It was built by Guru Arjan in Amritsar. It has four doors, open to all, and serves free meals to huge numbers every day.
+What is a gurdwara? ~~ A Sikh place of worship.
+What does “gurdwara” mean? ~~ Doorway to the Guru.
+What is the flag outside a gurdwara called? ~~ Nishan Sahib.
+How many Ks do Khalsa Sikhs wear? ~~ Five.
+What is the kara? ~~ A steel bracelet.
+What is the kesh? ~~ Uncut hair.
+What is the kangha? ~~ A comb.
+What is the kirpan? ~~ A small sword.
+What do people do before they enter the prayer hall? ~~ Cover their heads and take off their shoes.
+Where is the Golden Temple? ~~ Amritsar.
+What is a granthi? ~~ A person who reads and looks after the holy book.
+What is kirtan? ~~ Singing hymns.
+What does Vaisakhi celebrate? ~~ The start of the Khalsa in 1699.
+What is a gurpurb? ~~ A festival in honour of a Guru.
+What is karah parshad? ~~ A sweet food that is shared after worship.
+What kind of food is served in the langar? ~~ Vegetarian.
+Who can eat in the langar? ~~ Anyone.
+What is the Amrit ceremony? ~~ Joining the Khalsa.
+What is an Akhand Path? ~~ A non-stop reading of the whole holy book.
+What is Khalsa Aid? ~~ A Sikh charity that helps people in disasters.
+What does the kara (bracelet) remind Sikhs of? ~~ God has no beginning and no end.
+What does the kirpan stand for? ~~ Defending the weak and standing up for justice.
+What are the kachera? ~~ Cotton shorts that show self-control.
+
+## A.1
+What did Jesus teach about marriage and divorce? ~~ “What God has joined together, let no one separate” (Mark 10:9).
+Give Christian and Muslim views on divorce. ~~ Catholics: marriage cannot be ended, though annulment is possible. Many Protestants: allowed as a last resort. Muslims: allowed, but hated by God.
+Give two different views on contraception. ~~ Catholics: artificial methods are wrong (Humanae Vitae). Church of England and most Muslims: allowed in marriage for good reasons.
+Give two different views on same-sex marriage. ~~ Many Christians, Muslims and Orthodox Jews: marriage is for a man and a woman. Quakers, Reform Jews and humanists: they support it.
+What are the purposes of marriage in religion? ~~ Lifelong love and support, faithfulness, sexual union, having children and raising them in the faith.
+Give two views on sex before marriage. ~~ Many religious people: sex belongs in marriage. Many others: it is acceptable if both adults agree and respect each other.
+What is an annulment? ~~ A Catholic decision that a marriage was never valid, for example because someone was forced.
+What does “heterosexual” mean? ~~ Attracted to the opposite sex.
+What does “homosexual” mean? ~~ Attracted to the same sex.
+What is contraception? ~~ Ways of preventing pregnancy.
+What is cohabitation? ~~ Living together as a couple without being married.
+What is adultery? ~~ Sex between a married person and someone who is not their partner.
+What is divorce? ~~ The legal ending of a marriage.
+What is remarriage? ~~ Marrying again after a marriage has ended.
+What are vows? ~~ Promises made at a wedding.
+What is an annulment in the Catholic Church? ~~ A decision that a marriage was never valid.
+What does “monogamy” mean? ~~ Being married to one person at a time.
+What is polygamy? ~~ Having more than one husband or wife.
+What is a civil partnership? ~~ A legal union of two people that is not a marriage.
+What does chastity mean? ~~ Keeping sex for marriage.
+Which Church teaches that artificial contraception is wrong? ~~ The Catholic Church.
+What is Natural Family Planning? ~~ Avoiding sex at the fertile time of the month.
+What is an arranged marriage? ~~ Families help to choose the partner.
+What is a forced marriage? ~~ A marriage in which someone does not agree.
+What is reconciliation in a marriage? ~~ Making up after a quarrel.
+What does “procreation” mean? ~~ Having children.
+What did Jesus say about marriage in Mark 10? ~~ What God has joined together, let no one separate.
+What does Ephesians 5 compare the love of a husband for his wife with? ~~ Christ's love for the Church.
+Why is marriage a sacrament for Catholics? ~~ God gives the couple his grace through it.
+What are the purposes of marriage in Christian teaching? ~~ Lifelong love, support and raising children.
+
+## A.2
+Name four types of family. ~~ Nuclear, extended, single-parent and reconstituted (blended). Also same-sex parent families.
+What does religion say about duties in the family? ~~ “Honour your father and your mother.” Parents should love, teach and care for children. Children should respect and help parents.
+Give two Christian views on women as priests. ~~ Catholics: no, because Jesus chose male apostles. Church of England: yes, since 1994, because all are one in Christ.
+Give a quotation for equality. ~~ “There is neither … male nor female, for you are all one in Christ Jesus” (Galatians 3:28).
+What do Muslims teach about men and women? ~~ They are equal before God. Some see different duties: men provide for the family, and women care for the home.
+Difference between gender prejudice and gender discrimination? ~~ Prejudice is an unfair attitude. Discrimination is unfair treatment.
+What are the purposes of the family? ~~ Having children, keeping them safe, giving love and security, and teaching the faith.
+What is a nuclear family? ~~ Two parents and their children.
+What is an extended family? ~~ Parents, children and other relatives, such as grandparents.
+What is a single-parent family? ~~ One parent bringing up children.
+What is a reconstituted (blended) family? ~~ A new family made when parents marry again.
+What is gender equality? ~~ Men and women having the same rights.
+What is gender prejudice? ~~ Unfair ideas about someone because of their sex.
+What is gender discrimination? ~~ Treating someone unfairly because of their sex.
+What does “stereotype” mean? ~~ A fixed idea about a group of people.
+What is a same-sex parent family? ~~ Two mothers or two fathers with children.
+What does the commandment about parents say? ~~ Honour your father and your mother.
+What is a role? ~~ The part that a person plays.
+Which is one purpose of the family? ~~ Bringing up children in a safe home.
+What does “patriarchal” mean? ~~ Led by men.
+What was the Equality Act of 2010 for? ~~ Protecting people from unfair treatment.
+Who can be ordained as a priest in the Catholic Church? ~~ Only men.
+What do Sikhs believe about the role of women in worship? ~~ They can lead it, as men can.
+What is polygamy? ~~ Having more than one wife or husband.
+Who often helps parents with childcare in an extended family? ~~ Grandparents.
+What does “responsibility” mean? ~~ A duty to look after something or someone.
+What does Ephesians 6 tell children to do? ~~ Obey their parents.
+What does Ephesians 6 tell fathers not to do? ~~ Make their children angry.
+What does Galatians 3:28 say? ~~ There is neither male nor female, for all are one in Christ.
+What did the Prophet Muhammad say about mothers? ~~ Paradise lies at the feet of your mother.
+
+## B.1
+What does the Big Bang theory say? ~~ About 13.8 billion years ago the universe began from a tiny, hot, dense point. It has been growing ever since.
+What does the theory of evolution say? ~~ Living things change over millions of years. Those that suit their surroundings survive (natural selection). Linked with Charles Darwin.
+Dominion or stewardship? ~~ Dominion: power over nature (Genesis 1:28). Stewardship: a duty to look after it for God (Genesis 2:15).
+Give a quotation about caring for the world. ~~ “The earth is the Lord's, and everything in it” (Psalm 24:1).
+Give two views on eating meat. ~~ Many Christians: allowed (Genesis 9:3). Many Hindus and Buddhists: avoid it because of ahimsa and the first precept.
+Give two views on animal testing. ~~ Many religious people accept it for medicine if suffering is kept low. Others say that it is cruel and never right.
+What was the Assisi Declaration (1986)? ~~ Leaders of world religions said that people of faith should care for nature.
+What is the Big Bang theory? ~~ The universe began from a tiny, hot point and has been growing ever since.
+Who is linked with the theory of evolution? ~~ Charles Darwin.
+What is evolution? ~~ Living things changing slowly over a very long time.
+What is stewardship? ~~ Looking after the world for God.
+What does “dominion” mean? ~~ Power and authority over something.
+What does “sustainable” mean? ~~ Can go on without harming the future.
+What is pollution? ~~ Making the air, land or water dirty.
+What are natural resources? ~~ Things found in nature that people use.
+What is deforestation? ~~ Cutting down large areas of trees.
+What is climate change? ~~ The world's weather and temperature changing over time.
+What is a vegetarian? ~~ A person who does not eat meat.
+What is a vegan? ~~ A person who uses no animal products.
+What does “awe” mean? ~~ A feeling of wonder and respect.
+What is animal testing? ~~ Using animals to test medicines or products.
+What does extinction mean? ~~ A kind of living thing has died out.
+Which book of the Bible tells the story of creation? ~~ Genesis.
+What is a creationist? ~~ A person who believes that God made the world as Genesis says.
+What is a khalifah in Islam? ~~ A steward of God's Earth.
+What does “survival of the fittest” mean? ~~ Animals that suit their surroundings live and have young.
+How do many Christians combine Genesis with science? ~~ God used the Big Bang and evolution to make the world.
+What does Genesis 1:28 tell humans to do? ~~ Fill the Earth and rule over the animals.
+What does Genesis 2:15 say about Adam's work in the garden? ~~ He was to work it and take care of it.
+What does Psalm 24 say? ~~ The Earth is the Lord's, and everything in it.
+
+## B.2
+Sanctity of life or quality of life? ~~ Sanctity: life is holy because it comes from God. Quality: how good or bearable a life is.
+What does UK law say about abortion? ~~ In England, Wales and Scotland it is allowed up to 24 weeks if two doctors agree. There is no limit in serious cases.
+Give two Christian views on abortion. ~~ Catholic: always wrong, as life begins at conception. Church of England: wrong in general, but it can be the lesser evil.
+Give Muslim and Jewish views on abortion. ~~ Muslims: usually wrong, above all after 120 days, but allowed to save the mother. Jews: allowed if the mother's life is at risk.
+Give two views on euthanasia. ~~ Most Christians and Muslims: wrong, because only God decides when life ends. Humanists: people should be free to choose.
+Give a quotation about the value of life. ~~ “Before I formed you in the womb I knew you” (Jeremiah 1:5), or “God created mankind in his own image” (Genesis 1:27).
+What do people believe happens after death? ~~ Christians and Muslims: judgement, then heaven or hell. Hindus: rebirth. Humanists: death is the end.
+What is abortion? ~~ Ending a pregnancy so that no baby is born.
+What is euthanasia? ~~ Ending a life to stop suffering.
+What does “sanctity of life” mean? ~~ Life is holy because it is given by God.
+What does “quality of life” mean? ~~ How good or comfortable a life is.
+What is a hospice? ~~ A place that cares for people who are dying.
+What is assisted suicide? ~~ Helping someone to end their own life.
+How many doctors must agree to an abortion under the 1967 Act? ~~ Two.
+What does “pro-life” mean? ~~ Against abortion.
+What does “pro-choice” mean? ~~ A woman should be able to decide about abortion.
+What is a foetus? ~~ An unborn baby.
+What is resurrection? ~~ Being raised to life after death.
+What is reincarnation? ~~ The soul being born again in a new body.
+Which religion teaches that the soul is reborn many times? ~~ Hinduism.
+What does palliative care do? ~~ Reduces pain and gives comfort.
+What is an atheist? ~~ A person who does not believe in God.
+What do most humanists believe about death? ~~ It is the end of a person's life.
+Which commandment do many people use against abortion and euthanasia? ~~ You shall not murder.
+What is a funeral? ~~ A ceremony to say goodbye to someone who has died.
+What does the Catholic Church teach about abortion? ~~ It is wrong, because life begins at conception.
+What does the Church of England teach about abortion? ~~ It is a great evil, but it may be the lesser evil in some cases.
+What do many Muslims believe about when the soul enters the body? ~~ At 120 days.
+When do most Muslims accept abortion? ~~ When the mother's life is in danger.
+What does Judaism teach about abortion when the mother's life is in danger? ~~ It is allowed, because her life comes first.
+
+## C.1
+What is the design argument? ~~ The world is so complex and well ordered that it must have a designer: God. Paley compared it to a watch.
+What is the First Cause argument? ~~ Everything has a cause. The universe must have had a first cause that was not caused itself: God (Aquinas).
+What are two weaknesses of the design argument? ~~ Evolution can explain complex life. Suffering suggests that the design is not perfect.
+What is the problem of evil? ~~ If God is all-loving and all-powerful, why is there suffering?
+Give three religious answers to suffering. ~~ Free will, a test or a chance to grow, and God's reasons are beyond us (Job).
+Theist, atheist or agnostic? ~~ Theist: believes in God. Atheist: does not. Agnostic: not sure.
+Give a quotation about nature pointing to God. ~~ “The heavens declare the glory of God” (Psalm 19:1).
+What is a theist? ~~ A person who believes in God.
+What is an atheist? ~~ A person who does not believe in God.
+What is an agnostic? ~~ A person who is not sure whether God exists.
+What is the design argument about? ~~ The world looks as if it was planned by God.
+What is the First Cause argument about? ~~ Everything has a cause, so God must have started the universe.
+Who compared the world to a watch? ~~ William Paley.
+Who is linked with the First Cause argument? ~~ Thomas Aquinas.
+What does “omnipotent” mean? ~~ All-powerful.
+What does “benevolent” mean? ~~ Loving and kind.
+What is a miracle? ~~ An amazing event that seems to break the laws of nature.
+What is moral evil? ~~ Harm caused by people.
+What is natural evil (suffering)? ~~ Harm caused by nature.
+Which is an example of natural suffering? ~~ An earthquake.
+Which is an example of moral evil? ~~ Murder.
+What is free will? ~~ The ability to choose what to do.
+What does evolution explain? ~~ How living things developed.
+What does proof mean? ~~ Facts that show that something is true.
+What is a humanist? ~~ A person who believes that we can live good lives without God.
+What does “eternal” mean? ~~ Without beginning or end.
+Which question does the First Cause argument try to answer? ~~ Why is there something and not nothing?.
+What does the watch show in Paley's argument? ~~ Something so complex must have a designer.
+What did Isaac Newton say was evidence of God? ~~ The human thumb.
+What is the anthropic principle? ~~ The universe has exactly the right conditions for human life.
+
+## C.2
+General or special revelation? ~~ General: God known through nature, scripture and conscience, open to all. Special: a direct message, such as a vision or dream.
+Give a biblical vision. ~~ Saul saw a bright light and heard Jesus on the road to Damascus. He became a Christian, Paul (Acts 9).
+Give a vision outside the Bible. ~~ Bernadette saw Mary at Lourdes in 1858. Guru Nanak was taken into God's presence.
+What is a miracle? ~~ An amazing event that seems to break the laws of nature and that believers say is caused by God.
+Give two arguments for miracles and two against. ~~ For: witnesses, and God can do anything. Against: science may explain them, and people may lie or be mistaken (Hume).
+What words describe God or the ultimate reality? ~~ Transcendent, immanent, personal, impersonal, omnipotent, omniscient, benevolent.
+What explanations do atheists give for visions? ~~ Dreams, illness, drugs, tiredness, wishful thinking or lies.
+What is a revelation? ~~ A way in which God makes himself known.
+What is a vision? ~~ Seeing something holy that others may not see.
+What is special revelation? ~~ God showing himself directly to a person or group.
+What is general revelation? ~~ God being known through nature, scripture or everyday life.
+What is a religious experience? ~~ A feeling of being close to God or something holy.
+What does “conversion” mean? ~~ Changing your life and beliefs to follow a faith.
+Who had a vision on the road to Damascus? ~~ Saul (Paul).
+What did Moses see when God spoke to him? ~~ A burning bush.
+Who saw visions of Mary at Lourdes? ~~ Bernadette.
+Which miracle did Jesus do at Cana? ~~ Turned water into wine.
+What is enlightenment in Buddhism? ~~ Seeing the true nature of the world.
+What does “transcendent” mean? ~~ Beyond the world and human understanding.
+What does “immanent” mean? ~~ Close to us and active in the world.
+What does “personal” mean when it is used of God? ~~ People can have a relationship with God.
+What does “impersonal” mean when it is used of God? ~~ God is more like a force or idea than a person.
+What is scripture? ~~ Holy writing.
+What is a hallucination? ~~ Seeing something that is not really there.
+What is a “mystical” experience? ~~ Feeling at one with God or the universe.
+What is a prophet? ~~ A person who brings messages from God.
+What happened to Saul after his vision? ~~ He became a Christian and was called Paul.
+What did Saul hear during his vision? ~~ Jesus asking why he was persecuting him.
+Which vision was seen by three disciples on a mountain? ~~ The Transfiguration of Jesus.
+Who appeared with Jesus at the Transfiguration? ~~ Moses and Elijah.
+
+## D.1
+What are the main conditions of a just war? ~~ Just cause, proper authority, right intention, last resort, chance of success, proportional force and no harm to civilians.
+Give three reasons for war. ~~ Greed, self-defence and retaliation.
+What is a holy war? ~~ A war fought for religious reasons and thought to be approved by God, such as the Crusades.
+Give quotations for peace. ~~ “Blessed are the peacemakers” (Matthew 5:9). “All who draw the sword will die by the sword” (Matthew 26:52).
+What do Muslims teach about war? ~~ Lesser jihad is allowed in self-defence, as a last resort, without harming innocent people (Surah 2:190).
+What do religions say about terrorism? ~~ Nearly all condemn it, because it targets innocent people and causes fear.
+Forgiveness, justice, peace and reconciliation: what do they mean? ~~ Letting go of blame; fairness; living without conflict; rebuilding broken relationships.
+What is a war? ~~ Fighting between countries or large groups.
+What does “pacifism” mean? ~~ The belief that all violence is wrong.
+What is peace? ~~ A time without fighting, when people live in harmony.
+What does “reconciliation” mean? ~~ Bringing people together again after conflict.
+What is terrorism? ~~ Using violence to frighten people for a political or religious aim.
+What is a just war? ~~ A war that meets certain moral rules.
+What is retaliation? ~~ Getting revenge or paying someone back.
+What is self-defence? ~~ Protecting yourself from attack.
+What is a civilian? ~~ A person who is not in the armed forces.
+What does “justice” mean? ~~ Doing what is fair and right.
+What does “forgiveness” mean? ~~ Letting go of anger towards someone who has wronged you.
+What did Jesus say about enemies? ~~ Love your enemies.
+What did Jesus call peacemakers? ~~ Blessed.
+What is a violent protest? ~~ A protest in which people or property are harmed.
+What is a conscientious objector? ~~ A person who refuses to fight because of their beliefs.
+Which religious group is well known for being pacifist? ~~ Quakers.
+What does “proportional” mean in war? ~~ Using only as much force as is needed.
+What is the United Nations (UN)? ~~ An organisation in which countries work for peace.
+Which commandment is often used against war? ~~ You shall not murder.
+Who helped to develop the just war theory? ~~ Thomas Aquinas.
+Who must declare a just war? ~~ A proper authority, such as a government.
+What does “just cause” mean? ~~ There is a good reason, such as self-defence.
+What does “reasonable chance of success” mean? ~~ Lives should not be wasted in a war that cannot be won.
+
+## D.2
+What are the three main weapons of mass destruction? ~~ Nuclear, chemical and biological weapons.
+Give one argument for and one against nuclear deterrence. ~~ For: it stops others from attacking. Against: using them would kill millions of innocent people.
+What is a pacifist? Give an example. ~~ A person who believes that war and violence are always wrong, such as Quakers and Martin Luther King.
+What does the Quaker Peace Testimony say? ~~ Quakers refuse to take part in war, because there is “that of God” in everyone.
+Name religious peace groups. ~~ Pax Christi, Anglican Pacifist Fellowship, Corrymeela, Muslim Peace Fellowship, Buddhist Peace Fellowship, Jewish Peace Fellowship.
+How do religious groups help victims of war? ~~ Charities such as Caritas, Christian Aid, Islamic Relief and Khalsa Aid give food, shelter and medical care.
+What did Bonhoeffer believe and do? ~~ A German pastor and pacifist who came to believe that Hitler had to be stopped. He was executed in 1945.
+What are weapons of mass destruction? ~~ Weapons that kill huge numbers of people.
+What is a chemical weapon? ~~ A weapon that uses poison to harm people.
+What is a biological weapon? ~~ A weapon that spreads disease.
+What is nuclear deterrence? ~~ Having nuclear weapons to stop others from attacking.
+What is disarmament? ~~ Getting rid of weapons.
+What does CND stand for? ~~ Campaign for Nuclear Disarmament.
+What is a pacifist? ~~ A person who believes that violence is always wrong.
+What is a peacemaker? ~~ A person who works to end conflict.
+What does a refugee need? ~~ A safe place to live.
+Which Christian group has a “Peace Testimony”? ~~ Quakers.
+What does the Red Cross do? ~~ Helps people who are hurt in wars and disasters.
+What is a victim of war? ~~ A person who has been harmed by war.
+What is conflict? ~~ A serious disagreement or fight.
+Which religion's name is linked with the word for peace? ~~ Islam.
+What did Martin Luther King use to bring change? ~~ Non-violent protest.
+Who led peaceful protest in India against British rule? ~~ Gandhi.
+What is a peacekeeping force? ~~ Soldiers sent to help to stop fighting.
+What does “radicalisation” mean? ~~ Being led to support extreme views.
+Why do most religious people oppose weapons of mass destruction? ~~ They kill innocent people and cannot be aimed at soldiers only.
+Which just war condition do nuclear weapons seem to break? ~~ The use of proportional force.
+What is the main argument for nuclear deterrence? ~~ No country will attack if it would be destroyed in return.
+What did the Church of England's General Synod say about nuclear weapons? ~~ Countries should work to get rid of them.
+What did many Quakers do in the First World War? ~~ They drove ambulances and cared for the wounded.
+
+## E.1
+What is the difference between a crime and a sin? ~~ A crime breaks the law of the state. A sin breaks the law of God. Some actions, such as murder, are both.
+Name six causes of crime. ~~ Poverty, upbringing, mental illness, addiction, greed and hate. Also opposing an unjust law.
+What does the Bible say about obeying the law? ~~ Romans 13 says to obey those in authority, because God has allowed them to rule.
+Can it be right to break an unjust law? ~~ Some believers say yes, if it goes against love or justice. Rosa Parks and Martin Luther King are examples.
+What is a hate crime? ~~ A crime aimed at someone because of race, religion, sexuality, disability or gender identity.
+What does “hate the sin, love the sinner” mean? ~~ Wrong actions should be condemned, but the person should still be treated with care and helped to change.
+What do Buddhists say causes crime? ~~ The Three Poisons: greed, hatred and ignorance.
+What is a crime? ~~ An action that breaks the law.
+What is the law? ~~ Rules made by the state that everyone must follow.
+What is a sin? ~~ An action that goes against God's will.
+What is theft? ~~ Taking something that belongs to someone else.
+What is murder? ~~ Killing someone on purpose and against the law.
+What is addiction? ~~ Not being able to stop taking or doing something.
+What does “morality” mean? ~~ Ideas about what is right and wrong.
+What is a victim? ~~ A person who is harmed by a crime.
+What is an offender? ~~ A person who has broken the law.
+What is greed? ~~ Wanting more than you need.
+What is mental illness? ~~ A condition that affects how a person thinks and feels.
+What does “upbringing” mean? ~~ The way that a child is raised.
+What is an unjust law? ~~ A law that is unfair.
+Which commandment is against theft? ~~ You shall not steal.
+Which commandment is against wanting what others have? ~~ You shall not covet.
+What does the word “evil” mean? ~~ Deeply wrong and wicked.
+What is a prison chaplain? ~~ A religious person who supports prisoners.
+What does “responsible” mean? ~~ Able to be blamed or praised for what you do.
+What does Romans 13 say about the law? ~~ People should obey those in authority.
+Why might a Christian break a law? ~~ It goes against God's command to love.
+What did Jesus say about paying taxes? ~~ Give to Caesar what belongs to Caesar.
+What do most Christians say about the person who commits a crime? ~~ Hate the sin but love the sinner.
+How might poverty lead to crime? ~~ A person may steal food because they are hungry.
+
+## E.2
+What are the main aims of punishment? ~~ Retribution (paying back), deterrence (putting people off), reformation (changing the offender) and protection.
+Give two arguments for and two against the death penalty. ~~ For: justice, and protection. Against: mistakes can kill innocent people, and life is sacred.
+What did Jesus teach about forgiveness? ~~ Forgive “seventy-seven times” (Matthew 18:22). On the cross: “Father, forgive them.”
+What does Islam teach about punishment and forgiveness? ~~ The Qur'an allows fair retribution but says that forgiveness is better and brings a reward.
+What is the difference between corporal and capital punishment? ~~ Corporal: causing pain, such as whipping. Capital: the death penalty.
+What is restorative justice? ~~ The offender meets or writes to the victim, understands the harm and tries to put it right.
+What do Buddhists teach about punishment? ~~ It should be done with compassion and help people to change. Angulimala was a killer who became a monk.
+What is punishment? ~~ Something done to a person because they broke the law.
+What is retribution? ~~ Making criminals pay for what they have done.
+What is deterrence? ~~ Putting people off crime.
+What is reformation? ~~ Helping an offender to become a better person.
+What is protection as an aim of punishment? ~~ Keeping society safe from criminals.
+What is capital punishment? ~~ The death penalty.
+What is corporal punishment? ~~ Punishment that causes physical pain.
+What is community service? ~~ Unpaid work to help the community.
+What is forgiveness? ~~ Letting go of blame for a wrong that was done.
+What does a prison sentence take away from a person? ~~ Freedom.
+What is a fine? ~~ Money paid as a punishment.
+What is justice? ~~ Fairness, with right actions and fair punishment.
+How often did Jesus say that Peter should forgive? ~~ Seventy-seven times, or seventy times seven.
+What did Jesus say from the cross about the people who killed him? ~~ “Father, forgive them”.
+What does parole mean? ~~ Being let out of prison early under certain conditions.
+What is a life sentence? ~~ The longest prison sentence that a judge can give.
+What does “abolish” mean? ~~ To end something by law.
+Which charity campaigns against the death penalty? ~~ Amnesty International.
+What does “an eye for an eye” support? ~~ Retribution that matches the crime.
+Which aim of punishment do most Christians think matters most? ~~ Reformation.
+Why do many Christians oppose corporal punishment? ~~ It harms a person and does not teach love.
+What does Islam teach about forgiveness after a murder? ~~ The victim's family may forgive or accept money.
+What do Buddhists say about punishment? ~~ It should be done with compassion and help people to change.
+
+## F.1
+What is the difference between prejudice and discrimination? ~~ Prejudice is an unfair thought or attitude. Discrimination is unfair treatment.
+Give quotations for equality. ~~ “God created mankind in his own image” (Genesis 1:27). “You are all one in Christ Jesus” (Galatians 3:28).
+What does Islam teach about racial equality? ~~ Muhammad said in his last sermon that no race is better than another. Hajj shows this.
+Who worked against racism because of their faith? ~~ Martin Luther King (USA), Desmond Tutu (South Africa) and Rosa Parks (USA).
+What is the Universal Declaration of Human Rights? ~~ A list of rights for all people, agreed by the United Nations in 1948. Article 18 is about freedom of religion.
+What does freedom of religion mean? ~~ The right to follow a religion, change it, or have none. The Qur'an says that there is no compulsion in religion.
+What is censorship? ~~ Limiting what people can say, see or read. Some say that it protects people. Others say that it takes away freedom.
+What are human rights? ~~ Basic rights and freedoms that all people should have.
+What is prejudice? ~~ Judging someone unfairly before you know them.
+What is discrimination? ~~ Treating someone unfairly because of who they are.
+What is racism? ~~ Prejudice or unfair treatment because of race.
+What is equality? ~~ Everyone being treated as having the same value.
+What is freedom of religion? ~~ The right to follow any religion or none.
+What is freedom of expression? ~~ The right to say what you think.
+What does “tolerance” mean? ~~ Respecting people who have different views.
+What is social justice? ~~ Making society fair for everyone.
+What document did the United Nations agree in 1948? ~~ The Universal Declaration of Human Rights.
+What is a responsibility? ~~ A duty that you have to others.
+Which Christian leader fought racism in the USA? ~~ Martin Luther King.
+What is a stereotype? ~~ A fixed, simple idea about a group of people.
+What does the Equality Act (2010) do? ~~ Protects people in Britain from discrimination.
+What does “status” mean? ~~ A person's position in society.
+What is a disability? ~~ A condition that limits what a person can do.
+What is extremism? ~~ Holding very strong views that may support violence.
+What was apartheid? ~~ A system that kept races apart in South Africa.
+What does “persecution” mean? ~~ Treating people badly over time because of their beliefs or race.
+What does Genesis 1:27 say that supports human rights? ~~ God made people in his own image.
+What does Galatians 3:28 teach? ~~ All people are one in Christ Jesus.
+What did Muhammad teach in his last sermon? ~~ An Arab is not better than a non-Arab.
+How does Hajj show racial equality? ~~ People of every race wear the same simple clothes and worship together.
+
+## F.2
+Absolute or relative poverty? ~~ Absolute: not having basic needs, such as food and water. Relative: having much less than others in your society.
+Give a Bible quotation about money. ~~ “The love of money is a root of all kinds of evil” (1 Timothy 6:10).
+What does Islam teach about wealth? ~~ It is a gift from God. Muslims pay Zakah (2.5%), give sadaqah, and must not charge interest (riba).
+Emergency or long-term aid? ~~ Emergency: food, water and shelter after a disaster. Long-term: schools, wells and training so that people can support themselves.
+What is people-trafficking? ~~ Moving people illegally, often by force or lies, to make money out of them.
+What is fair trade? ~~ Trade in which farmers and workers are paid a fair price and have safe conditions.
+Name religious charities that fight poverty. ~~ Christian Aid, CAFOD, Tearfund, Islamic Relief, Muslim Aid and Khalsa Aid.
+What is poverty? ~~ Not having enough money for basic needs.
+What is wealth? ~~ Having a lot of money or possessions.
+What is absolute poverty? ~~ Not having basic needs such as food and clean water.
+What is relative poverty? ~~ Having much less than most people in your society.
+What is charity? ~~ Giving help to people in need.
+What is exploitation? ~~ Using people unfairly for your own gain.
+What is a loan? ~~ Money that has to be paid back.
+What is excessive interest? ~~ Charging far too much for borrowing money.
+What is emergency aid? ~~ Help given at once after a disaster.
+What is long-term aid? ~~ Help that lets people support themselves in the future.
+What is the minimum wage? ~~ The lowest pay that is allowed by law.
+What is debt? ~~ Money that is owed.
+What is gambling? ~~ Risking money in the hope of winning more.
+What is a tithe? ~~ One tenth of a person's income given to God.
+What is unemployment? ~~ Not having a job.
+What does “justice” mean when we talk about wealth? ~~ Sharing resources fairly.
+What does the Bible say is a root of all kinds of evil? ~~ The love of money.
+What did Jesus say about rich people entering heaven? ~~ It is easier for a camel to go through the eye of a needle.
+What did Jesus tell the rich young man to do? ~~ Sell what he had and give to the poor.
+What is the message of the parable of the Rich Man and Lazarus? ~~ Rich people who ignore the poor will be judged.
+What does the parable of the Talents teach? ~~ Use well what God has given you.
+How should Christians see wealth? ~~ As a gift from God to be used well.
+What do Muslims give each year to help the poor? ~~ Zakah, 2.5% of their savings.
+
+## GH.1
+What happened at the baptism of Jesus? ~~ John baptised him in the Jordan. Heaven opened, the Spirit came like a dove and a voice said “You are my Son, whom I love” (Mark 1:9–11).
+What does the healing of the paralysed man show? ~~ Jesus has authority to forgive sins, which only God can do (Mark 2:1–12).
+What happened at Caesarea Philippi? ~~ Peter said “You are the Messiah”. Jesus then said that the Son of Man must suffer and die (Mark 8:27–33).
+What happened at the Transfiguration? ~~ Jesus shone white on a mountain with Elijah and Moses. A voice said “This is my Son” (Mark 9:2–9).
+Titles for Jesus in Mark? ~~ Son of Man, Son of God, Messiah (Christ), Son of David.
+Say the last events in Mark in order. ~~ Entry to Jerusalem, Last Supper, Gethsemane, trial by the council, trial by Pilate, crucifixion, burial, empty tomb.
+What did Jesus say at the Last Supper? ~~ “This is my body … This is my blood of the covenant, which is poured out for many” (Mark 14:22–24).
+Who prepared the way for Jesus? ~~ John the Baptist.
+What came down on Jesus like a dove at his baptism? ~~ The Holy Spirit.
+How long was Jesus in the wilderness? ~~ Forty days.
+How did friends bring the paralysed man to Jesus? ~~ They let him down through the roof.
+Whose daughter did Jesus raise from the dead? ~~ Jairus's.
+How many people did Jesus feed with five loaves and two fish? ~~ Five thousand.
+Where did Peter say “You are the Messiah”? ~~ Caesarea Philippi.
+What happened to Jesus at the Transfiguration? ~~ His clothes became dazzling white.
+What was wrong with Bartimaeus? ~~ He was blind.
+What did Jesus ride when he entered Jerusalem? ~~ A colt (young donkey).
+What did Jesus share with his disciples at the Last Supper? ~~ Bread and wine.
+Where did Jesus pray before he was arrested? ~~ Gethsemane.
+Who betrayed Jesus? ~~ Judas Iscariot.
+Which Roman governor ordered the crucifixion? ~~ Pontius Pilate.
+Which prisoner was set free instead of Jesus? ~~ Barabbas.
+Who was made to help carry the cross? ~~ Simon of Cyrene.
+What did the Roman centurion say when Jesus died? ~~ “Surely this man was the Son of God!”.
+Who gave a tomb for the body of Jesus? ~~ Joseph of Arimathea.
+Who found that the tomb was empty? ~~ Three women.
+What did John the Baptist wear? ~~ Clothes made of camel's hair.
+What did the voice from heaven say at the baptism? ~~ “You are my Son, whom I love”.
+What did Jesus first say to the paralysed man? ~~ “Son, your sins are forgiven”.
+Why were the teachers of the law angry about this? ~~ They believed that only God can forgive sins.
+
+## GH.2
+What do the parables of the Kingdom teach? ~~ Sower: people respond in different ways. Growing Seed: God makes it grow. Mustard Seed: small beginnings, great results.
+What is the greatest commandment in Mark 12? ~~ Love God with all your heart, soul, mind and strength. The second is to love your neighbour as yourself.
+Which rejected people did Jesus help? ~~ The man with leprosy, Levi, the Greek woman's daughter, the boy with an evil spirit, the widow and the woman at Bethany.
+What does the story of the rich man teach? ~~ Wealth can stand between a person and God. “All things are possible with God” (Mark 10:27).
+What does Mark 8:34 say about discipleship? ~~ “Whoever wants to be my disciple must deny themselves and take up their cross and follow me.”
+What did Peter do after Jesus was arrested? ~~ He said three times that he did not know Jesus. When the cock crowed, he wept (Mark 14:66–72).
+What is the commission in Mark 16? ~~ “Go into all the world and preach the gospel to all creation.” Then Jesus was taken up into heaven.
+What is the Kingdom of God? ~~ God's rule in people's lives and in the world to come.
+What is a parable? ~~ A story with a deeper meaning.
+Which small seed grows into a large plant in Jesus's parable? ~~ A mustard seed.
+What did Jesus say about little children? ~~ “Let the little children come to me”.
+What did Jesus tell the rich man to do? ~~ Sell everything and give to the poor.
+What is the greatest commandment? ~~ Love God with all your heart, soul, mind and strength.
+What is the second greatest commandment? ~~ Love your neighbour as yourself.
+What illness did the man have who said “If you are willing, you can make me clean”? ~~ Leprosy.
+What job did Levi do? ~~ Tax collector.
+What did the poor widow put in the Temple treasury? ~~ Two small coins.
+What did the woman at Bethany pour on Jesus's head? ~~ Expensive perfume.
+What were the first disciples' jobs? ~~ Fishermen.
+Who were the first two disciples whom Jesus called? ~~ Simon Peter and Andrew.
+What did Jesus say that the first disciples would become? ~~ Fishers of people.
+How many disciples did Jesus choose as his close group? ~~ Twelve.
+How many times did Peter say that he did not know Jesus? ~~ Three.
+What did a disciple have to take up, according to Jesus? ~~ Their cross.
+What does “discipleship” mean? ~~ Following Jesus and learning from him.
+What did the woman who had been bleeding for twelve years touch? ~~ Jesus's cloak.
+What happened to the seed that fell on the path? ~~ Birds came and ate it.
+What does the seed among thorns stand for? ~~ People who let worries and wealth push God out.
+What does the seed on good soil stand for? ~~ People who hear the word, accept it and act on it.
+What does the parable of the Growing Seed teach? ~~ God's Kingdom grows by his power, even when people do not see how.

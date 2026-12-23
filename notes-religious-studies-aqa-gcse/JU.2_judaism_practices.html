@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA JU.2 — Judaism: Practices</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>JU.2 Judaism: Practices</h1>
+<p class="spec-ref">AQA GCSE Religious Studies (8062) &mdash; Paper 1: The study of religions</p>
+
+<h2>What this topic covers</h2>
+
+<p>How Jews <strong>worship</strong>, how they keep <strong>Shabbat</strong> and <strong>kosher</strong>, the main <strong>rites of passage</strong> and the <strong>festivals</strong>.</p>
+
+<h2>1. The synagogue</h2>
+
+<table>
+    <tr><th>Feature</th><th>What it is</th></tr>
+    <tr><td><strong>Ark</strong> (Aron Hakodesh)</td><td>Holds the Torah scrolls. It faces Jerusalem</td></tr>
+    <tr><td><strong>Bimah</strong></td><td>The platform where the Torah is read</td></tr>
+    <tr><td><strong>Ner tamid</strong></td><td>A light that never goes out. God is always present</td></tr>
+</table>
+
+<p>It is a place of <strong>prayer, study and community</strong>.</p>
+
+<table>
+    <tr><th><strong>Orthodox</strong></th><th><strong>Reform</strong></th></tr>
+    <tr><td>Services in <strong>Hebrew</strong></td><td>Hebrew and <strong>English</strong></td></tr>
+    <tr><td>Men and women sit <strong>apart</strong></td><td>Families sit <strong>together</strong></td></tr>
+    <tr><td>Only men are rabbis</td><td><strong>Women</strong> can be rabbis</td></tr>
+    <tr><td>No instruments on Shabbat</td><td>Music may be used</td></tr>
+</table>
+
+<h2>2. Prayer</h2>
+
+<ul>
+    <li>The <strong>Shema</strong>: said morning and evening.</li>
+    <li>The <strong>Amidah</strong>: the standing prayer, said facing Jerusalem.</li>
+    <li>A <strong>minyan</strong> (ten adults; ten men for Orthodox Jews) is needed for some prayers.</li>
+    <li>For prayer many men wear a <strong>kippah</strong> (cap), <strong>tallit</strong> (shawl) and, on weekdays, <strong>tefillin</strong> (leather boxes).</li>
+</ul>
+
+<h2>3. Shabbat</h2>
+
+<p>From sunset on <strong>Friday</strong> to nightfall on <strong>Saturday</strong>. Jews rest because God rested on the seventh day.</p>
+
+<ul>
+    <li><strong>At home</strong>: candles are lit, wine is blessed (<strong>Kiddush</strong>), <strong>challah</strong> bread is shared.</li>
+    <li><strong>In the synagogue</strong>: the Torah scroll is carried round and read.</li>
+    <li><strong>Orthodox</strong> Jews do not drive, cook or use switches. Many <strong>Reform</strong> Jews are less strict.</li>
+</ul>
+
+<div class="definition">
+    “Remember the Sabbath day by keeping it holy.” (Exodus 20:8)
+</div>
+
+<h2>4. Food laws</h2>
+
+<p><strong>Kosher</strong> food is allowed. <strong>Trefah</strong> food is not.</p>
+
+<ul>
+    <li>Meat must come from animals with <strong>split hooves</strong> that <strong>chew the cud</strong>. No pork.</li>
+    <li>Fish must have <strong>fins and scales</strong>. No shellfish.</li>
+    <li><strong>Meat and milk</strong> are kept apart.</li>
+    <li>Animals must be killed by a trained person, and the blood is removed.</li>
+</ul>
+
+<h2>5. Rites of passage</h2>
+
+<table>
+    <tr><th>Event</th><th>What happens</th></tr>
+    <tr><td><strong>Brit Milah</strong></td><td>A boy is circumcised at <strong>8 days</strong>. It is the sign of the covenant</td></tr>
+    <tr><td><strong>Bar/Bat Mitzvah</strong></td><td>At <strong>13</strong> (boys) or <strong>12 or 13</strong> (girls) they become responsible for the mitzvot. They read from the Torah</td></tr>
+    <tr><td><strong>Marriage</strong></td><td>Under the <strong>chuppah</strong>. The <strong>ketubah</strong> is signed and a glass is broken</td></tr>
+    <tr><td><strong>Death</strong></td><td>A quick burial, then <strong>shiva</strong>: seven days of mourning. <strong>Kaddish</strong> is said</td></tr>
+</table>
+
+<h2>6. Festivals</h2>
+
+<table>
+    <tr><th>Festival</th><th>Meaning</th><th>What people do</th></tr>
+    <tr><td><strong>Rosh Hashanah</strong></td><td>New Year. God judges people</td><td>The <strong>shofar</strong> is blown; apples and honey</td></tr>
+    <tr><td><strong>Yom Kippur</strong></td><td>Day of Atonement</td><td>A <strong>25-hour fast</strong>, prayer all day, asking for forgiveness</td></tr>
+    <tr><td><strong>Pesach</strong></td><td>The escape from <strong>Egypt</strong></td><td>No yeast; the <strong>Seder</strong> meal; the <strong>Haggadah</strong> is read</td></tr>
+</table>
+
+<p><strong>On the Seder plate:</strong> bitter herbs (slavery), charoset (the cement), a lamb bone (the sacrifice), parsley in salt water (tears).</p>
+
+<div class="exam-tip">For “explain” questions, always link the <strong>action</strong> to its <strong>meaning</strong>: “They eat bitter herbs <strong>because</strong> …”.</div>
+
+<h2>7. How AQA asks about this</h2>
+
+<p>Each part of the exam has the same five questions, worth <strong>24 marks</strong>.</p>
+
+<table>
+    <tr><th>Marks</th><th>Question</th><th>What to do</th></tr>
+    <tr><td>1</td><td>Multiple choice</td><td>Choose one answer</td></tr>
+    <tr><td>1</td><td>Give one …</td><td>One short fact</td></tr>
+    <tr><td>4</td><td>Explain two …</td><td>Two points. Develop each one</td></tr>
+    <tr><td>6</td><td>Explain two … with sacred writings</td><td>Two developed points, and name and use a source</td></tr>
+    <tr><td>12</td><td>Evaluate this statement</td><td>Arguments on both sides and a justified conclusion</td></tr>
+</table>
+
+<div class="exam-tip">These question types were new in 2026. Older papers use 1, 2, 4, 5 and 12 marks, but the content is the same.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare Orthodox and Reform services?</li>
+    <li>Can you explain three kosher rules?</li>
+    <li>Can you explain what four foods on the Seder plate mean?</li>
+</ul>
+
+</div>
+</body>
+</html>

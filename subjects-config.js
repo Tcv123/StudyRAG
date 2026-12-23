@@ -22,6 +22,7 @@
     { name: 'History',             emoji: '📜' },
     { name: 'Psychology',          emoji: '🧠' },
     { name: 'Sociology',           emoji: '👥' },
+    { name: 'Religious Studies',   emoji: '🕊️' },
     { name: 'French',              emoji: '🇫🇷' },
     { name: 'German',              emoji: '🇩🇪' },
     { name: 'Spanish',             emoji: '🇪🇸' },
@@ -53,6 +54,8 @@
     // Only Edexcel (9BS0) is built. Add a board here when its content exists,
     // or students can pick a board whose diagnostics and notes are empty.
     'Business Studies':    ['Edexcel'],
+    // GCSE only. AQA is A (8062), Edexcel is B (1RB0), OCR is J625, Eduqas is C120 Route A.
+    'Religious Studies':   ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     // Eduqas does not offer GCSE French, German or Spanish in England.
     'French':              ['AQA', 'Edexcel'],
     'German':              ['AQA', 'Edexcel'],
@@ -91,7 +94,7 @@
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
   // Computer Science, English Language, English Literature, History,
-  // French, German, Spanish.
+  // Religious Studies, French, German, Spanish.
   const comingSoonGcse = [];
 
   // Despite the name (kept for existing callers), this checks the list for
@@ -102,8 +105,8 @@
   }
 
   // Subject set restricted to GCSE. Further Maths and Economics are not
-  // offered at GCSE on this platform; English Literature and the
-  // MFL subjects are GCSE-only for now (no A-Level content yet).
+  // offered at GCSE on this platform; English Literature, Religious
+  // Studies and the MFL subjects are GCSE-only for now (no A-Level content yet).
   const gcseSubjectNames = [
     'Mathematics',
     'Physics',
@@ -115,6 +118,7 @@
     'English Literature',
     'English Language',
     'History',
+    'Religious Studies',
     'French',
     'German',
     'Spanish',
@@ -124,6 +128,7 @@
   const gcseOnlySubjectNames = [
     'Combined Science',
     'English Literature',
+    'Religious Studies',
     'French',
     'German',
     'Spanish',

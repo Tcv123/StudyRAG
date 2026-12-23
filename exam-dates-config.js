@@ -198,6 +198,28 @@ const EXAM_DATES = {
     { paper: 'Paper 3 — Reading', date: '2027-05-18', time: 'PM', duration: '45m F / 1h H' },
     { paper: 'Paper 4 — Writing', date: '2027-05-20', time: 'PM', duration: '1h 15m F / 1h 20m H' },
   ],
+  // Eduqas GCSE Religious Studies C120 Route A, from Eduqas's final June 2027 timetable.
+  'Religious Studies_Eduqas|gcse': [
+    { paper: 'Component 1 — Religious, Philosophical and Ethical Studies', date: '2027-05-13', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Study of Christianity', date: '2027-05-21', time: 'AM', duration: '1h' },
+    { paper: 'Component 3 — Study of a World Faith', date: '2027-06-07', time: 'AM', duration: '1h' },
+  ],
+  // OCR GCSE Religious Studies J625, from OCR's final June 2027 timetable. Students take two of papers 01 to 05 and one of papers 06 to 10.
+  'Religious Studies_OCR|gcse': [
+    { paper: 'Papers 01 to 05 — Beliefs, Teachings and Practices (two religions, 1h each)', date: '2027-05-13', time: 'AM', duration: '2h' },
+    { paper: 'Papers 06 to 10 — Religion, Philosophy and Ethics in the Modern World', date: '2027-05-21', time: 'AM', duration: '2h' },
+  ],
+  // Edexcel GCSE Religious Studies B 1RB0, from Pearson's June 2027 final timetable. Students take two of the three papers.
+  'Religious Studies_Edexcel|gcse': [
+    { paper: 'Paper 1 — Religion and Ethics', date: '2027-05-13', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Religion, Peace and Conflict', date: '2027-05-21', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 3 — Religion, Philosophy and Social Justice', date: '2027-06-07', time: 'AM', duration: '1h 45m' },
+  ],
+  // AQA GCSE Religious Studies A 8062, from AQA's key-dates page for June 2027.
+  'Religious Studies_AQA|gcse': [
+    { paper: 'Paper 1 — The Study of Religions', date: '2027-05-13', time: 'AM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Thematic Studies', date: '2027-05-21', time: 'AM', duration: '1h 45m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
