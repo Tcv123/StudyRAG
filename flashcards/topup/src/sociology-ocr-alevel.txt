@@ -1,0 +1,195 @@
+deck: Sociology|OCR|alevel
+# OCR A-level Sociology (H580).
+# Made by scripts/build-course.js from scripts/courses/sociology-ocr-alevel/.
+
+## 1.1
+What is "culture"? ~~ The shared way of life of a group or society.
+What are "norms"? ~~ Rules about how to behave in a situation.
+What are "values"? ~~ General beliefs about what is right and worthwhile.
+What is a "role"? ~~ The behaviour expected of a person in a position.
+What is "socialisation"? ~~ Learning the culture of the society that we live in.
+What is "primary socialisation"? ~~ Early learning, mainly in the family.
+What is "folk culture"? ~~ Traditional culture passed down in local communities.
+What is "high culture"? ~~ Culture seen as superior, such as opera and ballet.
+What is "mass culture"? ~~ Standardised products made by companies for large audiences.
+What is a "subculture"? ~~ A smaller group with some of its own norms and values.
+What is "global culture"? ~~ Cultural products and ideas shared across the world.
+What is "social control"? ~~ The ways in which society makes people follow its rules.
+Which is an example of formal social control? ~~ The police.
+What is the "hidden curriculum"? ~~ Lessons learned without being openly taught.
+What is "informal social control"? ~~ Control through everyday reactions such as praise or teasing.
+What is a "sanction"? ~~ A reward or punishment that encourages people to conform.
+What is "cultural diversity"? ~~ Differences between and within cultures.
+What is "consumer culture"? ~~ A culture in which buying goods is central to life.
+What does "nurture" mean in the nature and nurture debate? ~~ The influence of upbringing and society.
+What do feral children show about human behaviour? ~~ Much of it has to be learned from other people.
+How do functionalists see socialisation? ~~ It passes on shared values and keeps society stable.
+How do Marxists see socialisation? ~~ It passes on ideology that supports capitalism.
+What did Adorno and the Frankfurt School say about mass culture? ~~ It makes people passive and creates false needs.
+What do postmodernists say about high and popular culture? ~~ The line between them has become blurred.
+How did Oakley say that parents socialise gender? ~~ Manipulation, canalisation, verbal appellation and different activities.
+What does "canalisation" mean in Oakley's work? ~~ Guiding children towards certain toys and objects.
+What does it mean to say that norms are "relative"? ~~ They differ between societies and over time.
+How does the peer group encourage conformity? ~~ Members fear being left out or mocked.
+How may the workplace resocialise adults? ~~ New staff learn its rules, dress and ways of behaving.
+What is "canteen culture", in studies of the police? ~~ Values that officers pick up informally from colleagues.
+
+## 1.2
+What is "identity"? ~~ How we see ourselves and how others see us.
+What is a "hybrid identity"? ~~ One that mixes two or more cultures.
+What is "ethnicity"? ~~ Shared culture, such as language, history or religion.
+What is "gender"? ~~ Social and cultural ideas about being male or female.
+What is a "nation"? ~~ A group with a sense of shared history and identity.
+What is "conspicuous consumption"? ~~ Buying goods to show off wealth and status.
+What did Mead mean by the "me"? ~~ The part of the self that sees itself as others do.
+What does "stigma" mean? ~~ A mark of disgrace that spoils a person's identity.
+What is "hegemonic masculinity"? ~~ The dominant ideal of being a "real man".
+What does it mean to say that identity is "socially constructed"? ~~ It is shaped by society and not fixed at birth.
+What is a "primary identity", according to Jenkins? ~~ One formed early in life, such as gender.
+What is a "secondary identity"? ~~ One gained later in life, such as an occupation.
+What is "nationality"? ~~ Belonging to a particular nation, often as a citizen.
+What is "sexuality"? ~~ A person's sexual orientation and desires.
+What does "white mask" mean in work on ethnic identity? ~~ Playing down one's ethnicity in order to fit in.
+What is "ascribed" status? ~~ A position that you are born into.
+What is "youth" as a stage of life? ~~ The time between childhood and adulthood.
+What is a "New Man"? ~~ A man who is caring and shares domestic work.
+What is an "impairment"? ~~ A physical or mental condition that limits a person.
+What does "intersect" mean when used of identities? ~~ They overlap and affect one another.
+What did Goffman mean by "mortification of the self"? ~~ An institution strips away a person's old identity.
+Which writer called national groups "imagined communities"? ~~ Benedict Anderson.
+Why are nations "imagined", in this view? ~~ Members feel a bond with people whom they will never meet.
+What did Hall say about cultural identity in a global age? ~~ It is fragmented and always in the process of change.
+What did Bourdieu link with class identity? ~~ Taste in food, music and leisure.
+What did Savage find about how people talk about class in Manchester? ~~ They were aware of class but unwilling to claim it for themselves.
+What does Gilroy's idea of the "Black Atlantic" describe? ~~ A shared Black culture formed across several continents.
+What did Back find among young people on two London estates? ~~ New mixed identities that borrowed from several cultures.
+How do Clarke and Critcher see leisure? ~~ It is shaped by capitalism and by class.
+What does "postmodern identity" mean, according to Bradley? ~~ Identity has become more fluid and people have several.
+
+## FR.1
+What is a "household"? ~~ One person or a group who live together.
+What is a "nuclear family"? ~~ Two parents and their dependent children.
+What is an "extended family"? ~~ A family that includes kin beyond parents and children.
+What is a "reconstituted family"? ~~ A stepfamily formed by a new partnership.
+What does "cohabitation" mean? ~~ Living together as a couple without being married.
+Which functionalist said that the family has four essential functions? ~~ G. P. Murdock.
+What are Murdock's four functions of the family? ~~ Sexual, reproductive, economic, educational.
+Which two functions did Parsons call "irreducible"? ~~ Primary socialisation and stabilising adult personalities.
+What is the "birth rate"? ~~ Live births per thousand people per year.
+What is the "total fertility rate"? ~~ The average number of children women will have.
+What is "net migration"? ~~ The difference between immigration and emigration.
+Which law made divorce possible after "irretrievable breakdown"? ~~ The Divorce Reform Act 1969.
+What does "family diversity" mean? ~~ A range of different family types in society.
+What is a "lone-parent family"? ~~ One parent living with dependent children.
+What is the "cereal packet" family? ~~ An image of an ideal nuclear family used in adverts.
+Who used the phrase "cereal packet image of the family"? ~~ Edmund Leach.
+What is a "family of choice"? ~~ A network of people treated as family without blood ties.
+What is "serial monogamy"? ~~ Having one partner after another over a lifetime.
+What is a "single-person household"? ~~ One person living alone.
+What did Parsons say that industrial society needed? ~~ A mobile workforce, which suits the nuclear family.
+Which evidence challenges Parsons' view of the pre-industrial family? ~~ Laslett found that most English households were nuclear.
+How did Engels explain the monogamous nuclear family? ~~ Men needed to be sure that heirs were their own.
+What ideological function did Zaretsky say that the family performs? ~~ It seems to be a haven from work under capitalism.
+How do Marxists see the family and consumption? ~~ Advertisers target families and use children's "pester power".
+What is Smart's "personal life perspective" known for? ~~ Seeing friends, pets and even the dead as part of family life.
+Which reason best explains the long-term fall in the birth rate? ~~ Changes in the position of women.
+What did Tranter say caused most of the fall in the death rate up to 1970? ~~ Fewer deaths from infectious diseases.
+What does Giddens mean by a "pure relationship"? ~~ One that lasts only as long as both partners' needs are met.
+What does Beck call the new, less stable family? ~~ The negotiated family.
+Which five types of diversity did the Rapoports describe? ~~ Organisational, cultural, class, life-course and cohort.
+
+## FR.2
+What is a "symmetrical family"? ~~ One in which roles are more equal and similar.
+What are "segregated conjugal roles"? ~~ Clear separation between husband's and wife's tasks.
+What is the "dual burden"? ~~ Paid work plus unpaid housework.
+What does the "triple shift" add to the dual burden? ~~ Emotional work.
+What does "life expectancy" mean? ~~ How long a person can expect to live on average.
+What is the "dependency ratio"? ~~ The size of the non-working population compared with the working one.
+What is a "beanpole family"? ~~ A family that is long and thin, with few people in each generation.
+What is the "domestic division of labour"? ~~ How housework and childcare are shared in the home.
+What is the "expressive role" in Parsons' theory? ~~ Caring and giving emotional support.
+What is the "instrumental role" in Parsons' theory? ~~ Being the main earner for the family.
+What is a "child-centred" family? ~~ One that puts its children's needs first.
+What is the "dark side of the family"? ~~ Abuse and harm that happen inside families.
+What is "coercive control"? ~~ A pattern of threats and rules that limits a partner.
+What is the "sandwich generation"? ~~ Adults who care for both children and ageing parents.
+What does "conjugal roles" mean? ~~ The parts played by husband and wife, or by partners.
+What are "joint conjugal roles"? ~~ Partners share housework, childcare and leisure.
+What is "emotion work"? ~~ Managing feelings and keeping family members happy.
+Who wrote about the "triple shift"? ~~ Duncombe and Marsden.
+Who described the "symmetrical family"? ~~ Young and Willmott.
+What does "socially constructed" mean when used of childhood? ~~ Ideas about childhood differ between times and places.
+What do Marxist feminists such as Ansley say about wives? ~~ They are "takers of shit" who absorb workers' anger.
+What does radical feminist Germaine Greer suggest? ~~ All-female "matrilocal" households.
+What did Oakley criticise in Young and Willmott's work? ~~ "Helping" once a week is not evidence of equality.
+What did Gershuny argue about women in paid work? ~~ Couples share housework more equally when the wife works full time.
+What did Pahl and Vogler find about money in couples? ~~ Pooling is common, but men usually make the major decisions.
+What did Dobash and Dobash conclude about domestic violence? ~~ It is often set off when a man feels that his authority is challenged.
+What did Ariès argue about childhood in the Middle Ages? ~~ It did not exist as a separate stage of life.
+What is the "march of progress" view of childhood? ~~ Children's lives have steadily improved over time.
+What did Postman say was causing childhood to disappear? ~~ Television, which shows children the adult world.
+What does Palmer mean by "toxic childhood"? ~~ Rapid change has harmed children's development.
+
+## YS.1
+What is a "subculture"? ~~ A smaller group with some of its own norms and values.
+What is "youth culture"? ~~ Shared norms, values and tastes of young people.
+What is a "generation gap"? ~~ Differences in outlook between young people and adults.
+What is a "spectacular" youth subculture? ~~ One with a striking style that is easy to notice.
+What does CCCS stand for? ~~ Centre for Contemporary Cultural Studies.
+What does "resistance through rituals" mean? ~~ Using style and behaviour to oppose the ruling class.
+What is "bricolage"? ~~ Giving new meanings to everyday objects by combining them.
+Who wrote about punk style and bricolage? ~~ Dick Hebdige.
+What does "incorporation" mean in work on subcultures? ~~ Business takes over a style and sells it to everyone.
+What is "bedroom culture"? ~~ Girls spending time together at home with music and magazines.
+Who wrote about girls and bedroom culture? ~~ McRobbie and Garber.
+What is a "neo-tribe"? ~~ A loose, short-lived group based on shared taste.
+Who is linked with the idea of neo-tribes? ~~ Michel Maffesoli.
+What is "subcultural capital"? ~~ Knowledge and style that give status within a group.
+Who studied subcultural capital among clubbers? ~~ Sarah Thornton.
+What did Abrams call young people in 1959? ~~ A new group of consumers.
+What is a "hybrid" youth subculture? ~~ One that mixes styles from different cultures.
+Which music style is linked with Jamaican culture and Rastafari? ~~ Reggae.
+How did Parsons see youth culture? ~~ As a bridge between childhood in the family and adult life.
+What did Eisenstadt say that youth culture offers? ~~ A safety valve and a place to deal with anxiety.
+What is the main functionalist claim about youth culture? ~~ It helps to integrate young people into society.
+How did Phil Cohen explain skinheads in East London? ~~ They tried to recover a working-class community that was being lost.
+Why did the CCCS call subcultural solutions "magical"? ~~ They solved problems only in a symbolic way, not in real life.
+What did Jefferson say about the Teddy boys' Edwardian jackets? ~~ They borrowed upper-class style to claim status.
+What did the skinheads' boots and braces stand for, in the CCCS view? ~~ An exaggerated form of traditional working-class dress.
+Which criticism did McRobbie and Garber make of early subcultural studies? ~~ They left girls out or showed them only as girlfriends.
+What did Hebdige say about black style and white youth? ~~ White subcultures borrowed from Black music and style.
+How do postmodernists see youth groups today? ~~ Fluid, with people moving between styles.
+What did Bennett find among clubbers in Newcastle? ~~ Groups formed loosely around music, with little link to class.
+What does Polhemus mean by a "supermarket of style"? ~~ Young people pick and mix from many past and present styles.
+
+## YS.2
+What is "status frustration"? ~~ Anger at failing to gain respect from society.
+Who wrote about three types of deviant subculture? ~~ Cloward and Ohlin.
+What is a "moral panic"? ~~ An exaggerated reaction to a group seen as a threat.
+What is a "folk devil"? ~~ A group blamed as a threat to society's values.
+Who studied the moral panic about mods and rockers? ~~ Stanley Cohen.
+What is a "pupil subculture"? ~~ A group of pupils who share values and behaviour.
+What is an "anti-school subculture"? ~~ Pupils who gain status by breaking school rules.
+What did Willis call the group of boys that he studied? ~~ The lads.
+What was the title of Willis's 1977 study? ~~ Learning to Labour.
+What is a "delinquent"? ~~ A young person who breaks the law or social rules.
+What is a "gang", in most sociological definitions? ~~ A lasting group with an identity that is linked with crime.
+What are "focal concerns", in Miller's theory? ~~ Values that are central to lower-class culture.
+Who wrote about the "focal concerns" of the lower class? ~~ Walter Miller.
+What does "drift" mean in Matza's work? ~~ Moving in and out of delinquency without commitment.
+What is "deviance amplification"? ~~ An increase in deviance caused by the reaction to it.
+Which two youth groups clashed at Clacton in 1964? ~~ Mods and rockers.
+What are "techniques of neutralisation"? ~~ Excuses that offenders use to reduce guilt.
+What is an "anti-social behaviour order" an example of? ~~ A formal measure to control young people's behaviour.
+What are "ladettes"? ~~ Young women who act in ways linked with "lads".
+How does Cohen's theory differ from Merton's? ~~ He explains group crime that brings no money.
+Which subculture forms where there is an adult criminal network? ~~ Criminal.
+What did Stanley Cohen's study of mods and rockers show? ~~ Reaction by the media and police can increase deviance.
+How do Willis's findings differ from Bowles and Gintis's? ~~ The lads saw through school and resisted it.
+Why did the lads' behaviour end up helping capitalism? ~~ It led them into unskilled manual jobs.
+What did Lacey find about boys in the top stream of Hightown Grammar? ~~ They tended to join a pro-school subculture.
+How does Miller's theory differ from Albert Cohen's? ~~ Miller sees lower-class values as separate, not as a reaction.
+What did Matza mean by "subterranean values"? ~~ Hidden values, such as thrill-seeking, that most people share.
+Which groups did Mac an Ghaill find among boys at school? ~~ Macho lads, academic achievers and new enterprisers.
+What did Harding mean by the "street casino"? ~~ Gang members compete for street capital as if in a game.
+How did Messerschmidt explain gangs? ~~ Boys use them as a way to act out masculinity.

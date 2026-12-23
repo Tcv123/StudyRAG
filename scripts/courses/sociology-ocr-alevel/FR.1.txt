@@ -1,0 +1,48 @@
+# Family Diversity
+## green
+@sociology-aqa-alevel/3.2.2.green 1-8,13,14,15,18,19
+What does "family diversity" mean? | A range of different family types in society | A large number of children in each family | A rise in the number of families in cities | A disagreement between members of a family
+What is a "lone-parent family"? | One parent living with dependent children | One child who lives with both of the parents | One adult who lives alone without children | One parent whose children have all left home
+What is the "cereal packet" family? | An image of an ideal nuclear family used in adverts | A family that can't afford to buy a cooked breakfast | A family in which all of the members eat at different times | A survey of the food that is bought by family households
+Who used the phrase "cereal packet image of the family"? | Edmund Leach | G. P. Murdock | Friedrich Engels | Judith Stacey
+What is a "family of choice"? | A network of people treated as family without blood ties | A family in which children choose where they want to live | A married couple who have decided not to have any children | A family chosen by the state to look after a foster child
+What is "serial monogamy"? | Having one partner after another over a lifetime | Having two or more partners at the same time | Having the same partner from youth to old age | Having no partner at any time during adult life
+What is a "single-person household"? | One person living alone | One person with a child | One adult with parents | One person with lodgers
+## amber
+@sociology-aqa-alevel/3.2.2.amber 1-5,8,17-20
+Which five types of diversity did the Rapoports describe? | Organisational, cultural, class, life-course and cohort | Economic, political, religious, regional and national | Nuclear, extended, beanpole, lone-parent and same-sex | Primary, secondary, formal, informal and institutional
+What does "cohort" diversity mean? | Differences between generations born at different times | Differences between families in the same neighbourhood | Differences between the roles of husbands and wives | Differences between religious and non-religious families
+What does the New Right see as the ideal family? | A married couple with a male earner and their children | A cohabiting couple who both work and share the housework | A network of friends who bring up children as a group | A lone parent who is supported by payments from the state
+What is Chester's "neo-conventional" family? | A nuclear family in which both partners work | A nuclear family in which only the man works | An extended family with three generations at home | A lone-parent family that is supported by benefits
+What did Weeks find about same-sex couples and friends? | They often formed "chosen families" based on friendship | They always lived in the same way as married couples | They had no contact with the families they were born in | They were less likely than others to value commitment
+What did Stacey find about families in Silicon Valley? | Divorce created new "divorce-extended" family networks | Divorce led most women to lose touch with all relatives | Divorce had fallen as people became better educated | Divorce was found only among the richest of families
+Why are there more lone-parent families than in 1970? | Divorce rose and births outside marriage became accepted | Marriage was made illegal for people under the age of 30 | The number of women in paid work fell in every decade | The death rate among parents of young children increased
+How do Beck and Beck-Gernsheim explain family change? | Individualisation means that people make their own choices | Industrialisation means that people need larger families | Secularisation means that people follow religious rules | Globalisation means that people live with their relatives
+What does "life-course" diversity mean? | Family structure changes as people move through life stages | Family structure stays the same from birth to old age | Families live longer in some regions than they do in others | Families of different religions hold different ceremonies
+Which trend has raised the number of "boomerang" young adults? | High housing costs | Cheap mortgages | Early marriage | Falling university entry
+## red
+@sociology-aqa-alevel/3.2.2.red 1-3,5,9,10
+A survey finds that at one moment 40% of people live in a nuclear family. Why may this understate its importance? | Many others have lived or will live in one at some stage | Many others have never lived with any members of a family | Many others live in a nuclear family but call it a household | Many others would like to live alone but can't afford to do so
+Which claim would both the New Right and functionalists accept? | The nuclear family is well suited to raising children | The nuclear family is a cause of women's oppression | The nuclear family is only one of many equal choices | The nuclear family exists to serve capitalist profit
+Which finding most weakens the view that family type alone harms children? | Low income explains much of the gap in children's results | Low income is found only in families that have two parents | High income has no effect on the way that children develop | High income is found in most families with a single parent
+What is the main weakness of postmodern accounts of family diversity? | They overstate choice and play down class, gender and tradition | They overstate tradition and play down the changes since 1970 | They look only at families on low incomes in the largest cities | They look only at laws and leave out what people say and do
+## w-green
+@sociology-aqa-alevel/3.2.2.w-green 1-4
+## w-amber
+@sociology-aqa-alevel/3.2.2.w-amber 1,3
+D12 | sociological explanations of the growth in cohabitation. | Changing values: decline of stigma and of religious influence, so couples can live together before or instead of marriage (secularisation); Women's independence: careers and contraception mean that marriage is not needed for security; Cohabitation as a trial marriage (Coast) or an alternative; Smart and Stevens on types of cohabitation
+E16 | the view that the nuclear family is still the norm in the UK. | For: Chester, neo-conventional family; most children live with two parents at some time; ideology in media (Leach); Against: rise of lone-parent, reconstituted and same-sex families and people living alone; Rapoports: diversity is central; Evaluation: a snapshot misses the life course, but fewer people now see one type as the only right one
+## w-red
+@sociology-aqa-alevel/3.2.2.w-red 1,2
+## practice
+@sociology-aqa-alevel/3.2.2.practice 1,2,5,6,11,12,15,18-20
+D12 | examples of family diversity in the UK. | Organisational: lone-parent, reconstituted or same-sex families, with roles divided in different ways; Cultural: South Asian extended ties (Ballard), or matrifocal families in some Black Caribbean communities (Barrow, Reynolds); Evidence and examples for both
+D12 | reasons for the growth in single-person households. | Ageing: more older people, especially women, outlive a partner; Choice: careers, later marriage, solo living (Klinenberg); Divorce: men often live alone while children stay with mothers
+D12 | ways in which social class may affect family life. | Resources: housing, childcare, holidays and support; Values and ties: working-class families may live closer to kin (Willmott), and middle-class families may use money and long-distance contact; Rapoports on class diversity
+E16 | the view that the decline of marriage is a sign of family breakdown. | New Right: Morgan, cohabitation is less stable; Marriage rates have fallen since the 1970s; Against: people marry later and still value it; remarriage; cohabiting couples are committed; Evaluation: income and age at marriage explain part of the difference in stability
+E16 | the view that lone-parent families are a problem for society. | New Right: Murray, lack of male role model, benefit costs; Against: feminist, stigma and low pay are the problem (Ford and Millar); many result from abuse or bereavement; Leaving conflict can help children; Evaluation: low income explains much of the outcomes
+E16 | the view that ethnic diversity has increased family diversity in the UK. | South Asian, Black Caribbean, Eastern European and mixed families; Ballard, Berthoud's "old-fashioned values" and "modern individualism"; Against: differences within groups; second generation; Evaluation: class and migration history matter too
+F24 | New Right views of family diversity. | Conventional family is natural and best; Lone parents, underclass (Murray); cohabitation (Morgan, Benson); policy support for marriage; Against: feminist, patriarchal; ethnocentric; Chester; Smart: poverty causes breakdown; Somerville; Judgement
+F24 | postmodern views of family diversity. | Stacey, Beck, Giddens: choice, individualisation, pure relationship; Weeks: chosen families; Evidence: law, living alone; Against: Chester, nuclear norm; May, Smart: structures still limit; Class and gender; Judgement
+F24 | feminist views of the nuclear family. | Liberal: Somerville, gradual change; Marxist: unpaid labour, Ansley; Radical: Delphy and Leonard, Greer; Difference feminists; Against: functionalists, Hakim's preference; Neglect of men's role change; Diversity gives alternatives; Judgement
+F24 | the view that family diversity has been exaggerated. | Chester: neo-conventional; Somerville: most people marry and have children; Ideology and aims: many still want a nuclear family; Against: Rapoports, Stacey, statistics on lone parents, living alone, same-sex marriage; Life course; Judgement
