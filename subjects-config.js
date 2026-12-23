@@ -67,6 +67,8 @@
   // "Edexcel IGCSE" is the International GCSE Biology (4BI1) spec — GCSE-level only.
   const gcseOnlyBoards = {
     'Biology': ['Edexcel IGCSE'],
+    // At A-level only AQA is built so far; Eduqas has no A-level History.
+    'History': ['Edexcel', 'OCR A', 'OCR B', 'Eduqas'],
   };
 
   // Boards that are A-Level-only for a given subject (hidden at GCSE).
@@ -101,7 +103,7 @@
   }
 
   // Subject set restricted to GCSE. Further Maths and Economics are not
-  // offered at GCSE on this platform; English Literature, History and the
+  // offered at GCSE on this platform; English Literature and the
   // MFL subjects are GCSE-only for now (no A-Level content yet).
   const gcseSubjectNames = [
     'Mathematics',
@@ -123,7 +125,6 @@
   const gcseOnlySubjectNames = [
     'Combined Science',
     'English Literature',
-    'History',
     'French',
     'German',
     'Spanish',
