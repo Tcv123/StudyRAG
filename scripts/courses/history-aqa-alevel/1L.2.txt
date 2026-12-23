@@ -1,0 +1,47 @@
+# Empire to democracy, 1914-29
+## green
+@history-aqa-alevel/2O.1.green 1,3,5,11,12,13,14,17,19
+@history-aqa-alevel/2O.2.green 1,6,7,11
+What was the Burgfriede of 1914? | A political truce between the parties | A treaty that ended the war in the east | A plan to defeat France in six weeks | A trade deal with neutral countries
+Which two generals ran Germany from 1916? | Hindenburg and Ludendorff | Moltke and Falkenhayn | Seeckt and Groener | Kapp and Lüttwitz
+What was the "Turnip Winter"? | The food shortage of 1916 to 1917 | The first winter in the trenches | The last month before the armistice | The strike of farm workers in 1920
+What was the USPD? | Socialists who left the SPD over the war | Nationalists who wanted land in the east | Catholics who supported the peace treaty | Officers who planned a military coup
+What was the Peace Resolution of July 1917? | A Reichstag vote for peace without gains | An offer by the Kaiser to give up his throne | The treaty signed between Germany and Russia | An Allied plan to divide Germany into zones
+Who became Chancellor in October 1918 and began talks for peace? | Prince Max of Baden | Bethmann Hollweg | Philipp Scheidemann | Friedrich Ebert
+What was the Fatherland Party of 1917? | A mass movement for victory and annexations | A group of soldiers who refused to fight | A Catholic party that wanted peace talks | A workers' party that split from the SPD
+## amber
+Why did the SPD vote for war credits in August 1914? | It believed that Germany was defending itself against Russia | It hoped that war would bring down the monarchy quickly | It had been promised the post of Chancellor by the Kaiser | It wanted land in France for German workers to settle
+How did the British blockade affect Germany? | It cut food and raw materials, and caused hunger | It had little effect, as food came through Russia | It sank most of the German navy within one year | It raised farm output, as no food came from abroad
+Why was the power of Hindenburg and Ludendorff called a "silent dictatorship"? | Army leaders controlled policy without formal office | They ruled in secret after the Kaiser had abdicated | They had closed the Reichstag and all the newspapers | They had been elected but never spoke in public
+What was the Hindenburg Programme of 1916? | A drive to direct industry and labour towards arms | A plan to make peace with Russia and share Poland | A set of reforms to give women and workers the vote | A scheme to give each soldier a farm after the war
+Why did political unity break down by 1917? | Hunger, losses and quarrels over war aims | The death of the Kaiser and a new election | A rise in wages and a shortage of soldiers | The end of the blockade and falling prices
+@history-aqa-alevel/2O.1.amber 1,2,3,6,7,9,10,15,17
+@history-aqa-alevel/2O.2.amber 1,2,3,5,10,17
+## red
+How far did the war cause the revolution of 1918? | Defeat and hunger turned pre-war tensions into revolt | It had no link, as the revolt was planned before 1914 | It was the only cause, as there had been no tension before | It delayed revolt, as the war had made most people richer
+Which best compares Germany's rulers before and after 1918? | The Kaiser had gone, but judges, officers and officials stayed | The Kaiser stayed, but all judges and officers were replaced | Both the Kaiser and the old officials kept their positions | Both the Kaiser and the old officials were put on trial
+What was the most important political effect of the war by 1917? | It moved power to the army and split the left | It gave the Reichstag control of the army | It made the Kaiser more popular than before | It united all of the parties behind peace terms
+Which statement about economic problems between 1914 and 1923 is best supported? | War borrowing began the inflation that the Ruhr crisis finished | Reparations began the inflation, as the war had been paid by tax | The Ruhr crisis began the inflation, and it had ended by June 1923 | Low taxes in the 1920s began the inflation that the army ended
+@history-aqa-alevel/2O.1.red 1,3,4,6,8
+@history-aqa-alevel/2O.2.red 1
+## w-green
+@history-aqa-alevel/2O.1.w-green 1,3
+O4 | effects of the First World War on German civilians. | Food shortages; Rising prices; Women in war work; Loss of family members; Strikes from 1917
+@history-aqa-alevel/2O.2.w-green 4
+## w-amber
+P10 | Explain why the Kaiser lost his throne in November 1918. | Defeat; Hunger; Kiel mutiny; Allied wish to deal with a new government; Army leaders withdrew support
+@history-aqa-alevel/2O.1.w-amber 1,4
+@history-aqa-alevel/2O.2.w-amber 1
+## w-red
+E25 | The First World War was a turning point in German political history in the years 1914 to 1929. | For: end of the monarchy, republic, votes for women, split of the left; Against: elites, army and judges stayed; divisions existed before; Judgement
+X30 | the strength of the Weimar Republic in the years 1919 to 1929. ~ The Republic was a child that nobody wanted. Born from defeat and signed over to its enemies at Versailles, it was tolerated in good times and hated in bad ones. ~ The Republic showed remarkable strength. It survived putsches, invasion and the ruin of its money, and by 1928 its enemies had been reduced to noise at the edges. ~ The fault lay in what was left undone in 1918. A democracy that kept the Kaiser's generals, judges and teachers had invited its enemies to stay for dinner. | A: treaty, 1920 election support it; ignores 76 per cent in 1919; B: 1920 and 1923 support it; loans and Hindenburg weaken it; C: Kapp and court cases support it; but Ebert had few choices; Judge each
+## practice
+@history-aqa-alevel/2O.1.practice 2,4,5,6,8,12,15,18
+@history-aqa-alevel/2O.2.practice 5,8,12,14,16
+O4 | ways in which the war changed the role of the German state. | Control of raw materials; Rationing; Direction of labour under the Auxiliary Service Law of 1916; Censorship
+O6 | reasons why Germany was close to collapse by autumn 1918. | Failed spring offensive; US troops; Blockade; Flu; Strikes; Loss of allies
+P10 | Explain why the political truce of 1914 did not last. | War aims; Hunger; USPD split; Russian Revolution; Peace Resolution and Fatherland Party
+P10 | Explain why the army leaders had so much power by 1917. | Hindenburg's fame from Tannenberg; Weak Kaiser; Chancellors replaced; Total war
+E25 | German society changed very little in the years 1914 to 1929. | For: elites, landowners, attitudes to women; Against: votes, welfare, culture, loss of savings; Judgement
+X30 | the effects of the First World War on Germany. ~ The war destroyed the old Germany. By 1918 hunger had done what socialists had failed to do in forty years. ~ The war taught Germans to look for strong men. The road from Hindenburg the general to Hindenburg the President was a short one. ~ The war changed less than it seemed. When the smoke cleared, the same officials sat at the same desks. | A: supported by blockade and Kiel; Kaiser had some support to the end; B: supported by the silent dictatorship and 1925; but democrats won in 1919; C: supported by the Ebert-Groener Pact; ignores constitution and votes for women; Judge each
+X30 | the recovery of Germany in the years 1924 to 1929. ~ American money bought Germany five years of peace. When the money went home, so did the peace. ~ The recovery was the work of Germans. Stresemann's courage and the skill of German industry would have succeeded with or without Wall Street. ~ There were two Germanies in the 1920s. The cities danced, and the villages went bankrupt. | A: Dawes loans support it; hindsight; B: Rentenmark came first; underrates loans; C: farm crisis supports it; cities also had unemployment; Judge each

@@ -42,7 +42,7 @@ function practice(c, id) {
   if (parts.length !== 3) throw new Error(`${id}: ${code} needs a topic and three parts`);
   if ((code === 'X30') !== (id[0] === '1')) throw new Error(`${id}: ${code} belongs to the other component`);
   if (code === 'X30') return out(`${parts.map((p, i) => `Extract ${letters[i]}: ${p}`).join('\n')}\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to ${topic}.`);
-  if (code === 'V30') return out(`${parts.map((p, i) => `Source ${letters[i]}: ${p}`).join('\n')}\n(Written for practice, so these are not real historical sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying ${topic}.`);
+  if (code === 'V30') return out(`${parts.map((p, i) => `Source ${letters[i]}: ${p}`).join('\n')}\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying ${topic}.`);
   throw new Error(`${id}: no style ${code}`);
 }
 function written(c, id) {

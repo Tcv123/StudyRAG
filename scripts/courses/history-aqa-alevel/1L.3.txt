@@ -1,0 +1,49 @@
+# The Nazi experiment, 1929-49
+## green
+@history-aqa-alevel/2O.3.green 2,8,9,10,12
+@history-edexcel-gcse/31.3.green 1,3,7,16
+@history-aqa-alevel/2O.5.green 14
+@history-aqa-alevel/2O.6.green 1,3,5,9,15,17
+Into how many zones was Germany divided in 1945? | Four | Two | Three | Six
+Where were leading Nazis put on trial in 1945 to 1946? | Nuremberg | Berlin | Munich | Potsdam
+What was denazification? | Removing Nazis and their influence from public life | Moving Nazi treasure out of the country | Making Germans leave land in the east | Joining the western zones together
+What was Bizonia? | The joined British and US zones | The Soviet zone of Germany | The French part of Berlin | The area lost to Poland
+## amber
+@history-aqa-alevel/2O.3.amber 1,3,7,10,12,17
+@history-aqa-alevel/2O.4.amber 1,2,5,7,8,13
+@history-aqa-alevel/2O.5.amber 11
+@history-aqa-alevel/2O.6.amber 3,6,17
+What was agreed about Germany at Potsdam in 1945? | It would be disarmed, denazified and made democratic | It would be divided for good into two separate states | It would become a farming country with no factories | It would be handed over to the League of Nations
+Why was life in Germany so hard in 1945 to 1947? | Ruined cities, little food and millions of refugees | High taxes that paid for a new German army | A new war between the French and Soviet zones | The loss of all jobs to workers from other countries
+How did denazification change by 1948? | It was scaled down as the Cold War grew | It was made stricter in all of the zones | It was handed to the courts in Nuremberg | It was ended only in the Soviet zone
+Why did the USSR blockade Berlin in June 1948? | The western zones had been given a new currency | West Germany had joined a military alliance with the USA | British troops had crossed into the Soviet zone | East German workers had asked for food from the West
+## red
+@history-aqa-alevel/2O.3.red 1,10
+@history-aqa-alevel/2O.4.red 1,6,8
+@history-aqa-alevel/2O.6.red 1,4
+Was 1945 a "zero hour" for Germany? | Only partly: ruins were everywhere, but many officials and firms carried on | Fully: every official, teacher and judge in Germany had been replaced by 1946 | Not at all: the government and the borders were the same as before the war | Fully: the Allies had closed all factories and moved the people elsewhere
+Which best explains why Germany was divided by 1949? | The wartime Allies could no longer agree on its future | The Germans had voted to form two separate states | The treaty that ended the war had required two states | The French had refused to give up their zone to Britain
+How did the Nazi period change the old elites? | They lost much of their power through war, purges and loss of land | They gained more power than ever and kept it after the year 1945 | They were not affected, as Hitler had always done as they asked | They had already lost all influence before Hitler came to power
+## w-green
+@history-aqa-alevel/2O.3.w-green 1
+@history-aqa-alevel/2O.4.w-green 2
+O4 | aims of the Allies for Germany after 1945. | Disarm; Denazify; Build democracy; Break up large firms; Take reparations
+@history-aqa-alevel/2O.6.w-green 4
+## w-amber
+@history-aqa-alevel/2O.3.w-amber 1
+@history-aqa-alevel/2O.4.w-amber 1
+P10 | Explain why Germany was divided into two states by 1949. | Cold War mistrust; Quarrel over reparations; Bizonia and Marshall Aid; New currency; Berlin Blockade; Soviet control in the east
+@history-aqa-alevel/2O.6.w-amber 3
+## w-red
+E25 | Opposition to Hitler was weak because most Germans supported him in the years 1933 to 1945. | For: jobs, pride, myth; Against: terror, divided groups, elites, risks in wartime; Judgement
+X30 | support for the Nazi regime. ~ The regime rested on fear. Take away the Gestapo and the camps, and it would have fallen in a year. ~ The Nazis gave most Germans what they wanted: work, order and pride. It is an awkward truth that the dictatorship was popular. ~ Germans did not so much support the regime as get used to it. They grumbled, looked away and got on with their lives. | A: camps and courts support it; Gestapo was small and needed help; B: plebiscites, jobs and SPD reports support it; varied by group and time; C: SD and SPD reports support it; underrates real enthusiasm in 1940; Judge each
+## practice
+@history-aqa-alevel/2O.3.practice 1,8,12,14
+@history-aqa-alevel/2O.4.practice 3,5,12,13,14
+@history-aqa-alevel/2O.5.practice 5,8,12,13
+@history-aqa-alevel/2O.6.practice 8,12
+O4 | problems facing Germans in 1945. | Hunger; Homelessness; Refugees from the east; No government of their own; Families lost or split
+O6 | steps that led to the division of Germany between 1945 and 1949. | Four zones; Bizonia, 1947; Marshall Aid; Currency reform and the Berlin Blockade, 1948; Federal Republic, May 1949; GDR, October 1949
+E25 | The years 1945 to 1949 were a completely new start for Germany. | For: end of Nazism, new parties, new borders; Against: same officials and firms, weak denazification; division; Judgement
+X30 | the rise of the Nazis to power. ~ Six million unemployed made Hitler Chancellor. Without the slump he would have been a footnote. ~ Hitler was levered into office by a few vain old men who thought that they could buy a mass movement and keep the change. ~ The Nazis earned their success. No other party worked so hard, spoke so clearly or understood so well what frightened people. | A: vote and slump rose together; other countries kept democracy; B: January 1933 supports it; but why was Hitler worth buying?; C: propaganda and organisation support it; vote peaked at 37 per cent; Judge each
+X30 | the nature of Nazi government. ~ Hitler was master in the Third Reich. Rivals might squabble, but only because he let them. ~ Government was a jungle in which the strongest official took what he could. Hitler was often the last to decide and the first to change his mind. ~ The secret of the system was that nobody needed orders. Ambitious men guessed what the Führer wanted and hurried to supply it. | A: final word supports it; B: overlapping offices support it; C: Kershaw's idea; fits T4 and anti-Jewish policy; may understate direct orders; Judge each
