@@ -9,7 +9,7 @@ module.exports = {
   colours: ['#059669', '#047857', '#064e3b', '#d1fae5', '#ecfdf5'],
   size: { g: 15, a: 15, p: 20 }, mix: true, repeat: 0.6,
   sources: { e: src('edexcel'), a: src('aqa'), o: src('ocr'), q: src('eduqas') },
-  never: /\bAQA\b|\bOCR\b|Eduqas|Edexcel B|1GB0|J384|8035|C112|Paper [123]\b|Component [123]\b|\bLIDC|\bEDC\b|\bEDCs\b|\bNEE|\bNIC\b|\bNICs\b|pre-release|[Rr]esource ([Bb]ooklet|[Ff]older)|DTM Stage 5/,
+  never: /\bAQA\b|\bOCR\b|Eduqas|Edexcel B|1GB0|J384|8035|C112|Paper [123]\b|Component [123]\b|\bLIDC|\bEDC\b|\bEDCs\b|\bNEE|\bNIC\b|\bNICs\b|pre-release|[Rr]esource ([Bb]ooklet|[Ff]older)|DTM Stage 5|What does (an? )?(LIC|HIC|NEE|NIC|LIDC|EDC)s? stand for/,
   notesNever: /\bAQA\b|\bOCR\b|Eduqas|Component [123]\b|Paper [123]\b/,
   drop: '',
   fix: [

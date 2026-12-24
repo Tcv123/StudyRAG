@@ -362,7 +362,7 @@
   // Paper questions are Pro content, so a free student's list is empty.
   await window.loadPaperDetails((isPro ? userSubjects || [] : []).flatMap(row => {
     const sub = (window.SUBJECTS || []).find(s => s.name === row.subject);
-    const b = sub && (sub.boards || []).find(x => normBoard(x.board) === normBoard(row.exam_board));
+    const b = sub && (sub.boards || []).find(x => normBoard(x.board, row.subject) === normBoard(row.exam_board, row.subject));
     return (b && b.papers) || [];
   }));
 
@@ -548,9 +548,10 @@
   // exact === match would silently hide those papers. Normalise both sides the
   // same way past-papers.html does (drop the parenthetical suffix; treat a bare
   // "OCR" as "OCR A") before comparing.
-  function normBoard(b) {
+  function normBoard(b, subject) {
     const n = String(b || '').toLowerCase().replace(/\s*\([^)]*\)/g, '').trim();
-    return n === 'ocr' ? 'ocr a' : n;
+    // Geography's "OCR" is the B course (J384).
+    return n === 'ocr' ? (subject === 'Geography' ? 'ocr b' : 'ocr a') : n;
   }
   function papersForSelected() {
     return papersFor(state.subject, state.board);
@@ -562,8 +563,8 @@
   function papersFor(subject, board) {
     const sub = (window.SUBJECTS || []).find(s => s.name === subject);
     if (!sub) return [];
-    const target = normBoard(board);
-    const b = (sub.boards || []).find(x => normBoard(x.board) === target);
+    const target = normBoard(board, subject);
+    const b = (sub.boards || []).find(x => normBoard(x.board, subject) === target);
     if (!b) return [];
     return (b.papers || [])
       .filter(p => Array.isArray(p.questions) && p.questions.length)
@@ -594,7 +595,7 @@
         const hasAttemptable = (b.papers || []).some(p => window.paperPartCount(p) > 0);
         if (!hasAttemptable) return; // nothing this page would surface
         const offered = pickerBoards[s.name] || [];
-        const ok = offered.some(pb => normBoard(pb) === normBoard(b.board));
+        const ok = offered.some(pb => normBoard(pb, s.name) === normBoard(b.board, s.name));
         if (!ok) problems.push(`${s.name} → "${b.board}" (picker offers: ${offered.join(', ') || 'none'})`);
       });
     });

@@ -126,11 +126,7 @@ const SPECS = [
    * Foundation and higher are separate codes (01–03 / 04–06 for Maths) on
    * the same sitting.
    *
-   * 'OCR' Geography could be A (J383) or B (J384) —
-   * the site does not say which. OCR sits both specs of each in
-   * the same three slots, so each paper lists both and the agreement check
-   * proves they still share a slot; the year they stop, the subject goes to
-   * review instead of showing one spec's date to the other's students. */
+   * 'OCR' Geography is the B course (J384). */
   ocr('Biology',             'OCR A', 'gcse', [['Paper 1', 'J247/01', 'J247/03'], ['Paper 2', 'J247/02', 'J247/04']]),
   ocr('Biology',             'OCR B', 'gcse', [['Paper 1 — Breadth in Biology', 'J257/01', 'J257/03'], ['Paper 2 — Depth in Biology', 'J257/02', 'J257/04']]),
   ocr('Chemistry',           'OCR A', 'gcse', [['Paper 1', 'J248/01', 'J248/03'], ['Paper 2', 'J248/02', 'J248/04']]),
@@ -145,9 +141,8 @@ const SPECS = [
   ocr('English Language',    'OCR', 'gcse', [['Paper 1 — Communicating Information and Ideas', 'J351/01'], ['Paper 2 — Exploring Effects and Impact', 'J351/02']]),
   ocr('English Literature',  'OCR', 'gcse', [['Paper 1 — Exploring Modern and Literary Heritage Texts', 'J352/01'], ['Paper 2 — Exploring Poetry and Shakespeare', 'J352/02']]),
   ocr('Religious Studies',   'OCR', 'gcse', [['Papers 01 to 05 — Beliefs, Teachings and Practices (two religions, 1h each)', 'J625/01', 'J625/02', 'J625/03', 'J625/04', 'J625/05', { duration: '2h' }], ['Papers 06 to 10 — Religion, Philosophy and Ethics in the Modern World', 'J625/06', 'J625/07', 'J625/08', 'J625/09', 'J625/10']]),
-  ocr('Geography',           'OCR', 'gcse', [['Paper 1 — Living in the UK Today (A) / Our Natural World (B)', 'J383/01', 'J384/01'],
-                                             ['Paper 2 — The World Around Us (A) / People and Society (B)', 'J383/02', 'J384/02'],
-                                             ['Paper 3 — Geographical Skills (A) / Geographical Exploration (B)', 'J383/03', 'J384/03']]),
+  ocr('Geography',           'OCR', 'gcse', [['Paper 1 — Our Natural World', 'J384/01'], ['Paper 2 — People and Society', 'J384/02'], ['Paper 3 — Geographical Exploration', 'J384/03']]),
+  ocr('Geography',           'OCR A', 'gcse', [['Paper 1 — Living in the UK Today', 'J383/01'], ['Paper 2 — The World Around Us', 'J383/02'], ['Paper 3 — Geographical Skills', 'J383/03']]),
   /* OCR prints History's options as one range per sitting ("J410/01-07"). */
   ocr('History',             'OCR A', 'gcse', [['Paper 1 — International Relations and Non-British Depth Study', 'J410/01-07'],
                                                ['Paper 2 — Thematic Study', 'J410/08-10'],
@@ -204,8 +199,7 @@ const SPECS = [
   edexcel('Business Studies',    'Edexcel',   'alevel', [['Paper 1 — Marketing, People & Global Businesses', '9BS0/01'], ['Paper 2 — Business Activities, Decisions & Strategy', '9BS0/02'], ['Paper 3 — Investigating Business', '9BS0/03']]),
 
   /* ── Edexcel GCSE / International GCSE ──
-   * 'Edexcel' Geography could be A (1GA0) or B (1GB0); both are listed per
-   * paper for the same reason as OCR's. Languages: Paper 1 is speaking,
+   * 'Edexcel' Geography is the B course (1GB0). Languages: Paper 1 is speaking,
    * which is not timetabled. History's options are printed as ranges. */
   edexcel('Biology',             'Edexcel',       'gcse', [['Paper 1', '1BI0/1F', '1BI0/1H'], ['Paper 2', '1BI0/2F', '1BI0/2H']]),
   edexcel('Chemistry',           'Edexcel',       'gcse', [['Paper 1', '1CH0/1F', '1CH0/1H'], ['Paper 2', '1CH0/2F', '1CH0/2H']]),

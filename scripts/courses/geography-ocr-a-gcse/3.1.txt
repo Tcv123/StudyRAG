@@ -1,0 +1,41 @@
+g Which map uses lines to join places of equal value? || An isoline map || A choropleth map || A flow-line map || A sketch map
+g On an OS map, what do brown lines that join places of equal height show? || Contours || Footpaths || Boundaries || Motorways
+g What is 1 cm on a 1:50,000 map in real life? || 500 metres || 50 metres || 5 kilometres || 50 kilometres
+g What is 1 cm on a 1:25,000 map in real life? || 250 metres || 25 metres || 2.5 kilometres || 25 kilometres
+g How do you give a four-figure grid reference? || Eastings first, then northings || Northings first, then eastings || Height first, then distance || Scale first, then direction
+g Which graph shows the age and sex of a population? || A population pyramid || A rose chart || A line graph || A scatter graph
+g What does a flow-line map show? || Movement between places || The height of the land || The age of the rocks || The use of buildings
+g What does GIS stand for? || Geographical information system || Global island survey || General index of scale || Ground inspection sheet
+a Which graph is best for showing wind direction? || A rose chart || A pie chart || A pictogram || A population pyramid
+a Contour lines on a map are very close together. What does this show? || The slope is steep || The slope is gentle || The land is flat || The land is flooded
+a What does a desire-line map show? || Straight lines from where people start to where they go || Curved lines that follow each road on the journey || Shaded areas that show how many people live there || Dots that show the position of every single house
+a Why might a choropleth map be misleading? || It hides differences inside each shaded area || It can be used only for the height of the land || It has to be drawn without a key or a scale || It shows every single value as a separate dot
+a A hill rises 100 m over a distance of 500 m. What is the gradient? || 1 in 5 || 1 in 50 || 1 in 100 || 1 in 500
+a Why might a histogram be used rather than a bar chart? || The data is continuous and split into equal classes || The data shows separate types that cannot be ordered || The data has only one value, so one bar is enough || The data is in words, so it cannot be counted
+a What does a photograph caption that uses emotive words suggest? || The source may be biased || The source must be correct || The photograph is very old || The photograph is a map
+r Data: 2, 3, 3, 4, 48. Which average is most misleading for this set? || The mean, because one very high value pulls it up || The median, because it is the middle value of the set || The mode, because it is the value that appears most often || The range, because it shows how far apart the values are
+r A scatter graph shows a strong link between ice cream sales and drownings. What is the best conclusion? || Both may rise in hot weather, so one need not cause the other || Ice cream sales cause drownings, so sales should be banned || Drownings cause ice cream sales, so the graph is the wrong way round || There is no pattern on the graph, so the data must have been made up
+r A line of best fit is used to predict a value far beyond the data. Why is this risky? || The pattern may not carry on beyond the data collected || The line can be used only for values that are below zero || The scale of the graph will change after the last point || The points will always move closer to the line in the end
+r Which change would improve a bar chart whose axis starts at 90? || Start the axis at zero so that differences are not exaggerated || Remove the title so that readers can look at the bars alone || Use a different width for each bar to show which is most important || Take the numbers off the axis so that the bars look much larger
+r Town A has a mean income of £30,000 and an interquartile range of £5,000. Town B has the same mean and a range of £20,000 between its quartiles. What does this show? || Incomes are more unequal in Town B || Incomes are more unequal in Town A || Everyone is richer in Town B || Everyone is richer in Town A
+r Which method would best show how house prices change along a line from the CBD to the suburbs? || A cross-section or line graph of price against distance || A pie chart of the number of houses in the whole city || A pictogram of the kinds of shop found in the CBD || A climate graph that shows rain for each month
+r A headline says "Crime doubles in village". Crimes rose from 1 to 2. What is the best comment? || It is correct but misleading, because the numbers are tiny || It is wrong, because one to two is not twice as many || It is correct, so the village must be very dangerous || It is wrong, because crime cannot be counted in villages
+r Two maps show the same data with different class sizes. Why could they look different? || Places near a class limit may change from one shade to another || The places on the map move when the shading is changed || One of the maps must have been drawn with false data || The key can be used only for the map that was drawn first
+wg 2 State two things that every map should have. || A title; a scale; a key; a north arrow (any two)
+wg 2 State what is meant by the interquartile range. || The spread of the middle half of the data; upper quartile minus lower quartile
+wa 4 Explain two reasons why a choropleth map may not show the full picture. || Each area has one shade; so differences inside it are hidden; the class sizes chosen affect the pattern; so places with similar values can look very different
+wa 4 Explain how to describe the pattern on a map. || Give the general pattern first; use place names and compass directions; quote figures from the key; point out places that do not fit the pattern (anomalies)
+wa 4 Explain how a geographer could check whether a newspaper article is biased. || Look at who wrote it and why; look for emotive words; check facts against other sources; ask which views or groups have been left out
+wr 6 Evaluate the usefulness of GIS for planning where to build new homes. || Layers can show flood risk, roads, schools and nature sites on one map; it is quick to update and measure; planners can test several sites; but data may be old or missing, and staff need training; it cannot show how local people feel; reaches a judgement
+wr 6 Evaluate the usefulness of photographs as evidence in geography. || They show real detail at one time; old and new photographs show change; they can be labelled; but they show only one view and one moment; they may be chosen or edited to make a point; they work best with maps and data; reaches a judgement
+c How do you give a six-figure grid reference? ~~ Give eastings first, then northings. Split each square into tenths for the third figure of each.
+c How do you work out gradient? ~~ Difference in height ÷ horizontal distance. Write it as a ratio, such as 1 in 10.
+c How do you work out percentage change? ~~ (New − old) ÷ old × 100.
+c What is a dispersion graph for? ~~ It shows how spread out data is, and helps you to find the median and quartiles.
+c What is a proportional symbol map? ~~ A map with symbols of different sizes. A larger symbol means a larger value.
+c What is a sphere of influence map? ~~ A map that shows the area from which a place, such as a shop, draws its visitors.
+c When is a pie chart useful? ~~ When you want to show the parts of a whole, with only a few groups.
+c How do you describe a graph well? ~~ Give the trend, quote figures with units, and point out anything that does not fit.
+c What is the difference between interpolate and extrapolate? ~~ To interpolate is to estimate inside the data. To extrapolate is to predict beyond it.
+c What makes a source biased? ~~ It gives only one side. Check who made it, why, and what it leaves out.
+wg 2 State two features of a good line graph. || Labelled axes; units; an even scale; a title; points joined with a line (any two)

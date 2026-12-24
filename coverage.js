@@ -103,9 +103,10 @@
     return '';
   }
 
-  function normBoard(b) {
+  function normBoard(b, subject) {
     var n = String(b || '').toLowerCase().replace(/\s*\([^)]*\)/g, '').trim();
-    return n === 'ocr' ? 'ocr a' : n;
+    // Geography's "OCR" is the B course (J384).
+    return n === 'ocr' ? (subject === 'Geography' ? 'ocr b' : 'ocr a') : n;
   }
 
   // [state, paper count] for one subject + board at `level`, counting the
@@ -114,7 +115,7 @@
     var subj = (papersData.subjects || []).filter(function (s) { return s.name === subject; })[0];
     if (!subj) return ['r', ''];
     var counted = (subj.boards || []).filter(function (b) {
-      return normBoard(b.board) === normBoard(board);
+      return normBoard(b.board, subject) === normBoard(board, subject);
     }).map(function (b) {
       return { level: b.level || 'alevel', n: (b.papers || []).filter(keep).length };
     }).filter(function (b) { return b.n > 0; });

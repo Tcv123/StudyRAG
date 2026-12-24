@@ -1,0 +1,3 @@
+g Which rock is found at the top of Flamborough Head's cliffs? || Boulder clay over chalk || Granite over slate || Basalt over limestone || Sandstone over coal
+g What is a beach made of? || Sand, shingle or pebbles || Solid granite || Peat and leaves || Layers of ice
+wa 4 Explain how geology influences the landscape of one UK coast. || Names a coast, such as Holderness; cliffs of soft boulder clay slump and wear away by nearly 2 metres a year; hard chalk at Flamborough wears away slowly; so it stands out as a headland with caves, arches and stacks

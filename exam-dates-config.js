@@ -405,6 +405,12 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
     { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
   ],
+  // OCR GCSE Geography A J383, from OCR's final summer 2027 timetable.
+  'Geography_OCR A|gcse': [
+    { paper: 'Paper 1 — Living in the UK Today', date: '2027-05-18', time: 'AM', duration: '1h' },
+    { paper: 'Paper 2 — The World Around Us', date: '2027-05-26', time: 'PM', duration: '1h' },
+    { paper: 'Paper 3 — Geographical Skills', date: '2027-06-10', time: 'PM', duration: '1h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

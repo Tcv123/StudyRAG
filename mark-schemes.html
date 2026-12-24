@@ -664,12 +664,13 @@ function buildPicker(userSubs) {
   // matches "Edexcel (Pearson)" and "OCR B" matches "OCR B (MEI)", and read a
   // bare "OCR" as "OCR A". Not a prefix match, or "Edexcel" would also match
   // "Edexcel IGCSE (Pearson)".
-  function normBoard(b) {
+  function normBoard(b, subject) {
     const n = String(b || '').toLowerCase().replace(/\s*\([^)]*\)/g, '').trim();
-    return n === 'ocr' ? 'ocr a' : n;
+    // Geography's "OCR" is the B course (J384).
+    return n === 'ocr' ? (subject === 'Geography' ? 'ocr b' : 'ocr a') : n;
   }
-  function boardMatches(configBoard, userBoard) {
-    return normBoard(configBoard) === normBoard(userBoard);
+  function boardMatches(configBoard, userBoard, subject) {
+    return normBoard(configBoard, subject) === normBoard(userBoard, subject);
   }
 
   // Filter allSubjects to only ones the user takes, and find their board entry
@@ -678,7 +679,7 @@ function buildPicker(userSubs) {
   allSubjects.forEach(subj => {
     const userBoard = userBoardFor[subj.name.trim().toLowerCase()];
     if (!userBoard) return;
-    const boardEntry = window.boardsForLevel(subj.boards).find(b => boardMatches(b.board, userBoard));
+    const boardEntry = window.boardsForLevel(subj.boards).find(b => boardMatches(b.board, userBoard, subj.name));
     if (!boardEntry) return;
     if (!(boardEntry.papers || []).some(hasMarkSchemeData)) {
       // No per-question mark schemes in the app (no papers at all, or only

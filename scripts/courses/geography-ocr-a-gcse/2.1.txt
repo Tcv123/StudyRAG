@@ -1,0 +1,19 @@
+g What are the living parts of an ecosystem called? || Biotic || Abiotic || Solar || Thermal
+g Which of these is an abiotic part of an ecosystem? || Soil || Fungi || Grass || Insects
+g What is the natural vegetation of most of the UK's lowlands? || Temperate forest || Hot desert || Tundra || Coral reef
+g What are the temperate grasslands of North America called? || Prairies || Fjords || Mangroves || Oases
+a Why do temperate forests lose their leaves in autumn? || To save water and energy in the cold, dark winter || To let more snow settle on the upper branches || To stop animals from living in them in winter || To make the soil too acidic for any other plants
+a Why do few trees grow in temperate grasslands? || Rainfall is too low and there are often fires || Rainfall is too high and the soil is flooded || The land is too close to the Equator || The land is covered by ice for most of the year
+a How does climate affect the soil in a tropical rainforest? || Heavy rain washes nutrients out of the soil || Cold winters freeze nutrients into the soil || Dry air stops leaves from ever rotting down || Strong winds bring a new layer of soil daily
+r Wolves are lost from a temperate forest. Which chain of effects is most likely? || More deer, fewer young trees and less shelter for birds || Fewer deer, more young trees and less food for birds || More deer, more young trees and more shelter for birds || Fewer deer, fewer young trees and more food for wolves
+r Which best shows how soil, plants and climate depend on each other? || Plants hold soil in place and add moisture to the air, which helps rain to form || Soil makes the wind blow, which carries plants to places with a cooler climate || Climate is made only by plants, so soil has no part to play in an ecosystem || Plants need only light, so changes in soil and climate do not affect them
+wg 2 State the difference between biotic and abiotic parts of an ecosystem. || Biotic parts are living, such as plants and animals; abiotic parts are not living, such as climate and soil
+wa 4 Explain how plants and animals are adapted to one global ecosystem. || Names an ecosystem, such as the hot desert; cacti store water in thick stems; spines reduce water loss; camels store fat in their humps; they can go many days without a drink
+wr 6 Evaluate how far climate is the main influence on the distribution of ecosystems. || Rainforests lie near the Equator, where it is hot and wet; deserts lie near 30° north and south, where air sinks; polar regions are cold and dry; but soil, height and people also matter; many forests and grasslands have become farms; reaches a judgement
+c What is the difference between biotic and abiotic? ~~ Biotic parts are alive (plants, animals, people). Abiotic parts are not (weather, climate, soil).
+c Name six global ecosystems. ~~ Polar regions, coral reefs, grasslands, temperate forests, tropical rainforests and hot deserts.
+c Where are temperate forests found? ~~ Mostly between 40° and 60° north, as in western Europe and the eastern USA.
+c What is the climate of a temperate forest? ~~ Mild summers, cool winters and rain all year.
+c Where are temperate grasslands? ~~ Inside continents, such as the prairies of North America and the steppes of Asia.
+c Name two animals of the polar regions. ~~ Polar bears in the Arctic and penguins in the Antarctic.
+c How are camels adapted to the desert? ~~ They store fat in humps, lose little water and have wide feet for walking on sand.

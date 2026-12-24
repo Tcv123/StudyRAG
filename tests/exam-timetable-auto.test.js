@@ -300,13 +300,20 @@ test('a pinned paper duration wins over the rows', () => {
   check('2h, not the 1h of one section', h && h.rows.every(r => r.duration === '2h'), JSON.stringify(h?.rows));
 });
 
-test('Geography A and B in different slots hold back the subject', () => {
+test('option papers in different slots hold back the subject', () => {
+  const rows = [row('8525/1A', '2027-05-12', 'PM'), row('8525/1B', '2027-05-13', 'PM'), row('8525/1C', '2027-05-12', 'PM'),
+                row('8525/2', '2027-05-19', 'PM')];
+  const { resolved, failed: f } = resolveSpecs('AQA', rows, 2027);
+  check('failed', f.some(x => x.key === 'Computer Science AQA GCSE' && /disagree/.test(x.problems.join())), JSON.stringify(f.map(x => [x.key, x.problems])));
+  check('not resolved', !resolved.length);
+});
+
+test('Geography A and B are separate courses', () => {
   const rows = [row('J383/01', '2027-05-18', 'AM'), row('J384/01', '2027-05-19', 'AM'),
                 row('J383/02', '2027-05-26', 'PM'), row('J384/02', '2027-05-26', 'PM'),
                 row('J383/03', '2027-06-10', 'PM'), row('J384/03', '2027-06-10', 'PM')];
-  const { resolved, failed: f } = resolveSpecs('OCR', rows, 2027);
-  check('failed', f.some(x => x.key === 'Geography OCR GCSE' && /disagree/.test(x.problems.join())));
-  check('not resolved', !resolved.length);
+  const keys = resolveSpecs('OCR', rows, 2027).resolved.map(r => r.key);
+  check('both resolved', keys.includes('Geography OCR GCSE') && keys.includes('Geography OCR A GCSE'), JSON.stringify(keys));
 });
 
 test('every GCSE subject and board a student can pick has a spec, or a reason it cannot', () => {

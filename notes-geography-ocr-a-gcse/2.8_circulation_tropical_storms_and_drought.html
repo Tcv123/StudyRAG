@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 2.8 — Circulation, Tropical Storms and Drought</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.8 Circulation, Tropical Storms and Drought</h1>
+<p class="spec-ref">OCR A GCSE Geography (J383) &mdash; Paper 2: The World Around Us</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to explain how air moves around the planet and how this leads to extreme weather. You also need to know about tropical storms and drought, and to have a case study of a drought linked to El Niño or La Niña. These notes use Australia's Millennium Drought.</p>
+
+<h2>1. Global Atmospheric Circulation</h2>
+
+<div class="definition">
+  <strong>Global atmospheric circulation:</strong> The large-scale movement of air around the Earth driven by unequal heating. The equator receives more solar radiation than the poles, creating temperature and pressure differences. This drives a system of convection cells (Hadley, Ferrel, and Polar cells) that redistribute heat energy around the globe and create the major wind belts and climate zones.
+</div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 380" style="max-width:620px;width:100%;height:auto;background:#f0f8ff;border:1px solid #cbd5e1;border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="catarr" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><path d="M0,0 L7,2.5 L0,5" fill="#dc2626"/></marker>
+    <marker id="catarr2" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><path d="M0,0 L7,2.5 L0,5" fill="#2563eb"/></marker>
+    <marker id="catarr3" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><path d="M0,0 L7,2.5 L0,5" fill="#7c3aed"/></marker>
+  </defs>
+  <text x="310" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a2e">Global Atmospheric Circulation &mdash; Three Cell Model</text>
+
+  
+  <rect x="270" y="35" width="80" height="330" fill="#bfdbfe" opacity="0.2" rx="4"/>
+  
+  <line x1="50" y1="200" x2="570" y2="200" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="310" y="197" text-anchor="middle" font-size="11" fill="#dc2626" font-weight="bold">Equator (0&deg;)</text>
+
+  
+  <line x1="50" y1="115" x2="570" y2="115" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="48" y="119" text-anchor="end" font-size="10" fill="#64748b">30&deg;N</text>
+  <line x1="50" y1="285" x2="570" y2="285" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="48" y="289" text-anchor="end" font-size="10" fill="#64748b">30&deg;S</text>
+  <line x1="50" y1="60" x2="570" y2="60" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="48" y="64" text-anchor="end" font-size="10" fill="#64748b">60&deg;N</text>
+  <line x1="50" y1="340" x2="570" y2="340" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="48" y="344" text-anchor="end" font-size="10" fill="#64748b">60&deg;S</text>
+  
+  <text x="48" y="43" text-anchor="end" font-size="10" fill="#64748b">90&deg;N</text>
+  <text x="48" y="364" text-anchor="end" font-size="10" fill="#64748b">90&deg;S</text>
+
+  
+  
+  <path d="M 310 200 Q 310 155 310 115" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  
+  <path d="M 310 115 Q 260 112 200 115" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  
+  <path d="M 200 115 Q 200 155 200 200" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  
+  <path d="M 200 200 Q 255 198 308 200" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  <text x="160" y="205" font-size="9" fill="#dc2626" text-anchor="end">NE Trade Winds</text>
+  <text x="310" y="235" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">Hadley Cell (N)</text>
+
+  
+  <path d="M 310 200 Q 310 245 310 285" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  <path d="M 310 285 Q 360 283 420 285" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  <path d="M 420 285 Q 420 243 420 200" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  <path d="M 420 200 Q 365 198 312 200" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#catarr)"/>
+  <text x="460" y="205" font-size="9" fill="#dc2626">SE Trade Winds</text>
+  <text x="310" y="170" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">Hadley Cell (S)</text>
+
+  
+  <path d="M 200 115 Q 200 88 200 60" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#catarr2)"/>
+  <path d="M 200 60 Q 250 58 308 60" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#catarr2)"/>
+  <path d="M 310 60 Q 312 88 310 115" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#catarr2)"/>
+  <path d="M 310 115 Q 256 112 202 115" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <text x="148" y="88" font-size="9" fill="#2563eb" text-anchor="end">Westerlies</text>
+  <text x="148" y="100" font-size="9" fill="#2563eb" text-anchor="end">(SW winds, UK)</text>
+  <text x="155" y="60" text-anchor="end" font-size="10" fill="#2563eb" font-weight="bold">Ferrel Cell (N)</text>
+
+  
+  <path d="M 420 285 Q 420 313 420 340" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#catarr2)"/>
+  <path d="M 420 340 Q 366 338 312 340" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#catarr2)"/>
+  <path d="M 310 340 Q 310 313 310 285" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#catarr2)"/>
+  <text x="462" y="315" font-size="9" fill="#2563eb">Westerlies</text>
+  <text x="460" y="340" font-size="10" fill="#2563eb" font-weight="bold">Ferrel (S)</text>
+
+  
+  <path d="M 310 60 Q 310 48 310 38" stroke="#7c3aed" stroke-width="2" fill="none" marker-end="url(#catarr3)"/>
+  <text x="355" y="50" font-size="9" fill="#7c3aed">Polar Cell</text>
+  <text x="355" y="62" font-size="9" fill="#7c3aed">(N)</text>
+  <path d="M 200 60 Q 200 48 200 38" stroke="#7c3aed" stroke-width="2" fill="none" marker-end="url(#catarr3)"/>
+
+  
+  <rect x="55" y="106" width="130" height="16" fill="#fef3c7" rx="3" opacity="0.85"/>
+  <text x="120" y="118" text-anchor="middle" font-size="9" fill="#b45309" transform="translate(4 0)">Sub-tropical HIGH (30&deg;N) &mdash; deserts</text>
+  <rect x="55" y="197" width="120" height="14" fill="#fee2e2" rx="3" opacity="0.85"/>
+  <text x="115" y="208" text-anchor="middle" font-size="9" fill="#dc2626" transform="translate(0 6)">ITCZ &mdash; Low pressure, heavy rain</text>
+  <rect x="55" y="51" width="130" height="16" fill="#dbeafe" rx="3" opacity="0.85"/>
+  <text x="120" y="63" text-anchor="middle" font-size="9" fill="#1d4ed8" transform="translate(4 6)">Sub-polar LOW (60&deg;N) &mdash; frontal rain</text>
+
+  
+  <rect x="435" y="276" width="130" height="16" fill="#fef3c7" rx="3" opacity="0.85"/>
+  <text x="500" y="288" text-anchor="middle" font-size="9" fill="#b45309">Sub-tropical HIGH (30&deg;S) &mdash; deserts</text>
+  <rect x="435" y="331" width="130" height="16" fill="#dbeafe" rx="3" opacity="0.85"/>
+  <text x="500" y="343" text-anchor="middle" font-size="9" fill="#1d4ed8" transform="translate(0 6)">Sub-polar LOW (60&deg;S)</text>
+</svg>
+</div>
+
+<table>
+  <tr><th>Pressure Belt / Zone</th><th>Latitude</th><th>Conditions</th><th>Climate result</th></tr>
+  <tr><td><strong>ITCZ</strong> (Inter-Tropical Convergence Zone)</td><td>0&deg; (equator)</td><td>Rising air, intense heating, low pressure</td><td>Equatorial climate: hot, very wet all year; tropical rainforest</td></tr>
+  <tr><td>Sub-tropical high pressure</td><td>~30&deg;N/S</td><td>Descending air, high pressure, dry</td><td>Hot desert climates (Sahara, Arabian, Australian deserts)</td></tr>
+  <tr><td>Sub-polar low pressure</td><td>~60&deg;N/S</td><td>Cold polar air meets warm tropical air; fronts; rising air</td><td>Temperate climate with frontal rainfall (UK, NW Europe)</td></tr>
+  <tr><td>Polar high pressure</td><td>90&deg;N/S</td><td>Descending cold air, high pressure, very dry</td><td>Polar/tundra climate: very cold, low precipitation (mainly snow)</td></tr>
+</table>
+<h3>Surface winds</h3>
+<ul>
+  <li><strong>Trade winds</strong> blow from the sub-tropical high (30°) back towards the low pressure at the Equator. The Coriolis effect bends them, so they blow from the north-east in the Northern Hemisphere and south-east in the Southern Hemisphere.</li>
+  <li><strong>Westerlies</strong> (south-westerlies over the UK) blow from the sub-tropical high towards the sub-polar low at 60°, bringing mild, wet Atlantic air and depressions to the UK.</li>
+  <li>Where trade winds meet at the ITCZ, warm moist air rises, giving heavy convectional rain — the same rising air that helps tropical storms form over warm oceans.</li>
+</ul>
+
+<h2>2. Climate regions and extremes</h2>
+
+<table>
+    <tr><th>Latitude</th><th>Air</th><th>Climate</th><th>Extreme example</th></tr>
+    <tr><td><strong>0° (Equator)</strong></td><td>Hot air rises</td><td>Hot and wet</td><td>Some of the heaviest rain on Earth, as in north-east India</td></tr>
+    <tr><td><strong>30°</strong></td><td>Dry air sinks</td><td>Hot and dry</td><td>Very high temperatures, as in Death Valley, USA</td></tr>
+    <tr><td><strong>60°</strong></td><td>Warm and cold air meet, and air rises</td><td>Mild and wet</td><td>Strong winds and storms</td></tr>
+    <tr><td><strong>90° (poles)</strong></td><td>Cold air sinks</td><td>Very cold and dry</td><td>Temperatures as low as −89°C in Antarctica</td></tr>
+</table>
+
+<h2>3. Global Distribution of Tropical Storms</h2>
+  <div class="definition">
+    <strong>Tropical storm</strong> — an intense low-pressure weather system with sustained wind speeds above 119 km/h (to count as a hurricane, typhoon or cyclone), heavy rainfall and a calm central eye. They are called <strong>hurricanes</strong> in the North Atlantic and NE Pacific, <strong>typhoons</strong> in the NW Pacific, and <strong>cyclones</strong> in the Indian Ocean and South Pacific.
+  </div>
+
+  <svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#eff6ff;">
+    <rect x="0" y="0" width="640" height="300" fill="#dbeafe"/>
+    
+    <path d="M60,60 L170,50 L190,110 L150,150 L120,140 L95,105 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    <path d="M150,160 L195,165 L205,215 L180,275 L160,260 L150,200 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    <path d="M290,60 L360,55 L365,95 L330,105 L295,95 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    <path d="M295,110 L370,110 L385,160 L355,240 L330,240 L310,170 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    <path d="M365,55 L540,50 L560,110 L500,140 L430,145 L380,110 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    <path d="M500,195 L570,190 L585,235 L530,250 L505,230 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    
+    <line x1="0" y1="105" x2="640" y2="105" stroke="#64748b" stroke-dasharray="5,4"/>
+    <line x1="0" y1="150" x2="640" y2="150" stroke="#1e3a5f" stroke-width="1.5"/>
+    <line x1="0" y1="195" x2="640" y2="195" stroke="#64748b" stroke-dasharray="5,4"/>
+    <text x="6" y="101" font-size="10" font-family="sans-serif" fill="#475569">Tropic of Cancer (23.5°N)</text>
+    <text x="6" y="146" font-size="10" font-family="sans-serif" fill="#1e3a5f">Equator</text>
+    <text x="6" y="208" font-size="10" font-family="sans-serif" fill="#475569">Tropic of Capricorn (23.5°S)</text>
+    
+    <ellipse cx="215" cy="120" rx="40" ry="16" fill="#ef4444" opacity="0.55"/>
+    <text x="215" y="124" font-size="10" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle" font-weight="600">Hurricanes</text>
+    <ellipse cx="80" cy="128" rx="35" ry="13" fill="#ef4444" opacity="0.55"/>
+    <text x="80" y="132" font-size="9" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle" font-weight="600">Hurricanes</text>
+    <ellipse cx="560" cy="122" rx="42" ry="16" fill="#ef4444" opacity="0.55"/>
+    <text x="560" y="126" font-size="10" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle" font-weight="600">Typhoons</text>
+    <ellipse cx="420" cy="125" rx="35" ry="13" fill="#ef4444" opacity="0.55"/>
+    <text x="420" y="129" font-size="10" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle" font-weight="600">Cyclones</text>
+    <ellipse cx="410" cy="182" rx="38" ry="13" fill="#ef4444" opacity="0.55"/>
+    <text x="410" y="186" font-size="10" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle" font-weight="600">Cyclones</text>
+    <ellipse cx="555" cy="180" rx="36" ry="12" fill="#ef4444" opacity="0.55"/>
+    <text x="555" y="184" font-size="10" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle" font-weight="600">Cyclones</text>
+    <text x="320" y="290" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Tropical storms form between about 5° and 30° north and south of the Equator (simplified map, not to scale)</text>
+  </svg>
+
+  <ul>
+    <li>Tropical storms form over <strong>warm tropical oceans</strong>, mostly between <strong>5° and 30° north and south</strong> of the Equator.</li>
+    <li>They do not form <strong>within about 5° of the Equator</strong> because the Coriolis effect is too weak there to make the air spin.</li>
+    <li>They move <strong>westwards</strong> with the trade winds, then often curve polewards. They <strong>weaken over land</strong> (no supply of warm, moist air) and over cooler water.</li>
+    <li>Most form in <strong>late summer and autumn</strong> (June–November in the Northern Hemisphere), when sea temperatures are highest.</li>
+  </ul>
+
+<h2>4. Causes and Formation of Tropical Storms</h2>
+  <h3>Conditions needed</h3>
+  <ul>
+    <li>Ocean surface temperature of <strong>at least 26–27°C</strong>, to a depth of about 50–60 m.</li>
+    <li>Ocean <strong>at least 5° from the Equator</strong>, so the Coriolis effect can make the storm spin.</li>
+    <li><strong>Low wind shear</strong> — winds at different heights blowing at similar speeds, so the storm's structure is not torn apart.</li>
+    <li>An area of <strong>low pressure</strong> with rising, unstable, moist air.</li>
+  </ul>
+
+  <h3>Sequence of formation</h3>
+  <ol>
+    <li>Warm ocean water heats the air above it. The <strong>warm, moist air rises rapidly</strong>, creating an area of very low pressure at the surface.</li>
+    <li>As the air rises it <strong>cools and condenses</strong>, forming towering cumulonimbus clouds. Condensation releases <strong>latent heat</strong>, which warms the air further and makes it rise even faster — powering the storm.</li>
+    <li>Air rushes in at the surface to replace the rising air, creating strong winds. The <strong>Coriolis effect</strong> makes the inflowing air spiral (anticlockwise in the Northern Hemisphere).</li>
+    <li>Some cool, dry air sinks down the centre of the storm, creating the calm, cloud-free <strong>eye</strong>.</li>
+    <li>The storm is carried across the ocean by prevailing winds, growing as long as it has a supply of warm, moist air. It weakens when it reaches <strong>land or cooler water</strong> because the energy supply is cut off.</li>
+  </ol>
+
+  <h3>Structure of a tropical storm</h3>
+  <svg viewBox="0 0 620 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:620px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;">
+    <rect x="0" y="195" width="620" height="35" fill="#60a5fa"/>
+    <text x="310" y="218" font-size="11" font-family="sans-serif" fill="#fff" text-anchor="middle" font-weight="600">Warm ocean (26–27°C or more)</text>
+    
+    <path d="M60,190 Q80,90 150,70 Q220,55 270,80 L280,190 Z" fill="#94a3b8"/>
+    <path d="M560,190 Q540,90 470,70 Q400,55 350,80 L340,190 Z" fill="#94a3b8"/>
+    
+    <rect x="270" y="70" width="12" height="120" fill="#475569"/>
+    <rect x="338" y="70" width="12" height="120" fill="#475569"/>
+    
+    <rect x="282" y="70" width="56" height="120" fill="#e0f2fe"/>
+    <line x1="310" y1="75" x2="310" y2="180" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3"/>
+    <polygon points="304,172 316,172 310,184" fill="#2563eb"/>
+    
+    <line x1="276" y1="185" x2="276" y2="80" stroke="#dc2626" stroke-width="2.5"/>
+    <polygon points="270,86 282,86 276,74" fill="#dc2626"/>
+    <line x1="344" y1="185" x2="344" y2="80" stroke="#dc2626" stroke-width="2.5"/>
+    <polygon points="338,86 350,86 344,74" fill="#dc2626"/>
+    
+    <line x1="40" y1="185" x2="250" y2="185" stroke="#1e3a5f" stroke-width="2"/>
+    <polygon points="250,180 262,185 250,190" fill="#1e3a5f"/>
+    <line x1="580" y1="185" x2="370" y2="185" stroke="#1e3a5f" stroke-width="2"/>
+    <polygon points="370,180 358,185 370,190" fill="#1e3a5f"/>
+    
+    <line x1="270" y1="60" x2="90" y2="40" stroke="#64748b" stroke-width="1.5"/>
+    <polygon points="94,35 82,39 92,45" fill="#64748b"/>
+    <line x1="350" y1="60" x2="530" y2="40" stroke="#64748b" stroke-width="1.5"/>
+    <polygon points="526,35 538,39 528,45" fill="#64748b"/>
+    <text x="310" y="58" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">Eye: calm, clear, sinking air</text>
+    <text x="150" y="130" font-size="10" font-family="sans-serif" fill="#fff" text-anchor="middle">Spiral rain bands</text>
+    <text x="470" y="130" font-size="10" font-family="sans-serif" fill="#fff" text-anchor="middle">Spiral rain bands</text>
+    <text x="225" y="62" font-size="10" font-family="sans-serif" fill="#7f1d1d" text-anchor="end">Eye wall: strongest winds,</text>
+    <text x="225" y="74" font-size="10" font-family="sans-serif" fill="#7f1d1d" text-anchor="end">heaviest rain</text>
+    <text x="150" y="178" font-size="10" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle">Warm moist air drawn in</text>
+    <text x="90" y="30" font-size="10" font-family="sans-serif" fill="#475569" text-anchor="middle">Outflow of air at high level</text>
+  </svg>
+
+  <table>
+    <thead><tr><th>Feature</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>Eye</td><td>Centre of the storm, 10–50 km across. Calm, clear skies, lowest pressure, caused by sinking air.</td></tr>
+      <tr><td>Eye wall</td><td>Ring of towering cumulonimbus cloud around the eye — the most intense winds (often over 200 km/h) and heaviest rainfall.</td></tr>
+      <tr><td>Rain bands</td><td>Spiralling bands of cloud and rain extending hundreds of kilometres from the centre.</td></tr>
+      <tr><td>Size</td><td>Typically 200–700 km across; can last for 1–3 weeks.</td></tr>
+    </tbody>
+  </table>
+
+<h2>5. Are tropical storms changing?</h2>
+
+<ul>
+    <li>About 80 to 90 form each year. This number has not changed much.</li>
+    <li>A larger share now become very strong (category 4 or 5).</li>
+    <li>Warmer seas give storms more energy, and warmer air holds more rain.</li>
+    <li>Records before satellites in the 1970s are less complete, so we must be careful with long trends.</li>
+</ul>
+
+<h2>6. Drought as a Weather Hazard</h2>
+  <div class="definition"><strong>Drought</strong> — a long period of abnormally low rainfall that leads to a shortage of water. Droughts develop slowly and can last months or years.</div>
+  <ul>
+    <li><strong>Causes:</strong> persistent high pressure (sinking air prevents clouds forming); changes to atmospheric circulation such as El Niño; shifts in the ITCZ; human activity such as over-abstraction and deforestation can make the effects worse.</li>
+    <li><strong>Distribution:</strong> most common in sub-tropical areas around 30° north and south (south-west USA, Australia, the Sahel, southern Africa), but can affect anywhere, including the UK.</li>
+  </ul>
+
+<h2>7. Are droughts changing?</h2>
+
+<ul>
+    <li>Some areas, such as southern Europe and southern Africa, now have more droughts.</li>
+    <li>Warmer air dries out soil and plants faster.</li>
+    <li>In other places there is no clear trend, because rain changes a lot from year to year.</li>
+</ul>
+
+<h2>8. El Niño and La Niña</h2>
+  <p>The <strong>El Niño Southern Oscillation (ENSO)</strong> is a natural cycle of changes in ocean temperatures and winds across the Pacific Ocean, occurring every 2–7 years.</p>
+  <table>
+    <thead><tr><th></th><th>Normal conditions</th><th>El Niño</th><th>La Niña</th></tr></thead>
+    <tbody>
+      <tr><td>Trade winds</td><td>Blow east to west across the Pacific</td><td>Weaken or reverse</td><td>Stronger than normal</td></tr>
+      <tr><td>Warm water</td><td>Piles up in the western Pacific (near Australia/Indonesia)</td><td>Spreads east towards South America</td><td>Pushed even further west</td></tr>
+      <tr><td>Australia / Indonesia</td><td>Rising air and rain</td><td>Sinking air — <strong>drought</strong> and wildfires</td><td>Heavy rain and <strong>flooding</strong></td></tr>
+      <tr><td>Peru / western South America</td><td>Cold upwelling water, dry</td><td>Heavy rain and <strong>flooding</strong>; fish stocks collapse</td><td>Drier, cooler than normal</td></tr>
+    </tbody>
+  </table>
+  <div class="exam-tip">El Niño and La Niña show how changes in atmospheric and ocean circulation can cause extreme weather thousands of kilometres apart — drought in one place and floods in another at the same time.</div>
+
+<h2>9. Case Study: The Millennium Drought, Australia (1997–2009)</h2>
+  <div class="case-study">
+    <strong>The Millennium Drought — south-east Australia</strong>
+    <p style="margin-top:10px;"><strong>Causes:</strong> repeated El Niño events and persistent high pressure over southern Australia reduced rainfall for over a decade; rising temperatures increased evaporation.</p>
+    <h3 style="margin-top:12px;">Impacts</h3>
+    <ul>
+      <li><strong>Environmental:</strong> river flows in the <strong>Murray–Darling Basin</strong> fell to record lows; wetlands dried out; fish and bird populations declined; dust storms.</li>
+      <li><strong>Economic:</strong> farm output fell sharply — rice and cotton production collapsed in some years; the drought cost the economy billions of dollars and thousands of farming jobs.</li>
+      <li><strong>Social:</strong> strict water restrictions in cities such as Melbourne and Brisbane; stress and financial hardship for farming families; some rural towns declined.</li>
+      <li>Dry conditions contributed to the <strong>Black Saturday bushfires</strong> (Victoria, February 2009), which killed 173 people.</li>
+    </ul>
+    <h3 style="margin-top:12px;">Responses</h3>
+    <ul>
+      <li>Water restrictions — hosepipe bans and limits on garden watering; targets such as Melbourne's 155 litres per person per day.</li>
+      <li>Large <strong>desalination plants</strong> built in Perth, Sydney, Melbourne, Adelaide and on the Gold Coast.</li>
+      <li>The <strong>Murray–Darling Basin Plan</strong> (2012) set limits on how much water can be taken for irrigation, returning water to rivers.</li>
+      <li>Water recycling, rainwater tanks and more efficient irrigation on farms.</li>
+    </ul>
+  </div>
+  <div class="exam-tip">Compare a drought in an Advanced Country (Australia) with a tropical storm in an LIDC or EDC (Haiyan) — wealthier countries can afford expensive responses such as desalination, but drought still causes serious economic and environmental damage.</div>
+
+<h2>10. How El Niño helped to cause it</h2>
+
+<ol>
+    <li>In a normal year, trade winds push warm water west towards Australia. Warm air rises there and it rains.</li>
+    <li>In an El Niño year, the trade winds weaken. Warm water moves back to the east.</li>
+    <li>Air now sinks over eastern Australia. It is dry, so there is little rain.</li>
+    <li>El Niño came in 1997–98, 2002–03 and 2006–07. Each time the drought became worse.</li>
+</ol>
+
+<h2>11. How people adapted</h2>
+
+<table>
+    <tr><th>Who</th><th>What they did</th></tr>
+    <tr><td><strong>Cities</strong></td><td>Built plants that turn sea water into fresh water, and limited the use of hosepipes</td></tr>
+    <tr><td><strong>Homes</strong></td><td>Stored rain in tanks and reused water from baths on gardens</td></tr>
+    <tr><td><strong>Farmers</strong></td><td>Used drip irrigation, traded water, and grew crops that need less water</td></tr>
+    <tr><td><strong>Government</strong></td><td>Made a plan to share the water of the Murray–Darling Basin between farms, towns and wildlife</td></tr>
+</table>
+
+<div class="exam-tip">El Niño is only part of the cause. People were already taking too much water from the rivers. Use both in your answer.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What happens to air at the Equator and at 30° north?</li>
+    <li>What conditions does a tropical storm need?</li>
+    <li>How does El Niño cause drought in Australia?</li>
+    <li>Give two ways in which Australians adapted.</li>
+</ul>
+
+</div>
+</body>
+</html>

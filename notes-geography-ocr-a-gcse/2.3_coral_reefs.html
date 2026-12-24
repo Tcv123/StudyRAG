@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 2.3 — Coral Reefs</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Coral Reefs</h1>
+<p class="spec-ref">OCR A GCSE Geography (J383) &mdash; Paper 2: The World Around Us</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know where warm-water coral reefs are, how nutrients move through them, why they are valuable, and how one reef is threatened and managed. These notes use the Great Barrier Reef.</p>
+
+<h2>1. What is a coral reef?</h2>
+
+<div class="definition">
+    <strong>Coral polyps</strong> are tiny animals. They take minerals from sea water and build hard limestone skeletons. Over thousands of years, these skeletons build up into a reef.
+</div>
+
+<p>Tiny algae called <strong>zooxanthellae</strong> live inside the polyps. They give coral its colour.</p>
+
+<h3>What warm-water coral needs</h3>
+
+<table>
+    <tr><th>Condition</th><th>Why</th></tr>
+    <tr><td><strong>Warm water, about 23°C to 29°C</strong></td><td>Polyps are stressed if it is too hot or too cold</td></tr>
+    <tr><td><strong>Shallow water, mostly under 50 m</strong></td><td>The algae need sunlight</td></tr>
+    <tr><td><strong>Clear water</strong></td><td>Mud blocks light and covers the polyps</td></tr>
+    <tr><td><strong>Salty water</strong></td><td>Coral cannot live where rivers bring a lot of fresh water</td></tr>
+</table>
+
+<h2>2. Where are they?</h2>
+
+<p>Most warm-water reefs are between 30° north and 30° south.</p>
+
+<table>
+    <tr><th>Reef</th><th>Location</th></tr>
+    <tr><td><strong>Great Barrier Reef</strong></td><td>Off Queensland, north-east Australia</td></tr>
+    <tr><td><strong>Red Sea</strong></td><td>Between north-east Africa and Arabia</td></tr>
+    <tr><td><strong>New Caledonia</strong></td><td>In the south-west Pacific</td></tr>
+    <tr><td><strong>Mesoamerican</strong></td><td>Off Mexico, Belize, Guatemala and Honduras</td></tr>
+    <tr><td><strong>Florida</strong></td><td>Off the south of Florida, USA</td></tr>
+    <tr><td><strong>Andros</strong></td><td>In the Bahamas</td></tr>
+</table>
+
+<h2>3. How nutrients are cycled</h2>
+
+<p>Clear tropical water has very few nutrients. Reefs are full of life because nutrients are used again and again.</p>
+
+<ol>
+    <li>Polyps catch tiny animals and plants called <strong>plankton</strong>.</li>
+    <li>Waste from the polyps feeds the algae inside them.</li>
+    <li>The algae use sunlight to make sugar. Most of the coral's food comes from this.</li>
+    <li>Fish and other animals feed on coral, algae and each other.</li>
+    <li>Bacteria and sponges break down waste and dead matter. The nutrients go back into the reef.</li>
+</ol>
+
+<div class="exam-tip">Compare this with a rainforest. Both have a huge number of species, few spare nutrients and fast recycling.</div>
+
+<h2>4. Interdependence on the reef</h2>
+
+<ul>
+    <li>Coral gives algae a safe home. Algae give coral food.</li>
+    <li>Coral gives small fish places to hide.</li>
+    <li>Parrotfish eat algae that would smother the coral.</li>
+    <li>Mangroves and seagrass near the shore trap mud. They are also a nursery for young fish.</li>
+</ul>
+
+<p>If one part is harmed, the others suffer. When too many parrotfish are caught, algae spread and coral dies.</p>
+
+<h2>5. Why reefs are valuable</h2>
+
+<table>
+    <tr><th>To people</th><th>To the planet</th></tr>
+    <tr><td>Food for hundreds of millions of people</td><td>Home to about a quarter of all sea species</td></tr>
+    <tr><td>Jobs in fishing and tourism</td><td>They protect beaches, mangroves and seagrass</td></tr>
+    <tr><td>Coral breaks the power of waves, so coasts are safer</td><td>They help to keep fish stocks high in other parts of the sea</td></tr>
+    <tr><td>Some sea animals give us new medicines</td><td>They hold species that are found nowhere else</td></tr>
+</table>
+
+<h2>6. Case study: the Great Barrier Reef</h2>
+
+<h3>Facts</h3>
+
+<ul>
+    <li>It is about <strong>2,300 km</strong> long and has nearly <strong>3,000</strong> separate reefs.</li>
+    <li>It has about 400 types of coral and 1,500 types of fish.</li>
+    <li>It became a World Heritage Site in <strong>1981</strong>.</li>
+    <li>It supports about 60,000 jobs, mostly in tourism.</li>
+</ul>
+
+<h3>Threats</h3>
+
+<table>
+    <tr><th>Threat</th><th>What it does</th></tr>
+    <tr><td><strong>Climate change</strong></td><td>Warm water makes coral push out its algae and turn white. This is <strong>bleaching</strong>. It was widespread in 1998, 2002, 2016, 2017, 2020, 2022 and 2024.</td></tr>
+    <tr><td><strong>Acid water</strong></td><td>The sea takes in carbon dioxide from the air. Skeletons then grow more slowly and are weaker.</td></tr>
+    <tr><td><strong>Farm run-off</strong></td><td>Rain washes soil, fertiliser and pesticides from sugar cane and cattle land into the sea.</td></tr>
+    <tr><td><strong>Crown-of-thorns starfish</strong></td><td>They eat coral. More of their young survive when there is fertiliser in the water.</td></tr>
+    <tr><td><strong>Fishing, ships and tourism</strong></td><td>Nets, anchors and careless divers break coral.</td></tr>
+</table>
+
+<h3>Management</h3>
+
+<ul>
+    <li><strong>Zones:</strong> the Marine Park was set up in 1975. Since 2004 about a third of it has been closed to fishing.</li>
+    <li><strong>Tourism rules:</strong> companies need a permit. Each visitor pays a small charge that helps to fund the park. Boats use fixed moorings.</li>
+    <li><strong>Farm run-off:</strong> farmers are paid to use less fertiliser and to plant trees along rivers.</li>
+    <li><strong>Starfish control:</strong> divers inject the starfish one by one.</li>
+    <li><strong>Reef 2050 Plan:</strong> this brings together the state, farmers, scientists and Traditional Owners. Traditional Owners are the First Nations peoples who have cared for the reef for thousands of years.</li>
+</ul>
+
+<h3>How well does it work?</h3>
+
+<table>
+    <tr><th>Success</th><th>Limits</th></tr>
+    <tr><td>More and larger fish live in closed zones</td><td>Rules in Australia cannot stop the whole ocean from warming</td></tr>
+    <tr><td>Some reefs have fewer starfish</td><td>Run-off is falling only slowly</td></tr>
+    <tr><td>Tourism pays for research</td><td>Bleaching comes back before coral has time to recover</td></tr>
+</table>
+
+<h2>7. Reading reef data</h2>
+
+<p>A survey finds that coral cover fell from 30% to 18%.</p>
+
+<ol>
+    <li>The change is 30 − 18 = 12 percentage points.</li>
+    <li>Percentage decrease = 12 ÷ 30 × 100 = <strong>40%</strong>.</li>
+    <li>Ask what happened in those years. A hot summer or a storm may explain the drop.</li>
+</ol>
+
+<div class="exam-tip">Bleached coral is not always dead. It can recover if the water cools within a few weeks.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What four conditions does warm-water coral need?</li>
+    <li>How do coral and algae help each other?</li>
+    <li>Name three threats to the Great Barrier Reef.</li>
+    <li>Why can local management not save the reef alone?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+/* OCR GCSE Geography A: Geographical Themes (J383). Topics follow the six
+   themes of the specification, then skills and fieldwork. The existing "OCR"
+   course is Geography B (J384). */
+const P1 = 'Paper 1: Living in the UK Today', P2 = 'Paper 2: The World Around Us', P3 = 'Paper 3: Geographical Skills';
+const src = b => ({ bank: `geography-${b}-gcse/geography-${b}-gcse`, notes: `notes-geography-${b}-gcse`, cards: `geography-${b}-gcse` });
+const RIVER = /river|flood|meander|waterfall|valley|levee|levée|hydrograph|drainage|estuary|gorge|load|Tees/i;
+const COAST = /coast|cliff|beach|wave|sea\b|spit|drift|headland|groyne|Holderness/i;
+const GLOBAL = /OPEC|oil price|price of oil|Alberta|tar sand|oil sand|Germany|Bangladesh|Peru|Chambamontera|Saudi|Deepwater|Arctic|Three Gorges|largest oil|oil reserve|global|world|Africa|Sahara|emerging|surplus|unconventional|China|India|poor/i;
+module.exports = {
+  subject: 'Geography', board: 'OCR A', level: 'gcse', levelName: 'GCSE', code: 'J383',
+  colours: ['#059669', '#047857', '#064e3b', '#d1fae5', '#ecfdf5'],
+  size: { g: 15, a: 15, p: 20 }, mix: true, repeat: 0.6,
+  sources: { o: src('ocr'), x: src('edexcel-a'), e: src('edexcel'), a: src('aqa'), q: src('eduqas') },
+  never: /\bAQA\b|\bOCR\b|Eduqas|Edexcel|1G[AB]0|J384|8035|C112|Paper [123]\b|Component [123]\b|\bNEE|\bNIC\b|\bNICs\b|pre-release|[Rr]esource ([Bb]ooklet|[Ff]older)|DTM Stage 5|stand for|Synoptic|synoptic/,
+  notesNever: /\bAQA\b|Edexcel|Eduqas|Component [123]\b|Paper [123]\b/,
+  drop: '',
+  fix: [
+    [/Paper 2 asks about the UK for all three resources, then you answer[^<]*/g, 'Be ready to describe supply and demand in the UK for each resource, and to say why they do not match.'],
+    [/, before studying coasts \(4A\) and rivers \(4B\) in detail/g, ''], [/Edexcel B Topic 7 asks you/g, 'You need'], [/(Edexcel|OCR)( B)? (asks|expects) you to/g, 'You need to'],
+    [/ Understanding that difference is the point of this part of the specification\./g, ''],
+    [/^Section [A-D] — [^\n]*\n+/, ''],
+    [/an LIDC\/EDC/g, 'an LIDC or EDC'], [/\bNEEs\b/g, 'EDCs'], [/\bNEE\b/g, 'EDC'], [/\ban NIC\b/g, 'an EDC'], [/\bNICs\b/g, 'EDCs'],
+    [/\bHICs\b/g, 'ACs'], [/\bLICs\b/g, 'LIDCs'], [/\bHIC\b/g, 'AC'], [/\bLIC\b/g, 'LIDC'],
+    [/\ba developed country/g, 'an advanced country'], [/\bA developed country/g, 'An advanced country'], [/\bdeveloped countr(y|ies)/g, 'advanced countr$1'], [/\bDeveloped countr(y|ies)/g, 'Advanced countr$1'],
+    [/(\blow-income )?\bdeveloping countr(y|ies)/g, 'low-income developing countr$2'], [/(\bLow-income developing|\bDeveloping) countr(y|ies)/g, 'Low-income developing countr$2'],
+  ],
+  topics: {
+    1.1: { name: 'Landscapes of the UK and Geomorphic Processes', sub: 'Upland, lowland and glaciated areas; weathering, mass movement, erosion, transport', paper: P1,
+      from: [['x1.1'], ['o1.4', /geolog|rock|upland|lowland|weather|mass movement|slump|slid|erosion|abrasion|hydraulic|attrition/i, /spit|beach|groyne|wave|Holderness|manage/i], ['o1.5', /abrasion|hydraulic|attrition|traction|saltation|suspension|solution|deposit/i], ['x1.2', /weather|mass movement|slump|rockfall/i], ['a1.9', /upland|U-shaped|corrie|freeze/i]] },
+    1.2: { name: 'River Landscapes', sub: 'Landforms from source to mouth, a UK river basin case study, management', paper: P1,
+      from: [['o1.5', null, /Banbury/i], ['x1.3', null, /Banbury|hydrograph/i], ['a1.8', null, /Banbury|hydrograph/i]] },
+    1.3: { name: 'Coastal Landscapes', sub: 'Headlands, caves, arches, stacks, beaches and spits; a UK coast case study', paper: P1,
+      from: [['o1.4', COAST, /upland|lowland/i], ['x1.2', COAST], ['a1.7', COAST, /upland|lowland/i]] },
+    1.4: { name: 'UK Trade Links, Diversity and Uneven Development', sub: 'Trading partners, patterns of inequality, regions that grow or decline', paper: P1,
+      from: [['o2.3', /trade|export|import|north|divide|region|employ|econom|industr|science park|enterprise|broadband|wage|income|rail|HS2|quarry/i, /ageing|birth|death|media|film|gentrif|migrat|pollution|transport mode/i], ['x8.1', /two-speed|north|income|econom/i, /energy|frack|afford|depopul|transport mode|migrat|jobs\?|rural area|four themes|flood|Lake|ecosystem/i], ['a2.3', /\bUK\b|north.south|HS2|science park|quarry|post-industrial|deindustrial/i, /Nigeria|Jamaica|demographic|DTM|Malawi|population struct/i], ['e2.3', /industr|two-speed|north|FDI|econom|deindustrial|multiplier|quinary|quaternary/i, /LDDC|pollution|brownfield|migrat|density/i], ['q1.2', /Northern Powerhouse|levelling|deindustrial|multiplier|north/i, /LDDC/i]] },
+    1.5: { name: "The UK's Changing Population", sub: 'Population since 1900, the DTM, ageing population and immigration', paper: P1,
+      from: [['o2.3', /ageing|birth|death|migra|population|pyramid|pension|older|life expect|natural/i, /inner city|housing stock|depopul|counter-?urban|London|BedZED|greenfield|core region|peripher|gentrif/i], ['x8.1', /net migrat|ageing|immigra/i, /ecosystem|damag/i], ['e2.3', /ageing|migrat|birth|death/i, /counter-?urban|London|depopul|city/i], ['a2.3', /demographic|DTM|birth rate|death rate|stage [1-5]/i, /Nigeria/i], ['e1.4', /demographic|DTM|birth rate|death rate|pyramid/i, /India/i], ['o2.2', /demographic|DTM|birth rate|death rate|pyramid/i, /Ethiopia/i]] },
+    1.6: { name: 'UK Urban Trends and London', sub: 'Suburbs, counter-urbanisation, re-urbanisation; a UK city case study', paper: P1,
+      from: [['o2.1', /London|suburb|counter|re-?urban|regenerat|sustainable|transport|brownfield|Docklands|congestion/i, /Lagos|self-help|LIDC|EDC/i], ['x4.2', null, /north.south/i], ['a2.2', null, /Bristol|Manchester/i], ['o2.3', /counter|suburb|rural/i], ['q1.2', /counter|suburb|re-?urban|gentrif|commuter/i]] },
+    1.7: { name: 'The UK Climate and Flooding', sub: 'Air masses, the North Atlantic Drift, extreme weather and a UK flood event', paper: P1,
+      from: [['x2.2', null, /Haiyan/i], ['q2.3', /air mass|depression|front|North Atlantic|maritime|continental|\bUK\b|anticyclone/i, /tropical storm|hurricane|typhoon|climate change/i], ['a1.2', /\bUK\b|Beast|Desmond|Somerset|heatwave|depression/i], ['o1.5', /flood|hydrograph|Banbury|run-?off/i, /plain|ox-?bow|lev[eé]e/i], ['e2.2', /flood|hydrograph|Banbury|run-?off/i, /plain|ox-?bow|lev[eé]e/i]] },
+    1.8: { name: 'UK Environmental Use and Energy', sub: 'Farming, fishing, fracking, reservoirs, water transfer; energy sources and supply', paper: P1,
+      from: [['a2.4', null, GLOBAL], ['a2.7', /\bUK\b|frack|wind|solar|nuclear|coal|gas|renewable|conserv|insulat|biomass|tidal/i, GLOBAL], ['x6.2', null, GLOBAL], ['e3.3', null, GLOBAL], ['x6.3', /\bUK\b|transfer|reservoir/i, GLOBAL]] },
+    2.1: { name: 'Ecosystems of the Planet', sub: 'Biotic and abiotic parts, interdependence, six global ecosystems', paper: P2,
+      from: [['o1.6', /biome|ecosystem|food (web|chain)|producer|consumer|decomposer|climate zone|abiotic|biotic|trophic/i, /rainforest|Amazon|HEP/i], ['o1.7', /climate|adapt|where|permafrost|food|plant|animal|Antarctic|Arctic/i, /\boil\b|tourism|treaty|pipeline|ozone|ice shelf|exploit|manage/i], ['x3.1', null, /resource|Malthus|Boserup/i], ['a1.5', /climate|adapt|where|xerophyt|plant|animal|camel|cact/i, /Thar|tourism|mining|Sahel|desertification/i], ['q3.1', /savanna|grassland|ecosystem|biome/i, /rainforest/i]] },
+    2.2: { name: 'Tropical Rainforests', sub: 'Where they are, nutrient and water cycles, a rainforest case study', paper: P2,
+      from: [['o1.6', /rainforest|Amazon|deforest|nutrient|adapt|canopy|biodivers|leach|canopy|buttress/i], ['x3.2'], ['a1.4', /rainforest|Amazon|deforest|nutrient|adapt|canopy|biodivers|Malaysia/i], ['e3.2', null, /taiga|boreal|coniferous/i]] },
+    2.3: { name: 'Coral Reefs', sub: 'Where they are, nutrient cycling, value, threats and a reef case study', paper: P2,
+      from: [['q3.1', /coral|reef/i], ['q3.2', /coral|reef/i], ['o1.3', /coral/i], ['a1.3', /coral/i], ['x2.1', /coral/i], ['x3.1', /coral|marine|ocean/i]] },
+    2.4: { name: 'Uneven Global Development', sub: 'Meaning and measures of development, patterns, causes, aid', paper: P2,
+      from: [['o2.2', null, /Ethiopia|Rostow|Frank|demographic|DTM/i], ['x5.1', null, /demographic|DTM|Frank|dependency/i], ['e1.4', null, /India|Rostow|Frank|demographic|DTM/i], ['a2.3', /develop|HDI|GNI|aid|trade|debt|literacy|life expectancy/i, /Nigeria|\bUK\b|Jamaica|north.south|demographic|DTM/i], ['q1.3', null, /Ghana|China/i]] },
+    2.5: { name: 'Development in an LIDC: Ethiopia', sub: 'Location, politics, trade, investment, health, Rostow and an aid project', paper: P2,
+      from: [['o2.2', /Ethiopia|Rostow/i], ['e1.4', /Rostow/i]] },
+    2.6: { name: 'Urbanisation and Lagos', sub: 'Megacities, world cities, rapid urbanisation, a city in an EDC', paper: P2,
+      from: [['o2.1', /urbanis|megacit|world cit|push|pull|natural increase|Lagos|slum|squatter|informal|Makoko/i, /London|suburb|counter-?urban|re-?urban|gentrif|deindustr|greenfield|brownfield|peripher|Scottish|smart city|regenerat|commut/i], ['a2.1', null, /Mumbai|Dharavi|Rio|suburb|counter-?urban|re-?urban|gentrif|deindustr|greenfield|brownfield|peripher|Scottish|smart city|regenerat|commut/i], ['q1.1', /urbanis|megacit|push|pull|Lagos|slum|squatter|informal/i, /Mumbai|Dharavi|London|Curitiba|Burgess|Hoyt/i], ['x4.1', null, /Mumbai|India|\bUK\b|suburb|counter-?urban|re-?urban|gentrif|deindustr|greenfield|brownfield|peripher|Scottish|smart city|regenerat|commut/i], ['e1.5', null, /Mumbai|Dharavi|India|suburb|counter-?urban|re-?urban|gentrif|deindustr|greenfield|brownfield|peripher|Scottish|smart city|regenerat|commut/i]] },
+    2.7: { name: 'Climate Change', sub: 'The Quaternary, evidence, natural and human causes, consequences', paper: P2,
+      from: [['o1.3', null, /mitigat|adaptation|Paris|COP|Kyoto/i], ['x2.1', /climate change|greenhouse|warm|ice|Milankovitch|orbit|solar|sunspot|volcan|evidence|tree ring|glacial|carbon|methane|sea level/i, /Hadley|ocean current/i], ['a1.3', null, /mitigat|adapt|Paris|COP|Kyoto/i], ['q2.4', null, /mitigat|adapt|Paris|COP|Kyoto/i]] },
+    2.8: { name: 'Circulation, Tropical Storms and Drought', sub: 'Global circulation, extreme weather, El Niño and La Niña, a drought case study', paper: P2,
+      from: [['o1.1', null, /Haiyan|Katrina/i], ['x2.4', null, /California|Ethiopia/i], ['x2.3', null, /Haiyan|Katrina|Sandy/i], ['x2.1', /Hadley|circulation|pressure|trade wind|jet|current/i], ['a1.2', /storm|circulation|pressure|Hadley|trade wind|Coriolis/i, /\bUK\b|Haiyan|Desmond|Beast/i]] },
+    3.1: { name: 'Geographical Skills', sub: 'Maps, graphs, statistics, photographs and written sources', paper: P3,
+      from: [['o3.1', /graph|map|median|mean|mode|range|quartile|percent|grid|scale|contour|chart|scatter|photo/i], ['a3.1', /graph|map|median|mean|mode|range|quartile|percent|grid|scale|contour|chart|scatter|photo/i], ['e2.4', /graph|map|median|mean|mode|range|quartile|percent|grid|scale|contour|chart|scatter|photo/i], ['x7.1', /graph|map|median|mean|mode|range|quartile|percent|grid|scale|contour|chart|scatter|photo/i], ['e3.4', /graph|map|median|mean|percent|grid|scale|contour|chart|scatter|photo/i]] },
+    3.2: { name: 'Geographical Fieldwork', sub: 'Questions, methods, data, conclusions and evaluation', paper: P3,
+      from: [['o3.1', /fieldwork|enquiry|sampl|primary|secondary|risk|hypothes|reliab|accura|conclu|questionnaire|survey|transect/i, /decision|stakeholder/i], ['x7.1'], ['a3.1', /fieldwork|enquiry|sampl|primary|secondary|risk|hypothes|reliab|accura|conclu|questionnaire|survey/i, /issue evaluation/i], ['e2.4']] },
+  },
+};

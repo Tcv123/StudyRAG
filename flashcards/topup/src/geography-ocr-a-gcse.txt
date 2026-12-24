@@ -1,0 +1,577 @@
+deck: Geography|OCR A|gcse
+
+## 1.1
+Name the three main rock types. ~~ Igneous, sedimentary and metamorphic.
+How does igneous rock form? ~~ From cooled magma or lava — hard rocks such as granite and basalt.
+Give one example of each rock type. ~~ Igneous: granite. Sedimentary: chalk. Metamorphic: slate.
+What is plucking? ~~ Ice freezes onto rocks and pulls them away as the glacier moves.
+Why are the UK's uplands mostly in the north and west? ~~ The rocks there are hard igneous and metamorphic rocks, which wear away slowly.
+How does a geological map help a geographer? ~~ It shows which rocks lie under the ground, so you can link rock type to the landscape.
+What is freeze–thaw weathering? ~~ Water in cracks freezes and expands, widening the crack until the rock breaks.
+What did ice sheets do to the UK's uplands? ~~ They deepened valleys into U-shaped troughs and shaped corries, arêtes and peaks.
+What is a corrie? ~~ An armchair-shaped hollow on a mountainside, formed by glacial erosion; it may contain a lake (tarn).
+Name three human activities that change landscapes. ~~ Farming, forestry and settlement.
+What is an arête? ~~ A sharp, knife-edge ridge between two corries.
+Why do conifer plantations look unnatural? ~~ They have straight edges and trees of one species and age.
+What are the four processes of coastal erosion? ~~ Hydraulic action, abrasion, attrition and solution.
+What is a pyramidal peak? ~~ A sharp mountain peak formed when three or more corries erode back to back.
+What do close contour lines show? ~~ A steep slope.
+What is a U-shaped valley? ~~ A wide, flat-bottomed valley with steep sides, formed by a glacier.
+What processes shape UK valleys today? ~~ Weathering, mass movement and river erosion and deposition.
+What are the four types of river transportation? ~~ Traction, saltation, suspension and solution.
+How is a bay formed? ~~ Softer rock is eroded more quickly, forming a curved inlet between headlands.
+What is solution? ~~ Seawater dissolves soluble rocks such as chalk and limestone.
+What is traction? ~~ Large boulders are rolled along the river bed.
+What is a ribbon lake? ~~ A long, narrow lake in the bottom of a U-shaped valley.
+Where are most of the UK's upland areas? ~~ In the north and west.
+What is saltation? ~~ Small pebbles bounce along the river bed.
+What is a lowland landscape usually made of? ~~ Softer sedimentary rock.
+What is suspension? ~~ Fine particles are carried in the water.
+What covered much of the UK in past ice ages? ~~ Ice sheets and glaciers.
+When does a river deposit sediment? ~~ When it loses energy, e.g. when it slows down on the inside of a bend or enters the sea.
+What is scree? ~~ Loose, broken rock at the foot of a slope.
+What is relief in geography? ~~ The height and shape of the land.
+
+## 1.2
+What is the source of a river? ~~ Where the river begins, often in upland areas.
+What is the mouth of a river? ~~ Where the river meets the sea or a lake.
+What is a tributary? ~~ A smaller river that joins a larger one.
+What is a confluence? ~~ The point where two rivers meet.
+What is a drainage basin? ~~ The area of land drained by a river and its tributaries.
+What is a watershed? ~~ The boundary of a drainage basin, usually high ground.
+How does a river change from source to mouth? ~~ It becomes wider and deeper, with a greater discharge and gentler gradient.
+What is vertical erosion? ~~ Erosion that deepens the river channel, common in the upper course.
+What is lateral erosion? ~~ Erosion that widens the river channel, common in the middle and lower course.
+What are the four types of river transportation? ~~ Traction, saltation, suspension and solution.
+What is traction? ~~ Large boulders are rolled along the river bed.
+What is saltation? ~~ Small pebbles bounce along the river bed.
+What is suspension? ~~ Fine particles are carried in the water.
+When does a river deposit sediment? ~~ When it loses energy, e.g. when it slows down on the inside of a bend or enters the sea.
+How is a waterfall formed? ~~ Soft rock beneath hard rock is eroded, creating an overhang that collapses; the waterfall retreats, leaving a gorge.
+What is a gorge? ~~ A steep-sided valley formed as a waterfall retreats upstream.
+What is a V-shaped valley? ~~ A steep valley in the upper course, formed by vertical erosion and weathering.
+What is interlocking spurs? ~~ Hills that stick out alternately on either side of a river in the upper course.
+How is a meander formed? ~~ Erosion on the outside of a bend (fast flow) and deposition on the inside (slow flow).
+How is an oxbow lake formed? ~~ Erosion narrows the neck of a meander until the river cuts through it during a flood; deposition seals off the old loop.
+What is a floodplain? ~~ Flat land either side of a river in the lower course, covered with deposits during floods.
+What is a levée? ~~ A raised bank along a river, formed by deposition of sediment during floods.
+What is a hydrograph? ~~ A graph showing river discharge over time, often in relation to rainfall.
+What is lag time? ~~ The time between peak rainfall and peak discharge.
+What factors increase flood risk? ~~ Heavy rainfall, impermeable rock, steep slopes, urbanisation and deforestation.
+What is a flood defence? ~~ A structure or strategy to reduce flooding, e.g. dams, embankments, flood relief channels.
+What is a flood relief channel? ~~ An artificial channel that diverts water away from a town when river levels are high.
+What is river restoration? ~~ Returning a river to a more natural state to reduce flood risk and improve habitats.
+What is flood zoning? ~~ Restricting building on floodplains in areas at high risk of flooding.
+What is the boundary of a drainage basin called? ~~ Watershed.
+
+## 1.3
+What are the four processes of coastal erosion? ~~ Hydraulic action, abrasion, attrition and solution.
+What is hydraulic action? ~~ Waves force air into cracks in the cliff, which breaks the rock apart.
+What is abrasion? ~~ Rocks carried by waves are thrown against the cliff, wearing it away.
+What is a Shoreline Management Plan? ~~ A plan dividing the coast into sections, each given an option such as hold the line or managed realignment.
+What is attrition? ~~ Rocks carried by waves knock against each other, becoming smaller and rounder.
+Why can coastal defences cause conflict? ~~ They can starve beaches downdrift of sediment, increasing erosion elsewhere.
+What is longshore drift? ~~ The movement of sediment along the coast by waves approaching at an angle.
+What is the swash? ~~ The movement of water up the beach after a wave breaks.
+What is the backwash? ~~ The movement of water back down the beach under gravity.
+What is a constructive wave? ~~ A low, gentle wave with a strong swash and weak backwash, which builds up beaches.
+What is a destructive wave? ~~ A tall, steep wave with a weak swash and strong backwash, which erodes beaches.
+What is fetch? ~~ The distance over which the wind blows across open water, affecting wave size.
+How is a headland formed? ~~ Resistant rock erodes more slowly than softer rock, leaving land sticking out into the sea.
+How is a bay formed? ~~ Softer rock is eroded more quickly, forming a curved inlet between headlands.
+How is a stack formed? ~~ Waves erode a crack into a cave, then an arch; the arch roof collapses, leaving a stack.
+What is a wave-cut platform? ~~ A flat area of rock at the base of a cliff, left as the cliff retreats through erosion.
+How is a spit formed? ~~ Longshore drift carries sediment past a bend in the coastline, where it is deposited in the sea.
+What is a bar? ~~ A spit that grows across a bay, joining two headlands and sometimes trapping a lagoon.
+What is a beach? ~~ A deposit of sand and shingle along the coast, formed by constructive waves.
+What is hard engineering? ~~ Building artificial structures to control the sea, e.g. sea walls, groynes and rock armour.
+What is soft engineering? ~~ Working with natural processes to manage the coast, e.g. beach nourishment and dune regeneration.
+What is a sea wall? ~~ A concrete wall that reflects waves back out to sea; effective but expensive.
+What is a groyne? ~~ A wooden or rock barrier built out to sea to trap sediment moved by longshore drift.
+What is rock armour? ~~ Large boulders placed at the foot of a cliff to absorb wave energy.
+What is beach nourishment? ~~ Adding sand or shingle to a beach to make it wider, absorbing wave energy.
+What is managed retreat? ~~ Allowing the coast to erode or flood naturally in low-value areas.
+What is sea-level rise's effect on coasts? ~~ It increases flooding and erosion, threatening homes, farmland and habitats.
+What is mass movement at the coast? ~~ The downhill movement of material under gravity, e.g. slumping and rockfalls.
+What type of wave has a strong swash and weak backwash, building up beaches? ~~ Constructive wave.
+What is a beach made of? ~~ Sand, shingle or pebbles.
+
+## 1.4
+What is the difference between an import and an export? ~~ An import is bought from another country. An export is sold to another country.
+Who are the UK's main trading partners? ~~ The EU as a group (such as Germany, France and the Netherlands), the USA and China.
+Name three things that the UK exports. ~~ Cars, machinery, medicines and financial services (any three).
+Name three things that the UK imports. ~~ Cars, clothes, food, fuel and electrical goods (any three).
+What is a trade deficit? ~~ When a country spends more on imports than it earns from exports.
+Which patterns show inequality in the UK? ~~ Employment, income, life expectancy, school results, ethnicity and access to broadband.
+Give four causes of uneven development in the UK. ~~ Location, economic change, infrastructure and government policy.
+How does infrastructure affect development? ~~ Firms choose places with good roads, railways, power and broadband.
+Why did the North East of England decline? ~~ Coal mines, shipyards and steelworks closed because goods could be made more cheaply abroad.
+How has the North East begun to recover? ~~ New jobs in cars (Nissan), offshore wind and services.
+What is the negative multiplier effect? ~~ One closure leads to less spending, so other businesses close too.
+Which ethnic pattern does the UK show? ~~ Large cities such as London, Birmingham and Leicester are the most diverse. Rural areas are less diverse.
+What is deindustrialisation? ~~ The decline of manufacturing industry.
+What caused deindustrialisation in UK cities? ~~ Competition from cheaper overseas producers, automation, and the decline of coal and steel.
+What is the impact of deindustrialisation? ~~ Job losses, derelict land, and outmigration from affected areas.
+What is a high-income country (advanced country)? ~~ A wealthy, advanced country, e.g. the UK or USA.
+What is a core region? ~~ An area with high population, jobs and income, e.g. London and the South East.
+What is the Index of Multiple Deprivation? ~~ A measure of deprivation using income, employment, health, education, crime, housing and environment.
+What is the post-industrial economy? ~~ An economy based on services, finance, research and IT rather than manufacturing.
+What is a science park? ~~ A group of high-tech businesses located near a university.
+What is the UK's two-speed economy? ~~ Faster growth in the south-east than elsewhere.
+Where does the UK get much of its oil and gas from domestically? ~~ The North Sea.
+What is an export? ~~ Something sold to another country.
+What is an import? ~~ Something bought from another country.
+What does uneven development mean? ~~ Some places are richer than others.
+What was the North East of England known for making until the 1980s? ~~ Coal, steel and ships.
+Why does the UK import most of its fruit in winter? ~~ The UK climate is too cold to grow it.
+How did location help London to grow? ~~ It is close to Europe and has good links.
+Why did jobs in heavy industry fall in the North East? ~~ Goods could be made more cheaply abroad.
+How can poor transport links slow the growth of a region? ~~ Firms choose places that are easier to reach.
+
+## 1.5
+How has the UK's population changed since 1900? ~~ It has grown from about 38 million to over 67 million, and it is much older.
+What is the shape of the UK's population pyramid today? ~~ A narrow base, a wide middle and more people at the top than in the past.
+What was the baby boom? ~~ The high number of births after the Second World War and again in the early 1960s.
+Which stage of the DTM is the UK in? ~~ Stage 4: low birth rate, low death rate and slow growth.
+Give three causes of the UK's ageing population. ~~ Better health care, healthier lives and fewer births.
+Give two responses to an ageing population. ~~ Raising the state pension age, more care homes, or bringing in younger workers from abroad.
+Name two social effects of immigration. ~~ More diverse food, music and festivals, and more demand for homes and schools.
+Name two economic effects of immigration. ~~ Jobs are filled and more taxes are paid. In some places pay for low-skilled work may be held down.
+Why did immigration to the UK rise after 2004? ~~ People from countries such as Poland could work in the UK after their countries joined the EU.
+What is a dependency ratio? ~~ The number of people too young or old to work, compared with those of working age.
+What was the UK population in 2023? ~~ About 69 million.
+What does net migration mean? ~~ The number of people moving in minus the number moving out.
+Why is the UK population growing? ~~ Natural increase and, mainly, net international migration.
+What is a peripheral region? ~~ A remote area with low population, fewer jobs and ageing population, e.g. the Scottish Highlands.
+How has migration affected UK population? ~~ It is a major part of population growth and brings a younger workforce.
+What is the "grey pound"? ~~ The spending power of older people.
+What is the UK's population distribution? ~~ Most people live in cities and the south-east of England, with lower densities in upland areas.
+What is the Demographic Transition Model? ~~ A model showing how birth and death rates change as a country develops.
+What was the UK's population in 1901, to the nearest ten million? ~~ 40 million.
+What does a population pyramid show? ~~ The age and sex of a population.
+What is life expectancy? ~~ The average age to which people live.
+What is immigration? ~~ Moving into a country to live.
+What is a dependent population? ~~ People too young or too old to work.
+What is natural increase? ~~ Births minus deaths.
+What proportion of the UK population is aged 65 or over? ~~ Over 18%.
+How many stages does the Demographic Transition Model have? ~~ Five.
+Why did the UK's birth rate rise after the Second World War? ~~ Soldiers came home and couples started families.
+Why is the base of the UK's population pyramid narrower now than in 1900? ~~ Families have fewer children.
+Why have birth rates fallen in the UK since the 1960s? ~~ Contraception is easy to get and more women have careers.
+What is one response to an ageing population? ~~ Raising the age at which people get a state pension.
+
+## 1.6
+What does re-urbanisation cause? ~~ City centres gain flats, shops and jobs, but rents rise and some people are pushed out.
+Give one sustainable strategy in London. ~~ The Ultra Low Emission Zone charges older, dirtier vehicles, so that the air becomes cleaner.
+What is a core region? ~~ An area with high population, jobs and income, e.g. London and the South East.
+What is the UK's population distribution? ~~ Most people live in cities and the south-east of England, with lower densities in upland areas.
+What is deindustrialisation? ~~ The decline of manufacturing industry.
+What caused deindustrialisation in UK cities? ~~ Competition from cheaper overseas producers, automation, and the decline of coal and steel.
+What share of UK jobs are in services? ~~ Over 80%.
+What is the impact of deindustrialisation? ~~ Job losses, derelict land, and outmigration from affected areas.
+What is the post-industrial economy? ~~ An economy based on services, finance, research and IT rather than manufacturing.
+What is a science park? ~~ A group of high-tech businesses located near a university.
+How has online shopping affected high streets? ~~ Fewer shoppers and many shop closures.
+What are the challenges facing UK cities? ~~ Housing shortages, inequality, traffic, pollution and derelict land.
+What is urban deprivation? ~~ A lack of access to jobs, services and good housing in parts of a city.
+What is the Index of Multiple Deprivation? ~~ A measure of deprivation using income, employment, health, education, crime, housing and environment.
+What is urban regeneration? ~~ Improving run-down urban areas to attract people and businesses.
+What is Cardiff Bay regeneration? ~~ Redevelopment of the old docks into a waterfront area with offices, housing, the Senedd and leisure facilities.
+What is suburbanisation? ~~ The movement of people from the inner city to the suburbs.
+What are the benefits of regeneration? ~~ New jobs, improved environment, better housing and increased investment.
+What is counter-urbanisation? ~~ The movement of people from cities to rural areas.
+Give an example of a UK regeneration project. ~~ London Docklands, Cardiff Bay, or Manchester's Salford Quays.
+What are the problems of regeneration? ~~ Rising house prices may push out original residents, and not all benefit.
+Give an example of an urban–rural link. ~~ Commuting from villages into cities, or cities using rural reservoirs and recreation.
+What is a retail park? ~~ A group of large stores on the edge of a town, with free parking.
+What is a global city? ~~ A city with major international influence in finance, culture and politics, e.g. London or New York.
+Why have high streets declined? ~~ Online shopping, out-of-town retail parks and high rents.
+What is a commuter? ~~ Someone who travels from where they live to work in another place.
+What is a commuter village? ~~ A village where many residents travel to work in a nearby town or city.
+What is a brownfield site? ~~ Previously developed land that can be reused.
+What is rural depopulation? ~~ The decline in the population of rural areas as people move to cities.
+What is the impact of second homes in rural areas? ~~ Higher house prices, fewer local services used year-round, and communities left empty.
+
+## 1.7
+Name the five main air masses that affect the UK. ~~ Tropical maritime, tropical continental, polar maritime, polar continental and arctic maritime.
+What weather does tropical maritime air bring? ~~ Mild, cloudy and wet weather from the south-west.
+What weather does polar continental air bring in winter? ~~ Very cold weather from the east, often with snow near the North Sea coast.
+What does continentality mean? ~~ Land heats and cools faster than the sea, so inland places have a larger range of temperature.
+What is weather? ~~ The day-to-day conditions of the atmosphere, such as temperature, rainfall and wind.
+What is climate? ~~ The average weather conditions of a place over a long period (usually 30 years).
+What is a low-pressure system? ~~ An area of rising air, bringing cloudy, wet and windy weather (a depression).
+What is a depression? ~~ A low-pressure weather system that brings wind and rain.
+What are the westerlies? ~~ Surface winds blowing from 30° towards 60°, bringing mild, wet Atlantic weather to the UK.
+What weather does an anticyclone bring in summer? ~~ Hot, dry, sunny weather.
+What is a warm front? ~~ The boundary where warm air rises over cold air, bringing steady rain.
+What is a cold front? ~~ The boundary where cold air pushes under warm air, bringing heavy rain and gusty winds.
+What is an air mass? ~~ A large body of air with similar temperature and moisture.
+What is the UK's climate like? ~~ Temperate maritime: mild winters, cool summers, and rain throughout the year.
+Why is western Britain wetter than eastern Britain? ~~ Prevailing south-westerly winds bring moist air from the Atlantic, which rises over western hills (relief rainfall).
+What is relief rainfall? ~~ Rain caused when air is forced to rise over high ground, cools and condenses.
+What is convectional rainfall? ~~ Rain caused when the ground heats up, warm air rises, cools and condenses.
+What is frontal rainfall? ~~ Rain caused when warm air meets cold air and is forced to rise.
+What is the North Atlantic Drift? ~~ A warm ocean current that keeps the UK milder than other places at the same latitude.
+What is global atmospheric circulation? ~~ The worldwide movement of air in cells (Hadley, Ferrel and Polar), which creates climate zones.
+Why is there low pressure at the equator? ~~ Intense heating makes air rise.
+What is extreme weather? ~~ Weather that is much more severe than usual, e.g. heatwaves, floods and storms.
+Give an example of extreme weather in the UK. ~~ Storm Desmond (2015), the 2022 heatwave, or the Somerset Levels floods (2014).
+What is a heatwave? ~~ A period of unusually hot weather.
+What caused the Somerset Levels floods of 2013–14? ~~ A series of Atlantic depressions brought the wettest winter on record onto flat, low-lying land.
+What is drought? ~~ A long period with much less rainfall than normal.
+Give a long-term response to the Somerset Levels floods. ~~ A £100 million Flood Action Plan: 8 km of rivers dredged, pumps upgraded, banks raised.
+Give an immediate response to Typhoon Haiyan. ~~ 800,000 people evacuated before landfall; international aid from the UK, USA and NGOs.
+What is a hydrograph? ~~ A graph showing river discharge over time, often in relation to rainfall.
+What is microclimate? ~~ The climate of a small area that differs from the surrounding area, e.g. an urban heat island.
+
+## 1.8
+How has UK electricity changed since 1950? ~~ Coal has gone from most of it to none. Gas, nuclear, wind and solar have taken its place.
+What share of UK electricity came from renewables in 2024? ~~ About half.
+How does mechanised farming change the land? ~~ Fields are made larger, hedges are removed and heavy machines pack down the soil.
+How does commercial fishing affect the sea? ~~ It can take too many fish, kill other species in nets and damage the sea bed.
+How do wind farms affect the environment? ~~ They give clean power, but they can disturb birds and sea life and change the view.
+How does fracking affect the environment? ~~ It uses a lot of water, may pollute groundwater and can cause small earthquakes.
+Give an example of a UK water transfer scheme. ~~ Kielder Water, which can send water to the Tyne, Wear and Tees.
+How do reservoirs change ecosystems? ~~ They flood land habitats, change rivers downstream and create new habitats for fish and birds.
+Give a local way to use energy sustainably. ~~ Insulate homes, fit solar panels, or heat a group of buildings from one boiler.
+Give a national way to use energy sustainably. ~~ Pay for large wind farms, ban coal power and set targets for net zero.
+Name three things that affect future UK energy supply. ~~ Cost (economic), government policy (political) and climate change (environmental).
+Why are food, water and energy significant? ~~ They are essential for health, economic development and social wellbeing.
+What is a recyclable energy resource? ~~ One that can be reused or reprocessed, e.g. biomass or nuclear fuel.
+What is resource security? ~~ Reliable access to enough affordable resources to meet needs.
+What is energy security? ~~ Access to reliable, affordable and sufficient energy.
+What is an energy deficit? ~~ When a country uses more energy than it produces, e.g. Japan or the UK.
+What is energy insecurity? ~~ When energy supply is unreliable, too expensive or insufficient.
+What is a reservoir? ~~ An artificial lake used to store water.
+Why is UK demand for exotic food rising? ~~ Higher incomes, foreign travel, a multicultural population and supermarket competition.
+What are the advantages of dams and reservoirs? ~~ Water supply, hydroelectric power, flood control and recreation.
+How much of its food does the UK import? ~~ Around 40–45%.
+How did politics affect energy in 2022? ~~ Russia's invasion of Ukraine caused European gas prices to soar.
+Give three ways to reduce reliance on fossil fuels. ~~ Energy efficiency, renewable and nuclear power, and carbon taxes or net-zero targets.
+What are food miles? ~~ The distance food travels from where it is produced to where it is eaten.
+What is a carbon footprint? ~~ The total greenhouse gas emissions caused by a person, product or activity.
+Why are food miles an incomplete measure? ~~ Production methods matter — heated UK greenhouses can emit more than sun-grown imports.
+Give an advantage and disadvantage of wind power. ~~ Low carbon and cheap, but intermittent.
+Give two reasons for rising energy consumption. ~~ Economic development and population growth (also technology and rising living standards).
+What is local sourcing? ~~ Buying food produced nearby, e.g. from farmers' markets, farm shops and veg boxes.
+What is organic food? ~~ Food grown without artificial fertilisers or pesticides.
+
+## 2.1
+What is the difference between biotic and abiotic? ~~ Biotic parts are alive (plants, animals, people). Abiotic parts are not (weather, climate, soil).
+Name six global ecosystems. ~~ Polar regions, coral reefs, grasslands, temperate forests, tropical rainforests and hot deserts.
+Where are temperate forests found? ~~ Mostly between 40° and 60° north, as in western Europe and the eastern USA.
+What is the climate of a temperate forest? ~~ Mild summers, cool winters and rain all year.
+Where are temperate grasslands? ~~ Inside continents, such as the prairies of North America and the steppes of Asia.
+Name two animals of the polar regions. ~~ Polar bears in the Arctic and penguins in the Antarctic.
+How are camels adapted to the desert? ~~ They store fat in humps, lose little water and have wide feet for walking on sand.
+What is an ecosystem? ~~ A community of living things interacting with each other and their non-living environment.
+How much fresh water is in the Antarctic ice sheet? ~~ About 70% of the world's fresh water.
+What is the biosphere? ~~ The living layer of the Earth — all plants, animals and other organisms.
+What is a biome? ~~ A large-scale ecosystem with a distinctive climate, vegetation and animal life.
+Where is the savanna found? ~~ Between about 5° and 20° north and south of the Equator, e.g. East Africa, northern Australia and Brazil.
+What is the climate of a hot desert? ~~ Very hot days, cold nights and very little rainfall.
+What is the savanna's climate like? ~~ Hot all year, with a wet season and a long dry season.
+Why does the savanna have wet and dry seasons? ~~ The ITCZ moves north and south with the overhead sun, bringing rain for part of the year.
+What mainly controls where biomes are found? ~~ Climate — temperature and precipitation.
+How are plants adapted to hot deserts? ~~ Cacti store water, have spines instead of leaves, and have long or wide roots.
+What vegetation dominates the savanna? ~~ Grasses with scattered drought-resistant trees such as acacia and baobab.
+How are acacia trees adapted to the savanna? ~~ Deep roots reach groundwater, small leaves reduce water loss and thorns deter grazers.
+What are the two main types of cold environment? ~~ Polar (ice sheets, e.g. Antarctica) and tundra (treeless land fringing the Arctic).
+Where are tropical rainforests found? ~~ Near the Equator, between the Tropics — Amazon, Congo and South-East Asia.
+What role does fire play in the savanna? ~~ Dry-season fires stop trees taking over and recycle nutrients; grasses regrow quickly from roots.
+What is permafrost? ~~ Ground that stays frozen for at least two consecutive years.
+Where are hot deserts found? ~~ Around 30° north and south, where air sinks at the sub-tropical high.
+What is the Serengeti–Mara ecosystem known for? ~~ The great wildebeest migration of over a million animals following the rains.
+What is the active layer? ~~ The top layer of ground above the permafrost that thaws each summer.
+Why is decomposition slow in the savanna? ~~ Dead grass lies dry for months during the dry season.
+Why is the tundra waterlogged in summer? ~~ Meltwater cannot drain through the impermeable permafrost below.
+What is a food web? ~~ A diagram showing the feeding relationships between organisms in an ecosystem.
+How cold do polar winters get? ~~ Often below −50°C; Antarctica's record is −89.2°C.
+
+## 2.2
+What is a biome? ~~ A large-scale ecosystem, e.g. tropical rainforest or hot desert.
+Where are tropical rainforests found? ~~ Near the equator, e.g. the Amazon, Congo Basin and Southeast Asia.
+What is the climate of a tropical rainforest? ~~ Hot (about 27 °C) and wet all year, with over 2000 mm of rain.
+What are the layers of the rainforest? ~~ Emergent layer, canopy, understorey and forest floor.
+What is the canopy? ~~ The dense layer of tree tops that absorbs most sunlight.
+What is an ecosystem? ~~ A community of living things interacting with each other and their non-living environment.
+What are buttress roots? ~~ Large roots that support tall trees in shallow soils.
+How are animals adapted to the rainforest? ~~ E.g. sloths move slowly and are camouflaged; monkeys have prehensile tails; frogs have sticky feet.
+What is the nutrient cycle in rainforests? ~~ Nutrients are rapidly recycled from leaf litter to plants, so the soil is poor.
+Why is rainforest soil infertile? ~~ Heavy rain washes nutrients away (leaching), and nutrients are held in plants.
+What is biodiversity? ~~ The variety of living things in an area.
+What are drip tips? ~~ Pointed leaves that allow heavy rain to run off quickly.
+Why do rainforests have high biodiversity? ~~ Warm, wet climate all year allows plants to grow quickly, providing many habitats.
+What are lianas? ~~ Woody vines that climb trees to reach sunlight.
+What is deforestation? ~~ The cutting down or removal of forests.
+What are epiphytes? ~~ Plants that grow on other plants to reach light, e.g. orchids.
+What are the causes of deforestation? ~~ Logging, cattle ranching, farming (e.g. palm oil and soya), mining, road building and hydroelectric dams.
+What are the impacts of deforestation? ~~ Loss of biodiversity, soil erosion, climate change, and loss of indigenous people's homes.
+How does deforestation contribute to climate change? ~~ Trees store carbon; burning or cutting them releases CO₂, and fewer trees absorb CO₂.
+What is debt-for-nature swap? ~~ A country's debt is reduced in exchange for protecting its rainforest.
+What role do indigenous people play in rainforests? ~~ They often live sustainably and help protect forests from exploitation.
+What is sustainable forestry? ~~ Managing forests so trees are replanted and the forest can continue to provide resources.
+What is selective logging? ~~ Only cutting down some mature trees, leaving the rest of the forest intact.
+What is ecotourism? ~~ Tourism that conserves the environment and benefits local people.
+What is a decomposer? ~~ An organism that breaks down dead material, releasing nutrients, e.g. fungi and bacteria.
+What is agroforestry? ~~ Growing crops and trees together, protecting soil and providing resources.
+Why is the Amazon rainforest important globally? ~~ It stores carbon, regulates climate, has huge biodiversity, and provides medicines.
+What causes the heavy daily rainfall in rainforests? ~~ Convectional rainfall.
+Where is most of the rainforest nutrient store? ~~ Biomass.
+Why are rainforest soils nutrient-poor? ~~ Rapid decomposition and leaching.
+
+## 2.3
+What are coral polyps? ~~ Tiny animals with soft bodies. They build hard limestone skeletons that form the reef.
+What are zooxanthellae? ~~ Algae that live inside coral. They make food from sunlight and share it with the coral.
+What conditions do warm-water corals need? ~~ Warm (about 23°C to 29°C), shallow, clear, salty and sunlit water.
+Name six places with warm-water coral reefs. ~~ Great Barrier Reef, Red Sea, New Caledonia, Mesoamerica, Florida and Andros.
+Where are most warm-water reefs? ~~ In the tropics, between about 30° north and 30° south.
+Why is a reef like a rainforest? ~~ It has a very large number of species and reuses its few nutrients quickly.
+How are nutrients cycled on a reef? ~~ Polyps catch plankton, algae use the polyps' waste, animals eat them, and bacteria break down what is left.
+Name three goods or services from reefs. ~~ Fish, tourism, protection from waves and new medicines (any three).
+How large is the Great Barrier Reef? ~~ It is about 2,300 km long and is made up of nearly 3,000 separate reefs.
+Which years had mass bleaching on the Great Barrier Reef? ~~ 1998, 2002, 2016, 2017, 2020, 2022 and 2024.
+What is coral bleaching? ~~ Stressed coral pushes out its algae and turns white. It dies if the water stays too warm.
+What is the crown-of-thorns starfish? ~~ A starfish that eats coral. More of its young survive when fertiliser enters the sea.
+How does farming harm the Great Barrier Reef? ~~ Soil, fertiliser and pesticides wash off sugar cane and cattle land into the sea.
+How does fishing harm reefs? ~~ Too many fish are taken, so algae spread. Nets and anchors break coral.
+What is ocean acidification? ~~ Seawater becomes more acidic as it takes in carbon dioxide. Skeletons then grow more slowly.
+What is a no-take zone? ~~ An area where fishing is banned. About a third of the Great Barrier Reef Marine Park is no-take.
+What is the Reef 2050 Plan? ~~ Australia's long-term plan to protect the reef by improving water quality and controlling starfish.
+How does tourism help the Great Barrier Reef? ~~ Visitors support about 60,000 jobs and pay a charge that helps to fund the park.
+How can tourism harm a reef? ~~ Divers touch coral, boats drop anchors, and hotels may release waste water.
+Why can local rules not save a reef alone? ~~ Warming and acidification have global causes, so all countries must cut greenhouse gases.
+How do parrotfish help coral? ~~ They eat algae that would cover it.
+What is interdependence? ~~ Living things rely on each other and on their surroundings. A change to one affects the others.
+When did the Great Barrier Reef become a World Heritage Site? ~~ In 1981.
+How do rising temperatures affect ecosystems? ~~ Species may move, adapt or become extinct, e.g. coral bleaching.
+What is a coral polyp? ~~ A tiny animal with a soft body.
+What is a coral reef mainly made of? ~~ Limestone skeletons.
+What is the name of the algae that live inside coral? ~~ Zooxanthellae.
+Where is the world's largest coral reef system? ~~ Off north-east Australia.
+What water temperature suits warm-water coral best? ~~ About 23°C to 29°C.
+What happens to coral during bleaching? ~~ It turns white.
+
+## 2.4
+What is an AC? ~~ An Advanced Country — high income and HDI, e.g. the UK.
+What is development? ~~ The process of improving people's standard of living and quality of life.
+What is an EDC? ~~ An Emerging and Developing Country — rapid growth and industrialisation, e.g. China or Brazil.
+What is GNI per capita? ~~ Gross national income divided by the population, a measure of average wealth.
+What is the Human Development Index? ~~ A measure of development combining life expectancy, education and income.
+What is life expectancy? ~~ The average number of years a person is expected to live.
+What does the Gini coefficient measure? ~~ Income inequality within a country, from 0 (equal) to 1 (unequal).
+What is literacy rate? ~~ The percentage of adults who can read and write.
+What is infant mortality rate? ~~ The number of babies who die before their first birthday per 1000 live births.
+What is a high-income country (AC)? ~~ A wealthy, advanced country, e.g. the UK or USA.
+What is the Productive Safety Net Programme? ~~ Cash or food for work on community projects for ~8 million people — a bottom-up scheme.
+What is top-down vs bottom-up development? ~~ Top-down: large government-led projects; bottom-up: small community-led projects.
+What is a low-income country (LIDC)? ~~ A poorer country with lower development, e.g. Malawi.
+What is the development gap? ~~ The difference in wealth and quality of life between richer and poorer countries.
+What are the causes of uneven development? ~~ Physical factors (climate, disasters), economic factors (trade, debt) and historical factors (colonialism).
+How does trade affect development? ~~ Countries exporting low-value primary products earn less than those exporting manufactured goods.
+What is aid? ~~ Help given by one country or organisation to another, e.g. money, food or expertise.
+What is short-term aid? ~~ Emergency help after a disaster, e.g. food, shelter and medicine.
+What is fair trade? ~~ A system ensuring producers in poorer countries receive a fair price and good working conditions.
+What is debt relief? ~~ Cancelling some of a country's debt so it can spend more on development.
+What is microfinance? ~~ Small loans to people in poorer countries to start businesses.
+What is intermediate technology? ~~ Simple, affordable technology suited to local needs, e.g. water pumps.
+What is a multinational company? ~~ A company that operates in more than one country.
+What are the advantages of TNCs to poorer countries? ~~ Jobs, investment, skills and infrastructure.
+What is the Demographic Transition Model? ~~ A model showing how birth and death rates change as a country develops.
+What is the dependency ratio? ~~ The proportion of people too young or old to work compared with the working population.
+What is industrialisation? ~~ The development of manufacturing industry in a country.
+What is globalisation? ~~ The increasing connection of countries through trade, communication and culture.
+How can tourism help development? ~~ It brings jobs, income and investment, but can harm the environment and culture.
+What are the Sustainable Development Goals? ~~ 17 UN goals to end poverty, protect the planet and improve lives by 2030.
+
+## 2.5
+Why is Ethiopia's trade costly? ~~ It is landlocked. Most goods go through the port of Djibouti.
+What are Ethiopia's main exports? ~~ Coffee, oil seeds, cut flowers, gold and some clothing.
+What does Ethiopia import? ~~ Fuel, machinery, vehicles, fertiliser and some food.
+How has Ethiopia's economy changed since 2000? ~~ It grew very fast. More people now work in services and industry, but most still farm.
+How has politics affected Ethiopia? ~~ Military rule until 1991 and war from 2020 to 2022 held back growth. In between, the state invested in roads, dams and schools.
+How do mobile phones help Ethiopia to develop? ~~ Farmers check prices, families send money, and people get health and weather messages.
+How has health care in Ethiopia improved? ~~ Thousands of local health workers were trained, and far fewer young children now die.
+What is the Productive Safety Net Programme? ~~ An aid project that gives food or cash for work on terraces, trees and wells. It helps about 8 million people.
+Where might Ethiopia be on Rostow's model? ~~ Between the pre-conditions stage and take-off.
+Give two gains from Chinese investment in Ethiopia. ~~ A railway to the port of Djibouti and jobs in factories.
+How does the environment help Ethiopia? ~~ The highlands are good for coffee and grain, and rivers can make electricity.
+How does the environment hold Ethiopia back? ~~ Drought, soil erosion and mountains that make travel slow.
+What is short-term aid? ~~ Help in a crisis, such as food, tents and medicine.
+What is long-term aid? ~~ Help that lasts, such as training, wells and schools.
+What does Rostow's model show? ~~ Five stages of economic growth: traditional society to high mass consumption.
+Name Rostow's five stages. ~~ Traditional society, pre-conditions for take-off, take-off, drive to maturity, high mass consumption.
+What is an LIDC? ~~ A Low-Income Developing Country — low income and HDI, mostly farming, e.g. Ethiopia.
+Give a criticism of Rostow's model. ~~ It is based on Western countries and ignores colonialism and unequal trade.
+Where is Ethiopia? ~~ A landlocked country in the Horn of Africa; capital Addis Ababa.
+Give two development indicators for Ethiopia. ~~ GNI per capita about $1,000 and HDI about 0.49.
+Give two obstacles to Ethiopia's development. ~~ Drought affecting rain-fed farming, and conflict (Tigray 2020–22).
+What is the Grand Ethiopian Renaissance Dam? ~~ Africa's largest HEP project on the Blue Nile — a top-down scheme.
+What is the capital of Ethiopia? ~~ Addis Ababa.
+What is Ethiopia's best-known export? ~~ Coffee.
+What is the third stage of Rostow's model? ~~ Take-off.
+What is about 130 million in Ethiopia? ~~ Its population.
+What does the Blue Nile dam in Ethiopia produce? ~~ Electricity.
+How many stages are there in Rostow's model of economic growth? ~~ Five.
+Why does Ethiopia's location make trade more expensive? ~~ Goods must cross another country to reach a port.
+How does Ethiopia's landscape affect farming? ~~ The highlands are cooler and wetter, so most crops grow there.
+
+## 2.6
+How is Lagos linked to other places? ~~ Its ports and airport handle most of Nigeria's trade, and its films and music are known around the world.
+Name one way of life that Lagos is known for. ~~ Nollywood films, Afrobeats music, busy street markets and many languages.
+Give one sustainable strategy in Lagos. ~~ Bus rapid transit, where buses use their own lanes to avoid the traffic.
+What is urbanisation? ~~ The increase in the proportion of people living in towns and cities.
+What is a world city? ~~ A city with global influence in finance, trade, culture and politics, e.g. London or Tokyo.
+What is a megacity? ~~ A city with a population of more than 10 million.
+How many megacities were there in 1950? ~~ Two — New York and Tokyo.
+What causes urbanisation? ~~ Rural–urban migration and natural increase.
+What are push factors? ~~ Reasons that make people leave rural areas, e.g. lack of jobs, poor services and natural disasters.
+What are pull factors? ~~ Reasons that attract people to cities, e.g. jobs, better healthcare and education.
+What is natural increase? ~~ When the birth rate is higher than the death rate.
+Where is urbanisation happening fastest? ~~ In lower-income and newly emerging countries in Africa and Asia.
+What is a squatter settlement? ~~ An area of poor-quality housing built illegally on land the residents don't own.
+What are the problems of squatter settlements? ~~ Poor sanitation, lack of clean water, disease, crime, and flood or fire risk.
+What is the informal economy? ~~ Jobs that aren't officially recorded or taxed, e.g. street selling.
+What is a site-and-service scheme? ~~ Authorities provide land with basic services, and residents build their own homes.
+What is self-help housing? ~~ Residents are given materials and support to improve their own homes.
+What is suburbanisation? ~~ The movement of people from the inner city to the suburbs.
+What is counter-urbanisation? ~~ The movement of people from cities to rural areas.
+What is re-urbanisation? ~~ The movement of people back into city centres, often after regeneration.
+What is a global city? ~~ A city with major international influence in finance, culture and politics, e.g. London or New York.
+What are the challenges of rapid urbanisation? ~~ Housing shortages, traffic, pollution, unemployment and pressure on services.
+What is urban sprawl? ~~ The spread of cities into the surrounding countryside.
+What is rural depopulation? ~~ The decline in the population of rural areas as people move to cities.
+What is the impact of second homes in rural areas? ~~ Higher house prices, fewer local services used year-round, and communities left empty.
+What is a sustainable city? ~~ A city that meets people's needs without damaging the environment for future generations.
+What are the benefits of urbanisation? ~~ Better access to jobs, education and healthcare, and economic growth.
+Give an example of a sustainable urban feature. ~~ Public transport, green spaces, recycling schemes and energy-efficient buildings.
+What is the CBD? ~~ The central business district, the commercial centre of a city.
+What is the inner city? ~~ The area around the CBD, often with older housing and industry.
+
+## 2.7
+How much warmer than pre-industrial was 2024? ~~ About 1.5°C.
+What is climate change? ~~ A long-term change in the Earth's climate, including temperature and rainfall patterns.
+Give three sources of uncertainty in climate projections. ~~ Future emissions, natural factors (volcanoes, solar output) and feedback mechanisms.
+What is the greenhouse effect? ~~ Gases in the atmosphere trap heat from the Sun, keeping the Earth warm.
+What does the North Atlantic Drift do? ~~ Carries warm water to NW Europe, keeping UK winters mild.
+Name three greenhouse gases. ~~ Carbon dioxide, methane and nitrous oxide.
+What are the human causes of climate change? ~~ Burning fossil fuels, deforestation, farming (methane from cattle), and industry.
+What do ice cores show? ~~ Air bubbles trapped in ice show past levels of CO₂ and temperature.
+What are the effects of climate change on the environment? ~~ Rising sea levels, melting ice, more extreme weather, and loss of habitats.
+What is carbon capture and storage? ~~ Capturing CO₂ from power stations and storing it underground.
+What is mitigation? ~~ Reducing the causes of climate change, e.g. cutting emissions.
+What is a carbon footprint? ~~ The total amount of greenhouse gases produced by a person, organisation or activity.
+What is adaptation? ~~ Changing how we live to cope with the effects of climate change.
+How can individuals reduce their carbon footprint? ~~ Using public transport, saving energy, recycling, and eating less meat.
+Give examples of mitigation. ~~ Renewable energy, planting trees, carbon capture, and international agreements.
+How does climate change affect the UK? ~~ Hotter summers, wetter winters, more flooding and rising sea levels.
+What is sea-level rise caused by? ~~ Melting ice sheets and glaciers, and thermal expansion of water.
+What is the Paris Agreement? ~~ A 2015 international agreement to limit global warming to well below 2 °C.
+How does climate change affect poorer countries? ~~ They are often more vulnerable to droughts, floods and storms, with fewer resources to adapt.
+What is thermal expansion? ~~ Water expanding as it warms, raising sea levels.
+What is the Quaternary period? ~~ The last 2.6 million years, with glacial and interglacial periods.
+What is an interglacial period? ~~ A warmer period between glacial periods.
+How does deforestation contribute to climate change? ~~ Trees absorb CO₂; removing them increases CO₂ in the atmosphere.
+What is the role of methane in climate change? ~~ Methane is a powerful greenhouse gas released by cattle, rice farming and landfill.
+What is renewable energy? ~~ Energy from sources that won't run out, e.g. wind, solar and hydroelectric power.
+What is a climate refugee? ~~ Someone forced to move because of the effects of climate change.
+What is coral bleaching? ~~ Corals expel algae when water is too warm, turning white and possibly dying.
+What do ice cores provide evidence for in climate science? ~~ Past atmospheric temperatures and greenhouse gas concentrations over hundreds of thousands of years.
+What are Milankovitch cycles? ~~ Natural variations in Earth's orbit (eccentricity, axial tilt, precession) that affect solar energy received and contribute to ice ages.
+What is meant by the enhanced greenhouse effect? ~~ The intensification of the greenhouse effect due to increased atmospheric greenhouse gases from human activities.
+
+## 2.8
+What is a normal year in the Pacific like? ~~ Trade winds push warm water west. Air rises over Australia and Indonesia, so it rains there.
+What happens in El Niño? ~~ Trade winds weaken and warm water moves east. Australia is dry, and Peru has heavy rain.
+What happens in La Niña? ~~ Trade winds are stronger than normal. Australia is wetter, and Peru is drier.
+How often does El Niño happen? ~~ About every two to seven years.
+Give two effects of the Millennium Drought on people. ~~ Farms lost income and jobs, and cities had limits on water use.
+Give two effects of the Millennium Drought on the environment. ~~ Wetlands dried out, and river red gum trees and fish died.
+How did Australia adapt to drought? ~~ It built desalination plants, traded water rights and used drip irrigation.
+Where is drought most common? ~~ Places where air sinks, near 30° north and south, such as Australia and the Sahel.
+What is a drought? ~~ A long period of abnormally low rainfall that leads to water shortages.
+What scale measures tropical cyclone strength? ~~ The Saffir–Simpson scale, from category 1 to 5.
+What drives surface ocean currents? ~~ Prevailing winds.
+What is a natural hazard? ~~ A natural process or event that poses a threat to people and property.
+How does El Niño affect Australia? ~~ Sinking air brings drought and wildfires.
+Which environments are most vulnerable to desertification? ~~ Semi-arid areas on the edges of hot deserts, such as the Sahel.
+What wind speed is a category 5 cyclone? ~~ 252 km/h or more.
+What causes global atmospheric circulation? ~~ Unequal heating of the Earth — the Equator receives more energy than the poles.
+What is hazard risk? ~~ The probability or chance that a natural hazard will happen and affect people.
+What pressure is found at the Equator? ~~ Low pressure, where warm air rises (the ITCZ).
+Where is the Sahel? ~~ A semi-arid belt south of the Sahara, stretching from Senegal to Sudan.
+Name five physical hazards of tropical cyclones. ~~ High winds, intense rainfall, storm surges, coastal flooding and landslides.
+What pressure is found at 30° north and south? ~~ High pressure, where cool air sinks — this is where hot deserts are found.
+What caused Australia's Millennium Drought? ~~ Repeated El Niño events and persistent high pressure (1997–2009).
+Why are desert fringes dry? ~~ They lie near the sub-tropical high pressure belt, where sinking air prevents rain.
+What are trade winds? ~~ Surface winds blowing from the sub-tropical high (30°) towards the Equator.
+Give two impacts of the Millennium Drought. ~~ Record low Murray–Darling river flows and collapsing rice and cotton output.
+Which cyclone hazard usually kills the most people? ~~ The storm surge.
+What is the thermohaline circulation? ~~ A global ocean conveyor belt driven by differences in temperature and salinity.
+How has Sahel rainfall changed? ~~ It fell sharply from the 1950s–60s to the 1970s–80s, causing severe droughts.
+What are the three circulation cells in each hemisphere? ~~ The Hadley cell, the Ferrel cell and the Polar cell.
+Where do tropical storms form? ~~ Over warm oceans between about 5° and 30° north and south of the Equator.
+
+## 3.1
+How do you give a six-figure grid reference? ~~ Give eastings first, then northings. Split each square into tenths for the third figure of each.
+How do you work out gradient? ~~ Difference in height ÷ horizontal distance. Write it as a ratio, such as 1 in 10.
+How do you work out percentage change? ~~ (New − old) ÷ old × 100.
+What is a dispersion graph for? ~~ It shows how spread out data is, and helps you to find the median and quartiles.
+What is a proportional symbol map? ~~ A map with symbols of different sizes. A larger symbol means a larger value.
+What is a sphere of influence map? ~~ A map that shows the area from which a place, such as a shop, draws its visitors.
+When is a pie chart useful? ~~ When you want to show the parts of a whole, with only a few groups.
+How do you describe a graph well? ~~ Give the trend, quote figures with units, and point out anything that does not fit.
+What is the difference between interpolate and extrapolate? ~~ To interpolate is to estimate inside the data. To extrapolate is to predict beyond it.
+What makes a source biased? ~~ It gives only one side. Check who made it, why, and what it leaves out.
+What is qualitative data? ~~ Descriptive data, e.g. interviews, photographs and field sketches.
+What is secondary data? ~~ Data collected by others, e.g. census data, maps or Environment Agency records.
+What does the Bradshaw model predict? ~~ Width, depth, velocity and discharge increase downstream; gradient and particle size decrease.
+Which graph shows a relationship between two variables? ~~ A scatter graph with a line of best fit.
+Why consider different scales? ~~ An option may help locally but harm nationally or globally, or vice versa.
+What is a choropleth map? ~~ A map shaded in different intensities to show data values for areas.
+What is the mean? ~~ The total of all values divided by the number of values.
+What is the median? ~~ The middle value when data is placed in order.
+What is the mode? ~~ The value that occurs most often.
+What is quantitative evidence? ~~ Numerical data such as statistics and graphs.
+What is the range? ~~ The difference between the highest and lowest values.
+What is qualitative evidence? ~~ Descriptive evidence such as quotes, photographs and opinions.
+What is the interquartile range? ~~ The spread of the middle 50% of data — upper quartile minus lower quartile.
+How do you calculate percentage change? ~~ (new − old) ÷ old × 100.
+What is 1 cm on a 1:50,000 map in real life? ~~ 500 metres.
+What does a flow-line map show? ~~ Movement between places.
+What does GIS stand for? ~~ Geographical information system.
+What does sustainable mean? ~~ Meeting present needs without harming future generations.
+What does the Bradshaw model predict happens to river width downstream? ~~ It increases.
+Why might a choropleth map be misleading? ~~ It hides differences inside each shaded area.
+
+## 3.2
+What are the physical investigation options? ~~ Coasts or rivers.
+What is quantitative data? ~~ Numerical data, e.g. measurements and counts.
+What is the final issue evaluation question worth? ~~ 9 marks, plus 3 marks for SPaG.
+How many fieldwork enquiries must you complete? ~~ Two: one physical and one human, in contrasting environments.
+Is there a right answer in the issue evaluation decision? ~~ No — marks come from justifying your choice using evidence from the resources.
+What is qualitative data? ~~ Descriptive data, e.g. interviews, photographs and field sketches.
+What are the six stages of an enquiry? ~~ Question, data collection, processing and presenting, analysing and explaining, conclusions, evaluation.
+What is an unfamiliar fieldwork question? ~~ A question asking you to apply fieldwork skills to data or methods you have not seen before.
+What is a hypothesis? ~~ A statement that can be tested and proved or disproved by an investigation.
+What is primary data? ~~ Data you collect yourself during fieldwork.
+What is random sampling? ~~ Every item has an equal chance of being selected.
+What is secondary data? ~~ Data collected by others, e.g. census data, maps or Environment Agency records.
+What is systematic sampling? ~~ Taking samples at regular intervals, e.g. every 10 m along a transect.
+What is stratified sampling? ~~ Sampling sub-groups in proportion to their size in the population.
+Name two risks in river fieldwork. ~~ Slipping or drowning, and waterborne disease such as Weil's disease.
+What does the Bradshaw model predict? ~~ Width, depth, velocity and discharge increase downstream; gradient and particle size decrease.
+What is an environmental quality survey? ~~ A survey scoring places on features such as litter, graffiti and green space.
+How do you measure river velocity simply? ~~ Time a float over a set distance (e.g. 10 m) and repeat three times.
+Why are environmental quality surveys unreliable? ~~ Scoring is subjective and varies between people.
+Which graph shows a relationship between two variables? ~~ A scatter graph with a line of best fit.
+What is a choropleth map? ~~ A map shaded in different intensities to show data values for areas.
+What is the mean? ~~ The total of all values divided by the number of values.
+What is the median? ~~ The middle value when data is placed in order.
+What is the mode? ~~ The value that occurs most often.
+What is the range? ~~ The difference between the highest and lowest values.
+What is the interquartile range? ~~ The spread of the middle 50% of data — upper quartile minus lower quartile.
+What should a fieldwork conclusion do? ~~ Answer the original question using evidence from the results.
+What is an anomaly? ~~ A result that does not fit the general pattern.
+What does fieldwork evaluation involve? ~~ Identifying problems with methods and data, their effects, and improvements.
+What does correlation not prove? ~~ Causation — another factor may cause both variables to change.

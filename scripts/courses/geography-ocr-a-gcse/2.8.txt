@@ -1,0 +1,22 @@
+g What usually happens to Australia's weather during El Niño? || It is drier than normal || It is wetter than normal || It is colder with snow || It does not change at all
+g Which ocean does El Niño begin in? || The Pacific || The Atlantic || The Arctic || The Southern
+g In a normal year, which way do trade winds blow across the Pacific? || From east to west || From west to east || From north to south || From south to north
+a What happens to the trade winds during El Niño? || They weaken or change direction || They become much stronger || They move to the North Pole || They stop warm water forming
+a Why does El Niño bring drought to eastern Australia? || Warm water and rising air move east, away from it || Warm water and rising air move west, towards it || The sea around it freezes, so no water can evaporate || The land cools, so the air is too heavy to rain
+a What happens during La Niña? || Trade winds are stronger, and Australia is often wetter || Trade winds are weaker, and Australia is often drier || Trade winds stop, and Peru has very heavy rain || Trade winds reverse, and the Atlantic becomes colder
+a How did farmers adapt to drought in the Murray–Darling Basin? || They used drip irrigation and traded water || They moved the river closer to the coast || They planted more rice on every field || They sold all of their land to the cities
+r El Niño happened in 2002 and 2006, but the Millennium Drought lasted from 1997 to 2009. What does this suggest? || El Niño made it worse, but other causes also played a part || El Niño ended it, because it always brings rain to Australia || El Niño had nothing to do with it, as the dates do not match || El Niño lasted for the whole of the drought without a break
+r Which is the best evidence about whether tropical storms are changing? || The total number is steady, but the share of very strong storms has grown || The total number has doubled, and every single storm is now very strong || The total number is zero, because warmer seas stop storms from forming || The total number is steady, and the strength of storms cannot be measured
+wg 2 State two effects of El Niño on the Pacific region. || Drought in Australia or Indonesia; heavy rain or floods in Peru; fewer fish off Peru; warmer water in the east (any two)
+wa 4 Explain how El Niño can cause drought. || Trade winds become weaker; warm water moves back towards South America; so air rises over the central and eastern Pacific; over Australia the air sinks and little rain falls
+wa 4 Explain how people adapted to one drought linked to El Niño. || Names the event, such as Australia's Millennium Drought; cities built plants that take salt out of sea water; homes had limits on using hosepipes; farmers were paid to use drip irrigation, which wastes less water
+wr 6 Evaluate the effects of one drought event on people and the environment. || Names the event, such as Australia's Millennium Drought; farms lost cattle, sheep and crops such as rice; some farming families had debts and poor mental health; wetlands and river red gum trees died; dust storms reached Sydney in 2009; compares the effects and reaches a judgement
+p 6 Examine El Niño and La Niña change the weather in countries around the Pacific.¦¦CASE STUDY — A drought caused by El Niño or La Niña. Examine the causes of your chosen drought. || Names the event, such as the Millennium Drought in south-east Australia, 1997–2009; explains weak trade winds and warm water moving east; sinking air over Australia gives little rain; high use of water by farms and cities made shortages worse; climate change may have added heat; uses facts
+c What is a normal year in the Pacific like? ~~ Trade winds push warm water west. Air rises over Australia and Indonesia, so it rains there.
+c What happens in El Niño? ~~ Trade winds weaken and warm water moves east. Australia is dry, and Peru has heavy rain.
+c What happens in La Niña? ~~ Trade winds are stronger than normal. Australia is wetter, and Peru is drier.
+c How often does El Niño happen? ~~ About every two to seven years.
+c Give two effects of the Millennium Drought on people. ~~ Farms lost income and jobs, and cities had limits on water use.
+c Give two effects of the Millennium Drought on the environment. ~~ Wetlands dried out, and river red gum trees and fish died.
+c How did Australia adapt to drought? ~~ It built desalination plants, traded water rights and used drip irrigation.
+c Where is drought most common? ~~ Places where air sinks, near 30° north and south, such as Australia and the Sahel.

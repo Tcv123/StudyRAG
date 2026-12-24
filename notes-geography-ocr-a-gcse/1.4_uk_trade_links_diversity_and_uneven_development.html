@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 1.4 — UK Trade Links, Diversity and Uneven Development</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 UK Trade Links, Diversity and Uneven Development</h1>
+<p class="spec-ref">OCR A GCSE Geography (J383) &mdash; Paper 1: Living in the UK Today</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know who the UK trades with and what it buys and sells. You also need to describe how life differs around the UK, and explain why some places grow while others decline.</p>
+
+<h2>1. The UK's trade</h2>
+
+<div class="definition">
+    <strong>Imports</strong> are goods and services bought from other countries. <strong>Exports</strong> are sold to other countries.
+</div>
+
+<table>
+    <tr><th>Partner</th><th>Why it matters</th></tr>
+    <tr><td><strong>The EU</strong></td><td>The largest partner as a group. It buys over 40% of the UK's exports. Germany, France, Ireland and the Netherlands are important.</td></tr>
+    <tr><td><strong>The USA</strong></td><td>The largest single country for UK exports</td></tr>
+    <tr><td><strong>China</strong></td><td>Sells the UK large amounts of electrical goods, machines and clothes</td></tr>
+</table>
+
+<table>
+    <tr><th>Main exports</th><th>Main imports</th></tr>
+    <tr><td>Financial and business services</td><td>Cars</td></tr>
+    <tr><td>Machinery and aircraft engines</td><td>Clothes and electrical goods</td></tr>
+    <tr><td>Cars</td><td>Fuel</td></tr>
+    <tr><td>Medicines</td><td>Food, such as fruit and vegetables</td></tr>
+</table>
+
+<p>The UK spends more on imported goods than it earns from the goods it sells. This is a <strong>trade deficit</strong> in goods. It earns more from services than it spends on them.</p>
+
+<h3>Changes in trade</h3>
+
+<ul>
+    <li>The UK left the EU's single market at the start of 2021. Firms now fill in more forms to trade with the EU.</li>
+    <li>The UK has made new deals, such as those with Australia and New Zealand.</li>
+    <li>It joined a trade group of countries around the Pacific, the CPTPP, in 2024.</li>
+</ul>
+
+<h2>2. Diversity and inequality</h2>
+
+<table>
+    <tr><th>Measure</th><th>Pattern</th></tr>
+    <tr><td><strong>Income</strong></td><td>Highest in London and the South East. Lower in the North East, Wales and Northern Ireland.</td></tr>
+    <tr><td><strong>Employment</strong></td><td>Often lower in old industrial areas and some seaside towns</td></tr>
+    <tr><td><strong>Life expectancy</strong></td><td>Highest in the South East. Lowest in parts of Scotland and the north of England, such as Glasgow and Blackpool.</td></tr>
+    <tr><td><strong>Education</strong></td><td>Results are best in London and lower in some northern and coastal towns.</td></tr>
+    <tr><td><strong>Ethnicity</strong></td><td>Large cities are the most diverse. London, Birmingham and Leicester have many ethnic groups. Rural areas are less diverse.</td></tr>
+    <tr><td><strong>Broadband</strong></td><td>Fast in cities. Slower in remote places, such as parts of the Scottish Highlands and mid Wales.</td></tr>
+</table>
+
+<div class="exam-tip">There is also inequality inside each place. London has some of the richest and some of the poorest areas in the UK.</div>
+
+<h2>3. Why development is uneven</h2>
+
+<ul>
+    <li><strong>Location:</strong> the South East is close to London and Europe. Remote areas have longer and more costly journeys.</li>
+    <li><strong>Economic change:</strong> jobs in coal, steel and ships have gone. Many new jobs in finance and research are in the south.</li>
+    <li><strong>Infrastructure:</strong> firms choose places with fast trains, motorways, airports and broadband.</li>
+    <li><strong>Government policy:</strong> the state can bring jobs to an area, or take them away by closing mines and offices.</li>
+</ul>
+
+<h2>4. The UK's Post-Industrial Economy</h2>
+<div class="definition"><strong>Post-industrial economy</strong> — an economy in which most people work in the tertiary (services) and quaternary (knowledge, research and IT) sectors rather than in manufacturing. Over 80% of UK jobs are now in services.</div>
+<ul>
+  <li><strong>Information technology:</strong> software, digital and tech companies — London's "Tech City" (Shoreditch), Manchester, Cambridge.</li>
+  <li><strong>Service industries:</strong> retail, tourism, health, education.</li>
+  <li><strong>Finance:</strong> the City of London and Canary Wharf, Edinburgh and Leeds — financial services contribute around 8–9% of UK economic output.</li>
+  <li><strong>Research:</strong> universities and research institutes, pharmaceutical and biotechnology firms.</li>
+</ul>
+<div class="case-study">
+  <strong>Science and business parks — Cambridge Science Park</strong>
+  <ul style="margin-top:8px;">
+    <li>Founded by Trinity College in 1970 — the oldest science park in the UK. It is home to over 100 companies employing about 7,000 people, mainly in biotechnology, IT and research.</li>
+    <li>Location factors: links with Cambridge University research and graduates; access to the M11 and A14 and to Stansted airport; an attractive environment.</li>
+    <li>It is part of "Silicon Fen", the cluster of high-tech firms around Cambridge.</li>
+  </ul>
+</div>
+
+<h3>Environmental impact of industry — Torr Quarry, Somerset</h3>
+<ul>
+  <li>Torr Quarry, near Frome, is one of the UK's largest limestone quarries, supplying crushed rock for roads and construction.</li>
+  <li><strong>Impacts:</strong> visual scarring, noise, dust and heavy lorry traffic; loss of habitats.</li>
+  <li><strong>Making it more sustainable:</strong> about 75% of the stone leaves by rail rather than road; screening banks and tree planting hide the quarry; the quarry floor is being restored as lakes and wildlife habitats; blasting is limited to set times.</li>
+</ul>
+
+<h2>5. The North–South Divide</h2>
+<ul>
+  <li>The UK has an economic divide between the more prosperous <strong>South East</strong> (especially London) and parts of the <strong>North, Midlands, Wales and Northern Ireland</strong>, which were hit harder by deindustrialisation.</li>
+  <li>Differences include wages, house prices, life expectancy, educational results and unemployment. London's output per head is around 1.7 times the UK average.</li>
+</ul>
+<h3>Strategies to resolve regional differences</h3>
+<ul>
+  <li><strong>Northern Powerhouse</strong> (from 2014) — investment in transport, science and innovation in northern cities.</li>
+  <li><strong>Devolution</strong> — powers and budgets given to elected mayors (e.g. Greater Manchester, West Midlands) and to Scotland, Wales and Northern Ireland.</li>
+  <li><strong>Enterprise zones and freeports</strong> — tax breaks and simpler planning to attract businesses to struggling areas.</li>
+  <li><strong>Levelling up funds</strong> — money for town centres, transport and regeneration in poorer areas; moving some government jobs out of London (e.g. Treasury campus in Darlington).</li>
+</ul>
+
+<h2>6. Case study: North East England</h2>
+
+<h3>Decline</h3>
+
+<p>The North East includes Newcastle, Sunderland, Middlesbrough and Durham. It grew rich from coal, iron, steel and ships in the 1800s.</p>
+
+<ul>
+    <li>Coal mines closed in the second half of the 1900s. The last deep mine in the region shut in 2005.</li>
+    <li>The last shipyard in Sunderland closed in 1988.</li>
+    <li>The steelworks at Redcar closed in 2015. About 2,000 people lost their jobs there.</li>
+</ul>
+
+<h3>What happened next</h3>
+
+<table>
+    <tr><th>Type</th><th>Consequence</th></tr>
+    <tr><td><strong>Economic</strong></td><td>High unemployment. Shops and suppliers lost trade.</td></tr>
+    <tr><td><strong>Social</strong></td><td>Some young people moved away. Health is worse than in the south.</td></tr>
+    <tr><td><strong>Environmental</strong></td><td>Old industrial land was polluted. Air and rivers are now cleaner than they were.</td></tr>
+</table>
+
+<h3>New growth</h3>
+
+<ul>
+    <li><strong>Nissan</strong> opened its car factory near Sunderland in the 1980s. It employs about 6,000 people.</li>
+    <li><strong>Offshore wind</strong> firms use ports on the Tees and Tyne.</li>
+    <li><strong>Services</strong> such as universities, call centres and tourism employ more people than industry does.</li>
+</ul>
+
+<p>The region has changed, but average pay is still among the lowest in England.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name two of the UK's main trading partners.</li>
+    <li>Give two patterns that show inequality in the UK.</li>
+    <li>What are the four main causes of uneven development?</li>
+    <li>How has the North East changed since 1980?</li>
+</ul>
+
+</div>
+</body>
+</html>

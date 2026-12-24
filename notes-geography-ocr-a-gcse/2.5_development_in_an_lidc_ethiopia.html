@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 2.5 — Development in an LIDC: Ethiopia</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.5 Development in an LIDC: Ethiopia</h1>
+<p class="spec-ref">OCR A GCSE Geography (J383) &mdash; Paper 2: The World Around Us</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need a case study of one LIDC or EDC. These notes use Ethiopia, which is an LIDC. You must know how it has developed, what has shaped that, one aid project, and how well Rostow's model fits.</p>
+
+<h2>1. Case Study: Ethiopia — A Low-Income Developing Country</h2>
+  <div class="case-study">
+    <strong>Ethiopia — location and context</strong>
+    <ul style="margin-top:8px;">
+      <li>A landlocked country in the <strong>Horn of Africa</strong>, bordered by Eritrea, Djibouti, Somalia, Kenya, South Sudan and Sudan. Its capital is Addis Ababa, headquarters of the African Union.</li>
+      <li>Population about <strong>130 million</strong> — the second largest in Africa — and growing rapidly.</li>
+      <li>Ethiopia was never colonised (apart from a brief Italian occupation, 1936–41), but suffered severe famines in 1984–85 and civil conflict, including the Tigray war (2020–22).</li>
+      <li>The highlands are cooler and wetter; lowlands in the east and south are hot and prone to drought.</li>
+    </ul>
+  </div>
+  <h3>Development indicators</h3>
+  <table>
+    <thead><tr><th>Indicator</th><th>Ethiopia</th><th>UK (for comparison)</th></tr></thead>
+    <tbody>
+      <tr><td>GNI per capita</td><td>About $1,000</td><td>About $48,000</td></tr>
+      <tr><td>HDI</td><td>About 0.49 (low)</td><td>About 0.94 (very high)</td></tr>
+      <tr><td>Life expectancy</td><td>About 65 years</td><td>About 81 years</td></tr>
+      <tr><td>Share of workers in farming</td><td>About 60–65%</td><td>About 1%</td></tr>
+    </tbody>
+  </table>
+  <h3>Progress and obstacles</h3>
+  <ul>
+    <li><strong>Progress:</strong> for over a decade (2004–2019) Ethiopia had one of the world's fastest-growing economies (around 10% a year); poverty fell, life expectancy rose by over 10 years, and child mortality fell by more than half since 2000.</li>
+    <li><strong>Obstacles:</strong> dependence on rain-fed farming makes it vulnerable to drought (2015–16 drought left over 10 million needing food aid); landlocked position raises trade costs; conflict; high debt; rapid population growth.</li>
+  </ul>
+
+<h2>2. How location and environment matter</h2>
+
+<table>
+    <tr><th>Factor</th><th>Helps</th><th>Holds back</th></tr>
+    <tr><td><strong>Location</strong></td><td>Close to the Middle East and the Red Sea</td><td>It has no coast. Most trade goes through the port of Djibouti.</td></tr>
+    <tr><td><strong>Landscape</strong></td><td>High land is cool and good for farming</td><td>Mountains make roads and railways costly</td></tr>
+    <tr><td><strong>Climate</strong></td><td>The highlands get reliable rain in most years</td><td>The east and south have drought</td></tr>
+    <tr><td><strong>Ecosystems</strong></td><td>Coffee first grew in the forests here</td><td>Trees have been cleared, so soil is washed away</td></tr>
+    <tr><td><strong>Natural resources</strong></td><td>The Blue Nile can make electricity. There is some gold.</td><td>Little oil or gas is produced</td></tr>
+</table>
+
+<h2>3. Politics</h2>
+
+<ul>
+    <li><strong>Until 1974:</strong> an emperor ruled the country.</li>
+    <li><strong>1974 to 1991:</strong> a military government took over land and farms. There was war and famine.</li>
+    <li><strong>After 1991:</strong> the state spent money on roads, schools, clinics and dams, and the economy grew fast.</li>
+    <li><strong>2020 to 2022:</strong> a war in the Tigray region killed many people and drove others from their homes.</li>
+</ul>
+
+<h3>Relations with other countries</h3>
+
+<ul>
+    <li>The African Union has its headquarters in Addis Ababa.</li>
+    <li>Egypt and Sudan worry that the dam on the Blue Nile will cut their water supply.</li>
+    <li>China has lent money for railways and roads.</li>
+</ul>
+
+<h2>4. Trade and investment</h2>
+
+<table>
+    <tr><th>Exports</th><th>Imports</th></tr>
+    <tr><td>Coffee</td><td>Fuel</td></tr>
+    <tr><td>Oil seeds</td><td>Machinery and vehicles</td></tr>
+    <tr><td>Cut flowers</td><td>Fertiliser</td></tr>
+    <tr><td>Gold</td><td>Medicines</td></tr>
+    <tr><td>Some clothes</td><td>Some food</td></tr>
+</table>
+
+<p>Ethiopia spends far more on imports than it earns from exports.</p>
+
+<h3>The role of TNCs</h3>
+  <ul>
+    <li>The government has built industrial parks such as <strong>Hawassa Industrial Park</strong> to attract clothing and textile TNCs (suppliers to brands such as PVH — owner of Calvin Klein and Tommy Hilfiger).</li>
+    <li>Chinese firms such as Huajian (shoes) have opened factories, attracted by low labour costs.</li>
+    <li><strong>Benefits:</strong> tens of thousands of jobs, many for young women; export earnings; skills and infrastructure.</li>
+    <li><strong>Problems:</strong> very low wages (among the lowest in the global garment industry), high staff turnover, profits leaving the country, and vulnerability to trade decisions (the USA suspended Ethiopia's duty-free access in 2022).</li>
+  </ul>
+
+<h2>5. People and work</h2>
+
+<ul>
+    <li>The population is about 130 million and is growing by over 2% a year. About 40% are under 15.</li>
+    <li>The share of people who work in farming has fallen from over 80% in 2000 to under 65%.</li>
+    <li>More people now work in services and building. Cities are growing fast.</li>
+</ul>
+
+<h3>Education, health and technology</h3>
+
+<table>
+    <tr><th>Area</th><th>What has changed</th></tr>
+    <tr><td><strong>Education</strong></td><td>Most children now start primary school. Far fewer finish secondary school.</td></tr>
+    <tr><td><strong>Health</strong></td><td>About 40,000 health workers were trained to help in villages. Far fewer young children now die.</td></tr>
+    <tr><td><strong>Technology</strong></td><td>Tens of millions of people have a mobile phone. They use it to send money and check crop prices.</td></tr>
+</table>
+
+<h3>Aid and top-down vs bottom-up projects</h3>
+  <ul>
+    <li>Ethiopia is one of the largest recipients of international aid in Africa — from the USA, the World Bank, the UK and others.</li>
+    <li><strong>Top-down — Grand Ethiopian Renaissance Dam (GERD)</strong> on the Blue Nile: Africa's largest hydroelectric project (over 5,000 MW), largely funded by Ethiopia itself through bonds. It could double the country's electricity supply and allow power exports, but has caused tension with Egypt and Sudan over Nile water.</li>
+    <li><strong>Bottom-up — Productive Safety Net Programme (PSNP)</strong>: pays around 8 million vulnerable people in cash or food in return for work on community projects such as terracing, tree planting and water harvesting, reducing hunger and land degradation.</li>
+    <li><strong>Bottom-up — WaterAid and local NGOs</strong>: hand pumps, springs and sanitation in rural villages.</li>
+  </ul>
+  <div class="exam-tip">OCR asks how an LIDC is linked to the wider world — through trade, aid, TNCs and international relations. Ethiopia's links with China (investment, the Addis Ababa–Djibouti railway) are a strong example.</div>
+
+<h2>6. Aid project: the Productive Safety Net Programme</h2>
+
+<ul>
+    <li><strong>Who pays?</strong> The government of Ethiopia, the World Bank, and countries such as the UK and the USA.</li>
+    <li><strong>What does it do?</strong> Since 2005 it has given food or cash to poor families in return for work.</li>
+    <li><strong>What do they build?</strong> Terraces, ponds, wells, small roads and new woodland.</li>
+</ul>
+
+<table>
+    <tr><th>Good points</th><th>Problems</th></tr>
+    <tr><td>Families can eat in dry years and do not have to sell their animals</td><td>It needs money from other countries each year</td></tr>
+    <tr><td>Terraces and trees protect the soil</td><td>Some people in need are left out</td></tr>
+    <tr><td>Children can stay in school</td><td>War stopped the work in some areas</td></tr>
+</table>
+
+<h2>7. Rostow's model and Ethiopia</h2>
+
+<div class="definition">
+    <strong>Rostow's model</strong> (1960) says that countries pass through five stages: traditional society, pre-conditions for take-off, take-off, drive to maturity, and high mass consumption.
+</div>
+
+<table>
+    <tr><th>Stage</th><th>Does Ethiopia fit?</th></tr>
+    <tr><td><strong>1. Traditional society</strong></td><td>Many families still grow most of their own food</td></tr>
+    <tr><td><strong>2. Pre-conditions for take-off</strong></td><td>Yes. Roads, dams, schools and industrial parks have been built.</td></tr>
+    <tr><td><strong>3. Take-off</strong></td><td>Partly. The economy grew by about 10% a year from 2004, but factories employ few people.</td></tr>
+    <tr><td><strong>4 and 5</strong></td><td>No. Most people cannot buy many goods.</td></tr>
+</table>
+
+<h3>Is the model useful?</h3>
+
+<ul>
+    <li><strong>Yes:</strong> it helps us to describe how farming gives way to industry and services.</li>
+    <li><strong>No:</strong> it says that every country follows the same path. War, drought, debt and unfair trade can push a country back.</li>
+</ul>
+
+<div class="exam-tip">Ethiopia is best placed between stages 2 and 3. Give evidence for this, then say what the model leaves out.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>How does being landlocked affect Ethiopia?</li>
+    <li>Name two exports and two imports.</li>
+    <li>How did the aid project help people?</li>
+    <li>Where does Ethiopia fit on Rostow's model, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

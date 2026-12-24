@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 3.1 — Geographical Skills</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Geographical Skills</h1>
+<p class="spec-ref">OCR A GCSE Geography (J383) &mdash; Paper 3: Geographical Skills</p>
+
+<h2>What this topic covers</h2>
+
+<p>Paper 3 tests your skills with maps, graphs, numbers, photographs and text. You will use them with ideas from the whole course. The other papers use skills too.</p>
+
+<h2>1. Maps</h2>
+
+<table>
+    <tr><th>Map</th><th>What it shows</th></tr>
+    <tr><td><strong>OS map</strong></td><td>Detail of the land at 1:50,000 or 1:25,000</td></tr>
+    <tr><td><strong>Atlas map</strong></td><td>Countries, relief, climate or population</td></tr>
+    <tr><td><strong>Choropleth</strong></td><td>Areas shaded by value</td></tr>
+    <tr><td><strong>Isoline</strong></td><td>Lines that join places of equal value, such as contours</td></tr>
+    <tr><td><strong>Flow-line</strong></td><td>Movement. A wider line means more people or goods.</td></tr>
+    <tr><td><strong>Desire-line</strong></td><td>Straight lines from where people start to where they go</td></tr>
+    <tr><td><strong>Sphere of influence</strong></td><td>The area that a shop, school or town serves</td></tr>
+    <tr><td><strong>Sketch and route maps</strong></td><td>Simple maps of key features or of a journey</td></tr>
+</table>
+
+<h3>Using an OS map</h3>
+
+<ol>
+    <li><strong>Four-figure grid reference:</strong> give the number along the bottom first (easting), then the number up the side (northing).</li>
+    <li><strong>Six-figure grid reference:</strong> split the square into tenths each way. Add one figure to each number.</li>
+    <li><strong>Scale:</strong> at 1:50,000, 1 cm on the map is 500 m on the ground. At 1:25,000, 1 cm is 250 m.</li>
+    <li><strong>Contours:</strong> lines close together mean a steep slope. Lines far apart mean a gentle slope.</li>
+    <li><strong>Spot height:</strong> a dot with a number gives the height at that point.</li>
+</ol>
+
+<h3>Worked example: gradient</h3>
+
+<p>A path climbs from 120 m to 200 m over a distance of 800 m.</p>
+
+<ol>
+    <li>Difference in height = 200 − 120 = 80 m.</li>
+    <li>Gradient = 80 ÷ 800 = 1 ÷ 10.</li>
+    <li>The gradient is <strong>1 in 10</strong>.</li>
+</ol>
+
+<h3>Cross-sections and GIS</h3>
+
+<ul>
+    <li>A <strong>cross-section</strong> or <strong>transect</strong> shows the height of the land along a line.</li>
+    <li>A <strong>GIS</strong> puts layers of data on one map, such as roads, flood risk and house prices. You can switch layers on and off.</li>
+</ul>
+
+<h2>2. Graphs</h2>
+
+<table>
+    <tr><th>Graph</th><th>When to use it</th></tr>
+    <tr><td><strong>Bar chart</strong></td><td>To compare separate groups</td></tr>
+    <tr><td><strong>Divided bar or pie chart</strong></td><td>To show parts of a whole</td></tr>
+    <tr><td><strong>Histogram</strong></td><td>For continuous data in equal classes</td></tr>
+    <tr><td><strong>Line graph</strong></td><td>To show change over time</td></tr>
+    <tr><td><strong>Scatter graph</strong></td><td>To look for a link between two sets of data</td></tr>
+    <tr><td><strong>Dispersion graph</strong></td><td>To show how spread out data is</td></tr>
+    <tr><td><strong>Climate graph</strong></td><td>Bars for rain and a line for temperature</td></tr>
+    <tr><td><strong>Population pyramid</strong></td><td>Age and sex of a population</td></tr>
+    <tr><td><strong>Rose or radial chart</strong></td><td>Wind direction, or data in several directions</td></tr>
+    <tr><td><strong>Proportional symbols and pictograms</strong></td><td>Size or number shown by symbols</td></tr>
+</table>
+
+<div class="exam-tip">Check for a title, labels with units, an even scale and a key. If one is missing, that is a way to improve the graph.</div>
+
+<h2>3. Numbers</h2>
+
+<table>
+    <tr><th>Skill</th><th>How to do it</th></tr>
+    <tr><td><strong>Mean</strong></td><td>Add the values, then divide by how many there are</td></tr>
+    <tr><td><strong>Median</strong></td><td>Put the values in order and find the middle one</td></tr>
+    <tr><td><strong>Mode</strong></td><td>The value that appears most often</td></tr>
+    <tr><td><strong>Range</strong></td><td>Highest value minus lowest value</td></tr>
+    <tr><td><strong>Interquartile range</strong></td><td>Upper quartile minus lower quartile</td></tr>
+    <tr><td><strong>Percentage change</strong></td><td>Change ÷ old value × 100</td></tr>
+</table>
+
+<h3>Worked example: quartiles</h3>
+
+<p>Pebble sizes in cm: 2, 3, 4, 5, 7, 8, 11</p>
+
+<ol>
+    <li>The median is the 4th value, which is <strong>5</strong>.</li>
+    <li>The lower quartile is the 2nd value, 3. The upper quartile is the 6th value, 8.</li>
+    <li>The interquartile range is 8 − 3 = <strong>5 cm</strong>.</li>
+</ol>
+
+<h3>Worked example: percentage change</h3>
+
+<p>A town grew from 40,000 to 46,000 people.</p>
+
+<ol>
+    <li>Change = 46,000 − 40,000 = 6,000.</li>
+    <li>6,000 ÷ 40,000 × 100 = <strong>15%</strong> increase.</li>
+</ol>
+
+<h3>Lines of best fit</h3>
+
+<ul>
+    <li>Draw a line with about the same number of points on each side.</li>
+    <li>If it goes up, there is a <strong>positive</strong> link. If it goes down, there is a <strong>negative</strong> link.</li>
+    <li>To estimate a value inside the data is <strong>interpolation</strong>. To predict beyond it is <strong>extrapolation</strong>, which is less certain.</li>
+    <li>A link does not prove that one thing causes the other.</li>
+</ul>
+
+<h2>4. Photographs, cartoons and text</h2>
+
+<ol>
+    <li><strong>Describe</strong> what you can see. Use words such as foreground and background.</li>
+    <li><strong>Link</strong> it to what you know.</li>
+    <li><strong>Question</strong> it. Who made it? When? What is left out?</li>
+</ol>
+
+<p>An article is <strong>biased</strong> if it gives only one side. Look for emotive words and for claims with no evidence.</p>
+
+<h2>5. Describing patterns</h2>
+
+<p>Use these three steps for any map or graph.</p>
+
+<ol>
+    <li>Give the <strong>general</strong> pattern.</li>
+    <li>Give an <strong>example</strong> with figures and units.</li>
+    <li>Point out the <strong>exception</strong> (anomaly).</li>
+</ol>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What does a desire-line map show?</li>
+    <li>Work out the gradient of a slope that rises 50 m in 1,000 m.</li>
+    <li>When would you use a histogram?</li>
+    <li>Why can a choropleth map mislead?</li>
+</ul>
+
+</div>
+</body>
+</html>

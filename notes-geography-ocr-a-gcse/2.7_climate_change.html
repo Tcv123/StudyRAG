@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR A 2.7 — Climate Change</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.7 Climate Change</h1>
+<p class="spec-ref">OCR A GCSE Geography (J383) &mdash; Paper 2: The World Around Us</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how the climate has changed since the start of the Quaternary period, what the evidence is, what causes the changes, and what they are doing to the planet now.</p>
+
+<h2>1. The Quaternary period</h2>
+
+<div class="definition">
+    The <strong>Quaternary</strong> is the last 2.6 million years. In this time the Earth has moved between cold periods (<strong>glacials</strong>) and warmer periods (<strong>interglacials</strong>).
+</div>
+
+<ul>
+    <li>In a glacial, or ice age, ice sheets covered much of northern Europe and North America.</li>
+    <li>Each cold period of the last 800,000 years lasted for about 100,000 years.</li>
+    <li>The last one ended about 11,700 years ago. We now live in an interglacial.</li>
+</ul>
+
+<h2>2. Warm and cold periods since AD 1000</h2>
+
+<table>
+    <tr><th>Period</th><th>Dates (about)</th><th>What it was like</th></tr>
+    <tr><td><strong>Medieval Warm Period</strong></td><td>950 to 1250</td><td>Mild in Europe. Vikings farmed in Greenland.</td></tr>
+    <tr><td><strong>Little Ice Age</strong></td><td>1300 to 1870</td><td>Cold winters. Frost fairs were held on the frozen Thames.</td></tr>
+    <tr><td><strong>Modern warming</strong></td><td>1900 to now</td><td>The Earth is over 1°C warmer than before 1900.</td></tr>
+</table>
+
+<h2>3. Evidence of Climate Change</h2>
+
+  
+  <svg viewBox="0 0 680 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;">
+    
+    <text x="340" y="22" font-size="13" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="700">Global Temperature Anomaly (°C relative to 1951–1980 average)</text>
+    
+    <line x1="60" y1="180" x2="650" y2="180" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="60" y1="40" x2="60" y2="180" stroke="#64748b" stroke-width="1.5"/>
+    
+    <line x1="60" y1="130" x2="650" y2="130" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+    
+    <text x="52" y="134" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="end">0.0</text>
+    <text x="52" y="84" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="end">+0.5</text>
+    <text x="52" y="44" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="end">+1.0</text>
+    <text x="52" y="160" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="end">−0.2</text>
+    
+    
+    <rect x="70" y="146" width="22" height="14" fill="#3b82f6" opacity="0.8"/>
+    <text x="81" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1880s</text>
+    
+    <rect x="100" y="146" width="22" height="14" fill="#3b82f6" opacity="0.8"/>
+    <text x="111" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1900s</text>
+    
+    <rect x="130" y="138" width="22" height="8" fill="#3b82f6" opacity="0.8"/>
+    <text x="141" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1920s</text>
+    
+    <rect x="165" y="122" width="22" height="8" fill="#ef4444" opacity="0.75"/>
+    <text x="176" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1940s</text>
+    
+    <rect x="198" y="128" width="22" height="4" fill="#94a3b8" opacity="0.8"/>
+    <text x="209" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1950s</text>
+    
+    <rect x="228" y="130" width="22" height="2" fill="#94a3b8" opacity="0.8"/>
+    <text x="239" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1960s</text>
+    
+    <rect x="258" y="126" width="22" height="4" fill="#ef4444" opacity="0.75"/>
+    <text x="269" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1970s</text>
+    
+    <rect x="292" y="114" width="22" height="16" fill="#ef4444" opacity="0.8"/>
+    <text x="303" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1980s</text>
+    
+    <rect x="326" y="98" width="22" height="32" fill="#ef4444" opacity="0.85"/>
+    <text x="337" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">1990s</text>
+    
+    <rect x="360" y="86" width="22" height="44" fill="#dc2626" opacity="0.85"/>
+    <text x="371" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">2000s</text>
+    
+    <rect x="394" y="70" width="22" height="60" fill="#dc2626" opacity="0.9"/>
+    <text x="405" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">2010s</text>
+    
+    <rect x="428" y="46" width="22" height="84" fill="#b91c1c" opacity="0.9"/>
+    <text x="439" y="192" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">2020s</text>
+    
+    <line x1="75" y1="155" x2="445" y2="48" stroke="#1a1a2e" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#trendArr)"/>
+    <defs>
+      <marker id="trendArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#1a1a2e"/></marker>
+    </defs>
+    <text x="490" y="80" font-size="11" font-family="sans-serif" fill="#1e3a5f" font-weight="600">+1.1°C above</text>
+    <text x="490" y="94" font-size="11" font-family="sans-serif" fill="#1e3a5f" font-weight="600">pre-industrial</text>
+    <text x="490" y="108" font-size="10" font-family="sans-serif" fill="#64748b">average (2020s)</text>
+    <text x="340" y="218" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Source: NASA GISS — data shows consistent warming trend since ~1970</text>
+  </svg>
+
+  <div class="definition">
+    <strong>The Quaternary period</strong> — the most recent geological period, covering roughly the last <strong>2.6 million years</strong> to the present day. During the Quaternary, the global climate has swung between cold <strong>glacial periods</strong> (ice ages, when ice sheets covered much of Britain) and warmer <strong>interglacial periods</strong> such as the one we are in now, which began about 11,700 years ago. Evidence of these past changes tells us how the climate behaves naturally — and why the recent rate of warming is so unusual.
+  </div>
+
+  <h3>Key Evidence</h3>
+  <table>
+    <thead>
+      <tr><th>Evidence Type</th><th>Detail</th><th>What it shows</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Instrumental temperature records</td><td>NASA/NOAA data: global average +1.1°C above pre-industrial (2011–2020 average)</td><td>Consistent warming trend; the ten hottest years on record were all 2015–2024 (2024 the hottest)</td></tr>
+      <tr><td>Ice cores (EPICA Dome C and Vostok, Antarctica)</td><td>Air bubbles trap ancient atmosphere; 800,000 years of CO₂ and temperature data</td><td>Strong correlation between CO₂ and temperature; current CO₂ levels (~422 ppm, 2024) are highest in 800,000 years</td></tr>
+      <tr><td>Dendrochronology</td><td>Tree ring width and density reveal past climate — wider rings = warmer, wetter years</td><td>Medieval Warm Period (~900–1300), Little Ice Age (~1300–1850) visible in record</td></tr>
+      <tr><td>Glacier retreat</td><td>Rhône glacier (Switzerland): retreated well over 1km since the mid-1800s. Arctic sea ice extent declining 13% per decade since satellite records began (1979)</td><td>Widespread global warming; positive feedback as less ice = less albedo</td></tr>
+      <tr><td>Sea level rise</td><td>+20cm since 1900; averaging ~3.4mm/year since 1993 and now over 4mm/year (satellite altimetry)</td><td>Thermal expansion of warming oceans + meltwater from glaciers and ice sheets</td></tr>
+      <tr><td>Changing seasons</td><td>Cherry blossom in Japan now peaks ~10 days earlier than in 1950; UK spring arriving earlier</td><td>Plants and animals responding to warmer temperatures</td></tr>
+      <tr><td>Species range shifts</td><td>Many UK butterflies (e.g. comma, orange-tip) have spread far northwards since the 1970s; tropical fish appearing in North Sea</td><td>Species tracking warming climates northward/to higher altitudes</td></tr>
+    </tbody>
+  </table>
+
+  <div class="exam-tip">
+    When asked for evidence of climate change, use specific data (figures, dates, measurements) — not vague statements like "glaciers are melting." Examiners award marks for named examples with statistics. E.g. "Arctic sea ice extent has declined by 13% per decade since 1979 according to NASA satellite data."
+  </div>
+
+<h3>Paintings and diaries</h3>
+
+<p>People painted frozen rivers and wrote about their harvests. These sources tell us about the time before thermometers were common. They show one place and one person's view, so they are less reliable than ice cores.</p>
+
+<h2>4. Natural Causes of Climate Change</h2>
+
+  
+  <svg viewBox="0 0 680 170" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#fefce8;">
+    
+    <text x="340" y="15" font-size="12" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="700">Milankovitch Cycles — Natural Controls on Climate</text>
+    
+    
+    <ellipse cx="110" cy="88" rx="75" ry="45" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <ellipse cx="110" cy="88" rx="60" ry="48" fill="none" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="85" cy="88" r="10" fill="#fbbf24"/>
+    <text x="85" y="92" font-size="8" font-family="sans-serif" fill="#92400e" text-anchor="middle" font-weight="700">Sun</text>
+    <circle cx="180" cy="66" r="5" fill="#3b82f6"/>
+    <circle cx="40" cy="108" r="5" fill="#3b82f6"/>
+    <text x="110" y="148" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">1. Eccentricity</text>
+    <text x="110" y="162" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">~100,000 yr cycle</text>
+
+    
+    <line x1="340" y1="28" x2="340" y2="140" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/>
+    <circle cx="340" cy="88" r="28" fill="#93c5fd" opacity="0.5"/>
+    
+    <line x1="316" y1="30" x2="364" y2="146" stroke="#dc2626" stroke-width="2"/>
+    
+    <line x1="328" y1="38" x2="352" y2="138" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <text x="370" y="55" font-size="9" font-family="sans-serif" fill="#dc2626">Max 24.5°</text>
+    <text x="355" y="68" font-size="9" font-family="sans-serif" fill="#16a34a">Min 22.1°</text>
+    <text x="340" y="155" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">2. Axial Tilt</text>
+    <text x="340" y="167" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">22.1°–24.5° (~41,000 yr)</text>
+
+    
+    <circle cx="565" cy="88" r="30" fill="#bfdbfe" opacity="0.6"/>
+    <line x1="565" y1="58" x2="565" y2="118" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/>
+    <path d="M545,63 Q520,83 545,103" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#precArr)"/>
+    <path d="M585,73 Q610,88 585,108" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#precArr2)"/>
+    <defs>
+      <marker id="precArr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#dc2626"/></marker>
+      <marker id="precArr2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#dc2626"/></marker>
+    </defs>
+    <text x="565" y="155" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">3. Precession</text>
+    <text x="565" y="167" font-size="9" font-family="sans-serif" fill="#64748b" text-anchor="middle">Wobble (~26,000 yr cycle)</text>
+  </svg>
+
+  <h3>Milankovitch Cycles</h3>
+  <p>Cyclical changes in Earth's orbit and orientation relative to the Sun drive natural climate cycles over tens of thousands of years:</p>
+  <ul>
+    <li><strong>Eccentricity</strong> (~100,000 years) — shape of Earth's orbit changes from nearly circular to more elliptical. When more elliptical, seasonal variation in solar energy received is greater.</li>
+    <li><strong>Axial tilt</strong> (~41,000 years) — angle of Earth's axis varies from 22.1° to 24.5°. Greater tilt = more extreme seasons (hotter summers, colder winters). Current tilt is 23.5° and slowly decreasing.</li>
+    <li><strong>Precession</strong> (~26,000 years) — Earth's axis wobbles like a spinning top. Changes which hemisphere experiences summer closest to the Sun, altering which seasons are more intense.</li>
+  </ul>
+  <p>Together, these cycles explain the glacial and interglacial periods (ice ages) of the past 2.6 million years. However, they <strong>cannot explain the rapid warming since 1750</strong> — Milankovitch cycles operate over far longer timescales and current orbital forcing actually points towards slight cooling over the next few thousand years.</p>
+
+  <h3>Solar Variation</h3>
+  <p>The Sun's energy output is not constant. It varies by approximately <strong>0.1% over an 11-year sunspot cycle</strong>. Periods of high sunspot activity correspond to slightly higher solar output. Scientists have identified longer periods of very low solar activity — the <strong>Maunder Minimum (1645–1715)</strong> — which coincides with the coldest phase of the Little Ice Age. However, solar output has been <em>flat or slightly declining</em> since the 1980s, while global temperatures have continued to rise sharply. This rules out solar variation as a primary driver of current warming. The IPCC (2021) estimates that natural factors (solar and volcanic) changed global temperature by only about −0.1 to +0.1°C since 1850–1900, whereas greenhouse gases caused roughly 1.5°C of warming, partly offset by cooling from aerosol pollution.</p>
+
+  <h3>Volcanic Eruptions</h3>
+  <p>Large explosive eruptions inject sulfur dioxide (SO₂) into the stratosphere. This forms <strong>sulfate aerosols</strong> — tiny droplets that reflect incoming solar radiation back to space, causing short-term surface cooling. Key examples:</p>
+  <ul>
+    <li><strong>Mt Pinatubo, Philippines (1991)</strong> — second-largest eruption of the 20th century; injected 20 million tonnes of SO₂ into the stratosphere. Global average temperature fell ~0.5°C for 1–2 years before aerosols settled.</li>
+    <li><strong>Laki, Iceland (1783)</strong> — fissure eruption releasing enormous SO₂ clouds; caused harvest failures across Europe and may have contributed to famine in Egypt by disrupting the Nile flood.</li>
+    <li><strong>Tambora, Indonesia (1815)</strong> — the largest eruption in recorded history; caused 1816 to be known as the "Year Without a Summer" across the Northern Hemisphere; the eruption and its aftermath killed an estimated 71,000+ people in Indonesia, and 1816 crop failures caused famine in Europe and elsewhere.</li>
+  </ul>
+  <p>Volcanic eruptions produce <em>cooling</em>, not warming, and effects are temporary (1–3 years). They cannot account for the sustained warming trend observed since 1750. Some volcanoes also emit CO₂, but human emissions are now estimated to be <strong>40–100 times greater</strong> than all volcanic CO₂ output combined.</p>
+
+  <h3>Natural vs. Human Causes — Comparison</h3>
+  <table>
+    <thead>
+      <tr><th>Factor</th><th>Timescale of effect</th><th>Direction of effect</th><th>Can explain post-1750 warming?</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Milankovitch cycles</td><td>Tens of thousands of years</td><td>Gradual warming/cooling</td><td>No — too slow; current orbit points to mild cooling</td></tr>
+      <tr><td>Solar variation</td><td>11-year cycles / centuries</td><td>Minor warming/cooling</td><td>No — solar output flat/declining since 1980s</td></tr>
+      <tr><td>Volcanic eruptions</td><td>1–3 years</td><td>Short-term cooling</td><td>No — cause cooling, not warming; too brief</td></tr>
+      <tr><td>Human GHG emissions</td><td>Decades–centuries</td><td>Warming</td><td>Yes — correlates precisely with industrialisation and CO₂ rise</td></tr>
+    </tbody>
+  </table>
+
+  <div class="exam-tip">
+    A common exam question asks you to distinguish between natural and human causes of climate change, then explain why scientists believe human causes are dominant. Key arguments: (1) the rate of warming is far faster than any natural cycle — over 1°C in about 150 years vs. roughly 4–7°C over about 10,000 years at the end of the last ice age; (2) ice core data shows CO₂ levels are unprecedented in 800,000 years; (3) solar output has not increased but temperature has; (4) isotopic "fingerprinting" of CO₂ in the atmosphere confirms it comes from fossil fuels (different carbon isotope ratio to volcanic CO₂).
+  </div>
+
+<h2>5. Human Causes — The Enhanced Greenhouse Effect</h2>
+
+  
+  <svg viewBox="0 0 680 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#e0f2fe;">
+    <defs>
+      <marker id="solArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker>
+      <marker id="solArr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker>
+      <marker id="irArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ef4444"/></marker>
+      <marker id="trapArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#dc2626"/></marker>
+      <marker id="escArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#f97316"/></marker>
+      <marker id="reflArr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#6366f1"/></marker>
+    </defs>
+    
+    <text x="340" y="18" font-size="13" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="700">The Enhanced Greenhouse Effect — Step by Step</text>
+    
+    <circle cx="70" cy="60" r="38" fill="#fbbf24"/>
+    <text x="70" y="56" font-size="11" font-family="sans-serif" fill="#92400e" text-anchor="middle" font-weight="700">SUN</text>
+    <text x="70" y="70" font-size="9" font-family="sans-serif" fill="#92400e" text-anchor="middle">shortwave</text>
+    
+    <text x="580" y="35" font-size="10" font-family="sans-serif" fill="#475569" text-anchor="middle" font-weight="600">SPACE</text>
+    
+    <rect x="0" y="110" width="680" height="65" fill="#bfdbfe" opacity="0.75" rx="0"/>
+    <text x="340" y="130" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="700">ATMOSPHERE — Greenhouse Gas Layer</text>
+    <text x="340" y="146" font-size="10" font-family="sans-serif" fill="#1e40af" text-anchor="middle">CO₂ · CH₄ · N₂O · H₂O vapour · CFCs/HFCs</text>
+    <text x="340" y="162" font-size="9" font-family="sans-serif" fill="#2563eb" text-anchor="middle">Enhanced effect: MORE of these gases = MORE heat trapped = WARMER surface</text>
+    
+    <rect x="0" y="220" width="680" height="90" fill="#86efac" rx="0"/>
+    <text x="340" y="262" font-size="12" font-family="sans-serif" fill="#15803d" text-anchor="middle" font-weight="700">EARTH'S SURFACE (warmed)</text>
+    <text x="340" y="278" font-size="10" font-family="sans-serif" fill="#166534" text-anchor="middle">Emits longwave (infrared) radiation back upward</text>
+    
+    <line x1="110" y1="95" x2="195" y2="175" stroke="#fbbf24" stroke-width="3" marker-end="url(#solArr)"/>
+    <line x1="195" y1="175" x2="230" y2="220" stroke="#fbbf24" stroke-width="3" marker-end="url(#solArr2)"/>
+    <text x="122" y="80" font-size="9" font-family="sans-serif" fill="#b45309" font-weight="600">① Shortwave solar</text>
+    <text x="122" y="91" font-size="9" font-family="sans-serif" fill="#b45309">radiation passes</text>
+    <text x="122" y="102" font-size="9" font-family="sans-serif" fill="#b45309">through atmosphere</text>
+    
+    <line x1="160" y1="130" x2="130" y2="80" stroke="#6366f1" stroke-width="2" marker-end="url(#reflArr)"/>
+    <text x="30" y="75" font-size="9" font-family="sans-serif" fill="#4338ca" transform="translate(0 22)">② ~30% reflected</text>
+    <text x="30" y="86" font-size="9" font-family="sans-serif" fill="#4338ca">by clouds &amp; surface</text>
+    
+    <line x1="380" y1="220" x2="430" y2="170" stroke="#ef4444" stroke-width="2.5" marker-end="url(#irArr)"/>
+    <text x="395" y="210" font-size="9" font-family="sans-serif" fill="#dc2626" font-weight="600">③ Surface emits</text>
+    <text x="395" y="221" font-size="9" font-family="sans-serif" fill="#dc2626">longwave IR</text>
+    
+    <line x1="430" y1="158" x2="460" y2="220" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="5,3" marker-end="url(#trapArr)"/>
+    <text x="465" y="185" font-size="9" font-family="sans-serif" fill="#991b1b" font-weight="600">④ GHGs absorb IR</text>
+    <text x="465" y="196" font-size="9" font-family="sans-serif" fill="#991b1b">&amp; re-emit back down</text>
+    <text x="465" y="207" font-size="9" font-family="sans-serif" fill="#991b1b" transform="translate(4 0)">(trapping heat)</text>
+    
+    <line x1="530" y1="110" x2="550" y2="50" stroke="#f97316" stroke-width="2" marker-end="url(#escArr)"/>
+    <text x="555" y="80" font-size="9" font-family="sans-serif" fill="#c2410c">⑤ Some IR</text>
+    <text x="555" y="91" font-size="9" font-family="sans-serif" fill="#c2410c">escapes to space</text>
+    <text x="555" y="102" font-size="9" font-family="sans-serif" fill="#c2410c">(less with more GHGs)</text>
+    
+    <rect x="4" y="225" width="175" height="60" fill="#fef3c7" rx="4" opacity="0.95" stroke="#f59e0b" stroke-width="1"/>
+    <text x="91" y="243" font-size="9" font-family="sans-serif" fill="#92400e" text-anchor="middle" font-weight="700">ENHANCED EFFECT:</text>
+    <text x="91" y="256" font-size="8.5" font-family="sans-serif" fill="#92400e" text-anchor="middle">More GHGs = step ④ strengthened</text>
+    <text x="91" y="268" font-size="8.5" font-family="sans-serif" fill="#92400e" text-anchor="middle">More heat trapped at surface</text>
+    <text x="91" y="280" font-size="8.5" font-family="sans-serif" fill="#92400e" text-anchor="middle">Global average temp rises</text>
+    
+    <text x="340" y="302" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Natural greenhouse effect keeps Earth ~33°C warmer than it would otherwise be — human enhancement is pushing this further</text>
+  </svg>
+
+  <div class="definition">
+    <strong>Natural Greenhouse Effect</strong> — essential for life on Earth. Without it, average global temperature would be −18°C (instead of current +15°C). GHGs (CO₂, water vapour, methane) in the atmosphere trap some of the longwave infrared radiation emitted by Earth's surface after it absorbs incoming solar energy.
+    <br><br>
+    <strong>Enhanced Greenhouse Effect</strong> — human activities increasing the concentration of GHGs in the atmosphere. More GHG molecules means more infrared radiation is absorbed and re-emitted back towards Earth's surface before it can escape to space, causing global warming. The mechanism: GHG molecules vibrate when they absorb infrared energy, then release that energy in all directions — including back downward.
+  </div>
+
+  <h3>Key Greenhouse Gases and Their Sources</h3>
+  <table>
+    <thead>
+      <tr><th>GHG</th><th>Main human sources</th><th>Global Warming Potential (GWP)</th><th>% of human GHG emissions</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Carbon dioxide (CO₂)</td><td>Burning fossil fuels (coal, oil, gas); deforestation (less absorption, carbon released)</td><td>1 (reference gas)</td><td>~76%</td></tr>
+      <tr><td>Methane (CH₄)</td><td>Livestock (enteric fermentation — livestock cause ~14.5% of all human GHG emissions, FAO); rice paddies; landfill; gas leaks; permafrost thaw</td><td>80x more potent than CO₂ over 20 years</td><td>~16%</td></tr>
+      <tr><td>Nitrous oxide (N₂O)</td><td>Agricultural fertilisers (nitrogen-based); livestock waste; combustion</td><td>265x CO₂ over 100 years</td><td>~6%</td></tr>
+      <tr><td>CFCs &amp; HFCs</td><td>Refrigerants, aerosols (CFCs phased out by the Montreal Protocol; HFCs being phased down under its 2016 Kigali Amendment); industrial gases</td><td>Thousands × CO₂</td><td>~2%</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Current CO₂ levels:</strong> ~422 ppm (parts per million) in 2024 — the highest in at least 800,000 years (EPICA Dome C ice core data). Pre-industrial level was ~280 ppm. Rate of increase is ~2.5 ppm per year — faster than any natural rate seen in the ice core record.</p>
+
+  <h3>Role of Deforestation</h3>
+  <p>Forests act as <strong>carbon sinks</strong> — absorbing CO₂ from the atmosphere through photosynthesis. Deforestation contributes ~10% of global GHG emissions in two ways:</p>
+  <ol>
+    <li>Burning or decomposing trees releases stored carbon as CO₂.</li>
+    <li>Fewer trees means less CO₂ is absorbed — reducing the natural sink capacity.</li>
+  </ol>
+  <p>Amazon deforestation is a major concern — roughly 17–20% of the Amazon has been cleared since 1970. Some scientists warn it may reach a "tipping point" where it switches from a carbon sink to a carbon source. Parts of the south-eastern Amazon already emit more CO₂ than they absorb.</p>
+
+<h2>6. Impacts of Climate Change</h2>
+  <p>The impacts of climate change are wide-ranging, affecting economies, societies, and natural environments. They are experienced unequally — Low Income Countries (LIDCs), small island states, and communities in the Global South face the greatest risks despite contributing the least to emissions.</p>
+
+  <h3>Economic Impacts</h3>
+  <ul>
+    <li><strong>Agriculture losses</strong> — changing rainfall patterns, more frequent droughts and floods, and extreme heat reduce crop yields. Sub-Saharan Africa crop yields predicted to fall 8–22% by 2050 (IPCC). Coffee production in Ethiopia — one of the world's leading exporters — faces a 40–59% reduction in suitable growing area by 2100.</li>
+    <li><strong>Extreme weather damage costs</strong> — insurance industry losses from extreme weather have grown dramatically. Munich Re estimated around $320 billion in economic losses from natural disasters in 2024, with extreme weather events accounting for the majority. The Caribbean economy loses an estimated 1–2% of GDP annually to hurricane damage — a figure set to rise.</li>
+    <li><strong>Infrastructure damage</strong> — flooding, storm surges, and permafrost thaw damage roads, buildings, and pipelines. In Alaska, permafrost thaw is causing roads and buildings to subside; estimated repair costs run to billions of dollars. UK flooding in winter 2019–2020 caused hundreds of millions of pounds of damage.</li>
+    <li><strong>Tourism losses</strong> — the Great Barrier Reef contributes AUD$6.4 billion to the Australian economy annually; coral bleaching threatens this. Alpine ski resorts losing viability as snowfall decreases — many lower-altitude Swiss resorts could become unviable by 2100 under high-emission scenarios.</li>
+    <li><strong>Fisheries decline</strong> — ocean warming and acidification disrupt fish stocks. The North Sea cod fishery has declined by 80% since 1970, partly due to warming waters reducing food availability for cod larvae.</li>
+    <li><strong>Energy costs</strong> — increased cooling demand (air conditioning) and reduced efficiency of fossil fuel power plants in extreme heat raise energy costs. US electricity demand for cooling is projected to rise significantly by 2050.</li>
+  </ul>
+
+  <h3>Social Impacts</h3>
+  <ul>
+    <li><strong>Food insecurity</strong> — changing monsoons threaten rice and wheat harvests for 2 billion people in South Asia. Some estimates suggest climate change could push up to 183 million additional people into hunger by 2050.</li>
+    <li><strong>Water stress</strong> — glacial retreat in the Himalayas threatens freshwater supply for over 1.9 billion people who depend on rivers fed by glacial meltwater (Ganges, Indus, Yangtze). Short-term increase in meltwater is followed by long-term reduction as glaciers disappear.</li>
+    <li><strong>Health impacts</strong> — malaria mosquitoes (Anopheles) moving to higher altitudes in Africa and Asia as temperatures rise; now found in Ethiopian Highlands where the population has no immunity. Heatwave mortality: European heatwave (2003) killed ~70,000 people; UK heatwave (July 2022, 40.3°C — the first time 40°C was recorded) caused an estimated 3,000 excess deaths. Flood-driven cholera outbreaks are increasing (e.g. Cyclone Idai, Mozambique, 2019).</li>
+    <li><strong>Climate refugees and displacement</strong> — World Bank estimates 216 million internal climate migrants by 2050. Bangladesh: 17 million people could be displaced by a 1m sea level rise. Kiribati and Tuvalu face complete inundation. Syria's 2006–2010 drought (linked to climate change) contributed to internal displacement that preceded the Syrian conflict — an example of climate change acting as a "threat multiplier."</li>
+    <li><strong>Mental health</strong> — "eco-anxiety," trauma after extreme weather events, and loss of cultural identity for communities displaced from ancestral lands are growing concerns, particularly among young people.</li>
+  </ul>
+
+  <h3>Environmental Impacts</h3>
+  <ul>
+    <li><strong>Arctic sea ice loss</strong> — Arctic sea ice extent has declined by 13% per decade since 1979. The Arctic is warming 4x faster than the global average due to the albedo feedback loop (see Section 4 diagram).</li>
+    <li><strong>Ocean acidification</strong> — oceans absorb ~26% of human CO₂ emissions; CO₂ dissolves to form carbonic acid. Ocean pH has fallen from 8.2 to 8.1 since pre-industrial times — a 30% increase in acidity. This weakens the shells of molluscs and corals. Great Barrier Reef has lost 50% of its coral cover since 1995; 2016 and 2017 bleaching events affected 91% of reefs surveyed.</li>
+    <li><strong>Permafrost thaw</strong> — Arctic permafrost stores twice as much carbon as is currently in the atmosphere. Thawing releases methane (a powerful GHG), creating a dangerous positive feedback loop. Siberia's permafrost is thawing at an accelerating rate; sinkholes called "thermokarst" are appearing across Siberia.</li>
+    <li><strong>Ecosystem disruption and biodiversity loss</strong> — IPCC (2022): at 3°C of warming, roughly 12% (possibly up to ~29%) of land species face a very high risk of extinction. Polar bears losing hunting habitat as sea ice retreats earlier each spring; body condition scores declining (thinner bears, fewer cubs). Coral triangle (SE Asia) supports 75% of world's coral species and 120 million people — severely threatened. Phenological mismatch — flowers blooming and insects emerging out of sync disrupts pollination.</li>
+    <li><strong>Sea level rise</strong> — thermal expansion (40%) + land ice melt (60%). IPCC projects 0.28–1.01m of sea level rise by 2100 depending on emissions. Beyond 2100, even if warming stabilises, seas will continue to rise for centuries. Greenland alone holds enough ice to raise global sea levels by 7m if completely melted.</li>
+  </ul>
+
+  <div class="exam-tip">
+    Climate change impacts are <em>geographically unequal</em> — LIDCs are most vulnerable despite contributing least to the problem. This "climate justice" argument is key for evaluation questions. AC carbon emissions cause disproportionate harm to LIDC populations who lack resources to adapt. Always link economic, social, and environmental impacts together — they are interconnected (e.g. coral reef loss = environmental impact + economic impact on tourism and fisheries + social impact on food security for coastal communities).
+  </div>
+
+<h2>7. What is happening now?</h2>
+
+<table>
+    <tr><th>Place</th><th>Consequence</th></tr>
+    <tr><td><strong>Arctic</strong></td><td>Sea ice in summer is shrinking. Polar bears find it harder to hunt.</td></tr>
+    <tr><td><strong>Low islands</strong>, such as the Maldives and Tuvalu</td><td>Rising seas flood land and put salt in drinking water</td></tr>
+    <tr><td><strong>Sahel, Africa</strong></td><td>Rain is harder to predict, so crops fail</td></tr>
+    <tr><td><strong>UK</strong></td><td>Hotter summers. The temperature passed 40°C for the first time in July 2022.</td></tr>
+    <tr><td><strong>Coral reefs</strong></td><td>Warm water causes bleaching</td></tr>
+</table>
+
+<div class="exam-tip">If a question asks about causes, do not write about effects. If it gives you a graph, quote figures from it.</div>
+
+<h2>8. Future Projections and Uncertainty</h2>
+  <ul>
+    <li>The IPCC projects global average temperatures could rise by roughly <strong>1.4°C to over 4°C</strong> above pre-industrial levels by 2100, depending on future emissions. Global temperatures in 2024 were already around 1.5°C above pre-industrial levels.</li>
+    <li>Sea levels rose by about 20 cm between 1901 and 2018 and could rise by a further 0.3–1 m (or more) by 2100.</li>
+  </ul>
+  <h3>Why projections are uncertain</h3>
+  <table>
+    <thead><tr><th>Source of uncertainty</th><th>Explanation</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Future emissions</strong></td><td>Depend on population growth, economic development, technology and government policy — no-one knows how quickly the world will cut emissions.</td></tr>
+      <tr><td><strong>Natural factors</strong></td><td>Volcanic eruptions and changes in solar output cannot be predicted far in advance.</td></tr>
+      <tr><td><strong>Feedback mechanisms</strong></td><td>Positive feedbacks (melting ice reducing albedo, thawing permafrost releasing methane) could speed up warming in ways that are hard to model.</td></tr>
+      <tr><td><strong>Model limitations</strong></td><td>Climate models simplify complex systems such as clouds and ocean circulation.</td></tr>
+    </tbody>
+  </table>
+  <div class="exam-tip">"Explain why there is uncertainty about future climate change" is a common OCR question. Separate human uncertainty (emissions) from physical uncertainty (feedbacks, natural factors).</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is the difference between a glacial and an interglacial?</li>
+    <li>Name three periods of warm or cold climate since AD 1000.</li>
+    <li>How do ice cores show past climates?</li>
+    <li>Give two natural causes and two human causes of climate change.</li>
+</ul>
+
+</div>
+</body>
+</html>

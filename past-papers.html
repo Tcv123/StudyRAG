@@ -401,13 +401,14 @@
   //   - drop the parenthetical suffix: "Edexcel (Pearson)" → "edexcel"
   //   - treat a bare "OCR" as "OCR A" (some subjects offer a single OCR board
   //     the picker labels just "OCR", but the papers list as "OCR A").
-  function normBoard(b) {
+  function normBoard(b, subject) {
     const n = String(b || '').toLowerCase().replace(/\s*\([^)]*\)/g, '').trim();
-    return n === 'ocr' ? 'ocr a' : n;
+    // Geography's "OCR" is the B course (J384).
+    return n === 'ocr' ? (subject === 'Geography' ? 'ocr b' : 'ocr a') : n;
   }
-  function boardMatches(userBoards, configBoard) {
-    const cfg = normBoard(configBoard);
-    for (const ub of userBoards) if (normBoard(ub) === cfg) return true;
+  function boardMatches(userBoards, configBoard, subject) {
+    const cfg = normBoard(configBoard, subject);
+    for (const ub of userBoards) if (normBoard(ub, subject) === cfg) return true;
     return false;
   }
 
@@ -426,7 +427,7 @@
       (s.boards || []).forEach(b => {
         if (!Array.isArray(b.papers) || !b.papers.length) return; // no papers → not filterable
         const offered = pickerBoards[s.name] || [];
-        const ok = offered.some(pb => normBoard(pb) === normBoard(b.board));
+        const ok = offered.some(pb => normBoard(pb, s.name) === normBoard(b.board, s.name));
         if (!ok) problems.push(`${s.name} → "${b.board}" (picker offers: ${offered.join(', ') || 'none'})`);
       });
     });
@@ -470,7 +471,7 @@
         if (userBoardsBySubject) {
           const userBoards = userBoardsBySubject.get(s.name);
           if (userBoards && userBoards.size > 0) {
-            bs = bs.filter(b => boardMatches(userBoards, b.board));
+            bs = bs.filter(b => boardMatches(userBoards, b.board, s.name));
           } else {
             // User doesn't study this subject at all → drop entirely.
             bs = [];
@@ -504,7 +505,7 @@
         if (userBoardsBySubject) {
           const userBoards = userBoardsBySubject.get(s.name);
           bs = (userBoards && userBoards.size > 0)
-            ? bs.filter(b => boardMatches(userBoards, b.board))
+            ? bs.filter(b => boardMatches(userBoards, b.board, s.name))
             : [];
         }
         return { ...s, boards: bs };

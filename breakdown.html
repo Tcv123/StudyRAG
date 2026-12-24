@@ -1813,9 +1813,10 @@ function renderPastPapersChecklist(subjects) {
   const allPapers = window.SUBJECTS || [];
 
   // Normalise board names the same way past-papers.html does.
-  function normBoard(b) {
+  function normBoard(b, subject) {
     const n = String(b || '').toLowerCase().replace(/\s*\([^)]*\)/g, '').trim();
-    return n === 'ocr' ? 'ocr a' : n;
+    // Geography's "OCR" is the B course (J384).
+    return n === 'ocr' ? (subject === 'Geography' ? 'ocr b' : 'ocr a') : n;
   }
 
   // Build a set of user boards per subject from the loaded subjects.
@@ -1841,7 +1842,7 @@ function renderPastPapersChecklist(subjects) {
       if (!userBoards) return null;
       const boards = (subj.boards || [])
         .filter(b => {
-          const match = [...userBoards].some(ub => normBoard(ub) === normBoard(b.board));
+          const match = [...userBoards].some(ub => normBoard(ub, subj.name) === normBoard(b.board, subj.name));
           return match && Array.isArray(b.papers) && b.papers.length;
         });
       return boards.length ? { ...subj, boards } : null;
