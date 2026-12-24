@@ -4880,7 +4880,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 145 topics are examined.
+      /* One option from each of three papers, so 16 of these 152 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4928,6 +4928,7 @@
             { value: '30', label: '30 Lancastrians, Yorkists and Henry VII 1399–1509', prefix: '30.' },
             { value: '31', label: '31 Rebellion and Disorder under the Tudors 1485–1603', prefix: '31.' },
             { value: '33', label: '33 The Witch Craze of the Sixteenth to Eighteenth Centuries c1580–c1750', prefix: '33.' },
+            { value: '34.1', label: '34.1 Industrialisation and Social Change in Britain, 1759–1928', prefix: '34.1.' },
             { value: '34.2', label: '34.2 Poverty, Public Health and the State in Britain c1780–1939', prefix: '34.2.' },
             { value: '35.1', label: '35.1 Britain: Losing and Gaining an Empire 1763–1914', prefix: '35.1.' },
             { value: '36.1', label: '36.1 Protest, Agitation and Parliamentary Reform in Britain c1780–1928', prefix: '36.1.' },
@@ -5053,6 +5054,13 @@
         { id: '33.5', name: 'The Witch Craze: The Bamberg Hunt, 1623–32', sub: 'The prince-bishop, the Drudenhaus, Junius and the Swedes' },
         { id: '33.6', name: 'The Witch Craze: Matthew Hopkins, 1645–47', sub: 'East Anglia, John Stearne, John Gaule and the methods used' },
         { id: '33.7', name: 'The Witch Craze: Cotton Mather and Salem, 1692–93', sub: 'Samuel Parris, Tituba, Increase Mather and Governor Phips' },
+        { id: '34.1.1', name: 'Industry and Society: Adult Working Lives', sub: 'Factories, Saltaire, the matchgirls, electricity and the war' },
+        { id: '34.1.2', name: 'Industry and Society: The Changing Nature of Childhood', sub: 'Child labour, schools, Barnardo, Prince Albert and Peter Pan' },
+        { id: '34.1.3', name: 'Industry and Society: Josiah Wedgwood, 1759–87', sub: 'Etruria, Queen’s Ware, the canal and the medallion' },
+        { id: '34.1.4', name: 'Industry and Society: Samuel Greg, 1784–1816', sub: 'Quarry Bank Mill, apprentices, Hannah Greg and water power' },
+        { id: '34.1.5', name: 'Industry and Society: Isambard Kingdom Brunel, 1833–59', sub: 'The Great Western Railway, the gauge war, ships and Renkioi' },
+        { id: '34.1.6', name: 'Industry and Society: John Kemp Starley, 1885–1901', sub: 'The Rover safety bicycle, Coventry, the New Woman and Clarion clubs' },
+        { id: '34.1.7', name: 'Industry and Society: Herbert Austin, 1905–28', sub: 'Longbridge, the First World War and the Austin Seven' },
         { id: '34.2.1', name: 'Poverty and Health: The Impetus for Public Health', sub: 'Towns, cholera, reports, technology and attitudes' },
         { id: '34.2.2', name: 'Poverty and Health: Changes in Public Health', sub: 'Vaccination, sewers, housing, children and the Acts' },
         { id: '34.2.3', name: 'Poverty and Health: Paupers and Pauperism, 1780–1832', sub: 'Speenhamland, Gilbert’s Act, Malthus and Swing' },
