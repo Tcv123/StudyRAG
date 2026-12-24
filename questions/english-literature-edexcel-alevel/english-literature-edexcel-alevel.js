@@ -22976,7 +22976,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "In which magazine was the story first printed?",
     "options": [
      "Punch",
-     "The Strand",
+     "The Strand Magazine",
      "The Spectator",
      "Blackwood's Magazine"
     ],
@@ -22985,7 +22985,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is imperialism?",
     "options": [
-     "Refusing to trade with any other nation",
+     "Refusing to trade with any of the other nations",
      "Giving power to local councils",
      "Extending a country's power over other lands",
      "Believing that all wars are wrong"
@@ -22995,7 +22995,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What was the \"Scramble for Africa\"?",
     "options": [
-     "A race between ships to reach the Cape",
+     "A race between sailing ships to reach the Cape",
      "The rush by European powers to take African land",
      "A search for the source of the Nile",
      "A famous painting of African animals"
@@ -23056,7 +23056,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What is a novella?",
     "options": [
      "A novel that has been turned into a play",
-     "A story written for a newspaper every day",
+     "A story written for a newspaper and printed a page a day",
      "A book of linked poems",
      "A story longer than a short story but shorter than a novel"
     ],
@@ -23953,7 +23953,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "Which law of 1948 confirmed the right of people in the colonies to live in Britain?",
     "options": [
-     "The Race Relations Act",
+     "The Commonwealth Immigrants Act",
      "The British Nationality Act",
      "The Education Act",
      "The Immigration Act"
@@ -23964,7 +23964,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Why did Britain need workers after 1945?",
     "options": [
      "To rebuild after the war and staff its services",
-     "To fight a new war in the Caribbean",
+     "To build new ships for a war in the Caribbean",
      "To dig a canal through London",
      "To replace machines in the home"
     ],
@@ -23973,7 +23973,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "Which new public service recruited many Caribbean nurses?",
     "options": [
-     "The Royal Mail",
+     "The National Coal Board mines",
      "The BBC",
      "The coastguard",
      "The National Health Service"
@@ -23983,7 +23983,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is creole?",
     "options": [
-     "A kind of song about London",
+     "A kind of comic song about life in the big city",
      "A dish that is made with rice",
      "A language formed from the contact of several languages",
      "A form of public transport"
@@ -23993,7 +23993,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is calypso?",
     "options": [
-     "A slow dance from the English court",
+     "A slow and formal dance from the old English court",
      "Trinidadian music that mixes wit, news and satire",
      "A play that is performed at Christmas",
      "A poem that has fourteen lines"
@@ -24013,7 +24013,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What does \"diaspora\" mean?",
     "options": [
-     "A group of travelling actors",
+     "A group of actors who travel together",
      "A sudden change in the weather",
      "A government department",
      "A people scattered from their homeland"
@@ -24035,7 +24035,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "options": [
      "Refusing to speak to strangers",
      "Becoming like the main group in a society",
-     "Moving from one house to another",
+     "Moving often from one house to another",
      "Sending money to one's family"
     ],
     "answer": 1
@@ -24053,7 +24053,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What did the 1962 Commonwealth Immigrants Act do?",
     "options": [
-     "It gave every migrant a house",
+     "It gave a new house to every migrant",
      "It ended racism at work",
      "It closed the port of London",
      "It limited the right to come to Britain"
@@ -24093,7 +24093,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What did Selvon do in the Second World War?",
     "options": [
-     "He flew bombers over Germany for the RAF",
+     "He flew bombers over Germany for the Royal Air Force",
      "He was a prisoner of war in Italy",
      "He worked as a miner in Wales",
      "He served in the Royal Naval Reserve in Trinidad"
@@ -24125,7 +24125,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "options": [
      "A colonial name for Britain in relation to its colonies",
      "A country that is governed by a queen",
-     "The land in which one's mother was born",
+     "The land in which a person's mother and father were born",
      "A nation in which women may vote"
     ],
     "answer": 0
@@ -25969,7 +25969,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What did Capote call his new form?",
     "options": [
-     "The detective play",
+     "The documentary novella",
      "The prose poem",
      "The news report",
      "The nonfiction novel"
@@ -26000,7 +26000,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "Which famous novel had she written?",
     "options": [
      "To Kill a Mockingbird",
-     "Beloved",
+     "The Heart Is a Lonely Hunter",
      "The Bell Jar",
      "The Color Purple"
     ],
@@ -26010,7 +26010,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What is the literary movement that mixed reporting with the methods of fiction?",
     "options": [
      "Romanticism",
-     "The Movement",
+     "Stream of consciousness",
      "Naturalism",
      "New Journalism"
     ],
@@ -26069,7 +26069,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is objectivity?",
     "options": [
-     "Refusing to speak in public",
+     "Refusing to give a speech in public",
      "Keeping personal opinions out",
      "Telling a story backwards",
      "Agreeing with everyone"
@@ -26099,7 +26099,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "What is Death Row?",
     "options": [
-     "A road that leads to a cemetery",
+     "A road that leads from a prison to a cemetery",
      "A list of the victims of a crime",
      "Cells for prisoners who are waiting for execution",
      "The front bench in a courtroom"
@@ -26121,7 +26121,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "options": [
      "Rebuilding a scene from evidence and interviews",
      "Repairing a damaged book",
-     "Changing the ending of a story",
+     "Changing the ending of a story to please readers",
      "Writing a second edition"
     ],
     "answer": 0
@@ -26130,7 +26130,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What is an appeal?",
     "options": [
      "A speech made to a crowd",
-     "A letter to a newspaper",
+     "A letter of complaint that is sent to a newspaper",
      "A confession made in writing",
      "A request for a higher court to review a case"
     ],
@@ -26140,7 +26140,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What was the \"American Dream\" for a man like Mr Clutter?",
     "options": [
      "Fame as an actor in Hollywood",
-     "A quiet life without any neighbours",
+     "A quiet and private life without any neighbours",
      "Prosperity and respect earned through hard work",
      "Winning a fortune by gambling"
     ],
@@ -26149,7 +26149,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    {
     "q": "Which film version, partly shot at the real locations, came out in 1967?",
     "options": [
-     "Capote",
+     "Bonnie and Clyde",
      "In Cold Blood",
      "Infamous",
      "Badlands"
@@ -26160,7 +26160,7 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
     "q": "What does \"empathy\" mean?",
     "options": [
      "Feeling with another person",
-     "Hating another person",
+     "Hiding from another person",
      "Forgetting a crime",
      "Proving a fact"
     ],

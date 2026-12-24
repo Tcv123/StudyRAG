@@ -24954,7 +24954,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
      "War broke out between India and Pakistan",
      "Hijacked planes were flown into buildings in the United States",
      "The Berlin Wall was pulled down",
-     "A financial crash closed the banks"
+     "A financial crash closed all of the banks in the United States"
     ],
     "answer": 1
    },
@@ -24982,7 +24982,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
     "q": "What was the American campaign after the attacks called?",
     "options": [
      "The Cold War",
-     "The Great Game",
+     "The March to Freedom",
      "The War on Terror",
      "The New Deal"
     ],
@@ -25033,7 +25033,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Someone who works in the building trade",
      "Someone who holds strictly to basic religious beliefs",
-     "Someone who refuses to believe in anything",
+     "Someone who refuses to believe in anything at all",
      "Someone who studies the history of money"
     ],
     "answer": 1
@@ -25051,7 +25051,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What is Islamophobia?",
     "options": [
-     "Love of travel",
+     "Love of travel in the East",
      "Study of Arabic",
      "Refusal to eat meat",
      "Fear or hatred of Muslims"
@@ -25062,7 +25062,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
     "q": "What is a dramatic monologue?",
     "options": [
      "A play with a cast of hundreds",
-     "A quarrel between two characters",
+     "A quarrel between two main characters",
      "One speaker addressing a silent listener",
      "A letter that is never sent"
     ],
@@ -25101,7 +25101,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What does \"neo-imperialism\" mean?",
     "options": [
-     "Restoring an old king to his throne",
+     "Restoring an old king to his throne by means of a war",
      "Building new cities in the desert",
      "Controlling other countries through money and influence",
      "Teaching ancient history in schools"
@@ -25989,7 +25989,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "Which law of 1948 confirmed the right of people in the colonies to live in Britain?",
     "options": [
-     "The Race Relations Act",
+     "The Commonwealth Immigrants Act",
      "The British Nationality Act",
      "The Education Act",
      "The Immigration Act"
@@ -26000,7 +26000,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
     "q": "Why did Britain need workers after 1945?",
     "options": [
      "To rebuild after the war and staff its services",
-     "To fight a new war in the Caribbean",
+     "To build new ships for a war in the Caribbean",
      "To dig a canal through London",
      "To replace machines in the home"
     ],
@@ -26009,7 +26009,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "Which new public service recruited many Caribbean nurses?",
     "options": [
-     "The Royal Mail",
+     "The National Coal Board mines",
      "The BBC",
      "The coastguard",
      "The National Health Service"
@@ -26019,7 +26019,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What is creole?",
     "options": [
-     "A kind of song about London",
+     "A kind of comic song about life in the big city",
      "A dish that is made with rice",
      "A language formed from the contact of several languages",
      "A form of public transport"
@@ -26029,7 +26029,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What is calypso?",
     "options": [
-     "A slow dance from the English court",
+     "A slow and formal dance from the old English court",
      "Trinidadian music that mixes wit, news and satire",
      "A play that is performed at Christmas",
      "A poem that has fourteen lines"
@@ -26049,7 +26049,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What does \"diaspora\" mean?",
     "options": [
-     "A group of travelling actors",
+     "A group of actors who travel together",
      "A sudden change in the weather",
      "A government department",
      "A people scattered from their homeland"
@@ -26071,7 +26071,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "Refusing to speak to strangers",
      "Becoming like the main group in a society",
-     "Moving from one house to another",
+     "Moving often from one house to another",
      "Sending money to one's family"
     ],
     "answer": 1
@@ -26089,7 +26089,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What did the 1962 Commonwealth Immigrants Act do?",
     "options": [
-     "It gave every migrant a house",
+     "It gave a new house to every migrant",
      "It ended racism at work",
      "It closed the port of London",
      "It limited the right to come to Britain"
@@ -26129,7 +26129,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    {
     "q": "What did Selvon do in the Second World War?",
     "options": [
-     "He flew bombers over Germany for the RAF",
+     "He flew bombers over Germany for the Royal Air Force",
      "He was a prisoner of war in Italy",
      "He worked as a miner in Wales",
      "He served in the Royal Naval Reserve in Trinidad"
@@ -26161,7 +26161,7 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
     "options": [
      "A colonial name for Britain in relation to its colonies",
      "A country that is governed by a queen",
-     "The land in which one's mother was born",
+     "The land in which a person's mother and father were born",
      "A nation in which women may vote"
     ],
     "answer": 0

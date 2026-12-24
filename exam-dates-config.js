@@ -438,16 +438,7 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Texts in Shared Contexts', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
   ],
   // Edexcel 9ET0, from Pearson's final June 2027 GCE timetable.
-  'English Literature_Edexcel|alevel': [
-    { paper: 'Paper 1 — Drama', date: '2027-05-13', time: 'AM', duration: '2h 15m' },
-    { paper: 'Paper 2 — Prose', date: '2027-05-20', time: 'AM', duration: '1h 15m' },
-    { paper: 'Paper 3 — Poetry', date: '2027-05-28', time: 'AM', duration: '2h 15m' },
-  ],
   // OCR H472, from OCR's final June 2027 timetable.
-  'English Literature_OCR|alevel': [
-    { paper: 'Component 01 — Drama and Poetry pre-1900', date: '2027-05-13', time: 'AM', duration: '2h 30m' },
-    { paper: 'Component 02 — Comparative and Contextual Study', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
-  ],
   // Eduqas A720, from the Eduqas June 2027 timetable.
   'English Literature_Eduqas|alevel': [
     { paper: 'Component 1 — Poetry', date: '2027-05-13', time: 'AM', duration: '2h' },
@@ -459,6 +450,17 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Newtonian Physics', date: '2027-05-21', time: 'AM', duration: '2h 15m' },
     { paper: 'Component 2 — Electricity and the Universe', date: '2027-05-27', time: 'PM', duration: '2h' },
     { paper: 'Component 3 — Light, Nuclei and Options', date: '2027-06-08', time: 'AM', duration: '2h 15m' },
+  ],
+  // Edexcel 9ET0, from Pearson's final June 2027 GCE timetable.
+  'English Literature_Edexcel|alevel': [
+    { paper: 'Paper 1 — Drama', date: '2027-05-13', time: 'AM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Prose', date: '2027-05-20', time: 'AM', duration: '1h 15m' },
+    { paper: 'Paper 3 — Poetry', date: '2027-05-28', time: 'AM', duration: '2h 15m' },
+  ],
+  // OCR H472, from OCR's final June 2027 timetable.
+  'English Literature_OCR|alevel': [
+    { paper: 'Component 01 — Drama and Poetry pre-1900', date: '2027-05-13', time: 'AM', duration: '2h 30m' },
+    { paper: 'Component 02 — Comparative and Contextual Study', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
