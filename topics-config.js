@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 317 topics are examined.
+      /* One unit from each of three groups, so 18 of these 324 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4664,6 +4664,7 @@
           label: 'Unit 3: thematic study',
           prompt: 'Which thematic unit are you taking?',
           choices: [
+            { value: 'Y302', label: 'Y302 The Viking Age', prefix: 'Y302.' },
             { value: 'Y303', label: 'Y303 English Government and the Church', prefix: 'Y303.' },
             { value: 'Y304', label: 'Y304 The Church and Medieval Heresy', prefix: 'Y304.' },
             { value: 'Y305', label: 'Y305 The Renaissance', prefix: 'Y305.' },
@@ -4871,6 +4872,13 @@
         { id: 'Y224.2', name: 'Apartheid and Reconciliation: Apartheid and Growing Resistance, 1955–78', sub: 'Verwoerd, Sharpeville, Rivonia, Soweto' },
         { id: 'Y224.3', name: 'Apartheid and Reconciliation: The Collapse of Apartheid, 1978–89', sub: 'Botha, the UDF, sanctions, de Klerk' },
         { id: 'Y224.4', name: 'Apartheid and Reconciliation: A New South Africa, 1989–99', sub: 'The 1994 election, Mandela, truth and rights' },
+        { id: 'Y302.1', name: 'The Viking Age c.790–1066: Viking society, administration and livelihood, c.790–1066', sub: 'Kings, jarls, karls, thralls, farms, trade and ships' },
+        { id: 'Y302.2', name: 'The Viking Age c.790–1066: Warfare and raids, c.790–1066', sub: 'Motives, the 860s, Danegeld, conquest and expansion' },
+        { id: 'Y302.3', name: 'The Viking Age c.790–1066: Settlements, c.790–1066', sub: 'York, Iceland, Normandy, the Rus and English unity' },
+        { id: 'Y302.4', name: 'The Viking Age c.790–1066: Culture and religion, c.790–1066', sub: 'Gods, burial, conversion, runes, art and poetry' },
+        { id: 'Y302.5', name: 'The Viking Age c.790–1066: Raids on England in the late eighth and ninth centuries', sub: 'Lindisfarne, the great army, Repton and Wessex' },
+        { id: 'Y302.6', name: 'The Viking Age c.790–1066: The Danelaw', sub: 'Law, names, York, the Five Boroughs and reconquest' },
+        { id: 'Y302.7', name: 'The Viking Age c.790–1066: The Vikings in Ireland', sub: 'Longphorts, Dublin, slaves, Irish kings and Clontarf' },
         { id: 'Y303.1', name: 'English Government and the Church 1066–1216: Main features of central government, 1066–1216', sub: 'Household, Exchequer, chancery, justiciar and rebellion' },
         { id: 'Y303.2', name: 'English Government and the Church 1066–1216: Local government and the Common Law, 1066–1216', sub: 'Sheriffs, shires, assizes, juries and judges' },
         { id: 'Y303.3', name: 'English Government and the Church 1066–1216: The government of the Church, 1066–1216', sub: 'Primacy, Church courts, dioceses and monasteries' },
